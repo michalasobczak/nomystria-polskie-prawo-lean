@@ -9,4 +9,4 @@ Konstytucja RP i 1176 obowiązujących ustaw w Markdown, z metadanymi z ISAP (AP
 - [`prompty/analiza-ustawy.md`](prompty/analiza-ustawy.md): prompt do analizy ustawy pod kątem wad usuwalnych inicjatywą ustawodawczą,
 - opis danych: [S001](specs/S001-readme-opis-danych.md), zmiany: [CHANGELOG](CHANGELOG.md).
 
-Stan prac: S001 dostarczona, S002 dostarczona (bez próby na ustawie). Metoda: [Rondo + CDD](https://workwithrondo.com).
+Stan prac: S001 dostarczona, S002 dostarczona. Metoda: [Rondo + CDD](https://workwithrondo.com).

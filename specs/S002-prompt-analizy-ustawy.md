@@ -1,6 +1,6 @@
 # S002 — prompt weryfikacyjny: analiza ustawy pod kątem wad usuwalnych inicjatywą ustawodawczą
 
-- **Status:** dostarczona (prompt w wersji 1.0); próba na jednej ustawie (G6) to następny krok
+- **Status:** dostarczona (prompt w wersji 1.1, próba G6 zaliczona 2026-12-08)
 - **Data:** 2026-12-08
 - **Powiązane:** S001 (opis danych); poprzedni projekt: S006 (wycofana), S010, S012, S027
 
@@ -19,11 +19,11 @@ Użytkownik chce narzędzia, którego wynik nie jest marudzeniem, tylko propozyc
 ## 3. Objective
 
 - **Cele:**
-  - Prompt `prompty/analiza-ustawy.md`, wersja 1.0, po polsku, z parametrem `{{USTAWA}}` (ścieżka, ELI albo `losowo` z kryteriami wyboru).
+  - Prompt `prompty/analiza-ustawy.md` po polsku, z parametrem `{{USTAWA}}` (ścieżka, ELI albo `losowo` z kryteriami wyboru i ziarnem losowania). Wersja 1.0, a po próbie wersja 1.1.
   - Kategorie wad z kodami i warunkami: `SPRZ`, `NSP`, `LUKA`, `PROC`, `ODP`, `ODS`, `LOG`, `RED`, `DEL`.
   - Procedura w sześciu krokach: rozpoznanie, przegląd kandydatów, kontrola przepisów ogólnych, test falsyfikacji, propozycja zmiany, ocena wagi i pewności.
   - Lista kontrolna przepisów ogólnych ze ścieżkami plików w korpusie.
-  - Stały format raportu z sekcjami „Najlepsi kandydaci na inicjatywę”, „Znaleziska”, „Odrzucone” i „Ograniczenia analizy”.
+  - Stały format raportu z sekcjami „Najlepsi kandydaci na inicjatywę”, „Znaleziska”, „Odrzucone”, „Do sprawdzenia poza korpusem” (od wersji 1.1) i „Ograniczenia analizy”.
 - **Poza zakresem:**
   - automatyczna walidacja raportów (skrypt sprawdzający cytaty), bo repozytorium zawiera tylko dane;
   - analiza wielu ustaw naraz i ranking ustaw;
@@ -41,7 +41,7 @@ Użytkownik chce narzędzia, którego wynik nie jest marudzeniem, tylko propozyc
 | `CHANGELOG.md`, `README.md` (stan prac, odsyłacz do promptu) | dokument | do zmiany |
 | `dane/` (wejście, w tym przepisy ogólne: Konstytucja, KC, KPA, PPSA, KK) | dane | istnieje, bez zmian |
 | ISAP i PDF-y z pola `zrodlo_pdf` (sprawdzenia przed złożeniem propozycji) | zewnętrzne | istnieje |
-| raport z próby (G6) | dokument | [DO USTALENIA] miejsce zapisu, np. `analizy/` |
+| `analizy/DU_2018_1540-2026-12-08.md` (raport z próby G6) | dokument | utworzony lokalnie; publikacja w repozytorium [DO USTALENIA] |
 
 ## 5. Functional Domain Changes
 
@@ -52,6 +52,8 @@ Użytkownik chce narzędzia, którego wynik nie jest marudzeniem, tylko propozyc
   - Kandydat z kategorii `LUKA`, `PROC` lub `ODP` wymaga zapisanej kontroli przepisów ogólnych: Konstytucja (art. 45, 77, 78, 131), KC (art. 42, 417), KPA (art. 1, 35, 37, 127), PPSA (art. 3 § 2 pkt 8 i 9), KK (art. 231), ustawy ustrojowe dziedziny. Wszystkie wymienione przepisy sprawdzono w korpusie 2026-12-08.
   - Każdy kandydat przechodzi test falsyfikacji. Odrzuceni trafiają do sekcji „Odrzucone” z przyczyną.
   - Znalezisko bez propozycji zmiany trafia do „Odrzucone” („brak konstruktywnej propozycji”).
+  - Od wersji 1.1 kandydaci, których nie da się ocenić bez źródeł spoza korpusu (delegacje, usterki niesprawdzone w PDF-ie, odesłania do aktów spoza korpusu), trafiają do osobnej sekcji „Do sprawdzenia poza korpusem”.
+  - Projekty zmian zapisuje się w bloku `text`, a nie w cudzysłowach, żeby cytaty dało się sprawdzić mechanicznie.
   - Różnice poglądów politycznych i oceny celowości nie są wadami.
   - Raport bez znalezisk jest poprawnym wynikiem.
 - **Przypadki brzegowe:**
@@ -59,7 +61,7 @@ Użytkownik chce narzędzia, którego wynik nie jest marudzeniem, tylko propozyc
   - Przepisy przejściowe i końcowe nowelizacji nie są w tekście ujednoliconym, więc ich brak nie jest znaleziskiem bez sprawdzenia w ISAP.
   - Odesłanie do aktu spoza korpusu (rozporządzenie, umowa międzynarodowa, prawo UE, ustawa nowelizująca) nie jest martwe automatycznie. Wymaga sprawdzenia w ISAP, a pewność jest obniżona.
   - Wady redakcyjne i martwe odesłania mogą być artefaktami konwersji (spłaszczony indeks górny, sklejone wyrazy). Wymagają sprawdzenia w PDF-ie.
-  - `losowo`: wybór z indeksu według kryteriów (ujednolicone, 15–80 stron, co najmniej 5 nowelizacji, ujednolicenie z ostatnich trzech lat). Na 2026-12-08 kryteria spełnia 300 aktów.
+  - `losowo`: wybór z indeksu według kryteriów (ujednolicone, 15–80 stron, co najmniej 5 nowelizacji, ujednolicenie nie starsze niż trzy lata przed dniem analizy), z ziarnem losowania równym dacie analizy. Na 2026-12-08 kryteria spełnia 300 aktów.
 - **Wpływ na dane:** brak.
 
 ## 6. Critical Path
@@ -100,7 +102,17 @@ Warunek ukończenia: G1–G5 zaliczone (prompt dostarczony). Pełne zamknięcie 
 - **Odstępstwo od wcześniejszej zasady:** poprzedni projekt odłożył złożone analizy treści (MANIFEST M12 po wycofaniu S006). Ta specyfikacja świadomie do nich wraca na prośbę użytkownika, z zabezpieczeniami opisanymi w sekcji 5.
 - **Zależności zewnętrzne:** asystent AI z dostępem do plików (np. Claude Code), ISAP, PDF-y z API ELI.
 - **Ryzyka:** AI ma skłonność do potwierdzania hipotez („znajdź sprzeczności” daje sprzeczności). Przeciwdziałają temu: zgoda na pusty raport, test falsyfikacji, sekcja „Odrzucone” i zakaz zawyżania pewności.
+- **Wynik próby (G6, 2026-12-08):**
+  - Prompt w wersji 1.0 uruchomił osobny agent AI (Claude), który nie znał tej rozmowy, w trybie `losowo` (ziarno 20261208). Wylosowana ustawa: `DU/2018/1540`, czyli ustawa o pomocy państwa w ponoszeniu wydatków mieszkaniowych w pierwszych latach najmu mieszkania (31 stron, 7 nowelizacji, tekst z 2024-04-10).
+  - Wynik: 5 znalezisk (2 × `LOG`, 2 × `NSP`, 1 × `PROC`), żadne o wadze wysokiej, wszystkie z pewnością średnią; 16 kandydatur odrzuconych z przyczyną.
+  - Weryfikacja: 45 z 45 cytatów (30 blokowych i 15 w tekście) występuje dosłownie w korpusie (skrypt porównujący po normalizacji białych znaków). Znalezisko `PROC` (Z2) ma zapisaną kontrolę KPA (art. 37) i PPSA (art. 3 § 2). Przesłanki tekstowe Z1–Z3 potwierdzono w pliku ustawy: art. 16 ust. 9 pkt 2 lit. a wymaga zmiany liczby osób, art. 16 ust. 5 odsyła do art. 4 ust. 5 i 7 z pominięciem ust. 6, a ustawa nie nakłada obowiązku zawiadomienia o końcu najmu. Przegląd był tekstowy, nie był to przegląd prawnika.
+  - Odrzucenia pokazują, że test falsyfikacji działa: 3 kandydatów obalono przepisami ogólnymi (KPA art. 35 § 5 i art. 61a, ustawa o postępowaniu egzekucyjnym w administracji), a 2 uznano za wybór polityki ustawodawcy.
+- **Zmiany w wersji 1.1 (wnioski z próby):**
+  - kryterium „ostatnie trzy lata” liczone od dnia analizy, z obowiązkowym ziarnem losowania;
+  - nowa sekcja „Do sprawdzenia poza korpusem”: w wersji 1.0 delegacje i niesprawdzone usterki musiały trafiać do „Odrzucone”, bo nie da się dla nich napisać propozycji zmiany;
+  - pewność oceniana w granicach korpusu: w wersji 1.0 standardowe sprawdzenia w ISAP obniżały pewność każdego znaleziska, przez co sekcja „Najlepsi kandydaci” zawsze była pusta;
+  - projekty zmian w bloku `text` zamiast w cudzysłowach, a długie przepisy cytowane fragmentami, z kopiowaniem przez `grep`.
 - **Otwarte pytania:**
-  - Którą ustawę wybrać do próby (G6)? Kandydat z historii: ustawa o fundacji rodzinnej (`DU/2023/326`). Pozwala sprawdzić, czy prompt nie powtórzy błędu z art. 42 KC.
-  - Gdzie zapisywać raporty z analiz i czy publikować je w repozytorium?
+  - Czy powtórzyć próbę na ustawie o fundacji rodzinnej (`DU/2023/326`), żeby sprawdzić, czy prompt nie powtórzy błędu z art. 42 KC z S006?
+  - Czy publikować raporty z analiz w repozytorium? Próba zapisała raport w `analizy/` lokalnie, bez commita.
   - Czy dodać prosty skrypt sprawdzający dosłowność cytatów w raporcie? Na razie poza zakresem.
