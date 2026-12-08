@@ -22,6 +22,7 @@ Chronologiczny zapis tego, co faktycznie dostarczono. Wpisy są uporządkowane w
 - Zabezpieczenia wynikające z wycofania S006 w poprzednim projekcie (pominięty art. 42 KC): obowiązkowa kontrola przepisów ogólnych w korpusie (Konstytucja, KC, KPA, PPSA, KK) dla luk, niedokończonych procesów i braków odpowiedzialności, test falsyfikacji, dosłowne cytaty, rozróżnienie wad prawa od artefaktów konwersji, zgoda na pusty raport.
 - Bramki G1–G5 ([S002](specs/S002-prompt-analizy-ustawy.md)) zaliczone przeglądem. G4: wszystkie przepisy z listy kontrolnej sprawdzone w korpusie.
 - Próba G6: niezależny agent AI przeanalizował wylosowaną ustawę `DU/2018/1540` (dopłaty do czynszu w pierwszych latach najmu). Wynik: 5 znalezisk o wadze średniej lub niskiej z propozycjami zmian i 16 odrzuconych kandydatur. Wszystkie 45 cytatów jest dosłownie w korpusie, a przesłanki tekstowe znalezisk potwierdzono w pliku ustawy.
+- Raport z próby opublikowany: [`analizy/DU_2018_1540-2026-12-08.md`](analizy/DU_2018_1540-2026-12-08.md) (wynik analizy AI, niesprawdzony przez prawnika).
 - Prompt w wersji 1.1 po próbie: ziarno losowania, sekcja „Do sprawdzenia poza korpusem” (delegacje, usterki niesprawdzone w PDF-ie), pewność oceniana w granicach korpusu, projekty zmian w bloku `text`.
 
 ### S001 — opis danych, README, opis i tagi repozytorium

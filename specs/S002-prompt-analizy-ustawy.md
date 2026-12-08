@@ -41,7 +41,7 @@ Użytkownik chce narzędzia, którego wynik nie jest marudzeniem, tylko propozyc
 | `CHANGELOG.md`, `README.md` (stan prac, odsyłacz do promptu) | dokument | do zmiany |
 | `dane/` (wejście, w tym przepisy ogólne: Konstytucja, KC, KPA, PPSA, KK) | dane | istnieje, bez zmian |
 | ISAP i PDF-y z pola `zrodlo_pdf` (sprawdzenia przed złożeniem propozycji) | zewnętrzne | istnieje |
-| `analizy/DU_2018_1540-2026-12-08.md` (raport z próby G6) | dokument | utworzony lokalnie; publikacja w repozytorium [DO USTALENIA] |
+| [`analizy/DU_2018_1540-2026-12-08.md`](../analizy/DU_2018_1540-2026-12-08.md) (raport z próby G6) | dokument | opublikowany 2026-12-08 |
 
 ## 5. Functional Domain Changes
 
@@ -114,5 +114,5 @@ Warunek ukończenia: G1–G5 zaliczone (prompt dostarczony). Pełne zamknięcie 
   - projekty zmian w bloku `text` zamiast w cudzysłowach, a długie przepisy cytowane fragmentami, z kopiowaniem przez `grep`.
 - **Otwarte pytania:**
   - Czy powtórzyć próbę na ustawie o fundacji rodzinnej (`DU/2023/326`), żeby sprawdzić, czy prompt nie powtórzy błędu z art. 42 KC z S006?
-  - Czy publikować raporty z analiz w repozytorium? Próba zapisała raport w `analizy/` lokalnie, bez commita.
+  - ~~Czy publikować raporty z analiz w repozytorium?~~ Rozstrzygnięte 2026-12-08: raport z próby opublikowany w `analizy/` na prośbę użytkownika. To wynik analizy AI, niesprawdzony przez prawnika.
   - Czy dodać prosty skrypt sprawdzający dosłowność cytatów w raporcie? Na razie poza zakresem.
