@@ -96,5 +96,5 @@ Warunek ukończenia: test przechodzi, push się udał, `gh repo view` pokazuje o
   - Repozytorium nie ma `MANIFEST.md`. Zasady M1–M5 dotyczące danych (jedno źródło, nienaruszona treść, uczciwe metadane, stabilna tożsamość aktu) nadal opisują to, jak dane powstały, i są streszczone w README.
 - **Zależności zewnętrzne:** API ELI Sejmu (`api.sejm.gov.pl/eli`), ISAP, GitHub CLI do ustawienia opisu i tagów.
 - **Otwarte pytania:**
-  - Licencja indeksu i metadanych. Same teksty aktów normatywnych nie są przedmiotem prawa autorskiego (art. 4 pkt 1 ustawy o prawie autorskim i prawach pokrewnych). Wcześniejszy pakiet Hugging Face planowano na CC0 1.0, ale decyzja dla tego repozytorium nie zapadła.
+  - Licencja indeksu i metadanych. Same teksty aktów normatywnych nie są przedmiotem prawa autorskiego (art. 4 pkt 1 ustawy o prawie autorskim i prawach pokrewnych). Wcześniejszy pakiet Hugging Face planowano na CC0 1.0. Decyzja z 2026-12-08: na razie repozytorium nie ma licencji. Wracamy do tego w osobnej specyfikacji.
   - Czy przywrócić workflow Rondo (`.github/workflows/rondo.yml`)? Wymaga sekretów `RONDO_DOCKER_AUTH_CONFIG` i `RONDO_LICENSE`.

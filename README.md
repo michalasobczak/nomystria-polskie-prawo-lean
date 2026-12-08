@@ -188,7 +188,7 @@ print(kc["tytul"], kc["tekst_ujednolicony_z_dnia"])
 
 ## Status prawny
 
-Akty normatywne i ich urzędowe projekty nie są przedmiotem prawa autorskiego (art. 4 pkt 1 ustawy o prawie autorskim i prawach pokrewnych). Licencja indeksu i metadanych nie została jeszcze wybrana (otwarte pytanie w [S001](specs/S001-readme-opis-danych.md)).
+Akty normatywne i ich urzędowe projekty nie są przedmiotem prawa autorskiego (art. 4 pkt 1 ustawy o prawie autorskim i prawach pokrewnych). Repozytorium nie ma na razie licencji dla indeksu i metadanych (decyzja z 2026-12-08, [S001](specs/S001-readme-opis-danych.md)).
 
 ## Stan prac
 
