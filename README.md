@@ -8,4 +8,4 @@ Konstytucja RP i 1176 obowiązujących ustaw w Markdown, z metadanymi z ISAP (AP
 - [`dane/indeks.csv`](dane/indeks.csv): lista aktów z metadanymi,
 - opis danych: [S001](specs/S001-readme-opis-danych.md), zmiany: [CHANGELOG](CHANGELOG.md).
 
-Stan prac: S001 dostarczona. Metoda: [Rondo + CDD](https://workwithrondo.com). Testy: `python3 -m unittest discover -s tests`.
+Stan prac: S001 dostarczona. Metoda: [Rondo + CDD](https://workwithrondo.com).
