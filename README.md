@@ -10,4 +10,35 @@ Konstytucja RP i 1176 obowiązujących ustaw w Markdown, z metadanymi z ISAP (AP
 - [`lean/`](lean/): struktura wszystkich aktów i ich odesłań w Lean 4; `lake build` sprawdza każde odesłanie ([S004](specs/S004-lean-strukturalny.md)), wyniki: [martwe odesłania](lean/wyniki/martwe-odeslania.md), [zdublowane numery](lean/wyniki/duplikaty.md),
 - opis danych: [S001](specs/S001-readme-opis-danych.md), zmiany: [CHANGELOG](CHANGELOG.md).
 
+## Co znalazł Lean
+
+`lake build` sprawdza 393 659 odesłań między 576 885 jednostkami wszystkich aktów. Odesłanie do przepisu obowiązującego musi trafić w istniejącą stałą Lean, a odesłanie oznaczone jako martwe nie może w nic trafić:
+
+```lean
+-- Prawo atomowe, art. 81 → art. 92 ust. 3: „art. 92 ust. 3 i 4”
+theorem «e0107539» : «du_2001_18».«art_92».«ust_3».status = .uchylona := rfl
+```
+
+| Wynik | Liczba |
+| --- | ---: |
+| martwe odesłania pewne (cel uchylony albo nieistniejący, dwie niezależne kontrole) | 585 w 232 ustawach |
+| w tym trafne w próbce 20 losowych pozycji | 17 z 20 |
+| martwe odesłania wątpliwe (do sprawdzenia, głównie ograniczenia ekstrakcji) | 12 868 |
+| zdublowane numery jednostek (głównie dwie wersje przepisu z odroczonym wejściem w życie) | 993 |
+
+Przykłady z próbki, sprawdzone w tekście ustaw. Każdy to przepis obowiązujący, który odsyła do przepisu uchylonego, i kandydat do poprawki porządkującej:
+
+| Ustawa | Przepis | Odsyła do | Stan celu |
+| --- | --- | --- | --- |
+| Prawo atomowe | [art. 81](dane/ustawy/2001/2001-0018-prawo-atomowe.md#L5605) (komunikaty o zdarzeniu radiacyjnym) | art. 92 ust. 3 | uchylony |
+| o Polskim Bonie Turystycznym | [art. 4 ust. 1 pkt 1 lit. b](dane/ustawy/2020/2020-1262-o-polskim-bonie-turystycznym.md#L83) | art. 115 ust. 2a ustawy o wspieraniu rodziny i systemie pieczy zastępczej | uchylony |
+| o działalności leczniczej | [art. 6 ust. 8](dane/ustawy/2011/2011-0654-o-dzialalnosci-leczniczej.md#L231) („Przepis ust. 5 stosuje się odpowiednio”) | art. 6 ust. 5 | uchylony |
+| Prawo energetyczne | [art. 52 ust. 2 pkt 3](dane/ustawy/1997/1997-0348-prawo-energetyczne.md#L9383) | art. 9e ust. 3 | art. 9e utracił moc |
+| o zakazie propagowania komunizmu… przez nazwy jednostek | [art. 3 ust. 4](dane/ustawy/2016/2016-0744-o-zakazie-propagowania-komunizmu-lub-innego-ustroju-totalitarnego-przez-nazwy-je.md#L59) | art. 102a ustawy o samorządzie gminnym | uchylony |
+| o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa | [art. 29 ust. 1g](dane/ustawy/1991/1991-0464-o-gospodarowaniu-nieruchomosciami-rolnymi-skarbu-panstwa.md#L705) | art. 695 § 2 Kodeksu cywilnego | uchylony |
+| COVID-19 (DU/2020/374) | [art. 8b](dane/ustawy/2020/2020-0374-o-szczegolnych-rozwiazaniach-zwiazanych-z-zapobieganiem-przeciwdzialaniem-i-zwal.md#L223) (zakaz cen wyższych niż maksymalne) | art. 8 | utracił moc |
+| COVID-19 (DU/2020/374) | [art. 31i ust. 1 pkt 1](dane/ustawy/2020/2020-0374-o-szczegolnych-rozwiazaniach-zwiazanych-z-zapobieganiem-przeciwdzialaniem-i-zwal.md#L4641) | art. 71 ust. 7 Prawa o ruchu drogowym | uchylony |
+
+Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek, a nie sam tekst prawa. Fałszywe alarmy biorą się z ekstrakcji i not redakcyjnych ISAP (3 z 20 w próbce). Szczegóły: [S004](specs/S004-lean-strukturalny.md), pełna lista: [martwe odesłania](lean/wyniki/martwe-odeslania.md).
+
 Stan prac: S001 dostarczona, S002 dostarczona, S003 wstrzymana, S004 dostarczona. Metoda: [Rondo + CDD](https://workwithrondo.com).

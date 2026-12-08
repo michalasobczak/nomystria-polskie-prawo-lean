@@ -6,6 +6,7 @@ Chronologiczny zapis tego, co faktycznie dostarczono. Wpisy są uporządkowane w
 
 ### S004 — formalizacja strukturalna ustaw w Lean
 
+- README: sekcja „Co znalazł Lean” z wynikami i ośmioma sprawdzonymi przykładami martwych odesłań w przepisach obowiązujących.
 - Repozytorium przemianowane na `michalasobczak/nomystria-polskie-prawo-lean` (stary adres przekierowuje). Nowy tytuł README, opis i tagi na GitHubie (`lean`, `lean4`, `formal-verification`, `cross-references`).
 - Projekt Lean 4 w [`lean/`](lean/): 1177 aktów i 576 885 jednostek jako stałe, 393 659 odesłań jako twierdzenia o statusie celu albo polecenia `#brak` dla celów nieistniejących. `lake build` kompiluje cały korpus bez błędów (4568 zadań, ok. 9 min).
 - Potok odesłań z poprzedniego projektu (S025, S027) przeniesiony do `lean/generator/` i uruchomiony na obecnych danych: 461 269 odesłań, kontrola cytatów bez błędów.
