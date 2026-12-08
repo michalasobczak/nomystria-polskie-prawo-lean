@@ -1,6 +1,6 @@
-# Nomystria — teksty ustaw
+# Nomystria — polskie prawo w Markdown i Lean
 
-Konstytucja RP i 1176 obowiązujących ustaw w Markdown, z metadanymi z ISAP (API ELI Sejmu). Stan na 2026-11-05.
+Konstytucja RP i 1176 obowiązujących ustaw w Markdown, z metadanymi z ISAP (API ELI Sejmu), oraz ich struktura w Lean 4: jednostki redakcyjne i odesłania sprawdzane przez `lake build`. Stan na 2026-11-05.
 
 > Wiążą wyłącznie teksty ogłoszone w Dzienniku Ustaw. To nie jest urzędowe źródło prawa.
 

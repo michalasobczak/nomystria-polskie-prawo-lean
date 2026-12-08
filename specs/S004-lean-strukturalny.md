@@ -84,6 +84,7 @@ Poprzedni projekt zbudował w Pythonie graf odesłań całego korpusu (S025) i l
 ## 9. Additional Information
 
 - **Decyzja użytkownika (2026-12-08):** „dawaj lean strukturalny”; przebieg prozą z S003 wstrzymany.
+- **Nazwa repozytorium (decyzja użytkownika, 2026-12-08):** `michalasobczak/nomystria-polskie-prawo-lean` zamiast `michalasobczak/nomystria`; opis na GitHubie obejmuje Lean.
 - **Odstępstwo od S001:** repozytorium miało zawierać tylko dane. Formalizacja wymaga kodu generatora; trzymamy go w `lean/` razem z wynikiem.
 - **Odrzucone alternatywy:**
   - ręczne pisanie modeli Lean dla każdej ustawy: nie skaluje się na 1177 aktów;
