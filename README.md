@@ -63,13 +63,12 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-**Przeanalizowano 1 z 1176 ustaw** (od najnowszej, jedna na godzinę). **Problemy: 5** — waga wysoka: 0, średnia: 4, niska: 1. Następna: o szczególnych rozwiązaniach związanych z organizacją XXVI Światowego Jamboree Skautowego w Rzeczypospolitej P… (DU/2026/1343).
+**Przeanalizowano 2 z 1176 ustaw** (od najnowszej, jedna na godzinę). **Problemy: 10** — waga wysoka: 0, średnia: 8, niska: 2. Następna: o podatku od nadzwyczajnych zysków osiągniętych w okresie od marca 2026 r. do marca 2027 r. ze zbycia paliw ci… (DU/2026/1287).
 
-Kolumna „W / Ś / N”: problemy o wadze wysokiej, średniej i niskiej.
-
-| Data | Ustawa | Problemy | W / Ś / N | Cytaty |
-| --- | --- | ---: | :---: | ---: |
-| 2018-07-20 | [o pomocy państwa w ponoszeniu wydatków mieszkaniowych w pierwszych lat…](analizy/DU_2018_1540-2026-12-08.md) | 5 | 0 / 4 / 1 | 30/35 |
+| Data ustawy | Ustawa | Problemy | Wysoka | Średnia | Niska | Odrzucone | Cytaty zgodne | Analiza |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| 2026-09-18 | [o szczególnych rozwiązaniach związanych z organizacją XXVI Światowego Jamboree Skautowego w Rzeczypospolitej P…](analizy/DU_2026_1343.md) `DU/2026/1343` | 5 | 0 | 4 | 1 | 12 | 31/31 | 2026-12-09 |
+| 2018-07-20 | [o pomocy państwa w ponoszeniu wydatków mieszkaniowych w pierwszych latach najmu mieszkania](analizy/DU_2018_1540-2026-12-08.md) `DU/2018/1540` | 5 | 0 | 4 | 1 | 16 | 30/35 | 2026-12-08 |
 
 <!-- analizy:end -->
 
