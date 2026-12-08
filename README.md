@@ -57,4 +57,17 @@ Przykłady z próbki, sprawdzone w tekście ustaw. Każdy to przepis obowiązuj�
 
 Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek, a nie sam tekst prawa. Fałszywe alarmy biorą się z ekstrakcji i not redakcyjnych ISAP (3 z 20 w próbce). Szczegóły: [S004](specs/S004-lean-strukturalny.md), pełna lista: [martwe odesłania](lean/wyniki/martwe-odeslania.md).
 
-Stan prac: S001 dostarczona, S002 dostarczona, S003 wstrzymana, S004 dostarczona. Metoda: [Rondo + CDD](https://workwithrondo.com).
+## Specyfikacje
+
+Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma specyfikację w `specs/`, a dostarczone zmiany są w [CHANGELOG](CHANGELOG.md).
+
+| Spec | Temat | Status |
+| --- | --- | --- |
+| [S001](specs/S001-readme-opis-danych.md) | Opis danych: zawartość, format plików, pola metadanych, ograniczenia | dostarczona |
+| [S002](specs/S002-prompt-analizy-ustawy.md) | Prompt do analizy ustawy pod kątem wad usuwalnych inicjatywą ustawodawczą, próba na DU/2018/1540 | dostarczona |
+| [S003](specs/S003-przebieg-analiz.md) | Przebieg promptu S002 po wszystkich ustawach, jedna na godzinę, z tabelą wyników | wstrzymana |
+| [S004](specs/S004-lean-strukturalny.md) | Formalizacja strukturalna ustaw w Lean: jednostki, odesłania, martwe odesłania | dostarczona |
+
+## Poprzednia postać projektu
+
+Do 2026-12-08 Nomystria była projektem „prawa, które da się sprawdzić jak program” (27 specyfikacji z listopada 2026, gałąź nieopublikowana). Obejmowała pobieranie ustaw z API ELI Sejmu i konwersję PDF do Markdown (z której pochodzą dane w tym repozytorium), parser całego korpusu do JSON z walidacją wobec HTML z ELI, pakiet danych dla Hugging Face, graf odesłań z listą martwych odesłań (podstawa S004), próbę analizy jednej ustawy przez AI wycofaną po pominięciu art. 42 KC (wnioski weszły do S002) oraz model współwłasności z art. 195–221 Kodeksu cywilnego: reguły w YAML z cytatami przepisów, silnik w Pythonie, sprawdzanie luk w Z3 i demo offline w przeglądarce. Repozytorium zawiera teraz same dane i to, co z nich wyrasta wprost.

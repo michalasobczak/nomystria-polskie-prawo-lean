@@ -6,6 +6,7 @@ Chronologiczny zapis tego, co faktycznie dostarczono. Wpisy są uporządkowane w
 
 ### S004 — formalizacja strukturalna ustaw w Lean
 
+- README: tabela specyfikacji (zamiast linii „Stan prac”) i akapit o poprzedniej postaci projektu.
 - README: sekcja „Jednostki i odesłania” z wyjaśnieniem pojęć i podziałem odesłań według celu.
 - README: sekcja „Co znalazł Lean” z wynikami i ośmioma sprawdzonymi przykładami martwych odesłań w przepisach obowiązujących.
 - Repozytorium przemianowane na `michalasobczak/nomystria-polskie-prawo-lean` (stary adres przekierowuje). Nowy tytuł README, opis i tagi na GitHubie (`lean`, `lean4`, `formal-verification`, `cross-references`).
