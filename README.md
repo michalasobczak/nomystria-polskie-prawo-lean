@@ -10,6 +10,22 @@ Konstytucja RP i 1176 obowiązujących ustaw w Markdown, z metadanymi z ISAP (AP
 - [`lean/`](lean/): struktura wszystkich aktów i ich odesłań w Lean 4; `lake build` sprawdza każde odesłanie ([S004](specs/S004-lean-strukturalny.md)), wyniki: [martwe odesłania](lean/wyniki/martwe-odeslania.md), [zdublowane numery](lean/wyniki/duplikaty.md),
 - opis danych: [S001](specs/S001-readme-opis-danych.md), zmiany: [CHANGELOG](CHANGELOG.md).
 
+## Jednostki i odesłania
+
+**Jednostka redakcyjna** to fragment ustawy z własnym numerem: artykuł (`art. 16`), ustęp (`ust. 9`, w kodeksach paragraf `§ 2`), punkt (`pkt 2`), litera (`lit. a`) i tiret. Pełny adres łączy poziomy, np. `art. 16 ust. 9 pkt 2 lit. a`. Artykuły grupują jednostki systematyzujące: księga, tytuł, dział, rozdział, oddział. W Lean każda jednostka obu rodzajów to osobna stała ze statusem: obowiązuje, uchylona albo pominięta w tekście ujednoliconym, np. `«du_2018_1540».«art_16».«ust_9».«pkt_2».«lit_a»`.
+
+**Odesłanie** to fragment przepisu, który zamiast powtarzać treść wskazuje inny przepis, np. „Przepis ust. 5 stosuje się odpowiednio” (art. 6 ust. 8 ustawy o działalności leczniczej). Odesłanie jest wewnętrzne (ta sama ustawa), zewnętrzne (inna ustawa, np. „art. 695 § 2 Kodeksu cywilnego”), do całego aktu lub działu, albo nowelizujące (w przepisach zmieniających; tych nie sprawdzamy). **Martwe odesłanie** wskazuje jednostkę uchyloną albo nieistniejącą: tak jest z art. 6 ust. 8, bo ust. 5 uchylono.
+
+| Cel odesłania | Liczba | Zapis w Lean |
+| --- | ---: | --- |
+| jednostka obowiązująca | 356 285 | `theorem … : cel.status = .obecna := rfl` |
+| cały akt | 23 813 | `example : Akt := ….akt` |
+| jednostka uchylona | 2 335 | `theorem … : cel.status = .uchylona := rfl` |
+| jednostka nieistniejąca | 11 118 | `#brak cel` |
+| jednostka pominięta w tekście | 108 | `theorem … : cel.status = .pominieta := rfl` |
+
+Z 461 269 odesłań wyciągniętych z tekstu do Lean trafia 393 659. Pozostałe to nowelizujące i cytowane brzmienia, odesłania do aktów spoza zbioru (rozporządzenia, prawo UE, umowy międzynarodowe) i takie, których celu nie udało się jednoznacznie ustalić.
+
 ## Co znalazł Lean
 
 `lake build` sprawdza 393 659 odesłań między 576 885 jednostkami wszystkich aktów. Odesłanie do przepisu obowiązującego musi trafić w istniejącą stałą Lean, a odesłanie oznaczone jako martwe nie może w nic trafić:
