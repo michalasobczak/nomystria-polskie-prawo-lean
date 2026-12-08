@@ -57,6 +57,20 @@ Przykłady z próbki, sprawdzone w tekście ustaw. Każdy to przepis obowiązuj�
 
 Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek, a nie sam tekst prawa. Fałszywe alarmy biorą się z ekstrakcji i not redakcyjnych ISAP (3 z 20 w próbce). Szczegóły: [S004](specs/S004-lean-strukturalny.md), pełna lista: [martwe odesłania](lean/wyniki/martwe-odeslania.md).
 
+## Analizy ustaw
+
+<!-- analizy:start -->
+
+> Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
+
+**Przeanalizowano 1 z 1176 ustaw** (od najnowszej, jedna na godzinę). **Problemy: 5** — waga wysoka: 0, średnia: 4, niska: 1. Następna: o szczególnych rozwiązaniach związanych z organizacją XXVI Światowego Jamboree Skautowego w Rzeczypospolitej P… (DU/2026/1343).
+
+| Data ustawy | Ustawa | Problemy | Wysoka | Średnia | Niska | Odrzucone | Cytaty zgodne | Analiza |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| 2018-07-20 | [o pomocy państwa w ponoszeniu wydatków mieszkaniowych w pierwszych latach najmu mieszkania](analizy/DU_2018_1540-2026-12-08.md) `DU/2018/1540` | 5 | 0 | 4 | 1 | 16 | 30/35 | 2026-12-08 |
+
+<!-- analizy:end -->
+
 ## Specyfikacje
 
 Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma specyfikację w `specs/`, a dostarczone zmiany są w [CHANGELOG](CHANGELOG.md).

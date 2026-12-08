@@ -1,6 +1,6 @@
 # S003 — przebieg analiz: ustawa po ustawie, z tabelą wyników w README
 
-- **Status:** wstrzymana (2026-12-08: użytkownik wybrał najpierw formalizację strukturalną w Lean, S004; skrypt przebiegu nie powstał)
+- **Status:** w realizacji (wznowiona 2026-12-09; przebieg uruchomiony)
 - **Data:** 2026-12-08
 - **Powiązane:** S002 (prompt analizy ustawy), S001 (opis danych)
 
@@ -35,10 +35,10 @@ Skrypt robi tylko to, czego model nie powinien robić sam: wybiera kolejną usta
 
 | Artefakt | Rodzaj | Stan |
 | --- | --- | --- |
-| `narzedzia/przebieg.py` | skrypt (Python, tylko biblioteka standardowa) | do utworzenia |
+| `narzedzia/przebieg.py` | skrypt (Python, tylko biblioteka standardowa) | utworzony |
 | `analizy/DU_RRRR_POZ.md` | raporty | tworzone przez przebieg |
 | `analizy/przebieg.csv` | dziennik przebiegu | tworzony przez przebieg |
-| `analizy/DU_2018_1540.md` | raport z próby G6 w S002 (dotąd lokalnie jako `DU_2018_1540-2026-12-08.md`) | do opublikowania |
+| `analizy/DU_2018_1540-2026-12-08.md` | raport z próby G6 w S002, nagłówek YAML dopisany przez `--importuj` | opublikowany |
 | `README.md` (tabela wyników), `CHANGELOG.md` | dokument | do zmiany |
 | harmonogram systemu (launchd na macOS) | konfiguracja lokalna, poza repozytorium | do utworzenia |
 | `prompty/analiza-ustawy.md`, `dane/` | wejście | bez zmian |
@@ -94,6 +94,8 @@ Skrypt robi tylko to, czego model nie powinien robić sam: wybiera kolejną usta
 ## 9. Additional Information
 
 - **Decyzje użytkownika (2026-12-08):** ustawa po ustawie; tabela w README aktualizowana na bieżąco; jedna ustawa na godzinę; sortowanie od najnowszej daty.
+- **Decyzje użytkownika (2026-12-09):** wznowienie po S004; raporty w osobnych plikach w `analizy/`; w README liczba problemów z gradacją według wagi (wysoka, średnia, niska); start od razu, dalej automatycznie.
+- **Kontrola cytatów:** liczy cytaty w liniach `> „…” (…)`. W raporcie z próby (prompt 1.0) 5 z 35 to projekty zmian zapisane w cudzysłowie, więc wynik 30/35 jest oczekiwany; od wersji 1.1 projekty są w blokach `text`.
 - **Decyzje domyślne:** model Opus 5.5 (próba G6 była na tym modelu; porównanie z Sonnetem odłożone); zakres wszystkie ustawy bez Konstytucji; kolejność analizy i tabeli według `data_aktu`.
 - **Odrzucone alternatywy:**
   - Message Batches API (50% taniej): prompt działa jako agent, który doczytuje przepisy ogólne, a batch obsługuje pojedyncze zapytania;

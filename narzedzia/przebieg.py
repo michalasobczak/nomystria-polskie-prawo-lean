@@ -1,0 +1,414 @@
+"""S003: przebieg analiz ustawa po ustawie (prompt S002), jedna ustawa na uruchomienie.
+
+Każde uruchomienie: wybiera najnowszą ustawę, której nie ma w dzienniku, uruchamia
+Claude Code bez interfejsu z promptem `prompty/analiza-ustawy.md` (narzędzia tylko
+do odczytu), zapisuje raport z nagłówkiem YAML w `analizy/`, sprawdza cytaty,
+przebudowuje tabelę w README, robi commit i push.
+
+    python3 narzedzia/przebieg.py            # jedno uruchomienie
+    python3 narzedzia/przebieg.py --sucho    # tylko pokaż, co zostałoby przeanalizowane
+    python3 narzedzia/przebieg.py --tabela   # tylko przebuduj tabelę w README
+    python3 narzedzia/przebieg.py --importuj analizy/X.md DU/RRRR/POZ RRRR-MM-DD WERSJA MODEL
+"""
+
+import csv
+import datetime
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import time
+
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ANALIZY = os.path.join(REPO, "analizy")
+DZIENNIK = os.path.join(ANALIZY, "przebieg.csv")
+PROMPT = os.path.join(REPO, "prompty", "analiza-ustawy.md")
+README = os.path.join(REPO, "README.md")
+LOKALNE = os.path.join(REPO, ".przebieg")  # poza repozytorium: blokada i surowe odpowiedzi
+BLOKADA = os.path.join(LOKALNE, "blokada")
+
+MODEL = "claude-opus-5-5"
+WYSILEK = "high"
+LIMIT_S = 55 * 60
+NARZEDZIA = "Read,Grep,Glob"
+POLA = ["eli", "start", "koniec", "status", "minuty", "model", "wysilek", "wersja_promptu", "koszt_usd", "plik", "uwagi"]
+ZNACZNIK_OD = "<!-- analizy:start -->"
+ZNACZNIK_DO = "<!-- analizy:end -->"
+STOPKA = "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+
+
+def log(m):
+    print("%s %s" % (datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S"), m), flush=True)
+
+
+# --- kolejka i dziennik -----------------------------------------------------------
+
+def indeks():
+    with open(os.path.join(REPO, "dane", "indeks.csv"), encoding="utf-8", newline="") as f:
+        akty = [w for w in csv.DictReader(f) if "konstytucja" not in w["plik"]]
+    akty.sort(key=lambda w: (w["data_aktu"], int(w["rok"]), int(w["pozycja"])), reverse=True)
+    return akty
+
+
+def wczytaj_dziennik():
+    if not os.path.exists(DZIENNIK):
+        return []
+    with open(DZIENNIK, encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def dopisz_dziennik(wiersz):
+    nowy = not os.path.exists(DZIENNIK)
+    with open(DZIENNIK, "a", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=POLA)
+        if nowy:
+            w.writeheader()
+        w.writerow({k: wiersz.get(k, "") for k in POLA})
+
+
+def nastepna(akty, dziennik):
+    zrobione = {w["eli"] for w in dziennik}
+    return next((a for a in akty if a["eli"] not in zrobione), None)
+
+
+def nazwa_pliku(eli):
+    return eli.replace("/", "_") + ".md"
+
+
+# --- prompt i agent ---------------------------------------------------------------
+
+def wersja_promptu():
+    with open(PROMPT, encoding="utf-8") as f:
+        m = re.search(r"Wersja (\d+\.\d+)", f.read())
+    return m.group(1) if m else "?"
+
+
+def tresc_promptu(plik, dzis):
+    with open(PROMPT, encoding="utf-8") as f:
+        tekst = f.read()
+    tekst = tekst.split("\n---\n", 1)[1].strip()
+    tekst = tekst.replace("{{USTAWA}}", plik)
+    return tekst + (
+        "\n\n---\n\nData analizy: %s. Oddaj wyłącznie raport w formacie z sekcji „Format wyniku”, "
+        "w bloku ````markdown, bez komentarza przed nim i po nim." % dzis
+    )
+
+
+def uruchom_agenta(prompt):
+    claude = shutil.which("claude") or os.path.expanduser("~/.local/bin/claude")
+    polecenie = [
+        claude, "-p",
+        "--model", MODEL, "--effort", WYSILEK,
+        "--output-format", "json",
+        "--tools", NARZEDZIA,
+        "--allowedTools", NARZEDZIA,
+        "--permission-mode", "dontAsk",
+        "--strict-mcp-config", "--no-session-persistence",
+        "--setting-sources", "project",
+        "--disable-slash-commands",
+    ]
+    wynik = subprocess.run(polecenie, input=prompt, capture_output=True, text=True, timeout=LIMIT_S, cwd=REPO)
+    return wynik
+
+
+def wyjmij_raport(tekst):
+    m = re.search(r"````markdown\n(.*?)\n````", tekst, re.S)
+    if m:
+        return m.group(1).strip() + "\n"
+    i = tekst.find("# Analiza:")
+    return tekst[i:].strip() + "\n" if i >= 0 else None
+
+
+# --- liczenie i cytaty ------------------------------------------------------------
+
+RE_ZNALEZISKO = re.compile(r"^### Z\d+\..*\[([^,\]]+),\s*waga:\s*([^,\]]+),\s*pewność:\s*([^\]]+)\]\s*$", re.M)
+
+
+def sekcja(raport, naglowek):
+    m = re.search(r"^## %s\s*$(.*?)(?=^## |\Z)" % re.escape(naglowek), raport, re.M | re.S)
+    return m.group(1) if m else ""
+
+
+def wiersze_tabeli(tekst):
+    linie = [l for l in tekst.splitlines() if l.strip().startswith("|")]
+    linie = [l for l in linie if not re.match(r"^\|\s*:?-", l.strip())]
+    return max(0, len(linie) - 1)  # bez wiersza nagłówka
+
+
+def norm(s):
+    return re.sub(r"\s+", " ", s).strip()
+
+
+_KORPUS = None
+
+
+def korpus():
+    global _KORPUS
+    if _KORPUS is None:
+        teksty = []
+        for kat, _, pliki in os.walk(os.path.join(REPO, "dane")):
+            for p in pliki:
+                if p.endswith(".md"):
+                    with open(os.path.join(kat, p), encoding="utf-8") as f:
+                        teksty.append(norm(f.read()))
+        _KORPUS = "\n".join(teksty)
+    return _KORPUS
+
+
+def sprawdz_cytaty(raport, plik_ustawy):
+    with open(os.path.join(REPO, plik_ustawy), encoding="utf-8") as f:
+        ustawa = norm(f.read())
+    cytaty, zgodne = 0, 0
+    for linia in raport.splitlines():
+        if not linia.startswith(">"):
+            continue
+        # cytat kończy się na „”” przed nawiasem z adresem albo na końcu linii (wewnętrzne „…” zostają w cytacie)
+        m = re.search(r"„(.*?)”(?=\s*\(|\s*$)", linia)
+        if not m:
+            continue
+        cytaty += 1
+        fragmenty = [norm(x) for x in re.split(r"…|\.\.\.|\[\s*…\s*\]", m.group(1)) if len(norm(x)) >= 8]
+        if fragmenty and all(x in ustawa or x in korpus() for x in fragmenty):
+            zgodne += 1
+    return cytaty, zgodne
+
+
+def policz(raport, plik_ustawy):
+    wagi = [w.strip().lower() for _, w, _ in RE_ZNALEZISKO.findall(raport)]
+    wagi = ["średnia" if w in ("srednia", "średnia") else w for w in wagi]
+    cytaty, zgodne = sprawdz_cytaty(raport, plik_ustawy)
+    return {
+        "znaleziska": len(wagi),
+        "waga_wysoka": wagi.count("wysoka"),
+        "waga_srednia": wagi.count("średnia"),
+        "waga_niska": wagi.count("niska"),
+        "odrzucone": wiersze_tabeli(sekcja(raport, "Odrzucone")),
+        "do_sprawdzenia": wiersze_tabeli(sekcja(raport, "Do sprawdzenia poza korpusem")),
+        "cytaty": cytaty,
+        "cytaty_zgodne": zgodne,
+    }
+
+
+# --- nagłówek raportu -------------------------------------------------------------
+
+def naglowek(meta):
+    linie = ["---"]
+    for k, v in meta.items():
+        linie.append("%s: %s" % (k, json.dumps(v, ensure_ascii=False)))
+    linie.append("---")
+    return "\n".join(linie) + "\n\n"
+
+
+def czytaj_naglowek(sciezka):
+    with open(sciezka, encoding="utf-8") as f:
+        tekst = f.read()
+    if not tekst.startswith("---\n"):
+        return None
+    meta = {}
+    for linia in tekst[4:tekst.index("\n---\n", 4)].splitlines():
+        k, _, v = linia.partition(": ")
+        meta[k] = json.loads(v)
+    return meta
+
+
+def zapisz_raport(akt, raport, dzis, wersja, model, wysilek):
+    meta = {
+        "eli": akt["eli"],
+        "tytul": akt["tytul"],
+        "data_aktu": akt["data_aktu"],
+        "plik": akt["plik"],
+        "data_analizy": dzis,
+        "model": model,
+        "wysilek": wysilek,
+        "wersja_promptu": wersja,
+    }
+    meta.update(policz(raport, akt["plik"]))
+    with open(os.path.join(ANALIZY, nazwa_pliku(akt["eli"])), "w", encoding="utf-8") as f:
+        f.write(naglowek(meta) + raport)
+    return meta
+
+
+# --- tabela w README --------------------------------------------------------------
+
+def krotki_tytul(t):
+    t = re.sub(r"^Ustawa z dnia .+? r\.\s*[-–]?\s*", "", t).strip().rstrip(".")
+    t = t.replace("|", "\\|")
+    return t[:110] + "…" if len(t) > 110 else t
+
+
+def przebuduj_tabele():
+    akty = indeks()
+    po_eli = {a["eli"]: a for a in akty}
+    dziennik = wczytaj_dziennik()
+    wiersze = []
+    for p in sorted(os.listdir(ANALIZY)):
+        if p.startswith("DU_") and p.endswith(".md"):
+            meta = czytaj_naglowek(os.path.join(ANALIZY, p))
+            if meta:
+                wiersze.append((meta, p))
+    analizowane = {m["eli"] for m, _ in wiersze}
+    bledy = [w for w in dziennik if w["status"] == "blad" and w["eli"] not in analizowane]
+    suma = {k: sum(m[k] for m, _ in wiersze) for k in ("znaleziska", "waga_wysoka", "waga_srednia", "waga_niska")}
+    nast = nastepna(akty, dziennik)
+
+    out = [ZNACZNIK_OD, ""]
+    out.append("> Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. "
+               "To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).")
+    out.append("")
+    out.append("**Przeanalizowano %d z %d ustaw** (od najnowszej, jedna na godzinę). **Problemy: %d** — waga wysoka: %d, średnia: %d, niska: %d.%s"
+               % (len(wiersze), len(akty), suma["znaleziska"], suma["waga_wysoka"], suma["waga_srednia"], suma["waga_niska"],
+                  " Następna: %s (%s)." % (krotki_tytul(nast["tytul"]), nast["eli"]) if nast else ""))
+    out.append("")
+    out.append("| Data ustawy | Ustawa | Problemy | Wysoka | Średnia | Niska | Odrzucone | Cytaty zgodne | Analiza |")
+    out.append("| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |")
+    pozycje = [(m["data_aktu"], m["eli"], "| %s | [%s](analizy/%s) `%s` | %d | %d | %d | %d | %d | %d/%d | %s |" % (
+        m["data_aktu"], krotki_tytul(m["tytul"]), p, m["eli"], m["znaleziska"], m["waga_wysoka"], m["waga_srednia"],
+        m["waga_niska"], m["odrzucone"], m["cytaty_zgodne"], m["cytaty"], m["data_analizy"])) for m, p in wiersze]
+    for w in bledy:
+        a = po_eli.get(w["eli"], {"data_aktu": "", "tytul": w["eli"]})
+        pozycje.append((a["data_aktu"], w["eli"], "| %s | %s `%s` | błąd analizy | | | | | | %s |" % (
+            a["data_aktu"], krotki_tytul(a["tytul"]), w["eli"], w["start"][:10])))
+    pozycje.sort(key=lambda x: (x[0], int(x[1].split("/")[1]), int(x[1].split("/")[2])), reverse=True)
+    out += [x[2] for x in pozycje]
+    out += ["", ZNACZNIK_DO]
+
+    with open(README, encoding="utf-8") as f:
+        tekst = f.read()
+    blok = "\n".join(out)
+    if ZNACZNIK_OD in tekst:
+        tekst = re.sub(re.escape(ZNACZNIK_OD) + r".*?" + re.escape(ZNACZNIK_DO), lambda _: blok, tekst, flags=re.S)
+    else:
+        sekcja_md = "## Analizy ustaw\n\n" + blok + "\n\n"
+        tekst = tekst.replace("## Specyfikacje\n", sekcja_md + "## Specyfikacje\n", 1)
+    with open(README, "w", encoding="utf-8") as f:
+        f.write(tekst)
+    return len(wiersze), suma
+
+
+# --- git --------------------------------------------------------------------------
+
+def git(*args, sprawdz=True):
+    return subprocess.run(["git"] + list(args), cwd=REPO, capture_output=True, text=True, check=sprawdz)
+
+
+def repo_gotowe():
+    galaz = git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
+    if galaz != "main":
+        return "gałąź %s zamiast main" % galaz
+    gitdir = git("rev-parse", "--git-dir").stdout.strip()
+    for p in ("rebase-merge", "rebase-apply", "MERGE_HEAD"):
+        if os.path.exists(os.path.join(REPO, gitdir, p)):
+            return "trwa %s" % p
+    return None
+
+
+def publikuj(pliki, wiadomosc):
+    git("add", "--", *pliki)
+    git("commit", "-q", "-m", wiadomosc, "--", *pliki)
+    p = git("push", "-q", "origin", "main", sprawdz=False)
+    if p.returncode != 0:
+        log("push nieudany (commit zostaje lokalnie): %s" % p.stderr.strip()[-300:])
+    else:
+        log("push: ok")
+
+
+# --- tryby ------------------------------------------------------------------------
+
+def jedno_uruchomienie():
+    os.makedirs(LOKALNE, exist_ok=True)
+    try:
+        os.mkdir(BLOKADA)
+    except FileExistsError:
+        if time.time() - os.path.getmtime(BLOKADA) < 2 * 3600:
+            log("poprzednie uruchomienie trwa, koniec")
+            return 0
+        log("stara blokada (ponad 2 h), przejmuję")
+    try:
+        problem = repo_gotowe()
+        if problem:
+            log("repozytorium niegotowe: %s, koniec" % problem)
+            return 0
+        git("pull", "-q", "--ff-only", "origin", "main", sprawdz=False)
+        akt = nastepna(indeks(), wczytaj_dziennik())
+        if akt is None:
+            log("wszystkie ustawy przeanalizowane")
+            return 0
+        dzis = datetime.date.today().isoformat()
+        wersja = wersja_promptu()
+        start = datetime.datetime.now()
+        log("analiza %s: %s" % (akt["eli"], akt["tytul"][:100]))
+        wiersz = {"eli": akt["eli"], "start": start.isoformat(timespec="seconds"), "model": MODEL, "wysilek": WYSILEK,
+                  "wersja_promptu": wersja}
+        raport, uwagi = None, ""
+        try:
+            w = uruchom_agenta(tresc_promptu(akt["plik"], dzis))
+            surowe = os.path.join(LOKALNE, nazwa_pliku(akt["eli"]).replace(".md", ".json"))
+            with open(surowe, "w", encoding="utf-8") as f:
+                f.write(w.stdout + "\n--- stderr ---\n" + w.stderr)
+            dane = json.loads(w.stdout) if w.stdout.strip().startswith("{") else {}
+            wiersz["koszt_usd"] = "%.2f" % dane["total_cost_usd"] if "total_cost_usd" in dane else ""
+            if w.returncode != 0 or dane.get("is_error"):
+                uwagi = "kod %s, %s" % (w.returncode, (dane.get("subtype") or w.stderr.strip()[-200:]))
+            else:
+                raport = wyjmij_raport(dane.get("result", ""))
+                if raport is None:
+                    uwagi = "brak raportu w odpowiedzi"
+        except subprocess.TimeoutExpired:
+            uwagi = "przekroczony limit %d min" % (LIMIT_S // 60)
+        koniec = datetime.datetime.now()
+        wiersz.update(koniec=koniec.isoformat(timespec="seconds"), minuty="%.1f" % ((koniec - start).total_seconds() / 60))
+        pliki = [os.path.relpath(DZIENNIK, REPO), "README.md"]
+        if raport:
+            meta = zapisz_raport(akt, raport, dzis, wersja, MODEL, WYSILEK)
+            wiersz.update(status="ok", plik="analizy/" + nazwa_pliku(akt["eli"]))
+            pliki.append(wiersz["plik"])
+            opis = "%d problemów (wysoka %d, średnia %d, niska %d), cytaty %d/%d" % (
+                meta["znaleziska"], meta["waga_wysoka"], meta["waga_srednia"], meta["waga_niska"], meta["cytaty_zgodne"], meta["cytaty"])
+        else:
+            wiersz.update(status="blad", uwagi=uwagi)
+            opis = "błąd: %s" % uwagi
+        log("%s: %s, %s min" % (akt["eli"], opis, wiersz["minuty"]))
+        dopisz_dziennik(wiersz)
+        przebuduj_tabele()
+        publikuj(pliki, "S003: analiza %s — %s\n\n%s" % (akt["eli"], opis, STOPKA))
+        return 0
+    finally:
+        shutil.rmtree(BLOKADA, ignore_errors=True)
+
+
+def importuj(sciezka, eli, data, wersja, model):
+    akt = next(a for a in indeks() if a["eli"] == eli)
+    with open(sciezka, encoding="utf-8") as f:
+        raport = f.read()
+    if raport.startswith("---\n"):
+        raport = raport[raport.index("\n---\n", 4) + 5:].lstrip()
+    meta = {"eli": eli, "tytul": akt["tytul"], "data_aktu": akt["data_aktu"], "plik": akt["plik"], "data_analizy": data,
+            "model": model, "wysilek": "", "wersja_promptu": wersja}
+    meta.update(policz(raport, akt["plik"]))
+    with open(sciezka, "w", encoding="utf-8") as f:
+        f.write(naglowek(meta) + raport)
+    if eli not in {w["eli"] for w in wczytaj_dziennik()}:
+        dopisz_dziennik({"eli": eli, "start": data, "koniec": data, "status": "ok", "model": model, "wersja_promptu": wersja,
+                         "plik": os.path.relpath(sciezka, REPO), "uwagi": "próba G6 z S002 (agent w sesji Claude Code)"})
+    print(json.dumps(meta, ensure_ascii=False, indent=2))
+
+
+def main(argv):
+    if "--sucho" in argv:
+        akt = nastepna(indeks(), wczytaj_dziennik())
+        print(akt["eli"], akt["data_aktu"], akt["plik"]) if akt else print("brak")
+        return 0
+    if "--tabela" in argv:
+        print(przebuduj_tabele())
+        return 0
+    if "--importuj" in argv:
+        i = argv.index("--importuj")
+        importuj(*argv[i + 1:i + 6])
+        return 0
+    return jedno_uruchomienie()
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

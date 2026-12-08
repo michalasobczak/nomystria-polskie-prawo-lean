@@ -2,6 +2,14 @@
 
 Chronologiczny zapis tego, co faktycznie dostarczono. Wpisy są uporządkowane według dat, najnowsze na górze.
 
+## 2026-12-09
+
+### S003 — przebieg analiz ustawa po ustawie (wznowiona)
+
+- Skrypt [`narzedzia/przebieg.py`](narzedzia/przebieg.py): jedna ustawa na uruchomienie, od najnowszej; Claude Code bez interfejsu (Opus 5.5, wysiłek high, narzędzia tylko do odczytu); raport z nagłówkiem YAML w `analizy/`; mechaniczna kontrola cytatów; tabela w README z liczbą problemów według wagi; dziennik `analizy/przebieg.csv`; commit i push po każdej analizie.
+- Raport z próby G6 dostał nagłówek YAML i pierwszy wiersz tabeli.
+- Harmonogram launchd co godzinę (konfiguracja lokalna, poza repozytorium).
+
 ## 2026-12-08
 
 ### S004 — formalizacja strukturalna ustaw w Lean
