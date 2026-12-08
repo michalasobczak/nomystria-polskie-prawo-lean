@@ -232,10 +232,10 @@ def zapisz_raport(akt, raport, dzis, wersja, model, wysilek):
 
 # --- tabela w README --------------------------------------------------------------
 
-def krotki_tytul(t):
+def krotki_tytul(t, n=110):
     t = re.sub(r"^Ustawa z dnia .+? r\.\s*[-–]?\s*", "", t).strip().rstrip(".")
     t = t.replace("|", "\\|")
-    return t[:110] + "…" if len(t) > 110 else t
+    return t[:n].rstrip() + "…" if len(t) > n else t
 
 
 def przebuduj_tabele():
@@ -261,15 +261,16 @@ def przebuduj_tabele():
                % (len(wiersze), len(akty), suma["znaleziska"], suma["waga_wysoka"], suma["waga_srednia"], suma["waga_niska"],
                   " Następna: %s (%s)." % (krotki_tytul(nast["tytul"]), nast["eli"]) if nast else ""))
     out.append("")
-    out.append("| Data ustawy | Ustawa | Problemy | Wysoka | Średnia | Niska | Odrzucone | Cytaty zgodne | Analiza |")
-    out.append("| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |")
-    pozycje = [(m["data_aktu"], m["eli"], "| %s | [%s](analizy/%s) `%s` | %d | %d | %d | %d | %d | %d/%d | %s |" % (
-        m["data_aktu"], krotki_tytul(m["tytul"]), p, m["eli"], m["znaleziska"], m["waga_wysoka"], m["waga_srednia"],
-        m["waga_niska"], m["odrzucone"], m["cytaty_zgodne"], m["cytaty"], m["data_analizy"])) for m, p in wiersze]
+    out.append("Kolumna „W / Ś / N”: problemy o wadze wysokiej, średniej i niskiej.")
+    out.append("")
+    out.append("| Data | Ustawa | Problemy | W / Ś / N | Cytaty |")
+    out.append("| --- | --- | ---: | :---: | ---: |")
+    pozycje = [(m["data_aktu"], m["eli"], "| %s | [%s](analizy/%s) | %d | %d / %d / %d | %d/%d |" % (
+        m["data_aktu"], krotki_tytul(m["tytul"], 70), p, m["znaleziska"], m["waga_wysoka"], m["waga_srednia"],
+        m["waga_niska"], m["cytaty_zgodne"], m["cytaty"])) for m, p in wiersze]
     for w in bledy:
         a = po_eli.get(w["eli"], {"data_aktu": "", "tytul": w["eli"]})
-        pozycje.append((a["data_aktu"], w["eli"], "| %s | %s `%s` | błąd analizy | | | | | | %s |" % (
-            a["data_aktu"], krotki_tytul(a["tytul"]), w["eli"], w["start"][:10])))
+        pozycje.append((a["data_aktu"], w["eli"], "| %s | %s | błąd | | |" % (a["data_aktu"], krotki_tytul(a["tytul"], 70))))
     pozycje.sort(key=lambda x: (x[0], int(x[1].split("/")[1]), int(x[1].split("/")[2])), reverse=True)
     out += [x[2] for x in pozycje]
     out += ["", ZNACZNIK_DO]
