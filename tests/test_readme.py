@@ -1,8 +1,8 @@
-"""Bramki S001: zgodność README z danymi w `dane/`.
+"""Bramki S001: zgodność README i opisu danych w specyfikacji S001 z `dane/`.
 
 Uruchomienie:
     python3 -m unittest discover -s tests
-    python3 tests/test_readme.py --blok   # wypisuje aktualny blok statystyk do wklejenia w README
+    python3 tests/test_readme.py --blok   # wypisuje aktualny blok statystyk do wklejenia w S001
 """
 
 from __future__ import annotations
@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DANE = ROOT / "dane"
 INDEKS = DANE / "indeks.csv"
 README = ROOT / "README.md"
+SPEC = ROOT / "specs" / "S001-readme-opis-danych.md"
 ZASTRZEZENIE = "Wiążą wyłącznie teksty ogłoszone w Dzienniku Ustaw"
 BLOK_RE = re.compile(r"<!-- STATYSTYKI:START -->\n(.*?)<!-- STATYSTYKI:END -->", re.S)
 KOLEJNOSC_BRZMIEN = ["ujednolicone", "jednolite", "pierwotne", "pierwotne (zmieniana)"]
@@ -66,6 +67,7 @@ class TestReadme(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.readme = README.read_text(encoding="utf-8")
+        cls.spec = SPEC.read_text(encoding="utf-8")
         cls.wiersze = wiersze_indeksu()
 
     def test_g1_indeks_zgodny_z_plikami(self):
@@ -77,8 +79,8 @@ class TestReadme(unittest.TestCase):
         self.assertEqual(len(z_dysku), 1177)
 
     def test_g2_statystyki_aktualne(self):
-        m = BLOK_RE.search(self.readme)
-        self.assertIsNotNone(m, "brak bloku STATYSTYKI w README")
+        m = BLOK_RE.search(self.spec)
+        self.assertIsNotNone(m, "brak bloku STATYSTYKI w S001")
         self.assertEqual(m.group(1), blok_statystyk(), "odśwież blok: python3 tests/test_readme.py --blok")
 
     def test_g3_opis_pol_front_matter(self):
@@ -86,14 +88,14 @@ class TestReadme(unittest.TestCase):
         for p in DANE.rglob("*.md"):
             pola.update(pola_front_matter(p))
         self.assertEqual(len(pola), 19)
-        brak = sorted(p for p in pola if f"`{p}`" not in self.readme)
-        self.assertEqual(brak, [], "pola front matter bez opisu w README")
+        brak = sorted(p for p in pola if f"`{p}` |" not in self.spec and f"`{p}`," not in self.spec)
+        self.assertEqual(brak, [], "pola front matter bez opisu w S001")
 
     def test_g3_opis_kolumn_indeksu(self):
         kolumny = list(self.wiersze[0].keys())
         self.assertEqual(len(kolumny), 24)
-        brak = [k for k in kolumny if f"`{k}`" not in self.readme]
-        self.assertEqual(brak, [], "kolumny indeksu bez opisu w README")
+        brak = [k for k in kolumny if f"`{k}` |" not in self.spec and f"`{k}`," not in self.spec and f"`{k}`." not in self.spec]
+        self.assertEqual(brak, [], "kolumny indeksu bez opisu w S001")
 
     def test_g4_linki_wzgledne(self):
         dokumenty = [README, ROOT / "CHANGELOG.md", *sorted((ROOT / "specs").glob("*.md"))]
