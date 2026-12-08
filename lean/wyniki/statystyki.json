@@ -1,0 +1,940 @@
+{
+ "wersja": "0.1.0",
+ "wejscie": {
+  "zrodlo": "md",
+  "akty": 1177,
+  "akty_skanowane": 1177,
+  "zrodla_rekordow": {
+   "markdown": 1177
+  },
+  "odcisk_indeksu_korpusu_sha256": null,
+  "odcisk_indeksu_csv_sha256": "b9826eb522811634657d835db6113add47062bfd97a82b9049b004c87516c7d1"
+ },
+ "jednostki_skanowane": 551686,
+ "krawedzie": 461269,
+ "wystapienia": 291307,
+ "po_typie": {
+  "wewnetrzna": 332916,
+  "zewnetrzna": 93414,
+  "nowelizujaca": 34939
+ },
+ "po_typie_i_statusie": {
+  "wewnetrzna": {
+   "istnieje": 318318,
+   "uchylona": 1574,
+   "pominieta": 106,
+   "nie_istnieje": 9778,
+   "spoza_korpusu": 0,
+   "nierozstrzygniete": 3140
+  },
+  "zewnetrzna": {
+   "istnieje": 62813,
+   "uchylona": 767,
+   "pominieta": 2,
+   "nie_istnieje": 1418,
+   "spoza_korpusu": 21440,
+   "nierozstrzygniete": 6974
+  },
+  "nowelizujaca": {
+   "istnieje": 23768,
+   "uchylona": 2093,
+   "pominieta": 5,
+   "nie_istnieje": 1888,
+   "spoza_korpusu": 5708,
+   "nierozstrzygniete": 1477
+  }
+ },
+ "normatywne_bez_nowelizujacych": {
+  "istnieje": 381131,
+  "uchylona": 2341,
+  "pominieta": 108,
+  "nie_istnieje": 11196,
+  "spoza_korpusu": 21440,
+  "nierozstrzygniete": 10114
+ },
+ "rozstrzygniecie": {
+  "wzgledne": 279034,
+  "data_i_tytul": 51680,
+  "dziedziczony_z_listy": 44650,
+  "kontekst_nowelizacji": 24678,
+  "numer_aktu_ue": 12286,
+  "nazwa_aktu": 9988,
+  "ten_akt_wzmianka": 8735,
+  "alias": 6999,
+  "tej_ustawy_poprzedni_akt": 3902,
+  "ustawa_zmieniana_bez_otwarcia": 3395,
+  "data_i_tytul_spoza_korpusu": 2940,
+  "ustawa_wskazana_wczesniej": 2533,
+  "ustawa_zmieniana_w_art": 1505,
+  "akt_innego_rodzaju": 1472,
+  "tytul_skrocony": 1237,
+  "publikacja_pierwotna_spoza_korpusu": 1117,
+  "ten_akt": 1100,
+  "niniejszy_rozdział": 882,
+  "ustawy_bez_kwalifikatora": 786,
+  "tytul_spoza_korpusu": 664,
+  "zalacznik": 523,
+  "niniejszy_dział": 403,
+  "akt_z_wprowadzenia": 306,
+  "tej_ustawy_wskazanej_opisowo": 210,
+  "publikacja": 184,
+  "kodeksu_bez_nazwy": 60
+ },
+ "pewnosc": {
+  "wysoka": 371993,
+  "srednia": 45805,
+  "niska": 43471
+ },
+ "powody": [
+  {
+   "typ": "wewnetrzna",
+   "status": "istnieje",
+   "powod": "jednostka_obecna",
+   "liczba": 306871
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "istnieje",
+   "powod": "jednostka_obecna",
+   "liczba": 46694
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "istnieje",
+   "powod": "jednostka_obecna",
+   "liczba": 21263
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "istnieje",
+   "powod": "akt",
+   "liczba": 15174
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "spoza_korpusu",
+   "powod": "numer_aktu_ue",
+   "liczba": 12060
+  },
+  {
+   "typ": "wewnetrzna",
+   "status": "istnieje",
+   "powod": "akt",
+   "liczba": 8735
+  },
+  {
+   "typ": "wewnetrzna",
+   "status": "nie_istnieje",
+   "powod": "brak_art",
+   "liczba": 4918
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "spoza_korpusu",
+   "powod": "kontekst_nowelizacji",
+   "liczba": 4307
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "spoza_korpusu",
+   "powod": "alias",
+   "liczba": 3732
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "nierozstrzygniete",
+   "powod": "ustawa_zmieniana_bez_otwarcia",
+   "liczba": 3383
+  },
+  {
+   "typ": "wewnetrzna",
+   "status": "istnieje",
+   "powod": "jednostka_org_obecna",
+   "liczba": 2712
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "istnieje",
+   "powod": "akt",
+   "liczba": 2505
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "nierozstrzygniete",
+   "powod": "ustawa_wskazana_wczesniej",
+   "liczba": 2446
+  },
+  {
+   "typ": "wewnetrzna",
+   "status": "nie_istnieje",
+   "powod": "brak_jednostki",
+   "liczba": 2428
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "spoza_korpusu",
+   "powod": "data_i_tytul_spoza_korpusu",
+   "liczba": 2383
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "uchylona",
+   "powod": "jednostka_uchylona",
+   "liczba": 1561
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "spoza_korpusu",
+   "powod": "akt_innego_rodzaju",
+   "liczba": 1438
+  },
+  {
+   "typ": "wewnetrzna",
+   "status": "uchylona",
+   "powod": "jednostka_uchylona",
+   "liczba": 1239
+  },
+  {
+   "typ": "wewnetrzna",
+   "status": "nie_istnieje",
+   "powod": "brak_poziomu_ust",
+   "liczba": 1115
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "nierozstrzygniete",
+   "powod": "adres_bez_artykulu",
+   "liczba": 1089
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "nie_istnieje",
+   "powod": "brak_art",
+   "liczba": 1020
+  },
+  {
+   "typ": "wewnetrzna",
+   "status": "nierozstrzygniete",
+   "powod": "luka_segmentacji_pkt",
+   "liczba": 1014
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "istnieje",
+   "powod": "jednostka_org_obecna",
+   "liczba": 945
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "spoza_korpusu",
+   "powod": "publikacja_pierwotna_spoza_korpusu",
+   "liczba": 915
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "nie_istnieje",
+   "powod": "brak_art",
+   "liczba": 856
+  },
+  {
+   "typ": "wewnetrzna",
+   "status": "nierozstrzygniete",
+   "powod": "luka_segmentacji_lit",
+   "liczba": 743
+  },
+  {
+   "typ": "wewnetrzna",
+   "status": "nie_istnieje",
+   "powod": "brak_poziomu_pkt",
+   "liczba": 618
+  },
+  {
+   "typ": "wewnetrzna",
+   "status": "nierozstrzygniete",
+   "powod": "brak_jednostki_organizacyjnej_w_indeksie",
+   "liczba": 603
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "spoza_korpusu",
+   "powod": "tytul_spoza_korpusu",
+   "liczba": 589
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "spoza_korpusu",
+   "powod": "data_i_tytul_spoza_korpusu",
+   "liczba": 557
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "uchylona",
+   "powod": "przodek_uchylona",
+   "liczba": 532
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "nierozstrzygniete",
+   "powod": "zalacznik",
+   "liczba": 504
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "uchylona",
+   "powod": "jednostka_uchylona",
+   "liczba": 501
+  },
+  {
+   "typ": "wewnetrzna",
+   "status": "nierozstrzygniete",
+   "powod": "luka_segmentacji_art",
+   "liczba": 494
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "nie_istnieje",
+   "powod": "brak_jednostki",
+   "liczba": 447
+  },
+  {
+   "typ": "wewnetrzna",
+   "status": "uchylona",
+   "powod": "przodek_uchylona",
+   "liczba": 335
+  },
+  {
+   "typ": "wewnetrzna",
+   "status": "nie_istnieje",
+   "powod": "brak_poziomu_par",
+   "liczba": 334
+  },
+  {
+   "typ": "wewnetrzna",
+   "status": "nie_istnieje",
+   "powod": "brak_poziomu_lit",
+   "liczba": 313
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "nie_istnieje",
+   "powod": "brak_poziomu_ust",
+   "liczba": 310
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "spoza_korpusu",
+   "powod": "dziedziczony_z_listy",
+   "liczba": 290
+  },
+  {
+   "typ": "wewnetrzna",
+   "status": "nierozstrzygniete",
+   "powod": "luka_segmentacji_ust",
+   "liczba": 274
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "uchylona",
+   "powod": "przodek_uchylona",
+   "liczba": 266
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "spoza_korpusu",
+   "powod": "akt_z_wprowadzenia",
+   "liczba": 252
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "spoza_korpusu",
+   "powod": "numer_aktu_ue",
+   "liczba": 226
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "nie_istnieje",
+   "powod": "brak_jednostki",
+   "liczba": 224
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "nie_istnieje",
+   "powod": "brak_poziomu_pkt",
+   "liczba": 221
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "nierozstrzygniete",
+   "powod": "tej_ustawy_wskazanej_opisowo",
+   "liczba": 210
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "spoza_korpusu",
+   "powod": "publikacja_pierwotna_spoza_korpusu",
+   "liczba": 202
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "nierozstrzygniete",
+   "powod": "luka_segmentacji_pkt",
+   "liczba": 183
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "nierozstrzygniete",
+   "powod": "adres_bez_artykulu",
+   "liczba": 149
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "nierozstrzygniete",
+   "powod": "luka_segmentacji_pkt",
+   "liczba": 88
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "nie_istnieje",
+   "powod": "brak_poziomu_ust",
+   "liczba": 87
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "nierozstrzygniete",
+   "powod": "ustawa_wskazana_wczesniej",
+   "liczba": 87
+  },
+  {
+   "typ": "wewnetrzna",
+   "status": "pominieta",
+   "powod": "jednostka_pominieta",
+   "liczba": 81
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "spoza_korpusu",
+   "powod": "tytul_spoza_korpusu",
+   "liczba": 75
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "nierozstrzygniete",
+   "powod": "luka_segmentacji_art",
+   "liczba": 71
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "nie_istnieje",
+   "powod": "brak_poziomu_par",
+   "liczba": 53
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "nierozstrzygniete",
+   "powod": "indeks_gorny_splaszczony_w_korpusie",
+   "liczba": 53
+  },
+  {
+   "typ": "wewnetrzna",
+   "status": "nie_istnieje",
+   "powod": "brak_poziomu_tiret",
+   "liczba": 52
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "nierozstrzygniete",
+   "powod": "luka_segmentacji_art",
+   "liczba": 45
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "nierozstrzygniete",
+   "powod": "kodeksu_bez_nazwy",
+   "liczba": 43
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "spoza_korpusu",
+   "powod": "akt_innego_rodzaju",
+   "liczba": 34
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "spoza_korpusu",
+   "powod": "dziedziczony_z_listy",
+   "liczba": 30
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "nie_istnieje",
+   "powod": "brak_poziomu_lit",
+   "liczba": 30
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "nie_istnieje",
+   "powod": "brak_poziomu_pkt",
+   "liczba": 29
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "nierozstrzygniete",
+   "powod": "luka_segmentacji_lit",
+   "liczba": 28
+  },
+  {
+   "typ": "wewnetrzna",
+   "status": "pominieta",
+   "powod": "przodek_pominieta",
+   "liczba": 25
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "nierozstrzygniete",
+   "powod": "luka_segmentacji_lit",
+   "liczba": 25
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "spoza_korpusu",
+   "powod": "ustawa_zmieniana_w_art",
+   "liczba": 23
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "nie_istnieje",
+   "powod": "brak_poziomu_par",
+   "liczba": 22
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "nierozstrzygniete",
+   "powod": "zalacznik",
+   "liczba": 19
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "spoza_korpusu",
+   "powod": "tej_ustawy_poprzedni_akt",
+   "liczba": 18
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "spoza_korpusu",
+   "powod": "alias",
+   "liczba": 15
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "nierozstrzygniete",
+   "powod": "ustawa_zmieniana_bez_otwarcia",
+   "liczba": 12
+  },
+  {
+   "typ": "wewnetrzna",
+   "status": "nierozstrzygniete",
+   "powod": "indeks_gorny_splaszczony_w_korpusie",
+   "liczba": 11
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "nierozstrzygniete",
+   "powod": "luka_segmentacji_par",
+   "liczba": 7
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "nierozstrzygniete",
+   "powod": "luka_segmentacji_ust",
+   "liczba": 5
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "pominieta",
+   "powod": "jednostka_pominieta",
+   "liczba": 5
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "nie_istnieje",
+   "powod": "brak_poziomu_tiret",
+   "liczba": 3
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "nierozstrzygniete",
+   "powod": "kodeksu_bez_nazwy",
+   "liczba": 2
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "nierozstrzygniete",
+   "powod": "brak_jednostki_organizacyjnej_w_indeksie",
+   "liczba": 2
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "pominieta",
+   "powod": "jednostka_pominieta",
+   "liczba": 2
+  },
+  {
+   "typ": "zewnetrzna",
+   "status": "nie_istnieje",
+   "powod": "brak_poziomu_lit",
+   "liczba": 2
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "spoza_korpusu",
+   "powod": "tej_ustawy_poprzedni_akt",
+   "liczba": 2
+  },
+  {
+   "typ": "nowelizujaca",
+   "status": "nie_istnieje",
+   "powod": "brak_poziomu_tiret",
+   "liczba": 2
+  },
+  {
+   "typ": "wewnetrzna",
+   "status": "nierozstrzygniete",
+   "powod": "luka_segmentacji_par",
+   "liczba": 1
+  }
+ ],
+ "nowelizacje": [
+  {
+   "rola": "cytowane_brzmienie",
+   "operacja": "inna",
+   "liczba": 15598
+  },
+  {
+   "rola": "polecenie",
+   "operacja": "zastapienie",
+   "liczba": 5214
+  },
+  {
+   "rola": "polecenie",
+   "operacja": "miejsce",
+   "liczba": 2934
+  },
+  {
+   "rola": "polecenie",
+   "operacja": "inna",
+   "liczba": 2690
+  },
+  {
+   "rola": "polecenie",
+   "operacja": "dodanie",
+   "liczba": 2224
+  },
+  {
+   "rola": "otwarcie",
+   "operacja": null,
+   "liczba": 1964
+  },
+  {
+   "rola": "polecenie",
+   "operacja": "uchylenie",
+   "liczba": 1955
+  },
+  {
+   "rola": "polecenie",
+   "operacja": "zmiana_tekstu",
+   "liczba": 1230
+  },
+  {
+   "rola": "cytowane_brzmienie",
+   "operacja": null,
+   "liczba": 1045
+  },
+  {
+   "rola": "cytowane_brzmienie",
+   "operacja": "miejsce",
+   "liczba": 67
+  },
+  {
+   "rola": "cytowane_brzmienie",
+   "operacja": "zastapienie",
+   "liczba": 15
+  },
+  {
+   "rola": "polecenie",
+   "operacja": "zmiana_numeracji",
+   "liczba": 2
+  },
+  {
+   "rola": "cytowane_brzmienie",
+   "operacja": "zmiana_tekstu",
+   "liczba": 1
+  }
+ ],
+ "najwiecej_wychodzacych": [
+  {
+   "eli": "DU/2005/1538",
+   "liczba": 6425
+  },
+  {
+   "eli": "DU/2004/535",
+   "liczba": 5637
+  },
+  {
+   "eli": "DU/2013/1650",
+   "liczba": 5535
+  },
+  {
+   "eli": "DU/1991/350",
+   "liczba": 5416
+  },
+  {
+   "eli": "DU/2017/60",
+   "liczba": 5290
+  },
+  {
+   "eli": "DU/2015/478",
+   "liczba": 5097
+  },
+  {
+   "eli": "DU/2004/1546",
+   "liczba": 4846
+  },
+  {
+   "eli": "DU/1997/348",
+   "liczba": 4771
+  },
+  {
+   "eli": "DU/2004/2135",
+   "liczba": 4607
+  },
+  {
+   "eli": "DU/2025/620",
+   "liczba": 4578
+  },
+  {
+   "eli": "DU/1992/86",
+   "liczba": 4533
+  },
+  {
+   "eli": "DU/2016/996",
+   "liczba": 4475
+  },
+  {
+   "eli": "DU/1997/939",
+   "liczba": 4295
+  },
+  {
+   "eli": "DU/2016/1947",
+   "liczba": 4062
+  },
+  {
+   "eli": "DU/2020/374",
+   "liczba": 4025
+  },
+  {
+   "eli": "DU/2018/1669",
+   "liczba": 3957
+  },
+  {
+   "eli": "DU/2017/1566",
+   "liczba": 3775
+  },
+  {
+   "eli": "DU/1997/926",
+   "liczba": 3656
+  },
+  {
+   "eli": "DU/2016/1948",
+   "liczba": 3563
+  },
+  {
+   "eli": "DU/2002/1112",
+   "liczba": 3468
+  }
+ ],
+ "najwiecej_wchodzacych": [
+  {
+   "eli": "DU/2005/1538",
+   "liczba": 5972
+  },
+  {
+   "eli": "DU/2004/535",
+   "liczba": 5888
+  },
+  {
+   "eli": "DU/1991/350",
+   "liczba": 5829
+  },
+  {
+   "eli": "DU/2013/1650",
+   "liczba": 5676
+  },
+  {
+   "eli": "DU/1997/348",
+   "liczba": 5036
+  },
+  {
+   "eli": "DU/1997/926",
+   "liczba": 5022
+  },
+  {
+   "eli": "DU/2018/1668",
+   "liczba": 4956
+  },
+  {
+   "eli": "DU/2017/59",
+   "liczba": 4679
+  },
+  {
+   "eli": "DU/2015/478",
+   "liczba": 4676
+  },
+  {
+   "eli": "DU/2004/2135",
+   "liczba": 4667
+  },
+  {
+   "eli": "DU/2004/1546",
+   "liczba": 4654
+  },
+  {
+   "eli": "DU/1992/86",
+   "liczba": 4610
+  },
+  {
+   "eli": "DU/1997/939",
+   "liczba": 4574
+  },
+  {
+   "eli": "DU/1997/555",
+   "liczba": 4193
+  },
+  {
+   "eli": "DU/2009/11",
+   "liczba": 4037
+  },
+  {
+   "eli": "DU/1997/553",
+   "liczba": 3928
+  },
+  {
+   "eli": "DU/2017/1566",
+   "liczba": 3895
+  },
+  {
+   "eli": "DU/2019/2019",
+   "liczba": 3715
+  },
+  {
+   "eli": "DU/2025/620",
+   "liczba": 3579
+  },
+  {
+   "eli": "DU/1991/425",
+   "liczba": 3548
+  }
+ ],
+ "pary_aktow_zewnetrzne": 16888,
+ "najczestsze_pary_aktow": [
+  {
+   "z": "DU/2025/1795",
+   "do": "CELEX:32016R0429",
+   "liczba": 507
+  },
+  {
+   "z": "DU/2017/60",
+   "do": "DU/1991/425",
+   "liczba": 505
+  },
+  {
+   "z": "DU/2001/1148",
+   "do": "DU/1997/555",
+   "liczba": 406
+  },
+  {
+   "z": "DU/2017/60",
+   "do": "DU/2017/59",
+   "liczba": 392
+  },
+  {
+   "z": "DU/2016/996",
+   "do": "DU/1997/939",
+   "liczba": 319
+  },
+  {
+   "z": "DU/1999/930",
+   "do": "DU/1997/555",
+   "liczba": 318
+  },
+  {
+   "z": "DU/2020/424",
+   "do": "CELEX:32016R2031",
+   "liczba": 315
+  },
+  {
+   "z": "DU/2022/1700",
+   "do": "DU/1997/553",
+   "liczba": 279
+  },
+  {
+   "z": "DU/2015/1513",
+   "do": "CELEX:32013R0575",
+   "liczba": 265
+  },
+  {
+   "z": "DU/2016/1947",
+   "do": "CELEX:32014R0833",
+   "liczba": 264
+  },
+  {
+   "z": "DU/2001/1085",
+   "do": "DU/2001/627",
+   "liczba": 254
+  },
+  {
+   "z": "DU/1997/557",
+   "do": "DU/1997/553",
+   "liczba": 250
+  },
+  {
+   "z": "DU/2022/974",
+   "do": "CELEX:32017R0745",
+   "liczba": 237
+  },
+  {
+   "z": "DU/2022/1488",
+   "do": "CELEX:32020R1503",
+   "liczba": 237
+  },
+  {
+   "z": "DU/2006/1119",
+   "do": "CELEX:32022R2554",
+   "liczba": 216
+  },
+  {
+   "z": "DU/1991/425",
+   "do": "DU/2017/59",
+   "liczba": 212
+  },
+  {
+   "z": "DU/1997/939",
+   "do": "CELEX:32013R0575",
+   "liczba": 209
+  },
+  {
+   "z": "DU/1997/555",
+   "do": "DU/1997/553",
+   "liczba": 202
+  },
+  {
+   "z": "DU/1997/939",
+   "do": "DU/2005/1538",
+   "liczba": 200
+  },
+  {
+   "z": "DU/2022/974",
+   "do": "CELEX:32017R0746",
+   "liczba": 195
+  }
+ ]
+}

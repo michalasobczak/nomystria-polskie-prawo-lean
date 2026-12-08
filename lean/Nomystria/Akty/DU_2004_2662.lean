@@ -1,0 +1,100 @@
+-- Wygenerowane przez lean/generator/generuj_lean.py z dane/ustawy/2004/2004-2662-o-ustanowieniu-medalu-za-zaslugi-dla-strazy-granicznej.md. Nie edytować ręcznie.
+import Nomystria.Podstawy
+open Nomystria
+
+/-- Ustawa z dnia 8 października 2004 r. o ustanowieniu Medalu za Zasługi dla Straży Granicznej -/
+def «du_2004_2662».akt : Akt := ⟨"DU/2004/2662", "Ustawa z dnia 8 października 2004 r. o ustanowieniu Medalu za Zasługi dla Straży Granicznej"⟩
+
+namespace «du_2004_2662»
+def «art_1» : Jednostka := ⟨"art. 1", .obecna⟩
+def «art_2» : Jednostka := ⟨"art. 2", .obecna⟩
+def «art_2».«pkt_1» : Jednostka := ⟨"art. 2 pkt 1", .obecna⟩
+def «art_2».«pkt_1».«lit_a» : Jednostka := ⟨"art. 2 pkt 1 lit. a", .obecna⟩
+def «art_2».«pkt_1».«lit_b» : Jednostka := ⟨"art. 2 pkt 1 lit. b", .obecna⟩
+def «art_2».«pkt_1».«lit_c» : Jednostka := ⟨"art. 2 pkt 1 lit. c", .obecna⟩
+def «art_2».«pkt_1».«lit_d» : Jednostka := ⟨"art. 2 pkt 1 lit. d", .obecna⟩
+def «art_2».«pkt_2» : Jednostka := ⟨"art. 2 pkt 2", .obecna⟩
+def «art_3» : Jednostka := ⟨"art. 3", .obecna⟩
+def «art_3».«pkt_1» : Jednostka := ⟨"art. 3 pkt 1", .obecna⟩
+def «art_3».«pkt_2» : Jednostka := ⟨"art. 3 pkt 2", .obecna⟩
+def «art_3».«pkt_3» : Jednostka := ⟨"art. 3 pkt 3", .obecna⟩
+def «art_4» : Jednostka := ⟨"art. 4", .obecna⟩
+def «art_4».«ust_1» : Jednostka := ⟨"art. 4 ust. 1", .obecna⟩
+def «art_4».«ust_2» : Jednostka := ⟨"art. 4 ust. 2", .obecna⟩
+def «art_4».«ust_3» : Jednostka := ⟨"art. 4 ust. 3", .obecna⟩
+def «art_5» : Jednostka := ⟨"art. 5", .obecna⟩
+def «art_5».«ust_1» : Jednostka := ⟨"art. 5 ust. 1", .obecna⟩
+def «art_5».«ust_2» : Jednostka := ⟨"art. 5 ust. 2", .obecna⟩
+def «art_6» : Jednostka := ⟨"art. 6", .obecna⟩
+def «art_6».«ust_1» : Jednostka := ⟨"art. 6 ust. 1", .obecna⟩
+def «art_6».«ust_2» : Jednostka := ⟨"art. 6 ust. 2", .obecna⟩
+def «art_6».«ust_3» : Jednostka := ⟨"art. 6 ust. 3", .obecna⟩
+def «art_7» : Jednostka := ⟨"art. 7", .obecna⟩
+def «art_7».«ust_1» : Jednostka := ⟨"art. 7 ust. 1", .obecna⟩
+def «art_7».«ust_2» : Jednostka := ⟨"art. 7 ust. 2", .obecna⟩
+def «art_7».«ust_3» : Jednostka := ⟨"art. 7 ust. 3", .obecna⟩
+def «art_8» : Jednostka := ⟨"art. 8", .obecna⟩
+def «art_9» : Jednostka := ⟨"art. 9", .obecna⟩
+def «art_9».«ust_1» : Jednostka := ⟨"art. 9 ust. 1", .obecna⟩
+def «art_9».«ust_2» : Jednostka := ⟨"art. 9 ust. 2", .obecna⟩
+def «art_9».«ust_2».«pkt_1» : Jednostka := ⟨"art. 9 ust. 2 pkt 1", .obecna⟩
+def «art_9».«ust_2».«pkt_2» : Jednostka := ⟨"art. 9 ust. 2 pkt 2", .obecna⟩
+def «art_9».«ust_2».«pkt_3» : Jednostka := ⟨"art. 9 ust. 2 pkt 3", .obecna⟩
+def «art_9».«ust_2».«pkt_4» : Jednostka := ⟨"art. 9 ust. 2 pkt 4", .obecna⟩
+def «art_9».«ust_2».«pkt_5» : Jednostka := ⟨"art. 9 ust. 2 pkt 5", .obecna⟩
+def «art_9».«ust_2».«pkt_6» : Jednostka := ⟨"art. 9 ust. 2 pkt 6", .obecna⟩
+def «art_9».«ust_2».«pkt_7» : Jednostka := ⟨"art. 9 ust. 2 pkt 7", .obecna⟩
+def «art_9».«ust_2».«pkt_8» : Jednostka := ⟨"art. 9 ust. 2 pkt 8", .obecna⟩
+def «art_9».«ust_3» : Jednostka := ⟨"art. 9 ust. 3", .obecna⟩
+def «art_10» : Jednostka := ⟨"art. 10", .obecna⟩
+def «art_10».«pkt_1» : Jednostka := ⟨"art. 10 pkt 1", .obecna⟩
+def «art_10».«pkt_2» : Jednostka := ⟨"art. 10 pkt 2", .obecna⟩
+def «art_11» : Jednostka := ⟨"art. 11", .obecna⟩
+def «art_12» : Jednostka := ⟨"art. 12", .obecna⟩
+def «art_1~2» : Jednostka := ⟨"art. 1", .obecna⟩
+def «art_2~2» : Jednostka := ⟨"art. 2", .obecna⟩
+def «art_2».«pkt_1~2» : Jednostka := ⟨"art. 2 pkt 1", .obecna⟩
+def «art_2».«pkt_1».«lit_a~2» : Jednostka := ⟨"art. 2 pkt 1 lit. a", .obecna⟩
+def «art_2».«pkt_1».«lit_b~2» : Jednostka := ⟨"art. 2 pkt 1 lit. b", .obecna⟩
+def «art_2».«pkt_1».«lit_c~2» : Jednostka := ⟨"art. 2 pkt 1 lit. c", .obecna⟩
+def «art_2».«pkt_1».«lit_d~2» : Jednostka := ⟨"art. 2 pkt 1 lit. d", .obecna⟩
+def «art_2».«pkt_2~2» : Jednostka := ⟨"art. 2 pkt 2", .obecna⟩
+def «art_3~2» : Jednostka := ⟨"art. 3", .obecna⟩
+def «art_3».«pkt_1~2» : Jednostka := ⟨"art. 3 pkt 1", .obecna⟩
+def «art_3».«pkt_2~2» : Jednostka := ⟨"art. 3 pkt 2", .obecna⟩
+def «art_3».«pkt_3~2» : Jednostka := ⟨"art. 3 pkt 3", .obecna⟩
+def «art_4~2» : Jednostka := ⟨"art. 4", .obecna⟩
+def «art_4».«ust_1~2» : Jednostka := ⟨"art. 4 ust. 1", .obecna⟩
+def «art_4».«ust_2~2» : Jednostka := ⟨"art. 4 ust. 2", .obecna⟩
+def «art_4».«ust_3~2» : Jednostka := ⟨"art. 4 ust. 3", .obecna⟩
+def «art_5~2» : Jednostka := ⟨"art. 5", .obecna⟩
+def «art_5».«ust_1~2» : Jednostka := ⟨"art. 5 ust. 1", .obecna⟩
+def «art_5».«ust_2~2» : Jednostka := ⟨"art. 5 ust. 2", .obecna⟩
+def «art_6~2» : Jednostka := ⟨"art. 6", .obecna⟩
+def «art_6».«ust_1~2» : Jednostka := ⟨"art. 6 ust. 1", .obecna⟩
+def «art_6».«ust_2~2» : Jednostka := ⟨"art. 6 ust. 2", .obecna⟩
+def «art_6».«ust_3~2» : Jednostka := ⟨"art. 6 ust. 3", .obecna⟩
+def «art_7~2» : Jednostka := ⟨"art. 7", .obecna⟩
+def «art_7».«ust_1~2» : Jednostka := ⟨"art. 7 ust. 1", .obecna⟩
+def «art_7».«ust_2~2» : Jednostka := ⟨"art. 7 ust. 2", .obecna⟩
+def «art_7».«ust_3~2» : Jednostka := ⟨"art. 7 ust. 3", .obecna⟩
+def «art_8~2» : Jednostka := ⟨"art. 8", .obecna⟩
+def «art_9~2» : Jednostka := ⟨"art. 9", .obecna⟩
+def «art_9».«ust_1~2» : Jednostka := ⟨"art. 9 ust. 1", .obecna⟩
+def «art_9».«ust_2~2» : Jednostka := ⟨"art. 9 ust. 2", .obecna⟩
+def «art_9».«ust_2».«pkt_1~2» : Jednostka := ⟨"art. 9 ust. 2 pkt 1", .obecna⟩
+def «art_9».«ust_2».«pkt_2~2» : Jednostka := ⟨"art. 9 ust. 2 pkt 2", .obecna⟩
+def «art_9».«ust_2».«pkt_3~2» : Jednostka := ⟨"art. 9 ust. 2 pkt 3", .obecna⟩
+def «art_9».«ust_2».«pkt_4~2» : Jednostka := ⟨"art. 9 ust. 2 pkt 4", .obecna⟩
+def «art_9».«ust_2».«pkt_5~2» : Jednostka := ⟨"art. 9 ust. 2 pkt 5", .obecna⟩
+def «art_9».«ust_2».«pkt_6~2» : Jednostka := ⟨"art. 9 ust. 2 pkt 6", .obecna⟩
+def «art_9».«ust_2».«pkt_7~2» : Jednostka := ⟨"art. 9 ust. 2 pkt 7", .obecna⟩
+def «art_9».«ust_2».«pkt_8~2» : Jednostka := ⟨"art. 9 ust. 2 pkt 8", .obecna⟩
+def «art_9».«ust_3~2» : Jednostka := ⟨"art. 9 ust. 3", .obecna⟩
+def «art_10~2» : Jednostka := ⟨"art. 10", .obecna⟩
+def «art_10».«pkt_1~2» : Jednostka := ⟨"art. 10 pkt 1", .obecna⟩
+def «art_10».«pkt_2~2» : Jednostka := ⟨"art. 10 pkt 2", .obecna⟩
+def «art_11~2» : Jednostka := ⟨"art. 11", .obecna⟩
+def «art_12~2» : Jednostka := ⟨"art. 12", .obecna⟩
+
+end «du_2004_2662»

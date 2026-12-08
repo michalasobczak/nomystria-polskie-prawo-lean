@@ -1,0 +1,371 @@
+-- Wygenerowane przez lean/generator/generuj_lean.py z lean/wyniki/edges.jsonl. Nie edytować ręcznie.
+import Nomystria.Podstawy
+import Nomystria.Akty.DU_1990_95
+import Nomystria.Akty.DU_1991_350
+import Nomystria.Akty.DU_1994_163
+import Nomystria.Akty.DU_1994_591
+import Nomystria.Akty.DU_1997_926
+import Nomystria.Akty.DU_2005_114
+import Nomystria.Akty.DU_2005_565
+import Nomystria.Akty.DU_2009_1240
+import Nomystria.Akty.DU_2012_1529
+import Nomystria.Akty.DU_2020_2320
+open Nomystria
+
+theorem «e0170438» : «du_2005_114».«dzial_ii».status = .obecna := rfl
+example : Akt := «du_2009_1240».akt
+theorem «e0170440» : «du_2005_114».«art_16».status = .obecna := rfl
+theorem «e0170441» : «du_1997_926».«art_2».«par_1».«pkt_1».status = .obecna := rfl
+theorem «e0170442» : «du_1997_926».«art_2».«par_1».«pkt_3».status = .obecna := rfl
+theorem «e0170443» : «du_1991_350».«art_30h».status = .obecna := rfl
+theorem «e0170449» : «du_2005_114».«art_4a».status = .obecna := rfl
+theorem «e0170450» : «du_2005_114».«art_4».«ust_2».status = .obecna := rfl
+theorem «e0170451» : «du_2005_114».«art_17».status = .obecna := rfl
+theorem «e0170452» : «du_2005_114».«art_13».status = .obecna := rfl
+theorem «e0170453» : «du_2005_114».«art_5».«ust_1».status = .obecna := rfl
+theorem «e0170454» : «du_2005_114».«art_5».«ust_1».status = .obecna := rfl
+theorem «e0170455» : «du_2005_114».«art_17».status = .obecna := rfl
+theorem «e0170456» : «du_2005_114».«art_17a».status = .obecna := rfl
+theorem «e0170457» : «du_2005_114».«art_16».«ust_1».status = .obecna := rfl
+example : Akt := «du_2005_114».akt
+theorem «e0170459» : «du_2005_114».«art_17».«ust_1».status = .obecna := rfl
+theorem «e0170460» : «du_2005_114».«art_17».«ust_1».status = .obecna := rfl
+theorem «e0170461» : «du_2005_114».«art_17».«ust_1b».status = .obecna := rfl
+theorem «e0170462» : «du_2005_114».«art_17».«ust_1ba».status = .obecna := rfl
+theorem «e0170463» : «du_2005_114».«art_17».«ust_1bb».status = .obecna := rfl
+theorem «e0170464» : «du_2005_114».«art_17».«ust_1bc».status = .obecna := rfl
+theorem «e0170465» : «du_2005_114».«art_17a».«ust_1».«pkt_1».status = .obecna := rfl
+theorem «e0170466» : «du_2005_114».«art_17a».«ust_1».«pkt_2».status = .obecna := rfl
+theorem «e0170467» : «du_2005_114».«art_17a».«ust_1».«pkt_3».status = .obecna := rfl
+example : Akt := «du_1994_591».akt
+theorem «e0170469» : «du_2005_114».«art_18c».«ust_1».«pkt_1».status = .obecna := rfl
+theorem «e0170470» : «du_2005_114».«art_5».«ust_3».status = .obecna := rfl
+theorem «e0170471» : «du_2005_114».«art_19».«ust_3».status = .obecna := rfl
+theorem «e0170472» : «du_2005_114».«art_18c».status = .obecna := rfl
+theorem «e0170473» : «du_2005_114».«art_4».«ust_1».«pkt_1».status = .obecna := rfl
+theorem «e0170474» : «du_2005_114».«art_19».«ust_3».status = .obecna := rfl
+theorem «e0170475» : «du_2005_114».«art_20».«ust_1».status = .obecna := rfl
+theorem «e0170476» : «du_2005_114».«art_23».«ust_2».status = .obecna := rfl
+theorem «e0170477» : «du_2005_114».«art_25».«ust_2».status = .obecna := rfl
+theorem «e0170478» : «du_2005_114».«art_25».«ust_3».status = .obecna := rfl
+theorem «e0170479» : «du_2005_114».«art_5».status = .obecna := rfl
+theorem «e0170480» : «du_2005_114».«art_6».status = .obecna := rfl
+theorem «e0170481» : «du_2005_114».«art_7».status = .obecna := rfl
+theorem «e0170482» : «du_2005_114».«art_8».status = .obecna := rfl
+theorem «e0170483» : «du_2005_114».«art_9».status = .obecna := rfl
+theorem «e0170484» : «du_2005_114».«art_9a».status = .obecna := rfl
+theorem «e0170485» : «du_2005_114».«art_10».status = .obecna := rfl
+theorem «e0170486» : «du_2005_114».«art_11».status = .obecna := rfl
+theorem «e0170487» : «du_2005_114».«art_12».status = .obecna := rfl
+theorem «e0170488» : «du_2005_114».«art_12a».status = .obecna := rfl
+theorem «e0170489» : «du_2005_114».«art_13».status = .obecna := rfl
+theorem «e0170490» : «du_2005_114».«art_14».status = .obecna := rfl
+theorem «e0170491» : «du_2005_114».«art_15».status = .obecna := rfl
+theorem «e0170492» : «du_2005_114».«art_16».status = .obecna := rfl
+theorem «e0170493» : «du_2005_114».«art_26».«ust_1».status = .obecna := rfl
+theorem «e0170494» : «du_2005_114».«art_18».«pkt_2».status = .obecna := rfl
+theorem «e0170495» : «du_2005_114».«art_18b».status = .obecna := rfl
+theorem «e0170496» : «du_2005_114».«art_18c».status = .obecna := rfl
+theorem «e0170497» : «du_2005_114».«art_26».«ust_1».status = .obecna := rfl
+theorem «e0170498» : «du_1994_163».«art_5».«ust_7».status = .obecna := rfl
+theorem «e0170499» : «du_2005_114».«art_27».«ust_1».status = .obecna := rfl
+theorem «e0170500» : «du_2005_114».«art_17».status = .obecna := rfl
+theorem «e0170501» : «du_2005_114».«art_17a».status = .obecna := rfl
+theorem «e0170502» : «du_2005_114».«art_4».«ust_1».«pkt_1».status = .obecna := rfl
+theorem «e0170503» : «du_2005_114».«art_31».«ust_2».status = .obecna := rfl
+theorem «e0170504» : «du_2005_114».«art_31».«ust_1».«pkt_4».status = .obecna := rfl
+theorem «e0170505» : «du_2005_114».«art_31».«ust_1».«pkt_4».status = .obecna := rfl
+theorem «e0170506» : «du_2005_114».«art_169».status = .obecna := rfl
+theorem «e0170507» : «du_2005_114».«art_40».«ust_1».status = .obecna := rfl
+theorem «e0170508» : «du_2005_114».«art_40».«ust_2».status = .obecna := rfl
+theorem «e0170509» : «du_2005_114».«art_47».«ust_1».status = .obecna := rfl
+theorem «e0170510» : «du_2005_114».«art_51».«pkt_1».status = .obecna := rfl
+theorem «e0170511» : «du_2005_114».«art_51».«pkt_4».status = .obecna := rfl
+theorem «e0170512» : «du_2005_114».«art_48».«pkt_1».status = .obecna := rfl
+theorem «e0170513» : «du_2005_114».«art_51».«pkt_1».status = .obecna := rfl
+theorem «e0170514» : «du_2005_114».«art_51».«pkt_4».status = .obecna := rfl
+theorem «e0170515» : «du_2005_114».«art_48».«pkt_1».status = .obecna := rfl
+theorem «e0170516» : «du_2005_114».«art_48».«pkt_1».status = .obecna := rfl
+theorem «e0170517» : «du_2005_114».«art_48».«pkt_2».status = .obecna := rfl
+theorem «e0170518» : «du_2005_114».«art_48».«pkt_1».status = .obecna := rfl
+theorem «e0170519» : «du_2005_114».«art_48».«pkt_3».status = .obecna := rfl
+theorem «e0170520» : «du_2005_114».«art_51».«pkt_1».status = .obecna := rfl
+theorem «e0170521» : «du_2005_114».«art_51».«pkt_4».status = .obecna := rfl
+theorem «e0170522» : «du_2005_114».«art_49».«pkt_1».status = .obecna := rfl
+theorem «e0170523» : «du_2005_114».«art_51».«pkt_1».status = .obecna := rfl
+theorem «e0170524» : «du_2005_114».«art_51».«pkt_4».status = .obecna := rfl
+theorem «e0170525» : «du_2005_114».«art_49».«pkt_1».status = .obecna := rfl
+theorem «e0170526» : «du_2005_114».«art_49».«pkt_1».status = .obecna := rfl
+theorem «e0170527» : «du_2005_114».«art_49».«pkt_2».status = .obecna := rfl
+theorem «e0170528» : «du_2005_114».«art_49».«pkt_1».status = .obecna := rfl
+theorem «e0170529» : «du_2005_114».«art_49».«pkt_5».status = .obecna := rfl
+theorem «e0170530» : «du_2005_114».«art_51».«pkt_1».status = .obecna := rfl
+theorem «e0170531» : «du_2005_114».«art_51».«pkt_4».status = .obecna := rfl
+theorem «e0170532» : «du_2005_114».«art_49a».«pkt_1».status = .obecna := rfl
+theorem «e0170533» : «du_2005_114».«art_49a».«pkt_2».status = .obecna := rfl
+theorem «e0170534» : «du_2005_114».«art_48».status = .obecna := rfl
+theorem «e0170535» : «du_2005_114».«art_49».status = .obecna := rfl
+theorem «e0170536» : «du_2005_114».«art_49a».status = .obecna := rfl
+theorem «e0170537» : «du_2005_114».«art_49».«pkt_4».status = .obecna := rfl
+theorem «e0170538» : «du_2005_114».«art_51».«pkt_3».status = .obecna := rfl
+theorem «e0170539» : «du_2005_114».«art_50».«pkt_3».status = .obecna := rfl
+theorem «e0170540» : «du_2005_114».«art_49».«pkt_3».status = .obecna := rfl
+theorem «e0170541» : «du_2005_114».«art_49».«pkt_4».status = .obecna := rfl
+theorem «e0170542» : «du_2005_114».«art_49».«pkt_3».status = .obecna := rfl
+theorem «e0170543» : «du_2005_114».«art_49».«pkt_4».status = .obecna := rfl
+theorem «e0170544» : «du_2005_114».«art_51a».«ust_2».«pkt_2».status = .obecna := rfl
+theorem «e0170545» : «du_2005_114».«art_50».«pkt_4».status = .obecna := rfl
+theorem «e0170546» : «du_2005_114».«art_51a».«ust_2».status = .obecna := rfl
+theorem «e0170547» : «du_2005_114».«art_51a».«ust_2».status = .obecna := rfl
+theorem «e0170548» : «du_2005_114».«art_46».«pkt_2».status = .obecna := rfl
+theorem «e0170549» : «du_2005_114».«art_46».«pkt_3».status = .obecna := rfl
+theorem «e0170550» : «du_2005_114».«art_46».«pkt_4».status = .obecna := rfl
+theorem «e0170551» : «du_2005_114».«art_46».«pkt_2».status = .obecna := rfl
+theorem «e0170552» : «du_2005_114».«art_46».«pkt_3».status = .obecna := rfl
+theorem «e0170553» : «du_2005_114».«art_46».«pkt_4».status = .obecna := rfl
+theorem «e0170554» : «du_2005_114».«art_47».«ust_1».status = .obecna := rfl
+theorem «e0170555» : «du_2005_114».«art_55».«ust_4».status = .obecna := rfl
+theorem «e0170556» : «du_2005_114».«art_55».«ust_5».status = .obecna := rfl
+theorem «e0170557» : «du_2005_114».«art_55».«ust_6».status = .obecna := rfl
+theorem «e0170558» : «du_2005_114».«art_55».«ust_7».status = .obecna := rfl
+theorem «e0170559» : «du_2005_114».«art_56».«ust_1».status = .obecna := rfl
+theorem «e0170560» : «du_2005_114».«art_56».«ust_2».status = .obecna := rfl
+theorem «e0170561» : «du_2005_114».«art_55».status = .obecna := rfl
+theorem «e0170562» : «du_2005_114».«art_93».«ust_1».status = .obecna := rfl
+theorem «e0170563» : «du_2005_114».«art_59a».«ust_1».status = .obecna := rfl
+theorem «e0170564» : «du_2005_114».«art_93».«ust_1».status = .obecna := rfl
+theorem «e0170565» : «du_2005_114».«art_46».«pkt_2».status = .obecna := rfl
+theorem «e0170566» : «du_2005_114».«art_46».«pkt_3».status = .obecna := rfl
+theorem «e0170567» : «du_2005_114».«art_46».«pkt_4».status = .obecna := rfl
+theorem «e0170568» : «du_2005_114».«art_55».«ust_4».status = .obecna := rfl
+theorem «e0170569» : «du_2005_114».«art_55».«ust_5».status = .obecna := rfl
+theorem «e0170570» : «du_2005_114».«art_55».«ust_6».status = .obecna := rfl
+theorem «e0170571» : «du_2005_114».«art_55».«ust_7».status = .obecna := rfl
+theorem «e0170572» : «du_2005_114».«art_65».«ust_6».status = .obecna := rfl
+theorem «e0170573» : «du_2005_114».«art_65».«ust_1».status = .obecna := rfl
+theorem «e0170574» : «du_2005_114».«art_65».«ust_1».status = .obecna := rfl
+theorem «e0170575» : «du_2005_114».«art_65».«ust_1».status = .obecna := rfl
+theorem «e0170576» : «du_2005_114».«art_65».«ust_1».status = .obecna := rfl
+theorem «e0170577» : «du_2005_114».«art_65».«ust_1».status = .obecna := rfl
+theorem «e0170578» : «du_2005_114».«art_70».status = .obecna := rfl
+theorem «e0170579» : «du_2005_114».«art_66».«ust_1».status = .obecna := rfl
+theorem «e0170580» : «du_2005_114».«art_66».«ust_1».status = .obecna := rfl
+theorem «e0170581» : «du_2005_114».«art_67».«ust_3».status = .obecna := rfl
+theorem «e0170582» : «du_2005_114».«art_44».«ust_3».status = .obecna := rfl
+theorem «e0170583» : «du_2005_114».«art_58».«ust_4».status = .obecna := rfl
+theorem «e0170584» : «du_2005_114».«art_75».«ust_2a».status = .obecna := rfl
+theorem «e0170585» : «du_2005_565».«art_18».status = .obecna := rfl
+theorem «e0170586» : «du_2005_114».«art_74».status = .obecna := rfl
+theorem «e0170587» : «du_2005_114».«art_75».status = .obecna := rfl
+theorem «e0170588» : «du_2005_114».«art_76».status = .obecna := rfl
+theorem «e0170589» : «du_2005_114».«art_78».«ust_3».status = .obecna := rfl
+theorem «e0170590» : «du_2005_114».«art_27».«ust_1».status = .obecna := rfl
+theorem «e0170591» : «du_2005_114».«art_28».«ust_1».status = .obecna := rfl
+theorem «e0170592» : «du_2005_114».«art_78».«ust_1».status = .obecna := rfl
+theorem «e0170593» : «du_2005_114».«art_78».«ust_1».«pkt_1».status = .obecna := rfl
+theorem «e0170594» : «du_2005_114».«art_78».«ust_1».«pkt_2».status = .obecna := rfl
+theorem «e0170595» : «du_2005_114».«art_25».«ust_2».status = .obecna := rfl
+theorem «e0170596» : «du_2005_114».«art_78a».«ust_1».status = .obecna := rfl
+theorem «e0170597» : «du_2005_114».«art_25».«ust_2».status = .obecna := rfl
+theorem «e0170598» : «du_2005_114».«art_25».«ust_3».status = .obecna := rfl
+theorem «e0170599» : «du_2005_114».«art_47».status = .obecna := rfl
+theorem «e0170600» : «du_2005_114».«art_48».status = .obecna := rfl
+theorem «e0170601» : «du_2005_114».«art_49».status = .obecna := rfl
+theorem «e0170602» : «du_2005_114».«art_49a».status = .obecna := rfl
+theorem «e0170603» : «du_2005_114».«art_49b».status = .obecna := rfl
+theorem «e0170604» : «du_2005_114».«art_50».status = .obecna := rfl
+theorem «e0170605» : «du_2005_114».«art_51».status = .obecna := rfl
+theorem «e0170606» : «du_2005_114».«art_51a».status = .obecna := rfl
+theorem «e0170607» : «du_2005_114».«art_81».«ust_2».status = .obecna := rfl
+theorem «e0170608» : «du_2005_114».«art_81».«ust_3».status = .obecna := rfl
+theorem «e0170609» : «du_2005_114».«art_83».«ust_1».status = .obecna := rfl
+theorem «e0170610» : «du_2005_114».«art_83».«ust_1».«pkt_1».status = .obecna := rfl
+theorem «e0170611» : «du_2005_114».«art_83».«ust_3».status = .obecna := rfl
+theorem «e0170612» : «du_2005_114».«art_85».«ust_2».«pkt_1».status = .obecna := rfl
+theorem «e0170613» : «du_2005_114».«art_85».«ust_2».«pkt_2».status = .obecna := rfl
+theorem «e0170614» : «du_2005_114».«art_85».«ust_2».«pkt_3».status = .obecna := rfl
+theorem «e0170615» : «du_2005_114».«art_85».«ust_2».«pkt_4».status = .obecna := rfl
+theorem «e0170616» : «du_2005_114».«art_85».«ust_2».«pkt_6».status = .obecna := rfl
+theorem «e0170617» : «du_2005_114».«art_85».«ust_2».«pkt_7».status = .obecna := rfl
+theorem «e0170618» : «du_2005_114».«art_85».«ust_4».status = .obecna := rfl
+theorem «e0170619» : «du_2005_114».«art_141».status = .obecna := rfl
+theorem «e0170620» : «du_2005_114».«art_91b».«ust_4».status = .obecna := rfl
+theorem «e0170621» : «du_2005_114».«art_142».status = .obecna := rfl
+theorem «e0170622» : «du_2005_114».«art_155».«ust_1».status = .obecna := rfl
+theorem «e0170623» : «du_2005_114».«art_86».«ust_3».status = .obecna := rfl
+theorem «e0170624» : «du_2005_114».«art_86».status = .obecna := rfl
+theorem «e0170625» : «du_2005_114».«art_94».«ust_1».«pkt_2».status = .obecna := rfl
+theorem «e0170626» : «du_2005_114».«art_94».«ust_1».«pkt_3».status = .obecna := rfl
+theorem «e0170627» : «du_2005_114».«art_94».«ust_1».«pkt_4».status = .obecna := rfl
+theorem «e0170628» : «du_2005_114».«art_93».«ust_1».status = .obecna := rfl
+theorem «e0170629» : «du_2005_114».«art_95».«ust_1».status = .obecna := rfl
+theorem «e0170630» : «du_2005_114».«art_95».«ust_2».status = .obecna := rfl
+theorem «e0170631» : «du_2005_114».«art_95».«ust_2».status = .obecna := rfl
+theorem «e0170632» : «du_2005_114».«art_95».«ust_4».status = .obecna := rfl
+theorem «e0170633» : «du_2005_114».«art_95».«ust_2».status = .obecna := rfl
+theorem «e0170634» : «du_2005_114».«art_59a».status = .obecna := rfl
+theorem «e0170635» : «du_2005_114».«art_91c».status = .obecna := rfl
+theorem «e0170636» : «du_2005_114».«art_92».status = .obecna := rfl
+theorem «e0170637» : «du_2005_114».«art_91».«ust_5».status = .obecna := rfl
+theorem «e0170638» : «du_2005_114».«art_78».«ust_1».status = .obecna := rfl
+theorem «e0170639» : «du_2005_114».«art_100».«ust_1».«pkt_2».«lit_a».status = .obecna := rfl
+theorem «e0170640» : «du_2005_114».«art_100».«ust_1».«pkt_2».«lit_b».status = .obecna := rfl
+theorem «e0170641» : «du_2005_114».«art_100».«ust_1».«pkt_2».«lit_c».status = .obecna := rfl
+theorem «e0170642» : «du_2005_114».«art_95».«ust_6».status = .obecna := rfl
+theorem «e0170643» : «du_2005_114».«art_102».«ust_1».status = .obecna := rfl
+theorem «e0170644» : «du_2005_114».«art_98».«ust_2».status = .obecna := rfl
+theorem «e0170645» : «du_2005_114».«art_102».status = .obecna := rfl
+theorem «e0170646» : «du_2005_114».«art_104».«ust_1».status = .obecna := rfl
+theorem «e0170647» : «du_2005_114».«art_78».«ust_1».status = .obecna := rfl
+theorem «e0170648» : «du_2005_114».«art_79».«ust_2».status = .obecna := rfl
+theorem «e0170649» : «du_2005_114».«art_78».«ust_1».«pkt_4».status = .obecna := rfl
+theorem «e0170650» : «du_2005_114».«art_108».«ust_4».«pkt_2».status = .obecna := rfl
+theorem «e0170651» : «du_2005_114».«art_150».status = .obecna := rfl
+theorem «e0170652» : «du_2005_114».«art_110».«ust_1».status = .obecna := rfl
+theorem «e0170653» : «du_2005_114».«art_110».«ust_2».status = .obecna := rfl
+theorem «e0170654» : «du_2005_114».«art_110».«ust_1».status = .obecna := rfl
+theorem «e0170655» : «du_2005_114».«art_110».«ust_2».status = .obecna := rfl
+theorem «e0170656» : «du_2005_114».«art_113».«ust_2».status = .obecna := rfl
+theorem «e0170657» : «du_2005_114».«art_130».«ust_1».status = .obecna := rfl
+theorem «e0170658» : «du_2005_114».«art_78».«ust_1».«pkt_3».status = .obecna := rfl
+theorem «e0170659» : «du_2005_114».«art_78».«ust_1».«pkt_4».status = .obecna := rfl
+theorem «e0170660» : «du_2005_114».«art_78».«ust_1».«pkt_5».status = .obecna := rfl
+theorem «e0170661» : «du_2005_114».«art_78».«ust_1».«pkt_6».status = .obecna := rfl
+theorem «e0170662» : «du_2005_114».«art_78».«ust_1».«pkt_7».status = .obecna := rfl
+theorem «e0170663» : «du_2005_114».«art_78».«ust_1».«pkt_8».status = .obecna := rfl
+theorem «e0170664» : «du_2005_114».«art_78a».status = .obecna := rfl
+theorem «e0170665» : «du_2005_114».«art_79».«ust_2».status = .obecna := rfl
+theorem «e0170666» : «du_2005_114».«art_85».«ust_2».status = .obecna := rfl
+theorem «e0170667» : «du_2005_114».«art_137».«ust_2».status = .obecna := rfl
+theorem «e0170668» : «du_2005_114».«art_137».«ust_3».status = .obecna := rfl
+theorem «e0170669» : «du_2005_114».«art_137».«ust_4».status = .obecna := rfl
+theorem «e0170670» : «du_2005_114».«art_116».«ust_3».status = .obecna := rfl
+theorem «e0170671» : «du_2005_114».«art_119».«ust_2».status = .obecna := rfl
+theorem «e0170672» : «du_2005_114».«art_120».«ust_2».status = .obecna := rfl
+theorem «e0170673» : «du_2005_114».«art_119».«ust_2».status = .obecna := rfl
+theorem «e0170674» : «du_2005_114».«art_119».«ust_2».«pkt_1».status = .obecna := rfl
+theorem «e0170675» : «du_2005_114».«art_120».«ust_3».status = .obecna := rfl
+theorem «e0170676» : «du_2005_114».«art_80».«ust_2».status = .obecna := rfl
+theorem «e0170677» : «du_2005_114».«art_125».status = .obecna := rfl
+theorem «e0170678» : «du_2005_114».«art_130».«ust_1».status = .obecna := rfl
+theorem «e0170679» : «du_2005_114».«art_130».«ust_1».status = .obecna := rfl
+theorem «e0170680» : «du_2005_114».«art_112».«ust_1».status = .obecna := rfl
+theorem «e0170681» : «du_2005_114».«art_112».«ust_2».status = .obecna := rfl
+theorem «e0170682» : «du_2005_114».«art_131».«ust_1».status = .obecna := rfl
+theorem «e0170683» : «du_2005_114».«art_131».«ust_1».status = .obecna := rfl
+theorem «e0170684» : «du_2005_114».«art_137».«ust_1».status = .obecna := rfl
+theorem «e0170685» : «du_2005_114».«art_91b».«ust_4».status = .obecna := rfl
+theorem «e0170686» : «du_2005_114».«art_112».«ust_3».status = .obecna := rfl
+theorem «e0170687» : «du_2005_114».«art_91b».«ust_6».status = .obecna := rfl
+theorem «e0170688» : «du_2005_114».«art_139».«ust_1».«pkt_1».status = .obecna := rfl
+theorem «e0170689» : «du_2005_114».«art_25».«ust_2».status = .obecna := rfl
+theorem «e0170690» : «du_2005_114».«art_78a».«ust_1».status = .obecna := rfl
+theorem «e0170691» : «du_2005_114».«art_79».«ust_2».status = .obecna := rfl
+theorem «e0170692» : «du_2005_114».«art_101».«ust_2».status = .obecna := rfl
+theorem «e0170693» : «du_2005_114».«art_108».«ust_2».status = .obecna := rfl
+theorem «e0170694» : «du_2005_114».«art_112».«ust_4».status = .obecna := rfl
+theorem «e0170695» : «du_2005_114».«art_116».«ust_6».status = .obecna := rfl
+theorem «e0170696» : «du_2005_114».«art_178».«ust_2».status = .obecna := rfl
+theorem «e0170697» : «du_2005_114».«art_78».«ust_1».«pkt_3».status = .obecna := rfl
+theorem «e0170698» : «du_2005_114».«art_78».«ust_1».«pkt_4».status = .obecna := rfl
+theorem «e0170699» : «du_2005_114».«art_78».«ust_1».«pkt_5».status = .obecna := rfl
+theorem «e0170700» : «du_2005_114».«art_78».«ust_1».«pkt_6».status = .obecna := rfl
+theorem «e0170701» : «du_2005_114».«art_78».«ust_1».«pkt_7».status = .obecna := rfl
+theorem «e0170702» : «du_2005_114».«art_78».«ust_1».«pkt_8».status = .obecna := rfl
+theorem «e0170703» : «du_2005_114».«art_144».«ust_1».status = .obecna := rfl
+theorem «e0170704» : «du_2005_114».«art_144».«ust_1».status = .obecna := rfl
+theorem «e0170705» : «du_2005_114».«art_78a».status = .obecna := rfl
+theorem «e0170706» : «du_2005_114».«art_79».«ust_2».status = .obecna := rfl
+theorem «e0170707» : «du_2005_114».«art_144».«ust_1».status = .obecna := rfl
+theorem «e0170708» : «du_2005_114».«art_144».«ust_2».status = .obecna := rfl
+theorem «e0170709» : «du_2005_114».«art_144».«ust_3».status = .obecna := rfl
+theorem «e0170710» : «du_2005_114».«art_143».status = .obecna := rfl
+theorem «e0170711» : «du_2005_114».«dzial_iv».«rozdzial_10».status = .obecna := rfl
+theorem «e0170712» : «du_2005_114».«art_153».«ust_1».status = .obecna := rfl
+theorem «e0170713» : «du_2005_114».«art_40».«ust_1».status = .obecna := rfl
+theorem «e0170714» : «du_2005_114».«art_40».«ust_2».status = .obecna := rfl
+theorem «e0170715» : «du_2005_114».«art_153».«ust_1».status = .obecna := rfl
+theorem «e0170716» : «du_1990_95».«art_96».«ust_2».status = .obecna := rfl
+theorem «e0170717» : «du_2005_114».«art_83».«ust_1».status = .obecna := rfl
+theorem «e0170718» : «du_2005_114».«art_78».«ust_1».«pkt_3».status = .obecna := rfl
+theorem «e0170719» : «du_2005_114».«art_78».«ust_1».«pkt_4».status = .obecna := rfl
+theorem «e0170720» : «du_2005_114».«art_78».«ust_1».«pkt_5».status = .obecna := rfl
+theorem «e0170721» : «du_2005_114».«art_78».«ust_1».«pkt_6».status = .obecna := rfl
+theorem «e0170722» : «du_2005_114».«art_78».«ust_1».«pkt_8».status = .obecna := rfl
+theorem «e0170723» : «du_2005_114».«art_158».«ust_1».status = .obecna := rfl
+theorem «e0170724» : «du_2005_114».«art_158».«ust_1».status = .obecna := rfl
+theorem «e0170725» : «du_2005_114».«art_169».status = .obecna := rfl
+theorem «e0170726» : «du_2005_114».«art_163».«ust_1».status = .obecna := rfl
+theorem «e0170727» : «du_2005_114».«art_169».status = .obecna := rfl
+theorem «e0170728» : «du_2005_114».«art_170».«ust_1».status = .obecna := rfl
+theorem «e0170729» : «du_2005_114».«art_170».«ust_3».status = .obecna := rfl
+theorem «e0170730» : «du_2005_114».«art_171».«ust_1».status = .obecna := rfl
+theorem «e0170731» : «du_2005_114».«art_171».«ust_2».status = .obecna := rfl
+theorem «e0170732» : «du_2005_114».«art_171».«ust_4».status = .obecna := rfl
+theorem «e0170733» : «du_2005_114».«art_171».«ust_6».status = .obecna := rfl
+theorem «e0170734» : «du_2005_114».«art_173».«ust_1».status = .obecna := rfl
+theorem «e0170736» : «du_2020_2320».«art_2».«pkt_1».status = .obecna := rfl
+example : Akt := «du_2012_1529».akt
+theorem «e0170738» : «du_2020_2320».«art_41».status = .obecna := rfl
+theorem «e0170739» : «du_2005_114».«art_180».«ust_2».status = .obecna := rfl
+example : Akt := «du_2012_1529».akt
+theorem «e0170741» : «du_2020_2320».«art_25».status = .obecna := rfl
+theorem «e0170742» : «du_2020_2320».«art_41».status = .obecna := rfl
+theorem «e0170743» : «du_2005_114».«art_184».status = .obecna := rfl
+theorem «e0170744» : «du_2005_114».«art_181».«ust_1».status = .obecna := rfl
+theorem «e0170745» : «du_2005_114».«art_31».«ust_1».«pkt_4».status = .obecna := rfl
+theorem «e0170746» : «du_2005_114».«art_183».«ust_1».status = .obecna := rfl
+theorem «e0170747» : «du_2005_114».«art_181».«ust_1».status = .obecna := rfl
+example : Akt := «du_2012_1529».akt
+theorem «e0170749» : «du_2005_114».«art_185».«ust_2».status = .obecna := rfl
+theorem «e0170750» : «du_2005_114».«art_185».«ust_3».status = .obecna := rfl
+theorem «e0170751» : «du_2005_114».«art_180».«ust_1».status = .obecna := rfl
+theorem «e0170752» : «du_2005_114».«art_184».status = .obecna := rfl
+example : Akt := «du_2012_1529».akt
+theorem «e0170754» : «du_2005_114».«art_186».«ust_2».status = .obecna := rfl
+theorem «e0170755» : «du_2005_114».«art_186».«ust_3».status = .obecna := rfl
+theorem «e0170756» : «du_2005_114».«art_186».«ust_1».status = .obecna := rfl
+theorem «e0170757» : «du_2005_114».«art_27».«ust_1».status = .obecna := rfl
+theorem «e0170758» : «du_2005_114».«art_28».«ust_1».status = .obecna := rfl
+theorem «e0170759» : «du_2005_114».«art_27».«ust_1».status = .obecna := rfl
+theorem «e0170760» : «du_2005_114».«art_28».«ust_1».status = .obecna := rfl
+theorem «e0170761» : «du_2005_114».«art_188».status = .obecna := rfl
+theorem «e0170762» : «du_2005_114».«art_188».status = .obecna := rfl
+theorem «e0170763» : «du_2005_114».«art_188».status = .obecna := rfl
+theorem «e0170764» : «du_2005_114».«art_32».«ust_2».status = .obecna := rfl
+theorem «e0170765» : «du_2005_114».«art_188».status = .obecna := rfl
+theorem «e0170766» : «du_2005_114».«art_192».«ust_2».status = .obecna := rfl
+theorem «e0170767» : «du_2005_114».«art_192».«ust_4».status = .obecna := rfl
+theorem «e0170768» : «du_2005_114».«art_85a».status = .obecna := rfl
+theorem «e0170769» : «du_2005_114».«art_85a».status = .obecna := rfl
+theorem «e0170770» : «du_2005_114».«art_188».status = .obecna := rfl
+theorem «e0170771» : «du_2005_114».«art_194».«ust_1».status = .obecna := rfl
+theorem «e0170772» : «du_2005_114».«art_56».«ust_2».status = .obecna := rfl
+theorem «e0170773» : «du_2005_114».«art_195a».«ust_1».status = .obecna := rfl
+theorem «e0170774» : «du_2005_114».«art_187».«ust_2».status = .obecna := rfl
+theorem «e0170775» : «du_2005_114».«art_104».«ust_1».status = .obecna := rfl
+theorem «e0170776» : «du_2005_114».«art_195a».«ust_3».«pkt_2».status = .obecna := rfl
+theorem «e0170777» : «du_2005_114».«art_101a».«ust_2».status = .obecna := rfl
+theorem «e0170778» : «du_2005_114».«art_195b».«ust_1».status = .obecna := rfl
+theorem «e0170779» : «du_2005_114».«art_195b».«ust_2».«pkt_1».status = .obecna := rfl
+theorem «e0170780» : «du_2005_114».«art_85a».status = .obecna := rfl
+theorem «e0170781» : «du_2005_114».«art_195b».«ust_1».status = .obecna := rfl
+theorem «e0170782» : «du_2005_114».«art_195b».«ust_3».«pkt_1».status = .obecna := rfl
+theorem «e0170783» : «du_2005_114».«art_85a».status = .obecna := rfl
+example : Akt := «du_2005_114».akt
+example : Akt := «du_2005_114».akt
+example : Akt := «du_2005_114».akt
+example : Akt := «du_2005_114».akt
+example : Akt := «du_2005_114».akt
+example : Akt := «du_2005_114».akt
+example : Akt := «du_2005_114».akt
+example : Akt := «du_2005_114».akt
+example : Akt := «du_2005_114».akt
+example : Akt := «du_2005_114».akt
+example : Akt := «du_2005_114».akt
+example : Akt := «du_2005_114».akt
+example : Akt := «du_2005_114».akt
+example : Akt := «du_2005_114».akt
+example : Akt := «du_2005_114».akt
+theorem «e0170800» : «du_2005_114».«art_201».«ust_5».status = .obecna := rfl
+theorem «e0170801» : «du_2005_114».«art_56».«ust_1».«pkt_9».status = .obecna := rfl

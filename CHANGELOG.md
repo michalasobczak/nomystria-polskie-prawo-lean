@@ -4,6 +4,17 @@ Chronologiczny zapis tego, co faktycznie dostarczono. Wpisy są uporządkowane w
 
 ## 2026-12-08
 
+### S004 — formalizacja strukturalna ustaw w Lean
+
+- Projekt Lean 4 w [`lean/`](lean/): 1177 aktów i 576 885 jednostek jako stałe, 393 659 odesłań jako twierdzenia o statusie celu albo polecenia `#brak` dla celów nieistniejących. `lake build` kompiluje cały korpus bez błędów (4568 zadań, ok. 9 min).
+- Potok odesłań z poprzedniego projektu (S025, S027) przeniesiony do `lean/generator/` i uruchomiony na obecnych danych: 461 269 odesłań, kontrola cytatów bez błędów.
+- Wyniki: [585 pewnych martwych odesłań](lean/wyniki/martwe-odeslania.md) w 232 aktach (próbka 20: 17 trafnych), 12 868 wątpliwych, [993 zdublowane numery jednostek](lean/wyniki/duplikaty.md), w większości podwójne wersje przepisów z odroczonym wejściem w życie.
+- Bramki G1–G5 ([S004](specs/S004-lean-strukturalny.md)) zaliczone. Lean sprawdza spójność wyniku ekstraktora z indeksem jednostek; dokładność ekstrakcji pozostaje taka jak w S027.
+
+### S003 — przebieg analiz ustawa po ustawie (wstrzymana)
+
+- Specyfikacja przebiegu promptu S002 po całym korpusie, od najnowszej ustawy, jedna na godzinę, z tabelą w README. Wstrzymana przed implementacją na rzecz S004.
+
 ### S002 — prompt weryfikacyjny: analiza ustawy pod kątem wad usuwalnych inicjatywą ustawodawczą
 
 - [`prompty/analiza-ustawy.md`](prompty/analiza-ustawy.md), wersja 1.0, dla asystenta AI z dostępem do repozytorium. Parametr `{{USTAWA}}`: ścieżka, ELI albo `losowo` (kryteria spełnia 300 aktów).
