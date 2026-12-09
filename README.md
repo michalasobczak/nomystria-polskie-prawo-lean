@@ -1,39 +1,33 @@
+```text
+╔═══════════════════════════════════════════════════════════════════════════════════╗
+║                                                                                   ║
+║    ███╗   ██╗ ██████╗ ███╗   ███╗██╗   ██╗███████╗████████╗██████╗ ██╗ █████╗     ║
+║    ████╗  ██║██╔═══██╗████╗ ████║╚██╗ ██╔╝██╔════╝╚══██╔══╝██╔══██╗██║██╔══██╗    ║
+║    ██╔██╗ ██║██║   ██║██╔████╔██║ ╚████╔╝ ███████╗   ██║   ██████╔╝██║███████║    ║
+║    ██║╚██╗██║██║   ██║██║╚██╔╝██║  ╚██╔╝  ╚════██║   ██║   ██╔══██╗██║██╔══██║    ║
+║    ██║ ╚████║╚██████╔╝██║ ╚═╝ ██║   ██║   ███████║   ██║   ██║  ██║██║██║  ██║    ║
+║    ╚═╝  ╚═══╝ ╚═════╝ ╚═╝     ╚═╝   ╚═╝   ╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═╝╚═╝  ╚═╝    ║
+║                                                                                   ║
+╟───────────────────────────────────────────────────────────────────────────────────╢
+║                      §  polskie prawo w Markdown i Lean 4  §                      ║
+║                                                                                   ║
+║                  1176 ustaw  ·  393 659 odesłań  ──►  lake build                  ║
+║                                                                                   ║
+║                        585 martwych odesłań w 232 ustawach                        ║
+║                  przepisy, które odsyłają do przepisów uchylonych                 ║
+║                                                                                   ║
+╚═══════════════════════════════════════════════════════════════════════════════════╝
+```
+
 # Nomystria — polskie prawo w Markdown i Lean
 
-Konstytucja RP i 1176 obowiązujących ustaw w Markdown, z metadanymi z ISAP (API ELI Sejmu), oraz ich struktura w Lean 4: jednostki redakcyjne i odesłania sprawdzane przez `lake build`. Stan na 2026-11-05.
+Konstytucja RP i 1176 obowiązujących ustaw w Markdown oraz ich struktura w Lean 4, w której `lake build` sprawdza każde odesłanie między przepisami. Stan na 2026-11-05.
 
 > Wiążą wyłącznie teksty ogłoszone w Dzienniku Ustaw. To nie jest urzędowe źródło prawa.
 
-- `dane/ustawy/`, `dane/konstytucja.md`: teksty aktów,
-- [`dane/indeks.csv`](dane/indeks.csv): lista aktów z metadanymi,
-- [`prompty/analiza-ustawy.md`](prompty/analiza-ustawy.md): prompt do analizy ustawy pod kątem wad usuwalnych inicjatywą ustawodawczą,
-- [`lean/`](lean/): struktura wszystkich aktów i ich odesłań w Lean 4; `lake build` sprawdza każde odesłanie ([S004](specs/S004-lean-strukturalny.md)), wyniki: [martwe odesłania](lean/wyniki/martwe-odeslania.md), [zdublowane numery](lean/wyniki/duplikaty.md),
-- opis danych: [S001](specs/S001-readme-opis-danych.md), zmiany: [CHANGELOG](CHANGELOG.md).
-
-## Jednostki i odesłania
-
-**Jednostka redakcyjna** to fragment ustawy z własnym numerem: artykuł (`art. 16`), ustęp (`ust. 9`, w kodeksach paragraf `§ 2`), punkt (`pkt 2`), litera (`lit. a`) i tiret. Pełny adres łączy poziomy, np. `art. 16 ust. 9 pkt 2 lit. a`. Artykuły grupują jednostki systematyzujące: księga, tytuł, dział, rozdział, oddział. W Lean każda jednostka obu rodzajów to osobna stała ze statusem: obowiązuje, uchylona albo pominięta w tekście ujednoliconym, np. `«du_2018_1540».«art_16».«ust_9».«pkt_2».«lit_a»`.
-
-**Odesłanie** to fragment przepisu, który zamiast powtarzać treść wskazuje inny przepis, np. „Przepis ust. 5 stosuje się odpowiednio” (art. 6 ust. 8 ustawy o działalności leczniczej). Odesłanie jest wewnętrzne (ta sama ustawa), zewnętrzne (inna ustawa, np. „art. 695 § 2 Kodeksu cywilnego”), do całego aktu lub działu, albo nowelizujące (w przepisach zmieniających; tych nie sprawdzamy). **Martwe odesłanie** wskazuje jednostkę uchyloną albo nieistniejącą: tak jest z art. 6 ust. 8, bo ust. 5 uchylono.
-
-| Cel odesłania | Liczba | Zapis w Lean |
-| --- | ---: | --- |
-| jednostka obowiązująca | 356 285 | `theorem … : cel.status = .obecna := rfl` |
-| cały akt | 23 813 | `example : Akt := ….akt` |
-| jednostka uchylona | 2 335 | `theorem … : cel.status = .uchylona := rfl` |
-| jednostka nieistniejąca | 11 118 | `#brak cel` |
-| jednostka pominięta w tekście | 108 | `theorem … : cel.status = .pominieta := rfl` |
-
-Z 461 269 odesłań wyciągniętych z tekstu do Lean trafia 393 659. Pozostałe to nowelizujące i cytowane brzmienia, odesłania do aktów spoza zbioru (rozporządzenia, prawo UE, umowy międzynarodowe) i takie, których celu nie udało się jednoznacznie ustalić.
-
 ## Co znalazł Lean
 
-`lake build` sprawdza 393 659 odesłań między 576 885 jednostkami wszystkich aktów. Odesłanie do przepisu obowiązującego musi trafić w istniejącą stałą Lean, a odesłanie oznaczone jako martwe nie może w nic trafić:
-
-```lean
--- Prawo atomowe, art. 81 → art. 92 ust. 3: „art. 92 ust. 3 i 4”
-theorem «e0107539» : «du_2001_18».«art_92».«ust_3».status = .uchylona := rfl
-```
+**585 martwych odesłań w 232 obowiązujących ustawach**: przepisów, które odsyłają do przepisu uchylonego albo nieistniejącego. Na przykład art. 6 ust. 8 ustawy o działalności leczniczej brzmi „Przepis ust. 5 stosuje się odpowiednio”, a ust. 5 uchylono.
 
 | Wynik | Liczba |
 | --- | ---: |
@@ -54,6 +48,13 @@ Przykłady z próbki, sprawdzone w tekście ustaw. Każdy to przepis obowiązuj�
 | o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa | [art. 29 ust. 1g](dane/ustawy/1991/1991-0464-o-gospodarowaniu-nieruchomosciami-rolnymi-skarbu-panstwa.md#L705) | art. 695 § 2 Kodeksu cywilnego | uchylony |
 | COVID-19 (DU/2020/374) | [art. 8b](dane/ustawy/2020/2020-0374-o-szczegolnych-rozwiazaniach-zwiazanych-z-zapobieganiem-przeciwdzialaniem-i-zwal.md#L223) (zakaz cen wyższych niż maksymalne) | art. 8 | utracił moc |
 | COVID-19 (DU/2020/374) | [art. 31i ust. 1 pkt 1](dane/ustawy/2020/2020-0374-o-szczegolnych-rozwiazaniach-zwiazanych-z-zapobieganiem-przeciwdzialaniem-i-zwal.md#L4641) | art. 71 ust. 7 Prawa o ruchu drogowym | uchylony |
+
+`lake build` sprawdza 393 659 odesłań między 576 885 jednostkami wszystkich aktów. Odesłanie do przepisu obowiązującego musi trafić w istniejącą stałą Lean, a odesłanie oznaczone jako martwe nie może w nic trafić:
+
+```lean
+-- Prawo atomowe, art. 81 → art. 92 ust. 3: „art. 92 ust. 3 i 4”
+theorem «e0107539» : «du_2001_18».«art_92».«ust_3».status = .uchylona := rfl
+```
 
 Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek, a nie sam tekst prawa. Fałszywe alarmy biorą się z ekstrakcji i not redakcyjnych ISAP (3 z 20 w próbce). Szczegóły: [S004](specs/S004-lean-strukturalny.md), pełna lista: [martwe odesłania](lean/wyniki/martwe-odeslania.md).
 
@@ -79,6 +80,30 @@ Kolumna „W / Ś / N”: problemy o wadze wysokiej, średniej i niskiej.
 | 2018-07-20 | [o pomocy państwa w ponoszeniu wydatków mieszkaniowych w pierwszych lat…](analizy/DU_2018_1540-2026-12-08.md) | 5 | 0 / 4 / 1 | 30/35 |
 
 <!-- analizy:end -->
+
+## Dane i metoda
+
+- `dane/ustawy/`, `dane/konstytucja.md`: teksty aktów,
+- [`dane/indeks.csv`](dane/indeks.csv): lista aktów z metadanymi,
+- [`prompty/analiza-ustawy.md`](prompty/analiza-ustawy.md): prompt do analizy ustawy pod kątem wad usuwalnych inicjatywą ustawodawczą,
+- [`lean/`](lean/): struktura wszystkich aktów i ich odesłań w Lean 4; `lake build` sprawdza każde odesłanie ([S004](specs/S004-lean-strukturalny.md)), wyniki: [martwe odesłania](lean/wyniki/martwe-odeslania.md), [zdublowane numery](lean/wyniki/duplikaty.md),
+- opis danych: [S001](specs/S001-readme-opis-danych.md), zmiany: [CHANGELOG](CHANGELOG.md).
+
+### Jednostki i odesłania
+
+**Jednostka redakcyjna** to fragment ustawy z własnym numerem: artykuł (`art. 16`), ustęp (`ust. 9`, w kodeksach paragraf `§ 2`), punkt (`pkt 2`), litera (`lit. a`) i tiret. Pełny adres łączy poziomy, np. `art. 16 ust. 9 pkt 2 lit. a`. Artykuły grupują jednostki systematyzujące: księga, tytuł, dział, rozdział, oddział. W Lean każda jednostka obu rodzajów to osobna stała ze statusem: obowiązuje, uchylona albo pominięta w tekście ujednoliconym, np. `«du_2018_1540».«art_16».«ust_9».«pkt_2».«lit_a»`.
+
+**Odesłanie** to fragment przepisu, który zamiast powtarzać treść wskazuje inny przepis, np. „Przepis ust. 5 stosuje się odpowiednio” (art. 6 ust. 8 ustawy o działalności leczniczej). Odesłanie jest wewnętrzne (ta sama ustawa), zewnętrzne (inna ustawa, np. „art. 695 § 2 Kodeksu cywilnego”), do całego aktu lub działu, albo nowelizujące (w przepisach zmieniających; tych nie sprawdzamy). **Martwe odesłanie** wskazuje jednostkę uchyloną albo nieistniejącą: tak jest z art. 6 ust. 8, bo ust. 5 uchylono.
+
+| Cel odesłania | Liczba | Zapis w Lean |
+| --- | ---: | --- |
+| jednostka obowiązująca | 356 285 | `theorem … : cel.status = .obecna := rfl` |
+| cały akt | 23 813 | `example : Akt := ….akt` |
+| jednostka uchylona | 2 335 | `theorem … : cel.status = .uchylona := rfl` |
+| jednostka nieistniejąca | 11 118 | `#brak cel` |
+| jednostka pominięta w tekście | 108 | `theorem … : cel.status = .pominieta := rfl` |
+
+Z 461 269 odesłań wyciągniętych z tekstu do Lean trafia 393 659. Pozostałe to nowelizujące i cytowane brzmienia, odesłania do aktów spoza zbioru (rozporządzenia, prawo UE, umowy międzynarodowe) i takie, których celu nie udało się jednoznacznie ustalić.
 
 ## Specyfikacje
 
