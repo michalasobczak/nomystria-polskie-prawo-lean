@@ -106,7 +106,9 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-**Przeanalizowano 12 z 1176 ustaw** (od najnowszej, jedna na godzinę). **Problemy: 42** — waga wysoka: 0, średnia: 34, niska: 8. Następna: o Krajowym Rejestrze Oznakowanych Psów i Kotów (DU/2026/755).
+- **Przeanalizowano:** 12 z 1176 ustaw (od najnowszej, jedna na godzinę)
+- **Problemy:** 42 (waga wysoka: 0, średnia: 34, niska: 8)
+- **Następna:** o Krajowym Rejestrze Oznakowanych Psów i Kotów (DU/2026/755)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Podział problemów według wagi jest w każdym raporcie.
 

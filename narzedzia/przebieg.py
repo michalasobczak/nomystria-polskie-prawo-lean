@@ -257,9 +257,11 @@ def przebuduj_tabele():
     out.append("> Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. "
                "To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).")
     out.append("")
-    out.append("**Przeanalizowano %d z %d ustaw** (od najnowszej, jedna na godzinę). **Problemy: %d** — waga wysoka: %d, średnia: %d, niska: %d.%s"
-               % (len(wiersze), len(akty), suma["znaleziska"], suma["waga_wysoka"], suma["waga_srednia"], suma["waga_niska"],
-                  " Następna: %s (%s)." % (krotki_tytul(nast["tytul"]), nast["eli"]) if nast else ""))
+    out.append("- **Przeanalizowano:** %d z %d ustaw (od najnowszej, jedna na godzinę)" % (len(wiersze), len(akty)))
+    out.append("- **Problemy:** %d (waga wysoka: %d, średnia: %d, niska: %d)"
+               % (suma["znaleziska"], suma["waga_wysoka"], suma["waga_srednia"], suma["waga_niska"]))
+    if nast:
+        out.append("- **Następna:** %s (%s)" % (krotki_tytul(nast["tytul"]), nast["eli"]))
     out.append("")
     out.append("Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. "
                "Podział problemów według wagi jest w każdym raporcie.")
