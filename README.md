@@ -63,7 +63,7 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-**Przeanalizowano 5 z 1176 ustaw** (od najnowszej, jedna na godzinę). **Problemy: 22** — waga wysoka: 0, średnia: 20, niska: 2. Następna: o osobach starszych i koordynacji opieki długoterminowej (DU/2026/986).
+**Przeanalizowano 6 z 1176 ustaw** (od najnowszej, jedna na godzinę). **Problemy: 24** — waga wysoka: 0, średnia: 22, niska: 2. Następna: o związku metropolitalnym w województwie pomorskim (DU/2026/912).
 
 Kolumna „W / Ś / N”: problemy o wadze wysokiej, średniej i niskiej.
 
@@ -73,6 +73,7 @@ Kolumna „W / Ś / N”: problemy o wadze wysokiej, średniej i niskiej.
 | 2026-09-18 | [o podatku od nadzwyczajnych zysków osiągniętych w okresie od marca 202…](analizy/DU_2026_1287.md) | 3 | 0 / 3 / 0 | 25/25 |
 | 2026-07-03 | [o osobistych kontach inwestycyjnych](analizy/DU_2026_1098.md) | 4 | 0 / 4 / 0 | 37/37 |
 | 2026-07-03 | [o systemach sztucznej inteligencji](analizy/DU_2026_1003.md) | 5 | 0 / 5 / 0 | 28/28 |
+| 2026-06-11 | [o osobach starszych i koordynacji opieki długoterminowej](analizy/DU_2026_986.md) | 2 | 0 / 2 / 0 | 14/14 |
 | 2018-07-20 | [o pomocy państwa w ponoszeniu wydatków mieszkaniowych w pierwszych lat…](analizy/DU_2018_1540-2026-12-08.md) | 5 | 0 / 4 / 1 | 30/35 |
 
 <!-- analizy:end -->
