@@ -75,12 +75,13 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-**Przeanalizowano 11 z 1176 ustaw** (od najnowszej, jedna na godzinę). **Problemy: 37** — waga wysoka: 0, średnia: 31, niska: 6. Następna: o udziale Rzeczypospolitej Polskiej w systemie Eurodac (DU/2026/760).
+**Przeanalizowano 12 z 1176 ustaw** (od najnowszej, jedna na godzinę). **Problemy: 42** — waga wysoka: 0, średnia: 34, niska: 8. Następna: o Krajowym Rejestrze Oznakowanych Psów i Kotów (DU/2026/755).
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2026-05-15 | [o udziale Rzeczypospolitej Polskiej w systemie Eurodac](analizy/DU_2026_760.md) | 5 | 2026-12-09 11:51 |
 | 2026-05-29 | [o utworzeniu Wojskowej Akademii Medycznej](analizy/DU_2026_821.md) | 3 | 2026-12-09 10:43 |
 | 2026-05-29 | [o szczególnych środkach ochrony w postępowaniu cywilnym osób uczestnic…](analizy/DU_2026_830.md) | 1 | 2026-12-09 09:31 |
 | 2026-05-29 | [o szczególnych rozwiązaniach związanych z wynikami ewaluacji jakości d…](analizy/DU_2026_971.md) | 3 | 2026-12-09 08:22 |
