@@ -43,7 +43,7 @@ Konstytucja RP i 1176 obowiązujących ustaw w Markdown oraz ich struktura w Lea
 - **Lean 4 sprawdza poprawność struktury zapisów.** Czy przepis, do którego ustawa odsyła, istnieje i obowiązuje, i czy numery jednostek się nie powtarzają. To da się sprawdzić mechanicznie, bez wyjątków i w całym zbiorze naraz.
 - **Pogłębiona analiza AI szuka bardziej złożonych luk w procesie.** Procedura, która nie ma zakończenia, obowiązek, za którego wykonanie nikt nie odpowiada, przepisy, które w praktyce nie dają się zastosować. Tego nie wykryje sprawdzanie odesłań, bo trzeba zrozumieć, jak ustawa ma działać. Dla każdej znalezionej wady analiza proponuje brzmienie poprawki.
 
-## Jak to działa
+## Jak to działa?
 
 Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
 
@@ -74,7 +74,7 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
 - **Lean 4** sprawdza strukturę: czy przepis, do którego odsyła ustawa, istnieje i obowiązuje. Wynik jest powtarzalny i obejmuje cały zbiór naraz.
 - **Analiza AI** czyta jedną ustawę i szuka wad treści, takich jak luki, sprzeczności czy niedokończone procedury, a dla każdej proponuje brzmienie poprawki. Co godzinę skrypt [`narzedzia/przebieg.py`](narzedzia/przebieg.py) bierze następną ustawę, od najnowszej, zapisuje raport w [`analizy/`](analizy/) i dopisuje wiersz do tabeli w sekcji [Co znalazła pogłębiona analiza ustaw](#co-znalazła-pogłębiona-analiza-ustaw). Wyniki nie są sprawdzone przez prawnika.
 
-## Co znalazł Lean
+## Co znalazł Lean?
 
 **585 martwych odesłań w 232 obowiązujących ustawach**: przepisów, które odsyłają do przepisu uchylonego albo nieistniejącego. Na przykład art. 6 ust. 8 ustawy o działalności leczniczej brzmi „Przepis ust. 5 stosuje się odpowiednio”, a ust. 5 uchylono.
 
@@ -107,7 +107,7 @@ theorem «e0107539» : «du_2001_18».«art_92».«ust_3».status = .uchylona :=
 
 Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek, a nie sam tekst prawa. Fałszywe alarmy biorą się z ekstrakcji i not redakcyjnych ISAP (3 z 20 w próbce). Szczegóły: [S004](specs/S004-lean-strukturalny.md), pełna lista: [martwe odesłania](lean/wyniki/martwe-odeslania.md).
 
-## Co znalazła pogłębiona analiza ustaw
+## Co znalazła pogłębiona analiza ustaw?
 
 <!-- analizy:start -->
 
@@ -136,7 +136,9 @@ Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: 
 
 <!-- analizy:end -->
 
-## Dane i metoda
+## Skąd dane i jaka metoda?
+
+Teksty i metadane pochodzą z ISAP, pobrane przez API ELI Sejmu. Pliki PDF tekstów aktów zostały automatycznie przekonwertowane do Markdown, stan na 2026-11-05.
 
 - `dane/ustawy/`, `dane/konstytucja.md`: teksty aktów,
 - [`dane/indeks.csv`](dane/indeks.csv): lista aktów z metadanymi,
@@ -160,7 +162,7 @@ Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: 
 
 Z 461 269 odesłań wyciągniętych z tekstu do Lean trafia 393 659. Pozostałe to nowelizujące i cytowane brzmienia, odesłania do aktów spoza zbioru (rozporządzenia, prawo UE, umowy międzynarodowe) i takie, których celu nie udało się jednoznacznie ustalić.
 
-## Specyfikacje
+## Co zostało wyspecyfikowane?
 
 Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma specyfikację w `specs/`, a dostarczone zmiany są w [CHANGELOG](CHANGELOG.md).
 
@@ -171,6 +173,6 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | [S003](specs/S003-przebieg-analiz.md) | Przebieg promptu S002 po wszystkich ustawach, jedna na godzinę, z tabelą wyników | wstrzymana |
 | [S004](specs/S004-lean-strukturalny.md) | Formalizacja strukturalna ustaw w Lean: jednostki, odesłania, martwe odesłania | dostarczona |
 
-## Poprzednia postać projektu
+## Jak wyglądała poprzednia postać projektu?
 
 Do 2026-12-08 Nomystria była projektem „prawa, które da się sprawdzić jak program” (27 specyfikacji z listopada 2026, gałąź nieopublikowana). Obejmowała pobieranie ustaw z API ELI Sejmu i konwersję PDF do Markdown (z której pochodzą dane w tym repozytorium), parser całego korpusu do JSON z walidacją wobec HTML z ELI, pakiet danych dla Hugging Face, graf odesłań z listą martwych odesłań (podstawa S004), próbę analizy jednej ustawy przez AI wycofaną po pominięciu art. 42 KC (wnioski weszły do S002) oraz model współwłasności z art. 195–221 Kodeksu cywilnego: reguły w YAML z cytatami przepisów, silnik w Pythonie, sprawdzanie luk w Z3 i demo offline w przeglądarce. Repozytorium zawiera teraz same dane i to, co z nich wyrasta wprost.
