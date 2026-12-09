@@ -63,7 +63,7 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-**Przeanalizowano 7 z 1176 ustaw** (od najnowszej, jedna na godzinę). **Problemy: 28** — waga wysoka: 0, średnia: 25, niska: 3. Następna: o szczególnych rozwiązaniach w zakresie rozpoznawania spraw dotyczących zawartych z konsumentami umów kredytu… (DU/2026/985).
+**Przeanalizowano 8 z 1176 ustaw** (od najnowszej, jedna na godzinę). **Problemy: 30** — waga wysoka: 0, średnia: 26, niska: 4. Następna: o szczególnych rozwiązaniach związanych z wynikami ewaluacji jakości działalności naukowej za lata 2022-2025 (DU/2026/971).
 
 Kolumna „W / Ś / N”: problemy o wadze wysokiej, średniej i niskiej.
 
@@ -75,6 +75,7 @@ Kolumna „W / Ś / N”: problemy o wadze wysokiej, średniej i niskiej.
 | 2026-07-03 | [o systemach sztucznej inteligencji](analizy/DU_2026_1003.md) | 5 | 0 / 5 / 0 | 28/28 |
 | 2026-06-11 | [o osobach starszych i koordynacji opieki długoterminowej](analizy/DU_2026_986.md) | 2 | 0 / 2 / 0 | 14/14 |
 | 2026-06-11 | [o związku metropolitalnym w województwie pomorskim](analizy/DU_2026_912.md) | 4 | 0 / 3 / 1 | 29/29 |
+| 2026-05-29 | [o szczególnych rozwiązaniach w zakresie rozpoznawania spraw dotyczącyc…](analizy/DU_2026_985.md) | 2 | 0 / 1 / 1 | 11/11 |
 | 2018-07-20 | [o pomocy państwa w ponoszeniu wydatków mieszkaniowych w pierwszych lat…](analizy/DU_2018_1540-2026-12-08.md) | 5 | 0 / 4 / 1 | 30/35 |
 
 <!-- analizy:end -->
