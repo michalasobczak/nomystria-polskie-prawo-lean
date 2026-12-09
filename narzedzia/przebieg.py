@@ -290,7 +290,7 @@ def przebuduj_tabele():
     if ZNACZNIK_OD in tekst:
         tekst = re.sub(re.escape(ZNACZNIK_OD) + r".*?" + re.escape(ZNACZNIK_DO), lambda _: blok, tekst, flags=re.S)
     else:
-        sekcja_md = "## Analizy ustaw\n\n" + blok + "\n\n"
+        sekcja_md = "## Co znalazła pogłębiona analiza ustaw\n\n" + blok + "\n\n"
         tekst = tekst.replace("## Specyfikacje\n", sekcja_md + "## Specyfikacje\n", 1)
     with open(README, "w", encoding="utf-8") as f:
         f.write(tekst)

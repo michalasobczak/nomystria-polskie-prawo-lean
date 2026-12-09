@@ -24,7 +24,7 @@
   <a href="specs/S004-lean-strukturalny.md"><img alt="lake build: 393 659 odesłań ✓" src="https://img.shields.io/badge/lake%20build-393%20659%20odes%C5%82a%C5%84%20%E2%9C%93-2ea44f?style=for-the-badge"></a>
   <a href="dane/indeks.csv"><img alt="prawo: Konstytucja RP + 1176 ustaw" src="https://img.shields.io/badge/prawo-Konstytucja%20RP%20%2B%201176%20ustaw-dc143c?style=for-the-badge"></a>
   <a href="lean/wyniki/martwe-odeslania.md"><img alt="martwe odesłania: 585 w 232 ustawach" src="https://img.shields.io/badge/martwe%20odes%C5%82ania-585%20w%20232%20ustawach-e05d44?style=for-the-badge"></a>
-  <a href="#analizy-ustaw"><img alt="analizy AI: Claude Opus 5.5" src="https://img.shields.io/badge/analizy%20AI-Claude%20Opus%205.5-d97757?style=for-the-badge&logo=claude&logoColor=white"></a>
+  <a href="#co-znalazła-pogłębiona-analiza-ustaw"><img alt="analizy AI: Claude Opus 5.5" src="https://img.shields.io/badge/analizy%20AI-Claude%20Opus%205.5-d97757?style=for-the-badge&logo=claude&logoColor=white"></a>
   <a href="dane/"><img alt="format: Markdown" src="https://img.shields.io/badge/format-Markdown-24292f?style=for-the-badge&logo=markdown&logoColor=white"></a>
   <a href="https://isap.sejm.gov.pl"><img alt="źródło: ISAP · API ELI Sejmu" src="https://img.shields.io/badge/%C5%BAr%C3%B3d%C5%82o-ISAP%20%C2%B7%20API%20ELI%20Sejmu-6e7781?style=for-the-badge"></a>
   <a href="CHANGELOG.md"><img alt="stan na: 2026-11-05" src="https://img.shields.io/badge/stan%20na-2026--11--05-6e7781?style=for-the-badge"></a>
@@ -72,7 +72,7 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
 ```
 
 - **Lean 4** sprawdza strukturę: czy przepis, do którego odsyła ustawa, istnieje i obowiązuje. Wynik jest powtarzalny i obejmuje cały zbiór naraz.
-- **Analiza AI** czyta jedną ustawę i szuka wad treści, takich jak luki, sprzeczności czy niedokończone procedury, a dla każdej proponuje brzmienie poprawki. Co godzinę skrypt [`narzedzia/przebieg.py`](narzedzia/przebieg.py) bierze następną ustawę, od najnowszej, zapisuje raport w [`analizy/`](analizy/) i dopisuje wiersz do tabeli w sekcji [Analizy ustaw](#analizy-ustaw). Wyniki nie są sprawdzone przez prawnika.
+- **Analiza AI** czyta jedną ustawę i szuka wad treści, takich jak luki, sprzeczności czy niedokończone procedury, a dla każdej proponuje brzmienie poprawki. Co godzinę skrypt [`narzedzia/przebieg.py`](narzedzia/przebieg.py) bierze następną ustawę, od najnowszej, zapisuje raport w [`analizy/`](analizy/) i dopisuje wiersz do tabeli w sekcji [Co znalazła pogłębiona analiza ustaw](#co-znalazła-pogłębiona-analiza-ustaw). Wyniki nie są sprawdzone przez prawnika.
 
 ## Co znalazł Lean
 
@@ -107,7 +107,7 @@ theorem «e0107539» : «du_2001_18».«art_92».«ust_3».status = .uchylona :=
 
 Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek, a nie sam tekst prawa. Fałszywe alarmy biorą się z ekstrakcji i not redakcyjnych ISAP (3 z 20 w próbce). Szczegóły: [S004](specs/S004-lean-strukturalny.md), pełna lista: [martwe odesłania](lean/wyniki/martwe-odeslania.md).
 
-## Analizy ustaw
+## Co znalazła pogłębiona analiza ustaw
 
 <!-- analizy:start -->
 
