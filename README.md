@@ -63,13 +63,14 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-**Przeanalizowano 2 z 1176 ustaw** (od najnowszej, jedna na godzinę). **Problemy: 10** — waga wysoka: 0, średnia: 8, niska: 2. Następna: o podatku od nadzwyczajnych zysków osiągniętych w okresie od marca 2026 r. do marca 2027 r. ze zbycia paliw ci… (DU/2026/1287).
+**Przeanalizowano 3 z 1176 ustaw** (od najnowszej, jedna na godzinę). **Problemy: 13** — waga wysoka: 0, średnia: 11, niska: 2. Następna: o osobistych kontach inwestycyjnych (DU/2026/1098).
 
 Kolumna „W / Ś / N”: problemy o wadze wysokiej, średniej i niskiej.
 
 | Data | Ustawa | Problemy | W / Ś / N | Cytaty |
 | --- | --- | ---: | :---: | ---: |
 | 2026-09-18 | [o szczególnych rozwiązaniach związanych z organizacją XXVI Światowego…](analizy/DU_2026_1343.md) | 5 | 0 / 4 / 1 | 31/31 |
+| 2026-09-18 | [o podatku od nadzwyczajnych zysków osiągniętych w okresie od marca 202…](analizy/DU_2026_1287.md) | 3 | 0 / 3 / 0 | 25/25 |
 | 2018-07-20 | [o pomocy państwa w ponoszeniu wydatków mieszkaniowych w pierwszych lat…](analizy/DU_2018_1540-2026-12-08.md) | 5 | 0 / 4 / 1 | 30/35 |
 
 <!-- analizy:end -->
