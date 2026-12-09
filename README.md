@@ -77,20 +77,20 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 **Przeanalizowano 10 z 1176 ustaw** (od najnowszej, jedna na godzinę). **Problemy: 34** — waga wysoka: 0, średnia: 30, niska: 4. Następna: o utworzeniu Wojskowej Akademii Medycznej (DU/2026/821).
 
-Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „W / Ś / N”: problemy o wadze wysokiej, średniej i niskiej; „Analiza”: kiedy skończyła się analiza.
+Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Podział problemów według wagi jest w każdym raporcie.
 
-| Data | Ustawa | Problemy | W / Ś / N | Analiza |
-| --- | --- | ---: | :---: | --- |
-| 2026-05-29 | [o szczególnych środkach ochrony w postępowaniu cywilnym osób uczestnic…](analizy/DU_2026_830.md) | 1 | 0 / 1 / 0 | 2026-12-09 09:31 |
-| 2026-05-29 | [o szczególnych rozwiązaniach związanych z wynikami ewaluacji jakości d…](analizy/DU_2026_971.md) | 3 | 0 / 3 / 0 | 2026-12-09 08:22 |
-| 2026-05-29 | [o szczególnych rozwiązaniach w zakresie rozpoznawania spraw dotyczącyc…](analizy/DU_2026_985.md) | 2 | 0 / 1 / 1 | 2026-12-09 07:15 |
-| 2026-06-11 | [o związku metropolitalnym w województwie pomorskim](analizy/DU_2026_912.md) | 4 | 0 / 3 / 1 | 2026-12-09 06:06 |
-| 2026-06-11 | [o osobach starszych i koordynacji opieki długoterminowej](analizy/DU_2026_986.md) | 2 | 0 / 2 / 0 | 2026-12-09 04:56 |
-| 2026-07-03 | [o systemach sztucznej inteligencji](analizy/DU_2026_1003.md) | 5 | 0 / 5 / 0 | 2026-12-09 03:48 |
-| 2026-07-03 | [o osobistych kontach inwestycyjnych](analizy/DU_2026_1098.md) | 4 | 0 / 4 / 0 | 2026-12-09 02:36 |
-| 2026-09-18 | [o podatku od nadzwyczajnych zysków osiągniętych w okresie od marca 202…](analizy/DU_2026_1287.md) | 3 | 0 / 3 / 0 | 2026-12-09 01:24 |
-| 2026-09-18 | [o szczególnych rozwiązaniach związanych z organizacją XXVI Światowego…](analizy/DU_2026_1343.md) | 5 | 0 / 4 / 1 | 2026-12-09 00:17 |
-| 2018-07-20 | [o pomocy państwa w ponoszeniu wydatków mieszkaniowych w pierwszych lat…](analizy/DU_2018_1540-2026-12-08.md) | 5 | 0 / 4 / 1 | 2026-12-08 |
+| Data | Ustawa | Problemy | Analiza |
+| --- | --- | ---: | --- |
+| 2026-05-29 | [o szczególnych środkach ochrony w postępowaniu cywilnym osób uczestnic…](analizy/DU_2026_830.md) | 1 | 2026-12-09 09:31 |
+| 2026-05-29 | [o szczególnych rozwiązaniach związanych z wynikami ewaluacji jakości d…](analizy/DU_2026_971.md) | 3 | 2026-12-09 08:22 |
+| 2026-05-29 | [o szczególnych rozwiązaniach w zakresie rozpoznawania spraw dotyczącyc…](analizy/DU_2026_985.md) | 2 | 2026-12-09 07:15 |
+| 2026-06-11 | [o związku metropolitalnym w województwie pomorskim](analizy/DU_2026_912.md) | 4 | 2026-12-09 06:06 |
+| 2026-06-11 | [o osobach starszych i koordynacji opieki długoterminowej](analizy/DU_2026_986.md) | 2 | 2026-12-09 04:56 |
+| 2026-07-03 | [o systemach sztucznej inteligencji](analizy/DU_2026_1003.md) | 5 | 2026-12-09 03:48 |
+| 2026-07-03 | [o osobistych kontach inwestycyjnych](analizy/DU_2026_1098.md) | 4 | 2026-12-09 02:36 |
+| 2026-09-18 | [o podatku od nadzwyczajnych zysków osiągniętych w okresie od marca 202…](analizy/DU_2026_1287.md) | 3 | 2026-12-09 01:24 |
+| 2026-09-18 | [o szczególnych rozwiązaniach związanych z organizacją XXVI Światowego…](analizy/DU_2026_1343.md) | 5 | 2026-12-09 00:17 |
+| 2018-07-20 | [o pomocy państwa w ponoszeniu wydatków mieszkaniowych w pierwszych lat…](analizy/DU_2018_1540-2026-12-08.md) | 5 | 2026-12-08 |
 
 <!-- analizy:end -->
 

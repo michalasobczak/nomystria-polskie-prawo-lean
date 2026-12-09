@@ -9,7 +9,7 @@ Chronologiczny zapis tego, co faktycznie dostarczono. Wpisy są uporządkowane w
 - Skrypt [`narzedzia/przebieg.py`](narzedzia/przebieg.py): jedna ustawa na uruchomienie, od najnowszej; Claude Code bez interfejsu (Opus 5.5, wysiłek high, narzędzia tylko do odczytu); raport z nagłówkiem YAML w `analizy/`; mechaniczna kontrola cytatów; tabela w README z liczbą problemów według wagi; dziennik `analizy/przebieg.csv`; commit i push po każdej analizie.
 - Raport z próby G6 dostał nagłówek YAML i pierwszy wiersz tabeli.
 - Harmonogram launchd co godzinę (konfiguracja lokalna, poza repozytorium).
-- Tabela analiz: najnowsza analiza na górze; kolumna „Cytaty” zastąpiona czasem zakończenia analizy (wynik kontroli cytatów zostaje w nagłówku raportu).
+- Tabela analiz: najnowsza analiza na górze; kolumna „Cytaty” zastąpiona czasem zakończenia analizy, bez kolumny „W / Ś / N” (wynik kontroli cytatów zostaje w nagłówku raportu).
 
 ## 2026-12-08
 

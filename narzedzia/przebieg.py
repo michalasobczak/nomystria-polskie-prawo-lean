@@ -261,24 +261,23 @@ def przebuduj_tabele():
                % (len(wiersze), len(akty), suma["znaleziska"], suma["waga_wysoka"], suma["waga_srednia"], suma["waga_niska"],
                   " Następna: %s (%s)." % (krotki_tytul(nast["tytul"]), nast["eli"]) if nast else ""))
     out.append("")
-    out.append("Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „W / Ś / N”: problemy o wadze wysokiej, "
-               "średniej i niskiej; „Analiza”: kiedy skończyła się analiza.")
+    out.append("Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. "
+               "Podział problemów według wagi jest w każdym raporcie.")
     out.append("")
-    out.append("| Data | Ustawa | Problemy | W / Ś / N | Analiza |")
-    out.append("| --- | --- | ---: | :---: | --- |")
+    out.append("| Data | Ustawa | Problemy | Analiza |")
+    out.append("| --- | --- | ---: | --- |")
     koniec = {}
     for w in dziennik:
         koniec[w["eli"]] = (w.get("koniec") or "").replace("T", " ")[:16]
     pozycje = []
     for m, p in wiersze:
         kiedy = koniec.get(m["eli"]) or str(m.get("data_analizy", ""))
-        pozycje.append((kiedy, m["eli"], "| %s | [%s](analizy/%s) | %d | %d / %d / %d | %s |" % (
-            m["data_aktu"], krotki_tytul(m["tytul"], 70), p, m["znaleziska"], m["waga_wysoka"], m["waga_srednia"],
-            m["waga_niska"], kiedy)))
+        pozycje.append((kiedy, m["eli"], "| %s | [%s](analizy/%s) | %d | %s |" % (
+            m["data_aktu"], krotki_tytul(m["tytul"], 70), p, m["znaleziska"], kiedy)))
     for w in bledy:
         a = po_eli.get(w["eli"], {"data_aktu": "", "tytul": w["eli"]})
         kiedy = koniec.get(w["eli"], "")
-        pozycje.append((kiedy, w["eli"], "| %s | %s | błąd | | %s |" % (a["data_aktu"], krotki_tytul(a["tytul"], 70), kiedy)))
+        pozycje.append((kiedy, w["eli"], "| %s | %s | błąd | %s |" % (a["data_aktu"], krotki_tytul(a["tytul"], 70), kiedy)))
     pozycje.sort(key=lambda x: x[0], reverse=True)
     out += [x[2] for x in pozycje]
     out += ["", ZNACZNIK_DO]

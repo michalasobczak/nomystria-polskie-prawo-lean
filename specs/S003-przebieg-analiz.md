@@ -54,7 +54,7 @@ Skrypt robi tylko to, czego model nie powinien robić sam: wybiera kolejną usta
   - `znaleziska`, `waga_wysoka`, `waga_srednia`, `waga_niska` (z nagłówków „### Zn. … [KOD, waga: …, pewność: …]”);
   - `odrzucone`, `do_sprawdzenia` (liczba wierszy tabel w tych sekcjach);
   - `cytaty`, `cytaty_zgodne`.
-- **Tabela w README:** kolumny: data uchwalenia ustawy, ustawa (odsyłacz do raportu), liczba problemów, w tym waga wysoka / średnia / niska, czas zakończenia analizy (z dziennika). Wiersze od najnowszej analizy. Wynik kontroli cytatów jest w nagłówku raportu, nie w tabeli. Nad tabelą linia postępu („Przeanalizowano N z 1176 ustaw”) i zastrzeżenie, że to wyniki analizy AI niesprawdzone przez prawnika. Ustawy z błędem analizy są w tabeli oznaczone i nie liczą się jako przeanalizowane.
+- **Tabela w README:** kolumny: data uchwalenia ustawy, ustawa (odsyłacz do raportu), liczba problemów (podział według wagi w linii postępu i w raporcie), czas zakończenia analizy (z dziennika). Wiersze od najnowszej analizy. Wynik kontroli cytatów jest w nagłówku raportu, nie w tabeli. Nad tabelą linia postępu („Przeanalizowano N z 1176 ustaw”) i zastrzeżenie, że to wyniki analizy AI niesprawdzone przez prawnika. Ustawy z błędem analizy są w tabeli oznaczone i nie liczą się jako przeanalizowane.
 - **Przypadki brzegowe:**
   - poprzednie uruchomienie jeszcze trwa: blokada (katalog `.przebieg.lock`), nowe uruchomienie kończy się bez działania;
   - błąd lub przekroczenie czasu: wiersz `blad` w dzienniku, ustawa nie wraca do kolejki automatycznie (ponowienie: usunąć wiersz z dziennika);
@@ -94,7 +94,7 @@ Skrypt robi tylko to, czego model nie powinien robić sam: wybiera kolejną usta
 ## 9. Additional Information
 
 - **Decyzje użytkownika (2026-12-08):** ustawa po ustawie; tabela w README aktualizowana na bieżąco; jedna ustawa na godzinę; sortowanie od najnowszej daty.
-- **Decyzje użytkownika (2026-12-09):** wznowienie po S004; raporty w osobnych plikach w `analizy/`; w README liczba problemów z gradacją według wagi (wysoka, średnia, niska); start od razu, dalej automatycznie; węższa tabela; najnowsza analiza na górze, kolumna „Cytaty” zastąpiona datą analizy.
+- **Decyzje użytkownika (2026-12-09):** wznowienie po S004; raporty w osobnych plikach w `analizy/`; w README liczba problemów z gradacją według wagi (wysoka, średnia, niska); start od razu, dalej automatycznie; węższa tabela; najnowsza analiza na górze, kolumna „Cytaty” zastąpiona datą analizy; bez kolumny „W / Ś / N”.
 - **Kontrola cytatów:** liczy cytaty w liniach `> „…” (…)`. W raporcie z próby (prompt 1.0) 5 z 35 to projekty zmian zapisane w cudzysłowie, więc wynik 30/35 jest oczekiwany; od wersji 1.1 projekty są w blokach `text`.
 - **Decyzje domyślne:** model Opus 5.5 (próba G6 była na tym modelu; porównanie z Sonnetem odłożone); zakres wszystkie ustawy bez Konstytucji; kolejność analizy i tabeli według `data_aktu`.
 - **Odrzucone alternatywy:**
