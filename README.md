@@ -113,14 +113,15 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 21 z 1176 ustaw (od najnowszej, jedna na godzinę)
-- **Problemy:** 70 (waga wysoka: 0, średnia: 54, niska: 16)
-- **Następna:** o szczególnych zasadach realizacji zadań związanych z inwestycją w zakresie bezpieczeństwa i obronności realiz… (DU/2025/1846)
+- **Przeanalizowano:** 22 z 1176 ustaw (od najnowszej, jedna na godzinę)
+- **Problemy:** 73 (waga wysoka: 0, średnia: 57, niska: 16)
+- **Następna:** o ustanowieniu "Programu modernizacji Policji, Straży Granicznej, Państwowej Straży Pożarnej i Służby Ochrony… (DU/2025/1810)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2025-12-04 | [o szczególnych zasadach realizacji zadań związanych z inwestycją w zak…](analizy/DU_2025_1846.md) | 3 | 2026-12-09 23:05 |
 | 2026-01-09 | [Ustawa budżetowa na rok 2026 z dnia 9 stycznia 2026 r](analizy/DU_2026_62.md) | 0 | 2026-12-09 21:56 |
 | 2026-01-23 | [o ustanowieniu Dnia Inwalidy Wojennego](analizy/DU_2026_179.md) | 0 | 2026-12-09 20:50 |
 | 2026-01-23 | [o zawodzie psychologa oraz samorządzie zawodowym psychologów](analizy/DU_2026_187.md) | 6 | 2026-12-09 19:50 |
