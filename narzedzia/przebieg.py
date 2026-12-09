@@ -261,17 +261,25 @@ def przebuduj_tabele():
                % (len(wiersze), len(akty), suma["znaleziska"], suma["waga_wysoka"], suma["waga_srednia"], suma["waga_niska"],
                   " Następna: %s (%s)." % (krotki_tytul(nast["tytul"]), nast["eli"]) if nast else ""))
     out.append("")
-    out.append("Kolumna „W / Ś / N”: problemy o wadze wysokiej, średniej i niskiej.")
+    out.append("Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „W / Ś / N”: problemy o wadze wysokiej, "
+               "średniej i niskiej; „Analiza”: kiedy skończyła się analiza.")
     out.append("")
-    out.append("| Data | Ustawa | Problemy | W / Ś / N | Cytaty |")
-    out.append("| --- | --- | ---: | :---: | ---: |")
-    pozycje = [(m["data_aktu"], m["eli"], "| %s | [%s](analizy/%s) | %d | %d / %d / %d | %d/%d |" % (
-        m["data_aktu"], krotki_tytul(m["tytul"], 70), p, m["znaleziska"], m["waga_wysoka"], m["waga_srednia"],
-        m["waga_niska"], m["cytaty_zgodne"], m["cytaty"])) for m, p in wiersze]
+    out.append("| Data | Ustawa | Problemy | W / Ś / N | Analiza |")
+    out.append("| --- | --- | ---: | :---: | --- |")
+    koniec = {}
+    for w in dziennik:
+        koniec[w["eli"]] = (w.get("koniec") or "").replace("T", " ")[:16]
+    pozycje = []
+    for m, p in wiersze:
+        kiedy = koniec.get(m["eli"]) or str(m.get("data_analizy", ""))
+        pozycje.append((kiedy, m["eli"], "| %s | [%s](analizy/%s) | %d | %d / %d / %d | %s |" % (
+            m["data_aktu"], krotki_tytul(m["tytul"], 70), p, m["znaleziska"], m["waga_wysoka"], m["waga_srednia"],
+            m["waga_niska"], kiedy)))
     for w in bledy:
         a = po_eli.get(w["eli"], {"data_aktu": "", "tytul": w["eli"]})
-        pozycje.append((a["data_aktu"], w["eli"], "| %s | %s | błąd | | |" % (a["data_aktu"], krotki_tytul(a["tytul"], 70))))
-    pozycje.sort(key=lambda x: (x[0], int(x[1].split("/")[1]), int(x[1].split("/")[2])), reverse=True)
+        kiedy = koniec.get(w["eli"], "")
+        pozycje.append((kiedy, w["eli"], "| %s | %s | błąd | | %s |" % (a["data_aktu"], krotki_tytul(a["tytul"], 70), kiedy)))
+    pozycje.sort(key=lambda x: x[0], reverse=True)
     out += [x[2] for x in pozycje]
     out += ["", ZNACZNIK_DO]
 
