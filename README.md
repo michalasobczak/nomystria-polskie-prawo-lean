@@ -113,14 +113,15 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 18 z 1176 ustaw (od najnowszej, jedna na godzinę)
-- **Problemy:** 64 (waga wysoka: 0, średnia: 49, niska: 15)
-- **Następna:** o zawodzie psychologa oraz samorządzie zawodowym psychologów (DU/2026/187)
+- **Przeanalizowano:** 19 z 1176 ustaw (od najnowszej, jedna na godzinę)
+- **Problemy:** 70 (waga wysoka: 0, średnia: 54, niska: 16)
+- **Następna:** o ustanowieniu Dnia Inwalidy Wojennego (DU/2026/179)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2026-01-23 | [o zawodzie psychologa oraz samorządzie zawodowym psychologów](analizy/DU_2026_187.md) | 6 | 2026-12-09 19:50 |
 | 2026-01-23 | [o wygaszeniu rozwiązań wynikających z ustawy o pomocy obywatelom Ukrai…](analizy/DU_2026_203.md) | 5 | 2026-12-09 18:37 |
 | 2026-02-13 | [o działalności kosmicznej](analizy/DU_2026_465.md) | 4 | 2026-12-09 17:29 |
 | 2026-02-27 | [o wojewódzkich zespołach koordynacji do spraw polityki umiejętności](analizy/DU_2026_451.md) | 4 | 2026-12-09 16:22 |
