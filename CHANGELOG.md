@@ -4,6 +4,10 @@ Chronologiczny zapis tego, co faktycznie dostarczono. Wpisy są uporządkowane w
 
 ## 2026-12-09
 
+### S005 — weryfikacja krzyżowa analiz (szkic)
+
+- Specyfikacja [S005](specs/S005-weryfikacja-krzyzowa.md): znaleziska z analiz S003 ocenia na ślepo co najmniej trzech weryfikatorów spośród modeli Fable, GPT, Gemini i DeepSeek; statusy „potwierdzone”, „sporne” i „niepotwierdzone” zamiast usuwania; analiza równoległa drugim modelem; kalibracja na zestawie fałszywych znalezisk kontrolnych; przygotowanie przeglądu człowieka.
+
 ### S003 — przebieg analiz ustawa po ustawie (wznowiona)
 
 - Skrypt [`narzedzia/przebieg.py`](narzedzia/przebieg.py): jedna ustawa na uruchomienie, od najnowszej; Claude Code bez interfejsu (Opus 5.5, wysiłek high, narzędzia tylko do odczytu); raport z nagłówkiem YAML w `analizy/`; mechaniczna kontrola cytatów; tabela w README z liczbą problemów według wagi; dziennik `analizy/przebieg.csv`; commit i push po każdej analizie.
