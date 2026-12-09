@@ -136,6 +136,16 @@ Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: 
 
 <!-- analizy:end -->
 
+## Co dalej?
+
+Proponowane kolejne tematy:
+
+1. **Katalog czynności nieokreślonych:** zbadać wybrany temat z tej kategorii.
+2. **Ścieżka niekompletna:** zbadać wybrany temat z tej kategorii.
+3. **Pojęcie niedookreślone:** zbadać wybrany temat z tej kategorii.
+4. **Inny zapis strukturalny ustaw:** najpierw XML, potem reprezentacja pośrednia (intermediate representation), jak w kompilatorze.
+5. **Indywidualna analiza ustawy:** wytypować jedną ustawę, przeanalizować ją i przygotować poprawki do skierowania do prac legislacyjnych.
+
 ## Skąd dane i jaka metoda?
 
 Teksty i metadane pochodzą z ISAP, pobrane przez API ELI Sejmu. Pliki PDF tekstów aktów zostały automatycznie przekonwertowane do Markdown, stan na 2026-11-05.
