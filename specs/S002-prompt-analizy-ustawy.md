@@ -14,7 +14,7 @@ Celem projektu jest identyfikacja wad prawa, które można przekazać jako propo
 
 Poprzedni projekt próbował tego w S006: dwa przebiegi AI analizowały ustawę o fundacji rodzinnej. Specyfikację wycofano 2026-11-05. Oba przebiegi pominęły art. 42 Kodeksu cywilnego (kurator dla osoby prawnej bez organu) i uznały za lukę sytuację, którą ten przepis rozwiązuje. Wnioski: ograniczenie analizy do jednej ustawy ukrywa przepisy ogólne z innych aktów, a dwa modele z tym samym ograniczeniem kontekstu popełniają ten sam błąd. Późniejsze reguły (S010, S012, S027) pokazały też, że wiele „martwych odesłań” to w rzeczywistości artefakty konwersji, np. spłaszczone indeksy górne.
 
-Użytkownik chce narzędzia, którego wynik nie jest marudzeniem, tylko propozycją naprawy. Prompt łączy więc szerokie kategorie wad z mechanizmami, które odpowiadają na wnioski z S006: obowiązkową kontrolą przepisów ogólnych w korpusie, testem falsyfikacji każdego kandydata, wymogiem dosłownego cytatu i rozróżnieniem wad prawa od wad konwersji. Każde znalezisko kończy się projektem brzmienia zmiany i uzasadnieniem w układzie zbliżonym do uzasadnienia projektu ustawy.
+Użytkownik chce narzędzia, którego wynik nie jest listą zarzutów, tylko propozycją naprawy. Prompt łączy więc szerokie kategorie wad z mechanizmami, które odpowiadają na wnioski z S006: obowiązkową kontrolą przepisów ogólnych w korpusie, testem falsyfikacji każdego kandydata, wymogiem dosłownego cytatu i rozróżnieniem wad prawa od wad konwersji. Każde znalezisko kończy się projektem brzmienia zmiany i uzasadnieniem w układzie zbliżonym do uzasadnienia projektu ustawy.
 
 ## 3. Objective
 
