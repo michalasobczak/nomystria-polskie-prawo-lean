@@ -113,14 +113,15 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 15 z 1176 ustaw (od najnowszej, jedna na godzinę)
-- **Problemy:** 51 (waga wysoka: 0, średnia: 40, niska: 11)
-- **Następna:** o wojewódzkich zespołach koordynacji do spraw polityki umiejętności (DU/2026/451)
+- **Przeanalizowano:** 16 z 1176 ustaw (od najnowszej, jedna na godzinę)
+- **Problemy:** 55 (waga wysoka: 0, średnia: 42, niska: 13)
+- **Następna:** o działalności kosmicznej (DU/2026/465)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2026-02-27 | [o wojewódzkich zespołach koordynacji do spraw polityki umiejętności](analizy/DU_2026_451.md) | 4 | 2026-12-09 16:22 |
 | 2026-03-13 | [o niekaraniu obywateli Rzeczypospolitej Polskiej biorących udział po s…](analizy/DU_2026_435.md) | 2 | 2026-12-09 15:13 |
 | 2026-03-27 | [o zarządzaniu danymi](analizy/DU_2026_548.md) | 3 | 2026-12-09 14:07 |
 | 2026-05-15 | [o Krajowym Rejestrze Oznakowanych Psów i Kotów](analizy/DU_2026_755.md) | 4 | 2026-12-09 13:00 |
