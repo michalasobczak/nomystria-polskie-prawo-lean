@@ -75,7 +75,7 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-**Przeanalizowano 9 z 1176 ustaw** (od najnowszej, jedna na godzinę). **Problemy: 33** — waga wysoka: 0, średnia: 29, niska: 4. Następna: o szczególnych środkach ochrony w postępowaniu cywilnym osób uczestniczących w debacie publicznej (DU/2026/830).
+**Przeanalizowano 10 z 1176 ustaw** (od najnowszej, jedna na godzinę). **Problemy: 34** — waga wysoka: 0, średnia: 30, niska: 4. Następna: o utworzeniu Wojskowej Akademii Medycznej (DU/2026/821).
 
 Kolumna „W / Ś / N”: problemy o wadze wysokiej, średniej i niskiej.
 
@@ -89,6 +89,7 @@ Kolumna „W / Ś / N”: problemy o wadze wysokiej, średniej i niskiej.
 | 2026-06-11 | [o związku metropolitalnym w województwie pomorskim](analizy/DU_2026_912.md) | 4 | 0 / 3 / 1 | 29/29 |
 | 2026-05-29 | [o szczególnych rozwiązaniach w zakresie rozpoznawania spraw dotyczącyc…](analizy/DU_2026_985.md) | 2 | 0 / 1 / 1 | 11/11 |
 | 2026-05-29 | [o szczególnych rozwiązaniach związanych z wynikami ewaluacji jakości d…](analizy/DU_2026_971.md) | 3 | 0 / 3 / 0 | 20/20 |
+| 2026-05-29 | [o szczególnych środkach ochrony w postępowaniu cywilnym osób uczestnic…](analizy/DU_2026_830.md) | 1 | 0 / 1 / 0 | 6/6 |
 | 2018-07-20 | [o pomocy państwa w ponoszeniu wydatków mieszkaniowych w pierwszych lat…](analizy/DU_2018_1540-2026-12-08.md) | 5 | 0 / 4 / 1 | 30/35 |
 
 <!-- analizy:end -->
