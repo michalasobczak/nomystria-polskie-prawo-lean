@@ -36,6 +36,13 @@ Konstytucja RP i 1176 obowiązujących ustaw w Markdown oraz ich struktura w Lea
 
 > Wiążą wyłącznie teksty ogłoszone w Dzienniku Ustaw. To nie jest urzędowe źródło prawa.
 
+## Po co?
+
+Żeby znaleźć w obowiązujących ustawach wady, które da się usunąć zmianą ustawy. Wady są dwojakiego rodzaju i każdy wymaga innego narzędzia:
+
+- **Lean 4 sprawdza poprawność struktury zapisów.** Czy przepis, do którego ustawa odsyła, istnieje i obowiązuje, i czy numery jednostek się nie powtarzają. To da się sprawdzić mechanicznie, bez wyjątków i w całym zbiorze naraz.
+- **Pogłębiona analiza AI szuka bardziej złożonych luk w procesie.** Procedura, która nie ma zakończenia, obowiązek, za którego wykonanie nikt nie odpowiada, przepisy, które w praktyce nie dają się zastosować. Tego nie wykryje sprawdzanie odesłań, bo trzeba zrozumieć, jak ustawa ma działać. Dla każdej znalezionej wady analiza proponuje brzmienie poprawki.
+
 ## Jak to działa
 
 Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
