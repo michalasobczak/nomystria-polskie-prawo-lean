@@ -36,6 +36,37 @@ Konstytucja RP i 1176 obowiązujących ustaw w Markdown oraz ich struktura w Lea
 
 > Wiążą wyłącznie teksty ogłoszone w Dzienniku Ustaw. To nie jest urzędowe źródło prawa.
 
+## Jak to działa
+
+Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
+
+```text
+             Konstytucja RP + 1176 ustaw w Markdown  (dane/)
+                                     │
+                  ┌──────────────────┴───────────────────┐
+                  ▼                                      ▼
+  ┌───────────────────────────────┐      ┌───────────────────────────────┐
+  │ 1. LEAN 4                     │      │ 2. ANALIZA AI                 │
+  │ raz, na całym zbiorze         │      │ co godzinę, jedna ustawa      │
+  ├───────────────────────────────┤      ├───────────────────────────────┤
+  │ każda jednostka redakcyjna    │      │ bierze najnowszą ustawę       │
+  │   → stała Lean ze statusem    │      │   z kolejki (launchd)         │
+  │ każde odesłanie               │      │ Claude Opus 5.5 + prompt S002 │
+  │   → twierdzenie o celu        │      │   szuka wad do naprawy zmianą │
+  │                               │      │ skrypt porównuje każdy cytat  │
+  │ lake build sprawdza wszystkie │      │   z tekstem ustawy            │
+  │   393 659 odesłań naraz       │      │                               │
+  │                               │      │ 1176 ustaw ≈ 7 tygodni        │
+  └───────────────┬───────────────┘      └───────────────┬───────────────┘
+                  ▼                                      ▼
+                martwe odesłania,                      raport w analizy/,
+                zdublowane numery                      wiersz w tabeli niżej,
+                → lean/wyniki/                         commit i push
+```
+
+- **Lean 4** sprawdza strukturę: czy przepis, do którego odsyła ustawa, istnieje i obowiązuje. Wynik jest powtarzalny i obejmuje cały zbiór naraz.
+- **Analiza AI** czyta jedną ustawę i szuka wad treści, takich jak luki, sprzeczności czy niedokończone procedury, a dla każdej proponuje brzmienie poprawki. Co godzinę skrypt [`narzedzia/przebieg.py`](narzedzia/przebieg.py) bierze następną ustawę, od najnowszej, zapisuje raport w [`analizy/`](analizy/) i dopisuje wiersz do tabeli w sekcji [Analizy ustaw](#analizy-ustaw). Wyniki nie są sprawdzone przez prawnika.
+
 ## Co znalazł Lean
 
 **585 martwych odesłań w 232 obowiązujących ustawach**: przepisów, które odsyłają do przepisu uchylonego albo nieistniejącego. Na przykład art. 6 ust. 8 ustawy o działalności leczniczej brzmi „Przepis ust. 5 stosuje się odpowiednio”, a ust. 5 uchylono.
