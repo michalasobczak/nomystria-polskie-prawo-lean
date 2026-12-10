@@ -113,14 +113,15 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 23 z 1176 ustaw (od najnowszej, jedna na godzinę)
-- **Problemy:** 74 (waga wysoka: 0, średnia: 57, niska: 17)
-- **Następna:** o zdrowiu zwierząt (DU/2025/1795)
+- **Przeanalizowano:** 24 z 1176 ustaw (od najnowszej, jedna na godzinę)
+- **Problemy:** 77 (waga wysoka: 0, średnia: 60, niska: 17)
+- **Następna:** o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na rok 2026 (DU/2025/1840)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2025-11-21 | [o zdrowiu zwierząt](analizy/DU_2025_1795.md) | 3 | 2026-12-10 01:20 |
 | 2025-11-21 | [o ustanowieniu "Programu modernizacji Policji, Straży Granicznej, Pańs…](analizy/DU_2025_1810.md) | 1 | 2026-12-10 00:10 |
 | 2025-12-04 | [o szczególnych zasadach realizacji zadań związanych z inwestycją w zak…](analizy/DU_2025_1846.md) | 3 | 2026-12-09 23:05 |
 | 2026-01-09 | [Ustawa budżetowa na rok 2026 z dnia 9 stycznia 2026 r](analizy/DU_2026_62.md) | 0 | 2026-12-09 21:56 |
