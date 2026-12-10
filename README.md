@@ -174,6 +174,7 @@ Teksty i metadane pochodzą z ISAP, pobrane przez API ELI Sejmu. Pliki PDF tekst
 
 - `dane/ustawy/`, `dane/konstytucja.md`: teksty aktów,
 - [`dane/indeks.csv`](dane/indeks.csv): lista aktów z metadanymi,
+- `dane/ustawy/**/*.html`, [`dane/html.csv`](dane/html.csv): HTML z API ELI obok tekstu w Markdown, tylko gdy to ta sama wersja tekstu; dla pozostałych aktów przyczyna braku ([S006](specs/S006-html-obok-md.md)),
 - [`prompty/analiza-ustawy.md`](prompty/analiza-ustawy.md): prompt do analizy ustawy pod kątem wad usuwalnych inicjatywą ustawodawczą,
 - [`lean/`](lean/): struktura wszystkich aktów i ich odesłań w Lean 4; `lake build` sprawdza każde odesłanie ([S004](specs/S004-lean-strukturalny.md)), wyniki: [martwe odesłania](lean/wyniki/martwe-odeslania.md), [zdublowane numery](lean/wyniki/duplikaty.md),
 - opis danych: [S001](specs/S001-readme-opis-danych.md), zmiany: [CHANGELOG](CHANGELOG.md).
@@ -205,6 +206,7 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | [S003](specs/S003-przebieg-analiz.md) | Przebieg promptu S002 po wszystkich ustawach, jedna na godzinę, z tabelą wyników | w realizacji |
 | [S004](specs/S004-lean-strukturalny.md) | Formalizacja strukturalna ustaw w Lean: jednostki, odesłania, martwe odesłania | dostarczona |
 | [S005](specs/S005-weryfikacja-krzyzowa.md) | Weryfikacja krzyżowa analiz modelami Fable, GPT, Gemini i DeepSeek, z analizą równoległą i kalibracją | szkic |
+| [S006](specs/S006-html-obok-md.md) | HTML z API ELI obok tekstów w Markdown, tylko w tej samej wersji tekstu | dostarczona |
 
 ## Jak wyglądała poprzednia postać projektu?
 

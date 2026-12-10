@@ -2,6 +2,16 @@
 
 Chronologiczny zapis tego, co faktycznie dostarczono. Wpisy są uporządkowane według dat, najnowsze na górze.
 
+## 2026-12-10
+
+### S006 — HTML z API ELI obok tekstów w Markdown
+
+- Specyfikacja [S006](specs/S006-html-obok-md.md): HTML z API ELI obok pliku Markdown tylko wtedy, gdy to ta sama wersja tekstu. Wersję wskazuje reguła z metadanych indeksu (brzmienie, tekst jednolity, zmiany po nim), a porównanie ciągów pięciu słów odrzuca HTML bez treści, inny akt i nieczytelny Markdown.
+- 441 z 1177 aktów ma plik `.html` obok `.md` (170 tekstów aktu, 271 obwieszczeń tekstu jednolitego), w bajtach zwróconych przez API, łącznie 73,5 MB.
+- [`dane/html.csv`](dane/html.csv): jeden wiersz na akt, z adresem w API ELI i sumą SHA-256 albo z przyczyną braku. 736 aktów bez HTML: 411 z powodu innej wersji (głównie tekst ujednolicony ze zmianami po tekście jednolitym), 279 bez HTML w API ELI, 46 odrzuconych przez porównanie słów.
+- Skrypt [`narzedzia/html_eli.py`](narzedzia/html_eli.py) (pobieranie do `.html-eli/` poza repozytorium, budowa i sprawdzenie bez sieci) i testy `narzedzia/test_html_eli.py`. `.gitattributes` wyłącza dla tych plików konwersję końców linii, żeby sumy SHA-256 zgadzały się po każdym klonie.
+- Bramki G1–G6 zaliczone, w tym przebiegi czerwone (Kodeks cywilny z HTML z 1964 r., zmieniony bajt, obcy adres, zbędny plik, inny próg w specyfikacji). Pliki `.md`, indeks i `lean/` bez zmian; `lake build` bez błędów.
+
 ## 2026-12-09
 
 ### S005 — weryfikacja krzyżowa analiz (szkic)
