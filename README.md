@@ -113,15 +113,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 30 z 1176 ustaw (od najnowszej, jedna na godzinę)
-- **Problemy:** 96 (waga wysoka: 1, średnia: 77, niska: 18)
+- **Przeanalizowano:** 31 z 1176 ustaw (od najnowszej, jedna na godzinę)
+- **Problemy:** 98 (waga wysoka: 1, średnia: 79, niska: 18)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1)
-- **Następna:** o ustalaniu wysokości emerytur z Funduszu Ubezpieczeń Społecznych ustalonych w czerwcu w latach 2009-2019 oraz… (DU/2025/1169)
+- **Następna:** o szczególnych rozwiązaniach w zakresie przechowywania nawozów naturalnych (DU/2025/1187)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2025-08-05 | [o ustalaniu wysokości emerytur z Funduszu Ubezpieczeń Społecznych usta…](analizy/DU_2025_1169.md) | 2 | 2026-12-10 09:11 |
 | 2025-08-05 | [o certyfikacji wykonawców zamówień publicznych](analizy/DU_2025_1235.md) | 3 | 2026-12-10 08:04 |
 | 2025-09-12 | [o bonie ciepłowniczym oraz o zmianie niektórych ustaw w celu ogranicze…](analizy/DU_2025_1302.md) | 3 | 2026-12-10 06:57 |
 | 2025-09-26 | [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 5 | 2026-12-10 05:48 |
