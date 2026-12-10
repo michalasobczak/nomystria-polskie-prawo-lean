@@ -174,6 +174,23 @@ Proponowane kolejne tematy:
 1. **Ocena potwierdzonych odesłań:** po S006 i S007 ustalić skutki praktyczne oraz przygotować poprawki dla przypadków, które ich wymagają.
 2. **Strukturyzacja ustaw:** zapis, który pozwoli pewniej automatyzować zapis i odczyt ustaw (JSON, XML, Catala itp.).
 
+## Jak publikuje się prawo w Polsce?
+
+Ustawę po podpisie Prezydenta ogłasza się w Dzienniku Ustaw, który wydaje Prezes Rady Ministrów przez Rządowe Centrum Legislacji; od 2012 r. wyłącznie elektronicznie. Wiąże tylko tekst tam ogłoszony. Zmiana ustawy to osobna ustawa (nowelizacja) z poleceniami zapisanymi prozą, np. „w art. 6 uchyla się ust. 5”, a ogłoszony tekst pierwotny pozostaje bez zmian. Aktualne brzmienie trzeba więc złożyć z oryginału i wszystkich nowelizacji.
+
+| Tekst | Kto publikuje | Gdzie i w jakim formacie | Status |
+| --- | --- | --- | --- |
+| ustawa i nowelizacje | Prezes Rady Ministrów (RCL) | Dziennik Ustaw, PDF | wiążący |
+| tekst jednolity | Marszałek Sejmu (obwieszczenie) | Dziennik Ustaw, osobna pozycja, PDF | urzędowy, ale na dzień obwieszczenia; ogłaszany co jakiś czas |
+| tekst ujednolicony | Kancelaria Sejmu | ISAP i API ELI, PDF | nieurzędowy, aktualizowany na bieżąco |
+| tekst ogłoszony w HTML | Kancelaria Sejmu | API ELI, HTML ze strukturą jednostek, dla nowszych aktów | brzmienie z dnia ogłoszenia, bez późniejszych zmian |
+
+Polska nadaje aktom identyfikatory według europejskiego standardu ELI (European Legislation Identifier) i udostępnia je przez [API ELI Sejmu](https://api.sejm.gov.pl/eli.html). Publicznie dostępnego, aktualnego tekstu ustaw w zapisie strukturalnym, np. według standardu Akoma Ntoso (OASIS LegalDocML), nie ma.
+
+**Dlaczego to problem.** Nie istnieje tekst, który byłby jednocześnie urzędowy, aktualny i czytelny dla maszyny. Tekst urzędowy jest opóźniony, aktualny jest nieurzędowy, a oba są w PDF, z którego treść trzeba wyciągać z błędami: spłaszczone indeksy górne („§ 2¹” jako „§ 21”), sklejone ustępy, noty redakcyjne w treści przepisów. Nowelizacje są prozą, więc nic nie sprawdza automatycznie, co psują w innych przepisach: uchylenie ustępu nie poprawia odesłań do niego. Tak powstają martwe odesłania.
+
+**Co z tego adresuje Nomystria.** Zamienia teksty ujednolicone na Markdown i strukturę w Lean, w której każde odesłanie jest sprawdzane w całym zbiorze naraz ([S004](specs/S004-lean-strukturalny.md)). Wyniki porównuje z tekstami jednolitymi z Dziennika Ustaw ([S006](specs/S006-przeglad-martwych-odeslan.md)) i weryfikuje niezależnie ([S007](specs/S007-niezalezna-weryfikacja-S006.md)). Przyczyny nie usuwa: źródłem dalej jest PDF, a stan prawny po ostatnim tekście jednolitym wymaga sięgnięcia do ustaw zmieniających. Następnym krokiem jest zapis strukturalny ustaw (punkt 2 w sekcji [Co dalej?](#co-dalej)).
+
 ## Skąd dane i jaka metoda?
 
 Teksty i metadane pochodzą z ISAP, pobrane przez API ELI Sejmu. Pliki PDF tekstów aktów zostały automatycznie przekonwertowane do Markdown, stan na 2026-11-05.
