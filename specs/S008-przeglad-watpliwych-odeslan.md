@@ -44,7 +44,8 @@ Wszystkie oceny wykonał Claude Opus 5.5 w osobnych sesjach. To ta sama rodzina 
 | `lean/wyniki/s008/README.md` | dokument | utworzony; uzupełniony o pliki etapów 1 i 2 |
 | `lean/wyniki/s008/proba_regul.json` | dane: etap 1, 105 werdyktów świeżej próby reguł | utworzony |
 | `lean/wyniki/s008/pelny_przeglad.json` | dane: etap 2, 6 186 werdyktów z przyczyną, uzasadnieniem, dowodem, linkami ELI i wynikiem kontroli ślepej | utworzony |
-| `lean/wyniki/s008/pelny_przeglad.py` | kod: losowanie prób etapów 1 i 2 z ziaren, liczby, pliki wynikowe | utworzony |
+| `lean/wyniki/s008/pelny_przeglad.py` | kod: losowanie prób etapów 1 i 2 z ziaren, kontrola SHA-256 wejścia, liczby, pliki wynikowe | utworzony |
+| `lean/wyniki/s008/test_s008.py` | kod: testy regresji kodu i bramek specyfikacji S008 (pozytywne i negatywne, `unittest`, bez sieci) | utworzony |
 | `lean/wyniki/s008/pelny_przeglad.md`, `trafne_merytoryczne.md` | dokumenty generowane: wyniki etapów 1 i 2; lista 187 trafnych merytorycznych z dowodami | utworzone |
 | `lean/wyniki/s008/podsumowanie_pelne.json`, `reguly_po_probie.csv` | dane generowane: liczby etapów 1 i 2; 6 682 pozycji filtra po poprawce reguły 7 | utworzone |
 | `README.md`, `README.en.md`, `CHANGELOG.md` | dokument | zmieniony: wiersze w tabelach wyników i specyfikacji, akapit w wersji angielskiej, wpis |
@@ -259,4 +260,4 @@ Warunek ukończenia: G1–G10 zaliczone.
   - Cytaty w polu `dowod` pochodzą z tekstu wyodrębnionego z PDF. Mogą mieć przestawiony szyk albo wtrącenia z marginesu, co nie zmienia werdyktu.
   - Próba kontrolna zależy od podziału na partie, a ten nie był zapisany razem z ziarnem. Partia 14 powstała później. Odtworzenie korzysta z pola `partia` w pliku wyników.
   - Korpus pochodzi z 2026-11-05, a teksty ELI pobrano 2026-12-10. Dla sześciu aktów z pustym HTML w ELI dowód wskazuje tekst ogłoszony (PDF).
-- **Odtworzenie:** `python3 lean/wyniki/s008/pelny_przeglad.py proba-regul` i `zestaw` (biblioteka standardowa, bez sieci).
+- **Odtworzenie i testy regresji:** `python3 lean/wyniki/s008/pelny_przeglad.py proba-regul`, `zestaw` oraz `python3 -m unittest lean/wyniki/s008/test_s008.py` (biblioteka standardowa, bez sieci; sprawdza `SHA-256` pliku `lean/wyniki/martwe-odeslania.json`, bramki pozytywne i negatywne oraz strukturę specyfikacji).

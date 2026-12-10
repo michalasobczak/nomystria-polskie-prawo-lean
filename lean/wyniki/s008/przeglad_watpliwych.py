@@ -12,6 +12,7 @@ Wejście: lean/wyniki/martwe-odeslania.json (sekcja `watpliwe`) i rozstrzygnieci
 Tylko biblioteka standardowa, bez sieci.
 """
 import csv
+import hashlib
 import json
 import math
 import os
@@ -21,7 +22,23 @@ from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "..", "martwe-odeslania.json")
+SHA256_SRC = "82033dd38fefe59106d8f075471e04d70e330b5cae4111084aa940e3c76e1bfb"
 SEED, BASE, MIN_PER_STRATUM = 20261210, 130, 10
+
+
+def sha256_pliku(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for blok in iter(lambda: f.read(65536), b""):
+            h.update(blok)
+    return h.hexdigest()
+
+
+def sprawdz_sha256_wejscia(path=SRC, oczekiwany=SHA256_SRC):
+    aktualny = sha256_pliku(path)
+    if aktualny != oczekiwany:
+        sys.exit(f"martwe-odeslania.json: zmienił się skrót SHA-256 ({aktualny[:12]} != {oczekiwany[:12]})")
+    return aktualny
 Z = 1.959963984540054  # 95%
 
 TRUE = ("trafne_merytoryczne", "trafne_przejsciowe")

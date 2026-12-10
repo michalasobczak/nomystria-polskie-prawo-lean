@@ -11,7 +11,8 @@ Materiał przeglądu [S008](../../../specs/S008-przeglad-watpliwych-odeslan.md).
 | `rozstrzygniecia.md` | tabele i lista 161 rozstrzygnięć |
 | `proba_regul.json` | etap 1: 105 pozycji świeżej próby reguł, pola jak w `rozstrzygniecia.json` bez `ocena_1` i `ocena_2` |
 | `pelny_przeglad.json` | etap 2: 6 186 pozycji poza filtrem: `partia`, `werdykt`, `przyczyna`, `uzasadnienie`, `dowod`, `eli`; `kontrola` (ślepa druga ocena, 309 pozycji); `korekta` i `ocena_glowna` (werdykt poprawiony po ponownym sprawdzeniu) |
-| `pelny_przeglad.py` | `proba-regul`: odtworzenie świeżej próby reguł z ziarna; `zestaw`: liczby etapów 1 i 2 i cztery pliki poniżej |
+| `pelny_przeglad.py` | `proba-regul`: odtworzenie świeżej próby reguł z ziarna; `zestaw`: kontrola SHA-256 wejścia, liczby etapów 1 i 2 i cztery pliki poniżej |
+| `test_s008.py` | testy regresji kodu i specyfikacji S008 (`unittest`, bez sieci), w tym bramki negatywne |
 | `podsumowanie_pelne.json` | wszystkie liczby etapów 1 i 2: reguły, wynik przeglądu, warstwy, kontrola ślepa, porównanie z próbą 161 |
 | `reguly_po_probie.csv` | 6 682 pozycji filtra po poprawce reguły 7 |
 | `pelny_przeglad.md`, `trafne_merytoryczne.md` | wyniki etapów 1 i 2; lista trafnych merytorycznych według ustaw, z cytatem i dowodem |
@@ -23,4 +24,5 @@ python3 lean/wyniki/s008/przeglad_watpliwych.py proba
 python3 lean/wyniki/s008/przeglad_watpliwych.py zestaw
 python3 lean/wyniki/s008/pelny_przeglad.py proba-regul
 python3 lean/wyniki/s008/pelny_przeglad.py zestaw
+python3 -m unittest lean/wyniki/s008/test_s008.py
 ```

@@ -21,7 +21,7 @@ from collections import Counter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from przeglad_watpliwych import (  # noqa: E402
-    CAUSE_LABEL, CAUSES, HERE, RULES, SRC, TRUE, esc, estimate, flaga, klasa, liczba, load_json, proc, wilson)
+    CAUSE_LABEL, CAUSES, HERE, RULES, SHA256_SRC, SRC, TRUE, esc, estimate, flaga, klasa, liczba, load_json, proc, sprawdz_sha256_wejscia, wilson)
 
 # Ziarno świeżej próby reguł, ustalone przed losowaniem.
 RULE_SEED, PER_RULE = 202612101800, 15
@@ -226,7 +226,8 @@ def main_zestaw(items, old):
     total = {"trafne_pelny_przeglad": s2["trafne"],
              "trafne_w_regulach_szacunek": w["pozycji"], "trafne_w_regulach_od": w["pozycji_od"], "trafne_w_regulach_do": w["pozycji_do"],
              "trafne_w_regulach_z_proby_161": sum(1 for v in old if in_filter(by_id[v["id"]]) and v["werdykt"] in TRUE)}
-    summary = {"specyfikacja": "S008, etapy 1 i 2", "watpliwe": len(items), "etap_1": s1, "etap_2": s2, "razem": total}
+    sha = sprawdz_sha256_wejscia()
+    summary = {"specyfikacja": "S008, etapy 1 i 2", "sha256_wejscia": sha, "watpliwe": len(items), "etap_1": s1, "etap_2": s2, "razem": total}
     with open(os.path.join(HERE, "podsumowanie_pelne.json"), "w", encoding="utf-8") as f:
         json.dump(summary, f, ensure_ascii=False, indent=1)
         f.write("\n")
