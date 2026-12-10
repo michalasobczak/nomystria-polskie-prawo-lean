@@ -1,3 +1,13 @@
+<p align="center">
+  <a href="dane/indeks.csv"><img alt="law: Polish Constitution + 1176 statutes" src="https://img.shields.io/badge/law-Polish%20Constitution%20%2B%201176%20statutes-dc143c?style=for-the-badge"></a>
+  <a href="specs/S003-przebieg-analiz.md"><img alt="AI analysis: Claude Opus" src="https://img.shields.io/badge/AI%20analysis-Claude%20Opus-d97757?style=for-the-badge"></a>
+  <a href="specs/S007-niezalezna-weryfikacja-S006.md"><img alt="verification: GPT-6.2" src="https://img.shields.io/badge/verification-GPT--6.2-10a37f?style=for-the-badge"></a>
+  <a href="specs/S005-weryfikacja-krzyzowa.md"><img alt="planned: Claude Fable · Gemini 4 Neon" src="https://img.shields.io/badge/planned-Claude%20Fable%20%C2%B7%20Gemini%204%20Neon-4285f4?style=for-the-badge"></a>
+  <img alt="LegalTech" src="https://img.shields.io/badge/LegalTech-1f6feb?style=for-the-badge">
+  <a href="https://isap.sejm.gov.pl"><img alt="source: ISAP · Sejm ELI API" src="https://img.shields.io/badge/source-ISAP%20%C2%B7%20Sejm%20ELI%20API-6e7781?style=for-the-badge"></a>
+  <a href="CHANGELOG.md"><img alt="snapshot: 2026-11-05" src="https://img.shields.io/badge/snapshot-2026--11--05-6e7781?style=for-the-badge"></a>
+</p>
+
 # Nomystria — automated analysis of Polish law using AI
 
 [Polski](README.md) · **English**
@@ -22,13 +32,16 @@ To find defects in the statutes in force that can be fixed by amending the law. 
 
 **Claude and GPT independently confirmed 515 correctly addressed references to repealed or non-existent targets across 204 statutes**, from 585 initial findings ([Claude review, S006](specs/S006-przeglad-martwych-odeslan.md); [GPT audit, S007](specs/S007-niezalezna-weryfikacja-S006.md)).
 
-| Result | Count |
-| --- | ---: |
-| Correct target address confirmed by both reviews | **515 / 585 (88.03%)** |
-| Of these, in S006's substantive-provision category | **208 across 107 statutes** |
-| Of these, in S006's historical / no-practical-effect category | **307** |
-| Wrong extracted address; the actual target is dead after manual correction | **7** |
-| False alarms confirmed in both reviews | **63** |
+| Specification / review | Result | Count |
+| --- | --- | ---: |
+| [S006](specs/S006-przeglad-martwych-odeslan.md) — Claude | Findings judged correct, including corrected addresses | **522 / 585 (89.23%)** |
+| [S006](specs/S006-przeglad-martwych-odeslan.md) — Claude | Of these, in substantive provisions | **212 across 109 statutes** |
+| [S006](specs/S006-przeglad-martwych-odeslan.md) — Claude | Of these, historical / no practical effect | **310** |
+| [S007](specs/S007-niezalezna-weryfikacja-S006.md) — GPT | Correct target address, agreeing with Claude's positive S006 assessment | **515 / 585 (88.03%)** |
+| [S007](specs/S007-niezalezna-weryfikacja-S006.md) — GPT | Of these, in S006's substantive-provision category | **208 across 107 statutes** |
+| [S007](specs/S007-niezalezna-weryfikacja-S006.md) — GPT | Of these, in S006's historical / no-practical-effect category | **307** |
+| [S007](specs/S007-niezalezna-weryfikacja-S006.md) — GPT | Wrong extracted address; the actual target is dead after manual correction | **7** |
+| [S006](specs/S006-przeglad-martwych-odeslan.md) + [S007](specs/S007-niezalezna-weryfikacja-S006.md) — Claude and GPT | False alarms confirmed in both reviews | **63** |
 
 The earlier **89.23% (522/585)** includes the seven manually corrected addresses. **88.03%** measures the precision of the original addresses. Deduplicating identical source–target pairs gives 506/575 = **88.00%**. These figures describe this findings list; they do not measure how many of all legal defects were detected.
 

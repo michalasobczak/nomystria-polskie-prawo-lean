@@ -17,7 +17,10 @@
 
 <p align="center">
   <a href="dane/indeks.csv"><img alt="prawo: Konstytucja RP + 1176 ustaw" src="https://img.shields.io/badge/prawo-Konstytucja%20RP%20%2B%201176%20ustaw-dc143c?style=for-the-badge"></a>
-  <a href="specs/S007-niezalezna-weryfikacja-S006.md"><img alt="analizy AI: Claude + GPT" src="https://img.shields.io/badge/analizy%20AI-Claude%20%2B%20GPT-d97757?style=for-the-badge"></a>
+  <a href="specs/S003-przebieg-analiz.md"><img alt="analizy AI: Claude Opus" src="https://img.shields.io/badge/analizy%20AI-Claude%20Opus-d97757?style=for-the-badge"></a>
+  <a href="specs/S007-niezalezna-weryfikacja-S006.md"><img alt="weryfikacja: GPT-6.2" src="https://img.shields.io/badge/weryfikacja-GPT--6.2-10a37f?style=for-the-badge"></a>
+  <a href="specs/S005-weryfikacja-krzyzowa.md"><img alt="w planie: Claude Fable · Gemini 4 Neon" src="https://img.shields.io/badge/w%20planie-Claude%20Fable%20%C2%B7%20Gemini%204%20Neon-4285f4?style=for-the-badge"></a>
+  <img alt="LegalTech" src="https://img.shields.io/badge/LegalTech-1f6feb?style=for-the-badge">
   <a href="https://isap.sejm.gov.pl"><img alt="źródło: ISAP · API ELI Sejmu" src="https://img.shields.io/badge/%C5%BAr%C3%B3d%C5%82o-ISAP%20%C2%B7%20API%20ELI%20Sejmu-6e7781?style=for-the-badge"></a>
   <a href="CHANGELOG.md"><img alt="stan na: 2026-11-05" src="https://img.shields.io/badge/stan%20na-2026--11--05-6e7781?style=for-the-badge"></a>
 </p>
@@ -60,30 +63,59 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
   │                               │      │ 1176 ustaw ≈ 7 tygodni        │
   └───────────────┬───────────────┘      └───────────────┬───────────────┘
                   ▼                                      ▼
-                martwe odesłania,                      raport w analizy/,
-                zdublowane numery                      wiersz w tabeli niżej,
-                → lean/wyniki/                         commit i push
+         martwe odesłania (585)                        raport w analizy/,
+                  │                                    wiersz w tabeli niżej,
+                  │                                    commit i push
+                  ▼
+  ┌───────────────────────────────┐
+  │ 1a. KONTROLA KRZYŻOWA (S006)  │
+  ├───────────────────────────────┤
+  │ Claude ocenia każde z 585     │
+  │   w kontekście ustawy         │
+  │ porównanie z tekstem          │
+  │   jednolitym (Dziennik Ustaw) │
+  │                               │
+  │ → 522 trafne, 63 fałszywe     │
+  └───────────────┬───────────────┘
+                  ▼
+  ┌───────────────────────────────┐
+  │ 1b. WERYFIKACJA GPT (S007)    │
+  ├───────────────────────────────┤
+  │ własny lokalizator tekstu,    │
+  │   ponownie pobrane teksty     │
+  │   jednolite i ujednolicone,   │
+  │   HTML ELI, nowelizacje       │
+  │                               │
+  │ → 515 potwierdzonych          │
+  │   w 204 ustawach              │
+  └───────────────┬───────────────┘
+                  ▼
+    martwe odesłania i zdublowane numery
+    → lean/wyniki/
 ```
 
-- **Lean 4** sprawdza strukturę: czy przepis, do którego odsyła ustawa, istnieje i obowiązuje. Wynik jest powtarzalny i obejmuje cały zbiór naraz.
+- **Lean 4** sprawdza strukturę: czy przepis, do którego odsyła ustawa, istnieje i obowiązuje. Wynik jest powtarzalny i obejmuje cały zbiór naraz. Każde wskazanie martwego odesłania ocenia potem Claude w kontekście ustawy i porównuje z tekstem jednolitym ([S006](specs/S006-przeglad-martwych-odeslan.md)), a GPT weryfikuje je niezależnie ([S007](specs/S007-niezalezna-weryfikacja-S006.md)).
 - **Analiza AI** czyta jedną ustawę i szuka wad treści, takich jak luki, sprzeczności czy niedokończone procedury, a dla każdej proponuje brzmienie poprawki. Co godzinę skrypt [`narzedzia/przebieg.py`](narzedzia/przebieg.py) bierze następną ustawę, od najnowszej, zapisuje raport w [`analizy/`](analizy/) i dopisuje wiersz do tabeli w sekcji [Co znalazła pogłębiona analiza ustaw](#co-znalazła-pogłębiona-analiza-ustaw). Wyniki nie są sprawdzone przez prawnika.
 
 ## Co znalazł Lean?
 
 **515 wskazań martwych celów odesłań w 204 ustawach, niezależnie potwierdzonych przez Claude i GPT** ([S006](specs/S006-przeglad-martwych-odeslan.md), [S007](specs/S007-niezalezna-weryfikacja-S006.md)). W tych pozycjach automat poprawnie wskazał akt i pełny adres jednostki uchylonej albo nieistniejącej. Na przykład art. 6 ust. 8 ustawy o działalności leczniczej odsyła do ust. 5, który uchylono.
 
-| Wynik | Liczba |
-| --- | ---: |
-| wskazania z kategorii „pewne” przed przeglądem AI | 585 w 232 ustawach |
-| poprawny adres martwego celu, potwierdzony przez Claude i GPT | **515 w 204 ustawach (88,03%)** |
-| w tym w kategorii merytorycznej S006 — do oceny potrzeby poprawki | **208 w 107 ustawach** |
-| w tym w kategorii „bez skutku praktycznego” S006 | **307** |
-| błędny adres automatu; martwy właściwy cel ustalony dopiero po korekcie | **7** |
-| fałszywe alarmy potwierdzone w obu przeglądach | **63** |
-| martwe odesłania wątpliwe (głównie ograniczenia ekstrakcji) | 12 868 |
-| w tym trafne po pełnym przeglądzie 6 186 pozycji poza filtrem ([S008](specs/S008-przeglad-watpliwych-odeslan.md)) | **1 017** |
-| w tym w przepisach merytorycznych (S008) | **187 w 94 ustawach** |
-| zdublowane numery jednostek (głównie dwie wersje przepisu z odroczonym wejściem w życie) | 993 |
+| Specyfikacja / weryfikacja | Wynik | Liczba |
+| --- | --- | ---: |
+| [S004](specs/S004-lean-strukturalny.md) — potok i Lean | wskazania z kategorii „pewne” przed przeglądem AI | 585 w 232 ustawach |
+| [S006](specs/S006-przeglad-martwych-odeslan.md) — Claude | trafne według przeglądu, łącznie z korektami adresów | **522 z 585 (89,23%)** |
+| [S006](specs/S006-przeglad-martwych-odeslan.md) — Claude | w tym w przepisach merytorycznych | **212 w 109 ustawach** |
+| [S006](specs/S006-przeglad-martwych-odeslan.md) — Claude | w tym bez skutku praktycznego | **310** |
+| [S007](specs/S007-niezalezna-weryfikacja-S006.md) — GPT | poprawny adres martwego celu; zgodność z pozytywną oceną Claude z S006 | **515 w 204 ustawach (88,03%)** |
+| [S007](specs/S007-niezalezna-weryfikacja-S006.md) — GPT | w tym w kategorii merytorycznej S006 — do oceny potrzeby poprawki | **208 w 107 ustawach** |
+| [S007](specs/S007-niezalezna-weryfikacja-S006.md) — GPT | w tym w kategorii „bez skutku praktycznego” S006 | **307** |
+| [S007](specs/S007-niezalezna-weryfikacja-S006.md) — GPT | błędny adres automatu; martwy właściwy cel ustalony dopiero po korekcie | **7** |
+| [S006](specs/S006-przeglad-martwych-odeslan.md) + [S007](specs/S007-niezalezna-weryfikacja-S006.md) — Claude i GPT | fałszywe alarmy potwierdzone w obu przeglądach | **63** |
+| [S004](specs/S004-lean-strukturalny.md) — potok i Lean | martwe odesłania wątpliwe (głównie ograniczenia ekstrakcji) | 12 868 |
+| [S008](specs/S008-przeglad-watpliwych-odeslan.md) — Claude | w tym trafne po pełnym przeglądzie 6 186 pozycji poza filtrem | **1 017** |
+| [S008](specs/S008-przeglad-watpliwych-odeslan.md) — Claude | w tym w przepisach merytorycznych | **187 w 94 ustawach** |
+| [S004](specs/S004-lean-strukturalny.md) — potok i Lean | zdublowane numery jednostek (głównie dwie wersje przepisu z odroczonym wejściem w życie) | 993 |
 
 **88,03% to precyzja adresów oryginalnego wyniku: 515/585.** Wcześniejsze 89,23% z S006 obejmuje także siedem wskazań po ręcznej korekcie adresu (522/585). Po usunięciu powtórzeń tych samych par źródło–cel wynik wynosi 506/575 = 88,00%. To pomiar trafności tej listy, a nie odsetka wszystkich wykrytych wad prawa.
 
@@ -119,15 +151,17 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 35 z 1176 ustaw (od najnowszej, jedna na godzinę)
-- **Problemy:** 110 (waga wysoka: 1, średnia: 89, niska: 20)
-- **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1)
-- **Następna:** o ustanowieniu 11 lipca Narodowym Dniem Pamięci o Polakach - Ofiarach Ludobójstwa dokonanego przez OUN i UPA n… (DU/2025/891)
+- **Przeanalizowano:** 37 z 1176 ustaw (od najnowszej, jedna na godzinę)
+- **Problemy:** 114 (waga wysoka: 2, średnia: 92, niska: 20)
+- **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1)
+- **Następna:** o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej (DU/2025/621)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2025-06-04 | [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 4 | 2026-12-10 17:55 |
+| 2025-06-04 | [o ustanowieniu 11 lipca Narodowym Dniem Pamięci o Polakach - Ofiarach…](analizy/DU_2025_891.md) | 0 | 2026-12-10 14:42 |
 | 2025-06-25 | [o krajowym systemie certyfikacji cyberbezpieczeństwa](analizy/DU_2025_1017.md) | 5 | 2026-12-10 13:40 |
 | 2025-07-25 | [o szczególnych zasadach przygotowania i realizacji strategicznych inwe…](analizy/DU_2025_1080.md) | 3 | 2026-12-10 12:30 |
 | 2025-07-25 | [o Instytucie imienia Wincentego Witosa](analizy/DU_2025_1088.md) | 2 | 2026-12-10 11:23 |
@@ -172,6 +206,23 @@ Proponowane kolejne tematy:
 
 1. **Ocena potwierdzonych odesłań:** po S006 i S007 ustalić skutki praktyczne oraz przygotować poprawki dla przypadków, które ich wymagają.
 2. **Strukturyzacja ustaw:** zapis, który pozwoli pewniej automatyzować zapis i odczyt ustaw (JSON, XML, Catala itp.).
+
+## Jak publikuje się prawo w Polsce?
+
+Ustawę po podpisie Prezydenta ogłasza się w Dzienniku Ustaw, który wydaje Prezes Rady Ministrów przez Rządowe Centrum Legislacji; od 2012 r. wyłącznie elektronicznie. Wiąże tylko tekst tam ogłoszony. Zmiana ustawy to osobna ustawa (nowelizacja) z poleceniami zapisanymi prozą, np. „w art. 6 uchyla się ust. 5”, a ogłoszony tekst pierwotny pozostaje bez zmian. Aktualne brzmienie trzeba więc złożyć z oryginału i wszystkich nowelizacji.
+
+| Tekst | Kto publikuje | Gdzie i w jakim formacie | Status |
+| --- | --- | --- | --- |
+| ustawa i nowelizacje | Prezes Rady Ministrów (RCL) | Dziennik Ustaw, PDF | wiążący |
+| tekst jednolity | Marszałek Sejmu (obwieszczenie) | Dziennik Ustaw, osobna pozycja, PDF | urzędowy, ale na dzień obwieszczenia; ogłaszany co jakiś czas |
+| tekst ujednolicony | Kancelaria Sejmu | ISAP i API ELI, PDF | nieurzędowy, aktualizowany na bieżąco |
+| tekst ogłoszony w HTML | Kancelaria Sejmu | API ELI, HTML ze strukturą jednostek, dla nowszych aktów | brzmienie z dnia ogłoszenia, bez późniejszych zmian |
+
+Polska nadaje aktom identyfikatory według europejskiego standardu ELI (European Legislation Identifier) i udostępnia je przez [API ELI Sejmu](https://api.sejm.gov.pl/eli.html). Publicznie dostępnego, aktualnego tekstu ustaw w zapisie strukturalnym, np. według standardu Akoma Ntoso (OASIS LegalDocML), nie ma.
+
+**Dlaczego to problem.** Nie istnieje tekst, który byłby jednocześnie urzędowy, aktualny i czytelny dla maszyny. Tekst urzędowy jest opóźniony, aktualny jest nieurzędowy, a oba są w PDF, z którego treść trzeba wyciągać z błędami: spłaszczone indeksy górne („§ 2¹” jako „§ 21”), sklejone ustępy, noty redakcyjne w treści przepisów. Nowelizacje są prozą, więc nic nie sprawdza automatycznie, co psują w innych przepisach: uchylenie ustępu nie poprawia odesłań do niego. Tak powstają martwe odesłania.
+
+**Co z tego adresuje Nomystria.** Zamienia teksty ujednolicone na Markdown i strukturę w Lean, w której każde odesłanie jest sprawdzane w całym zbiorze naraz ([S004](specs/S004-lean-strukturalny.md)). Wyniki porównuje z tekstami jednolitymi z Dziennika Ustaw ([S006](specs/S006-przeglad-martwych-odeslan.md)) i weryfikuje niezależnie ([S007](specs/S007-niezalezna-weryfikacja-S006.md)). Przyczyny nie usuwa: źródłem dalej jest PDF, a stan prawny po ostatnim tekście jednolitym wymaga sięgnięcia do ustaw zmieniających. Następnym krokiem jest zapis strukturalny ustaw (punkt 2 w sekcji [Co dalej?](#co-dalej)).
 
 ## Skąd dane i jaka metoda?
 
