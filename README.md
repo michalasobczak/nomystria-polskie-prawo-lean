@@ -72,16 +72,19 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
 
 **515 wskazań martwych celów odesłań w 204 ustawach, niezależnie potwierdzonych przez Claude i GPT** ([S006](specs/S006-przeglad-martwych-odeslan.md), [S007](specs/S007-niezalezna-weryfikacja-S006.md)). W tych pozycjach automat poprawnie wskazał akt i pełny adres jednostki uchylonej albo nieistniejącej. Na przykład art. 6 ust. 8 ustawy o działalności leczniczej odsyła do ust. 5, który uchylono.
 
-| Wynik | Liczba |
-| --- | ---: |
-| wskazania z kategorii „pewne” przed przeglądem AI | 585 w 232 ustawach |
-| poprawny adres martwego celu, potwierdzony przez Claude i GPT | **515 w 204 ustawach (88,03%)** |
-| w tym w kategorii merytorycznej S006 — do oceny potrzeby poprawki | **208 w 107 ustawach** |
-| w tym w kategorii „bez skutku praktycznego” S006 | **307** |
-| błędny adres automatu; martwy właściwy cel ustalony dopiero po korekcie | **7** |
-| fałszywe alarmy potwierdzone w obu przeglądach | **63** |
-| martwe odesłania wątpliwe (do sprawdzenia, głównie ograniczenia ekstrakcji) | 12 868 |
-| zdublowane numery jednostek (głównie dwie wersje przepisu z odroczonym wejściem w życie) | 993 |
+| Specyfikacja / weryfikacja | Wynik | Liczba |
+| --- | --- | ---: |
+| [S004](specs/S004-lean-strukturalny.md) — potok i Lean | wskazania z kategorii „pewne” przed przeglądem AI | 585 w 232 ustawach |
+| [S006](specs/S006-przeglad-martwych-odeslan.md) — Claude | trafne według przeglądu, łącznie z korektami adresów | **522 z 585 (89,23%)** |
+| [S006](specs/S006-przeglad-martwych-odeslan.md) — Claude | w tym w przepisach merytorycznych | **212 w 109 ustawach** |
+| [S006](specs/S006-przeglad-martwych-odeslan.md) — Claude | w tym bez skutku praktycznego | **310** |
+| [S007](specs/S007-niezalezna-weryfikacja-S006.md) — GPT | poprawny adres martwego celu; zgodność z pozytywną oceną Claude z S006 | **515 w 204 ustawach (88,03%)** |
+| [S007](specs/S007-niezalezna-weryfikacja-S006.md) — GPT | w tym w kategorii merytorycznej S006 — do oceny potrzeby poprawki | **208 w 107 ustawach** |
+| [S007](specs/S007-niezalezna-weryfikacja-S006.md) — GPT | w tym w kategorii „bez skutku praktycznego” S006 | **307** |
+| [S007](specs/S007-niezalezna-weryfikacja-S006.md) — GPT | błędny adres automatu; martwy właściwy cel ustalony dopiero po korekcie | **7** |
+| [S006](specs/S006-przeglad-martwych-odeslan.md) + [S007](specs/S007-niezalezna-weryfikacja-S006.md) — Claude i GPT | fałszywe alarmy potwierdzone w obu przeglądach | **63** |
+| [S004](specs/S004-lean-strukturalny.md) — potok i Lean | martwe odesłania wątpliwe (do sprawdzenia, głównie ograniczenia ekstrakcji) | 12 868 |
+| [S004](specs/S004-lean-strukturalny.md) — potok i Lean | zdublowane numery jednostek (głównie dwie wersje przepisu z odroczonym wejściem w życie) | 993 |
 
 **88,03% to precyzja adresów oryginalnego wyniku: 515/585.** Wcześniejsze 89,23% z S006 obejmuje także siedem wskazań po ręcznej korekcie adresu (522/585). Po usunięciu powtórzeń tych samych par źródło–cel wynik wynosi 506/575 = 88,00%. To pomiar trafności tej listy, a nie odsetka wszystkich wykrytych wad prawa.
 
