@@ -1,8 +1,8 @@
-# Nomystria — Polish statutes in Markdown and Lean
+# Nomystria — automated analysis of Polish law using AI
 
 [Polski](README.md) · **English**
 
-The Constitution of the Republic of Poland and all Polish statutes in force, as Markdown, together with their structure in Lean 4, where `lake build` checks every cross-reference between provisions.
+Automated analysis of the Constitution of the Republic of Poland and 1,176 statutes: Lean 4 checks cross-reference structure, Claude analyses statute content, and GPT independently verifies the cross-reference review. Corpus snapshot: 2026-11-05; S007 verification: 2026-12-10.
 
 > Only the texts published in the Journal of Laws (Dziennik Ustaw) are legally binding. This is not an official source of law.
 
@@ -15,10 +15,26 @@ To find defects in the statutes in force that can be fixed by amending the law. 
 
 ## How does it work?
 
-- **Lean 4:** every editorial unit (article, paragraph, point) becomes a Lean constant with its status, and every cross-reference becomes a theorem about its target. `lake build` verifies all of them. A reference to a repealed or non-existent provision is a *dead reference*, a candidate for a clean-up amendment.
+- **Lean 4:** every editorial unit (article, paragraph, point) becomes a Lean constant with its status, and every cross-reference becomes a theorem about its target. `lake build` verifies the extracted references against that index. References to repealed or non-existent targets need further review to establish whether an amendment is appropriate.
 - **AI analysis:** every hour a script takes the next statute, newest first, has Claude analyse it with a fixed prompt, checks every quotation against the statute text, saves the report and updates the results table. The findings have not been reviewed by a lawyer; they are material for review, not ready legislative proposals.
 
-Every dead reference that Lean reports as certain has also been reviewed one by one: whether it is real, whether it matters in practice, and whether the official consolidated text published in the Journal of Laws agrees ([review, in Polish](lean/wyniki/martwe-odeslania-przeglad.md)).
+## Independently verified cross-reference results
+
+**Claude and GPT independently confirmed 515 correctly addressed references to repealed or non-existent targets across 204 statutes**, from 585 initial findings ([Claude review, S006](specs/S006-przeglad-martwych-odeslan.md); [GPT audit, S007](specs/S007-niezalezna-weryfikacja-S006.md)).
+
+| Result | Count |
+| --- | ---: |
+| Correct target address confirmed by both reviews | **515 / 585 (88.03%)** |
+| Of these, in S006's substantive-provision category | **208 across 107 statutes** |
+| Of these, in S006's historical / no-practical-effect category | **307** |
+| Wrong extracted address; the actual target is dead after manual correction | **7** |
+| False alarms confirmed in both reviews | **63** |
+
+The earlier **89.23% (522/585)** includes the seven manually corrected addresses. **88.03%** measures the precision of the original addresses. Deduplicating identical source–target pairs gives 506/575 = **88.00%**. These figures describe this findings list; they do not measure how many of all legal defects were detected.
+
+The verification used official consolidated texts published in the Journal of Laws (PDF), updated consolidated texts maintained by the Sejm (PDF), original-version ELI HTML, and PDFs of specific amending statutes. HTML checked context in the original wording; later repeals were checked in newer texts and amendments. Each record states its available evidence. Not every finding has confirmation in every format, and the sources share the same publisher. The audit applies to the frozen S006 corpus.
+
+The **515 confirmed findings concern structure**. The 208/307 split retains S006's categories after removing wrong addresses. Historical references can remain necessary for past events, so these numbers do not establish 515 legislative defects requiring amendment. The results have not been reviewed by a lawyer. See the [GPT audit and confirmed list](lean/wyniki/s007/audyt-gpt.md) and [all 585 decisions with sources](lean/wyniki/s007/audyt-gpt.json).
 
 Results, examples and the up-to-date table of analyses are in the [Polish README](README.md).
 

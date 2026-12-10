@@ -9,32 +9,24 @@
 ║    ╚═╝  ╚═══╝ ╚═════╝ ╚═╝     ╚═╝   ╚═╝   ╚══════╝   ╚═╝   ╚═╝  ╚═╝╚═╝╚═╝  ╚═╝    ║
 ║                                                                                   ║
 ╟───────────────────────────────────────────────────────────────────────────────────╢
-║                      §  polskie prawo w Markdown i Lean 4  §                      ║
 ║                                                                                   ║
-║                  1176 ustaw  ·  393 659 odesłań  ──►  lake build                  ║
-║                                                                                   ║
-║                        585 martwych odesłań w 232 ustawach                        ║
-║                  przepisy, które odsyłają do przepisów uchylonych                 ║
+║                 Automatyczna analiza polskiego prawa za pomocą AI                 ║
 ║                                                                                   ║
 ╚═══════════════════════════════════════════════════════════════════════════════════╝
 ```
 
 <p align="center">
-  <a href="lean/"><img alt="Lean 4: v4.36.0" src="https://img.shields.io/badge/Lean%204-v4.36.0-0b3d91?style=for-the-badge"></a>
-  <a href="specs/S004-lean-strukturalny.md"><img alt="lake build: 393 659 odesłań ✓" src="https://img.shields.io/badge/lake%20build-393%20659%20odes%C5%82a%C5%84%20%E2%9C%93-2ea44f?style=for-the-badge"></a>
   <a href="dane/indeks.csv"><img alt="prawo: Konstytucja RP + 1176 ustaw" src="https://img.shields.io/badge/prawo-Konstytucja%20RP%20%2B%201176%20ustaw-dc143c?style=for-the-badge"></a>
-  <a href="lean/wyniki/martwe-odeslania.md"><img alt="martwe odesłania: 585 w 232 ustawach" src="https://img.shields.io/badge/martwe%20odes%C5%82ania-585%20w%20232%20ustawach-e05d44?style=for-the-badge"></a>
-  <a href="#co-znalazła-pogłębiona-analiza-ustaw"><img alt="analizy AI: Claude Opus 5.5" src="https://img.shields.io/badge/analizy%20AI-Claude%20Opus%205.5-d97757?style=for-the-badge&logo=claude&logoColor=white"></a>
-  <a href="dane/"><img alt="format: Markdown" src="https://img.shields.io/badge/format-Markdown-24292f?style=for-the-badge&logo=markdown&logoColor=white"></a>
+  <a href="specs/S007-niezalezna-weryfikacja-S006.md"><img alt="analizy AI: Claude + GPT" src="https://img.shields.io/badge/analizy%20AI-Claude%20%2B%20GPT-d97757?style=for-the-badge"></a>
   <a href="https://isap.sejm.gov.pl"><img alt="źródło: ISAP · API ELI Sejmu" src="https://img.shields.io/badge/%C5%BAr%C3%B3d%C5%82o-ISAP%20%C2%B7%20API%20ELI%20Sejmu-6e7781?style=for-the-badge"></a>
   <a href="CHANGELOG.md"><img alt="stan na: 2026-11-05" src="https://img.shields.io/badge/stan%20na-2026--11--05-6e7781?style=for-the-badge"></a>
 </p>
 
-# Nomystria — polskie prawo w Markdown i Lean
+# Nomystria — automatyczna analiza polskiego prawa za pomocą AI
 
 **Polski** · [English](README.en.md)
 
-Konstytucja RP i 1176 obowiązujących ustaw w Markdown oraz ich struktura w Lean 4, w której `lake build` sprawdza każde odesłanie między przepisami. Stan na 2026-11-05.
+Automatyczna analiza Konstytucji RP i 1176 ustaw: Lean 4 sprawdza strukturę odesłań, Claude analizuje treść ustaw, a GPT niezależnie weryfikuje wyniki przeglądu odesłań. Stan korpusu: 2026-11-05; weryfikacja S007: 2026-12-10.
 
 > Wiążą wyłącznie teksty ogłoszone w Dzienniku Ustaw. To nie jest urzędowe źródło prawa.
 
@@ -78,17 +70,22 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
 
 ## Co znalazł Lean?
 
-**585 martwych odesłań w 232 obowiązujących ustawach**: przepisów, które odsyłają do przepisu uchylonego albo nieistniejącego. Na przykład art. 6 ust. 8 ustawy o działalności leczniczej brzmi „Przepis ust. 5 stosuje się odpowiednio”, a ust. 5 uchylono.
+**515 wskazań martwych celów odesłań w 204 ustawach, niezależnie potwierdzonych przez Claude i GPT** ([S006](specs/S006-przeglad-martwych-odeslan.md), [S007](specs/S007-niezalezna-weryfikacja-S006.md)). W tych pozycjach automat poprawnie wskazał akt i pełny adres jednostki uchylonej albo nieistniejącej. Na przykład art. 6 ust. 8 ustawy o działalności leczniczej odsyła do ust. 5, który uchylono.
 
 | Wynik | Liczba |
 | --- | ---: |
-| martwe odesłania pewne (cel uchylony albo nieistniejący, dwie niezależne kontrole) | 585 w 232 ustawach |
-| w tym trafne w próbce 20 losowych pozycji | 17 z 20 |
-| w tym trafne po przeglądzie wszystkich 585 ([S006](specs/S006-przeglad-martwych-odeslan.md)): w przepisach merytorycznych / bez skutku praktycznego | 212 / 310 |
+| wskazania z kategorii „pewne” przed przeglądem AI | 585 w 232 ustawach |
+| poprawny adres martwego celu, potwierdzony przez Claude i GPT | **515 w 204 ustawach (88,03%)** |
+| w tym w kategorii merytorycznej S006 — do oceny potrzeby poprawki | **208 w 107 ustawach** |
+| w tym w kategorii „bez skutku praktycznego” S006 | **307** |
+| błędny adres automatu; martwy właściwy cel ustalony dopiero po korekcie | **7** |
+| fałszywe alarmy potwierdzone w obu przeglądach | **63** |
 | martwe odesłania wątpliwe (do sprawdzenia, głównie ograniczenia ekstrakcji) | 12 868 |
 | zdublowane numery jednostek (głównie dwie wersje przepisu z odroczonym wejściem w życie) | 993 |
 
-Przykłady z próbki, sprawdzone w tekście ustaw. Każdy to przepis obowiązujący, który odsyła do przepisu uchylonego, i kandydat do poprawki porządkującej:
+**88,03% to precyzja adresów oryginalnego wyniku: 515/585.** Wcześniejsze 89,23% z S006 obejmuje także siedem wskazań po ręcznej korekcie adresu (522/585). Po usunięciu powtórzeń tych samych par źródło–cel wynik wynosi 506/575 = 88,00%. To pomiar trafności tej listy, a nie odsetka wszystkich wykrytych wad prawa.
+
+Przykłady potwierdzonych martwych celów. Potrzeba zmiany ustawy wymaga osobnej oceny, zwłaszcza gdy odesłanie dotyczy dawnych zdarzeń:
 
 | Ustawa | Przepis | Odsyła do | Stan celu |
 | --- | --- | --- | --- |
@@ -108,9 +105,11 @@ Przykłady z próbki, sprawdzone w tekście ustaw. Każdy to przepis obowiązuj�
 theorem «e0107539» : «du_2001_18».«art_92».«ust_3».status = .uchylona := rfl
 ```
 
-Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek, a nie sam tekst prawa. Fałszywe alarmy biorą się z ekstrakcji i not redakcyjnych ISAP (3 z 20 w próbce). Szczegóły: [S004](specs/S004-lean-strukturalny.md), pełna lista: [martwe odesłania](lean/wyniki/martwe-odeslania.md).
+Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek. Poprawność odczytu odesłania i zgodność indeksu z tekstem prawa sprawdzają osobne kontrole. Szczegóły formalizacji: [S004](specs/S004-lean-strukturalny.md); surowe wskazania: [martwe odesłania](lean/wyniki/martwe-odeslania.md).
 
-**Przegląd wszystkich 585** ([S006](specs/S006-przeglad-martwych-odeslan.md)): 212 trafnych odesłań w przepisach merytorycznych w 109 ustawach, czyli kandydatów na poprawkę porządkującą; 310 trafnych bez skutku praktycznego (przepisy o wejściu w życie, wyczerpane przepisy przejściowe); 63 fałszywe alarmy (ekstrakcja 46, konwersja PDF 11, noty redakcyjne ISAP 6). Ocenę wykonały agenty AI na tekście ujednoliconym z `dane/`, a każdą pozycję porównano z tekstem jednolitym ogłoszonym w Dzienniku Ustaw: 207 z 212 trafnych merytorycznych potwierdzonych, żadna sprzeczna, pozostałe oznaczone. Wyniki nie były sprawdzane przez prawnika. Lista z uzasadnieniami: [przegląd martwych odesłań](lean/wyniki/martwe-odeslania-przeglad.md).
+**Weryfikacja na różnych wersjach i formatach źródeł:** Claude przeprowadził przegląd S006, a GPT ponownie sprawdził wszystkie 585 wskazań własnym kodem i w tekstach źródłowych. Użyto tekstów jednolitych z Dziennika Ustaw (PDF), tekstów ujednoliconych Sejmu (PDF), HTML ELI w brzmieniu pierwotnym oraz PDF-ów konkretnych nowelizacji. HTML służył do kontroli kontekstu, a późniejsze uchylenia potwierdzano w nowszych tekstach i nowelach. Zakres potwierdzenia dla każdej pozycji jest zapisany; nie każda ma potwierdzenie we wszystkich formatach. Źródła mają wspólnego wydawcę, a wyniki dotyczą korpusu S006.
+
+**515 to potwierdzone wskazania strukturalne.** Podział 208/307 zachowuje kategorie S006 po odrzuceniu błędnych adresów. Odesłanie historyczne może nadal być potrzebne do rozliczenia dawnych zdarzeń; te liczby nie oznaczają 515 udowodnionych wad legislacyjnych. Wyniki nie były sprawdzane przez prawnika. Pełny [audyt GPT z listą 515 wskazań](lean/wyniki/s007/audyt-gpt.md) i [585 ocen ze źródłami](lean/wyniki/s007/audyt-gpt.json); wcześniejszy [przegląd Claude](lean/wyniki/martwe-odeslania-przeglad.md).
 
 ## Co znalazła pogłębiona analiza ustaw?
 
@@ -169,7 +168,7 @@ Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: 
 
 Proponowane kolejne tematy:
 
-1. **Weryfikacja odesłań z wyników Lean:** automatyczna, ale osobno dla każdego odesłania.
+1. **Ocena potwierdzonych odesłań:** po S006 i S007 ustalić skutki praktyczne oraz przygotować poprawki dla przypadków, które ich wymagają.
 2. **Strukturyzacja ustaw:** zapis, który pozwoli pewniej automatyzować zapis i odczyt ustaw (JSON, XML, Catala itp.).
 
 ## Skąd dane i jaka metoda?
@@ -210,6 +209,7 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | [S004](specs/S004-lean-strukturalny.md) | Formalizacja strukturalna ustaw w Lean: jednostki, odesłania, martwe odesłania | dostarczona |
 | [S005](specs/S005-weryfikacja-krzyzowa.md) | Weryfikacja krzyżowa analiz modelami Fable, GPT, Gemini i DeepSeek, z analizą równoległą i kalibracją | szkic |
 | [S006](specs/S006-przeglad-martwych-odeslan.md) | Przegląd wszystkich 585 pewnych martwych odesłań z werdyktem i porównaniem z tekstami jednolitymi | dostarczona |
+| [S007](specs/S007-niezalezna-weryfikacja-S006.md) | Niezależna weryfikacja GPT: 515 trafień bez korekty, 7 korekt adresu, 63 fałszywe alarmy; precyzja 88,03% | dostarczona |
 
 ## Jak wyglądała poprzednia postać projektu?
 

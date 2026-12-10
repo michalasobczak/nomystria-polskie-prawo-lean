@@ -4,6 +4,14 @@ Chronologiczny zapis tego, co faktycznie dostarczono. Wpisy są uporządkowane w
 
 ## 2026-12-10
 
+### S007 — niezależna weryfikacja S006 przez GPT
+
+- [S007](specs/S007-niezalezna-weryfikacja-S006.md), niezależny skrypt [`narzedzia/weryfikuj_s006.py`](narzedzia/weryfikuj_s006.py), [raport](lean/wyniki/s007/audyt-gpt.md) i [585 ocen ze źródłami oraz SHA-256](lean/wyniki/s007/audyt-gpt.json).
+- Claude i GPT wspólnie potwierdzają **515 wskazań o poprawnym adresie martwego celu w 204 ustawach**: 208 z kategorii merytorycznej S006 w 107 ustawach i 307 z kategorii bez skutku praktycznego. Osobno: 7 błędnych adresów wymagających korekty oraz 63 fałszywe alarmy.
+- Precyzja oryginalnych adresów: **515/585 = 88,03%**; wcześniejsze 89,23% obejmuje siedem korekt. Po usunięciu powtórzeń par źródło–cel: 506/575 = 88,00%.
+- Ponownie pobrane teksty jednolite i ujednolicone w PDF, HTML ELI w brzmieniu pierwotnym oraz konkretne nowelizacje dla 14 pozycji. Zakres źródeł i ograniczenia czasowe są opisane; liczby nie są oceną potrzeby nowelizacji wszystkich wskazań.
+- Oba README podają zweryfikowane liczby. Baner opisuje projekt jako automatyczną analizę polskiego prawa za pomocą AI; pozostają cztery etykiety: prawo, analizy AI, ISAP i stan danych. Oryginalne wyniki S006, korpus i moduły Lean zachowane.
+
 ### S006 — przegląd wszystkich 585 pewnych martwych odesłań
 
 - Specyfikacja [S006](specs/S006-przeglad-martwych-odeslan.md), skrypty [`narzedzia/przeglad_odeslan.py`](narzedzia/przeglad_odeslan.py) (kontekst pozycji, zestawienie) i [`narzedzia/sprawdz_eli.py`](narzedzia/sprawdz_eli.py) (porównanie z tekstami jednolitymi z Dziennika Ustaw, PDF z API ELI).
