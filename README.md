@@ -151,15 +151,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 48 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 143 (waga wysoka: 2, średnia: 115, niska: 26)
+- **Przeanalizowano:** 49 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Problemy:** 147 (waga wysoka: 2, średnia: 118, niska: 27)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1)
-- **Następna:** o udziale Rzeczypospolitej Polskiej w Systemie Wjazdu/Wyjazdu (DU/2024/1688)
+- **Następna:** o świadczeniu honorowym z tytułu ukończenia 100 lat życia (DU/2024/1674)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2024-10-18 | [o udziale Rzeczypospolitej Polskiej w Systemie Wjazdu/Wyjazdu](analizy/DU_2024_1688.md) | 4 | 2026-12-11 00:53 |
 | 2024-11-06 | [o opodatkowaniu wyrównawczym jednostek składowych grup międzynarodowyc…](analizy/DU_2024_1685.md) | 2 | 2026-12-11 00:37 |
 | 2024-11-19 | [o likwidacji Fundacji Platforma Przemysłu Przyszłości](analizy/DU_2024_1823.md) | 1 | 2026-12-11 00:19 |
 | 2024-11-21 | [o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na…](analizy/DU_2024_1925.md) | 0 | 2026-12-11 00:05 |
