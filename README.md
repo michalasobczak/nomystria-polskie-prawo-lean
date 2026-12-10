@@ -113,15 +113,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 32 z 1176 ustaw (od najnowszej, jedna na godzinę)
-- **Problemy:** 100 (waga wysoka: 1, średnia: 81, niska: 18)
+- **Przeanalizowano:** 33 z 1176 ustaw (od najnowszej, jedna na godzinę)
+- **Problemy:** 102 (waga wysoka: 1, średnia: 82, niska: 19)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1)
-- **Następna:** o Instytucie imienia Wincentego Witosa (DU/2025/1088)
+- **Następna:** o szczególnych zasadach przygotowania i realizacji strategicznych inwestycji w zakresie potrzeb obronności pań… (DU/2025/1080)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2025-07-25 | [o Instytucie imienia Wincentego Witosa](analizy/DU_2025_1088.md) | 2 | 2026-12-10 11:23 |
 | 2025-07-25 | [o szczególnych rozwiązaniach w zakresie przechowywania nawozów natural…](analizy/DU_2025_1187.md) | 2 | 2026-12-10 10:17 |
 | 2025-08-05 | [o ustalaniu wysokości emerytur z Funduszu Ubezpieczeń Społecznych usta…](analizy/DU_2025_1169.md) | 2 | 2026-12-10 09:11 |
 | 2025-08-05 | [o certyfikacji wykonawców zamówień publicznych](analizy/DU_2025_1235.md) | 3 | 2026-12-10 08:04 |
