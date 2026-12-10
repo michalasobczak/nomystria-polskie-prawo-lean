@@ -13,6 +13,13 @@
     python3 narzedzia/przeglad_odeslan.py md
         tylko odtwarza .md z pliku JSON
 
+    python3 narzedzia/przeglad_odeslan.py kontrole [KATALOG]
+        bramki G2 (próbka S004) i G3 (niezależna kontrola 20 pozycji) na pliku wynikowym;
+        KATALOG domyślnie lean/wyniki/s006 (werdykty agentów, próbki, oceny kontrolne)
+
+Werdykty agentów, z których powstał wynik, są w lean/wyniki/s006/werdykty_*.jsonl:
+`zestaw lean/wyniki/s006` odtwarza pliki wynikowe (pola z tekstów jednolitych zostają).
+
 Tylko biblioteka standardowa, bez sieci.
 """
 import collections
@@ -255,11 +262,43 @@ def zapisz_md(pozycje):
         f.write("\n".join(o))
 
 
+def kontrole(katalog):
+    pozycje = {p["id"]: p for p in json.load(open(os.path.join(WYNIKI, "martwe-odeslania-przeglad.json"), encoding="utf-8"))["pozycje"]}
+    ok = True
+    ocz = json.load(open(os.path.join(katalog, "proba_s004_oczekiwane.json"), encoding="utf-8"))["oczekiwane"]
+    zgodne = 0
+    print("G2: próbka S004 (trafne / fałszywy alarm)")
+    for i, o in ocz.items():
+        w = pozycje[i]["werdykt"]
+        jest = "falszywy_alarm" if w == "falszywy_alarm" else "trafne" if w.startswith("trafne") else w
+        zgodne += jest == o
+        print("  %s %s %-14s S004: %-14s S006: %s" % ("OK " if jest == o else "ROZ", i, pozycje[i]["zrodlo"]["akt"], o, w))
+    fa_ok = all(pozycje[i]["werdykt"] == "falszywy_alarm" for i, o in ocz.items() if o == "falszywy_alarm")
+    tr = [i for i, o in ocz.items() if o == "trafne"]
+    tr_ok = sum(pozycje[i]["werdykt"].startswith("trafne") for i in tr)
+    g2 = fa_ok and tr_ok >= len(tr) - 1
+    print("  zgodnych %d/%d; G2 %s (fałszywe alarmy rozpoznane: %s, trafne %d/%d, wymagane >= %d)" % (
+        zgodne, len(ocz), "zaliczona" if g2 else "NIEZALICZONA", fa_ok, tr_ok, len(tr), len(tr) - 1))
+    moje = json.load(open(os.path.join(katalog, "kontrola_g3_moje.json"), encoding="utf-8"))
+    w_granicach = pierwszy = 0
+    print("G3: niezależna kontrola (dopuszczalne werdykty, pierwszy to preferowany)")
+    for i, dop in moje.items():
+        w = pozycje[i]["werdykt"]
+        w_granicach += w in dop
+        pierwszy += w == dop[0]
+        print("  %s %s dopuszczalne: %-60s S006: %s" % ("OK " if w in dop else "ROZ", i, "/".join(dop), w))
+    print("  w granicach %d/%d, zgodnych z pierwszym wyborem %d/%d" % (w_granicach, len(moje), pierwszy, len(moje)))
+    ok = g2 and w_granicach == len(moje)
+    sys.exit(0 if ok else 1)
+
+
 if __name__ == "__main__":
     if len(sys.argv) >= 3 and sys.argv[1] == "kontekst":
         kontekst(sys.argv[2], int(sys.argv[4]) if len(sys.argv) > 4 and sys.argv[3] == "--paczka" else 75)
     elif len(sys.argv) == 3 and sys.argv[1] == "zestaw":
         zestaw(sys.argv[2])
+    elif len(sys.argv) in (2, 3) and sys.argv[1] == "kontrole":
+        kontrole(sys.argv[2] if len(sys.argv) == 3 else os.path.join(WYNIKI, "s006"))
     elif len(sys.argv) == 2 and sys.argv[1] == "md":
         zapisz_md(json.load(open(os.path.join(WYNIKI, "martwe-odeslania-przeglad.json"), encoding="utf-8"))["pozycje"])
     else:

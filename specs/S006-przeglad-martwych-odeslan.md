@@ -33,6 +33,7 @@ Dwa teksty a stan prawny: tekst ujednolicony ISAP uwzględnia zmiany do swojej d
 | `narzedzia/przeglad_odeslan.py` | kod | do utworzenia |
 | `narzedzia/sprawdz_eli.py` | kod | do utworzenia |
 | `lean/wyniki/martwe-odeslania-przeglad.json`, `.md` | dane | do utworzenia |
+| `lean/wyniki/s006/` | dane | do utworzenia: werdykty agentów, próbki i oceny kontrolne do odtworzenia G1–G3 |
 | `README.md`, `README.en.md`, `CHANGELOG.md` | dokument | do zmiany |
 
 ## 5. Functional Domain Changes
@@ -81,4 +82,5 @@ Sprawdzenie w tekście jednolitym: dla trafnych potwierdzeniem jest cel uchylony
   - G2: 20 z 20 pozycji próbki S004 z tym samym podziałem na trafne i fałszywe alarmy (3 fałszywe alarmy rozpoznane). Podział trafnych na merytoryczne i bez skutku jest ostrożniejszy niż w S004 (7 i 10 zamiast 11 i 6).
   - G3: 20 z 20 pozycji spoza próbki w granicach mojej niezależnej oceny, 19 z 20 zgodnych z pierwszym wyborem.
   - G5: trafne merytoryczne 207 potwierdzonych z 212 (3 zmiany po tekście jednolitym, 2 nieustalone: brak tekstu jednolitego, indeks górny w adresie); trafne bez skutku 284 z 310 (11 zmian po tekście jednolitym, 15 nieustalonych, głównie brak tekstu jednolitego); fałszywe alarmy z konwersji i not redakcyjnych 12 potwierdzonych z 17 (2 zmiany po tekście jednolitym, 3 nieustalone). Sprzecznych: 0. Cytat odesłania znaleziony w tekście jednolitym źródła w 520 z 529 pozycji, dla których ten tekst istnieje.
+- Odtworzenie: werdykty agentów i pliki kontrolne są w [`lean/wyniki/s006/`](../lean/wyniki/s006/); `przeglad_odeslan.py zestaw lean/wyniki/s006` odtwarza plik wynikowy bajt w bajt, `przeglad_odeslan.py kontrole` powtarza G2 i G3.
 - Otwarte: pozycje „zmiany po tekście jednolitym” można potwierdzić w ustawach zmieniających (ELI: „Akty zmieniające”); ocena „merytoryczne / bez skutku” przy przepisach przejściowych bez terminu jest graniczna.
