@@ -18,6 +18,21 @@ from przeglad_watpliwych import HERE, RULES, SRC, load_json  # noqa: E402
 # Ziarno świeżej próby reguł, ustalone przed losowaniem.
 RULE_SEED, PER_RULE = 202612101800, 15
 RULE_KEYS = [k for k, _, _ in RULES]
+# Ziarno próby kontrolnej pełnego przeglądu (ok. 5% każdej partii), ustalone przed oceną pierwszej partii.
+CONTROL_SEED, CONTROL_SHARE = 202612101830, 0.05
+
+
+def draw_control(partia_of):
+    """Próba kontrolna: z każdej partii round(5%) pozycji, co najmniej jedna; partia_of = {id: partia}."""
+    by = {}
+    for i, p in partia_of.items():
+        by.setdefault(p, []).append(i)
+    rng = random.Random(CONTROL_SEED)
+    out = []
+    for p in sorted(by):
+        pop = sorted(by[p])
+        out += rng.sample(pop, max(1, round(CONTROL_SHARE * len(pop))))
+    return out
 
 
 def rule_keys(x):
