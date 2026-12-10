@@ -149,15 +149,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 42 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 129 (waga wysoka: 2, średnia: 103, niska: 24)
+- **Przeanalizowano:** 43 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Problemy:** 133 (waga wysoka: 2, średnia: 107, niska: 24)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1)
-- **Następna:** o Radzie Fiskalnej (DU/2025/39)
+- **Następna:** o ochronie ludności i obronie cywilnej (DU/2024/1907)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2024-12-20 | [o Radzie Fiskalnej](analizy/DU_2025_39.md) | 4 | 2026-12-10 22:33 |
 | 2024-12-20 | [o podmiotach obsługujących kredyty i nabywcach kredytów](analizy/DU_2025_146.md) | 6 | 2026-12-10 22:09 |
 | 2025-01-09 | [o ustanowieniu Narodowego Dnia Pamięci Żołnierzy Armii Krajowej](analizy/DU_2025_165.md) | 0 | 2026-12-10 21:45 |
 | 2025-03-07 | [o unijnej sieci danych dotyczących poziomu zrównoważenia gospodarstw r…](analizy/DU_2025_368.md) | 2 | 2026-12-10 21:29 |
