@@ -115,15 +115,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 34 z 1176 ustaw (od najnowszej, jedna na godzinę)
-- **Problemy:** 105 (waga wysoka: 1, średnia: 85, niska: 19)
+- **Przeanalizowano:** 35 z 1176 ustaw (od najnowszej, jedna na godzinę)
+- **Problemy:** 110 (waga wysoka: 1, średnia: 89, niska: 20)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1)
-- **Następna:** o krajowym systemie certyfikacji cyberbezpieczeństwa (DU/2025/1017)
+- **Następna:** o ustanowieniu 11 lipca Narodowym Dniem Pamięci o Polakach - Ofiarach Ludobójstwa dokonanego przez OUN i UPA n… (DU/2025/891)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2025-06-25 | [o krajowym systemie certyfikacji cyberbezpieczeństwa](analizy/DU_2025_1017.md) | 5 | 2026-12-10 13:40 |
 | 2025-07-25 | [o szczególnych zasadach przygotowania i realizacji strategicznych inwe…](analizy/DU_2025_1080.md) | 3 | 2026-12-10 12:30 |
 | 2025-07-25 | [o Instytucie imienia Wincentego Witosa](analizy/DU_2025_1088.md) | 2 | 2026-12-10 11:23 |
 | 2025-07-25 | [o szczególnych rozwiązaniach w zakresie przechowywania nawozów natural…](analizy/DU_2025_1187.md) | 2 | 2026-12-10 10:17 |
