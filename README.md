@@ -113,14 +113,15 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 29 z 1176 ustaw (od najnowszej, jedna na godzinę)
-- **Problemy:** 93 (waga wysoka: 1, średnia: 74, niska: 18)
-- **Następna:** o certyfikacji wykonawców zamówień publicznych (DU/2025/1235)
+- **Przeanalizowano:** 30 z 1176 ustaw (od najnowszej, jedna na godzinę)
+- **Problemy:** 96 (waga wysoka: 1, średnia: 77, niska: 18)
+- **Następna:** o ustalaniu wysokości emerytur z Funduszu Ubezpieczeń Społecznych ustalonych w czerwcu w latach 2009-2019 oraz… (DU/2025/1169)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2025-08-05 | [o certyfikacji wykonawców zamówień publicznych](analizy/DU_2025_1235.md) | 3 | 2026-12-10 08:04 |
 | 2025-09-12 | [o bonie ciepłowniczym oraz o zmianie niektórych ustaw w celu ogranicze…](analizy/DU_2025_1302.md) | 3 | 2026-12-10 06:57 |
 | 2025-09-26 | [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) | 5 | 2026-12-10 05:48 |
 | 2025-11-05 | [o układach zbiorowych pracy i porozumieniach zbiorowych](analizy/DU_2025_1661.md) | 3 | 2026-12-10 04:40 |
