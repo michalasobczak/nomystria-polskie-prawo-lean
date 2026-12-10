@@ -84,6 +84,7 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
 | --- | ---: |
 | martwe odesłania pewne (cel uchylony albo nieistniejący, dwie niezależne kontrole) | 585 w 232 ustawach |
 | w tym trafne w próbce 20 losowych pozycji | 17 z 20 |
+| w tym trafne po przeglądzie wszystkich 585 ([S006](specs/S006-przeglad-martwych-odeslan.md)): w przepisach merytorycznych / bez skutku praktycznego | 212 / 310 |
 | martwe odesłania wątpliwe (do sprawdzenia, głównie ograniczenia ekstrakcji) | 12 868 |
 | zdublowane numery jednostek (głównie dwie wersje przepisu z odroczonym wejściem w życie) | 993 |
 
@@ -108,6 +109,8 @@ theorem «e0107539» : «du_2001_18».«art_92».«ust_3».status = .uchylona :=
 ```
 
 Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek, a nie sam tekst prawa. Fałszywe alarmy biorą się z ekstrakcji i not redakcyjnych ISAP (3 z 20 w próbce). Szczegóły: [S004](specs/S004-lean-strukturalny.md), pełna lista: [martwe odesłania](lean/wyniki/martwe-odeslania.md).
+
+**Przegląd wszystkich 585** ([S006](specs/S006-przeglad-martwych-odeslan.md)): 212 trafnych odesłań w przepisach merytorycznych w 109 ustawach, czyli kandydatów na poprawkę porządkującą; 310 trafnych bez skutku praktycznego (przepisy o wejściu w życie, wyczerpane przepisy przejściowe); 63 fałszywe alarmy (ekstrakcja 46, konwersja PDF 11, noty redakcyjne ISAP 6). Ocenę wykonały agenty AI na tekście ujednoliconym z `dane/`, a każdą pozycję porównano z tekstem jednolitym ogłoszonym w Dzienniku Ustaw: 207 z 212 trafnych merytorycznych potwierdzonych, żadna sprzeczna, pozostałe oznaczone. Wyniki nie były sprawdzane przez prawnika. Lista z uzasadnieniami: [przegląd martwych odesłań](lean/wyniki/martwe-odeslania-przeglad.md).
 
 ## Co znalazła pogłębiona analiza ustaw?
 
@@ -206,6 +209,7 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | [S003](specs/S003-przebieg-analiz.md) | Przebieg promptu S002 po wszystkich ustawach, jedna na godzinę, z tabelą wyników | w realizacji |
 | [S004](specs/S004-lean-strukturalny.md) | Formalizacja strukturalna ustaw w Lean: jednostki, odesłania, martwe odesłania | dostarczona |
 | [S005](specs/S005-weryfikacja-krzyzowa.md) | Weryfikacja krzyżowa analiz modelami Fable, GPT, Gemini i DeepSeek, z analizą równoległą i kalibracją | szkic |
+| [S006](specs/S006-przeglad-martwych-odeslan.md) | Przegląd wszystkich 585 pewnych martwych odesłań z werdyktem i porównaniem z tekstami jednolitymi | dostarczona |
 
 ## Jak wyglądała poprzednia postać projektu?
 

@@ -18,6 +18,8 @@ To find defects in the statutes in force that can be fixed by amending the law. 
 - **Lean 4:** every editorial unit (article, paragraph, point) becomes a Lean constant with its status, and every cross-reference becomes a theorem about its target. `lake build` verifies all of them. A reference to a repealed or non-existent provision is a *dead reference*, a candidate for a clean-up amendment.
 - **AI analysis:** every hour a script takes the next statute, newest first, has Claude analyse it with a fixed prompt, checks every quotation against the statute text, saves the report and updates the results table. The findings have not been reviewed by a lawyer; they are material for review, not ready legislative proposals.
 
+Every dead reference that Lean reports as certain has also been reviewed one by one: whether it is real, whether it matters in practice, and whether the official consolidated text published in the Journal of Laws agrees ([review, in Polish](lean/wyniki/martwe-odeslania-przeglad.md)).
+
 Results, examples and the up-to-date table of analyses are in the [Polish README](README.md).
 
 ## What is in the repository?

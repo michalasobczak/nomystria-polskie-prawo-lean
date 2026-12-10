@@ -4,6 +4,12 @@ Chronologiczny zapis tego, co faktycznie dostarczono. Wpisy są uporządkowane w
 
 ## 2026-12-10
 
+### S006 — przegląd wszystkich 585 pewnych martwych odesłań
+
+- Specyfikacja [S006](specs/S006-przeglad-martwych-odeslan.md), skrypty [`narzedzia/przeglad_odeslan.py`](narzedzia/przeglad_odeslan.py) (kontekst pozycji, zestawienie) i [`narzedzia/sprawdz_eli.py`](narzedzia/sprawdz_eli.py) (porównanie z tekstami jednolitymi z Dziennika Ustaw, PDF z API ELI).
+- Wynik [martwe-odeslania-przeglad.md](lean/wyniki/martwe-odeslania-przeglad.md): 212 trafnych odesłań w przepisach merytorycznych (109 ustaw), 310 trafnych bez skutku praktycznego, 63 fałszywe alarmy. Ocena: agenty AI, bez przeglądu prawnika.
+- Porównanie z tekstami jednolitymi: 207 z 212 trafnych merytorycznych potwierdzonych, żadna pozycja sprzeczna; pozostałe oznaczone (zmiany po dacie tekstu jednolitego, brak tekstu jednolitego).
+
 ### Licencja i README po angielsku
 
 - Licencje: kod i prompty na [MIT](LICENSE); konwersja tekstów, indeks i pliki wygenerowane w `lean/` na CC0 1.0; analizy, specyfikacje i dokumentacja na CC BY 4.0. Teksty ustaw nie podlegają prawu autorskiemu (art. 4 pkt 1 ustawy o prawie autorskim i prawach pokrewnych).
