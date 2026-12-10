@@ -32,6 +32,8 @@
 
 # Nomystria — polskie prawo w Markdown i Lean
 
+**Polski** · [English](README.en.md)
+
 Konstytucja RP i 1176 obowiązujących ustaw w Markdown oraz ich struktura w Lean 4, w której `lake build` sprawdza każde odesłanie między przepisami. Stan na 2026-11-05.
 
 > Wiążą wyłącznie teksty ogłoszone w Dzienniku Ustaw. To nie jest urzędowe źródło prawa.
@@ -210,3 +212,9 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 ## Jak wyglądała poprzednia postać projektu?
 
 Do 2026-12-08 Nomystria była projektem „prawa, które da się sprawdzić jak program” (27 specyfikacji z listopada 2026, gałąź nieopublikowana). Obejmowała pobieranie ustaw z API ELI Sejmu i konwersję PDF do Markdown (z której pochodzą dane w tym repozytorium), parser całego korpusu do JSON z walidacją wobec HTML z ELI, pakiet danych dla Hugging Face, graf odesłań z listą martwych odesłań (podstawa S004), próbę analizy jednej ustawy przez AI wycofaną po pominięciu art. 42 KC (wnioski weszły do S002) oraz model współwłasności z art. 195–221 Kodeksu cywilnego: reguły w YAML z cytatami przepisów, silnik w Pythonie, sprawdzanie luk w Z3 i demo offline w przeglądarce. Repozytorium zawiera teraz same dane i to, co z nich wyrasta wprost.
+
+## Licencja
+
+- Kod i prompty (`lean/generator/`, definicje Lean w `lean/Nomystria.lean` i `lean/Nomystria/Podstawy.lean`, `narzedzia/`, `prompty/`): [MIT](LICENSE).
+- Teksty ustaw w `dane/` nie podlegają prawu autorskiemu (art. 4 pkt 1 ustawy o prawie autorskim i prawach pokrewnych). Konwersja do Markdown, `dane/indeks.csv` oraz pliki wygenerowane w `lean/Nomystria/Akty/`, `lean/Nomystria/Odeslania/` i `lean/wyniki/`: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.pl).
+- Analizy w `analizy/`, specyfikacje w `specs/` i dokumentacja: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pl).
