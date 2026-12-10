@@ -149,15 +149,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 45 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Przeanalizowano:** 46 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
 - **Problemy:** 140 (waga wysoka: 2, średnia: 112, niska: 26)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1)
-- **Następna:** o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na rok 2025 (DU/2024/1925)
+- **Następna:** o likwidacji Fundacji Platforma Przemysłu Przyszłości (DU/2024/1823)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2024-11-21 | [o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na…](analizy/DU_2024_1925.md) | 0 | 2026-12-11 00:05 |
 | 2024-11-27 | [o finansowaniu działań zmierzających do zwiększenia zdolności produkcj…](analizy/DU_2024_1826.md) | 1 | 2026-12-10 23:48 |
 | 2024-12-05 | [o ochronie ludności i obronie cywilnej](analizy/DU_2024_1907.md) | 6 | 2026-12-10 23:43 |
 | 2024-12-20 | [o Radzie Fiskalnej](analizy/DU_2025_39.md) | 4 | 2026-12-10 22:33 |
