@@ -41,6 +41,7 @@ Zmiana odpowiada na propozycję z issue #1 (2026-12-10): HTML obok MD.
 | `dane/ustawy/RRRR/*.html`, `dane/konstytucja.html` | dane z API ELI, bajty bez zmian | utworzone tam, gdzie wersja się zgadza |
 | `dane/html.csv` | zestawienie i manifest | utworzony |
 | `.html-eli/` | odpowiedzi API (JSON aktu, HTML) i `pobrane.csv` | poza repozytorium (`.gitignore`) |
+| `.gitattributes` | `dane/**/*.html -text -whitespace`: git nie zmienia końców linii i nie zgłasza białych znaków w plikach z API | utworzony |
 | `.gitignore`, `README.md`, `CHANGELOG.md` | dokument | do zmiany |
 | `dane/ustawy/**/*.md`, `dane/konstytucja.md`, `dane/indeks.csv`, `lean/` | wejście | bez zmian |
 
