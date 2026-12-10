@@ -3,10 +3,14 @@
     python3 -m unittest narzedzia/test_html_eli.py
 """
 
+import csv
+import hashlib
 import os
 import re
 import sys
+import tempfile
 import unittest
+from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import html_eli  # noqa: E402
@@ -48,11 +52,18 @@ class RegulaWersji(unittest.TestCase):
         w = wiersz(tekst_jednolity_eli="DU/2020/5", zmian_po_tekscie_jednolitym="2", tekst_jednolity_z_dnia="2025-06-01")
         eli, przyczyna = html_eli.kandydat(w)
         self.assertIsNone(eli)
-        self.assertIn("2 zmian po tekście jednolitym", przyczyna)
+        self.assertIn("2 zmian ogłoszonych po tekście jednolitym", przyczyna)
 
     def test_ujednolicone_starsze_niz_tj_bez_html(self):
         w = wiersz(tekst_jednolity_eli="DU/2020/5", zmian_po_tekscie_jednolitym="0", tekst_jednolity_z_dnia="2026-06-01")
         self.assertIsNone(html_eli.kandydat(w)[0])
+
+    def test_ujednolicone_bez_daty_bez_html(self):
+        w = wiersz(tekst_jednolity_eli="DU/2020/5", zmian_po_tekscie_jednolitym="0",
+                   tekst_jednolity_z_dnia="2025-06-01", tekst_ujednolicony_z_dnia="")
+        eli, przyczyna = html_eli.kandydat(w)
+        self.assertIsNone(eli)
+        self.assertIn("brak daty", przyczyna)
 
     def test_ujednolicone_bez_tj_to_nie_tekst_aktu(self):
         self.assertIsNone(html_eli.kandydat(wiersz())[0])
@@ -90,6 +101,35 @@ class Specyfikacja(unittest.TestCase):
             m = re.search(r"%s = ([0-9.]+)" % nazwa, spec)
             self.assertIsNotNone(m, nazwa)
             self.assertEqual(float(m.group(1)), getattr(html_eli, nazwa), nazwa)
+
+
+class BramkaPada(unittest.TestCase):
+    def test_zly_adres_i_obcy_tekst_sa_bledami(self):
+        with tempfile.TemporaryDirectory() as repo:
+            os.makedirs(os.path.join(repo, "dane", "ustawy", "2000"))
+            md, html = "dane/ustawy/2000/a.md", "dane/ustawy/2000/a.html"
+            with open(os.path.join(repo, md), "w", encoding="utf-8") as f:
+                f.write(USTAWA)
+            dane = jako_html("Zupełnie inna ustawa o czymś innym. " * 40)
+            with open(os.path.join(repo, html), "wb") as f:
+                f.write(dane)
+            w = wiersz(brzmienie="pierwotne", plik=md)
+            with open(os.path.join(repo, "dane", "indeks.csv"), "w", encoding="utf-8", newline="") as f:
+                z = csv.DictWriter(f, list(w))
+                z.writeheader()
+                z.writerow(w)
+            r = {k: "" for k in html_eli.POLA}
+            r.update(eli=w["eli"], plik=md, brzmienie="pierwotne", html_eli=w["eli"], html=html,
+                     url="https://isap.sejm.gov.pl/x", sha256=hashlib.sha256(dane).hexdigest(), bajty=str(len(dane)))
+            with open(os.path.join(repo, "dane", "html.csv"), "w", encoding="utf-8", newline="") as f:
+                z = csv.DictWriter(f, html_eli.POLA)
+                z.writeheader()
+                z.writerow(r)
+            with mock.patch.multiple(html_eli, REPO=repo, INDEKS=os.path.join(repo, "dane", "indeks.csv"),
+                                     ZESTAWIENIE=os.path.join(repo, "dane", "html.csv")):
+                bledy = html_eli.sprawdz()
+        self.assertTrue(any(b.startswith("G3") and "adres" in b for b in bledy), bledy)
+        self.assertTrue(any(b.startswith("G2") and "poniżej progu" in b for b in bledy), bledy)
 
 
 class Dane(unittest.TestCase):

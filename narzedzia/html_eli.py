@@ -56,7 +56,9 @@ def kandydat(w):
     if tj:
         zmian = int(w["zmian_po_tekscie_jednolitym"] or 0)
         if zmian:
-            return None, "tekst ujednolicony obejmuje %d zmian po tekście jednolitym %s" % (zmian, tj)
+            return None, "ISAP: %d zmian ogłoszonych po tekście jednolitym %s" % (zmian, tj)
+        if not w["tekst_ujednolicony_z_dnia"]:
+            return None, "brak daty tekstu ujednoliconego w indeksie; nie da się porównać z tekstem jednolitym %s" % tj
         if w["tekst_ujednolicony_z_dnia"] < w["tekst_jednolity_z_dnia"]:
             return None, "tekst ujednolicony starszy niż tekst jednolity %s" % tj
         return tj, ""

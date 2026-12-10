@@ -60,6 +60,7 @@ HTML jest kandydatem tylko wtedy, gdy wskazane ELI ma w API tekst w tym samym br
 | `jednolite` | — | obwieszczenia (`tekst_jednolity_eli`) |
 | `ujednolicone` | jest tekst jednolity, `zmian_po_tekscie_jednolitym` = 0 i `tekst_ujednolicony_z_dnia` ≥ `tekst_jednolity_z_dnia` | obwieszczenia (`tekst_jednolity_eli`) |
 | `ujednolicone` | brak tekstu jednolitego, `liczba_ustaw_zmieniajacych` = 0 | aktu (`eli`) |
+| `ujednolicone` | jest tekst jednolity, brak `tekst_ujednolicony_z_dnia` | brak: nie da się porównać stanu tekstu z tekstem jednolitym |
 | `ujednolicone` | pozostałe | brak: HTML aktu to tekst ogłoszony, a tekst jednolity jest starszy niż Markdown |
 
 `pierwotne (zmieniana)` dostaje HTML, bo Markdown też ma brzmienie pierwotne; S001 opisuje, że taki tekst może być nieaktualny, i to samo dotyczy HTML.
@@ -134,13 +135,13 @@ Warunek ukończenia: G1–G6 zaliczone.
   - samo porównanie bez reguły: pomiar niżej, nie odróżnia wersji po kilku zmianach;
   - porównanie `difflib` całych tekstów: kwadratowy czas na kodeksach, a pomiar daje tę samą nakładkę rozkładów co zbiory ciągów słów.
 - **Pomiar progów** (dane z indeksu, HTML pobrany z API ELI 2026-12-10):
-  - tekst aktu wskazany przez regułę, 210 par: `min(zgodnosc_md, zgodnosc_html)` ≥ 0,80 w 170, 0,50–0,80 w 8, poniżej 0,50 w 32 (HTML bez treści albo Markdown z błędnym kodowaniem czcionki, np. `DU/2008/258`: 0,086);
+  - tekst aktu wskazany przez regułę, 210 par: `min(zgodnosc_md, zgodnosc_html)` ≥ 0,80 w 170, 0,50–0,80 w 8, poniżej 0,50 w 32 (9 HTML bez treści; 22 Markdown nieczytelny: głównie skany tekstu ogłoszonego sprzed 1990 r. z przemieszanymi szpaltami, np. `DU/1958/72`, pojedyncze z błędnym kodowaniem czcionki, np. `DU/2008/258`: 0,086);
   - obwieszczenie wskazane przez regułę, 277 par: `zgodnosc_md` ≥ 0,80 w 271, `zgodnosc_html` w przedziale 0,10–0,99 (wykaz zmian i przypisy obwieszczenia);
   - inny akt: Markdown każdego z 441 przyjętych aktów z HTML następnego aktu w zestawieniu: najwyżej 0,646 (`DU/1997/252` z HTML `DU/1997/253`), żadna para ≥ 0,80;
   - inna wersja tego samego aktu: Markdown tekstu ujednoliconego z HTML tekstu pierwotnego, 6 par: 0,610 (Kodeks cywilny, HTML z 1964 r.) do 0,925; trzy z sześciu par przechodzą próg, dlatego wersję wyznacza reguła z metadanych, a nie porównanie.
 - **Wyniki** (`dane/html.csv`, budowa 2026-12-10):
-  - 441 plików HTML: 170 tekstów aktu (159 `pierwotne`, 10 `pierwotne (zmieniana)`, 1 `ujednolicone` bez zmian) i 271 obwieszczeń tekstu jednolitego (267 przy `ujednolicone`, 4 przy `jednolite`); 73,5 MB (73 475 246 bajtów);
-  - 736 bez HTML: 290 tekst ujednolicony ze zmianami po tekście jednolitym, 119 tekst ujednolicony bez tekstu jednolitego (w tym Konstytucja), 2 tekst ujednolicony starszy niż tekst jednolity, 279 API ELI nie udostępnia HTML dla wskazanego ELI (`textHTML: false`, w tym obwieszczenie Kodeksu cywilnego `DU/2026/795`), 37 zgodność poniżej progu, 9 HTML bez tekstu aktu;
+  - 441 plików HTML: 170 tekstów aktu (159 `pierwotne`, 10 `pierwotne (zmieniana)`, 1 `ujednolicone` bez zmian) i 271 obwieszczeń tekstu jednolitego (267 przy `ujednolicone`, 4 przy `jednolite`); 73,5 MB (73 475 246 bajtów), w paczce gita +6,6 MB (historia repozytorium 36,0 MB);
+  - 736 bez HTML: 290 zmiany ogłoszone po tekście jednolitym, 119 tekst ujednolicony bez tekstu jednolitego (w tym Konstytucja), 2 tekst ujednolicony bez daty stanu, 279 API ELI nie udostępnia HTML dla wskazanego ELI (`textHTML: false`, w tym obwieszczenie Kodeksu cywilnego `DU/2026/795`), 37 zgodność poniżej progu, 9 HTML bez tekstu aktu;
   - G1–G3: `html_eli.py --sprawdz` bez błędów; testy: 14 przechodzi;
   - G4: dwa przebiegi budowy z siecią zablokowaną przez nieistniejący serwer pośredniczący (`http_proxy`, `https_proxy` = `127.0.0.1:9`), identyczne sumy SHA-256 442 plików (441 HTML i `dane/html.csv`);
   - G5: `git diff --stat upstream/main -- 'dane/**/*.md' dane/konstytucja.md dane/indeks.csv lean` pusty; `lake build`: 4568 zadań bez błędów, 11 min 36 s;
@@ -154,7 +155,9 @@ Warunek ukończenia: G1–G6 zaliczone.
 - **Czego bramki nie wykryją:**
   - różnicy kilku słów między HTML obwieszczenia a tekstem ujednoliconym przy zerze zmian po tekście jednolitym (np. zmiana ogłoszona przed obwieszczeniem, a wchodząca w życie po nim): porównanie jej nie odróżni, a reguła ufa metadanym ISAP;
   - błędów konwersji Markdown poniżej progu: HTML przechodzi, ale różnice zostają w Markdown;
-  - zmian w API ELI po pobraniu: HTML jest zapisem z dnia `pobrano`.
+  - zmian w API ELI po pobraniu: HTML jest zapisem z dnia `pobrano`;
+  - prawdziwości przyczyny braku i zapisanych wartości zgodności: `--sprawdz` ich nie weryfikuje, sprawdza je tylko budowa z `.html-eli/`;
+  - treści obecnej tylko w Markdown, np. załącznika nieobecnego w HTML (`DU/2019/848`: 410 słów tabeli).
 - **Zależności zewnętrzne:** API ELI Sejmu (`api.sejm.gov.pl/eli`) tylko przy `--pobierz`.
 - **Otwarte pytania:**
   - Czy wykorzystać HTML do poprawy konwersji Markdown w aktach z wynikiem poniżej progu?
