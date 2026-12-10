@@ -6,7 +6,7 @@
 
 ## 1. TL;DR
 
-Prompt z S002 analizuje po kolei wszystkie 1176 ustaw z korpusu, od najnowszej, w tempie jednej ustawy na godzinę. Każdy raport trafia do `analizy/`, a tabela wyników w `README.md` jest przebudowywana i publikowana po każdej analizie. Przebieg prowadzi skrypt [`narzedzia/przebieg.py`](../narzedzia/przebieg.py) uruchamiany co godzinę przez harmonogram systemu.
+Prompt z S002 analizuje po kolei wszystkie 1176 ustaw z korpusu, od najnowszej, w tempie jednej ustawy co 15 minut (do 2026-12-10: co godzinę). Każdy raport trafia do `analizy/`, a tabela wyników w `README.md` jest przebudowywana i publikowana po każdej analizie. Przebieg prowadzi skrypt [`narzedzia/przebieg.py`](../narzedzia/przebieg.py) uruchamiany co godzinę przez harmonogram systemu.
 
 ## 2. Abstract
 
@@ -18,7 +18,7 @@ Skrypt robi tylko to, czego model nie powinien robić sam: wybiera kolejną usta
 
 - **Cele:**
   - Kolejka: wszystkie ustawy z `dane/indeks.csv` bez Konstytucji (1176), posortowane po `data_aktu` od najnowszej, przy równej dacie po `eli` malejąco.
-  - Jedna analiza na uruchomienie, uruchomienie co godzinę. Ustawa obecna w dzienniku przebiegu nie jest analizowana ponownie.
+  - Jedna analiza na uruchomienie, uruchomienie 15 minut po zakończeniu poprzedniego (launchd `StartInterval` 900). Ustawa obecna w dzienniku przebiegu nie jest analizowana ponownie.
   - Raport w `analizy/DU_RRRR_POZ.md` z nagłówkiem YAML dopisanym przez skrypt (sekcja 5).
   - Mechaniczne sprawdzenie cytatów: każdy cytat w formacie „> „…”” musi występować dosłownie (po normalizacji białych znaków) w korpusie. Wynik w nagłówku raportu i w tabeli.
   - Tabela w `README.md` między znacznikami `<!-- analizy:start -->` i `<!-- analizy:end -->`, posortowana po dacie ustawy od najnowszej, z linią postępu.
@@ -46,7 +46,7 @@ Skrypt robi tylko to, czego model nie powinien robić sam: wybiera kolejną usta
 ## 5. Functional Domain Changes
 
 - **Stan obecny:** analizę jednej ustawy uruchamia się ręcznie. Wyniki nie są publikowane.
-- **Stan docelowy:** co godzinę skrypt analizuje kolejną ustawę i publikuje raport oraz zaktualizowaną tabelę.
+- **Stan docelowy:** co 15 minut skrypt analizuje kolejną ustawę i publikuje raport oraz zaktualizowaną tabelę.
 - **Uruchomienie agenta:** `claude -p` (Claude Code bez interfejsu) w katalogu repozytorium, model `claude-opus-5-5`, wysiłek `high`, narzędzia tylko do odczytu (`Read`, `Grep`, `Glob`), bez serwerów MCP, bez zapisu sesji, limit czasu 55 minut. Treść promptu to część pliku `prompty/analiza-ustawy.md` poniżej pierwszej linii `---`, z `{{USTAWA}}` zastąpionym ścieżką pliku ustawy.
 - **Zapis raportu:** skrypt wyjmuje raport z bloku ````markdown (albo bierze całą odpowiedź, jeśli zaczyna się od „# Analiza:”). Odpowiedź bez nagłówka „# Analiza:” to błąd. Nagłówek YAML raportu:
   - `eli`, `tytul`, `data_aktu`, `plik`;
@@ -94,6 +94,7 @@ Skrypt robi tylko to, czego model nie powinien robić sam: wybiera kolejną usta
 ## 9. Additional Information
 
 - **Decyzje użytkownika (2026-12-08):** ustawa po ustawie; tabela w README aktualizowana na bieżąco; jedna ustawa na godzinę; sortowanie od najnowszej daty.
+- **Decyzja użytkownika (2026-12-10):** tempo co 15 minut zamiast co godzinę, bez innych zmian w skrypcie.
 - **Decyzje użytkownika (2026-12-09):** wznowienie po S004; raporty w osobnych plikach w `analizy/`; w README liczba problemów z gradacją według wagi (wysoka, średnia, niska); start od razu, dalej automatycznie; węższa tabela; najnowsza analiza na górze, kolumna „Cytaty” zastąpiona datą analizy; bez kolumny „W / Ś / N”.
 - **Kontrola cytatów:** liczy cytaty w liniach `> „…” (…)`. W raporcie z próby (prompt 1.0) 5 z 35 to projekty zmian zapisane w cudzysłowie, więc wynik 30/35 jest oczekiwany; od wersji 1.1 projekty są w blokach `text`.
 - **Decyzje domyślne:** model Opus 5.5 (próba G6 była na tym modelu; porównanie z Sonnetem odłożone); zakres wszystkie ustawy bez Konstytucji; kolejność analizy i tabeli według `data_aktu`.

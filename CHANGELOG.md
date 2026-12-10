@@ -23,6 +23,12 @@ Chronologiczny zapis tego, co faktycznie dostarczono. Wpisy są uporządkowane w
 - Licencje: kod i prompty na [MIT](LICENSE); konwersja tekstów, indeks i pliki wygenerowane w `lean/` na CC0 1.0; analizy, specyfikacje i dokumentacja na CC BY 4.0. Teksty ustaw nie podlegają prawu autorskiemu (art. 4 pkt 1 ustawy o prawie autorskim i prawach pokrewnych).
 - Skrócona angielska wersja README: [README.en.md](README.en.md) (opis projektu bez tabel i wyników).
 
+## 2026-12-10
+
+### S003 — przebieg analiz
+
+- Tempo przebiegu: kolejna analiza 15 minut po poprzedniej zamiast godzinę (launchd `StartInterval` 900).
+
 ## 2026-12-09
 
 ### S005 — weryfikacja krzyżowa analiz (szkic)

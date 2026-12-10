@@ -51,7 +51,7 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
                   ▼                                      ▼
   ┌───────────────────────────────┐      ┌───────────────────────────────┐
   │ 1. LEAN 4                     │      │ 2. ANALIZA AI                 │
-  │ raz, na całym zbiorze         │      │ co godzinę, jedna ustawa      │
+  │ raz, na całym zbiorze         │      │ co 15 minut, jedna ustawa     │
   ├───────────────────────────────┤      ├───────────────────────────────┤
   │ każda jednostka redakcyjna    │      │ bierze najnowszą ustawę       │
   │   → stała Lean ze statusem    │      │   z kolejki (launchd)         │
@@ -149,7 +149,7 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 38 z 1176 ustaw (od najnowszej, jedna na godzinę)
+- **Przeanalizowano:** 38 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
 - **Problemy:** 118 (waga wysoka: 2, średnia: 95, niska: 21)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1)
 - **Następna:** o rynku pracy i służbach zatrudnienia (DU/2025/620)
@@ -257,7 +257,7 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | --- | --- | --- |
 | [S001](specs/S001-readme-opis-danych.md) | Opis danych: zawartość, format plików, pola metadanych, ograniczenia | dostarczona |
 | [S002](specs/S002-prompt-analizy-ustawy.md) | Prompt do analizy ustawy pod kątem wad usuwalnych inicjatywą ustawodawczą, próba na DU/2018/1540 | dostarczona |
-| [S003](specs/S003-przebieg-analiz.md) | Przebieg promptu S002 po wszystkich ustawach, jedna na godzinę, z tabelą wyników | w realizacji |
+| [S003](specs/S003-przebieg-analiz.md) | Przebieg promptu S002 po wszystkich ustawach, jedna co 15 minut, z tabelą wyników | w realizacji |
 | [S004](specs/S004-lean-strukturalny.md) | Formalizacja strukturalna ustaw w Lean: jednostki, odesłania, martwe odesłania | dostarczona |
 | [S005](specs/S005-weryfikacja-krzyzowa.md) | Weryfikacja krzyżowa analiz modelami Fable, GPT, Gemini i DeepSeek, z analizą równoległą i kalibracją | szkic |
 | [S006](specs/S006-przeglad-martwych-odeslan.md) | Przegląd wszystkich 585 pewnych martwych odesłań z werdyktem i porównaniem z tekstami jednolitymi | dostarczona |
