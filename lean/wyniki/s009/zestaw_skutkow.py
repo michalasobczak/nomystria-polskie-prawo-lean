@@ -24,6 +24,7 @@ Tylko biblioteka standardowa, bez sieci.
 
 import collections
 import csv
+import hashlib
 import json
 import os
 import re
@@ -33,6 +34,20 @@ TU = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(TU)))
 sys.path.insert(0, os.path.join(REPO, "narzedzia"))
 import przeglad_odeslan as P  # noqa: E402
+
+SHA256_WEJSC = {
+    "lean/wyniki/martwe-odeslania.json": "82033dd38fefe59106d8f075471e04d70e330b5cae4111084aa940e3c76e1bfb",
+    "lean/wyniki/s007/audyt-gpt.json": "03d8ca2fc2a40c9bc95d838cf302f45455aa0f4a19d75ed6c4da74b97ee45ee2",
+    "dane/indeks.csv": "b9826eb522811634657d835db6113add47062bfd97a82b9049b004c87516c7d1",
+}
+
+
+def sha256_pliku(sciezka):
+    h = hashlib.sha256()
+    with open(sciezka, "rb") as f:
+        for blok in iter(lambda: f.read(65536), b""):
+            h.update(blok)
+    return h.hexdigest()
 
 SKUTKI = {
     "luka": "przepisu nie da się zastosować zgodnie z celem bez nowelizacji",
@@ -124,9 +139,22 @@ def naglowek_aktu(wiersz):
     return "%s (%s%s)" % (tytul, pub, ", z późn. zm." if zmiany else "")
 
 
-def main():
-    tylko_sprawdz = "--sprawdz" in sys.argv
-    werdykty = [json.loads(l) for l in open(os.path.join(TU, "werdykty.jsonl"), encoding="utf-8")]
+def main(argv=None):
+    args = sys.argv[1:] if argv is None else list(argv)
+    tylko_sprawdz = "--sprawdz" in args
+    werdykty_sciezka = os.path.join(TU, "werdykty.jsonl")
+    if "--werdykty" in args:
+        werdykty_sciezka = args[args.index("--werdykty") + 1]
+
+    bledy = []
+    sha256_aktualne = {}
+    for rel, oczekiwany in SHA256_WEJSC.items():
+        aktualny = sha256_pliku(os.path.join(REPO, rel))
+        sha256_aktualne[rel] = aktualny
+        if aktualny != oczekiwany:
+            bledy.append("%s: zmienił się skrót SHA-256 (%s != %s)" % (rel, aktualny[:12], oczekiwany[:12]))
+
+    werdykty = [json.loads(l) for l in open(werdykty_sciezka, encoding="utf-8")]
     pewne = {e["id"]: e for e in json.load(open(P.MARTWE, encoding="utf-8"))["pewne"]}
     audyt = json.load(open(os.path.join(P.WYNIKI, "s007", "audyt-gpt.json"), encoding="utf-8"))
     oczekiwane = [p["id"] for p in audyt["pozycje"]
@@ -134,7 +162,6 @@ def main():
     indeks = {w["eli"]: w for w in csv.DictReader(open(P.INDEKS, encoding="utf-8"))}
     pliki = P.pliki_aktow()
 
-    bledy = []
     if sorted(w["id"] for w in werdykty) != sorted(oczekiwane):
         bledy.append("zbiór pozycji różni się od 208 potwierdzonych merytorycznych (S006, S007)")
     for w in werdykty:
@@ -215,7 +242,7 @@ def main():
         "przed_rozstrzygnieciem": proba["zgodnosc_przed_rozstrzygnieciem"],
         "wobec_obecnych_ocen": zgodnosc([(x["ocena_niezalezna"], skutek[x["id"]]) for x in proba["pozycje"]]),
     }
-    json.dump({"specyfikacja": "S009", "skala": SKUTKI, "podsumowanie": podsumowanie, "pozycje": pozycje},
+    json.dump({"specyfikacja": "S009", "sha256_wejsc": sha256_aktualne, "skala": SKUTKI, "podsumowanie": podsumowanie, "pozycje": pozycje},
               open(os.path.join(TU, "skutki.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     md = ["# S009 — skutki praktyczne potwierdzonych martwych odesłań", "",
@@ -239,11 +266,12 @@ def main():
             if a != akt:
                 md += ([""] if md[-1] else []) + ["### %s" % p0["poprawka"]["naglowek_aktu"], ""]
                 akt = a
+            dowody = list(dict.fromkeys(x["poprawka"]["dowod"] for x in grupa if x["poprawka"].get("dowod")))
             md += ["- **%s** (%s) — %s" % (p0["zrodlo"]["adres"], ", ".join(x["id"] for x in grupa), p0["skutek"]),
                    "  - Projekt: %s" % zmiana,
                    "  - Cel: %s" % p0["poprawka"]["cel"],
                    "  - Uzasadnienie: %s Przepis: „%s”." % (p0["uzasadnienie"], p0["cytat_przepisu"]),
-                   "  - Dowód: %s" % p0["poprawka"]["dowod"]]
+                   "  - Dowód: %s" % "; ".join(dowody)]
         md.append("")
     if pominiete:
         md += ["## Pozycje bez projektu poprawki", ""]

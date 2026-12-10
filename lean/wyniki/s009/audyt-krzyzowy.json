@@ -1,0 +1,618 @@
+{
+ "audytor": "Gemini 4 Neon (audyt krzyżowy)",
+ "data_audytu": "2026-12-10",
+ "commit_S009": "e3c3209",
+ "ziarno": 2026121009,
+ "zrodla_weryfikacji": "korpus lokalny dane/ w repozytorium s009 oraz publiczne API Sejmu ELI (https://api.sejm.gov.pl/eli/...)",
+ "podsumowanie": {
+  "luki": {
+   "potwierdzone": 2,
+   "sporne": 0,
+   "bledne": 0,
+   "razem": 2
+  },
+  "do_potwierdzenia": {
+   "potwierdzone": 1,
+   "sporne": 0,
+   "bledne": 0,
+   "razem": 1
+  },
+  "bez_poprawki": {
+   "potwierdzone": 19,
+   "sporne": 1,
+   "bledne": 0,
+   "razem": 20
+  },
+  "proba_30": {
+   "potwierdzone": 27,
+   "sporne": 2,
+   "bledne": 1,
+   "razem": 30,
+   "wilson_95_potwierdzone": {
+    "k": 27,
+    "n": 30,
+    "odsetek": 0.9,
+    "odsetek_proc": 90.0,
+    "dolna": 0.7438,
+    "gorna": 0.9654,
+    "dolna_proc": 74.38,
+    "gorna_proc": 96.54
+   },
+   "wilson_95_niebledne": {
+    "k": 29,
+    "n": 30,
+    "odsetek": 0.9667,
+    "odsetek_proc": 96.67,
+    "dolna": 0.8333,
+    "gorna": 0.9941,
+    "dolna_proc": 83.33,
+    "gorna_proc": 99.41
+   },
+   "wilson_95_bledne": {
+    "k": 1,
+    "n": 30,
+    "odsetek": 0.0333,
+    "odsetek_proc": 3.33,
+    "dolna": 0.0059,
+    "gorna": 0.1667,
+    "dolna_proc": 0.59,
+    "gorna_proc": 16.67
+   },
+   "wilson_95_sporne_lub_bledne": {
+    "k": 3,
+    "n": 30,
+    "odsetek": 0.1,
+    "odsetek_proc": 10.0,
+    "dolna": 0.0346,
+    "gorna": 0.2562,
+    "dolna_proc": 3.46,
+    "gorna_proc": 25.62
+   }
+  },
+  "lacznie": {
+   "potwierdzone": 49,
+   "sporne": 3,
+   "bledne": 1,
+   "razem": 53
+  }
+ },
+ "luki": [
+  {
+   "id": "e0073264",
+   "akt": "DU/1997/602",
+   "adres": "art. 131 ust. 2 pkt 2",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/1997/602 (tekst ujednolicony ELI: t.j. Dz. U. z 2024 r. poz. 1251, z późn. zm.) art. 130, art. 131 ust. 2; DU/2011/151 (O) art. 125 pkt 13 oraz (U) art. 98 ust. 1–6; DU/2017/1260 art. 130 ust. 1; DU/2021/2328 art. 14 pkt 2 i art. 17 ust. 1, 5 i 7; DU/2021/517 (podstawa prawna i § 1); DU/2004/364 (podstawa prawna i § 1)",
+   "uzasadnienie": "Rzeczywista luka i rzetelny opis. Art. 130 PoRD uchylono w art. 125 pkt 13 ustawy z 5.01.2011 r. (DU/2011/151), a uchylenie weszło w życie po derogacji art. 16 ustawy z 2018 r. przez art. 14 pkt 2 DU/2021/2328. Tymczasową ewidencję Policji reguluje art. 17 ust. 1 DU/2021/2328, a docelowo punkty mają trafiać do CEK (art. 98 DU/2011/151, z odroczonym wejściem w życie — przypis 3 — i bez powierzenia prowadzenia ewidencji Policji). Rozporządzenie MON z 2.03.2021 r. (DU/2021/517) wydano wyłącznie na podstawie art. 131 ust. 2 pkt 1, w odróżnieniu od rozporządzenia z 18.02.2004 r. (DU/2004/364). Brak jednego mechanicznego następcy; wybór (art. 98 ust. 1 UKP, art. 17 ust. 1 DU/2021/2328 albo uchylenie pkt 2) należy do ustawodawcy."
+  },
+  {
+   "id": "e0297252",
+   "akt": "DU/2015/1994",
+   "adres": "art. 54 ust. 13",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2015/1994 (tekst ujednolicony ELI: t.j. Dz. U. z 2026 r. poz. 584) art. 16, art. 52 ust. 5–6, art. 54 ust. 13; DU/2022/1733 art. 6 pkt 1–5; DU/2022/168 art. 16 ust. 11–12",
+   "uzasadnienie": "Rzeczywista luka i rzetelny opis. Art. 6 pkt 3 ustawy z 5.08.2022 r. (DU/2022/1733) uchylił art. 15–20 (w tym art. 16 ust. 11 pkt 1 i ust. 12 o wynagrodzeniu członków Zespołu Egzaminacyjnego PEF i zarządzeniu dyrektora CEM), nie nowelizując art. 54. Przedstawiciel wojewody występuje wyłącznie w art. 54 ust. 13 i nie jest członkiem Zespołu Egzaminacyjnego PESFZ, więc bez nowelizacji brak podstawy prawnej wypłaty mu wynagrodzenia. Art. 52 ust. 5 pkt 1 i ust. 6 (PESFZ) mają niemal identyczne brzmienie i stawki maksymalne (500 zł / 300 zł) co dawny art. 16 ust. 11 pkt 1 i ust. 12 w DU/2022/168. Nagłówek aktu zgodny z ELI."
+  }
+ ],
+ "do_potwierdzenia": [
+  {
+   "id": "e0194904",
+   "akt": "DU/2006/1410",
+   "adres": "art. 58 ust. 1",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2006/1410 (ELI U: t.j. Dz. U. z 2026 r. poz. 141) art. 10, art. 12, art. 58 ust. 1; DU/2022/1720 (t.j. sprzed uchylenia) art. 12; DU/2006/1410 (O) art. 12; DU/2022/2705 (O) art. 207 pkt 2–3 oraz (U) art. 2 pkt 4 lit. a i c, rozdział 5 (art. 74, art. 77–83), art. 218, art. 221",
+   "uzasadnienie": "Da się jednoznacznie ustalić merytorycznego następcę w ELI i potwierdzić projekt poprawki S009. Dawny art. 12 ustawy o PRM (sprawdzony w DU/2022/1720 i DU/2006/1410 O) regulował prawo i obowiązek doskonalenia zawodowego ratowników medycznych (kursy doskonalące, samokształcenie, karta doskonalenia). Został uchylony przez art. 207 pkt 3 ustawy z 1.12.2022 r. (DU/2022/2705: „uchyla się art. 10h–12h”), a jego bezpośrednim następcą jest rozdział 5 DU/2022/2705, w szczególności art. 74 (prawo i obowiązek ustawicznego rozwoju zawodowego) oraz art. 77–83 (formy doskonalenia i karta). Jednocześnie znowelizowany art. 10 ustawy o PRM (art. 207 pkt 2 DU/2022/2705) odsyła w całości do DU/2022/2705, a jej art. 2 pkt 4 lit. a i c, art. 218 i art. 221 obejmują wprost osoby z przepisu przejściowego z 2006 r. (art. 58 ust. 1 PRM). Skreślenie zdania drugiego w art. 58 ust. 1 jest zatem zasadne i zamyka flagę „do potwierdzenia”."
+  }
+ ],
+ "bez_poprawki": [
+  {
+   "id": "e0086764",
+   "akt": "DU/1997/939",
+   "adres": "art. 54a",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/1997/939 (dane/) art. 54a; DU/2024/854 (ELI O) art. 1 pkt 12 oraz art. 13 ust. 1–3",
+   "uzasadnienie": "Potwierdzone. Art. 1 pkt 12 DU/2024/854 uchylił art. 13 i 13a DU/2022/583, lecz art. 13 ust. 1–3 DU/2024/854 utrzymał przyznawanie świadczenia za okres do 30.06.2024 r. (wnioski do 31.07.2024 r.) na przepisach dotychczasowych. Środki z wypłaconych świadczeń mogą nadal znajdować się na rachunkach bankowych; skreślenie odesłania w art. 54a Prawa bankowego pozbawiłoby je ochrony przed zajęciem."
+  },
+  {
+   "id": "e0091075",
+   "akt": "DU/1998/887",
+   "adres": "art. 22 ust. 3g",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/1998/887 (dane/) art. 22 ust. 3g; DU/2017/38 (ELI O) art. 1 pkt 9 oraz art. 22 ust. 1–3",
+   "uzasadnienie": "Potwierdzone. Art. 1 pkt 9 DU/2017/38 uchylił art. 26b ustawy emerytalnej, ale art. 22 ust. 1 DU/2017/38 zachował prawo do emerytury częściowej dla osób z ustalonym prawem do czasu jej zamiany na emeryturę z art. 24 ust. 1. Odesłanie w art. 22 ust. 3g nadal wyznacza krąg tych osób i musi pozostać."
+  },
+  {
+   "id": "e0136568",
+   "akt": "DU/2002/1956",
+   "adres": "art. 2 pkt 10",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2002/1956 (dane/) art. 2 pkt 10, art. 3 ust. 1–2 i 5; DU/1997/926 (dane/) art. 67",
+   "uzasadnienie": "Potwierdzone. Ustawa z 23.11.2002 r. jest aktem epizodycznym o zamkniętym horyzoncie: wnioski o restrukturyzację składano najpóźniej przed 31.12.2004 r. (art. 3 ust. 2), a okres inwestycji nie mógł przekroczyć 4 lat (art. 3 ust. 5). Definicja „umorzenia” w art. 2 pkt 10 opisuje historyczne decyzje wydane na podstawie dawnego art. 67 Ordynacji podatkowej; zmiana odesłania nie zmieniłaby stanu prawnego."
+  },
+  {
+   "id": "e0193210",
+   "akt": "DU/2006/1200",
+   "adres": "art. 35a pkt 7",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2006/1200 (dane/) art. 30b, art. 35a pkt 7; DU/2025/303 (ELI O) art. 4 pkt 3–4, art. 18, art. 19, art. 24 pkt 6",
+   "uzasadnienie": "Potwierdzone. Art. 18 i 19 DU/2025/303 nakazują wykonać obowiązek z art. 30b ust. 1 i 2 po raz ostatni za 2024 r. i stosować przepisy dotychczasowe do naruszeń do 31.12.2024 r., a uchylenie art. 35a pkt 7 (art. 4 pkt 4) zostało już uchwalone z terminem wejścia w życie 1.01.2030 r. (art. 24 pkt 6). Pozostawienie odesłania jest zamierzone."
+  },
+  {
+   "id": "e0193211",
+   "akt": "DU/2006/1200",
+   "adres": "art. 35a pkt 7",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2006/1200 (dane/) art. 30b, art. 35a pkt 7; DU/2025/303 (ELI O) art. 4 pkt 3–4, art. 18, art. 19, art. 24 pkt 6",
+   "uzasadnienie": "Potwierdzone (jak przy e0193210 — dotyczy art. 30b ust. 2). Art. 4 pkt 4 DU/2025/303 już uchylił art. 35a pkt 7 z mocą od 1.01.2030 r. (art. 24 pkt 6), a do naruszeń obowiązku za okres do 31.12.2024 r. stosuje się przepisy dotychczasowe (art. 18–19)."
+  },
+  {
+   "id": "e0193230",
+   "akt": "DU/2006/1200",
+   "adres": "art. 35b ust. 1",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2006/1200 (dane/) art. 30b, art. 35b ust. 1; DU/2025/303 (ELI O) art. 4 pkt 5, art. 18, art. 19, art. 24 pkt 6",
+   "uzasadnienie": "Potwierdzone. Art. 4 pkt 5 DU/2025/303 już uchyla cały art. 35b z dniem 1.01.2030 r. (art. 24 pkt 6); do tego czasu przepis służy wymierzaniu kar za naruszenia obowiązku z art. 30b do 31.12.2024 r. (art. 18–19)."
+  },
+  {
+   "id": "e0193255",
+   "akt": "DU/2006/1200",
+   "adres": "art. 35c ust. 3",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2006/1200 (dane/) art. 30b, art. 35c ust. 3; DU/2025/303 (ELI O) art. 4 pkt 6 lit. b, art. 18, art. 19, art. 24 pkt 6",
+   "uzasadnienie": "Potwierdzone. Art. 4 pkt 6 lit. b DU/2025/303 już uchyla art. 35c ust. 3 i 4 z dniem 1.01.2030 r. (art. 24 pkt 6); wzór obliczenia kary z art. 35c ust. 3 pozostaje potrzebny dla rozliczenia naruszeń do 31.12.2024 r. (art. 18–19)."
+  },
+  {
+   "id": "e0193256",
+   "akt": "DU/2006/1200",
+   "adres": "art. 35c ust. 3",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2006/1200 (dane/) art. 30b, art. 35c ust. 3; DU/2025/303 (ELI O) art. 4 pkt 6 lit. b, art. 18, art. 19, art. 24 pkt 6",
+   "uzasadnienie": "Potwierdzone (jak przy e0193255 — dotyczy członu „ust. 2” w symbolu O w art. 35c ust. 3). Uchylenie art. 35c ust. 3 wchodzi w życie 1.01.2030 r. na mocy art. 4 pkt 6 lit. b w zw. z art. 24 pkt 6 DU/2025/303."
+  },
+  {
+   "id": "e0193257",
+   "akt": "DU/2006/1200",
+   "adres": "art. 35c ust. 3",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2006/1200 (dane/) art. 30b, art. 35c ust. 3; DU/2025/303 (ELI O) art. 4 pkt 6 lit. b, art. 18, art. 19, art. 24 pkt 6",
+   "uzasadnienie": "Potwierdzone (jak przy e0193255 — dotyczy członu „ust. 1” w symbolu W w art. 35c ust. 3). Uchylenie art. 35c ust. 3 wchodzi w życie 1.01.2030 r. na mocy art. 4 pkt 6 lit. b w zw. z art. 24 pkt 6 DU/2025/303."
+  },
+  {
+   "id": "e0193258",
+   "akt": "DU/2006/1200",
+   "adres": "art. 35c ust. 3",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2006/1200 (dane/) art. 30b, art. 35c ust. 3; DU/2025/303 (ELI O) art. 4 pkt 6 lit. b, art. 18, art. 19, art. 24 pkt 6",
+   "uzasadnienie": "Potwierdzone (jak przy e0193255 — dotyczy członu „ust. 2” w symbolu W w art. 35c ust. 3). Uchylenie art. 35c ust. 3 wchodzi w życie 1.01.2030 r. na mocy art. 4 pkt 6 lit. b w zw. z art. 24 pkt 6 DU/2025/303."
+  },
+  {
+   "id": "e0185762",
+   "akt": "DU/2006/651",
+   "adres": "art. 6 ust. 1 pkt 5",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2006/651 (dane/) art. 6 ust. 1 pkt 5; DU/2023/1429 (ELI O) art. 43 pkt 3 oraz art. 63 ust. 1–2",
+   "uzasadnienie": "Potwierdzone. Art. 43 pkt 3 ustawy o świadczeniu wspierającym (DU/2023/1429) uchylił art. 16a ustawy o świadczeniach rodzinnych, ale art. 63 ust. 1–2 zachował prawo do specjalnego zasiłku opiekuńczego powstałe do 31.12.2023 r. na przepisach dotychczasowych. Odesłanie w art. 6 ust. 1 pkt 5 nadal działa wobec osób z tym prawem nabytym."
+  },
+  {
+   "id": "e0230385",
+   "akt": "DU/2010/1427",
+   "adres": "art. 8 pkt 24",
+   "werdykt": "sporne",
+   "sprawdzone_zrodlo": "DU/2010/1427 (dane/) art. 8 pkt 24 i 24a; DU/2022/583 (ELI U) art. 1; DU/2025/1794 (ELI O, ustawa z 21.11.2025 r.) art. 5 pkt 1; DU/2026/203 (ELI O, ustawa z 23.01.2026 r.) art. 1, art. 9 pkt 2, art. 17 pkt 1, art. 25–26",
+   "uzasadnienie": "Sporne ze względu na błąd faktyczny w uzasadnieniu S009 oraz niejasny status pominięcia pkt 24 w noweli wygaszającej. S009 twierdzi, że „ustawodawca powtórzył to odesłanie w nowym brzmieniu pkt 24 (zmiana z 2025 r., poz. 1794) już po decyzji o wygaszaniu, więc jest zamierzone”. Chronologia w ELI jest odwrotna: DU/2025/1794 uchwalono 21.11.2025 r. (przed ustawą wygaszającą DU/2026/203 z 23.01.2026 r., która w art. 17 pkt 1 uchyliła art. 1–4a DU/2022/583), a art. 5 pkt 1 DU/2025/1794 w ogóle nie zmieniał ani nie powtarzał członu o obywatelach Ukrainy (dodał jedynie słowa o art. 10 ust. 8 przed tym członem, gdy art. 1 ust. 1 jeszcze obowiązywał). W DU/2026/203 ustawodawca zaktualizował art. 8 pkt 24a lit. d (status UKR), a tam, gdzie zamierzał utrzymać historyczne odesłanie do art. 1 ust. 1 DU/2022/583 (np. art. 1 zmieniający art. 52zr PIT), wyraźnie dopisał „w brzmieniu obowiązującym przed dniem 5 marca 2026 r.”. Choć argument o zachowaniu danych już wpisanych do PESEL (zob. art. 25–26 DU/2026/203) przemawia przeciw pochopnemu skreśleniu, pozostawienie pkt 24 bez doprecyzowania czasowego nie wynika z rzekomego powtórzenia po wygaszeniu i wymaga weryfikacji."
+  },
+  {
+   "id": "e0227477",
+   "akt": "DU/2010/674",
+   "adres": "art. 1 ust. 3",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2010/674 (dane/) art. 1 ust. 1–4; DU/2002/1287 (ELI U) art. 29 ust. 2",
+   "uzasadnienie": "Potwierdzone. Ustawa z 6.05.2010 r. przywracała termin do wypłaty roszczeń pracowniczych z FGŚP właśnie w związku z przeszłą przeszkodą wynikającą z art. 29 ust. 2 ustawy restrukturyzacyjnej z 30.08.2002 r. (utracił moc). Odesłanie ma charakter ściśle historyczny i definiuje zamknięty krąg spraw."
+  },
+  {
+   "id": "e0301964",
+   "akt": "DU/2016/862",
+   "adres": "art. 6 ust. 2",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2016/862 (dane/) art. 6 ust. 2; DU/1997/553 (dane/) art. 197 § 3 pkt 2 i § 4",
+   "uzasadnienie": "Potwierdzone. Art. 6 ust. 2 uzależnia wpis do Rejestru publicznego od kwalifikacji prawnej „przyjętej w orzeczeniu”. Prawomocne wyroki wydane przed przeniesieniem zgwałcenia małoletniego poniżej lat 15 z art. 197 § 3 pkt 2 do art. 197 § 4 KK nadal powołują art. 197 § 3 pkt 2 KK; jego skreślenie wyłączyłoby tych sprawców z rejestru."
+  },
+  {
+   "id": "e0327426",
+   "akt": "DU/2017/60",
+   "adres": "art. 337 ust. 2 pkt 2",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2017/60 (dane/) art. 337 ust. 1–2; DU/2017/59 (dane/) art. 47 ust. 1; DU/2018/2245 (ELI O) art. 1 pkt 24 oraz art. 116 ust. 1–2",
+   "uzasadnienie": "Potwierdzone. Ta sama ustawa z 22.11.2018 r. (DU/2018/2245), która uchyliła art. 47 ust. 1 pkt 2 Prawa oświatowego, w art. 116 ust. 1 ograniczyła prowadzenie wykazów z art. 337 ust. 2 do 31.08.2022 r. (a w ust. 2 wygasiła decyzje dopuszczające podręczniki). Przepis opisuje zamknięty okres przejściowy; przekierowanie na nową podstawę zniekształciłoby jego zakres."
+  },
+  {
+   "id": "e0355858",
+   "akt": "DU/2018/1130",
+   "adres": "art. 3 ust. 1 pkt 19",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2018/1130 (dane/) art. 3 ust. 1 pkt 19; DU/2000/1099 (ELI U) art. 56a; DU/2018/622 (t.j. sprzed uchylenia) art. 56a; DU/2018/685 (ELI O) art. 6 pkt 1–3 i pkt 21",
+   "uzasadnienie": "Potwierdzone. Dawny art. 56a ustawy o giełdach towarowych (DU/2018/622) był przestępstwem zagrożonym grzywną do 1 000 000 zł albo karą pozbawienia wolności do lat 2 (uchylony przez art. 6 pkt 21 DU/2018/685 z dniem 21.04.2018 r. w związku z przeniesieniem obrotu instrumentami pochodnymi do ustawy o obrocie instrumentami finansowymi). Przy 10-letnim okresie zatarcia kary pozbawienia wolności (art. 107 § 1 KK) skazania za czyny sprzed uchylenia mogą nadal figurować w KRK."
+  },
+  {
+   "id": "e0355866",
+   "akt": "DU/2018/1130",
+   "adres": "art. 3 ust. 1 pkt 19",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2018/1130 (dane/) art. 3 ust. 1 pkt 19; DU/2000/1099 (ELI U) art. 60; DU/2018/622 (t.j. sprzed uchylenia) art. 60; DU/2018/685 (ELI O) art. 6 pkt 1 i pkt 22",
+   "uzasadnienie": "Potwierdzone. Dawny art. 60 ustawy o giełdach towarowych (DU/2018/622) penalizował podawanie nieprawdziwych lub zatajanie prawdziwych danych w dokumencie wprowadzającym prawa do obrotu giełdowego (kara do 2 lat pozbawienia wolności), uchylony przez art. 6 pkt 22 DU/2018/685 z dniem 21.04.2018 r. Skazania za te czyny mogą nadal figurować w KRK."
+  },
+  {
+   "id": "e0370709",
+   "akt": "DU/2019/42",
+   "adres": "art. 2 pkt 40",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2019/42 (dane/) art. 2 pkt 40 oraz przepisy o kumulacji wsparcia; DU/2015/478 (dane/) art. 48, art. 186; DU/2022/1378 art. 48 ust. 1; DU/2023/1762 (ELI O) art. 1 pkt 51 i 60–62",
+   "uzasadnienie": "Potwierdzone co do decyzji „bez poprawki” (z drobną uwagą do uzasadnienia). Art. 48 ustawy o OZE (świadectwo pochodzenia biogazu rolniczego, t.j. DU/2022/1378) uchylono przez art. 1 pkt 51 DU/2023/1762, jednak w ustawie o kogeneracji (DU/2019/42) pojęcie z art. 2 pkt 40 służy m.in. regułom kumulacji pomocy publicznej i wyłączeń podwójnego wsparcia. Uwaga redakcyjna: art. 186 ustawy o OZE dotyczy świadectw wydanych przed wejściem w życie rozdziału 4 (na podstawie Prawa energetycznego), a nie świadectw z art. 48 — tym bardziej odesłanie do art. 48 ust. 1 jest potrzebne do objęcia świadectw wydanych w latach 2016–2023."
+  },
+  {
+   "id": "e0411183",
+   "akt": "DU/2022/1812",
+   "adres": "art. 2 pkt 6 lit. g",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2022/1812 (dane/) art. 2 pkt 6 lit. g; DU/2023/1429 (ELI O) art. 43 pkt 3 oraz art. 63 ust. 1–2",
+   "uzasadnienie": "Potwierdzone (jak przy e0185762). Art. 63 ust. 1–2 DU/2023/1429 zachował prawo do specjalnego zasiłku opiekuńczego nabyte do 31.12.2023 r. na dotychczasowych zasadach, więc kategoria osoby zagrożonej wykluczeniem społecznym z art. 2 pkt 6 lit. g nadal działa."
+  },
+  {
+   "id": "e0411226",
+   "akt": "DU/2022/1812",
+   "adres": "art. 5 ust. 4",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2022/1812 (dane/) art. 5 ust. 4; DU/2023/1429 (ELI O) art. 43 pkt 3 oraz art. 63 ust. 1–2",
+   "uzasadnienie": "Potwierdzone (jak przy e0185762 i e0411183). Obowiązek informowania osoby uprawnionej do zachowanego specjalnego zasiłku opiekuńczego o skutkach podjęcia zatrudnienia pozostaje aktualny wobec beneficjentów objętych art. 63 ust. 1–2 DU/2023/1429."
+  }
+ ],
+ "proba_30": [
+  {
+   "nr": 1,
+   "ids": [
+    "e0165785"
+   ],
+   "akt": "DU/2004/2135",
+   "adres": "art. 11 ust. 1 pkt 4a",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2004/2135 (dane/ i ELI U: t.j. Dz. U. z 2025 r. poz. 1461, z późn. zm.) art. 11 ust. 1 pkt 4a, art. 97 ust. 3 pkt 4c, ust. 8–8b; DU/2022/2770 (ELI O) art. 2 pkt 19 lit. c; DU/2018/1510 art. 97 ust. 8; DU/2022/2561 art. 97 ust. 8–8b",
+   "uzasadnienie": "Potwierdzone. Art. 97 ust. 8 uchylony przez art. 2 pkt 19 lit. c DU/2022/2770. Z porównania DU/2018/1510 i DU/2022/2561 wynika wprost, że ust. 8a (dotacja z budżetu państwa na art. 131d oraz ust. 3 pkt 2a i 3) wydzielono z dawnego ust. 8 (ust. 8b dotyczy odrębnej, fakultatywnej dotacji celowej na informatyzację z ust. 3 pkt 4c). Brzmienie poprawki i nagłówek aktu zgodne z tekstem w ELI."
+  },
+  {
+   "nr": 2,
+   "ids": [
+    "e0172548"
+   ],
+   "akt": "DU/2005/719",
+   "adres": "art. 3 pkt 15 lit. c",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2005/719 (dane/ i ELI U: t.j. Dz. U. z 2020 r. poz. 1413, z późn. zm.) art. 3 pkt 15 lit. c; DU/2000/1037 (dane/) art. 4 § 1 pkt 4 lit. f, art. 7; DU/2022/807 (ELI O) art. 1 pkt 1 lit. a i pkt 2",
+   "uzasadnienie": "Potwierdzone. Art. 1 pkt 2 DU/2022/807 uchylił art. 7 KSH, a art. 1 pkt 1 lit. a przeniósł opis umowy przewidującej zarządzanie spółką zależną lub przekazywanie zysku do art. 4 § 1 pkt 4 lit. f KSH. Cytowany fragment występuje dosłownie w art. 3 pkt 15 lit. c, poprawka nie narusza składni ani sąsiednich odesłań, nagłówek aktu zgodny z ELI."
+  },
+  {
+   "nr": 3,
+   "ids": [
+    "e0135571"
+   ],
+   "akt": "DU/2002/1661",
+   "adres": "art. 16 ust. 1 pkt 1 lit. f",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2002/1661 (dane/ i ELI U: t.j. Dz. U. z 2024 r. poz. 1822, z późn. zm.) art. 16 ust. 1 pkt 1 lit. f; DU/2000/1037 (ELI U) art. 585–592; DU/2011/767 (ELI O) art. 3",
+   "uzasadnienie": "Potwierdzone. Art. 585 KSH uchylono art. 3 DU/2011/767 (w 2011 r., przedawnienie dawnych czynów już upłynęło); art. 586–592 KSH obowiązują (w art. 592 od 18.02.2027 r. uchylany jest tylko § 1, przy zachowaniu § 2 i 3). Zawężenie przedziału do art. 586–592 jest bezbłędne, nagłówek aktu zgodny z ELI."
+  },
+  {
+   "nr": 4,
+   "ids": [
+    "e0050914"
+   ],
+   "akt": "DU/1994/627",
+   "adres": "art. 39w pkt 1",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/1994/627 (dane/ i ELI U: t.j. Dz. U. z 2026 r. poz. 218, z późn. zm.) art. 39w; DU/2005/1538 (dane/ oraz ELI O i t.j. DU/2016/1636) art. 163; DU/2017/791 (ELI O) art. 1 pkt 47 lit. a–b",
+   "uzasadnienie": "Potwierdzone. Art. 163 ust. 2 ustawy o obrocie instrumentami finansowymi uchylono art. 1 pkt 47 lit. b DU/2017/791 bez następcy właściwego dla obligacji KFD (pierwotny art. 163 ust. 2 z 2005 r. dotyczył opłaty od transakcji w ASO, później przekształconej w roczną opłatę od przychodów spółki prowadzącej rynek pozagiełdowy w DU/2016/1636, uchyloną w 2017 r.). Żaden przepis DU/1994/627 nie odsyła do art. 39w pkt 1. Uchylenie pkt 1 jest czyste, nagłówek zgodny z ELI."
+  },
+  {
+   "nr": 5,
+   "ids": [
+    "e0385472"
+   ],
+   "akt": "DU/2020/374",
+   "adres": "art. 15zzzj ust. 1",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2020/374 (dane/ i ELI U: t.j. Dz. U. z 2025 r. poz. 764, z późn. zm.) art. 8, art. 8a, art. 15zzzj ust. 1, art. 36 ust. 1",
+   "uzasadnienie": "Potwierdzone. Art. 8 utracił moc po 180 dniach od wejścia ustawy w życie na podstawie art. 36 ust. 1 (we wrześniu 2020 r.; 5-letni termin przedawnienia z art. 189g KPA upłynął). Art. 8a obowiązuje. Po skreśleniu wyrazów „obwieszczeniem, o którym mowa w art. 8, lub z” zdanie brzmi poprawnie („zgodnie z przepisami wykonawczymi wydanymi na podstawie art. 8a”). Nagłówek zgodny z ELI."
+  },
+  {
+   "nr": 6,
+   "ids": [
+    "e0184252"
+   ],
+   "akt": "DU/2005/1539",
+   "adres": "art. 97 ust. 1h",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2005/1539 (dane/ i ELI U: t.j. Dz. U. z 2025 r. poz. 592, z późn. zm.) art. 97 ust. 1 i 1h; DU/2017/724 (ELI O) art. 7 pkt 21 lit. a–b",
+   "uzasadnienie": "Potwierdzone. Art. 7 pkt 21 lit. a tiret pierwsze DU/2017/724 uchylił art. 97 ust. 1 pkt 1 (w tym samym przepisie, w lit. b, dodano ust. 1h z odesłaniem do pkt 1–12). W obowiązującym art. 97 ust. 1 pkt 1, 2 i 3 są uchylone, a pierwszym obowiązującym punktem jest pkt 3a (ostatnim pkt 12; wewnątrz przedziału uchylone są pkt 5a, 6 i 8, co w polskiej technice prawodawczej dopuszcza zapis zbiorczy „pkt 3a–12”). Drobna uwaga: dowód dokumentuje wprost tylko uchylenie pkt 1 (bez wskazania nowel uchylających pkt 2 i 3, które są jednak bezspornie uchylone w tekście jednolitym)."
+  },
+  {
+   "nr": 7,
+   "ids": [
+    "e0384451",
+    "e0384452"
+   ],
+   "akt": "DU/2020/374",
+   "adres": "art. 15zo pkt 1",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2020/374 (dane/ i ELI U) art. 15zn, art. 15zo, art. 36 ust. 2; DU/2020/1842 art. 15zn; DU/2009/1240 (dane/) art. 257a, art. 258 ust. 1; DU/2024/1717 (ELI O) art. 12",
+   "uzasadnienie": "Potwierdzone. Art. 15zn utracił moc 1.01.2021 r. na mocy art. 36 ust. 2 DU/2020/374, więc art. 15zo pkt 1 jest od ponad 5 lat pusty. Art. 12 DU/2024/1717 dodał trwały art. 257a ustawy o finansach publicznych dla stanu epidemii, zagrożenia epidemicznego i klęski żywiołowej (drobna uwaga: dawny art. 15zn pkt 2 z DU/2020/1842 odsyłał do art. 258 ust. 1 pkt 2–4 u.f.p., podczas gdy obecny art. 257a pkt 2 obejmuje pkt 2, bo pkt 3 uchylono, a pkt 4 nie powielono — nie zmienia to jednak bezprzedmiotowości wygasłego pkt 1). Uchylenie pkt 1 pozostawia pkt 2 i część wspólną art. 15zo w pełni spójne składniowo."
+  },
+  {
+   "nr": 8,
+   "ids": [
+    "e0308304"
+   ],
+   "akt": "DU/2016/1823",
+   "adres": "art. 5 pkt 5 lit. b",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2016/1823 (dane/ i ELI U: Dz. U. z 2016 r. poz. 1823) art. 5 pkt 5 lit. b; DU/2014/827 (dane/) art. 3 ust. 1, art. 3a ust. 1; DU/2022/2581 (ELI O) art. 1 pkt 2 lit. b i pkt 3",
+   "uzasadnienie": "Potwierdzone. Art. 1 pkt 2 lit. b DU/2022/2581 uchylił art. 3 ust. 1 pkt 7 ustawy o prawach konsumenta, a art. 1 pkt 3 przeniósł wyłączenie umów dotyczących usług zdrowotnych dosłownie do art. 3a ust. 1. Zastąpienie adresu jest dokładne, nie psuje pozostałej treści lit. b, a nagłówek aktu zgodny z ELI (akt bez t.j. i zmian)."
+  },
+  {
+   "nr": 9,
+   "ids": [
+    "e0384296"
+   ],
+   "akt": "DU/2020/374",
+   "adres": "art. 15x ust. 2 pkt 4",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2020/374 (dane/, ELI O i ELI U) art. 11, art. 11h ust. 1–3, art. 15x ust. 1–2, art. 36 ust. 1; DU/2020/1747 (ELI O) art. 17 pkt 4",
+   "uzasadnienie": "Potwierdzone. Art. 11 utracił moc po 180 dniach na podstawie art. 36 ust. 1 (5.09.2020 r.). Art. 17 pkt 4 DU/2020/1747 dodał art. 11h, w którym polecenia wobec przedsiębiorców (dawniej art. 11 ust. 2) wydaje minister właściwy do spraw zdrowia (ust. 2) albo Prezes Rady Ministrów (ust. 3). Zastąpienie „art. 11 ust. 2” wyrazami „art. 11h ust. 2 lub 3” trafnie i kompletnie wskazuje następcę bez psucia składni."
+  },
+  {
+   "nr": 10,
+   "ids": [
+    "e0050475"
+   ],
+   "akt": "DU/1994/600",
+   "adres": "art. 16 ust. 4",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/1994/600 (dane/ i ELI U: t.j. Dz. U. z 2023 r. poz. 1604, z późn. zm.) art. 16 ust. 4, art. 19 ust. 2–4; DU/2003/1840 (ELI O) art. 1 pkt 6 lit. b",
+   "uzasadnienie": "Potwierdzone. Art. 19 ust. 2 uchylony przez art. 1 pkt 6 lit. b DU/2003/1840; ust. 3 dotyczy cofnięcia/ograniczenia zezwolenia, a ust. 4 jego zmiany. Zmiana na „art. 19 ust. 3 i 4” jest dokładna i poprawna, nagłówek zgodny z ELI."
+  },
+  {
+   "nr": 11,
+   "ids": [
+    "e0047301"
+   ],
+   "akt": "DU/1994/363",
+   "adres": "art. 15 ust. 3",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/1994/363 (dane/ i ELI U: t.j. Dz. U. z 2024 r. poz. 1180) art. 15 ust. 1–5; DU/2000/700 (ELI O) art. 3",
+   "uzasadnienie": "Potwierdzone. Art. 3 ustawy z 9.06.2000 r. (DU/2000/700) skreślił art. 15 ust. 2 (dotyczący ulg w podatku dochodowym); w ust. 1 pozostało wyłącznie zwolnienie z podatków lokalnych. Proponowana zmiana („Warunki zwolnienia, o którym mowa w ust. 1,”) jest poprawna gramatycznie i technicznie, a nagłówek zgodny z ELI. Drobna uwaga redakcyjna: w polu „dowod” S009 znajduje się ucięty wycinek z kolejnego artykułu („skreśla się ust. 2. Art. 4. 1. Przepisy art. 1 pkt 5 i pkt 18 stosuje si”), choć sama podstawa (art. 3 DU/2000/700) jest prawdziwa."
+  },
+  {
+   "nr": 12,
+   "ids": [
+    "e0357290"
+   ],
+   "akt": "DU/2018/1480",
+   "adres": "art. 44 ust. 4",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2018/1480 (dane/ i ELI U: t.j. Dz. U. z 2024 r. poz. 1037) art. 44 ust. 3–4; DU/2023/1523 (ELI O) art. 44 pkt 2 lit. a–b",
+   "uzasadnienie": "Potwierdzone. Art. 44 pkt 2 lit. a DU/2023/1523 uchylił art. 44 ust. 3 pkt 1 lit. f, a lit. b przeniosła oświadczenie o stosunku pracy przy czasowej karcie kierowcy (składane wyraźnie „pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia”) do art. 44 ust. 3 pkt 1a lit. a. Poprawka precyzyjnie przywraca objęcie go klauzulą z ust. 4 bez naruszania pozostałych odesłań (lit. d, e i pkt 2). Nagłówek zgodny z ELI."
+  },
+  {
+   "nr": 13,
+   "ids": [
+    "e0245734"
+   ],
+   "akt": "DU/2011/887",
+   "adres": "art. 38f ust. 4",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2011/887 (dane/ i ELI U: t.j. Dz. U. z 2026 r. poz. 980) art. 38e ust. 1 pkt 1–21, art. 38f ust. 4; DU/2024/858 (ELI O) art. 70 pkt 1 lit. a–b",
+   "uzasadnienie": "Potwierdzone. Art. 70 pkt 1 DU/2024/858 uchylił w art. 38e ust. 1 pkt 17 i 18 oraz dodał pkt 19–21 (świadczenia z ustawy „Aktywny rodzic”). Wszystkie pkt 2–16 i 19–21 w art. 38e ust. 1 obowiązują (brak punktów po 21 i brak uchylonych wewnątrz 2–16). Zastąpienie „pkt 2–18” przez „pkt 2–16 i 19–21” jest kompletne i poprawne; nagłówek zgodny z ELI."
+  },
+  {
+   "nr": 14,
+   "ids": [
+    "e0383052"
+   ],
+   "akt": "DU/2020/374",
+   "adres": "art. 8b",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2020/374 (dane/ i ELI U: t.j. Dz. U. z 2025 r. poz. 764, z późn. zm.) art. 8, art. 8a, art. 8b, art. 36 ust. 1",
+   "uzasadnienie": "Potwierdzone. Art. 8 utracił moc po 180 dniach na mocy art. 36 ust. 1, a art. 8a (z ust. 1–4) obowiązuje. Zastąpienie „art. 8 i art. 8a” wyrazami „art. 8a” pozostawia poprawne brzmienie „zgodnie z przepisami art. 8a”. Nagłówek zgodny z ELI."
+  },
+  {
+   "nr": 15,
+   "ids": [
+    "e0245785"
+   ],
+   "akt": "DU/2011/887",
+   "adres": "art. 38f ust. 11",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2011/887 (dane/ i ELI U: t.j. Dz. U. z 2026 r. poz. 980) art. 38e ust. 4 pkt 1–12, art. 38f ust. 11; DU/2024/858 (ELI O) art. 70 pkt 2 lit. a–b",
+   "uzasadnienie": "Potwierdzone. Art. 70 pkt 2 DU/2024/858 uchylił w art. 38e ust. 4 pkt 10 i dodał pkt 11 i 12. W art. 38e ust. 4 obowiązują dokładnie pkt 1–9 oraz 11–12 (brak innych punktów). Zastąpienie „pkt 2–10” przez „pkt 2–9, 11 i 12” jest pełne i bezbłędne; nagłówek zgodny z ELI."
+  },
+  {
+   "nr": 16,
+   "ids": [
+    "e0047541"
+   ],
+   "akt": "DU/1994/398",
+   "adres": "art. 17 ust. 1 pkt 1",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/1994/398 (dane/ i ELI U: t.j. Dz. U. z 2026 r. poz. 146) art. 17 ust. 1 pkt 1; DU/1964/93 (dane/) art. 807 § 1, art. 810, art. 811; DU/2007/557 (ELI O) art. 1 pkt 8",
+   "uzasadnienie": "Potwierdzone. Art. 1 pkt 8 DU/2007/557 uchylił art. 810 KC bez następcy; art. 807 § 1 i art. 811 KC nadal obowiązują. Zmiana „art. 807 § 1, art. 810 oraz art. 811” na „art. 807 § 1 oraz art. 811” jest czysta i poprawna; nagłówek zgodny z ELI."
+  },
+  {
+   "nr": 17,
+   "ids": [
+    "e0215503"
+   ],
+   "akt": "DU/2009/419",
+   "adres": "art. 8a ust. 2",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2009/419 (dane/ i ELI U: t.j. Dz. U. z 2025 r. poz. 254) art. 8a, art. 8b; DU/2014/1135 (ELI O) art. 1",
+   "uzasadnienie": "Potwierdzone. Art. 1 DU/2014/1135 dodał art. 8a (tylko ust. 1 i 2) z oczywistą omyłką „Przepisy ust. 8b” oraz bezpośrednio po nim art. 8b (zastępstwo konsultanta). Zmiana „Przepisy ust. 8b” na „Przepisy art. 8b” jest bezdyskusyjna; nagłówek zgodny z ELI."
+  },
+  {
+   "nr": 18,
+   "ids": [
+    "e0383023",
+    "e0383024"
+   ],
+   "akt": "DU/2020/374",
+   "adres": "art. 6 ust. 4",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2020/374 (dane/ i ELI U: t.j. Dz. U. z 2025 r. poz. 764, z późn. zm.) art. 6 ust. 1–4, art. 36 ust. 1–2",
+   "uzasadnienie": "Potwierdzone. Ust. 1 i 2 art. 6 utraciły moc odpowiednio po 180 dniach (wrzesień 2020 r.) i z dniem 1.01.2021 r. (art. 36 ust. 1–2). Ust. 3 (brak wymogu OCI) i ust. 4 (obowiązek publikacji w BIP w ciągu 14 dni od udzielenia zamówienia) dotyczą wyłącznie zamówień z ust. 1 i 2; żaden inny czynny przepis ustawy nie odsyła do art. 6. Uchylenie całego art. 6 pro futuro jest poprawne."
+  },
+  {
+   "nr": 19,
+   "ids": [
+    "e0377827"
+   ],
+   "akt": "DU/2019/1924",
+   "adres": "art. 29 ust. 7",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2019/1924 (dane/, ELI O i ELI U: t.j. Dz. U. z 2026 r. poz. 1063) art. 4, art. 6, art. 22 ust. 1, art. 29 ust. 7; porównawczo ustawa wzorcowa DU/2019/630 art. 3 ust. 1–4, art. 5, art. 31 ust. 7",
+   "uzasadnienie": "Potwierdzone. Art. 4 DU/2019/1924 od tekstu pierwotnego miał wyłącznie ust. 1–3. Dodatkowo weryfikacja porównawcza z ustawą naftową (DU/2019/630 art. 3 ust. 4 i art. 31 ust. 7) w 100% dowodzi mechanizmu pomyłki: art. 3 ust. 4 DU/2019/630 (zawiadomienie organu wyższego stopnia) przesunięto w DU/2019/1924 do art. 4 ust. 3 po pominięciu ust. 2 o inwestycji międzywojewódzkiej, lecz nie skorygowano odesłania w art. 29 ust. 7. Zmiana „art. 4 ust. 4” na „art. 4 ust. 3” jest bezbłędna; nagłówek zgodny z ELI."
+  },
+  {
+   "nr": 20,
+   "ids": [
+    "e0135628",
+    "e0135629"
+   ],
+   "akt": "DU/2002/1661",
+   "adres": "art. 16 ust. 1 pkt 3 lit. b",
+   "werdykt": "sporne",
+   "sprawdzone_zrodlo": "DU/2002/1661 (dane/ i ELI U: t.j. Dz. U. z 2024 r. poz. 1822, z późn. zm.) art. 16 ust. 1 pkt 3 lit. a–c; DU/2004/2135 (dane/) art. 192b–192c; DU/2007/1172 (ELI O) art. 1 pkt 92; DU/2011/696 (ELI O i U: t.j. Dz. U. z 2026 r. poz. 253 i 791) art. 54, art. 63 pkt 37",
+   "uzasadnienie": "Sporne (błędna klasyfikacja skutku i rodzaju poprawki sprzeczna z własnym uzasadnieniem oraz rozszerzenie zakresu czynu karalnego). Samo brzmienie projektowanej lit. b (art. 54 ustawy o refundacji leków, z aktualnym adresem Dz. U. z 2026 r. poz. 253 i 791 oraz właściwym przecinkiem przed lit. c) jest technicznie poprawne, a uchylenie art. 192b i 192c przez art. 63 pkt 37 DU/2011/696 prawdziwe. Jednak S009 klasyfikuje pozycję jako skutek „wykladnia” i poprawkę „porzadkowa”, mimo że w uzasadnieniu samo przyznaje: „w katalogu czynów zabronionych objęcie go odpowiedzialnością wymaga zmiany ustawy; wykładnia go nie dopisze”. Ze względu na konstytucyjną zasadę nullum crimen sine lege jest to luka/zmiana merytoryczna („konieczna”), a nie porządkowa — tym bardziej że art. 54 DU/2011/696 ma szerszy zakres niż dawny art. 192b DU/2007/1172 (obejmuje także korzyść osobistą oraz środki spożywcze specjalnego przeznaczenia żywieniowego i wyższą sankcję: 6 mies.–8 lat wobec 3 mies.–5 lat)."
+  },
+  {
+   "nr": 21,
+   "ids": [
+    "e0232091"
+   ],
+   "akt": "DU/2011/112",
+   "adres": "art. 42 § 6a pkt 2",
+   "werdykt": "bledne",
+   "sprawdzone_zrodlo": "DU/2011/112 (dane/ i ELI U: t.j. Dz. U. z 2026 r. poz. 1261) art. 42 § 6a pkt 2 (oraz pełny tekst pod kątem wystąpień „mObywatel”); DU/2023/1234 (dane/, ELI O i ELI U: t.j. Dz. U. z 2026 r. poz. 1232) art. 2 pkt 1–5, art. 4 ust. 1 pkt 1, art. 7 ust. 2, art. 10–12, art. 35 pkt 2, art. 53–57 (16 nowelizacji dostosowujących), art. 71; DU/2005/565 art. 19e, art. 20a ust. 1",
+   "uzasadnienie": "Błędny projekt poprawki pod względem merytorycznego celu i techniki prawodawczej (dwie usterki potwierdzone w ELI): (1) Niewłaściwy adres certyfikatu w ustawie o aplikacji mObywatel — S009 odsyła do „certyfikatu użytkownika aplikacji mObywatel, o którym mowa w art. 2 pkt 5 tej ustawy, wydanego po uwierzytelnieniu w sposób określony w art. 20a ust. 1...”, podczas gdy art. 2 pkt 5 jest pojęciem zbiorczym obejmującym też certyfikat ucznia (art. 11) i certyfikat studenta (art. 12). W samej ustawie DU/2023/1234 we wszystkich 16 nowelizacjach dostosowujących (m.in. art. 53–57) odpowiednikiem dawnego certyfikatu z art. 19e ust. 2a wydanego po uwierzytelnieniu z art. 20a ust. 1 jest konsekwentnie „certyfikat podstawowy, o którym mowa w art. 2 pkt 2 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel” (który z mocy art. 4 ust. 1 pkt 1 i art. 7 ust. 2 wiąże się już z uwierzytelnieniem z art. 20a ust. 1, więc doczepiona formuła o art. 20a ust. 1 jest redundantna i niespójna systemowo). (2) Naruszenie § 158 ust. 1 ZTP — w całym Kodeksie wyborczym (DU/2011/112) ustawa z dnia 26 maja 2023 r. o aplikacji mObywatel nie występuje ani razu (0 trafień), więc przy jej pierwszym przywołaniu należało podać adres publikacyjny (Dz. U. z 2026 r. poz. 1232)."
+  },
+  {
+   "nr": 22,
+   "ids": [
+    "e0169447"
+   ],
+   "akt": "DU/2004/2135",
+   "adres": "art. 106 ust. 10 pkt 5",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2004/2135 (dane/ i ELI U: t.j. Dz. U. z 2025 r. poz. 1461, z późn. zm.) art. 20, art. 21, art. 106 ust. 10 pkt 5; DU/2020/1493 (ELI O) art. 4 pkt 8",
+   "uzasadnienie": "Potwierdzone. Art. 4 pkt 8 DU/2020/1493 uchylił art. 21 bez następcy, a art. 20 obowiązuje. Zastąpienie „art. 20 i art. 21” wyrazami „art. 20” jest dokładne i nie narusza sąsiednich odesłań; nagłówek zgodny z ELI."
+  },
+  {
+   "nr": 23,
+   "ids": [
+    "e0095409",
+    "e0095412"
+   ],
+   "akt": "DU/1998/1125",
+   "adres": "art. 3a ust. 2",
+   "werdykt": "sporne",
+   "sprawdzone_zrodlo": "DU/1998/1125 (dane/ i ELI U: t.j. Dz. U. z 2025 r. poz. 1332) art. 3a ust. 2, art. 5; DU/2015/1241 (t.j. sprzed noweli) art. 5; DU/2016/178 (ELI O) art. 6 pkt 2 lit. a–d",
+   "uzasadnienie": "Sporne z dwóch powodów: (1) Niekompletny dowód — pozycja łączy dwa odesłania (e0095409: pkt 5 oraz e0095412: pkt 8), lecz pole „dowod” przytacza wyłącznie art. 6 pkt 2 lit. b DU/2016/178 („uchyla się pkt 5”), pomijając art. 6 pkt 2 lit. d tej samej ustawy („uchyla się pkt 8”). (2) Wątpliwa kompletność celu — przed nowelizacją (DU/2015/1241) w art. 5 pkt 5 była Naczelna Prokuratura Wojskowa, a w pkt 8 wojskowe prokuratury okręgowe i garnizonowe; nowela DU/2016/178 zniosła je i włączyła pion wojskowy do prokuratury powszechnej oraz Prokuratury Krajowej (pkt 4a: Prokurator Krajowy). Zawężenie definicji „prokuratora” w art. 3a ust. 2 wyłącznie do „art. 5 pkt 6 i 7” utrwala pominięcie Prokuratora Krajowego (pkt 4a), co samo S009 sygnalizuje w uzasadnieniu jako nierozstrzygnięte."
+  },
+  {
+   "nr": 24,
+   "ids": [
+    "e0038605"
+   ],
+   "akt": "DU/1991/464",
+   "adres": "art. 19 ust. 1",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/1991/464 (dane/ i ELI U: t.j. Dz. U. z 2025 r. poz. 826, z późn. zm.) art. 14 ust. 3, art. 16, art. 17, art. 17a, art. 17b, art. 18, art. 19 ust. 1; DU/2003/64 (ELI O) art. 1 pkt 4",
+   "uzasadnienie": "Potwierdzone. Art. 1 pkt 4 DU/2003/64 uchylił art. 17 bez następcy; wszystkie pozostałe jednostki w wyliczeniu (art. 14 ust. 3, art. 16, art. 17a, 17b i art. 18) obowiązują. Brzmienie poprawki jest dokładne i poprawne; nagłówek zgodny z ELI."
+  },
+  {
+   "nr": 25,
+   "ids": [
+    "e0427843"
+   ],
+   "akt": "DU/2023/1501",
+   "adres": "art. 34 ust. 8",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2023/1501 (dane/ i ELI U: Dz. U. z 2023 r. poz. 1501, z późn. zm.) art. 34 ust. 1, 3 i 8; DU/2017/1566 (dane/) art. 261 ust. 1, art. 281; DU/2023/1478 (t.j. z dnia uchwalenia) art. 281 ust. 1; DU/2023/1963 (ELI O) art. 13 pkt 22; DU/2019/1924 art. 29 ust. 8",
+   "uzasadnienie": "Potwierdzone. W chwili uchwalania ustawy z 7.07.2023 r. art. 281 ust. 1 Prawa wodnego (DU/2023/1478) dotyczył wysokości opłaty podwyższonej (następnie uchylony przez art. 13 pkt 22 DU/2023/1963), natomiast obowiązek oddania gruntów pokrytych wodami Skarbu Państwa w użytkowanie za opłatą roczną reguluje art. 261 ust. 1 Prawa wodnego. Identynczne zdanie w ustawach inwestycyjnych (m.in. art. 29 ust. 8 DU/2019/1924) wskazuje art. 261 ust. 1. Zastąpienie „art. 281 ust. 1” przez „art. 261 ust. 1” jest w pełni udowodnione i poprawne; nagłówek zgodny z ELI."
+  },
+  {
+   "nr": 26,
+   "ids": [
+    "e0103143"
+   ],
+   "akt": "DU/2000/1037",
+   "adres": "art. 536 § 2",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2000/1037 (dane/ i ELI U: t.j. Dz. U. z 2024 r. poz. 18, z późn. zm.) art. 536 § 1–4, art. 537–539; DU/2011/1182 (ELI O) art. 1 pkt 14 lit. a",
+   "uzasadnienie": "Potwierdzone. Art. 536 § 3 KSH uchylony przez art. 1 pkt 14 lit. a DU/2011/1182; § 1 oraz art. 537–539 KSH nadal obowiązują. Zmiana na „§ 1 oraz w art. 537–539” jest czysta i poprawna; nagłówek zgodny z ELI."
+  },
+  {
+   "nr": 27,
+   "ids": [
+    "e0116780"
+   ],
+   "akt": "DU/2001/811",
+   "adres": "art. 44a ust. 2",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2001/811 (dane/ i ELI U: t.j. Dz. U. z 2022 r. poz. 546) art. 41, art. 44a ust. 2; DU/2015/277 (ELI O) art. 1 pkt 38",
+   "uzasadnienie": "Potwierdzone. Art. 1 pkt 38 DU/2015/277 nadał art. 41 nowe brzmienie bez podziału na ustępy, zachowując w nim wymóg zezwolenia ministra. Zastąpienie „art. 41 ust. 1” wyrazami „art. 41” jest dokładne i poprawne; nagłówek zgodny z ELI."
+  },
+  {
+   "nr": 28,
+   "ids": [
+    "e0094237",
+    "e0094238"
+   ],
+   "akt": "DU/1998/1118",
+   "adres": "art. 55a ust. 2",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/1998/1118 (dane/ i ELI U: t.j. Dz. U. z 2026 r. poz. 1533, ogłoszony 20.11.2026 r.) art. 27, art. 55a ust. 2; DU/2017/38 (ELI O) art. 1 pkt 11",
+   "uzasadnienie": "Potwierdzone. Art. 1 pkt 11 DU/2017/38 nadał art. 27 brzmienie bez ustępów, przenosząc określenie wieku emerytalnego (60/65 lat) do art. 27 pkt 1. Zastąpienie „art. 27 ust. 2 i 3” przez „art. 27 pkt 1” jest w pełni poprawne. Uwaga redakcyjna: nagłówek aktu podaje t.j. z korpusu z 16.10.2026 r. (Dz. U. z 2025 r. poz. 1749, z późn. zm.), natomiast 20.11.2026 r. ogłoszono nowy tekst jednolity (Dz. U. z 2026 r. poz. 1533), który przed wniesieniem projektu należy zaktualizować."
+  },
+  {
+   "nr": 29,
+   "ids": [
+    "e0301439",
+    "e0301442",
+    "e0301445"
+   ],
+   "akt": "DU/2016/744",
+   "adres": "art. 3 ust. 4",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2016/744 (dane/ i ELI U: t.j. Dz. U. z 2018 r. poz. 1103) art. 3 ust. 4; DU/1990/95 art. 98, 100, 102a; DU/1998/578 art. 85, 86, 90a; DU/1998/576 art. 86, 87, 88a; DU/2017/935 (ELI O) art. 2 pkt 2, art. 6 pkt 1, art. 7 pkt 2",
+   "uzasadnienie": "Potwierdzone. Wszystkie trzy uchylone przepisy nadzorcze uchyliła ta sama ustawa z 7.04.2017 r. (DU/2017/935): art. 102a u.s.g. (art. 2 pkt 2), art. 88a u.s.w. (art. 6 pkt 1) i art. 90a u.s.p. (art. 7 pkt 2); wszystkie pozostałe artykuły (98 i 100 u.s.g., 85 i 86 u.s.p., 86 i 87 u.s.w.) obowiązują. Wszystkie trzy zastąpienia są dokładne i poprawne; nagłówek zgodny z ELI. Drobna uwaga redakcyjna: pole „dowod” wymienia wprost jedynie art. 2 pkt 2 DU/2017/935 (art. 102a), pomijając bliźniacze art. 6 pkt 1 i art. 7 pkt 2 tego samego aktu."
+  },
+  {
+   "nr": 30,
+   "ids": [
+    "e0276586"
+   ],
+   "akt": "DU/2014/1863",
+   "adres": "art. 15 ust. 4",
+   "werdykt": "potwierdzone",
+   "sprawdzone_zrodlo": "DU/2014/1863 (dane/ i ELI U: t.j. Dz. U. z 2024 r. poz. 1512) art. 15 ust. 1–4; DU/2020/1348 (t.j. sprzed uchylenia) art. 15 ust. 1 pkt 3; DU/2021/952 (ELI O) art. 1 pkt 4",
+   "uzasadnienie": "Potwierdzone. Dawny art. 15 ust. 1 pkt 3 (zmiana adresu e-mail lub numeru telefonu — sprawdzony w DU/2020/1348) został uchylony przez art. 1 pkt 4 DU/2021/952 bez następcy. Ust. 4 dotyczy wyłącznie tego punktu i żaden inny przepis ustawy do niego nie odsyła. Uchylenie ust. 4 jest trafne i czyste; nagłówek zgodny z ELI."
+  }
+ ],
+ "model_audytu": "Gemini 4 Neon",
+ "model_oceny_S009": "Claude Opus 5.5",
+ "uwagi_po_audycie": {
+  "e0232091_i_e0232321": "poprawiono cel na art. 2 pkt 2 (certyfikat podstawowy) oraz dodano publikator (Dz. U. z 2026 r. poz. 1232) w obu przepisach Kodeksu wyborczego",
+  "e0135628_e0135629_i_e0097570": "przeklasyfikowano z wykladnia/porzadkowa na luka/konieczna ze względu na zasadę nullum crimen sine lege",
+  "e0230385": "poprawiono uzasadnienie (usunięto odwróconą chronologię DU/2025/1794 vs DU/2026/203; oparto na art. 25–26 DU/2026/203)",
+  "e0095409_e0095412": "poprawiono cytat w dowodzie e0095412 (uchyla się pkt 8) i scalanie unikalnych dowodów w skutki.md",
+  "e0194904": "usunięto oznaczenie „do potwierdzenia” po jednoznacznym potwierdzeniu w DU/2022/1720 i DU/2022/2705 (rozdział 5, art. 74 i 77–83)",
+  "drobne_dowody": "poprawiono ucięty cytat w e0047301, scalanie dowodów w DU/2016/744 oraz doprecyzowano rolę art. 186 OZE w e0370709"
+ }
+}

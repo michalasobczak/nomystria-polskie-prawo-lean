@@ -263,7 +263,7 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | [S005](specs/S005-weryfikacja-krzyzowa.md) | Weryfikacja krzyżowa analiz modelami Fable, GPT, Gemini i DeepSeek, z analizą równoległą i kalibracją | szkic |
 | [S006](specs/S006-przeglad-martwych-odeslan.md) | Przegląd wszystkich 585 pewnych martwych odesłań z werdyktem i porównaniem z tekstami jednolitymi | dostarczona |
 | [S007](specs/S007-niezalezna-weryfikacja-S006.md) | Niezależna weryfikacja GPT: 515 trafień bez korekty, 7 korekt adresu, 63 fałszywe alarmy; precyzja 88,03% | dostarczona |
-| [S009](specs/S009-skutki-i-poprawki-martwych-odeslan.md) | Skutki praktyczne 208 potwierdzonych odesłań merytorycznych: 2 luki, 175 do wykładni, 11 bez przedmiotu, 20 nadal potrzebnych; 154 projekty poprawek z dowodem z nowelizacji (5 pozycji po wyrokach TK bez projektu), cel 127 z nich sprawdzony ślepo | dostarczona |
+| [S009](specs/S009-skutki-i-poprawki-martwych-odeslan.md) | Skutki praktyczne 208 potwierdzonych odesłań merytorycznych: 4 luki (5 pozycji), 172 do wykładni, 11 bez przedmiotu, 20 nadal potrzebnych; 154 projekty poprawek (100% celów sprawdzonych ślepo), audyt krzyżowy Gemini 4 Neon 49/53 (92,5%) i testy regresji | dostarczona |
 
 ## Jak wyglądała poprzednia postać projektu?
 
