@@ -260,11 +260,16 @@ def przebuduj_tabele():
     out.append("- **Przeanalizowano:** %d z %d ustaw (od najnowszej, jedna na godzinę)" % (len(wiersze), len(akty)))
     out.append("- **Problemy:** %d (waga wysoka: %d, średnia: %d, niska: %d)"
                % (suma["znaleziska"], suma["waga_wysoka"], suma["waga_srednia"], suma["waga_niska"]))
+    wysokie = sorted(((m, p) for m, p in wiersze if m["waga_wysoka"] > 0), key=lambda x: x[0]["data_aktu"], reverse=True)
+    if wysokie:
+        out.append("- **Ustawy z problemem o wadze wysokiej:** " + ", ".join(
+            "[%s](analizy/%s) (%d)" % (krotki_tytul(m["tytul"], 70), p, m["waga_wysoka"]) for m, p in wysokie))
     if nast:
         out.append("- **Następna:** %s (%s)" % (krotki_tytul(nast["tytul"]), nast["eli"]))
     out.append("")
     out.append("Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. "
-               "Podział problemów według wagi jest w każdym raporcie.")
+               "Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. "
+               "Pełny podział problemów według wagi jest w każdym raporcie.")
     out.append("")
     out.append("| Data | Ustawa | Problemy | Analiza |")
     out.append("| --- | --- | ---: | --- |")
@@ -274,8 +279,12 @@ def przebuduj_tabele():
     pozycje = []
     for m, p in wiersze:
         kiedy = koniec.get(m["eli"]) or str(m.get("data_analizy", ""))
-        pozycje.append((kiedy, m["eli"], "| %s | [%s](analizy/%s) | %d | %s |" % (
-            m["data_aktu"], krotki_tytul(m["tytul"], 70), p, m["znaleziska"], kiedy)))
+        problemy = str(m["znaleziska"])
+        if m["waga_wysoka"] > 0:
+            problemy = ("![wysoka: %d](https://img.shields.io/badge/wysoka-%d-e05d44?style=flat-square) %s"
+                        % (m["waga_wysoka"], m["waga_wysoka"], problemy))
+        pozycje.append((kiedy, m["eli"], "| %s | [%s](analizy/%s) | %s | %s |" % (
+            m["data_aktu"], krotki_tytul(m["tytul"], 70), p, problemy, kiedy)))
     for w in bledy:
         a = po_eli.get(w["eli"], {"data_aktu": "", "tytul": w["eli"]})
         kiedy = koniec.get(w["eli"], "")
