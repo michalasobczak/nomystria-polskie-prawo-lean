@@ -113,14 +113,15 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 28 z 1176 ustaw (od najnowszej, jedna na godzinę)
-- **Problemy:** 90 (waga wysoka: 1, średnia: 71, niska: 18)
-- **Następna:** o bonie ciepłowniczym oraz o zmianie niektórych ustaw w celu ograniczenia wysokości cen energii elektrycznej (DU/2025/1302)
+- **Przeanalizowano:** 29 z 1176 ustaw (od najnowszej, jedna na godzinę)
+- **Problemy:** 93 (waga wysoka: 1, średnia: 74, niska: 18)
+- **Następna:** o certyfikacji wykonawców zamówień publicznych (DU/2025/1235)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2025-09-12 | [o bonie ciepłowniczym oraz o zmianie niektórych ustaw w celu ogranicze…](analizy/DU_2025_1302.md) | 3 | 2026-12-10 06:57 |
 | 2025-09-26 | [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) | 5 | 2026-12-10 05:48 |
 | 2025-11-05 | [o układach zbiorowych pracy i porozumieniach zbiorowych](analizy/DU_2025_1661.md) | 3 | 2026-12-10 04:40 |
 | 2025-11-07 | [o nadzorze nad ogólnym bezpieczeństwem produktów](analizy/DU_2025_1826.md) | 4 | 2026-12-10 03:33 |
