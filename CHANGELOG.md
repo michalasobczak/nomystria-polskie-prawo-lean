@@ -4,6 +4,13 @@ Chronologiczny zapis tego, co faktycznie dostarczono. Wpisy są uporządkowane w
 
 ## 2026-12-10
 
+### S008 — przegląd wątpliwych martwych odesłań na próbie
+
+- Specyfikacja [S008](specs/S008-przeglad-watpliwych-odeslan.md), skrypt [`lean/wyniki/s008/przeglad_watpliwych.py`](lean/wyniki/s008/przeglad_watpliwych.py) (odtworzenie próby, szacunki, reguły) i [wynik](lean/wyniki/s008/rozstrzygniecia.md) dla 161 pozycji próby warstwowej z 12 868 wątpliwych, rozstrzygniętych w tekstach z API ELI.
+- Szacunek: **91,2% fałszywych alarmów**; trafnych martwych odesłań **1 132 (680–1 841)**, z tego w przepisach merytorycznych **145 (37–556)**. Najczęstsze przyczyny fałszywych alarmów: odesłanie do innego aktu, ograniczenia ekstraktora lub indeksu jednostek, błędy konwersji PDF.
+- Druga, ślepa ocena: zgodność 151 z 161, kappa 0,70; pięć werdyktów pierwszej oceny poprawionych (ucięty cytat). Wariant z uchylonym elementem wnętrza zakresu liczonym jako trafny: 1 733 trafnych (1 163–2 523).
+- Siedem reguł na polach `martwe-odeslania.json` obejmuje [6 752 pozycji](lean/wyniki/s008/reguly.csv); w próbie 80 z 80 trafionych to fałszywe alarmy. Reguły dobrano na tej samej próbie; przed zdejmowaniem pozycji potrzebna świeża próba. Ocena: Claude Opus 5.5, bez przeglądu prawnika. Lista S004, korpus i moduły Lean bez zmian.
+
 ### S007 — niezależna weryfikacja S006 przez GPT
 
 - [S007](specs/S007-niezalezna-weryfikacja-S006.md), niezależny skrypt [`narzedzia/weryfikuj_s006.py`](narzedzia/weryfikuj_s006.py), [raport](lean/wyniki/s007/audyt-gpt.md) i [585 ocen ze źródłami oraz SHA-256](lean/wyniki/s007/audyt-gpt.json).
