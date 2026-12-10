@@ -4,6 +4,14 @@ Chronologiczny zapis tego, co faktycznie dostarczono. Wpisy są uporządkowane w
 
 ## 2026-12-10
 
+### S009 — skutki praktyczne i projekty poprawek potwierdzonych odesłań
+
+- Specyfikacja [S009](specs/S009-skutki-i-poprawki-martwych-odeslan.md), [208 ocen](lean/wyniki/s009/werdykty.jsonl), skrypt kontroli i zestawienia [`zestaw_skutkow.py`](lean/wyniki/s009/zestaw_skutkow.py), [raport z projektami poprawek według ustaw](lean/wyniki/s009/skutki.md), [dane](lean/wyniki/s009/skutki.json) i [pełne sprawdzenie celów](lean/wyniki/s009/sprawdzenie-celow.json).
+- Skutek każdej z 208 pozycji potwierdzonych w S006 i S007 (107 ustaw): **2 luki**, w których wybór następcy należy do ustawodawcy (art. 131 ust. 2 pkt 2 Prawa o ruchu drogowym, art. 54 ust. 13 ustawy o zawodzie fizjoterapeuty), 175 odesłań do wykładni, 11 przepisów lub jednostek bez przedmiotu, 20 odesłań, które nadal działają (przepisy przejściowe, dawne skazania i sprawy zamknięte).
+- **154 projekty poprawek** w technice prawodawczej, w tym 2 konieczne; 5 pozycji z art. 4a DU/1993/78 (skutki wyroków Trybunału Konstytucyjnego) ocenionych bez projektowania brzmienia nowelizacji; 1 pozycja z celem „do potwierdzenia”. Każdy projekt ma dowód z nowelizacji, która uchyliła albo przeniosła cel. Projekt obejmuje cały przepis, także sąsiednie martwe odesłania. Skrypt sprawdza cytaty, wyrazy zastępowane i skreślane, uchylane jednostki oraz to, że dowód wskazuje akt i artykuł; nie sprawdza nowego brzmienia ani trafności celu.
+- Próba ślepa 30 pozycji w osobnej sesji tego samego modelu: zgodność skutku 26 z 30 (kappa 0,56), wynik w [proba-slepa.json](lean/wyniki/s009/proba-slepa.json). Przeglądy zmieniły ocenę 7 z 8 pierwotnych luk. Próba ślepa 30 celów: cel bez rozbieżności w 20 z 30 projektów, 6 błędnych celów poprawionych, wynik w [proba-celow.json](lean/wyniki/s009/proba-celow.json).
+- Pełne ślepe sprawdzenie celów 105 pozostałych projektów: cel bez rozbieżności w 83 ze 105 (Wilson 95%: 70,3–85,7%; bez 4 wycofanych po wyrokach TK: 79 ze 101, Wilson 95%: 69,2–85,2%), 22 projekty błędne albo niepełne, wszystkie poprawione po sprawdzeniu w tekście nowelizacji (m.in. omyłka „art. 281” zamiast „art. 261” Prawa wodnego od dnia uchwalenia, łapownictwo przeniesione do art. 54 ustawy o refundacji leków). Wśród obecnych 154 projektów cel 127 sprawdzono ślepo. Dwie pary nakładających się projektów scalone, trzy pozycje bez projektu. Ocena: Claude Opus 5.5, bez przeglądu prawnika.
+
 ### S007 — niezależna weryfikacja S006 przez GPT
 
 - [S007](specs/S007-niezalezna-weryfikacja-S006.md), niezależny skrypt [`narzedzia/weryfikuj_s006.py`](narzedzia/weryfikuj_s006.py), [raport](lean/wyniki/s007/audyt-gpt.md) i [585 ocen ze źródłami oraz SHA-256](lean/wyniki/s007/audyt-gpt.json).

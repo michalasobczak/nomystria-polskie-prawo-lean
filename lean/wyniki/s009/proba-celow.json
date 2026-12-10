@@ -1,0 +1,416 @@
+{
+ "opis": "Ślepa próba celów 30 projektów poprawek spoza wcześniejszych prób (G5 i przegląd z ziarnem 777 obejmujący 24 projekty porządkowe i 4 konieczne). Osobna sesja Claude Opus 5.5 dostaje przepis źródłowy, cytat i martwy cel, bez projektu, celu i dowodu S009, i sama ustala w ELI, co stało się z celem i jaki jest dziś właściwy cel odesłania.",
+ "ziarno": 20261210645,
+ "losowanie": "random.Random(ziarno).sample(sorted(projekty), 30), projekty = pary (akt źródłowy, zmiana) z werdykty.jsonl bez pozycji z wcześniejszych prób, sortowane",
+ "pozycje": [
+  {
+   "ids": [
+    "e0169447"
+   ],
+   "cel_niezalezny": "art. 20",
+   "nastepca_niezalezny": "brak",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "art. 20",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "ids": [
+    "e0137437"
+   ],
+   "cel_niezalezny": "ust. 1",
+   "nastepca_niezalezny": "brak (upadłość układowa zniesiona)",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "art. 206 ust. 1",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "ids": [
+    "e0332370"
+   ],
+   "cel_niezalezny": "brak (odesłanie do skreślenia)",
+   "nastepca_niezalezny": "brak",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "brak (element do skreślenia)",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "ids": [
+    "e0357290"
+   ],
+   "cel_niezalezny": "ust. 3 pkt 1 lit. d i e, pkt 1a lit. a oraz pkt 2",
+   "nastepca_niezalezny": "art. 44 ust. 3 pkt 1a lit. a (dodany lit. b tego samego punktu)",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "art. 44 ust. 3 pkt 1 lit. d i e, pkt 1a lit. a oraz pkt 2",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "ids": [
+    "e0194904"
+   ],
+   "cel_niezalezny": "brak (odesłanie do skreślenia)",
+   "nastepca_niezalezny": "art. 74 i n. ustawy z 1.12.2022 o zawodzie ratownika medycznego (ustawiczny rozwój zawodowy)",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "do potwierdzenia: ustawa z dnia 1 grudnia 2022 r. o zawodzie ratownika medycznego oraz samorządzie ratowników medycznych (np. art. 74, ustawiczny rozwój zawodowy)",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "ids": [
+    "e0122331"
+   ],
+   "cel_niezalezny": "art. 4 ust. 1 pkt 4 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym",
+   "nastepca_niezalezny": "art. 4 ust. 1 pkt 4 ustawy o publicznym transporcie zbiorowym (definicja komunikacji miejskiej)",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "art. 4 ust. 1 pkt 4 ustawy o publicznym transporcie zbiorowym (definicja komunikacji miejskiej)",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "ids": [
+    "e0172553"
+   ],
+   "cel_niezalezny": "art. 4 § 1 pkt 4 lit. f KSH",
+   "nastepca_niezalezny": "art. 4 § 1 pkt 4 lit. f KSH (nowe brzmienie nadane art. 1 pkt 1 lit. a tej samej ustawy)",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "brak (odesłanie do skreślenia; pojęcie umowy o zarządzanie zostaje)",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "błąd S009",
+   "rozstrzygniecie": "ta sama nowelizacja KSH (Dz. U. z 2022 r. poz. 807, art. 1 pkt 1 lit. a) opisała umowę w art. 4 § 1 pkt 4 lit. f; projekt przeniesiony tam, także w e0172531, e0172548 i e0172615"
+  },
+  {
+   "ids": [
+    "e0047314"
+   ],
+   "cel_niezalezny": "brak (odesłanie do skreślenia)",
+   "nastepca_niezalezny": "ustawa 2004/39, a następnie ustawa z dnia 8 lipca 2005 r. o realizacji prawa do rekompensaty z tytułu pozostawienia nieruchomości poza obecnymi granicami RP",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "brak (wyłączenie bezprzedmiotowe)",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "ids": [
+    "e0209808"
+   ],
+   "cel_niezalezny": "art. 25 ust. 3",
+   "nastepca_niezalezny": "brak",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "art. 25 ust. 3 Prawa upadłościowego",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "ids": [
+    "e0136653"
+   ],
+   "cel_niezalezny": "art. 67a",
+   "nastepca_niezalezny": "art. 67a (§ 1 pkt 3 – umorzenie)",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "art. 67a § 1 pkt 3 Ordynacji podatkowej (umorzenie zaległości)",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "ids": [
+    "e0026012"
+   ],
+   "cel_niezalezny": "art. 55⁴ KC",
+   "nastepca_niezalezny": "art. 55⁴ KC (dodany art. 1 pkt 7 tej samej ustawy, ta sama treść)",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "art. 55⁴ KC: „Nabywca przedsiębiorstwa lub gospodarstwa rolnego jest odpowiedzialny solidarnie ze zbywcą za jego zobowiązania związane z prowadzeniem przedsiębiorstwa lub gospodarstwa”",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "ids": [
+    "e0094240",
+    "e0094241"
+   ],
+   "cel_niezalezny": "art. 27 pkt 1",
+   "nastepca_niezalezny": "art. 27 pkt 1 (wiek emerytalny)",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "art. 27 pkt 1 (wspólna poprawka dla odesłań do ust. 2 i ust. 3)",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "ids": [
+    "e0100724"
+   ],
+   "cel_niezalezny": "ust. 1",
+   "nastepca_niezalezny": "brak (częściowo ust. 1 pkt 2 w brzmieniu zmienionym tym samym punktem)",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "ust. 1 tego artykułu",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "ids": [
+    "e0245850",
+    "e0245857"
+   ],
+   "cel_niezalezny": "art. 38e ust. 6 pkt 7, 8 i 10",
+   "nastepca_niezalezny": "art. 38e ust. 6 pkt 10 (ZUS – świadczenie „aktywnie w żłobku”)",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "art. 38e ust. 6 pkt 7, 8 i 10 (pkt 10 zastąpił uchylony pkt 9)",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "ids": [
+    "e0308304"
+   ],
+   "cel_niezalezny": "art. 3a ust. 1",
+   "nastepca_niezalezny": "art. 3a ust. 1",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "art. 3a ust. 1 ustawy o prawach konsumenta (umowy o usługi zdrowotne)",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "ids": [
+    "e0383052"
+   ],
+   "cel_niezalezny": "art. 8a",
+   "nastepca_niezalezny": "brak (art. 8a to odrębny instrument)",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "art. 8a",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "ids": [
+    "e0023369"
+   ],
+   "cel_niezalezny": "brak (odesłanie do skreślenia); ewentualnie art. 20 ust. 1",
+   "nastepca_niezalezny": "ogólna podstawa przetwarzania w art. 20 ust. 1 (i 1a)",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "art. 14 ust. 1 pkt 2 ustawy o Policji (definicja „osób poszukiwanych”)",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "S009 utrzymany",
+   "rozstrzygniecie": "art. 14 ust. 1 pkt 2 ustawy o Policji definiuje „osoby poszukiwane”; skreślenie odesłania, które proponuje ocena niezależna, też jest dopuszczalne"
+  },
+  {
+   "ids": [
+    "e0080394"
+   ],
+   "cel_niezalezny": "art. 77 § 1–2a",
+   "nastepca_niezalezny": "art. 77 § 1 pkt 1 (nowe brzmienie, lit. a tego samego punktu)",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "art. 77 § 1 i 2",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "błąd S009",
+   "rozstrzygniecie": "przedział „§ 1–3” obejmuje § 2a; projekt „§ 1 i 2” go gubił, poprawiony na „§ 1–2a”"
+  },
+  {
+   "ids": [
+    "e0382890"
+   ],
+   "cel_niezalezny": "brak (przepis bez przedmiotu)",
+   "nastepca_niezalezny": "brak (nowy ust. 1 dotyczy przychodu z działalności podlegającej ubezpieczeniu i odsyła do art. 104 ustawy emerytalnej)",
+   "skutek_niezalezny": "bezprzedmiotowy",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "art. 10 ust. 1 ustawy o rencie socjalnej",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "błąd S009",
+   "rozstrzygniecie": "dawny ust. 5 dotyczył przychodu innego niż z działalności podlegającej ubezpieczeniu; nowy ust. 1 go nie obejmuje, art. 9 jest bez przedmiotu"
+  },
+  {
+   "ids": [
+    "e0297252"
+   ],
+   "cel_niezalezny": "art. 52 ust. 5 pkt 1 i ust. 6",
+   "nastepca_niezalezny": "brak następcy wskazanego w nowelizacji; funkcjonalny odpowiednik: art. 52 ust. 5 pkt 1 i ust. 6 (PESFZ)",
+   "skutek_niezalezny": "luka",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "brak (zdanie do skreślenia)",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "błąd S009",
+   "rozstrzygniecie": "dawny art. 16 ust. 11 pkt 1 i ust. 12 dawały wynagrodzenie; skreślenie zdania odbierało przedstawicielowi wojewody podstawę wypłaty; luka, projekt wskazuje art. 52 ust. 5 pkt 1 i ust. 6 o tym samym brzmieniu"
+  },
+  {
+   "ids": [
+    "e0266909",
+    "e0266910"
+   ],
+   "cel_niezalezny": "art. 37e pkt 1 (i art. 37h–37u) ustawy o PSP",
+   "nastepca_niezalezny": "art. 37e i n. ustawy o PSP (dodane art. 7 pkt 7 tej samej ustawy; art. 37e pkt 1 – urzędy administracji rządowej)",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "art. 37e–37v ustawy o Państwowej Straży Pożarnej (oddelegowanie strażaka)",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "S009 utrzymany",
+   "rozstrzygniecie": "art. 37e–37v obejmuje cały rozdział o oddelegowaniu, w tym art. 37e pkt 1; różnica dotyczy szerokości odesłania"
+  },
+  {
+   "ids": [
+    "e0401889"
+   ],
+   "cel_niezalezny": "art. 228 ust. 1 pkt 1, 2 i 7–10",
+   "nastepca_niezalezny": "art. 228 ust. 1 pkt 1 (nowe brzmienie obejmuje skazanie na karę ograniczenia lub pozbawienia wolności albo areszt w zawieszeniu)",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "art. 228 ust. 1 pkt 1, 2 i 7–10",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "ids": [
+    "e0047541"
+   ],
+   "cel_niezalezny": "brak (odesłanie do skreślenia)",
+   "nastepca_niezalezny": "brak",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "art. 807 § 1 i art. 811 KC",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "ids": [
+    "e0197906"
+   ],
+   "cel_niezalezny": "art. 4 ust. 2 pkt 7 i 8",
+   "nastepca_niezalezny": "brak w tej ustawie (pobór opłaty elektronicznej przejął Główny Inspektor Transportu Drogowego – art. 6 tej samej ustawy)",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "art. 4 ust. 2 pkt 7 i 8",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "ids": [
+    "e0125871"
+   ],
+   "cel_niezalezny": "art. 65 ust. 4 pkt 4 i ust. 5",
+   "nastepca_niezalezny": "art. 65 ust. 4 pkt 4 (surowce do leków recepturowych i aptecznych, dodany lit. a tego samego punktu) w zw. z ust. 5 (kontrolę wykonują instytuty badawcze oraz laboratoria kontroli jakości leków)",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "brak (element do skreślenia)",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "błąd S009",
+   "rozstrzygniecie": "dawny ust. 8 (kontrola seryjna wstępna surowców) przeniesiono tą samą nowelizacją do ust. 4 pkt 4; projekt przenosi odesłanie zamiast je skreślać"
+  },
+  {
+   "ids": [
+    "e0182456"
+   ],
+   "cel_niezalezny": "art. 165 ust. 1 (cofnięcie zezwolenia) – jeżeli wyłączenie ma zostać utrzymane; inaczej brak (odesłanie do skreślenia)",
+   "nastepca_niezalezny": "art. 165 ust. 1 i 1a (sankcje wobec spółki prowadzącej rynek regulowany; ta sama ustawa zastąpiła pojęcie „spółka prowadząca rynek pozagiełdowy” pojęciem „spółka prowadząca rynek regulowany”)",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "srednia",
+   "cel_S009_przed": "art. 36 i art. 37 ust. 2",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "S009 utrzymany",
+   "rozstrzygniecie": "ocena niezależna dopuszcza skreślenie; przeniesienie wyłączenia na art. 165 to wybór ustawodawcy"
+  },
+  {
+   "ids": [
+    "e0266912"
+   ],
+   "cel_niezalezny": "art. 36 ust. 4–4c i art. 36a–36p",
+   "nastepca_niezalezny": "art. 36 ust. 4a–4c (dodane lit. b) i art. 36a–36p",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "art. 36 ust. 4 oraz art. 36a–36p ustawy o Policji (oddelegowanie policjanta poza Policję)",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "błąd S009 (częściowy)",
+   "rozstrzygniecie": "ta sama nowelizacja dodała art. 36 ust. 4a i 4b (warunki oddelegowania); projekt rozszerzony do „ust. 4–4b”; ust. 4c dotyczy Biura Nadzoru Wewnętrznego"
+  },
+  {
+   "ids": [
+    "e0383023",
+    "e0383024"
+   ],
+   "cel_niezalezny": "brak (przepis bez przedmiotu)",
+   "nastepca_niezalezny": "brak (art. 6a dodany art. 20 pkt 3 ustawy z 28.10.2020, Dz. U. 2020 poz. 2112, ma własny obowiązek publikacji w BZP)",
+   "skutek_niezalezny": "bezprzedmiotowy",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "brak (ust. 4 do uchylenia)",
+   "skutek_S009_przed": "bezprzedmiotowy",
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "ids": [
+    "e0107539"
+   ],
+   "cel_niezalezny": "art. 92a",
+   "nastepca_niezalezny": "art. 92a (informowanie ludności po wystąpieniu zdarzenia radiacyjnego, dodany art. 1 pkt 104 tej samej ustawy)",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "art. 92 ust. 4 i art. 92a (informowanie ludności)",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "S009 utrzymany",
+   "rozstrzygniecie": "art. 92 ust. 4 istnieje i nowelizacja go nie zmieniła; projekt nie zmienia tej części odesłania"
+  },
+  {
+   "ids": [
+    "e0103143"
+   ],
+   "cel_niezalezny": "brak (odesłanie do skreślenia); art. 536 § 2 powinien odsyłać do § 1 oraz art. 537–539",
+   "nastepca_niezalezny": "brak (obowiązek zniesiony przy wdrożeniu dyrektywy 2009/109/WE)",
+   "skutek_niezalezny": "wykladnia",
+   "pewnosc": "wysoka",
+   "cel_S009_przed": "§ 1 tego artykułu i art. 537–539",
+   "skutek_S009_przed": "wykladnia",
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  }
+ ],
+ "wynik": {
+  "zgodne_bez_rozbieznosci": 20,
+  "pozycji": 30,
+  "wilson_95_zgodnych": [
+   48.8,
+   80.8
+  ],
+  "bledne_cele_S009": 6,
+  "wilson_95_blednych": [
+   9.5,
+   37.3
+  ],
+  "S009_utrzymany_po_sprawdzeniu": 4,
+  "uwaga": "każdą rozbieżność sprawdzono w tekście nowelizacji przed rozstrzygnięciem; 6 błędnych celów poprawiono"
+ }
+}

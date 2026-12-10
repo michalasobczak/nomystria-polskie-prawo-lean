@@ -1,0 +1,200 @@
+{
+ "opis": "Ślepa ocena skutku 30 losowych pozycji przez osobną sesję Claude Opus 5.5, bez wglądu w oceny S009. Pakiet: przepis źródłowy, odesłanie, cel, uzasadnienie martwości z S006, tekst przepisu i definicje skali.",
+ "ziarno": 20261210,
+ "losowanie": "random.Random(20261210).sample(ids, 30), ids w kolejności pliku werdykty.jsonl",
+ "zgodnosc_przed_rozstrzygnieciem": {
+  "zgodne": 26,
+  "pozycji": 30,
+  "wilson_95": [
+   70.3,
+   94.7
+  ],
+  "kappa_cohena": 0.56
+ },
+ "pozycje": [
+  {
+   "id": "e0232806",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Art. 229 KW: „Przepisy art. 69 § 3 i 3a, art. 71, art. 73 i art. 228 stosuje się odpowiednio”; § 3 uchylono, a § 3a („czynności ... wykonują wspólnie wszyscy obecni członkowie komisji”) i pozostałe elementy działają, więc uchylony element wyliczenia jest zbędny.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0135798",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Art. 16 ust. 2 pkt 1 wymienia „art. 75 § 1 i 2” KKS, a art. 75 KKS nie dzieli się już na paragrafy i nadal penalizuje ten sam czyn („nie dopełnia obowiązku uzyskania ... rozliczenia z przekazanych mu znaków akcyzy”); następca jest oczywisty, to błąd adresu.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0202444",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Art. 28 ust. 1 pkt 4 mówi o „kosztach nieodebranego paliwa gazowego, o których mowa w art. 44 ust. 1”, a art. 44 nie dzieli się na ustępy i obowiązuje; odesłanie trafia w cały art. 44, zła numeracja.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0185762",
+   "ocena_niezalezna": "bezprzedmiotowy",
+   "uzasadnienie_niezalezne": "Pkt 5 dotyczy wyłącznie „oświadczenia ..., że osoba ... jest uprawniona do specjalnego zasiłku opiekuńczego, o którym mowa w art. 16a ust. 1” ustawy o świadczeniach rodzinnych; art. 16a był uchylony już w t.j. Dz. U. z 2025 r. poz. 1208, a ustawa nie ustanawia następcy tego zasiłku, więc punkt nadaje się do uchylenia (ewentualne objęcie innych opiekunów to nowa decyzja ustawodawcy).",
+   "ocena_s009_przed": "wykladnia",
+   "rozstrzygniecie": "zmiana na bez_poprawki (żadna z pierwotnych ocen): ustawa z dnia 7 lipca 2023 r. (Dz. U. poz. 1429) uchyliła art. 16a, ale w art. 63 zachowała nabyte prawo do zasiłku na dawnych zasadach"
+  },
+  {
+   "id": "e0122329",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Lit. c wyznacza granice „określone w art. 4 pkt 7a lit. a albo lit. b”; uchylona definicja komunikacji miejskiej ma następcę w art. 4 ust. 1 pkt 4 ustawy o publicznym transporcie zbiorowym („w granicach administracyjnych miasta albo: a) miasta i gminy, b) miast, albo c) miast i gmin sąsiadujących – jeżeli zostało zawarte porozumienie”), więc zakres da się ustalić wykładnią.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0355858",
+   "ocena_niezalezna": "bez_poprawki",
+   "uzasadnienie_niezalezne": "Art. 3 ust. 1 pkt 19 pozwala pytać o skazanie za przestępstwo z „art. 56a ... ustawy ... o giełdach towarowych”; skazania za czyn z uchylonego przepisu nadal figurują w rejestrze, a ten sam katalog celowo wymienia akty uchylone (np. pkt 7 „ustawy z dnia 29 czerwca 1995 r. o obligacjach”, pkt 12 ustawa o ochronie danych osobowych z 1997 r.), więc odesłanie służy ocenie dawnych skazań.",
+   "ocena_s009_przed": "wykladnia",
+   "rozstrzygniecie": "przyjęta ocena niezależna: skazania za czyny sprzed uchylenia art. 56a i art. 60 mogą nadal widnieć w rejestrze karnym; zmiana na bez_poprawki, także dla e0355866 (to samo odesłanie)"
+  },
+  {
+   "id": "e0070864",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Pkt 2 każe podać „adres miejsca wykonywania praktyki, o której mowa w art. 2 ust. 2 pkt 1 lit. c i ust. 3 pkt 1”; art. 2 ust. 2 pkt 1 obejmuje teraz jednolicie „podmioty wykonujące działalność leczniczą”, w tym praktyki lekarskie (wymienione w art. 10 ust. 3 pkt 3), więc następcę dawnej lit. c ustala się wykładnią, a część o ust. 3 pkt 1 działa.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0172694",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Art. 57 ust. 1 opisuje współpracę, która „polega w szczególności” na wymianie informacji m.in. o „istotnych oddziałach instytucji kredytowych ... i domów maklerskich, o których mowa w art. 98a ust. 12a”; art. 98a uchylono w całości, więc ten element otwartego wyliczenia jest zbędny, a reszta pkt 1 działa.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0135847",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Art. 16 ust. 2 pkt 3 wymienia „art. 105 § 1” KKS obok kilkunastu innych typów; art. 105 KKS jest uchylony, więc czynu nie można już popełnić i element wyliczenia jest zbędny, a pozostałe typy działają.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0135571",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Lit. f obejmuje „art. 585–592 ustawy ... – Kodeks spółek handlowych”; uchylony jest tylko skraj zakresu (art. 585), a art. 586–592 działają, więc wystarczy poprawka porządkowa zakresu.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0048018",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Art. 33 ust. 5 dotyczy dokumentów, „o których mowa w ust. 2–3”, a „3. (uchylony)” to tylko skraj zakresu; dokumenty z ust. 2–2e pozostają objęte przepisem.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0138159",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Art. 491[2] ust. 1 wyłącza „art. 168 ust. 1–3 i 5”; uchylony ust. 3 to skraj zakresu wyłączenia, a wyłączenie ust. 1, 2 i 5 działa bez zmian.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0232091",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "§ 6a pkt 2 odsyła do „publicznej aplikacji mobilnej, o której mowa w art. 19e ust. 1” ustawy o informatyzacji; materia przeszła do ustawy o aplikacji mObywatel, której art. 71 stanowi, że „Użytkownik publicznej aplikacji mobilnej, o którym mowa w art. 19e ..., jest użytkownikiem aplikacji mObywatel”, a art. 70 utrzymuje certyfikaty z art. 19e ust. 2a, więc następca jest ustalony.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0370861",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Ust. 6 pkt 7 stosuje współczynnik 0,55 do jednostek, „o których mowa w ust. 7 pkt 2 i 3”; ust. 7 pkt 2 jest uchylony, a pkt 3 („opalanych biomasą”) obowiązuje, więc martwy element wyliczenia jest zbędny.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0055764",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Art. 3 ust. 3 zaczyna się „Z zastrzeżeniem ust. 4 komercjalizacji mogą podlegać przedsiębiorstwa państwowe”, a ust. 4 jest uchylony; zastrzeżenie jest bez treści, a przepis działa.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0281625",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Art. 76 ust. 4 ogranicza ważność zaświadczenia terminem „dokumentów, o których mowa w art. 75 ust. 5 pkt 1, 2 i 5”; uchylony pkt 5 jest jednym z elementów wyliczenia, a limit z pkt 1 i 2 działa.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0301442",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Art. 3 ust. 4 każe stosować odpowiednio „art. 85, art. 86 i art. 90a ustawy ... o samorządzie powiatowym”; uchylony art. 90a to zbędny element wyliczenia, a pozostałe przepisy nadzorcze działają.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0384451",
+   "ocena_niezalezna": "bezprzedmiotowy",
+   "uzasadnienie_niezalezne": "Art. 15zo pkt 1 pozwala jedynie „dokonać zmian i czynności, o których mowa w art. 15zn pkt 1 i 2”, a art. 15zn „(utracił moc)”, podobnie jak sąsiednie przepisy ograniczone do lat 2020–2021; pkt 1 nie ma własnej treści poza martwym celem i nadaje się do uchylenia.",
+   "ocena_s009_przed": "luka",
+   "rozstrzygniecie": "utrzymana luka: art. 15zo stosuje się „w okresie obowiązywania stanu zagrożenia epidemicznego albo stanu epidemii”, bez ograniczenia do lat 2020–2021 (to dotyczy art. 15zoa), więc pkt 1 ma przedmiot i nie ma treści"
+  },
+  {
+   "id": "e0353911",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Art. 56 pkt 1 każe odmówić przekazania danych, gdy „nie zostały spełnione warunki określone w art. 53 ust. 1 lub 2 albo art. 54 ust. 1”; uchylony ust. 2 to alternatywny, zbędny element, a warunki z ust. 1 i art. 54 działają.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0083426",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Art. 39 ust. 2 stosuje do komisji rewizyjnej „art. 43 i 44, ... oraz art. 206 i 209”; uchylony art. 209 to zbędny element wyliczenia, a pozostałe przepisy działają.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0193258",
+   "ocena_niezalezna": "bez_poprawki",
+   "uzasadnienie_niezalezne": "Art. 35c ust. 3 liczy karę dla podmiotu, „który nie wykonał obowiązku, o którym mowa w art. 30b ust. 1 i 2”; art. 30b uchylono, a ust. 3 i 4 oraz art. 35a pkt 7 mają być uchylone dopiero „z dn. 1.01.2030 r. (Dz. U. z 2025 r. poz. 303)”, więc ustawodawca celowo zostawił sankcję dla niewykonanych obowiązków z lat ubiegłych.",
+   "ocena_s009_przed": "bez_poprawki"
+  },
+  {
+   "id": "e0384452",
+   "ocena_niezalezna": "bezprzedmiotowy",
+   "uzasadnienie_niezalezne": "Ten sam art. 15zo pkt 1 („zmian i czynności, o których mowa w art. 15zn pkt 1 i 2”) odsyła do art. 15zn, który „(utracił moc)”; bez niego punkt nie ma treści, więc nadaje się do uchylenia.",
+   "ocena_s009_przed": "luka",
+   "rozstrzygniecie": "jak e0384451 (to samo odesłanie)"
+  },
+  {
+   "id": "e0245785",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Art. 38f ust. 11 dotyczy podmiotów „wymienionych w art. 38e ust. 4 pkt 2–10”; „10) (uchylony)” to skraj zakresu, a pkt 2–9 obowiązują.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0038605",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Art. 19 ust. 1 wymaga protokołu „z przekazania mienia, o którym mowa w art. 14 ust. 3, art. 16, art. 17, 17a, 17b i art. 18”; uchylony art. 17 to zbędny element wyliczenia, a pozostałe podstawy działają.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0222007",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Art. 15f ust. 10 wyłącza „przepis art. 221 § 1 ... Ordynacja podatkowa ani przepis art. 52 § 4 ... Prawo o postępowaniu przed sądami administracyjnymi”; uchylony art. 52 § 4 (wezwanie do usunięcia naruszenia prawa) to zbędny element, a wyłączenie z Ordynacji działa.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0252654",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Art. 132b ust. 2 każe stosować odpowiednio „art. 64a ust. 1–4 oraz przepisy wykonawcze wydane na podstawie art. 64a ust. 5”; delegację uchylono i nie ma wydanych na niej przepisów, więc ten element jest zbędny, a reszta odesłania działa.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0298279",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Art. 104 ust. 6: „Przepisów art. 29–34 nie stosuje się”; uchylony art. 34 to skraj zakresu wyłączenia, a wyłączenie art. 29–33 działa.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0039264",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Pkt 3 wymaga, by spółki spełniały „warunki wymienione w pkt 1 lit. a–c”; lit. c jest „(uchylona)”, a warunki z lit. a i b działają, więc wystarczy poprawka porządkowa zakresu.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0122328",
+   "ocena_niezalezna": "wykladnia",
+   "uzasadnienie_niezalezne": "Lit. c odsyła do „porozumienia, o którym mowa w art. 4 pkt 7a”; uchylona definicja ma następcę w art. 4 ust. 1 pkt 4 ustawy o publicznym transporcie zbiorowym („jeżeli zostało zawarte porozumienie lub został utworzony związek międzygminny w celu wspólnej realizacji publicznego transportu zbiorowego”), więc odesłanie da się odczytać wykładnią.",
+   "ocena_s009_przed": "wykladnia"
+  },
+  {
+   "id": "e0185062",
+   "ocena_niezalezna": "bezprzedmiotowy",
+   "uzasadnienie_niezalezne": "Art. 12 pkt 4 każe umowie określić „zasady udzielania finansowania, o którym mowa w art. 7 ust. 6”, a „6. (uchylony)” i nic w art. 7 nie przejęło tego finansowania; punkt dotyczy wyłącznie martwego celu, tak jak uchylone już pkt 3 i 5.",
+   "ocena_s009_przed": "bezprzedmiotowy"
+  }
+ ]
+}
