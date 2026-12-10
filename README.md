@@ -149,15 +149,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 39 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 121 (waga wysoka: 2, średnia: 98, niska: 21)
+- **Przeanalizowano:** 40 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Problemy:** 123 (waga wysoka: 2, średnia: 99, niska: 22)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1)
-- **Następna:** o unijnej sieci danych dotyczących poziomu zrównoważenia gospodarstw rolnych (FSDN) (DU/2025/368)
+- **Następna:** o ustanowieniu Narodowego Dnia Pamięci Żołnierzy Armii Krajowej (DU/2025/165)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2025-03-07 | [o unijnej sieci danych dotyczących poziomu zrównoważenia gospodarstw r…](analizy/DU_2025_368.md) | 2 | 2026-12-10 21:29 |
 | 2025-03-20 | [o rynku pracy i służbach zatrudnienia](analizy/DU_2025_620.md) | 3 | 2026-12-10 21:08 |
 | 2025-03-20 | [o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytori…](analizy/DU_2025_621.md) | 4 | 2026-12-10 21:00 |
 | 2025-06-04 | [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 4 | 2026-12-10 17:55 |
