@@ -36,6 +36,8 @@ The verification used official consolidated texts published in the Journal of La
 
 The **515 confirmed findings concern structure**. The 208/307 split retains S006's categories after removing wrong addresses. Historical references can remain necessary for past events, so these numbers do not establish 515 legislative defects requiring amendment. The results have not been reviewed by a lawyer. See the [GPT audit and confirmed list](lean/wyniki/s007/audyt-gpt.md) and [all 585 decisions with sources](lean/wyniki/s007/audyt-gpt.json).
 
+**S008 reviewed the 12,868 uncertain findings.** All 6,186 items outside a seven-rule filter were checked against ELI texts: 1,017 are real dead references, 187 of them in substantive provisions across 94 statutes. A fresh sample of the 6,682 filtered items found none (upper bound 5.6%). A blind second review of 309 items agreed on 306 (kappa 0.97). See [S008](specs/S008-przeglad-watpliwych-odeslan.md) and the [list of substantive findings](lean/wyniki/s008/trafne_merytoryczne.md).
+
 Results, examples and the up-to-date table of analyses are in the [Polish README](README.md).
 
 ## What is in the repository?

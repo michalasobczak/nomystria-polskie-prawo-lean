@@ -1,6 +1,6 @@
-# S008: próba wątpliwych martwych odesłań
+# S008: wątpliwe martwe odesłania: próba i pełny przegląd
 
-Materiał przeglądu [S008](../../../specs/S008-przeglad-watpliwych-odeslan.md). Wynik czytelny: [rozstrzygniecia.md](rozstrzygniecia.md).
+Materiał przeglądu [S008](../../../specs/S008-przeglad-watpliwych-odeslan.md). Wynik czytelny: próba 161 w [rozstrzygniecia.md](rozstrzygniecia.md); świeża próba reguł i pełny przegląd 6 186 pozycji (sekcja 9 specyfikacji, etapy 1 i 2) w [pelny_przeglad.md](pelny_przeglad.md); 187 trafnych w przepisach merytorycznych z dowodami w [trafne_merytoryczne.md](trafne_merytoryczne.md).
 
 | Plik | Zawartość |
 | --- | --- |
@@ -9,10 +9,18 @@ Materiał przeglądu [S008](../../../specs/S008-przeglad-watpliwych-odeslan.md).
 | `podsumowanie.json` | wszystkie liczby S008: szacunki w trzech wariantach, zgodność ocen, warstwy, reguły |
 | `reguly.csv` | 6 752 pozycji objętych siedmioma regułami filtra: `id`, warstwa, liczba reguł, reguły |
 | `rozstrzygniecia.md` | tabele i lista 161 rozstrzygnięć |
+| `proba_regul.json` | etap 1: 105 pozycji świeżej próby reguł, pola jak w `rozstrzygniecia.json` bez `ocena_1` i `ocena_2` |
+| `pelny_przeglad.json` | etap 2: 6 186 pozycji poza filtrem: `partia`, `werdykt`, `przyczyna`, `uzasadnienie`, `dowod`, `eli`; `kontrola` (ślepa druga ocena, 309 pozycji); `korekta` i `ocena_glowna` (werdykt poprawiony po ponownym sprawdzeniu) |
+| `pelny_przeglad.py` | `proba-regul`: odtworzenie świeżej próby reguł z ziarna; `zestaw`: liczby etapów 1 i 2 i cztery pliki poniżej |
+| `podsumowanie_pelne.json` | wszystkie liczby etapów 1 i 2: reguły, wynik przeglądu, warstwy, kontrola ślepa, porównanie z próbą 161 |
+| `reguly_po_probie.csv` | 6 682 pozycji filtra po poprawce reguły 7 |
+| `pelny_przeglad.md`, `trafne_merytoryczne.md` | wyniki etapów 1 i 2; lista trafnych merytorycznych według ustaw, z cytatem i dowodem |
 
 Odtworzenie (biblioteka standardowa, bez sieci):
 
 ```bash
 python3 lean/wyniki/s008/przeglad_watpliwych.py proba
 python3 lean/wyniki/s008/przeglad_watpliwych.py zestaw
+python3 lean/wyniki/s008/pelny_przeglad.py proba-regul
+python3 lean/wyniki/s008/pelny_przeglad.py zestaw
 ```

@@ -4,6 +4,13 @@ Chronologiczny zapis tego, co faktycznie dostarczono. Wpisy są uporządkowane w
 
 ## 2026-12-10
 
+### S008 — świeża próba reguł i pełny przegląd wątpliwych martwych odesłań
+
+- Etapy 1 i 2 w sekcji 9 specyfikacji [S008](specs/S008-przeglad-watpliwych-odeslan.md), skrypt [`lean/wyniki/s008/pelny_przeglad.py`](lean/wyniki/s008/pelny_przeglad.py), [wynik](lean/wyniki/s008/pelny_przeglad.md) i [lista trafnych merytorycznych](lean/wyniki/s008/trafne_merytoryczne.md).
+- Świeża próba 105 pozycji objętych regułami: 1 trafna (1,0%, 0,2–5,2%). Reguła 7 trafiała zakresy bez żywego elementu i obejmuje teraz tylko warstwę „jednostka uchylona”. Filtr: [6 682 pozycji](lean/wyniki/s008/reguly_po_probie.csv), w próbie 0 trafnych ze 104, górna granica 5,6% (z wagami warstw).
+- Pełny przegląd wszystkich **6 186 pozycji poza filtrem** w tekstach z API ELI: **1 017 trafnych, w tym 187 w przepisach merytorycznych w 94 ustawach** i 830 w przepisach przejściowych, końcowych lub o wejściu w życie. Fałszywych alarmów jest 5 169: inny akt 2 134, ekstraktor lub indeks 1 965, konwersja 577, brzmienie historyczne lub przepis zmieniający 437, wnętrze zakresu 49, błąd tekstu ELI 7. Dla wszystkich 12 868 wątpliwych: 1 017–1 386 trafnych.
+- Ślepa kontrola 309 pozycji (ok. 5% każdej partii): zgodność 306 z 309, kappa 0,97. Wynik mieści się w przedziałach szacunku z próby 161 (trafne 984, 592–1 562; merytoryczne 161, 39–619). Ocena: Claude Opus 5.5, bez przeglądu prawnika.
+
 ### S008 — przegląd wątpliwych martwych odesłań na próbie
 
 - Specyfikacja [S008](specs/S008-przeglad-watpliwych-odeslan.md), skrypt [`lean/wyniki/s008/przeglad_watpliwych.py`](lean/wyniki/s008/przeglad_watpliwych.py) (odtworzenie próby, szacunki, reguły) i [wynik](lean/wyniki/s008/rozstrzygniecia.md) dla 161 pozycji próby warstwowej z 12 868 wątpliwych, rozstrzygniętych w tekstach z API ELI.

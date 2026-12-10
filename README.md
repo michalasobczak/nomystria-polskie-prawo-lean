@@ -80,7 +80,9 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
 | w tym w kategorii „bez skutku praktycznego” S006 | **307** |
 | błędny adres automatu; martwy właściwy cel ustalony dopiero po korekcie | **7** |
 | fałszywe alarmy potwierdzone w obu przeglądach | **63** |
-| martwe odesłania wątpliwe (do sprawdzenia, głównie ograniczenia ekstrakcji) | 12 868 |
+| martwe odesłania wątpliwe (głównie ograniczenia ekstrakcji) | 12 868 |
+| w tym trafne po pełnym przeglądzie 6 186 pozycji poza filtrem ([S008](specs/S008-przeglad-watpliwych-odeslan.md)) | **1 017** |
+| w tym w przepisach merytorycznych (S008) | **187 w 94 ustawach** |
 | zdublowane numery jednostek (głównie dwie wersje przepisu z odroczonym wejściem w życie) | 993 |
 
 **88,03% to precyzja adresów oryginalnego wyniku: 515/585.** Wcześniejsze 89,23% z S006 obejmuje także siedem wskazań po ręcznej korekcie adresu (522/585). Po usunięciu powtórzeń tych samych par źródło–cel wynik wynosi 506/575 = 88,00%. To pomiar trafności tej listy, a nie odsetka wszystkich wykrytych wad prawa.
@@ -210,7 +212,7 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | [S005](specs/S005-weryfikacja-krzyzowa.md) | Weryfikacja krzyżowa analiz modelami Fable, GPT, Gemini i DeepSeek, z analizą równoległą i kalibracją | szkic |
 | [S006](specs/S006-przeglad-martwych-odeslan.md) | Przegląd wszystkich 585 pewnych martwych odesłań z werdyktem i porównaniem z tekstami jednolitymi | dostarczona |
 | [S007](specs/S007-niezalezna-weryfikacja-S006.md) | Niezależna weryfikacja GPT: 515 trafień bez korekty, 7 korekt adresu, 63 fałszywe alarmy; precyzja 88,03% | dostarczona |
-| [S008](specs/S008-przeglad-watpliwych-odeslan.md) | Przegląd 12 868 wątpliwych martwych odesłań na próbie 161: ok. 91% fałszywych alarmów, ok. 1 132 trafnych, 7 reguł filtrujących | dostarczona |
+| [S008](specs/S008-przeglad-watpliwych-odeslan.md) | Przegląd 12 868 wątpliwych martwych odesłań: próba 161, świeża próba reguł i pełny przegląd 6 186 pozycji poza filtrem; 1 017 trafnych, w tym 187 w przepisach merytorycznych | dostarczona |
 
 ## Jak wyglądała poprzednia postać projektu?
 
