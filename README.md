@@ -63,12 +63,38 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
   │                               │      │ 1176 ustaw ≈ 7 tygodni        │
   └───────────────┬───────────────┘      └───────────────┬───────────────┘
                   ▼                                      ▼
-                martwe odesłania,                      raport w analizy/,
-                zdublowane numery                      wiersz w tabeli niżej,
-                → lean/wyniki/                         commit i push
+         martwe odesłania (585)                        raport w analizy/,
+                  │                                    wiersz w tabeli niżej,
+                  │                                    commit i push
+                  ▼
+  ┌───────────────────────────────┐
+  │ 1a. KONTROLA KRZYŻOWA (S006)  │
+  ├───────────────────────────────┤
+  │ Claude ocenia każde z 585     │
+  │   w kontekście ustawy         │
+  │ porównanie z tekstem          │
+  │   jednolitym (Dziennik Ustaw) │
+  │                               │
+  │ → 522 trafne, 63 fałszywe     │
+  └───────────────┬───────────────┘
+                  ▼
+  ┌───────────────────────────────┐
+  │ 1b. WERYFIKACJA GPT (S007)    │
+  ├───────────────────────────────┤
+  │ własny lokalizator tekstu,    │
+  │   ponownie pobrane teksty     │
+  │   jednolite i ujednolicone,   │
+  │   HTML ELI, nowelizacje       │
+  │                               │
+  │ → 515 potwierdzonych          │
+  │   w 204 ustawach              │
+  └───────────────┬───────────────┘
+                  ▼
+    martwe odesłania i zdublowane numery
+    → lean/wyniki/
 ```
 
-- **Lean 4** sprawdza strukturę: czy przepis, do którego odsyła ustawa, istnieje i obowiązuje. Wynik jest powtarzalny i obejmuje cały zbiór naraz.
+- **Lean 4** sprawdza strukturę: czy przepis, do którego odsyła ustawa, istnieje i obowiązuje. Wynik jest powtarzalny i obejmuje cały zbiór naraz. Każde wskazanie martwego odesłania ocenia potem Claude w kontekście ustawy i porównuje z tekstem jednolitym ([S006](specs/S006-przeglad-martwych-odeslan.md)), a GPT weryfikuje je niezależnie ([S007](specs/S007-niezalezna-weryfikacja-S006.md)).
 - **Analiza AI** czyta jedną ustawę i szuka wad treści, takich jak luki, sprzeczności czy niedokończone procedury, a dla każdej proponuje brzmienie poprawki. Co godzinę skrypt [`narzedzia/przebieg.py`](narzedzia/przebieg.py) bierze następną ustawę, od najnowszej, zapisuje raport w [`analizy/`](analizy/) i dopisuje wiersz do tabeli w sekcji [Co znalazła pogłębiona analiza ustaw](#co-znalazła-pogłębiona-analiza-ustaw). Wyniki nie są sprawdzone przez prawnika.
 
 ## Co znalazł Lean?
