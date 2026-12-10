@@ -113,14 +113,15 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 26 z 1176 ustaw (od najnowszej, jedna na godzinę)
-- **Problemy:** 82 (waga wysoka: 0, średnia: 64, niska: 18)
-- **Następna:** o układach zbiorowych pracy i porozumieniach zbiorowych (DU/2025/1661)
+- **Przeanalizowano:** 27 z 1176 ustaw (od najnowszej, jedna na godzinę)
+- **Problemy:** 85 (waga wysoka: 0, średnia: 67, niska: 18)
+- **Następna:** o pomocy państwa skierowanej do armatorów jednostek pływających w związku z wprowadzeniem zakazu połowu dorsza… (DU/2025/1540)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2025-11-05 | [o układach zbiorowych pracy i porozumieniach zbiorowych](analizy/DU_2025_1661.md) | 3 | 2026-12-10 04:40 |
 | 2025-11-07 | [o nadzorze nad ogólnym bezpieczeństwem produktów](analizy/DU_2025_1826.md) | 4 | 2026-12-10 03:33 |
 | 2025-11-07 | [o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na…](analizy/DU_2025_1840.md) | 1 | 2026-12-10 02:25 |
 | 2025-11-21 | [o zdrowiu zwierząt](analizy/DU_2025_1795.md) | 3 | 2026-12-10 01:20 |
