@@ -258,6 +258,30 @@ class TestBramkiS013(unittest.TestCase):
         self.assertEqual(len(glob.glob(os.path.join(W.WYNIKI, "DU_*.json"))), 4)
         self.assertEqual(self.atrapa.wywolania(), 8)  # po dwie próby na raport
 
+    # kolumna „Weryfikacja” w tabeli analiz (przebieg.py) --------------------------
+
+    def test_kolumna_weryfikacji_w_tabeli_analiz(self):
+        # raport z werdyktem NIEPEWNE: liczą się tylko werdykty POTWIERDZAM
+        wynik = W.czytaj_json(os.path.join(W.REPO, "analizy", "weryfikacja", "DU_2022_2014.json"))
+        oczekiwane = sum(v["werdykt"] == "POTWIERDZAM" for v in wynik["werdykty"].values())
+        self.assertLess(oczekiwane, wynik["znaleziska"])
+        tekst, potwierdzone, n = P.weryfikacja_krzyzowa("DU/2022/2014")
+        self.assertEqual((potwierdzone, n), (oczekiwane, wynik["znaleziska"]))
+        self.assertEqual(tekst, "[%d/%d (%d%%)](analizy/weryfikacja/DU_2022_2014.json)"
+                         % (oczekiwane, n, round(100 * oczekiwane / n)))
+        self.assertEqual(P.weryfikacja_krzyzowa("DU/1900/1"), ("", 0, 0))
+
+    def test_kolumna_pusta_gdy_weryfikacja_bez_wyniku(self):
+        stare = P.ANALIZY
+        P.ANALIZY = self.tmp
+        try:
+            os.makedirs(os.path.join(self.tmp, "weryfikacja"))
+            with open(os.path.join(self.tmp, "weryfikacja", "DU_2022_2280.json"), "w", encoding="utf-8") as f:
+                json.dump({"status": "brak", "znaleziska": 6}, f)
+            self.assertEqual(P.weryfikacja_krzyzowa("DU/2022/2280"), ("", 0, 0))
+        finally:
+            P.ANALIZY = stare
+
     # G2: zestaw kontrolny -------------------------------------------------------------
 
     def test_g2_zestaw_kontrolny(self):

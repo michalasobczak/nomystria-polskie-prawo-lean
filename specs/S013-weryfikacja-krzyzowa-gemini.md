@@ -21,12 +21,13 @@ Historia decyzji: 2026-12-11 wybrano weryfikację W jako pierwszą, bo działa b
 ## 3. Objective
 
 - **Cele:**
+  - kolumna „Weryfikacja” w tabeli analiz README (prośba w issue #6): potwierdzone problemy / wszystkie, z odsetkiem i odsyłaczem do werdyktów; liczy ją `narzedzia/przebieg.py` przy każdej przebudowie tabeli, więc PR nie zmienia samej tabeli;
   - prompt `prompty/weryfikacja-znaleziska.md` 1.0 zgodny z S005 (neutralne pytanie, test falsyfikacji, cytat obowiązkowy przy odrzuceniu);
   - zestaw kontrolny 12 znalezisk fałszywych i kalibracja Gemini 4 Neon;
   - plik weryfikacji dla każdego raportu S003 ze znaleziskami;
   - pilot analizy równoległej R na 3 ustawach.
 - **Poza zakresem:**
-  - zmiana raportów S003 i `narzedzia/przebieg.py`, w tym kolumna „Weryfikacja” w tabeli README (tabelę przebudowuje przebieg S003; kolumna przyjdzie z S005);
+  - zmiana raportów S003;
   - pozostałe modele z S005 (Fable, GPT, DeepSeek) i status znaleziska;
   - harmonogram w repozytorium: weryfikację uruchamia osoba z dostępem do Gemini, a wyniki trafiają do repozytorium partiami.
 - **Kryteria sukcesu:** kalibracja zaliczona (co najmniej 9 z 12), każde znalezisko z raportów objętych przebiegiem ma werdykt albo `brak` z przyczyną, bramki G1–G9 zaliczone, testy regresji przechodzą.
@@ -46,6 +47,7 @@ Historia decyzji: 2026-12-11 wybrano weryfikację W jako pierwszą, bo działa b
 | `analizy/weryfikacja/zestawienie.md` | zestawienie: werdykty według raportu, kategorii i wagi | do utworzenia |
 | `analizy/weryfikacja/proba-g9-ziarno.txt`, `proba-g9.json` | kontrola ręczna G9: ziarno i zasada przed losowaniem, werdykty kontrolne | do utworzenia |
 | `analizy/rownolegle/DU_RRRR_POZ-gemini.md` | pilot R: raport Gemini w formacie S002 | nie powstał (sekcja 9) |
+| `narzedzia/przebieg.py` | funkcja `weryfikacja_krzyzowa` i kolumna „Weryfikacja” w tabeli analiz oraz suma w podsumowaniu nad tabelą | do zmiany |
 | `README.md`, `CHANGELOG.md` | wiersz w tabeli specyfikacji, wpis w dzienniku | do zmiany |
 | `analizy/DU_*.md` | raporty S003 | bez zmian |
 
