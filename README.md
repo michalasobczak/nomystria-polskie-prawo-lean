@@ -108,7 +108,7 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
 3. **Analiza krzyżowa kontroli głębokiej**
 4. **Katalog pojęć do analizy znaczeniowej** ([S009](specs/S009-katalog-jezykowy.md))
 5. **Klasyfikacja pojęć za pomocą katalogu znaczeniowego** ([S010](specs/S010-klasyfikacja-leksykalna.md))
-6. **Budowa drzewa**
+6. **Budowa drzewa** ([S011](specs/S011-budowa-drzewa.md))
 
 ## Co znalazł Lean?
 
@@ -132,19 +132,6 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
 
 **88,03% to precyzja adresów oryginalnego wyniku: 515/585.** Wcześniejsze 89,23% z S006 obejmuje także siedem wskazań po ręcznej korekcie adresu (522/585). Po usunięciu powtórzeń tych samych par źródło–cel wynik wynosi 506/575 = 88,00%. To pomiar trafności tej listy, a nie odsetka wszystkich wykrytych wad prawa.
 
-Przykłady potwierdzonych martwych celów. Potrzeba zmiany ustawy wymaga osobnej oceny, zwłaszcza gdy odesłanie dotyczy dawnych zdarzeń:
-
-| Ustawa | Przepis | Odsyła do | Stan celu |
-| --- | --- | --- | --- |
-| Prawo atomowe | [art. 81](dane/ustawy/2001/2001-0018-prawo-atomowe.md#L5605) (komunikaty o zdarzeniu radiacyjnym) | art. 92 ust. 3 | uchylony |
-| o Polskim Bonie Turystycznym | [art. 4 ust. 1 pkt 1 lit. b](dane/ustawy/2020/2020-1262-o-polskim-bonie-turystycznym.md#L83) | art. 115 ust. 2a ustawy o wspieraniu rodziny i systemie pieczy zastępczej | uchylony |
-| o działalności leczniczej | [art. 6 ust. 8](dane/ustawy/2011/2011-0654-o-dzialalnosci-leczniczej.md#L231) („Przepis ust. 5 stosuje się odpowiednio”) | art. 6 ust. 5 | uchylony |
-| Prawo energetyczne | [art. 52 ust. 2 pkt 3](dane/ustawy/1997/1997-0348-prawo-energetyczne.md#L9383) | art. 9e ust. 3 | art. 9e utracił moc |
-| o zakazie propagowania komunizmu… przez nazwy jednostek | [art. 3 ust. 4](dane/ustawy/2016/2016-0744-o-zakazie-propagowania-komunizmu-lub-innego-ustroju-totalitarnego-przez-nazwy-je.md#L59) | art. 102a ustawy o samorządzie gminnym | uchylony |
-| o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa | [art. 29 ust. 1g](dane/ustawy/1991/1991-0464-o-gospodarowaniu-nieruchomosciami-rolnymi-skarbu-panstwa.md#L705) | art. 695 § 2 Kodeksu cywilnego | uchylony |
-| COVID-19 (DU/2020/374) | [art. 8b](dane/ustawy/2020/2020-0374-o-szczegolnych-rozwiazaniach-zwiazanych-z-zapobieganiem-przeciwdzialaniem-i-zwal.md#L223) (zakaz cen wyższych niż maksymalne) | art. 8 | utracił moc |
-| COVID-19 (DU/2020/374) | [art. 31i ust. 1 pkt 1](dane/ustawy/2020/2020-0374-o-szczegolnych-rozwiazaniach-zwiazanych-z-zapobieganiem-przeciwdzialaniem-i-zwal.md#L4641) | art. 71 ust. 7 Prawa o ruchu drogowym | uchylony |
-
 `lake build` sprawdza 393 659 odesłań między 576 885 jednostkami wszystkich aktów. Odesłanie do przepisu obowiązującego musi trafić w istniejącą stałą Lean, a odesłanie oznaczone jako martwe nie może w nic trafić:
 
 ```lean
@@ -164,15 +151,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 114 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 348 (waga wysoka: 6, średnia: 274, niska: 68)
+- **Przeanalizowano:** 115 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Problemy:** 350 (waga wysoka: 6, średnia: 275, niska: 69)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1)
-- **Następna:** o ekonomii społecznej (DU/2022/1812)
+- **Następna:** o transporcie materiałów niebezpiecznych drogą powietrzną (DU/2022/1715)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Nr ustawy | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2022-08-05 | [DU/2022/1812](analizy/DU_2022_1812.md) | 2 | 2026-12-11 19:54 |
 | 2022-09-02 | [DU/2022/2014](analizy/DU_2022_2014.md) | 3 | 2026-12-11 17:06 |
 | 2022-09-15 | [DU/2022/1967](analizy/DU_2022_1967.md) | 2 | 2026-12-11 16:52 |
 | 2022-09-15 | [DU/2022/2280](analizy/DU_2022_2280.md) | 6 | 2026-12-11 16:37 |
@@ -374,6 +362,8 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | [S008](specs/S008-przeglad-watpliwych-odeslan.md) | Przegląd 12 868 wątpliwych martwych odesłań: próba 161, świeża próba reguł i pełny przegląd 6 186 pozycji poza filtrem; 1 017 trafnych, w tym 187 w przepisach merytorycznych | dostarczona |
 | [S009](specs/S009-katalog-jezykowy.md) | Katalog pojęć: pełny katalog językowy ustaw — zwroty i konstrukcje sygnalizujące rodzaj przepisu i jego składniki, z częstościami i przykładami | dostarczona |
 | [S010](specs/S010-klasyfikacja-leksykalna.md) | Klasyfikacja zapisów: leksykalna klasyfikacja jednostek redakcyjnych na drzewie ustawy — typ przepisu i składniki (warunek, termin, skutek), z wyliczeniami | szkic |
+| [S011](specs/S011-budowa-drzewa.md) | Budowa drzewa | szkic |
+| [S012](specs/S012-testowa-implementacja-K1.md) | Testowa implementacja K-1 | szkic |
 | [S013](specs/S013-weryfikacja-krzyzowa-gemini.md) | Weryfikacja krzyżowa analiz S003 modelem Gemini 4 Neon: kalibracja 12 z 12, 348 werdyktów (334 potwierdzone, 6 odrzucone, 8 niepewne), kontrola ręczna 34 pozycji | dostarczona |
 
 ## Jak wyglądała poprzednia postać projektu?
