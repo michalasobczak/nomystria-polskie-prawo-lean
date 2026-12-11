@@ -155,15 +155,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 97 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 303 (waga wysoka: 5, średnia: 244, niska: 54)
+- **Przeanalizowano:** 98 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Problemy:** 305 (waga wysoka: 5, średnia: 245, niska: 55)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1)
-- **Następna:** o Systemie Informacji Finansowej (DU/2023/180)
+- **Następna:** o zawodzie ratownika medycznego oraz samorządzie ratowników medycznych (DU/2022/2705)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2022-12-01 | [o Systemie Informacji Finansowej](analizy/DU_2023_180.md) | 2 | 2026-12-11 13:06 |
 | 2022-12-15 | [o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. o…](analizy/DU_2022_2687.md) | 3 | 2026-12-11 12:52 |
 | 2022-12-15 | [o Państwowym Instytucie Medycznym Ministerstwa Spraw Wewnętrznych i Ad…](analizy/DU_2022_2731.md) | 2 | 2026-12-11 12:36 |
 | 2023-01-13 | [o Funduszu Transformacji Województwa Śląskiego Spółce Akcyjnej](analizy/DU_2023_203.md) | 3 | 2026-12-11 12:21 |
