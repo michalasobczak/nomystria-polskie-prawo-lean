@@ -27,6 +27,9 @@ class TestStraznik(unittest.TestCase):
             wywolanie("Grep", pattern="Rzeczpospolita", path="dane/"),
             wywolanie("Grep", pattern="x", path="dane/ustawy", glob="*.md"),
             wywolanie("Glob", pattern="*.md", path="dane/ustawy/1997"),
+            # wzorzec z przebiegu DU/2022/1477, odrzucony przez pierwszą wersję strażnika
+            wywolanie("Glob", pattern="dane/ustawy/{2018,2019,2022}/*{energochlon,akcyz,gazow,2538,1205}*"),
+            wywolanie("Glob", pattern="dane/**/*.md"),
         ]
         for w in dozwolone:
             self.assertIsNone(S.ocen(w), w)
@@ -45,6 +48,10 @@ class TestStraznik(unittest.TestCase):
             wywolanie("Glob", pattern="narzedzia/*.py"),
             wywolanie("Glob", pattern="/home/*/.ssh/*", path="dane"),
             wywolanie("Glob", pattern="../../*", path="dane/ustawy"),
+            wywolanie("Glob", pattern="dane/../narzedzia/*.py"),
+            wywolanie("Glob", pattern="*/ustawy/*.md"),
+            wywolanie("Glob", pattern="{dane,narzedzia}/*"),
+            wywolanie("Glob", pattern="**/*.py"),
             wywolanie("Bash", command="cat ~/.ssh/id_rsa"),
             wywolanie("WebFetch", url="https://example.com"),
         ]

@@ -35,12 +35,16 @@ def ocen(wywolanie):
             return None
         return "Read: wolno czytać tylko pliki w dane/ (podaj ścieżkę dane/…)."
     if narzedzie in ("Grep", "Glob"):
-        if not w_danych(we.get("path"), cwd):
-            return "%s: podaj parametr path wewnątrz dane/ (np. dane/ustawy)." % narzedzie
         wzorzec = we.get("pattern", "") if narzedzie == "Glob" else we.get("glob", "")
         if wzorzec and (os.path.isabs(os.path.expanduser(wzorzec)) or ".." in wzorzec.split("/")):
             return "%s: wzorzec nie może wychodzić poza path." % narzedzie
-        return None
+        if w_danych(we.get("path"), cwd):
+            return None
+        # Glob bez path z wzorcem zaczynającym się od dane/ (np. "dane/ustawy/2022/*akcyz*") też zostaje w dane/
+        if narzedzie == "Glob" and not we.get("path") and w_danych(wzorzec.split("/", 1)[0], cwd) \
+                and not any(z in wzorzec.split("/", 1)[0] for z in "*?[{"):
+            return None
+        return "%s: podaj parametr path wewnątrz dane/ (np. dane/ustawy)." % narzedzie
     return "%s: analiza może tylko czytać dane/." % (narzedzie or "nieznane narzędzie")
 
 
