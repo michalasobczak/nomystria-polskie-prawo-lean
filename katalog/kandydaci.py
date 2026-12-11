@@ -171,14 +171,132 @@ def czasowniki_3os(slownik, min_n=2):
     return pary
 
 
-def zbieraj(frs, slownik):
-    W = {k: Licznik() for k in ("W1", "W2", "W3", "W4", "W5", "W6", "W7", "W8", "W9", "W11", "W12")}
-    W10 = Licznik()
+def pary_czasownikow(slownik):
+    """Pary lp./lm. czasowników i odwrotne odwzorowanie lm. → lp."""
     pary = czasowniki_3os(slownik)
     lp = {}
     for f, lm in pary.items():
         if f != lm:
             lp[lm] = f
+    return pary, lp
+
+
+def klucze_fragmentu(f, pary, lp):
+    """Klucze warstw W2–W9, W11 i W12 jednego fragmentu oraz kotwice przykładów (bez W1 i W10)."""
+    toks = f["toks"]
+    if f["rola"] == "tytul":
+        tytul = " ".join(t for t in toks if t not in N.PRZESTANKOWE)
+        return {"W12": [tytul] if tytul else []}, {}
+    k2, k3, k4, k5, k6, k7, k8, k9 = ([] for _ in range(8))
+    kotwice = {}
+    for i, t in enumerate(toks):
+        nast = toks[i + 1] if i + 1 < len(toks) else ""
+        poprz = toks[i - 1] if i > 0 else ""
+        if MODALNE.match(t):
+            k2.append(t)
+        if t in pary:
+            klucz = "%s|%s" % (lp.get(t, t), pary[t]) if t in lp else "%s|%s" % (t, pary[t])
+            k3.append(klucz)
+            kotwice[klucz] = t
+        if (t in POSILKOWE_BYC or t in POSILKOWE_ZOSTAC):
+            for kand in (nast, toks[i + 2] if i + 2 < len(toks) else ""):
+                if kand and kand[0].isalpha() and IMIESLOW.search(kand) and len(kand) > 4:
+                    klucz = "%s + %s" % ("być" if t in POSILKOWE_BYC else "zostać", kand)
+                    k4.append(klucz)
+                    kotwice[klucz] = t
+                    break
+        if t == "się":
+            if poprz and poprz[0].isalpha() and poprz not in STOP_SIE:
+                k5.append("%s się" % poprz)
+            elif nast and nast[0].isalpha():
+                k5.append("się %s" % nast)
+        if t == "nie" and nast and nast[0].isalpha():
+            k6.append("nie %s" % nast)
+            kotwice["nie %s" % nast] = "nie"
+        if t == "<n>" and nast in JEDNOSTKI_CZASU:
+            przed = []
+            j = i - 1
+            while j >= 0 and len(przed) < 3 and toks[j] not in N.PRZESTANKOWE:
+                przed.insert(0, toks[j])
+                j -= 1
+            po = []
+            j = i + 2
+            if j < len(toks) and toks[j] in ("roboczych", "kalendarzowych"):
+                po.append(toks[j])
+                j += 1
+            if j + 1 < len(toks) and (toks[j], toks[j + 1]) in (("od", "dnia"), ("od", "daty"), ("przed", "dniem"), ("po", "dniu")):
+                po.extend(toks[j:j + 2])
+            klucz = " ".join(przed + ["<n>", nast] + po)
+            k8.append(klucz)
+            kotwice[klucz] = (przed + [nast])[0]
+        if t in ADRESOWE and poprz and poprz not in ADRESOWE and poprz not in N.PRZESTANKOWE and poprz != "<n>":
+            przed = []
+            j = i - 1
+            while j >= 0 and len(przed) < 4 and toks[j] not in N.PRZESTANKOWE and toks[j] != "<n>" and toks[j] not in ADRESOWE:
+                przed.insert(0, toks[j])
+                j -= 1
+            for d in range(1, len(przed) + 1):
+                k9.append(" ".join(przed[-d:]))
+    for wz in TERMINOWE:
+        n = len(wz)
+        for i in range(len(toks) - n + 1):
+            if tuple(toks[i:i + n]) == wz:
+                k8.append(" ".join(wz))
+                break
+    for odc in N.zdania_skladowe(toks):
+        for d in range(1, min(4, len(odc)) + 1):
+            if bez_adresow(" ".join(odc[:d])):
+                k7.append(" ".join(odc[:d]))
+    k11 = []
+    if f["rola"] == "wprowadzenie" and f["czysty"].rstrip().endswith(":"):
+        odc = [t for t in toks if t not in N.PRZESTANKOWE]
+        k11 = [" ".join(odc[-d:]) for d in range(1, min(5, len(odc)) + 1)]
+    return {"W2": k2, "W3": k3, "W4": k4, "W5": k5, "W6": k6, "W7": k7, "W8": k8, "W9": k9, "W11": k11}, kotwice
+
+
+def ngramy_w1(f, nmin=3, nmax=6):
+    """Wszystkie n-gramy W1 fragmentu (bez adresów i liczb) – do dopasowania katalogu."""
+    if f["rola"] == "tytul":
+        return []
+    out = []
+    for odc in N.zdania_skladowe(f["toks"]):
+        for n in range(nmin, nmax + 1):
+            out.extend(k for k in ngramy(odc, n) if bez_adresow(k))
+    return out
+
+
+def zakonczenia_wyliczen(frs):
+    """W10: (fragment, klucz) dla zakończenia przedostatniego elementu każdego wyliczenia."""
+    po_akcie = collections.defaultdict(list)
+    for f in frs:
+        po_akcie[f["eli"]].append(f)
+    for eli, lista in po_akcie.items():
+        dzieci = collections.defaultdict(list)
+        for f in lista:
+            if f["typ_wezla"] in LISTY and f["adres"] not in [a for a, _ in dzieci[f["adres_rodzica"]]]:
+                dzieci[f["adres_rodzica"]].append((f["adres"], f))
+        for rodzic, elementy in dzieci.items():
+            if len(elementy) < 2:
+                continue
+            przedost = elementy[-2][0]
+            ostatni_frag = max((f for f in lista if f["adres"] == przedost or f["adres"].startswith(przedost + " ")),
+                               key=lambda f: f["koniec"])
+            toks = ostatni_frag["toks"]
+            if not toks:
+                continue
+            slowa = [t for t in toks if t not in N.PRZESTANKOWE]
+            znak = toks[-1] if toks[-1] in N.PRZESTANKOWE else "brak"
+            koniec = slowa[-1] if slowa and slowa[-1] in SPOJNIKI_WYLICZEN and toks[-1] == slowa[-1] else None
+            if slowa and len(slowa) >= 2 and " ".join(slowa[-2:]) == "a także" and toks[-1] == "także":
+                koniec = "a także"
+            klucz = "spójnik: %s" % koniec if koniec else "znak: %s" % znak
+            yield ostatni_frag, klucz
+
+
+def zbieraj(frs, slownik):
+    W = {k: Licznik() for k in ("W1", "W2", "W3", "W4", "W5", "W6", "W7", "W8", "W9", "W11", "W12")}
+    W10 = Licznik()
+    pary, lp = pary_czasownikow(slownik)
 
     # W1 poziom 3: najpierw same trigramy (próg liczony po aktach)
     for f in frs:
@@ -218,109 +336,15 @@ def zbieraj(frs, slownik):
             W["W1"].ostatni_akt.pop(k, None)
 
     for f in frs:
-        toks = f["toks"]
-        if f["rola"] == "tytul":
-            tytul = " ".join(t for t in toks if t not in N.PRZESTANKOWE)
-            if tytul:
-                W["W12"].dodaj([tytul], f)
-            continue
-        k2, k3, k4, k5, k6, k7, k8, k9 = ([] for _ in range(8))
-        kotwice = {}
-        for i, t in enumerate(toks):
-            nast = toks[i + 1] if i + 1 < len(toks) else ""
-            poprz = toks[i - 1] if i > 0 else ""
-            if MODALNE.match(t):
-                k2.append(t)
-            if t in pary:
-                klucz = "%s|%s" % (lp.get(t, t), pary[t]) if t in lp else "%s|%s" % (t, pary[t])
-                k3.append(klucz)
-                kotwice[klucz] = t
-            if (t in POSILKOWE_BYC or t in POSILKOWE_ZOSTAC):
-                for kand in (nast, toks[i + 2] if i + 2 < len(toks) else ""):
-                    if kand and kand[0].isalpha() and IMIESLOW.search(kand) and len(kand) > 4:
-                        klucz = "%s + %s" % ("być" if t in POSILKOWE_BYC else "zostać", kand)
-                        k4.append(klucz)
-                        kotwice[klucz] = t
-                        break
-            if t == "się":
-                if poprz and poprz[0].isalpha() and poprz not in STOP_SIE:
-                    k5.append("%s się" % poprz)
-                elif nast and nast[0].isalpha():
-                    k5.append("się %s" % nast)
-            if t == "nie" and nast and nast[0].isalpha():
-                k6.append("nie %s" % nast)
-                kotwice["nie %s" % nast] = "nie"
-            if t == "<n>" and nast in JEDNOSTKI_CZASU:
-                przed = []
-                j = i - 1
-                while j >= 0 and len(przed) < 3 and toks[j] not in N.PRZESTANKOWE:
-                    przed.insert(0, toks[j])
-                    j -= 1
-                po = []
-                j = i + 2
-                if j < len(toks) and toks[j] in ("roboczych", "kalendarzowych"):
-                    po.append(toks[j])
-                    j += 1
-                if j + 1 < len(toks) and (toks[j], toks[j + 1]) in (("od", "dnia"), ("od", "daty"), ("przed", "dniem"), ("po", "dniu")):
-                    po.extend(toks[j:j + 2])
-                klucz = " ".join(przed + ["<n>", nast] + po)
-                k8.append(klucz)
-                kotwice[klucz] = (przed + [nast])[0]
-            if t in ADRESOWE and poprz and poprz not in ADRESOWE and poprz not in N.PRZESTANKOWE and poprz != "<n>":
-                przed = []
-                j = i - 1
-                while j >= 0 and len(przed) < 4 and toks[j] not in N.PRZESTANKOWE and toks[j] != "<n>" and toks[j] not in ADRESOWE:
-                    przed.insert(0, toks[j])
-                    j -= 1
-                for d in range(1, len(przed) + 1):
-                    k9.append(" ".join(przed[-d:]))
-        for wz in TERMINOWE:
-            n = len(wz)
-            for i in range(len(toks) - n + 1):
-                if tuple(toks[i:i + n]) == wz:
-                    k8.append(" ".join(wz))
-                    break
-        for odc in N.zdania_skladowe(toks):
-            for d in range(1, min(4, len(odc)) + 1):
-                if bez_adresow(" ".join(odc[:d])):
-                    k7.append(" ".join(odc[:d]))
-        if f["rola"] == "wprowadzenie" and f["czysty"].rstrip().endswith(":"):
-            odc = [t for t in toks if t not in N.PRZESTANKOWE]
-            W["W11"].dodaj([" ".join(odc[-d:]) for d in range(1, min(5, len(odc)) + 1)], f)
-        W["W2"].dodaj(k2, f)
-        W["W3"].dodaj(k3, f, kotwice)
-        W["W4"].dodaj(k4, f, kotwice)
-        W["W5"].dodaj(k5, f)
-        W["W6"].dodaj(k6, f, kotwice)
-        W["W7"].dodaj(k7, f)
-        W["W8"].dodaj(k8, f, kotwice)
-        W["W9"].dodaj(k9, f)
+        K, kotwice = klucze_fragmentu(f, pary, lp)
+        for warstwa, klucze in K.items():
+            if warstwa in ("W3", "W4", "W6", "W8"):
+                W[warstwa].dodaj(klucze, f, kotwice)
+            elif warstwa != "W12" or klucze:
+                W[warstwa].dodaj(klucze, f)
 
-    # W10: zakończenie przedostatniego elementu każdego wyliczenia
-    po_akcie = collections.defaultdict(list)
-    for f in frs:
-        po_akcie[f["eli"]].append(f)
-    for eli, lista in po_akcie.items():
-        dzieci = collections.defaultdict(list)
-        for f in lista:
-            if f["typ_wezla"] in LISTY and f["adres"] not in [a for a, _ in dzieci[f["adres_rodzica"]]]:
-                dzieci[f["adres_rodzica"]].append((f["adres"], f))
-        for rodzic, elementy in dzieci.items():
-            if len(elementy) < 2:
-                continue
-            przedost = elementy[-2][0]
-            ostatni_frag = max((f for f in lista if f["adres"] == przedost or f["adres"].startswith(przedost + " ")),
-                               key=lambda f: f["koniec"])
-            toks = ostatni_frag["toks"]
-            if not toks:
-                continue
-            slowa = [t for t in toks if t not in N.PRZESTANKOWE]
-            znak = toks[-1] if toks[-1] in N.PRZESTANKOWE else "brak"
-            koniec = slowa[-1] if slowa and slowa[-1] in SPOJNIKI_WYLICZEN and toks[-1] == slowa[-1] else None
-            if slowa and len(slowa) >= 2 and " ".join(slowa[-2:]) == "a także" and toks[-1] == "także":
-                koniec = "a także"
-            klucz = "spójnik: %s" % koniec if koniec else "znak: %s" % znak
-            W10.dodaj([klucz], ostatni_frag)
+    for ostatni_frag, klucz in zakonczenia_wyliczen(frs):
+        W10.dodaj([klucz], ostatni_frag)
     W["W10"] = W10
     return W
 

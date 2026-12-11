@@ -107,7 +107,7 @@ Role pochodzą z listy typów i składników z S010. Wpis wieloznaczny dostaje w
 
 - Progi zapisu kandydatów zależą od warstwy, bo warstwy n-gramowe (W1, W7, W9, W11) dają setki tysięcy wzorców: W1 i W7 co najmniej 50 ustaw, W9 co najmniej 10 ustaw, W11 co najmniej 5 ustaw; W3–W6, W8 i W12 co najmniej 3 ustawy albo 5 fragmentów; W2 i W10 wszystkie. W1 i W7 nie zbierają adresów („art.”, „ust.”) ani liczb, bo te należą do W8 i W9. W warstwach n-gramowych zostają tylko wzorce zamknięte: krótszy wzorzec, który w co najmniej 95% wystąpień jest częścią dłuższego, jest pomijany.
 - Każdy zapisany kandydat musi mieć status inny niż `do_przeglądu`. Progi są zapisane w `kandydaci.py` i w `kandydaci/podsumowanie.json`; ich zmiana wymaga wpisu w sekcji 9.
-- Przegląd: Claude proponuje status i rolę z uzasadnieniem w kolumnie `uwagi`, a człowiek przegląda co najmniej wszystkie wpisy z rolą `typ:*` oraz próbę pozostałych. Kto przejrzał, zapisujemy w raporcie.
+- Przegląd: wszystkie wpisy przegląda Claude według `katalog/PRZEGLAD.md`, w partiach (`katalog/przeglad.py`), z uzasadnieniem w kolumnie `uwagi`. Człowiek decyduje o zasadach i organizuje pracę, nie przegląda wpisów ręcznie. Kontrola jakości przeglądu bez człowieka: (1) walidacja formalna każdej partii (`przeglad.py sprawdz`); (2) kontrola spójności między partiami — ten sam wyraz lub zwrot w różnych warstwach i partiach nie może dostać sprzecznych decyzji bez uwagi; (3) drugi, ślepy przegląd losowej próby wpisów przez niezależnego przeglądającego (nowa sesja bez wglądu w pierwsze decyzje) i zgodność mierzona kappą Cohena dla statusu i dla rodzaju roli. Wyniki trzech kontroli i informacja, kto przeglądał, trafiają do raportu.
 
 ### Pokrycie i nasycenie
 
@@ -140,7 +140,7 @@ Warunek ukończenia: G1–G8 zaliczone.
 | G4 | Przegląd powyżej progu | żaden kandydat powyżej progu nie ma statusu `do_przeglądu` | test | publikację |
 | G5 | Rola przyjętych | każdy wpis `przyjęty` ma co najmniej jedną rolę z listy S010 | test | publikację |
 | G6 | Nasycenie | warunek nasycenia spełniony w ostatniej próbie; ziarna wszystkich prób w historii git przed losowaniem | `pokrycie.py nasycenie`, historia git | publikację |
-| G7 | Bez AI w ekstrakcji | wydobycie kandydatów i pokrycie bez modeli językowych i sieci; AI tylko jako proponujący status w przeglądzie, z zapisem w raporcie | przegląd kodu, raport | publikację |
+| G7 | Bez AI w ekstrakcji | wydobycie kandydatów i pokrycie bez modeli językowych i sieci; AI tylko jako przeglądający wpisy (status i rola), z kontrolą spójności i ślepą próbą opisanymi w raporcie | przegląd kodu, raport | publikację |
 | G8 | Brak ingerencji | `dane/` i parser S004 niezmienione | `git diff --stat` | commit |
 
 ## 8. Expected Outcome
