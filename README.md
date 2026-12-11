@@ -69,7 +69,7 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
                   ▼                                      ▼
   ┌───────────────────────────────┐      ┌───────────────────────────────┐
   │ 1. LEAN 4                     │      │ 2. ANALIZA AI                 │
-  │ raz, na całym zbiorze         │      │ co 5 minut, jedna ustawa      │
+  │ raz, na całym zbiorze         │      │ ustawa po ustawie, co minutę  │
   ├───────────────────────────────┤      ├───────────────────────────────┤
   │ każda jednostka redakcyjna    │      │ bierze najnowszą ustawę       │
   │   → stała Lean ze statusem    │      │   z kolejki (cron)            │
@@ -78,7 +78,7 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
   │                               │      │ skrypt porównuje każdy cytat  │
   │ lake build sprawdza wszystkie │      │   z tekstem ustawy            │
   │   393 659 odesłań naraz       │      │                               │
-  │                               │      │ 1176 ustaw ≈ 8 dni            │
+  │                               │      │ 1176 ustaw ≈ 7 dni            │
   └───────────────┬───────────────┘      └───────────────┬───────────────┘
                   ▼                                      ▼
          martwe odesłania (585)                        raport w analizy/,
@@ -113,7 +113,7 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
 ```
 
 - **Lean 4** sprawdza strukturę: czy przepis, do którego odsyła ustawa, istnieje i obowiązuje. Wynik jest powtarzalny i obejmuje cały zbiór naraz. Każde wskazanie martwego odesłania ocenia potem Claude w kontekście ustawy i porównuje z tekstem jednolitym ([S006](specs/S006-przeglad-martwych-odeslan.md)), a GPT weryfikuje je niezależnie ([S007](specs/S007-niezalezna-weryfikacja-S006.md)).
-- **Analiza AI** czyta jedną ustawę i szuka wad treści, takich jak luki, sprzeczności czy niedokończone procedury, a dla każdej proponuje brzmienie poprawki. Co 5 minut (gdy poprzednia analiza już się skończyła) skrypt [`narzedzia/przebieg.py`](narzedzia/przebieg.py) bierze następną ustawę, od najnowszej, zapisuje raport w [`analizy/`](analizy/) i dopisuje wiersz do tabeli w sekcji [Co znalazła pogłębiona analiza ustaw](#co-znalazła-pogłębiona-analiza-ustaw). Wyniki nie są sprawdzone przez prawnika.
+- **Analiza AI** czyta jedną ustawę i szuka wad treści, takich jak luki, sprzeczności czy niedokończone procedury, a dla każdej proponuje brzmienie poprawki. Co minutę (gdy poprzednia analiza już się skończyła) skrypt [`narzedzia/przebieg.py`](narzedzia/przebieg.py) bierze następną ustawę, od najnowszej, zapisuje raport w [`analizy/`](analizy/) i dopisuje wiersz do tabeli w sekcji [Co znalazła pogłębiona analiza ustaw](#co-znalazła-pogłębiona-analiza-ustaw). Wyniki nie są sprawdzone przez prawnika.
 - **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md)) to osobny proces: drugi model (Gemini 4 Neon) ocenia ślepo każdy problem z raportów analizy, nie wiedząc, kto go znalazł. Werdykty trafiają do [`analizy/weryfikacja/`](analizy/weryfikacja/), a tabela analiz pokazuje, ile problemów potwierdził. Raporty analizy się nie zmieniają. Weryfikacja idzie zawsze po analizie, więc najnowsze raporty czekają na nią.
 
 ## Lista kontrolna
@@ -166,7 +166,7 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 125 z 1176 ustaw (od najnowszej, kolejna do 5 minut po zakończeniu poprzedniej)
+- **Przeanalizowano:** 125 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
 - **Problemy:** 375 (waga wysoka: 6, średnia: 295, niska: 74)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1)
 - **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 334 z 348 ocenionych problemów potwierdzonych; zweryfikowano 105 z 115 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
@@ -380,7 +380,7 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | --- | --- | --- |
 | [S001](specs/S001-readme-opis-danych.md) | Opis danych: zawartość, format plików, pola metadanych, ograniczenia | dostarczona |
 | [S002](specs/S002-prompt-analizy-ustawy.md) | Prompt do analizy ustawy pod kątem wad usuwalnych inicjatywą ustawodawczą, próba na DU/2018/1540 | dostarczona |
-| [S003](specs/S003-przebieg-analiz.md) | Przebieg promptu S002 po wszystkich ustawach, jedna co 5 minut, z tabelą wyników | w realizacji |
+| [S003](specs/S003-przebieg-analiz.md) | Przebieg promptu S002 po wszystkich ustawach, jedna po drugiej z przerwą do minuty, z tabelą wyników | w realizacji |
 | [S004](specs/S004-lean-strukturalny.md) | Formalizacja strukturalna ustaw w Lean: jednostki, odesłania, martwe odesłania | dostarczona |
 | [S005](specs/S005-weryfikacja-krzyzowa.md) | Weryfikacja krzyżowa analiz modelami Fable, GPT, Gemini i DeepSeek, z analizą równoległą i kalibracją; zastąpiona przez S013 | anulowana |
 | [S006](specs/S006-przeglad-martwych-odeslan.md) | Przegląd wszystkich 585 pewnych martwych odesłań z werdyktem i porównaniem z tekstami jednolitymi | dostarczona |

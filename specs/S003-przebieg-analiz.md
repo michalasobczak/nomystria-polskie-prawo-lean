@@ -6,7 +6,7 @@
 
 ## 1. TL;DR
 
-Prompt z S002 analizuje po kolei wszystkie 1176 ustaw z korpusu, od najnowszej, w tempie jednej ustawy co 5 minut po zakończeniu poprzedniej (do 2026-12-10: co godzinę, do 2026-12-11: co 15 minut). Każdy raport trafia do `analizy/`, a tabela wyników w `README.md` jest przebudowywana i publikowana po każdej analizie. Przebieg prowadzi skrypt [`narzedzia/przebieg.py`](../narzedzia/przebieg.py) uruchamiany co godzinę przez harmonogram systemu.
+Prompt z S002 analizuje po kolei wszystkie 1176 ustaw z korpusu, od najnowszej, jedna po drugiej, kolejna do minuty po zakończeniu poprzedniej (do 2026-12-10: co godzinę, potem co 15 i co 5 minut). Każdy raport trafia do `analizy/`, a tabela wyników w `README.md` jest przebudowywana i publikowana po każdej analizie. Przebieg prowadzi skrypt [`narzedzia/przebieg.py`](../narzedzia/przebieg.py) uruchamiany co godzinę przez harmonogram systemu.
 
 ## 2. Abstract
 
@@ -18,7 +18,7 @@ Skrypt robi tylko to, czego model nie powinien robić sam: wybiera kolejną usta
 
 - **Cele:**
   - Kolejka: wszystkie ustawy z `dane/indeks.csv` bez Konstytucji (1176), posortowane po `data_aktu` od najnowszej, przy równej dacie po `eli` malejąco.
-  - Jedna analiza na uruchomienie, uruchomienie co 5 minut z crona (`*/5`); gdy poprzednia analiza jeszcze trwa, blokada kończy uruchomienie bez działania. Ustawa obecna w dzienniku przebiegu nie jest analizowana ponownie.
+  - Jedna analiza na uruchomienie, uruchomienie co minutę z crona (`* * * * *`); gdy poprzednia analiza jeszcze trwa, blokada kończy uruchomienie bez działania. Ustawa obecna w dzienniku przebiegu nie jest analizowana ponownie.
   - Raport w `analizy/DU_RRRR_POZ.md` z nagłówkiem YAML dopisanym przez skrypt (sekcja 5).
   - Mechaniczne sprawdzenie cytatów: każdy cytat w formacie „> „…”” musi występować dosłownie (po normalizacji białych znaków) w korpusie. Wynik w nagłówku raportu i w tabeli.
   - Tabela w `README.md` między znacznikami `<!-- analizy:start -->` i `<!-- analizy:end -->`, posortowana po dacie ustawy od najnowszej, z linią postępu.
@@ -47,7 +47,7 @@ Skrypt robi tylko to, czego model nie powinien robić sam: wybiera kolejną usta
 ## 5. Functional Domain Changes
 
 - **Stan obecny:** analizę jednej ustawy uruchamia się ręcznie. Wyniki nie są publikowane.
-- **Stan docelowy:** co 5 minut skrypt analizuje kolejną ustawę i publikuje raport oraz zaktualizowaną tabelę.
+- **Stan docelowy:** co minutę (gdy poprzednia analiza się skończyła) skrypt analizuje kolejną ustawę i publikuje raport oraz zaktualizowaną tabelę.
 - **Uruchomienie agenta:** `claude -p` (Claude Code bez interfejsu) w katalogu repozytorium, model `claude-opus-5-5`, wysiłek `high`, narzędzia tylko do odczytu (`Read`, `Grep`, `Glob`) ograniczone do `dane/` hookiem `narzedzia/straznik_odczytu.py` (przekazanym flagą `--settings`), bez wczytywania ustawień projektu i użytkownika (`--setting-sources ""`), bez serwerów MCP, bez zapisu sesji, limit czasu 55 minut. Przed analizą przebieg sprawdza, czy w repozytorium nie ma plików konfiguracji ani instrukcji agentów (`.claude/`, `.gemini/`, `.codex/`, `CLAUDE.md`, `CLAUDE.local.md`, `AGENTS.md`, `GEMINI.md`, `.mcp.json`); jeśli są, kończy bez analizy i bez wpisu. Raport ze wzorcem sekretu (klucz prywatny, token GitHub, Anthropic, OpenAI, Google, AWS, Slack, Hugging Face, GitLab, klucz publiczny SSH) nie jest publikowany i liczy się jako nieudana próba. Treść promptu to część pliku `prompty/analiza-ustawy.md` poniżej pierwszej linii `---`, z `{{USTAWA}}` zastąpionym ścieżką pliku ustawy.
 - **Zapis raportu:** skrypt wyjmuje raport z bloku ````markdown (albo bierze całą odpowiedź, jeśli zaczyna się od „# Analiza:”). Odpowiedź bez nagłówka „# Analiza:” to błąd. Nagłówek YAML raportu:
   - `eli`, `tytul`, `data_aktu`, `plik`;
@@ -98,6 +98,7 @@ Skrypt robi tylko to, czego model nie powinien robić sam: wybiera kolejną usta
 - **Decyzje użytkownika (2026-12-08):** ustawa po ustawie; tabela w README aktualizowana na bieżąco; jedna ustawa na godzinę; sortowanie od najnowszej daty.
 - **Decyzja użytkownika (2026-12-10):** tempo co 15 minut zamiast co godzinę, bez innych zmian w skrypcie.
 - **Decyzja użytkownika (2026-12-11):** cron co 5 minut (`*/5`). Analiza trwa średnio 7,6 min, więc uruchomienie w trakcie trwającej analizy trafia na blokadę i kończy się bez działania; kolejna ustawa startuje do 5 minut po zakończeniu poprzedniej (około 10 minut na ustawę).
+- **Decyzja użytkownika (2026-12-11, później):** cron co minutę (`* * * * *`), czyli przerwa między analizami do 1 minuty. Uruchomienia w trakcie analizy kończą się na blokadzie (wpis „poprzednie uruchomienie trwa” w logu).
 - **Przegląd bezpieczeństwa (2026-12-11):** próba na modelu Haiku pokazała, że reguły `--allowedTools "Read(./dane/**)"` w trybie `dontAsk` nie blokują odczytu spoza repozytorium (model przeczytał plik testowy z `/tmp`), a `--setting-sources project` wykonuje hooki z `.claude/settings.json` repozytorium. Stąd strażnik odczytu jako hook PreToolUse, `--setting-sources ""`, wstrzymanie przy plikach konfiguracji agentów i kontrola sekretów w raporcie. Decyzja użytkownika: ograniczenia obowiązują, choć przebieg działa w wyizolowanej maszynie wirtualnej.
 - **Decyzje użytkownika (2026-12-09):** wznowienie po S004; raporty w osobnych plikach w `analizy/`; w README liczba problemów z gradacją według wagi (wysoka, średnia, niska); start od razu, dalej automatycznie; węższa tabela; najnowsza analiza na górze, kolumna „Cytaty” zastąpiona datą analizy; bez kolumny „W / Ś / N”.
 - **Kontrola cytatów:** liczy cytaty w liniach `> „…” (…)`. W raporcie z próby (prompt 1.0) 5 z 35 to projekty zmian zapisane w cudzysłowie, więc wynik 30/35 jest oczekiwany; od wersji 1.1 projekty są w blokach `text`.
