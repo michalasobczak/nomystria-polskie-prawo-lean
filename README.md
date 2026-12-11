@@ -121,7 +121,7 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
 
 1. **Lean strukturalny** ([S001](specs/S001-readme-opis-danych.md), [S004](specs/S004-lean-strukturalny.md)) i **kontrola** ([S005](specs/S005-weryfikacja-krzyzowa.md), [S006](specs/S006-przeglad-martwych-odeslan.md), [S007](specs/S007-niezalezna-weryfikacja-S006.md), [S008](specs/S008-przeglad-watpliwych-odeslan.md))
 2. **Analiza głęboka każdej ustawy** ([S002](specs/S002-prompt-analizy-ustawy.md), [S003](specs/S003-przebieg-analiz.md))
-3. **Analiza krzyżowa kontroli głębokiej** ([S005](specs/S005-weryfikacja-krzyzowa.md), [S013](specs/S013-weryfikacja-krzyzowa-gemini.md))
+3. **Analiza krzyżowa kontroli głębokiej** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md))
 4. **Katalog pojęć do analizy znaczeniowej** ([S009](specs/S009-katalog-jezykowy.md))
 5. **Klasyfikacja pojęć za pomocą katalogu znaczeniowego** ([S010](specs/S010-klasyfikacja-leksykalna.md))
 6. **Budowa drzewa** ([S011](specs/S011-budowa-drzewa.md))
@@ -382,7 +382,7 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | [S002](specs/S002-prompt-analizy-ustawy.md) | Prompt do analizy ustawy pod kątem wad usuwalnych inicjatywą ustawodawczą, próba na DU/2018/1540 | dostarczona |
 | [S003](specs/S003-przebieg-analiz.md) | Przebieg promptu S002 po wszystkich ustawach, jedna co 5 minut, z tabelą wyników | w realizacji |
 | [S004](specs/S004-lean-strukturalny.md) | Formalizacja strukturalna ustaw w Lean: jednostki, odesłania, martwe odesłania | dostarczona |
-| [S005](specs/S005-weryfikacja-krzyzowa.md) | Weryfikacja krzyżowa analiz modelami Fable, GPT, Gemini i DeepSeek, z analizą równoległą i kalibracją | szkic |
+| [S005](specs/S005-weryfikacja-krzyzowa.md) | Weryfikacja krzyżowa analiz modelami Fable, GPT, Gemini i DeepSeek, z analizą równoległą i kalibracją; zastąpiona przez S013 | anulowana |
 | [S006](specs/S006-przeglad-martwych-odeslan.md) | Przegląd wszystkich 585 pewnych martwych odesłań z werdyktem i porównaniem z tekstami jednolitymi | dostarczona |
 | [S007](specs/S007-niezalezna-weryfikacja-S006.md) | Niezależna weryfikacja GPT: 515 trafień bez korekty, 7 korekt adresu, 63 fałszywe alarmy; precyzja 88,03% | dostarczona |
 | [S008](specs/S008-przeglad-watpliwych-odeslan.md) | Przegląd 12 868 wątpliwych martwych odesłań: próba 161, świeża próba reguł i pełny przegląd 6 186 pozycji poza filtrem; 1 017 trafnych, w tym 187 w przepisach merytorycznych | dostarczona |

@@ -4,6 +4,10 @@ Chronologiczny zapis tego, co faktycznie dostarczono. Wpisy są uporządkowane w
 
 ## 2026-12-11
 
+### S005 — anulowana
+
+- Specyfikacja [S005](specs/S005-weryfikacja-krzyzowa.md) (weryfikacja krzyżowa czterema modelami) oznaczona jako anulowana; weryfikację krzyżową analiz realizuje [S013](specs/S013-weryfikacja-krzyzowa-gemini.md).
+
 ### Przegląd bezpieczeństwa repozytorium i ograniczenia przebiegu S003
 
 - Przegląd całego repozytorium (3926 plików) i pełnej historii (301 commitów, z plikami usuniętymi): **brak tokenów, kluczy, haseł i prywatnych rozmów**, brak ukrytego kodu (`eval`/`exec`, `shell=True`, bloki base64, `curl | sh`), brak ukrytych znaków Unicode i fraz prompt injection w ustawach, raportach, promptach i specyfikacjach. Sieci używają tylko dwa skrypty uruchamiane ręcznie, wyłącznie do `api.sejm.gov.pl`; Lean nie ma zależności zewnętrznych; brak CI. Jedyna drobna uwaga: 82 starsze commity mają adres autora z nazwą lokalnego komputera; historia zostaje bez przepisywania.

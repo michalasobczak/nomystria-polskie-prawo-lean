@@ -1,8 +1,10 @@
 # S005 — weryfikacja krzyżowa analiz innymi modelami AI
 
-- **Status:** szkic
+- **Status:** anulowana (2026-12-11, zastąpiona przez S013)
 - **Data:** 2026-12-09
-- **Powiązane:** S002 (prompt analizy ustawy), S003 (przebieg analiz)
+- **Powiązane:** S002 (prompt analizy ustawy), S003 (przebieg analiz), S013 (zastępuje tę specyfikację)
+
+> **Anulowana 2026-12-11 decyzją użytkownika.** Weryfikację krzyżową analiz realizuje [S013](S013-weryfikacja-krzyzowa-gemini.md) (Gemini 4 Neon). Tekst poniżej zostaje bez zmian jako zapis pierwotnego planu.
 
 ## 1. TL;DR
 
