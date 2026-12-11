@@ -151,15 +151,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 78 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 233 (waga wysoka: 3, średnia: 193, niska: 37)
+- **Przeanalizowano:** 79 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Problemy:** 236 (waga wysoka: 3, średnia: 195, niska: 38)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1)
-- **Następna:** o aplikacji mObywatel (DU/2023/1234)
+- **Następna:** o pomocy państwa w oszczędzaniu na cele mieszkaniowe (DU/2023/1114)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2023-05-26 | [o aplikacji mObywatel](analizy/DU_2023_1234.md) | 3 | 2026-12-11 08:21 |
 | 2023-05-26 | [o wspieraniu zrównoważonego rozwoju sektora rybackiego z udziałem Euro…](analizy/DU_2023_1273.md) | 4 | 2026-12-11 08:09 |
 | 2023-05-26 | [o kolejnym dodatkowym rocznym świadczeniu pieniężnym dla emerytów i re…](analizy/DU_2023_1407.md) | 2 | 2026-12-11 07:51 |
 | 2023-05-26 | [o uczestnictwie pracowników w spółce powstałej w wyniku transgraniczne…](analizy/DU_2023_1784.md) | 4 | 2026-12-11 07:38 |
