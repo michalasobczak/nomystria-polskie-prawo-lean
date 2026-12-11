@@ -108,7 +108,7 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
 3. **Analiza krzyżowa kontroli głębokiej**
 4. **Katalog pojęć do analizy znaczeniowej** ([S009](specs/S009-katalog-jezykowy.md))
 5. **Klasyfikacja pojęć za pomocą katalogu znaczeniowego** ([S010](specs/S010-klasyfikacja-leksykalna.md))
-6. **Budowa drzewa**
+6. **Budowa drzewa** ([S011](specs/S011-budowa-drzewa.md))
 
 ## Co znalazł Lean?
 
@@ -362,6 +362,8 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | [S008](specs/S008-przeglad-watpliwych-odeslan.md) | Przegląd 12 868 wątpliwych martwych odesłań: próba 161, świeża próba reguł i pełny przegląd 6 186 pozycji poza filtrem; 1 017 trafnych, w tym 187 w przepisach merytorycznych | dostarczona |
 | [S009](specs/S009-katalog-jezykowy.md) | Katalog pojęć: pełny katalog językowy ustaw — zwroty i konstrukcje sygnalizujące rodzaj przepisu i jego składniki, z częstościami i przykładami | dostarczona |
 | [S010](specs/S010-klasyfikacja-leksykalna.md) | Klasyfikacja zapisów: leksykalna klasyfikacja jednostek redakcyjnych na drzewie ustawy — typ przepisu i składniki (warunek, termin, skutek), z wyliczeniami | szkic |
+| [S011](specs/S011-budowa-drzewa.md) | Budowa drzewa | szkic |
+| [S012](specs/S012-testowa-implementacja-K1.md) | Testowa implementacja K-1 | szkic |
 
 ## Jak wyglądała poprzednia postać projektu?
 
