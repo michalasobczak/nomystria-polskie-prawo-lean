@@ -348,7 +348,7 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | [S008](specs/S008-przeglad-watpliwych-odeslan.md) | Przegląd 12 868 wątpliwych martwych odesłań: próba 161, świeża próba reguł i pełny przegląd 6 186 pozycji poza filtrem; 1 017 trafnych, w tym 187 w przepisach merytorycznych | dostarczona |
 | [S009](specs/S009-katalog-jezykowy.md) | Pełny katalog językowy ustaw: zwroty i konstrukcje sygnalizujące rodzaj przepisu i jego składniki, z częstościami i przykładami | szkic |
 | [S010](specs/S010-klasyfikacja-leksykalna.md) | Klasyfikacja leksykalna jednostek redakcyjnych na drzewie ustawy: typ przepisu i składniki (warunek, termin, skutek), z wyliczeniami | szkic |
-| [S009](specs/S009-skutki-i-poprawki-martwych-odeslan.md) | Skutki praktyczne 208 potwierdzonych odesłań merytorycznych: 4 luki (5 pozycji), 172 do wykładni, 11 bez przedmiotu, 20 nadal potrzebnych; 154 projekty poprawek (100% celów sprawdzonych ślepo), audyt krzyżowy Gemini 4 Neon 49/53 (92,5%) i testy regresji | dostarczona |
+| [S011](specs/S011-skutki-i-poprawki-martwych-odeslan.md) | Skutki praktyczne 208 potwierdzonych odesłań merytorycznych: 4 luki (5 pozycji), 172 do wykładni, 11 bez przedmiotu, 20 nadal potrzebnych; 154 projekty poprawek (100% celów sprawdzonych ślepo), audyt krzyżowy Gemini 4 Neon 49/53 (92,5%) i testy regresji | dostarczona |
 
 ## Jak wyglądała poprzednia postać projektu?
 

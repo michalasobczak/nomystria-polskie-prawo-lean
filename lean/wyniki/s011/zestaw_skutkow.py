@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""S009: zestawienie skutków praktycznych 208 potwierdzonych martwych odesłań.
+"""S011: zestawienie skutków praktycznych 208 potwierdzonych martwych odesłań.
 
 Wejście: werdykty.jsonl (ocena skutku i projekt poprawki dla każdej pozycji),
 lean/wyniki/martwe-odeslania.json (S004), lean/wyniki/s007/audyt-gpt.json (S007),
@@ -114,7 +114,7 @@ def liczebnik(n, jeden, kilka, wiele):
 
 
 def zgodnosc(pary):
-    """Zgodność i kappa Cohena dla par (ocena niezależna, ocena S009)."""
+    """Zgodność i kappa Cohena dla par (ocena niezależna, ocena S011)."""
     n = len(pary)
     zgodne = sum(1 for a, b in pary if a == b)
     pa, pb = collections.Counter(a for a, _ in pary), collections.Counter(b for _, b in pary)
@@ -242,11 +242,11 @@ def main(argv=None):
         "przed_rozstrzygnieciem": proba["zgodnosc_przed_rozstrzygnieciem"],
         "wobec_obecnych_ocen": zgodnosc([(x["ocena_niezalezna"], skutek[x["id"]]) for x in proba["pozycje"]]),
     }
-    json.dump({"specyfikacja": "S009", "sha256_wejsc": sha256_aktualne, "skala": SKUTKI, "podsumowanie": podsumowanie, "pozycje": pozycje},
+    json.dump({"specyfikacja": "S011", "sha256_wejsc": sha256_aktualne, "skala": SKUTKI, "podsumowanie": podsumowanie, "pozycje": pozycje},
               open(os.path.join(TU, "skutki.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
-    md = ["# S009 — skutki praktyczne potwierdzonych martwych odesłań", "",
-          "Wygenerowane przez `lean/wyniki/s009/zestaw_skutkow.py` z `werdykty.jsonl`. Opis metody: [S009](../../../specs/S009-skutki-i-poprawki-martwych-odeslan.md). "
+    md = ["# S011 — skutki praktyczne potwierdzonych martwych odesłań", "",
+          "Wygenerowane przez `lean/wyniki/s011/zestaw_skutkow.py` z `werdykty.jsonl`. Opis metody: [S011](../../../specs/S011-skutki-i-poprawki-martwych-odeslan.md). "
           "Ocena: Claude Opus 5.5, bez przeglądu prawnika. Projekty poprawek są materiałem roboczym, nie tekstem do wniesienia bez sprawdzenia.", "",
           "| Skutek | Znaczenie | Pozycji | Ustaw |", "| --- | --- | ---: | ---: |"]
     for k, opis in SKUTKI.items():

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Testy regresji kodu i specyfikacji S009 (Rondo B12/B20/E6).
+"""Testy regresji kodu i specyfikacji S011 (Rondo B12/B20/E6).
 
 Uruchomienie (biblioteka standardowa, bez sieci):
-    python3 -m unittest lean/wyniki/s009/test_s009.py
+    python3 -m unittest lean/wyniki/s011/test_s011.py
 """
 
 import json
@@ -17,7 +17,7 @@ TU = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(TU)))
 SKRYPT = os.path.join(TU, "zestaw_skutkow.py")
 WERDYKTY = os.path.join(TU, "werdykty.jsonl")
-SPEC = os.path.join(REPO, "specs", "S009-skutki-i-poprawki-martwych-odeslan.md")
+SPEC = os.path.join(REPO, "specs", "S011-skutki-i-poprawki-martwych-odeslan.md")
 
 sys.path.insert(0, TU)
 import zestaw_skutkow as Z  # noqa: E402
@@ -44,7 +44,7 @@ def uruchom_sprawdz(wiersze):
         os.unlink(sciezka)
 
 
-class TestBramkiS009(unittest.TestCase):
+class TestBramkiS011(unittest.TestCase):
     """Bramki pozytywne i negatywne G1-G4, G8 oraz integralność SHA-256."""
 
     def test_dane_glowne_przechodza_sprawdz(self):
@@ -140,13 +140,13 @@ class TestBramkiS009(unittest.TestCase):
         self.assertIn("dowód projektu nie wskazuje aktu", r3.stdout)
 
 
-class TestRegresjaSpecyfikacjiS009(unittest.TestCase):
-    """Regresja artefaktów S009 i zgodności z Rondo (B12/B20)."""
+class TestRegresjaSpecyfikacjiS011(unittest.TestCase):
+    """Regresja artefaktów S011 i zgodności z Rondo (B12/B20)."""
 
     def test_wszystkie_json_poprawne_i_spojne(self):
         with open(os.path.join(TU, "skutki.json"), encoding="utf-8") as f:
             skutki = json.load(f)
-        self.assertEqual(skutki["specyfikacja"], "S009")
+        self.assertEqual(skutki["specyfikacja"], "S011")
         self.assertEqual(skutki["sha256_wejsc"], Z.SHA256_WEJSC)
         self.assertEqual(skutki["podsumowanie"]["pozycji"], 208)
         self.assertEqual(skutki["podsumowanie"]["projektow_poprawek"], 154)
@@ -222,11 +222,11 @@ class TestRegresjaSpecyfikacjiS009(unittest.TestCase):
 
         with open(os.path.join(REPO, "README.md"), encoding="utf-8") as f:
             readme = f.read()
-        self.assertIn("[S009](specs/S009-skutki-i-poprawki-martwych-odeslan.md)", readme)
+        self.assertIn("[S011](specs/S011-skutki-i-poprawki-martwych-odeslan.md)", readme)
 
         with open(os.path.join(REPO, "CHANGELOG.md"), encoding="utf-8") as f:
             changelog = f.read()
-        self.assertIn("### S009", changelog)
+        self.assertIn("### S011", changelog)
 
 
 if __name__ == "__main__":
