@@ -40,6 +40,8 @@ Automatyczna analiza Konstytucji RP i 1176 ustaw: Lean 4 sprawdza strukturę ode
 - **Lean 4 sprawdza poprawność struktury zapisów.** Czy przepis, do którego ustawa odsyła, istnieje i obowiązuje, i czy numery jednostek się nie powtarzają. To da się sprawdzić mechanicznie, bez wyjątków i w całym zbiorze naraz.
 - **Pogłębiona analiza AI szuka bardziej złożonych luk w procesie.** Procedura, która nie ma zakończenia, obowiązek, za którego wykonanie nikt nie odpowiada, przepisy, które w praktyce nie dają się zastosować. Tego nie wykryje sprawdzanie odesłań, bo trzeba zrozumieć, jak ustawa ma działać. Dla każdej znalezionej wady analiza proponuje brzmienie poprawki.
 
+**Lean w obecnej postaci nie jest formalizacją prawa.** Lean przechowuje tu strukturę aktów (jednostki redakcyjne i odesłania) i sprawdza jej spójność. To badanie struktury, które da się przeprowadzić także innymi narzędziami, a to, co dziś robi Lean, można osiągnąć również innymi środkami. Lean nie zapisuje treści przepisów: obowiązków, przesłanek, terminów ani procesów. Próby formalizacji treści, automatycznej albo ręcznej, w Lean lub w języku dziedzinowym (DSL), są dopiero przed nami. Trwa ocena ich wykonalności.
+
 ## Jak to działa?
 
 Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
@@ -139,7 +141,7 @@ Przykłady potwierdzonych martwych celów. Potrzeba zmiany ustawy wymaga osobnej
 theorem «e0107539» : «du_2001_18».«art_92».«ust_3».status = .uchylona := rfl
 ```
 
-Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek. Poprawność odczytu odesłania i zgodność indeksu z tekstem prawa sprawdzają osobne kontrole. Szczegóły formalizacji: [S004](specs/S004-lean-strukturalny.md); surowe wskazania: [martwe odesłania](lean/wyniki/martwe-odeslania.md).
+Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek. Poprawność odczytu odesłania i zgodność indeksu z tekstem prawa sprawdzają osobne kontrole. Szczegóły zapisu struktury w Lean: [S004](specs/S004-lean-strukturalny.md); surowe wskazania: [martwe odesłania](lean/wyniki/martwe-odeslania.md).
 
 **Weryfikacja na różnych wersjach i formatach źródeł:** Claude przeprowadził przegląd S006, a GPT ponownie sprawdził wszystkie 585 wskazań własnym kodem i w tekstach źródłowych. Użyto tekstów jednolitych z Dziennika Ustaw (PDF), tekstów ujednoliconych Sejmu (PDF), HTML ELI w brzmieniu pierwotnym oraz PDF-ów konkretnych nowelizacji. HTML służył do kontroli kontekstu, a późniejsze uchylenia potwierdzano w nowszych tekstach i nowelach. Zakres potwierdzenia dla każdej pozycji jest zapisany; nie każda ma potwierdzenie we wszystkich formatach. Źródła mają wspólnego wydawcę, a wyniki dotyczą korpusu S006.
 

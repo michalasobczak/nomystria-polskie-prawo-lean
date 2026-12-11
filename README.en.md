@@ -23,6 +23,8 @@ To find defects in the statutes in force that can be fixed by amending the law. 
 - **Lean 4 checks the structure.** Does the provision a statute refers to exist and is it still in force? Are unit numbers unique? This can be checked mechanically, without exceptions, across the whole corpus at once.
 - **AI analysis looks for deeper gaps.** A procedure that never ends, a duty no one is responsible for, provisions that cannot be applied in practice. Finding these requires understanding how the statute is meant to work. For every defect found, the analysis proposes the wording of an amendment.
 
+**Lean, as used here, is not a formalisation of the law.** It stores the structure of the acts (editorial units and cross-references) and checks its consistency. This is a structural check that could also be done with other tools, and what Lean does here could likewise be achieved by other means. Lean does not encode the substance of provisions: duties, conditions, deadlines or procedures. Attempts to formalise that substance, whether automatically or by hand, in Lean or in a domain-specific language (DSL), are still ahead of us; their feasibility is being assessed.
+
 ## How does it work?
 
 - **Lean 4:** every editorial unit (article, paragraph, point) becomes a Lean constant with its status, and every cross-reference becomes a theorem about its target. `lake build` verifies the extracted references against that index. References to repealed or non-existent targets need further review to establish whether an amendment is appropriate.
