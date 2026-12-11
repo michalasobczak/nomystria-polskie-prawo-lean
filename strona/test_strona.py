@@ -40,6 +40,7 @@ class TestG1Katalog(unittest.TestCase):
         role = {r for w in dane()["wpisy"] for r in w["r"]}
         self.assertEqual(role, set(B.ROLE))
         self.assertEqual({w["w"] for w in dane()["wpisy"]}, set(B.WARSTWY))
+        self.assertEqual(set(B.WARSTWY_OPIS), set(B.WARSTWY))
 
 
 class TestG3G4Szablon(unittest.TestCase):

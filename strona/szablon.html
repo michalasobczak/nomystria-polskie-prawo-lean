@@ -173,6 +173,7 @@ const nazwaRoli = r => r.split(":")[1].replace(/_/g, " ");
 const klasaRoli = r => r.startsWith("typ:") ? "typ" : "skl";
 const pokazZwrot = w => w.w === "W3" ? w.z.replace("|", " / ") : w.z;
 const ROLE = Object.keys(D.role);
+const WARSTWY = Object.keys(D.warstwy).sort((a, b) => +a.slice(1) - +b.slice(1));  // W1, W2, …, W12 (nie W1, W10)
 const TYPY = ROLE.filter(r => r.startsWith("typ:")).sort((a, b) => (D.pokrycie.role_fragmentow[b] || 0) - (D.pokrycie.role_fragmentow[a] || 0));
 const SKLADNIKI = ROLE.filter(r => r.startsWith("skladnik:")).sort((a, b) => (D.pokrycie.role_fragmentow[b] || 0) - (D.pokrycie.role_fragmentow[a] || 0));
 const KOLOR_TYP = ["#9a3b26","#b4532a","#c96b3c","#a8472e","#d4834f","#8c3a2a","#bf5d34","#dc9963","#a14f36","#c8764a","#923f2c","#d08b5c","#b0603d","#e0a676","#9e4a30","#c56f45","#d9925f"];
@@ -205,7 +206,7 @@ function chip(etykieta, klasa, zestaw, wartosc, tytul) {
 }
 TYPY.forEach(r => document.getElementById("f-typy").append(chip(nazwaRoli(r), "typ", stan.role, r, D.role[r])));
 SKLADNIKI.forEach(r => document.getElementById("f-skladniki").append(chip(nazwaRoli(r), "skl", stan.role, r, D.role[r])));
-Object.keys(D.warstwy).forEach(w => document.getElementById("f-warstwy").append(chip(w, "warstwa", stan.warstwy, w, D.warstwy[w])));
+WARSTWY.forEach(w => document.getElementById("f-warstwy").append(chip(w + " · " + D.warstwy[w], "warstwa", stan.warstwy, w, D.warstwy_opis[w])));
 const norm = s => s.toLowerCase().normalize("NFC");
 const szukaj = document.getElementById("szukaj");
 szukaj.addEventListener("input", () => { stan.q = norm(szukaj.value.trim()); stan.limit = 150; filtruj(); });
@@ -290,7 +291,8 @@ function wybierz(w, przewin) {
   try { history.replaceState(null, "", "#" + encodeURIComponent(w.id)); } catch (e) { /* file:// w części przeglądarek */ }
   const k = document.getElementById("karta");
   k.replaceChildren();
-  k.append(el("h2", {tekst: pokazZwrot(w)}), el("div", {klasa: "warstwa-opis", tekst: w.w + " · " + D.warstwy[w.w] + " · " + w.id}));
+  k.append(el("h2", {tekst: pokazZwrot(w)}), el("div", {klasa: "warstwa-opis", tekst: w.w + " · " + D.warstwy[w.w] + " · " + w.id}),
+    el("div", {klasa: "uwaga", tekst: "Warstwa " + w.w + ": " + D.warstwy_opis[w.w]}));
   for (const r of w.r) k.append(el("div", {klasa: "opis-roli"}, el("span", {klasa: "rola " + klasaRoli(r), tekst: nazwaRoli(r)}), " " + D.role[r]));
   const l = el("div", {klasa: "liczby"});
   for (const [v, o] of [[w.n, "wystąpień"], [w.u, "ustaw"], [w.f, "fragmentów z trafieniem"]])
@@ -379,7 +381,7 @@ const wezlyRol = {};
         wpisy.forEach(w => (wgW[w.w] = wgW[w.w] || []).push(w));
         for (const ww of Object.keys(wgW).sort((a, b) => wgW[b].length - wgW[a].length)) {
           const lista = wgW[ww].sort((a, b) => b.n - a.n);
-          const d3 = el("details", {klasa: "poziom3"}, el("summary", {}, el("span", {tekst: ww + " · " + D.warstwy[ww]}), el("span", {klasa: "opis", tekst: fmt(lista.length) + " zwrotów"})));
+          const d3 = el("details", {klasa: "poziom3"}, el("summary", {}, el("span", {tekst: ww + " · " + D.warstwy[ww], title: D.warstwy_opis[ww]}), el("span", {klasa: "opis", tekst: fmt(lista.length) + " zwrotów"})));
           const zw = el("div", {klasa: "zwroty"});
           lista.slice(0, 60).forEach(w => zw.append(el("button", {onclick: () => otworzWpis(w), title: fmt(w.n) + " wystąpień"}, pokazZwrot(w) + " ", el("small", {tekst: fmt(w.n)}))));
           if (lista.length > 60) zw.append(el("span", {klasa: "opis", tekst: "… i " + fmt(lista.length - 60) + " więcej w przeglądarce"}));
@@ -450,9 +452,9 @@ function slupki(pary, format) {
   o.append(el("h2", {tekst: "Czym jest katalog pojęć"}),
     el("p", {tekst: "Katalog to inwentarz zwrotów i konstrukcji, którymi polskie ustawy wyrażają, czym jest przepis (typ: obowiązek, definicja, sankcja…) i z czego się składa (składnik: warunek, termin, podmiot…). Kandydatów wydobyto automatycznie z całego korpusu w 12 warstwach, a każdy przejrzał model AI według spisanych reguł, z kontrolą zgodności i ślepą próbą. Wyniki nie były sprawdzane przez prawnika."}),
     el("p", {tekst: "Zwrot mówi, jakie role może sygnalizować, a nie jaką rolę ma konkretny przepis: „podlega” bywa obowiązkiem albo sankcją, „stosuje się” zakresem albo odesłaniem. Rozstrzyga to klasyfikacja zapisów (S010)."}));
-  const t = el("table", {klasa: "tabela"}, el("tr", {}, el("th", {tekst: "Warstwa"}), el("th", {tekst: "Co wydobywa"}), el("th", {tekst: "Zwroty"})));
-  for (const [w, opis] of Object.entries(D.warstwy))
-    t.append(el("tr", {}, el("td", {tekst: w}), el("td", {tekst: opis}), el("td", {klasa: "l", tekst: fmt(W.filter(x => x.w === w).length)})));
+  const t = el("table", {klasa: "tabela"}, el("tr", {}, el("th", {tekst: "Warstwa"}), el("th", {tekst: "Nazwa"}), el("th", {tekst: "Co łapie (przykłady)"}), el("th", {tekst: "Zwroty"})));
+  for (const [w, opis] of WARSTWY.map(w => [w, D.warstwy[w]]))
+    t.append(el("tr", {}, el("td", {tekst: w}), el("td", {tekst: opis}), el("td", {tekst: D.warstwy_opis[w]}), el("td", {klasa: "l", tekst: fmt(W.filter(x => x.w === w).length)})));
   o.append(el("h3", {tekst: "Warstwy"}), t);
   o.append(el("h3", {tekst: "Pokrycie"}), el("p", {tekst: "Korpus ma " + fmt(D.pokrycie.fragmenty) + " fragmentów ustaw. " + proc(D.pokrycie.sciezka, 1) +
     " z nich ma typ, licząc wprowadzenie do wyliczenia; " + fmt(D.pokrycie.reszta) + " fragmentów nie ma żadnego sygnału typu."}));

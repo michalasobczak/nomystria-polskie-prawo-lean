@@ -28,10 +28,37 @@ ZNACZNIK = "/*__DANE__*/"
 
 DEKADY = ["przed 1990", "1990–1999", "2000–2009", "2010–2019", "od 2020"]
 WARSTWY = {
-    "W1": "zwroty (3–6 słów)", "W2": "czasowniki modalne", "W3": "czasowniki (lp | lm)",
-    "W4": "strona bierna", "W5": "„… się”", "W6": "przeczenia", "W7": "początki zdań",
-    "W8": "terminy i czas", "W9": "przed odesłaniem", "W10": "spójniki wyliczeń",
-    "W11": "wprowadzenia do wyliczeń", "W12": "tytuły jednostek",
+    "W1": "stałe zwroty", "W2": "czasowniki modalne", "W3": "czasowniki (lp | lm)",
+    "W4": "być + imiesłów", "W5": "„… się”", "W6": "przeczenia", "W7": "początki zdań",
+    "W8": "terminy i czas", "W9": "przed odesłaniem", "W10": "koniec elementu wyliczenia",
+    "W11": "przed dwukropkiem", "W12": "tytuły jednostek",
+}
+# Pełniejszy opis warstwy: co łapie i przykłady (karta zwrotu, zakładka „O katalogu”).
+WARSTWY_OPIS = {
+    "W1": "Wielowyrazowe formuły (3–6 słów) powtarzane w wielu ustawach – język techniki prawodawczej. "
+          "Np. „o których mowa w”, „należy przez to rozumieć”, „stosuje się odpowiednio”, „wchodzi w życie po upływie”.",
+    "W2": "Pojedyncze słowa nadające przepisowi moc: można, trzeba, wolno, przysługuje. "
+          "Np. „może”, „mogą”, „obowiązany”, „należy”, „przysługuje”.",
+    "W3": "Czasowniki w 3. osobie, liczba pojedyncza i mnoga zapisane jako para „lp|lm”. "
+          "Np. „stosuje|stosują”, „podlega|podlegają”, „przekazuje|przekazują”, „wykreśla|wykreślają”.",
+    "W4": "Konstrukcja „być + imiesłów” (strona bierna i stany powinności), bez względu na formę „być”. "
+          "Np. „jest obowiązany”, „są obowiązane”, „jest niezbędne”, „są prowadzone”.",
+    "W5": "Czasownik z „się” – bezosobowe polecenia i definicje. "
+          "Np. „stosuje się”, „rozumie się”, „składa się”, „ustala się”, „uważa się”.",
+    "W6": "„nie” + następny wyraz – zakazy, wyłączenia, granice. "
+          "Np. „nie stosuje”, „nie może”, „nie później”, „nie można”.",
+    "W7": "Pierwsze 1–3 słowa zdania lub punktu – jak przepis się zaczyna. "
+          "Np. „Jeżeli”, „W przypadku”, „Kto”, „Ilekroć”, „Chyba że”.",
+    "W8": "Wyrażenia czasu i terminów. "
+          "Np. „od dnia”, „w terminie”, „co najmniej”, „niezwłocznie”, „nie później niż”, „w okresie”.",
+    "W9": "Słowa tuż przed adresem innego przepisu („art.”, „ust.”, „pkt”, „ustawy z dnia”). "
+          "Np. „o którym mowa w”, „z zastrzeżeniem”, „w rozumieniu”, „zmienianej w”.",
+    "W10": "Ostatni znak lub spójnik przedostatniego elementu wyliczenia – mówi, czy wyliczenie jest łączne czy rozłączne. "
+           "Np. „spójnik: lub”, „spójnik: albo”, „spójnik: oraz”, „znak: ;”.",
+    "W11": "Ostatnie słowa wprowadzenia przed dwukropkiem, za którym idzie wyliczenie. "
+           "Np. „zawiera:”, „w drodze rozporządzenia:”, „jeżeli:”, „w przypadku:”, „jest mowa o:” (z „Ilekroć w ustawie jest mowa o:”).",
+    "W12": "Tytuły rozdziałów, działów i oddziałów oraz słowo „(uchylony)”. "
+           "Np. „Przepisy ogólne”, „Przepisy karne”, „Przepisy przejściowe i końcowe”, „Zmiany w przepisach obowiązujących”.",
 }
 ROLE = {
     "typ:definicja": "wyjaśnia znaczenie pojęcia", "typ:zakres": "określa, do czego ustawa lub przepis się stosuje",
@@ -169,7 +196,7 @@ def zbierz():
         pokrycie = json.load(f)
     return {
         "wersja": 1,
-        "warstwy": WARSTWY, "role": ROLE, "dekady": DEKADY, "fragmenty_dekady": frag_dek,
+        "warstwy": WARSTWY, "warstwy_opis": WARSTWY_OPIS, "role": ROLE, "dekady": DEKADY, "fragmenty_dekady": frag_dek,
         "akty": {e: [krotki_tytul(akty[e]["tytul"]), akty[e]["data_aktu"][:4], akty[e]["isap"]]
                  for e in sorted(uzyte_akty) if e in akty},
         "wpisy": out,
