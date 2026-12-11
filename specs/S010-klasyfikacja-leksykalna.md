@@ -1,8 +1,8 @@
-# S009 — klasyfikacja leksykalna jednostek redakcyjnych na drzewie ustawy
+# S010 — klasyfikacja leksykalna jednostek redakcyjnych na drzewie ustawy
 
 - **Status:** szkic
 - **Data:** 2026-12-11
-- **Powiązane:** S001 (dane), S002 (prompt analizy ustawy), S004 (parser i struktura ustaw w Lean)
+- **Powiązane:** S001 (dane), S002 (prompt analizy ustawy), S004 (parser i struktura ustaw w Lean), S009 (katalog językowy — źródło sygnałów)
 
 ## 1. TL;DR
 
@@ -16,7 +16,7 @@ Polska technika prawodawcza jest schematyczna. Definicja ma postać „należy p
 
 Prototyp z 2026-12-11 (reguły na płaskich wierszach, bez drzewa, poza repozytorium) nie przypisał typu 50,5% z 248 tys. artykułów, ustępów i paragrafów oraz 91,1% z 269 tys. punktów, liter i tiretów. Punkty są niesklasyfikowane głównie dlatego, że czerpią sens z wprowadzenia do wyliczenia („Petycja powinna zawierać: […] 3) oznaczenie adresata petycji;”). Stąd wymóg, żeby klasyfikować na drzewie, a nie na wierszach. Prototyp pokazał też typowe błędy reguł: „podmiot właściwy do rozpatrzenia” to nazwa podmiotu, a nie przepis o właściwości; „powinna” wyraża obowiązek bez słowa „obowiązany”; art. 9 ustawy o petycjach („jest rozpatrywana przez te organy”) wyznacza właściwość bez zwrotu-sygnału.
 
-Historia decyzji: poprzedni szkic S009 (ocena wykonalności formalizacji treści: kryterium K-1, model ustawy jako dane, porównanie Lean, Catala i DSL w Ruby; commit d7a1f38) został anulowany 2026-12-11. Najpierw trzeba umieć sklasyfikować jednostki, bo z klasyfikacji powstaje model. Z tamtego szkicu zostają dwie zasady: weryfikacja szuka niepoprawności, a nie dowodzi poprawności, a model treści ma być danymi, nie kodem. Kryterium K-1 zostaje jako propozycja w README.
+Historia decyzji: specyfikacja powstała jako S009 i 2026-12-11 została przeniesiona do S010, a S009 objął katalog językowy, z którego klasyfikacja bierze sygnały. Wcześniejszy szkic S009 (ocena wykonalności formalizacji treści: kryterium K-1, model ustawy jako dane, porównanie Lean, Catala i DSL w Ruby; commit d7a1f38) został anulowany 2026-12-11. Najpierw trzeba umieć sklasyfikować jednostki, bo z klasyfikacji powstaje model. Z tamtego szkicu zostają dwie zasady: weryfikacja szuka niepoprawności, a nie dowodzi poprawności, a model treści ma być danymi, nie kodem. Kryterium K-1 zostaje jako propozycja w README.
 
 ## 3. Objective
 
@@ -38,10 +38,10 @@ Historia decyzji: poprzedni szkic S009 (ocena wykonalności formalizacji treści
 
 | Artefakt | Rodzaj | Stan |
 | --- | --- | --- |
-| `specs/S009-klasyfikacja-leksykalna.md` | dokument | utworzony |
+| `specs/S010-klasyfikacja-leksykalna.md` | dokument | utworzony |
 | `klasyfikacja/README.md` | dokument: jak uruchomić, jak czytać wynik | do utworzenia |
-| `klasyfikacja/slownik.md` | dokument: typy, składniki, sygnały, przykłady | do utworzenia |
-| `klasyfikacja/drzewo.py` | kod: drzewo aktu z parsera S004, części wyliczeń, ścieżki odczytu | do utworzenia |
+| `klasyfikacja/slownik.md` | dokument: typy, składniki i kolejność pierwszeństwa; sygnały z katalogu S009 (`katalog/katalog.csv`) | do utworzenia |
+| `katalog/drzewo.py` | kod S009: drzewo aktu z parsera S004, części wyliczeń, ścieżki odczytu | z S009, używany |
 | `klasyfikacja/reguly.py` | kod: reguły typów i składników, dziedziczenie | do utworzenia |
 | `klasyfikacja/klasyfikuj.py` | kod: polecenia `akt`, `korpus`, `ocena`, `proba` | do utworzenia |
 | `klasyfikacja/wzorzec/DU_2014_1195.json`, `DU_2018_1540.json` | dane: ręczne etykiety wzorcowe | do utworzenia |
@@ -132,8 +132,8 @@ Brak. Parser S004, `dane/` i moduły Lean zostają bez zmian. Nowe pliki tylko w
 
 ## 6. Critical Path
 
-1. `drzewo.py`: drzewo z parsera S004, części wyliczeń i ścieżki odczytu; sprawdzenie na obu ustawach wzorcowych.
-2. `slownik.md`: typy, składniki, sygnały i kolejność pierwszeństwa.
+1. Drzewo i ścieżki odczytu z S009 (`katalog/drzewo.py`); sprawdzenie na obu ustawach wzorcowych.
+2. `slownik.md`: typy, składniki i kolejność pierwszeństwa; sygnały biorą się z przyjętych wpisów katalogu S009.
 3. Wzorzec ustawy o petycjach (ręcznie).
 4. `reguly.py`: reguły i dziedziczenie, strojone na ustawie o petycjach.
 5. Wzorzec DU/2018/1540 (ręcznie), zapisany w commicie przed pierwszą oceną reguł na tej ustawie.
