@@ -153,15 +153,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 91 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 285 (waga wysoka: 5, średnia: 229, niska: 51)
+- **Przeanalizowano:** 92 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Problemy:** 288 (waga wysoka: 5, średnia: 232, niska: 51)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1)
-- **Następna:** o Planie Strategicznym dla Wspólnej Polityki Rolnej na lata 2023-2027 (DU/2023/412)
+- **Następna:** o finansowaniu wspólnej polityki rolnej na lata 2023-2027 (DU/2023/332)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2023-02-08 | [o Planie Strategicznym dla Wspólnej Polityki Rolnej na lata 2023-2027](analizy/DU_2023_412.md) | 3 | 2026-12-11 11:38 |
 | 2023-02-08 | [o świadczeniu pieniężnym przysługującym członkom rodziny funkcjonarius…](analizy/DU_2023_658.md) | 3 | 2026-12-11 11:23 |
 | 2023-03-09 | [o rejestracji i ochronie nazw pochodzenia, oznaczeń geograficznych ora…](analizy/DU_2023_588.md) | 5 | 2026-12-11 11:09 |
 | 2023-03-09 | [o badaniach klinicznych produktów leczniczych stosowanych u ludzi](analizy/DU_2023_605.md) | 7 | 2026-12-11 10:55 |
