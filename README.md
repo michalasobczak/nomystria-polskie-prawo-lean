@@ -337,7 +337,7 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | [S006](specs/S006-przeglad-martwych-odeslan.md) | Przegląd wszystkich 585 pewnych martwych odesłań z werdyktem i porównaniem z tekstami jednolitymi | dostarczona |
 | [S007](specs/S007-niezalezna-weryfikacja-S006.md) | Niezależna weryfikacja GPT: 515 trafień bez korekty, 7 korekt adresu, 63 fałszywe alarmy; precyzja 88,03% | dostarczona |
 | [S008](specs/S008-przeglad-watpliwych-odeslan.md) | Przegląd 12 868 wątpliwych martwych odesłań: próba 161, świeża próba reguł i pełny przegląd 6 186 pozycji poza filtrem; 1 017 trafnych, w tym 187 w przepisach merytorycznych | dostarczona |
-| [S009](specs/S009-formalizacja-tresci-wykonalnosc.md) | Ocena wykonalności formalizacji treści ustaw: szukanie niepoprawności, kryterium K-1, model ustawy jako dane | szkic |
+| [S009](specs/S009-klasyfikacja-leksykalna.md) | Klasyfikacja leksykalna jednostek redakcyjnych na drzewie ustawy: typ przepisu i składniki (warunek, termin, skutek), z wyliczeniami | szkic |
 
 ## Jak wyglądała poprzednia postać projektu?
 
