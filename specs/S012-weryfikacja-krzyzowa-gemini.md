@@ -114,7 +114,7 @@ Warunek ukończenia: każdy raport ze znaleziskami ma plik weryfikacji, zestawie
 | G6 | Pozorny sukces (negatywna) | odpowiedź z `denied_actions`, ucięta albo niezgodna ze schematem nie daje werdyktu | test z atrapą CLI | przebieg W |
 | G7 | Integralność wejść | każdy plik weryfikacji ma `SHA-256` raportu, ustawy i promptu zgodne z plikami w repozytorium | test | publikację |
 | G8 | Testy regresji | `python3 -m unittest narzedzia/test_weryfikacja.py` przechodzi bez sieci i bez prawdziwego CLI modelu | polecenie | commit |
-| G9 | Kontrola ręczna | 20 werdyktów losowanych warstwowo według werdyktu, ziarno zapisane przed losowaniem; osobna ocena bez wglądu w werdykt Gemini; zgodność i przedział Wilsona w sekcji 9 | przegląd | publikację |
+| G9 | Kontrola ręczna | wszystkie werdykty `ODRZUCAM` i `NIEPEWNE` oraz 20 losowych `POTWIERDZAM`, ziarno zapisane przed losowaniem; osobna ocena bez wglądu w werdykt Gemini; zgodność i przedział Wilsona w sekcji 9 | przegląd | publikację |
 
 ## 8. Expected Outcome
 
