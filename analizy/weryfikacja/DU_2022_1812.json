@@ -1,0 +1,91 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2022/1812",
+ "raport": "analizy/DU_2022_1812.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2022_1812.md": "832dfc36a3892659fcbb4f3a5d12523987e552ebee57bd7fee32a54f8a4c7807",
+  "dane/ustawy/2022/2022-1812-o-ekonomii-spolecznej.md": "62ff17580e727ef3751e29f7461b5fdb7809dc2b7a9ba6b61bd2aed220dc4c50",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 2 pkt 6 lit. g oraz art. 5 ust. 4 ustawy o ekonomii społecznej rzeczywiście odsyłają do art. 16a ust. 1 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych, który został uchylony z dniem 1 stycznia 2024 r. na mocy art. 43 ustawy z dnia 7 lipca 2023 r. o świadczeniu wspierającym, mimo późniejszej aktualizacji adresu publikacyjnego w lit. g. Przepis przejściowy art. 63 ustawy o świadczeniu wspierającym utrzymuje prawo do specjalnego zasiłku opiekuńczego dla osób, które nabyły je do 31 grudnia 2023 r., lecz nie modyfikuje odesłań w innych ustawach. Brak przepisu ogólnego usuwającego tę wadę powoduje niepewność przy ocenie progu 30% z art. 5 ust. 2, finansowaniu składek z art. 21 oraz zakładaniu spółdzielni socjalnej, choć wykładnia systemowa łagodzi skutki, co uzasadnia wagę średnią.",
+   "cytaty": [
+    {
+     "tekst": "w art. 16a ust. 1 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych",
+     "akt": "DU/2022/1812",
+     "jednostka": "art. 2 pkt 6 lit. g",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedsiębiorstwo społeczne informuje osobę zagrożoną wykluczeniem społecznym, o której mowa w art. 2 pkt 6 lit. g, o skutkach podjęcia zatrudnienia w zakresie prawa do specjalnego zasiłku opiekuńczego, o którym mowa w art. 16a ust. 1 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych.",
+     "akt": "DU/2022/1812",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "wskazanie grupy osób zagrożonych wykluczeniem społecznym, do której ta osoba należy zgodnie z art. 2 pkt 6;",
+     "akt": "DU/2022/1812",
+     "jednostka": "art. 21 ust. 3 pkt 4 lit. c",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Kierunek zmiany jest trafny, jednak w art. 2 pkt 6 lit. g bezpieczniej odesłać do całego art. 63 ustawy o świadczeniu wspierającym (z uwagi na ust. 5 i dalsze dotyczące zachowania i utraty prawa), a w art. 2 projektu usunąć powtórzony i zawierający pusty odsyłacz adres publikacyjny ustawy o ekonomii społecznej.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy potwierdzają lukę: art. 13 zobowiązuje przedsiębiorstwo społeczne wyłącznie do zgłaszania zmian naruszających warunki z art. 3, art. 4 ust. 1 oraz art. 5–9, nie obejmuje więc zmiany nazwy, siedziby, miejsca, celu czy przedmiotu działalności ani zdarzeń obligujących wojewodę do wydania decyzji o utracie statusu z art. 17 pkt 2 i 3 (upadłość, likwidacja). Art. 19 ust. 3 i 4 przewidują zasilanie wykazu tylko przy uzyskaniu i utracie statusu, bez trybu jego aktualizacji, a roczne sprawozdanie (art. 10) nie zawiera wszystkich danych z wykazu ani nie aktualizuje go. Ani KPA, ani Prawo upadłościowe czy ustawa o KRS nie zobowiązują sądów do zawiadamiania wojewody; jawność KRS i KRZ jedynie łagodzi problem (nie obejmuje podmiotów spoza KRS ani celu działalności), co potwierdza niską wagę wady.",
+   "cytaty": [
+    {
+     "tekst": "Przedsiębiorstwo społeczne jest obowiązane zgłaszać wojewodzie zmiany powodujące naruszenie warunków, o których mowa w art. 3, art. 4 ust. 1 oraz art. 5–9, oraz wskazać przyczyny naruszenia tych warunków w terminie 14 dni od dnia zaistnienia tych zmian.",
+     "akt": "DU/2022/1812",
+     "jednostka": "art. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "ogłoszono upadłość przedsiębiorstwa społecznego albo oddalono wniosek o ogłoszenie upadłości przedsiębiorstwa społecznego z uwagi na fakt, że jego majątek nie wystarcza na zaspokojenie kosztów postępowania;",
+     "akt": "DU/2022/1812",
+     "jednostka": "art. 17 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wojewoda niezwłocznie, nie później jednak niż w terminie 3 dni roboczych od dnia, w którym decyzja, o której mowa w art. 12 ust. 1, stała się ostateczna, informuje ministra właściwego do spraw zabezpieczenia społecznego o uzyskaniu statusu przedsiębiorstwa społecznego, przekazując informacje, o których mowa w ust. 2.",
+     "akt": "DU/2022/1812",
+     "jednostka": "art. 19 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wydaje przedsiębiorstwu społecznemu na podstawie wykazu, o którym mowa w art. 19 ust. 1, oraz posiadanych informacji zaświadczenie",
+     "akt": "DU/2022/1812",
+     "jednostka": "art. 27 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 13a ust. 2 nie wskazuje, skąd dotychczasowy wojewoda ma się dowiedzieć o zmianie siedziby w celu przekazania dokumentacji, a ponadto projekt wymaga dodania przepisu o wejściu w życie oraz umożliwienia aktualizacji wykazu także na podstawie danych pozyskanych przez wojewodę z urzędu.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 100.7,
+ "tokeny_wejscia": 27233,
+ "tokeny_wyjscia": 14863,
+ "wyciag": false,
+ "proby": 1
+}
