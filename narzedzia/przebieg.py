@@ -317,7 +317,7 @@ def przebuduj_tabele():
                "Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. "
                "Pełny podział problemów według wagi jest w każdym raporcie.")
     out.append("")
-    out.append("| Data | Ustawa | Problemy | Analiza |")
+    out.append("| Data | Nr ustawy | Problemy | Analiza |")
     out.append("| --- | --- | ---: | --- |")
     koniec = {}
     for w in dziennik:
@@ -330,11 +330,11 @@ def przebuduj_tabele():
             problemy = ("![wysoka: %d](https://img.shields.io/badge/wysoka-%d-e05d44?style=flat-square) %s"
                         % (m["waga_wysoka"], m["waga_wysoka"], problemy))
         pozycje.append((kiedy, m["eli"], "| %s | [%s](analizy/%s) | %s | %s |" % (
-            m["data_aktu"], krotki_tytul(m["tytul"], 70), p, problemy, kiedy)))
+            m["data_aktu"], m["eli"], p, problemy, kiedy)))
     for w in bledy:
         a = po_eli.get(w["eli"], {"data_aktu": "", "tytul": w["eli"]})
         kiedy = koniec.get(w["eli"], "")
-        pozycje.append((kiedy, w["eli"], "| %s | %s | błąd | %s |" % (a["data_aktu"], krotki_tytul(a["tytul"], 70), kiedy)))
+        pozycje.append((kiedy, w["eli"], "| %s | %s | błąd | %s |" % (a["data_aktu"], w["eli"], kiedy)))
     pozycje.sort(key=lambda x: x[0], reverse=True)
     out += [x[2] for x in pozycje]
     out += ["", ZNACZNIK_DO]
