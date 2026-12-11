@@ -7,6 +7,7 @@ Wynik: analizy/weryfikacja/DU_RRRR_POZ.json. Raporty S003 się nie zmieniają. S
 
     python3 narzedzia/weryfikacja.py                 # następny raport bez weryfikacji
     python3 narzedzia/weryfikacja.py --raport DU/RRRR/POZ
+    python3 narzedzia/weryfikacja.py --wszystkie [--watki N]   # cała kolejka, N raportów naraz
     python3 narzedzia/weryfikacja.py --kalibracja    # zestaw kontrolny, wynik w kalibracja.csv
     python3 narzedzia/weryfikacja.py --sucho [ELI]   # zapisuje zapytanie bez wywołania modelu
     python3 narzedzia/weryfikacja.py --zestawienie   # analizy/weryfikacja/zestawienie.md
@@ -24,6 +25,7 @@ import shutil
 import subprocess
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import przebieg as P  # noqa: E402
@@ -389,6 +391,15 @@ def zestawienie():
     return licz, udok, brak
 
 
+def przebieg_w(sciezki, model, dzis, watki=1):
+    """Weryfikuje raporty, najwyżej `watki` naraz. Każdy raport ma własny plik wyniku i własne pliki lokalne."""
+    P.korpus()  # wspólny korpus budowany raz, przed startem wątków
+    with ThreadPoolExecutor(max_workers=max(1, watki)) as pula:
+        for w in pula.map(lambda s: weryfikuj_raport(s, model, dzis), sciezki):
+            print(w["eli"], w["status"], w.get("przyczyna", ""), flush=True)
+            yield w
+
+
 def main(argv):
     dzis = datetime.date.today().isoformat()
     model = modele()[0]
@@ -412,11 +423,12 @@ def main(argv):
     if "--raport" in argv:
         eli = argv[argv.index("--raport") + 1]
         sciezki = [s for s in raporty() if P.czytaj_naglowek(s)["eli"] == eli]
+    elif "--wszystkie" in argv:
+        sciezki = do_weryfikacji()
     else:
         sciezki = do_weryfikacji()[:1]
-    for s in sciezki:
-        w = weryfikuj_raport(s, model, dzis)
-        print(w["eli"], w["status"], w.get("przyczyna", ""))
+    watki = int(argv[argv.index("--watki") + 1]) if "--watki" in argv else 1
+    list(przebieg_w(sciezki, model, dzis, watki))
     return 0
 
 

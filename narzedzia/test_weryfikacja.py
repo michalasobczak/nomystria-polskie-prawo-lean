@@ -235,6 +235,14 @@ class TestBramkiS012(unittest.TestCase):
             self.assertEqual(wynik["proby_raportu"], proba)
             self.assertIn("status CLI", wynik["przyczyna"])
 
+    def test_przebieg_rownolegly_zapisuje_osobny_wynik_dla_kazdego_raportu(self):
+        sciezki = [s for s in W.raporty() if W.znaleziska(W.wczytaj(s))][:4]
+        self.atrapa.ustaw({"status": "FAILURE"})
+        wyniki = list(W.przebieg_w(sciezki, self.atrapa.model(), "2026-12-11", watki=3))
+        self.assertEqual(len(wyniki), 4)
+        self.assertEqual(len(glob.glob(os.path.join(W.WYNIKI, "DU_*.json"))), 4)
+        self.assertEqual(self.atrapa.wywolania(), 8)  # po dwie próby na raport
+
     # G2: zestaw kontrolny -------------------------------------------------------------
 
     def test_g2_zestaw_kontrolny(self):
