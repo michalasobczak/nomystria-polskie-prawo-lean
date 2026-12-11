@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S012",
+ "eli": "DU/2022/2127",
+ "raport": "analizy/DU_2022_2127.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2022_2127.md": "2688cb7945a7bcda6d59fb7990e65935e30f9244fca4bd2d0e75be378c8f9a1b",
+  "dane/ustawy/2022/2022-2127-o-szczegolnych-rozwiazaniach-sluzacych-ochronie-odbiorcow-energii-elektrycznej-w.md": "dff5ca65a93d2036a957712155e6db0cdfd8a80c3d095e05c526aa0e1373c611",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Art. 11 i art. 6 ust. 2 ustawy rzeczywiście odsyłają do art. 3 pkt 29a i art. 5ab ustawy – Prawo energetyczne, a kontrola rekompensat na podstawie art. 25 ust. 1 trwa do 31 grudnia 2027 r. W dostarczonym materiale nie ma jednak tekstu Prawa energetycznego ani nowelizacji, która rozdzieliła sprzedaż rezerwową paliw gazowych i energii elektrycznej, więc nie można zweryfikować aktualnego brzmienia tych przepisów, daty ich wejścia w życie ani ewentualnych przepisów przejściowych. Ponadto rozliczenia objęte ustawą dotyczyły lat 2023–2024, a więc w postępowaniach kontrolnych zasadniczą rolę odgrywa reguła intertemporalna (ocena uprawnień według stanu prawnego z okresu rozliczeniowego) oraz orzecznictwo w sprawie odesłań dynamicznych.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku korzystania przez odbiorcę uprawnionego z usług sprzedawcy rezerwowego w rozumieniu art. 3 pkt 29a ustawy – Prawo energetyczne oraz w przypadku umowy, o której mowa w art. 5ab ust. 1 tej ustawy, zawieranej na rzecz odbiorcy uprawnionego, przepisy art. 3–7, art. 9 i art. 12–26 stosuje się odpowiednio.",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy ceny energii elektrycznej w umowie sprzedaży albo umowie kompleksowej, o których mowa odpowiednio w art. 5 ust. 1 albo w art. 5ab ustawy – Prawo energetyczne, stosowanych przez przedsiębiorstwo, o którym mowa w ust. 1",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zarządca rozliczeń może żądać od podmiotu uprawnionego przedłożenia dokumentów lub informacji uzasadniających wysokość wypłaconej rekompensaty do dnia 31 grudnia 2027 r.",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 25 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowana zmiana art. 6 ust. 2 wadliwie wiąże umowę kompleksową z art. 5 ust. 1 Prawa energetycznego zamiast art. 5 ust. 3, dubluje odesłanie z art. 11 i nie zawiera reguły intertemporalnej dla rozliczeń z lat 2023–2024.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Z tekstu ustawy wynika wyraźna niespójność. Art. 36 ust. 7 i ust. 8 pkt 2 przewidują od 1 stycznia 2025 r. finansowanie dodatków przyznanych na skutek prawomocnych rozstrzygnięć (art. 36 ust. 6) ze środków budżetu państwa (z rezerwy celowej na wniosek do ministra finansów), a ust. 9 zamyka rozliczenie Funduszu z końcem 2024 r. Tymczasem art. 36 ust. 1 bez zastrzeżenia wskazuje Fundusz, a art. 57 ust. 1 pkt 4 ustanawia na lata 2025–2035 limit 300 000 zł jako limit wydatków z Funduszu. Choć art. 36 ust. 7–8 pkt 2 działa jako lex specialis co do trybu finansowania, sprzeczność w art. 57 ust. 1 pkt 4 oraz brak wyłączenia dodatków z art. 36 ust. 6 spod proporcjonalnego obniżenia z art. 57 ust. 3 (w kolizji z art. 16 § 1 KPA i art. 170 PPSA) pozostają niezamknięte.",
+   "cytaty": [
+    {
+     "tekst": "Gminy otrzymują środki na realizację wypłat dodatku elektrycznego z Funduszu w granicach kwot określonych na ten cel w planie tego Funduszu.",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 36 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wypłata dodatku, o którym mowa w ust. 6, od dnia 1 stycznia 2025 r. jest zadaniem zleconym gminie, finansowanym ze środków budżetu państwa.",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 36 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "od dnia 1 stycznia 2025 r. – do ministra właściwego do spraw finansów publicznych – z rezerwy celowej budżetu państwa na zobowiązania wymagalne Skarbu Państwa.",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 36 ust. 8 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w latach 2025–2035 – dodatków elektrycznych, o których mowa w art. 27 ust. 1 – 300 000 zł.",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 57 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy wykorzystanie środków wyniesie więcej niż 95 % środków, o których mowa w ust. 1 lub 1a, wysokość wypłacanych rekompensat lub dodatków elektrycznych podlega proporcjonalnemu obniżeniu tak, aby łączna wysokość wypłacanych rekompensat lub dodatków była równa maksymalnemu limitowi środków finansowych przeznaczanych na przyznanie dodatków.",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 57 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Wyłączenie dodatków z art. 36 ust. 7 w samym art. 57 ust. 1 pkt 4 czyni limit 300 000 zł z Funduszu pustym (po 2024 r. brak innych tytułów wypłat z Funduszu), zamiast przenieść ten limit do odrębnego ustępu jako limit wydatków budżetu państwa.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Sprzeczność rachunkowa i czasowa wynika wprost z art. 57 ust. 1 ustawy. Suma składników z pkt 1 lit. a (17 019 133 066 zł), pkt 1 lit. b (1 020 000 000 zł) i pkt 2 (6 216 326 613 zł) wynosi dokładnie 24 255 459 679 zł, czyli tyle, ile limit łączny we wprowadzeniu do wyliczenia. Dodanie pkt 3 (20 000 000 zł za 2024 r.) i pkt 4 (300 000 zł za lata 2025–2035) podnosi sumę limitów cząstkowych do 24 275 759 679 zł i wydłuża okres do 2035 r., mimo że wprowadzenie dotyczy lat 2023–2025. Żaden przepis ustawy ani ustawy o finansach publicznych nie usuwa tej rozbieżności, co zaciemnia podstawę progów 80 % i 95 % z art. 57 ust. 2 i 3.",
+   "cytaty": [
+    {
+     "tekst": "Maksymalny limit wydatków z Funduszu przeznaczonych na rekompensaty dla przedsiębiorstw energetycznych, o których mowa w art. 12 ust. 1 i art. 15 ust. 3, oraz wypłatę dodatku elektrycznego, o którym mowa w art. 27 ust. 1, w latach 2023–2025 – wynosi 24 255 459 679 zł, w tym na wypłatę:",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 57 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) w roku 2024 – dodatków elektrycznych, o których mowa w art. 27 ust. 1 – 20 000 000 zł;",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 57 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) w latach 2025–2035 – dodatków elektrycznych, o których mowa w art. 27 ust. 1 – 300 000 zł.",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 57 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy wykorzystanie środków wyniesie więcej niż 80 % środków, o których mowa w ust. 1 lub 1a, minister właściwy do spraw energii informuje o tym fakcie ministra właściwego do spraw finansów publicznych oraz Prezesa Rady Ministrów.",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 57 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Włączenie kwoty z pkt 4 i okresu do 2035 r. do limitu wydatków z Funduszu utrwala sprzeczność z art. 36 ust. 7, który od 1 stycznia 2025 r. finansuje dodatki z budżetu państwa zamiast z Funduszu.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 132.5,
+ "tokeny_wejscia": 56284,
+ "tokeny_wyjscia": 19548,
+ "wyciag": false,
+ "proby": 1
+}

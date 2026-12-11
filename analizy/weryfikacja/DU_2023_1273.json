@@ -1,0 +1,141 @@
+{
+ "specyfikacja": "S012",
+ "eli": "DU/2023/1273",
+ "raport": "analizy/DU_2023_1273.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2023_1273.md": "e108d1f5186fd8cafe786a90ac1689b23db9ed910a4a1a07a4931be71358c19c",
+  "dane/ustawy/2023/2023-1273-o-wspieraniu-zrownowazonego-rozwoju-sektora-rybackiego-z-udzialem-europejskiego.md": "567cc7ade832f8fcf7008414a4eca7a4173e2268d2c8a8c7a0c0ac8c2450070e",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 17 ust. 5 wiąże 7-dniowy termin udostępnienia wniosku Agencji z dniem rozstrzygnięcia protestów, który w naborze bez protestów nie następuje, a samo pojęcie rozstrzygnięcia nie przesądza relacji do etapu sądowego (art. 78 ustawy wdrożeniowej nie określa początku biegu terminu). Równocześnie art. 18 ust. 2 liczy 6-miesięczny termin dla Agencji od upływu terminu składania wniosków albo od złożenia wniosku, mimo że w ścieżce z art. 15 ust. 5 pkt 1 wniosek trafia do Agencji dopiero po etapie RLGD (do 60 dni) i protestów. Wyłączenie KPA (art. 19 ust. 4) oraz brak modyfikacji dla ścieżki RLKS powodują, że żaden przepis nie zamyka luki, a rozporządzenie z art. 26 ust. 1 nie może zmienić ustawowego maksimum.",
+   "cytaty": [
+    {
+     "tekst": "RLGD w terminie 60 dni od dnia złożenia wniosku o dofinansowanie:",
+     "akt": "DU/2023/1273",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W terminie 7 dni od dnia rozstrzygnięcia protestów, o których mowa w ust. 1, dotyczących danego naboru wniosków o dofinansowanie, RLGD udostępnia Agencji w systemie teleinformatycznym wniosek o dofinansowanie wraz z informacją, o której mowa w art. 16 ust. 1 pkt 2.",
+     "akt": "DU/2023/1273",
+     "jednostka": "art. 17 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rozpatrzenie wniosku o dofinansowanie przez Agencję następuje w terminie niezbędnym do należytego wyjaśnienia sprawy, w tym do przeprowadzenia przez Agencję kontroli wnioskodawcy, jeżeli jest prowadzona, nie dłuższym niż 6 miesięcy od dnia upływu terminu składania wniosków o dofinansowanie, a w przypadku gdy termin składania wniosków o dofinansowanie wynosi więcej niż 30 dni – od dnia złożenia wniosku o dofinansowanie.",
+     "akt": "DU/2023/1273",
+     "jednostka": "art. 18 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany art. 17 ust. 5 pkt 1 nadal nie wyznacza początku biegu terminu, gdy wszystkie operacje w naborze zostały wybrane w pełnej wnioskowanej kwocie i żadnemu wnioskodawcy nie przysługuje prawo wniesienia protestu.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Zasadnicza luka wynika z ustawy, choć znalezisko błędnie twierdzi, że art. 17 ust. 3 przejmuje art. 64 ust. 7 ustawy wdrożeniowej — odesłanie obejmuje wyłącznie art. 64 ust. 2–6. Tym bardziej potwierdza to wadę: art. 16 ust. 1 pkt 2 wymaga od RLGD jedynie informacji o wyniku rozstrzygnięć, bez uzasadnienia i pouczenia, mimo że art. 17 ust. 4 wymaga uzasadnienia protestu, a art. 17 ust. 3 przejmuje art. 70 ust. 1 ustawy wdrożeniowej uzależniający pozostawienie protestu bez rozpatrzenia od prawidłowego pouczenia z nieprzejętego art. 56 ust. 7. Wyłączenie KPA (art. 19 ust. 4) znosi obowiązek uzasadnienia i pouczenia, a rozporządzenie z art. 26 ust. 1 ani umowa ramowa nie mogą domknąć ustawowego odesłania sankcyjnego.",
+   "cytaty": [
+    {
+     "tekst": "przekazuje wnioskodawcy informację o wyniku rozstrzygnięć, o których mowa w pkt 1.",
+     "akt": "DU/2023/1273",
+     "jednostka": "art. 16 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wnoszenia protestu, o którym mowa w ust. 1, i postępowania wszczętego na skutek jego wniesienia, a także wnoszenia skargi i postępowania przed sądem administracyjnym wszczętego na jej skutek, przepisy art. 64 ust. 2–6, art. 65, art. 68, art. 69 ust. 1, 3 i 4 oraz art. 70–78 ustawy wdrożeniowej stosuje się odpowiednio",
+     "akt": "DU/2023/1273",
+     "jednostka": "art. 17 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Oprócz elementów określonych w art. 64 ust. 2 ustawy wdrożeniowej protest, o którym mowa w ust. 1, zawiera wskazanie, w jakim zakresie wnioskodawca nie zgadza się z rozstrzygnięciami, o których mowa w art. 16 ust. 1 pkt 1, wraz z uzasadnieniem stanowiska.",
+     "akt": "DU/2023/1273",
+     "jednostka": "art. 17 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja powinna także rozszerzyć odesłanie w art. 17 ust. 3 na art. 64 ust. 7 ustawy wdrożeniowej (skoro zakłada działanie tej gwarancji) oraz uwarunkować podawanie liczby punktów w art. 16 ust. 1 pkt 2 od stosowania punktowej oceny operacji.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Dosłowne brzmienie art. 21 ust. 4 jest wewnętrznie sprzeczne: nie można zwiększyć wysokości pomocy, jeżeli po zmianie ma ona nie przekraczać 20% pomocy przyznanej przed zmianą. Ponieważ art. 21 ust. 3 opatruje każdą zmianę zwiększającą wysokość pomocy spoza ust. 4 sankcją nieważności, a ustawa ani Kodeks cywilny nie zawierają przepisu usuwającego tę usterkę, wada wynika bezpośrednio z tekstu. W praktyce oczywisty błąd redakcyjny zostanie skorygowany wykładnią celowościową (zwiększenie o maksymalnie 20%), co zmniejsza realne ryzyko kwestionowania aneksów, dlatego przypisana waga średnia jest zawyżona; ze względu na rygor nieważności i zwrot środków z art. 40 ust. 2 pkt 2 poprawka pozostaje jednak istotna.",
+   "cytaty": [
+    {
+     "tekst": "Zmiana umowy o dofinansowanie powodująca zmianę celu operacji lub zwiększenie wysokości pomocy jest nieważna, z wyłączeniem przypadku, o którym mowa w ust. 4.",
+     "akt": "DU/2023/1273",
+     "jednostka": "art. 21 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest dopuszczalna zmiana tej umowy, w wyniku której zwiększy się wysokość pomocy do wysokości nieprzekraczającej 20% pomocy przyznanej beneficjentowi przed zmianą",
+     "akt": "DU/2023/1273",
+     "jednostka": "art. 21 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowane zastąpienie sformułowania jednoznacznie usuwa sprzeczność logiczną i dokładnie oddaje zamierzony limit zwiększenia pomocy.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 35 ust. 4 nakazuje pozostawienie sprzeciwu bez rozpatrzenia za każde naruszenie ust. 3 bez trybu uzupełniania braków formalnych, a art. 39 ust. 1 wyłącza KPA (w tym art. 64 § 2 KPA). Ustawa nie nakłada też obowiązku poinformowania RLGD o pozostawieniu wniosku (art. 34 ust. 1 i 2) ani sprzeciwu (art. 35 ust. 4) bez rozpatrzenia. Jednocześnie art. 36 ust. 1 ogranicza skargę do sądu administracyjnego wyłącznie do rozstrzygnięć komitetu z art. 35 ust. 6, a art. 37 ust. 3 wyłącza zaskarżenie uchwały o wyborze LSR. Ogólne przepisy PPSA (art. 3 § 2 pkt 4 lub pkt 8) nie zamykają tej luki w sposób pewny wobec szczególnej regulacji z art. 36 (art. 3 § 3 PPSA) ani nie zastępują trybu wezwania do uzupełnienia sprzeciwu.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku gdy sprzeciw, o którym mowa w ust. 2, nie spełnia wymagań, o których mowa w ust. 3, komitet pozostawia sprzeciw bez rozpatrzenia.",
+     "akt": "DU/2023/1273",
+     "jednostka": "art. 35 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "RLGD przysługuje prawo wniesienia skargi do sądu administracyjnego na rozstrzygnięcia komitetu, o których mowa w art. 35 ust. 6, w terminie 14 dni od dnia otrzymania tych rozstrzygnięć, na zasadach i w trybie określonych dla aktów lub czynności, o których mowa w art. 3 § 2 pkt 4 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi.",
+     "akt": "DU/2023/1273",
+     "jednostka": "art. 36 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do postępowań w sprawie wyboru LSR, w tym w zakresie oceny spełniania warunków dostępu i kryteriów oceny LSR, oraz do postępowań w sprawie sprzeciwu, o którym mowa w art. 35 ust. 2, nie stosuje się przepisów Kodeksu postępowania administracyjnego, z wyjątkiem przepisów dotyczących wyłączenia pracowników organu, doręczeń i udostępniania akt.",
+     "akt": "DU/2023/1273",
+     "jednostka": "art. 39 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja powinna wyłączyć obowiązek doręczenia informacji w przypadku niemożności ustalenia adresu z art. 34 ust. 1 pkt 1 lit. c (oraz braku oznaczenia RLGD w sprzeciwie) i dodać obowiązek podania przyczyn pozostawienia sprzeciwu bez rozpatrzenia w art. 35 ust. 4.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 110.9,
+ "tokeny_wejscia": 50696,
+ "tokeny_wyjscia": 17187,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S012",
+ "eli": "DU/2023/919",
+ "raport": "analizy/DU_2023_919.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2023_919.md": "243d4550ec829ca0b47a94bbdacbdbd76629bcad30697f5c5ac965926f7975e4",
+  "dane/ustawy/2023/2023-0919-o-systemach-homologacji-pojazdow-oraz-ich-wyposazenia.md": "ce8102f31bec4cdf845cb67e3cde17f1869a16a6f203141d73be6d36e20a7622",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wskazane rozbieżności terminologiczne rzeczywiście występują w tekście ustawy. Art. 69 ust. 2 pkt 12 i 13 pomija słowo „sposobu” z nazwy zdefiniowanej w art. 2 ust. 1 pkt 19 i używanej w art. 31 ust. 3, natomiast art. 69 ust. 2 pkt 19 posługuje się niezdefiniowanym pojęciem „zezwolenia w sprawie dopuszczenia do obrotu” zamiast nazwy z art. 47 ust. 2 („zezwolenie na wprowadzanie do obrotu przedmiotu wyposażenia lub części, które mogą stwarzać poważne zagrożenie dla właściwego funkcjonowania istotnych układów”). Żaden przepis ustawy ani przepis ogólny nie usuwa tej niespójności, choć w praktyce wykładnia systemowa przez eliminację (skoro art. 45 obejmuje pkt 18) pozwala ustalić przedmiot opłaty. Wada ma więc charakter czysto redakcyjny i nie rodzi realnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "19) świadectwie homologacji sposobu montażu instalacji przystosowującej dany typ pojazdu do zasilania gazem – rozumie się przez to dokument",
+     "akt": "DU/2023/919",
+     "jednostka": "art. 2 ust. 1 pkt 19",
+     "zgodny": true
+    },
+    {
+     "tekst": "12) wydania świadectwa homologacji montażu instalacji przystosowującej dany typ pojazdu do zasilania gazem lub świadectwa homologacji montażu dodatkowej instalacji R115 – nie może być wyższa niż 1600 zł;",
+     "akt": "DU/2023/919",
+     "jednostka": "art. 69 ust. 2 pkt 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "19) wydania zezwolenia w sprawie dopuszczenia do obrotu – nie może być wyższa niż 160 zł;",
+     "akt": "DU/2023/919",
+     "jednostka": "art. 69 ust. 2 pkt 19",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektor TDT, w drodze decyzji administracyjnej, wydaje, za opłatą, zezwolenie na wprowadzanie do obrotu przedmiotu wyposażenia lub części, które mogą stwarzać poważne zagrożenie dla właściwego funkcjonowania istotnych układów, albo odmawia wydania takiego zezwolenia.",
+     "akt": "DU/2023/919",
+     "jednostka": "art. 47 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Merytorycznie poprawna, wymaga jedynie technicznego zastąpienia oznaczeń literowych „a)” i „b)” punktami „1)” i „2)” zgodnie z zasadami techniki prawodawczej.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa konsekwentnie odróżnia świadectwo krajowej homologacji typu pojazdu od świadectwa krajowej homologacji typu tramwaju i trolejbusu (art. 13 ust. 1 pkt 1, art. 15 ust. 1 pkt 4–6), a gdy obejmuje wszystkie trzy, używa nazwy zbiorczej z art. 2 ust. 1 pkt 30 (np. w art. 71 ust. 6). Tymczasem art. 71 ust. 1 nakłada obowiązek akcji serwisowej wyłącznie na producenta ze świadectwem krajowej homologacji typu pojazdu, podczas gdy art. 29 pkt 2 uzależnia cofnięcie świadectwa dla tramwaju lub trolejbusu od nieusunięcia nieprawidłowości w harmonogramie z art. 71 ust. 2 pkt 1. Obowiązek powiadomienia z art. 28 ust. 1 pkt 5 ani kompetencje organu nadzoru rynku z art. 3 ust. 3 nie zastępują procedury planu i harmonogramu z art. 71, a podstawy sankcji cofnięcia nie powinny wynikać z wykładni rozszerzającej.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli producent, który uzyskał świadectwo krajowej homologacji typu pojazdu, stwierdził w pojeździe wprowadzonym do obrotu zagrożenia dla bezpieczeństwa, ochrony zdrowia i środowiska albo brak zgodności pojazdu z homologowanym typem, jest obowiązany niezwłocznie powiadomić o tym Dyrektora TDT oraz podjąć działania polegające na usunięciu tych zagrożeń.",
+     "akt": "DU/2023/919",
+     "jednostka": "art. 71 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "a w przypadku tramwaju lub trolejbusu – w harmonogramie, o którym mowa w art. 71 ust. 2 pkt 1;",
+     "akt": "DU/2023/919",
+     "jednostka": "art. 29 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "które posiadają świadectwo krajowej homologacji typu pojazdu, tramwaju albo trolejbusu albo świadectwo homologacji typu ONZ.",
+     "akt": "DU/2023/919",
+     "jednostka": "art. 71 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "30) świadectwie krajowej homologacji typu pojazdu, tramwaju albo trolejbusu – rozumie się przez to dokument stwierdzający, że typ pojazdu, tramwaju albo trolejbusu spełnia wymagania procedury homologacji typu określonej w przepisach wydanych na podstawie art. 54 ust. 1 albo art. 55 ust. 1;",
+     "akt": "DU/2023/919",
+     "jednostka": "art. 2 ust. 1 pkt 30",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie ujednolica art. 71 ust. 1 z definicją z art. 2 ust. 1 pkt 30 oraz z art. 29 pkt 2 i art. 71 ust. 6, przy czym przed wniesieniem warto jeszcze zweryfikować objęcie pojazdów z art. 15 ust. 1 pkt 7.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Oba elementy wady wynikają wprost z ustawy. Po pierwsze, zawieszenie z art. 52 ust. 12 z powodu braku możliwości przeprowadzenia kontroli zgodności jest bezterminowe („do czasu poddania się kontroli zgodności”), a ani art. 52 ust. 11 (dotyczący nieusuniętych nieprawidłowości), ani art. 29 i art. 39 nie dają podstawy cofnięcia świadectwa krajowego, gazowego lub zezwolenia z art. 47 za trwałe unikanie kontroli; takiej podstawy materialnej nie tworzą też KPA ani rozporządzenia wykonawcze. Po drugie, ustawa nie wyznacza Dyrektorowi TDT terminu na przeprowadzenie kontroli potwierdzającej w art. 38 ust. 7, art. 52 ust. 9 i art. 52 ust. 12–13, mimo natychmiastowej wykonalności zawieszenia; kontrola jest czynnością materialno-techniczną poza terminami z art. 35 KPA, a skarga na bezczynność z PPSA bez ustawowego terminu nie zabezpiecza przedsiębiorcy.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku braku możliwości przeprowadzenia kontroli zgodności Dyrektor TDT zawiesza, w drodze decyzji administracyjnej, świadectwo homologacji, o którym mowa w art. 15 ust. 1 lub w art. 31 ust. 3, lub zezwolenie na wprowadzanie do obrotu, do czasu poddania się kontroli zgodności. Decyzja podlega natychmiastowemu wykonaniu.",
+     "akt": "DU/2023/919",
+     "jednostka": "art. 52 ust. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli nieprawidłowości nie zostały usunięte, Dyrektor TDT cofa wydane świadectwo homologacji lub zezwolenie na wprowadzanie do obrotu, w drodze decyzji administracyjnej.",
+     "akt": "DU/2023/919",
+     "jednostka": "art. 52 ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po uzyskaniu od podmiotu kontrolowanego informacji o usunięciu nieprawidłowości Dyrektor TDT przeprowadza kolejną kontrolę zgodności w celu potwierdzenia usunięcia tych nieprawidłowości.",
+     "akt": "DU/2023/919",
+     "jednostka": "art. 52 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po uzyskaniu od podmiotu dokonującego montażu dodatkowej instalacji zasilania gazem pojazdu informacji o usunięciu zagrożeń Dyrektor TDT przeprowadza kontrolę zgodności montażu dodatkowej instalacji zasilania gazem pojazdu w celu potwierdzenia ich usunięcia.",
+     "akt": "DU/2023/919",
+     "jednostka": "art. 38 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Należy skoordynować 90-dniowy limit zawieszenia z art. 52 ust. 8 i 12 z 30-dniowym terminem na kontrolę z ust. 9 i 12a oraz momentem wydania decyzji o cofnięciu z ust. 14, aby zgłoszenie gotowości pod koniec 90 dni nie powodowało wygaśnięcia zawieszenia przed kontrolą ani bezskuteczności przesłanki cofnięcia.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 93.4,
+ "tokeny_wejscia": 64926,
+ "tokeny_wyjscia": 14189,
+ "wyciag": false,
+ "proby": 1
+}

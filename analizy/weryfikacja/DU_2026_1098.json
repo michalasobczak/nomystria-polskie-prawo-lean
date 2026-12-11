@@ -1,0 +1,153 @@
+{
+ "specyfikacja": "S012",
+ "eli": "DU/2026/1098",
+ "raport": "analizy/DU_2026_1098.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2026_1098.md": "fc62f2082c0cdc8a39538d0956f36966bf69d5d97005ba7c94458953ffaca888",
+  "dane/ustawy/2026/2026-1098-o-osobistych-kontach-inwestycyjnych.md": "50589edf5604382a8217bff75f50e5269730179923f596bb9f07c425a990ea53",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "ODRZUCAM",
+   "uzasadnienie": "Przytoczony przepis nie dopuszcza drugiego odczytania wskazanego w znalezisku. W art. 23 ust. 2 zaimek względny „w którym” (liczba pojedyncza, rodzaj męski) odnosi się wyłącznie do „roku podatkowego”, a nie do rzeczownika w liczbie mnogiej „dni” (dla odczytania II konieczna byłaby forma „w których”). Wykładnię językową w pełni potwierdza wykładnia systemowa i celowościowa: art. 23 ust. 1 sumuje średnie ze wszystkich OKI, art. 24 ust. 1 i 5 zapewniają codzienną, niepokrywającą się wycenę przy wypłacie transferowej, a art. 25 ust. 1 określa stawkę roczną. Zakaz wykładni per non est nie pozwala przyjąć sensu sprzecznego z gramatyką i prowadzącego do absurdu podwójnego opodatkowania; sporny zwrot wskazuje jedynie właściwy rok podatkowy (365 albo 366 dni).",
+   "cytaty": [
+    {
+     "tekst": "Średnią wartość aktywów OKI zgromadzonych na poszczególnym OKI stanowi suma dziennych wycen wartości aktywów OKI zgromadzonych na tym OKI w roku podatkowym powiększona o sumę wpłat dokonanych przez podatnika w roku podatkowym na to OKI i podzielona przez liczbę dni roku podatkowego, w którym podatnik posiadał to OKI.",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 23 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podstawę obliczenia podatku od wartości aktywów stanowi suma średnich wartości aktywów OKI zgromadzonych na wszystkich OKI posiadanych przez podatnika w roku podatkowym.",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 23 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Instytucja finansowa OKI przyjmująca wypłatę transferową, o której mowa w art. 2 ust. 1 pkt 27 lit. a, dokonuje dziennej wyceny wartości aktywów OKI przenoszonych tą wypłatą transferową począwszy od dnia następującego po dniu ostatniej wyceny wartości aktywów OKI dokonanej przez dotychczasową instytucję finansową OKI, z której nastąpiła wypłata transferowa.",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 24 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": true,
+   "waga": "zawyzona",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jest legislacyjnie poprawna i ujednoznacznia brzmienie przepisu, choć zmiana ma charakter wyłącznie porządkujący, ponieważ obecny tekst już wyraża tę normę.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z zestawienia art. 12 z art. 24 ust. 2 pkt 2 i 3 oraz art. 26 ust. 1 pkt 1 lit. e. Art. 12 dopuszcza gromadzenie na jednym OKI maklerskim zarówno skarbowych papierów oszczędnościowych (lit. c), jak i instrumentów notowanych (lit. g–i), a art. 2 ust. 1 pkt 18 obejmuje pojęciem rachunku papierów wartościowych także inny rejestr. Tymczasem art. 24 ust. 2 pkt 2 wycenia jedynie obligacje oszczędnościowe i gotówkę (pomijając papiery z lit. g–i), natomiast pkt 3 nie przewiduje metody wyceny obligacji oszczędnościowych (lit. c dotyczy tylko papierów z dyskontem). Zastosowanie obu punktów dubluje wycenę gotówki i należności. Praktyka odrębnej rejestracji obligacji detalicznych wynika z rozporządzeń i listów emisyjnych, które nie usuwają luki ustawowej w elemencie podstawy opodatkowania (art. 217 Konstytucji).",
+   "cytaty": [
+    {
+     "tekst": "Na OKI, o którym mowa w art. 2 ust. 1 pkt 12 lit. b, są gromadzone wyłącznie aktywa OKI, o których mowa w art. 2 ust. 1 pkt 1 lit. b, c oraz g–i.",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku OKI prowadzonego w formie rachunku papierów wartościowych, na którym są gromadzone obligacje będące skarbowymi papierami oszczędnościowymi, o których mowa w art. 101 ustawy o finansach publicznych;",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 24 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wysokość środków pieniężnych i należności zapisanych na rachunku pieniężnym służącym do obsługi rachunku papierów wartościowych powiększona o sumę wartości papierów wartościowych i instrumentów finansowych niebędących papierami wartościowymi, zgromadzonych na rachunku papierów wartościowych, ustalona:",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 24 ust. 2 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zmiana art. 12 usuwa źródło problemu, ale przepis przejściowy pomija należności przy zakazie podwójnego liczenia, nie określa skutku braku dyspozycji inwestującego ani kwalifikacji gotówki z art. 26 ust. 1 pkt 1 lit. e, a ponadto warto w art. 24 ust. 2 pkt 3 wprost wyłączyć rachunki z pkt 2.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 17 ust. 2 nakazuje informować inwestującego o 45-dniowym terminie wypłaty lub wypłaty transferowej oraz o skutkach jego niedotrzymania we wszystkich przypadkach z ust. 1 pkt 1 i 3–7. Jednocześnie jedyny skutek uregulowany w ustawie (art. 17 ust. 6) dotyczy wyłącznie aktywów przyznanych w postępowaniu likwidacyjnym, upadłościowym albo gwarancyjnym BFG lub UFG. Dla postępowania restrukturyzacyjnego (pkt 4), wygaśnięcia lub cofnięcia zezwolenia bez likwidacji (pkt 5), utraty uprawnień maklerskich przez bank (pkt 6), zawieszenia działalności i zarządu komisarycznego (pkt 7), a także umorzenia upadłości z braku majątku (pkt 3) ustawa nie przewiduje żadnego skutku upływu 45 dni. Odesłanie z art. 17 ust. 4 i art. 3 ust. 4 do przepisów sektorowych (np. art. 89 ust. 4 ustawy o obrocie instrumentami finansowymi) nie rozstrzyga losu umowy OKI ani statusu podatkowego przeniesionych aktywów.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 1 pkt 1 i 3–7, powiadomienie, o którym mowa w ust. 1, zawiera co najmniej informacje o:",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 17 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "skutkach braku dokonania wypłaty, o której mowa w pkt 1, w terminie, o którym mowa w pkt 1.",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 17 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku braku dokonania wypłaty lub wypłaty transferowej aktywa OKI przyznane w postępowaniu likwidacyjnym, upadłościowym lub w postępowaniu określającym sposób przeprowadzania wypłat środków gwarantowanych, o którym mowa w ustawie o Bankowym Funduszu Gwarancyjnym lub w ustawie o ubezpieczeniach obowiązkowych, przekazuje się inwestującemu na podstawie przepisów właściwych dla danej instytucji finansowej.",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 17 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja trafnie rozróżnia przypadki kontynuacji i utraty uprawnień, jednak pomija przypadek z ust. 1 pkt 3, utrzymuje bezprzedmiotowy obowiązek pouczania o skutkach terminu w ust. 2 pkt 2 dla pkt 4 i 7 oraz nie reguluje przekazania danych wycenowych i podstawy umownej po przeniesieniu rachunku w ust. 6b pkt 1.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Definicja wypłaty transferowej w art. 2 ust. 1 pkt 27 wymaga przeniesienia do innej instytucji wyłącznie w lit. a, natomiast w lit. b (zawieszenie lub wycofanie aktywów z obrotu) oraz lit. c (śmierć inwestującego) rachunek docelowy może prowadzić ten sam podmiot maklerski. Mimo to art. 15 ust. 1 i 2 uzależniają wykonanie wypłaty transferowej we wszystkich trzech przypadkach od przekazania dokumentu wydanego przez „inny podmiot prowadzący działalność maklerską”. Przy przeniesieniu wewnątrz tej samej instytucji warunku tego nie da się spełnić, co blokuje również bieg 14-dniowego terminu z art. 15 ust. 3. Ani art. 3 ust. 4 (stosowany tylko w zakresie nieuregulowanym), ani przepisy ogólne nie uchylają wyraźnego wymogu z art. 15, a powołanie się na wykładnię celowościową przeciw literze przepisu stwarza ryzyko prawne i podatkowe.",
+   "cytaty": [
+    {
+     "tekst": "na rachunek papierów wartościowych inwestującego – w przypadku zawieszenia albo wycofania aktywów OKI z obrotu na rynku regulowanym lub z alternatywnego systemu obrotu,",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 2 ust. 1 pkt 27 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "zmarłego inwestującego na OKI osoby uprawnionej lub rachunek papierów wartościowych osoby uprawnionej;",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 2 ust. 1 pkt 27 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wypłata transferowa w przypadkach, o których mowa w art. 2 ust. 1 pkt 27 lit. a i b, jest dokonywana na podstawie dyspozycji inwestującego po przekazaniu podmiotowi prowadzącemu działalność maklerską dokonującemu wypłaty transferowej dokumentu wydanego przez inny podmiot prowadzący działalność maklerską, potwierdzającego posiadanie przez inwestującego OKI lub rachunku papierów wartościowych, na który dokonywana jest wypłata transferowa.",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wypłata transferowa w przypadkach, o których mowa w art. 2 ust. 1 pkt 27 lit. c, jest dokonywana na podstawie dyspozycji osoby uprawnionej po przekazaniu podmiotowi prowadzącemu działalność maklerską dokonującemu wypłaty transferowej dokumentu wydanego przez inny podmiot prowadzący działalność maklerską, potwierdzającego posiadanie przez osobę uprawnioną OKI lub rachunku papierów wartościowych, na który dokonywana jest wypłata transferowa.",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Dodanie art. 15 ust. 2a precyzyjnie i bez skutków ubocznych usuwa blokadę przeniesień wewnątrz tego samego podmiotu maklerskiego, choć dla pełnej spójności warto rozważyć analogiczne wyłączenie w art. 16 ust. 1 i 2.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 158.6,
+ "tokeny_wejscia": 43776,
+ "tokeny_wyjscia": 24176,
+ "wyciag": false,
+ "proby": 1
+}

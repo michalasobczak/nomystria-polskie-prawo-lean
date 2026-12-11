@@ -1,0 +1,97 @@
+{
+ "specyfikacja": "S012",
+ "eli": "DU/2023/180",
+ "raport": "analizy/DU_2023_180.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2023_180.md": "a2c5a643adf2394c19efb0a549a34978c89c3fa9d8360a569191084114b28587",
+  "dane/ustawy/2023/2023-0180-o-systemie-informacji-finansowej.md": "e9714cb2d04a6420c79072b38e65703023e54bb670770375515577adf4bbec8e",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z zestawienia art. 14 ust. 1 i 2 oraz art. 31 ust. 1 i 3 ustawy. Art. 14 ust. 1 liczy 3-dniowy termin od dnia zmiany informacji rejestrowanej, obejmującej także dane klienta i pełnomocnika zmieniające się poza wiedzą instytucji (np. zmiana nazwiska, dokumentu tożsamości, wygaśnięcie pełnomocnictwa wskutek śmierci z art. 101 § 2 KC), mimo że w art. 14 ust. 2 ustawodawca posłużył się formułą „od dnia ich uzyskania”. Wyłączenie z art. 12 ust. 6 dotyczy tylko części danych, a art. 14 ust. 5 zawiesza termin wyłącznie na dni wolne i awarie STIR. Odpowiedzialność z art. 31 ust. 1 jest obiektywna; dział IVa KPA (art. 189d–189f) nie usuwa deliktu, gdyż spóźnienie klienta nie jest siłą wyższą (art. 189e), a odstąpienie pozostaje ocenne i konkuruje z art. 31 ust. 3.",
+   "cytaty": [
+    {
+     "tekst": "Instytucja zobowiązana przekazuje do STIR informację rejestrowaną nie później niż w terminie 3 dni od dnia otwarcia rachunku albo zawarcia umowy, o której mowa w art. 4 pkt 2, zmiany informacji rejestrowanej przekazanej do SInF, zamknięcia rachunku albo zakończenia obowiązywania umowy, o której mowa w art. 4 pkt 2.",
+     "akt": "DU/2023/180",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w art. 39 ust. 3 ustawy o przeciwdziałaniu, instytucja zobowiązana przekazuje do STIR informacje, o których mowa w art. 12 ust. 1 pkt 2 i 3, w terminie 3 dni od dnia ich uzyskania.",
+     "akt": "DU/2023/180",
+     "jednostka": "art. 14 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Instytucja zobowiązana, o której mowa w art. 3 pkt 2 lit. a–d, f oraz g, która nie przekazała do STIR informacji rejestrowanej w terminie wskazanym w art. 14 ust. 1 albo 2 albo przekazała niekompletne informacje rejestrowane lub przekazała informacje rejestrowane niezgodne ze stanem faktycznym, podlega karze pieniężnej.",
+     "akt": "DU/2023/180",
+     "jednostka": "art. 31 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli instytucja zobowiązana, o której mowa w art. 3 pkt 2 lit. a–d, f oraz g, przekaże informację rejestrowaną w terminie 14 dni od dnia otwarcia rachunku albo zawarcia jednej z umów, o których mowa w art. 4 pkt 2, zmiany informacji rejestrowanej przekazanej do SInF, zakończenia obowiązywania jednej z umów, o których mowa w art. 4 pkt 2, albo zamknięcia rachunku, organ, o którym mowa w ust. 2, może odstąpić od:",
+     "akt": "DU/2023/180",
+     "jednostka": "art. 31 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie usuwa lukę w art. 14 ust. 1 i art. 31 ust. 3, choć dla spójności terminologicznej z art. 14 ust. 2 warto rozważyć sformułowanie „uzyskania informacji o zmianie” oraz skorelowanie przesłanki niezgodności ze stanem faktycznym w art. 31 ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada znajduje potwierdzenie w treści art. 22 ust. 4 i 5 w zw. z art. 25 ust. 3 ustawy. Żądanie organu właściwego przedłuża przechowywanie danych z rejestru upoważnień i rejestru wyszukań (obejmującego dane identyfikacyjne osób trzecich z art. 23 pkt 1) bez określenia maksymalnego okresu, w przeciwieństwie do art. 16 ust. 2 przewidującego limit 5 lat, oraz bez obowiązku zawiadomienia podmiotu uprawnionego o zakończeniu postępowania i ustaniu konieczności retencji. Żądanie nie jest decyzją administracyjną w rozumieniu KPA, więc nie kończy go tryb k.p.a. ani p.p.s.a. Ogólna zasada ograniczenia przechowywania z RODO i ustawy o ochronie danych w sprawach karnych (DODO) nie nakłada na Szefa KAS obowiązku powiadomienia przechowującego, a wobec służb z art. 19 ust. 2 pkt 4–8 (ABW, AW, SKW, SWW, CBA) akty te w ogóle nie mają zastosowania.",
+   "cytaty": [
+    {
+     "tekst": "Podmiot uprawniony, o którym mowa w art. 19 ust. 2, przechowuje informacje z rejestru, o którym mowa w ust. 1, przez okres 5 lat, licząc od dnia utraty upoważnienia do dostępu do SInF.",
+     "akt": "DU/2023/180",
+     "jednostka": "art. 22 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przed upływem okresu, o którym mowa w ust. 4, organ właściwy może zażądać przechowywania informacji, o których mowa w ust. 1, po upływie okresu, o którym mowa w ust. 4, jeżeli jest to konieczne w celu zapewnienia prawidłowości prowadzonego postępowania dotyczącego zgodności z prawem przetwarzania informacji rejestrowanych.",
+     "akt": "DU/2023/180",
+     "jednostka": "art. 22 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Informacje, o których mowa w ust. 1, są przechowywane przez okres 5 lat od dnia wyszukania w SInF informacji rejestrowanych. Przepis art. 22 ust. 5 stosuje się odpowiednio.",
+     "akt": "DU/2023/180",
+     "jednostka": "art. 25 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "organ właściwy może zdecydować o ich przetwarzaniu przez kolejny okres, nie dłuższy niż 5 lat, licząc od dnia, w którym upływa okres, o którym mowa w ust. 1,",
+     "akt": "DU/2023/180",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Należy zastrzec, że usunięcie danych po otrzymaniu informacji o ustaniu konieczności nie może nastąpić przed upływem podstawowego 5-letniego okresu z art. 22 ust. 4 (odpowiednio art. 25 ust. 3), oraz doprecyzować obowiązek ich usunięcia po bezskutecznym upływie okresu wskazanego w żądaniu.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 73.5,
+ "tokeny_wejscia": 32420,
+ "tokeny_wyjscia": 11184,
+ "wyciag": false,
+ "proby": 1
+}

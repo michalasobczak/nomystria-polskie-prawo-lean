@@ -1,0 +1,147 @@
+{
+ "specyfikacja": "S012",
+ "eli": "DU/2024/1572",
+ "raport": "analizy/DU_2024_1572.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2024_1572.md": "2ef69a1d96f8ab5f65bf3bceb7e1ebec8332f6c8ef4cfaadeebd06d1b4a52dd4",
+  "dane/ustawy/2024/2024-1572-o-dochodach-jednostek-samorzadu-terytorialnego.md": "a367d95257e5b0b08be6f021efca65ac3e1c0c11c17340398ceff734ef7d4a2d",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "W art. 19 pkt 1–8 kaskady łączników kończą się na miejscu zamieszkania lub siedzibie jednej ze stron w Polsce (np. darczyńcy w pkt 1 lit. c i pkt 3 lit. b, zbywcy w pkt 2 lit. c i pkt 4 lit. b, nabywcy w pkt 5 lit. c, pkt 6 lit. b i pkt 7 lit. b, wkładcy w pkt 8). Gdy również ta osoba nie mieszka ani nie ma siedziby w Polsce, ustawa nie wskazuje gminy uprawnionej do wpływów, mimo że podatek od spadków i darowizn może być należny (np. między obywatelami polskimi mieszkającymi za granicą). Reguła rezerwowa z pkt 9 dotyczy literalnie wyłącznie przypadków innych niż określone w pkt 1–8 (np. nieodpłatnej renty), a przepisy o właściwości organów podatkowych określają jedynie właściwego naczelnika urzędu skarbowego, nie zaś gminę uprawnioną do wpływów. Luka ma jednak niewielki zasięg praktyczny i finansowy.",
+   "cytaty": [
+    {
+     "tekst": "w przypadku darowizny lub nabycia tytułem polecenia darczyńcy innych rzeczy lub praw majątkowych, niż wymienione w pkt 1:",
+     "akt": "DU/2024/1572",
+     "jednostka": "art. 19 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "na rachunek budżetu odpowiednio gminy albo miasta na prawach powiatu, na obszarze których miał ostatnie miejsce zamieszkania lub pobytu wkładca lub uczestnik funduszu;",
+     "akt": "DU/2024/1572",
+     "jednostka": "art. 19 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadkach innych niż określone w pkt 1–8:",
+     "akt": "DU/2024/1572",
+     "jednostka": "art. 19 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "są odprowadzane na rachunek budżetu właściwej jednostki samorządu terytorialnego w terminie 14 dni od dnia, w którym wpłynęły na rachunek urzędu skarbowego.",
+     "akt": "DU/2024/1572",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja skutecznie domyka wszystkie luki w pkt 1–8 spójnie z istniejącą konstrukcją pkt 9, a przy okazji warto uwzględnić wskazaną poprawkę porządkową w pkt 9 lit. b przez dodanie wyrazu „budżetu”.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 33 ust. 2 nakazuje ustalać wartości determinant na podstawie danych posiadanych przez GUS na dzień 31 maja, bez reguły zastępczej na wypadek objęcia danych tajemnicą statystyczną. Bezwzględna ochrona tajemnicy statystycznej w ustawie o statystyce publicznej uniemożliwia GUS udostępnienie takich danych, co blokuje obliczenie przeliczeniowej liczby mieszkańców dla całej kategorii JST z uwagi na względny charakter wzoru z art. 25 ust. 4 i korektę z art. 25 ust. 2. Delegacja z art. 25 ust. 7 nie upoważnia ministra do wprowadzenia reguły zastępczej w rozporządzeniu ani do zmiany źródła danych określonego ustawą. Zasadność znaleziska potwierdza sam ustawodawca, który rozwiązał ten problem wyłącznie epizodycznie na rok 2026 w art. 78a ust. 2, pozostawiając lukę od obliczeń na rok 2027.",
+   "cytaty": [
+    {
+     "tekst": "Wartości determinant dla poszczególnych jednostek samorządu terytorialnego, określonych w przepisach wykonawczych wydanych na podstawie art. 25 ust. 7, ustala się na podstawie danych posiadanych przez Główny Urząd Statystyczny na dzień 31 maja roku poprzedzającego rok budżetowy, przekazanych ministrowi właściwemu do spraw finansów publicznych w terminie do dnia 30 czerwca roku poprzedzającego rok budżetowy.",
+     "akt": "DU/2024/1572",
+     "jednostka": "art. 33 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy na dzień 31 maja 2025 r. wartości determinant wpływających na potrzeby wydatkowe w danym obszarze wydatkowym były objęte tajemnicą statystyczną, do obliczenia przeliczeniowej liczby mieszkańców jednostek samorządu terytorialnego na rok 2026 przyjmuje się posiadane przez Główny Urząd Statystyczny i ostatnio dostępne wartości determinant, które nie były objęte tą tajemnicą w dniu 30 czerwca 2025 r.",
+     "akt": "DU/2024/1572",
+     "jednostka": "art. 78a ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W zdaniu drugim zwrot „dla pozostałych jednostek” należy doprecyzować jako jednostki, dla których wartość determinanty jest dostępna i nieobjęta tajemnicą (gdy brak danych dotyczy więcej niż jednej JST w kategorii), oraz określić dzień weryfikacji tajemnicy jak w art. 78a ust. 2.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przyrostowy mechanizm z art. 31 ust. 1 pkt 2 pozwala na uzyskanie wyniku ujemnego, gdy jednostka nie otrzymała subwencji w roku poprzednim (np. w 2025 r. na mocy art. 86 ust. 1) albo gdy kwota pomniejszenia przekracza jej dotychczasową subwencję, w tym wskutek korekt zmniejszających z art. 36 ust. 5 pkt 1 i art. 37 ust. 1. Choć z art. 9 ust. 1 można wywieść, że subwencja nie może przekształcić się w obowiązek wpłaty do budżetu państwa, to ustawa w ogóle nie rozstrzyga, czy ujemny wynik zeruje podstawę na kolejny rok, czy przechodzi na następne lata jako ujemna baza. W przeciwieństwie do art. 32 ust. 5 pkt 2 ustawodawca nie zapisał w art. 31 reguły wyzerowania, a brak tej normy bezpośrednio wpływa na wysokość subwencji w kolejnych latach i na skuteczność korekt z art. 36–37.",
+   "cytaty": [
+    {
+     "tekst": "pomniejszonej – w przypadku gdy różnica pomiędzy kwotą kalkulacyjną w roku budżetowym a tą kwotą w roku poprzedzającym rok budżetowy, ustaloną w sposób określony w ust. 2, jest wyższa niż różnica między potrzebami finansowymi w roku budżetowym a tymi potrzebami w roku poprzedzającym rok budżetowy – o wysokość odpowiadającą różnicy między tymi kwotami.",
+     "akt": "DU/2024/1572",
+     "jednostka": "art. 31 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "niższa od kwoty korekty z tytułu zamożności – jednostka samorządu terytorialnego nie otrzymuje subwencji ogólnej, a do pozostałej kwoty korekty z tytułu zamożności stosuje się przepis ust. 4.",
+     "akt": "DU/2024/1572",
+     "jednostka": "art. 32 ust. 5 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "dodatnia – różnica między potrzebami finansowymi w roku budżetowym a tymi potrzebami w roku poprzedzającym rok budżetowy, o której mowa w art. 31 ust. 1, podlega zmniejszeniu o kwotę ustaloną w wyniku porównania, o którym mowa w ust. 1;",
+     "akt": "DU/2024/1572",
+     "jednostka": "art. 36 ust. 5 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W Wariancie B hipoteza odwołuje się wyłącznie do kwoty ustalonej zgodnie z ust. 1 pkt 2, więc nie obejmie kolejnego roku, w którym powiększenie z ust. 1 pkt 1 nie zniweluje przeniesionej bazy ujemnej i wynik nadal pozostanie ujemny (powinno być „zgodnie z ust. 1”).",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 26 ust. 5 wyznacza ministrowi oświaty termin przekazania ministrowi finansów kwot potrzeb oświatowych do 31 lipca, natomiast art. 27 ust. 2 przewiduje obliczenie zmienionej kwoty (w związku z przekazaniem lub przejęciem szkół) do 31 sierpnia, bez nałożenia wyraźnego obowiązku i terminu przekazania tej korekty ministrowi finansów. Brak ten kontrastuje z analogicznymi regulacjami ustawy, które wprost ustanawiają obowiązek i termin przekazania danych (art. 26 ust. 5, art. 29 ust. 8, art. 36 ust. 4 i art. 115 ust. 2). Jednocześnie zdanie drugie art. 27 ust. 2 wiąże ministra finansów nakazem przyjęcia zmienionej kwoty jako podstawy obliczeń, a współdziałanie ministrów w ramach Rady Ministrów sprawia, że w praktyce wada ma charakter porządkowo-proceduralny bez realnych skutków dla JST.",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw oświaty i wychowania przekazuje ministrowi właściwemu do spraw finansów publicznych, w terminie do dnia 31 lipca roku poprzedzającego rok budżetowy, informacje o kwotach potrzeb oświatowych poszczególnych jednostek samorządu terytorialnego.",
+     "akt": "DU/2024/1572",
+     "jednostka": "art. 26 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kwotę zmniejszonych albo zwiększonych potrzeb oświatowych oblicza minister właściwy do spraw oświaty i wychowania w terminie do dnia 31 sierpnia roku poprzedzającego rok budżetowy. Zmieniona kwota potrzeb oświatowych stanowi podstawę obliczenia dochodów jednostki samorządu terytorialnego zgodnie z przepisami niniejszej ustawy.",
+     "akt": "DU/2024/1572",
+     "jednostka": "art. 27 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kwotę zmniejszenia potrzeb oświatowych, o której mowa w ust. 1, oblicza minister właściwy do spraw oświaty i wychowania i przekazuje ministrowi właściwemu do spraw finansów publicznych, w terminie 14 dni od dnia ogłoszenia ustawy budżetowej na rok 2025, informację o jej wysokości.",
+     "akt": "DU/2024/1572",
+     "jednostka": "art. 115 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie uzupełnia brakujący obowiązek i termin przekazania informacji, choć można ją zapisać zwięźlej w jednym zdaniu na wzór art. 115 ust. 2.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 121.4,
+ "tokeny_wejscia": 54665,
+ "tokeny_wyjscia": 17958,
+ "wyciag": false,
+ "proby": 1
+}

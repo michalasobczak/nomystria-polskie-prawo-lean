@@ -1,0 +1,85 @@
+{
+ "specyfikacja": "S012",
+ "eli": "DU/2023/28",
+ "raport": "analizy/DU_2023_28.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2023_28.md": "efae35ca9dcbcaabe3a73f5ecf5e094e2c93a19c1389ab754c17c3ebaaf131ad",
+  "dane/ustawy/2023/2023-0028-o-kooperatywach-mieszkaniowych-oraz-zasadach-zbywania-nieruchomosci-nalezacych-d.md": "c9f057f208783c523e39fd6231c8563c9d9e9e548a13e044c51b8438235c79e4",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy są zgodne z tekstem ustawy: nabywcami nieruchomości są wszyscy członkowie kooperatywy (art. 15), odpowiadający solidarnie za zobowiązania związane z inwestycją (art. 6 ust. 2, a przy spółce cywilnej art. 864 KC oraz ogólnie art. 370 KC), natomiast bonifikata (art. 12 ust. 3 pkt 4, art. 23) i pomniejszenie ceny przy pierwokupie (art. 27 ust. 2) operują pojęciem części ceny przypadającej na jednego właściciela. Ustawa nie określa sposobu wyliczenia tej części ani nie wyłącza art. 373 KC, według którego zwolnienie z długu jednego dłużnika solidarnego nie wywołuje skutku wobec współdłużników; przy pierwokupie nie przesądza też wygaśnięcia wierzytelności w części pomniejszenia. Ani odesłanie z art. 30 do przepisów o gospodarce nieruchomościami, ani przepisy KC (art. 366 § 2, art. 508) nie usuwają tej niejasności bez odwołania do wykładni celowościowej.",
+   "cytaty": [
+    {
+     "tekst": "Strony umowy kooperatywy mieszkaniowej ponoszą solidarną odpowiedzialność za zobowiązania związane z realizacją inwestycji mieszkaniowej.",
+     "akt": "DU/2023/28",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zbycie nieruchomości członkom kooperatywy mieszkaniowej następuje na rzecz wszystkich stron umowy określającej zasady współdziałania członków kooperatywy mieszkaniowej.",
+     "akt": "DU/2023/28",
+     "jednostka": "art. 15",
+     "zgodny": true
+    },
+    {
+     "tekst": "umorzenie niezapłaconej części rozłożonej na raty ceny nieruchomości przypadającej na właściciela lokalu mieszkalnego albo budynku mieszkalnego jednorodzinnego, w którym nie wyodrębniono lokalu, objętych inwestycją mieszkaniową realizowaną z wykorzystaniem tej nieruchomości, zwane dalej „bonifikatą”.",
+     "akt": "DU/2023/28",
+     "jednostka": "art. 12 ust. 3 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku wykonywania prawa pierwokupu cena sprzedaży ulega pomniejszeniu o kwotę stanowiącą równowartość niespłaconej części ceny nieruchomości przypadającej na sprzedawcę.",
+     "akt": "DU/2023/28",
+     "jednostka": "art. 27 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 18 ust. 1a opiera domyślny podział ceny na przewidywanych udziałach z oferty (art. 14 ust. 3), które mogą różnić się od udziałów po zakończeniu inwestycji i nie przystają do spółdzielni, art. 27 ust. 2 zd. 2 uzależnia wygaśnięcie długu od zapłaty (co zawodzi przy cenie pomniejszonej równej zero), a projekt pomija skutek dla hipoteki łącznej.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy odpowiadają tekstowi ustawy. Art. 11 ust. 2 zdanie drugie nakazuje stosować wprost – bez zastrzeżenia odpowiedniego stosowania obecnego w art. 41 ust. 2 ustawy o spółdzielniach mieszkaniowych – art. 95 pkt 1 ustawy o gospodarce nieruchomościami, który dotyczy wyłącznie budynków wzniesionych na podstawie pozwolenia na budowę. Tymczasem wolno stojące domy jednorodzinne (art. 2 ust. 1 pkt 2) można legalnie budować na zgłoszenie (art. 29 ust. 1 pkt 1 Prawa budowlanego), a żaden przepis ustawy, UGN ani Prawa budowlanego nie zrównuje zgłoszenia z pozwoleniem na potrzeby podziału nieruchomości. Sama możliwość wystąpienia o pozwolenie na budowę (art. 30 ust. 1a Prawa budowlanego) nie usuwa pułapki wobec zrealizowanych już inwestycji na zgłoszenie. Słusznie wskazano też pominięcie decyzji o warunkach zabudowy w zdaniu pierwszym art. 11 ust. 2.",
+   "cytaty": [
+    {
+     "tekst": "członkowie kooperatywy mieszkaniowej występują z wnioskiem o podział nieruchomości w celu zniesienia współwłasności nieruchomości zabudowanej co najmniej dwoma budynkami mieszkalnymi jednorodzinnymi",
+     "akt": "DU/2023/28",
+     "jednostka": "art. 11 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podział nieruchomości, o którym mowa w ust. 1 pkt 1, może nastąpić niezależnie od istnienia i ustaleń miejscowego planu zagospodarowania przestrzennego. Przepis art. 95 pkt 1 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2024 r. poz. 1145, 1222 i 1717) stosuje się.",
+     "akt": "DU/2023/28",
+     "jednostka": "art. 11 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie usuwa kolizję przez wzorzec art. 95 UGN i odpowiednie stosowanie jego pkt 1 wraz z objęciem zgłoszenia, warto jednak doprecyzować skuteczność zgłoszenia (brak sprzeciwu z art. 30 ust. 5 Prawa budowlanego) oraz budynki legalnie istniejące przed inwestycją z art. 2 ust. 1 pkt 3.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 112.6,
+ "tokeny_wejscia": 29758,
+ "tokeny_wyjscia": 16520,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,232 @@
+{
+ "specyfikacja": "S012",
+ "eli": "DU/2023/1703",
+ "raport": "analizy/DU_2023_1703.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2023_1703.md": "07d2d454fe891e8a6ccaa6a0a830689c6c61f7642dab1d1410feac6e26fd17bb",
+  "dane/ustawy/2023/2023-1703-o-zwalczaniu-naduzyc-w-komunikacji-elektronicznej.md": "5a417ff246f85f29da3981eb948c63bd2f22b37911e07d2eaef37d9c9d753a6f",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu: wpis na listę ostrzeżeń (art. 20 ust. 3) wymaga, aby wprowadzanie w błąd było „podstawowym celem” działania domeny, a wyłudzenie danych i niekorzystne rozporządzenie mieniem są alternatywą („lub”). Tymczasem kryterium rozpatrzenia sprzeciwu (art. 22 ust. 2) oraz definicja (art. 2 pkt 6) pomijają przesłankę podstawowego celu i wprowadzenia w błąd oraz używają koniunkcji („i”). Nawet jeśli wykładnia celowościowa może złagodzić spójnik „i” jako wyliczenie, nie usuwa różnicy co do „podstawowego celu” (np. przy przejętych legalnych domenach). Wobec wyłączenia KPA (art. 22 ust. 6) i kontroli WSA (art. 22 ust. 4) rozbieżność stwarza realną niepewność wzorca oceny, a żaden przepis ogólny jej nie zamyka.",
+   "cytaty": [
+    {
+     "tekst": "lista ostrzeżeń – jawną listę ostrzeżeń dotyczących domen internetowych, które służą do wyłudzeń danych i niekorzystnego rozporządzenia mieniem użytkowników internetu;",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 2 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na listę ostrzeżeń wpisuje się domeny internetowe, które za podstawowy cel swojego działania mają wprowadzenie w błąd użytkowników internetu i doprowadzenie do wyłudzenia ich danych lub niekorzystnego rozporządzenia mieniem.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 20 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "uwzględnia ten sprzeciw, jeżeli domena internetowa nie służy do wyłudzeń danych i niekorzystnego rozporządzania mieniem użytkowników internetu;",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 22 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie uwzględnia tego sprzeciwu, jeżeli domena internetowa służy do wyłudzeń danych i niekorzystnego rozporządzania mieniem użytkowników internetu.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 22 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do postępowania w sprawie rozpatrzenia sprzeciwu, o którym mowa w art. 21 ust. 1, przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego nie stosuje się.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 22 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja spójnie ujednolica definicję i przesłanki rozpatrywania sprzeciwu z art. 20 ust. 3 bez naruszania pozostałych przepisów ustawy.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Występuje wyraźna niespójność wewnętrzna między zakresem wniosku przedsiębiorcy (art. 11 ust. 1, 2 i 12) a jego wymogami formalnymi (art. 11 ust. 3 pkt 4 i 9). Choć wniosek może dotyczyć nazwy, skrótu albo wariantu i opierać się na firmie, skrócie firmy lub znaku towarowym, pkt 4 wymaga wskazania znaku towarowego bezwarunkowo (mimo zastrzeżeń warunkowości w pkt 3, 6 i 8), a pkt 9 ogranicza żądanie do zdefiniowanego w art. 10 ust. 4 „wariantu nazwy lub skrótu”. Art. 11 ust. 9 nakazuje pozostawić niespełniający wymagań wniosek bez rozpoznania, a KPA wyłączono z wyjątkiem doręczeń (ust. 17). Choć formularz elektroniczny UKE może w praktyce łagodzić wadę, żaden przepis ustawy ani ogólny nie usuwa literalnej sprzeczności.",
+   "cytaty": [
+    {
+     "tekst": "Przedsiębiorca w rozumieniu art. 4 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236 i 1222) może złożyć do Prezesa UKE wniosek o wykreślenie z wykazu nadpisów podmiotów publicznych nazwy lub skrótu lub wariantu nazwy lub skrótu.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wskazanie znaku towarowego, na który udzielono prawa ochronnego;",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 11 ust. 3 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "wskazanie wariantu nazwy lub skrótu wpisanego w wykazie nadpisów podmiotów publicznych, którego wykreślenia żąda przedsiębiorca;",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 11 ust. 3 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "CSIRT NASK może stworzyć warianty nazwy lub skrótu, mogące wprowadzać odbiorcę w błąd co do pochodzenia wiadomości od podmiotu publicznego, zwane dalej „wariantami nazwy lub skrótu”.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 10 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes UKE pozostawia bez rozpoznania wniosek, o którym mowa w ust. 1, niespełniający wymagań, o których mowa w ust. 2–8.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 11 ust. 9",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Merytoryczne brzmienie pkt 4 i 9 trafnie usuwa wadę, jednak w przepisie nowelizującym zmiany w art. 11 ust. 3 należy oznaczyć punktami 1) i 2) zamiast literami a) i b) zgodnie z Zasadami techniki prawodawczej.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Obie wady wynikają wprost z art. 17. Po pierwsze, wezwanie do uzupełnienia pod rygorem pozostawienia wniosku bez rozpoznania (ust. 6) dotyczy wyłącznie braków z ust. 4 i pomija dokument potwierdzający prawo do dysponowania numerem z ust. 5, mimo że ust. 7 uzależnia wpis od spełnienia obu wymagań. Wpis jest czynnością materialno-techniczną (ust. 8), więc art. 64 KPA nie ma zastosowania wprost (art. 1 pkt 1 KPA), a ust. 9 dotyczy materialnego braku prawa do numeracji, nie braku załącznika. Po drugie, ust. 11 nakazuje odpowiednio stosować 7-dniowe wezwanie z ust. 6 do wniosku o wycofanie numeru, natomiast ust. 12 wyznacza 5-dniowy termin wykreślenia od otrzymania wniosku bez zastrzeżenia jego kompletności (odmiennie niż ust. 7), co tworzy bezpośrednią kolizję terminów.",
+   "cytaty": [
+    {
+     "tekst": "Do wniosku, o którym mowa w ust. 2 albo 3, dołącza się dokument potwierdzający prawo do dysponowania numerem, którego ten wniosek dotyczy.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 17 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy wniosek, o którym mowa w ust. 2 albo 3, nie spełnia wymagań, o których mowa w ust. 4, Prezes UKE wzywa wnioskodawcę do uzupełnienia tego wniosku w terminie 7 dni od dnia otrzymania wezwania pod rygorem pozostawienia tego wniosku bez rozpoznania.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 17 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes UKE dokonuje wpisu w wykazie, o którym mowa w ust. 1, w terminie 5 dni od dnia otrzymania wniosku, o którym mowa w ust. 2 albo 3, spełniającego wymagania, o których mowa w ust. 4 i 5.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 17 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wniosku o wycofanie numeru z wykazu, o którym mowa w ust. 1, przepisy ust. 4–6 i 9 stosuje się odpowiednio.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 17 ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 10, Prezes UKE niezwłocznie, jednak nie później niż w terminie 5 dni od dnia otrzymania wniosku o wycofanie numeru z wykazu, o którym mowa w ust. 1, wykreśla go z tego wykazu.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 17 ust. 12",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Oprócz zastąpienia liter a) i b) punktami 1) i 2) zgodnie z Zasadami techniki prawodawczej należy w art. 17 ust. 12 doprecyzować, że w razie wezwania z ust. 6 termin 5 dni biegnie od dnia uzupełnienia wniosku.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 13 nakłada na przedsiębiorcę telekomunikacyjnego obowiązek i 3-dniowy termin rozpoczęcia blokowania SMS-ów po wpisaniu nadpisu lub wariantu w wykazie (ust. 1–3), lecz nie ustanawia obowiązku ani terminu zaprzestania blokowania po wykreśleniu (art. 10 ust. 15, art. 11 ust. 14) albo zmianie wpisu. W dwóch pozostałych mechanizmach blokowania ustawa wyraźnie reguluje odblokowanie (art. 6 pkt 2, art. 17 ust. 16). Ani reklamacja z Prawa komunikacji elektronicznej (kierowana do własnego dostawcy, nie operatora odbiorcy), ani odpowiedzialność deliktowa z art. 415 KC nie zastępują publicznoprawnego obowiązku z terminem, a wobec zasady określoności sankcji Prezes UKE nie ma podstawy do nałożenia kary pieniężnej z art. 27 ust. 3 pkt 2 za dalsze blokowanie wykreślonego nadpisu.",
+   "cytaty": [
+    {
+     "tekst": "Przedsiębiorca telekomunikacyjny wykonuje obowiązki, o których mowa w ust. 1 i 2, niezwłocznie, nie później niż w terminie 3 dni od dnia wpisania nadpisu lub wariantu nazwy lub skrótu w wykazie nadpisów podmiotów publicznych.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 13 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku uwzględnienia wniosku, o którym mowa w ust. 1, Prezes UKE nakazuje CSIRT NASK niezwłoczne, nie później niż w terminie 7 dni od dnia otrzymania informacji o uwzględnieniu tego wniosku, wykreślenie z wykazu nadpisów podmiotów publicznych nazwy lub skrótu lub wariantu nazwy lub skrótu, zgodnie z żądaniem przedsiębiorcy.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 11 ust. 14",
+     "zgodny": true
+    },
+    {
+     "tekst": "zaprzestaje blokowania krótkich wiadomości tekstowych (SMS) w przypadku uznania, że treść wzorca wiadomości nie wyczerpuje znamion smishingu lub że niecelowe jest dalsze blokowanie krótkich wiadomości tekstowych (SMS), zawierających treść zgodną z treścią wzorca wiadomości.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 6 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedsiębiorca telekomunikacyjny zaprzestaje blokowania połączeń przychodzących do jego sieci z wykorzystaniem numeru wpisanego w wykazie, o którym mowa w ust. 1, w terminie 3 dni od dnia wykreślenia numeru z tego wykazu.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 17 ust. 16",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Należy doprecyzować końcówkę projektowanego art. 13 ust. 4 tak, aby w przypadku zmiany wpisu obowiązek zaprzestania blokowania dotyczył wyłącznie dotychczasowego nadpisu lub wariantu usuniętego z wykazu, a nie nowo wpisanego.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  },
+  "Z5": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa rzeczywiście pomija obowiązek poinformowania wnoszącego o pozostawieniu bez rozpoznania sprzeciwu (art. 7 ust. 4, art. 21 ust. 4) oraz wniosku z art. 17 niespełniającego wymogów podpisu lub doręczenia (art. 17 ust. 14), choć wyraźnie wprowadza taki obowiązek w pozostałych procedurach (art. 10 ust. 13, art. 11 ust. 13, art. 17 ust. 9). Art. 8 ust. 1 pkt 2 i art. 22 ust. 1 pkt 2 obejmują jedynie informację o sposobie rozpatrzenia sprzeciwu, a KPA nie ma zastosowania (art. 8 ust. 6, art. 22 ust. 6 oraz art. 17 ust. 8 w zw. z art. 1 pkt 1 KPA). Choć w orzecznictwie sądowoadministracyjnym skarga na bezczynność w sprawach bez KPA bywa dopuszczalna bez ponaglenia, brak zawiadomienia pozostawia stronę w niepewności przy trwającej blokadzie.",
+   "cytaty": [
+    {
+     "tekst": "Sprzeciw, o którym mowa w ust. 1, niespełniający wymagań, o których mowa w ust. 2 i 3, pozostawia się bez rozpoznania.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 7 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sprzeciw, o którym mowa w ust. 1, niespełniający wymagań, o których mowa w ust. 2 i 3, pozostawia się bez rozpoznania.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 21 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wniosek, o którym mowa w ust. 2, 3 albo 10, niespełniający wymagań, o których mowa w ust. 13, pozostawia się bez rozpoznania.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 17 ust. 14",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes UKE niezwłocznie informuje przedsiębiorcę o pozostawieniu wniosku, o którym mowa w ust. 1, bez rozpoznania wraz z podaniem przyczyny.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 11 ust. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes UKE niezwłocznie informuje wnioskodawcę o pozostawieniu wniosku bez rozpoznania.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 17 ust. 9",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowane art. 7 ust. 4 i art. 21 ust. 4 wymagają przewidzenia innego sposobu zawiadomienia, gdy naruszenie ust. 3 polega na złożeniu sprzeciwu w formie papierowej, a także zastrzeżenia braku danych kontaktowych oraz dodania podania przyczyny w art. 17 ust. 14.",
+   "oznaczenie_w_zapytaniu": "Z5"
+  }
+ },
+ "czas_s": 165.8,
+ "tokeny_wejscia": 32750,
+ "tokeny_wyjscia": 25665,
+ "wyciag": false,
+ "proby": 1
+}

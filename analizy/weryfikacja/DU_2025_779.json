@@ -1,0 +1,165 @@
+{
+ "specyfikacja": "S012",
+ "eli": "DU/2025/779",
+ "raport": "analizy/DU_2025_779.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2025_779.md": "03c9a3b83bb25a689275e21838186e16d272aab655746241a96a0bd50c01f3e4",
+  "dane/ustawy/2025/2025-0779-o-krajowej-sieci-kardiologicznej.md": "afff12a933d125a9f6e94cba51020365f7f7c35c6a588b8fe972842b58ddea4e",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z ustawy. Art. 20 ust. 3 nakłada obowiązek przekazania planu naprawczego w 30 dni, lecz ani art. 20, ani zamknięty katalog podstaw wykreślenia w art. 15 ust. 1 nie przewidują sankcji za jego niezłożenie; wykreślenie następuje tylko po negatywnej opinii Rady albo nieosiągnięciu wskaźników z planu. Również brak opinii Rady blokuje zarówno zatwierdzenie planu (art. 20 ust. 7), jak i bieg 12-miesięcznego terminu ponownej weryfikacji (art. 20 ust. 8). Test falsyfikacji nie wykazuje przepisu ogólnego zamykającego tę lukę: ewentualne kary umowne z ogólnych warunków umów (art. 137 ustawy o świadczeniach) lub egzekucja administracyjna nie prowadzą do wykreślenia z wykazu, a art. 106 KPA nie dotyczy aktów niebędących decyzjami i nie ustanawia fikcji pozytywnej opinii.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku nieosiągnięcia wartości minimalnej danego wskaźnika jakości opieki kardiologicznej określonej w przepisach wydanych na podstawie art. 19 ust. 2 ośrodek kardiologiczny jest obowiązany przekazać do Funduszu plan naprawczy dotyczący poprawy tego wskaźnika, w terminie 30 dni od dnia otrzymania od Funduszu informacji, o której mowa w ust. 2.",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 20 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku wydania przez Radę negatywnej opinii dotyczącej planu naprawczego Prezes Funduszu wykreśla ośrodek kardiologiczny z wykazu, o którym mowa w art. 13 ust. 3, w terminie 30 dni od dnia otrzymania opinii Rady.",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 20 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Funduszu zatwierdza plan naprawczy w terminie 30 dni od dnia otrzymania pozytywnej opinii Rady.",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 20 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "stwierdzenia nieosiągnięcia przez ośrodek kardiologiczny wartości minimalnej wskaźników jakości opieki kardiologicznej wskazanych w planie naprawczym KSK, o którym mowa w art. 20 ust. 3 – wykreśla ośrodek kardiologiczny z wykazu, o którym mowa w art. 13 ust. 3;",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 15 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany art. 20 ust. 5a odsyła do odpowiedniego stosowania ust. 3a przy niekompletnym planie i milczeniu Rady, lecz nie dodaje tej przesłanki do zamkniętego katalogu decyzji o wykreśleniu w art. 15 ust. 1, co budzi wątpliwości co do formy decyzji i trybu odwoławczego.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 21 ogranicza mechanizm wskazania ośrodków przejmujących pacjentów wyłącznie do wykreśleń z art. 20 ust. 6 lub 11, pomijając wykreślenia z art. 15 ust. 1 pkt 1 i 4, art. 17 ust. 2 pkt 5 i art. 18 ust. 6 oraz obniżenie poziomu (art. 15 ust. 1 pkt 1, art. 17 ust. 2 pkt 4, art. 18 ust. 7). O niespójności świadczy także dodany art. 102 ust. 5 pkt 52 ustawy o świadczeniach (art. 41 pkt 8), który opisuje to zadanie szerzej, odsyłając jednak do art. 21. Przepisy ogólne (art. 39 ust. 1 ustawy, art. 20 ust. 10b ustawy o świadczeniach o zaświadczeniu z listy oczekujących) nie zapewniają zorganizowanego przejęcia opieki, zwłaszcza przy utracie umowy z NFZ (wykluczającej rolę ośrodka współpracującego z art. 12) lub utracie uprawnień z art. 10.",
+   "cytaty": [
+    {
+     "tekst": "Prezes Funduszu, po uzyskaniu opinii Rady, wskazuje spośród ośrodków kardiologicznych ośrodek lub ośrodki, które obejmą opieką kardiologiczną świadczeniobiorców objętych tą opieką w ośrodku, który zgodnie z art. 20 ust. 6 lub 11 został wykreślony z wykazu, o którym mowa w art. 13 ust. 3, i ogłasza tę informację w Biuletynie Informacji Publicznej na stronie podmiotowej Funduszu.",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 21",
+     "zgodny": true
+    },
+    {
+     "tekst": "stwierdzenia niespełniania warunku określonego w art. 13 ust. 1 pkt 1 – wykreśla ośrodek kardiologiczny z wykazu, o którym mowa w art. 13 ust. 3.",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 15 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do udzielania świadczeń gwarantowanych z zakresu elektrofizjologii i elektroterapii są uprawnione wyłącznie ośrodki kardiologiczne drugiego i trzeciego poziomu zabezpieczenia opieki kardiologicznej KSK.",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ośrodki kardiologiczne współpracują w zakresie realizacji i koordynacji opieki kardiologicznej z niezakwalifikowanymi do KSK podmiotami leczniczymi, które posiadają zawartą z Funduszem umowę o udzielanie świadczeń opieki zdrowotnej w zakresie:",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 12",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Rozszerzenie art. 21 o obniżenie poziomu wymaga odpowiedniej zmiany konsekwencyjnej w art. 102 ust. 5 pkt 52 ustawy o świadczeniach (który wymienia tylko wykreślenie z wykazu), doprecyzowania terminu wystąpienia do Rady oraz sprecyzowania przesłanki „utracił uprawnienie” przy obniżeniu z III na II poziom.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 31 ust. 2 i 3 ograniczają wyłączenie członka Rady wyłącznie do zadań z art. 28 pkt 5–7, przez co wyłączają z reżimu konfliktu interesów oraz oświadczeń składanych pod rygorem odpowiedzialności karnej (art. 31 ust. 1) i przesłanki odwołania (art. 27 ust. 6 pkt 7) indywidualne opinie z art. 13 ust. 2 oraz art. 21, których nie ujęto w katalogu z art. 28. Przepisów tych nie uzupełnia art. 24 KPA, ponieważ ani kwalifikacja z art. 13 ust. 1, ani wskazanie z art. 21 nie są postępowaniami kończącymi się decyzją administracyjną, a Rada jest organem opiniodawczo-doradczym (art. 26). Statut Rady wydany na podstawie art. 33 nie może zaś rozszerzać zakresu oświadczeń pod rygorem odpowiedzialności karnej (art. 42 ust. 1 Konstytucji).",
+   "cytaty": [
+    {
+     "tekst": "Prezes Funduszu może wystąpić do Rady z wnioskiem o wydanie opinii. Rada przekazuje Prezesowi Funduszu opinię w terminie 30 dni od dnia otrzymania wniosku o jej wydanie.",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z udziału w pracach Rady, w zakresie, o którym mowa w art. 28 pkt 5–7, jest wyłączona osoba, która sama lub której małżonek, zstępny lub wstępny w linii prostej lub osoba, z którą pozostaje we wspólnym pożyciu:",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 31 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członkowie Rady przed każdym jej posiedzeniem składają przewodniczącemu Rady, pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń, pisemne oświadczenie o niezachodzeniu okoliczności, o których mowa w ust. 2, dotyczących ich samych oraz ich małżonków, zstępnych i wstępnych w linii prostej oraz osób, z którymi pozostają we wspólnym pożyciu.",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 31 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Rozszerzenie art. 31 ust. 2 o art. 21 bez zdefiniowania, które podmioty są „ocenianymi podmiotami” (ośrodek wykreślony czy potencjalni przejmujący), narusza wymóg określoności wobec odpowiedzialności karnej z art. 31 ust. 1, a ponadto warto uzupełnić katalog zadań Rady w art. 28.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 18 przyznaje prawo złożenia wniosku o warunkową kwalifikację, lecz nie określa terminu przekazania go Radzie, terminu rozstrzygnięcia po uzyskaniu opinii, skutku milczenia Rady ani formy załatwienia sprawy, w tym odmowy i trybu odwoławczego. Kontrastuje to z wyraźnym zastrzeżeniem formy decyzji i odwołania do ministra w art. 14 ust. 3–5 oraz art. 15 ust. 1–2, co podważa domniemanie formy decyzji i stosowanie terminów z art. 35 KPA. Również art. 3 § 2 pkt 4 i 8 PPSA nie zamyka luki, gdyż uznaniowy charakter kwalifikacji („może dokonać”) czyni dopuszczalność skargi sporną, a brak ustawowych terminów dla Prezesa Funduszu utrudnia wykazanie bezczynności; ponadto brak reguły na wypadek wygaśnięcia wykazu w toku sprawy.",
+   "cytaty": [
+    {
+     "tekst": "Podmiot leczniczy, który w zakresie dotyczącym danego zakładu leczniczego nie znajduje się w wykazie, o którym mowa w art. 13 ust. 3, może w okresie obowiązywania wykazu wystąpić do Prezesa Funduszu z wnioskiem o warunkową kwalifikację do KSK w zakresie tego zakładu leczniczego.",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Funduszu po zapoznaniu się z opinią Rady, o której mowa w ust. 3, może dokonać w przypadku, o którym mowa w:",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 18 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Funduszu wydaje, w terminie 21 dni od dnia otrzymania protestu, decyzję o:",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 14 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Funduszu, w drodze decyzji, w przypadku:",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany art. 18 ust. 5 usuwa odesłanie do zapoznania się z opinią Rady i nie wskazuje materialnych przesłanek rozstrzygnięcia (kwalifikacji albo odmowy), a ust. 5 i ust. 5a są niespójne co do momentu dokonania zmiany w wykazie (wydanie decyzji czy jej ostateczność).",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 132.7,
+ "tokeny_wejscia": 32424,
+ "tokeny_wyjscia": 21807,
+ "wyciag": false,
+ "proby": 1
+}

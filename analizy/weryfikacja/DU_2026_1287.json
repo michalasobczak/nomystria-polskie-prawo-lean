@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S012",
+ "eli": "DU/2026/1287",
+ "raport": "analizy/DU_2026_1287.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2026_1287.md": "aa0ca1593f76a2ca98a7291677caf28b4164982b0c003833362c25f7d5738207",
+  "dane/ustawy/2026/2026-1287-o-podatku-od-nadzwyczajnych-zyskow-osiagnietych-w-okresie-od-marca-2026-r-do-mar.md": "7ac49343a2fbdc36cd67c1c951f5c97092678ce27a15cc91591986c59209b1d9",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z zestawienia art. 4, art. 8 ust. 2 i art. 9 ust. 1 pkt 2 i 3 ustawy. Rok podatkowy obejmuje trzy miesiące 2027 r., a termin złożenia zeznania i zapłaty upływa 31 grudnia 2027 r. Przy roku kalendarzowym (obowiązkowym w PIT i typowym w CIT oraz ustawie o rachunkowości) albo wydłużonym roku CIT (art. 8 ust. 3 ustawy o CIT) dochód lub zysk netto za rok obejmujący marzec 2027 r. nie może być ostatecznie ustalony do 31 grudnia 2027 r. Ustawa nie określa też metody proporcji (miesięcznej, dziennej czy opartej na dochodzie faktycznym). Możliwość późniejszej korekty z art. 81 Ordynacji podatkowej ani uznaniowe odroczenie z art. 48 tej ustawy nie zamykają luki, ponieważ wymuszają złożenie pierwotnie nieprawidłowego lub szacunkowego zeznania.",
+   "cytaty": [
+    {
+     "tekst": "Rokiem podatkowym jest okres od dnia 1 marca 2026 r. do dnia 31 marca 2027 r.",
+     "akt": "DU/2026/1287",
+     "jednostka": "art. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku podatnika nieprowadzącego działalności, o której mowa w art. 5 pkt 1, należny podatek od nadzwyczajnych zysków nie może przekroczyć 50 % wysokości osiągniętego przez tego podatnika i przypadającego proporcjonalnie na rok podatkowy:",
+     "akt": "DU/2026/1287",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "złożyć w terminie do dnia 31 grudnia 2027 r. właściwemu naczelnikowi urzędu skarbowego zeznanie o wysokości należnego podatku od nadzwyczajnych zysków za pomocą środków komunikacji elektronicznej zgodnie z odrębnymi przepisami określającymi sposób składania deklaracji podatkowych;",
+     "akt": "DU/2026/1287",
+     "jednostka": "art. 9 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "obliczyć i wpłacić na rachunek urzędu skarbowego w terminie określonym w pkt 2 należny podatek od nadzwyczajnych zysków albo różnicę między należnym podatkiem od nadzwyczajnych zysków a sumą zapłaconych zaliczek na ten podatek.",
+     "akt": "DU/2026/1287",
+     "jednostka": "art. 9 ust. 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany art. 8 ust. 2a wymaga uzupełnienia o zasady postępowania w przypadku straty w jednym z łączonych lat oraz niepełnych miesięcy kalendarzowych w roku podatkowym lub obrotowym podatnika.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wszystkie wskazane defekty wynikają z tekstu ustawy. Podatek obejmuje okres od 1 marca 2026 r. (art. 4), lecz ustawa wchodzi w życie 1 listopada 2026 r. (art. 14) bez przepisów przejściowych dla podmiotów, które zakończyły działalność między tymi datami — dla nich termin z art. 9 ust. 3 upłynął przed wejściem ustawy w życie. Również dla podmiotów kończących działalność po 1 listopada 2026 r. złożenie ostatecznego zeznania najpóźniej w dniu jej zaprzestania jest niewykonalne przed zamknięciem ksiąg. Ponadto art. 9 ust. 1 pkt 3 wiąże termin zapłaty wyłącznie z terminem z pkt 2 (31 grudnia 2027 r.), rozrywając terminy zeznania i zapłaty, a art. 9 ust. 3 nie precyzuje, czy chodzi o zakończenie działalności z art. 5, czy wszelkiej działalności. Ordynacja podatkowa nie zawiera przepisów ogólnych usuwających te luki.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku zaprzestania prowadzenia działalności przez podatnika przed upływem terminu do złożenia zeznania o wysokości należnego podatku od nadzwyczajnych zysków, zeznanie to jest składane niepóźniej niż w dniu zaprzestania prowadzenia działalności.",
+     "akt": "DU/2026/1287",
+     "jednostka": "art. 9 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "obliczyć i wpłacić na rachunek urzędu skarbowego w terminie określonym w pkt 2 należny podatek od nadzwyczajnych zysków albo różnicę między należnym podatkiem od nadzwyczajnych zysków a sumą zapłaconych zaliczek na ten podatek.",
+     "akt": "DU/2026/1287",
+     "jednostka": "art. 9 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa wchodzi w życie z dniem 1 listopada 2026 r., z wyjątkiem art. 11, który wchodzi w życie z dniem następującym po dniu ogłoszenia.",
+     "akt": "DU/2026/1287",
+     "jednostka": "art. 14",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja nie reguluje sytuacji utraty bytu prawnego podatnika (wykreślenia z rejestru przed upływem 3 miesięcy) ani kolizji z terminem ustalenia limitu z art. 8 ust. 2, gdy podmiot kończy działalność z art. 5, ale kontynuuje inną działalność w 2027 r.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niespójność wynika wprost z art. 7 ust. 7 w związku z art. 4 i art. 7 ust. 3 pkt 1. Zakres art. 7 ust. 7 pkt 1 i 2 obejmuje zarówno koszty faktyczne, jak i koszty referencyjne oraz wynik na instrumentach pochodnych przypisywany do okresu referencyjnego (2025 r.), natomiast część wspólna nakazuje stosować proporcję przychodów osiągniętych w danym okresie roku podatkowego. Ponieważ art. 4 definiuje rok podatkowy jako okres od 1 marca 2026 r. do 31 marca 2027 r., dosłowne brzmienie odnosi klucz podziału dla 2025 r. do przychodów z lat 2026–2027. Art. 7 ust. 8 wyłącza ust. 7 tylko w części, pozostawiając w nim m.in. koszty z ust. 5 pkt 1 lit. b i instrumenty pochodne, a żaden inny przepis nie usuwa kolizji wykładni językowej z celowościową.",
+   "cytaty": [
+    {
+     "tekst": "Rokiem podatkowym jest okres od dnia 1 marca 2026 r. do dnia 31 marca 2027 r.",
+     "akt": "DU/2026/1287",
+     "jednostka": "art. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "przychody referencyjne oznaczają przychody ze zbycia paliw ciekłych osiągnięte w 2025 r.;",
+     "akt": "DU/2026/1287",
+     "jednostka": "art. 7 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "kosztów faktycznych lub kosztów referencyjnych odpowiednio do przychodów faktycznych lub przychodów referencyjnych, ze zbycia paliw ciekłych,",
+     "akt": "DU/2026/1287",
+     "jednostka": "art. 7 ust. 7 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "koszty te i wynik ten uwzględnia się w takiej proporcji, w jakiej pozostają osiągnięte w danym okresie roku podatkowego odpowiednie przychody ze zbycia paliw ciekłych w ogólnej wysokości przychodów podatnika.",
+     "akt": "DU/2026/1287",
+     "jednostka": "art. 7 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja skutecznie usuwa niespójność, przy czym dla pełnej precyzji warto zastąpić spójnik „i” spójnikiem „lub” oraz wyraźnie zastrzec uwzględnienie art. 7 ust. 9 przy niepełnym okresie działalności w 2025 r.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 79.1,
+ "tokeny_wejscia": 13497,
+ "tokeny_wyjscia": 11469,
+ "wyciag": false,
+ "proby": 1
+}

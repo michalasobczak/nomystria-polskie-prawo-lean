@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S012",
+ "eli": "DU/2023/203",
+ "raport": "analizy/DU_2023_203.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2023_203.md": "426eecd9480a9f7b2871ab3bff6582d92a68591f2abe072c1871ff23199a54db",
+  "dane/ustawy/2023/2023-0203-o-funduszu-transformacji-wojewodztwa-slaskiego-spolce-akcyjnej.md": "f0ea2dce707480601f092fa7d79ba81c5e6385244cb61f832833b6191299f747",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy rzeczywiście są niespójne. Art. 13 ust. 2 ogranicza przeznaczenie środków z obligacji i kredytów objętych poręczeniem lub gwarancją Skarbu Państwa do przedsięwzięć inwestycyjnych, podczas gdy art. 14 ust. 1 wprost obejmuje to samo finansowanie katalogiem 15 celów, w tym nieinwestycyjnych (np. szkolenia i doradztwo, wspieranie przedsiębiorców, zadania powierzone). Dodatkowo art. 14 ust. 2 używa kategorycznego zwrotu „przeznacza się na spłatę zobowiązań” zamiast wskazania dopuszczalności („może być również”), co w wykładni literalnej koliduje z ust. 1. Art. 13 ust. 3 wyłącza art. 7 i 14 ustawy o poręczeniach i gwarancjach, a fakultatywne rozporządzenie z art. 14 ust. 3 dotyczy wyłącznie pomocy publicznej, więc żaden przepis nie usuwa kolizji. Jedynie art. 23a ust. 6 (używający zwrotu „może być również”) daje się obronić jako epizodyczny lex specialis, choć art. 23a ust. 5 pomija wyłączenie art. 13 ust. 2.",
+   "cytaty": [
+    {
+     "tekst": "Środki pochodzące z emisji obligacji lub kredytów, o których mowa w ust. 1, przeznacza się na przedsięwzięcia inwestycyjne podejmowane w ramach realizacji celu, o którym mowa w art. 2 ust. 2.",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Finansowanie uzyskane na skutek przekazania skarbowych papierów wartościowych, o których mowa w art. 12 ust. 1, lub udzielenia poręczeń lub gwarancji, o których mowa w art. 13 ust. 1, przeznacza się na:",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Finansowanie, o którym mowa w ust. 1, przeznacza się na spłatę zobowiązań zaciągniętych na potrzeby realizacji przedsięwzięć, o których mowa w ust. 1.",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 14 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Finansowanie uzyskane przez Fundusz na skutek przekazania skarbowych papierów wartościowych, o których mowa w art. 12 ust. 1, lub udzielenia poręczeń lub gwarancji, o których mowa w art. 13 ust. 1, może być również przeznaczone na udzielanie wsparcia nadzwyczajnego.",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 23a ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga rezygnacji z wpisywania epizodycznego art. 23a ust. 6 (bez zastrzeżenia zgody z ust. 7) do stałego art. 13 ust. 2, a wariant alternatywny błędnie wyłączałby środki z art. 13 ust. 1 także spod art. 14 ust. 2 i 3.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 20 ust. 1 pkt 3 łączy sztywną liczbę „trzech członków” z regułą „po jednym przedstawicielu” reprezentatywnej organizacji związkowej stanowiącej stronę pracowników WRDS. Tymczasem ustawa o Radzie Dialogu Społecznego (art. 23, art. 25 ust. 2 i art. 47 ust. 1 pkt 2) nie przesądza o stałej liczbie trzech takich organizacji, lecz przewiduje okresowe, co 4 lata, sądowe stwierdzanie reprezentatywności. Przy czterech organizacjach powstaje nierozstrzygnięty w ustawie i w KSH konflikt uprawnień do złożenia wniosku z art. 20 ust. 2, a przy dwóch – trwały wakat. Waga średnia jest jednak zawyżona, ponieważ w praktyce liczba reprezentatywnych central związkowych od lat wynosi trzy, a przy niedoborze zdolność działania rady zabezpiecza próg 6 osób z art. 20 ust. 3.",
+   "cytaty": [
+    {
+     "tekst": "3) trzech członków, po jednym przedstawicielu reprezentatywnej organizacji związkowej stanowiącej stronę pracowników w wojewódzkiej radzie dialogu społecznego utworzonej w województwie śląskim zgodnie z art. 41 ustawy z dnia 24 lipca 2015 r. o Radzie Dialogu Społecznego i innych instytucjach dialogu społecznego",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 20 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członków rady nadzorczej Funduszu powołuje, na wniosek podmiotów, o których mowa w ust. 1, walne zgromadzenie Funduszu.",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada nadzorcza Funduszu jest zdolna do wykonywania swoich zadań i podejmowania uchwał, jeżeli liczba jej członków wynosi niemniej niż 6 osób.",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 20 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja pomija obowiązkowy przy pierwszym powołaniu w ustawie adres publikacyjny ustawy o Radzie Dialogu Społecznego i nie reguluje losu mandatu w razie utraty reprezentatywności w trakcie kadencji.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 20 ust. 4 posługuje się stroną bierną („podejmuje się czynności”), nie wskazując ani podmiotu zobowiązanego, ani zdarzenia rozpoczynającego bieg 30-dniowego terminu, ani obowiązku rzeczywistego uzupełnienia składu. Z kolei art. 20 ust. 2 uzależnia powołanie od wniosku uprawnionych podmiotów, nie wyznaczając walnemu zgromadzeniu terminu na podjęcie uchwały. Przepisy ogólne nie zamykają tej luki: KSH (art. 385, art. 398–400) nie zobowiązuje podmiotów zewnętrznych do składania wniosków ani walnego zgromadzenia do powołania członków w oznaczonym czasie, kurator z art. 42 § 1 KC wchodzi w grę dopiero po utracie zarządu, a KPA i PPSA nie mają zastosowania. Mimo rządowej większości miejsc (art. 20 ust. 1 pkt 1) i wykonywania praw z akcji przez ministra (art. 18) norma z art. 20 ust. 4 pozostaje prawnie bezadresowa i nieegzekwowalna.",
+   "cytaty": [
+    {
+     "tekst": "Członków rady nadzorczej Funduszu powołuje, na wniosek podmiotów, o których mowa w ust. 1, walne zgromadzenie Funduszu.",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada nadzorcza Funduszu jest zdolna do wykonywania swoich zadań i podejmowania uchwał, jeżeli liczba jej członków wynosi niemniej niż 6 osób.",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 20 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy liczba członków rady nadzorczej Funduszu wynosi mniej niż 7 osób, w terminie 30 dni podejmuje się czynności w celu uzupełnienia składu do 7 osób.",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 20 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członków zarządu Funduszu, w tym prezesa zarządu Funduszu, powołuje i odwołuje rada nadzorcza Funduszu.",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 19 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja nie wskazuje podmiotu przyjmującego wnioski ani obowiązku zarządu do niezwłocznego poinformowania podmiotów z ust. 1 pkt 1 o spadku składu poniżej 7 osób i zwołania walnego zgromadzenia w czasie umożliwiającym dotrzymanie 30-dniowego terminu.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 115.4,
+ "tokeny_wejscia": 16910,
+ "tokeny_wyjscia": 17365,
+ "wyciag": false,
+ "proby": 1
+}

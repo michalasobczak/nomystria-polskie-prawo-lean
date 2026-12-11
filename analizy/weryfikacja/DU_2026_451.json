@@ -1,0 +1,177 @@
+{
+ "specyfikacja": "S012",
+ "eli": "DU/2026/451",
+ "raport": "analizy/DU_2026_451.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2026_451.md": "7d4d8b42f0451f2d0df659a60c38e93c30f60ed37aad0f1218a1f50a6d9871d2",
+  "dane/ustawy/2026/2026-0451-o-wojewodzkich-zespolach-koordynacji-do-spraw-polityki-umiejetnosci.md": "d3cd9fc50112e3435133318f5ad117b3c51bbbdcd8439f1a6e8f8df1c1a787a1",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z tekstu ustawy. Art. 3 ust. 1 pkt 7 odsyła do „art. 81 ust. 4a lit. b” Prawa oświatowego, pomijając punkt, podczas gdy art. 17 pkt 5 oraz art. 26 ust. 1 i 2 tej samej ustawy wskazują prawidłową jednostkę „art. 81 ust. 4a pkt 1 lit. b”. Odesłanie w art. 3 ust. 1 pkt 7 kieruje więc do nieistniejącej jednostki redakcyjnej. Żaden inny przepis nie usuwa błędu tekstowego, choć wykładnia systemowa (na podstawie art. 17 pkt 5 i art. 26) jednoznacznie pozwala ustalić właściwy przepis, co wyklucza realne spory w praktyce. Waga niska jest trafna, a wada ma charakter czysto redakcyjny i nie wywołuje skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "delegowanie przedstawicieli do rad branżowych centrów umiejętności, o których mowa w art. 81 ust. 4a lit. b ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe",
+     "akt": "DU/2026/451",
+     "jednostka": "art. 3 ust. 1 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "w art. 81 w ust. 4a w pkt 1 lit. b otrzymuje brzmienie:",
+     "akt": "DU/2026/451",
+     "jednostka": "art. 17 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członkowie rad branżowych centrów umiejętności, o których mowa w art. 81 ust. 4a pkt 1 lit. b ustawy zmienianej w art. 17 w brzmieniu dotychczasowym",
+     "akt": "DU/2026/451",
+     "jednostka": "art. 26 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie usuwa błąd odesłania i ujednolica zapis z art. 17 pkt 5 oraz art. 26 ustawy.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 13 lokuje biuro koordynacji WZK w strukturze „jednostki obsługującej, o której mowa w art. 8d ust. 1” ustawy o samorządzie województwa. Pojęcie to w ustawie o samorządzie województwa jest definicją podmiotów prowadzących wspólną obsługę na podstawie uchwały sejmiku (art. 8d ust. 2) lub porozumienia (art. 8d ust. 3). Powstaje zatem realna niejasność, czy biuro może działać w jednostce nieprowadzącej wspólnej obsługi oraz który organ (sejmik czy zarząd) decyduje o jego umiejscowieniu, gdyż art. 10 obejmuje wyłącznie regulamin pracy WZK, a art. 41 ust. 1 i ust. 2 pkt 7 ustawy o samorządzie województwa nie rozstrzygają tej kolizji. Ma to znaczenie praktyczne dla kwalifikowalności wydatków z dotacji celowej (art. 14 ust. 5), mimo że wykładnia celowościowa łagodzi problem.",
+   "cytaty": [
+    {
+     "tekst": "Obsługę merytoryczną i organizacyjno-techniczną WZK zapewnia biuro koordynacji WZK działające w strukturze jednostki obsługującej, o której mowa w art. 8d ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa.",
+     "akt": "DU/2026/451",
+     "jednostka": "art. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zarząd województwa określi w drodze uchwały regulamin WZK określający szczegółową organizację i tryb pracy WZK.",
+     "akt": "DU/2026/451",
+     "jednostka": "art. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dotację, o której mowa w ust. 1, można wykorzystać wyłącznie na pokrycie wydatków bieżących związanych z funkcjonowaniem i realizacją zadań WZK, w tym na funkcjonowanie biura koordynacji WZK, poniesionych w roku budżetowym, na który dotacja została udzielona.",
+     "akt": "DU/2026/451",
+     "jednostka": "art. 14 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga korekty, ponieważ pozwala zarządowi jednostronnie ulokować biuro regulaminem WZK w spółce prawa handlowego (objętej katalogiem art. 8d ust. 1) bez podstawy umownej lub korporacyjnej, a regulamin z art. 10 nie obejmuje wyznaczania jednostki gospodarza.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa czyni opinię WZK z art. 3 ust. 1 pkt 5 przesłanką czterech procedur Prawa oświatowego (zmienionych w art. 17 pkt 2, 4, 6 i 7), uchylając dotychczasowy art. 8 ust. 3–7 ustawy o rynku pracy i służbach zatrudnienia, lecz nie określa katalogu wnioskodawców, terminu wydania opinii ani skutku bezczynności. Art. 4 ust. 3 pkt 2 zakłada wyłącznie wniosek dyrektora szkoły, pomijając założyciela szkoły niepublicznej (art. 17 pkt 6) i organ prowadzący. Luki nie zamykają KPA (opinia organu doradczego nie jest decyzją z art. 1 pkt 1, a art. 106 KPA nie dotyczy opinii składanej przez wnioskodawcę ani ustalania zawodów przez dyrektora), PPSA (brak terminu ustawowego i przewlekłość kontroli wobec sztywnych dat w Prawie oświatowym) ani wewnętrzny regulamin z art. 10.",
+   "cytaty": [
+    {
+     "tekst": "wydawanie opinii dotyczących zasadności kształcenia w danym zawodzie zgodnie z potrzebami rynku pracy;",
+     "akt": "DU/2026/451",
+     "jednostka": "art. 3 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "dyrektora szkoły występującego z wnioskiem o wydanie tej opinii;",
+     "akt": "DU/2026/451",
+     "jednostka": "art. 4 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W uzasadnionych przypadkach WZK może rozstrzygać sprawy również w drodze korespondencyjnego uzgodnienia stanowisk (tryb obiegowy).",
+     "akt": "DU/2026/451",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli osoba zgłaszająca szkołę do ewidencji przedstawi opinię dotyczącą zasadności kształcenia w danym zawodzie zgodnie z potrzebami rynku pracy, o której mowa w art. 3 ust. 1 pkt 5 ustawy z dnia 27 lutego 2026 r. o wojewódzkich zespołach koordynacji do spraw polityki umiejętności.",
+     "akt": "DU/2026/451",
+     "jednostka": "art. 17 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wnioski o wydanie opinii o zasadności kształcenia w danym zawodzie zgodnie z potrzebami rynku pracy, o której mowa w art. 8 ust. 2 pkt 3 ustawy zmienianej w art. 19 w brzmieniu dotychczasowym, złożone i nierozpatrzone do dnia 30 czerwca 2026 r. rozpatruje się zgodnie z przepisami dotychczasowymi.",
+     "akt": "DU/2026/451",
+     "jednostka": "art. 28 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzupełnienia kręgu wnioskodawców o organ prowadzący (art. 178 ust. 3 Prawa oświatowego i nowo zakładane szkoły publiczne) oraz dyrektora placówki (art. 45 ust. 9), a także określenia sposobu dokumentowania milczącej opinii pozytywnej i momentu jej wydania.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 5 ust. 1 ustanawia pięcioletnią kadencję WZK, a art. 6 ust. 1 i 3 zawierają zamknięty katalog przesłanek wygaśnięcia członkostwa (śmierć, rezygnacja) oraz odwołania przed końcem kadencji. Marszałek może odwołać członka na wniosek podmiotu zgłaszającego (art. 6 ust. 3 pkt 1 – tylko dla podmiotów z art. 5 ust. 2 pkt 2 i ust. 3) albo po trzykrotnej nieusprawiedliwionej nieobecności (pkt 2). Dla członków z puli urzędu marszałkowskiego (art. 5 ust. 2 pkt 1) ustanie zatrudnienia nie powoduje ani wygaśnięcia członkostwa, ani uprawnienia do odwołania. Zastosowanie zasady „kto powołuje, ten odwołuje” podważyłoby sens art. 6 ust. 3 pkt 2 (zakaz wykładni per non est), a regulamin z art. 10 ani przepisy pracownicze tej luki nie zamykają.",
+   "cytaty": [
+    {
+     "tekst": "osób zatrudnionych w urzędzie marszałkowskim;",
+     "akt": "DU/2026/451",
+     "jednostka": "art. 5 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) śmierci członka WZK;",
+     "akt": "DU/2026/451",
+     "jednostka": "art. 6 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) złożenia rezygnacji przez członka WZK.",
+     "akt": "DU/2026/451",
+     "jednostka": "art. 6 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) na pisemny wniosek podmiotu, o którym mowa w art. 5 ust. 2 pkt 2 lub ust. 3, który przedstawił jego kandydaturę;",
+     "akt": "DU/2026/451",
+     "jednostka": "art. 6 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) z własnej inicjatywy lub na wniosek zarządu województwa – jeżeli członek WZK co najmniej trzykrotnie, bez usprawiedliwienia, nie wziął udziału w posiedzeniu WZK.",
+     "akt": "DU/2026/451",
+     "jednostka": "art. 6 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku odwołania przed upływem kadencji WZK członka WZK powołanego spośród osób zatrudnionych w urzędzie marszałkowskim albo wygaśnięcia członkostwa w WZK tego członka WZK, marszałek województwa powołuje, w terminie 2 miesięcy od dnia odwołania członka WZK albo wygaśnięcia członkostwa w WZK, nowego członka WZK, na okres do końca kadencji WZK spośród osób zatrudnionych w urzędzie marszałkowskim.",
+     "akt": "DU/2026/451",
+     "jednostka": "art. 6 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 6,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jest poprawna i spójnie uruchamia procedurę uzupełnienia składu z art. 6 ust. 4, choć warto rozważyć także analogiczne uprawnienie marszałka do odwołania pracownika w razie zmiany jego zadań służbowych.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 141.5,
+ "tokeny_wejscia": 33643,
+ "tokeny_wyjscia": 21434,
+ "wyciag": false,
+ "proby": 1
+}

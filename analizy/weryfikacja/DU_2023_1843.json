@@ -1,0 +1,122 @@
+{
+ "specyfikacja": "S012",
+ "eli": "DU/2023/1843",
+ "raport": "analizy/DU_2023_1843.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2023_1843.md": "3de664b1f9d2df64ad62f80528acbe91dd827fa00a45eb80ae0d95a13d037916",
+  "dane/ustawy/2023/2023-1843-o-ogolnoeuropejskim-indywidualnym-produkcie-emerytalnym.md": "668b47b1207e0ce4e1517214574e5a79ce4229dbaafe1407d6ed234a5ccfcaaa",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada w pełni wynika z tekstu ustawy i nie zamykają jej inne przepisy ani reguły ogólne. Art. 8 ust. 6 nakazuje wezwać oszczędzającego do zawarcia umowy lub dokonania wypłaty transferowej, ale ust. 7 zobowiązuje wyłącznie do zawarcia umowy z przejmującym dostawcą, a ust. 8 wiąże z jego niedotrzymaniem bezwarunkowy zwrot – bez wyłączenia osób spełniających warunki z art. 14 ust. 1 pkt 1 (jak w art. 18 ust. 5) i bez podstawy do transferu na IKE w art. 16 ust. 1. Ponadto art. 8 ust. 4–8 obejmuje tylko przeniesienie do innego dostawcy OIPE, pomijając firmy inwestycyjne nieprowadzące OIPE (art. 89 ust. 4b ustawy o obrocie instrumentami finansowymi), a ustawa nie zawiera reguły kolizyjnej między art. 8 ust. 4–8 a art. 18 ust. 1 pkt 3. Reguła lex specialis nie usuwa wskazanych luk materialnych.",
+   "cytaty": [
+    {
+     "tekst": "Dostawca, do którego zostały przeniesione środki zgromadzone na OIPE, o których mowa w ust. 4, jest obowiązany w terminie 14 dni od dnia ich przeniesienia wezwać oszczędzającego do zawarcia umowy o prowadzenie OIPE lub dokonania wypłaty transferowej.",
+     "akt": "DU/2023/1843",
+     "jednostka": "art. 8 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Oszczędzający w przypadku, o którym mowa w ust. 4, jest obowiązany w terminie 45 dni od dnia otrzymania wezwania, o którym mowa w ust. 6, zawrzeć umowę o prowadzenie OIPE z dostawcą, do którego zostały przeniesione jego papiery wartościowe, instrumenty finansowe niebędące papierami wartościowymi i środki pieniężne.",
+     "akt": "DU/2023/1843",
+     "jednostka": "art. 8 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niedotrzymania przez oszczędzającego terminu, o którym mowa w ust. 7, środki zgromadzone na OIPE podlegają zwrotowi.",
+     "akt": "DU/2023/1843",
+     "jednostka": "art. 8 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niedopełnienia któregokolwiek z obowiązków, o których mowa w ust. 3, jeżeli oszczędzający nie spełnia warunków do wypłaty określonych w art. 14 ust. 1 pkt 1, następuje zwrot środków",
+     "akt": "DU/2023/1843",
+     "jednostka": "art. 18 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga dostosowania art. 8 ust. 5–6 (nadal odnoszą się do dostawcy) oraz art. 17 ust. 1 (nie obejmuje podmiotów niebędących dostawcą ani instytucji prowadzących IKE jako odbiorcy), a także usunięcia z projektowanego art. 16 ust. 1 pkt 1a odesłania do art. 7 ust. 4, który samodzielnie nie przewiduje wypłaty transferowej.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada jest trafna. Art. 15 ust. 2 wprost uzależnia dokonanie zwrotu od podania przez oszczędzającego właściwego naczelnika urzędu skarbowego i aktualnych danych identyfikacyjnych, nie wyłączając zwrotów następujących bez inicjatywy oszczędzającego (wypowiedzenie przez dostawcę z art. 19 ust. 1 i 6 czy art. 8 ust. 8). Wykładnia celowościowa odwołująca się do statusu płatnika nie usuwa problemu, gdyż w przypadku zagranicznych dostawców z UE obowiązki płatnika PIT nie występują i art. 15 ust. 1–2 ma pełne zastosowanie. Jednocześnie art. 19 ust. 3 ogranicza fikcję zwrotu wyłącznie do wygaśnięcia umowy w przypadkach z art. 18 ust. 1, a nie do każdego wygaśnięcia lub rozwiązania umowy (inaczej niż art. 37 ust. 2 ustawy o IKE). Depozyt sądowy (art. 467 KC) nie uchyla ustawowego warunku z art. 15 ust. 2 ani nie rozstrzyga skutku podatkowego.",
+   "cytaty": [
+    {
+     "tekst": "Warunkiem dokonania wypłaty, o której mowa w art. 14 ust. 1, albo zwrotu jest poinformowanie dostawcy przez oszczędzającego albo osobę uprawnioną o właściwym naczelniku urzędu skarbowego w sprawach opodatkowania podatkiem dochodowym od osób fizycznych, a także o aktualnych danych identyfikujących, o których mowa w ust. 3 pkt 3.",
+     "akt": "DU/2023/1843",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na równi ze zwrotem, w tym także do celów podatkowych, traktuje się pozostawienie środków zgromadzonych na subkoncie OIPE oszczędzającego, jeżeli umowa o prowadzenie OIPE wygasła w przypadkach, o których mowa w art. 18 ust. 1, a nie zachodzą przesłanki do wypłaty lub wypłaty transferowej.",
+     "akt": "DU/2023/1843",
+     "jednostka": "art. 19 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zwrot następuje przed upływem terminu wypowiedzenia umowy o prowadzenie OIPE.",
+     "akt": "DU/2023/1843",
+     "jednostka": "art. 19 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga doprecyzowania terminologii (ustawa dla zwrotu z inicjatywy oszczędzającego posługuje się wypowiedzeniem umowy, a nie wnioskiem), ujednolicenia relacji między zdaniami art. 15 ust. 2, wskazania reguły ustalania urzędu skarbowego przy braku tej danej u dostawcy oraz zachowania przecinka przed „a nie zachodzą” w art. 19 ust. 3.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada rzeczywiście występuje w tekście ustawy. Art. 7 ust. 4 wymaga zamieszczenia w powiadomieniu o połączeniu funduszy informacji z art. 18 ust. 2 o 45-dniowym terminie i skutkach jego niedotrzymania, gdy przejmujące TFI nie prowadzi OIPE, lecz nie odsyła do art. 18 ust. 3–5 ani art. 19 ust. 3 (inaczej niż art. 7 ust. 5, który stosuje odpowiednio cały art. 18). Połączenie funduszy nie mieści się w katalogu z art. 18 ust. 1, a TFI nieprowadzące OIPE nie jest dostawcą w rozumieniu art. 2 pkt 1 i nie wiąże go obowiązek wypłaty transferowej z art. 18 ust. 4. Wykładnia celowościowa nie może domniemywać obowiązku materialnego ani zwrotu rodzącego 19% podatek PIT (art. 217 Konstytucji RP). Brak też podstawy transferu w art. 16 ust. 1.",
+   "cytaty": [
+    {
+     "tekst": "Powiadomienie, o którym mowa w ust. 3, zawiera informacje określone w art. 18 ust. 2 wyłącznie w przypadku, gdy towarzystwo funduszy inwestycyjnych przejmujące fundusz inwestycyjny, w którym oszczędzający gromadził oszczędności na OIPE, nie prowadzi OIPE.",
+     "akt": "DU/2023/1843",
+     "jednostka": "art. 7 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy przejęcie zarządzania funduszem inwestycyjnym przez inne towarzystwo funduszy inwestycyjnych powoduje, że oszczędzający będzie posiadał jednostki uczestnictwa zapisane na OIPE w funduszach inwestycyjnych zarządzanych przez różne towarzystwa funduszy inwestycyjnych, stosuje się odpowiednio przepis art. 18.",
+     "akt": "DU/2023/1843",
+     "jednostka": "art. 7 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "skutkach niedostarczenia potwierdzenia, o którym mowa w pkt 1, w terminie 45 dni od dnia otrzymania powiadomienia.",
+     "akt": "DU/2023/1843",
+     "jednostka": "art. 18 ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja dobrze uzupełnia sam art. 7 ust. 4, ale jako samodzielna nowelizacja wymaga dodania zmian dostosowawczych w art. 16 ust. 1, art. 17 ust. 1 (obowiązek informacyjny przejmującego TFI niebędącego dostawcą, także przy transferze na IKE) oraz art. 15 w zakresie informacji podatkowej przy zwrocie.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 138.7,
+ "tokeny_wejscia": 47829,
+ "tokeny_wyjscia": 20781,
+ "wyciag": false,
+ "proby": 1
+}

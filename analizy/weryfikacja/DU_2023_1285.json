@@ -1,0 +1,171 @@
+{
+ "specyfikacja": "S012",
+ "eli": "DU/2023/1285",
+ "raport": "analizy/DU_2023_1285.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2023_1285.md": "408048ce048a34307306b2a85bce29618eae13d5ba741ce92b15631f6ce34ff4",
+  "dane/ustawy/2023/2023-1285-o-konsumenckiej-pozyczce-lombardowej.md": "4ef879a582a682368f955ecc0dd3b67db6de543b20665f63fed15b36cc788306",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy potwierdzają lukę: limit z art. 13 ust. 2 (45%) staje się bardziej rygorystyczny od wzoru z art. 13 ust. 1 dopiero przy okresie spłaty przekraczającym 3,5 roku, więc przy typowych pożyczkach lombardowych wiąże wyłącznie ust. 1. Tymczasem sankcja z art. 15 ust. 1 obejmuje jedynie naruszenie art. 13 ust. 2, a ustawa nie zawiera przepisu stanowiącego, że koszty ponad limit z ust. 1 nie należą się. Przepisy ogólne nie usuwają tej niepewności: art. 720^2 § 3 KC odnosi się wyłącznie do limitów z § 1–2 KC (wyłączonych przez regulację szczególną), a zastosowanie art. 58 § 1 i § 3 KC bez wyraźnej reguły redukcyjnej rodzi spór między nieważnością częściową postanowienia o kosztach a nieważnością całej umowy.",
+   "cytaty": [
+    {
+     "tekst": "Maksymalną wysokość pozaodsetkowych kosztów konsumenckiej pożyczki lombardowej oblicza się według wzoru:",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pozaodsetkowe koszty konsumenckiej pożyczki lombardowej, o których mowa w ust. 1, nie mogą być wyższe niż 45 % kwoty konsumenckiej pożyczki lombardowej.",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku naruszenia przez przedsiębiorcę wykonującego działalność lombardową przepisów art. 10, art. 13 ust. 2 lub art. 14:",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie przenosi konstrukcję z art. 36a ust. 3 ustawy o kredycie konsumenckim, choć warto rozważyć dodanie zastrzeżenia co do art. 15 ust. 1 dla pełnej jasności zbiegu z sankcją darmowej pożyczki.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niezgodność między przepisami ustawy a obowiązkowym wzorem formularza z załącznika (art. 7 ust. 2) wynika wprost z tekstu. Art. 27 ust. 1 uzależnia obowiązek przeprowadzenia aukcji elektronicznej od kwoty konsumenckiej pożyczki lombardowej (powyżej 500 zł), natomiast pkt 4 załącznika nakazuje określać tryb sprzedaży według szacunkowej wartości przedmiotu zabezpieczenia, co może prowadzić do błędnej informacji przedumownej i naruszenia art. 27 ust. 1 (wykroczenie z art. 47). Ponadto pkt 5 załącznika opisuje uprawnienie z art. 17 jako odkup za cenę ustalaną według stanu na dzień odkupu, podczas gdy art. 17 ust. 1–2 przewiduje zapłatę niezapłaconej części całkowitej kwoty do spłaty (według stanu na dzień terminu zapłaty) skutkującą wygaśnięciem zabezpieczenia. Żaden przepis ogólny nie usuwa tej rozbieżności.",
+   "cytaty": [
+    {
+     "tekst": "Sprzedaż przedmiotu zabezpieczenia lombardowego odbywa się w formie aukcji elektronicznej, zwanej dalej „aukcją”, kierowanej do nieograniczonego kręgu podmiotów, chyba że wartość kwoty konsumenckiej pożyczki lombardowej nie przekracza 500 zł.",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 27 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "(należy wskazać tryb sprzedaży – w zależności od szacunkowej wartości przedmiotu zabezpieczenia lombardowego: aukcja elektroniczna / sprzedaż bezpośrednia)",
+     "akt": "DU/2023/1285",
+     "jednostka": "załącznik pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W terminie 30 dni od dnia upływu terminu zapłaty całkowitej kwoty do spłaty, konsument ma prawo do zapłaty niezapłaconej części całkowitej kwoty do spłaty, według stanu na dzień terminu zapłaty całkowitej kwoty do spłaty, powiększonej o nie więcej niż 20 % pozostającej na dzień skorzystania z tego prawa niezapłaconej części całkowitej kwoty do spłaty.",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "przedmiot zabezpieczenia lombardowego może być odkupiony przez konsumenta w terminie 30 dni od dnia upływu terminu zapłaty całkowitej kwoty do spłaty określonej w umowie za następującą cenę: – pozostająca na dzień odkupu część całkowitej kwoty do spłaty – […] % kwoty pozostającej na dzień odkupu części całkowitej kwoty do spłaty",
+     "akt": "DU/2023/1285",
+     "jednostka": "załącznik pkt 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Punkt 1 propozycji jest poprawny, ale pkt 2 przez zwrot „powiększoną o […] % tej części” odnosi procent do stanu na dzień terminu zapłaty zamiast do niezapłaconej części pozostającej na dzień skorzystania z tego prawa, jak stanowi art. 17 ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z zestawienia art. 11 ust. 3 i art. 17 ust. 2–3. Z mocy art. 11 ust. 3 brak zapłaty w terminie powoduje przejście własności przedmiotu zabezpieczenia na przedsiębiorcę niezależnie od pierwotnej formy zabezpieczenia (np. przy zastawie lub upoważnieniu do sprzedaży), o ile umowa nie stanowi inaczej. Jeżeli jednak konsument skorzysta z 30-dniowego terminu z art. 17 ust. 1, art. 17 ust. 2 przewiduje wyłącznie wygaśnięcie zabezpieczenia i zwrot przedmiotu, natomiast art. 17 ust. 3 (zwrotne przejście własności i obowiązek wystawienia potwierdzenia) ograniczono literalnie do przypadku ustanowienia zabezpieczenia przez przeniesienie własności. Kodeks cywilny nie zawiera normy automatycznie przywracającej własność rzeczy ruchomej po wygaśnięciu zabezpieczenia, a opieranie się na analogii wobec wyraźnego ograniczenia w art. 17 ust. 3 nie zapewnia pewności prawnej.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku braku zapłaty przez konsumenta całości albo części całkowitej kwoty do spłaty w umówionym terminie albo w terminie ustalonym zgodnie z art. 16 ust. 2, przedmiot zabezpieczenia lombardowego staje się własnością przedsiębiorcy wykonującego działalność lombardową",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 11 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zabezpieczenie lombardowe wygasa z chwilą zapłaty przez konsumenta kwoty obliczonej zgodnie z ust. 1. W takim przypadku przedsiębiorca wykonujący działalność lombardową niezwłocznie zwraca przedmiot zabezpieczenia lombardowego.",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 17 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy ustanowienie zabezpieczenia lombardowego nastąpiło przez przeniesienie własności przedmiotu zabezpieczenia lombardowego na przedsiębiorcę wykonującego działalność lombardową, z chwilą zapłaty przez konsumenta kwoty obliczonej zgodnie z ust. 1:",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 17 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "przedmiot zabezpieczenia lombardowego staje się ponownie odpowiednio własnością konsumenta albo konsumenta i jego małżonka, albo konsumenta i osoby będącej współwłaścicielem tego przedmiotu bezpośrednio przed ustanowieniem zabezpieczenia lombardowego;",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 17 ust. 3 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie i zwięźle rozszerza hipotezę art. 17 ust. 3 na nabycie własności na podstawie art. 11 ust. 3, usuwając lukę również dla umów na odległość dzięki odesłaniu z art. 24 ust. 3.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Z przepisów wchodzących w życie 1 stycznia 2027 r. (art. 39 ust. 6a i 6b) wynika, że przedsiębiorca może legalnie wykonywać działalność lombardową po upływie 45 dni od złożenia wniosku, jeszcze przed dokonaniem wpisu do rejestru przez KNF. Ponieważ numer rejestrowy jest nadawany dopiero przy dokonywaniu wpisu (art. 39 ust. 6), przedsiębiorca w tym okresie przejściowym nie posiada numeru wymaganego bezwarunkowo w formularzu informacyjnym (art. 7 ust. 1 pkt 2, załącznik) oraz w umowie (art. 10 ust. 1 pkt 3). Fikcja prawna z art. 39 ust. 6b usuwa ryzyko odpowiedzialności za działalność bez wpisu (art. 45), ale nie kreuje numeru rejestrowego ani nie wyłącza sankcji darmowej pożyczki z art. 15 ust. 1 i art. 19 ust. 2. Przepisy Prawa przedsiębiorców ani KC nie zamykają tej luki.",
+   "cytaty": [
+    {
+     "tekst": "Komisja Nadzoru Finansowego, dokonując wpisu do rejestru, nadaje przedsiębiorcy numer rejestrowy.",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 39 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do dnia dokonania wpisu do rejestru uważa się, że przedsiębiorca od dnia określonego w ust. 6a wykonuje działalność lombardową na podstawie wpisu do rejestru.",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 39 ust. 6b",
+     "zgodny": true
+    },
+    {
+     "tekst": "numerze rejestrowym, o którym mowa w art. 38 ust. 2 pkt 3;",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 7 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "numer rejestrowy, o którym mowa w art. 38 ust. 2 pkt 3;",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 10 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku naruszenia przez przedsiębiorcę wykonującego działalność lombardową przepisów art. 10, art. 13 ust. 2 lub art. 14:",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja skutecznie usuwa kolizję dla formularza, umowy i umów na odległość (przez odesłanie z art. 19 ust. 1), choć dla spójności z art. 39 ust. 6b i ochrony w dniu wpisu warto rozważyć użycie zwrotu „Do dnia dokonania wpisu do rejestru”.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 114.0,
+ "tokeny_wejscia": 24831,
+ "tokeny_wyjscia": 17292,
+ "wyciag": false,
+ "proby": 1
+}

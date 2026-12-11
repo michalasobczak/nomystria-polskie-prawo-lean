@@ -1,0 +1,66 @@
+{
+ "specyfikacja": "S012",
+ "eli": "DU/2024/1674",
+ "raport": "analizy/DU_2024_1674.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2024_1674.md": "1aa6807076647ff3dfb72b0647e9fea9d5e05fc8c59ab1762b5cb3ed10fa88b5",
+  "dane/ustawy/2024/2024-1674-o-swiadczeniu-honorowym-z-tytulu-ukonczenia-100-lat-zycia.md": "4ddb893f0d4aa56a14ebedb3c856d81a3a225b1943f82aef30794ec77a5398d1",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 2 wymaga prawa do świadczenia bazowego w ostatnim dniu miesiąca poprzedzającego setne urodziny, a art. 3 ust. 1 wyłącza osobę mającą prawo do „świadczenia, o którym mowa w art. 2”. Zwrot ten w art. 5, art. 6 ust. 2–4, art. 11 i art. 15 konsekwentnie oznacza świadczenie bazowe z art. 2 pkt 1–16, bez powiązania z datą graniczną. Osoba nabywająca po tej dacie np. rentę rodzinną (art. 70 ust. 1 pkt 1 i art. 100 ust. 1 ustawy o emeryturach i rentach z FUS) nie spełnia ani art. 2, ani art. 3 ust. 1, a nabyte wcześniej prawo z art. 3 może ustać przez art. 9 pkt 5 w zw. z art. 101 pkt 1 ustawy o FUS. Przepisy ogólne (KPA, PPSA, Konstytucja) ani pozostałe przepisy ustawy nie usuwają tej luki.",
+   "cytaty": [
+    {
+     "tekst": "Świadczenie honorowe przysługuje osobom posiadającym obywatelstwo polskie, które ukończyły 100 lat życia i które w ostatnim dniu miesiąca poprzedzającego miesiąc ukończenia 100 lat życia mają prawo do:",
+     "akt": "DU/2024/1674",
+     "jednostka": "art. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy osoba posiadająca obywatelstwo polskie, która ukończyła 100 lat życia, nie ma prawa do świadczenia, o którym mowa w art. 2, świadczenie honorowe przysługuje na jej wniosek",
+     "akt": "DU/2024/1674",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli nie jest możliwa wypłata świadczenia honorowego wraz ze świadczeniem, o którym mowa w art. 2.",
+     "akt": "DU/2024/1674",
+     "jednostka": "art. 6 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych, z wyjątkiem art. 136 tej ustawy;",
+     "akt": "DU/2024/1674",
+     "jednostka": "art. 9 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osobom, które przed dniem wejścia w życie niniejszej ustawy ukończyły 100 lat życia i na dzień 31 grudnia 2024 r. mają prawo do świadczenia, o którym mowa w art. 2, przyznaje się z urzędu świadczenie honorowe od dnia wejścia w życie niniejszej ustawy.",
+     "akt": "DU/2024/1674",
+     "jednostka": "art. 15",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowane brzmienie art. 3 ust. 1 wyłącza wyłącznie osoby, które nabyły świadczenie honorowe na podstawie art. 2, pomijając uprawnionych na podstawie art. 14 ust. 1 i art. 15 (co przy wąskim zakresie art. 5 otwiera ryzyko zbiegu świadczeń), a przepis przejściowy nie obejmuje osób z ostateczną decyzją odmowną oraz nie wskazuje wprost ZUS w art. 2 ust. 2 projektu.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 90.7,
+ "tokeny_wejscia": 11117,
+ "tokeny_wyjscia": 13691,
+ "wyciag": false,
+ "proby": 1
+}

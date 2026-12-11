@@ -1,0 +1,66 @@
+{
+ "specyfikacja": "S012",
+ "eli": "DU/2025/1810",
+ "raport": "analizy/DU_2025_1810.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2025_1810.md": "e4b905e15592c3e18a059c9f82d50da69b7c1444e64cb88fb9b3df1e658a2b63",
+  "dane/ustawy/2025/2025-1810-o-ustanowieniu-programu-modernizacji-policji-strazy-granicznej-panstwowej-strazy.md": "ba4a4ba6fd5547612b7442044ae66d7458ab3913473c6d828d086d4526bcf366",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada rzeczywiście wynika z tekstu ustawy: art. 1 ust. 1 ustanawia Program na lata 2026–2029, art. 4 ust. 1 określa ogólną kwotę wydatków na jego realizację na 13 000 000 tys. zł, a art. 6 przewiduje informację końcową do 31 maja 2030 r., podczas gdy art. 7 ust. 1 zalicza do wydatków „na realizację Programu” także kwoty na lata 2030–2035 (łącznie 16 684 000 tys. zł). Art. 50 ust. 1a ustawy o finansach publicznych wyjaśnia genezę dziesięcioletniego limitu, lecz nie usuwa tej niespójności pojęciowej – przeciwnie, odnosi limit do skutków finansowych ustawy, podobnie jak art. 7 ust. 3. Scenariusz roszczeń o finansowanie po 2029 r. jest jednak nietrafny, bo limit nie stanowi podstawy wydatkowania. Jest to więc niespójność redakcyjna o niskiej wadze, usuwalna wykładnią systemową i bez istotnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Ustanawia się „Program modernizacji Policji, Straży Granicznej, Państwowej Straży Pożarnej i Służby Ochrony Państwa w latach 2026–2029”, zwany dalej „Programem”.",
+     "akt": "DU/2025/1810",
+     "jednostka": "art. 1 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ogólna kwota wydatków na realizację Programu wyniesie 13 000 000 tys. zł, z tego w:",
+     "akt": "DU/2025/1810",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister przedstawia Sejmowi Rzeczypospolitej Polskiej w terminie do dnia 30 kwietnia danego roku informację o realizacji Programu za rok poprzedni, a do dnia 31 maja 2030 r. – informację końcową o realizacji Programu.",
+     "akt": "DU/2025/1810",
+     "jednostka": "art. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Maksymalny limit wydatków z budżetu państwa na realizację Programu, będących skutkiem finansowym ustawy wynosi 16 684 000 tys. zł, z tego w:",
+     "akt": "DU/2025/1810",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku zagrożenia przekroczeniem lub przekroczenia w danym roku budżetowym limitu wydatków, o którym mowa w ust. 1, minister wprowadza mechanizm korygujący polegający na zmniejszeniu wydatków budżetu państwa będących skutkiem finansowym ustawy.",
+     "akt": "DU/2025/1810",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja trafnie usuwa sprzeczność terminologiczną w art. 7 ust. 1, ale w art. 1 nowelizacji pomija rok w oznaczeniu dziennika promulgacyjnego (powinno być „Dz. U. z 2025 r. poz. 1810” zamiast „Dz. U. poz. 1810”) i nie precyzuje zakresu wydatków monitorowanych w latach 2030–2035.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 61.8,
+ "tokeny_wejscia": 10375,
+ "tokeny_wyjscia": 9468,
+ "wyciag": false,
+ "proby": 1
+}

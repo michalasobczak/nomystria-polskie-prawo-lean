@@ -1,0 +1,91 @@
+{
+ "specyfikacja": "S012",
+ "eli": "DU/2025/1169",
+ "raport": "analizy/DU_2025_1169.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2025_1169.md": "3bd407696d4f61d2cae26ea44b4d30fa45ef1f58e7ddf6301574fc86606fbe5a",
+  "dane/ustawy/2025/2025-1169-o-ustalaniu-wysokosci-emerytur-z-funduszu-ubezpieczen-spolecznych-ustalonych-w-c.md": "2484be9c3a68afa7fdfe7942878576e00535064fc1a3d258a4b18e3ecd38fd78",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa nie wskazuje daty, od której przysługuje świadczenie w nowo ustalonej wysokości, regulując jedynie wejście w życie (1 stycznia 2026 r.), trzymiesięczny termin na wydanie decyzji z urzędu oraz zawieszenie postępowania w razie innego sporu. Odesłanie z art. 7 do ustawy o emeryturach i rentach z FUS uruchamia jej art. 133 ust. 1 pkt 1 (oraz art. 129 ust. 1), ograniczający wypłatę do okresu nie wcześniejszego niż miesiąc wydania decyzji z urzędu. Brak błędu organu wyłącza art. 133 ust. 1 pkt 2, a KPA nie modyfikuje daty początkowej wypłaty. W rezultacie data podwyżki zależy od kolejności decyzji ZUS, brak wyrównania za czas zawieszenia z art. 4, a art. 136 ust. 1 ustawy emerytalnej dotyczy literalnie tylko wnioskodawców.",
+   "cytaty": [
+    {
+     "tekst": "Ustalenie wysokości emerytury lub renty rodzinnej, o którym mowa w art. 2, następuje z urzędu w terminie 3 miesięcy od dnia wejścia w życie niniejszej ustawy.",
+     "akt": "DU/2025/1169",
+     "jednostka": "art. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zakład Ubezpieczeń Społecznych podejmuje z urzędu postępowanie zawieszone z przyczyny określonej w ust. 1 w przypadku prawomocnego zakończenia postępowania w tej sprawie.",
+     "akt": "DU/2025/1169",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nieuregulowanych w niniejszej ustawie stosuje się przepisy ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych.",
+     "akt": "DU/2025/1169",
+     "jednostka": "art. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa wchodzi w życie z dniem 1 stycznia 2026 r.",
+     "akt": "DU/2025/1169",
+     "jednostka": "art. 8",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projekt wymaga doprecyzowania, aby w art. 2 ust. 1 uwzględnić świadczenia z prawem powstałym po 1 stycznia 2026 r., zastrzec przepisy o zawieszaniu prawa do świadczeń oraz uregulować stosowanie art. 136 ust. 3 i tryb ustalania kręgu uprawnionych po zmarłym.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Z tekstu ustawy wynika zarówno wadliwe odesłanie, jak i brak wskazania dnia obliczenia hipotetycznej emerytury dla renty rodzinnej z art. 1 pkt 3. Art. 2 ust. 3 odsyła do nieistniejącej „emerytury, o której mowa w art. 1 pkt 2 lub 3” oraz do art. 2 ust. 1, który dotyczy wyłącznie emerytury z art. 1 pkt 1 i każe ustalać ją „na dzień jej ustalenia w latach 2009–2019”. Osoby z art. 1 pkt 3 nie miały ustalonego prawa do emerytury, a ustawa o emeryturach i rentach z FUS (art. 65 ust. 1, art. 73 ust. 1–2, art. 25 ust. 1) nie określa wprost dnia obliczenia hipotetycznej emerytury. Choć wykładnia celowościowa i zakaz wykładni per non est przemawiają za przyjęciem dnia śmierci w czerwcu, waga średnia jest zawyżona wobec wąskiego kręgu adresatów i dostępności tej wykładni.",
+   "cytaty": [
+    {
+     "tekst": "zmarli w czerwcu w latach 2009–2019 oraz nie mieli ustalonego prawa do emerytury.",
+     "akt": "DU/2025/1169",
+     "jednostka": "art. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustalenie wysokości emerytury, o której mowa w art. 1 pkt 1, następuje na dzień jej ustalenia w latach 2009–2019",
+     "akt": "DU/2025/1169",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podstawą ustalenia wysokości renty rodzinnej, o której mowa w art. 1 pkt 2 lub 3, jest wysokość emerytury, o której mowa w art. 1 pkt 2 lub 3, ustalona w sposób określony w ust. 1 i 2.",
+     "akt": "DU/2025/1169",
+     "jednostka": "art. 2 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W projekcie brakuje przepisu o wejściu w życie ustawy, a ponadto w przepisie przejściowym należy określić datę wypłaty ponownie ustalonej renty oraz objąć nim także decyzje wydane po podjęciu postępowania z art. 4.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 101.9,
+ "tokeny_wejscia": 21381,
+ "tokeny_wyjscia": 14836,
+ "wyciag": false,
+ "proby": 1
+}

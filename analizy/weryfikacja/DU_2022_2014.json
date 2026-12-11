@@ -1,0 +1,116 @@
+{
+ "specyfikacja": "S012",
+ "eli": "DU/2022/2014",
+ "raport": "analizy/DU_2022_2014.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2022_2014.md": "b1c58c417d3a455ffe2f5d780f44c4cd3eea5a27ce656bbca884fc841a1fa9dd",
+  "dane/ustawy/2022/2022-2014-o-szczegolnym-wsparciu-podmiotow-poszkodowanych-w-zwiazku-z-sytuacja-ekologiczna.md": "81d8f9bf9d26e5bfb7df6bd4f363e3a97b640d1131f2518055da9a2770227929",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Art. 9 ust. 1 ustawy rzeczywiście odsyła do Funduszu Pracy określonego w ustawie z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy, którą zastąpiła ustawa z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia. Rozstrzygnięcie, czy wada nadal istnieje i nie została zamknięta, wymaga jednak weryfikacji niezałączonej ustawy z 2025 r. oraz ewentualnych późniejszych nowelizacji, w szczególności pod kątem jej przepisów przejściowych i zmieniających (np. ewentualnej klauzuli przeliczającej odesłania do ustawy z 2004 r. lub Funduszu Pracy). Nawet gdyby odesłanie pozostało nieaktualne, ma ono charakter czysto redakcyjny i porządkujący: Fundusz Pracy nie uległ likwidacji, a przepis dotyczy wewnętrznego finansowania świadczenia, bez skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Jednorazowe świadczenie oraz koszty obsługi wypłaty tego świadczenia są finansowane z Funduszu Pracy, o którym mowa w ustawie z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2023 r. poz. 735).",
+     "akt": "DU/2022/2014",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Przed uchwaleniem należy zweryfikować aktualny adres publikacyjny ustawy z dnia 20 marca 2025 r. (w tym zasadność dopisku „z późn. zm.” lub przywołania tekstu jednolitego) oraz dodać przepis o wejściu w życie.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 11 ust. 1 oraz wprowadzenie do wyliczenia w art. 11 ust. 3 konsekwentnie obejmują dwie kategorie pism: „w sprawie jednorazowego świadczenia lub nienależnie pobranego jednorazowego świadczenia”, natomiast art. 11 ust. 3 pkt 2 ogranicza 14-dniową fikcję doręczenia wyłącznie do pism „w sprawie jednorazowego świadczenia”. KPA nie przewiduje ogólnej fikcji doręczenia po 14 dniach dla konta w systemie teleinformatycznym organu (art. 46 § 3–10 KPA uchylono), a art. 71ab ustawy o systemie ubezpieczeń społecznych nie został w tej ustawie recypowany, gdyż art. 11 wprowadza autonomiczną regulację doręczeń. Choć wykładnia celowościowa i zaimek „ich” mogą skłaniać do objęcia pkt 2 także decyzji o zwrocie, fikcji doręczenia nie wolno wykładać rozszerzająco na niekorzyść adresata, co stwarza realne ryzyko kwestionowania skuteczności doręczenia i prawomocności decyzji (art. 10 ust. 6–8).",
+   "cytaty": [
+    {
+     "tekst": "Decyzje, postanowienia, zawiadomienia, wezwania, informacje i inne pisma w sprawie jednorazowego świadczenia lub nienależnie pobranego jednorazowego świadczenia Zakład doręcza w postaci elektronicznej na profilu informacyjnym.",
+     "akt": "DU/2022/2014",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 1, decyzje, postanowienia, zawiadomienia, wezwania, informacje i inne pisma w sprawie jednorazowego świadczenia lub nienależnie pobranego jednorazowego świadczenia uznaje się za doręczone:",
+     "akt": "DU/2022/2014",
+     "jednostka": "art. 11 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "po upływie 14 dni od dnia umieszczenia decyzji, postanowienia, zawiadomienia, wezwania, informacji lub innego pisma w sprawie jednorazowego świadczenia na profilu informacyjnym – w przypadku ich nieodebrania.",
+     "akt": "DU/2022/2014",
+     "jednostka": "art. 11 ust. 3 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W przepisie przejściowym należy zastąpić wyrażenie „po dniu wejścia w życie niniejszej ustawy” formułą „od dnia wejścia w życie niniejszej ustawy”, aby uniknąć jednodniowej luki w dniu wejścia nowelizacji w życie.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Przewiduje ona dwie decyzje Zakładu: o odmowie przyznania świadczenia (art. 8 ust. 1) i o zwrocie nienależnie pobranego świadczenia (art. 10 ust. 2), lecz tryb odwołania do sądu powszechnego (KPC) oraz stosowanie art. 83 ust. 5–7 i art. 83a ustawy o systemie ubezpieczeń społecznych (sus) wskazuje wyłącznie dla decyzji odmownej (art. 8 ust. 2). Art. 10 ust. 13 odsyła wybiórczo tylko do art. 84 ust. 1a i 8–8e sus, pomijając art. 83 sus, mimo że ust. 7–8 mówią o „prawomocnej decyzji”. Ani art. 476 § 2 pkt 4 KPC (norma definicyjna), ani art. 83 ust. 2 sus (osłabiony wnioskowaniem a contrario z art. 8 ust. 2 i art. 10 ust. 13) nie usuwają jednoznacznie konkurencji drogi z KPA i PPSA ani braku norm o samokontroli ZUS.",
+   "cytaty": [
+    {
+     "tekst": "Odmowa przyznania prawa do jednorazowego świadczenia następuje w drodze decyzji.",
+     "akt": "DU/2022/2014",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od decyzji, o której mowa w ust. 1, przysługuje odwołanie do właściwego sądu w terminie i według zasad określonych w przepisach ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego",
+     "akt": "DU/2022/2014",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy art. 83 ust. 5–7 i art. 83a ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych stosuje się.",
+     "akt": "DU/2022/2014",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zakład zobowiązuje płatnika składek do zwrotu nienależnie pobranego jednorazowego świadczenia oraz ustala kwotę nienależnie pobranego jednorazowego świadczenia w drodze decyzji.",
+     "akt": "DU/2022/2014",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do nienależnie pobranego jednorazowego świadczenia stosuje się przepisy art. 84 ust. 1a i 8–8e ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych.",
+     "akt": "DU/2022/2014",
+     "jednostka": "art. 10 ust. 13",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Przepis przejściowy obejmuje wyłącznie wszczęte postępowania sądowe i wymaga uzupełnienia o decyzje wydane przed dniem wejścia w życie nowelizacji, wobec których biegnie termin zaskarżenia lub toczy się postępowanie z wniosku o ponowne rozpatrzenie sprawy.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 148.3,
+ "tokeny_wejscia": 13075,
+ "tokeny_wyjscia": 21557,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,103 @@
+{
+ "specyfikacja": "S012",
+ "eli": "DU/2023/1722",
+ "raport": "analizy/DU_2023_1722.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2023_1722.md": "09e4cb7ae6245af34053926d8126cd0c2d9bd50e0dff2620ac49047e7f73c223",
+  "dane/ustawy/2023/2023-1722-o-szczegolnych-rozwiazaniach-dotyczacych-regulacji-stanu-prawnego-niektorych-dro.md": "78cfb7dafc55064dece27b627e5b08a5b4a1a8c1a281f22011b620c6c271ebdc",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z zestawienia art. 4 ust. 2, art. 9 ust. 2 i ust. 8 ustawy z art. 92 ust. 1 i 2 ustawy o samorządzie powiatowym: w mieście na prawach powiatu prezydent miasta jednocześnie wnioskuje w imieniu gminy, orzeka jako starosta o nabyciu nieruchomości i ustala odszkodowanie płacone z budżetu tego miasta. Ustawa nie zawiera reguły wyłączenia. Test falsyfikacji nie wykazuje przepisu ogólnego jednoznacznie zamykającego lukę: art. 25 § 1 KPA dotyczy interesu osobistego kierownika, a stosowanie art. 24 § 1 pkt 1 i 4 KPA (pominiętego w analizie znaleziska) do prezydenta miasta jako przedstawiciela gminy-strony budzi rozbieżności orzecznicze między sprawami wywłaszczeniowymi a odszkodowawczymi oraz komplikuje tok instancji z art. 26 § 2 KPA. Odesłanie z art. 11 ust. 2 nie przenosi też jednoznacznie szczególnych wyłączeń z art. 124 ust. 8 i art. 142 ust. 2 ugn.",
+   "cytaty": [
+    {
+     "tekst": "Decyzję o nabyciu nieruchomości wydaje właściwy miejscowo starosta wykonujący zadania z zakresu administracji rządowej na wniosek wójta (burmistrza, prezydenta miasta).",
+     "akt": "DU/2023/1722",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli w terminie 2 miesięcy od dnia, w którym decyzja o nabyciu nieruchomości stała się ostateczna, nie dojdzie do uzgodnienia, o którym mowa w ust. 1, wysokość odszkodowania ustala starosta w drodze decyzji w terminie 30 dni od dnia wszczęcia postępowania.",
+     "akt": "DU/2023/1722",
+     "jednostka": "art. 9 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Za nieruchomości, użytkowanie wieczyste oraz ograniczone prawa rzeczowe do nieruchomości lub ich części, o których mowa w art. 6 ust. 1 pkt 2, odszkodowanie wypłaca gmina.",
+     "akt": "DU/2023/1722",
+     "jednostka": "art. 9 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "W zakresie nieuregulowanym w niniejszej ustawie do postępowań w sprawach wydania decyzji o nabyciu nieruchomości stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2023 r. poz. 775 i 803).",
+     "akt": "DU/2023/1722",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie usuwa lukę według wzorca z art. 7 ust. 5 ustawy o wielkoobszarowych terenach zdegradowanych, obejmując decyzje o nabyciu i odszkodowaniu z zachowaniem dwuinstancyjności, a przed wniesieniem wymaga jedynie rozważenia przepisu przejściowego dla spraw w toku.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Obie wady wynikają wprost z art. 5 ust. 1 pkt 2 oraz ust. 3–5 w zw. z art. 6 ust. 7 ustawy. Po pierwsze, zakaz obrotu nieruchomościami prywatnymi pod rygorem bezwzględnej nieważności nie podlega ujawnieniu w księdze wieczystej ani zbiorze dokumentów, a przy zasadzie zamkniętego katalogu wpisów (art. 16 ust. 1 ukwh) i zasadzie legalizmu (art. 7 Konstytucji) ogólne odesłanie do odpowiedniego stosowania ugn (art. 11 ust. 2 w zw. z art. 117 ugn) nie daje pewnej podstawy wpisu ani obowiązku organu; rękojmia z art. 5 ukwh nie sanuje zaś bezwzględnej nieważności. Po drugie, art. 5 ust. 4 wiąże zakaz z doręczeniem zawiadomienia z ust. 1, nie rozstrzygając chwili jego powstania przy wielości adresatów ani przy nieuregulowanym stanie prawnym, gdzie zawiadomienie z ust. 1 doręcza się wyłącznie wnioskodawcy, a pozostałym stronom obwieszczeniem z ust. 3.",
+   "cytaty": [
+    {
+     "tekst": "właścicieli lub użytkowników wieczystych nieruchomości objętych wnioskiem, o którym mowa w art. 4 ust. 2, na adres wskazany w katastrze nieruchomości; doręczenie zawiadomienia na adres wskazany w katastrze nieruchomości jest skuteczne.",
+     "akt": "DU/2023/1722",
+     "jednostka": "art. 5 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku nieruchomości o nieuregulowanym stanie prawnym starosta wysyła zawiadomienie, o którym mowa w ust. 1, jedynie wnioskodawcy, zaś pozostałe strony postępowania zawiadamia, w drodze obwieszczenia, w siedzibie swojego urzędu, a także w urzędzie gminy właściwej ze względu na położenie nieruchomości, oraz w Biuletynie Informacji Publicznej na stronach podmiotowych tych urzędów.",
+     "akt": "DU/2023/1722",
+     "jednostka": "art. 5 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z dniem doręczenia zawiadomienia, o którym mowa w ust. 1, nieruchomości objęte wnioskiem, o którym mowa w art. 4 ust. 2, nie mogą być przedmiotem obrotu w rozumieniu ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami do dnia, w którym decyzja w sprawie tego wniosku stała się ostateczna.",
+     "akt": "DU/2023/1722",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Czynność dokonana z naruszeniem ust. 4 jest nieważna.",
+     "akt": "DU/2023/1722",
+     "jednostka": "art. 5 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ostateczna decyzja o nabyciu nieruchomości stanowi podstawę do dokonania wpisów w księdze wieczystej i katastrze nieruchomości.",
+     "akt": "DU/2023/1722",
+     "jednostka": "art. 6 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja idzie we właściwym kierunku, lecz wymaga doprecyzowania chwili powstania zakazu w ust. 4 odrębnie dla każdej nieruchomości oraz w przypadku współwłasności, a także zsynchronizowania momentu wejścia zakazu w życie z ujawnieniem wzmianki o wszczęciu postępowania w księdze wieczystej.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 109.2,
+ "tokeny_wejscia": 11549,
+ "tokeny_wyjscia": 16100,
+ "wyciag": false,
+ "proby": 1
+}
