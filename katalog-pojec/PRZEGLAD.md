@@ -95,4 +95,4 @@ id,status,rola,uwagi
 - `rola`: role z tabel wyżej, rozdzielone `;`, pusta przy `odrzucony`;
 - `uwagi`: krótko (do 150 znaków), obowiązkowo przy kilku rolach i przy wieloznaczności; pole w cudzysłowie, jeśli zawiera przecinek.
 
-Po zapisaniu uruchom `python3 katalog/przeglad.py sprawdz PNN` i popraw błędy, aż polecenie zakończy się bez błędu.
+Po zapisaniu uruchom `python3 katalog-pojec/przeglad.py sprawdz PNN` i popraw błędy, aż polecenie zakończy się bez błędu.

@@ -101,6 +101,15 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
 - **Lean 4** sprawdza strukturę: czy przepis, do którego odsyła ustawa, istnieje i obowiązuje. Wynik jest powtarzalny i obejmuje cały zbiór naraz. Każde wskazanie martwego odesłania ocenia potem Claude w kontekście ustawy i porównuje z tekstem jednolitym ([S006](specs/S006-przeglad-martwych-odeslan.md)), a GPT weryfikuje je niezależnie ([S007](specs/S007-niezalezna-weryfikacja-S006.md)).
 - **Analiza AI** czyta jedną ustawę i szuka wad treści, takich jak luki, sprzeczności czy niedokończone procedury, a dla każdej proponuje brzmienie poprawki. Co godzinę skrypt [`narzedzia/przebieg.py`](narzedzia/przebieg.py) bierze następną ustawę, od najnowszej, zapisuje raport w [`analizy/`](analizy/) i dopisuje wiersz do tabeli w sekcji [Co znalazła pogłębiona analiza ustaw](#co-znalazła-pogłębiona-analiza-ustaw). Wyniki nie są sprawdzone przez prawnika.
 
+## Lista kontrolna
+
+1. **Lean strukturalny** ([S001](specs/S001-readme-opis-danych.md), [S004](specs/S004-lean-strukturalny.md)) i **kontrola** ([S005](specs/S005-weryfikacja-krzyzowa.md), [S006](specs/S006-przeglad-martwych-odeslan.md), [S007](specs/S007-niezalezna-weryfikacja-S006.md), [S008](specs/S008-przeglad-watpliwych-odeslan.md))
+2. **Analiza głęboka każdej ustawy** ([S002](specs/S002-prompt-analizy-ustawy.md), [S003](specs/S003-przebieg-analiz.md))
+3. **Analiza krzyżowa kontroli głębokiej**
+4. **Katalog pojęć do analizy znaczeniowej** ([S009](specs/S009-katalog-jezykowy.md))
+5. **Klasyfikacja pojęć za pomocą katalogu znaczeniowego** ([S010](specs/S010-klasyfikacja-leksykalna.md))
+6. **Budowa drzewa**
+
 ## Co znalazł Lean?
 
 **515 wskazań martwych celów odesłań w 204 ustawach, niezależnie potwierdzonych przez Claude i GPT** ([S006](specs/S006-przeglad-martwych-odeslan.md), [S007](specs/S007-niezalezna-weryfikacja-S006.md)). W tych pozycjach automat poprawnie wskazał akt i pełny adres jednostki uchylonej albo nieistniejącej. Na przykład art. 6 ust. 8 ustawy o działalności leczniczej odsyła do ust. 5, który uchylono.
@@ -162,128 +171,128 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
-| Data | Ustawa | Problemy | Analiza |
+| Data | Nr ustawy | Problemy | Analiza |
 | --- | --- | ---: | --- |
-| 2022-09-02 | [o szczególnym wsparciu podmiotów poszkodowanych w związku z sytuacją e…](analizy/DU_2022_2014.md) | 3 | 2026-12-11 17:06 |
-| 2022-09-15 | [o szczególnych rozwiązaniach w zakresie niektórych źródeł ciepła w zwi…](analizy/DU_2022_1967.md) | 2 | 2026-12-11 16:52 |
-| 2022-09-15 | [o medycynie laboratoryjnej](analizy/DU_2022_2280.md) | 6 | 2026-12-11 16:37 |
-| 2022-09-29 | [o zasadach realizacji programów wsparcia przedsiębiorców w związku z s…](analizy/DU_2022_2088.md) | 1 | 2026-12-11 16:21 |
-| 2022-09-29 | [o przedłużeniu kadencji organów jednostek samorządu terytorialnego](analizy/DU_2022_2418.md) | 0 | 2026-12-11 16:02 |
-| 2022-10-07 | [o szczególnych rozwiązaniach służących ochronie odbiorców energii elek…](analizy/DU_2022_2127.md) | 3 | 2026-12-11 15:54 |
-| 2022-10-07 | [o szczególnych rozwiązaniach związanych z potwierdzaniem aktualności n…](analizy/DU_2022_2417.md) | 2 | 2026-12-11 15:36 |
-| 2022-10-07 | [o Instytucie Rozwoju Języka Polskiego im. świętego Maksymiliana Marii…](analizy/DU_2022_2463.md) | 3 | 2026-12-11 15:22 |
-| 2022-10-27 | [o zakupie preferencyjnym paliwa stałego dla gospodarstw domowych](analizy/DU_2022_2236.md) | 2 | 2026-12-11 15:07 |
-| 2022-10-27 | [o środkach nadzwyczajnych mających na celu ograniczenie wysokości cen…](analizy/DU_2022_2243.md) | 5 | 2026-12-11 14:52 |
-| 2022-11-04 | [o Centralnym Azylu dla Zwierząt](analizy/DU_2022_2375.md) | 3 | 2026-12-11 14:37 |
-| 2022-11-04 | [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 2 | 2026-12-11 14:22 |
-| 2022-11-04 | [o kooperatywach mieszkaniowych oraz zasadach zbywania nieruchomości na…](analizy/DU_2023_28.md) | 2 | 2026-12-11 14:08 |
-| 2022-11-16 | [o systemie teleinformatycznym eUmowy do obsługi niektórych umów](analizy/DU_2022_2754.md) | 4 | 2026-12-11 13:52 |
-| 2022-12-01 | [o zaniechaniu ścigania za niektóre czyny związane z organizacją wyboró…](analizy/DU_2022_2698.md) | 1 | 2026-12-11 13:35 |
-| 2022-12-01 | [o zawodzie ratownika medycznego oraz samorządzie ratowników medycznych](analizy/DU_2022_2705.md) | 4 | 2026-12-11 13:22 |
-| 2022-12-01 | [o Systemie Informacji Finansowej](analizy/DU_2023_180.md) | 2 | 2026-12-11 13:06 |
-| 2022-12-15 | [o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. o…](analizy/DU_2022_2687.md) | 3 | 2026-12-11 12:52 |
-| 2022-12-15 | [o Państwowym Instytucie Medycznym Ministerstwa Spraw Wewnętrznych i Ad…](analizy/DU_2022_2731.md) | 2 | 2026-12-11 12:36 |
-| 2023-01-13 | [o Funduszu Transformacji Województwa Śląskiego Spółce Akcyjnej](analizy/DU_2023_203.md) | 3 | 2026-12-11 12:21 |
-| 2023-01-26 | [o fundacji rodzinnej](analizy/DU_2023_326.md) | 4 | 2026-12-11 12:09 |
-| 2023-01-26 | [o finansowaniu wspólnej polityki rolnej na lata 2023-2027](analizy/DU_2023_332.md) | 3 | 2026-12-11 11:51 |
-| 2023-02-08 | [o Planie Strategicznym dla Wspólnej Polityki Rolnej na lata 2023-2027](analizy/DU_2023_412.md) | 3 | 2026-12-11 11:38 |
-| 2023-02-08 | [o świadczeniu pieniężnym przysługującym członkom rodziny funkcjonarius…](analizy/DU_2023_658.md) | 3 | 2026-12-11 11:23 |
-| 2023-03-09 | [o rejestracji i ochronie nazw pochodzenia, oznaczeń geograficznych ora…](analizy/DU_2023_588.md) | 5 | 2026-12-11 11:09 |
-| 2023-03-09 | [o badaniach klinicznych produktów leczniczych stosowanych u ludzi](analizy/DU_2023_605.md) | 7 | 2026-12-11 10:55 |
-| 2023-03-09 | [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 5 | 2026-12-11 10:37 |
-| 2023-04-14 | [o wykonaniu Umowy o handlu i współpracy między Unią Europejską i Europ…](analizy/DU_2023_839.md) | 1 | 2026-12-11 10:18 |
-| 2023-04-14 | [o systemach homologacji pojazdów oraz ich wyposażenia](analizy/DU_2023_919.md) | 3 | 2026-12-11 10:07 |
-| 2023-04-14 | [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 6 | 2026-12-11 09:54 |
-| 2023-04-14 | [o przygotowaniu i realizacji inwestycji w zakresie elektrowni szczytow…](analizy/DU_2023_1113.md) | 5 | 2026-12-11 09:38 |
-| 2023-04-14 | [o konsumenckiej pożyczce lombardowej](analizy/DU_2023_1285.md) | 4 | 2026-12-11 09:22 |
-| 2023-05-09 | [o Funduszu Ochrony Rolnictwa](analizy/DU_2023_1130.md) | 4 | 2026-12-11 09:08 |
-| 2023-05-26 | [o świadczeniu pieniężnym z tytułu pełnienia funkcji sołtysa](analizy/DU_2023_1073.md) | 2 | 2026-12-11 08:50 |
-| 2023-05-26 | [o pomocy państwa w oszczędzaniu na cele mieszkaniowe](analizy/DU_2023_1114.md) | 4 | 2026-12-11 08:38 |
-| 2023-05-26 | [o aplikacji mObywatel](analizy/DU_2023_1234.md) | 3 | 2026-12-11 08:21 |
-| 2023-05-26 | [o wspieraniu zrównoważonego rozwoju sektora rybackiego z udziałem Euro…](analizy/DU_2023_1273.md) | 4 | 2026-12-11 08:09 |
-| 2023-05-26 | [o kolejnym dodatkowym rocznym świadczeniu pieniężnym dla emerytów i re…](analizy/DU_2023_1407.md) | 2 | 2026-12-11 07:51 |
-| 2023-05-26 | [o uczestnictwie pracowników w spółce powstałej w wyniku transgraniczne…](analizy/DU_2023_1784.md) | 4 | 2026-12-11 07:38 |
-| 2023-06-16 | [o jakości w opiece zdrowotnej i bezpieczeństwie pacjenta](analizy/DU_2023_1692.md) | 4 | 2026-12-11 07:23 |
-| 2023-06-16 | [o wielkoobszarowych terenach zdegradowanych](analizy/DU_2023_1719.md) | 5 | 2026-12-11 07:09 |
-| 2023-07-07 | [o wsparciu rozwoju kompetencji cyfrowych nauczycieli](analizy/DU_2023_1369.md) | 1 | 2026-12-11 06:50 |
-| 2023-07-07 | [o świadczeniu wspierającym](analizy/DU_2023_1429.md) | 5 | 2026-12-11 06:40 |
-| 2023-07-07 | [o przygotowaniu i realizacji inwestycji w zakresie Krajowego Centrum P…](analizy/DU_2023_1501.md) | 5 | 2026-12-11 06:25 |
-| 2023-07-07 | [o ogólnoeuropejskim indywidualnym produkcie emerytalnym](analizy/DU_2023_1843.md) | 3 | 2026-12-11 06:08 |
-| 2023-07-07 | [o inwestycjach w zakresie budowy strzelnic realizowanych przez uczelni…](analizy/DU_2023_1906.md) | 4 | 2026-12-11 05:52 |
-| 2023-07-13 | [o ustanowieniu Narodowego Dnia Polskich Dzieci Wojny](analizy/DU_2023_1537.md) | 0 | 2026-12-11 05:30 |
-| 2023-07-13 | [o ułatwieniach w przygotowaniu i realizacji inwestycji w zakresie biog…](analizy/DU_2023_1597.md) | 2 | 2026-12-11 05:22 |
-| 2023-07-13 | [o szczególnych rozwiązaniach dotyczących regulacji stanu prawnego niek…](analizy/DU_2023_1722.md) | 2 | 2026-12-11 05:08 |
-| 2023-07-13 | [o rewitalizacji rzeki Odry](analizy/DU_2023_1963.md) | 2 | 2026-12-11 04:53 |
-| 2023-07-28 | [o delegowaniu kierowców w transporcie drogowym](analizy/DU_2023_1523.md) | 3 | 2026-12-11 04:36 |
-| 2023-07-28 | [o zwalczaniu nadużyć w komunikacji elektronicznej](analizy/DU_2023_1703.md) | 5 | 2026-12-11 04:23 |
-| 2023-08-17 | [o osłonach socjalnych dla pracowników sektora elektroenergetycznego i…](analizy/DU_2023_1737.md) | 2 | 2026-12-11 04:06 |
-| 2023-08-17 | [o szczególnej opiece geriatrycznej](analizy/DU_2023_1831.md) | 3 | 2026-12-11 03:52 |
-| 2023-08-17 | [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 4 | 2026-12-11 03:39 |
-| 2023-12-19 | [o szczególnych rozwiązaniach służących zachowaniu ważności niektórych…](analizy/DU_2023_2768.md) | 0 | 2026-12-11 03:16 |
-| 2024-01-16 | [o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na…](analizy/DU_2024_123.md) | 0 | 2026-12-11 03:04 |
-| 2024-04-26 | [o zapewnianiu spełniania wymagań dostępności niektórych produktów i us…](analizy/DU_2024_731.md) | 4 | 2026-12-11 02:56 |
-| 2024-05-15 | [o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka…](analizy/DU_2024_858.md) | 4 | 2026-12-11 02:37 |
-| 2024-05-23 | [o bonie energetycznym oraz o zmianie niektórych ustaw w celu ogranicze…](analizy/DU_2024_859.md) | 3 | 2026-12-11 02:24 |
-| 2024-06-14 | [o ochronie sygnalistów](analizy/DU_2024_928.md) | 4 | 2026-12-11 02:10 |
-| 2024-07-12 | [Prawo komunikacji elektronicznej](analizy/DU_2024_1221.md) | 4 | 2026-12-11 01:54 |
-| 2024-07-12 | [Przepisy wprowadzające ustawę - Prawo komunikacji elektronicznej](analizy/DU_2024_1222.md) | 2 | 2026-12-11 01:36 |
-| 2024-10-01 | [o dochodach jednostek samorządu terytorialnego](analizy/DU_2024_1572.md) | 4 | 2026-12-11 01:25 |
-| 2024-10-18 | [o świadczeniu honorowym z tytułu ukończenia 100 lat życia](analizy/DU_2024_1674.md) | 1 | 2026-12-11 01:09 |
-| 2024-10-18 | [o udziale Rzeczypospolitej Polskiej w Systemie Wjazdu/Wyjazdu](analizy/DU_2024_1688.md) | 4 | 2026-12-11 00:53 |
-| 2024-11-06 | [o opodatkowaniu wyrównawczym jednostek składowych grup międzynarodowyc…](analizy/DU_2024_1685.md) | 2 | 2026-12-11 00:37 |
-| 2024-11-19 | [o likwidacji Fundacji Platforma Przemysłu Przyszłości](analizy/DU_2024_1823.md) | 1 | 2026-12-11 00:19 |
-| 2024-11-21 | [o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na…](analizy/DU_2024_1925.md) | 0 | 2026-12-11 00:05 |
-| 2024-11-27 | [o finansowaniu działań zmierzających do zwiększenia zdolności produkcj…](analizy/DU_2024_1826.md) | 1 | 2026-12-10 23:48 |
-| 2024-12-05 | [o ochronie ludności i obronie cywilnej](analizy/DU_2024_1907.md) | 6 | 2026-12-10 23:43 |
-| 2024-12-20 | [o Radzie Fiskalnej](analizy/DU_2025_39.md) | 4 | 2026-12-10 22:33 |
-| 2024-12-20 | [o podmiotach obsługujących kredyty i nabywcach kredytów](analizy/DU_2025_146.md) | 6 | 2026-12-10 22:09 |
-| 2025-01-09 | [o ustanowieniu Narodowego Dnia Pamięci Żołnierzy Armii Krajowej](analizy/DU_2025_165.md) | 0 | 2026-12-10 21:45 |
-| 2025-03-07 | [o unijnej sieci danych dotyczących poziomu zrównoważenia gospodarstw r…](analizy/DU_2025_368.md) | 2 | 2026-12-10 21:29 |
-| 2025-03-20 | [o rynku pracy i służbach zatrudnienia](analizy/DU_2025_620.md) | 3 | 2026-12-10 21:08 |
-| 2025-03-20 | [o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytori…](analizy/DU_2025_621.md) | 4 | 2026-12-10 21:00 |
-| 2025-06-04 | [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 4 | 2026-12-10 17:55 |
-| 2025-06-04 | [o ustanowieniu 11 lipca Narodowym Dniem Pamięci o Polakach - Ofiarach…](analizy/DU_2025_891.md) | 0 | 2026-12-10 14:42 |
-| 2025-06-25 | [o krajowym systemie certyfikacji cyberbezpieczeństwa](analizy/DU_2025_1017.md) | 5 | 2026-12-10 13:40 |
-| 2025-07-25 | [o szczególnych zasadach przygotowania i realizacji strategicznych inwe…](analizy/DU_2025_1080.md) | 3 | 2026-12-10 12:30 |
-| 2025-07-25 | [o Instytucie imienia Wincentego Witosa](analizy/DU_2025_1088.md) | 2 | 2026-12-10 11:23 |
-| 2025-07-25 | [o szczególnych rozwiązaniach w zakresie przechowywania nawozów natural…](analizy/DU_2025_1187.md) | 2 | 2026-12-10 10:17 |
-| 2025-08-05 | [o ustalaniu wysokości emerytur z Funduszu Ubezpieczeń Społecznych usta…](analizy/DU_2025_1169.md) | 2 | 2026-12-10 09:11 |
-| 2025-08-05 | [o certyfikacji wykonawców zamówień publicznych](analizy/DU_2025_1235.md) | 3 | 2026-12-10 08:04 |
-| 2025-09-12 | [o bonie ciepłowniczym oraz o zmianie niektórych ustaw w celu ogranicze…](analizy/DU_2025_1302.md) | 3 | 2026-12-10 06:57 |
-| 2025-09-26 | [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 5 | 2026-12-10 05:48 |
-| 2025-11-05 | [o układach zbiorowych pracy i porozumieniach zbiorowych](analizy/DU_2025_1661.md) | 3 | 2026-12-10 04:40 |
-| 2025-11-07 | [o nadzorze nad ogólnym bezpieczeństwem produktów](analizy/DU_2025_1826.md) | 4 | 2026-12-10 03:33 |
-| 2025-11-07 | [o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na…](analizy/DU_2025_1840.md) | 1 | 2026-12-10 02:25 |
-| 2025-11-21 | [o zdrowiu zwierząt](analizy/DU_2025_1795.md) | 3 | 2026-12-10 01:20 |
-| 2025-11-21 | [o ustanowieniu "Programu modernizacji Policji, Straży Granicznej, Pańs…](analizy/DU_2025_1810.md) | 1 | 2026-12-10 00:10 |
-| 2025-12-04 | [o szczególnych zasadach realizacji zadań związanych z inwestycją w zak…](analizy/DU_2025_1846.md) | 3 | 2026-12-09 23:05 |
-| 2026-01-09 | [Ustawa budżetowa na rok 2026 z dnia 9 stycznia 2026 r](analizy/DU_2026_62.md) | 0 | 2026-12-09 21:56 |
-| 2026-01-23 | [o ustanowieniu Dnia Inwalidy Wojennego](analizy/DU_2026_179.md) | 0 | 2026-12-09 20:50 |
-| 2026-01-23 | [o zawodzie psychologa oraz samorządzie zawodowym psychologów](analizy/DU_2026_187.md) | 6 | 2026-12-09 19:50 |
-| 2026-01-23 | [o wygaszeniu rozwiązań wynikających z ustawy o pomocy obywatelom Ukrai…](analizy/DU_2026_203.md) | 5 | 2026-12-09 18:37 |
-| 2026-02-13 | [o działalności kosmicznej](analizy/DU_2026_465.md) | 4 | 2026-12-09 17:29 |
-| 2026-02-27 | [o wojewódzkich zespołach koordynacji do spraw polityki umiejętności](analizy/DU_2026_451.md) | 4 | 2026-12-09 16:22 |
-| 2026-03-13 | [o niekaraniu obywateli Rzeczypospolitej Polskiej biorących udział po s…](analizy/DU_2026_435.md) | 2 | 2026-12-09 15:13 |
-| 2026-03-27 | [o zarządzaniu danymi](analizy/DU_2026_548.md) | 3 | 2026-12-09 14:07 |
-| 2026-05-15 | [o Krajowym Rejestrze Oznakowanych Psów i Kotów](analizy/DU_2026_755.md) | 4 | 2026-12-09 13:00 |
-| 2026-05-15 | [o udziale Rzeczypospolitej Polskiej w systemie Eurodac](analizy/DU_2026_760.md) | 5 | 2026-12-09 11:51 |
-| 2026-05-29 | [o utworzeniu Wojskowej Akademii Medycznej](analizy/DU_2026_821.md) | 3 | 2026-12-09 10:43 |
-| 2026-05-29 | [o szczególnych środkach ochrony w postępowaniu cywilnym osób uczestnic…](analizy/DU_2026_830.md) | 1 | 2026-12-09 09:31 |
-| 2026-05-29 | [o szczególnych rozwiązaniach związanych z wynikami ewaluacji jakości d…](analizy/DU_2026_971.md) | 3 | 2026-12-09 08:22 |
-| 2026-05-29 | [o szczególnych rozwiązaniach w zakresie rozpoznawania spraw dotyczącyc…](analizy/DU_2026_985.md) | 2 | 2026-12-09 07:15 |
-| 2026-06-11 | [o związku metropolitalnym w województwie pomorskim](analizy/DU_2026_912.md) | 4 | 2026-12-09 06:06 |
-| 2026-06-11 | [o osobach starszych i koordynacji opieki długoterminowej](analizy/DU_2026_986.md) | 2 | 2026-12-09 04:56 |
-| 2026-07-03 | [o systemach sztucznej inteligencji](analizy/DU_2026_1003.md) | 5 | 2026-12-09 03:48 |
-| 2026-07-03 | [o osobistych kontach inwestycyjnych](analizy/DU_2026_1098.md) | 4 | 2026-12-09 02:36 |
-| 2026-09-18 | [o podatku od nadzwyczajnych zysków osiągniętych w okresie od marca 202…](analizy/DU_2026_1287.md) | 3 | 2026-12-09 01:24 |
-| 2026-09-18 | [o szczególnych rozwiązaniach związanych z organizacją XXVI Światowego…](analizy/DU_2026_1343.md) | 5 | 2026-12-09 00:17 |
-| 2018-07-20 | [o pomocy państwa w ponoszeniu wydatków mieszkaniowych w pierwszych lat…](analizy/DU_2018_1540-2026-12-08.md) | 5 | 2026-12-08 |
+| 2022-09-02 | [DU/2022/2014](analizy/DU_2022_2014.md) | 3 | 2026-12-11 17:06 |
+| 2022-09-15 | [DU/2022/1967](analizy/DU_2022_1967.md) | 2 | 2026-12-11 16:52 |
+| 2022-09-15 | [DU/2022/2280](analizy/DU_2022_2280.md) | 6 | 2026-12-11 16:37 |
+| 2022-09-29 | [DU/2022/2088](analizy/DU_2022_2088.md) | 1 | 2026-12-11 16:21 |
+| 2022-09-29 | [DU/2022/2418](analizy/DU_2022_2418.md) | 0 | 2026-12-11 16:02 |
+| 2022-10-07 | [DU/2022/2127](analizy/DU_2022_2127.md) | 3 | 2026-12-11 15:54 |
+| 2022-10-07 | [DU/2022/2417](analizy/DU_2022_2417.md) | 2 | 2026-12-11 15:36 |
+| 2022-10-07 | [DU/2022/2463](analizy/DU_2022_2463.md) | 3 | 2026-12-11 15:22 |
+| 2022-10-27 | [DU/2022/2236](analizy/DU_2022_2236.md) | 2 | 2026-12-11 15:07 |
+| 2022-10-27 | [DU/2022/2243](analizy/DU_2022_2243.md) | 5 | 2026-12-11 14:52 |
+| 2022-11-04 | [DU/2022/2375](analizy/DU_2022_2375.md) | 3 | 2026-12-11 14:37 |
+| 2022-11-04 | [DU/2022/2727](analizy/DU_2022_2727.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 2 | 2026-12-11 14:22 |
+| 2022-11-04 | [DU/2023/28](analizy/DU_2023_28.md) | 2 | 2026-12-11 14:08 |
+| 2022-11-16 | [DU/2022/2754](analizy/DU_2022_2754.md) | 4 | 2026-12-11 13:52 |
+| 2022-12-01 | [DU/2022/2698](analizy/DU_2022_2698.md) | 1 | 2026-12-11 13:35 |
+| 2022-12-01 | [DU/2022/2705](analizy/DU_2022_2705.md) | 4 | 2026-12-11 13:22 |
+| 2022-12-01 | [DU/2023/180](analizy/DU_2023_180.md) | 2 | 2026-12-11 13:06 |
+| 2022-12-15 | [DU/2022/2687](analizy/DU_2022_2687.md) | 3 | 2026-12-11 12:52 |
+| 2022-12-15 | [DU/2022/2731](analizy/DU_2022_2731.md) | 2 | 2026-12-11 12:36 |
+| 2023-01-13 | [DU/2023/203](analizy/DU_2023_203.md) | 3 | 2026-12-11 12:21 |
+| 2023-01-26 | [DU/2023/326](analizy/DU_2023_326.md) | 4 | 2026-12-11 12:09 |
+| 2023-01-26 | [DU/2023/332](analizy/DU_2023_332.md) | 3 | 2026-12-11 11:51 |
+| 2023-02-08 | [DU/2023/412](analizy/DU_2023_412.md) | 3 | 2026-12-11 11:38 |
+| 2023-02-08 | [DU/2023/658](analizy/DU_2023_658.md) | 3 | 2026-12-11 11:23 |
+| 2023-03-09 | [DU/2023/588](analizy/DU_2023_588.md) | 5 | 2026-12-11 11:09 |
+| 2023-03-09 | [DU/2023/605](analizy/DU_2023_605.md) | 7 | 2026-12-11 10:55 |
+| 2023-03-09 | [DU/2023/650](analizy/DU_2023_650.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 5 | 2026-12-11 10:37 |
+| 2023-04-14 | [DU/2023/839](analizy/DU_2023_839.md) | 1 | 2026-12-11 10:18 |
+| 2023-04-14 | [DU/2023/919](analizy/DU_2023_919.md) | 3 | 2026-12-11 10:07 |
+| 2023-04-14 | [DU/2023/1030](analizy/DU_2023_1030.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 6 | 2026-12-11 09:54 |
+| 2023-04-14 | [DU/2023/1113](analizy/DU_2023_1113.md) | 5 | 2026-12-11 09:38 |
+| 2023-04-14 | [DU/2023/1285](analizy/DU_2023_1285.md) | 4 | 2026-12-11 09:22 |
+| 2023-05-09 | [DU/2023/1130](analizy/DU_2023_1130.md) | 4 | 2026-12-11 09:08 |
+| 2023-05-26 | [DU/2023/1073](analizy/DU_2023_1073.md) | 2 | 2026-12-11 08:50 |
+| 2023-05-26 | [DU/2023/1114](analizy/DU_2023_1114.md) | 4 | 2026-12-11 08:38 |
+| 2023-05-26 | [DU/2023/1234](analizy/DU_2023_1234.md) | 3 | 2026-12-11 08:21 |
+| 2023-05-26 | [DU/2023/1273](analizy/DU_2023_1273.md) | 4 | 2026-12-11 08:09 |
+| 2023-05-26 | [DU/2023/1407](analizy/DU_2023_1407.md) | 2 | 2026-12-11 07:51 |
+| 2023-05-26 | [DU/2023/1784](analizy/DU_2023_1784.md) | 4 | 2026-12-11 07:38 |
+| 2023-06-16 | [DU/2023/1692](analizy/DU_2023_1692.md) | 4 | 2026-12-11 07:23 |
+| 2023-06-16 | [DU/2023/1719](analizy/DU_2023_1719.md) | 5 | 2026-12-11 07:09 |
+| 2023-07-07 | [DU/2023/1369](analizy/DU_2023_1369.md) | 1 | 2026-12-11 06:50 |
+| 2023-07-07 | [DU/2023/1429](analizy/DU_2023_1429.md) | 5 | 2026-12-11 06:40 |
+| 2023-07-07 | [DU/2023/1501](analizy/DU_2023_1501.md) | 5 | 2026-12-11 06:25 |
+| 2023-07-07 | [DU/2023/1843](analizy/DU_2023_1843.md) | 3 | 2026-12-11 06:08 |
+| 2023-07-07 | [DU/2023/1906](analizy/DU_2023_1906.md) | 4 | 2026-12-11 05:52 |
+| 2023-07-13 | [DU/2023/1537](analizy/DU_2023_1537.md) | 0 | 2026-12-11 05:30 |
+| 2023-07-13 | [DU/2023/1597](analizy/DU_2023_1597.md) | 2 | 2026-12-11 05:22 |
+| 2023-07-13 | [DU/2023/1722](analizy/DU_2023_1722.md) | 2 | 2026-12-11 05:08 |
+| 2023-07-13 | [DU/2023/1963](analizy/DU_2023_1963.md) | 2 | 2026-12-11 04:53 |
+| 2023-07-28 | [DU/2023/1523](analizy/DU_2023_1523.md) | 3 | 2026-12-11 04:36 |
+| 2023-07-28 | [DU/2023/1703](analizy/DU_2023_1703.md) | 5 | 2026-12-11 04:23 |
+| 2023-08-17 | [DU/2023/1737](analizy/DU_2023_1737.md) | 2 | 2026-12-11 04:06 |
+| 2023-08-17 | [DU/2023/1831](analizy/DU_2023_1831.md) | 3 | 2026-12-11 03:52 |
+| 2023-08-17 | [DU/2023/1972](analizy/DU_2023_1972.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 4 | 2026-12-11 03:39 |
+| 2023-12-19 | [DU/2023/2768](analizy/DU_2023_2768.md) | 0 | 2026-12-11 03:16 |
+| 2024-01-16 | [DU/2024/123](analizy/DU_2024_123.md) | 0 | 2026-12-11 03:04 |
+| 2024-04-26 | [DU/2024/731](analizy/DU_2024_731.md) | 4 | 2026-12-11 02:56 |
+| 2024-05-15 | [DU/2024/858](analizy/DU_2024_858.md) | 4 | 2026-12-11 02:37 |
+| 2024-05-23 | [DU/2024/859](analizy/DU_2024_859.md) | 3 | 2026-12-11 02:24 |
+| 2024-06-14 | [DU/2024/928](analizy/DU_2024_928.md) | 4 | 2026-12-11 02:10 |
+| 2024-07-12 | [DU/2024/1221](analizy/DU_2024_1221.md) | 4 | 2026-12-11 01:54 |
+| 2024-07-12 | [DU/2024/1222](analizy/DU_2024_1222.md) | 2 | 2026-12-11 01:36 |
+| 2024-10-01 | [DU/2024/1572](analizy/DU_2024_1572.md) | 4 | 2026-12-11 01:25 |
+| 2024-10-18 | [DU/2024/1674](analizy/DU_2024_1674.md) | 1 | 2026-12-11 01:09 |
+| 2024-10-18 | [DU/2024/1688](analizy/DU_2024_1688.md) | 4 | 2026-12-11 00:53 |
+| 2024-11-06 | [DU/2024/1685](analizy/DU_2024_1685.md) | 2 | 2026-12-11 00:37 |
+| 2024-11-19 | [DU/2024/1823](analizy/DU_2024_1823.md) | 1 | 2026-12-11 00:19 |
+| 2024-11-21 | [DU/2024/1925](analizy/DU_2024_1925.md) | 0 | 2026-12-11 00:05 |
+| 2024-11-27 | [DU/2024/1826](analizy/DU_2024_1826.md) | 1 | 2026-12-10 23:48 |
+| 2024-12-05 | [DU/2024/1907](analizy/DU_2024_1907.md) | 6 | 2026-12-10 23:43 |
+| 2024-12-20 | [DU/2025/39](analizy/DU_2025_39.md) | 4 | 2026-12-10 22:33 |
+| 2024-12-20 | [DU/2025/146](analizy/DU_2025_146.md) | 6 | 2026-12-10 22:09 |
+| 2025-01-09 | [DU/2025/165](analizy/DU_2025_165.md) | 0 | 2026-12-10 21:45 |
+| 2025-03-07 | [DU/2025/368](analizy/DU_2025_368.md) | 2 | 2026-12-10 21:29 |
+| 2025-03-20 | [DU/2025/620](analizy/DU_2025_620.md) | 3 | 2026-12-10 21:08 |
+| 2025-03-20 | [DU/2025/621](analizy/DU_2025_621.md) | 4 | 2026-12-10 21:00 |
+| 2025-06-04 | [DU/2025/779](analizy/DU_2025_779.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 4 | 2026-12-10 17:55 |
+| 2025-06-04 | [DU/2025/891](analizy/DU_2025_891.md) | 0 | 2026-12-10 14:42 |
+| 2025-06-25 | [DU/2025/1017](analizy/DU_2025_1017.md) | 5 | 2026-12-10 13:40 |
+| 2025-07-25 | [DU/2025/1080](analizy/DU_2025_1080.md) | 3 | 2026-12-10 12:30 |
+| 2025-07-25 | [DU/2025/1088](analizy/DU_2025_1088.md) | 2 | 2026-12-10 11:23 |
+| 2025-07-25 | [DU/2025/1187](analizy/DU_2025_1187.md) | 2 | 2026-12-10 10:17 |
+| 2025-08-05 | [DU/2025/1169](analizy/DU_2025_1169.md) | 2 | 2026-12-10 09:11 |
+| 2025-08-05 | [DU/2025/1235](analizy/DU_2025_1235.md) | 3 | 2026-12-10 08:04 |
+| 2025-09-12 | [DU/2025/1302](analizy/DU_2025_1302.md) | 3 | 2026-12-10 06:57 |
+| 2025-09-26 | [DU/2025/1540](analizy/DU_2025_1540.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 5 | 2026-12-10 05:48 |
+| 2025-11-05 | [DU/2025/1661](analizy/DU_2025_1661.md) | 3 | 2026-12-10 04:40 |
+| 2025-11-07 | [DU/2025/1826](analizy/DU_2025_1826.md) | 4 | 2026-12-10 03:33 |
+| 2025-11-07 | [DU/2025/1840](analizy/DU_2025_1840.md) | 1 | 2026-12-10 02:25 |
+| 2025-11-21 | [DU/2025/1795](analizy/DU_2025_1795.md) | 3 | 2026-12-10 01:20 |
+| 2025-11-21 | [DU/2025/1810](analizy/DU_2025_1810.md) | 1 | 2026-12-10 00:10 |
+| 2025-12-04 | [DU/2025/1846](analizy/DU_2025_1846.md) | 3 | 2026-12-09 23:05 |
+| 2026-01-09 | [DU/2026/62](analizy/DU_2026_62.md) | 0 | 2026-12-09 21:56 |
+| 2026-01-23 | [DU/2026/179](analizy/DU_2026_179.md) | 0 | 2026-12-09 20:50 |
+| 2026-01-23 | [DU/2026/187](analizy/DU_2026_187.md) | 6 | 2026-12-09 19:50 |
+| 2026-01-23 | [DU/2026/203](analizy/DU_2026_203.md) | 5 | 2026-12-09 18:37 |
+| 2026-02-13 | [DU/2026/465](analizy/DU_2026_465.md) | 4 | 2026-12-09 17:29 |
+| 2026-02-27 | [DU/2026/451](analizy/DU_2026_451.md) | 4 | 2026-12-09 16:22 |
+| 2026-03-13 | [DU/2026/435](analizy/DU_2026_435.md) | 2 | 2026-12-09 15:13 |
+| 2026-03-27 | [DU/2026/548](analizy/DU_2026_548.md) | 3 | 2026-12-09 14:07 |
+| 2026-05-15 | [DU/2026/755](analizy/DU_2026_755.md) | 4 | 2026-12-09 13:00 |
+| 2026-05-15 | [DU/2026/760](analizy/DU_2026_760.md) | 5 | 2026-12-09 11:51 |
+| 2026-05-29 | [DU/2026/821](analizy/DU_2026_821.md) | 3 | 2026-12-09 10:43 |
+| 2026-05-29 | [DU/2026/830](analizy/DU_2026_830.md) | 1 | 2026-12-09 09:31 |
+| 2026-05-29 | [DU/2026/971](analizy/DU_2026_971.md) | 3 | 2026-12-09 08:22 |
+| 2026-05-29 | [DU/2026/985](analizy/DU_2026_985.md) | 2 | 2026-12-09 07:15 |
+| 2026-06-11 | [DU/2026/912](analizy/DU_2026_912.md) | 4 | 2026-12-09 06:06 |
+| 2026-06-11 | [DU/2026/986](analizy/DU_2026_986.md) | 2 | 2026-12-09 04:56 |
+| 2026-07-03 | [DU/2026/1003](analizy/DU_2026_1003.md) | 5 | 2026-12-09 03:48 |
+| 2026-07-03 | [DU/2026/1098](analizy/DU_2026_1098.md) | 4 | 2026-12-09 02:36 |
+| 2026-09-18 | [DU/2026/1287](analizy/DU_2026_1287.md) | 3 | 2026-12-09 01:24 |
+| 2026-09-18 | [DU/2026/1343](analizy/DU_2026_1343.md) | 5 | 2026-12-09 00:17 |
+| 2018-07-20 | [DU/2018/1540](analizy/DU_2018_1540-2026-12-08.md) | 5 | 2026-12-08 |
 
 <!-- analizy:end -->
 
 ## Katalog pojęć — jak mówią polskie ustawy?
 
-[Specyfikacja S009](specs/S009-katalog-jezykowy.md) · [kod i dane](katalog/) · [raport](katalog/wyniki/raport.md) · [katalog jako CSV](katalog/katalog.csv)
+[Specyfikacja S009](specs/S009-katalog-jezykowy.md) · [kod i dane](katalog-pojec/) · [raport](katalog-pojec/wyniki/raport.md) · [katalog jako CSV](katalog-pojec/katalog.csv)
 
 S009 zbudował z korpusu **katalog pojęć**: inwentarz zwrotów i konstrukcji, którymi polskie ustawy
 wyrażają, **czym jest przepis** (rola `typ:*`) i **z czego się składa** (rola `skladnik:*`). To
@@ -306,13 +315,6 @@ jednostek, których katalog nie pokrywa, nie ma już częstej konstrukcji, któr
 **Składniki** (części przepisu): `warunek`, `wyjątek`, `termin`, `modalność`, `skutek`, `odesłanie`,
 `podmiot`, `spójnik_wyliczenia`.
 
-## Co dalej?
-
-Proponowane kolejne tematy:
-
-1. **Ocena potwierdzonych odesłań:** po S006 i S007 ustalić skutki praktyczne oraz przygotować poprawki dla przypadków, które ich wymagają.
-2. **Strukturyzacja ustaw:** zapis, który pozwoli pewniej automatyzować zapis i odczyt ustaw (JSON, XML, Catala itp.).
-
 ## Jak publikuje się prawo w Polsce?
 
 Ustawę po podpisie Prezydenta ogłasza się w Dzienniku Ustaw, który wydaje Prezes Rady Ministrów przez Rządowe Centrum Legislacji; od 2012 r. wyłącznie elektronicznie. Wiąże tylko tekst tam ogłoszony. Zmiana ustawy to osobna ustawa (nowelizacja) z poleceniami zapisanymi prozą, np. „w art. 6 uchyla się ust. 5”, a ogłoszony tekst pierwotny pozostaje bez zmian. Aktualne brzmienie trzeba więc złożyć z oryginału i wszystkich nowelizacji.
@@ -328,7 +330,7 @@ Polska nadaje aktom identyfikatory według europejskiego standardu ELI (European
 
 **Dlaczego to problem.** Nie istnieje tekst, który byłby jednocześnie urzędowy, aktualny i czytelny dla maszyny. Tekst urzędowy jest opóźniony, aktualny jest nieurzędowy, a oba są w PDF, z którego treść trzeba wyciągać z błędami: spłaszczone indeksy górne („§ 2¹” jako „§ 21”), sklejone ustępy, noty redakcyjne w treści przepisów. Nowelizacje są prozą, więc nic nie sprawdza automatycznie, co psują w innych przepisach: uchylenie ustępu nie poprawia odesłań do niego. Tak powstają martwe odesłania.
 
-**Co z tego adresuje Nomystria.** Zamienia teksty ujednolicone na Markdown i strukturę w Lean, w której każde odesłanie jest sprawdzane w całym zbiorze naraz ([S004](specs/S004-lean-strukturalny.md)). Wyniki porównuje z tekstami jednolitymi z Dziennika Ustaw ([S006](specs/S006-przeglad-martwych-odeslan.md)) i weryfikuje niezależnie ([S007](specs/S007-niezalezna-weryfikacja-S006.md)). Przyczyny nie usuwa: źródłem dalej jest PDF, a stan prawny po ostatnim tekście jednolitym wymaga sięgnięcia do ustaw zmieniających. Następnym krokiem jest zapis strukturalny ustaw (punkt 2 w sekcji [Co dalej?](#co-dalej)).
+**Co z tego adresuje Nomystria.** Zamienia teksty ujednolicone na Markdown i strukturę w Lean, w której każde odesłanie jest sprawdzane w całym zbiorze naraz ([S004](specs/S004-lean-strukturalny.md)). Wyniki porównuje z tekstami jednolitymi z Dziennika Ustaw ([S006](specs/S006-przeglad-martwych-odeslan.md)) i weryfikuje niezależnie ([S007](specs/S007-niezalezna-weryfikacja-S006.md)). Przyczyny nie usuwa: źródłem dalej jest PDF, a stan prawny po ostatnim tekście jednolitym wymaga sięgnięcia do ustaw zmieniających. Następnym krokiem jest zapis strukturalny ustaw.
 
 ## Skąd dane i jaka metoda?
 

@@ -5,7 +5,7 @@ odczytu) i całego korpusu, w których występuje jako ciąg wyrazów (małe lit
 przestankowych, liczby jako `<n>`). Nasycenie jest spełnione, gdy żadna konstrukcja sygnalizująca
 typ nie obejmuje co najmniej 100 fragmentów reszty.
 
-    python3 katalog/pokrycie_konstrukcje.py katalog/wyniki/probka_1_ocena.csv
+    python3 katalog-pojec/pokrycie_konstrukcje.py katalog-pojec/wyniki/probka_1_ocena.csv
 """
 
 import csv

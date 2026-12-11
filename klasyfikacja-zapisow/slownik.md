@@ -1,8 +1,8 @@
 # Słownik typów i składników (S010)
 
-Jednostką klasyfikacji jest **ścieżka odczytu**: fragment tekstu własnego węzła (`katalog/drzewo.py`), czytany razem z wprowadzeniami przodków i częścią wspólną wyliczenia. Punkt „3) oznaczenie adresata petycji;” czytamy jako „Petycja powinna zawierać: oznaczenie adresata petycji”.
+Jednostką klasyfikacji jest **ścieżka odczytu**: fragment tekstu własnego węzła (`katalog-pojec/drzewo.py`), czytany razem z wprowadzeniami przodków i częścią wspólną wyliczenia. Punkt „3) oznaczenie adresata petycji;” czytamy jako „Petycja powinna zawierać: oznaczenie adresata petycji”.
 
-Ścieżka dostaje jeden **typ główny**, a pozostałe pasujące typy trafiają do `typy_dodatkowe`. Do tego dochodzą **składniki**, czyli fragmenty tekstu z rolą. Sygnały leksykalne pochodzą z przyjętych wpisów katalogu S009 (`katalog/katalog.csv`).
+Ścieżka dostaje jeden **typ główny**, a pozostałe pasujące typy trafiają do `typy_dodatkowe`. Do tego dochodzą **składniki**, czyli fragmenty tekstu z rolą. Sygnały leksykalne pochodzą z przyjętych wpisów katalogu S009 (`katalog-pojec/katalog.csv`).
 
 ## Typy
 
@@ -50,7 +50,7 @@ Uzasadnienie: typy „ramowe” (uchylenie, zmiana, wejście w życie, przejści
 
 ## Wzorzec (format)
 
-Plik `klasyfikacja/wzorzec/<eli z _>.csv`, jeden wiersz na ścieżkę (fragment inny niż tytuł):
+Plik `klasyfikacja-zapisow/wzorzec/<eli z _>.csv`, jeden wiersz na ścieżkę (fragment inny niż tytuł):
 
 | Kolumna | Treść |
 | --- | --- |

@@ -12,7 +12,7 @@ tekstu, który nie należy do jego dzieci:
 Fragmenty razem z etykietami węzłów i fragmentami dzieci pokrywają tekst każdej
 jednostki bez braków i nakładania (bramka G1). Załączniki są pomijane.
 
-    python3 katalog/drzewo.py DU/2014/1195          # wypisz fragmenty aktu
+    python3 katalog-pojec/drzewo.py DU/2014/1195          # wypisz fragmenty aktu
 """
 
 import csv

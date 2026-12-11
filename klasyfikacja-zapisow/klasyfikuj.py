@@ -1,9 +1,9 @@
 """S010: klasyfikacja leksykalna – polecenia.
 
-    python3 klasyfikacja/klasyfikuj.py akt DU/2014/1195     # wynik ścieżek jednego aktu (JSON w wierszach)
-    python3 klasyfikacja/klasyfikuj.py ocena DU/2014/1195   # porównanie z klasyfikacja/wzorzec/DU_2014_1195.csv
-    python3 klasyfikacja/klasyfikuj.py korpus               # wyniki/korpus.jsonl i wyniki/statystyki.json
-    python3 klasyfikacja/klasyfikuj.py proba                # 200 ścieżek z korpusu, ziarno z wyniki/ziarno.txt
+    python3 klasyfikacja-zapisow/klasyfikuj.py akt DU/2014/1195     # wynik ścieżek jednego aktu (JSON w wierszach)
+    python3 klasyfikacja-zapisow/klasyfikuj.py ocena DU/2014/1195   # porównanie z klasyfikacja-zapisow/wzorzec/DU_2014_1195.csv
+    python3 klasyfikacja-zapisow/klasyfikuj.py korpus               # wyniki/korpus.jsonl i wyniki/statystyki.json
+    python3 klasyfikacja-zapisow/klasyfikuj.py proba                # 200 ścieżek z korpusu, ziarno z wyniki/ziarno.txt
 """
 
 import collections

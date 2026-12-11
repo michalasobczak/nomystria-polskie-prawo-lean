@@ -1,12 +1,12 @@
 """S009: podział kandydatów na partie przeglądu, walidacja wyników i scalenie katalogu.
 
-    python3 katalog/przeglad.py partie        # przeglad/partie/PNN.csv i spis.json
-    python3 katalog/przeglad.py sprawdz P07   # walidacja przeglad/wyniki/P07.csv
-    python3 katalog/przeglad.py stan          # które partie mają poprawny wynik
-    python3 katalog/przeglad.py slepa 4242    # próba do ślepego przeglądu (ziarno z commitu)
-    python3 katalog/przeglad.py zgodnosc 4242 # kappa: ślepa próba vs decyzje partii
-    python3 katalog/przeglad.py spojnosc      # przeglad/spojnosc.csv: sprzeczne decyzje między partiami
-    python3 katalog/przeglad.py scal          # katalog.csv ze wszystkich partii i korekt
+    python3 katalog-pojec/przeglad.py partie        # przeglad/partie/PNN.csv i spis.json
+    python3 katalog-pojec/przeglad.py sprawdz P07   # walidacja przeglad/wyniki/P07.csv
+    python3 katalog-pojec/przeglad.py stan          # które partie mają poprawny wynik
+    python3 katalog-pojec/przeglad.py slepa 4242    # próba do ślepego przeglądu (ziarno z commitu)
+    python3 katalog-pojec/przeglad.py zgodnosc 4242 # kappa: ślepa próba vs decyzje partii
+    python3 katalog-pojec/przeglad.py spojnosc      # przeglad/spojnosc.csv: sprzeczne decyzje między partiami
+    python3 katalog-pojec/przeglad.py scal          # katalog.csv ze wszystkich partii i korekt
 
 Korekty po kontroli spójności i ślepej próbie są w `przeglad/korekty/*.csv` (te same kolumny
 co wynik partii, tylko zmienione wiersze); `scal` nakłada je na wyniki partii w kolejności nazw
