@@ -151,15 +151,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 58 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Przeanalizowano:** 59 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
 - **Problemy:** 173 (waga wysoka: 2, średnia: 140, niska: 31)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1)
-- **Następna:** o szczególnych rozwiązaniach służących zachowaniu ważności niektórych orzeczeń o niepełnosprawności oraz orzec… (DU/2023/2768)
+- **Następna:** o niektórych zawodach medycznych (DU/2023/1972)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2023-12-19 | [o szczególnych rozwiązaniach służących zachowaniu ważności niektórych…](analizy/DU_2023_2768.md) | 0 | 2026-12-11 03:16 |
 | 2024-01-16 | [o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na…](analizy/DU_2024_123.md) | 0 | 2026-12-11 03:04 |
 | 2024-04-26 | [o zapewnianiu spełniania wymagań dostępności niektórych produktów i us…](analizy/DU_2024_731.md) | 4 | 2026-12-11 02:56 |
 | 2024-05-15 | [o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka…](analizy/DU_2024_858.md) | 4 | 2026-12-11 02:37 |
