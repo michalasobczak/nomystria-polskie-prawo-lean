@@ -166,16 +166,17 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 125 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
-- **Problemy:** 375 (waga wysoka: 6, średnia: 295, niska: 74)
+- **Przeanalizowano:** 126 z 1176 ustaw (od najnowszej, kolejna do 5 minut po zakończeniu poprzedniej)
+- **Problemy:** 380 (waga wysoka: 6, średnia: 299, niska: 75)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1)
-- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 334 z 348 ocenionych problemów potwierdzonych; zweryfikowano 105 z 115 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
-- **Następna:** o Akademii Kopernikańskiej (DU/2022/1459)
+- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 334 z 348 ocenionych problemów potwierdzonych; zweryfikowano 105 z 116 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
+- **Następna:** o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021-2027 (DU/2022/1079)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie. „Weryfikacja”: problemy potwierdzone przez drugi model w ślepej ocenie, z odsyłaczem do werdyktów; „–” gdy nie ma czego weryfikować (0 problemów), „czeka” gdy weryfikacja jeszcze nie objęła raportu.
 
 | Data | Nr ustawy | Problemy | Weryfikacja | Analiza |
 | --- | --- | ---: | ---: | --- |
+| 2022-04-28 | [DU/2022/1459](analizy/DU_2022_1459.md) | 5 | czeka | 2026-12-11 22:04 |
 | 2022-05-12 | [DU/2022/1095](analizy/DU_2022_1095.md) | 4 | czeka | 2026-12-11 21:54 |
 | 2022-05-12 | [DU/2022/1250](analizy/DU_2022_1250.md) | 3 | czeka | 2026-12-11 21:41 |
 | 2022-05-26 | [DU/2022/1358](analizy/DU_2022_1358.md) | 0 | – | 2026-12-11 21:30 |
