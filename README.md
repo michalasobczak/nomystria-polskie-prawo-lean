@@ -151,15 +151,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 56 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 169 (waga wysoka: 2, średnia: 138, niska: 29)
+- **Przeanalizowano:** 57 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Problemy:** 173 (waga wysoka: 2, średnia: 140, niska: 31)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1)
-- **Następna:** o zapewnianiu spełniania wymagań dostępności niektórych produktów i usług przez podmioty gospodarcze (DU/2024/731)
+- **Następna:** o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na rok 2024 (DU/2024/123)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2024-04-26 | [o zapewnianiu spełniania wymagań dostępności niektórych produktów i us…](analizy/DU_2024_731.md) | 4 | 2026-12-11 02:56 |
 | 2024-05-15 | [o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka…](analizy/DU_2024_858.md) | 4 | 2026-12-11 02:37 |
 | 2024-05-23 | [o bonie energetycznym oraz o zmianie niektórych ustaw w celu ogranicze…](analizy/DU_2024_859.md) | 3 | 2026-12-11 02:24 |
 | 2024-06-14 | [o ochronie sygnalistów](analizy/DU_2024_928.md) | 4 | 2026-12-11 02:10 |
