@@ -155,15 +155,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 95 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 298 (waga wysoka: 5, średnia: 241, niska: 52)
+- **Przeanalizowano:** 96 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Problemy:** 300 (waga wysoka: 5, średnia: 242, niska: 53)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1)
-- **Następna:** o Państwowym Instytucie Medycznym Ministerstwa Spraw Wewnętrznych i Administracji (DU/2022/2731)
+- **Następna:** o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. oraz w 2024 r. w związku z sytuacją na ry… (DU/2022/2687)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2022-12-15 | [o Państwowym Instytucie Medycznym Ministerstwa Spraw Wewnętrznych i Ad…](analizy/DU_2022_2731.md) | 2 | 2026-12-11 12:36 |
 | 2023-01-13 | [o Funduszu Transformacji Województwa Śląskiego Spółce Akcyjnej](analizy/DU_2023_203.md) | 3 | 2026-12-11 12:21 |
 | 2023-01-26 | [o fundacji rodzinnej](analizy/DU_2023_326.md) | 4 | 2026-12-11 12:09 |
 | 2023-01-26 | [o finansowaniu wspólnej polityki rolnej na lata 2023-2027](analizy/DU_2023_332.md) | 3 | 2026-12-11 11:51 |
