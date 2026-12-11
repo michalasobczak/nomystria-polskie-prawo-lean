@@ -6,7 +6,8 @@ wydobycie kandydatów z zapamiętaniem pozycji tokenów i dodaje rozszerzenia z 
 
 Typ ścieżki:
 1. typy z sygnałów we własnym tekście fragmentu;
-2. typy z wprowadzeń przodków (element wyliczenia czytany z wprowadzeniem);
+2. typy z wprowadzeń przodków (element wyliczenia czytany z wprowadzeniem), a gdy tekst
+   i wprowadzenia nie mają sygnału – z części wspólnej wyliczenia;
 3. typy ramowe z tytułów nadrzędnych (`przejściowy`, `zmieniający`, `sankcja`), gdy tekst
    nie ma własnego typu ramowego; pozostałe typy z tytułów tylko wtedy, gdy 1–2 nic nie dały;
 4. typ główny: najwyższa suma wag sygnałów (waga warstwy dzielona przez liczbę typów wpisu,
@@ -127,7 +128,7 @@ def klasyfikuj_akt(sciezki, pary, syg, zakonczenia=None):
         for t in s["tytuly"]:
             if id(t) not in traf:
                 traf[id(t)] = trafienia(t, pary, syg)
-        for _, w in s["wprowadzenia"]:
+        for _, w in s["wprowadzenia"] + s["wspolne"]:
             if id(w) not in traf:
                 traf[id(w)] = trafienia(w, pary, syg)
     for f, klucz in (zakonczenia or []):
@@ -158,6 +159,14 @@ def klasyfikuj_akt(sciezki, pary, syg, zakonczenia=None):
                         if "zmieniający" in pw:
                             wymuszony = "zmieniający"
                         break
+                if not pkt:
+                    for adres, w in reversed(s["wspolne"]):  # część wspólna, gdy tekst i wprowadzenia milczą
+                        pw = punkty(traf[id(w)], WAGA_WPROWADZENIA)
+                        if pw:
+                            pkt.update(pw)
+                            uzas += [dict(t, zrodlo=adres + " (część wspólna)") for t in traf[id(w)] if typy_z([t])]
+                            skad = "część wspólna"
+                            break
             tyt = set()
             for t in s["tytuly"]:
                 tyt |= typy_z(traf[id(t)])

@@ -72,7 +72,7 @@ class TestG3Uzasadnienie(Wspolne):
                 if w["typ"] in ("nieustalony", "uchylony"):
                     continue
                 self.assertTrue(w["uzasadnienie"], (a["eli"], w["adres"]))
-                teksty = [s["czysty"]] + [p["czysty"] for _, p in s["wprowadzenia"]] + [t["czysty"] for t in s["tytuly"]]
+                teksty = [s["czysty"]] + [p["czysty"] for _, p in s["wprowadzenia"] + s["wspolne"]] + [t["czysty"] for t in s["tytuly"]]
                 for u in w["uzasadnienie"]:
                     self.assertTrue(u["regula"])
                     self.assertTrue(any(u["fragment"] in t for t in teksty), (a["eli"], w["adres"], u))
@@ -89,7 +89,7 @@ class TestG3Uzasadnienie(Wspolne):
 class TestG4BezZgadywania(unittest.TestCase):
     def test_brak_sygnalu_daje_nieustalony(self):
         f = {"eli": "TEST/0/0", "adres": "art. 1", "rola": "tekst", "typ_wezla": "art", "uchylona": False,
-             "czysty": "Zielone jabłko.", "wprowadzenia": [], "tytuly": []}
+             "czysty": "Zielone jabłko.", "wprowadzenia": [], "wspolne": [], "tytuly": []}
         f["toks"] = N.tokeny(f["czysty"])
         pary = R.D.Pary({})
         wyn = R.klasyfikuj_akt([f], pary, {"W1": {}, "W2": {}})

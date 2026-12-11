@@ -31,8 +31,15 @@ def sciezki_aktu(frs):
 
     `wprowadzenia`: lista (adres, fragment) wprowadzeń od najdalszego przodka;
     dla części wspólnej i tekstu „między” obejmuje wprowadzenie własnego węzła.
+    `wspolne`: lista (adres, fragment) części wspólnych przodków (orzeczenie bywa dopiero
+    po wyliczeniu: „1) …; 2) … – wydaje decyzję”); dla wprowadzenia i tekstu „między”
+    obejmuje część wspólną własnego węzła.
     """
     wpr = {f["adres"]: f for f in frs if f["rola"] == "wprowadzenie"}
+    wsp = {}
+    for f in frs:
+        if f["rola"] == "czesc_wspolna":
+            wsp.setdefault(f["adres"], f)
     stos, out = [], []
     for f in sorted(frs, key=lambda f: f["start"]):
         if f["rola"] == "tytul":
@@ -45,6 +52,10 @@ def sciezki_aktu(frs):
         if f["rola"] in ("czesc_wspolna", "miedzy"):
             adresy = [f["adres"]] + adresy
         f["wprowadzenia"] = [(a, wpr[a]) for a in reversed(adresy) if a in wpr and wpr[a] is not f]
+        adresy_wsp = przodkowie(f["adres"])
+        if f["rola"] in ("wprowadzenie", "miedzy"):
+            adresy_wsp = [f["adres"]] + adresy_wsp
+        f["wspolne"] = [(a, wsp[a]) for a in reversed(adresy_wsp) if a in wsp and wsp[a] is not f]
         f["tytuly"] = [t for _, t in stos]
         out.append(f)
     return out
