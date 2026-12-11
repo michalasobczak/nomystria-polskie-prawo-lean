@@ -101,6 +101,15 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
 - **Lean 4** sprawdza strukturę: czy przepis, do którego odsyła ustawa, istnieje i obowiązuje. Wynik jest powtarzalny i obejmuje cały zbiór naraz. Każde wskazanie martwego odesłania ocenia potem Claude w kontekście ustawy i porównuje z tekstem jednolitym ([S006](specs/S006-przeglad-martwych-odeslan.md)), a GPT weryfikuje je niezależnie ([S007](specs/S007-niezalezna-weryfikacja-S006.md)).
 - **Analiza AI** czyta jedną ustawę i szuka wad treści, takich jak luki, sprzeczności czy niedokończone procedury, a dla każdej proponuje brzmienie poprawki. Co godzinę skrypt [`narzedzia/przebieg.py`](narzedzia/przebieg.py) bierze następną ustawę, od najnowszej, zapisuje raport w [`analizy/`](analizy/) i dopisuje wiersz do tabeli w sekcji [Co znalazła pogłębiona analiza ustaw](#co-znalazła-pogłębiona-analiza-ustaw). Wyniki nie są sprawdzone przez prawnika.
 
+## Lista kontrolna
+
+1. **Lean strukturalny** ([S001](specs/S001-readme-opis-danych.md), [S004](specs/S004-lean-strukturalny.md)) i **kontrola** ([S005](specs/S005-weryfikacja-krzyzowa.md), [S006](specs/S006-przeglad-martwych-odeslan.md), [S007](specs/S007-niezalezna-weryfikacja-S006.md), [S008](specs/S008-przeglad-watpliwych-odeslan.md))
+2. **Analiza głęboka każdej ustawy** ([S002](specs/S002-prompt-analizy-ustawy.md), [S003](specs/S003-przebieg-analiz.md))
+3. **Analiza krzyżowa kontroli głębokiej**
+4. **Katalog pojęć do analizy znaczeniowej** ([S009](specs/S009-katalog-jezykowy.md))
+5. **Klasyfikacja pojęć za pomocą katalogu znaczeniowego** ([S010](specs/S010-klasyfikacja-leksykalna.md))
+6. **Budowa drzewa**
+
 ## Co znalazł Lean?
 
 **515 wskazań martwych celów odesłań w 204 ustawach, niezależnie potwierdzonych przez Claude i GPT** ([S006](specs/S006-przeglad-martwych-odeslan.md), [S007](specs/S007-niezalezna-weryfikacja-S006.md)). W tych pozycjach automat poprawnie wskazał akt i pełny adres jednostki uchylonej albo nieistniejącej. Na przykład art. 6 ust. 8 ustawy o działalności leczniczej odsyła do ust. 5, który uchylono.
