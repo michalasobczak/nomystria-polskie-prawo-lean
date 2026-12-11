@@ -151,15 +151,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 68 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 196 (waga wysoka: 3, średnia: 160, niska: 33)
+- **Przeanalizowano:** 69 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Problemy:** 200 (waga wysoka: 3, średnia: 163, niska: 34)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1)
-- **Następna:** o inwestycjach w zakresie budowy strzelnic realizowanych przez uczelnie (DU/2023/1906)
+- **Następna:** o ogólnoeuropejskim indywidualnym produkcie emerytalnym (DU/2023/1843)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2023-07-07 | [o inwestycjach w zakresie budowy strzelnic realizowanych przez uczelni…](analizy/DU_2023_1906.md) | 4 | 2026-12-11 05:52 |
 | 2023-07-13 | [o ustanowieniu Narodowego Dnia Polskich Dzieci Wojny](analizy/DU_2023_1537.md) | 0 | 2026-12-11 05:30 |
 | 2023-07-13 | [o ułatwieniach w przygotowaniu i realizacji inwestycji w zakresie biog…](analizy/DU_2023_1597.md) | 2 | 2026-12-11 05:22 |
 | 2023-07-13 | [o szczególnych rozwiązaniach dotyczących regulacji stanu prawnego niek…](analizy/DU_2023_1722.md) | 2 | 2026-12-11 05:08 |
