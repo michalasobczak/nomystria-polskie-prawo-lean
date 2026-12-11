@@ -151,15 +151,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 54 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 162 (waga wysoka: 2, średnia: 132, niska: 28)
+- **Przeanalizowano:** 55 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Problemy:** 165 (waga wysoka: 2, średnia: 135, niska: 28)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1)
-- **Następna:** o bonie energetycznym oraz o zmianie niektórych ustaw w celu ograniczenia cen energii elektrycznej, gazu ziemn… (DU/2024/859)
+- **Następna:** o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka - "Aktywny rodzic" (DU/2024/858)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2024-05-23 | [o bonie energetycznym oraz o zmianie niektórych ustaw w celu ogranicze…](analizy/DU_2024_859.md) | 3 | 2026-12-11 02:24 |
 | 2024-06-14 | [o ochronie sygnalistów](analizy/DU_2024_928.md) | 4 | 2026-12-11 02:10 |
 | 2024-07-12 | [Prawo komunikacji elektronicznej](analizy/DU_2024_1221.md) | 4 | 2026-12-11 01:54 |
 | 2024-07-12 | [Przepisy wprowadzające ustawę - Prawo komunikacji elektronicznej](analizy/DU_2024_1222.md) | 2 | 2026-12-11 01:36 |
