@@ -1,0 +1,3088 @@
+{
+ "opis": "Pełne ślepe sprawdzenie celów projektów poprawek spoza ślepej próby celów G9 i spoza przeglądu z ziarnem 777, który znał projekty S014. Cztery osobne sesje Claude Opus 5.5 dostały rozłączne listy przepisów: tekst przepisu, martwe odesłanie i źródła (dane/, API ELI), bez projektu, celu i dowodu S014. Każda sama ustaliła następcę albo jego brak. Każdą rozbieżność rozstrzygnięto w tekście nowelizacji, bez przyjmowania z góry żadnej z dwóch wersji.",
+ "zbior": {
+  "projektow_S014_przed": 163,
+  "w_pelnym_sprawdzeniu": 105,
+  "w_slepej_probie_celow_G9": 30,
+  "w_przegladzie_z_wgladem_w_projekt": 28,
+  "sprawdzonych_slepo": 135,
+  "wycofanych_z_projektow_wyroki_TK": 4,
+  "pozostalych_w_pelnym_sprawdzeniu": 101
+ },
+ "pola": {
+  "projekt": "numer projektu P001–P105, używany tylko w tym pliku i w specyfikacji S014",
+  "ids": "pozycje werdykty.jsonl objęte projektem",
+  "akt, adres": "przepis źródłowy",
+  "cel_niezalezny, pewnosc": "listy równoległe do ids: cel ustalony przez oceniającego bez wglądu w projekt i jego własna ocena pewności (wysoka, srednia, niska)",
+  "skutek_S014_przed, zmiana_S014_przed": "skutek i projekt S014 przed tą rundą (jedna wartość na projekt; null = bez projektu)",
+  "skutek_po, zmiana_po": "skutek i projekt po rozstrzygnięciu (null = bez_poprawki)",
+  "wynik, rozstrzygniecie": "porównanie celu i sposób rozstrzygnięcia; wynik „zgodne” może iść w parze ze zmienionym projektem, np. po scaleniu nakładających się projektów"
+ },
+ "znaczenie_wyniku": {
+  "zgodne": "oceniający niezależnie wskazał ten sam cel (albo ten sam brak następcy) co projekt S014",
+  "rozbiezne_poprawione": "rozbieżność rozstrzygnięta w tekście nowelizacji na niekorzyść projektu S014; projekt, skutek albo dowód poprawiono",
+  "rozbiezne_S014": "rozbieżność rozstrzygnięta w tekście nowelizacji na korzyść projektu S014",
+  "nieustalone": "rozbieżności nie dało się rozstrzygnąć w dostępnych źródłach"
+ },
+ "wynik": {
+  "zgodne": 83,
+  "rozbiezne_poprawione": 22,
+  "rozbiezne_S014": 0,
+  "nieustalone": 0,
+  "brak_oceny": 0,
+  "zgodnosc_przed_rozstrzygnieciem": {
+   "zgodne": 83,
+   "pozycji": 105,
+   "wilson_95": [
+    70.3,
+    85.7
+   ]
+  },
+  "bledne_projekty_S014": {
+   "projektow": 22,
+   "pozycji": 105,
+   "wilson_95": [
+    14.3,
+    29.7
+   ]
+  },
+  "bez_wycofanych_wyroki_TK": {
+   "zgodne": 79,
+   "rozbiezne_poprawione": 22,
+   "pozycji": 101,
+   "wilson_95_zgodne": [
+    69.2,
+    85.2
+   ],
+   "wilson_95_bledne": [
+    14.8,
+    30.8
+   ]
+  }
+ },
+ "zmienione_pozycje": {
+  "opis": "pozycje werdykty.jsonl ze zmienionym skutkiem albo projektem względem poprzedniej wersji",
+  "razem": 3,
+  "w_pelnym_sprawdzeniu": [
+   "e0100074",
+   "e0135628",
+   "e0135629"
+  ],
+  "poza_nim": []
+ },
+ "pozycje": [
+  {
+   "projekt": "P001",
+   "ids": [
+    "e0007089"
+   ],
+   "akt": "DU/1974/117",
+   "adres": "art. 59 ust. 4",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): „13” w wyliczeniu art. 12, 13, 15, 16, 18 i 21–23c"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 59 ust. 4 wyrazy „art. 12, 13, 15, 16, 18 i 21–23c” zastępuje się wyrazami „art. 12, 15, 16, 18 i 21–23c”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 59 ust. 4 wyrazy „art. 12, 13, 15, 16, 18 i 21–23c” zastępuje się wyrazami „art. 12, 15, 16, 18 i 21–23c”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": "oceniający wskazuje też uchylony art. 23 wewnątrz przedziału „21–23c”; reguła metody: przedział z uchylonym elementem w środku zostaje"
+  },
+  {
+   "projekt": "P002",
+   "ids": [
+    "e0010522"
+   ],
+   "akt": "DU/1982/19",
+   "adres": "art. 91b ust. 2 pkt 3",
+   "cel_niezalezny": [
+    "art. 70d (przepisy wydane na podstawie art. 70d)"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 91b w ust. 2 w pkt 3 wyrazy „art. 70a ust. 9” zastępuje się wyrazami „art. 70d”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 91b w ust. 2 w pkt 3 wyrazy „art. 70a ust. 9” zastępuje się wyrazami „art. 70d”"
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "S014: brak następcy, skreślenie; oceniający: art. 70d dodany tą samą nowelizacją (art. 6 pkt 20 Dz. U. 2018 poz. 2245) — przyjęte po lekturze art. 70d i dawnego art. 70a ust. 9"
+  },
+  {
+   "projekt": "P003",
+   "ids": [
+    "e0010545"
+   ],
+   "akt": "DU/1982/19",
+   "adres": "art. 91b ust. 2 pkt 4",
+   "cel_niezalezny": [
+    "art. 70d (przepisy wydane na podstawie art. 70d)"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 91b w ust. 2 w pkt 4 wyrazy „art. 70a ust. 9” zastępuje się wyrazami „art. 70d”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 91b w ust. 2 w pkt 4 wyrazy „art. 70a ust. 9” zastępuje się wyrazami „art. 70d”"
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "jak P002, pkt 4"
+  },
+  {
+   "projekt": "P004",
+   "ids": [
+    "e0012323"
+   ],
+   "akt": "DU/1982/210",
+   "adres": "art. 257 § 1",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): wyłączenie „33” jest bezprzedmiotowe, bo dawna treść art. 33 § 2 jest dziś w art. 32 § 2, już objętym wyłączeniem „art. 32”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 257 w § 1 wyrazy „art. 24 § 4 i 6–9, art. 32 i 33” zastępuje się wyrazami „art. 24 § 4 i 6–9 oraz art. 32”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 257 w § 1 wyrazy „art. 24 § 4 i 6–9, art. 32 i 33” zastępuje się wyrazami „art. 24 § 4 i 6–9 oraz art. 32”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": "art. 33 skreślony; treść dawnego art. 33 § 2 jest w art. 32 § 2, już objętym wyłączeniem"
+  },
+  {
+   "projekt": "P005",
+   "ids": [
+    "e0013234"
+   ],
+   "akt": "DU/1983/173",
+   "adres": "art. 40 ust. 2",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): „art. 42,” w wyliczeniu przepisów ustawy o instytutach badawczych"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 40 w ust. 2 wyrazy „art. 41, art. 42, art. 43 ust. 1 pkt 1, 2, 4 i 5 oraz ust. 2, 3, 5 i 6” zastępuje się wyrazami „art. 41, art. 43 ust. 1–5”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 40 w ust. 2 wyrazy „art. 41, art. 42, art. 43 ust. 1 pkt 1, 2, 4 i 5 oraz ust. 2, 3, 5 i 6” zastępuje się wyrazami „art. 41, art. 43 ust. 1–5”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": "cel zgodny; przy okazji wykryto dwa projekty S014 na tych samych wyrazach art. 40 ust. 2 (e0013234 i e0013238), scalone w jeden"
+  },
+  {
+   "projekt": "P006",
+   "ids": [
+    "e0014190"
+   ],
+   "akt": "DU/1985/49",
+   "adres": "art. 34 ust. 1",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): zastrzeżenie „, z zastrzeżeniem ust. 2,” w art. 34 ust. 1 jest bezprzedmiotowe"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 34 w ust. 1 skreśla się wyrazy „, z zastrzeżeniem ust. 2,”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 34 w ust. 1 skreśla się wyrazy „, z zastrzeżeniem ust. 2,”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P007",
+   "ids": [
+    "e0016962"
+   ],
+   "akt": "DU/1989/92",
+   "adres": "art. 12 ust. 3",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): „art. 7 ust. 3 pkt 2 i 3” → „art. 7 ust. 3 pkt 3”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 12 w ust. 3 wyrazy „art. 7 ust. 3 pkt 2 i 3” zastępuje się wyrazami „art. 7 ust. 3 pkt 3”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 12 w ust. 3 wyrazy „art. 7 ust. 3 pkt 2 i 3” zastępuje się wyrazami „art. 7 ust. 3 pkt 3”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P008",
+   "ids": [
+    "e0023371"
+   ],
+   "akt": "DU/1990/462",
+   "adres": "art. 10aa ust. 5",
+   "cel_niezalezny": [
+    "art. 14 ust. 1 pkt 2 ustawy z dnia 6 kwietnia 1990 r. o Policji (definicja „osób poszukiwanych”) – odesłanie do art. 20 ust. 2a pkt 5 zastąpić odesłaniem do art. 14 ust. 1 pkt 2"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 10aa w ust. 5 wyrazy „art. 20 ust. 2a pkt 5” zastępuje się wyrazami „art. 14 ust. 1 pkt 2”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 10aa w ust. 5 wyrazy „art. 20 ust. 2a pkt 5” zastępuje się wyrazami „art. 14 ust. 1 pkt 2”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": "oceniający zauważa to samo odesłanie w ust. 1 (e0023369, osobny projekt S014)"
+  },
+  {
+   "projekt": "P009",
+   "ids": [
+    "e0038605"
+   ],
+   "akt": "DU/1991/464",
+   "adres": "art. 19 ust. 1",
+   "cel_niezalezny": [
+    "brak (element do skreślenia) – w art. 19 ust. 1 skreślić „art. 17,” (wyliczenie: art. 14 ust. 3, art. 16, art. 17a, 17b i art. 18)"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 19 w ust. 1 wyrazy „art. 16, art. 17, 17a, 17b” zastępuje się wyrazami „art. 16, art. 17a, 17b”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 19 w ust. 1 wyrazy „art. 16, art. 17, 17a, 17b” zastępuje się wyrazami „art. 16, art. 17a, 17b”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P010",
+   "ids": [
+    "e0038750"
+   ],
+   "akt": "DU/1991/464",
+   "adres": "art. 29 ust. 1g",
+   "cel_niezalezny": [
+    "brak (element do skreślenia) – w art. 29 ust. 1g skreślić wyrazy „i art. 695 § 2”; zostaje „W zakresie uregulowanym w ust. 1 nie stosuje się art. 596–602 Kodeksu cywilnego.”"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 29 w ust. 1g wyrazy „art. 596–602 i art. 695 § 2 Kodeksu cywilnego” zastępuje się wyrazami „art. 596–602 Kodeksu cywilnego”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 29 w ust. 1g wyrazy „art. 596–602 i art. 695 § 2 Kodeksu cywilnego” zastępuje się wyrazami „art. 596–602 Kodeksu cywilnego”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P011",
+   "ids": [
+    "e0039264"
+   ],
+   "akt": "DU/1992/86",
+   "adres": "art. 1a ust. 2 pkt 3",
+   "cel_niezalezny": [
+    "art. 1a ust. 2 pkt 1 lit. a i b (zakres „lit. a–c” zawęża się do „lit. a i b”; lit. c do skreślenia z odesłania)"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 1a w ust. 2 w pkt 3 we wprowadzeniu do wyliczenia wyrazy „pkt 1 lit. a–c” zastępuje się wyrazami „pkt 1 lit. a i b”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 1a w ust. 2 w pkt 3 we wprowadzeniu do wyliczenia wyrazy „pkt 1 lit. a–c” zastępuje się wyrazami „pkt 1 lit. a i b”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P012",
+   "ids": [
+    "e0044995",
+    "e0044997"
+   ],
+   "akt": "DU/1993/78",
+   "adres": "art. 4a ust. 2",
+   "cel_niezalezny": [
+    "utrata mocy wyrokiem TK — wycofane z projektów S014",
+    "utrata mocy wyrokiem TK — wycofane z projektów S014"
+   ],
+   "pewnosc": [
+    "wysoka",
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    null
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    null
+   ],
+   "wynik": "zgodne",
+   "wycofany_z_projektow": true,
+   "rozstrzygniecie": "ocena celu zgodna, ale projekt wycofany z S014 (utrata mocy wyrokiem Trybunału Konstytucyjnego — poza zakresem porządkowym)"
+  },
+  {
+   "projekt": "P013",
+   "ids": [
+    "e0044999"
+   ],
+   "akt": "DU/1993/78",
+   "adres": "art. 4a ust. 3",
+   "cel_niezalezny": [
+    "utrata mocy wyrokiem TK — wycofane z projektów S014"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    null
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    null
+   ],
+   "wynik": "zgodne",
+   "wycofany_z_projektow": true,
+   "rozstrzygniecie": "ocena celu zgodna, ale projekt wycofany z S014 (utrata mocy wyrokiem Trybunału Konstytucyjnego — poza zakresem porządkowym)"
+  },
+  {
+   "projekt": "P014",
+   "ids": [
+    "e0045001"
+   ],
+   "akt": "DU/1993/78",
+   "adres": "art. 4a ust. 5",
+   "cel_niezalezny": [
+    "utrata mocy wyrokiem TK — wycofane z projektów S014"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    null
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    null
+   ],
+   "wynik": "zgodne",
+   "wycofany_z_projektow": true,
+   "rozstrzygniecie": "ocena celu zgodna, ale projekt wycofany z S014 (utrata mocy wyrokiem Trybunału Konstytucyjnego — poza zakresem porządkowym)"
+  },
+  {
+   "projekt": "P015",
+   "ids": [
+    "e0045003"
+   ],
+   "akt": "DU/1993/78",
+   "adres": "art. 4a ust. 6",
+   "cel_niezalezny": [
+    "utrata mocy wyrokiem TK — wycofane z projektów S014"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "bezprzedmiotowy"
+   ],
+   "zmiana_S014_przed": [
+    null
+   ],
+   "skutek_po": [
+    "bezprzedmiotowy"
+   ],
+   "zmiana_po": [
+    null
+   ],
+   "wynik": "zgodne",
+   "wycofany_z_projektow": true,
+   "rozstrzygniecie": "ocena celu zgodna, ale projekt wycofany z S014 (utrata mocy wyrokiem Trybunału Konstytucyjnego — poza zakresem porządkowym)"
+  },
+  {
+   "projekt": "P016",
+   "ids": [
+    "e0047291"
+   ],
+   "akt": "DU/1994/363",
+   "adres": "art. 4",
+   "cel_niezalezny": [
+    "luka: w tej ustawie nie ma następcy; najbliższy odpowiednik merytoryczny „osób uprawnionych” to właściciele uprawnieni do rekompensaty według art. 2 ustawy z dnia 8 lipca 2005 r. o realizacji prawa do rekompensaty z tytułu pozostawienia nieruchomości poza obecnymi granicami Rzeczypospolitej Polskiej (Dz. U. z 2005 r. Nr 169, poz. 1418; t.j. Dz. U. z 2017 r. poz. 2097). Czy pierwszeństwo z art. 4 ma ich objąć, rozstrzyga ustawodawca"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 4 skreśla się wyrazy „oraz osób uprawnionych, o których mowa w art. 16 ust. 1”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 4 skreśla się wyrazy „oraz osób uprawnionych, o których mowa w art. 16 ust. 1”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": "obie strony: brak następcy art. 16 w ustawie; oceniający dopuszcza też odesłanie do ustawy o rekompensacie jako wybór ustawodawcy"
+  },
+  {
+   "projekt": "P017",
+   "ids": [
+    "e0047517"
+   ],
+   "akt": "DU/1994/398",
+   "adres": "art. 11 ust. 2",
+   "cel_niezalezny": [
+    "art. 2 i 3 (przedział „art. 2–4” → „art. 2 i 3”)"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 11 w ust. 2 wyrazy „art. 2–4” zastępuje się wyrazami „art. 2 i 3”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 11 w ust. 2 wyrazy „art. 2–4” zastępuje się wyrazami „art. 2 i 3”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P018",
+   "ids": [
+    "e0048018"
+   ],
+   "akt": "DU/1994/414",
+   "adres": "art. 33 ust. 5",
+   "cel_niezalezny": [
+    "ust. 2 – w art. 33 ust. 5 wyrazy „w ust. 2–3” zastąpić wyrazami „w ust. 2”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 33 w ust. 5 wyrazy „ust. 2–3” zastępuje się wyrazami „ust. 2”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 33 w ust. 5 wyrazy „ust. 2–3” zastępuje się wyrazami „ust. 2”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P019",
+   "ids": [
+    "e0050475"
+   ],
+   "akt": "DU/1994/600",
+   "adres": "art. 16 ust. 4",
+   "cel_niezalezny": [
+    "art. 19 ust. 3 i 4 (zakres „ust. 2–4” zawęża się; ust. 2 do skreślenia z odesłania)"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 16 w ust. 4 wyrazy „art. 19 ust. 2–4” zastępuje się wyrazami „art. 19 ust. 3 i 4”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 16 w ust. 4 wyrazy „art. 19 ust. 2–4” zastępuje się wyrazami „art. 19 ust. 3 i 4”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P020",
+   "ids": [
+    "e0051478"
+   ],
+   "akt": "DU/1995/78",
+   "adres": "art. 32 ust. 2",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): zdanie „Przepisy art. 31 stosuje się odpowiednio.” w art. 32 ust. 2; jeśli ustawodawca chce zachować dla dochodów Funduszu Leśnego szczególny termin przedawnienia, to luka do uzupełnienia nowym przepisem"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 32 w ust. 2 skreśla się zdanie drugie"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 32 w ust. 2 skreśla się zdanie drugie"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P021",
+   "ids": [
+    "e0055764"
+   ],
+   "akt": "DU/1996/561",
+   "adres": "art. 3 ust. 3",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): wyrazy „Z zastrzeżeniem ust. 4”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 3 w ust. 3 wyrazy „Z zastrzeżeniem ust. 4 komercjalizacji” zastępuje się wyrazem „Komercjalizacji”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 3 w ust. 3 wyrazy „Z zastrzeżeniem ust. 4 komercjalizacji” zastępuje się wyrazem „Komercjalizacji”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P022",
+   "ids": [
+    "e0063113",
+    "e0063114"
+   ],
+   "akt": "DU/1997/348",
+   "adres": "art. 52 ust. 2 pkt 3",
+   "cel_niezalezny": [
+    "art. 44 ust. 1 i art. 45 ust. 1 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (świadectwo pochodzenia energii elektrycznej z OZE i jego wydawanie przez Prezesa URE)",
+    "brak (element do skreślenia) – w art. 52 ust. 2 pkt 3 skreślić „i art. 9o ust. 3”"
+   ],
+   "pewnosc": [
+    "srednia",
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 52 w ust. 2 w pkt 3 wyrazy „art. 9e ust. 3 i art. 9o ust. 3” zastępuje się wyrazami „art. 44 ust. 1 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 52 w ust. 2 w pkt 3 wyrazy „art. 9e ust. 3 i art. 9o ust. 3” zastępuje się wyrazami „art. 44 ust. 1 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii”"
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "S014: skreślenie celu, następca OZE nieustalony; oceniający: art. 44 ust. 1 i art. 45 ust. 1 ustawy o OZE dla art. 9e, brak dla art. 9o; przyjęto art. 44 ust. 1 (uprawnienie do świadectwa), art. 9o skreślony"
+  },
+  {
+   "projekt": "P023",
+   "ids": [
+    "e0070864"
+   ],
+   "akt": "DU/1997/593",
+   "adres": "art. 10 ust. 3 pkt 2",
+   "cel_niezalezny": [
+    "art. 2 ust. 2 pkt 1 (w części „lit. c”); część „ust. 3 pkt 1” bez zmiany"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 10 w ust. 3 pkt 2 otrzymuje brzmienie: „2) adres miejsca wykonywania praktyki przez podstawową jednostkę służby medycyny pracy będącą lekarzem wykonującym zawód w ramach działalności leczniczej jako indywidualną praktykę lekarską, indywidualną specjalistyczną praktykę lekarską lub grupową praktykę lekarską albo praktyki, o której mowa w art. 2 ust. 3 pkt 1, albo adres prowadzonej działalności gospodarczej, o której mowa w art. 2 ust. 3 pkt 2;”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 10 w ust. 3 pkt 2 otrzymuje brzmienie: „2) adres miejsca wykonywania praktyki przez podstawową jednostkę służby medycyny pracy będącą lekarzem wykonującym zawód w ramach działalności leczniczej jako indywidualną praktykę lekarską, indywidualną specjalistyczną praktykę lekarską lub grupową praktykę lekarską albo praktyki, o której mowa w art. 2 ust. 3 pkt 1, albo adres prowadzonej działalności gospodarczej, o której mowa w art. 2 ust. 3 pkt 2;”"
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "S014: skreślenie lit. c; oceniający: art. 2 ust. 2 pkt 1 (za szeroko); rozstrzygnięcie: art. 10 ust. 3 pkt 3 z tej samej nowelizacji zakłada, że pkt 2 obejmuje praktyki lekarskie — nowe brzmienie pkt 2"
+  },
+  {
+   "projekt": "P024",
+   "ids": [
+    "e0073855"
+   ],
+   "akt": "DU/1997/604",
+   "adres": "art. 45 pkt 2",
+   "cel_niezalezny": [
+    "art. 38c (wykreślenie wpisu z powodu niezłożenia sprawozdania); w art. 45 pkt 2 „art. 20, 21, 39 i 44” → „art. 20, 21, 38c i 44”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 45 w pkt 2 wyrazy „art. 20, 21, 39 i 44” zastępuje się wyrazami „art. 20, 21, 38c i 44”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 45 w pkt 2 wyrazy „art. 20, 21, 39 i 44” zastępuje się wyrazami „art. 20, 21, 38c i 44”"
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "S014: skreślenie „39”; oceniający: następca art. 38c; potwierdzone art. 238 pkt 16 i 17 Ordynacji wyborczej 2001 i dawnym art. 39 ust. 4–5"
+  },
+  {
+   "projekt": "P025",
+   "ids": [
+    "e0082023"
+   ],
+   "akt": "DU/1997/926",
+   "adres": "art. 119zzf § 5",
+   "cel_niezalezny": [
+    "art. 97a ust. 6 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 119zzf w § 5 wyrazy „art. 97 ust. 4” zastępuje się wyrazami „art. 97a ust. 6”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 119zzf w § 5 wyrazy „art. 97 ust. 4” zastępuje się wyrazami „art. 97a ust. 6”"
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "S014: skreślenie art. 97 ust. 4; oceniający: art. 97a ust. 6 (średnia pewność); potwierdzone art. 118 pkt 5 lit. d i pkt 6 Dz. U. 2022 poz. 1079, treść przeniesiona"
+  },
+  {
+   "projekt": "P026",
+   "ids": [
+    "e0083426"
+   ],
+   "akt": "DU/1997/934",
+   "adres": "art. 39 ust. 2",
+   "cel_niezalezny": [
+    "brak (element do skreślenia) – w art. 39 ust. 2 wyrazy „oraz art. 206 i 209” zastąpić wyrazami „oraz art. 206”"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 39 w ust. 2 wyrazy „art. 206 i 209” zastępuje się wyrazami „art. 206”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 39 w ust. 2 wyrazy „art. 206 i 209” zastępuje się wyrazami „art. 206”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P027",
+   "ids": [
+    "e0086764"
+   ],
+   "akt": "DU/1997/939",
+   "adres": "art. 54a",
+   "cel_niezalezny": [
+    "bez zmiany (odesłanie potrzebne) — do dawnego art. 13 ust. 1 ustawy z dnia 12 marca 2022 r. w brzmieniu sprzed 1 lipca 2024 r., stosowanego dalej na podstawie art. 13 ustawy z dnia 15 maja 2024 r. (Dz. U. z 2024 r. poz. 854); do decyzji ustawodawcy: skreślenie po wygaśnięciu wypłat"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "bez_poprawki"
+   ],
+   "zmiana_S014_przed": [
+    null
+   ],
+   "skutek_po": [
+    "bez_poprawki"
+   ],
+   "zmiana_po": [
+    null
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "S014: skreślenie (warunkowo); oceniający: odesłanie potrzebne; przyjęto bez_poprawki: świadczenie za okres do 30.06.2024, ochrona środków na rachunkach"
+  },
+  {
+   "projekt": "P028",
+   "ids": [
+    "e0094237",
+    "e0094238"
+   ],
+   "akt": "DU/1998/1118",
+   "adres": "art. 55a ust. 2",
+   "cel_niezalezny": [
+    "art. 27 pkt 1",
+    "art. 27 pkt 1 (razem z ust. 2: całe „art. 27 ust. 2 i 3” → „art. 27 pkt 1”)"
+   ],
+   "pewnosc": [
+    "wysoka",
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 55a w ust. 2 wyrazy „art. 27 ust. 2 i 3” zastępuje się wyrazami „art. 27 pkt 1”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 55a w ust. 2 wyrazy „art. 27 ust. 2 i 3” zastępuje się wyrazami „art. 27 pkt 1”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": "ust. 3 ma osobne projekty S014 (e0094240, e0094241)"
+  },
+  {
+   "projekt": "P029",
+   "ids": [
+    "e0095162"
+   ],
+   "akt": "DU/1998/1118",
+   "adres": "art. 180 ust. 7 pkt 2",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): „art. 110 lub art. 111” → „art. 111”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 180 w ust. 7 w pkt 2 wyrazy „art. 110 lub art. 111” zastępuje się wyrazami „art. 111”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 180 w ust. 7 w pkt 2 wyrazy „art. 110 lub art. 111” zastępuje się wyrazami „art. 111”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P030",
+   "ids": [
+    "e0095409",
+    "e0095412"
+   ],
+   "akt": "DU/1998/1125",
+   "adres": "art. 3a ust. 2",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): przedział „art. 5 pkt 5–8” należy zawęzić do „art. 5 pkt 6 i 7” (prokurator regionalny, prokurator okręgowy)",
+    "brak (element do skreślenia): jak wyżej, „art. 5 pkt 6 i 7”"
+   ],
+   "pewnosc": [
+    "wysoka",
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 3a w ust. 2 wyrazy „art. 5 pkt 5–8” zastępuje się wyrazami „art. 5 pkt 6 i 7”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 3a w ust. 2 wyrazy „art. 5 pkt 5–8” zastępuje się wyrazami „art. 5 pkt 6 i 7”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P031",
+   "ids": [
+    "e0090856"
+   ],
+   "akt": "DU/1998/887",
+   "adres": "art. 16 ust. 3",
+   "cel_niezalezny": [
+    "ust. 1 pkt 1 i 3–9 – w art. 16 ust. 3 wyrazy „w ust. 1 pkt 1 i 3–10” zastąpić wyrazami „w ust. 1 pkt 1 i 3–9”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 16 w ust. 3 wyrazy „ust. 1 pkt 1 i 3–10” zastępuje się wyrazami „ust. 1 pkt 1 i 3–9”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 16 w ust. 3 wyrazy „ust. 1 pkt 1 i 3–10” zastępuje się wyrazami „ust. 1 pkt 1 i 3–9”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P032",
+   "ids": [
+    "e0091075"
+   ],
+   "akt": "DU/1998/887",
+   "adres": "art. 22 ust. 3g",
+   "cel_niezalezny": [
+    "bez zmiany (odesłanie potrzebne) – emerytura częściowa przysługuje nadal osobom, które nabyły do niej prawo przed 1 października 2017 r.; ewentualnie doprecyzować: „art. 26b ustawy … w brzmieniu obowiązującym przed dniem 1 października 2017 r.” albo odesłać do art. 22 ustawy z dnia 16 listopada 2016 r. (Dz. U. z 2017 r. poz. 38)"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "bez_poprawki"
+   ],
+   "zmiana_S014_przed": [
+    null
+   ],
+   "skutek_po": [
+    "bez_poprawki"
+   ],
+   "zmiana_po": [
+    null
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "S014: wykladnia z dopisaniem „w brzmieniu obowiązującym przed”; oceniający: bez zmiany; przyjęto bez_poprawki (zachowane prawa, jak e0185762)"
+  },
+  {
+   "projekt": "P033",
+   "ids": [
+    "e0097570"
+   ],
+   "akt": "DU/1999/930",
+   "adres": "art. 56d § 1 pkt 1",
+   "cel_niezalezny": [
+    "art. 26 ust. 1ae ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 56d w § 1 w pkt 1 wyrazy „art. 41 ust. 4da, 15, 21 lub 25” zastępuje się wyrazami „art. 41 ust. 4da, 15, 21 lub 24a”, a wyrazy „art. 26 ust. 1ab, 2ca, 7a lub 7g” zastępuje się wyrazami „art. 26 ust. 1ae, 2ca, 7a lub 7g”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 56d w § 1 w pkt 1 wyrazy „art. 41 ust. 4da, 15, 21 lub 25” zastępuje się wyrazami „art. 41 ust. 4da, 15, 21 lub 24a”, a wyrazy „art. 26 ust. 1ab, 2ca, 7a lub 7g” zastępuje się wyrazami „art. 26 ust. 1ae, 2ca, 7a lub 7g”"
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "S014: skreślenie 1ab; oceniający: 1ae (przywrócone 1.01.2024 ustawą 2023/1723); potwierdzone; projekt rozszerzony o PIT art. 41 ust. 25 → 24a w tym samym punkcie"
+  },
+  {
+   "projekt": "P034",
+   "ids": [
+    "e0101609"
+   ],
+   "akt": "DU/2000/1037",
+   "adres": "art. 167 § 4",
+   "cel_niezalezny": [
+    "§ 1 i 2 – w art. 167 § 4 wyrazy „Przepisów § 1–3” zastąpić wyrazami „Przepisów § 1 i 2”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 167 w § 4 wyrazy „Przepisów § 1–3” zastępuje się wyrazami „Przepisów § 1 i 2”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 167 w § 4 wyrazy „Przepisów § 1–3” zastępuje się wyrazami „Przepisów § 1 i 2”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P035",
+   "ids": [
+    "e0103801"
+   ],
+   "akt": "DU/2000/1099",
+   "adres": "art. 15 ust. 7",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): w art. 15 ust. 7 „ust. 1, 5 i 6” → „ust. 5 i 6”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 15 w ust. 7 wyrazy „ust. 1, 5 i 6” zastępuje się wyrazami „ust. 5 i 6”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 15 w ust. 7 wyrazy „ust. 1, 5 i 6” zastępuje się wyrazami „ust. 5 i 6”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P036",
+   "ids": [
+    "e0104076"
+   ],
+   "akt": "DU/2000/1099",
+   "adres": "art. 53 ust. 1 pkt 4",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): w art. 53 ust. 1 pkt 4 „o których mowa w pkt 2a i 3” → „o których mowa w pkt 3”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 53 w ust. 1 w pkt 4 wyrazy „pkt 2a i 3” zastępuje się wyrazami „pkt 3”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 53 w ust. 1 w pkt 4 wyrazy „pkt 2a i 3” zastępuje się wyrazami „pkt 3”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P037",
+   "ids": [
+    "e0104319"
+   ],
+   "akt": "DU/2000/1118",
+   "adres": "art. 16 ust. 1 pkt 4",
+   "cel_niezalezny": [
+    "art. 16 pkt 3 ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (t.j. Dz. U. z 2025 r. poz. 1164)"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 16 w ust. 1 w pkt 4 wyrazy „art. 16 ust. 1 pkt 3” zastępuje się wyrazami „art. 16 pkt 3”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 16 w ust. 1 w pkt 4 wyrazy „art. 16 ust. 1 pkt 3” zastępuje się wyrazami „art. 16 pkt 3”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P038",
+   "ids": [
+    "e0100074"
+   ],
+   "akt": "DU/2000/718",
+   "adres": "art. 20b ust. 5",
+   "cel_niezalezny": [
+    "luka: odesłanie dotyczy oryginałów aktów ogłoszonych w Monitorze Polskim B (zniesionym z dniem 1 stycznia 2013 r.); obowiązek ich przechowywania (dawny ust. 2) uchylono bez następcy, a ust. 5 nadal każe przechowywać je „wieczyście”. Albo skreślić „oraz oryginały aktów, o których mowa w ust. 2,” (decyzja, że oryginały MP B nie podlegają szczególnemu przechowywaniu), albo opisać je wprost jako oryginały aktów ogłoszonych w MP B do 31 grudnia 2012 r. – decyzja ustawodawcy"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 20b w ust. 5 wyrazy „oryginały aktów, o których mowa w ust. 2,” zastępuje się wyrazami „oryginały aktów ogłoszonych w Monitorze Polskim B,”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 20b w ust. 5 wyrazy „oryginały aktów, o których mowa w ust. 2,” zastępuje się wyrazami „oryginały aktów ogłoszonych w Monitorze Polskim B”"
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "S014: skreślenie; oceniający: luka, wybór ustawodawcy; rozstrzygnięcie: oryginały MP B istnieją, ust. 5 wymaga ich przechowywania — opis wprost zamiast skreślenia"
+  },
+  {
+   "projekt": "P039",
+   "ids": [
+    "e0122328",
+    "e0122329"
+   ],
+   "akt": "DU/2001/1371",
+   "adres": "art. 18 ust. 1 pkt 1 lit. c",
+   "cel_niezalezny": [
+    "art. 4 ust. 1 pkt 4 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym (t.j. Dz. U. z 2026 r. poz. 1231)",
+    "art. 4 ust. 1 pkt 4 lit. a albo lit. b i c ustawy o publicznym transporcie zbiorowym"
+   ],
+   "pewnosc": [
+    "srednia",
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 18 w ust. 1 w pkt 1 w lit. c wyrazy „porozumienia, o którym mowa w art. 4 pkt 7a” zastępuje się wyrazami „porozumienia, o którym mowa w art. 4 ust. 1 pkt 4 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym”, a wyrazy „określonych w art. 4 pkt 7a lit. a albo lit. b” zastępuje się wyrazami „określonych w art. 4 ust. 1 pkt 4 lit. a, b albo c tej ustawy”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 18 w ust. 1 w pkt 1 w lit. c wyrazy „porozumienia, o którym mowa w art. 4 pkt 7a” zastępuje się wyrazami „porozumienia, o którym mowa w art. 4 ust. 1 pkt 4 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym”, a wyrazy „określonych w art. 4 pkt 7a lit. a albo lit. b” zastępuje się wyrazami „określonych w art. 4 ust. 1 pkt 4 lit. a, b albo c tej ustawy”"
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "cel zgodny, ale projekt S014 dla lit. c był niejednoznaczny (dwa wystąpienia) i gubił zmianę podziału liter; nowy projekt: lit. a, b albo c"
+  },
+  {
+   "projekt": "P040",
+   "ids": [
+    "e0109804"
+   ],
+   "akt": "DU/2001/44",
+   "adres": "art. 30c",
+   "cel_niezalezny": [
+    "art. 25 ust. 2–5a – w art. 30c wyrazy „art. 25 ust. 2–6” zastąpić wyrazami „art. 25 ust. 2–5a”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 30c wyrazy „art. 25 ust. 2–6” zastępuje się wyrazami „art. 25 ust. 2–5a”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 30c wyrazy „art. 25 ust. 2–6” zastępuje się wyrazami „art. 25 ust. 2–5a”"
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "S014: „ust. 2–5” gubi żywy ust. 5a; oceniający: „ust. 2–5a”; potwierdzone w dane/"
+  },
+  {
+   "projekt": "P041",
+   "ids": [
+    "e0116780"
+   ],
+   "akt": "DU/2001/811",
+   "adres": "art. 44a ust. 2",
+   "cel_niezalezny": [
+    "art. 41 (bez ustępu): „udzielonego na podstawie art. 41”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 44a w ust. 2 wyrazy „art. 41 ust. 1” zastępuje się wyrazami „art. 41”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 44a w ust. 2 wyrazy „art. 41 ust. 1” zastępuje się wyrazami „art. 41”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P042",
+   "ids": [
+    "e0135185"
+   ],
+   "akt": "DU/2002/1301",
+   "adres": "art. 25a ust. 2 pkt 2",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): wyrazy „, z zastrzeżeniem pkt 4” w art. 25a ust. 2 pkt 2"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 25a w ust. 2 w pkt 2 skreśla się wyrazy „, z zastrzeżeniem pkt 4”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 25a w ust. 2 w pkt 2 skreśla się wyrazy „, z zastrzeżeniem pkt 4”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P043",
+   "ids": [
+    "e0135186"
+   ],
+   "akt": "DU/2002/1301",
+   "adres": "art. 25a ust. 2 pkt 3",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): wyrazy „, z zastrzeżeniem pkt 4” w art. 25a ust. 2 pkt 3"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 25a w ust. 2 w pkt 3 skreśla się wyrazy „, z zastrzeżeniem pkt 4”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 25a w ust. 2 w pkt 3 skreśla się wyrazy „, z zastrzeżeniem pkt 4”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P044",
+   "ids": [
+    "e0135571"
+   ],
+   "akt": "DU/2002/1661",
+   "adres": "art. 16 ust. 1 pkt 1 lit. f",
+   "cel_niezalezny": [
+    "art. 586–592 Kodeksu spółek handlowych (przedział zawężony; dawny art. 585 bez następcy w KSH)"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 16 w ust. 1 w pkt 1 w lit. f wyrazy „art. 585–592” zastępuje się wyrazami „art. 586–592”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 16 w ust. 1 w pkt 1 w lit. f wyrazy „art. 585–592” zastępuje się wyrazami „art. 586–592”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P045",
+   "ids": [
+    "e0135628",
+    "e0135629"
+   ],
+   "akt": "DU/2002/1661",
+   "adres": "art. 16 ust. 1 pkt 3 lit. b",
+   "cel_niezalezny": [
+    "art. 54 ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych",
+    "art. 54 ustawy o refundacji (to samo odesłanie, co dla art. 192b)"
+   ],
+   "pewnosc": [
+    "srednia",
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 16 w ust. 1 w pkt 3 lit. b otrzymuje brzmienie: „b) art. 54 ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz. U. z 2026 r. poz. 253, z późn. zm.),”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 16 w ust. 1 w pkt 3 lit. b otrzymuje brzmienie: „b) art. 54 ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz. U. z 2026 r. poz. 253 i 791),”"
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "S014: uchylenie lit. b (bezprzedmiotowy); oceniający: art. 54 ustawy o refundacji; potwierdzone (art. 63 pkt 37 i art. 54 Dz. U. 2011 Nr 122, poz. 696)"
+  },
+  {
+   "projekt": "P046",
+   "ids": [
+    "e0135755",
+    "e0135756",
+    "e0135798",
+    "e0135799"
+   ],
+   "akt": "DU/2002/1661",
+   "adres": "art. 16 ust. 2 pkt 1",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): „art. 58 § 2 i 3”",
+    "brak (element do skreślenia), razem z „§ 2”",
+    "art. 75 (bez paragrafów; „art. 75 § 1 i 2” → „art. 75”)",
+    "art. 75 (razem z „§ 1”)"
+   ],
+   "pewnosc": [
+    "wysoka",
+    "wysoka",
+    "wysoka",
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 16 w ust. 2 w pkt 1 skreśla się wyrazy „art. 58 § 2 i 3,”, „art. 59 § 1–3,” oraz „art. 74 § 1–3,”, a wyrazy „art. 75 § 1 i 2” zastępuje się wyrazami „art. 75”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 16 w ust. 2 w pkt 1 skreśla się wyrazy „art. 58 § 2 i 3,”, „art. 59 § 1–3,” oraz „art. 74 § 1–3,”, a wyrazy „art. 75 § 1 i 2” zastępuje się wyrazami „art. 75”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P047",
+   "ids": [
+    "e0135847",
+    "e0135848",
+    "e0135849",
+    "e0135850",
+    "e0135853",
+    "e0135840",
+    "e0135841",
+    "e0135842"
+   ],
+   "akt": "DU/2002/1661",
+   "adres": "art. 16 ust. 2 pkt 3",
+   "cel_niezalezny": [
+    "brak (element do skreślenia)",
+    "brak (element do skreślenia)",
+    "brak (element do skreślenia)",
+    "brak (element do skreślenia)",
+    "brak (element do skreślenia)",
+    "brak (element do skreślenia)",
+    "brak (element do skreślenia)",
+    "brak (element do skreślenia)"
+   ],
+   "pewnosc": [
+    "wysoka",
+    "wysoka",
+    "wysoka",
+    "wysoka",
+    "wysoka",
+    "wysoka",
+    "wysoka",
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 16 w ust. 2 pkt 3 otrzymuje brzmienie: „3) przeciwko obrotowi dewizowemu, określone w art. 97 § 1–3, art. 101 § 1, art. 102 § 1, art. 103 § 1, art. 104 § 1, art. 106c § 1, art. 106d § 1 oraz art. 106j § 1 Kodeksu karnego skarbowego;”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 16 w ust. 2 pkt 3 otrzymuje brzmienie: „3) przeciwko obrotowi dewizowemu, określone w art. 97 § 1–3, art. 101 § 1, art. 102 § 1, art. 103 § 1, art. 104 § 1, art. 106c § 1, art. 106d § 1 oraz art. 106j § 1 Kodeksu karnego skarbowego;”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P048",
+   "ids": [
+    "e0138159"
+   ],
+   "akt": "DU/2003/535",
+   "adres": "art. 491[2] ust. 1",
+   "cel_niezalezny": [
+    "brak (element do skreślenia) w znaczeniu redakcyjnym: „art. 168 ust. 1–3 i 5” → „art. 168 ust. 1, 2 i 5”; dawna treść ust. 3 (rozpoznanie sprawozdań przez sędziego-komisarza) nie ma jednego następcy – jej funkcję przejęły ust. 5b–5d, które dziś nie są wyłączone"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 491[2] w ust. 1 wyrazy „art. 168 ust. 1–3 i 5” zastępuje się wyrazami „art. 168 ust. 1, 2 i 5”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 491[2] w ust. 1 wyrazy „art. 168 ust. 1–3 i 5” zastępuje się wyrazami „art. 168 ust. 1, 2 i 5”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": "oceniający: funkcję ust. 3 przejęły ust. 5b–5d, nie wyłączone; cel redakcyjny zgodny"
+  },
+  {
+   "projekt": "P049",
+   "ids": [
+    "e0155371"
+   ],
+   "akt": "DU/2004/593",
+   "adres": "art. 18 ust. 2",
+   "cel_niezalezny": [
+    "art. 18 ust. 1 pkt 3 (przedział „pkt 1–9” → „pkt 3–9”)"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 18 w ust. 2 wyrazy „ust. 1 pkt 1–9” zastępuje się wyrazami „ust. 1 pkt 3–9”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 18 w ust. 2 wyrazy „ust. 1 pkt 1–9” zastępuje się wyrazami „ust. 1 pkt 3–9”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P050",
+   "ids": [
+    "e0182433"
+   ],
+   "akt": "DU/2005/1538",
+   "adres": "art. 214 ust. 1",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): „i art. 165 ust. 3”"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 214 w ust. 1 wyrazy „z wyłączeniem art. 25 i art. 165 ust. 3” zastępuje się wyrazami „z wyłączeniem art. 25”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 214 w ust. 1 wyrazy „z wyłączeniem art. 25 i art. 165 ust. 3” zastępuje się wyrazami „z wyłączeniem art. 25”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": "oceniający: cały art. 214 ust. 1 zastąpił w praktyce art. 16 ust. 2 ustawy z 2017 r. poz. 791; do decyzji"
+  },
+  {
+   "projekt": "P051",
+   "ids": [
+    "e0182455"
+   ],
+   "akt": "DU/2005/1538",
+   "adres": "art. 215 ust. 1",
+   "cel_niezalezny": [
+    "brak (jednostka bez przedmiotu): cały art. 215 ust. 1 dotyczy rynku pozagiełdowego, zniesionego w 2017 r."
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 215 w ust. 1 skreśla się wyrazy „, z wyłączeniem art. 36, art. 37 ust. 2 i art. 166 ust. 1 pkt 2 i 3”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 215 w ust. 1 skreśla się wyrazy „, z wyłączeniem art. 36, art. 37 ust. 2 i art. 166 ust. 1 pkt 2 i 3”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": "oceniający: alternatywnie uchylenie całego ust. 1 (rynek pozagiełdowy zniesiony w 2017 r.)"
+  },
+  {
+   "projekt": "P052",
+   "ids": [
+    "e0184195"
+   ],
+   "akt": "DU/2005/1539",
+   "adres": "art. 97 ust. 1 pkt 12",
+   "cel_niezalezny": [
+    "pkt 3a–11a – w art. 97 ust. 1 pkt 12 wyrazy „w pkt 1–11a” zastąpić wyrazami „w pkt 3a–11a”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 97 w ust. 1 w pkt 12 wyrazy „pkt 1–11a” zastępuje się wyrazami „pkt 3a–11a”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 97 w ust. 1 w pkt 12 wyrazy „pkt 1–11a” zastępuje się wyrazami „pkt 3a–11a”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P053",
+   "ids": [
+    "e0184252"
+   ],
+   "akt": "DU/2005/1539",
+   "adres": "art. 97 ust. 1h",
+   "cel_niezalezny": [
+    "ust. 1 pkt 3a–12 – w art. 97 ust. 1h wyrazy „w ust. 1 pkt 1–12” zastąpić wyrazami „w ust. 1 pkt 3a–12”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 97 w ust. 1h wyrazy „ust. 1 pkt 1–12” zastępuje się wyrazami „ust. 1 pkt 3a–12”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 97 w ust. 1h wyrazy „ust. 1 pkt 1–12” zastępuje się wyrazami „ust. 1 pkt 3a–12”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P054",
+   "ids": [
+    "e0172531"
+   ],
+   "akt": "DU/2005/719",
+   "adres": "art. 3 pkt 7",
+   "cel_niezalezny": [
+    "art. 4 § 1 pkt 4 lit. f ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych – w art. 3 pkt 7 wyrazy „umową o zarządzanie, o której mowa w art. 7 § 1 ustawy … – Kodeks spółek handlowych (Dz. U. z 2019 r. poz. 505, z późn. zm.)” zastąpić wyrazami „umową przewidującą zarządzanie spółką zależną lub przekazywanie zysku przez taką spółkę, o której mowa w art. 4 § 1 pkt 4 lit. f ustawy … – Kodeks spółek handlowych” z aktualnym adresem publikacyjnym"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 3 w pkt 7 wyrazy „art. 7 § 1 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych” zastępuje się wyrazami „art. 4 § 1 pkt 4 lit. f ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 3 w pkt 7 wyrazy „art. 7 § 1 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych” zastępuje się wyrazami „art. 4 § 1 pkt 4 lit. f ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P055",
+   "ids": [
+    "e0172548"
+   ],
+   "akt": "DU/2005/719",
+   "adres": "art. 3 pkt 15 lit. c",
+   "cel_niezalezny": [
+    "art. 4 § 1 pkt 4 lit. f Kodeksu spółek handlowych – w art. 3 pkt 15 lit. c zastąpić „umowy o zarządzanie, o której mowa w art. 7 § 1 ustawy … – Kodeks spółek handlowych” odesłaniem do umowy przewidującej zarządzanie spółką zależną lub przekazywanie zysku, o której mowa w art. 4 § 1 pkt 4 lit. f k.s.h."
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 3 w pkt 15 w lit. c wyrazy „art. 7 § 1 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych” zastępuje się wyrazami „art. 4 § 1 pkt 4 lit. f ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 3 w pkt 15 w lit. c wyrazy „art. 7 § 1 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych” zastępuje się wyrazami „art. 4 § 1 pkt 4 lit. f ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P056",
+   "ids": [
+    "e0172615"
+   ],
+   "akt": "DU/2005/719",
+   "adres": "art. 19 pkt 3",
+   "cel_niezalezny": [
+    "art. 4 § 1 pkt 4 lit. f Kodeksu spółek handlowych – w art. 19 pkt 3 zastąpić „umową o zarządzanie, o której mowa w art. 7 § 1 ustawy … – Kodeks spółek handlowych” odesłaniem do umowy przewidującej zarządzanie spółką zależną lub przekazywanie zysku, o której mowa w art. 4 § 1 pkt 4 lit. f k.s.h."
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 19 w pkt 3 wyrazy „art. 7 § 1 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych” zastępuje się wyrazami „art. 4 § 1 pkt 4 lit. f ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 19 w pkt 3 wyrazy „art. 7 § 1 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych” zastępuje się wyrazami „art. 4 § 1 pkt 4 lit. f ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P057",
+   "ids": [
+    "e0172648"
+   ],
+   "akt": "DU/2005/719",
+   "adres": "art. 42 ust. 2",
+   "cel_niezalezny": [
+    "brak (element do skreślenia) – w art. 42 ust. 2 skreślić wyrazy „istotnych oddziałach domów maklerskich, o których mowa w art. 98a ust. 12a ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi oraz”; jeśli ustawodawca chce zachować obowiązek informacyjny o istotnych oddziałach firm inwestycyjnych, potrzebna jest nowa podstawa (decyzja ustawodawcy)"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 42 w ust. 2 skreśla się wyrazy „istotnych oddziałach domów maklerskich, o których mowa w art. 98a ust. 12a ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi oraz”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 42 w ust. 2 skreśla się wyrazy „istotnych oddziałach domów maklerskich, o których mowa w art. 98a ust. 12a ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi oraz”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P058",
+   "ids": [
+    "e0189734"
+   ],
+   "akt": "DU/2006/1076",
+   "adres": "art. 10g ust. 3",
+   "cel_niezalezny": [
+    "art. 5 ust. 1a–9a – w art. 10g ust. 3 wyrazy „art. 5 ust. 1a–10” zastąpić wyrazami „art. 5 ust. 1a–9a”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 10g w ust. 3 wyrazy „art. 5 ust. 1a–10” zastępuje się wyrazami „art. 5 ust. 1a–9a”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 10g w ust. 3 wyrazy „art. 5 ust. 1a–10” zastępuje się wyrazami „art. 5 ust. 1a–9a”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P059",
+   "ids": [
+    "e0193615"
+   ],
+   "akt": "DU/2006/1225",
+   "adres": "art. 67 ust. 1 pkt 5",
+   "cel_niezalezny": [
+    "art. 64 ust. 2 pkt 1b"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 67 w ust. 1 w pkt 5 wyrazy „art. 64 ust. 3 pkt 3” zastępuje się wyrazami „art. 64 ust. 2 pkt 1b”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 67 w ust. 1 w pkt 5 wyrazy „art. 64 ust. 3 pkt 3” zastępuje się wyrazami „art. 64 ust. 2 pkt 1b”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P060",
+   "ids": [
+    "e0194468"
+   ],
+   "akt": "DU/2006/1410",
+   "adres": "art. 21 ust. 16",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): przedział „ust. 3 pkt 5–9” należy zawęzić do „ust. 3 pkt 6–9” (tak jak ustawodawca zrobił w art. 21 ust. 7)"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 21 w ust. 16 wyrazy „ust. 3 pkt 5–9” zastępuje się wyrazami „ust. 3 pkt 6–9”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 21 w ust. 16 wyrazy „ust. 3 pkt 5–9” zastępuje się wyrazami „ust. 3 pkt 6–9”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P061",
+   "ids": [
+    "e0185062"
+   ],
+   "akt": "DU/2006/61",
+   "adres": "art. 12 pkt 4",
+   "cel_niezalezny": [
+    "brak (jednostka bez przedmiotu): cały art. 12 pkt 4 do uchylenia"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "bezprzedmiotowy"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 12 uchyla się pkt 4"
+   ],
+   "skutek_po": [
+    "bezprzedmiotowy"
+   ],
+   "zmiana_po": [
+    "w art. 12 uchyla się pkt 4"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P062",
+   "ids": [
+    "e0204063"
+   ],
+   "akt": "DU/2007/1378",
+   "adres": "art. 15 ust. 10 pkt 1",
+   "cel_niezalezny": [
+    "art. 13 ust. 5 pkt 3 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (dokumentacja API z opisem struktur dokumentów elektronicznych, formatów danych oraz protokołów komunikacyjnych i szyfrujących) – ale dopiero od wejścia w życie ust. 5 (23 lutego 2027 r. według dane/); do tego dnia luka"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 15 w ust. 10 w pkt 1 wyrazy „art. 13 ust. 2 pkt 2 lit. a” zastępuje się wyrazami „art. 13 ust. 5 pkt 3”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 15 w ust. 10 w pkt 1 wyrazy „art. 13 ust. 2 pkt 2 lit. a” zastępuje się wyrazami „art. 13 ust. 5 pkt 3”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": "cel zgodny; dopisano, że następca wchodzi w życie 23.02.2027 (do tego dnia brak żywego celu)"
+  },
+  {
+   "projekt": "P063",
+   "ids": [
+    "e0202585"
+   ],
+   "akt": "DU/2007/905",
+   "adres": "art. 42 ust. 5",
+   "cel_niezalezny": [
+    "art. 29a ust. 1 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 42 w ust. 5 wyrazy „art. 29 ust. 1 ustawy” zastępuje się wyrazami „art. 29a ust. 1 ustawy”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 42 w ust. 5 wyrazy „art. 29 ust. 1 ustawy” zastępuje się wyrazami „art. 29a ust. 1 ustawy”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P064",
+   "ids": [
+    "e0202598"
+   ],
+   "akt": "DU/2007/905",
+   "adres": "art. 45 ust. 5",
+   "cel_niezalezny": [
+    "art. 29a ust. 1 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 45 w ust. 5 wyrazy „art. 29 ust. 1 ustawy” zastępuje się wyrazami „art. 29a ust. 1 ustawy”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 45 w ust. 5 wyrazy „art. 29 ust. 1 ustawy” zastępuje się wyrazami „art. 29a ust. 1 ustawy”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P065",
+   "ids": [
+    "e0205546"
+   ],
+   "akt": "DU/2008/865",
+   "adres": "art. 59 ust. 1",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): w art. 59 ust. 1 „art. 31 ust. 1–3 i 7” → „art. 31 ust. 1–3”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 59 w ust. 1 wyrazy „art. 31 ust. 1–3 i 7” zastępuje się wyrazami „art. 31 ust. 1–3”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 59 w ust. 1 wyrazy „art. 31 ust. 1–3 i 7” zastępuje się wyrazami „art. 31 ust. 1–3”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P066",
+   "ids": [
+    "e0222788",
+    "e0222789"
+   ],
+   "akt": "DU/2009/1708",
+   "adres": "art. 82 ust. 1",
+   "cel_niezalezny": [
+    "art. 63 pkt 1 ustawy o izbach lekarskich (zbędne „ust. 1”)",
+    "art. 63 pkt 2 ustawy o izbach lekarskich (zbędne „ust. 1”)"
+   ],
+   "pewnosc": [
+    "wysoka",
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 82 w ust. 1 wyrazy „art. 63 ust. 1 pkt 3–5” zastępuje się wyrazami „art. 63 pkt 3–5”, a wyrazy „art. 63 ust. 1 pkt 1 i 2” zastępuje się wyrazami „art. 63 pkt 1 i 2”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 82 w ust. 1 wyrazy „art. 63 ust. 1 pkt 3–5” zastępuje się wyrazami „art. 63 pkt 3–5”, a wyrazy „art. 63 ust. 1 pkt 1 i 2” zastępuje się wyrazami „art. 63 pkt 1 i 2”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P067",
+   "ids": [
+    "e0214928"
+   ],
+   "akt": "DU/2009/340",
+   "adres": "art. 6 ust. 1 pkt 6",
+   "cel_niezalezny": [
+    "art. 23 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej („art. 23 i 23a” → „art. 23”)"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 6 w ust. 1 w pkt 6 wyrazy „art. 23 i 23a” zastępuje się wyrazami „art. 23”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 6 w ust. 1 w pkt 6 wyrazy „art. 23 i 23a” zastępuje się wyrazami „art. 23”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P068",
+   "ids": [
+    "e0215503"
+   ],
+   "akt": "DU/2009/419",
+   "adres": "art. 8a ust. 2",
+   "cel_niezalezny": [
+    "art. 8b – w art. 8a ust. 2 wyrazy „Przepisy ust. 8b” zastąpić wyrazami „Przepisy art. 8b” (błąd redakcyjny od dnia uchwalenia)"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 8a w ust. 2 wyrazy „Przepisy ust. 8b” zastępuje się wyrazami „Przepisy art. 8b”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 8a w ust. 2 wyrazy „Przepisy ust. 8b” zastępuje się wyrazami „Przepisy art. 8b”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P069",
+   "ids": [
+    "e0229912"
+   ],
+   "akt": "DU/2010/1228",
+   "adres": "art. 26 ust. 3",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): „art. 82 § 1 i 2” → „art. 82 § 1”; ewentualne zastępstwo to decyzja ustawodawcy"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 26 w ust. 3 wyrazy „art. 82 § 1 i 2” zastępuje się wyrazami „art. 82 § 1”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 26 w ust. 3 wyrazy „art. 82 § 1 i 2” zastępuje się wyrazami „art. 82 § 1”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": "oceniający: ewentualne zastępstwo to decyzja ustawodawcy"
+  },
+  {
+   "projekt": "P070",
+   "ids": [
+    "e0231049"
+   ],
+   "akt": "DU/2010/1427",
+   "adres": "art. 44a ust. 7 pkt 3 lit. b",
+   "cel_niezalezny": [
+    "art. 3 pkt 14 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (definicja profilu zaufanego)"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 44a w ust. 7 w pkt 3 w lit. b wyrazy „art. 5 pkt 14 ustawy” zastępuje się wyrazami „art. 3 pkt 14 ustawy”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 44a w ust. 7 w pkt 3 w lit. b wyrazy „art. 5 pkt 14 ustawy” zastępuje się wyrazami „art. 3 pkt 14 ustawy”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P071",
+   "ids": [
+    "e0225225"
+   ],
+   "akt": "DU/2010/523",
+   "adres": "art. 258 ust. 1",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): zdanie drugie art. 258 ust. 1 („Przepis art. 237 ust. 2 stosuje się odpowiednio.”) jest bez przedmiotu"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 258 w ust. 1 skreśla się zdanie drugie"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 258 w ust. 1 skreśla się zdanie drugie"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P072",
+   "ids": [
+    "e0226720"
+   ],
+   "akt": "DU/2010/619",
+   "adres": "art. 53 ust. 5",
+   "cel_niezalezny": [
+    "art. 89 ust. 1–4 i 6 – w art. 53 ust. 5 wyrazy „art. 89 ust. 1–3, 5–6 i 8” zastąpić wyrazami „art. 89 ust. 1–4 i 6”"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 53 w ust. 5 wyrazy „art. 89 ust. 1–3, 5–6 i 8” zastępuje się wyrazami „art. 89 ust. 1–4 i 6”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 53 w ust. 5 wyrazy „art. 89 ust. 1–3, 5–6 i 8” zastępuje się wyrazami „art. 89 ust. 1–4 i 6”"
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "S014: skreślenie „i 8”; oceniający: przenumerowanie całego odesłania na ust. 1–4 i 6; potwierdzone w dawnym i nowym art. 89"
+  },
+  {
+   "projekt": "P073",
+   "ids": [
+    "e0232091"
+   ],
+   "akt": "DU/2011/112",
+   "adres": "art. 42 § 6a pkt 2",
+   "cel_niezalezny": [
+    "art. 2 pkt 1 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (aplikacja mObywatel)"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 42 w § 6a pkt 2 otrzymuje brzmienie: „2) usługi elektronicznej udostępnionej w aplikacji mObywatel, o której mowa w art. 2 pkt 1 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel, po uwierzytelnieniu męża zaufania z wykorzystaniem certyfikatu użytkownika aplikacji mObywatel, o którym mowa w art. 2 pkt 5 tej ustawy, wydanego po uwierzytelnieniu w sposób określony w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne, który przechowuje je do czasu stwierdzenia ważności wyborów.”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 42 w § 6a pkt 2 otrzymuje brzmienie: „2) usługi elektronicznej udostępnionej w aplikacji mObywatel, o której mowa w art. 2 pkt 1 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel, po uwierzytelnieniu męża zaufania z wykorzystaniem certyfikatu użytkownika aplikacji mObywatel, o którym mowa w art. 2 pkt 5 tej ustawy, wydanego po uwierzytelnieniu w sposób określony w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne, który przechowuje je do czasu stwierdzenia ważności wyborów.”"
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "cel główny zgodny (art. 2 pkt 1 ustawy o aplikacji mObywatel); oceniający wskazał drugie martwe odesłanie w tym samym punkcie (certyfikat z art. 19e ust. 2a); projekt S014 przekierowywał „tej ustawy” na ustawę o aplikacji mObywatel; nowe brzmienie punktu z art. 2 pkt 5 i art. 20a ust. 1 ustawy o informatyzacji"
+  },
+  {
+   "projekt": "P074",
+   "ids": [
+    "e0232321"
+   ],
+   "akt": "DU/2011/112",
+   "adres": "art. 103a § 2b pkt 2",
+   "cel_niezalezny": [
+    "art. 2 pkt 1 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (aplikacja mObywatel)"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 103a w § 2b pkt 2 otrzymuje brzmienie: „2) zaawansowaną pieczęcią elektroniczną ministra właściwego do spraw informatyzacji, wysyłanym przy użyciu usługi elektronicznej udostępnionej przez tego ministra w aplikacji mObywatel, o której mowa w art. 2 pkt 1 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel, po uwierzytelnieniu wnioskodawcy z wykorzystaniem certyfikatu użytkownika aplikacji mObywatel, o którym mowa w art. 2 pkt 5 tej ustawy, wydanego po uwierzytelnieniu w sposób określony w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne, w okresie od dnia przyjęcia zawiadomienia o utworzeniu komitetu wyborczego przez właściwy organ do dnia wyborów.”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 103a w § 2b pkt 2 otrzymuje brzmienie: „2) zaawansowaną pieczęcią elektroniczną ministra właściwego do spraw informatyzacji, wysyłanym przy użyciu usługi elektronicznej udostępnionej przez tego ministra w aplikacji mObywatel, o której mowa w art. 2 pkt 1 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel, po uwierzytelnieniu wnioskodawcy z wykorzystaniem certyfikatu użytkownika aplikacji mObywatel, o którym mowa w art. 2 pkt 5 tej ustawy, wydanego po uwierzytelnieniu w sposób określony w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne, w okresie od dnia przyjęcia zawiadomienia o utworzeniu komitetu wyborczego przez właściwy organ do dnia wyborów.”"
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "jak P073 (art. 103a § 2b pkt 2)"
+  },
+  {
+   "projekt": "P075",
+   "ids": [
+    "e0232806"
+   ],
+   "akt": "DU/2011/112",
+   "adres": "art. 229",
+   "cel_niezalezny": [
+    "art. 69 § 1 (w art. 229: „art. 69 § 3 i 3a” → „art. 69 § 1 i 3a”)"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 229 wyrazy „art. 69 § 3 i 3a” zastępuje się wyrazami „art. 69 § 1 i 3a”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 229 wyrazy „art. 69 § 3 i 3a” zastępuje się wyrazami „art. 69 § 1 i 3a”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P076",
+   "ids": [
+    "e0252654"
+   ],
+   "akt": "DU/2011/1175",
+   "adres": "art. 132b ust. 2",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): w art. 132b ust. 2 skreślić „oraz przepisy wykonawcze wydane na podstawie art. 64a ust. 5”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 132b w ust. 2 skreśla się wyrazy „oraz przepisy wykonawcze wydane na podstawie art. 64a ust. 5”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 132b w ust. 2 skreśla się wyrazy „oraz przepisy wykonawcze wydane na podstawie art. 64a ust. 5”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P077",
+   "ids": [
+    "e0235672"
+   ],
+   "akt": "DU/2011/168",
+   "adres": "art. 24 ust. 3a",
+   "cel_niezalezny": [
+    "dwa stany: (1) do dnia, od którego minister właściwy do spraw rybołówstwa (organ administracji rządowej) ma obowiązek stosować ustawę o doręczeniach elektronicznych (dzień z komunikatu wydanego na podstawie jej art. 155 ust. 10), odesłanie jest nadal potrzebne do art. 46 § 4 k.p.a. w brzmieniu dotychczasowym, utrzymanym przejściowo przez art. 158 ust. 1 tej ustawy; (2) potem właściwym odpowiednikiem jest wysłanie pisma na adres do doręczeń elektronicznych (art. 39 § 1 k.p.a.) potwierdzone dowodem wysłania (art. 40 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych)"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 24 w ust. 3a wyrazy „zostało wysłane zawiadomienie, o którym mowa w art. 46 § 4 Kodeksu postępowania administracyjnego” zastępuje się wyrazami „zostało wysłane na adres do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 24 w ust. 3a wyrazy „zostało wysłane zawiadomienie, o którym mowa w art. 46 § 4 Kodeksu postępowania administracyjnego” zastępuje się wyrazami „zostało wysłane na adres do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych”"
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "S014: skreślenie (uzasadnienie błędne: zdanie nie odsyła do ustawy o doręczeniach); oceniający: odesłanie przejściowo potrzebne, potem odpowiednik elektroniczny; okres przejściowy minął 1.01.2025 — zamiana na adres do doręczeń elektronicznych"
+  },
+  {
+   "projekt": "P078",
+   "ids": [
+    "e0239442"
+   ],
+   "akt": "DU/2011/654",
+   "adres": "art. 6 ust. 8",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): zdanie „Przepis ust. 5 stosuje się odpowiednio.” w art. 6 ust. 8; jeśli ustawodawca chce zachować regułę dla przystępowania do spółek, odpowiednikiem jest zastrzeżenie przepisów ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym, tak jak w art. 6 ust. 1"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 6 w ust. 8 skreśla się zdanie drugie"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 6 w ust. 8 skreśla się zdanie drugie"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P079",
+   "ids": [
+    "e0239973"
+   ],
+   "akt": "DU/2011/654",
+   "adres": "art. 88 ust. 3a",
+   "cel_niezalezny": [
+    "Krajowy Ośrodek Zapobiegania Zachowaniom Dyssocjalnym, o którym mowa w art. 4 ust. 1 (i art. 5 ust. 2) ustawy z dnia 22 listopada 2013 r. o postępowaniu wobec osób z zaburzeniami psychicznymi stwarzających zagrożenie życia, zdrowia lub wolności seksualnej innych osób (Dz. U. z 2014 r. poz. 24) – w art. 88 ust. 3a zamiast „o którym mowa w art. 37 ust. 4a”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 88 w ust. 3a wyrazy „podmiotu leczniczego, o którym mowa w art. 37 ust. 4a” zastępuje się wyrazami „Krajowego Ośrodka Zapobiegania Zachowaniom Dyssocjalnym, o którym mowa w ustawie z dnia 22 listopada 2013 r. o postępowaniu wobec osób z zaburzeniami psychicznymi stwarzających zagrożenie życia, zdrowia lub wolności seksualnej innych osób”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 88 w ust. 3a wyrazy „podmiotu leczniczego, o którym mowa w art. 37 ust. 4a” zastępuje się wyrazami „Krajowego Ośrodka Zapobiegania Zachowaniom Dyssocjalnym, o którym mowa w ustawie z dnia 22 listopada 2013 r. o postępowaniu wobec osób z zaburzeniami psychicznymi stwarzających zagrożenie życia, zdrowia lub wolności seksualnej innych osób”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P080",
+   "ids": [
+    "e0245734"
+   ],
+   "akt": "DU/2011/887",
+   "adres": "art. 38f ust. 4",
+   "cel_niezalezny": [
+    "art. 38e ust. 1 pkt 2–16 i 19–21 (do decyzji: czy objąć nowe pkt 19–21); w wersji minimalnej „pkt 2–16”"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 38f w ust. 4 wyrazy „art. 38e ust. 1 pkt 2–18” zastępuje się wyrazami „art. 38e ust. 1 pkt 2–16 i 19–21”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 38f w ust. 4 wyrazy „art. 38e ust. 1 pkt 2–18” zastępuje się wyrazami „art. 38e ust. 1 pkt 2–16 i 19–21”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": "oceniający: następcy pkt 19–21 do decyzji; S014 je obejmuje"
+  },
+  {
+   "projekt": "P081",
+   "ids": [
+    "e0245808"
+   ],
+   "akt": "DU/2011/887",
+   "adres": "art. 38f ust. 13",
+   "cel_niezalezny": [
+    "art. 38e ust. 5 pkt 2–9 i 11–12 (do decyzji: czy objąć nowe pkt 11–12); w wersji minimalnej „pkt 2–9”"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 38f w ust. 13 wyrazy „art. 38e ust. 5 pkt 2–10” zastępuje się wyrazami „art. 38e ust. 5 pkt 2–9, 11 i 12”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 38f w ust. 13 wyrazy „art. 38e ust. 5 pkt 2–10” zastępuje się wyrazami „art. 38e ust. 5 pkt 2–9, 11 i 12”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": "oceniający: następcy pkt 11 i 12 do decyzji; S014 je obejmuje"
+  },
+  {
+   "projekt": "P082",
+   "ids": [
+    "e0246267"
+   ],
+   "akt": "DU/2011/887",
+   "adres": "art. 99 ust. 1",
+   "cel_niezalezny": [
+    "art. 97 ust. 1a i 1b (w art. 99 ust. 1: „z wyłączeniem sytuacji, o której mowa w art. 97 ust. 2” → „… o których mowa w art. 97 ust. 1a i 1b”)"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 99 w ust. 1 wyrazy „sytuacji, o której mowa w art. 97 ust. 2” zastępuje się wyrazami „sytuacji, o których mowa w art. 97 ust. 1a i 1b”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 99 w ust. 1 wyrazy „sytuacji, o której mowa w art. 97 ust. 2” zastępuje się wyrazami „sytuacji, o których mowa w art. 97 ust. 1a i 1b”"
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "S014: skreślenie wyłączenia; oceniający: art. 97 ust. 1a i 1b (Dz. U. 2016 poz. 1583); potwierdzone"
+  },
+  {
+   "projekt": "P083",
+   "ids": [
+    "e0260719"
+   ],
+   "akt": "DU/2012/1529",
+   "adres": "art. 37 ust. 4b",
+   "cel_niezalezny": [
+    "brak następcy w art. 3 pkt 19; obowiązek pokwitowania odbioru przesyłki kurierskiej wynika dziś z art. 3 pkt 23 (przesyłka rejestrowana „doręczana za pokwitowaniem odbioru”), bo przesyłka kurierska to przesyłka listowa rejestrowana albo paczka pocztowa, a paczka pocztowa jest przesyłką rejestrowaną (art. 3 pkt 14). Do decyzji: zastąpić „art. 3 pkt 19 lit. e” przez „art. 3 pkt 23” albo skreślić końcówkę „wynikającego z art. 3 pkt 19 lit. e”"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 37 w ust. 4b wyrazy „art. 3 pkt 19 lit. e” zastępuje się wyrazami „art. 3 pkt 23”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 37 w ust. 4b wyrazy „art. 3 pkt 19 lit. e” zastępuje się wyrazami „art. 3 pkt 23”"
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "S014: uchylenie ust. 4b (bezprzedmiotowy); oceniający: obowiązek wynika dziś z art. 3 pkt 23; rozstrzygnięte w tekście nowelizacji (Dz. U. 2022 poz. 2042, art. 1 pkt 1 lit. a i b): projekt wskazuje art. 3 pkt 23"
+  },
+  {
+   "projekt": "P084",
+   "ids": [
+    "e0266914"
+   ],
+   "akt": "DU/2013/1650",
+   "adres": "art. 21 ust. 2 pkt 5",
+   "cel_niezalezny": [
+    "art. 41 ust. 2 pkt 1 oraz art. 41a–41l ustawy z dnia 12 października 1990 r. o Straży Granicznej – w art. 21 ust. 2 pkt 5 wyrazy „art. 41 ust. 2 i 3” zastąpić wyrazami „art. 41 ust. 2 pkt 1 i art. 41a–41l”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 21 w ust. 2 w pkt 5 wyrazy „art. 41 ust. 2 i 3” zastępuje się wyrazami „art. 41 ust. 2 oraz art. 41a–41l”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 21 w ust. 2 w pkt 5 wyrazy „art. 41 ust. 2 i 3” zastępuje się wyrazami „art. 41 ust. 2 oraz art. 41a–41l”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": "następca art. 41a–41l zgodny; oceniający proponuje dodatkowo zawęzić do ust. 2 pkt 1, co wykracza poza naprawę martwego elementu"
+  },
+  {
+   "projekt": "P085",
+   "ids": [
+    "e0263318"
+   ],
+   "akt": "DU/2013/403",
+   "adres": "art. 13i ust. 3",
+   "cel_niezalezny": [
+    "art. 105a ust. 4 i 5 ustawy o ochronie konkurencji i konsumentów (zakres „ust. 3–5” zawęża się; ust. 3 do skreślenia)"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 13i w ust. 3 wyrazy „art. 105a ust. 3–5” zastępuje się wyrazami „art. 105a ust. 4 i 5”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 13i w ust. 3 wyrazy „art. 105a ust. 3–5” zastępuje się wyrazami „art. 105a ust. 4 i 5”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P086",
+   "ids": [
+    "e0276586"
+   ],
+   "akt": "DU/2014/1863",
+   "adres": "art. 15 ust. 4",
+   "cel_niezalezny": [
+    "brak (jednostka bez przedmiotu): cały art. 15 ust. 4 dotyczy przekazywania zmian adresu poczty elektronicznej i numeru telefonu, a obowiązek zgłaszania tych zmian uchylono"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "bezprzedmiotowy"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 15 uchyla się ust. 4"
+   ],
+   "skutek_po": [
+    "bezprzedmiotowy"
+   ],
+   "zmiana_po": [
+    "w art. 15 uchyla się ust. 4"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P087",
+   "ids": [
+    "e0293290"
+   ],
+   "akt": "DU/2015/1844",
+   "adres": "art. 3 ust. 1 pkt 12 lit. a",
+   "cel_niezalezny": [
+    "art. 4 § 1 pkt 4 lit. f ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (umowa „przewidująca zarządzanie spółką zależną lub przekazywanie zysku przez taką spółkę”); alternatywnie wpisać opis umowy wprost, jak zrobił ustawodawca w lit. f"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 3 w ust. 1 w pkt 12 w lit. a wyrazy „umową, o której mowa w art. 7 § 1 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96)” zastępuje się wyrazami „umową przewidującą zarządzanie spółką zależną lub przekazywanie zysku przez taką spółkę”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 3 w ust. 1 w pkt 12 w lit. a wyrazy „umową, o której mowa w art. 7 § 1 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96)” zastępuje się wyrazami „umową przewidującą zarządzanie spółką zależną lub przekazywanie zysku przez taką spółkę”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": "oceniający: art. 4 § 1 pkt 4 lit. f albo opis umowy wprost; S014 wpisuje opis wprost"
+  },
+  {
+   "projekt": "P088",
+   "ids": [
+    "e0281120"
+   ],
+   "akt": "DU/2015/478",
+   "adres": "art. 70b ust. 15",
+   "cel_niezalezny": [
+    "brak (element do skreślenia) jako dolna granica przedziału: „ust. 1–9 i 11–14” → co najmniej „ust. 1–9 i 11a–14”; czy przy zmianie deklaracji mają się stosować nowe ust. 11a–11c, rozstrzyga ustawodawca"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 70b w ust. 15 wyrazy „ust. 1–9 i 11–14” zastępuje się wyrazami „ust. 1–9 i 11a–14”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 70b w ust. 15 wyrazy „ust. 1–9 i 11–14” zastępuje się wyrazami „ust. 1–9 i 11a–14”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": "oceniający: włączenie ust. 11a–11c do decyzji"
+  },
+  {
+   "projekt": "P089",
+   "ids": [
+    "e0281625"
+   ],
+   "akt": "DU/2015/478",
+   "adres": "art. 76 ust. 4",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): „art. 75 ust. 5 pkt 1, 2 i 5” → „art. 75 ust. 5 pkt 1 i 2”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 76 w ust. 4 wyrazy „art. 75 ust. 5 pkt 1, 2 i 5” zastępuje się wyrazami „art. 75 ust. 5 pkt 1 i 2”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 76 w ust. 4 wyrazy „art. 75 ust. 5 pkt 1, 2 i 5” zastępuje się wyrazami „art. 75 ust. 5 pkt 1 i 2”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P090",
+   "ids": [
+    "e0281630"
+   ],
+   "akt": "DU/2015/478",
+   "adres": "art. 76 ust. 5",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): „art. 75 ust. 5 pkt 1, 2 i 5” → „art. 75 ust. 5 pkt 1 i 2”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 76 w ust. 5 wyrazy „art. 75 ust. 5 pkt 1, 2 i 5” zastępuje się wyrazami „art. 75 ust. 5 pkt 1 i 2”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 76 w ust. 5 wyrazy „art. 75 ust. 5 pkt 1, 2 i 5” zastępuje się wyrazami „art. 75 ust. 5 pkt 1 i 2”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P091",
+   "ids": [
+    "e0309118"
+   ],
+   "akt": "DU/2016/1947",
+   "adres": "art. 1 ust. 4",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): w art. 1 ust. 4 wyliczenie „art. 36 ust. 1 pkt 2, 3, 6 i 7” zastąpić „art. 36 ust. 1 pkt 2, 3 i 6”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 1 w ust. 4 wyrazy „art. 36 ust. 1 pkt 2, 3, 6 i 7” zastępuje się wyrazami „art. 36 ust. 1 pkt 2, 3 i 6”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 1 w ust. 4 wyrazy „art. 36 ust. 1 pkt 2, 3, 6 i 7” zastępuje się wyrazami „art. 36 ust. 1 pkt 2, 3 i 6”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P092",
+   "ids": [
+    "e0310482"
+   ],
+   "akt": "DU/2016/1947",
+   "adres": "art. 82 ust. 1",
+   "cel_niezalezny": [
+    "art. 82a (bez ustępu): „z zastrzeżeniem art. 82a” zamiast „z zastrzeżeniem art. 82a ust. 1”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 82 w ust. 1 wyrazy „art. 82a ust. 1” zastępuje się wyrazami „art. 82a”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 82 w ust. 1 wyrazy „art. 82a ust. 1” zastępuje się wyrazami „art. 82a”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P093",
+   "ids": [
+    "e0298279"
+   ],
+   "akt": "DU/2016/64",
+   "adres": "art. 104 ust. 6",
+   "cel_niezalezny": [
+    "art. 29 – w art. 104 ust. 6 zdanie drugie „Przepisów art. 29–34 nie stosuje się.” zastąpić zdaniem „Przepisu art. 29 nie stosuje się.”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 104 w ust. 6 wyrazy „Przepisów art. 29–34” zastępuje się wyrazami „Przepisu art. 29”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 104 w ust. 6 wyrazy „Przepisów art. 29–34” zastępuje się wyrazami „Przepisu art. 29”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P094",
+   "ids": [
+    "e0301439",
+    "e0301442",
+    "e0301445"
+   ],
+   "akt": "DU/2016/744",
+   "adres": "art. 3 ust. 4",
+   "cel_niezalezny": [
+    "brak (element do skreślenia): „i art. 102a” w odesłaniu do ustawy o samorządzie gminnym → „art. 98 i art. 100”",
+    "brak (element do skreślenia): „i art. 90a” w odesłaniu do ustawy o samorządzie powiatowym → „art. 85 i art. 86”",
+    "brak (element do skreślenia): „i art. 88a” w odesłaniu do ustawy o samorządzie województwa → „art. 86 i art. 87”"
+   ],
+   "pewnosc": [
+    "wysoka",
+    "wysoka",
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 3 w ust. 4 wyrazy „art. 98, art. 100 i art. 102a” zastępuje się wyrazami „art. 98 i art. 100”, wyrazy „art. 85, art. 86 i art. 90a” zastępuje się wyrazami „art. 85 i art. 86”, a wyrazy „art. 86, art. 87 i art. 88a” zastępuje się wyrazami „art. 86 i art. 87”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 3 w ust. 4 wyrazy „art. 98, art. 100 i art. 102a” zastępuje się wyrazami „art. 98 i art. 100”, wyrazy „art. 85, art. 86 i art. 90a” zastępuje się wyrazami „art. 85 i art. 86”, a wyrazy „art. 86, art. 87 i art. 88a” zastępuje się wyrazami „art. 86 i art. 87”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P095",
+   "ids": [
+    "e0327426"
+   ],
+   "akt": "DU/2017/60",
+   "adres": "art. 337 ust. 2 pkt 2",
+   "cel_niezalezny": [
+    "brak (jednostka bez przedmiotu): cały art. 337 ust. 2 przepisów wprowadzających wygasł, bo wykazy, których dotyczy, prowadzono tylko do 31 sierpnia 2022 r.; gdyby przepis miał być utrzymany, merytorycznym odpowiednikiem uchylonego art. 47 ust. 1 pkt 2 jest art. 46 ust. 1 pkt 3 ustawy – Prawo oświatowe"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "bez_poprawki"
+   ],
+   "zmiana_S014_przed": [
+    null
+   ],
+   "skutek_po": [
+    "bez_poprawki"
+   ],
+   "zmiana_po": [
+    null
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "S014: przekierowanie na art. 46 ust. 1 pkt 3; oceniający: ust. 2 wygasł 31.08.2022 (art. 116 ust. 1 Dz. U. 2018 poz. 2245); potwierdzone, przyjęto bez_poprawki"
+  },
+  {
+   "projekt": "P096",
+   "ids": [
+    "e0353911"
+   ],
+   "akt": "DU/2018/894",
+   "adres": "art. 56 pkt 1",
+   "cel_niezalezny": [
+    "art. 53 ust. 1 – w art. 56 pkt 1 skreślić „lub 2” („warunki określone w art. 53 ust. 1 albo art. 54 ust. 1”)"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 56 w pkt 1 wyrazy „art. 53 ust. 1 lub 2” zastępuje się wyrazami „art. 53 ust. 1”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 56 w pkt 1 wyrazy „art. 53 ust. 1 lub 2” zastępuje się wyrazami „art. 53 ust. 1”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P097",
+   "ids": [
+    "e0377827"
+   ],
+   "akt": "DU/2019/1924",
+   "adres": "art. 29 ust. 7",
+   "cel_niezalezny": [
+    "luka (błąd redakcyjny od dnia ogłoszenia) – najbardziej prawdopodobny zamierzony cel: art. 4 ust. 3 (wojewoda zawiadamia organ wyższego stopnia o wniosku i o wydaniu decyzji); poprawka wymaga decyzji ustawodawcy"
+   ],
+   "pewnosc": [
+    "niska"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 29 w ust. 7 wyrazy „art. 4 ust. 4” zastępuje się wyrazami „art. 4 ust. 3”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 29 w ust. 7 wyrazy „art. 4 ust. 4” zastępuje się wyrazami „art. 4 ust. 3”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": "cel zgodny (art. 4 ust. 3); oceniający ocenił skutek jako lukę z niską pewnością; numeracja przesunęła się przed wniesieniem projektu (jak e0377749)"
+  },
+  {
+   "projekt": "P098",
+   "ids": [
+    "e0370859",
+    "e0370861",
+    "e0370863",
+    "e0370865",
+    "e0370867"
+   ],
+   "akt": "DU/2019/42",
+   "adres": "art. 15 ust. 6 pkt 6",
+   "cel_niezalezny": [
+    "art. 15 ust. 7 pkt 3 (w ust. 6 pkt 6: „ust. 7 pkt 2 i 3” → „ust. 7 pkt 3”)",
+    "art. 15 ust. 7 pkt 3 (w ust. 6 pkt 7: „ust. 7 pkt 2 i 3” → „ust. 7 pkt 3”)",
+    "art. 15 ust. 7 pkt 3 (w ust. 6 pkt 8: „ust. 7 pkt 2 i 3” → „ust. 7 pkt 3”)",
+    "art. 15 ust. 7 pkt 3 (w ust. 6 pkt 9: „ust. 7 pkt 2 i 3” → „ust. 7 pkt 3”)",
+    "art. 15 ust. 7 pkt 3 (w ust. 6 pkt 10: „ust. 7 pkt 2 i 3” → „ust. 7 pkt 3”)"
+   ],
+   "pewnosc": [
+    "wysoka",
+    "wysoka",
+    "wysoka",
+    "wysoka",
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 15 w ust. 6 w pkt 6–10 wyrazy „ust. 7 pkt 2 i 3” zastępuje się wyrazami „ust. 7 pkt 3”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 15 w ust. 6 w pkt 6–10 wyrazy „ust. 7 pkt 2 i 3” zastępuje się wyrazami „ust. 7 pkt 3”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P099",
+   "ids": [
+    "e0392363"
+   ],
+   "akt": "DU/2020/2320",
+   "adres": "art. 9 ust. 2",
+   "cel_niezalezny": [
+    "brak (element do skreślenia) jako górna granica przedziału: „ust. 1 pkt 1–7” → „ust. 1 pkt 1–6”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 9 w ust. 2 wyrazy „ust. 1 pkt 1–7” zastępuje się wyrazami „ust. 1 pkt 1–6”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 9 w ust. 2 wyrazy „ust. 1 pkt 1–7” zastępuje się wyrazami „ust. 1 pkt 1–6”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P100",
+   "ids": [
+    "e0385472"
+   ],
+   "akt": "DU/2020/374",
+   "adres": "art. 15zzzj ust. 1",
+   "cel_niezalezny": [
+    "brak (element do skreślenia) – w art. 15zzzj ust. 1 skreślić wyrazy „ustalone zgodnie z obwieszczeniem, o którym mowa w art. 8, lub” (zostaje: „… stosuje ceny lub marże wyższe niż ustalone zgodnie z przepisami wykonawczymi wydanymi na podstawie art. 8a”); ewentualnie zachować dla czynów popełnionych do dnia utraty mocy art. 8 – decyzja ustawodawcy"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 15zzzj w ust. 1 skreśla się wyrazy „obwieszczeniem, o którym mowa w art. 8, lub z”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 15zzzj w ust. 1 skreśla się wyrazy „obwieszczeniem, o którym mowa w art. 8, lub z”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": "oceniający: ten sam martwy element w art. 8b (poza zbiorem 208)"
+  },
+  {
+   "projekt": "P101",
+   "ids": [
+    "e0385603"
+   ],
+   "akt": "DU/2020/374",
+   "adres": "art. 15zzzzfj ust. 1",
+   "cel_niezalezny": [
+    "art. 189e ust. 1 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (negatywne przesłanki stwierdzane przez komendanta oddziału Straży Granicznej); tryb uzyskania informacji – art. 189d"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 15zzzzfj w ust. 1 wyrazy „art. 188a ust. 4” zastępuje się wyrazami „art. 189e ust. 1”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 15zzzzfj w ust. 1 wyrazy „art. 188a ust. 4” zastępuje się wyrazami „art. 189e ust. 1”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P102",
+   "ids": [
+    "e0389028"
+   ],
+   "akt": "DU/2020/695",
+   "adres": "art. 10 ust. 4",
+   "cel_niezalezny": [
+    "art. 10a ust. 1 – „organy oraz instytucje, o których mowa w art. 10a ust. 1” (pkt 1: minister właściwy do spraw finansów publicznych i organy KAS; pkt 2: organy władzy publicznej i państwowe jednostki organizacyjne prowadzące zbiory danych)"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 10 w ust. 4 wyrazy „o których mowa w ust. 5” zastępuje się wyrazami „o których mowa w art. 10a ust. 1”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 10 w ust. 4 wyrazy „o których mowa w ust. 5” zastępuje się wyrazami „o których mowa w art. 10a ust. 1”"
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "S014: skreślenie odesłania; oceniający: art. 10a ust. 1 (para w art. 79 Dz. U. 2020 poz. 1086); potwierdzone"
+  },
+  {
+   "projekt": "P103",
+   "ids": [
+    "e0416008"
+   ],
+   "akt": "DU/2022/2243",
+   "adres": "art. 19 ust. 3",
+   "cel_niezalezny": [
+    "brak (element do skreślenia) – w art. 19 ust. 3 wyrazy „zgodnie z ust. 2 lub art. 8 ust. 20 i art. 9 ust. 13” zastąpić wyrazami „zgodnie z ust. 2 lub art. 9 ust. 13”"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 19 w ust. 3 wyrazy „lub art. 8 ust. 20 i art. 9 ust. 13” zastępuje się wyrazami „lub art. 9 ust. 13”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 19 w ust. 3 wyrazy „lub art. 8 ust. 20 i art. 9 ust. 13” zastępuje się wyrazami „lub art. 9 ust. 13”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P104",
+   "ids": [
+    "e0402251"
+   ],
+   "akt": "DU/2022/655",
+   "adres": "art. 232 ust. 1",
+   "cel_niezalezny": [
+    "art. 228 ust. 1 pkt 1 (w art. 232 ust. 1: „art. 228 ust. 1 pkt 1 i 6” → „art. 228 ust. 1 pkt 1”)"
+   ],
+   "pewnosc": [
+    "wysoka"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 232 w ust. 1 wyrazy „art. 228 ust. 1 pkt 1 i 6” zastępuje się wyrazami „art. 228 ust. 1 pkt 1”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 232 w ust. 1 wyrazy „art. 228 ust. 1 pkt 1 i 6” zastępuje się wyrazami „art. 228 ust. 1 pkt 1”"
+   ],
+   "wynik": "zgodne",
+   "rozstrzygniecie": ""
+  },
+  {
+   "projekt": "P105",
+   "ids": [
+    "e0427843"
+   ],
+   "akt": "DU/2023/1501",
+   "adres": "art. 34 ust. 8",
+   "cel_niezalezny": [
+    "art. 261 ust. 1 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (obowiązek oddania gruntów pokrytych wodami Skarbu Państwa w użytkowanie za opłatą roczną); „281” to błąd numeru od dnia uchwalenia"
+   ],
+   "pewnosc": [
+    "srednia"
+   ],
+   "skutek_S014_przed": [
+    "wykladnia"
+   ],
+   "zmiana_S014_przed": [
+    "w art. 34 w ust. 8 wyrazy „art. 281 ust. 1” zastępuje się wyrazami „art. 261 ust. 1”"
+   ],
+   "skutek_po": [
+    "wykladnia"
+   ],
+   "zmiana_po": [
+    "w art. 34 w ust. 8 wyrazy „art. 281 ust. 1” zastępuje się wyrazami „art. 261 ust. 1”"
+   ],
+   "wynik": "rozbiezne_poprawione",
+   "rozstrzygniecie": "S014: uchylenie ust. 8 (bezprzedmiotowy); oceniający: „281” to omyłka, cel art. 261 ust. 1 (formuła z pięciu innych specustaw); potwierdzone w t.j. Dz. U. 2023 poz. 1478"
+  }
+ ]
+}

@@ -364,6 +364,7 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | [S010](specs/S010-klasyfikacja-leksykalna.md) | Klasyfikacja zapisów: leksykalna klasyfikacja jednostek redakcyjnych na drzewie ustawy — typ przepisu i składniki (warunek, termin, skutek), z wyliczeniami | szkic |
 | [S011](specs/S011-budowa-drzewa.md) | Budowa drzewa | szkic |
 | [S012](specs/S012-testowa-implementacja-K1.md) | Testowa implementacja K-1 | szkic |
+| [S014](specs/S014-skutki-i-poprawki-martwych-odeslan.md) | Skutki praktyczne 208 potwierdzonych odesłań merytorycznych: 4 luki (5 pozycji), 172 do wykładni, 11 bez przedmiotu, 20 nadal potrzebnych; 154 projekty poprawek (100% celów sprawdzonych ślepo), audyt krzyżowy Gemini 4 Neon 49/53 (92,5%) i testy regresji | dostarczona |
 
 ## Jak wyglądała poprzednia postać projektu?
 
