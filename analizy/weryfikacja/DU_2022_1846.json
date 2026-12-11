@@ -1,0 +1,60 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2022/1846",
+ "raport": "analizy/DU_2022_1846.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2022_1846.md": "fe1f9d927676ab3a1ca0e0505535ea15c653148493fd97654731f71c92713c0c",
+  "dane/ustawy/2022/2022-1846-o-usprawnieniu-procesu-inwestycyjnego-centralnego-portu-komunikacyjnego.md": "00acbfd28d25b096771f58edd18e9c84d279d9a3e061d960bc88893d7f288627",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika ze sprzeczności między odesłaniem w art. 3 a ograniczeniami zbywania akcji w art. 12 ust. 1, 3 i 6 ustawy. Art. 3 nakazuje odpowiednio stosować m.in. art. 4b, art. 36–38 i art. 69e ustawy z dnia 30 sierpnia 1996 r. o komercjalizacji i niektórych uprawnieniach pracowników (u.k.), zakładając działanie prawa pracowników do nieodpłatnego nabycia akcji. Tymczasem art. 12 ust. 3 i 6 wykluczają zbycie akcji przez Skarb Państwa na zasadach ogólnych (art. 4b ust. 1 pkt 2 u.k.), więc warunek powstania prawa z art. 38 ust. 2 u.k. nie może się ziścić. Zarazem art. 3 wyłącza art. 38b u.k. (ekwiwalent przy wniesieniu 100% akcji do innej jednoosobowej spółki Skarbu Państwa), mimo że obejmuje art. 4b ust. 2 u.k. odsyłający do art. 38b, oraz pomija definicję z art. 2 u.k. Przepisy ogólne nie usuwają tej kolizji.",
+   "cytaty": [
+    {
+     "tekst": "W zakresie nieuregulowanym w przepisach niniejszego rozdziału do przekształcenia PPL oraz do Spółki stosuje się odpowiednio przepisy art. 1, art. 4b, art. 5, art. 11–38, art. 38c–56, art. 69b ust. 2 i art. 69e ustawy z dnia 30 sierpnia 1996 r. o komercjalizacji i niektórych uprawnieniach pracowników (Dz. U. z 2022 r. poz. 318 i 807).",
+     "akt": "DU/2022/1846",
+     "jednostka": "art. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pełnomocnik w terminie 6 miesięcy od dnia przekształcenia wniesie akcje Spółki na podwyższenie kapitału zakładowego Spółki Celowej, o której mowa w art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym",
+     "akt": "DU/2022/1846",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Należące do Skarbu Państwa akcje Spółki mogą zostać zbyte wyłącznie przez wniesienie na podwyższenie kapitału zakładowego Spółki Celowej, o której mowa w art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym.",
+     "akt": "DU/2022/1846",
+     "jednostka": "art. 12 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nabyte przez Spółkę Celową, o której mowa w art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym, akcje Spółki mogą zostać zbyte jedynie na rzecz spółki, której akcjonariuszem jest wyłącznie Skarb Państwa lub inna państwowa osoba prawna.",
+     "akt": "DU/2022/1846",
+     "jednostka": "art. 12 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Koniunkcja w odesłaniu do „art. 12 ust. 1 i 2” uzależnia skutek od warunkowego wniesienia akcji z ust. 2, a przepisy przejściowe otwierają nowy 6-miesięczny termin na oświadczenia bez zsynchronizowania terminów powstania, wypłaty i wygaśnięcia prawa do ekwiwalentu dla akcji już wniesionych do Spółki Celowej (oraz zbędnie obejmują uchylony art. 38a u.k.).",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 148.1,
+ "tokeny_wejscia": 27346,
+ "tokeny_wyjscia": 22244,
+ "wyciag": true,
+ "proby": 1
+}
