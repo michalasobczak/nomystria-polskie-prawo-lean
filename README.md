@@ -151,15 +151,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 60 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 177 (waga wysoka: 3, średnia: 143, niska: 31)
+- **Przeanalizowano:** 61 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Problemy:** 180 (waga wysoka: 3, średnia: 145, niska: 32)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1)
-- **Następna:** o szczególnej opiece geriatrycznej (DU/2023/1831)
+- **Następna:** o osłonach socjalnych dla pracowników sektora elektroenergetycznego i branży górnictwa węgla brunatnego (DU/2023/1737)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2023-08-17 | [o szczególnej opiece geriatrycznej](analizy/DU_2023_1831.md) | 3 | 2026-12-11 03:52 |
 | 2023-08-17 | [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 4 | 2026-12-11 03:39 |
 | 2023-12-19 | [o szczególnych rozwiązaniach służących zachowaniu ważności niektórych…](analizy/DU_2023_2768.md) | 0 | 2026-12-11 03:16 |
 | 2024-01-16 | [o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na…](analizy/DU_2024_123.md) | 0 | 2026-12-11 03:04 |
