@@ -39,7 +39,7 @@ MODELE = os.path.join(REPO, "narzedzia", "modele.json")
 LOKALNE = os.path.join(P.LOKALNE, "weryfikacja")  # poza repozytorium: zapytania i surowe odpowiedzi
 
 LIMIT_ZNAKOW = 300_000  # S005: większe ustawy dostają wyciąg
-LIMIT_BAJTOW = 900_000  # argument wiersza poleceń (ARG_MAX w macOS = 1 MiB razem ze środowiskiem)
+LIMIT_BAJTOW = 180_000  # CLI Antigravity ucina zapytanie po 187 650 bajtach (pomiar w pilocie S012); większe dostają wyciąg
 LIMIT_S = 20 * 60
 MAKS_PROB = 3
 PROG_KALIBRACJI = 9  # z 12, S005
@@ -119,10 +119,10 @@ def artykuly(tekst):
     return [(nr, tekst[p:(pozycje[i + 1][1] if i + 1 < len(pozycje) else len(tekst))]) for i, (nr, p) in enumerate(pozycje)]
 
 
-def tekst_ustawy(plik, tresci_znalezisk):
+def tekst_ustawy(plik, tresci_znalezisk, wymus_wyciag=False):
     """Cały tekst ustawy albo wyciąg z S005: art. 1, słowniczek, przepisy z pól „Przepisy” z sąsiednimi artykułami."""
     tekst = bez_naglowka(wczytaj(os.path.join(REPO, plik))).strip()
-    if len(tekst) <= LIMIT_ZNAKOW:
+    if len(tekst) <= LIMIT_ZNAKOW and not wymus_wyciag:
         return tekst, False
     arty = artykuly(tekst)
     numery = [nr for nr, _ in arty]
@@ -149,9 +149,13 @@ def zapytanie(eli, plik, lista):
         nowe = "Z%d" % i
         mapa[nowe] = numer
         bloki.append(re.sub(r"^### Z\d+\. ", "### %s. " % nowe, tresc, count=1))
-    ustawa, wyciag = tekst_ustawy(plik, [t for _, t in lista])
-    prompt = re.sub(r"<!--.*?-->\n*", "", wczytaj(PROMPT), flags=re.S)
-    tekst = "%s\n\n## Tekst ustawy (%s)\n\n%s\n\n## Znaleziska do oceny\n\n%s\n" % (prompt.strip(), eli, ustawa, "\n\n".join(bloki))
+    prompt = re.sub(r"<!--.*?-->\n*", "", wczytaj(PROMPT), flags=re.S).strip()
+    tresci = [t for _, t in lista]
+    for wymus in (False, True):
+        ustawa, wyciag = tekst_ustawy(plik, tresci, wymus)
+        tekst = "%s\n\n## Tekst ustawy (%s)\n\n%s\n\n## Znaleziska do oceny\n\n%s\n" % (prompt, eli, ustawa, "\n\n".join(bloki))
+        if len(tekst.encode("utf-8")) <= LIMIT_BAJTOW:
+            break
     return tekst, mapa, wyciag
 
 
@@ -169,7 +173,7 @@ def sprawdz_slepote(tekst_zapytania):
 def wywolaj(model, tekst):
     """Wywołuje CLI modelu i zwraca (tekst odpowiedzi, metadane). Pozorny sukces CLI to błąd."""
     if len(tekst.encode("utf-8")) > LIMIT_BAJTOW:
-        raise BladWeryfikacji("zapytanie za duże dla wiersza poleceń")
+        raise BladWeryfikacji("zapytanie za duże także po wyciągu")
     cli = shutil.which(model["cli"]) or os.path.expanduser("~/.local/bin/%s" % model["cli"])
     polecenie = [cli, "-p", tekst, "--model", model["id"], "--mode", "plan", "--sandbox",
                  "--output-format", "json", "--print-timeout", "%ds" % (LIMIT_S - 60)]
@@ -190,6 +194,8 @@ def wywolaj(model, tekst):
         raise BladWeryfikacji("status CLI: %s" % koperta.get("status"))
     if koperta.get("denied_actions"):
         raise BladWeryfikacji("model próbował użyć narzędzi: %s" % json.dumps(koperta["denied_actions"], ensure_ascii=False)[:300])
+    if re.search(r"<truncated \d+ bytes>|zapytani\w* (?:został\w* )?ucięt", koperta.get("response", ""), re.I):
+        raise BladWeryfikacji("model zgłasza ucięte zapytanie")
     uzycie = koperta.get("usage") or {}
     return koperta.get("response", ""), {
         "czas_s": round(time.time() - start, 1),

@@ -160,6 +160,21 @@ class TestBramkiS012(unittest.TestCase):
         with self.assertRaises(W.BladWeryfikacji):
             self._zweryfikuj()
 
+    def test_g6_zgloszone_uciecie_zapytania_to_blad(self):
+        eli, plik, lista = raport_testowy()
+        _, mapa, _ = W.zapytanie(eli, plik, lista)
+        odp = "Wejście zostało ucięte przez system (`<truncated 24257 bytes>`).\n" + json.dumps(poprawna_odpowiedz(mapa))
+        self.atrapa.ustaw({"status": "SUCCESS", "response": odp})
+        with self.assertRaises(W.BladWeryfikacji):
+            self._zweryfikuj()
+
+    def test_zapytanie_ponad_limit_dostaje_wyciag(self):
+        meta = P.czytaj_naglowek(os.path.join(W.REPO, "analizy", "DU_2023_412.md"))
+        lista = W.znaleziska(W.wczytaj(os.path.join(W.REPO, "analizy", "DU_2023_412.md")))
+        tekst, _, wyciag = W.zapytanie(meta["eli"], meta["plik"], lista)
+        self.assertTrue(wyciag)
+        self.assertLessEqual(len(tekst.encode("utf-8")), W.LIMIT_BAJTOW)
+
     def test_g6_status_inny_niz_success_i_kod_wyjscia(self):
         eli, plik, lista = raport_testowy()
         _, mapa, _ = W.zapytanie(eli, plik, lista)
