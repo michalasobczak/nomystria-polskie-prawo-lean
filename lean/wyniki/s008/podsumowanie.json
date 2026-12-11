@@ -1,0 +1,460 @@
+{
+ "specyfikacja": "S008",
+ "wejscie": "lean/wyniki/martwe-odeslania.json, sekcja watpliwe",
+ "watpliwe": 12868,
+ "proba": 161,
+ "ziarno": 20261210,
+ "zgodnosc_ocen": {
+  "zgodne": 151,
+  "z": 161,
+  "kappa": 0.7017413856984068,
+  "trafne_obie": 14,
+  "falszywe_obie": 137,
+  "trafne_tylko_1": 4,
+  "trafne_tylko_2": 6,
+  "przyczyna_zgodna_przy_obu_falszywych": 116,
+  "korekty": [
+   "e0184094",
+   "e0184118",
+   "e0325368",
+   "e0325654",
+   "e0326221"
+  ]
+ },
+ "szacunki": {
+  "wynik": {
+   "trafne": {
+    "w_probie": 13,
+    "udzial": 0.087985697827547,
+    "od": 0.052810885608432334,
+    "do": 0.14305049017082072,
+    "pozycji": 1132,
+    "pozycji_od": 680,
+    "pozycji_do": 1841
+   },
+   "trafne_merytoryczne": {
+    "w_probie": 2,
+    "udzial": 0.011282092485366406,
+    "od": 0.00287413106545982,
+    "do": 0.04322050003268749,
+    "pozycji": 145,
+    "pozycji_od": 37,
+    "pozycji_do": 556
+   },
+   "trafne_przejsciowe": {
+    "w_probie": 11,
+    "udzial": 0.0767036053421806,
+    "od": 0.044315436303241855,
+    "do": 0.12955395469069,
+    "pozycji": 987,
+    "pozycji_od": 570,
+    "pozycji_do": 1667
+   },
+   "falszywy_alarm": {
+    "w_probie": 148,
+    "udzial": 0.9120143021724528,
+    "od": 0.8569495098291792,
+    "do": 0.9471891143915675,
+    "pozycji": 11736,
+    "pozycji_od": 11027,
+    "pozycji_do": 12188
+   },
+   "konwersja": {
+    "w_probie": 21,
+    "udzial": 0.15067663273539894,
+    "od": 0.10101555675973223,
+    "do": 0.21880964193675256,
+    "pozycji": 1939,
+    "pozycji_od": 1300,
+    "pozycji_do": 2816
+   },
+   "inny_akt": {
+    "w_probie": 58,
+    "udzial": 0.3514344975170805,
+    "od": 0.28193353133112975,
+    "do": 0.42785979286205245,
+    "pozycji": 4522,
+    "pozycji_od": 3628,
+    "pozycji_do": 5506
+   },
+   "brzmienie_lub_zmiana": {
+    "w_probie": 20,
+    "udzial": 0.14344395115938507,
+    "od": 0.09537946536803724,
+    "do": 0.21010402219092297,
+    "pozycji": 1846,
+    "pozycji_od": 1227,
+    "pozycji_do": 2704
+   },
+   "ekstraktor_lub_indeks": {
+    "w_probie": 42,
+    "udzial": 0.21930459577724107,
+    "od": 0.16234266675676196,
+    "do": 0.28934915393961236,
+    "pozycji": 2822,
+    "pozycji_od": 2089,
+    "pozycji_do": 3723
+   },
+   "wnetrze_zakresu": {
+    "w_probie": 6,
+    "udzial": 0.04672720813535237,
+    "od": 0.023384147121059844,
+    "do": 0.09119637148999266,
+    "pozycji": 601,
+    "pozycji_od": 301,
+    "pozycji_do": 1174
+   },
+   "blad_tekstu_eli": {
+    "w_probie": 1,
+    "udzial": 0.0004274168479950265,
+    "od": 7.393988317800498e-06,
+    "do": 0.024131479048936533,
+    "pozycji": 6,
+    "pozycji_od": 0,
+    "pozycji_do": 311
+   }
+  },
+  "pierwsza_ocena": {
+   "trafne": {
+    "w_probie": 18,
+    "udzial": 0.10987549935860816,
+    "od": 0.07036809046855866,
+    "do": 0.16756580003910118,
+    "pozycji": 1414,
+    "pozycji_od": 905,
+    "pozycji_do": 2156
+   },
+   "trafne_merytoryczne": {
+    "w_probie": 4,
+    "udzial": 0.018353898515829567,
+    "od": 0.006214678608736479,
+    "do": 0.052941641728117134,
+    "pozycji": 236,
+    "pozycji_od": 80,
+    "pozycji_do": 681
+   },
+   "trafne_przejsciowe": {
+    "w_probie": 14,
+    "udzial": 0.09152160084277859,
+    "od": 0.055890707788126305,
+    "do": 0.14634648627985433,
+    "pozycji": 1178,
+    "pozycji_od": 719,
+    "pozycji_do": 1883
+   },
+   "falszywy_alarm": {
+    "w_probie": 143,
+    "udzial": 0.8901245006413918,
+    "od": 0.8324341999608987,
+    "do": 0.9296319095314413,
+    "pozycji": 11454,
+    "pozycji_od": 10712,
+    "pozycji_do": 11963
+   },
+   "konwersja": {
+    "w_probie": 21,
+    "udzial": 0.15067663273539894,
+    "od": 0.10101555675973223,
+    "do": 0.21880964193675256,
+    "pozycji": 1939,
+    "pozycji_od": 1300,
+    "pozycji_do": 2816
+   },
+   "inny_akt": {
+    "w_probie": 56,
+    "udzial": 0.3443626914866173,
+    "od": 0.2753628453451395,
+    "do": 0.42061646896181565,
+    "pozycji": 4431,
+    "pozycji_od": 3543,
+    "pozycji_do": 5412
+   },
+   "brzmienie_lub_zmiana": {
+    "w_probie": 17,
+    "udzial": 0.12862595565878707,
+    "od": 0.08291201559421735,
+    "do": 0.19420704728714916,
+    "pozycji": 1655,
+    "pozycji_od": 1067,
+    "pozycji_do": 2499
+   },
+   "ekstraktor_lub_indeks": {
+    "w_probie": 42,
+    "udzial": 0.21930459577724107,
+    "od": 0.16234266675676196,
+    "do": 0.28934915393961236,
+    "pozycji": 2822,
+    "pozycji_od": 2089,
+    "pozycji_do": 3723
+   },
+   "wnetrze_zakresu": {
+    "w_probie": 6,
+    "udzial": 0.04672720813535237,
+    "od": 0.023384147121059844,
+    "do": 0.09119637148999266,
+    "pozycji": 601,
+    "pozycji_od": 301,
+    "pozycji_do": 1174
+   },
+   "blad_tekstu_eli": {
+    "w_probie": 1,
+    "udzial": 0.0004274168479950265,
+    "od": 7.393988317800498e-06,
+    "do": 0.024131479048936533,
+    "pozycji": 6,
+    "pozycji_od": 0,
+    "pozycji_do": 311
+   }
+  },
+  "wnetrze_zakresu_jako_trafne": {
+   "trafne": {
+    "w_probie": 19,
+    "udzial": 0.13471290596289937,
+    "od": 0.09041551438910753,
+    "do": 0.19603556944963765,
+    "pozycji": 1733,
+    "pozycji_od": 1163,
+    "pozycji_do": 2523
+   },
+   "falszywy_alarm": {
+    "w_probie": 142,
+    "udzial": 0.8652870940371005,
+    "od": 0.8039644305503622,
+    "do": 0.9095844856108923,
+    "pozycji": 11135,
+    "pozycji_od": 10345,
+    "pozycji_do": 11705
+   }
+  }
+ },
+ "warstwy": [
+  {
+   "warstwa": "artykuł nie istnieje",
+   "pozycji": 5881,
+   "w_probie": 59,
+   "trafne": 4,
+   "trafne_pozycji": 399,
+   "od": 157,
+   "do": 951,
+   "klasy": {
+    "konwersja": 14,
+    "inny_akt": 27,
+    "trafne_merytoryczne": 1,
+    "brzmienie_lub_zmiana": 14,
+    "trafne_przejsciowe": 3
+   }
+  },
+  {
+   "warstwa": "jednostka nie istnieje",
+   "pozycji": 2598,
+   "w_probie": 26,
+   "trafne": 0,
+   "trafne_pozycji": 0,
+   "od": 0,
+   "do": 334,
+   "klasy": {
+    "konwersja": 5,
+    "ekstraktor_lub_indeks": 20,
+    "inny_akt": 1
+   }
+  },
+  {
+   "warstwa": "jednostka uchylona",
+   "pozycji": 1403,
+   "w_probie": 14,
+   "trafne": 5,
+   "trafne_pozycji": 501,
+   "od": 229,
+   "do": 859,
+   "klasy": {
+    "wnetrze_zakresu": 6,
+    "brzmienie_lub_zmiana": 2,
+    "inny_akt": 1,
+    "trafne_przejsciowe": 5
+   }
+  },
+  {
+   "warstwa": "brak poziomu ust w jednostce nadrzędnej",
+   "pozycji": 1151,
+   "w_probie": 12,
+   "trafne": 1,
+   "trafne_pozycji": 96,
+   "od": 17,
+   "do": 407,
+   "klasy": {
+    "inny_akt": 7,
+    "brzmienie_lub_zmiana": 1,
+    "ekstraktor_lub_indeks": 3,
+    "trafne_przejsciowe": 1
+   }
+  },
+  {
+   "warstwa": "brak poziomu pkt w jednostce nadrzędnej",
+   "pozycji": 630,
+   "w_probie": 10,
+   "trafne": 0,
+   "trafne_pozycji": 0,
+   "od": 0,
+   "do": 175,
+   "klasy": {
+    "inny_akt": 5,
+    "brzmienie_lub_zmiana": 1,
+    "ekstraktor_lub_indeks": 4
+   }
+  },
+  {
+   "warstwa": "jednostka nadrzędna uchylona",
+   "pozycji": 455,
+   "w_probie": 10,
+   "trafne": 3,
+   "trafne_pozycji": 136,
+   "od": 49,
+   "do": 274,
+   "klasy": {
+    "trafne_przejsciowe": 2,
+    "inny_akt": 4,
+    "trafne_merytoryczne": 1,
+    "ekstraktor_lub_indeks": 1,
+    "brzmienie_lub_zmiana": 2
+   }
+  },
+  {
+   "warstwa": "brak poziomu § w jednostce nadrzędnej",
+   "pozycji": 383,
+   "w_probie": 10,
+   "trafne": 0,
+   "trafne_pozycji": 0,
+   "od": 0,
+   "do": 106,
+   "klasy": {
+    "ekstraktor_lub_indeks": 1,
+    "inny_akt": 8,
+    "konwersja": 1
+   }
+  },
+  {
+   "warstwa": "brak poziomu lit w jednostce nadrzędnej",
+   "pozycji": 312,
+   "w_probie": 10,
+   "trafne": 0,
+   "trafne_pozycji": 0,
+   "od": 0,
+   "do": 87,
+   "klasy": {
+    "inny_akt": 5,
+    "ekstraktor_lub_indeks": 5
+   }
+  },
+  {
+   "warstwa": "brak poziomu tiret w jednostce nadrzędnej",
+   "pozycji": 55,
+   "w_probie": 10,
+   "trafne": 0,
+   "trafne_pozycji": 0,
+   "od": 0,
+   "do": 15,
+   "klasy": {
+    "ekstraktor_lub_indeks": 8,
+    "konwersja": 1,
+    "blad_tekstu_eli": 1
+   }
+  }
+ ],
+ "reguly": [
+  {
+   "regula": "pominieta",
+   "opis": "kontrola tekstu surowego: cel „pominięty”",
+   "pozycji": 1619,
+   "w_probie": 12,
+   "falszywe_w_probie": 12,
+   "falszywe_w_probie_pierwsza_ocena": 12,
+   "falszywe_w_probie_wnetrze_jako_trafne": 12
+  },
+  {
+   "regula": "wariant_numeracji",
+   "opis": "flaga „wariant numeracji w tekście”",
+   "pozycji": 400,
+   "w_probie": 9,
+   "falszywe_w_probie": 9,
+   "falszywe_w_probie_pierwsza_ocena": 9,
+   "falszywe_w_probie_wnetrze_jako_trafne": 9
+  },
+  {
+   "regula": "nota_redakcyjna",
+   "opis": "flaga „nota redakcyjna wymieszana z tekstem”",
+   "pozycji": 403,
+   "w_probie": 7,
+   "falszywe_w_probie": 7,
+   "falszywe_w_probie_pierwsza_ocena": 7,
+   "falszywe_w_probie_wnetrze_jako_trafne": 6
+  },
+  {
+   "regula": "numer_za_duzy",
+   "opis": "flaga „numer artykułu większy niż ostatni artykuł ustawy”",
+   "pozycji": 2820,
+   "w_probie": 36,
+   "falszywe_w_probie": 36,
+   "falszywe_w_probie_pierwsza_ocena": 36,
+   "falszywe_w_probie_wnetrze_jako_trafne": 36
+  },
+  {
+   "regula": "poczatek_wyliczenia",
+   "opis": "flaga „adres na początku elementu wyliczenia”",
+   "pozycji": 573,
+   "w_probie": 14,
+   "falszywe_w_probie": 14,
+   "falszywe_w_probie_pierwsza_ocena": 14,
+   "falszywe_w_probie_wnetrze_jako_trafne": 14
+  },
+  {
+   "regula": "przepis_zmieniajacy",
+   "opis": "flaga „przepis zmieniający (polecenie zmiany w zdaniu)”",
+   "pozycji": 399,
+   "w_probie": 4,
+   "falszywe_w_probie": 4,
+   "falszywe_w_probie_pierwsza_ocena": 4,
+   "falszywe_w_probie_wnetrze_jako_trafne": 4
+  },
+  {
+   "regula": "wnetrze_zakresu",
+   "opis": "flaga „element wnętrza zakresu” przy statusie „uchylona”",
+   "pozycji": 985,
+   "w_probie": 8,
+   "falszywe_w_probie": 8,
+   "falszywe_w_probie_pierwsza_ocena": 8,
+   "falszywe_w_probie_wnetrze_jako_trafne": 2
+  }
+ ],
+ "filtr_7_regul": {
+  "pozycji": 6752,
+  "zostaje": 6116,
+  "w_probie": 80,
+  "falszywe_w_probie": 80,
+  "falszywe_w_probie_wnetrze_jako_trafne": 74,
+  "gorna_granica_trafnych_procent": 4.58181295355271,
+  "gorna_granica_trafnych_pozycji": 309,
+  "poza_filtrem_w_probie": 81,
+  "trafne_poza_filtrem_w_probie": 13,
+  "pozycji_wg_warstwy": {
+   "artykuł nie istnieje": 4483,
+   "brak poziomu § w jednostce nadrzędnej": 48,
+   "jednostka uchylona": 933,
+   "jednostka nie istnieje": 806,
+   "brak poziomu ust w jednostce nadrzędnej": 245,
+   "brak poziomu pkt w jednostce nadrzędnej": 40,
+   "brak poziomu lit w jednostce nadrzędnej": 95,
+   "jednostka nadrzędna uchylona": 80,
+   "brak poziomu tiret w jednostce nadrzędnej": 22
+  }
+ },
+ "regula_poza_filtrem": {
+  "regula": "brzmienie_historyczne",
+  "opis": "flaga „odesłanie do brzmienia historycznego”",
+  "pozycji": 1151,
+  "w_probie": 17,
+  "falszywe_w_probie": 17,
+  "falszywe_w_probie_pierwsza_ocena": 14,
+  "falszywe_w_probie_wnetrze_jako_trafne": 17,
+  "filtr_z_ta_regula_pozycji": 7419
+ }
+}

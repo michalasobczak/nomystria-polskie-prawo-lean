@@ -11,6 +11,20 @@ Chronologiczny zapis tego, co faktycznie dostarczono. Wpisy są uporządkowane w
 - **154 projekty poprawek** w technice prawodawczej, w tym 4 konieczne; 5 pozycji z art. 4a DU/1993/78 (wyroki TK) ocenionych bez projektowania brzmienia; **0 pozycji „do potwierdzenia”**. Cel wszystkich **154 ze 154 projektów (100%)** sprawdzono ślepo w osobnych sesjach.
 - Niezależny audyt krzyżowy drugim modelem (Gemini 4 Neon, 53 pozycje, ziarno `2026121009`): **49 z 53 (92,5%) potwierdzone** (w losowej próbie 30 projektów: 27/30 = 90,0%, Wilson 95%: 74,4–96,5%). Wykryty błąd w Kodeksie wyborczym (certyfikat podstawowy `art. 2 pkt 2` + publikator), klasyfikacja katalogów karnych oraz wszystkie uwagi sporne i redakcyjne zostały naniesione. Ocena: Claude Opus 5.5, audyt krzyżowy: Gemini 4 Neon, bez przeglądu prawnika.
 
+### S008 — świeża próba reguł i pełny przegląd wątpliwych martwych odesłań
+
+- Etapy 1 i 2 w sekcji 9 specyfikacji [S008](specs/S008-przeglad-watpliwych-odeslan.md), skrypt [`lean/wyniki/s008/pelny_przeglad.py`](lean/wyniki/s008/pelny_przeglad.py), [wynik](lean/wyniki/s008/pelny_przeglad.md) i [lista trafnych merytorycznych](lean/wyniki/s008/trafne_merytoryczne.md).
+- Świeża próba 105 pozycji objętych regułami: 1 trafna (1,0%, 0,2–5,2%). Reguła 7 trafiała zakresy bez żywego elementu i obejmuje teraz tylko warstwę „jednostka uchylona”. Filtr: [6 682 pozycji](lean/wyniki/s008/reguly_po_probie.csv), w próbie 0 trafnych ze 104, górna granica 5,6% (z wagami warstw).
+- Pełny przegląd wszystkich **6 186 pozycji poza filtrem** w tekstach z API ELI: **1 017 trafnych, w tym 187 w przepisach merytorycznych w 94 ustawach** i 830 w przepisach przejściowych, końcowych lub o wejściu w życie. Fałszywych alarmów jest 5 169: inny akt 2 134, ekstraktor lub indeks 1 965, konwersja 577, brzmienie historyczne lub przepis zmieniający 437, wnętrze zakresu 49, błąd tekstu ELI 7. Dla wszystkich 12 868 wątpliwych: 1 017–1 386 trafnych.
+- Ślepa kontrola 309 pozycji (ok. 5% każdej partii): zgodność 306 z 309, kappa 0,97. Wynik mieści się w przedziałach szacunku z próby 161 (trafne 984, 592–1 562; merytoryczne 161, 39–619). Ocena: Claude Opus 5.5, bez przeglądu prawnika.
+
+### S008 — przegląd wątpliwych martwych odesłań na próbie
+
+- Specyfikacja [S008](specs/S008-przeglad-watpliwych-odeslan.md), skrypt [`lean/wyniki/s008/przeglad_watpliwych.py`](lean/wyniki/s008/przeglad_watpliwych.py) (odtworzenie próby, szacunki, reguły) i [wynik](lean/wyniki/s008/rozstrzygniecia.md) dla 161 pozycji próby warstwowej z 12 868 wątpliwych, rozstrzygniętych w tekstach z API ELI.
+- Szacunek: **91,2% fałszywych alarmów**; trafnych martwych odesłań **1 132 (680–1 841)**, z tego w przepisach merytorycznych **145 (37–556)**. Najczęstsze przyczyny fałszywych alarmów: odesłanie do innego aktu, ograniczenia ekstraktora lub indeksu jednostek, błędy konwersji PDF.
+- Druga, ślepa ocena: zgodność 151 z 161, kappa 0,70; pięć werdyktów pierwszej oceny poprawionych (ucięty cytat). Wariant z uchylonym elementem wnętrza zakresu liczonym jako trafny: 1 733 trafnych (1 163–2 523).
+- Siedem reguł na polach `martwe-odeslania.json` obejmuje [6 752 pozycji](lean/wyniki/s008/reguly.csv); w próbie 80 z 80 trafionych to fałszywe alarmy. Reguły dobrano na tej samej próbie; przed zdejmowaniem pozycji potrzebna świeża próba. Ocena: Claude Opus 5.5, bez przeglądu prawnika. Lista S004, korpus i moduły Lean bez zmian.
+
 ### S007 — niezależna weryfikacja S006 przez GPT
 
 - [S007](specs/S007-niezalezna-weryfikacja-S006.md), niezależny skrypt [`narzedzia/weryfikuj_s006.py`](narzedzia/weryfikuj_s006.py), [raport](lean/wyniki/s007/audyt-gpt.md) i [585 ocen ze źródłami oraz SHA-256](lean/wyniki/s007/audyt-gpt.json).

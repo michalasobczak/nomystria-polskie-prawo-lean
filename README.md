@@ -40,6 +40,10 @@ Automatyczna analiza Konstytucji RP i 1176 ustaw: Lean 4 sprawdza strukturę ode
 - **Lean 4 sprawdza poprawność struktury zapisów.** Czy przepis, do którego ustawa odsyła, istnieje i obowiązuje, i czy numery jednostek się nie powtarzają. To da się sprawdzić mechanicznie, bez wyjątków i w całym zbiorze naraz.
 - **Pogłębiona analiza AI szuka bardziej złożonych luk w procesie.** Procedura, która nie ma zakończenia, obowiązek, za którego wykonanie nikt nie odpowiada, przepisy, które w praktyce nie dają się zastosować. Tego nie wykryje sprawdzanie odesłań, bo trzeba zrozumieć, jak ustawa ma działać. Dla każdej znalezionej wady analiza proponuje brzmienie poprawki.
 
+**Lean w obecnej postaci nie jest formalizacją prawa.** Lean przechowuje tu strukturę aktów (jednostki redakcyjne i odesłania) i sprawdza jej spójność. To badanie struktury, które da się przeprowadzić także innymi narzędziami, a to, co dziś robi Lean, można osiągnąć również innymi środkami. Lean nie zapisuje treści przepisów: obowiązków, przesłanek, terminów ani procesów. Próby formalizacji treści, automatycznej albo ręcznej, w Lean lub w języku dziedzinowym (DSL), są dopiero przed nami. Trwa ocena ich wykonalności.
+
+**Pierwsza propozycja kryterium formalizacyjnego. K-1: po upływie każdego terminu stan sprawy jest określony.** Kiedy ustawa wyznacza termin, musi wynikać z niej albo z przepisów ogólnych (np. KPA), co się dzieje po jego upływie. Proces może się zakończyć rozpatrzeniem, fikcją prawną albo pozostawieniem bez rozpatrzenia. Może też trwać dalej, ale wtedy wiadomo, jaki jest następny krok i jego termin. Kryterium nie wymaga, żeby każdy proces się zakończył, bo nie każdy podmiot da się zmusić do działania. Wymaga tylko, żeby po upływie terminu nie powstawał stan, o którym ustawa milczy. Przykład: [ustawa o petycjach](dane/ustawy/2014/2014-1195-o-petycjach.md) przewiduje rozpatrzenie petycji w ciągu 3 miesięcy i przedłużenie terminu najwyżej o kolejne 3 miesiące (art. 10 ust. 1 i 3), ale nie mówi, jaki jest stan petycji, która po tym czasie nadal nie została rozpatrzona. Taki stan można domknąć bez przymusu, np. obowiązkiem zawiadomienia o zwłoce, fikcją nieuwzględnienia petycji albo wykazywaniem zaległych petycji w corocznej informacji z art. 14. Kryterium nie zostało jeszcze zapisane formalnie ani sprawdzone na korpusie.
+
 ## Jak to działa?
 
 Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
@@ -112,7 +116,9 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
 | [S007](specs/S007-niezalezna-weryfikacja-S006.md) — GPT | w tym w kategorii „bez skutku praktycznego” S006 | **307** |
 | [S007](specs/S007-niezalezna-weryfikacja-S006.md) — GPT | błędny adres automatu; martwy właściwy cel ustalony dopiero po korekcie | **7** |
 | [S006](specs/S006-przeglad-martwych-odeslan.md) + [S007](specs/S007-niezalezna-weryfikacja-S006.md) — Claude i GPT | fałszywe alarmy potwierdzone w obu przeglądach | **63** |
-| [S004](specs/S004-lean-strukturalny.md) — potok i Lean | martwe odesłania wątpliwe (do sprawdzenia, głównie ograniczenia ekstrakcji) | 12 868 |
+| [S004](specs/S004-lean-strukturalny.md) — potok i Lean | martwe odesłania wątpliwe (głównie ograniczenia ekstrakcji) | 12 868 |
+| [S008](specs/S008-przeglad-watpliwych-odeslan.md) — Claude | w tym trafne po pełnym przeglądzie 6 186 pozycji poza filtrem | **1 017** |
+| [S008](specs/S008-przeglad-watpliwych-odeslan.md) — Claude | w tym w przepisach merytorycznych | **187 w 94 ustawach** |
 | [S004](specs/S004-lean-strukturalny.md) — potok i Lean | zdublowane numery jednostek (głównie dwie wersje przepisu z odroczonym wejściem w życie) | 993 |
 
 **88,03% to precyzja adresów oryginalnego wyniku: 515/585.** Wcześniejsze 89,23% z S006 obejmuje także siedem wskazań po ręcznej korekcie adresu (522/585). Po usunięciu powtórzeń tych samych par źródło–cel wynik wynosi 506/575 = 88,00%. To pomiar trafności tej listy, a nie odsetka wszystkich wykrytych wad prawa.
@@ -137,7 +143,7 @@ Przykłady potwierdzonych martwych celów. Potrzeba zmiany ustawy wymaga osobnej
 theorem «e0107539» : «du_2001_18».«art_92».«ust_3».status = .uchylona := rfl
 ```
 
-Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek. Poprawność odczytu odesłania i zgodność indeksu z tekstem prawa sprawdzają osobne kontrole. Szczegóły formalizacji: [S004](specs/S004-lean-strukturalny.md); surowe wskazania: [martwe odesłania](lean/wyniki/martwe-odeslania.md).
+Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek. Poprawność odczytu odesłania i zgodność indeksu z tekstem prawa sprawdzają osobne kontrole. Szczegóły zapisu struktury w Lean: [S004](specs/S004-lean-strukturalny.md); surowe wskazania: [martwe odesłania](lean/wyniki/martwe-odeslania.md).
 
 **Weryfikacja na różnych wersjach i formatach źródeł:** Claude przeprowadził przegląd S006, a GPT ponownie sprawdził wszystkie 585 wskazań własnym kodem i w tekstach źródłowych. Użyto tekstów jednolitych z Dziennika Ustaw (PDF), tekstów ujednoliconych Sejmu (PDF), HTML ELI w brzmieniu pierwotnym oraz PDF-ów konkretnych nowelizacji. HTML służył do kontroli kontekstu, a późniejsze uchylenia potwierdzano w nowszych tekstach i nowelach. Zakres potwierdzenia dla każdej pozycji jest zapisany; nie każda ma potwierdzenie we wszystkich formatach. Źródła mają wspólnego wydawcę, a wyniki dotyczą korpusu S006.
 
@@ -149,15 +155,91 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 39 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 121 (waga wysoka: 2, średnia: 98, niska: 21)
-- **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1)
-- **Następna:** o unijnej sieci danych dotyczących poziomu zrównoważenia gospodarstw rolnych (FSDN) (DU/2025/368)
+- **Przeanalizowano:** 114 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Problemy:** 348 (waga wysoka: 6, średnia: 274, niska: 68)
+- **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1)
+- **Następna:** o transporcie materiałów niebezpiecznych drogą powietrzną (DU/2022/1715)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2022-08-05 | o ekonomii społecznej | błąd | 2026-12-11 17:19 |
+| 2022-09-02 | [o szczególnym wsparciu podmiotów poszkodowanych w związku z sytuacją e…](analizy/DU_2022_2014.md) | 3 | 2026-12-11 17:06 |
+| 2022-09-15 | [o szczególnych rozwiązaniach w zakresie niektórych źródeł ciepła w zwi…](analizy/DU_2022_1967.md) | 2 | 2026-12-11 16:52 |
+| 2022-09-15 | [o medycynie laboratoryjnej](analizy/DU_2022_2280.md) | 6 | 2026-12-11 16:37 |
+| 2022-09-29 | [o zasadach realizacji programów wsparcia przedsiębiorców w związku z s…](analizy/DU_2022_2088.md) | 1 | 2026-12-11 16:21 |
+| 2022-09-29 | [o przedłużeniu kadencji organów jednostek samorządu terytorialnego](analizy/DU_2022_2418.md) | 0 | 2026-12-11 16:02 |
+| 2022-10-07 | [o szczególnych rozwiązaniach służących ochronie odbiorców energii elek…](analizy/DU_2022_2127.md) | 3 | 2026-12-11 15:54 |
+| 2022-10-07 | [o szczególnych rozwiązaniach związanych z potwierdzaniem aktualności n…](analizy/DU_2022_2417.md) | 2 | 2026-12-11 15:36 |
+| 2022-10-07 | [o Instytucie Rozwoju Języka Polskiego im. świętego Maksymiliana Marii…](analizy/DU_2022_2463.md) | 3 | 2026-12-11 15:22 |
+| 2022-10-27 | [o zakupie preferencyjnym paliwa stałego dla gospodarstw domowych](analizy/DU_2022_2236.md) | 2 | 2026-12-11 15:07 |
+| 2022-10-27 | [o środkach nadzwyczajnych mających na celu ograniczenie wysokości cen…](analizy/DU_2022_2243.md) | 5 | 2026-12-11 14:52 |
+| 2022-11-04 | [o Centralnym Azylu dla Zwierząt](analizy/DU_2022_2375.md) | 3 | 2026-12-11 14:37 |
+| 2022-11-04 | [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 2 | 2026-12-11 14:22 |
+| 2022-11-04 | [o kooperatywach mieszkaniowych oraz zasadach zbywania nieruchomości na…](analizy/DU_2023_28.md) | 2 | 2026-12-11 14:08 |
+| 2022-11-16 | [o systemie teleinformatycznym eUmowy do obsługi niektórych umów](analizy/DU_2022_2754.md) | 4 | 2026-12-11 13:52 |
+| 2022-12-01 | [o zaniechaniu ścigania za niektóre czyny związane z organizacją wyboró…](analizy/DU_2022_2698.md) | 1 | 2026-12-11 13:35 |
+| 2022-12-01 | [o zawodzie ratownika medycznego oraz samorządzie ratowników medycznych](analizy/DU_2022_2705.md) | 4 | 2026-12-11 13:22 |
+| 2022-12-01 | [o Systemie Informacji Finansowej](analizy/DU_2023_180.md) | 2 | 2026-12-11 13:06 |
+| 2022-12-15 | [o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. o…](analizy/DU_2022_2687.md) | 3 | 2026-12-11 12:52 |
+| 2022-12-15 | [o Państwowym Instytucie Medycznym Ministerstwa Spraw Wewnętrznych i Ad…](analizy/DU_2022_2731.md) | 2 | 2026-12-11 12:36 |
+| 2023-01-13 | [o Funduszu Transformacji Województwa Śląskiego Spółce Akcyjnej](analizy/DU_2023_203.md) | 3 | 2026-12-11 12:21 |
+| 2023-01-26 | [o fundacji rodzinnej](analizy/DU_2023_326.md) | 4 | 2026-12-11 12:09 |
+| 2023-01-26 | [o finansowaniu wspólnej polityki rolnej na lata 2023-2027](analizy/DU_2023_332.md) | 3 | 2026-12-11 11:51 |
+| 2023-02-08 | [o Planie Strategicznym dla Wspólnej Polityki Rolnej na lata 2023-2027](analizy/DU_2023_412.md) | 3 | 2026-12-11 11:38 |
+| 2023-02-08 | [o świadczeniu pieniężnym przysługującym członkom rodziny funkcjonarius…](analizy/DU_2023_658.md) | 3 | 2026-12-11 11:23 |
+| 2023-03-09 | [o rejestracji i ochronie nazw pochodzenia, oznaczeń geograficznych ora…](analizy/DU_2023_588.md) | 5 | 2026-12-11 11:09 |
+| 2023-03-09 | [o badaniach klinicznych produktów leczniczych stosowanych u ludzi](analizy/DU_2023_605.md) | 7 | 2026-12-11 10:55 |
+| 2023-03-09 | [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 5 | 2026-12-11 10:37 |
+| 2023-04-14 | [o wykonaniu Umowy o handlu i współpracy między Unią Europejską i Europ…](analizy/DU_2023_839.md) | 1 | 2026-12-11 10:18 |
+| 2023-04-14 | [o systemach homologacji pojazdów oraz ich wyposażenia](analizy/DU_2023_919.md) | 3 | 2026-12-11 10:07 |
+| 2023-04-14 | [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 6 | 2026-12-11 09:54 |
+| 2023-04-14 | [o przygotowaniu i realizacji inwestycji w zakresie elektrowni szczytow…](analizy/DU_2023_1113.md) | 5 | 2026-12-11 09:38 |
+| 2023-04-14 | [o konsumenckiej pożyczce lombardowej](analizy/DU_2023_1285.md) | 4 | 2026-12-11 09:22 |
+| 2023-05-09 | [o Funduszu Ochrony Rolnictwa](analizy/DU_2023_1130.md) | 4 | 2026-12-11 09:08 |
+| 2023-05-26 | [o świadczeniu pieniężnym z tytułu pełnienia funkcji sołtysa](analizy/DU_2023_1073.md) | 2 | 2026-12-11 08:50 |
+| 2023-05-26 | [o pomocy państwa w oszczędzaniu na cele mieszkaniowe](analizy/DU_2023_1114.md) | 4 | 2026-12-11 08:38 |
+| 2023-05-26 | [o aplikacji mObywatel](analizy/DU_2023_1234.md) | 3 | 2026-12-11 08:21 |
+| 2023-05-26 | [o wspieraniu zrównoważonego rozwoju sektora rybackiego z udziałem Euro…](analizy/DU_2023_1273.md) | 4 | 2026-12-11 08:09 |
+| 2023-05-26 | [o kolejnym dodatkowym rocznym świadczeniu pieniężnym dla emerytów i re…](analizy/DU_2023_1407.md) | 2 | 2026-12-11 07:51 |
+| 2023-05-26 | [o uczestnictwie pracowników w spółce powstałej w wyniku transgraniczne…](analizy/DU_2023_1784.md) | 4 | 2026-12-11 07:38 |
+| 2023-06-16 | [o jakości w opiece zdrowotnej i bezpieczeństwie pacjenta](analizy/DU_2023_1692.md) | 4 | 2026-12-11 07:23 |
+| 2023-06-16 | [o wielkoobszarowych terenach zdegradowanych](analizy/DU_2023_1719.md) | 5 | 2026-12-11 07:09 |
+| 2023-07-07 | [o wsparciu rozwoju kompetencji cyfrowych nauczycieli](analizy/DU_2023_1369.md) | 1 | 2026-12-11 06:50 |
+| 2023-07-07 | [o świadczeniu wspierającym](analizy/DU_2023_1429.md) | 5 | 2026-12-11 06:40 |
+| 2023-07-07 | [o przygotowaniu i realizacji inwestycji w zakresie Krajowego Centrum P…](analizy/DU_2023_1501.md) | 5 | 2026-12-11 06:25 |
+| 2023-07-07 | [o ogólnoeuropejskim indywidualnym produkcie emerytalnym](analizy/DU_2023_1843.md) | 3 | 2026-12-11 06:08 |
+| 2023-07-07 | [o inwestycjach w zakresie budowy strzelnic realizowanych przez uczelni…](analizy/DU_2023_1906.md) | 4 | 2026-12-11 05:52 |
+| 2023-07-13 | [o ustanowieniu Narodowego Dnia Polskich Dzieci Wojny](analizy/DU_2023_1537.md) | 0 | 2026-12-11 05:30 |
+| 2023-07-13 | [o ułatwieniach w przygotowaniu i realizacji inwestycji w zakresie biog…](analizy/DU_2023_1597.md) | 2 | 2026-12-11 05:22 |
+| 2023-07-13 | [o szczególnych rozwiązaniach dotyczących regulacji stanu prawnego niek…](analizy/DU_2023_1722.md) | 2 | 2026-12-11 05:08 |
+| 2023-07-13 | [o rewitalizacji rzeki Odry](analizy/DU_2023_1963.md) | 2 | 2026-12-11 04:53 |
+| 2023-07-28 | [o delegowaniu kierowców w transporcie drogowym](analizy/DU_2023_1523.md) | 3 | 2026-12-11 04:36 |
+| 2023-07-28 | [o zwalczaniu nadużyć w komunikacji elektronicznej](analizy/DU_2023_1703.md) | 5 | 2026-12-11 04:23 |
+| 2023-08-17 | [o osłonach socjalnych dla pracowników sektora elektroenergetycznego i…](analizy/DU_2023_1737.md) | 2 | 2026-12-11 04:06 |
+| 2023-08-17 | [o szczególnej opiece geriatrycznej](analizy/DU_2023_1831.md) | 3 | 2026-12-11 03:52 |
+| 2023-08-17 | [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 4 | 2026-12-11 03:39 |
+| 2023-12-19 | [o szczególnych rozwiązaniach służących zachowaniu ważności niektórych…](analizy/DU_2023_2768.md) | 0 | 2026-12-11 03:16 |
+| 2024-01-16 | [o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na…](analizy/DU_2024_123.md) | 0 | 2026-12-11 03:04 |
+| 2024-04-26 | [o zapewnianiu spełniania wymagań dostępności niektórych produktów i us…](analizy/DU_2024_731.md) | 4 | 2026-12-11 02:56 |
+| 2024-05-15 | [o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka…](analizy/DU_2024_858.md) | 4 | 2026-12-11 02:37 |
+| 2024-05-23 | [o bonie energetycznym oraz o zmianie niektórych ustaw w celu ogranicze…](analizy/DU_2024_859.md) | 3 | 2026-12-11 02:24 |
+| 2024-06-14 | [o ochronie sygnalistów](analizy/DU_2024_928.md) | 4 | 2026-12-11 02:10 |
+| 2024-07-12 | [Prawo komunikacji elektronicznej](analizy/DU_2024_1221.md) | 4 | 2026-12-11 01:54 |
+| 2024-07-12 | [Przepisy wprowadzające ustawę - Prawo komunikacji elektronicznej](analizy/DU_2024_1222.md) | 2 | 2026-12-11 01:36 |
+| 2024-10-01 | [o dochodach jednostek samorządu terytorialnego](analizy/DU_2024_1572.md) | 4 | 2026-12-11 01:25 |
+| 2024-10-18 | [o świadczeniu honorowym z tytułu ukończenia 100 lat życia](analizy/DU_2024_1674.md) | 1 | 2026-12-11 01:09 |
+| 2024-10-18 | [o udziale Rzeczypospolitej Polskiej w Systemie Wjazdu/Wyjazdu](analizy/DU_2024_1688.md) | 4 | 2026-12-11 00:53 |
+| 2024-11-06 | [o opodatkowaniu wyrównawczym jednostek składowych grup międzynarodowyc…](analizy/DU_2024_1685.md) | 2 | 2026-12-11 00:37 |
+| 2024-11-19 | [o likwidacji Fundacji Platforma Przemysłu Przyszłości](analizy/DU_2024_1823.md) | 1 | 2026-12-11 00:19 |
+| 2024-11-21 | [o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na…](analizy/DU_2024_1925.md) | 0 | 2026-12-11 00:05 |
+| 2024-11-27 | [o finansowaniu działań zmierzających do zwiększenia zdolności produkcj…](analizy/DU_2024_1826.md) | 1 | 2026-12-10 23:48 |
+| 2024-12-05 | [o ochronie ludności i obronie cywilnej](analizy/DU_2024_1907.md) | 6 | 2026-12-10 23:43 |
+| 2024-12-20 | [o Radzie Fiskalnej](analizy/DU_2025_39.md) | 4 | 2026-12-10 22:33 |
+| 2024-12-20 | [o podmiotach obsługujących kredyty i nabywcach kredytów](analizy/DU_2025_146.md) | 6 | 2026-12-10 22:09 |
+| 2025-01-09 | [o ustanowieniu Narodowego Dnia Pamięci Żołnierzy Armii Krajowej](analizy/DU_2025_165.md) | 0 | 2026-12-10 21:45 |
+| 2025-03-07 | [o unijnej sieci danych dotyczących poziomu zrównoważenia gospodarstw r…](analizy/DU_2025_368.md) | 2 | 2026-12-10 21:29 |
 | 2025-03-20 | [o rynku pracy i służbach zatrudnienia](analizy/DU_2025_620.md) | 3 | 2026-12-10 21:08 |
 | 2025-03-20 | [o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytori…](analizy/DU_2025_621.md) | 4 | 2026-12-10 21:00 |
 | 2025-06-04 | [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 4 | 2026-12-10 17:55 |
@@ -263,6 +345,9 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | [S005](specs/S005-weryfikacja-krzyzowa.md) | Weryfikacja krzyżowa analiz modelami Fable, GPT, Gemini i DeepSeek, z analizą równoległą i kalibracją | szkic |
 | [S006](specs/S006-przeglad-martwych-odeslan.md) | Przegląd wszystkich 585 pewnych martwych odesłań z werdyktem i porównaniem z tekstami jednolitymi | dostarczona |
 | [S007](specs/S007-niezalezna-weryfikacja-S006.md) | Niezależna weryfikacja GPT: 515 trafień bez korekty, 7 korekt adresu, 63 fałszywe alarmy; precyzja 88,03% | dostarczona |
+| [S008](specs/S008-przeglad-watpliwych-odeslan.md) | Przegląd 12 868 wątpliwych martwych odesłań: próba 161, świeża próba reguł i pełny przegląd 6 186 pozycji poza filtrem; 1 017 trafnych, w tym 187 w przepisach merytorycznych | dostarczona |
+| [S009](specs/S009-katalog-jezykowy.md) | Pełny katalog językowy ustaw: zwroty i konstrukcje sygnalizujące rodzaj przepisu i jego składniki, z częstościami i przykładami | szkic |
+| [S010](specs/S010-klasyfikacja-leksykalna.md) | Klasyfikacja leksykalna jednostek redakcyjnych na drzewie ustawy: typ przepisu i składniki (warunek, termin, skutek), z wyliczeniami | szkic |
 | [S009](specs/S009-skutki-i-poprawki-martwych-odeslan.md) | Skutki praktyczne 208 potwierdzonych odesłań merytorycznych: 4 luki (5 pozycji), 172 do wykładni, 11 bez przedmiotu, 20 nadal potrzebnych; 154 projekty poprawek (100% celów sprawdzonych ślepo), audyt krzyżowy Gemini 4 Neon 49/53 (92,5%) i testy regresji | dostarczona |
 
 ## Jak wyglądała poprzednia postać projektu?
