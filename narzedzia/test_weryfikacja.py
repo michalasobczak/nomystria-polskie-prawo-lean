@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Testy regresji S012 (bramki G2, G4–G8): bez sieci i bez prawdziwego CLI modelu.
+"""Testy regresji S013 (bramki G2, G4–G8): bez sieci i bez prawdziwego CLI modelu.
 
     python3 -m unittest narzedzia/test_weryfikacja.py
 
@@ -62,7 +62,7 @@ def poprawna_odpowiedz(mapa, werdykt="POTWIERDZAM", cytaty=None):
                 "istotnosc": "istotne", "propozycja": "poprawna", "uwaga_do_propozycji": "-"} for z in mapa}
 
 
-class TestBramkiS012(unittest.TestCase):
+class TestBramkiS013(unittest.TestCase):
 
     def setUp(self):
         self.atrapa = Atrapa()

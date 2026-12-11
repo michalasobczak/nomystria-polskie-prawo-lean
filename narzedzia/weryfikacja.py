@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""S012: weryfikacja krzyżowa znalezisk S003 modelami z narzedzia/modele.json (część W z S005).
+"""S013: weryfikacja krzyżowa znalezisk S003 modelami z narzedzia/modele.json (część W z S005).
 
 Jedno wywołanie na model i raport. Weryfikator dostaje prompt prompty/weryfikacja-znaleziska.md,
 tekst ustawy i znaleziska w losowej kolejności, bez nagłówka raportu i nazwy modelu autora.
@@ -39,7 +39,7 @@ MODELE = os.path.join(REPO, "narzedzia", "modele.json")
 LOKALNE = os.path.join(P.LOKALNE, "weryfikacja")  # poza repozytorium: zapytania i surowe odpowiedzi
 
 LIMIT_ZNAKOW = 300_000  # S005: większe ustawy dostają wyciąg
-LIMIT_BAJTOW = 180_000  # CLI Antigravity ucina zapytanie po 187 650 bajtach (pomiar w pilocie S012); większe dostają wyciąg
+LIMIT_BAJTOW = 180_000  # CLI Antigravity ucina zapytanie po 187 650 bajtach (pomiar w pilocie S013); większe dostają wyciąg
 LIMIT_S = 20 * 60
 MAKS_PROB = 3
 PROG_KALIBRACJI = 9  # z 12, S005
@@ -287,7 +287,7 @@ def weryfikuj_raport(sciezka, model, dzis):
     lista = znaleziska(raport)
     eli, plik = meta["eli"], meta["plik"]
     wynik = {
-        "specyfikacja": "S012",
+        "specyfikacja": "S013",
         "eli": eli,
         "raport": os.path.relpath(sciezka, REPO),
         "model": model["id"],
@@ -385,8 +385,8 @@ def zestawienie():
         wiersze.append("| %s | %d | %d / %d / %d |" % (w["eli"], w["znaleziska"], lw["POTWIERDZAM"], lw["ODRZUCAM"], lw["NIEPEWNE"]))
     razem = sum(licz.values())
     linie = [
-        "# S012 — zestawienie weryfikacji krzyżowej", "",
-        "Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S012](../../specs/S012-weryfikacja-krzyzowa-gemini.md).", "",
+        "# S013 — zestawienie weryfikacji krzyżowej", "",
+        "Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../../specs/S013-weryfikacja-krzyzowa-gemini.md).", "",
         "- Raporty z wynikiem: %d, bez wyniku (`brak`): %d." % (len(wyniki) - brak, brak),
         "- Znaleziska ocenione: %d. Potwierdzone %d, odrzucone %d (w tym udokumentowane %d), niepewne %d." % (
             razem, licz["POTWIERDZAM"], licz["ODRZUCAM"], udok, licz["NIEPEWNE"]), "",

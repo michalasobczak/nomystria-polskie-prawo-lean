@@ -1,4 +1,4 @@
-# S012 — weryfikacja krzyżowa analiz S003 modelem Gemini 4 Neon
+# S013 — weryfikacja krzyżowa analiz S003 modelem Gemini 4 Neon
 
 - **Status:** dostarczona
 - **Data:** 2026-12-11
@@ -14,7 +14,7 @@ Raporty S003 pisze jeden model, a jedyną kontrolą jest sprawdzenie, czy cytaty
 
 Issue #6 prosi o pierwszy krok: automat, który dokłada weryfikację krzyżową do analiz modelem Gemini 4, bo do niego dostęp jest najtrudniejszy. Ta specyfikacja buduje część W z S005 tak, żeby kolejne modele dało się dołączyć wpisem w `narzedzia/modele.json`, bez zmiany kodu.
 
-Jeden weryfikator nie wystarcza do statusu z S005 („potwierdzone” wymaga co najmniej 3 werdyktów od 2 dostawców spoza Anthropic). Dlatego S012 zapisuje werdykt Gemini przy każdym znalezisku, a statusu S005 nie liczy. Status policzy S005, gdy dojdą kolejne modele.
+Jeden weryfikator nie wystarcza do statusu z S005 („potwierdzone” wymaga co najmniej 3 werdyktów od 2 dostawców spoza Anthropic). Dlatego S013 zapisuje werdykt Gemini przy każdym znalezisku, a statusu S005 nie liczy. Status policzy S005, gdy dojdą kolejne modele.
 
 Historia decyzji: 2026-12-11 wybrano weryfikację W jako pierwszą, bo działa bez narzędzi agenta (cały materiał jest w zapytaniu), więc da się ją uruchomić w trybie tylko do odczytu. Analiza równoległa R tym samym promptem S002 dostaje pilot na 3 ustawach.
 
@@ -35,7 +35,7 @@ Historia decyzji: 2026-12-11 wybrano weryfikację W jako pierwszą, bo działa b
 
 | Artefakt | Rodzaj | Stan |
 | --- | --- | --- |
-| `specs/S012-weryfikacja-krzyzowa-gemini.md` | dokument | do utworzenia |
+| `specs/S013-weryfikacja-krzyzowa-gemini.md` | dokument | do utworzenia |
 | `prompty/weryfikacja-znaleziska.md` | prompt weryfikatora 1.0 | do utworzenia |
 | `narzedzia/modele.json` | lista weryfikatorów (identyfikator modelu, CLI, dostawca) | do utworzenia |
 | `narzedzia/weryfikacja.py` | skrypt: zapytanie, wywołanie, kontrola odpowiedzi i cytatów, zapis (biblioteka standardowa) | do utworzenia |

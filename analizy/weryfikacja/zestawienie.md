@@ -1,6 +1,6 @@
-# S012 — zestawienie weryfikacji krzyżowej
+# S013 — zestawienie weryfikacji krzyżowej
 
-Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S012](../../specs/S012-weryfikacja-krzyzowa-gemini.md).
+Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../../specs/S013-weryfikacja-krzyzowa-gemini.md).
 
 - Raporty z wynikiem: 105, bez wyniku (`brak`): 0.
 - Znaleziska ocenione: 348. Potwierdzone 334, odrzucone 6 (w tym udokumentowane 6), niepewne 8.
