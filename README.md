@@ -151,15 +151,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 50 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 148 (waga wysoka: 2, średnia: 119, niska: 27)
+- **Przeanalizowano:** 51 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Problemy:** 152 (waga wysoka: 2, średnia: 122, niska: 28)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1)
-- **Następna:** o dochodach jednostek samorządu terytorialnego (DU/2024/1572)
+- **Następna:** Przepisy wprowadzające ustawę - Prawo komunikacji elektronicznej (DU/2024/1222)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2024-10-01 | [o dochodach jednostek samorządu terytorialnego](analizy/DU_2024_1572.md) | 4 | 2026-12-11 01:25 |
 | 2024-10-18 | [o świadczeniu honorowym z tytułu ukończenia 100 lat życia](analizy/DU_2024_1674.md) | 1 | 2026-12-11 01:09 |
 | 2024-10-18 | [o udziale Rzeczypospolitej Polskiej w Systemie Wjazdu/Wyjazdu](analizy/DU_2024_1688.md) | 4 | 2026-12-11 00:53 |
 | 2024-11-06 | [o opodatkowaniu wyrównawczym jednostek składowych grup międzynarodowyc…](analizy/DU_2024_1685.md) | 2 | 2026-12-11 00:37 |
