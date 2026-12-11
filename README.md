@@ -366,6 +366,7 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | [S010](specs/S010-klasyfikacja-leksykalna.md) | Klasyfikacja zapisów: leksykalna klasyfikacja jednostek redakcyjnych na drzewie ustawy — typ przepisu i składniki (warunek, termin, skutek), z wyliczeniami | szkic |
 | [S011](specs/S011-budowa-drzewa.md) | Budowa drzewa | szkic |
 | [S012](specs/S012-testowa-implementacja-K1.md) | Testowa implementacja K-1 | szkic |
+| [S013](specs/S013-weryfikacja-krzyzowa-gemini.md) | Weryfikacja krzyżowa analiz S003 modelem Gemini 4 Neon: kalibracja 12 z 12, 348 werdyktów (334 potwierdzone, 6 odrzucone, 8 niepewne), kontrola ręczna 34 pozycji | dostarczona |
 
 ## Jak wyglądała poprzednia postać projektu?
 

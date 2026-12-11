@@ -1,0 +1,141 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2024/858",
+ "raport": "analizy/DU_2024_858.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2024_858.md": "9732e0dbf8f4acab569d150652df14ec291ff7351c02a0f2858dea7ee52968cf",
+  "dane/ustawy/2024/2024-0858-o-wspieraniu-rodzicow-w-aktywnosci-zawodowej-oraz-w-wychowaniu-dziecka-aktywny-r.md": "f5eb2475235d383ac4c6a76a9d2900be3652268a3a283455e0e1fe0ea6c8c1ca",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 21 pkt 2 wyłącza świadczenie „aktywnie w domu”, gdy „rodzic dziecka” został pozbawiony władzy rodzicielskiej, nie wiążąc tej przesłanki z wnioskodawcą. Tymczasem art. 19 ust. 1 i art. 17 przyznają prawo również opiekunowi faktycznemu, a art. 12 pkt 1 dla „aktywni rodzice w pracy” odnosi pozbawienie władzy wyraźnie do osoby ubiegającej się lub pobierającej świadczenie. W rezultacie literalne brzmienie art. 21 pkt 2 wyklucza opiekuna faktycznego dziecka, którego rodzice biologiczni utracili władzę rodzicielską (co jest typowe przy przysposobieniu na gruncie art. 119 § 1 KRO), oraz samotnego rodzica, gdy władzy pozbawiono drugiego rodzica. Żaden przepis ustawy ani przepis ogólny (KRO, KPA, PPSA) nie zamyka tej rozbieżności, a możliwość zautomatyzowanych rozstrzygnięć (art. 35 ust. 11) zwiększa ryzyko stosowania wykładni literalnej.",
+   "cytaty": [
+    {
+     "tekst": "rodzic dziecka został pozbawiony władzy rodzicielskiej;",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 21 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "osoba ubiegająca się o świadczenie „aktywni rodzice w pracy” albo osoba pobierająca to świadczenie została pozbawiona władzy rodzicielskiej;",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 12 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Świadczenie „aktywnie w domu” przysługuje matce albo ojcu, jeżeli dziecko wspólnie zamieszkuje i pozostaje na utrzymaniu matki albo ojca, albo opiekunowi faktycznemu dziecka, z uwzględnieniem art. 20 ust. 2.",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowane brzmienie ściśle odwzorowuje art. 12 pkt 1 i usuwa sprzeczność wobec opiekunów faktycznych oraz drugiego rodzica.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 33 ust. 2 zobowiązuje ZUS do założenia profilu informacyjnego osobie składającej wniosek o dowolne ze świadczeń „aktywny rodzic” za pomocą kanałów z art. 33 ust. 1 pkt 2–4. Natomiast art. 34 ust. 2, określający podstawę przekazania danych uwierzytelniających do założenia tego profilu, przy ministrze odsyła wyłącznie do art. 28 ust. 1 pkt 1 (katalogu danych wnioskodawcy świadczenia „aktywni rodzice w pracy”, pomijając dwa pozostałe świadczenia i np. opiekunów prawnych z art. 14) oraz w ogóle pomija podmiot udostępniający system z art. 33 ust. 3. Art. 39 ust. 1 łagodzi skutki, lecz reguluje powierzenie przetwarzania danych na potrzeby złożenia wniosku, nie zaś odrębne przekazanie danych uwierzytelniających z art. 34 ust. 2. Żaden przepis ogólny ani RODO nie usuwa błędnego odesłania.",
+   "cytaty": [
+    {
+     "tekst": "Na potrzeby złożenia wniosku o ustalenie prawa do świadczenia „aktywny rodzic” i załączników do tego wniosku bank krajowy na wniosek klienta, spółdzielcza kasa oszczędnościowo-kredytowa na wniosek członka i minister właściwy do spraw rodziny na wniosek osoby, o której mowa w art. 28 ust. 1 pkt 1, przekazują do Zakładu Ubezpieczeń Społecznych dane niezbędne do uwierzytelnienia, pozwalające na założenie profilu informacyjnego, o którym mowa w art. 33 ust. 1 pkt 1.",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 34 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osobie składającej wniosek o ustalenie prawa do świadczenia „aktywny rodzic” i załączniki do tego wniosku w sposób określony w ust. 1 pkt 2–4, która nie posiada profilu informacyjnego w systemie teleinformatycznym udostępnionym przez Zakład Ubezpieczeń Społecznych, profil ten zakłada Zakład Ubezpieczeń Społecznych.",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 33 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Merytorycznie propozycja usuwa obie luki, jednak pod względem techniki nowelizacyjnej zastąpienie wyrazów powinno obejmować wyraz „członka” zamiast zaczynać ciąg zastępujący od przecinka.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 50 ust. 1a pozwala ZUS wstrzymać wypłatę z powodu samych wątpliwości, bez naruszenia obowiązków przez świadczeniobiorcę. Ustawa nie przewiduje dla tego wstrzymania formy decyzji (art. 35 ust. 4), obowiązku zawiadomienia strony, terminu na wyjaśnienie wątpliwości ani reguły wznowienia wypłaty z wyrównaniem. Jedyny przepis o wznowieniu (art. 50 ust. 5) odnosi się wyłącznie do zawinionego wstrzymania z ust. 4 i wyklucza wyrównanie, natomiast art. 50 ust. 6 wiąże brak wznowienia każdego wstrzymanego świadczenia do końca okresu z wygaśnięciem prawa. Przepisy KPA (art. 35–37 w zw. z art. 1 pkt 1) i PPSA (art. 3 § 2 pkt 4) nie zamykają tej luki, bo nie nakazują ZUS wszcząć postępowania decyzyjnego ani nie usuwają skutku wygaśnięcia z art. 50 ust. 6 i braku normy o wyrównaniu.",
+   "cytaty": [
+    {
+     "tekst": "Wypłata świadczenia „aktywni rodzice w pracy” lub świadczenia „aktywnie w domu” podlega wstrzymaniu przez Zakład Ubezpieczeń Społecznych, jeżeli występują wątpliwości dotyczące spełnienia warunków do jego otrzymywania, w szczególności zamieszkiwania na terytorium Rzeczypospolitej Polskiej, o którym mowa w art. 8 ust. 2 i w art. 18 ust. 2, przez wnioskodawcę lub dziecko, na które przysługuje świadczenie.",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 50 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku przeprowadzenia wywiadu, o którym mowa w art. 42 ust. 1, lub udzielenia wyjaśnień, o których mowa w ust. 4, odpowiednio świadczenie „aktywni rodzice w pracy” lub świadczenie „aktywnie w domu” wypłaca się od miesiąca, w którym przeprowadzono wywiad lub wpłynęły wyjaśnienia, do końca okresu, w jakim przysługuje dane świadczenie, jeżeli są spełnione warunki określone w ustawie.",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 50 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli wznowienie wypłaty wstrzymanego świadczenia „aktywni rodzice w pracy” lub świadczenia „aktywnie w domu” nie nastąpi do końca okresu, na jaki przyznano prawo do danego świadczenia, prawo do odpowiednio świadczenia „aktywni rodzice w pracy” lub świadczenia „aktywnie w domu” wygasa.",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 50 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja powinna rozstrzygnąć zbieg wstrzymania z ust. 1a z wezwaniem z ust. 2 i sankcyjnym wstrzymaniem z ust. 4–6 oraz dodać nowe ustępy po ust. 1b jako ust. 1c i 1d (z numeracją punktów zamiast liter w przepisie nowelizującym).",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Procedura z art. 42 ust. 1–4 obejmuje każdą osobę uprawnioną do świadczenia „aktywni rodzice w pracy”, a więc także opiekuna faktycznego, osobę pełniącą funkcję rodziny zastępczej i osobę prowadzącą rodzinny dom dziecka (art. 9 ust. 1 pkt 2 i 3). Po ustaleniu marnotrawienia ZUS przekazuje świadczenie na rachunek OPS lub CUS „w celu wypłaty (...) w sposób określony w art. 13 i art. 22”. Jednak art. 13 upoważnia kierownika OPS lub dyrektora CUS do przekazywania świadczenia w formie rzeczowej lub opłacania usług wyłącznie matce albo ojcu, podczas gdy art. 22 przy „aktywnie w domu” obejmuje również opiekuna faktycznego. Ani ustawa o pomocy społecznej (art. 11 ust. 1 dotyczy wyłącznie świadczeń z pomocy społecznej), ani KPA czy ustawa o pieczy zastępczej nie dają OPS/CUS podstawy do wydania środków przekazanych z art. 42 ust. 4 innym uprawnionym.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku gdy matka albo ojciec marnotrawią wypłacane im świadczenie „aktywni rodzice w pracy” albo wydatkują je niezgodnie z celem, należne świadczenie „aktywni rodzice w pracy” w całości lub w części jest im przekazywane odpowiednio przez kierownika ośrodka pomocy społecznej albo dyrektora centrum usług społecznych w formie rzeczowej lub w formie opłacania usług.",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 3, Zakład Ubezpieczeń Społecznych przekazuje należne osobie uprawnionej odpowiednio świadczenie „aktywni rodzice w pracy” albo świadczenie „aktywnie w domu” na rachunek płatniczy lub na instrument płatniczy w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych odpowiednio ośrodka pomocy społecznej albo centrum usług społecznych w celu wypłaty odpowiednio świadczenia „aktywni rodzice w pracy” albo świadczenia „aktywnie w domu” w sposób określony w art. 13 i art. 22.",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 42 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy matka albo ojciec, albo opiekun faktyczny dziecka marnotrawią wypłacane im świadczenie „aktywnie w domu” albo wydatkują je niezgodnie z celem, należne świadczenie „aktywnie w domu” w całości lub w części jest im przekazywane odpowiednio przez kierownika ośrodka pomocy społecznej albo dyrektora centrum usług społecznych w formie rzeczowej lub w formie opłacania usług.",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 22",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Odesłanie do osoby, o której mowa w art. 9 ust. 1, w pełni domyka procedurę z art. 42 ust. 4 i ujednolica konstrukcję przepisu z art. 22 oraz art. 9 ustawy o pomocy państwa w wychowywaniu dzieci.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 129.1,
+ "tokeny_wejscia": 58772,
+ "tokeny_wyjscia": 19575,
+ "wyciag": false,
+ "proby": 1
+}

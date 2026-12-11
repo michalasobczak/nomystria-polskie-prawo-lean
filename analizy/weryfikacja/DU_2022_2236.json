@@ -1,0 +1,97 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2022/2236",
+ "raport": "analizy/DU_2022_2236.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2022_2236.md": "74a9a1f16c4407477b6fbec13a16bb5aa6b9e7612a43264f48b838a02ed0e677",
+  "dane/ustawy/2022/2022-2236-o-zakupie-preferencyjnym-paliwa-stalego-dla-gospodarstw-domowych.md": "62fccb3665163d8845b3f22ef97055c87a8b8ee81000fa48bd812845b864332f",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada rzeczywiście wynika z tekstu ustawy: w art. 17 ust. 8 użyto niezdefiniowanego i niewystępującego nigdzie indziej pojęcia „importerowi”, mimo że uprawnionym do rekompensaty i rozliczenia jest „podmiot wprowadzający do obrotu” (art. 2 pkt 3, art. 15 ust. 1, art. 17 ust. 1), który nie musi być importerem. Test falsyfikacji nie wskazuje przepisu usuwającego tę niespójność — art. 17 ust. 9 odsyła jedynie do odpowiedniego stosowania art. 16 ust. 2, który liczy termin wypłaty od innego zdarzenia. W praktyce usterkę łatwo rozstrzygnąć wykładnią systemową i celowościową, a termin składania wniosków o rozliczenie minął 31 października 2023 r., dlatego wada ma charakter czysto terminologiczno-redakcyjny.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli z wniosku o rozliczenie rekompensaty wynika, że rekompensata została wypłacona importerowi w kwocie niższej niż należna, podmiot wypłacający dokonuje wypłaty należnej kwoty w terminie 14 dni od dnia zatwierdzenia wniosku o rozliczenie rekompensaty przez podmiot wypłacający.",
+     "akt": "DU/2022/2236",
+     "jednostka": "art. 17 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "podmiocie wprowadzającym do obrotu – rozumie się przez to przedsiębiorcę w rozumieniu ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2023 r. poz. 221, 641, 803, 1414 i 2029) wykonującego działalność gospodarczą w zakresie wprowadzania do obrotu paliwa stałego, określonego w przepisach wydanych na podstawie art. 3 ust. 12;",
+     "akt": "DU/2022/2236",
+     "jednostka": "art. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy art. 15 i art. 16 stosuje się odpowiednio do wniosków o rozliczenie rekompensaty.",
+     "akt": "DU/2022/2236",
+     "jednostka": "art. 17 ust. 9",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowana zmiana jest legislacyjnie poprawna i dokładnie usuwa niespójność terminologiczną w art. 17 ust. 8, choć w uzasadnieniu propozycji omyłkowo wpisano połączenie zmiany z Z1 zamiast z Z2.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy i nie zamykają jej inne przepisy tej ustawy ani regulacje ustrojowe Zarządcy Rozliczeń S.A. z ustawy KDT. Uprawnienia kontrolne i zwrotne trwają do 31 grudnia 2027 r. (art. 19 ust. 1), podczas gdy ostatni wniosek o środki (10 listopada 2023 r., art. 21 ust. 3), zwrot niewykorzystanych środków (29 grudnia 2023 r., art. 21 ust. 5) oraz limit wydatków (art. 35 ust. 1) ograniczono do 2023 r. Brak ustawowej reguły, kto i kiedy zamyka rachunek uruchamiający sukcesję Skarbu Państwa (art. 21 ust. 10), niejasna jest relacja „likwidacji” z art. 20 ust. 2 do „zamknięcia”, a art. 18 pozwala bezterminowo wstrzymać dopłatę. Umowa z art. 21 ust. 9 nie może tworzyć źródeł finansowania ani zastępować ustawowej podstawy zamknięcia rachunku.",
+   "cytaty": [
+    {
+     "tekst": "Podmiot wypłacający może żądać od podmiotu wprowadzającego do obrotu przedłożenia dokumentów lub informacji uzasadniających wysokość wypłaconej rekompensaty do dnia 31 grudnia 2027 r.",
+     "akt": "DU/2022/2236",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Środki wypłacone w ramach rekompensaty, o której mowa w art. 15 ust. 1, które zostały pobrane nienależnie podlegają zwrotowi wraz z odsetkami na rachunek rekompensaty podmiotu wprowadzającego paliwo stałe do obrotu, a w przypadku jego likwidacji – do budżetu państwa.",
+     "akt": "DU/2022/2236",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot wypłacający przekazuje niewykorzystane środki Funduszu do ministra właściwego do spraw aktywów państwowych w terminie umożliwiającym przekazanie środków do Funduszu do dnia 29 grudnia 2023 r.",
+     "akt": "DU/2022/2236",
+     "jednostka": "art. 21 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z dniem zamknięcia rachunku rekompensaty podmiotu wprowadzającego paliwo stałe do obrotu, nieściągnięte należności i nieuregulowane zobowiązania staną się należnościami i zobowiązaniami Skarbu Państwa, w imieniu którego będzie działać minister właściwy do spraw aktywów państwowych.",
+     "akt": "DU/2022/2236",
+     "jednostka": "art. 21 ust. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku braku środków na wypłatę rekompensat podmiot wypłacający wstrzymuje wypłatę do czasu zapewnienia środków na ten cel.",
+     "akt": "DU/2022/2236",
+     "jednostka": "art. 18",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga zmian: jednorazowy termin zamknięcia rachunku powinien trafić do przepisu dostosowującego ustawy nowelizującej (z uwzględnieniem wariantu już zamkniętego rachunku), a ponadto należy doprecyzować budżetowe źródło finansowania i tryb wypłaty zobowiązań przejętych przez Skarb Państwa oraz rozgraniczenie kompetencji między art. 21 ust. 10 a projektowanym ust. 10b.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 83.3,
+ "tokeny_wejscia": 23835,
+ "tokeny_wyjscia": 12479,
+ "wyciag": false,
+ "proby": 1
+}

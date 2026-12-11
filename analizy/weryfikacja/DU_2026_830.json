@@ -1,0 +1,72 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2026/830",
+ "raport": "analizy/DU_2026_830.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2026_830.md": "d45f665355992932f663baf36ecddda4585f134774723e652e35744ba4163e29",
+  "dane/ustawy/2026/2026-0830-o-szczegolnych-srodkach-ochrony-w-postepowaniu-cywilnym-osob-uczestniczacych-w-d.md": "b9d0b850709c969dd79b0ea9efc594b6ae008a6d0303bb0155a18b29c72c736e",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada rzeczywiście wynika z ustawy. Art. 3 ust. 6 pozwala żądać dodatkowej kaucji w toku sprawy, a art. 3 ust. 7 potwierdza wydawanie postanowień o kaucji przez sąd drugiej instancji. Mimo to art. 3 ust. 8 przewiduje wyłącznie odrzucenie pozwu, pomijając odrzucenie środka odwoławczego z art. 1124 § 3 KPC, którego nie obejmuje odesłanie z art. 3 ust. 3 (art. 1 ust. 3 nie otwiera tu stosowania KPC). Przy apelacji powoda prowadzi to do uchylenia korzystnego dla pozwanego wyroku (art. 386 § 3 KPC), a w pierwszej instancji po wdaniu się w spór – do braku ochrony analogicznej do art. 10 ust. 2. Odrzucenie pozwu nie tworzy powagi rzeczy osądzonej (art. 366 i art. 199 § 1 pkt 2 KPC) ani podstawy grzywny z art. 13 ust. 1, a zaniechania nie zamykają art. 4¹ ani art. 203 KPC.",
+   "cytaty": [
+    {
+     "tekst": "Do kaucji stosuje się odpowiednio przepisy art. 1121 § 1, art. 1123 § 3 i art. 1125–1127 Kodeksu postępowania cywilnego.",
+     "akt": "DU/2026/830",
+     "jednostka": "art. 3 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli w toku sprawy okaże się, że kaucja nie wystarcza na zabezpieczenie kosztów procesu, pozwany może żądać złożenia dodatkowej kaucji.",
+     "akt": "DU/2026/830",
+     "jednostka": "art. 3 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zażalenie przysługuje także, w przypadku gdy postanowienie, o którym mowa w zdaniu pierwszym, wydał sąd drugiej instancji, z wyjątkiem postanowienia wydanego w wyniku rozpoznania zażalenia na postanowienie sądu pierwszej instancji.",
+     "akt": "DU/2026/830",
+     "jednostka": "art. 3 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po bezskutecznym upływie oznaczonego przez sąd terminu do złożenia kaucji lub dodatkowej kaucji sąd odrzuca pozew, orzekając o kosztach jak w przypadku cofnięcia pozwu, z uwzględnieniem art. 14.",
+     "akt": "DU/2026/830",
+     "jednostka": "art. 3 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po wdaniu się pozwanego w spór co do istoty sprawy odrzucenie pozwu z przyczyn określonych w ust. 1 nie jest dopuszczalne, jeżeli pozwany zażąda wydania wyroku.",
+     "akt": "DU/2026/830",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie odrzucenia pozwu z przyczyn, o których mowa w art. 9, albo w razie oddalenia powództwa w całości albo części i stwierdzenia, że postępowanie zmierzało wyłącznie lub głównie do stłumienia, ograniczenia, zakłócenia debaty publicznej lub szykanowania za udział w niej",
+     "akt": "DU/2026/830",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 6,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 3 ust. 9 wymaga uzupełnienia o obowiązek uprzedzenia pozwanego o bezskutecznym upływie terminu do złożenia kaucji i wyznaczenia mu terminu na zgłoszenie żądania wydania wyroku (wzorem art. 10 ust. 1), a w ust. 8 warto objąć odrzuceniem środka zaskarżenia także pierwotną kaucję oraz dostosować odesłanie kosztowe do cofnięcia środka zaskarżenia.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 96.3,
+ "tokeny_wejscia": 10472,
+ "tokeny_wyjscia": 14547,
+ "wyciag": false,
+ "proby": 1
+}

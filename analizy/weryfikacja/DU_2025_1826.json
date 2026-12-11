@@ -1,0 +1,135 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2025/1826",
+ "raport": "analizy/DU_2025_1826.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2025_1826.md": "237bebf0f65305425e17992ce96fc0067977f42ff29def9e3a0dd4baa8cf0fbf",
+  "dane/ustawy/2025/2025-1826-o-nadzorze-nad-ogolnym-bezpieczenstwem-produktow.md": "67f092d524a734a1d840252ef084057e1e16263d7421f24966cdc93272c06951",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 38 ust. 6 wyraźnie zakłada, że po wydaniu decyzji z art. 48 ust. 1 produkt z zakupu kontrolnego może trafić do trybu z art. 38 ust. 5. Przepis ten daje organowi alternatywę między utylizacją a nieodpłatnym przekazaniem lub darowizną, nie wyłączając produktów uznanych za niebezpieczne. Zakaz udostępniania na rynku z art. 48 ust. 1 pkt 7 wiąże stronę postępowania w ramach obrotu rynkowego (art. 3 pkt 6 rozporządzenia 2023/988), a nie organ dokonujący ustawowej darowizny. Ani ustawa o Inspekcji Handlowej, ani KPA, ani ogólny cel z art. 1 nie ustanawiają prawnego zakazu takiego przekazania, choć w praktyce dyrektywa z art. 1 powinna skłaniać organ do wyboru utylizacji.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku odmowy przyjęcia zwracanego produktu podlega on utylizacji albo może być przedmiotem:",
+     "akt": "DU/2025/1826",
+     "jednostka": "art. 38 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot gospodarczy ponosi koszty utylizacji produktu w przypadku, o którym mowa w ust. 5, jeżeli została wydana decyzja, o której mowa w art. 48 ust. 1 albo art. 49 pkt 3 i 4.",
+     "akt": "DU/2025/1826",
+     "jednostka": "art. 38 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja powinna objąć także produkty niebezpieczne przy umorzeniu z art. 49 pkt 3, gdy egzemplarz z zakupu kontrolnego zachował wadę, oraz precyzyjnie powtórzyć sformułowanie „nieodpłatnego przekazania lub darowizny”.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 38 ust. 7 uzależnia egzekucję administracyjną od nieuiszczenia zwrotu zapłaty „w terminie”, lecz żaden przepis ustawy tego terminu nie wyznacza ani nie upoważnia wojewódzkiego inspektora do jego określenia w postanowieniu z art. 38 ust. 4. W przeciwieństwie do bliźniaczych regulacji z art. 50 ust. 6 i art. 59 ust. 6, które ustanawiają 14-dniowy termin od doręczenia postanowienia, w art. 38 termin pominięto. Luki tej nie zamykają u.p.e.a. (która wymaga wymagalności w tytule wykonawczym), KPA (nieprzewidujący ustawowego terminu zapłaty dla takiego świadczenia), ustawa o Inspekcji Handlowej ani art. 455 KC, nieadekwatny do należności publicznoprawnej.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku nieuiszczenia w terminie zwrotu zapłaty za zwracany produkt, w tym w przypadku określonym w ust. 5, kwota stanowiąca równowartość zwrotu zapłaty za zwracany produkt podlega ściągnięciu na podstawie przepisów o postępowaniu egzekucyjnym w administracji.",
+     "akt": "DU/2025/1826",
+     "jednostka": "art. 38 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Opłatę uiszcza się w terminie 14 dni od dnia doręczenia postanowienia, o którym mowa w ust. 4 i 5.",
+     "akt": "DU/2025/1826",
+     "jednostka": "art. 50 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W nowelizacji jednego artykułu zamiast liter należy zastosować punkty, a ponadto ust. 4 nie nakazuje wskazywania rachunku bankowego w postanowieniu ani nie koordynuje 14-dniowego terminu zapłaty z faktycznym zwrotem produktu.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 22 ust. 1 wprowadza skrót „kontrolowany” wyłącznie dla podmiotu gospodarczego poddanego kontroli wojewódzkiego inspektora Inspekcji Handlowej. Tymczasem postępowanie Prezesa Urzędu z oddziału 4 może zostać wszczęte bez uprzedniej kontroli (art. 41 ust. 1 i 4) albo wobec innego podmiotu niż kontrolowany (art. 43 ust. 1). Użycie w art. 44 ust. 3 określenia „kontrolowany” zamiast „strona postępowania” stanowi ewidentną niespójność terminologiczną, widoczną w zestawieniu z analogicznym art. 48 ust. 7. Jest to jednak czysta omyłka redakcyjna (powielenie art. 28 ust. 6), usuwalna w praktyce wykładnią celowościową przy niezaskarżalnym postanowieniu z art. 44 ust. 2.",
+   "cytaty": [
+    {
+     "tekst": "Wojewódzki inspektor Inspekcji Handlowej prowadzi planowe i doraźne kontrole produktów w zakresie spełniania ogólnych wymagań bezpieczeństwa u podmiotów gospodarczych, zwanych dalej „kontrolowanymi”,",
+     "akt": "DU/2025/1826",
+     "jednostka": "art. 22 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Określając termin, o którym mowa w ust. 2, Prezes Urzędu bierze pod uwagę liczbę zakwestionowanych produktów, liczbę podmiotów gospodarczych i konsumentów, którym kontrolowany udostępnił te produkty, oraz potrzebę ochrony zdrowia lub życia konsumentów.",
+     "akt": "DU/2025/1826",
+     "jednostka": "art. 44 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Określając termin, o którym mowa w ust. 6, Prezes Urzędu bierze pod uwagę liczbę zakwestionowanych produktów, liczbę podmiotów gospodarczych i konsumentów, którym strona postępowania udostępniła na rynku te produkty, oraz potrzebę ochrony zdrowia lub życia konsumentów.",
+     "akt": "DU/2025/1826",
+     "jednostka": "art. 48 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja wiernie ujednolica brzmienie art. 44 ust. 3 z analogicznym art. 48 ust. 7 i usuwa sprzeczność z definicją z art. 22 ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 38 ust. 6 nakłada na podmiot gospodarczy obowiązek poniesienia kosztów utylizacji produktu po odmowie jego przyjęcia i od razu kieruje równowartość tych kosztów do egzekucji administracyjnej, nie wskazując organu ustalającego wysokość należności, formy aktu, środka zaskarżenia ani terminu zapłaty. Luki nie zamyka art. 50 ust. 2 i 4, który dotyczy kosztów badań próbki ustalanych po zakończeniu postępowania, czyli przed późniejszą odmową przyjęcia zwrotu i utylizacją. Art. 3 § 1 u.p.e.a. nie wystarcza, gdyż wysokość kosztów utylizacji nie wynika z ustawy, lecz z faktycznego wydatku organu, co wymaga aktu konkretyzującego podlegającego kontroli instancyjnej (art. 78 Konstytucji).",
+   "cytaty": [
+    {
+     "tekst": "Podmiot gospodarczy ponosi koszty utylizacji produktu w przypadku, o którym mowa w ust. 5, jeżeli została wydana decyzja, o której mowa w art. 48 ust. 1 albo art. 49 pkt 3 i 4.",
+     "akt": "DU/2025/1826",
+     "jednostka": "art. 38 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kwota stanowiąca równowartość kosztów utylizacji produktu podlega ściągnięciu na podstawie przepisów o postępowaniu egzekucyjnym w administracji.",
+     "akt": "DU/2025/1826",
+     "jednostka": "art. 38 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wojewódzki inspektor Inspekcji Handlowej rozstrzyga o obowiązku uiszczenia poniesionych przez siebie kosztów, w drodze postanowienia, po otrzymaniu informacji o zakończeniu postępowania przez Prezesa Urzędu. Na postanowienie służy zażalenie.",
+     "akt": "DU/2025/1826",
+     "jednostka": "art. 50 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W nowelizacji jednego artykułu należy użyć punktów zamiast liter oraz zapewnić spójność terminologiczną między ust. 6a mówiącym o „kosztach” a ust. 8 odnoszącym się do „kwot”.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 111.3,
+ "tokeny_wejscia": 30175,
+ "tokeny_wyjscia": 16460,
+ "wyciag": false,
+ "proby": 1
+}

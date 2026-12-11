@@ -1,0 +1,165 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2023/1114",
+ "raport": "analizy/DU_2023_1114.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2023_1114.md": "a10ead265137edfd139ea6cde8c9bc1ce69b95f1b06afa142c83567e5162bd12",
+  "dane/ustawy/2023/2023-1114-o-pomocy-panstwa-w-oszczedzaniu-na-cele-mieszkaniowe.md": "db7038a0492b19a116d8b357bbb98f8aec7a950ddd80058169654edc512c95e3",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy potwierdzają istnienie luki. Art. 3 ust. 2–4 dopuszczają posiadanie najwyżej jednego lokalu mieszkalnego albo domu jednorodzinnego, więc nabycie kolejnego prawa (w tym udziału z art. 2 ust. 2 pkt 2) w drodze dziedziczenia narusza warunek z art. 3 ust. 1 pkt 1 lub 2. Mimo to art. 4 ust. 4 bezwarunkowo wyłącza obowiązek informacyjny dla każdego dziedziczenia. Ponieważ termin przymusowego przeniesienia środków i wygaśnięcia umowy (art. 8 ust. 1 pkt 1 i ust. 3) oraz naliczania odsetek podatkowych (art. 8 ust. 2 pkt 2) zależy wyłącznie od uzyskania informacji z art. 4 ust. 4, bank nie ma ustawowej podstawy do zamknięcia rachunku i pobrania podatku od odsetek. Przepisy ogólne (KC, Prawo bankowe, ustawa o PIT) ani kontrola z art. 17 ust. 12 pkt 1 nie zamykają tej luki.",
+   "cytaty": [
+    {
+     "tekst": "Warunek, o którym mowa w ust. 1 pkt 1, uznaje się za spełniony również w przypadku, gdy oszczędzający posiada albo posiadał prawo własności niewięcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego:",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 3 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku nabycia prawa własności lokalu mieszkalnego albo domu jednorodzinnego albo spółdzielczego prawa do lokalu mieszkalnego albo domu jednorodzinnego w okresie prowadzenia konta albo lokaty, oszczędzający albo jego przedstawiciel ustawowy informuje o tym bank prowadzący konto w terminie 30 dni od dnia nabycia takiego prawa, chyba że nabycie tego prawa nastąpiło w drodze dziedziczenia.",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 4 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "w okresie prowadzenia konta albo lokaty doszło do naruszenia warunku, o którym mowa w art. 3 ust. 1 pkt 1 lub 2 – z ostatnim dniem miesiąca następującego po miesiącu, w którym bank prowadzący konto uzyskał informację, o której mowa w art. 4 ust. 4, bank prowadzący konto przenosi środki pieniężne znajdujące się na koncie albo lokacie,",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 8 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Przy dziedziczeniu nabycie prawa następuje z chwilą otwarcia spadku (art. 924–925 KC), więc 30-dniowy termin z art. 4 ust. 4 powinien biec od stwierdzenia nabycia spadku lub poświadczenia dziedziczenia, a nie od dnia nabycia.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 13 ust. 1 pkt 8 i 9 przyznają premię na remont lub przebudowę lokalu albo domu, a art. 17 ust. 1 pkt 2 lit. a oraz ust. 2 pkt 2 konsekwentnie wymieniają oba rodzaje robót. Tymczasem art. 17 ust. 2 pkt 1 ogranicza 3-letni obowiązek zwrotu premii dla prawa własności do nabycia, wybudowania lub remontu, pomijając przebudowę. Ponieważ pkt 3 i 4 odsyłają do nieruchomości z pkt 1 i 2, wyłączenie rozciąga się również na najem, użyczenie i zmianę sposobu użytkowania. Prawo budowlane (art. 3 pkt 7a i 8) definiuje remont i przebudowę rozłącznie, a przepisy o nienależnym świadczeniu z KC (art. 410 § 2) nie zastąpią ustawowej podstawy zwrotu świadczenia publicznego, której nie wolno wykładać rozszerzająco.",
+   "cytaty": [
+    {
+     "tekst": "remontem lub przebudową lokalu mieszkalnego albo domu jednorodzinnego, wyłączonego z użytkowania na podstawie decyzji organu nadzoru budowlanego, o której mowa w art. 68 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane,",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 13 ust. 1 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "zbył prawo własności lokalu mieszkalnego albo domu jednorodzinnego, w związku z nabyciem, wybudowaniem lub remontem którego wypłacono premię mieszkaniową,",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 17 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zbył spółdzielcze prawo do lokalu mieszkalnego albo domu jednorodzinnego, w związku z nabyciem którego wypłacono premię mieszkaniową, albo zbył takie prawo, a premię mieszkaniową wypłacono w związku z remontem lub przebudową lokalu mieszkalnego albo domu jednorodzinnego objętego tym prawem,",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 17 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wynajął lokal mieszkalny albo dom jednorodzinny, o którym mowa w pkt 1 i 2, lub jego część innej osobie lub użyczył ten lokal albo dom innej osobie,",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 17 ust. 2 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie zamyka lukę w art. 17 ust. 2 pkt 1 (oraz pośrednio w pkt 3 i 4) i słusznie zawiera przepis przejściowy wyłączający działanie wstecz.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Sprzeczność wynika z zestawienia art. 16 ust. 2 pkt 3–5, art. 16 ust. 3, art. 2 ust. 1 pkt 7, art. 3 ust. 1 pkt 1–2 oraz art. 8 ust. 1 pkt 1. Przy nabyciu spółdzielczego własnościowego prawa (art. 16 ust. 2 pkt 4) i przy umowie o budowę lokalu ze spółdzielnią (art. 16 ust. 2 pkt 5 lit. a, z którą powstaje ekspektatywa zaliczona do spółdzielczego prawa w art. 2 ust. 1 pkt 7) oszczędzający musi dołączyć umowę już wywołującą skutek nabycia prawa. W chwili dyspozycji warunek z art. 3 ust. 1 pkt 2 jest więc formalnie naruszony, a art. 16 ust. 3 wymaga oświadczenia pod rygorem karnym (art. 233 § 6 KK) o nienaruszeniu warunków. Brakuje też wyłączenia kolizji z art. 8 ust. 1 pkt 1 i ust. 3, np. przy opóźnionej realizacji wypłaty. Wykładnia celowościowa nie usuwa ryzyka karnego.",
+   "cytaty": [
+    {
+     "tekst": "spółdzielczym prawie – należy przez to rozumieć spółdzielcze własnościowe prawo do lokalu oraz ekspektatywę własności, o której mowa w art. 19 ustawy z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych (Dz. U. z 2026 r. poz. 889);",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 2 ust. 1 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "rachunek bankowy zbywającego spółdzielcze prawo do lokalu mieszkalnego albo domu jednorodzinnego, po dołączeniu przez oszczędzającego poświadczonej za zgodność z oryginałem przez notariusza lub sprzedającego kopii umowy o nabyciu tego prawa;",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 16 ust. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Składając dyspozycję wypłaty zgromadzonych na koncie albo lokacie środków pieniężnych wraz z premią mieszkaniową oszczędzający albo składający ją w jego imieniu przedstawiciel ustawowy składa jednocześnie oświadczenie o nienaruszeniu warunków, o których mowa w art. 3 ust. 1, w okresie prowadzenia konta albo lokaty. Oświadczenie składa się pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia.",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 16 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Ograniczenie wyłączenia do 30-dniowego terminu z art. 4 ust. 4 i do dnia realizacji dyspozycji nie rozwiązuje przypadków ratalnego wnoszenia wkładu budowlanego ani kolizji z terminem z art. 8 ust. 1 pkt 1 przy wypłacie częściowej lub odroczonej.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niejasność wynika bezpośrednio z brzmienia art. 3 ust. 1 pkt 3 lit. b. Przepis wymienia w zakazie zarówno wcześniejsze konto, jak i wcześniejszą lokatę, lecz w wyjątku 24-miesięcznej karencji odwołuje się wyłącznie do dnia zakończenia prowadzenia konta. Ustawa w całym tekście konsekwentnie odróżnia konto od lokaty, w tym „okres prowadzenia konta” (art. 7 ust. 1 pkt 1) od „okresu prowadzenia lokaty” (art. 8 ust. 1 pkt 2), mimo że przekształcenie następuje w ramach tej samej umowy (art. 7 ust. 2). Skutkuje to rozbieżnymi wykładniami (wykluczenie po lokacie, brak karencji po ponaddwuletniej lokacie albo liczenie 24 miesięcy od końca lokaty), co przy oświadczeniu składanym pod rygorem odpowiedzialności karnej z art. 4 ust. 3 stanowi istotną wadę nieusuniętą przez żaden inny przepis.",
+   "cytaty": [
+    {
+     "tekst": "jest prowadzone inne konto ani nie jest prowadzona inna lokata ani",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 3 ust. 1 pkt 3 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "było prowadzone inne konto ani nie była prowadzona inna lokata, chyba",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 3 ust. 1 pkt 3 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "że od dnia zakończenia prowadzenia konta upłynęły 24 miesiące i nie",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 3 ust. 1 pkt 3 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "upłynął okres prowadzenia konta, o którym mowa w art. 6 ust. 1 – z dniem następującym po dniu, w którym upłynął okres prowadzenia konta,",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 7 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "upłynął okres prowadzenia lokaty bez możliwości jej odnowienia zgodnie z art. 7 ust. 5 – z dniem upływu tego okresu, bank prowadzący konto przenosi środki pieniężne znajdujące się na lokacie,",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 8 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jednoznacznie usuwa rozbieżność interpretacyjną w art. 3 ust. 1 pkt 3 lit. b, przy czym dla kompletności warto dopisać zapowiadany w uzasadnieniu przepis przejściowy.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 147.6,
+ "tokeny_wejscia": 31963,
+ "tokeny_wyjscia": 23277,
+ "wyciag": false,
+ "proby": 1
+}

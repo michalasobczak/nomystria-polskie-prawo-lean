@@ -2,6 +2,16 @@
 
 Chronologiczny zapis tego, co faktycznie dostarczono. Wpisy są uporządkowane według dat, najnowsze na górze.
 
+## 2026-12-11
+
+### S013 — weryfikacja krzyżowa analiz modelem Gemini 4 Neon
+
+- Specyfikacja [S013](specs/S013-weryfikacja-krzyzowa-gemini.md), prompt weryfikatora [`prompty/weryfikacja-znaleziska.md`](prompty/weryfikacja-znaleziska.md), skrypt [`narzedzia/weryfikacja.py`](narzedzia/weryfikacja.py) z listą modeli w [`narzedzia/modele.json`](narzedzia/modele.json) i testy regresji [`narzedzia/test_weryfikacja.py`](narzedzia/test_weryfikacja.py) (bez sieci, atrapa CLI, bramki negatywne).
+- Kalibracja na [12 znaleziskach kontrolnych](analizy/weryfikacja/kontrolne/): 12 z 12 odrzuconych, za każdym razem z przepisem obalającym.
+- Werdykty dla wszystkich **348 znalezisk ze 105 raportów**: 334 potwierdzone, 6 odrzuconych (wszystkie z cytatem zgodnym z korpusem), 8 niepewnych; 235 propozycji zmian do poprawy, 27 wag zawyżonych. [Zestawienie](analizy/weryfikacja/zestawienie.md).
+- Kolumna „Weryfikacja” w tabeli analiz README: `narzedzia/przebieg.py` dopisuje przy każdej ustawie potwierdzone problemy / wszystkie z odsetkiem i odsyłaczem do werdyktów, a nad tabelą sumę (dziś 334 z 348).
+- Kontrola ręczna 34 pozycji w osobnej, ślepej ocenie: potwierdzenia zgodne 20 z 20, odrzucenia 3 z 6 (3 sporne do przeglądu człowieka), niepewne rozstrzygnięte 8 z 8 przy dostępie do źródeł spoza tekstu ustawy. Raporty S003 bez zmian. Ocena: Gemini 4 Neon, kontrola: Claude Fable 5.2, bez przeglądu prawnika.
+
 ## 2026-12-10
 
 ### S008 — świeża próba reguł i pełny przegląd wątpliwych martwych odesłań

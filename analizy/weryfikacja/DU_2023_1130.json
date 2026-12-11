@@ -1,0 +1,183 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2023/1130",
+ "raport": "analizy/DU_2023_1130.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2023_1130.md": "859cf060c8709c2dfa27d3b03d5541f765da2f364a63c683bb0aaedff238dfd3",
+  "dane/ustawy/2023/2023-1130-o-funduszu-ochrony-rolnictwa.md": "ac7e0d7f44248c2f13e2e8f11998511813a8bb074469d64dbe7274e3c49d27cb",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Katalog dochodów Funduszu w art. 8 ma charakter zamknięty i obejmuje wyłącznie wpłaty podmiotów skupujących, odsetki od lokat oraz kwoty odzyskane od niewypłacalnych podmiotów skupujących. Brakuje w nim zwrotów nienależnie lub nadmiernie pobranych rekompensat oraz odsetek za zwłokę z art. 14 ust. 3. Ponieważ środki Funduszu nie są środkami publicznymi (art. 2 ust. 2), nie mają tu zastosowania reguły ustawy o finansach publicznych, a odpowiednio stosowana Ordynacja podatkowa (art. 14 ust. 2) nie przesądza przeznaczenia wyegzekwowanych kwot. Argument o zwrocie jako korekcie wydatku nie obejmuje odsetek za zwłokę ani zwrotów po zamknięciu roku obrotowego sprawozdaniem (art. 9 ust. 6), co tworzy ryzyko zaliczenia ich do przychodów KOWR kosztem puli na rekompensaty.",
+   "cytaty": [
+    {
+     "tekst": "Art. 8. Dochodami Funduszu są:",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) środki finansowe odzyskane przez Krajowy Ośrodek w wyniku prowadzonych postępowań upadłościowych, restrukturyzacyjnych i cywilnych od podmiotów skupujących, które stały się niewypłacalne, na rzecz Funduszu z tytułu roszczeń po wypłacie rekompensat, o których mowa w art. 10 ust. 1.",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 8 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nadmiernie lub nienależnie pobrana rekompensata podlega zwrotowi wraz z odsetkami za zwłokę określonymi jak od zaległości podatkowych, liczonymi od dnia wypłaty rekompensaty.",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 14 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Środki finansowe Funduszu nie są środkami publicznymi w rozumieniu ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 2 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja prawidłowo uzupełnia zamknięty katalog w art. 8, choć dla pełnej jednoznaczności warto rozważyć także wskazanie rachunku Funduszu jako odbiorcy zwrotu w art. 14 ust. 3.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Tekst ustawy zawiera wyraźną sprzeczność między zasadą przenoszenia wpłat a zasadą składania deklaracji. Art. 4 ust. 2 uzależnia wymagalność wpłaty w kolejnym roku od przekroczenia progu przez samą kwotę naliczoną za ten rok i używa mylącego w świetle Ordynacji podatkowej (art. 4 ust. 3) zwrotu o zaliczeniu na poczet. Natomiast art. 5 ust. 1b przyjmuje model kumulacyjny, odnosząc próg do sumy kwoty bieżącej i kwoty przeniesionej. Dodatkowo art. 5 ust. 1a, odczytany dosłownie, zwalnia z deklaracji za rok, w którym kwota bieżąca nie przekracza progu, nawet gdy suma przekracza go według ust. 1b. Żaden przepis ogólny (KPA, Ordynacja podatkowa) nie usuwa tej kolizji, co naraża małe podmioty skupujące na spory o odsetki i egzekucję.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli wysokość kwoty naliczonej z tytułu wpłat na Fundusz za dany rok nie przekracza pięciokrotności kosztów upomnienia w postępowaniu egzekucyjnym w administracji, tę kwotę zalicza się na poczet wpłat na Fundusz za kolejny rok, w którym wysokość kwoty naliczonej z tytułu tych wpłat przekroczyła pięciokrotność kosztów tego upomnienia.",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli wysokość kwoty naliczonej z tytułu wpłaty na Fundusz za dany rok nie przekracza pięciokrotności kosztów upomnienia w postępowaniu egzekucyjnym w administracji, deklaracji o wysokości naliczonej wpłaty na Fundusz za dany rok nie składa się.",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 5 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kwotę, o której mowa w ust. 1a, uwzględnia się w deklaracji za kolejny rok, w którym wysokość kwoty naliczonej z tytułu wpłaty na Fundusz po uwzględnieniu kwoty, o której mowa w ust. 1a, przekroczyła pięciokrotność kosztów upomnienia w postępowaniu egzekucyjnym w administracji.",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 5 ust. 1b",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 4 ust. 2 grozi podwójnym doliczaniem zaległych kwot wskutek jednoczesnego użycia zwrotów o powiększeniu kwoty bieżącej o kwoty niewpłacone z lat poprzednich oraz o doliczaniu sumy do kwoty naliczonej za kolejny rok, dlatego wymaga przeredagowania na jednoznaczną regułę sumowania.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 10 ust. 2a pkt 1 wiąże istnienie wierzytelności wyraźnie z dniem wydania decyzji, podczas gdy pkt 2 nie wskazuje daty oceny nieprzedawnienia. Jednocześnie art. 12 ust. 3a pkt 2 wymaga oświadczenia składanego wraz z wnioskiem, a przerwanie biegu przedawnienia następuje dopiero w dniu ostateczności decyzji (art. 12 ust. 1), kiedy następuje też przejście wierzytelności na KOWR (art. 13 ust. 1). Ogólna zasada KPA orzekania według stanu z dnia decyzji nie usuwa tej niejasności jednoznacznie wobec argumentu a contrario z zestawienia pkt 1 i pkt 2 oraz braku zawieszenia biegu przedawnienia (art. 121 i 123 KC oraz art. 239a Prawa upadłościowego nie chronią wnioskodawcy przy oddaleniu wniosku o upadłość). W efekcie los rekompensaty może zależeć od czasu trwania postępowania.",
+   "cytaty": [
+    {
+     "tekst": "1) istniejącą w dniu wydania decyzji, o której mowa w art. 12 ust. 1;",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 10 ust. 2a pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) w przypadku której nie minął termin jej przedawnienia;",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 10 ust. 2a pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "a) wierzytelności objęte wnioskiem są wierzytelnościami istniejącymi na dzień złożenia wniosku o przyznanie rekompensaty,",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 12 ust. 3a pkt 2 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "b) w przypadku wierzytelności objętych wnioskiem nie minął termin ich przedawnienia,",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 12 ust. 3a pkt 2 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "z tym że wydanie decyzji o przyznaniu rekompensaty przerywa bieg terminu przedawnienia wierzytelności, o której mowa w art. 11 ust. 1, w dniu, w którym ta decyzja stała się ostateczna.",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z dniem, w którym decyzja o przyznaniu rekompensaty stała się ostateczna, następuje z mocy prawa przejście na Krajowy Ośrodek wierzytelności odpowiednio producenta rolnego albo grupy objętych rekompensatą do wysokości przyznanej rekompensaty.",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 6,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Samo ustalenie oceny przedawnienia na dzień złożenia wniosku bez zsynchronizowania z art. 12 ust. 1 (np. przez zawieszenie lub przerwanie biegu przedawnienia od dnia wniosku) spowoduje, że KOWR nabędzie z mocy art. 13 ust. 1 wierzytelności już przedawnione.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 11 ust. 4 wyłącza stosowanie art. 11 ust. 1 wobec wskazanych przypadków niewypłacalności podmiotów zagranicznych, zastępując je obowiązkami osoby upoważnionej z art. 11 ust. 5. W przeciwieństwie do procedury krajowej (terminy 2 miesięcy i 1 miesiąca z art. 11 ust. 1 i 3 oraz kary pieniężne z art. 17 ust. 1 pkt 2 i 3), obowiązki z art. 11 ust. 5 nie mają ani ustawowego terminu wykonania, ani sankcji. Zgodnie z art. 189b KPA kary administracyjnej nie można nałożyć bez wyraźnej podstawy ustawowej, a ustawa o zasadach uczestnictwa przedsiębiorców zagranicznych nie wypełnia tej luki. Brak terminu utrudnia stwierdzenie naruszenia obowiązku i zwiększa ryzyko spóźnionego złożenia wniosku przez producentów w oknach naboru z art. 12 ust. 2.",
+   "cytaty": [
+    {
+     "tekst": "Przepisu ust. 1 nie stosuje się w razie niewypłacalności podmiotu skupującego",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 11 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) przekazuje Dyrektorowi Generalnemu Krajowego Ośrodka odpis orzeczenia, o którym mowa w ust. 4, uwierzytelnione tłumaczenie tego orzeczenia na język polski oraz informację sporządzoną w języku polskim o istotnej treści tego orzeczenia, dacie jego wydania oraz oddziale lub przedstawicielstwie;",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 11 ust. 5 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) informuje producenta rolnego i grupę, którzy nie otrzymali zapłaty za zbyte produkty rolne, o przekazaniu dokumentów, o których mowa w pkt 1.",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 11 ust. 5 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) nie przekazuje wykazu, o którym mowa w art. 11 ust. 1, albo nie przekazuje tego wykazu w terminie określonym w tym przepisie",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 17 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) nie informuje producentów rolnych lub grup ujętych w wykazie, o którym mowa w art. 11 ust. 1, o przekazaniu tego wykazu w terminie określonym w art. 11 ust. 3",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 17 ust. 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W projekcie pominięto zastąpienie kropki średnikiem w art. 17 ust. 1 pkt 3, a liczenie terminu z art. 11 ust. 5 pkt 1 od dnia wydania orzeczenia zagranicznego zamiast od jego doręczenia lub powzięcia wiadomości naraża osobę upoważnioną na karę mimo braku wiedzy o orzeczeniu.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 124.8,
+ "tokeny_wejscia": 21506,
+ "tokeny_wyjscia": 19698,
+ "wyciag": false,
+ "proby": 1
+}

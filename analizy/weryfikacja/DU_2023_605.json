@@ -1,0 +1,258 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2023/605",
+ "raport": "analizy/DU_2023_605.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2023_605.md": "ff888de0ac169c27114bb9da8c59c12d877efd3e70631f5ec7e2fa4f189f5fd7",
+  "dane/ustawy/2023/2023-0605-o-badaniach-klinicznych-produktow-leczniczych-stosowanych-u-ludzi.md": "2f824fa72a4dc225df00aa467ca1ec7053c241715c705839043433aa382bfd88",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 7,
+ "status": "ok",
+ "werdykty": {
+  "Z5": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Zamknięty katalog wydatków Funduszu w art. 41 ust. 4 wyraźnie wymienia zwroty opłat odwoławczych z art. 53 ust. 2, lecz pomija zwroty wpłat sponsorów z art. 42 ust. 2, do których Rzecznik Praw Pacjenta jest zobowiązany w terminie 30 dni (art. 42 ust. 5). Pominięcie jest tym bardziej niespójne, że art. 92 ust. 2 obejmuje limitem wydatków Funduszu także wydatki będące konsekwencją art. 42. Ustawa o finansach publicznych (art. 29) nie usuwa tej luki, gdyż koszty państwowego funduszu celowego muszą wynikać z ustawy go tworzącej, a przy zwrotach w kolejnych latach budżetowych (art. 42 ust. 2 pkt 1–3) korekta bieżących przychodów nie wystarcza. Wada ma charakter porządkowo-systemowy, ale rodzi realne ryzyko sporów księgowych i kontrolnych.",
+   "cytaty": [
+    {
+     "tekst": "Ze środków zgromadzonych w Funduszu są finansowane:",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 41 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "zwroty opłat, o których mowa w art. 53 ust. 2;",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 41 ust. 4 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zwrot wpłaty przekazanej na Fundusz jest dopuszczalny w przypadku:",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 42 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rzecznik Praw Pacjenta dokonuje zwrotu wpłaty w terminie 30 dni od dnia otrzymania kompletnego wniosku.",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 42 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W latach 2023–2032 maksymalny limit wydatków z Funduszu będących konsekwencją wejścia w życie art. 41 i art. 42 wynosi 69 mln zł, przy czym:",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 92 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja skutecznie usuwa lukę, przy czym dla większej precyzji redakcyjnej warto sformułować odesłanie jako „zwroty wpłat w przypadkach, o których mowa w art. 42 ust. 2”.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z7": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa w art. 1 pkt 1, art. 9, art. 22, art. 27 i art. 28 konsekwentnie operuje pojęciem części I i części II „sprawozdania z oceny wniosku o pozwolenie na badanie kliniczne”, natomiast ocena etyczna nie dzieli się na części i obejmuje jedynie wybrane aspekty obu części sprawozdania (art. 22 pkt 1). Tymczasem art. 58 ust. 1 pkt 10–14 wiąże obowiązek uiszczenia opłaty za istotną zmianę z nieistniejącym „sprawozdaniem z oceny etycznej badania klinicznego”, a ust. 5 ze „sprawozdaniem z oceny badania klinicznego”. Żaden przepis ustawy ani ogólny nie usuwa tej rozbieżności. W przepisie o daninie publicznej (art. 217 Konstytucji) stwarza to realną podstawę do kwestionowania opłaty przy istotnych zmianach nieobjętych zakresem oceny etycznej z art. 22 pkt 1.",
+   "cytaty": [
+    {
+     "tekst": "istotną zmianę badania klinicznego w aspekcie objętym częścią I sprawozdania z oceny etycznej badania klinicznego, w przypadku gdy Rzeczpospolita Polska pełni rolę sprawozdawcy;",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 58 ust. 1 pkt 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "o dokonanie takiej samej zmiany w aspekcie objętym częścią I sprawozdania z oceny badania klinicznego do więcej niż jednego protokołu badania klinicznego",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 58 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "sporządzanie oceny etycznej badania klinicznego, objętego wnioskiem o wydanie pozwolenia na badanie kliniczne, uwzględniającej aspekty ujęte w części I sprawozdania z oceny wniosku o pozwolenie na badanie kliniczne, o których mowa w art. 6 ust. 1 lit. a, b oraz e rozporządzenia 536/2014, oraz aspekty ujęte w części II sprawozdania z oceny wniosku o pozwolenie na badanie kliniczne, o których mowa w art. 7 ust. 1 lit. a–c, e, f oraz h rozporządzenia 536/2014",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 22 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W pkt 1 propozycji błędnie użyto formuły „użyte w różnej liczbie”, gdyż zastępowane wyrazy występują w pkt 10–14 zawsze w tej samej formie gramatycznej (w pkt 13 i 14 dwukrotnie).",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 34 ust. 2 wyznacza jedynie 3-dniowy termin dla Prezesa Urzędu na zwrócenie się do Naczelnej Komisji Bioetycznej o sporządzenie ponownej oceny etycznej w toku odwołania, lecz ani art. 34, ani żaden inny przepis rozdziału 5 nie określa terminu sporządzenia i przekazania tej ponownej oceny. Terminy z art. 24–28 biegną od daty walidacji lub wpływu wniosku i nie przystają do postępowania odwoławczego. Luki nie zamyka KPA: art. 33 ust. 3 wyłącza stosowanie KPA do uchwały zespołu opiniującego, art. 34 ust. 1 wyklucza zażalenie z art. 106 § 5 KPA, a art. 35 § 5 KPA nie wlicza opóźnień niezależnych od organu odwoławczego. Ewentualny termin w regulaminie NKB (art. 17 ust. 9) nie wiązałby wyznaczonych komisji bioetycznych z art. 34 ust. 3.",
+   "cytaty": [
+    {
+     "tekst": "Od negatywnej oceny etycznej badania klinicznego odwołanie nie przysługuje.",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 34 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy podstawą odwołania od decyzji, o której mowa w art. 9 ust. 3, jest negatywna ocena etyczna badania klinicznego, Prezes Urzędu w terminie 3 dni roboczych od dnia otrzymania odwołania zwraca się do Naczelnej Komisji Bioetycznej o sporządzenie ponownej oceny.",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 34 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przewodniczący Naczelnej Komisji Bioetycznej wyznacza komisję bioetyczną, która sporządzi ocenę, o której mowa w ust. 2.",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 34 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do uchwały, o której mowa w ust. 1, nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 33 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja nie wyznacza sponsorowi terminu na odpowiedź ani dodatkowego czasu dla zespołu po jej otrzymaniu (odmiennie niż art. 24 ust. 1 i art. 25), a także nie reguluje terminu wyznaczenia komisji z art. 34 ust. 3.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 25 zdanie drugie stanowi wyłącznie, że ocena etyczna jest „sporządzana w terminie nie dłuższym niż 35 dni”, nie wskazując ani zdarzenia rozpoczynającego bieg tego terminu, ani obowiązku przekazania oceny Prezesowi Urzędu (odmiennie niż art. 24 ust. 1–3, art. 27 ust. 2–4 i art. 28). Odesłanie w zdaniu pierwszym do art. 7 rozporządzenia 536/2014 nie zamyka luki, ponieważ przepis unijny określa 45-dniowy termin dla państwa członkowskiego, a nie 35-dniowy krajowy termin dla komisji bioetycznej. Brak ustawowego początku biegu terminu pozwala różnie go liczyć (od walidacji, od udostępnienia dokumentacji w portalu UE albo od powołania zespołu) i utrudnia stosowanie sankcji skreślenia z listy komisji bioetycznych za niedotrzymywanie terminów na podstawie art. 20 ust. 2.",
+   "cytaty": [
+    {
+     "tekst": "Ocena etyczna badania klinicznego jest sporządzana w terminie nie dłuższym niż 35 dni.",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 25",
+     "zgodny": true
+    },
+    {
+     "tekst": "ocena etyczna tego badania jest przekazywana do Prezesa Urzędu w terminie nie dłuższym niż 35 dni od daty walidacji wniosku.",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 24 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przewodniczący Naczelnej Komisji Bioetycznej skreśla komisję bioetyczną z listy komisji bioetycznych, jeżeli nie spełnia ona kryteriów, o których mowa w art. 18 ust. 4, lub w przypadku powtarzającego się niedotrzymywania terminów wyznaczonych na sporządzenie oceny etycznej badania klinicznego.",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie usuwa lukę, ujednolicając konstrukcję art. 25 z pozostałymi terminami rozdziału 5 bez naruszania odesłania z art. 27 ust. 2.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "W rozdziale 10 zachodzi bezpośrednia sprzeczność wewnętrzna: art. 68 ust. 2 zdanie trzecie zakłada przeprowadzanie inspekcji „bez zapowiedzi”, natomiast art. 67 ust. 1 bezwyjątkowo nakazuje zawiadomić podmiot co najmniej na 30 dni przed inspekcją (jedyny wyjątek z art. 67 ust. 2 wymaga wniosku samego kontrolowanego), a art. 68 ust. 1 nakazuje przekazać plan inspekcji na 15 dni wcześniej. Żaden przepis ustawy ani ogólny nie usuwa tej sprzeczności: art. 48 ust. 11 Prawa przedsiębiorców nie dotyczy podmiotów niebędących przedsiębiorcami ani nie wyłącza szczególnych regulacji opartych na prawie UE (art. 45 ust. 1 Prawa przedsiębiorców). Nawet jeśli prawo UE (rozporządzenia 536/2014 i 2017/556) dopuszcza inspekcje niezapowiedziane, bezwarunkowy nakaz z art. 67 ust. 1 i art. 68 ust. 1 pozostaje z nimi oraz z art. 68 ust. 2 w kolizji i podważa legalność ustaleń inspekcji niezapowiedzianej.",
+   "cytaty": [
+    {
+     "tekst": "O inspekcji badań klinicznych podmiot objęty inspekcją jest zawiadamiany co najmniej na 30 dni przed planowanym terminem inspekcji.",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 67 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Inspektor, nie później niż na 15 dni przed planowanym terminem rozpoczęcia inspekcji badań klinicznych, przekazuje za pomocą środków komunikacji elektronicznej podmiotowi objętemu inspekcją oraz sponsorowi plan inspekcji, o którym mowa w art. 66, wraz z kopią upoważnienia wydanego przez Prezesa Urzędu, o którym mowa w art. 65.",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 68 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawo do składania zastrzeżeń nie przysługuje w przypadku inspekcji badań klinicznych przeprowadzanej bez zapowiedzi.",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 68 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Wariant główny trafnie usuwa sprzeczność, lecz warto rozszerzyć przesłanki o inspekcje niezapowiedziane koordynowane przez EMA lub wnioskowane na podstawie art. 61 ust. 3 i art. 64 ust. 1, natomiast wariant alternatywny może kolidować z unijnymi procedurami inspekcji.",
+   "oznaczenie_w_zapytaniu": "Z5"
+  },
+  "Z6": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Dla tej samej przesłanki zwrotu wpłaty na Fundusz — wygaśnięcia lub cofnięcia pozwolenia przed rozpoczęciem badania (art. 42 ust. 2 pkt 2) — art. 42 ust. 3 wyznacza dwa sprzeczne początki biegu 3-letniego przedawnienia. Pkt 2 wiąże go z dniem wygaśnięcia pozwolenia albo ostateczności decyzji o cofnięciu, natomiast pkt 3 wprost obejmuje „przypadki określone w ust. 2 pkt 2 i 3” i liczy termin od dnia zawiadomienia Prezesa Urzędu przez sponsora o nierozpoczęciu badania. Ani ustawa, ani ogólne przepisy Kodeksu cywilnego o przedawnieniu nie rozstrzygają kolizji dwóch równie szczególnych przepisów tego samego aktu, co prowadzi do realnej niepewności prawnej co do przedawnienia roszczeń sponsorów o zwrot równowartości od 2000 do 10 000 euro.",
+   "cytaty": [
+    {
+     "tekst": "gdy pozwolenie na badanie kliniczne wygaśnie lub zostanie cofnięte przed rozpoczęciem badania klinicznego;",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 42 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wygaśnięcia pozwolenia na badanie kliniczne albo dnia, w którym decyzja w przedmiocie cofnięcia pozwolenia na badanie kliniczne stała się ostateczna;",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 42 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "zawiadomienia Prezesa Urzędu przez sponsora o fakcie nierozpoczęcia badania klinicznego w przypadkach określonych w ust. 2 pkt 2 i 3;",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 42 ust. 3 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jednoznacznie usuwa kolizję dla art. 42 ust. 2 pkt 2, choć w przypadku ust. 2 pkt 3 początek biegu przedawnienia nadal pozostanie uzależniony od nieobowiązkowego zawiadomienia przez sponsora.",
+   "oznaczenie_w_zapytaniu": "Z6"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 58 ust. 6 wprowadza pięcioletnią waloryzację opłat za wnioski, lecz — w przeciwieństwie do art. 45 ust. 3 i art. 46 ust. 6 tej samej ustawy — nie wskazuje organu obliczającego i ogłaszającego zwaloryzowane kwoty, nie określa daty początkowej ani dnia wejścia w życie nowych stawek oraz błędnie odsyła do ust. 1 zamiast ust. 2. Ponadto nie rozstrzyga, czy waloryzacji podlegają kwotowo określone części opłat wnoszone na rachunek Agencji (15 000 zł, 4000 zł, 5000 zł), bez czego cały przyrost trafiłby do Urzędu mimo finansowania NKB z części Agencji (art. 17 ust. 3–5). Żaden przepis ogólny nie zamyka tej luki, a przy daninie publicznej (art. 217 Konstytucji) i wymogu kompletności wniosku (art. 9 ust. 5) rodzi ona poważne ryzyko sporów w 2028 r.",
+   "cytaty": [
+    {
+     "tekst": "Wysokość opłat, o których mowa w ust. 1, podlega co 5 lat waloryzacji w stopniu odpowiadającym wskaźnikowi cen towarów i usług konsumpcyjnych ogółem za okres 5 poprzednich lat obliczonemu na podstawie średniorocznych wskaźników cen towarów i usług konsumpcyjnych, ogłaszanych przez Prezesa Głównego Urzędu Statystycznego na podstawie przepisów ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych, z zaokrągleniem do pełnych złotych w górę.",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 58 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "30 000 zł za złożenie wniosku, o którym mowa w ust. 1 pkt 1, z której 15 000 zł wnosi się na rachunek bankowy Agencji, a pozostałą kwotę na rachunek bankowy Urzędu;",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 58 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Informację o wysokości świadczenia kompensacyjnego ustalonej na podstawie ust. 2 Rzecznik Praw Pacjenta zamieszcza na stronie internetowej urzędu go obsługującego.",
+     "akt": "DU/2023/605",
+     "jednostka": "art. 45 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja kompleksowo usuwa wszystkie trzy elementy luki, korygując odesłanie na ust. 2, waloryzując część Agencji oraz wyznaczając organ, termin ogłoszenia i datę stosowania nowych stawek.",
+   "oznaczenie_w_zapytaniu": "Z7"
+  }
+ },
+ "czas_s": 194.4,
+ "tokeny_wejscia": 47380,
+ "tokeny_wyjscia": 29519,
+ "wyciag": false,
+ "proby": 1
+}

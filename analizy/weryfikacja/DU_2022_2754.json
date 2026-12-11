@@ -1,0 +1,165 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2022/2754",
+ "raport": "analizy/DU_2022_2754.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2022_2754.md": "6f5fdc4c2e16b0f2c7f0d25254e3ace30757df3a2a40af99e517e7b36e5bec83",
+  "dane/ustawy/2022/2022-2754-o-systemie-teleinformatycznym-eumowy-do-obslugi-niektorych-umow.md": "8ed290ee6ea7cae5927a6d219e07b41e11101cae26e5ed877cb161153fd3434f",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa istotnie wprowadza kolizję dwóch reżimów dla jednostronnego rozwiązania umowy w Systemie. Art. 5 ust. 6 nakazuje dokonanie rozwiązania na formularzu z odpowiednim stosowaniem art. 5 ust. 4 (skutek z chwilą podpisu) i nie odsyła do art. 9 ust. 4. Jednocześnie jednostronne wypowiedzenie lub rozwiązanie bez wypowiedzenia jest oświadczeniem woli z art. 7 ust. 1 pkt 1 i ust. 2, dla którego art. 9 ust. 4 przewiduje doręczenie z dniem potwierdzenia zapoznania się albo po 14 dniach od wysłania e-maila. Art. 61 § 2 KC w zw. z art. 300 KP ani art. 264 § 1 KP nie rozstrzygają, który reżim wyznacza chwilę doręczenia i początek biegu okresu wypowiedzenia oraz 21-dniowego terminu odwołania do sądu pracy. Analogiczna niespójność występuje w art. 13c ust. 3 i 4.",
+   "cytaty": [
+    {
+     "tekst": "Zawarcie umowy obsługiwanej za pośrednictwem Systemu następuje z chwilą opatrzenia umowy kwalifikowanym podpisem elektronicznym, podpisem osobistym albo podpisem zaufanym przez strony umowy.",
+     "akt": "DU/2022/2754",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zmiana umowy obsługiwanej za pośrednictwem Systemu albo jej rozwiązanie następują przy wykorzystaniu formularza udostępnionego w Systemie. Przepisy ust. 3–5 stosuje się odpowiednio.",
+     "akt": "DU/2022/2754",
+     "jednostka": "art. 5 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracodawca, zleceniodawca i rodzic dokumenty, o których mowa w ust. 1 pkt 1 lub 3, składają za pośrednictwem Systemu.",
+     "akt": "DU/2022/2754",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Datą doręczenia dokumentów, o których mowa w art. 7 ust. 1, adresatowi jest data potwierdzenia w Systemie zapoznania się przez niego z ich treścią. W przypadku braku takiego potwierdzenia dokument uznaje się za doręczony po upływie 14 dni od dnia wysłania wiadomości na adres poczty elektronicznej.",
+     "akt": "DU/2022/2754",
+     "jednostka": "art. 9 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzupełnienia o jednostronną zmianę umowy (wypowiedzenie zmieniające) i rozwiązania w trybie art. 5 ust. 6a oraz dostosowania odesłania w art. 13c ust. 3, gdzie nie stosuje się formularzy z art. 5 ust. 6.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wewnętrzna sprzeczność w art. 5 wynika bezpośrednio z tekstu ustawy. Art. 5 ust. 2b i 2g wyraźnie kierują obowiązki i uprawnienia związane z przeniesieniem do Systemu umowy zawartej poza nim oraz jej dokumentacji także do rodzica. Tymczasem art. 5 ust. 2h zawęża stosowanie całego bloku ust. 2a–2g wyłącznie do pracodawcy lub zleceniodawcy będącego mikroprzedsiębiorcą lub małym przedsiębiorcą w rozumieniu art. 7 ust. 1 pkt 1 lub 2 Prawa przedsiębiorców. Ustawa konsekwentnie odróżnia rodzica od zleceniodawcy, a rodzic zawierający umowę uaktywniającą z nianią nie wykonuje w tej roli działalności gospodarczej w rozumieniu art. 4 ust. 1 Prawa przedsiębiorców. Żaden inny przepis ustawy ani przepis ogólny tej sprzeczności nie usuwa, czyniąc wskazanie rodzica w ust. 2b i 2g bezprzedmiotowym przy wykładni literalnej.",
+   "cytaty": [
+    {
+     "tekst": "W celu zapewnienia obsługi umowy, o której mowa w ust. 2a, pracodawca, zleceniodawca oraz rodzic wprowadzają do Systemu dane, o których mowa w art. 6 ust. 1–6.",
+     "akt": "DU/2022/2754",
+     "jednostka": "art. 5 ust. 2b",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy zleceniodawca albo rodzic zadeklaruje, że dokumentacja umowy będzie prowadzona w Systemie, przepisy ust. 2c pkt 2 i ust. 2d–2f stosuje się odpowiednio.",
+     "akt": "DU/2022/2754",
+     "jednostka": "art. 5 ust. 2g",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy ust. 2a–2g stosuje się do pracodawcy lub zleceniodawcy będącego mikroprzedsiębiorcą lub małym przedsiębiorcą, o których mowa w art. 7 ust. 1 pkt 1 lub 2 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507).",
+     "akt": "DU/2022/2754",
+     "jednostka": "art. 5 ust. 2h",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie usuwa sprzeczność między art. 5 ust. 2h a ust. 2b i 2g, choć ustawodawca powinien rozważyć także status pracodawców i zleceniodawców niebędących przedsiębiorcami.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z4": {
+   "werdykt": "ODRZUCAM",
+   "uzasadnienie": "Wskazaną lukę i ryzyko rozumowania a contrario wprost zamykają art. 13c ust. 1 i 2 w zw. z art. 1 ust. 1 pkt 2 ustawy, które obejmują umowę szkoleniową z art. 103[4] § 1 KP pojęciem umowy związanej z zatrudnieniem i wyraźnie przesądzają, że jej zawarcie w Systemie następuje przez opatrzenie podpisem kwalifikowanym, osobistym albo zaufanym ze skutkiem równoważnym podpisowi własnoręcznemu. Ponadto art. 13c ust. 5 nie pomija przypadkowo umowy szkoleniowej, lecz wymienia dokładnie te trzy umowy z art. 1 ust. 1 pkt 2, dla których Kodeks pracy zastrzega formę pisemną pod rygorem nieważności (art. 101[1] § 1 i art. 101[2] § 1 w zw. z art. 101[3] KP oraz art. 125 § 1 KP), podczas gdy art. 103[4] § 1 KP rygoru nieważności nie przewiduje (art. 73 § 1 KC w zw. z art. 300 KP). Pominięcie paragrafu przy art. 125 KP ma charakter czysto redakcyjny.",
+   "cytaty": [
+    {
+     "tekst": "umów, o których mowa w art. 101[1] § 1, art. 101[2] § 1, art. 103[4] § 1 i art. 125 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, zwanych dalej „umową związaną z zatrudnieniem”;",
+     "akt": "DU/2022/2754",
+     "jednostka": "art. 1 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zawarcie umowy związanej z zatrudnieniem oraz porozumienia, obsługiwanych za pośrednictwem Systemu, następuje z chwilą opatrzenia umowy związanej z zatrudnieniem albo porozumienia kwalifikowanym podpisem elektronicznym, podpisem osobistym albo podpisem zaufanym przez strony umowy związanej z zatrudnieniem lub porozumienia.",
+     "akt": "DU/2022/2754",
+     "jednostka": "art. 13c ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Opatrzenie umowy związanej z zatrudnieniem oraz porozumienia podpisem osobistym albo podpisem zaufanym wywołuje skutek prawny równoważny podpisowi własnoręcznemu.",
+     "akt": "DU/2022/2754",
+     "jednostka": "art. 13c ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umowy, o których mowa w art. 101[1] § 1, art. 101[2] § 1 i art. 125 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, obsługiwane w Systemie mogą być podpisywane kwalifikowanym podpisem elektronicznym, podpisem osobistym albo podpisem zaufanym.",
+     "akt": "DU/2022/2754",
+     "jednostka": "art. 13c ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": true,
+   "waga": "zawyzona",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowane brzmienie art. 13c ust. 5 w pełni dublowałoby art. 13c ust. 1, więc w celu uporządkowania tekstu należałoby raczej ust. 5 uchylić albo wyraźnie powiązać go z rygorem nieważności.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 2 ust. 4 uzależnia zapewnienie dostępu do Systemu od możliwości automatycznej weryfikacji podmiotu w CEIDG albo w rejestrze przedsiębiorców lub rejestrze stowarzyszeń KRS. Tymczasem sama ustawa przewiduje obsługę w Systemie podmiotów niewpisanych do tych rejestrów: rodzica (art. 6 ust. 3), pracodawcy lub zleceniodawcy będącego osobą fizyczną nieprowadzącą działalności gospodarczej bądź niepodlegającego wpisowi do CEIDG lub KRS (art. 6 ust. 1 pkt 2), a także korzystającego będącego organem administracji publicznej (art. 3 ust. 1 pkt 2 w zw. z art. 42 ust. 1 ustawy o działalności pożytku publicznego i o wolontariacie) oraz osób fizycznych będących pracownikami, nianiami i wolontariuszami. Ani art. 2 ust. 2–3, ani przepisy ogólne (KPA, PPSA) nie zamykają tej sprzeczności ani nie regulują dostępu i weryfikacji umocowania podmiotów spoza CEIDG i KRS.",
+   "cytaty": [
+    {
+     "tekst": "Dostęp do Systemu jest zapewniony podmiotom, które mogą być automatycznie zweryfikowane w Centralnej Ewidencji i Informacji o Działalności Gospodarczej",
+     "akt": "DU/2022/2754",
+     "jednostka": "art. 2 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "lub w rejestrze, o którym mowa w art. 1 ust. 2 pkt 1 lub 2 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym",
+     "akt": "DU/2022/2754",
+     "jednostka": "art. 2 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "NIP – z wyjątkiem osób fizycznych nieprowadzących działalności gospodarczej,",
+     "akt": "DU/2022/2754",
+     "jednostka": "art. 6 ust. 1 pkt 2 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku obsługi za pośrednictwem Systemu umowy, o której mowa w art. 50 ust. 1 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3, rodzic wprowadza do Systemu dane, o których mowa w art. 50 ust. 4 tej ustawy.",
+     "akt": "DU/2022/2754",
+     "jednostka": "art. 6 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja używa w art. 2 ust. 4 skrótów zdefiniowanych dopiero w art. 3 ust. 1, pomija pełnomocników podmiotów z KRS lub CEIDG nieujawnionych w tych rejestrach oraz nie określa trybu weryfikacji dokumentu z ust. 4a.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 157.5,
+ "tokeny_wejscia": 23602,
+ "tokeny_wyjscia": 23674,
+ "wyciag": false,
+ "proby": 1
+}

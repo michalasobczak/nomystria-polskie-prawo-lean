@@ -1,0 +1,109 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2026/986",
+ "raport": "analizy/DU_2026_986.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2026_986.md": "a047dd6835959b03344d72f75208ab6c89730f1ca0afd63d7af3fdc9b427e08b",
+  "dane/ustawy/2026/2026-0986-o-osobach-starszych-i-koordynacji-opieki-dlugoterminowej.md": "46556b079caee05dd8a0c68bb80773645abd8ca1928ac5843cbcde4524e2be09",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy i żaden przepis tej ustawy ani przepis ogólny jej nie usuwa. Rozdział 5 nie określa formy rozstrzygnięcia o bonie senioralnym ani trybu jego wzruszenia, a ponadto używa niespójnych sformułowań („może być przyznany” w art. 26 ust. 1 i „przysługuje” w art. 26 ust. 3). Delegowanie do rozporządzenia wskazania „podmiotów przyznających” (art. 29 ust. 1 pkt 2) koliduje z art. 26 ust. 4 oraz art. 39 ust. 1 ustawy o samorządzie gminnym i narusza standard art. 78 oraz art. 92 ust. 1 Konstytucji. Nawet przyjęcie w orzecznictwie domniemania decyzji (KPA) albo skargi z art. 3 § 2 pkt 4 PPSA nie tworzy ustawowego obowiązku informowania o ustaniu warunków ani podstawy do uchylenia ostatecznej decyzji bez zgody strony (art. 155 KPA).",
+   "cytaty": [
+    {
+     "tekst": "Bon senioralny może być przyznany seniorowi:",
+     "akt": "DU/2026/986",
+     "jednostka": "art. 26 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Bon senioralny przysługuje, jeżeli senior ma miejsce zamieszkania na terytorium Rzeczypospolitej Polskiej przez okres, w którym korzysta z bonu senioralnego, oraz w tym okresie spełnia warunki, o których mowa w ust. 1.",
+     "akt": "DU/2026/986",
+     "jednostka": "art. 26 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Gminą właściwą do przyznania bonu senioralnego jest gmina właściwa dla miejsca zamieszkania seniora.",
+     "akt": "DU/2026/986",
+     "jednostka": "art. 26 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "szczegółowy sposób przyznawania bonu senioralnego i jego realizacji,",
+     "akt": "DU/2026/986",
+     "jednostka": "art. 29 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "podmioty przyznające i realizujące bon senioralny,",
+     "akt": "DU/2026/986",
+     "jednostka": "art. 29 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 26a ust. 3 pomija obowiązek powiadamiania o ustaniu pozostałych przesłanek z art. 26 ust. 1 (zwłaszcza przekroczeniu progu dochodowego), a zmiana nie reguluje skutków przeprowadzki do innej gminy w Polsce (w kontekście art. 28) ani nie usuwa napięcia między „może być przyznany” a „przysługuje”.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada rzeczywiście wynika z art. 14 ustawy i nie jest zamykana przez żaden inny przepis tej ustawy ani ustaw ogólnych. W relacji pomoc społeczna – ochrona zdrowia jedynym ustawowym adresatem informacji z urzędu jest wybrany świadczeniodawca POZ (art. 14 ust. 2 pkt 2), a wybór POZ z art. 9 ust. 1 ustawy o podstawowej opiece zdrowotnej jest prawem, nie obowiązkiem. Gdy NFZ w trybie art. 14 ust. 5 potwierdzi brak deklaracji POZ, ścieżka z art. 14 urywa się: nie ma odbiorcy informacji, nie następuje zawiadomienie koordynatora z art. 14 ust. 4 ani kontrola z art. 17 ust. 3. Praca socjalna na podstawie ustawy o pomocy społecznej nie zastępuje mechanizmu z urzędu, a tajemnica z art. 4 i RODO utrudniają przekazanie danych o zdrowiu bez podstawy ustawowej.",
+   "cytaty": [
+    {
+     "tekst": "Podmioty wykonujące działalność leczniczą i jednostki organizacyjne pomocy społecznej współpracują w zakresie rozpoznawania potrzeb osób wymagających usług lub świadczeń opieki długoterminowej, w tym przekazują z urzędu informację o osobie, co do której zachodzi prawdopodobieństwo, że może wymagać usług lub świadczeń opieki długoterminowej.",
+     "akt": "DU/2026/986",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jednostkę organizacyjną pomocy społecznej świadczeniodawcy udzielającemu świadczeń z zakresu podstawowej opieki zdrowotnej, wybranemu zgodnie z art. 9 ust. 1 ustawy z dnia 27 października 2017 r. o podstawowej opiece zdrowotnej (Dz. U. z 2025 r. poz. 515 oraz z 2026 r. poz. 791), jeżeli ta jednostka posiada informację o tym świadczeniodawcy, w celu weryfikacji zasadności objęcia osoby świadczeniami, o których mowa w art. 11 pkt 6.",
+     "akt": "DU/2026/986",
+     "jednostka": "art. 14 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "O przekazaniu informacji, o której mowa w ust. 1, podmiot przekazujący zawiadamia koordynatora właściwego dla miejsca zamieszkania osoby, której dotyczy ta informacja, albo dla miejsca jej pobytu, jeżeli osoba ta nie posiada miejsca zamieszkania.",
+     "akt": "DU/2026/986",
+     "jednostka": "art. 14 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli jednostka organizacyjna pomocy społecznej nie posiada informacji o świadczeniodawcy udzielającym świadczeń z zakresu podstawowej opieki zdrowotnej, wybranym zgodnie z art. 9 ust. 1 ustawy z dnia 27 października 2017 r. o podstawowej opiece zdrowotnej, występuje o przekazanie tej informacji do oddziału wojewódzkiego Narodowego Funduszu Zdrowia właściwego dla miejsca zamieszkania osoby, której dotyczy wystąpienie, albo dla miejsca jej pobytu, jeżeli osoba ta nie posiada miejsca zamieszkania.",
+     "akt": "DU/2026/986",
+     "jednostka": "art. 14 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmioty i osoby realizujące zadania określone w ustawie są obowiązane do zachowania w tajemnicy wszelkich informacji i danych, które uzyskały podczas wykonywania tych zadań, chyba że ustawa stanowi inaczej lub obowiązek ich udostępnienia wynika z przepisów odrębnych.",
+     "akt": "DU/2026/986",
+     "jednostka": "art. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Uczynienie koordynatora odbiorcą informacji z art. 14 ust. 1 bez wyłączenia art. 14 ust. 4 oraz art. 17 ust. 1 pkt 2 i ust. 3 tworzy absurdalny obowiązek zawiadamiania i kontrolowania przez koordynatora samego siebie, a ponadto wymaga uzgodnienia zakresu danych między art. 15 ust. 1 (obejmującym PESEL) a art. 10 ust. 3.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 88.2,
+ "tokeny_wejscia": 20708,
+ "tokeny_wyjscia": 13609,
+ "wyciag": false,
+ "proby": 1
+}

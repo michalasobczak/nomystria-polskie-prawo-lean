@@ -1,0 +1,165 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2024/1221",
+ "raport": "analizy/DU_2024_1221.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2024_1221.md": "c6f8161d389fc4587f75928e256998934d8e7ce4075512751c984bec8fbf7983",
+  "dane/ustawy/2024/2024-1221-prawo-komunikacji-elektronicznej.md": "efd74306044c9af63f7e8fe3e6dbc2d7875422ec80bdc5fefced771d6f4cd93b",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Zbieg podstaw kary za brak zgody z art. 399 jest rzeczywisty: art. 444 ust. 1 pkt 82 wprowadza obligatoryjną karę pieniężną za działanie niezgodnie z art. 399, a art. 444 ust. 2 pkt 8 – karę fakultatywną za niewypełnienie obowiązków uzyskania zgody użytkownika końcowego z tego samego artykułu. Brakuje reguły kolizyjnej, a art. 189f KPA (odstąpienie od kary) nie zrównuje reżimu obligatoryjnego z szerokim uznaniem z ust. 2. Próba zastosowania reguły lex specialis na rzecz ust. 2 pkt 8 prowadzi do niespójności aksjologicznej (brak kluczowej zgody byłby karany łagodniej niż uchybienia informacyjne) i pomija niespójność podmiotową: art. 399 i ust. 1 pkt 82 dotyczą abonenta lub użytkownika końcowego, natomiast ust. 2 pkt 8 tylko użytkownika końcowego.",
+   "cytaty": [
+    {
+     "tekst": "przechowuje informacje w urządzeniach końcowych abonenta lub użytkownika końcowego lub uzyskuje dostęp do informacji przechowywanych na tych urządzeniach lub instaluje oprogramowanie w telekomunikacyjnym urządzeniu końcowym niezgodnie z art. 399",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 444 ust. 1 pkt 82",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes UKE, jeżeli przemawia za tym charakter lub zakres naruszenia, może nałożyć karę pieniężną na podmiot, który:",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 444 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie wypełnia obowiązków uzyskania zgody użytkownika końcowego, o których mowa w art. 399;",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 444 ust. 2 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "abonent lub użytkownik końcowy, po otrzymaniu informacji, o których mowa w pkt 1, wyrazi na to zgodę;",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 399 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja pozostawia w art. 444 ust. 2 pkt 8 wyłącznie zgodę użytkownika końcowego (z pominięciem abonenta), przez co brak zgody abonenta pozostałby objęty surowszym ust. 1 pkt 82, a dodatkowo warto rozważyć odwrotny wariant – uchylenie ust. 2 pkt 8.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka jest rzeczywista: rejestr numerów obejmuje wszystkie dane z art. 346 ust. 1 pkt 1–11, lecz obowiązek zgłoszenia aktualizacyjnego z art. 346 ust. 4 (i sankcja z art. 444 ust. 1 pkt 66) ogranicza się wyłącznie do zmian w pkt 1–7, pomijając dane operatora (pkt 8), jednostkę rozliczeniową (pkt 9), cenę (pkt 10) oraz termin rozpoczęcia i zakończenia świadczenia (pkt 11). Niespójność potwierdza sam art. 348 ust. 1, który zakłada możliwość wskazania terminu zakończenia w zgłoszeniu aktualizacyjnym z art. 346 ust. 4. Żaden przepis ogólny (w tym KPA ani ustawa o zwalczaniu nadużyć w komunikacji elektronicznej) nie nakłada na przedsiębiorcę obowiązku aktualizacji wpisu, a wzór elektroniczny na PUE UKE nie może samoistnie kreować obowiązków ustawowych.",
+   "cytaty": [
+    {
+     "tekst": "Rejestr numerów zawiera informacje, o których mowa w art. 346 ust. 1.",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 345 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "pkt 1 lub 5 – nie później niż w terminie 7 dni od dnia dokonania zmiany,",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 346 ust. 4 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "pkt 2–4, 6 lub 7 – w terminie co najmniej 14 dni przed dniem rozpoczęcia świadczenia usługi z dodatkowym świadczeniem na warunkach określonych w zgłoszeniu aktualizacyjnym",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 346 ust. 4 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie wskazał w zgłoszeniu, o którym mowa w art. 346 ust. 1 lub 4, informacji o terminie zakończenia świadczenia usługi z dodatkowym świadczeniem",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 348 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie przekazuje w terminie zgłoszenia, zgłoszenia aktualizacyjnego lub informacji o terminie zakończenia świadczenia usługi z dodatkowym świadczeniem, o których mowa w art. 346 ust. 1 i 4 oraz art. 348 ust. 1,",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 444 ust. 1 pkt 66",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany pkt 3 nie uwzględnia trzydniowego terminu Prezesa UKE na aktualizację wpisu z art. 347 ust. 3 (ryzyko wykreślenia z art. 348 ust. 2 pkt 1), pomija zmianę terminu rozpoczęcia świadczenia, a rozbicie pkt 8 powinno odróżniać zmianę samego operatora od zmiany jego danych identyfikacyjnych.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niespójność wynika wprost z tekstu ustawy. Usługa fakultatywnego obciążania rachunku (art. 2 pkt 75) nie jest usługą komunikacji elektronicznej (art. 2 pkt 76), dlatego art. 378 w ust. 1, 2 i 5–7 konsekwentnie wymienia oba rodzaje reklamacji. Natomiast art. 379 ust. 2 w drugiej przesłance wyczerpania drogi reklamacyjnej (uwzględnienie reklamacji bez zapłaty w 30 dni) oraz art. 381 (zawieszenie przedawnienia) ograniczają się wyłącznie do reklamacji usługi komunikacji elektronicznej. Przepisy ogólne KC tego nie zamykają: art. 121 KC nie przewiduje zawieszenia przedawnienia na czas reklamacji u przedsiębiorcy, a art. 123 § 1 pkt 2 KC nie przerywa biegu przedawnienia przy reklamacji nieuwzględnionej; rozporządzenie z art. 378 ust. 7 nie może zaś modyfikować ustawowych skutków reklamacji.",
+   "cytaty": [
+    {
+     "tekst": "Dostawca usług komunikacji elektronicznej jest obowiązany do rozpatrzenia reklamacji usługi komunikacji elektronicznej lub usługi fakultatywnego obciążania rachunku z tytułu:",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 378 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Drogę postępowania reklamacyjnego w przypadku, o którym mowa w ust. 1, uważa się za wyczerpaną, jeżeli reklamacja nie została uwzględniona lub dostawca usług komunikacji elektronicznej nie zapłacił dochodzonej należności w terminie 30 dni od dnia, w którym reklamacja usługi komunikacji elektronicznej została uwzględniona.",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 379 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Bieg przedawnienia roszczeń zawiesza się na okres od dnia wniesienia reklamacji usługi komunikacji elektronicznej do dnia wyczerpania drogi postępowania reklamacyjnego, o którym mowa w art. 379 ust. 2.",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 381",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowane dopisanie usługi fakultatywnego obciążania rachunku w art. 379 ust. 2 i art. 381 ściśle odpowiada terminologii art. 378 i usuwa zidentyfikowaną lukę bez naruszania spójności pozostałych przepisów działu.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z tekstu ustawy i narusza standard określoności czynu zabronionego (art. 42 ust. 1 Konstytucji RP, art. 1 § 1 KK). Art. 449 ust. 2 penalizuje jako przestępstwo uchybienie „obowiązkowi przewidzianemu w art. 58”, mimo że art. 58 nie formułuje wprost żadnego zakazu ani nakazu uzyskania zezwolenia na wzór art. 57 ust. 1. Zawiera on zróżnicowane normy: kompetencję ministra (ust. 1 i 6), odesłania do decyzji 1104/2011/UE (ust. 2) i rozporządzenia 2021/821 (ust. 4), przesłanki „dozwolonego” transferu bez wzmianki o zezwoleniu ministra (ust. 3) oraz wymogi wniosku (ust. 7). Tak szeroki i nieostry blankiet uniemożliwia jednoznaczne odtworzenie znamion przestępstwa, czego nie usuwają ani przepisy ogólne KK, ani odesłania do prawa UE.",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw gospodarki, po zasięgnięciu opinii ministra właściwego do spraw wewnętrznych, udziela, w drodze decyzji, zezwolenia na wywóz poza Unię Europejską i zezwolenia na transfer wewnątrzunijny sprzętu lub technologii opracowanych na potrzeby PRS, na wniosek zainteresowanego podmiotu, z uwzględnieniem ust. 2 i 3.",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 58 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Transfer sprzętu na potrzeby PRS lub technologii PRS do państw członkowskich UE jest dozwolony, jeżeli podmiot dokonujący transferu wewnątrzunijnego oraz podmiot otrzymujący w wyniku tego transferu sprzęt na potrzeby PRS lub technologię PRS:",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 58 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto uchybia obowiązkowi przewidzianemu w art. 58, podlega grzywnie w wysokości do 135 stawek dziennych.",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 449 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Dodanie ogólnego wymogu zezwolenia w proponowanym ust. 1a dla każdego transferu wewnątrzunijnego wymaga uzgodnienia z art. 58 ust. 3 (który dopuszcza transfer m.in. dla jednostki zarządzającej nieposiadającej pozwolenia PRS wymaganego w ust. 6 pkt 1) oraz z granicami kontroli transferów wewnątrzunijnych w rozporządzeniu (UE) 2021/821.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 149.0,
+ "tokeny_wejscia": 55928,
+ "tokeny_wyjscia": 22371,
+ "wyciag": true,
+ "proby": 1
+}

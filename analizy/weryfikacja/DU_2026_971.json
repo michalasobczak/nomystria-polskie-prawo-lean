@@ -1,0 +1,122 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2026/971",
+ "raport": "analizy/DU_2026_971.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2026_971.md": "14a73fdc97bf2cc87d5bd346b07e8746128da6226476e6e1d957b5ffc4a8622e",
+  "dane/ustawy/2026/2026-0971-o-szczegolnych-rozwiazaniach-zwiazanych-z-wynikami-ewaluacji-jakosci-dzialalnosc.md": "38bd2ba7b2c932bd953b68b2baa00f84e3e8b851f495599ca187971ad64b9d13",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z wewnętrznej niespójności ustawy. Podmiot z kategorią B w drugiej ewaluacji nadal kształci dotychczasowych doktorantów (art. 3 ust. 1 pkt 1), ale nie może wszczynać postępowań w sprawie nadania stopnia doktora (art. 2 ust. 3). Jednocześnie art. 2 ust. 4 wiąże utratę uprawnienia dopiero z przyznaniem kategorii B albo C w trzeciej ewaluacji, z czego wynika, że do tego czasu podmiot uprawnienia formalnie nie utracił (a po uzyskaniu co najmniej B+ nie utraci go nigdy). Art. 3 ust. 4 uzależnia zaś pokrycie opłaty w innym podmiocie od „utraty uprawnienia”, pomijając okres przejściowego zakazu z art. 2 ust. 3. Luki nie zamykają art. 206 ust. 2 PSWiN (dotyczy zaprzestania kształcenia) ani art. 185 ust. 4 PSWiN (dotyczy kontynuacji postępowań już wszczętych), ani przepisy ogólne KC i KPA.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku osoby, która ukończyła kształcenie w szkole doktorskiej prowadzonej przez podmiot, który utracił uprawnienie do nadawania stopnia doktora w danej dyscyplinie, opłatę za postępowanie w sprawie nadania tej osobie stopnia doktora przeprowadzane w innym podmiocie na podstawie rozprawy doktorskiej przygotowanej w ramach kształcenia w szkole doktorskiej pokrywa podmiot, który prowadził kształcenie doktoranta.",
+     "akt": "DU/2026/971",
+     "jednostka": "art. 3 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W podmiocie, o którym mowa w ust. 1, nie wszczyna się postępowań w sprawie nadania stopnia doktora.",
+     "akt": "DU/2026/971",
+     "jednostka": "art. 2 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli w wyniku trzeciej ewaluacji podmiotowi, o którym mowa w ust. 1, zostanie przyznana w danej dyscyplinie kategoria naukowa B albo C, traci on uprawnienie do nadawania stopnia doktora w tej dyscyplinie.",
+     "akt": "DU/2026/971",
+     "jednostka": "art. 2 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie usuwa niespójność i odpowiada konstrukcji art. 3 ust. 4, przy czym dla pełnej jasności warto doprecyzować moment oceny zakazu z art. 2 ust. 3 (np. na dzień wszczęcia postępowania w innym podmiocie).",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Brzmienie art. 2 ust. 3 rzeczywiście nie wskazuje ani ograniczenia zakazu do dyscypliny z kategorią B (w przeciwieństwie do ust. 1 i 4), ani jego terminu końcowego (do uzyskania kategorii w trzeciej ewaluacji), a żaden inny przepis ustawy formalnie nie doprecyzowuje tej jednostki redakcyjnej. Waga wady jest jednak zawyżona, a sama usterka ma charakter redakcyjny bez realnych skutków dla adresatów. Wykładnia systemowa i celowościowa (art. 1 i art. 2 ust. 1 oraz ust. 4 ustawy w zw. z art. 185 ust. 1 PSWiN) jednoznacznie ogranicza zakaz do dyscypliny z kategorią B i do czasu trzeciej ewaluacji. Argument a contrario z art. 3 ust. 3 jest słaby, gdyż przepis ten określa zasady wznowienia funkcjonowania szkoły doktorskiej w cyklu lat akademickich, a identyczny art. 179a ust. 3 Przepisów wprowadzających PSWiN funkcjonował w praktyce bez takich sporów.",
+   "cytaty": [
+    {
+     "tekst": "W podmiocie, o którym mowa w ust. 1, nie wszczyna się postępowań w sprawie nadania stopnia doktora.",
+     "akt": "DU/2026/971",
+     "jednostka": "art. 2 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli w wyniku trzeciej ewaluacji podmiotowi, o którym mowa w ust. 1, zostanie przyznana w danej dyscyplinie kategoria naukowa B albo C, traci on uprawnienie do nadawania stopnia doktora w tej dyscyplinie.",
+     "akt": "DU/2026/971",
+     "jednostka": "art. 2 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli kategoria naukowa albo kategorie naukowe przyznane w wyniku trzeciej ewaluacji będą nieniższe niż B+, podmiot może prowadzić kształcenie doktorantów w szkole doktorskiej, poczynając od roku akademickiego następującego po roku, w którym została mu przyznana ta kategoria naukowa albo te kategorie naukowe",
+     "akt": "DU/2026/971",
+     "jednostka": "art. 3 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie wprowadza ograniczenie przedmiotowe i czasowe spójne z art. 2 ust. 1, a dodatkowo można w niej wskazać moment początkowy zakazu i skorelować ją z przypadkiem nieobjęcia trzecią ewaluacją (Z3).",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wszystkie terminy końcowe reżimu przejściowego (art. 2 ust. 1 i art. 3 ust. 1) oraz utrata uprawnienia (art. 2 ust. 4) są powiązane wyłącznie z przyznaniem kategorii naukowej w wyniku trzeciej ewaluacji. Ustawa pomija sytuację, w której podmiot nie zostanie objęty trzecią ewaluacją w danej dyscyplinie (np. brak wniosku instytutu badawczego na podstawie art. 265 ust. 3 PSWiN albo niespełnienie wymogów kadrowych z art. 265 ust. 4 i 14 PSWiN). Art. 269 ust. 2 zdanie drugie PSWiN powoduje wprawdzie utratę kategorii B z końcem roku rozpoczęcia ewaluacji, ale nie domyka luki, ponieważ przepisy szczególne ustawy wiążą reżim z samym przyznaniem kategorii B w drugiej ewaluacji i stanowią lex specialis wobec art. 185 ust. 1 i art. 199 PSWiN; niejasny pozostaje też moment wygaszenia szkoły (koniec roku kalendarzowego czy akademickiego).",
+   "cytaty": [
+    {
+     "tekst": "mogą być kontynuowane, jednak niedłużej niż do dnia uzyskania przez ten podmiot kategorii naukowej w wyniku kolejnej ewaluacji jakości działalności naukowej, zwanej dalej „trzecią ewaluacją”.",
+     "akt": "DU/2026/971",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli w wyniku trzeciej ewaluacji podmiotowi, o którym mowa w ust. 1, zostanie przyznana w danej dyscyplinie kategoria naukowa B albo C, traci on uprawnienie do nadawania stopnia doktora w tej dyscyplinie.",
+     "akt": "DU/2026/971",
+     "jednostka": "art. 2 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "jednak niedłużej niż do końca roku akademickiego, w którym podmiotowi zostanie przyznana w danej dyscyplinie albo w danych dyscyplinach kategoria naukowa albo kategorie naukowe w wyniku trzeciej ewaluacji.",
+     "akt": "DU/2026/971",
+     "jednostka": "art. 3 ust. 1 część wspólna",
+     "zgodny": true
+    },
+    {
+     "tekst": "szkoła doktorska może być prowadzona po zakończeniu roku akademickiego, w którym ta kategoria naukowa została przyznana, mimo zaprzestania spełniania warunków, o których mowa w art. 198 ust. 3–5 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce",
+     "akt": "DU/2026/971",
+     "jednostka": "art. 3 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 3a ust. 2 wymaga doprecyzowania, aby wygaszenie dotyczyło wyłącznie dyscypliny nieobjętej trzecią ewaluacją (gdy w innych dyscyplinach z kategorią B podmiot podlega ewaluacji) oraz wyraźnego wskazania zaprzestania kształcenia przed odesłaniem do art. 206 PSWiN.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 206.2,
+ "tokeny_wejscia": 10192,
+ "tokeny_wyjscia": 30254,
+ "wyciag": false,
+ "proby": 1
+}

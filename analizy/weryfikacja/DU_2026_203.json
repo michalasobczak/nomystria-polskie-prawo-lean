@@ -1,0 +1,177 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2026/203",
+ "raport": "analizy/DU_2026_203.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2026_203.md": "64368239eae6b0b78371a4a2bc40581f362731d68e56c6041345cb0c4f1b2200",
+  "dane/ustawy/2026/2026-0203-o-wygaszeniu-rozwiazan-wynikajacych-z-ustawy-o-pomocy-obywatelom-ukrainy-w-zwiaz.md": "e6acc81803f85a40a926f79aec7e1e3fcb9b179f83da5f54d3cfcabc9ed6ac4d",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Dodany w art. 13 pkt 9 ustawy art. 23 ust. 3b u.p.p.w.d. odsyła do „ust. 2 pkt 2 lit. ca”, podczas gdy art. 23 ust. 2 u.p.p.w.d. nie zawiera punktów ani liter, a sąsiednie ust. 3c–3f oraz analogiczny art. 28 ust. 8 ustawy o świadczeniach rodzinnych odsyłają do „art. 1 ust. 2 pkt 2 lit. ca”. Test falsyfikacji nie wykazuje przepisu zamykającego lukę: ogólny tryb z art. 23 ust. 1a u.p.p.w.d. wymaga wątpliwości i nie przewiduje 3-dniowego terminu ani rygorów z ust. 3c–3e. Choć wykładnia systemowa wskazuje na oczywiste opuszczenie wyrazów „art. 1”, wada dotyczy przepisu kompetencyjnego uruchamiającego dotkliwe sankcje (pozostawienie wniosku bez rozpatrzenia, wstrzymanie i utratę części wypłat), co narusza standard określoności z art. 7 Konstytucji i stwarza realne ryzyko sporów.",
+   "cytaty": [
+    {
+     "tekst": "3b. Zakład Ubezpieczeń Społecznych może wzywać osoby, o których mowa w ust. 2 pkt 2 lit. ca, ubiegające się",
+     "akt": "DU/2026/203",
+     "jednostka": "art. 13 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli osoba, o której mowa w art. 1 ust. 2 pkt 2 lit. ca, która została wezwana do osobistego stawiennictwa, nie stawiła się we wskazanej jednostce organizacyjnej w wyznaczonym terminie.",
+     "akt": "DU/2026/203",
+     "jednostka": "art. 13 pkt 9",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jednoznacznie i bez skutków ubocznych usuwa błąd odesłania, przywracając spójność z ust. 3c–3f.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Dziecko urodzone w Polsce z rodzica będącego beneficjentem ochrony czasowej samo ma status beneficjenta (art. 2 pkt 1a w zw. z art. 106 ust. 2 u.u.c.o.), lecz art. 110a ust. 2 u.u.c.o. liczy 30-dniowy termin na wniosek o PESEL ze statusem UKR wyłącznie od dnia przekroczenia granicy RP, które u takiego dziecka nie następuje. Skoro upływ tego terminu powoduje wygaśnięcie ochrony z mocy prawa (art. 109b ust. 1 pkt 1 i ust. 2), powstaje nieusuwalna niepewność co do trwania ochrony i dostępu do świadczeń z art. 112c u.u.c.o. oraz 800+ (art. 18 ust. 2e u.p.p.w.d.). Formularz z art. 44a ust. 6 pkt 13 u.e.l. wymaga też daty wjazdu. Żaden przepis ogólny (w tym KPA) nie określa początku biegu tego terminu materialnoprawnego; wady nie usuwa także art. 44a ust. 2 u.e.l.",
+   "cytaty": [
+    {
+     "tekst": "2. Za legalny uznaje się także pobyt dziecka urodzonego na terytorium Rzeczypospolitej Polskiej",
+     "akt": "DU/2026/203",
+     "jednostka": "art. 4 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) cudzoziemiec nie złożył wniosku, o którym mowa w art. 110a ust. 1, w terminie określonym w art. 110a ust. 2;",
+     "akt": "DU/2026/203",
+     "jednostka": "art. 4 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Wniosek, o którym mowa w ust. 1, składa się w terminie 30 dni od dnia przekroczenia granicy",
+     "akt": "DU/2026/203",
+     "jednostka": "art. 4 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "13) datę wjazdu na terytorium Rzeczypospolitej Polskiej;",
+     "akt": "DU/2026/203",
+     "jednostka": "art. 9 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany art. 44a ust. 2a błędnie ogranicza się do dzieci z PESEL nadanym z urzędu na podstawie art. 17 ust. 1 pkt 1 u.e.l. (co zwykle nie obejmuje dzieci beneficjentów ochrony czasowej), a odesłanie w pkt 13 do ust. 2a wyklucza z podawania daty urodzenia pozostałe dzieci z art. 106 ust. 2 u.u.c.o.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z4": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Dostarczony wyciąg ustawy DU/2026/203 pomija art. 4 pkt 10 i 11, w tym całe brzmienie art. 113 oraz art. 113a–113f u.u.c.o. (tekst przeskakuje z art. 112d wprost do art. 113g). Bez pełnego tekstu tych artykułów nie można zweryfikować dosłownego brzmienia art. 113a ust. 2 ani przeprowadzić testu falsyfikacji pod kątem ewentualnych dalszych ustępów art. 113a lub art. 113–113f określających bieg terminu, tryb zawiadamiania władz kraju pochodzenia albo tymczasową reprezentację dziecka. Rozstrzygnięcie wymaga również analizy norm spoza dostarczonego materiału, w tym przepisów KRO, KPC o środkach pilnych oraz Konwencji haskiej z 1996 r. i umów dwustronnych z Ukrainą.",
+   "cytaty": [],
+   "cytaty_zgodne": 0,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja powinna dodatkowo rozstrzygnąć skutki późniejszego wskazania opiekuna przez władze kraju pochodzenia po pilnym ustanowieniu opiekuna tymczasowego przed upływem 14 dni oraz zachować spójność z pozostałymi ustępami art. 113a.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z5": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wszystkie cztery błędy odesłań są widoczne bezpośrednio w dostarczonym tekście ustawy: art. 44a ust. 6 pkt 17 u.e.l. odsyła do weryfikacji z ust. 20 (który wyłącza odwołanie) zamiast z ust. 16; art. 44a ust. 7 pkt 3 lit. b u.e.l. odsyła do uchylonego art. 5 pkt 14 ustawy o informatyzacji zamiast do art. 3 pkt 14 (jak poprawnie czyni art. 110c ust. 2 pkt 2 u.u.c.o.); art. 110c ust. 3 pkt 2 u.u.c.o. odsyła do art. 44c ust. 5 pkt 5 bez wskazania u.e.l., mimo braku takiej jednostki w u.u.c.o.; art. 87 ust. 10a pkt 3a u.ś.o.z. wskazuje nieistniejący „art. 8 ust. 24a lit. d” zamiast „art. 8 pkt 24a lit. d” u.e.l. Wady mają charakter czysto redakcyjny i dają się odtworzyć kontekstowo.",
+   "cytaty": [
+    {
+     "tekst": "17) adnotację o wyniku lub przyczynach braku weryfikacji, o której mowa w ust. 20;",
+     "akt": "DU/2026/203",
+     "jednostka": "art. 9 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "20. Od decyzji administracyjnej, o której mowa w ust. 19, nie służy odwołanie.",
+     "akt": "DU/2026/203",
+     "jednostka": "art. 9 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "b) potwierdzenie profilu zaufanego, o którym mowa w art. 5 pkt 14 ustawy z dnia 17 lutego 2005 r.",
+     "akt": "DU/2026/203",
+     "jednostka": "art. 9 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) może dodatkowo weryfikować tożsamość cudzoziemca na podstawie zgodności danych, o których mowa w art. 44c ust. 5 pkt 5, ze złożonym na wniosku podpisem własnoręcznym.",
+     "akt": "DU/2026/203",
+     "jednostka": "art. 4 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "informację o statusie, o którym mowa w art. 8 ust. 24a lit. d ustawy z dnia 24 września 2010 r. o ewidencji ludności",
+     "akt": "DU/2026/203",
+     "jednostka": "art. 7 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie koryguje wszystkie cztery błędne odesłania bez ingerencji w merytoryczną treść przepisów.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada istnieje w zakresie art. 109b ust. 1 pkt 2 (wyjazd z RP na ponad 30 dni) i pkt 3 (pisemne zrzeczenie się ochrony w gminie): art. 110f ust. 1 u.u.c.o. wiąże zmianę statusu UKR wyłącznie z decyzją z art. 109 ust. 1, okolicznościami z art. 109a oraz wygaśnięciem decyzji Rady UE. Ustawa zakłada utratę statusu po wyjeździe (art. 44b ust. 1 u.e.l.), lecz nie daje Straży Granicznej ani gminie podstawy i trybu do zmiany statusu z urzędu dla pkt 2 i 3 (art. 44a ust. 23 u.e.l. dotyczy tylko dobrowolnego oświadczenia przy wyjeździe w strefie Schengen). Zaznaczyć jednak trzeba, że znalezisko myli się co do art. 109b ust. 1 pkt 6: uzyskanie ochrony czasowej w innym państwie UE mieści się już w art. 109a pkt 3, a tym samym jest objęte art. 110b ust. 2 pkt 9 i art. 110f ust. 1.",
+   "cytaty": [
+    {
+     "tekst": "2) cudzoziemiec opuścił terytorium Rzeczypospolitej Polskiej na okres powyżej 30 dni;",
+     "akt": "DU/2026/203",
+     "jednostka": "art. 4 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) cudzoziemiec złożył w dowolnym organie gminy pisemne zawiadomienie o zrzeczeniu się prawa do korzystania z ochrony czasowej na terytorium Rzeczypospolitej Polskiej;",
+     "akt": "DU/2026/203",
+     "jednostka": "art. 4 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) uzyskał ochronę czasową na terenie innego niż Rzeczpospolita Polska państwa członkowskiego Unii",
+     "akt": "DU/2026/203",
+     "jednostka": "art. 4 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "informacji o wydaniu decyzji na podstawie art. 109 ust. 1, lub okolicznościach, o których mowa w art. 109a, lub po wygaśnięciu ochrony czasowej na mocy decyzji Rady Unii Europejskiej stwierdzającej masowy napływ wysiedleńców, status UKR jest zmieniany na status, o którym mowa w art. 8 pkt 24a lit. c ustawy z dnia 24 września 2010 r. o ewidencji ludności.",
+     "akt": "DU/2026/203",
+     "jednostka": "art. 4 pkt 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Z propozycji należy usunąć zbędne odesłania do art. 109b ust. 1 pkt 6, który dubluje już objęty art. 110b ust. 2 pkt 9 i art. 110f ust. 1 przypadek z art. 109a pkt 3.",
+   "oznaczenie_w_zapytaniu": "Z5"
+  }
+ },
+ "czas_s": 141.9,
+ "tokeny_wejscia": 53030,
+ "tokeny_wyjscia": 22214,
+ "wyciag": true,
+ "proby": 1
+}

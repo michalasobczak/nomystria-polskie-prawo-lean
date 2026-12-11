@@ -1,0 +1,85 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2026/985",
+ "raport": "analizy/DU_2026_985.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2026_985.md": "e07f559125ad49e8917b96f8997b351d8c6e36e6b7176d4907ff7f6d5089c9da",
+  "dane/ustawy/2026/2026-0985-o-szczegolnych-rozwiazaniach-w-zakresie-rozpoznawania-spraw-dotyczacych-zawartyc.md": "431fcd2ed08ebbe82dbc0409689126601dd510568126357b17c5fbe4aeb20706",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka wynika bezpośrednio z tekstu ustawy. Art. 3 ust. 1 wiąże wstrzymanie spłat jednorazowo z doręczeniem pozwu lub pozwu wzajemnego i kończy je z chwilą prawomocnego zakończenia postępowania, co następuje z wydaniem wyroku sądu drugiej instancji (art. 398[1] § 1 KPC). Po uchyleniu takiego wyroku przez Sąd Najwyższy i przekazaniu sprawy do ponownego rozpoznania (art. 398[15] § 1 KPC) żaden przepis ustawy ani KPC nie przewiduje odżycia wstrzymania ani nowego biegu terminu z art. 3 ust. 4, szczególnie w sprawach prawomocnie zakończonych przed wejściem ustawy w życie (art. 17 ust. 2 nie zadziałał). Jednocześnie art. 3 ust. 5 bezwzględnie wyłącza udzielenie zabezpieczenia (wyłączając art. 730 § 2 KPC). Wykładnia celowościowa nie usuwa niepewności co do ochrony po uchyleniu wyroku.",
+   "cytaty": [
+    {
+     "tekst": "Z chwilą doręczenia pozwanemu pozwu wniesionego przez konsumenta albo z chwilą doręczenia powodowi pozwu wzajemnego wniesionego przez konsumenta obowiązek spełniania przez konsumenta świadczeń wynikających z umowy kredytu ulega wstrzymaniu z mocy prawa do czasu prawomocnego zakończenia postępowania.",
+     "akt": "DU/2026/985",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wniosek o udzielenie zabezpieczenia roszczenia przez wstrzymanie obowiązku spełniania przez konsumenta świadczeń, o których mowa w ust. 1, lub zakazanie pozwanemu dokonywania czynności, o których mowa w ust. 3, a także w inny sposób prowadzący do osiągnięcia skutków przewidzianych w ust. 1, 3 i 4 przewodniczący pozostawia w aktach sprawy bez żadnych dalszych czynności.",
+     "akt": "DU/2026/985",
+     "jednostka": "art. 3 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli w sprawie, o której mowa w art. 1 ust. 1 lub 2, doręczenie pozwu konsumenta albo pozwu wzajemnego konsumenta nastąpiło przed dniem wejścia w życie niniejszej ustawy, skutki przewidziane w art. 3 ust. 1 i 3 następują z dniem wejścia w życie niniejszej ustawy.",
+     "akt": "DU/2026/985",
+     "jednostka": "art. 17 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projekt wymaga doprecyzowania zakresu ust. 1a (objęcia także spraw prawomocnie zakończonych przed wejściem ustawy w życie, bez mylącego słowa „ponownie”, i wyraźnego ograniczenia do spraw z pozwem lub pozwem wzajemnym konsumenta), powiązania skutku z doręczeniem orzeczenia zamiast samego wydania, uzupełnienia art. 2 o odesłanie do art. 3 ust. 2, 3 i 6 oraz dodania przepisu o wejściu w życie.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z niespójności redakcyjnej przepisów przejściowych. W przeciwieństwie do art. 3 ust. 1 i 4 oraz art. 17 ust. 2, które konsekwentnie wymieniają pozew i pozew wzajemny konsumenta, art. 18 ust. 2 przesuwa początek dwumiesięcznego terminu powiadomienia z art. 18 ust. 1 wyłącznie przy niedoręczeniu pozwu. W sprawie wszczętej przez bank przed wejściem ustawy w życie, gdy pozew wzajemny konsumenta doręczono później, termin z art. 18 ust. 1 literalnie biegnie od wejścia ustawy w życie i może upłynąć przed powstaniem wstrzymania z art. 3 ust. 1. Nawet przy odpowiednim zastosowaniu art. 204 § 3 KPC lub wykładni celowościowej pozostaje nieusuwalna kolizja między terminem miesięcznym z art. 3 ust. 4 (stosowanym przez art. 17 ust. 1) a dwumiesięcznym z art. 18 ust. 1.",
+   "cytaty": [
+    {
+     "tekst": "W terminie 2 miesięcy od dnia wejścia w życie niniejszej ustawy kredytodawca jest obowiązany powiadomić o wstrzymaniu obowiązku spełniania świadczeń, o których mowa w art. 3 ust. 1:",
+     "akt": "DU/2026/985",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli pozew nie został doręczony przed dniem wejścia w życie niniejszej ustawy, termin, o którym mowa w ust. 1, biegnie od dnia doręczenia pozwu.",
+     "akt": "DU/2026/985",
+     "jednostka": "art. 18 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku zgłoszenia lub udostępnienia informacji o niespełnieniu świadczeń, o których mowa w ust. 1, przed doręczeniem pozwu albo pozwu wzajemnego, kredytodawca ma obowiązek powiadomić instytucje, podmioty lub biura, o których mowa w ust. 3, że nastąpił skutek przewidziany w ust. 1, w terminie miesiąca od dnia doręczenia pozwu albo pozwu wzajemnego.",
+     "akt": "DU/2026/985",
+     "jednostka": "art. 3 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W propozycji warto powtórzyć słowo „konsumenta” przy pozwie wzorem art. 17 ust. 2, wyraźnie rozstrzygnąć kolizję z miesięcznym terminem z art. 3 ust. 4 (w tym dla pozwów wzajemnych wniesionych już po wejściu ustawy w życie) oraz dodać przepis o wejściu nowelizacji w życie.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 113.7,
+ "tokeny_wejscia": 11428,
+ "tokeny_wyjscia": 17284,
+ "wyciag": false,
+ "proby": 1
+}

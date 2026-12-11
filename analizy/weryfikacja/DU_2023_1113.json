@@ -1,0 +1,160 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2023/1113",
+ "raport": "analizy/DU_2023_1113.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2023_1113.md": "f458464682a476ae05a9ebd28be169b0337ebce619dffcdd2beaedf3c47cae1d",
+  "dane/ustawy/2023/2023-1113-o-przygotowaniu-i-realizacji-inwestycji-w-zakresie-elektrowni-szczytowo-pompowyc.md": "e3aae5671b50dc03cb65a329f6f962571fd8154e2a200535f15e9834206665e7",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "werdykty": {
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z tekstu ustawy. Art. 22 ust. 6 przewiduje wygaśnięcie ograniczonych praw rzeczowych wyłącznie na nieruchomościach z ust. 5 i 9, pomijając grunty przejmowane pod drogi samorządowe i linie kolejowe (ust. 13 i 14). Tymczasem art. 25 ust. 1 i 6 wprost zakładają wygaśnięcie hipoteki i przyznają odszkodowanie także dla nieruchomości z art. 22 ust. 13 i 14. Ponadto art. 22 ust. 18 pomija ust. 13 i 14 przy odesłaniu do przepisów o gospodarce nieruchomościami dotyczących ustalania i wypłaty odszkodowania. Ani art. 22 ust. 7 (ograniczony do hipoteki na dzielonych nieruchomościach), ani ogólna koncepcja nabycia pierwotnego nie usuwają tej niespójności, zwłaszcza w postępowaniu wieczystoksięgowym wymagającym wyraźnej podstawy wykreślenia obciążeń.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli nieruchomości, o których mowa w ust. 5 lub 9, lub prawa użytkowania wieczystego tych nieruchomości są obciążone ograniczonymi prawami rzeczowymi, prawa te wygasają za odszkodowaniem z dniem, w którym decyzja o ustaleniu lokalizacji inwestycji w zakresie elektrowni szczytowo-pompowej stała się ostateczna.",
+     "akt": "DU/2023/1113",
+     "jednostka": "art. 22 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli na nieruchomościach, o których mowa w art. 22 ust. 5, 9, 13 lub 14, lub na prawie użytkowania wieczystego tych nieruchomości jest ustanowiona hipoteka, wysokość odszkodowania z tytułu wygaśnięcia hipoteki ustala się w wysokości świadczenia głównego wierzytelności zabezpieczonej hipoteką, w zakresie, w jakim wierzytelność ta nie wygasła, wraz z odsetkami zabezpieczonymi tą hipoteką obliczonymi na dzień spłaty wierzyciela hipotecznego.",
+     "akt": "DU/2023/1113",
+     "jednostka": "art. 25 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do ustalenia wysokości i wypłacenia odszkodowania w przypadkach, o których mowa w ust. 5, 6, 12 pkt 2 i ust. 17, stosuje się przepisy art. 130 i art. 132– 135 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami",
+     "akt": "DU/2023/1113",
+     "jednostka": "art. 22 ust. 18",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Należy usunąć zbędny spójnik w pkt 2 („ust. 5, 6, 12 pkt 2, ust. 13, 14 i 17”) oraz skorelować art. 4 ust. 1 pkt 8, aby wniosek obejmował ujawnione ograniczone prawa rzeczowe także dla nieruchomości z pkt 9.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 15 ust. 4 zdanie drugie jest w brzmieniu literalnym niewykonalny: liczy 7-dniowy termin zawiadomienia przez WINB o kontroli obowiązkowej od otrzymania wniosku o decyzję lokalizacyjną, który wpływa do wojewody (art. 3 ust. 1), a nie do organu nadzoru budowlanego, i na kilka lat przed etapem pozwolenia na użytkowanie. Odesłanie z art. 15 ust. 1 do Prawa budowlanego (art. 59c ust. 1) nie zamyka wady, ponieważ Prawo budowlane stosuje się z uwzględnieniem przepisów szczególnych tej ustawy. Usunięcie absurdalnego skutku wymaga więc wykładni korygującej contra legem. Waga niska jest trafna, gdyż art. 59c ust. 1 Prawa budowlanego i art. 79 § 1 KPA łagodzą praktyczne skutki błędu.",
+   "cytaty": [
+    {
+     "tekst": "O terminie obowiązkowej kontroli właściwy wojewódzki inspektor nadzoru budowlanego zawiadamia inwestora w terminie 7 dni od dnia otrzymania wniosku o wydanie decyzji o ustaleniu lokalizacji inwestycji w zakresie elektrowni szczytowo- -pompowej.",
+     "akt": "DU/2023/1113",
+     "jednostka": "art. 15 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzję o ustaleniu lokalizacji inwestycji w zakresie elektrowni szczytowo-pompowej, na wniosek inwestora, wydaje wojewoda właściwy ze względu na miejsce lokalizacji tej inwestycji.",
+     "akt": "DU/2023/1113",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie ujednolica zdanie drugie ze zdaniem pierwszym art. 15 ust. 4 i usuwa wadę bez skutków ubocznych.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 11 ust. 4 nadal wiąże organy sporządzające studium uwarunkowań i kierunków zagospodarowania przestrzennego, pomijając plan ogólny gminy wprowadzony nowelizacją ustawy o planowaniu i zagospodarowaniu przestrzennym z 7 lipca 2023 r. (art. 13a u.p.z.p.). Ustawa o planowaniu nie zawiera ogólnej reguły przekształcającej odesłania do studium w odesłania do planu ogólnego ani przepisu czyniącego decyzje specustawowe wiążącymi dla planu ogólnego (stąd w innych specustawach wprowadzono wyraźne zmiany). W efekcie powstaje kolizja systemowa: decyzja wiąże plan miejscowy (art. 11 ust. 4), który musi być zgodny z planem ogólnym (art. 20 ust. 1 u.p.z.p.), podczas gdy sam plan ogólny nie jest decyzją związany.",
+   "cytaty": [
+    {
+     "tekst": "Decyzja, o której mowa w ust. 1, jest wiążąca dla organów właściwych do sporządzenia studium uwarunkowań i kierunków zagospodarowania przestrzennego oraz miejscowego planu zagospodarowania przestrzennego",
+     "akt": "DU/2023/1113",
+     "jednostka": "art. 11 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach określonych w niniejszym rozdziale nie stosuje się przepisów o planowaniu i zagospodarowaniu przestrzennym, z wyjątkiem art. 57 ust. 1 i 4 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym",
+     "akt": "DU/2023/1113",
+     "jednostka": "art. 9 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowane brzmienie jest poprawne językowo i systemowo, przy czym w razie uchwalenia zmiany przed całkowitym wygaśnięciem dotychczasowych studiów warto dodać przepis przejściowy.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z5": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 22 ust. 13 otwiera regulację ogólnym pojęciem „dróg publicznych”, lecz przypisuje skutek nabycia własności wyłącznie jednostkom samorządu terytorialnego dla dróg wojewódzkich, powiatowych i gminnych, pomijając drogi krajowe stanowiące własność Skarbu Państwa (art. 2a ust. 1 ustawy o drogach publicznych). Luki tej nie zamyka art. 22 ust. 5, ponieważ z mocy art. 22 ust. 8 każda nieruchomość nabyta przez Skarb Państwa w tym trybie automatycznie przechodzi w użytkowanie wieczyste inwestora, co jest sprzeczne ze statusem drogi krajowej. Art. 26 ust. 1 dotyczy wyłącznie infrastruktury przesyłowej, a nie budowy dróg. Kontrast z art. 22 ust. 14 (obejmującym Skarb Państwa dla linii kolejowych) potwierdza niespójność. Waga niska jest zasadna wobec dostępności odrębnej procedury ZRID.",
+   "cytaty": [
+    {
+     "tekst": "Nieruchomości, na których jest planowana budowa lub przebudowa dróg publicznych, określone w decyzji o ustaleniu lokalizacji inwestycji w zakresie elektrowni szczytowo-pompowej z dniem, w którym ta decyzja stała się ostateczna, stają się własnością właściwego samorządu województwa, powiatu lub gminy – w odniesieniu odpowiednio do dróg wojewódzkich, powiatowych i gminnych.",
+     "akt": "DU/2023/1113",
+     "jednostka": "art. 22 ust. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "Inwestor nabywa z mocy prawa prawo użytkowania wieczystego nieruchomości gruntowych, o których mowa w ust. 5, oraz prawo własności budynków, innych urządzeń trwale z gruntem związanych i lokali znajdujących się na tych nieruchomościach",
+     "akt": "DU/2023/1113",
+     "jednostka": "art. 22 ust. 8",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycję należy uzupełnić o uregulowanie trwałego zarządu właściwego zarządcy drogi krajowej (GDDKiA albo zarządu drogi w mieście na prawach powiatu), aby nabyte grunty nie pozostawały w zasobie starosty.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 16 ust. 1 wyznacza 90-dniowy termin wydania pozwolenia wodnoprawnego zarówno dla organów Wód Polskich, jak i dla ministra właściwego do spraw gospodarki wodnej (który jest właściwy na podstawie art. 397 ust. 2 Prawa wodnego, gdy wnioskodawcą są Wody Polskie jako inwestor z art. 2 pkt 3). Art. 16 ust. 6 nakazuje natomiast ministrowi wymierzenie kary pieniężnej Wodom Polskim za samo przekroczenie terminu z ust. 1, bez ograniczenia tego skutku do spraw prowadzonych przez organy Wód Polskich. Przepisy ogólne (KPA, PPSA) nie usuwają tej wadliwości brzmienia. Waga jest jednak zawyżona: z uwagi na oczywistą wykładnię celowościową i pojęcie „zwłoki” ryzyko faktycznego ukarania wnioskodawcy za bezczynność ministra jest iluzoryczne, więc waga powinna być niska.",
+   "cytaty": [
+    {
+     "tekst": "Pozwolenie wodnoprawne w odniesieniu do inwestycji w zakresie elektrowni szczytowo-pompowej wydaje właściwy organ Państwowego Gospodarstwa Wodnego Wody Polskie albo minister właściwy do spraw gospodarki wodnej w terminie nie dłuższym niż 90 dni od dnia złożenia wniosku o jej wydanie.",
+     "akt": "DU/2023/1113",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niewydania pozwolenia wodnoprawnego w terminie, o którym mowa w ust. 1, minister właściwy do spraw gospodarki wodnej wymierza Państwowemu Gospodarstwu Wodnemu Wody Polskie, w drodze postanowienia, na które przysługuje zażalenie, karę pieniężną w wysokości 2000 zł za każdy dzień zwłoki.",
+     "akt": "DU/2023/1113",
+     "jednostka": "art. 16 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "lub Państwowe Gospodarstwo Wodne Wody Polskie, realizujące inwestycję w zakresie elektrowni szczytowo-pompowej lub inwestycję towarzyszącą;",
+     "akt": "DU/2023/1113",
+     "jednostka": "art. 2 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie usuwa wadę merytoryczną, choć czytelniej byłoby umieścić dodawane wyrazy przed słowami „w terminie” lub zakończyć je przecinkiem.",
+   "oznaczenie_w_zapytaniu": "Z5"
+  }
+ },
+ "czas_s": 137.2,
+ "tokeny_wejscia": 35052,
+ "tokeny_wyjscia": 21185,
+ "wyciag": false,
+ "proby": 1
+}

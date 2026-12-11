@@ -1,0 +1,110 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2025/1846",
+ "raport": "analizy/DU_2025_1846.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2025_1846.md": "be063919c6eaef1111c71b6f5f9132f2680bb9d001742c73ffab46aa00f19974",
+  "dane/ustawy/2025/2025-1846-o-szczegolnych-zasadach-realizacji-zadan-zwiazanych-z-inwestycja-w-zakresie-bezp.md": "6aad7e10b3db9ebfddc86ab05df0ecea254dc4971d682f6f970d0e3d2a3bfd36",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy są zgodne z tekstem ustawy. Art. 11 ust. 1 obejmuje obowiązkiem zwrotu przez BGK środki przekazane przez Ministra oraz przychody i wpływy z obrotu, pomniejszone o zamknięty katalog pozycji, w którym wśród zdarzeń kredytowych wymieniono wyłącznie pożyczki umorzone (art. 10 ust. 2, art. 9 pkt 4), pomijając pożyczki niespłacone i nieściągalne. Jednocześnie art. 2 ust. 2 wyłącza odpowiedzialność BGK za ryzyka realizacji zadań, a art. 2 ust. 3 zwalnia BGK z pokrywania strat SPV ze środków własnych. Ani art. 8 pkt 5 (umowne warunki zwrotu), ani przepisy ogólne (Kodeks cywilny, ustawa o zasadach prowadzenia polityki rozwoju) nie zamykają tej luki rachunkowo-rozliczeniowej. Kontrargument oparty na wykładni systemowej z art. 2 ust. 2 nie eliminuje ryzyka sporu przy rozliczeniu środków publicznych i audycie.",
+   "cytaty": [
+    {
+     "tekst": "BGK nie odpowiada za ryzyka związane z realizacją zadań wynikających z ustawy.",
+     "akt": "DU/2025/1846",
+     "jednostka": "art. 2 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zadania związane z udzielaniem pożyczek, o których mowa w art. 3 ust. 2 pkt 1, oraz środki na ich realizację SPV powierza BGK.",
+     "akt": "DU/2025/1846",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "po pomniejszeniu o koszty realizacji tej inwestycji ponoszone zgodnie z umowami, o których mowa w art. 8 i art. 9, straty wynikające ze zbycia lub umorzenia akcji lub udziałów przez SPV w spółkach prawa handlowego oraz kwotę pożyczek umorzonych przez BGK zgodnie z art. 9 pkt 4 podlegają zwrotowi przez BGK, zgodnie z postanowieniami umowy, o której mowa w art. 15 rozporządzenia 2021/241.",
+     "akt": "DU/2025/1846",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga doprecyzowania, że pomniejszenie dotyczy wyłącznie niespłaconego kapitału (należności głównej), aby wykluczyć odliczanie nieotrzymanych odsetek od kwoty głównej zwrotu, oraz poprawy omyłkowego odesłania w nocie wprowadzającej do Z2 zamiast Z3.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Art. 10 ust. 2 odsyła do kwoty określonej dla inwestycji A2.7.1 w przepisach wykonawczych wydanych na podstawie art. 14ll ust. 8 ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju, zaś art. 20 pkt 2 lit. f nowelizuje jedynie pkt 2 tego upoważnienia. Istota zarzutu zależy jednak od pełnego, aktualnego brzmienia całego art. 14ll ust. 8 oraz powiązanych ustępów (ust. 6 i 7a) tej nowelizowanej ustawy, której tekst nie został dostarczony. Bez weryfikacji pełnego brzmienia art. 14ll ust. 8 (w szczególności, czy nie zawiera dodatkowych elementów zakresu upoważnienia dotyczących kwot lub limitów) nie można jednoznacznie przesądzić, czy rozporządzenie rzeczywiście nie może określić kwoty limitu umorzeń z poszanowaniem art. 92 ust. 1 Konstytucji.",
+   "cytaty": [
+    {
+     "tekst": "Pożyczki udzielane przez BGK zgodnie z ust. 1 mogą być umarzane w przypadkach wynikających z polityki inwestycyjnej, o której mowa w art. 9 pkt 4, w wysokości nie większej niż wysokość kwoty określonej dla inwestycji A2.7.1 w przepisach wydanych na podstawie art. 14ll ust. 8 ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju.",
+     "akt": "DU/2025/1846",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "dodaje się wyrazy „oraz pożyczki udzielane w ramach wsparcia zwrotnego, o którym mowa w ust. 2 pkt 3,”;",
+     "akt": "DU/2025/1846",
+     "jednostka": "art. 20 pkt 2 lit. f",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Przy założeniu trafności wady kierunek zmian jest słuszny, jednak propozycja wymaga weryfikacji pierwotnego brzmienia pkt 1 art. 14ll ust. 8, zgrania przepisu przejściowego z art. 22 ustawy z 4 grudnia 2025 r. oraz rozstrzygnięcia wpływu nowego pkt 3 na pożyczki z ust. 2 pkt 1.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy dokładnie oddają treść ustawy i potwierdzają wyraźną niespójność wewnętrzną. Art. 3 ust. 2 pkt 2 obejmuje inwestycjami kapitałowymi nie tylko akcje i udziały, lecz także certyfikaty inwestycyjne, tytuły uczestnictwa oraz inne prawa majątkowe, a art. 11 ust. 3 i 4 nakazują pokryć ze środków Funduszu Inwestycji Kapitałowych każdą stratę (różnicę) z inwestycji kapitałowych, w tym wynikłą z innych zdarzeń (np. upadłości spółki portfelowej). Tymczasem art. 11 ust. 1 pomniejsza kwotę zwrotu BGK wyłącznie o straty ze zbycia lub umorzenia akcji lub udziałów w spółkach prawa handlowego. Żaden przepis ustawy (w tym art. 2 ust. 2–3 i art. 8 pkt 5) ani przepis ogólny nie usuwa tej rozbieżności, co grozi sporem lub podwójnym obciążeniem rozliczenia.",
+   "cytaty": [
+    {
+     "tekst": "certyfikatów inwestycyjnych funduszy inwestycyjnych oraz tytułów uczestnictwa w instytucjach wspólnego inwestowania,",
+     "akt": "DU/2025/1846",
+     "jednostka": "art. 3 ust. 2 pkt 2 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "straty wynikające ze zbycia lub umorzenia akcji lub udziałów przez SPV w spółkach prawa handlowego",
+     "akt": "DU/2025/1846",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy w zakresie inwestycji kapitałowych kwota uzyskana przez SPV ze zbycia lub umorzenia akcji lub udziałów w spółkach prawa handlowego lub uzyskana w wyniku innych zdarzeń jest niższa niż kwota przekazana do SPV na te inwestycje kapitałowe przez BGK zgodnie z umową, o której mowa w art. 9, różnica jest pokrywana ze środków Funduszu Inwestycji Kapitałowych",
+     "akt": "DU/2025/1846",
+     "jednostka": "art. 11 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proste zastąpienie strat kapitałowych odesłaniem do różnicy z art. 11 ust. 3 grozi podwójnym odliczeniem kosztów z art. 6 (skoro ust. 3, w przeciwieństwie do ust. 5, nie wyłącza ich z kwoty przekazanej SPV) i wymaga doprecyzowania, czy różnicę liczy się portfelowo czy dla każdej inwestycji osobno.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 160.3,
+ "tokeny_wejscia": 20880,
+ "tokeny_wyjscia": 24938,
+ "wyciag": false,
+ "proby": 1
+}

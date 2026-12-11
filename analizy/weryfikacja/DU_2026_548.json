@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2026/548",
+ "raport": "analizy/DU_2026_548.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2026_548.md": "dee6573f87729eb48c0ff9907dc4068df2d4c737a7c705ad596a6d5b6b371184",
+  "dane/ustawy/2026/2026-0548-o-zarzadzaniu-danymi.md": "b6d7b496eba38beb70fd5b3d0ab5a857069c7967e9609f5aa7cd392f1a3e7e07",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niespójność wynika wprost z tekstu ustawy. Art. 31 przewiduje fakultatywne nałożenie administracyjnej kary pieniężnej („może nałożyć”), natomiast art. 28 ust. 2 konstruuje rozłączną alternatywę („albo”): stwierdzenie naruszenia powiązane z nałożeniem kary albo umorzenie postępowania. Brakuje rozstrzygnięcia stwierdzającego naruszenie bez kary, podczas gdy umorzenie z art. 105 § 1 KPA służy stanom bezprzedmiotowości. Odesłanie do KPA z art. 2 ust. 1 działa tylko „w sprawach nieuregulowanych”, więc zamknięta formuła art. 28 ust. 2 rodzi spór, czy art. 189f KPA (odstąpienie od kary i pouczenie) może przełamać literalne brzmienie przepisu. Waga niska jest trafna, gdyż praktyka może łagodzić problem wykładnią systemową, lecz wada jest istotna dla adresatów kar i stabilności decyzji Prezesa UODO.",
+   "cytaty": [
+    {
+     "tekst": "stwierdza naruszenie obowiązków, o których mowa w art. 5 ust. 14 lub art. 31 rozporządzenia 2022/868, dotyczących przekazywania danych nieosobowych do państw trzecich, i nakłada administracyjną karę pieniężną, o której mowa w art. 31, albo",
+     "akt": "DU/2026/548",
+     "jednostka": "art. 28 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "umarza postępowanie.",
+     "akt": "DU/2026/548",
+     "jednostka": "art. 28 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes UODO może nałożyć na ponownego użytkownika, któremu przyznano prawo do ponownego wykorzystywania na podstawie rozdziału II rozporządzenia 2022/868, dostawcę usług pośrednictwa danych lub uznaną organizację altruizmu danych, w drodze decyzji, administracyjną karę pieniężną w wysokości do 2 000 000 zł, w przypadku stwierdzenia naruszenia obowiązków, o których mowa w art. 5 ust. 14 lub art. 31 rozporządzenia 2022/868, dotyczących przekazywania danych nieosobowych do państw trzecich.",
+     "akt": "DU/2026/548",
+     "jednostka": "art. 31",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nieuregulowanych w ustawie do postępowań administracyjnych przed Prezesem Urzędu Ochrony Danych Osobowych, zwanym dalej „Prezesem UODO”, o których mowa w rozdziałach 3–6, stosuje się odpowiednio przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).",
+     "akt": "DU/2026/548",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Podwójne „albo” w jednym punkcie jest nieczytelne, a dodanie samego „odstępuje od jej nałożenia” bez wskazania przesłanek lub odesłania do art. 189f KPA może wywołać spór na tle art. 189a § 2 pkt 2 KPA — lepiej użyć formuły „i może nałożyć” albo wydzielić osobny punkt z odesłaniem do KPA.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada logiczna jest oczywista i w pełni wynika z tekstu ustawy. Art. 11 ust. 1 przyznaje wnioskodawcy prawo do wniesienia sprzeciwu od oferty naruszającej ustawę lub rozporządzenie 2022/868, jednak art. 14 ust. 1 wiąże z samym faktem złożenia sprzeciwu obligatoryjną decyzję o odmowie udzielenia dostępu. Ustawa nie przewiduje decyzji określającej prawidłowe warunki lub wysokość opłaty, a jedyną drogą uzyskania dostępu jest przyjęcie oferty (art. 13). Przepisy ogólne KPA nie zamykają tej luki: art. 138 § 1 pkt 2 KPA nie pozwala ministrowi orzec co do istoty poza rozstrzygnięciami przewidzianymi w prawie materialnym, a art. 138 § 2 KPA nie usuwa sprzeciwu z akt. W efekcie środek ochrony prawnej jest dysfunkcjonalny i nie zapewnia skutecznej kontroli warunków oraz opłat (por. art. 9 ust. 2 rozporządzenia 2022/868).",
+   "cytaty": [
+    {
+     "tekst": "Wnioskodawca, który otrzymał ofertę, może złożyć sprzeciw z powodu naruszenia przepisów ustawy lub rozporządzenia 2022/868 albo zawiadomić podmiot sektora publicznego o przyjęciu oferty, w terminie 14 dni od dnia jej otrzymania.",
+     "akt": "DU/2026/548",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot sektora publicznego udziela dostępu do celów ponownego wykorzystywania danych wskazanych we wniosku o ponowne wykorzystywanie po:",
+     "akt": "DU/2026/548",
+     "jednostka": "art. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "przyjęciu przez wnioskodawcę oferty;",
+     "akt": "DU/2026/548",
+     "jednostka": "art. 13 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku złożenia sprzeciwu podmiot sektora publicznego, w drodze decyzji, odmawia udzielenia dostępu do celów ponownego wykorzystywania danych wskazanych we wniosku o ponowne wykorzystywanie.",
+     "akt": "DU/2026/548",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organem odwoławczym od decyzji, o których mowa w art. 9 pkt 3 oraz ust. 1, jest minister właściwy do spraw informatyzacji.",
+     "akt": "DU/2026/548",
+     "jednostka": "art. 14 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie zastępuje obowiązkową odmowę decyzją określającą warunki i opłatę, choć warto dodatkowo zharmonizować z nią art. 13 (zastrzegając art. 14 ust. 1b) oraz doprecyzować w art. 14 ust. 1 pkt 1 przypadek braku opłaty.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niespójność wynika z zestawienia art. 14 ust. 2 i art. 16. Art. 14 ust. 2 ustanawia ministra organem odwoławczym od obu decyzji odmownych (z art. 9 pkt 3 i art. 14 ust. 1), natomiast art. 16 pkt 2 nakazuje odpowiednie stosowanie KPA wyłącznie do decyzji z art. 14 ust. 1, podczas gdy art. 16 pkt 1 ogranicza KPA w sprawach wniosku do wybranych przepisów. Choć art. 1 pkt 1 i 2 KPA pozwala w wykładni systemowej objąć decyzję z art. 9 pkt 3 reżimem KPA wprost, to wyraźna asymetria art. 16 nie usuwa wątpliwości co do zakresu stosowania KPA przed wydaniem odmowy (np. art. 10 lub art. 79a KPA) ani relacji między stosowaniem wprost a odpowiednim. Waga średnia jest jednak zawyżona, bo art. 1 pkt 1–2 KPA i art. 14 ust. 2 mocno ograniczają ryzyko paraliżu trybu odwoławczego.",
+   "cytaty": [
+    {
+     "tekst": "odmawia, w drodze decyzji, udzielenia dostępu do celów ponownego wykorzystywania danych wskazanych we wniosku o ponowne wykorzystywanie, w przypadku gdy taki dostęp nie może zostać udzielony zgodnie z przepisami rozdziału II rozporządzenia 2022/868.",
+     "akt": "DU/2026/548",
+     "jednostka": "art. 9 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organem odwoławczym od decyzji, o których mowa w art. 9 pkt 3 oraz ust. 1, jest minister właściwy do spraw informatyzacji.",
+     "akt": "DU/2026/548",
+     "jednostka": "art. 14 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wniosku o ponowne wykorzystywanie podmiot sektora publicznego stosuje odpowiednio przepisy art. 14, art. 33, art. 63 i art. 64 oraz przepisy działu I rozdziału 8 i 10 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego;",
+     "akt": "DU/2026/548",
+     "jednostka": "art. 16 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "decyzji, o których mowa w art. 14 ust. 1, stosuje się odpowiednio przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.",
+     "akt": "DU/2026/548",
+     "jednostka": "art. 16 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Dodanie w art. 16 pkt 2 odesłania do art. 9 pkt 3 jest proste, spójne z art. 14 ust. 2 i całkowicie usuwa asymetrię proceduralną między obiema decyzjami.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 125.4,
+ "tokeny_wejscia": 16433,
+ "tokeny_wyjscia": 18711,
+ "wyciag": false,
+ "proby": 1
+}

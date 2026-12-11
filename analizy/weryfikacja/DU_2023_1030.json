@@ -1,0 +1,239 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2023/1030",
+ "raport": "analizy/DU_2023_1030.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2023_1030.md": "ff52d6a4fcc3bd0d99b62c537e8b91529cc5fc9b2610811bc6359b16b2551e79",
+  "dane/ustawy/2023/2023-1030-o-panstwowej-komisji-do-spraw-badania-wplywow-rosyjskich-na-bezpieczenstwo-wewne.md": "f8af21d5dc44dd71dd5429719446d1afa68f300dec388cc69d4196f755226c22",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 38 ust. 1 pkt 2 łączy częściowe uchylenie decyzji z umorzeniem postępowania w pozostałym zakresie bez przekazania sprawy do ponownego rozpatrzenia, podczas gdy art. 38 ust. 2 wprost odsyła do pkt 2 w zakresie wskazań wiążących organ ponownie rozpatrujący sprawę. Niezależnie od tego, czy umorzenie odniesie się do postępowania przed Komisją, czy do postępowania pierwotnego, jeden z przepisów pozostaje niespójny albo uchylona część decyzji pozostaje bez dalszego trybu rozstrzygnięcia. Luki nie zamykają przepisy KPA, gdyż art. 40 ust. 1 wyłącza stosowanie art. 127–144 KPA (w tym art. 138 KPA), a art. 105 KPA nie tworzy podstawy do przekazania sprawy innemu organowi.",
+   "cytaty": [
+    {
+     "tekst": "uchyla decyzję administracyjną, która została wydana pod wpływem rosyjskim na szkodę interesów Rzeczypospolitej Polskiej, w części i umarza postępowanie w pozostałym zakresie, albo",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 38 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wydając decyzję administracyjną, o której mowa w ust. 1 pkt 1 albo 2, Komisja wskazuje okoliczności, które należy wziąć pod uwagę przy ponownym rozpatrzeniu sprawy. Zapatrywania prawne i wskazania Komisji co do dalszego postępowania są wiążące dla organu, któremu przekazano sprawę do ponownego rozpatrzenia.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 38 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nieuregulowanych niniejszą ustawą stosuje się odpowiednio przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, z wyłączeniem art. 8 § 2, art. 13, art. 25, art. 31, art. 96a–96n, art. 108, art. 114–122h, art. 127–144 i art. 156 § 2 tej ustawy.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 40 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja usuwa sprzeczność i lukę zgodnie ze wzorcem art. 138 KPA, wymagając co najwyżej drobnej korekty stylistycznej (usunięcia powtórzenia wyrazów „pkt” i „w tym zakresie”).",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 15 ust. 1–3 uzależnia ważność każdego rozstrzygnięcia Komisji od obecności przewodniczącego oraz jego podpisu, a także przyznaje mu głos rozstrzygający. Mimo przewidzenia do 2 zastępców (art. 11 ust. 3) ustawa przyznaje zastępcy jedynie uprawnienie do udzielania pełnomocnictw procesowych (art. 11 ust. 5) i nie ustanawia ogólnego zastępstwa. Upoważnienie z art. 11 ust. 4 dotyczy jedynie niektórych czynności i nie znosi ustawowego wymogu kworum ani nie działa przy nagłej przeszkodzie lub wyłączeniu przewodniczącego (art. 27 § 1 KPA). Mechanizm z art. 27 § 2 w zw. z art. 26 § 2 KPA nie zamyka luki, ponieważ art. 40 ust. 1 wyłącza art. 25 KPA, a Komisja nie ma organu wyższego stopnia (art. 9 ust. 9).",
+   "cytaty": [
+    {
+     "tekst": "Komisja wydaje decyzje administracyjne, postanowienia i uchwały większością głosów, w głosowaniu jawnym, w obecności co najmniej 5 członków Komisji, w tym przewodniczącego Komisji.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzje administracyjne, postanowienia i uchwały podpisuje przewodniczący Komisji.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komisja może, na wniosek przewodniczącego Komisji, powołać ze swojego grona do 2 zastępców przewodniczącego Komisji.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 11 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przewodniczący Komisji może upoważnić członka Komisji do wykonywania niektórych czynności przewodniczącego Komisji.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 11 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członkowie Komisji w zakresie sprawowania swojej funkcji w Komisji są niezależni i nie podlegają służbowo Prezesowi Rady Ministrów.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 9 ust. 9",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zastępstwo powinno obejmować również pozostałe uprawnienia procesowe przewodniczącego (np. z art. 35 i art. 39 ust. 5) oraz wykluczać wskazywanie zastępcy ad hoc przez przewodniczącego wyłączonego od udziału w sprawie.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa dopuszcza nakładanie grzywny do 50 000 zł (art. 25 i art. 26 ust. 3), przy jednoczesnym wyłączeniu art. 88 § 1 i 2 KPA (art. 27 ust. 1) oraz art. 127–144 KPA (art. 40 ust. 1) i uznaniu wszystkich postanowień Komisji za ostateczne (art. 15 ust. 4). Brak zażalenia i przepisu szczególnego otwierającego drogę sądową (w rozumieniu art. 3 § 3 PPSA, inaczej niż w art. 28 ust. 2 i art. 39a) sprawia, że dopuszczalność skargi do WSA na podstawie art. 3 § 2 pkt 2 PPSA zależy od spornej wykładni, czy ukaranie grzywną w toku postępowania rozstrzyga sprawę co do istoty; wątpliwość pogłębia nieokreślenie formy aktu w art. 25–27. Egzekucja z art. 29 (u.p.e.a.) nie zapewnia merytorycznej kontroli sądowej grzywny.",
+   "cytaty": [
+    {
+     "tekst": "może być ukarana grzywną do 20 000 zł, a w razie ponownego niezastosowania się do wezwania – grzywną do 50 000 zł.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 25",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisów art. 88 § 1 i 2 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2023 r. poz. 775 i 803) nie stosuje się.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 27 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzje administracyjne, postanowienia i uchwały Komisji są ostateczne.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 15 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nieuregulowanych niniejszą ustawą stosuje się odpowiednio przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, z wyłączeniem art. 8 § 2, art. 13, art. 25, art. 31, art. 96a–96n, art. 108, art. 114–122h, art. 127–144 i art. 156 § 2 tej ustawy.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 40 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Należy wprost określić formę postanowienia w art. 25–27 ust. 1 oraz uregulować wpływ wniosku o zwolnienie od grzywny (art. 27 ust. 1) na bieg terminu skargi do sądu administracyjnego i na wstrzymanie wykonalności grzywny.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 21 ust. 2 zd. 1 określa krąg stron postępowania zamkniętą formułą („którymi są osoby, o których mowa w art. 4 ust. 1”), a zd. 2 nakazuje zawiadomić dodatkowo jedynie właściwy organ lub spółkę z art. 2 pkt 5. Ustawa nie wyodrębnia osobnego postępowania dla decyzji z art. 38 ust. 1, która bezpośrednio uchyla albo unieważnia cudzą decyzję administracyjną. Ponieważ art. 40 ust. 1 odsyła do KPA (w tym art. 28 KPA) tylko w sprawach nieuregulowanych ustawą, adresat weryfikowanej decyzji może zostać pozbawiony statusu strony, prawa udziału w rozprawie niejawnej (art. 22 ust. 5), wypowiedzenia się (art. 35) i doręczenia decyzji. Ani art. 145 § 1 pkt 4 KPA, ani skarga do WSA nie usuwają tej niepewności na etapie postępowania przed Komisją.",
+   "cytaty": [
+    {
+     "tekst": "O wszczęciu postępowania Komisja zawiadamia strony postępowania, którymi są osoby, o których mowa w art. 4 ust. 1. Jeżeli postępowanie wiąże się z badaniem wpływów rosyjskich, o wszczęciu postępowania zawiadamia się dany organ lub daną spółkę, o ile nie jest stroną postępowania.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 21 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podczas rozprawy odbywającej się z wyłączeniem jawności na sali mogą być obecni: strony postępowania, świadkowie, przedstawiciele ustawowi i pełnomocnicy stron postępowania, prokurator oraz wyznaczeni przez przewodniczącego Komisji pracownicy Kancelarii Prezesa Rady Ministrów.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 22 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli postępowanie wykaże, że zachodzi sytuacja, o której mowa w art. 4 ust. 1 pkt 2, Komisja wydaje decyzję administracyjną, w której stwierdza wydanie decyzji administracyjnej pod wpływem rosyjskim na szkodę interesów Rzeczypospolitej Polskiej, i:",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 38 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja powinna objąć również następców prawnych pierwotnych stron decyzji wydanych w latach 2007–2022 (lub odesłać w tym zakresie do art. 28 KPA) oraz dodać odpowiednie zastrzeżenie w art. 21 ust. 2 zd. 1.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  },
+  "Z5": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Apelacja do sądu apelacyjnego i wstrzymanie skutków z mocy prawa (art. 39a ust. 1 i 2) dotyczą wyłącznie decyzji z art. 36 pkt 1. Wydana w tym samym postępowaniu i na podstawie tego samego ustalenia wpływu rosyjskiego decyzja z art. 38 ust. 1 jest ostateczna (art. 15 ust. 4) i natychmiast wywołuje skutki, w tym wiąże organ ponownie rozpatrujący sprawę (art. 38 ust. 2 zd. 2). Skarga do WSA na decyzję z art. 38 ust. 1 nie wstrzymuje jej wykonania z mocy prawa (art. 61 § 1 PPSA), a zastosowanie art. 145 § 1 pkt 8 KPA po uchyleniu decyzji z art. 36 pkt 1 jest sporne, ponieważ decyzja z art. 38 ust. 1 nie jest formalnie wydawana na podstawie decyzji z art. 36 pkt 1, lecz równolegle.",
+   "cytaty": [
+    {
+     "tekst": "Osobie w stosunku do której została wydana decyzja administracyjna, o której mowa w art. 36 pkt 1, przysługuje od tej decyzji apelacja do sądu apelacyjnego.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 39a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wniesienie apelacji powoduje, że decyzja administracyjna, o której mowa w art. 36 pkt 1, nie wywołuje skutków do czasu rozstrzygnięcia o apelacji przez sąd apelacyjny.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 39a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zapatrywania prawne i wskazania Komisji co do dalszego postępowania są wiążące dla organu, któremu przekazano sprawę do ponownego rozpatrzenia.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 38 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzje administracyjne, postanowienia i uchwały Komisji są ostateczne.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 15 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W proponowanym ust. 2a należy użyć spójnej z ust. 2 formuły „nie wywołuje skutków” (właściwej dla decyzji uchylających i stwierdzających nieważność), a w ust. 2b przewidzieć wznowienie z urzędu, ponieważ adresat decyzji z art. 38 nie jest stroną postępowania apelacyjnego.",
+   "oznaczenie_w_zapytaniu": "Z5"
+  },
+  "Z6": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 50 ust. 1 uzależnia rozpoczęcie biegu 14-dniowego terminu wyboru pierwszego przewodniczącego (a przez to uruchomienie wyboru zastępczego przez Prezesa Rady Ministrów z art. 50 ust. 2) od powołania członka na ostatni wakat „zgodnie z art. 49a”. Tymczasem art. 49a dotyczy wyłącznie przypadku nieprzedstawienia kandydatów w trybie art. 49 ust. 1. Jeżeli skład Komisji zostanie obsadzony na podstawie art. 49 albo art. 9 ust. 3 (lub pozostanie niepełny mimo kworum 5 członków z art. 11 ust. 1), termin z art. 50 ust. 1 nie zacznie biec i mechanizm z ust. 2 pozostanie bezskuteczny. Art. 11 ust. 1 nie zamyka tej luki, bo nie określa terminu ani wyboru zastępczego, choć praktyczna aktualność przepisu dostosowującego z 2023 r. zależy od tego, czy Komisja nie została już ukonstytuowana.",
+   "cytaty": [
+    {
+     "tekst": "Członkowie Komisji wybierają spośród siebie przewodniczącego Komisji w terminie 14 dni od dnia powołania członka na ostatni wakat w Komisji, zgodnie z art. 49a.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 50 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli członkowie Komisji nie wybiorą spośród siebie przewodniczącego Komisji w terminie, o którym mowa w ust. 1, przewodniczącego Komisji wybiera Prezes Rady Ministrów, w terminie 14 dni od dnia upływu terminu, o którym mowa w ust. 1.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 50 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku nieprzedstawienia kandydatów na członków Komisji zgodnie z art. 49 ust. 1 kluby poselskie lub parlamentarne przedstawiają kandydatów na członków Komisji Marszałkowi Sejmu w terminie wskazanym w postanowieniu Marszałka Sejmu.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 49a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawo zgłaszania Marszałkowi Sejmu kandydatów na członków Komisji w liczbie nie większej niż 9 przysługuje każdemu klubowi poselskiemu lub parlamentarnemu, w terminie wskazanym przez Marszałka Sejmu.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 9 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Brzmienie powinno zastrzegać, że chodzi o pierwsze osiągnięcie składu (lub sytuację braku przewodniczącego), aby kolejne wybory uzupełniające do 9 osób z art. 10 ust. 2 nie uruchamiały ponownie procedury z art. 50, a ponadto rozważyć powiązanie terminu z osiągnięciem 5-osobowego kworum z art. 11 ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z6"
+  }
+ },
+ "czas_s": 190.6,
+ "tokeny_wejscia": 26141,
+ "tokeny_wyjscia": 29479,
+ "wyciag": false,
+ "proby": 1
+}

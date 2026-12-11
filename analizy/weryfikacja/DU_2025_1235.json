@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2025/1235",
+ "raport": "analizy/DU_2025_1235.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-11",
+ "sha256": {
+  "analizy/DU_2025_1235.md": "0f6871e96cbd19a8c0bac0c3d47c901569c997889ba46b851a3ad74c03d8aca2",
+  "dane/ustawy/2025/2025-1235-o-certyfikacji-wykonawcow-zamowien-publicznych.md": "d91f01453109ff00af2ca730ecb721077941fc33e0f45a22a0f9ce2411dff52e",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z przepisów ustawy. Aktualizacja kończy się uaktualnieniem albo utratą ważności (art. 12 ust. 4), a podmiot certyfikujący musi najpóźniej następnego dnia roboczego po dniu braku uaktualnienia wpisać utratę ważności do bazy (art. 29 ust. 1 pkt 4 i ust. 2 pkt 3). Z dniem wpisu certyfikacja traci ważność, a certyfikat staje się nieważny (art. 10 ust. 3 pkt 2 i ust. 5). Tymczasem wykonawca ma dopiero 21 dni od doręczenia informacji na złożenie zastrzeżeń (art. 12 ust. 5), a ustawa dopuszcza uaktualnienie tylko w okresie zawieszenia (art. 10 ust. 1 pkt 2 lit. a) i nie reguluje skutku uwzględnienia zastrzeżeń ani trybu przywrócenia ważności w bazie. Luki nie zamykają KPA (certyfikacja jest umowna), KC ani PZP; wykładnia celowościowa nie usuwa obowiązku wcześniejszego wpisu z art. 29 ust. 2 pkt 3.",
+   "cytaty": [
+    {
+     "tekst": "Przeprowadzenie aktualizacji kończy się uaktualnieniem ważności certyfikacji albo utratą ważności certyfikacji zgodnie z art. 10 ust. 1 pkt 2 lit. a lub ust. 2 pkt 2.",
+     "akt": "DU/2025/1235",
+     "jednostka": "art. 12 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wykonawca może złożyć do podmiotu certyfikującego zastrzeżenia do wyniku przeprowadzonej aktualizacji w terminie 21 dni od dnia doręczenia mu informacji, o której mowa w zdaniu pierwszym.",
+     "akt": "DU/2025/1235",
+     "jednostka": "art. 12 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot certyfikujący wykonuje czynności, o których mowa w ust. 1, niezwłocznie, nie później niż w następnym dniu roboczym, po dniu:",
+     "akt": "DU/2025/1235",
+     "jednostka": "art. 29 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "uaktualnienia ważności certyfikacji albo braku uaktualnienia jej ważności;",
+     "akt": "DU/2025/1235",
+     "jednostka": "art. 29 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "ust. 1 pkt 2 i ust. 2 pkt 2 – z dniem umieszczenia informacji o utracie ważności certyfikacji w bazie, o której mowa w art. 26 ust. 1.",
+     "akt": "DU/2025/1235",
+     "jednostka": "art. 10 ust. 3 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja idzie w dobrym kierunku, ale projektowany art. 29 ust. 2 pkt 3 jest niespójny składniowo („po dniu: ... po upływie”) i dubluje przesłankę braku uaktualnienia, a ponadto pomija zharmonizowanie art. 12 ust. 4 zdania drugiego oraz zabezpieczenie przed przedłużeniem zawieszenia ponad pierwotny okres ważności certyfikacji.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada rzeczywiście wynika z konstrukcji ustawy. Procedura certyfikacji rozpoczyna się dopiero z dniem zawarcia umowy (art. 18 ust. 1), podczas gdy zakaz złożenia kolejnego wniosku z art. 17 ust. 1 wygasa wyłącznie wtedy, gdy procedura w pierwszym podmiocie została ostatecznie zakończona. Jeśli po złożeniu wniosku (wpisywanego do bazy następnego dnia roboczego na podstawie art. 29 ust. 2 pkt 1) nie dojdzie do zawarcia umowy, procedura nigdy się nie rozpoczyna i nie może się zakończyć. Ustawa nie przewiduje wycofania wniosku ani wpisu w bazie o niezawarciu umowy (art. 27 ust. 2, art. 29 ust. 2), a drugi podmiot na mocy art. 17 ust. 2 ma zakaz rozpatrzenia kolejnego wniosku. Luki nie zamykają KPA, KC ani rozporządzenie z art. 25 pkt 1, które nie może zmieniać ustawowych zakazów z art. 17.",
+   "cytaty": [
+    {
+     "tekst": "o ile nie złożył takiego wniosku dotyczącego tej samej podstawy lub tej samej zdolności do innego podmiotu certyfikującego, chyba że procedura certyfikacji w tym podmiocie została ostatecznie zakończona.",
+     "akt": "DU/2025/1235",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "rozpatrzeniu podlega wniosek złożony jako pierwszy. Pozostałych wniosków nie rozpatruje się.",
+     "akt": "DU/2025/1235",
+     "jednostka": "art. 17 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Procedura certyfikacji rozpoczyna się z dniem zawarcia umowy.",
+     "akt": "DU/2025/1235",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "złożenia wniosku o certyfikację, o którym mowa w art. 16 ust. 1;",
+     "akt": "DU/2025/1235",
+     "jednostka": "art. 29 ust. 2 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja trafnie wprowadza wycofanie wniosku i termin jego wygaśnięcia, wymaga jednak uzupełnienia o skorelowanie treści oświadczenia wykonawcy z art. 16 ust. 2 pkt 6, doprecyzowanie art. 17 ust. 2 („z naruszeniem ust. 1”) oraz określenie początku biegu okresu retencji danych takich wniosków w art. 15 ust. 3 i art. 30 ust. 4.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka rzeczywiście istnieje. Ustawa w art. 10 nie wiąże cofnięcia ani ograniczenia akredytacji z utratą ważności certyfikacji, a w art. 30 ust. 1 pkt 2 lit. b wprost dopuszcza stan, w którym po utracie akredytacji żaden inny podmiot nie prowadzi stałego nadzoru. Nakaz uregulowania tej sytuacji w umowie (art. 19 pkt 5) nie wiąże osób trzecich, nie tworzy ustawowego trybu przejęcia nadzoru ani nie obejmuje ograniczenia zakresu akredytacji. Choć art. 28 pkt 1 — inaczej niż sugeruje odpowiedź na kontrargument w znalezisku — pozwala na zmianę danych podmiotowi prowadzącemu nadzór, nie daje takiego uprawnienia ministrowi, a art. 128a ust. 2 PZP kieruje zawiadomienie zamawiającego do podmiotu, który wydał certyfikat. W rezultacie certyfikat zachowuje domniemanie z art. 8 ust. 1 bez sprawnego nadzoru; luki nie zamykają rozdział 4 ustawy o systemach oceny zgodności, KC ani akty wykonawcze.",
+   "cytaty": [
+    {
+     "tekst": "prawa i obowiązki wykonawcy oraz podmiotu certyfikującego, w tym związane z wykonywaniem stałego nadzoru, o którym mowa w art. 11 ust. 1, w przypadku cofnięcia albo zawieszenia akredytacji, o której mowa w art. 32, tego podmiotu certyfikującego;",
+     "akt": "DU/2025/1235",
+     "jednostka": "art. 19 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "podmiot ten utracił akredytację, o której mowa w art. 32, i żaden inny podmiot certyfikujący nie prowadzi stałego nadzoru nad ważnością",
+     "akt": "DU/2025/1235",
+     "jednostka": "art. 30 ust. 1 pkt 2 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "oraz zmianę tych danych przez podmioty, które je wprowadziły lub przez podmioty, które prowadzą stały nadzór nad aktualnością ważności certyfikacji;",
+     "akt": "DU/2025/1235",
+     "jednostka": "art. 28 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "informuje podmiot certyfikujący, o którym mowa w art. 14 ust. 1 lub 2 ustawy z dnia 5 sierpnia 2025 r. o certyfikacji wykonawców zamówień publicznych, który wydał certyfikat",
+     "akt": "DU/2025/1235",
+     "jednostka": "art. 38 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja trafnie zakłada okres przejściowy i sukcesję nadzoru, lecz błędnie powierza dalszy nadzór podmiotowi pozbawionemu akredytacji (w kolizji m.in. z art. 36 i art. 37) oraz pomija niezbędne zmiany dostosowawcze w art. 10, art. 27 ust. 1, art. 28, art. 29 ust. 2 i art. 128a ust. 2 PZP.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 121.0,
+ "tokeny_wejscia": 28609,
+ "tokeny_wyjscia": 19666,
+ "wyciag": false,
+ "proby": 1
+}
