@@ -1,4 +1,4 @@
-# S011 — skutki praktyczne i projekty poprawek potwierdzonych martwych odesłań
+# S014 — skutki praktyczne i projekty poprawek potwierdzonych martwych odesłań
 
 - **Status:** dostarczona
 - **Data:** 2026-12-10
@@ -26,18 +26,18 @@ Każda pozycja dostaje skutek z czterostopniowej skali, uzasadnienie z cytatem z
 
 | Artefakt | Rodzaj | Stan |
 | --- | --- | --- |
-| `lean/wyniki/s011/werdykty.jsonl` | 208 ocen: skutek, uzasadnienie, cytat z przepisu, projekt poprawki, cel, dowód | utworzony |
-| `lean/wyniki/s011/zestaw_skutkow.py` | kontrole G1–G4, G8, `SHA-256` wejść oraz generator zestawienia (biblioteka standardowa, bez sieci; korzysta z `narzedzia/przeglad_odeslan.py`) | utworzony |
-| `lean/wyniki/s011/test_s011.py` | testy regresji kodu i specyfikacji (`unittest`, bez sieci; wszystkie bramki pozytywne i negatywne, `SHA-256`, 154/154 pokrycia ślepego) | utworzony |
-| `lean/wyniki/s011/skutki.json` | zestawienie z podsumowaniem, `SHA-256` wejść i nagłówkami aktów | wygenerowany |
-| `lean/wyniki/s011/skutki.md` | raport: luki, poprawki porządkowe według ustaw, pozycje bez projektu i bez poprawki | wygenerowany |
-| `lean/wyniki/s011/proba-slepa.json` | 30 pozycji próby ślepej skutków: ocena niezależna, ocena S011 przed rozstrzygnięciem, zgodność | utworzony |
-| `lean/wyniki/s011/proba-celow.json` | 30 projektów próby ślepej celów: cel ustalony niezależnie w ELI, zgodność z projektem | utworzony |
-| `lean/wyniki/s011/sprawdzenie-celow.json` | ślepe sprawdzenie celów 105 projektów (4 wycofane jako wyroki TK): cel ustalony niezależnie, projekt przed i po rozstrzygnięciu | utworzony |
-| `lean/wyniki/s011/sprawdzenie-celow-27.json` | domknięcie ślepego sprawdzenia celów pozostałych 27 projektów (łącznie 154/154 = 100% ślepo sprawdzonych) | utworzony |
-| `lean/wyniki/s011/audyt-krzyzowy.json` | niezależny audyt krzyżowy drugim modelem (Gemini 4 Neon) na 53 pozycjach po poprawkach (ziarno 2026121009) i rozstrzygnięcia uwag | utworzony |
+| `lean/wyniki/s014/werdykty.jsonl` | 208 ocen: skutek, uzasadnienie, cytat z przepisu, projekt poprawki, cel, dowód | utworzony |
+| `lean/wyniki/s014/zestaw_skutkow.py` | kontrole G1–G4, G8, `SHA-256` wejść oraz generator zestawienia (biblioteka standardowa, bez sieci; korzysta z `narzedzia/przeglad_odeslan.py`) | utworzony |
+| `lean/wyniki/s014/test_s014.py` | testy regresji kodu i specyfikacji (`unittest`, bez sieci; wszystkie bramki pozytywne i negatywne, `SHA-256`, 154/154 pokrycia ślepego) | utworzony |
+| `lean/wyniki/s014/skutki.json` | zestawienie z podsumowaniem, `SHA-256` wejść i nagłówkami aktów | wygenerowany |
+| `lean/wyniki/s014/skutki.md` | raport: luki, poprawki porządkowe według ustaw, pozycje bez projektu i bez poprawki | wygenerowany |
+| `lean/wyniki/s014/proba-slepa.json` | 30 pozycji próby ślepej skutków: ocena niezależna, ocena S014 przed rozstrzygnięciem, zgodność | utworzony |
+| `lean/wyniki/s014/proba-celow.json` | 30 projektów próby ślepej celów: cel ustalony niezależnie w ELI, zgodność z projektem | utworzony |
+| `lean/wyniki/s014/sprawdzenie-celow.json` | ślepe sprawdzenie celów 105 projektów (4 wycofane jako wyroki TK): cel ustalony niezależnie, projekt przed i po rozstrzygnięciu | utworzony |
+| `lean/wyniki/s014/sprawdzenie-celow-27.json` | domknięcie ślepego sprawdzenia celów pozostałych 27 projektów (łącznie 154/154 = 100% ślepo sprawdzonych) | utworzony |
+| `lean/wyniki/s014/audyt-krzyzowy.json` | niezależny audyt krzyżowy drugim modelem (Gemini 4 Neon) na 53 pozycjach po poprawkach (ziarno 2026121009) i rozstrzygnięcia uwag | utworzony |
 | `README.md`, `CHANGELOG.md` | wiersz tabeli specyfikacji, wpis | zmienione |
-| `dane/`, `lean/` poza `s011/`, `narzedzia/` | materiał wejściowy | bez zmian |
+| `dane/`, `lean/` poza `s014/`, `narzedzia/` | materiał wejściowy | bez zmian |
 
 ## 5. Functional Domain Changes
 
@@ -59,8 +59,8 @@ Przy wątpliwości między `luka` a `wykladnia` rozstrzyga pytanie, czy organ st
 3. Dla każdego projektu: nowelizacja, która uchyliła albo zmieniła cel, odnaleziona w aktach zmieniających z API ELI (`references`), tekst jej przepisu (PDF przez `pdftotext` albo HTML) i sprawdzenie, czy ten sam przepis nowelizacji przeniósł treść gdzie indziej („uchyla się pkt 6” obok „pkt 1 otrzymuje brzmienie”); do tego teksty jednolite i przypisy w korpusie.
 4. Dla każdego projektu: inne wskazania S004 (pewne i wątpliwe) w tej samej jednostce albo artykule. Przedział z uchylonym elementem w środku („art. 13–18”) zostaje bez zmian; samodzielne martwe odesłanie trafia do tego samego projektu.
 5. Kontrola mechaniczna każdej pozycji (G2–G4), potem zestawienie.
-6. Ślepa próba 30 pozycji i przegląd całości w osobnej sesji bez dostępu do wniosków S011; każda uwaga sprawdzona w źródle przed naniesieniem. Drugi przegląd, który znał projekty S011, sprawdził cele 28 projektów: 24 porządkowych wylosowanych z ziarnem 777 i 4 koniecznych („przegląd z ziarnem 777”).
-7. Kontrola mechaniczna dowodów (G8) i ślepa próba 30 celów (G9): osobna sesja ustala cel w ELI sama, bez projektu S011.
+6. Ślepa próba 30 pozycji i przegląd całości w osobnej sesji bez dostępu do wniosków S014; każda uwaga sprawdzona w źródle przed naniesieniem. Drugi przegląd, który znał projekty S014, sprawdził cele 28 projektów: 24 porządkowych wylosowanych z ziarnem 777 i 4 koniecznych („przegląd z ziarnem 777”).
+7. Kontrola mechaniczna dowodów (G8) i ślepa próba 30 celów (G9): osobna sesja ustala cel w ELI sama, bez projektu S014.
 8. Pełne ślepe sprawdzenie celów (G10): każdy projekt spoza obu prób oceniły osobne sesje na rozłącznych listach, z tymi samymi danymi wejściowymi co w G9. Każdą rozbieżność rozstrzygnięto w tekście nowelizacji; żadnej z dwóch wersji nie przyjmowano z góry. Do tego przegląd wszystkich projektów pod kątem dwóch projektów na tych samych wyrazach i przedziałów skróconych z pominięciem żywej jednostki literowej.
 
 Przykłady rozstrzygnięć, które zmieniają ocenę względem prostego „cel uchylony = poprawka”:
@@ -117,29 +117,29 @@ Przegląd dowodów zmienił skutek 7 pozycji i projekt 24 (w tym 5 pozycji w art
 
 ### Próba ślepa
 
-Osobna sesja Claude Opus 5.5 dostała 30 pozycji wylosowanych z ziarnem 20261210: przepis źródłowy, odesłanie, cel, uzasadnienie martwości z S006, tekst przepisu i definicje skali, bez ocen S011. Zgodność skutku: **26 z 30** (Wilson 95%: 70,3–94,7%), kappa Cohena **0,56**. Rozbieżności:
+Osobna sesja Claude Opus 5.5 dostała 30 pozycji wylosowanych z ziarnem 20261210: przepis źródłowy, odesłanie, cel, uzasadnienie martwości z S006, tekst przepisu i definicje skali, bez ocen S014. Zgodność skutku: **26 z 30** (Wilson 95%: 70,3–94,7%), kappa Cohena **0,56**. Rozbieżności:
 
-| ID | S011 | Ocena niezależna | Rozstrzygnięcie |
+| ID | S014 | Ocena niezależna | Rozstrzygnięcie |
 | --- | --- | --- | --- |
 | e0355858 | `wykladnia` | `bez_poprawki` | przyjęta ocena niezależna (dawne skazania); zmiana także w e0355866, to samo odesłanie |
 | e0384451, e0384452 | `luka` | `bezprzedmiotowy` | po przeglądzie dowodów `bezprzedmiotowy`: kompetencję daje dziś art. 257a pkt 1 i 2 ustawy o finansach publicznych |
 | e0185762 | `wykladnia` | `bezprzedmiotowy` | po przeglądzie `bez_poprawki` (żadna z pierwotnych ocen): art. 63 ustawy o świadczeniu wspierającym zachowuje nabyte prawo do zasiłku |
 
-Wynikiem bramki jest zgodność przed rozstrzygnięciem. Wobec obecnych ocen zgodność wynosi 29 z 30 (kappa 0,90; liczy ją skrypt do `skutki.json`), ale to ocena po rozstrzygnięciach, nie miara niezależna. Próba ma dwa ograniczenia: obie oceny pochodzą z tego samego modelu, a w swojej trzydziestce ocena niezależna nie wskazała żadnej luki, więc próba nie potwierdza kategorii luk. Pełne oceny: `lean/wyniki/s011/proba-slepa.json`.
+Wynikiem bramki jest zgodność przed rozstrzygnięciem. Wobec obecnych ocen zgodność wynosi 29 z 30 (kappa 0,90; liczy ją skrypt do `skutki.json`), ale to ocena po rozstrzygnięciach, nie miara niezależna. Próba ma dwa ograniczenia: obie oceny pochodzą z tego samego modelu, a w swojej trzydziestce ocena niezależna nie wskazała żadnej luki, więc próba nie potwierdza kategorii luk. Pełne oceny: `lean/wyniki/s014/proba-slepa.json`.
 
 ### Pełne sprawdzenie celów
 
-Każdy ze 105 projektów spoza ślepej próby celów (G9) i przeglądu z ziarnem 777 oceniły osobne sesje Claude Opus 5.5 na rozłącznych listach, z tymi samymi danymi wejściowymi co w G9: przepis, martwe odesłanie, `dane/` i API ELI, bez projektu, celu i dowodu S011. Z 163 projektów sprzed tej rundy ślepo sprawdzono więc 135 (105 tutaj, 30 w G9); pozostałe 28 sprawdził wcześniej przegląd, który znał projekt. Cztery projekty dla art. 4a DU/1993/78 (P012–P015, wszystkie zgodne) wycofano później z S011 jako wykraczające poza porządek redakcyjny (utrata mocy wyrokami TK). Pozostałe 27 projektów (wcześniej ocenianych z wglądem w projekt) sprawdziła osobna sesja na ślepo (`lean/wyniki/s011/sprawdzenie-celow-27.json`): 22 z 27 zgodne bez uwag (Wilson 95%: 63,3–91,8%), w 1 (B12, `e0136670`) doprecyzowano cel o `§ 2` Ordynacji podatkowej, a w 4 utrzymano S011 po sprawdzeniu tekstów z lat 2018–2024. Łącznie cel każdego ze **154 ze 154 projektów (100%)** sprawdzono ślepo.
+Każdy ze 105 projektów spoza ślepej próby celów (G9) i przeglądu z ziarnem 777 oceniły osobne sesje Claude Opus 5.5 na rozłącznych listach, z tymi samymi danymi wejściowymi co w G9: przepis, martwe odesłanie, `dane/` i API ELI, bez projektu, celu i dowodu S014. Z 163 projektów sprzed tej rundy ślepo sprawdzono więc 135 (105 tutaj, 30 w G9); pozostałe 28 sprawdził wcześniej przegląd, który znał projekt. Cztery projekty dla art. 4a DU/1993/78 (P012–P015, wszystkie zgodne) wycofano później z S014 jako wykraczające poza porządek redakcyjny (utrata mocy wyrokami TK). Pozostałe 27 projektów (wcześniej ocenianych z wglądem w projekt) sprawdziła osobna sesja na ślepo (`lean/wyniki/s014/sprawdzenie-celow-27.json`): 22 z 27 zgodne bez uwag (Wilson 95%: 63,3–91,8%), w 1 (B12, `e0136670`) doprecyzowano cel o `§ 2` Ordynacji podatkowej, a w 4 utrzymano S014 po sprawdzeniu tekstów z lat 2018–2024. Łącznie cel każdego ze **154 ze 154 projektów (100%)** sprawdzono ślepo.
 
 ### Audyt krzyżowy drugim modelem (Gemini 4 Neon)
 
-Po zakończeniu poprawek osobny wątek na modelu z innej rodziny (Gemini 4 Neon) sprawdził 53 pozycje w `dane/` i API ELI (`lean/wyniki/s011/audyt-krzyzowy.json`, ziarno `2026121009`): obie pierwotne luki (2/2 potwierdzone), jedyną pozycję „do potwierdzenia” (`e0194904`, potwierdzona w `DU/2022/1720` i `DU/2022/2705`), wszystkie 20 pozycji `bez_poprawki` (19/20 potwierdzone, 1 sporna) i losową próbę 30 gotowych projektów (27/30 potwierdzone = **90,0%**, Wilson 95%: 74,4–96,5%; 2 sporne; 1 błąd). Łącznie **49 z 53 (92,5%) potwierdzone**. Wszystkie uwagi naniesiono:
+Po zakończeniu poprawek osobny wątek na modelu z innej rodziny (Gemini 4 Neon) sprawdził 53 pozycje w `dane/` i API ELI (`lean/wyniki/s014/audyt-krzyzowy.json`, ziarno `2026121009`): obie pierwotne luki (2/2 potwierdzone), jedyną pozycję „do potwierdzenia” (`e0194904`, potwierdzona w `DU/2022/1720` i `DU/2022/2705`), wszystkie 20 pozycji `bez_poprawki` (19/20 potwierdzone, 1 sporna) i losową próbę 30 gotowych projektów (27/30 potwierdzone = **90,0%**, Wilson 95%: 74,4–96,5%; 2 sporne; 1 błąd). Łącznie **49 z 53 (92,5%) potwierdzone**. Wszystkie uwagi naniesiono:
 - **Błąd w Kodeksie wyborczym (`e0232091` i bliźniaczy `e0232321`):** zmieniono cel z ogólnego `art. 2 pkt 5` na właściwy certyfikat podstawowy (`art. 2 pkt 2`) oraz dodano adres publikacyjny `(Dz. U. z 2026 r. poz. 1232)` przy pierwszym powołaniu ustawy o aplikacji mObywatel (§ 158 ust. 1 ZTP).
 - **Kwalifikacja katalogów karnych (`e0135628`, `e0135629` oraz spójnie `e0097570` KKS):** przeniesiono z `wykladnia`/`porzadkowa` do `luka`/`konieczna` zgodnie z zasadą *nullum crimen sine lege*.
 - **Chronologia `e0230385`:** poprawiono uzasadnienie (usunięto błędne twierdzenie o noweli z 2025 r., oparto na `art. 25–26` `DU/2026/203`).
 - **Dowody w projektach scalonych:** naprawiono cytat w `e0095412`, ucięty cytat w `e0047301` i scalanie wszystkich unikalnych dowodów w `skutki.md`.
 
-Cel bez rozbieżności: **83 ze 105** (Wilson 95%: 70,3–85,7%). Wszystkie 22 rozbieżności rozstrzygnięto w tekście nowelizacji. W żadnej sprawdzenie nie utrzymało projektu S011; nie zawsze też przyjęto wersję oceniającego (P023, P038, P077). Błędy powtarzają się w kilku wzorach:
+Cel bez rozbieżności: **83 ze 105** (Wilson 95%: 70,3–85,7%). Wszystkie 22 rozbieżności rozstrzygnięto w tekście nowelizacji. W żadnej sprawdzenie nie utrzymało projektu S014; nie zawsze też przyjęto wersję oceniającego (P023, P038, P077). Błędy powtarzają się w kilku wzorach:
 
 - skreślenie, choć ta sama nowelizacja przeniosła treść (P002, P003, P022, P024, P025, P045, P082, P102);
 - skreślenie albo przekierowanie, które zmieniało zakres przepisu: obowiązek, ochrona albo wygasły przepis przejściowy (P023, P027, P032, P038, P077, P095);
@@ -172,7 +172,7 @@ Cel bez rozbieżności: **83 ze 105** (Wilson 95%: 70,3–85,7%). Wszystkie 22 r
 
 Przegląd wszystkich 208 pozycji wykrył dodatkowo dwa projekty na tych samych wyrazach w dwóch przepisach. W art. 40 ust. 2 ustawy o narodowym zasobie archiwalnym i archiwach oba projekty zastąpił jeden: „art. 41, art. 43 ust. 1–5”. W art. 215 ust. 1 ustawy o obrocie instrumentami finansowymi drugi projekt zostawiał w wyłączeniu art. 36 i art. 37 ust. 2. Uchylił je ten sam akt co art. 166 (Dz. U. z 2017 r. poz. 791, art. 1 pkt 25 i 50), więc całe wyłączenie się skreśla. Innych przedziałów skróconych z pominięciem żywej jednostki literowej ani innych łańcuchów „tej ustawy” zmienianych przez projekt nie było.
 
-Runda zmieniła skutek albo projekt 29 pozycji: 26 z pełnego sprawdzenia oraz e0013238, e0182456 i e0377749. Dalsze 7 pozycji ma zmieniony tylko cel albo dowód: luki e0073264 i e0297252, e0204063, e0239973, e0172648, e0172694 i e0182455. Pełne wyniki: `lean/wyniki/s011/sprawdzenie-celow.json`.
+Runda zmieniła skutek albo projekt 29 pozycji: 26 z pełnego sprawdzenia oraz e0013238, e0182456 i e0377749. Dalsze 7 pozycji ma zmieniony tylko cel albo dowód: luki e0073264 i e0297252, e0204063, e0239973, e0172648, e0172694 i e0182455. Pełne wyniki: `lean/wyniki/s014/sprawdzenie-celow.json`.
 
 ### Trzy przykładowe projekty
 
@@ -185,7 +185,7 @@ Runda zmieniła skutek albo projekt 29 pozycji: 26 z pełnego sprawdzenia oraz e
 1. Wejście: 208 ID z `audyt-gpt.json` (S007: `potwierdzone_bez_korekty` i S006: `trafne_merytoryczne`).
 2. Próba 20 pozycji, ustalenie skali i formatu.
 3. Ocena pozostałych 188 pozycji w partiach, po każdej partii kontrola G2–G4.
-4. Ślepa próba 30 pozycji (ziarno 20261210) w osobnej sesji, bez dostępu do ocen S011.
+4. Ślepa próba 30 pozycji (ziarno 20261210) w osobnej sesji, bez dostępu do ocen S014.
 5. Zestawienie `skutki.json` i `skutki.md`, przegląd całości w osobnej sesji, sprawdzenie uwag w źródłach i poprawki.
 6. Dowód z nowelizacji dla 168 projektów bez niego, kontrola G8 i ponowne zestawienie.
 7. Ślepa próba 30 celów (G9) w osobnej sesji, sprawdzenie każdej rozbieżności w tekście i poprawki (10 pozycji w 7 projektach, w tym trzy pozycje bliźniacze z tego samego aktu).
@@ -199,15 +199,15 @@ Runda zmieniła skutek albo projekt 29 pozycji: 26 z pełnego sprawdzenia oraz e
 | G2 | Skala | skutek z czterech wartości; rodzaj poprawki zgodny ze skutkiem (`luka` → konieczna, `wykladnia` i `bezprzedmiotowy` → porządkowa, `bez_poprawki` → brak; wyjątek: jawne pole `pominiety_projekt` przy braku poprawki i skutku `wykladnia`/`bezprzedmiotowy`) | zaliczona; zmiana rodzaju albo brak `pominiety_projekt` przy pustej poprawce daje kod 1 |
 | G3 | Cytaty | cytat z przepisu ma co najmniej 4 wyrazy i występuje w tekście przepisu źródłowego (wiersz odesłania z sąsiedztwem, bez znaczników przypisów) | 208/208; zmieniony cytat albo cytat z jednego wyrazu daje kod 1 |
 | G4 | Projekt dotyczy przepisu | projekt zaczyna się od artykułu przepisu źródłowego („w art. N …”, „uchyla się art. N”); każdy wyraz w cudzysłowie poza nowym brzmieniem (zastępowany, skreślany, „po wyrazach”, także „w obu miejscach”) występuje w przepisie; każda uchylana jednostka istnieje w artykule albo w akcie | zaliczona; nieistniejący wyraz, nieistniejący punkt, projekt bez artykułu albo „art. 17a” zamiast „art. 17” daje kod 1 |
-| G5 | Próba ślepa skutków | 30 losowych pozycji oceniła osobna sesja Claude Opus 5.5 bez wglądu w oceny S011; zgodność skutku | 26 z 30 (Wilson 95%: 70,3–94,7%), kappa Cohena 0,56; wobec obecnych ocen 29 z 30 (kappa 0,90, nie jest miarą niezależną) |
+| G5 | Próba ślepa skutków | 30 losowych pozycji oceniła osobna sesja Claude Opus 5.5 bez wglądu w oceny S014; zgodność skutku | 26 z 30 (Wilson 95%: 70,3–94,7%), kappa Cohena 0,56; wobec obecnych ocen 29 z 30 (kappa 0,90, nie jest miarą niezależną) |
 | G6 | Uczciwy opis | pozycje „do potwierdzenia” (0 po audycie krzyżowym); luki opisane jako wymagające nowelizacji lub wyboru ustawodawcy; zmiany po przeglądach i brak przeglądu prawnika zapisane | zaliczona |
-| G8 | Dowód projektu i `SHA-256` | dowód każdego projektu i każdej pozycji z `pominiety_projekt` wskazuje akt (Dz. U. z numerem pozycji albo adres ELI) i jego artykuł; brak powtórzonych fragmentów dowodu; zgodny `SHA-256` zamrożonych plików wejściowych | 188/188 (183 z projektem + 5 pominiętych); trwałe testy pozytywne i negatywne w `test_s011.py` |
-| G9 | Próba ślepa celów | 30 projektów spoza wcześniejszych prób (ziarno 20261210645, zapisane w commicie przed losowaniem) ocenia osobna sesja Claude Opus 5.5 bez wglądu w S011 | cel bez rozbieżności w 20 z 30 (Wilson 95%: 48,8–80,8%); 6 błędnych celów S011 poprawione |
-| G10 | Pełne ślepe sprawdzenie celów | pozostałe projekty oceniają osobne sesje Claude Opus 5.5 bez wglądu w S011 (105 w `sprawdzenie-celow.json` + 27 w `sprawdzenie-celow-27.json`) | **154/154 (100%)** obecnych projektów sprawdzonych ślepo; wszystkie wykryte błędy poprawione |
+| G8 | Dowód projektu i `SHA-256` | dowód każdego projektu i każdej pozycji z `pominiety_projekt` wskazuje akt (Dz. U. z numerem pozycji albo adres ELI) i jego artykuł; brak powtórzonych fragmentów dowodu; zgodny `SHA-256` zamrożonych plików wejściowych | 188/188 (183 z projektem + 5 pominiętych); trwałe testy pozytywne i negatywne w `test_s014.py` |
+| G9 | Próba ślepa celów | 30 projektów spoza wcześniejszych prób (ziarno 20261210645, zapisane w commicie przed losowaniem) ocenia osobna sesja Claude Opus 5.5 bez wglądu w S014 | cel bez rozbieżności w 20 z 30 (Wilson 95%: 48,8–80,8%); 6 błędnych celów S014 poprawione |
+| G10 | Pełne ślepe sprawdzenie celów | pozostałe projekty oceniają osobne sesje Claude Opus 5.5 bez wglądu w S014 (105 w `sprawdzenie-celow.json` + 27 w `sprawdzenie-celow-27.json`) | **154/154 (100%)** obecnych projektów sprawdzonych ślepo; wszystkie wykryte błędy poprawione |
 | G11 | Audyt krzyżowy drugim modelem | niezależny audyt Gemini 4 Neon po poprawkach (53 pozycje, ziarno 2026121009: 2 pierwotne luki, 1 „do potwierdzenia”, 20 `bez_poprawki`, 30 losowych projektów) | 49/53 potwierdzone (92,5%); próba losowa 27/30 (90,0%, Wilson 95%: 74,4–96,5%); 1 błąd i 3 uwagi sporne naniesione |
-| G7 | Zakres zmian i regresja | poza `specs/S011-…`, `lean/wyniki/s011/`, wierszem README i wpisem CHANGELOG brak zmian; `python3 -m unittest lean/wyniki/s011/test_s011.py` przechodzi bez błędów | zaliczona (`git diff --stat`, `test_s011.py`) |
+| G7 | Zakres zmian i regresja | poza `specs/S014-…`, `lean/wyniki/s014/`, wierszem README i wpisem CHANGELOG brak zmian; `python3 -m unittest lean/wyniki/s014/test_s014.py` przechodzi bez błędów | zaliczona (`git diff --stat`, `test_s014.py`) |
 
-Bramki pozytywne i negatywne G1–G4, G8 oraz integralność `SHA-256` i struktura Rondo są utrwalone w trwałym zestawie testów `lean/wyniki/s011/test_s011.py` (`python3 -m unittest lean/wyniki/s011/test_s011.py`, bez sieci).
+Bramki pozytywne i negatywne G1–G4, G8 oraz integralność `SHA-256` i struktura Rondo są utrwalone w trwałym zestawie testów `lean/wyniki/s014/test_s014.py` (`python3 -m unittest lean/wyniki/s014/test_s014.py`, bez sieci).
 
 Czego bramki nie wyłapią: G3 i G4 nie sprawdzają, czy projekt jest trafny prawnie ani czy cel poprawki jest właściwy, tylko czy projekt dotyczy tekstu, który naprawdę jest w przepisie. Nie są sprawdzane wyrazy dodawane i nowe brzmienie jednostki; 17 ze 183 pozycji z projektem („otrzymuje brzmienie”, „skreśla się zdanie drugie”) nie ma kontroli treści poza adresem. Przy uchylanej literze G4 sprawdza jej istnienie w artykule, nie we właściwym punkcie. G8 sprawdza, że dowód wskazuje akt i artykuł, a nie że ten artykuł mówi to, co dowód twierdzi; to mierzą G9–G11. Po G10 wszystkie 154 projekty mają niezależnie ustalony cel na ślepo, a G11 zmierzył końcową jakość drugim modelem (Gemini 4 Neon: 27/30 w próbie losowej przed końcową poprawką Kodeksu wyborczego i katalogów karnych; po niej nie robiono kolejnej próby).
 
@@ -215,15 +215,15 @@ Lean nie był zmieniany, więc `lake build` nie był powtarzany.
 
 ## 8. Expected Outcome
 
-Lista 208 pozycji z oceną skutku i 154 projektami poprawek, każdy z dowodem z nowelizacji (oraz 5 pozycji po wyrokach TK ocenionych bez projektowania brzmienia). Na tej podstawie można wybrać, co zgłosić jako wady wymagające inicjatywy ustawodawczej (cztery luki), co jako zbiorczą poprawkę porządkową, a czego nie ruszać. Wycofanie: usunięcie `lean/wyniki/s011/`, tej specyfikacji, wiersza w README i wpisu w CHANGELOG.
+Lista 208 pozycji z oceną skutku i 154 projektami poprawek, każdy z dowodem z nowelizacji (oraz 5 pozycji po wyrokach TK ocenionych bez projektowania brzmienia). Na tej podstawie można wybrać, co zgłosić jako wady wymagające inicjatywy ustawodawczej (cztery luki), co jako zbiorczą poprawkę porządkową, a czego nie ruszać. Wycofanie: usunięcie `lean/wyniki/s014/`, tej specyfikacji, wiersza w README i wpisu w CHANGELOG.
 
 ## 9. Additional Information
 
-- Powtórzenie i testy regresji: `python3 lean/wyniki/s011/zestaw_skutkow.py` (`--sprawdz`) oraz `python3 -m unittest lean/wyniki/s011/test_s011.py` (biblioteka standardowa, bez sieci).
-- Raport: [skutki](../lean/wyniki/s011/skutki.md), [pełne dane](../lean/wyniki/s011/skutki.json), [audyt krzyżowy Gemini 4 Neon](../lean/wyniki/s011/audyt-krzyzowy.json).
+- Powtórzenie i testy regresji: `python3 lean/wyniki/s014/zestaw_skutkow.py` (`--sprawdz`) oraz `python3 -m unittest lean/wyniki/s014/test_s014.py` (biblioteka standardowa, bez sieci).
+- Raport: [skutki](../lean/wyniki/s014/skutki.md), [pełne dane](../lean/wyniki/s014/skutki.json), [audyt krzyżowy Gemini 4 Neon](../lean/wyniki/s014/audyt-krzyzowy.json).
 - Ocena: Claude Opus 5.5; niezależny audyt krzyżowy 53 pozycji: Gemini 4 Neon. **Wyniki nie były sprawdzane przez prawnika.** Projekty poprawek są materiałem roboczym.
 - Nagłówki aktów w projektach („W ustawie z dnia … (Dz. U. z … r. poz. …, z późn. zm.)”) pochodzą z `dane/indeks.csv` (ostatni tekst jednolity w korpusie; np. dla DU/1998/1118 ogłoszono później t.j. Dz. U. z 2026 r. poz. 1533). Przy przygotowaniu nowelizacji publikator trzeba uzupełnić o aktualny tekst jednolity i zmiany po nim.
 - Stan prawa: korpus S004 (teksty ujednolicone z października i listopada 2026 r.). S007 odnotowała, że w późniejszym tekście ujednoliconym przepis źródłowy pozycji e0370709 jest uchylony; ocena tej pozycji dotyczy korpusu.
 - Teksty aktów wskazanych w dowodach pochodzą z API ELI (PDF przez `pdftotext`, HTML tam, gdzie jest). Przy kilku starszych nowelizacjach (np. Dz. U. z 2011 r. poz. 622) tekst PDF ma przemieszane łamy; kolejność liter odtworzono z tekstu jednolitego i zaznaczono to w dowodzie. Druk sejmowy nr 3605 pochodzi z API Sejmu.
-- Wątpliwości otwarte: (1) granica `luka`/`wykladnia` jest oceną, nie pomiarem; (2) audyt krzyżowy Gemini 4 Neon objął 53 pozycje (w tym pełne grupy krytyczne i próbę 30 ze 154 projektów), nie całość 208 pozycji, więc przed inicjatywą ustawodawczą każdy projekt wymaga weryfikacji prawnika; (3) przy pozycjach `bez_poprawki` potrzebę odesłania wywnioskowano z przepisów przejściowych albo z budowy przepisu (w `e0230385` brakuje w ustawie kwalifikatora czasowego „w brzmieniu obowiązującym przed dniem 5 marca 2026 r.”); (4) pięć pozycji z art. 4a ustawy o planowaniu rodziny (DU/1993/78) wynika z wyroków Trybunału Konstytucyjnego (K 1/20 i obwieszczenia z 1997 r.) i nie ma w S011 projektów brzmienia nowelizacji, ponieważ porządkowanie skutków wyroków TK wykracza poza zakres porządkowy tej specyfikacji; (5) art. 13 ust. 5 pkt 3 ustawy o informatyzacji, cel projektu do art. 15 ust. 10 pkt 1 ustawy o pomocy osobom uprawnionym do alimentów, wchodzi w życie 23 lutego 2027 r.; do tego dnia odesłanie nie ma żywego celu; (6) pełne sprawdzenie wskazało te same martwe odesłania w innych ustępach i artykułach, spoza 208 pozycji: art. 10aa ust. 1 ustawy o Straży Granicznej (jak ust. 5), art. 38f ust. 17 ustawy o wspieraniu rodziny i systemie pieczy zastępczej („art. 38e ust. 6 pkt 7–9”, pkt 9 uchylony i zastąpiony pkt 10), art. 4a ust. 3 i art. 10d ust. 3 ustawy o przekazaniu środków finansowych świadczeniodawcom („art. 5 ust. 1a–10”), art. 8b ustawy z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych (obwieszczenie z art. 8); przy uchyleniu art. 8 ust. 20 ustawy z dnia 27 października 2022 r. o środkach nadzwyczajnych mających na celu ograniczenie wysokości cen energii elektrycznej oraz wsparciu niektórych odbiorców w latach 2023-2025 zniknęła definicja „rachunku rekompensaty ceny maksymalnej”, a termin nadal występuje w ustawie.
+- Wątpliwości otwarte: (1) granica `luka`/`wykladnia` jest oceną, nie pomiarem; (2) audyt krzyżowy Gemini 4 Neon objął 53 pozycje (w tym pełne grupy krytyczne i próbę 30 ze 154 projektów), nie całość 208 pozycji, więc przed inicjatywą ustawodawczą każdy projekt wymaga weryfikacji prawnika; (3) przy pozycjach `bez_poprawki` potrzebę odesłania wywnioskowano z przepisów przejściowych albo z budowy przepisu (w `e0230385` brakuje w ustawie kwalifikatora czasowego „w brzmieniu obowiązującym przed dniem 5 marca 2026 r.”); (4) pięć pozycji z art. 4a ustawy o planowaniu rodziny (DU/1993/78) wynika z wyroków Trybunału Konstytucyjnego (K 1/20 i obwieszczenia z 1997 r.) i nie ma w S014 projektów brzmienia nowelizacji, ponieważ porządkowanie skutków wyroków TK wykracza poza zakres porządkowy tej specyfikacji; (5) art. 13 ust. 5 pkt 3 ustawy o informatyzacji, cel projektu do art. 15 ust. 10 pkt 1 ustawy o pomocy osobom uprawnionym do alimentów, wchodzi w życie 23 lutego 2027 r.; do tego dnia odesłanie nie ma żywego celu; (6) pełne sprawdzenie wskazało te same martwe odesłania w innych ustępach i artykułach, spoza 208 pozycji: art. 10aa ust. 1 ustawy o Straży Granicznej (jak ust. 5), art. 38f ust. 17 ustawy o wspieraniu rodziny i systemie pieczy zastępczej („art. 38e ust. 6 pkt 7–9”, pkt 9 uchylony i zastąpiony pkt 10), art. 4a ust. 3 i art. 10d ust. 3 ustawy o przekazaniu środków finansowych świadczeniodawcom („art. 5 ust. 1a–10”), art. 8b ustawy z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych (obwieszczenie z art. 8); przy uchyleniu art. 8 ust. 20 ustawy z dnia 27 października 2022 r. o środkach nadzwyczajnych mających na celu ograniczenie wysokości cen energii elektrycznej oraz wsparciu niektórych odbiorców w latach 2023-2025 zniknęła definicja „rachunku rekompensaty ceny maksymalnej”, a termin nadal występuje w ustawie.
 - Odrzucone warianty: jedna kategoria „wymaga poprawki” dla wszystkich 208 (zaciera różnicę między luką a porządkiem i ukrywa 20 odesłań, które nadal działają); automatyczne projekty skreśleń generowane z adresu celu (nie rozpoznają przeniesionej treści ani przepisów przejściowych); projekt ograniczony do zgłoszonego odesłania (zostawiał martwe odesłania obok, np. art. 59 i art. 74 KKS w art. 16 ust. 2 pkt 1 ustawy o odpowiedzialności podmiotów zbiorowych); ocena tylko luk (brief README dotyczy wszystkich pozycji, a porządkowe poprawki są większością materiału).
