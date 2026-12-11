@@ -155,15 +155,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 106 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 328 (waga wysoka: 6, średnia: 259, niska: 63)
+- **Przeanalizowano:** 107 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Problemy:** 331 (waga wysoka: 6, średnia: 262, niska: 63)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1)
-- **Następna:** o Instytucie Rozwoju Języka Polskiego im. świętego Maksymiliana Marii Kolbego (DU/2022/2463)
+- **Następna:** o szczególnych rozwiązaniach związanych z potwierdzaniem aktualności nowego oznaczenia oraz nowego stanu prawn… (DU/2022/2417)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2022-10-07 | [o Instytucie Rozwoju Języka Polskiego im. świętego Maksymiliana Marii…](analizy/DU_2022_2463.md) | 3 | 2026-12-11 15:22 |
 | 2022-10-27 | [o zakupie preferencyjnym paliwa stałego dla gospodarstw domowych](analizy/DU_2022_2236.md) | 2 | 2026-12-11 15:07 |
 | 2022-10-27 | [o środkach nadzwyczajnych mających na celu ograniczenie wysokości cen…](analizy/DU_2022_2243.md) | 5 | 2026-12-11 14:52 |
 | 2022-11-04 | [o Centralnym Azylu dla Zwierząt](analizy/DU_2022_2375.md) | 3 | 2026-12-11 14:37 |
