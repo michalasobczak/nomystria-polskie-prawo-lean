@@ -158,13 +158,12 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 - **Przeanalizowano:** 114 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
 - **Problemy:** 348 (waga wysoka: 6, średnia: 274, niska: 68)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1)
-- **Następna:** o transporcie materiałów niebezpiecznych drogą powietrzną (DU/2022/1715)
+- **Następna:** o ekonomii społecznej (DU/2022/1812)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
-| 2022-08-05 | o ekonomii społecznej | błąd | 2026-12-11 17:19 |
 | 2022-09-02 | [o szczególnym wsparciu podmiotów poszkodowanych w związku z sytuacją e…](analizy/DU_2022_2014.md) | 3 | 2026-12-11 17:06 |
 | 2022-09-15 | [o szczególnych rozwiązaniach w zakresie niektórych źródeł ciepła w zwi…](analizy/DU_2022_1967.md) | 2 | 2026-12-11 16:52 |
 | 2022-09-15 | [o medycynie laboratoryjnej](analizy/DU_2022_2280.md) | 6 | 2026-12-11 16:37 |
@@ -282,6 +281,31 @@ Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: 
 
 <!-- analizy:end -->
 
+## Katalog pojęć — jak mówią polskie ustawy?
+
+[Specyfikacja S009](specs/S009-katalog-jezykowy.md) · [kod i dane](katalog/) · [raport](katalog/wyniki/raport.md) · [katalog jako CSV](katalog/katalog.csv)
+
+S009 zbudował z korpusu **katalog pojęć**: inwentarz zwrotów i konstrukcji, którymi polskie ustawy
+wyrażają, **czym jest przepis** (rola `typ:*`) i **z czego się składa** (rola `skladnik:*`). To
+wejście dla S010 (klasyfikacja zapisów). Katalog jest pełny w sensie mierzalnym: w losowej próbie
+jednostek, których katalog nie pokrywa, nie ma już częstej konstrukcji, której by nie znał
+(kryterium nasycenia, bramka G6).
+
+- **18 309 wpisów** (11 426 przyjętych, 6 883 odrzuconych), wydobyte automatycznie w 12 warstwach
+  (formuły, modalne, predykaty, konstrukcje bierne i z „się”, przeczenia, warunki, terminy,
+  odesłania, spójniki wyliczeń, wprowadzenia do wyliczeń, tytuły).
+- **Pokrycie:** 97,5% jednostek ma przyjęty wpis z rolą typu (licząc wprowadzenie rodzica wyliczenia).
+- Przegląd wpisów (status + rola) zrobiły modele AI, z kontrolą jakości: walidacja partii, spójność
+  między partiami i ślepa próba (zgodność statusu 89,5%, κ=0,78). Ekstrakcja i pokrycie działają
+  bez modeli językowych.
+
+**Typy** (czym jest przepis): `definicja`, `zakres`, `obowiązek`, `uprawnienie`, `zakaz`, `skutek`,
+`właściwość`, `odesłanie`, `delegacja`, `sankcja`, `przejściowy`, `zmieniający`, `wejście_w_życie`,
+`uchylony`, `ustrojowy`, `wartość`, `cecha`.
+
+**Składniki** (części przepisu): `warunek`, `wyjątek`, `termin`, `modalność`, `skutek`, `odesłanie`,
+`podmiot`, `spójnik_wyliczenia`.
+
 ## Co dalej?
 
 Proponowane kolejne tematy:
@@ -346,8 +370,8 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | [S006](specs/S006-przeglad-martwych-odeslan.md) | Przegląd wszystkich 585 pewnych martwych odesłań z werdyktem i porównaniem z tekstami jednolitymi | dostarczona |
 | [S007](specs/S007-niezalezna-weryfikacja-S006.md) | Niezależna weryfikacja GPT: 515 trafień bez korekty, 7 korekt adresu, 63 fałszywe alarmy; precyzja 88,03% | dostarczona |
 | [S008](specs/S008-przeglad-watpliwych-odeslan.md) | Przegląd 12 868 wątpliwych martwych odesłań: próba 161, świeża próba reguł i pełny przegląd 6 186 pozycji poza filtrem; 1 017 trafnych, w tym 187 w przepisach merytorycznych | dostarczona |
-| [S009](specs/S009-katalog-jezykowy.md) | Pełny katalog językowy ustaw: zwroty i konstrukcje sygnalizujące rodzaj przepisu i jego składniki, z częstościami i przykładami | szkic |
-| [S010](specs/S010-klasyfikacja-leksykalna.md) | Klasyfikacja leksykalna jednostek redakcyjnych na drzewie ustawy: typ przepisu i składniki (warunek, termin, skutek), z wyliczeniami | szkic |
+| [S009](specs/S009-katalog-jezykowy.md) | Katalog pojęć: pełny katalog językowy ustaw — zwroty i konstrukcje sygnalizujące rodzaj przepisu i jego składniki, z częstościami i przykładami | dostarczona |
+| [S010](specs/S010-klasyfikacja-leksykalna.md) | Klasyfikacja zapisów: leksykalna klasyfikacja jednostek redakcyjnych na drzewie ustawy — typ przepisu i składniki (warunek, termin, skutek), z wyliczeniami | szkic |
 | [S011](specs/S011-skutki-i-poprawki-martwych-odeslan.md) | Skutki praktyczne 208 potwierdzonych odesłań merytorycznych: 4 luki (5 pozycji), 172 do wykładni, 11 bez przedmiotu, 20 nadal potrzebnych; 154 projekty poprawek (100% celów sprawdzonych ślepo), audyt krzyżowy Gemini 4 Neon 49/53 (92,5%) i testy regresji | dostarczona |
 
 ## Jak wyglądała poprzednia postać projektu?

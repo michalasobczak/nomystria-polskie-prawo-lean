@@ -1,6 +1,6 @@
-# S009 — pełny katalog językowy ustaw: zwroty i konstrukcje sygnalizujące rodzaj przepisu
+# S009 — katalog pojęć: pełny katalog językowy ustaw (zwroty i konstrukcje sygnalizujące rodzaj przepisu)
 
-- **Status:** szkic
+- **Status:** dostarczona
 - **Data:** 2026-12-11
 - **Powiązane:** S001 (dane), S002 (kategorie wad), S004 (parser i drzewo jednostek), S010 (klasyfikacja leksykalna, korzysta z katalogu)
 
@@ -163,3 +163,15 @@ Warunek ukończenia: G1–G8 zaliczone.
   - W3 bez analizy morfologicznej zawiera szum (przymiotniki, rzeczowniki o podobnych końcówkach); odsiewa go przegląd;
   - przegląd wykonuje AI z udziałem człowieka; zakres przeglądu ludzkiego jest zapisany w raporcie.
 - **Otwarte pytania:** kto przegląda wpisy z rolą `typ:*`; czy katalog ma obejmować Konstytucję (inny styl, mała liczba jednostek).
+
+## 9. Wynik (uzupełnienie po zamknięciu)
+
+- **Progi per warstwa** zapisane w `katalog/kandydaci/podsumowanie.json`; zmiana progu wymaga wpisu w tej sekcji (nie zmieniano po zamrożeniu wydobycia).
+- **Kandydaci:** 18 163 w warstwach W1–W12; przegląd w 33 partiach + 3 uzupełnienia (U01–U03).
+- **Katalog:** 18 309 wpisów (11 426 przyjętych, 6 883 odrzuconych), 5 041 przyjętych z rolą `typ:*`, 0 `do_przeglądu`, 0 przyjętych bez roli.
+- **Kontrola jakości przeglądu:** walidacja partii; spójność 268 zwrotów (K03); ślepa próba 400 wpisów (ziarno `20261211`): status 89,5% (κ=0,775), czy typ 91,3% (κ=0,768), klasa roli 83,5% (κ=0,768). Korekty K01–K05: 918 wierszy.
+- **Pokrycie:** ścieżka 97,5% (art/ust/§ 96,6%, pkt/lit/tiret 98,5%); reszta 12 495 fragmentów.
+- **Nasycenie:** trzy próby (ziarna 1, 2, 3, każdy w commicie przed losowaniem). Próba 1 i 2 niespełnione → korekty K04, K05 i uzupełnienia U01–U03. Próba 3 spełniona: najczęstsza konstrukcja poza katalogiem to „organami” (89 fragmentów reszty < 100). Katalog uznany za kompletny.
+- **Kto przeglądał:** partie i korekty — Claude Opus 5.5; ocena próby 3 — DeepSeek (zmiana przeglądającego odnotowana w raporcie).
+- **Konstytucja:** poza zakresem katalogu (inny styl, mała liczba jednostek); pozostaje otwartym pytaniem dla ew. osobnej warstwy.
+- **Raport:** `katalog/wyniki/raport.md`.
