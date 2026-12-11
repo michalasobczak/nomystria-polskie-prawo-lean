@@ -283,7 +283,7 @@ Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: 
 
 ## Katalog pojęć — jak mówią polskie ustawy?
 
-[Specyfikacja S009](specs/S009-katalog-jezykowy.md) · [kod i dane](katalog/) · [raport](katalog/wyniki/raport.md) · [katalog jako CSV](katalog/katalog.csv)
+[Specyfikacja S009](specs/S009-katalog-jezykowy.md) · [kod i dane](katalog-pojec/) · [raport](katalog-pojec/wyniki/raport.md) · [katalog jako CSV](katalog-pojec/katalog.csv)
 
 S009 zbudował z korpusu **katalog pojęć**: inwentarz zwrotów i konstrukcji, którymi polskie ustawy
 wyrażają, **czym jest przepis** (rola `typ:*`) i **z czego się składa** (rola `skladnik:*`). To
@@ -306,13 +306,6 @@ jednostek, których katalog nie pokrywa, nie ma już częstej konstrukcji, któr
 **Składniki** (części przepisu): `warunek`, `wyjątek`, `termin`, `modalność`, `skutek`, `odesłanie`,
 `podmiot`, `spójnik_wyliczenia`.
 
-## Co dalej?
-
-Proponowane kolejne tematy:
-
-1. **Ocena potwierdzonych odesłań:** po S006 i S007 ustalić skutki praktyczne oraz przygotować poprawki dla przypadków, które ich wymagają.
-2. **Strukturyzacja ustaw:** zapis, który pozwoli pewniej automatyzować zapis i odczyt ustaw (JSON, XML, Catala itp.).
-
 ## Jak publikuje się prawo w Polsce?
 
 Ustawę po podpisie Prezydenta ogłasza się w Dzienniku Ustaw, który wydaje Prezes Rady Ministrów przez Rządowe Centrum Legislacji; od 2012 r. wyłącznie elektronicznie. Wiąże tylko tekst tam ogłoszony. Zmiana ustawy to osobna ustawa (nowelizacja) z poleceniami zapisanymi prozą, np. „w art. 6 uchyla się ust. 5”, a ogłoszony tekst pierwotny pozostaje bez zmian. Aktualne brzmienie trzeba więc złożyć z oryginału i wszystkich nowelizacji.
@@ -328,7 +321,7 @@ Polska nadaje aktom identyfikatory według europejskiego standardu ELI (European
 
 **Dlaczego to problem.** Nie istnieje tekst, który byłby jednocześnie urzędowy, aktualny i czytelny dla maszyny. Tekst urzędowy jest opóźniony, aktualny jest nieurzędowy, a oba są w PDF, z którego treść trzeba wyciągać z błędami: spłaszczone indeksy górne („§ 2¹” jako „§ 21”), sklejone ustępy, noty redakcyjne w treści przepisów. Nowelizacje są prozą, więc nic nie sprawdza automatycznie, co psują w innych przepisach: uchylenie ustępu nie poprawia odesłań do niego. Tak powstają martwe odesłania.
 
-**Co z tego adresuje Nomystria.** Zamienia teksty ujednolicone na Markdown i strukturę w Lean, w której każde odesłanie jest sprawdzane w całym zbiorze naraz ([S004](specs/S004-lean-strukturalny.md)). Wyniki porównuje z tekstami jednolitymi z Dziennika Ustaw ([S006](specs/S006-przeglad-martwych-odeslan.md)) i weryfikuje niezależnie ([S007](specs/S007-niezalezna-weryfikacja-S006.md)). Przyczyny nie usuwa: źródłem dalej jest PDF, a stan prawny po ostatnim tekście jednolitym wymaga sięgnięcia do ustaw zmieniających. Następnym krokiem jest zapis strukturalny ustaw (punkt 2 w sekcji [Co dalej?](#co-dalej)).
+**Co z tego adresuje Nomystria.** Zamienia teksty ujednolicone na Markdown i strukturę w Lean, w której każde odesłanie jest sprawdzane w całym zbiorze naraz ([S004](specs/S004-lean-strukturalny.md)). Wyniki porównuje z tekstami jednolitymi z Dziennika Ustaw ([S006](specs/S006-przeglad-martwych-odeslan.md)) i weryfikuje niezależnie ([S007](specs/S007-niezalezna-weryfikacja-S006.md)). Przyczyny nie usuwa: źródłem dalej jest PDF, a stan prawny po ostatnim tekście jednolitym wymaga sięgnięcia do ustaw zmieniających. Następnym krokiem jest zapis strukturalny ustaw.
 
 ## Skąd dane i jaka metoda?
 

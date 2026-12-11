@@ -1,6 +1,6 @@
 """S010: reguły leksykalne – typ i składniki ścieżki odczytu z sygnałów katalogu S009.
 
-Sygnał to przyjęty wpis `katalog/katalog.csv`. Dopasowanie (`katalog/dopasowanie.py`) powtarza
+Sygnał to przyjęty wpis `katalog-pojec/katalog.csv`. Dopasowanie (`katalog-pojec/dopasowanie.py`) powtarza
 wydobycie kandydatów z zapamiętaniem pozycji tokenów i dodaje rozszerzenia z pętli nasycenia
 (szyk odwrócony W4, poprawione pary W3), więc składnik ma początek i koniec w tekście.
 
@@ -22,7 +22,7 @@ import os
 import sys
 
 TU = os.path.dirname(os.path.abspath(__file__))
-KATALOG = os.path.join(os.path.dirname(TU), "katalog")
+KATALOG = os.path.join(os.path.dirname(TU), "katalog-pojec")
 sys.path.insert(0, KATALOG)
 sys.path.insert(0, TU)
 

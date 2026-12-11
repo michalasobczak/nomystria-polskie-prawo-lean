@@ -1,6 +1,6 @@
 """S010: ścieżki odczytu – fragment z wprowadzeniami przodków i tytułami nadrzędnymi.
 
-    python3 klasyfikacja/sciezki.py szablon DU/2014/1195   # klasyfikacja/wzorzec/DU_2014_1195.szablon.csv
+    python3 klasyfikacja-zapisow/sciezki.py szablon DU/2014/1195   # klasyfikacja-zapisow/wzorzec/DU_2014_1195.szablon.csv
 """
 
 import csv
@@ -8,7 +8,7 @@ import os
 import sys
 
 TU = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(os.path.dirname(TU), "katalog"))
+sys.path.insert(0, os.path.join(os.path.dirname(TU), "katalog-pojec"))
 
 import drzewo  # noqa: E402
 import normalizacja as N  # noqa: E402

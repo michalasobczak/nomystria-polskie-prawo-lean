@@ -13,10 +13,10 @@ Pokrycie typem fragmentu liczymy na trzy sposoby:
 Reszta (do próby nasycenia) to fragmenty bez typu w wariancie `sciezka`: tytuł rozdziału
 nie mówi, czym jest konkretny przepis, tylko czym są zwykle przepisy w rozdziale.
 
-    python3 katalog/pokrycie.py                 # katalog/wyniki/pokrycie.json
-    python3 katalog/pokrycie.py probka          # próba 200 z reszty; ziarno z katalog/wyniki/ziarno.txt
-    python3 katalog/pokrycie.py reszta          # klucze spoza katalogu obecne w ≥100 fragmentach reszty
-    python3 katalog/pokrycie.py uzupelnij PLIK  # (warstwa,wzorzec) z PLIK → kandydaci/uzupelnienia.csv
+    python3 katalog-pojec/pokrycie.py                 # katalog-pojec/wyniki/pokrycie.json
+    python3 katalog-pojec/pokrycie.py probka          # próba 200 z reszty; ziarno z katalog-pojec/wyniki/ziarno.txt
+    python3 katalog-pojec/pokrycie.py reszta          # klucze spoza katalogu obecne w ≥100 fragmentach reszty
+    python3 katalog-pojec/pokrycie.py uzupelnij PLIK  # (warstwa,wzorzec) z PLIK → kandydaci/uzupelnienia.csv
 """
 
 import collections

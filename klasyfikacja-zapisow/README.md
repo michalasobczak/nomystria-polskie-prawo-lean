@@ -18,15 +18,15 @@ Każda ścieżka odczytu w korpusie dostaje typ (czym jest przepis) i składniki
 ## Uruchomienie
 
 ```sh
-python3 klasyfikacja/klasyfikuj.py akt DU/2014/1195     # wynik jednego aktu, JSON w wierszach
-python3 klasyfikacja/klasyfikuj.py ocena DU/2018/1540   # miary względem wzorca
-python3 klasyfikacja/klasyfikuj.py korpus               # cały korpus (kilka minut)
-python3 -m unittest klasyfikacja/test_klasyfikacja.py
+python3 klasyfikacja-zapisow/klasyfikuj.py akt DU/2014/1195     # wynik jednego aktu, JSON w wierszach
+python3 klasyfikacja-zapisow/klasyfikuj.py ocena DU/2018/1540   # miary względem wzorca
+python3 klasyfikacja-zapisow/klasyfikuj.py korpus               # cały korpus (kilka minut)
+python3 -m unittest klasyfikacja-zapisow/test_klasyfikacja.py
 ```
 
 ## Jak działa
 
-1. Każdy fragment jest dopasowany do przyjętych wpisów `katalog/katalog.csv` tą samą procedurą, którą wpisy wydobyto, i z pozycjami w tekście. Test sprawdza, że zbiory kluczy są identyczne.
+1. Każdy fragment jest dopasowany do przyjętych wpisów `katalog-pojec/katalog.csv` tą samą procedurą, którą wpisy wydobyto, i z pozycjami w tekście. Test sprawdza, że zbiory kluczy są identyczne.
 2. Typy z ról `typ:*` dostają punkty: waga warstwy dzielona przez liczbę typów wpisu. Najsilniejsze są wyrazy modalne, przeczenia i wprowadzenia do wyliczeń, potem formuły wielowyrazowe, na końcu pojedyncze predykaty. `cecha` ma wagę obniżoną, bo opisuje formę, a nie normę.
 3. Element wyliczenia dostaje punkty wprowadzenia najbliższego przodka, który je ma. Tytuł nadrzędny „Przepisy przejściowe…”, „Zmiany w przepisach…” albo „Przepisy karne” wyznacza typ główny, gdy tekst nie ma własnego typu ramowego. Pozostałe tytuły liczą się tylko wtedy, gdy tekst i wprowadzenie nic nie dały.
 4. Typ główny ma najwięcej punktów, a remis rozstrzyga kolejność pierwszeństwa. Bez sygnału typ to `nieustalony`.

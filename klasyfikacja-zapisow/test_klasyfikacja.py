@@ -1,8 +1,8 @@
 """S010: testy bramek G1, G3, G4, G7 i G8 oraz zgodności dopasowania z katalogiem S009.
 
-    python3 -m unittest klasyfikacja/test_klasyfikacja.py
+    python3 -m unittest klasyfikacja-zapisow/test_klasyfikacja.py
 
-G1 (drzewo) jest testowane w `katalog/test_katalog.py`; tu sprawdzamy, że ścieżki odczytu
+G1 (drzewo) jest testowane w `katalog-pojec/test_katalog.py`; tu sprawdzamy, że ścieżki odczytu
 obejmują każdy fragment aktu dokładnie raz. G2 (determinizm) i G5 (test niezależny) sprawdzamy
 przebiegiem `klasyfikuj.py korpus` dwukrotnie i historią git (raport).
 """
