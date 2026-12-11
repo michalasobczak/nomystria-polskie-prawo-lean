@@ -155,15 +155,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 101 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 314 (waga wysoka: 5, średnia: 252, niska: 57)
+- **Przeanalizowano:** 102 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Problemy:** 316 (waga wysoka: 5, średnia: 254, niska: 57)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1)
-- **Następna:** o kooperatywach mieszkaniowych oraz zasadach zbywania nieruchomości należących do gminnego zasobu nieruchomośc… (DU/2023/28)
+- **Następna:** o systemie identyfikacji i rejestracji zwierząt (DU/2022/2727)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2022-11-04 | [o kooperatywach mieszkaniowych oraz zasadach zbywania nieruchomości na…](analizy/DU_2023_28.md) | 2 | 2026-12-11 14:08 |
 | 2022-11-16 | [o systemie teleinformatycznym eUmowy do obsługi niektórych umów](analizy/DU_2022_2754.md) | 4 | 2026-12-11 13:52 |
 | 2022-12-01 | [o zaniechaniu ścigania za niektóre czyny związane z organizacją wyboró…](analizy/DU_2022_2698.md) | 1 | 2026-12-11 13:35 |
 | 2022-12-01 | [o zawodzie ratownika medycznego oraz samorządzie ratowników medycznych](analizy/DU_2022_2705.md) | 4 | 2026-12-11 13:22 |
