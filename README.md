@@ -151,15 +151,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 114 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 348 (waga wysoka: 6, średnia: 274, niska: 68)
+- **Przeanalizowano:** 115 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Problemy:** 350 (waga wysoka: 6, średnia: 275, niska: 69)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1)
-- **Następna:** o ekonomii społecznej (DU/2022/1812)
+- **Następna:** o transporcie materiałów niebezpiecznych drogą powietrzną (DU/2022/1715)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Nr ustawy | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2022-08-05 | [DU/2022/1812](analizy/DU_2022_1812.md) | 2 | 2026-12-11 19:54 |
 | 2022-09-02 | [DU/2022/2014](analizy/DU_2022_2014.md) | 3 | 2026-12-11 17:06 |
 | 2022-09-15 | [DU/2022/1967](analizy/DU_2022_1967.md) | 2 | 2026-12-11 16:52 |
 | 2022-09-15 | [DU/2022/2280](analizy/DU_2022_2280.md) | 6 | 2026-12-11 16:37 |
