@@ -380,14 +380,14 @@ def przebuduj_tabele():
     if nast:
         out.append("- **Następna:** %s (%s)" % (krotki_tytul(nast["tytul"]), nast["eli"]))
     out.append("")
-    out.append("Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. "
+    out.append("Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. "
                "Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. "
                "Pełny podział problemów według wagi jest w każdym raporcie. "
                "„Weryfikacja”: problemy potwierdzone przez drugi model w ślepej ocenie, z odsyłaczem do werdyktów; "
                "„–” gdy nie ma czego weryfikować (0 problemów), „czeka” gdy weryfikacja jeszcze nie objęła raportu.")
     out.append("")
-    out.append("| Data | Nr ustawy | Problemy | Weryfikacja | Analiza |")
-    out.append("| --- | --- | ---: | ---: | --- |")
+    out.append("| Lp | Data | Nr ustawy | Problemy | Weryfikacja | Analiza |")
+    out.append("| ---: | --- | --- | ---: | ---: | --- |")
     koniec = {}
     for w in dziennik:
         koniec[w["eli"]] = (w.get("koniec") or "").replace("T", " ")[:16]
@@ -405,7 +405,8 @@ def przebuduj_tabele():
         kiedy = koniec.get(w["eli"], "")
         pozycje.append((kiedy, w["eli"], "| %s | %s | błąd | | %s |" % (a["data_aktu"], w["eli"], kiedy)))
     pozycje.sort(key=lambda x: x[0], reverse=True)
-    out += [x[2] for x in pozycje]
+    # Lp. w kolejności analiz: najstarsza ma 1, więc numer wiersza nie zmienia się po dopisaniu nowej
+    out += ["| %d %s" % (len(pozycje) - i, x[2]) for i, x in enumerate(pozycje)]
     out += ["", ZNACZNIK_DO]
 
     with open(README, encoding="utf-8") as f:
