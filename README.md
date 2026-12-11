@@ -151,15 +151,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 64 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 190 (waga wysoka: 3, średnia: 154, niska: 33)
+- **Przeanalizowano:** 65 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Problemy:** 192 (waga wysoka: 3, średnia: 156, niska: 33)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1)
-- **Następna:** o rewitalizacji rzeki Odry (DU/2023/1963)
+- **Następna:** o szczególnych rozwiązaniach dotyczących regulacji stanu prawnego niektórych dróg ogólnodostępnych (DU/2023/1722)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2023-07-13 | [o rewitalizacji rzeki Odry](analizy/DU_2023_1963.md) | 2 | 2026-12-11 04:53 |
 | 2023-07-28 | [o delegowaniu kierowców w transporcie drogowym](analizy/DU_2023_1523.md) | 3 | 2026-12-11 04:36 |
 | 2023-07-28 | [o zwalczaniu nadużyć w komunikacji elektronicznej](analizy/DU_2023_1703.md) | 5 | 2026-12-11 04:23 |
 | 2023-08-17 | [o osłonach socjalnych dla pracowników sektora elektroenergetycznego i…](analizy/DU_2023_1737.md) | 2 | 2026-12-11 04:06 |
