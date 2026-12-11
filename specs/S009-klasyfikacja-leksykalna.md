@@ -57,7 +57,7 @@ Język: Python, biblioteka standardowa, bez sieci, jak `narzedzia/` i `lean/gene
 
 ### Drzewo i ścieżki odczytu
 
-Węzłem jest jednostka z parsera S004 (`typ`, `oznaczenie`, zakres w tekście, `dzieci`, `rodzic`). Tekst węzła z dziećmi dzieli się na:
+Węzłem jest jednostka z parsera S004 (`typ`, `oznaczenie`, zakres w tekście, `dzieci`, `rodzic`). Nad artykułami są jednostki systematyzujące (księga, część, tytuł, dział, rozdział, oddział) z tytułem, np. „Przepisy ogólne”; nie są klasyfikowane, ale ich tytuł jest dostępny dla ścieżek w nich zawartych. Tekst węzła z dziećmi dzieli się na:
 
 - **wprowadzenie do wyliczenia:** tekst przed pierwszym dzieckiem, np. „Petycja powinna zawierać:”;
 - **elementy wyliczenia:** dzieci;
@@ -84,7 +84,7 @@ Przypadki brzegowe:
 | `odesłanie` | stosowanie innych przepisów | „stosuje się odpowiednio”, „stosuje się przepisy” |
 | `delegacja` | upoważnienie do aktu wykonawczego | „w drodze rozporządzenia”, „w drodze uchwały” |
 | `sankcja` | kara lub sankcja administracyjna | „podlega karze”, „karę pieniężną” |
-| `przejściowy` | przepis przejściowy lub dostosowujący | nagłówek rozdziału, „do spraw wszczętych i niezakończonych” |
+| `przejściowy` | przepis przejściowy lub dostosowujący | tytuł jednostki systematyzującej („Przepisy przejściowe…”), „do spraw wszczętych i niezakończonych” |
 | `wejście_w_życie` | termin wejścia w życie | „wchodzi w życie” |
 | `uchylony` | jednostka uchylona albo pominięta | „(uchylony)”, „(pominięty)” |
 | `nieustalony` | reguły nie rozstrzygają | brak sygnału albo sprzeczne sygnały bez reguły pierwszeństwa |
@@ -176,5 +176,5 @@ Warunek ukończenia: G1–G8 zaliczone.
   - wzorzec oznacza jedna osoba albo jeden model; jeśli oznacza model, potrzebne jest drugie, ślepe oznaczenie części wzorca i miara zgodności (kappa), jak w S008.
 - **Otwarte pytania:**
   - kto oznacza wzorzec: człowiek, model, czy model z przeglądem człowieka;
-  - czy `przejściowy` rozpoznawać po nagłówku rozdziału (parser S004 nie wydziela dziś rozdziałów jako węzłów), czy po zwrotach;
+  - czy `przejściowy` rozpoznawać tylko po tytule jednostki systematyzującej (parser S004 wydziela księgi, części, tytuły, działy, rozdziały i oddziały razem z tytułem, np. „Przepisy przejściowe i przepis końcowy”), czy także po zwrotach w przepisach bez takiego tytułu;
   - jak traktować zdania w ustępie: jedna ścieżka na jednostkę czy osobno na każde zdanie (podział na zdania jest w `lean/generator/nomystria/korpus/zdania.py`).
