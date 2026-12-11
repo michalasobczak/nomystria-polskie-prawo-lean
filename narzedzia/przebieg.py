@@ -5,6 +5,10 @@ Claude Code bez interfejsu z promptem `prompty/analiza-ustawy.md` (narzędzia ty
 do odczytu), zapisuje raport z nagłówkiem YAML w `analizy/`, sprawdza cytaty,
 przebudowuje tabelę w README, robi commit i push.
 
+Błąd przejściowy nie trafia do dziennika ani na GitHub: kolejne uruchomienie ponawia
+tę samą ustawę (licznik prób w `.przebieg/proby.json`, po 3 próbach wiersz `blad`).
+Limit konta Claude (HTTP 429) nie liczy się jako próba.
+
     python3 narzedzia/przebieg.py            # jedno uruchomienie
     python3 narzedzia/przebieg.py --sucho    # tylko pokaż, co zostałoby przeanalizowane
     python3 narzedzia/przebieg.py --tabela   # tylko przebuduj tabelę w README
@@ -26,12 +30,14 @@ ANALIZY = os.path.join(REPO, "analizy")
 DZIENNIK = os.path.join(ANALIZY, "przebieg.csv")
 PROMPT = os.path.join(REPO, "prompty", "analiza-ustawy.md")
 README = os.path.join(REPO, "README.md")
-LOKALNE = os.path.join(REPO, ".przebieg")  # poza repozytorium: blokada i surowe odpowiedzi
+LOKALNE = os.path.join(REPO, ".przebieg")  # poza repozytorium: blokada, surowe odpowiedzi, licznik prób
 BLOKADA = os.path.join(LOKALNE, "blokada")
+PROBY = os.path.join(LOKALNE, "proby.json")
 
 MODEL = "claude-opus-5-5"
 WYSILEK = "high"
 LIMIT_S = 55 * 60
+MAX_PROB = 3  # po tylu nieudanych próbach ustawa trafia do dziennika jako błąd
 NARZEDZIA = "Read,Grep,Glob"
 POLA = ["eli", "start", "koniec", "status", "minuty", "model", "wysilek", "wersja_promptu", "koszt_usd", "plik", "uwagi"]
 ZNACZNIK_OD = "<!-- analizy:start -->"
@@ -71,6 +77,46 @@ def dopisz_dziennik(wiersz):
 def nastepna(akty, dziennik):
     zrobione = {w["eli"] for w in dziennik}
     return next((a for a in akty if a["eli"] not in zrobione), None)
+
+
+def wczytaj_proby():
+    try:
+        with open(PROBY, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
+def zapisz_proby(proby):
+    os.makedirs(LOKALNE, exist_ok=True)
+    with open(PROBY, "w", encoding="utf-8") as f:
+        json.dump(proby, f, ensure_ascii=False, sort_keys=True, indent=1)
+
+
+def odnotuj_probe(eli):
+    """Nieudana próba poza dziennikiem; zwraca (czy ponowić, numer próby)."""
+    proby = wczytaj_proby()
+    proby[eli] = proby.get(eli, 0) + 1
+    zapisz_proby(proby)
+    return proby[eli] < MAX_PROB, proby[eli]
+
+
+def skasuj_probe(eli):
+    proby = wczytaj_proby()
+    if proby.pop(eli, None) is not None:
+        zapisz_proby(proby)
+
+
+def limit_konta(dane):
+    """Limit konta Claude (HTTP 429): próba się nie liczy, kolejny przebieg spróbuje ponownie."""
+    if not isinstance(dane, dict):
+        return False
+    if dane.get("api_error_status") == 429 or dane.get("api_error_type") == "rate_limit_error":
+        return True
+    if dane.get("api_error") == "usage_limit_reached":
+        return True
+    tekst = ("%s %s" % (dane.get("result") or "", dane.get("api_error") or "")).lower()
+    return "rate limit" in tekst or "hit your" in tekst
 
 
 def nazwa_pliku(eli):
@@ -361,6 +407,7 @@ def jedno_uruchomienie():
         wiersz = {"eli": akt["eli"], "start": start.isoformat(timespec="seconds"), "model": MODEL, "wysilek": WYSILEK,
                   "wersja_promptu": wersja}
         raport, uwagi = None, ""
+        dane = {}
         try:
             w = uruchom_agenta(tresc_promptu(akt["plik"], dzis))
             surowe = os.path.join(LOKALNE, nazwa_pliku(akt["eli"]).replace(".md", ".json"))
@@ -380,18 +427,29 @@ def jedno_uruchomienie():
         wiersz.update(koniec=koniec.isoformat(timespec="seconds"), minuty="%.1f" % ((koniec - start).total_seconds() / 60))
         pliki = [os.path.relpath(DZIENNIK, REPO), "README.md"]
         if raport:
+            skasuj_probe(akt["eli"])
             meta = zapisz_raport(akt, raport, dzis, wersja, MODEL, WYSILEK)
             wiersz.update(status="ok", plik="analizy/" + nazwa_pliku(akt["eli"]))
             pliki.append(wiersz["plik"])
             opis = "%d problemów (wysoka %d, średnia %d, niska %d), cytaty %d/%d" % (
                 meta["znaleziska"], meta["waga_wysoka"], meta["waga_srednia"], meta["waga_niska"], meta["cytaty_zgodne"], meta["cytaty"])
+            wiadomosc = "S003: analiza %s — %s" % (akt["eli"], opis)
         else:
-            wiersz.update(status="blad", uwagi=uwagi)
-            opis = "błąd: %s" % uwagi
+            if limit_konta(dane):
+                log("%s: limit konta Claude (%s), bez wpisu; ponowię w kolejnym przebiegu" % (akt["eli"], uwagi))
+                return 0
+            ponowic, proba = odnotuj_probe(akt["eli"])
+            if ponowic:
+                log("%s: %s (próba %d z %d), bez wpisu; ponowię w kolejnym przebiegu" % (akt["eli"], uwagi, proba, MAX_PROB))
+                return 0
+            skasuj_probe(akt["eli"])
+            wiersz.update(status="blad", uwagi="%s (po %d próbach)" % (uwagi, MAX_PROB))
+            opis = "błąd po %d próbach: %s" % (MAX_PROB, uwagi)
+            wiadomosc = "S003: przebieg — %s pominięta po %d próbach (%s)" % (akt["eli"], MAX_PROB, uwagi)
         log("%s: %s, %s min" % (akt["eli"], opis, wiersz["minuty"]))
         dopisz_dziennik(wiersz)
         przebuduj_tabele()
-        publikuj(pliki, "S003: analiza %s — %s\n\n%s" % (akt["eli"], opis, STOPKA))
+        publikuj(pliki, "%s\n\n%s" % (wiadomosc, STOPKA))
         return 0
     finally:
         shutil.rmtree(BLOKADA, ignore_errors=True)
