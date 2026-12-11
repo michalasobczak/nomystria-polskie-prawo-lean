@@ -305,6 +305,13 @@ def weryfikacja_krzyzowa(eli):
     return ("[%d/%d (%d%%)](analizy/weryfikacja/%s)" % (potwierdzone, n, round(100 * potwierdzone / n), nazwa)), potwierdzone, n
 
 
+def komorka_weryfikacji(meta):
+    """Komórka kolumny „Weryfikacja”: wynik, „–” (brak problemów do weryfikacji) albo „czeka”."""
+    if not meta["znaleziska"]:
+        return "–"
+    return weryfikacja_krzyzowa(meta["eli"])[0] or "czeka"
+
+
 def przebuduj_tabele():
     akty = indeks()
     po_eli = {a["eli"]: a for a in akty}
@@ -333,15 +340,20 @@ def przebuduj_tabele():
             "[%s](analizy/%s) (%d)" % (krotki_tytul(m["tytul"], 70), p, m["waga_wysoka"]) for m, p in wysokie))
     zweryfikowane = [weryfikacja_krzyzowa(m["eli"]) for m, _ in wiersze]
     if any(n for _, _, n in zweryfikowane):
-        out.append("- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md)): %d z %d ocenionych problemów potwierdzonych"
-                   % (sum(p for _, p, _ in zweryfikowane), sum(n for _, _, n in zweryfikowane)))
+        ze_znaleziskami = sum(1 for m, _ in wiersze if m["znaleziska"] > 0)
+        out.append("- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): "
+                   "%d z %d ocenionych problemów potwierdzonych; zweryfikowano %d z %d ustaw z problemami "
+                   "([zestawienie](analizy/weryfikacja/zestawienie.md))"
+                   % (sum(p for _, p, _ in zweryfikowane), sum(n for _, _, n in zweryfikowane),
+                      sum(1 for _, _, n in zweryfikowane if n), ze_znaleziskami))
     if nast:
         out.append("- **Następna:** %s (%s)" % (krotki_tytul(nast["tytul"]), nast["eli"]))
     out.append("")
     out.append("Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. "
                "Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. "
                "Pełny podział problemów według wagi jest w każdym raporcie. "
-               "„Weryfikacja”: problemy potwierdzone przez drugi model w ślepej ocenie, z odsyłaczem do werdyktów.")
+               "„Weryfikacja”: problemy potwierdzone przez drugi model w ślepej ocenie, z odsyłaczem do werdyktów; "
+               "„–” gdy nie ma czego weryfikować (0 problemów), „czeka” gdy weryfikacja jeszcze nie objęła raportu.")
     out.append("")
     out.append("| Data | Nr ustawy | Problemy | Weryfikacja | Analiza |")
     out.append("| --- | --- | ---: | ---: | --- |")
@@ -356,7 +368,7 @@ def przebuduj_tabele():
             problemy = ("![wysoka: %d](https://img.shields.io/badge/wysoka-%d-e05d44?style=flat-square) %s"
                         % (m["waga_wysoka"], m["waga_wysoka"], problemy))
         pozycje.append((kiedy, m["eli"], "| %s | [%s](analizy/%s) | %s | %s | %s |" % (
-            m["data_aktu"], m["eli"], p, problemy, weryfikacja_krzyzowa(m["eli"])[0], kiedy)))
+            m["data_aktu"], m["eli"], p, problemy, komorka_weryfikacji(m), kiedy)))
     for w in bledy:
         a = po_eli.get(w["eli"], {"data_aktu": "", "tytul": w["eli"]})
         kiedy = koniec.get(w["eli"], "")
