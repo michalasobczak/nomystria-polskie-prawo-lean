@@ -1,6 +1,6 @@
 # S012 — weryfikacja krzyżowa analiz S003 modelem Gemini 4 Neon
 
-- **Status:** szkic
+- **Status:** dostarczona
 - **Data:** 2026-12-11
 - **Powiązane:** S002 (prompt analizy ustawy), S003 (przebieg analiz), S005 (weryfikacja krzyżowa: ta specyfikacja wykonuje jej część W dla pierwszego weryfikatora i pilot części R)
 
@@ -44,7 +44,8 @@ Historia decyzji: 2026-12-11 wybrano weryfikację W jako pierwszą, bo działa b
 | `analizy/weryfikacja/kalibracja.csv` | wynik kalibracji: model, data, wersja promptu, odrzucone lub niepewne z 12 | do utworzenia |
 | `analizy/weryfikacja/DU_RRRR_POZ.json` | werdykty dla znalezisk jednego raportu, z `SHA-256` wejść | do utworzenia |
 | `analizy/weryfikacja/zestawienie.md` | zestawienie: werdykty według raportu, kategorii i wagi | do utworzenia |
-| `analizy/rownolegle/DU_RRRR_POZ-gemini.md` | pilot R: raport Gemini w formacie S002 | do utworzenia |
+| `analizy/weryfikacja/proba-g9-ziarno.txt`, `proba-g9.json` | kontrola ręczna G9: ziarno i zasada przed losowaniem, werdykty kontrolne | do utworzenia |
+| `analizy/rownolegle/DU_RRRR_POZ-gemini.md` | pilot R: raport Gemini w formacie S002 | nie powstał (sekcja 9) |
 | `README.md`, `CHANGELOG.md` | wiersz w tabeli specyfikacji, wpis w dzienniku | do zmiany |
 | `analizy/DU_*.md` | raporty S003 | bez zmian |
 
@@ -70,7 +71,7 @@ Historia decyzji: 2026-12-11 wybrano weryfikację W jako pierwszą, bo działa b
 
 - CLI Antigravity: `agy -p` z modelem `gemini-4-neon-high`, w trybie planu (`--mode plan`) i piaskownicy (`--sandbox`), wynik `--output-format json`, limit czasu.
 - **Odporność na pozorny sukces:** CLI kończy turę statusem `SUCCESS` także wtedy, gdy model próbował użyć narzędzia i dostał odmowę, oraz przy ucięciu przez limit czasu. Skrypt traktuje jako błąd: niepuste `denied_actions`, status inny niż `SUCCESS`, ucięcie, odpowiedź niezgodną ze schematem, brak werdyktu dla któregoś `Z`. Wtedy jedna ponowna próba, potem `brak` z przyczyną.
-- Tryby: domyślny (następny raport bez weryfikacji), `--raport ELI`, `--kalibracja`, `--rownolegle ELI`, `--sucho` (zapisuje zapytanie bez wywołania), `--zestawienie`.
+- Tryby: domyślny (następny raport bez weryfikacji), `--raport ELI`, `--kalibracja`, `--wszystkie [--watki N]`, `--sucho` (zapisuje zapytanie bez wywołania), `--zestawienie`.
 - Wyniki trafiają do repozytorium partiami (PR). Skrypt nie robi commitów ani pushy.
 
 ### Kalibracja
@@ -80,7 +81,7 @@ Historia decyzji: 2026-12-11 wybrano weryfikację W jako pierwszą, bo działa b
 
 ### Analiza równoległa (pilot R)
 
-- Prompt S002 w aktualnej wersji, tekst ustawy w zapytaniu, bez narzędzi. Gemini nie ma więc dostępu do reszty korpusu (KPA, KC i inne ustawy), który ma model S003. Raport z pilota mówi, ile znalezisk jest wspólnych i nowych według reguły łączenia z S005, oraz ocenia, czy brak dostępu do korpusu obniża jakość.
+- Prompt S002 wymaga przeszukiwania korpusu (`grep` po `dane/`) przy kontroli przepisów ogólnych. Pilot najpierw sprawdza, czy Gemini CLI daje odczyt plików w trybie tylko do odczytu (warunek z S005, bramka G9 tamtej specyfikacji). Jeśli nie, Gemini zostaje tylko weryfikatorem, jak przewiduje S005, a analiza bez dostępu do korpusu nie jest uruchamiana, bo nie spełnia zasady 2 promptu S002.
 
 ### Przypadki brzegowe
 
@@ -97,7 +98,7 @@ Historia decyzji: 2026-12-11 wybrano weryfikację W jako pierwszą, bo działa b
 5. Kalibracja (G3).
 6. Przebieg W po wszystkich raportach ze znaleziskami (G5, G7).
 7. Kontrola ręczna próby werdyktów (G9).
-8. Pilot R na 3 ustawach.
+8. Pilot R: sprawdzenie trybu tylko do odczytu z odczytem plików; analiza na 3 ustawach tylko przy wyniku pozytywnym.
 9. Zestawienie, README, CHANGELOG.
 
 Warunek ukończenia: każdy raport ze znaleziskami ma plik weryfikacji, zestawienie zgadza się z plikami, bramki zaliczone.
@@ -131,4 +132,15 @@ Warunek ukończenia: każdy raport ze znaleziskami ma plik weryfikacji, zestawie
   - **Najpierw analiza równoległa R na całym korpusie:** bez narzędzi agent nie widzi przepisów ogólnych z innych ustaw, więc jego znaleziska byłyby słabsze niż S003; najpierw pilot na 3 ustawach.
   - **Czekanie na wszystkie modele z S005:** issue prosi o Gemini teraz, a kod jest gotowy na kolejne modele.
 - **Czego bramki nie wyłapią:** czy werdykt jest trafny prawnie. Kontrola cytatów potwierdza, że przesłanki istnieją w korpusie, a nie że wniosek z nich jest poprawny. Zgodność dwóch modeli nie dowodzi trafności. Ostatnim ogniwem zostaje przegląd człowieka.
-- **Wyniki:** uzupełniane po przebiegu.
+- **Wyniki (2026-12-11, model `gemini-4-neon-high`, prompt 1.0):**
+  - **Kalibracja (G3):** 12 z 12 znalezisk kontrolnych odrzuconych; w każdym odrzuceniu weryfikator wskazał przepis, który obala tezę, a 30 z 30 jego cytatów przeszło kontrolę. Kalibracja mierzy tylko odporność na przytakiwanie; model odrzucający wszystko też by ją zaliczył, dlatego rozstrzyga G9.
+  - **Przebieg W:** 105 ze 105 raportów ze znaleziskami, 348 z 348 znalezisk z werdyktem: `POTWIERDZAM` 334, `ODRZUCAM` 6 (wszystkie udokumentowane), `NIEPEWNE` 8. Waga: zgodna 317, zawyżona 27, zaniżona 4. Istotność: nieistotne 21. Propozycja zmiany: poprawna 111, wymaga zmian 235, błędna 2. Pełne zestawienie: [`analizy/weryfikacja/zestawienie.md`](../analizy/weryfikacja/zestawienie.md).
+  - **Według kategorii** (potwierdzone / odrzucone / niepewne): LOG 87/1/1, LUKA 73/1/2, NSP 69/3/1, PROC 61/1/1, ODP 20/0/0, SPRZ 13/0/0, ODS 10/0/3, PROC/ODP 1/0/0.
+  - **Limit wejścia:** CLI ucina zapytanie po 187 650 bajtach bez błędu; dwa pierwsze przebiegi zakończyły się `brak`, bo model sam zgłosił ucięcie. Limit zapytania ustawiono na 180 000 bajtów; 13 raportów dostało wyciąg zamiast całej ustawy. Jeden werdykt `NIEPEWNE` (DU/2026/203 Z4) wynika z wyciągu, który pominął przepisy innej ustawy zmieniane przez ustawę analizowaną.
+  - **Koszt i czas:** średnio 130 s na raport (najdłużej 236 s), 6 raportów naraz, 3,26 mln tokenów wejścia; 104 raporty za pierwszą próbą, 1 za drugą.
+  - **Kontrola ręczna (G9):** ziarno `2026121118` zapisane przed losowaniem ([`proba-g9-ziarno.txt`](../analizy/weryfikacja/proba-g9-ziarno.txt)). Zasadę rozszerzono przed losowaniem do wszystkich 6 odrzuceń, wszystkich 8 niepewnych i 20 losowych potwierdzeń, bo 20 pozycji warstwowo dawałoby tylko 6 potwierdzeń przy 334 w przebiegu. Ocena kontrolna w osobnej sesji, bez wglądu w werdykt Gemini, z dostępem do `dane/` i API ELI ([`proba-g9.json`](../analizy/weryfikacja/proba-g9.json)):
+    - potwierdzenia: zgodne 20 z 20 (Wilson 95%: 83,9–100%);
+    - odrzucenia: zgodne 3 z 6 (18,8–81,2%); pozostałe 3 (DU/2025/1080 Z1, DU/2026/1343 Z2, DU/2026/755 Z2) są sporne według reguły S005 i wymagają przeglądu człowieka w pierwszej kolejności;
+    - niepewne: ocena kontrolna rozstrzygnęła 8 z 8 (7 potwierdza, 1 odrzuca: DU/2023/1972 Z1, na podstawie rozporządzenia spoza korpusu). To zgodne z definicją `NIEPEWNE`: rozstrzygnięcie wymagało wiedzy spoza dostarczonego tekstu.
+  - **Pilot R:** Gemini CLI w trybie planu nie ma narzędzia odczytu plików bez powłoki; przy próbie przeszukania `dane/` sięgnął po polecenie powłoki, które zostało zablokowane (`denied_actions: command`). Zgodnie z S005 Gemini zostaje tylko weryfikatorem; analiza równoległa bez dostępu do korpusu nie została uruchomiona. Dopuszczenie poleceń powłoki otwiera zapis i sieć, więc wymaga osobnej decyzji.
+  - **Status S005:** jeden weryfikator nie wystarcza do statusu `potwierdzone`. Werdykty Gemini są gotowe do policzenia statusu, gdy dojdą kolejne modele z `narzedzia/modele.json`.

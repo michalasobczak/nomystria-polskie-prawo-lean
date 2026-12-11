@@ -349,6 +349,7 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | [S008](specs/S008-przeglad-watpliwych-odeslan.md) | Przegląd 12 868 wątpliwych martwych odesłań: próba 161, świeża próba reguł i pełny przegląd 6 186 pozycji poza filtrem; 1 017 trafnych, w tym 187 w przepisach merytorycznych | dostarczona |
 | [S009](specs/S009-katalog-jezykowy.md) | Pełny katalog językowy ustaw: zwroty i konstrukcje sygnalizujące rodzaj przepisu i jego składniki, z częstościami i przykładami | szkic |
 | [S010](specs/S010-klasyfikacja-leksykalna.md) | Klasyfikacja leksykalna jednostek redakcyjnych na drzewie ustawy: typ przepisu i składniki (warunek, termin, skutek), z wyliczeniami | szkic |
+| [S012](specs/S012-weryfikacja-krzyzowa-gemini.md) | Weryfikacja krzyżowa analiz S003 modelem Gemini 4 Neon: kalibracja 12 z 12, 348 werdyktów (334 potwierdzone, 6 odrzucone, 8 niepewne), kontrola ręczna 34 pozycji | dostarczona |
 
 ## Jak wyglądała poprzednia postać projektu?
 
