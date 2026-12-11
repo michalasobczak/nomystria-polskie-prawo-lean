@@ -34,6 +34,20 @@ Automatyczna analiza Konstytucji RP i 1176 ustaw: Lean 4 sprawdza strukturę ode
 
 > Wiążą wyłącznie teksty ogłoszone w Dzienniku Ustaw. To nie jest urzędowe źródło prawa.
 
+## Spis treści
+
+- [Po co?](#po-co)
+- [Jak to działa?](#jak-to-działa)
+- [Lista kontrolna](#lista-kontrolna)
+- [Co znalazł Lean?](#co-znalazł-lean)
+- [Co znalazła pogłębiona analiza ustaw?](#co-znalazła-pogłębiona-analiza-ustaw)
+- [Katalog pojęć — jak mówią polskie ustawy?](#katalog-pojęć--jak-mówią-polskie-ustawy)
+- [Jak publikuje się prawo w Polsce?](#jak-publikuje-się-prawo-w-polsce)
+- [Skąd dane i jaka metoda?](#skąd-dane-i-jaka-metoda)
+- [Co zostało wyspecyfikowane?](#co-zostało-wyspecyfikowane)
+- [Jak wyglądała poprzednia postać projektu?](#jak-wyglądała-poprzednia-postać-projektu)
+- [Licencja](#licencja)
+
 ## Po co?
 
 Żeby znaleźć w obowiązujących ustawach wady, które da się usunąć zmianą ustawy. Wady są dwojakiego rodzaju i każdy wymaga innego narzędzia:
