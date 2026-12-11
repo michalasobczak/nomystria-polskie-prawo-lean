@@ -15,6 +15,8 @@ nie mówi, czym jest konkretny przepis, tylko czym są zwykle przepisy w rozdzia
 
     python3 katalog/pokrycie.py                 # katalog/wyniki/pokrycie.json
     python3 katalog/pokrycie.py probka          # próba 200 z reszty; ziarno z katalog/wyniki/ziarno.txt
+    python3 katalog/pokrycie.py reszta          # klucze spoza katalogu obecne w ≥100 fragmentach reszty
+    python3 katalog/pokrycie.py uzupelnij PLIK  # (warstwa,wzorzec) z PLIK → kandydaci/uzupelnienia.csv
 """
 
 import collections
@@ -26,6 +28,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
+import dopasowanie as D  # noqa: E402
 import kandydaci as K  # noqa: E402
 
 KATALOG = os.path.dirname(os.path.abspath(__file__))
@@ -48,17 +51,23 @@ def wczytaj_katalog(sciezka=PLIK_KATALOGU):
     return kat
 
 
+def klucze_dopasowania(f, pary):
+    """{warstwa: zbiór kluczy} według `dopasowanie.klucze_dopasowania`."""
+    out = collections.defaultdict(set)
+    for w, k, _, _ in D.klucze_dopasowania(f, pary):
+        out[w].add(k)
+    return out
+
+
 def dopasuj(frs, slownik, kat):
     """Dla każdego fragmentu: zbiór ról i lista (warstwa, wzorzec) trafień."""
-    pary, lp = K.pary_czasownikow(slownik)
-    w1 = kat.get("W1", {})
+    pary = D.Pary(slownik, kat.get("W3", {}).keys())
     for f in frs:
         trafienia = []
-        klucze, _ = K.klucze_fragmentu(f, pary, lp)
-        klucze["W1"] = K.ngramy_w1(f)
+        klucze = klucze_dopasowania(f, pary)
         for warstwa in sorted(klucze):
-            wpisy = w1 if warstwa == "W1" else kat.get(warstwa, {})
-            for k in sorted(set(klucze[warstwa])):
+            wpisy = kat.get(warstwa, {})
+            for k in sorted(klucze[warstwa]):
                 if k in wpisy:
                     trafienia.append((warstwa, k))
         f["trafienia"] = trafienia
@@ -74,12 +83,16 @@ def typy(role):
 
 
 def dziedzicz(frs):
-    """Typy ze ścieżki odczytu (wprowadzenia przodków) i z tytułów nadrzędnych."""
+    """Typy ze ścieżki odczytu (wprowadzenia i części wspólne przodków) i z tytułów nadrzędnych."""
     po_akcie = collections.defaultdict(list)
     for f in frs:
         po_akcie[f["eli"]].append(f)
     for eli, lista in po_akcie.items():
         wprowadzenia = {f["adres"]: typy(f["role"]) for f in lista if f["rola"] == "wprowadzenie"}
+        wspolne = collections.defaultdict(set)
+        for f in lista:
+            if f["rola"] == "czesc_wspolna":
+                wspolne[f["adres"]] |= typy(f["role"])
         stos = []  # (poziom, typy tytułu)
         for f in sorted(lista, key=lambda f: f["start"]):
             if f["rola"] == "tytul":
@@ -91,9 +104,11 @@ def dziedzicz(frs):
             sciezka = set()
             if f["rola"] in ("czesc_wspolna", "miedzy"):
                 sciezka |= wprowadzenia.get(f["adres"], set())
+            if f["rola"] in ("wprowadzenie", "miedzy"):
+                sciezka |= wspolne.get(f["adres"], set())
             adres = f["adres_rodzica"]
             while adres:
-                sciezka |= wprowadzenia.get(adres, set())
+                sciezka |= wprowadzenia.get(adres, set()) | wspolne.get(adres, set())
                 adres = adres.rsplit(" ", 2)[0] if adres.count(" ") >= 2 else ""
             f["typy_wlasne"] = typy(f["role"])
             f["typy_sciezka"] = f["typy_wlasne"] | sciezka
@@ -150,6 +165,86 @@ def zapisz_json(sciezka, dane):
         f.write("\n")
 
 
+PROG_NASYCENIA = 100
+
+
+def klucze_reszty(frs, slownik):
+    """Klucze wszystkich warstw, których nie ma w katalogu (ani przyjętych, ani odrzuconych),
+    obecne w co najmniej PROG_NASYCENIA fragmentach reszty → wyniki/reszta_klucze.csv."""
+    znane = set()
+    with open(PLIK_KATALOGU, encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            znane.add((r["warstwa"], r["wzorzec"]))
+    pary = D.Pary(slownik, D.pary_rozszerzone(slownik))
+    licz, akty, przyklad = collections.Counter(), collections.defaultdict(set), {}
+    for f in reszta(frs):
+        klucze = klucze_dopasowania(f, pary)
+        for w, lista in klucze.items():
+            for k in set(lista):
+                if (w, k) in znane:
+                    continue
+                licz[(w, k)] += 1
+                akty[(w, k)].add(f["eli"])
+                przyklad.setdefault((w, k), f)
+    wiersze = [(w, k, n, len(akty[(w, k)])) for (w, k), n in licz.items() if n >= PROG_NASYCENIA]
+    wiersze.sort(key=lambda x: (-x[2], x[0], x[1]))
+    sciezka = os.path.join(WYNIKI, "reszta_klucze.csv")
+    with open(sciezka, "w", encoding="utf-8", newline="") as f:
+        pis = csv.writer(f, lineterminator="\n")
+        pis.writerow(["warstwa", "wzorzec", "fragmenty_reszty", "ustawy", "przyklad_adres", "przyklad"])
+        for w, k, n, u in wiersze:
+            fr = przyklad[(w, k)]
+            pis.writerow([w, k, n, u, "%s %s" % (fr["eli"], fr["adres"]), K.okno(fr["czysty"], k)])
+    print("klucze spoza katalogu w ≥%d fragmentach reszty: %d → %s" % (PROG_NASYCENIA, len(wiersze), sciezka))
+
+
+def uzupelnij(frs, slownik, plik):
+    """Dopisuje do `kandydaci/uzupelnienia.csv` klucze z pliku (kolumny warstwa, wzorzec) ze
+    statystyką z całego korpusu i przykładem, tak jak `kandydaci.py`. Klucz musi być kluczem,
+    który warstwa wydobywa, inaczej nie trafi w żaden fragment i zostanie zgłoszony."""
+    with open(plik, encoding="utf-8") as f:
+        nowe = [(r["warstwa"], r["wzorzec"]) for r in csv.DictReader(f)]
+    sciezka = os.path.join(K.WYJSCIE, "uzupelnienia.csv")
+    istniejace = []
+    if os.path.exists(sciezka):
+        with open(sciezka, encoding="utf-8") as f:
+            istniejace = list(csv.DictReader(f))
+    znane = {(r["warstwa"], r["wzorzec"]) for r in istniejace}
+    with open(PLIK_KATALOGU, encoding="utf-8") as f:
+        znane |= {(r["warstwa"], r["wzorzec"]) for r in csv.DictReader(f)}
+    szukane = {k for k in nowe if k not in znane}
+    pary = D.Pary(slownik, [k for w, k in szukane if w == "W3"])
+    lic = {w: K.Licznik() for w in {w for w, _ in szukane}}
+    for f in frs:
+        kotwice = {}
+        klucze = collections.defaultdict(list)
+        for w, k, i, _ in D.klucze_dopasowania(f, pary):
+            klucze[w].append(k)
+            kotwice.setdefault(k, f["toks"][i])
+        for w in lic:
+            traf = [k for k in klucze.get(w, []) if (w, k) in szukane]
+            if traf:
+                lic[w].dodaj(traf, f, kotwice)
+    for f, klucz in K.zakonczenia_wyliczen(frs):
+        if "W10" in lic and ("W10", klucz) in szukane:
+            lic["W10"].dodaj([klucz], f)
+    wiersze = list(istniejace)
+    for w, k in nowe:
+        if (w, k) not in szukane:
+            continue
+        if not lic[w].wystapienia.get(k):
+            print("pominięty (nie jest kluczem warstwy albo nie występuje):", w, k)
+            continue
+        fr, kot = lic[w].przyklad[k]
+        wiersze.append({"warstwa": w, "wzorzec": k, "wystapienia": lic[w].wystapienia[k], "ustawy": lic[w].ustawy[k],
+                        "przyklad_adres": "%s %s" % (fr["eli"], fr["adres"]), "przyklad": K.okno(fr["czysty"], kot or k)})
+    with open(sciezka, "w", encoding="utf-8", newline="") as f:
+        pis = csv.DictWriter(f, fieldnames=K.KOLUMNY, lineterminator="\n")
+        pis.writeheader()
+        pis.writerows(wiersze)
+    print("uzupełnienia: %d wierszy → %s" % (len(wiersze), sciezka))
+
+
 def probka(frs):
     plik = os.path.join(WYNIKI, "ziarno.txt")
     ziarno = int(open(plik, encoding="utf-8").read().split()[0])
@@ -171,6 +266,10 @@ if __name__ == "__main__":
     frs, slownik, kat = przebieg()
     if len(sys.argv) > 1 and sys.argv[1] == "probka":
         probka(frs)
+    elif len(sys.argv) > 2 and sys.argv[1] == "uzupelnij":
+        uzupelnij(frs, slownik, sys.argv[2])
+    elif len(sys.argv) > 1 and sys.argv[1] == "reszta":
+        klucze_reszty(frs, slownik)
     else:
         wynik = policz(frs)
         wynik["reszta"] = len(reszta(frs))

@@ -42,8 +42,8 @@ def slownik_korpusu():
 class Klasyfikator(object):
     def __init__(self):
         self.slownik = slownik_korpusu()
-        self.pary, self.lp = K.pary_czasownikow(self.slownik)
         self.syg = R.wczytaj_sygnaly()
+        self.pary = R.D.Pary(self.slownik, self.syg.get("W3", {}).keys())
 
     def akt(self, w):
         frs = drzewo.fragmenty(w["eli"], drzewo.wczytaj(w))
@@ -52,7 +52,7 @@ class Klasyfikator(object):
             f["toks"] = N.tokeny(f["czysty"])
         zak = list(K.zakonczenia_wyliczen([f for f in frs if not f["uchylona"]]))
         sc = S.sciezki_aktu(frs)
-        return R.klasyfikuj_akt(sc, self.pary, self.lp, self.syg, zak), sc
+        return R.klasyfikuj_akt(sc, self.pary, self.syg, zak), sc
 
 
 def wiersz_aktu(eli):

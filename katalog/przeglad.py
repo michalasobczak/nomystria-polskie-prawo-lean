@@ -51,12 +51,20 @@ def czytaj(sciezka):
         return list(csv.DictReader(f))
 
 
+UZUPELNIENIA = os.path.join(KANDYDACI, "uzupelnienia.csv")
+
+
 def kandydaci():
-    """Wszyscy kandydaci z identyfikatorami w kolejności plików warstw."""
+    """Wszyscy kandydaci z identyfikatorami w kolejności plików warstw, potem uzupełnienia z pętli
+    nasycenia (`kandydaci/uzupelnienia.csv`, identyfikatory `W7-U0001`)."""
     out = []
     for w in WARSTWY:
         for i, r in enumerate(czytaj(os.path.join(KANDYDACI, "%s.csv" % w)), 1):
             r["id"] = "%s-%05d" % (w, i)
+            out.append(r)
+    if os.path.exists(UZUPELNIENIA):
+        for i, r in enumerate(czytaj(UZUPELNIENIA), 1):
+            r["id"] = "%s-U%04d" % (r["warstwa"], i)
             out.append(r)
     return out
 
@@ -204,7 +212,7 @@ def spojnosc():
 
 def proba_slepa(ziarno, n=400):
     """Losowa próba kandydatów bez decyzji – do niezależnego, ślepego przeglądu."""
-    kand = kandydaci()
+    kand = [r for r in kandydaci() if "-U" not in r["id"]]  # próba z kandydatów pierwotnych
     los = sorted(random.Random(ziarno).sample(range(len(kand)), n))
     sciezka = os.path.join(KATALOG, "przeglad", "slepa_%d.csv" % ziarno)
     with open(sciezka, "w", encoding="utf-8", newline="") as f:

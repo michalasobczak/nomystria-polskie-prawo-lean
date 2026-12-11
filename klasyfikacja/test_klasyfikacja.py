@@ -45,19 +45,23 @@ class TestSciezki(Wspolne):
             oczekiwane = [(f["adres"], f["rola"], f["start"]) for f in frs if f["rola"] != "tytul"]
             self.assertEqual(sorted(oczekiwane), sorted((s["adres"], s["rola"], s["start"]) for s in sc), a["eli"])
 
-    def test_klucze_jak_w_katalogu(self):
+    def test_dopasowanie_obejmuje_wydobycie(self):
+        """Klucze wydobycia = kandydaci.py; dopasowanie jest ich nadzbiorem."""
         for a in self.akty:
             _, sc = self.wyniki[a["eli"]]
             for f in sc:
                 if f["uchylona"]:
                     continue
-                oczek, _ = K.klucze_fragmentu(f, self.kl.pary, self.kl.lp)
+                oczek, _ = K.klucze_fragmentu(f, self.kl.pary.pary, self.kl.pary.lp)
                 oczek["W1"] = K.ngramy_w1(f)
-                jest = collections.defaultdict(set)
-                for w, k, i, j in R.klucze_z_pozycjami(f, self.kl.pary, self.kl.lp):
-                    jest[w].add(k)
-                for w in set(oczek) | set(jest):
-                    self.assertEqual(set(oczek.get(w, [])), jest.get(w, set()), (a["eli"], f["adres"], w))
+                wyd, dop = collections.defaultdict(set), collections.defaultdict(set)
+                for w, k, i, j in R.D.klucze_wydobycia(f, self.kl.pary.pary, self.kl.pary.lp):
+                    wyd[w].add(k)
+                for w, k, i, j in R.D.klucze_dopasowania(f, self.kl.pary):
+                    dop[w].add(k)
+                for w in set(oczek) | set(wyd):
+                    self.assertEqual(set(oczek.get(w, [])), wyd.get(w, set()), (a["eli"], f["adres"], w))
+                    self.assertTrue(wyd.get(w, set()) <= dop.get(w, set()), (a["eli"], f["adres"], w))
 
 
 class TestG3Uzasadnienie(Wspolne):
@@ -87,7 +91,8 @@ class TestG4BezZgadywania(unittest.TestCase):
         f = {"eli": "TEST/0/0", "adres": "art. 1", "rola": "tekst", "typ_wezla": "art", "uchylona": False,
              "czysty": "Zielone jabłko.", "wprowadzenia": [], "tytuly": []}
         f["toks"] = N.tokeny(f["czysty"])
-        wyn = R.klasyfikuj_akt([f], {}, {}, {"W1": {}, "W2": {}})
+        pary = R.D.Pary({})
+        wyn = R.klasyfikuj_akt([f], pary, {"W1": {}, "W2": {}})
         self.assertEqual(wyn[0]["typ"], "nieustalony")
         self.assertEqual(wyn[0]["typy_dodatkowe"], [])
         self.assertIsNone(wyn[0]["skad_typ"])

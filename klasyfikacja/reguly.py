@@ -1,8 +1,8 @@
 """S010: reguły leksykalne – typ i składniki ścieżki odczytu z sygnałów katalogu S009.
 
-Sygnał to przyjęty wpis `katalog/katalog.csv`. Dopasowanie powtarza wydobycie kandydatów
-(`katalog/kandydaci.py`) z zapamiętaniem pozycji tokenów, więc wpis pasuje dokładnie tam,
-gdzie był liczony, a składnik ma początek i koniec w tekście (test: te same zbiory kluczy).
+Sygnał to przyjęty wpis `katalog/katalog.csv`. Dopasowanie (`katalog/dopasowanie.py`) powtarza
+wydobycie kandydatów z zapamiętaniem pozycji tokenów i dodaje rozszerzenia z pętli nasycenia
+(szyk odwrócony W4, poprawione pary W3), więc składnik ma początek i koniec w tekście.
 
 Typ ścieżki:
 1. typy z sygnałów we własnym tekście fragmentu;
@@ -25,6 +25,7 @@ KATALOG = os.path.join(os.path.dirname(TU), "katalog")
 sys.path.insert(0, KATALOG)
 sys.path.insert(0, TU)
 
+import dopasowanie as D  # noqa: E402
 import kandydaci as K  # noqa: E402
 import normalizacja as N  # noqa: E402
 
@@ -52,107 +53,12 @@ def wczytaj_sygnaly(sciezka=os.path.join(KATALOG, "katalog.csv")):
     return syg
 
 
-def pozycje_tokenow(czysty):
-    """Zakresy znakowe tokenów, w tej samej kolejności co `normalizacja.tokeny`."""
-    return [m.span() for m in N.TOKEN.finditer(czysty)]
-
-
-def odcinki_z_indeksami(toks):
-    """Jak `normalizacja.zdania_skladowe`, ale z indeksami tokenów."""
-    odc = []
-    for i, t in enumerate(toks):
-        if t in N.PRZESTANKOWE:
-            if odc:
-                yield odc
-            odc = []
-        else:
-            odc.append(i)
-    if odc:
-        yield odc
-
-
-def klucze_z_pozycjami(f, pary, lp):
-    """Lista (warstwa, klucz, i, j): klucz z tokenów toks[i:j] (dla W11 – od i do j z pominięciem znaków)."""
-    toks = f["toks"]
-    out = []
-    if f["rola"] == "tytul":
-        slowa = [i for i, t in enumerate(toks) if t not in N.PRZESTANKOWE]
-        if slowa:
-            out.append(("W12", " ".join(toks[i] for i in slowa), slowa[0], slowa[-1] + 1))
-        return out
-    pierwsze_terminowe = set()
-    for i, t in enumerate(toks):
-        nast = toks[i + 1] if i + 1 < len(toks) else ""
-        poprz = toks[i - 1] if i > 0 else ""
-        if K.MODALNE.match(t):
-            out.append(("W2", t, i, i + 1))
-        if t in pary:
-            klucz = "%s|%s" % (lp.get(t, t), pary[t]) if t in lp else "%s|%s" % (t, pary[t])
-            out.append(("W3", klucz, i, i + 1))
-        if t in K.POSILKOWE_BYC or t in K.POSILKOWE_ZOSTAC:
-            for d, kand in ((1, nast), (2, toks[i + 2] if i + 2 < len(toks) else "")):
-                if kand and kand[0].isalpha() and K.IMIESLOW.search(kand) and len(kand) > 4:
-                    out.append(("W4", "%s + %s" % ("być" if t in K.POSILKOWE_BYC else "zostać", kand), i, i + d + 1))
-                    break
-        if t == "się":
-            if poprz and poprz[0].isalpha() and poprz not in K.STOP_SIE:
-                out.append(("W5", "%s się" % poprz, i - 1, i + 1))
-            elif nast and nast[0].isalpha():
-                out.append(("W5", "się %s" % nast, i, i + 2))
-        if t == "nie" and nast and nast[0].isalpha():
-            out.append(("W6", "nie %s" % nast, i, i + 2))
-        if t == "<n>" and nast in K.JEDNOSTKI_CZASU:
-            przed = []
-            j = i - 1
-            while j >= 0 and len(przed) < 3 and toks[j] not in N.PRZESTANKOWE:
-                przed.insert(0, toks[j])
-                j -= 1
-            po = []
-            j = i + 2
-            if j < len(toks) and toks[j] in ("roboczych", "kalendarzowych"):
-                po.append(toks[j])
-                j += 1
-            if j + 1 < len(toks) and (toks[j], toks[j + 1]) in (("od", "dnia"), ("od", "daty"), ("przed", "dniem"), ("po", "dniu")):
-                po.extend(toks[j:j + 2])
-            out.append(("W8", " ".join(przed + ["<n>", nast] + po), i - len(przed), i + 2 + len(po)))
-        if t in K.ADRESOWE and poprz and poprz not in K.ADRESOWE and poprz not in N.PRZESTANKOWE and poprz != "<n>":
-            przed = []
-            j = i - 1
-            while j >= 0 and len(przed) < 4 and toks[j] not in N.PRZESTANKOWE and toks[j] != "<n>" and toks[j] not in K.ADRESOWE:
-                przed.insert(0, toks[j])
-                j -= 1
-            for d in range(1, len(przed) + 1):
-                out.append(("W9", " ".join(przed[-d:]), i - d, i))
-    for wz in K.TERMINOWE:
-        n = len(wz)
-        for i in range(len(toks) - n + 1):
-            if tuple(toks[i:i + n]) == wz and wz not in pierwsze_terminowe:
-                out.append(("W8", " ".join(wz), i, i + n))
-                pierwsze_terminowe.add(wz)
-                break
-    for odc in odcinki_z_indeksami(toks):
-        for d in range(1, min(4, len(odc)) + 1):
-            klucz = " ".join(toks[i] for i in odc[:d])
-            if K.bez_adresow(klucz):
-                out.append(("W7", klucz, odc[0], odc[d - 1] + 1))
-        for n in range(3, 7):
-            for a in range(len(odc) - n + 1):
-                klucz = " ".join(toks[i] for i in odc[a:a + n])
-                if K.bez_adresow(klucz):
-                    out.append(("W1", klucz, odc[a], odc[a + n - 1] + 1))
-    if f["rola"] == "wprowadzenie" and f["czysty"].rstrip().endswith(":"):
-        slowa = [i for i, t in enumerate(toks) if t not in N.PRZESTANKOWE]
-        for d in range(1, min(5, len(slowa)) + 1):
-            out.append(("W11", " ".join(toks[i] for i in slowa[-d:]), slowa[-d], slowa[-1] + 1))
-    return out
-
-
-def trafienia(f, pary, lp, syg):
+def trafienia(f, pary, syg):
     """Przyjęte wpisy pasujące do fragmentu: dicty z id, warstwą, wzorcem, rolami i zakresem znaków."""
-    poz = pozycje_tokenow(f["czysty"])
+    poz = D.pozycje_tokenow(f["czysty"])
     out = []
     widziane = set()
-    for warstwa, klucz, i, j in klucze_z_pozycjami(f, pary, lp):
+    for warstwa, klucz, i, j in D.klucze_dopasowania(f, pary):
         wpis = syg.get(warstwa, {}).get(klucz)
         if not wpis or (warstwa, klucz, i) in widziane:
             continue
@@ -213,21 +119,21 @@ def scal_skladniki(trafy, adres=None):
     return out
 
 
-def klasyfikuj_akt(sciezki, pary, lp, syg, zakonczenia=None):
+def klasyfikuj_akt(sciezki, pary, syg, zakonczenia=None):
     """Typ i składniki dla każdej ścieżki aktu (lista z `sciezki.sciezki_aktu`, fragmenty z `czysty` i `toks`)."""
     traf = {}
     for s in sciezki:
-        traf[id(s)] = trafienia(s, pary, lp, syg)
+        traf[id(s)] = trafienia(s, pary, syg)
         for t in s["tytuly"]:
             if id(t) not in traf:
-                traf[id(t)] = trafienia(t, pary, lp, syg)
+                traf[id(t)] = trafienia(t, pary, syg)
         for _, w in s["wprowadzenia"]:
             if id(w) not in traf:
-                traf[id(w)] = trafienia(w, pary, lp, syg)
+                traf[id(w)] = trafienia(w, pary, syg)
     for f, klucz in (zakonczenia or []):
         wpis = syg.get("W10", {}).get(klucz)
         if wpis and id(f) in traf and f["toks"]:
-            a, b = pozycje_tokenow(f["czysty"])[-1]
+            a, b = D.pozycje_tokenow(f["czysty"])[-1]
             traf[id(f)].append({"regula": wpis[0], "warstwa": "W10", "wzorzec": klucz, "role": wpis[1],
                                 "start": a, "koniec": b, "tekst": f["czysty"][a:b]})
     wyniki = []
