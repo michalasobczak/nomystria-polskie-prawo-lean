@@ -77,6 +77,9 @@ Typ i składnik mogą wystąpić razem: „nie później niż” to `skladnik:te
 - **„zostać + imiesłów” w czasie przeszłym** („został wydany”, „nie została zapłacona”) → `skladnik:warunek`; w czasie teraźniejszym lub przyszłym („zostaje wydana”, „zostanie zwrócony”) → `typ:skutek`.
 - **Czyn w przepisie karnym** („kto niszczy”, „kto nie przestrzega”) → `typ:sankcja` tylko dla zwrotów typowych dla przepisów karnych („podlega karze”, „kto … podlega”); zwykły czasownik czynności → rola jak poza przepisami karnymi.
 - **Wytyczne delegacji** („kierując się”, „mając na względzie”, „uwzględniając”) → `typ:delegacja`.
+- **Cel** („w celu”, „aby”, „z przeznaczeniem na”) → odrzuć: słownik S010 nie ma roli celu.
+- **Progi wieku** („nie ukończyła <n> lat”) → `skladnik:warunek`; **wymiar kary** („pozbawienia wolności do <n> lat”) → `typ:sankcja`.
+- **Rzeczowniki normatywne bez orzeczenia** („obowiązek”, „uprawnienia”, „prawo do”) → odrzuć; typ niesie orzeczenie. Wyjątek: „termin”, „okres” → `skladnik:termin`, „kara”, „karę” → `typ:sankcja`.
 - **Wyrazy funkcyjne** w W7, W9, W11 („w”, „o”, „na”, „<n>”) → odrzuć, nawet jeśli bardzo częste.
 
 ## Format wyniku

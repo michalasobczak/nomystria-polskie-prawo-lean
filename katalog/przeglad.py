@@ -8,8 +8,9 @@
     python3 katalog/przeglad.py spojnosc      # przeglad/spojnosc.csv: sprzeczne decyzje między partiami
     python3 katalog/przeglad.py scal          # katalog.csv ze wszystkich partii i korekt
 
-Korekty po kontroli spójności i ślepej próbie są w `przeglad/korekty.csv` (te same kolumny
-co wynik partii); `scal` nakłada je na wyniki partii, więc pierwotne decyzje zostają w historii.
+Korekty po kontroli spójności i ślepej próbie są w `przeglad/korekty/*.csv` (te same kolumny
+co wynik partii, tylko zmienione wiersze); `scal` nakłada je na wyniki partii w kolejności nazw
+plików, więc pierwotne decyzje zostają w repozytorium.
 """
 
 import collections
@@ -24,7 +25,7 @@ KANDYDACI = os.path.join(KATALOG, "kandydaci")
 PARTIE = os.path.join(KATALOG, "przeglad", "partie")
 WYNIKI = os.path.join(KATALOG, "przeglad", "wyniki")
 WYJSCIE = os.path.join(KATALOG, "katalog.csv")
-KOREKTY = os.path.join(KATALOG, "przeglad", "korekty.csv")
+KOREKTY = os.path.join(KATALOG, "przeglad", "korekty")
 SPOJNOSC = os.path.join(KATALOG, "przeglad", "spojnosc.csv")
 
 WARSTWY = ["W1", "W2", "W3", "W4", "W5", "W6", "W7", "W8", "W9", "W10", "W11", "W12"]
@@ -151,13 +152,19 @@ def wyniki_partii():
 
 
 def korekty():
-    if not os.path.exists(KOREKTY):
+    if not os.path.isdir(KOREKTY):
         return {}
-    wiersze = czytaj(KOREKTY)
-    bledy = sprawdz_wiersze(wiersze)
-    if bledy:
-        sys.exit("korekty niepoprawne: %s" % bledy[0])
-    return {r["id"]: r for r in wiersze}
+    znane = {r["id"] for r in kandydaci()}
+    out = {}
+    for nazwa in sorted(os.listdir(KOREKTY)):
+        if not nazwa.endswith(".csv"):
+            continue
+        wiersze = czytaj(os.path.join(KOREKTY, nazwa))
+        bledy = sprawdz_wiersze(wiersze) + ["%s: nieznane id" % r["id"] for r in wiersze if r["id"] not in znane]
+        if bledy:
+            sys.exit("korekty %s niepoprawne: %s" % (nazwa, bledy[0]))
+        out.update((r["id"], r) for r in wiersze)
+    return out
 
 
 def rodzaj_roli(rola):

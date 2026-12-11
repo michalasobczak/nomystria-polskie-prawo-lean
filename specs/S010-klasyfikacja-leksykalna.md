@@ -6,7 +6,7 @@
 
 ## 1. TL;DR
 
-Każda jednostka redakcyjna korpusu (artykuł, ustęp, paragraf, punkt, litera, tiret) dostaje **typ**, czyli czym jest przepis, i **składniki**, czyli z jakich części się składa. Klasyfikujemy na podstawie sygnałów leksykalnych (stałych zwrotów techniki prawodawczej), bez AI. Najpierw budujemy drzewo jednostek, żeby wyliczenia czytać w całości: wprowadzenie do wyliczenia, punkt i część wspólna. Trafność mierzymy na dwóch ustawach oznaczonych ręcznie jako wzorzec: ustawa o petycjach służy do strojenia reguł, ustawa o dopłatach do najmu (DU/2018/1540) do testu.
+Każda jednostka redakcyjna korpusu (artykuł, ustęp, paragraf, punkt, litera, tiret) dostaje **typ**, czyli czym jest przepis, i **składniki**, czyli z jakich części się składa. Klasyfikujemy na podstawie sygnałów leksykalnych (stałych zwrotów techniki prawodawczej), bez AI. Najpierw budujemy drzewo jednostek, żeby wyliczenia czytać w całości: wprowadzenie do wyliczenia, punkt i część wspólna. Trafność mierzymy na dwóch ustawach oznaczonych niezależnie od reguł jako wzorzec: ustawa o petycjach służy do strojenia reguł, ustawa o dopłatach do najmu (DU/2018/1540) do testu.
 
 ## 2. Abstract
 
@@ -44,7 +44,8 @@ Historia decyzji: specyfikacja powstała jako S009 i 2026-12-11 została przenie
 | `katalog/drzewo.py` | kod S009: drzewo aktu z parsera S004, części wyliczeń, ścieżki odczytu | z S009, używany |
 | `klasyfikacja/reguly.py` | kod: reguły typów i składników, dziedziczenie | do utworzenia |
 | `klasyfikacja/klasyfikuj.py` | kod: polecenia `akt`, `korpus`, `ocena`, `proba` | do utworzenia |
-| `klasyfikacja/wzorzec/DU_2014_1195.json`, `DU_2018_1540.json` | dane: ręczne etykiety wzorcowe | do utworzenia |
+| `klasyfikacja/wzorzec/DU_2014_1195.csv`, `DU_2018_1540.csv` | dane: etykiety wzorcowe (Claude, bez wglądu w reguły); szablony `*.szablon.csv` z `sciezki.py` | do utworzenia |
+| `klasyfikacja/sciezki.py` | kod: ścieżki odczytu (wprowadzenia przodków, tytuły nadrzędne), szablon wzorca | do utworzenia |
 | `klasyfikacja/test_klasyfikacja.py` | kod: testy (`unittest`) | do utworzenia |
 | `klasyfikacja/wyniki/raport.md`, `statystyki.json` | wyniki generowane | do utworzenia |
 | `klasyfikacja/wyniki/korpus.jsonl` | wynik dla całego korpusu (duży) | poza repozytorium (`.gitignore`) |
@@ -87,6 +88,10 @@ Przypadki brzegowe:
 | `przejściowy` | przepis przejściowy lub dostosowujący | tytuł jednostki systematyzującej („Przepisy przejściowe…”), „do spraw wszczętych i niezakończonych” |
 | `wejście_w_życie` | termin wejścia w życie | „wchodzi w życie” |
 | `uchylony` | jednostka uchylona albo pominięta | „(uchylony)”, „(pominięty)” |
+| `zmieniający` | przepis zmieniający inną ustawę | tytuł „Zmiany w przepisach obowiązujących”, „wprowadza się następujące zmiany”, „otrzymuje brzmienie” |
+| `ustrojowy` | tworzy organ lub jednostkę, określa skład i organizację | „tworzy się”, „składa się z”, „w skład … wchodzą”, „przewodniczący” |
+| `wartość` | określa wysokość, stawkę, kwotę, limit | „wynosi”, „stanowi … %”, „w wysokości” |
+| `cecha` | opisuje właściwość, formę albo tryb bez nakazu | „jest jawny”, „w formie elektronicznej”, „w drodze decyzji” |
 | `nieustalony` | reguły nie rozstrzygają | brak sygnału albo sprzeczne sygnały bez reguły pierwszeństwa |
 
 Gdy pasuje kilka typów, decyduje kolejność pierwszeństwa zapisana w `slownik.md`, a pozostałe trafiają do pola `typy_dodatkowe`. Typu nigdy nie zgadujemy: brak sygnału daje `nieustalony`.
@@ -101,6 +106,7 @@ Gdy pasuje kilka typów, decyduje kolejność pierwszeństwa zapisana w `slownik
 | `skutek` | zwroty z typu `skutek` |
 | `odesłanie` | „o którym mowa w”, „stosuje się odpowiednio” |
 | `wyjątek` | „z wyjątkiem”, „chyba że”, „z zastrzeżeniem” |
+| `podmiot` | „minister właściwy do spraw”, „organ prowadzący postępowanie”, nazwy organów |
 | `spójnik_wyliczenia` | „oraz”, „i”, „lub”, „albo” na końcu przedostatniego elementu; rozstrzyga, czy elementy wyliczenia działają łącznie, czy alternatywnie |
 
 Składnik zapisuje rolę, początek i koniec w tekście oraz identyfikator reguły. Na przykład art. 10 ust. 3 ustawy o petycjach: typ `skutek` („ulega przedłużeniu”); składniki `warunek` („W przypadku wystąpienia okoliczności niezależnych […]”), `termin` („nie dłużej jednak niż do 3 miesięcy”), `odesłanie` („o którym mowa w ust. 1”).
@@ -122,9 +128,9 @@ Dla każdej ścieżki zapisujemy:
 
 ### Wzorzec i pomiar
 
-- **Wzorzec:** wszystkie ścieżki obu ustaw oznaczone ręcznie, według tego samego słownika, zanim reguły zostaną ocenione na DU/2018/1540. Na ustawie o petycjach stroimy reguły, a DU/2018/1540 jest testem, na którym reguł nie stroimy.
+- **Wzorzec:** wszystkie ścieżki obu ustaw oznaczone według tego samego słownika (oznacza Claude, w sesji bez wglądu w reguły i ich wyniki; człowiek decyduje o zasadach, nie oznacza ręcznie), zanim reguły zostaną ocenione na DU/2018/1540. Na ustawie o petycjach stroimy reguły, a DU/2018/1540 jest testem, na którym reguł nie stroimy.
 - **Miary:** pokrycie (odsetek ścieżek z typem innym niż `nieustalony`), precyzja i czułość dla każdego typu i składnika, macierz pomyłek typów.
-- **Korpus:** rozkład typów i pokrycie dla każdego poziomu jednostek. Dodatkowo próba losowa 200 ścieżek z całego korpusu (ziarno zapisane w commicie przed losowaniem), oceniona ręcznie pod kątem precyzji.
+- **Korpus:** rozkład typów i pokrycie dla każdego poziomu jednostek. Dodatkowo próba losowa 200 ścieżek z całego korpusu (ziarno zapisane w commicie przed losowaniem), oceniona pod kątem precyzji przez Claude w sesji bez wglądu w reguły.
 
 ### Wpływ na dane
 
@@ -134,9 +140,9 @@ Brak. Parser S004, `dane/` i moduły Lean zostają bez zmian. Nowe pliki tylko w
 
 1. Drzewo i ścieżki odczytu z S009 (`katalog/drzewo.py`); sprawdzenie na obu ustawach wzorcowych.
 2. `slownik.md`: typy, składniki i kolejność pierwszeństwa; sygnały biorą się z przyjętych wpisów katalogu S009.
-3. Wzorzec ustawy o petycjach (ręcznie).
+3. Wzorzec ustawy o petycjach (Claude, sesja bez wglądu w reguły).
 4. `reguly.py`: reguły i dziedziczenie, strojone na ustawie o petycjach.
-5. Wzorzec DU/2018/1540 (ręcznie), zapisany w commicie przed pierwszą oceną reguł na tej ustawie.
+5. Wzorzec DU/2018/1540 (Claude, sesja bez wglądu w reguły), zapisany w commicie przed pierwszą oceną reguł na tej ustawie.
 6. Ocena na DU/2018/1540, przebieg po korpusie, próba losowa.
 7. Raport, testy, wpis w sekcji 9 i decyzja o warstwie AI.
 
