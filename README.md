@@ -151,15 +151,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 73 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 214 (waga wysoka: 3, średnia: 176, niska: 35)
+- **Przeanalizowano:** 74 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Problemy:** 219 (waga wysoka: 3, średnia: 180, niska: 36)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1)
-- **Następna:** o wielkoobszarowych terenach zdegradowanych (DU/2023/1719)
+- **Następna:** o jakości w opiece zdrowotnej i bezpieczeństwie pacjenta (DU/2023/1692)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2023-06-16 | [o wielkoobszarowych terenach zdegradowanych](analizy/DU_2023_1719.md) | 5 | 2026-12-11 07:09 |
 | 2023-07-07 | [o wsparciu rozwoju kompetencji cyfrowych nauczycieli](analizy/DU_2023_1369.md) | 1 | 2026-12-11 06:50 |
 | 2023-07-07 | [o świadczeniu wspierającym](analizy/DU_2023_1429.md) | 5 | 2026-12-11 06:40 |
 | 2023-07-07 | [o przygotowaniu i realizacji inwestycji w zakresie Krajowego Centrum P…](analizy/DU_2023_1501.md) | 5 | 2026-12-11 06:25 |
