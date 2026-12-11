@@ -36,6 +36,7 @@ Skrypt robi tylko to, czego model nie powinien robić sam: wybiera kolejną usta
 | Artefakt | Rodzaj | Stan |
 | --- | --- | --- |
 | `narzedzia/przebieg.py` | skrypt (Python, tylko biblioteka standardowa) | utworzony |
+| `narzedzia/straznik_odczytu.py`, `narzedzia/test_bezpieczenstwo.py` | hook ograniczający odczyt do `dane/` i jego testy (przegląd bezpieczeństwa 2026-12-11) | utworzony |
 | `analizy/DU_RRRR_POZ.md` | raporty | tworzone przez przebieg |
 | `analizy/przebieg.csv` | dziennik przebiegu | tworzony przez przebieg |
 | `analizy/DU_2018_1540-2026-12-08.md` | raport z próby G6 w S002, nagłówek YAML dopisany przez `--importuj` | opublikowany |
@@ -47,7 +48,7 @@ Skrypt robi tylko to, czego model nie powinien robić sam: wybiera kolejną usta
 
 - **Stan obecny:** analizę jednej ustawy uruchamia się ręcznie. Wyniki nie są publikowane.
 - **Stan docelowy:** co 5 minut skrypt analizuje kolejną ustawę i publikuje raport oraz zaktualizowaną tabelę.
-- **Uruchomienie agenta:** `claude -p` (Claude Code bez interfejsu) w katalogu repozytorium, model `claude-opus-5-5`, wysiłek `high`, narzędzia tylko do odczytu (`Read`, `Grep`, `Glob`), bez serwerów MCP, bez zapisu sesji, limit czasu 55 minut. Treść promptu to część pliku `prompty/analiza-ustawy.md` poniżej pierwszej linii `---`, z `{{USTAWA}}` zastąpionym ścieżką pliku ustawy.
+- **Uruchomienie agenta:** `claude -p` (Claude Code bez interfejsu) w katalogu repozytorium, model `claude-opus-5-5`, wysiłek `high`, narzędzia tylko do odczytu (`Read`, `Grep`, `Glob`) ograniczone do `dane/` hookiem `narzedzia/straznik_odczytu.py` (przekazanym flagą `--settings`), bez wczytywania ustawień projektu i użytkownika (`--setting-sources ""`), bez serwerów MCP, bez zapisu sesji, limit czasu 55 minut. Przed analizą przebieg sprawdza, czy w repozytorium nie ma plików konfiguracji ani instrukcji agentów (`.claude/`, `.gemini/`, `.codex/`, `CLAUDE.md`, `CLAUDE.local.md`, `AGENTS.md`, `GEMINI.md`, `.mcp.json`); jeśli są, kończy bez analizy i bez wpisu. Raport ze wzorcem sekretu (klucz prywatny, token GitHub, Anthropic, OpenAI, Google, AWS, Slack, Hugging Face, GitLab, klucz publiczny SSH) nie jest publikowany i liczy się jako nieudana próba. Treść promptu to część pliku `prompty/analiza-ustawy.md` poniżej pierwszej linii `---`, z `{{USTAWA}}` zastąpionym ścieżką pliku ustawy.
 - **Zapis raportu:** skrypt wyjmuje raport z bloku ````markdown (albo bierze całą odpowiedź, jeśli zaczyna się od „# Analiza:”). Odpowiedź bez nagłówka „# Analiza:” to błąd. Nagłówek YAML raportu:
   - `eli`, `tytul`, `data_aktu`, `plik`;
   - `data_analizy`, `model`, `wysilek`, `wersja_promptu`;
@@ -77,7 +78,7 @@ Skrypt robi tylko to, czego model nie powinien robić sam: wybiera kolejną usta
 | # | Bramka | Warunek zaliczenia | Weryfikacja | Blokuje |
 | --- | --- | --- | --- | --- |
 | G1 | Kolejka | `--sucho` wskazuje najnowszą nieprzeanalizowaną ustawę, kolejka ma 1176 pozycji bez Konstytucji | polecenie | włączenie harmonogramu |
-| G2 | Agent tylko czyta | polecenie agenta zawiera wyłącznie narzędzia `Read`, `Grep`, `Glob`; po uruchomieniu `git status` pokazuje zmiany tylko w `analizy/` i `README.md` | przegląd polecenia, `git status` | włączenie harmonogramu |
+| G2 | Agent tylko czyta | polecenie agenta zawiera wyłącznie narzędzia `Read`, `Grep`, `Glob`, hook strażnika i `--setting-sources ""`; strażnik odrzuca odczyt spoza `dane/` (`narzedzia/test_bezpieczenstwo.py`); po uruchomieniu `git status` pokazuje zmiany tylko w `analizy/` i `README.md` | przegląd polecenia, `git status` | włączenie harmonogramu |
 | G3 | Raport i cytaty | raport z próby ma nagłówek YAML zgodny z sekcją 5, liczby w nagłówku zgadzają się z treścią, sprawdzenie cytatów daje wynik | przegląd raportu | włączenie harmonogramu |
 | G4 | Tabela | tabela ma wiersz dla każdego raportu, posortowana od najnowszej ustawy, linia postępu zgadza się z dziennikiem, reszta README bez zmian | `--tabela`, `git diff README.md` | włączenie harmonogramu |
 | G5 | Publikacja | commit zawiera tylko raport, dziennik i README; push na `main` się udał | `git show --stat` | włączenie harmonogramu |
@@ -97,6 +98,7 @@ Skrypt robi tylko to, czego model nie powinien robić sam: wybiera kolejną usta
 - **Decyzje użytkownika (2026-12-08):** ustawa po ustawie; tabela w README aktualizowana na bieżąco; jedna ustawa na godzinę; sortowanie od najnowszej daty.
 - **Decyzja użytkownika (2026-12-10):** tempo co 15 minut zamiast co godzinę, bez innych zmian w skrypcie.
 - **Decyzja użytkownika (2026-12-11):** cron co 5 minut (`*/5`). Analiza trwa średnio 7,6 min, więc uruchomienie w trakcie trwającej analizy trafia na blokadę i kończy się bez działania; kolejna ustawa startuje do 5 minut po zakończeniu poprzedniej (około 10 minut na ustawę).
+- **Przegląd bezpieczeństwa (2026-12-11):** próba na modelu Haiku pokazała, że reguły `--allowedTools "Read(./dane/**)"` w trybie `dontAsk` nie blokują odczytu spoza repozytorium (model przeczytał plik testowy z `/tmp`), a `--setting-sources project` wykonuje hooki z `.claude/settings.json` repozytorium. Stąd strażnik odczytu jako hook PreToolUse, `--setting-sources ""`, wstrzymanie przy plikach konfiguracji agentów i kontrola sekretów w raporcie. Decyzja użytkownika: ograniczenia obowiązują, choć przebieg działa w wyizolowanej maszynie wirtualnej.
 - **Decyzje użytkownika (2026-12-09):** wznowienie po S004; raporty w osobnych plikach w `analizy/`; w README liczba problemów z gradacją według wagi (wysoka, średnia, niska); start od razu, dalej automatycznie; węższa tabela; najnowsza analiza na górze, kolumna „Cytaty” zastąpiona datą analizy; bez kolumny „W / Ś / N”.
 - **Kontrola cytatów:** liczy cytaty w liniach `> „…” (…)`. W raporcie z próby (prompt 1.0) 5 z 35 to projekty zmian zapisane w cudzysłowie, więc wynik 30/35 jest oczekiwany; od wersji 1.1 projekty są w blokach `text`.
 - **Decyzje domyślne:** model Opus 5.5 (próba G6 była na tym modelu; porównanie z Sonnetem odłożone); zakres wszystkie ustawy bez Konstytucji; kolejność analizy i tabeli według `data_aktu`.

@@ -4,6 +4,14 @@ Chronologiczny zapis tego, co faktycznie dostarczono. Wpisy są uporządkowane w
 
 ## 2026-12-11
 
+### Przegląd bezpieczeństwa repozytorium i ograniczenia przebiegu S003
+
+- Przegląd całego repozytorium (3926 plików) i pełnej historii (301 commitów, z plikami usuniętymi): **brak tokenów, kluczy, haseł i prywatnych rozmów**, brak ukrytego kodu (`eval`/`exec`, `shell=True`, bloki base64, `curl | sh`), brak ukrytych znaków Unicode i fraz prompt injection w ustawach, raportach, promptach i specyfikacjach. Sieci używają tylko dwa skrypty uruchamiane ręcznie, wyłącznie do `api.sejm.gov.pl`; Lean nie ma zależności zewnętrznych; brak CI. Jedyna drobna uwaga: 82 starsze commity mają adres autora z nazwą lokalnego komputera; historia zostaje bez przepisywania.
+- Przebieg analiz działa w wyizolowanej maszynie wirtualnej. Mimo to wprowadzono dwa ograniczenia dla dwóch dróg ataku, które próba potwierdziła:
+  1. **Kod z PR nie uruchomi się przy analizie.** Agent nie wczytuje już ustawień projektu (`--setting-sources ""`), bo `.claude/settings.json` dodany w PR mógł wykonać hooki na maszynie. Przebieg wstrzymuje analizę, gdy w repozytorium pojawią się pliki konfiguracji lub instrukcji agentów (`.claude/`, `CLAUDE.md`, `AGENTS.md`, `.mcp.json` i podobne).
+  2. **Analiza czyta tylko `dane/`.** Hook [`narzedzia/straznik_odczytu.py`](narzedzia/straznik_odczytu.py) odrzuca każdy odczyt i wyszukiwanie spoza `dane/`, bo reguły uprawnień nie ograniczały odczytu (model przeczytał plik spoza repozytorium). Raport ze wzorcem sekretu nie jest publikowany.
+- Testy: [`narzedzia/test_bezpieczenstwo.py`](narzedzia/test_bezpieczenstwo.py) (strażnik, dowiązania, pliki agentów, sekrety, flagi CLI); próba na modelu Haiku z flagami przebiegu: przeszukanie korpusu działa, odczyt `~/.ssh` i kodu repozytorium zablokowany. Specyfikacja [S003](specs/S003-przebieg-analiz.md) uzupełniona.
+
 ### S013 — weryfikacja krzyżowa analiz modelem Gemini 4 Neon
 
 - Specyfikacja [S013](specs/S013-weryfikacja-krzyzowa-gemini.md), prompt weryfikatora [`prompty/weryfikacja-znaleziska.md`](prompty/weryfikacja-znaleziska.md), skrypt [`narzedzia/weryfikacja.py`](narzedzia/weryfikacja.py) z listą modeli w [`narzedzia/modele.json`](narzedzia/modele.json) i testy regresji [`narzedzia/test_weryfikacja.py`](narzedzia/test_weryfikacja.py) (bez sieci, atrapa CLI, bramki negatywne).

@@ -39,6 +39,19 @@ WYSILEK = "high"
 LIMIT_S = 55 * 60
 MAX_PROB = 3  # po tylu nieudanych próbach ustawa trafia do dziennika jako błąd
 NARZEDZIA = "Read,Grep,Glob"
+# Bezpieczeństwo (przegląd 2026-12-11). Model czyta tylko dane/: pilnuje tego hook, bo reguły
+# allowedTools nie ograniczają odczytu w trybie dontAsk. Ustawienia projektu nie są wczytywane,
+# żeby plik .claude/settings.json z PR nie mógł uruchomić hooków na tej maszynie.
+STRAZNIK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "straznik_odczytu.py")
+USTAWIENIA_AGENTA = json.dumps({"hooks": {"PreToolUse": [{"matcher": "*", "hooks": [
+    {"type": "command", "command": "python3 -I %s" % STRAZNIK}]}]}})
+PLIKI_AGENTA = {"CLAUDE.md", "CLAUDE.local.md", "AGENTS.md", "GEMINI.md", ".mcp.json"}
+KATALOGI_AGENTA = {".claude", ".gemini", ".codex"}
+POMIJANE_PRZY_SZUKANIU = {".git", ".lake", ".przebieg", "__pycache__"}
+RE_SEKRET = re.compile(
+    r"-----BEGIN [A-Z ]*PRIVATE KEY|\bAKIA[0-9A-Z]{16}\b|\bgh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{20,}"
+    r"|\bsk-ant-[A-Za-z0-9_-]{10,}|\bsk-[A-Za-z0-9]{20,}|\bAIza[0-9A-Za-z_-]{30,}|\bxox[abprs]-[A-Za-z0-9-]{10,}"
+    r"|\bhf_[A-Za-z0-9]{30,}|\bglpat-[A-Za-z0-9_-]{20}|ssh-(?:rsa|ed25519) AAAA")
 POLA = ["eli", "start", "koniec", "status", "minuty", "model", "wysilek", "wersja_promptu", "koszt_usd", "plik", "uwagi"]
 ZNACZNIK_OD = "<!-- analizy:start -->"
 ZNACZNIK_DO = "<!-- analizy:end -->"
@@ -107,6 +120,23 @@ def skasuj_probe(eli):
         zapisz_proby(proby)
 
 
+def pliki_agenta():
+    """Pliki konfiguracji lub instrukcji agentów w repozytorium. Mogłyby zmienić zachowanie
+    analizy albo uruchomić kod, więc ich obecność wstrzymuje przebieg do decyzji człowieka."""
+    znalezione = []
+    for katalog, podkatalogi, pliki in os.walk(REPO):
+        podkatalogi[:] = [d for d in podkatalogi if d not in POMIJANE_PRZY_SZUKANIU]
+        rel = os.path.relpath(katalog, REPO)
+        znalezione += [os.path.normpath(os.path.join(rel, d)) for d in podkatalogi if d in KATALOGI_AGENTA]
+        znalezione += [os.path.normpath(os.path.join(rel, f)) for f in pliki if f in PLIKI_AGENTA]
+    return sorted(znalezione)
+
+
+def sekret_w_raporcie(raport):
+    m = RE_SEKRET.search(raport)
+    return m.group(0)[:12] + "…" if m else None
+
+
 def limit_konta(dane):
     """Limit konta Claude (HTTP 429): próba się nie liczy, kolejny przebieg spróbuje ponownie."""
     if not isinstance(dane, dict):
@@ -152,7 +182,8 @@ def uruchom_agenta(prompt):
         "--allowedTools", NARZEDZIA,
         "--permission-mode", "dontAsk",
         "--strict-mcp-config", "--no-session-persistence",
-        "--setting-sources", "project",
+        "--setting-sources", "",
+        "--settings", USTAWIENIA_AGENTA,
         "--disable-slash-commands",
     ]
     wynik = subprocess.run(polecenie, input=prompt, capture_output=True, text=True, timeout=LIMIT_S, cwd=REPO)
@@ -434,6 +465,10 @@ def jedno_uruchomienie():
             log("repozytorium niegotowe: %s, koniec" % problem)
             return 0
         git("pull", "-q", "--ff-only", "origin", "main", sprawdz=False)
+        obce = pliki_agenta()
+        if obce:
+            log("w repozytorium są pliki konfiguracji agentów (%s); analiza wstrzymana do ich usunięcia" % ", ".join(obce))
+            return 1
         akt = nastepna(indeks(), wczytaj_dziennik())
         if akt is None:
             log("wszystkie ustawy przeanalizowane")
@@ -459,6 +494,9 @@ def jedno_uruchomienie():
                 raport = wyjmij_raport(dane.get("result", ""))
                 if raport is None:
                     uwagi = "brak raportu w odpowiedzi"
+                elif sekret_w_raporcie(raport):
+                    uwagi = "raport zawiera wzorzec sekretu (%s), nieopublikowany" % sekret_w_raporcie(raport)
+                    raport = None
         except subprocess.TimeoutExpired:
             uwagi = "przekroczony limit %d min" % (LIMIT_S // 60)
         koniec = datetime.datetime.now()
