@@ -6,7 +6,9 @@
 CLI modelu zastępuje atrapa, która zwraca przygotowaną kopertę JSON, stderr i kod wyjścia.
 """
 
+import contextlib
 import glob
+import io
 import json
 import os
 import shutil
@@ -279,6 +281,24 @@ class TestBramkiS013(unittest.TestCase):
             with open(os.path.join(self.tmp, "weryfikacja", "DU_2022_2280.json"), "w", encoding="utf-8") as f:
                 json.dump({"status": "brak", "znaleziska": 6}, f)
             self.assertEqual(P.weryfikacja_krzyzowa("DU/2022/2280"), ("", 0, 0))
+        finally:
+            P.ANALIZY = stare
+
+    def test_kolumna_pusta_gdy_plik_weryfikacji_uszkodzony(self):
+        stare = P.ANALIZY
+        P.ANALIZY = self.tmp
+        try:
+            os.makedirs(os.path.join(self.tmp, "weryfikacja"))
+            uszkodzone = ['{"status": "ok", "znalez', "[]", '{"status": "ok", "znaleziska": 3}',
+                          '{"status": "ok", "znaleziska": 2, "werdykty": {"Z1": "POTWIERDZAM"}}',
+                          '{"status": "ok", "znaleziska": "dużo", "werdykty": {}}',
+                          '{"status": "ok", "znaleziska": 1, "werdykty": {"Z1": {"werdykt": "POTWIERDZAM"},'
+                          ' "Z2": {"werdykt": "POTWIERDZAM"}}}']
+            for tresc in uszkodzone:
+                with open(os.path.join(self.tmp, "weryfikacja", "DU_2022_2280.json"), "w", encoding="utf-8") as f:
+                    f.write(tresc)
+                with contextlib.redirect_stdout(io.StringIO()):
+                    self.assertEqual(P.weryfikacja_krzyzowa("DU/2022/2280"), ("", 0, 0), tresc)
         finally:
             P.ANALIZY = stare
 

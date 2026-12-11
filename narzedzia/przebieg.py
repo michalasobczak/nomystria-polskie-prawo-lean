@@ -290,12 +290,18 @@ def weryfikacja_krzyzowa(eli):
     sciezka = os.path.join(ANALIZY, "weryfikacja", nazwa)
     if not os.path.exists(sciezka):
         return "", 0, 0
-    with open(sciezka, encoding="utf-8") as f:
-        wynik = json.load(f)
-    if wynik.get("status") != "ok" or not wynik.get("znaleziska"):
+    try:  # plik pisze osobny proces (weryfikacja.py); uszkodzony nie może zatrzymać przebiegu
+        with open(sciezka, encoding="utf-8") as f:
+            wynik = json.load(f)
+        if wynik.get("status") != "ok" or not wynik.get("znaleziska"):
+            return "", 0, 0
+        potwierdzone = sum(v["werdykt"] == "POTWIERDZAM" for v in wynik["werdykty"].values())
+        n = int(wynik["znaleziska"])
+        if n <= 0 or not 0 <= potwierdzone <= n:
+            raise ValueError("liczby poza zakresem: %d/%d" % (potwierdzone, n))
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as e:
+        log("weryfikacja %s: pominięta, uszkodzony plik (%s: %s)" % (eli, type(e).__name__, e))
         return "", 0, 0
-    potwierdzone = sum(v["werdykt"] == "POTWIERDZAM" for v in wynik["werdykty"].values())
-    n = wynik["znaleziska"]
     return ("[%d/%d (%d%%)](analizy/weryfikacja/%s)" % (potwierdzone, n, round(100 * potwierdzone / n), nazwa)), potwierdzone, n
 
 
