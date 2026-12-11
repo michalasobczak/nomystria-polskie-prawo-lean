@@ -19,7 +19,8 @@
   <a href="dane/indeks.csv"><img alt="prawo: Konstytucja RP + 1176 ustaw" src="https://img.shields.io/badge/prawo-Konstytucja%20RP%20%2B%201176%20ustaw-dc143c?style=for-the-badge"></a>
   <a href="specs/S003-przebieg-analiz.md"><img alt="analizy AI: Claude Opus" src="https://img.shields.io/badge/analizy%20AI-Claude%20Opus-d97757?style=for-the-badge"></a>
   <a href="specs/S007-niezalezna-weryfikacja-S006.md"><img alt="weryfikacja: GPT-6.2" src="https://img.shields.io/badge/weryfikacja-GPT--6.2-10a37f?style=for-the-badge"></a>
-  <a href="specs/S005-weryfikacja-krzyzowa.md"><img alt="w planie: Claude Fable · Gemini 4 Neon" src="https://img.shields.io/badge/w%20planie-Claude%20Fable%20%C2%B7%20Gemini%204%20Neon-4285f4?style=for-the-badge"></a>
+  <a href="specs/S013-weryfikacja-krzyzowa-gemini.md"><img alt="weryfikacja krzyżowa: Gemini 4 Neon" src="https://img.shields.io/badge/weryfikacja%20krzy%C5%BCowa-Gemini%204%20Neon-4285f4?style=for-the-badge"></a>
+  <a href="specs/S005-weryfikacja-krzyzowa.md"><img alt="w planie: Claude Fable" src="https://img.shields.io/badge/w%20planie-Claude%20Fable-6e7781?style=for-the-badge"></a>
   <img alt="LegalTech" src="https://img.shields.io/badge/LegalTech-1f6feb?style=for-the-badge">
   <a href="https://isap.sejm.gov.pl"><img alt="źródło: ISAP · API ELI Sejmu" src="https://img.shields.io/badge/%C5%BAr%C3%B3d%C5%82o-ISAP%20%C2%B7%20API%20ELI%20Sejmu-6e7781?style=for-the-badge"></a>
   <a href="CHANGELOG.md"><img alt="stan na: 2026-11-05" src="https://img.shields.io/badge/stan%20na-2026--11--05-6e7781?style=for-the-badge"></a>
@@ -55,16 +56,16 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
                   ▼                                      ▼
   ┌───────────────────────────────┐      ┌───────────────────────────────┐
   │ 1. LEAN 4                     │      │ 2. ANALIZA AI                 │
-  │ raz, na całym zbiorze         │      │ co 15 minut, jedna ustawa     │
+  │ raz, na całym zbiorze         │      │ co 5 minut, jedna ustawa      │
   ├───────────────────────────────┤      ├───────────────────────────────┤
   │ każda jednostka redakcyjna    │      │ bierze najnowszą ustawę       │
-  │   → stała Lean ze statusem    │      │   z kolejki (launchd)         │
+  │   → stała Lean ze statusem    │      │   z kolejki (cron)            │
   │ każde odesłanie               │      │ Claude Opus 5.5 + prompt S002 │
   │   → twierdzenie o celu        │      │   szuka wad do naprawy zmianą │
   │                               │      │ skrypt porównuje każdy cytat  │
   │ lake build sprawdza wszystkie │      │   z tekstem ustawy            │
   │   393 659 odesłań naraz       │      │                               │
-  │                               │      │ 1176 ustaw ≈ 7 tygodni        │
+  │                               │      │ 1176 ustaw ≈ 8 dni            │
   └───────────────┬───────────────┘      └───────────────┬───────────────┘
                   ▼                                      ▼
          martwe odesłania (585)                        raport w analizy/,
@@ -99,13 +100,14 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
 ```
 
 - **Lean 4** sprawdza strukturę: czy przepis, do którego odsyła ustawa, istnieje i obowiązuje. Wynik jest powtarzalny i obejmuje cały zbiór naraz. Każde wskazanie martwego odesłania ocenia potem Claude w kontekście ustawy i porównuje z tekstem jednolitym ([S006](specs/S006-przeglad-martwych-odeslan.md)), a GPT weryfikuje je niezależnie ([S007](specs/S007-niezalezna-weryfikacja-S006.md)).
-- **Analiza AI** czyta jedną ustawę i szuka wad treści, takich jak luki, sprzeczności czy niedokończone procedury, a dla każdej proponuje brzmienie poprawki. Co godzinę skrypt [`narzedzia/przebieg.py`](narzedzia/przebieg.py) bierze następną ustawę, od najnowszej, zapisuje raport w [`analizy/`](analizy/) i dopisuje wiersz do tabeli w sekcji [Co znalazła pogłębiona analiza ustaw](#co-znalazła-pogłębiona-analiza-ustaw). Wyniki nie są sprawdzone przez prawnika.
+- **Analiza AI** czyta jedną ustawę i szuka wad treści, takich jak luki, sprzeczności czy niedokończone procedury, a dla każdej proponuje brzmienie poprawki. Co 5 minut (gdy poprzednia analiza już się skończyła) skrypt [`narzedzia/przebieg.py`](narzedzia/przebieg.py) bierze następną ustawę, od najnowszej, zapisuje raport w [`analizy/`](analizy/) i dopisuje wiersz do tabeli w sekcji [Co znalazła pogłębiona analiza ustaw](#co-znalazła-pogłębiona-analiza-ustaw). Wyniki nie są sprawdzone przez prawnika.
+- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md)) to osobny proces: drugi model (Gemini 4 Neon) ocenia ślepo każdy problem z raportów analizy, nie wiedząc, kto go znalazł. Werdykty trafiają do [`analizy/weryfikacja/`](analizy/weryfikacja/), a tabela analiz pokazuje, ile problemów potwierdził. Raporty analizy się nie zmieniają. Weryfikacja idzie zawsze po analizie, więc najnowsze raporty czekają na nią.
 
 ## Lista kontrolna
 
 1. **Lean strukturalny** ([S001](specs/S001-readme-opis-danych.md), [S004](specs/S004-lean-strukturalny.md)) i **kontrola** ([S005](specs/S005-weryfikacja-krzyzowa.md), [S006](specs/S006-przeglad-martwych-odeslan.md), [S007](specs/S007-niezalezna-weryfikacja-S006.md), [S008](specs/S008-przeglad-watpliwych-odeslan.md))
 2. **Analiza głęboka każdej ustawy** ([S002](specs/S002-prompt-analizy-ustawy.md), [S003](specs/S003-przebieg-analiz.md))
-3. **Analiza krzyżowa kontroli głębokiej**
+3. **Analiza krzyżowa kontroli głębokiej** ([S005](specs/S005-weryfikacja-krzyzowa.md), [S013](specs/S013-weryfikacja-krzyzowa-gemini.md))
 4. **Katalog pojęć do analizy znaczeniowej** ([S009](specs/S009-katalog-jezykowy.md))
 5. **Klasyfikacja pojęć za pomocą katalogu znaczeniowego** ([S010](specs/S010-klasyfikacja-leksykalna.md))
 6. **Budowa drzewa** ([S011](specs/S011-budowa-drzewa.md))
@@ -151,24 +153,25 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 117 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 355 (waga wysoka: 6, średnia: 280, niska: 69)
+- **Przeanalizowano:** 118 z 1176 ustaw (od najnowszej, kolejna do 5 minut po zakończeniu poprzedniej)
+- **Problemy:** 356 (waga wysoka: 6, średnia: 281, niska: 69)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1)
-- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md)): 334 z 348 ocenionych problemów potwierdzonych
-- **Następna:** o usprawnieniu procesu inwestycyjnego Centralnego Portu Komunikacyjnego (DU/2022/1846)
+- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 334 z 348 ocenionych problemów potwierdzonych; zweryfikowano 105 z 109 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
+- **Następna:** o finansowaniu społecznościowym dla przedsięwzięć gospodarczych i pomocy kredytobiorcom (DU/2022/1488)
 
-Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie. „Weryfikacja”: problemy potwierdzone przez drugi model w ślepej ocenie, z odsyłaczem do werdyktów.
+Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie. „Weryfikacja”: problemy potwierdzone przez drugi model w ślepej ocenie, z odsyłaczem do werdyktów; „–” gdy nie ma czego weryfikować (0 problemów), „czeka” gdy weryfikacja jeszcze nie objęła raportu.
 
 | Data | Nr ustawy | Problemy | Weryfikacja | Analiza |
 | --- | --- | ---: | ---: | --- |
-| 2022-08-05 | [DU/2022/1692](analizy/DU_2022_1692.md) | 1 |  | 2026-12-11 20:22 |
-| 2022-08-05 | [DU/2022/1715](analizy/DU_2022_1715.md) | 4 |  | 2026-12-11 20:09 |
-| 2022-08-05 | [DU/2022/1812](analizy/DU_2022_1812.md) | 2 |  | 2026-12-11 19:54 |
+| 2022-07-22 | [DU/2022/1846](analizy/DU_2022_1846.md) | 1 | czeka | 2026-12-11 20:46 |
+| 2022-08-05 | [DU/2022/1692](analizy/DU_2022_1692.md) | 1 | czeka | 2026-12-11 20:22 |
+| 2022-08-05 | [DU/2022/1715](analizy/DU_2022_1715.md) | 4 | czeka | 2026-12-11 20:09 |
+| 2022-08-05 | [DU/2022/1812](analizy/DU_2022_1812.md) | 2 | czeka | 2026-12-11 19:54 |
 | 2022-09-02 | [DU/2022/2014](analizy/DU_2022_2014.md) | 3 | [2/3 (67%)](analizy/weryfikacja/DU_2022_2014.json) | 2026-12-11 17:06 |
 | 2022-09-15 | [DU/2022/1967](analizy/DU_2022_1967.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2022_1967.json) | 2026-12-11 16:52 |
 | 2022-09-15 | [DU/2022/2280](analizy/DU_2022_2280.md) | 6 | [6/6 (100%)](analizy/weryfikacja/DU_2022_2280.json) | 2026-12-11 16:37 |
 | 2022-09-29 | [DU/2022/2088](analizy/DU_2022_2088.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2022_2088.json) | 2026-12-11 16:21 |
-| 2022-09-29 | [DU/2022/2418](analizy/DU_2022_2418.md) | 0 |  | 2026-12-11 16:02 |
+| 2022-09-29 | [DU/2022/2418](analizy/DU_2022_2418.md) | 0 | – | 2026-12-11 16:02 |
 | 2022-10-07 | [DU/2022/2127](analizy/DU_2022_2127.md) | 3 | [2/3 (67%)](analizy/weryfikacja/DU_2022_2127.json) | 2026-12-11 15:54 |
 | 2022-10-07 | [DU/2022/2417](analizy/DU_2022_2417.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2022_2417.json) | 2026-12-11 15:36 |
 | 2022-10-07 | [DU/2022/2463](analizy/DU_2022_2463.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2022_2463.json) | 2026-12-11 15:22 |
@@ -210,7 +213,7 @@ Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: 
 | 2023-07-07 | [DU/2023/1501](analizy/DU_2023_1501.md) | 5 | [4/5 (80%)](analizy/weryfikacja/DU_2023_1501.json) | 2026-12-11 06:25 |
 | 2023-07-07 | [DU/2023/1843](analizy/DU_2023_1843.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2023_1843.json) | 2026-12-11 06:08 |
 | 2023-07-07 | [DU/2023/1906](analizy/DU_2023_1906.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2023_1906.json) | 2026-12-11 05:52 |
-| 2023-07-13 | [DU/2023/1537](analizy/DU_2023_1537.md) | 0 |  | 2026-12-11 05:30 |
+| 2023-07-13 | [DU/2023/1537](analizy/DU_2023_1537.md) | 0 | – | 2026-12-11 05:30 |
 | 2023-07-13 | [DU/2023/1597](analizy/DU_2023_1597.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2023_1597.json) | 2026-12-11 05:22 |
 | 2023-07-13 | [DU/2023/1722](analizy/DU_2023_1722.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2023_1722.json) | 2026-12-11 05:08 |
 | 2023-07-13 | [DU/2023/1963](analizy/DU_2023_1963.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2023_1963.json) | 2026-12-11 04:53 |
@@ -219,8 +222,8 @@ Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: 
 | 2023-08-17 | [DU/2023/1737](analizy/DU_2023_1737.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2023_1737.json) | 2026-12-11 04:06 |
 | 2023-08-17 | [DU/2023/1831](analizy/DU_2023_1831.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2023_1831.json) | 2026-12-11 03:52 |
 | 2023-08-17 | [DU/2023/1972](analizy/DU_2023_1972.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 4 | [3/4 (75%)](analizy/weryfikacja/DU_2023_1972.json) | 2026-12-11 03:39 |
-| 2023-12-19 | [DU/2023/2768](analizy/DU_2023_2768.md) | 0 |  | 2026-12-11 03:16 |
-| 2024-01-16 | [DU/2024/123](analizy/DU_2024_123.md) | 0 |  | 2026-12-11 03:04 |
+| 2023-12-19 | [DU/2023/2768](analizy/DU_2023_2768.md) | 0 | – | 2026-12-11 03:16 |
+| 2024-01-16 | [DU/2024/123](analizy/DU_2024_123.md) | 0 | – | 2026-12-11 03:04 |
 | 2024-04-26 | [DU/2024/731](analizy/DU_2024_731.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2024_731.json) | 2026-12-11 02:56 |
 | 2024-05-15 | [DU/2024/858](analizy/DU_2024_858.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2024_858.json) | 2026-12-11 02:37 |
 | 2024-05-23 | [DU/2024/859](analizy/DU_2024_859.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2024_859.json) | 2026-12-11 02:24 |
@@ -232,17 +235,17 @@ Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: 
 | 2024-10-18 | [DU/2024/1688](analizy/DU_2024_1688.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2024_1688.json) | 2026-12-11 00:53 |
 | 2024-11-06 | [DU/2024/1685](analizy/DU_2024_1685.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2024_1685.json) | 2026-12-11 00:37 |
 | 2024-11-19 | [DU/2024/1823](analizy/DU_2024_1823.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2024_1823.json) | 2026-12-11 00:19 |
-| 2024-11-21 | [DU/2024/1925](analizy/DU_2024_1925.md) | 0 |  | 2026-12-11 00:05 |
+| 2024-11-21 | [DU/2024/1925](analizy/DU_2024_1925.md) | 0 | – | 2026-12-11 00:05 |
 | 2024-11-27 | [DU/2024/1826](analizy/DU_2024_1826.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2024_1826.json) | 2026-12-10 23:48 |
 | 2024-12-05 | [DU/2024/1907](analizy/DU_2024_1907.md) | 6 | [6/6 (100%)](analizy/weryfikacja/DU_2024_1907.json) | 2026-12-10 23:43 |
 | 2024-12-20 | [DU/2025/39](analizy/DU_2025_39.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2025_39.json) | 2026-12-10 22:33 |
 | 2024-12-20 | [DU/2025/146](analizy/DU_2025_146.md) | 6 | [6/6 (100%)](analizy/weryfikacja/DU_2025_146.json) | 2026-12-10 22:09 |
-| 2025-01-09 | [DU/2025/165](analizy/DU_2025_165.md) | 0 |  | 2026-12-10 21:45 |
+| 2025-01-09 | [DU/2025/165](analizy/DU_2025_165.md) | 0 | – | 2026-12-10 21:45 |
 | 2025-03-07 | [DU/2025/368](analizy/DU_2025_368.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2025_368.json) | 2026-12-10 21:29 |
 | 2025-03-20 | [DU/2025/620](analizy/DU_2025_620.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2025_620.json) | 2026-12-10 21:08 |
 | 2025-03-20 | [DU/2025/621](analizy/DU_2025_621.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2025_621.json) | 2026-12-10 21:00 |
 | 2025-06-04 | [DU/2025/779](analizy/DU_2025_779.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 4 | [4/4 (100%)](analizy/weryfikacja/DU_2025_779.json) | 2026-12-10 17:55 |
-| 2025-06-04 | [DU/2025/891](analizy/DU_2025_891.md) | 0 |  | 2026-12-10 14:42 |
+| 2025-06-04 | [DU/2025/891](analizy/DU_2025_891.md) | 0 | – | 2026-12-10 14:42 |
 | 2025-06-25 | [DU/2025/1017](analizy/DU_2025_1017.md) | 5 | [5/5 (100%)](analizy/weryfikacja/DU_2025_1017.json) | 2026-12-10 13:40 |
 | 2025-07-25 | [DU/2025/1080](analizy/DU_2025_1080.md) | 3 | [2/3 (67%)](analizy/weryfikacja/DU_2025_1080.json) | 2026-12-10 12:30 |
 | 2025-07-25 | [DU/2025/1088](analizy/DU_2025_1088.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2025_1088.json) | 2026-12-10 11:23 |
@@ -257,8 +260,8 @@ Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: 
 | 2025-11-21 | [DU/2025/1795](analizy/DU_2025_1795.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2025_1795.json) | 2026-12-10 01:20 |
 | 2025-11-21 | [DU/2025/1810](analizy/DU_2025_1810.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2025_1810.json) | 2026-12-10 00:10 |
 | 2025-12-04 | [DU/2025/1846](analizy/DU_2025_1846.md) | 3 | [2/3 (67%)](analizy/weryfikacja/DU_2025_1846.json) | 2026-12-09 23:05 |
-| 2026-01-09 | [DU/2026/62](analizy/DU_2026_62.md) | 0 |  | 2026-12-09 21:56 |
-| 2026-01-23 | [DU/2026/179](analizy/DU_2026_179.md) | 0 |  | 2026-12-09 20:50 |
+| 2026-01-09 | [DU/2026/62](analizy/DU_2026_62.md) | 0 | – | 2026-12-09 21:56 |
+| 2026-01-23 | [DU/2026/179](analizy/DU_2026_179.md) | 0 | – | 2026-12-09 20:50 |
 | 2026-01-23 | [DU/2026/187](analizy/DU_2026_187.md) | 6 | [6/6 (100%)](analizy/weryfikacja/DU_2026_187.json) | 2026-12-09 19:50 |
 | 2026-01-23 | [DU/2026/203](analizy/DU_2026_203.md) | 5 | [4/5 (80%)](analizy/weryfikacja/DU_2026_203.json) | 2026-12-09 18:37 |
 | 2026-02-13 | [DU/2026/465](analizy/DU_2026_465.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2026_465.json) | 2026-12-09 17:29 |
@@ -357,7 +360,7 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | --- | --- | --- |
 | [S001](specs/S001-readme-opis-danych.md) | Opis danych: zawartość, format plików, pola metadanych, ograniczenia | dostarczona |
 | [S002](specs/S002-prompt-analizy-ustawy.md) | Prompt do analizy ustawy pod kątem wad usuwalnych inicjatywą ustawodawczą, próba na DU/2018/1540 | dostarczona |
-| [S003](specs/S003-przebieg-analiz.md) | Przebieg promptu S002 po wszystkich ustawach, jedna co 15 minut, z tabelą wyników | w realizacji |
+| [S003](specs/S003-przebieg-analiz.md) | Przebieg promptu S002 po wszystkich ustawach, jedna co 5 minut, z tabelą wyników | w realizacji |
 | [S004](specs/S004-lean-strukturalny.md) | Formalizacja strukturalna ustaw w Lean: jednostki, odesłania, martwe odesłania | dostarczona |
 | [S005](specs/S005-weryfikacja-krzyzowa.md) | Weryfikacja krzyżowa analiz modelami Fable, GPT, Gemini i DeepSeek, z analizą równoległą i kalibracją | szkic |
 | [S006](specs/S006-przeglad-martwych-odeslan.md) | Przegląd wszystkich 585 pewnych martwych odesłań z werdyktem i porównaniem z tekstami jednolitymi | dostarczona |
