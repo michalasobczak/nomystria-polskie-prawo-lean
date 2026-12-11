@@ -56,8 +56,9 @@ Skrypt robi tylko to, czego model nie powinien robić sam: wybiera kolejną usta
   - `cytaty`, `cytaty_zgodne`.
 - **Tabela w README:** kolumny: data uchwalenia ustawy, ustawa (odsyłacz do raportu), liczba problemów (podział według wagi w linii postępu i w raporcie), czas zakończenia analizy (z dziennika). Wiersze od najnowszej analizy. Wynik kontroli cytatów jest w nagłówku raportu, nie w tabeli. Nad tabelą linia postępu („Przeanalizowano N z 1176 ustaw”) i zastrzeżenie, że to wyniki analizy AI niesprawdzone przez prawnika. Ustawy z błędem analizy są w tabeli oznaczone i nie liczą się jako przeanalizowane.
 - **Przypadki brzegowe:**
-  - poprzednie uruchomienie jeszcze trwa: blokada (katalog `.przebieg.lock`), nowe uruchomienie kończy się bez działania;
-  - błąd lub przekroczenie czasu: wiersz `blad` w dzienniku, ustawa nie wraca do kolejki automatycznie (ponowienie: usunąć wiersz z dziennika);
+  - poprzednie uruchomienie jeszcze trwa: blokada (katalog `.przebieg/blokada`), nowe uruchomienie kończy się bez działania;
+  - limit konta Claude (HTTP 429): przebieg kończy się bez wpisu w dzienniku i bez publikacji, a próba się nie liczy; kolejne uruchomienie ponawia tę samą ustawę;
+  - inny błąd lub przekroczenie czasu: przebieg kończy się bez wpisu w dzienniku i bez publikacji, a kolejne uruchomienie ponawia (licznik prób w `.przebieg/proby.json`); po 3 próbach wiersz `blad` w dzienniku i publikacja, ustawa nie wraca do kolejki automatycznie (ponowienie: usunąć wiersz z dziennika);
   - repozytorium nie jest na gałęzi `main` albo trwa rebase/merge: uruchomienie kończy się bez działania;
   - push się nie udał: commit zostaje lokalnie i wyjdzie przy następnym pushu;
   - brzmienie `pierwotne (zmieniana)`: prompt każe zatrzymać analizę; raport bez znalezisk z wyjaśnieniem jest poprawnym wynikiem.
