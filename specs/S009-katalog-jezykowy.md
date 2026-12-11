@@ -105,8 +105,8 @@ Role pochodzą z listy typów i składników z S010. Wpis wieloznaczny dostaje w
 
 ### Próg i przegląd
 
-- Kandydaci występujący w co najmniej 5 jednostkach albo w co najmniej 3 ustawach muszą mieć status inny niż `do_przeglądu`.
-- Rzadsi kandydaci zostają w plikach kandydatów i nie blokują ukończenia.
+- Progi zapisu kandydatów zależą od warstwy, bo warstwy n-gramowe (W1, W7, W9, W11) dają setki tysięcy wzorców: W1 i W7 co najmniej 50 ustaw, W9 co najmniej 10 ustaw, W11 co najmniej 5 ustaw; W3–W6, W8 i W12 co najmniej 3 ustawy albo 5 fragmentów; W2 i W10 wszystkie. W1 i W7 nie zbierają adresów („art.”, „ust.”) ani liczb, bo te należą do W8 i W9. W warstwach n-gramowych zostają tylko wzorce zamknięte: krótszy wzorzec, który w co najmniej 95% wystąpień jest częścią dłuższego, jest pomijany.
+- Każdy zapisany kandydat musi mieć status inny niż `do_przeglądu`. Progi są zapisane w `kandydaci.py` i w `kandydaci/podsumowanie.json`; ich zmiana wymaga wpisu w sekcji 9.
 - Przegląd: Claude proponuje status i rolę z uzasadnieniem w kolumnie `uwagi`, a człowiek przegląda co najmniej wszystkie wpisy z rolą `typ:*` oraz próbę pozostałych. Kto przejrzał, zapisujemy w raporcie.
 
 ### Pokrycie i nasycenie
