@@ -2,12 +2,13 @@
 
 Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../../specs/S013-weryfikacja-krzyzowa-gemini.md).
 
-- Raporty z wynikiem: 109, bez wyniku (`brak`): 0.
-- Znaleziska ocenione: 356. Potwierdzone 342, odrzucone 6 (w tym udokumentowane 6), niepewne 8.
+- Raporty z wynikiem: 110, bez wyniku (`brak`): 0.
+- Znaleziska ocenione: 360. Potwierdzone 346, odrzucone 6 (w tym udokumentowane 6), niepewne 8.
 
 | Ustawa | Znaleziska | Potwierdzone / odrzucone / niepewne |
 | --- | --- | --- |
 | DU/2018/1540 | 5 | 5 / 0 / 0 |
+| DU/2022/1488 | 4 | 4 / 0 / 0 |
 | DU/2022/1692 | 1 | 1 / 0 / 0 |
 | DU/2022/1715 | 4 | 4 / 0 / 0 |
 | DU/2022/1812 | 2 | 2 / 0 / 0 |
