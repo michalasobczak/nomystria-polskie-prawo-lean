@@ -84,22 +84,22 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
          martwe odesłania (585)                        raport w analizy/,
                   │                                    wiersz w tabeli niżej,
                   │                                    commit i push
-                  ▼
-  ┌───────────────────────────────┐
-  │ 1a. KONTROLA KRZYŻOWA (S006)  │
-  ├───────────────────────────────┤
-  │ Claude ocenia każde z 585     │
-  │   w kontekście ustawy         │
-  │ porównanie z tekstem          │
-  │   jednolitym (Dziennik Ustaw) │
-  │                               │
-  │ → 522 trafne, 63 fałszywe     │
-  └───────────────┬───────────────┘
-                  ▼
-  ┌───────────────────────────────┐
-  │ 1b. WERYFIKACJA GPT (S007)    │
-  ├───────────────────────────────┤
-  │ własny lokalizator tekstu,    │
+                  ▼                                      │
+  ┌───────────────────────────────┐                      ▼
+  │ 1a. KONTROLA KRZYŻOWA (S006)  │      ┌───────────────────────────────┐
+  ├───────────────────────────────┤      │ 2a. WERYFIKACJA GEMINI (S013) │
+  │ Claude ocenia każde z 585     │      ├───────────────────────────────┤
+  │   w kontekście ustawy         │      │ osobny proces, po analizie    │
+  │ porównanie z tekstem          │      │ drugi model ocenia ślepo      │
+  │   jednolitym (Dziennik Ustaw) │      │   każdy problem z raportu     │
+  │                               │      │ cytaty sprawdzane w korpusie  │
+  │ → 522 trafne, 63 fałszywe     │      │                               │
+  └───────────────┬───────────────┘      │ → 334 z 348 potwierdzonych    │
+                  ▼                      │   w 105 raportach             │
+  ┌───────────────────────────────┐      └───────────────┬───────────────┘
+  │ 1b. WERYFIKACJA GPT (S007)    │                      ▼
+  ├───────────────────────────────┤        werdykty w analizy/weryfikacja/,
+  │ własny lokalizator tekstu,    │        kolumna „Weryfikacja” w tabeli
   │   ponownie pobrane teksty     │
   │   jednolite i ujednolicone,   │
   │   HTML ELI, nowelizacje       │
