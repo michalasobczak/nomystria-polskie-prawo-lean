@@ -21,10 +21,10 @@ Historia decyzji: 2026-12-11 klasyfikacja leksykalna przeszła do S010, a S009 o
 ## 3. Objective
 
 - **Cele:**
-  - Drzewo każdego aktu z parsera S004 z pełnym tekstem jednostek, wprowadzeniami do wyliczeń i częściami wspólnymi (`katalog/drzewo.py`, używany potem przez S010).
+  - Drzewo każdego aktu z parsera S004 z pełnym tekstem jednostek, wprowadzeniami do wyliczeń i częściami wspólnymi (`katalog-pojec/drzewo.py`, używany potem przez S010).
   - Normalizacja tekstu na potrzeby katalogu: przypisy, wyróżnienia, połamane wiersze, przeniesienia wyrazów z PDF.
   - Kandydaci do katalogu wydobyci automatycznie w dwunastu warstwach (sekcja 5), z częstością, liczbą ustaw i przykładem.
-  - Katalog przyjętych wpisów (`katalog/katalog.csv`), każdy z warstwą, rolą (typ albo składnik), statusem i przykładem.
+  - Katalog przyjętych wpisów (`katalog-pojec/katalog.csv`), każdy z warstwą, rolą (typ albo składnik), statusem i przykładem.
   - Miara pokrycia: odsetek jednostek z co najmniej jednym przyjętym wpisem, dla każdego poziomu jednostek.
   - Kryterium nasycenia spełnione i opisane w sekcji 9.
 - **Poza zakresem:**
@@ -39,15 +39,15 @@ Historia decyzji: 2026-12-11 klasyfikacja leksykalna przeszła do S010, a S009 o
 | Artefakt | Rodzaj | Stan |
 | --- | --- | --- |
 | `specs/S009-katalog-jezykowy.md` | dokument | utworzony |
-| `katalog/README.md` | dokument: warstwy, kolumny, jak uruchomić i jak przeglądać | do utworzenia |
-| `katalog/drzewo.py` | kod: drzewo aktu z parsera S004, tekst własny, wprowadzenie, część wspólna, adres, tytuł jednostki systematyzującej | do utworzenia |
-| `katalog/normalizacja.py` | kod: czyszczenie tekstu i łączenie przeniesień wyrazów | do utworzenia |
-| `katalog/kandydaci.py` | kod: wydobycie kandydatów w warstwach, częstości, przykłady | do utworzenia |
-| `katalog/kandydaci/*.csv` | dane generowane: kandydaci z każdej warstwy | do utworzenia |
-| `katalog/katalog.csv` | dane przeglądane: przyjęte i odrzucone wpisy z rolą | do utworzenia |
-| `katalog/pokrycie.py` | kod: pokrycie, próba reszty, kryterium nasycenia | do utworzenia |
-| `katalog/wyniki/raport.md`, `pokrycie.json` | wyniki generowane | do utworzenia |
-| `katalog/test_katalog.py` | kod: testy (`unittest`) | do utworzenia |
+| `katalog-pojec/README.md` | dokument: warstwy, kolumny, jak uruchomić i jak przeglądać | do utworzenia |
+| `katalog-pojec/drzewo.py` | kod: drzewo aktu z parsera S004, tekst własny, wprowadzenie, część wspólna, adres, tytuł jednostki systematyzującej | do utworzenia |
+| `katalog-pojec/normalizacja.py` | kod: czyszczenie tekstu i łączenie przeniesień wyrazów | do utworzenia |
+| `katalog-pojec/kandydaci.py` | kod: wydobycie kandydatów w warstwach, częstości, przykłady | do utworzenia |
+| `katalog-pojec/kandydaci/*.csv` | dane generowane: kandydaci z każdej warstwy | do utworzenia |
+| `katalog-pojec/katalog.csv` | dane przeglądane: przyjęte i odrzucone wpisy z rolą | do utworzenia |
+| `katalog-pojec/pokrycie.py` | kod: pokrycie, próba reszty, kryterium nasycenia | do utworzenia |
+| `katalog-pojec/wyniki/raport.md`, `pokrycie.json` | wyniki generowane | do utworzenia |
+| `katalog-pojec/test_katalog.py` | kod: testy (`unittest`) | do utworzenia |
 | `lean/generator/nomystria/korpus/` | kod S004 (parser) | bez zmian, używany |
 | `README.md` | dokument | zmieniony: wiersz w tabeli specyfikacji |
 
@@ -107,7 +107,7 @@ Role pochodzą z listy typów i składników z S010. Wpis wieloznaczny dostaje w
 
 - Progi zapisu kandydatów zależą od warstwy, bo warstwy n-gramowe (W1, W7, W9, W11) dają setki tysięcy wzorców: W1 i W7 co najmniej 50 ustaw, W9 co najmniej 10 ustaw, W11 co najmniej 5 ustaw; W3–W6, W8 i W12 co najmniej 3 ustawy albo 5 fragmentów; W2 i W10 wszystkie. W1 i W7 nie zbierają adresów („art.”, „ust.”) ani liczb, bo te należą do W8 i W9. W warstwach n-gramowych zostają tylko wzorce zamknięte: krótszy wzorzec, który w co najmniej 95% wystąpień jest częścią dłuższego, jest pomijany.
 - Każdy zapisany kandydat musi mieć status inny niż `do_przeglądu`. Progi są zapisane w `kandydaci.py` i w `kandydaci/podsumowanie.json`; ich zmiana wymaga wpisu w sekcji 9.
-- Przegląd: wszystkie wpisy przegląda Claude według `katalog/PRZEGLAD.md`, w partiach (`katalog/przeglad.py`), z uzasadnieniem w kolumnie `uwagi`. Człowiek decyduje o zasadach i organizuje pracę, nie przegląda wpisów ręcznie. Kontrola jakości przeglądu bez człowieka: (1) walidacja formalna każdej partii (`przeglad.py sprawdz`); (2) kontrola spójności między partiami — ten sam wyraz lub zwrot w różnych warstwach i partiach nie może dostać sprzecznych decyzji bez uwagi; (3) drugi, ślepy przegląd losowej próby wpisów przez niezależnego przeglądającego (nowa sesja bez wglądu w pierwsze decyzje) i zgodność mierzona kappą Cohena dla statusu i dla rodzaju roli. Wyniki trzech kontroli i informacja, kto przeglądał, trafiają do raportu.
+- Przegląd: wszystkie wpisy przegląda Claude według `katalog-pojec/PRZEGLAD.md`, w partiach (`katalog-pojec/przeglad.py`), z uzasadnieniem w kolumnie `uwagi`. Człowiek decyduje o zasadach i organizuje pracę, nie przegląda wpisów ręcznie. Kontrola jakości przeglądu bez człowieka: (1) walidacja formalna każdej partii (`przeglad.py sprawdz`); (2) kontrola spójności między partiami — ten sam wyraz lub zwrot w różnych warstwach i partiach nie może dostać sprzecznych decyzji bez uwagi; (3) drugi, ślepy przegląd losowej próby wpisów przez niezależnego przeglądającego (nowa sesja bez wglądu w pierwsze decyzje) i zgodność mierzona kappą Cohena dla statusu i dla rodzaju roli. Wyniki trzech kontroli i informacja, kto przeglądał, trafiają do raportu.
 
 ### Pokrycie i nasycenie
 
@@ -117,7 +117,7 @@ Role pochodzą z listy typów i składników z S010. Wpis wieloznaczny dostaje w
 
 ### Wpływ na dane
 
-Brak. `dane/` i parser S004 zostają bez zmian. Nowe pliki tylko w `katalog/`.
+Brak. `dane/` i parser S004 zostają bez zmian. Nowe pliki tylko w `katalog-pojec/`.
 
 ## 6. Critical Path
 
@@ -149,7 +149,7 @@ Warunek ukończenia: G1–G8 zaliczone.
 - Pokrycie jednostek przez przyjęte wpisy, zmierzone dla każdego poziomu, i opisana reszta.
 - Wejście dla S010: sygnały typów i składników z dowodem występowania.
 - Skutek uboczny: lista wieloznacznych zwrotów i miejsc, w których ta sama treść jest wyrażana różnie; materiał do oceny spójności techniki prawodawczej.
-- Wycofanie: usunięcie `katalog/` i wiersza w README.
+- Wycofanie: usunięcie `katalog-pojec/` i wiersza w README.
 
 ## 9. Additional Information
 
@@ -166,7 +166,7 @@ Warunek ukończenia: G1–G8 zaliczone.
 
 ## 9. Wynik (uzupełnienie po zamknięciu)
 
-- **Progi per warstwa** zapisane w `katalog/kandydaci/podsumowanie.json`; zmiana progu wymaga wpisu w tej sekcji (nie zmieniano po zamrożeniu wydobycia).
+- **Progi per warstwa** zapisane w `katalog-pojec/kandydaci/podsumowanie.json`; zmiana progu wymaga wpisu w tej sekcji (nie zmieniano po zamrożeniu wydobycia).
 - **Kandydaci:** 18 163 w warstwach W1–W12; przegląd w 33 partiach + 3 uzupełnienia (U01–U03).
 - **Katalog:** 18 309 wpisów (11 426 przyjętych, 6 883 odrzuconych), 5 041 przyjętych z rolą `typ:*`, 0 `do_przeglądu`, 0 przyjętych bez roli.
 - **Kontrola jakości przeglądu:** walidacja partii; spójność 268 zwrotów (K03); ślepa próba 400 wpisów (ziarno `20261211`): status 89,5% (κ=0,775), czy typ 91,3% (κ=0,768), klasa roli 83,5% (κ=0,768). Korekty K01–K05: 918 wierszy.
@@ -174,4 +174,4 @@ Warunek ukończenia: G1–G8 zaliczone.
 - **Nasycenie:** trzy próby (ziarna 1, 2, 3, każdy w commicie przed losowaniem). Próba 1 i 2 niespełnione → korekty K04, K05 i uzupełnienia U01–U03. Próba 3 spełniona: najczęstsza konstrukcja poza katalogiem to „organami” (89 fragmentów reszty < 100). Katalog uznany za kompletny.
 - **Kto przeglądał:** partie i korekty — Claude Opus 5.5; ocena próby 3 — DeepSeek (zmiana przeglądającego odnotowana w raporcie).
 - **Konstytucja:** poza zakresem katalogu (inny styl, mała liczba jednostek); pozostaje otwartym pytaniem dla ew. osobnej warstwy.
-- **Raport:** `katalog/wyniki/raport.md`.
+- **Raport:** `katalog-pojec/wyniki/raport.md`.

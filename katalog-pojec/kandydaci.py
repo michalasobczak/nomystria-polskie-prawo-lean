@@ -5,7 +5,7 @@ Czyta wszystkie akty z `dane/indeks.csv`, buduje fragmenty tekstu własnego
 kandydatów: liczbę fragmentów (`wystapienia`), liczbę aktów (`ustawy`) i pierwszy
 przykład w kolejności indeksu. Jednostki uchylone i pominięte są pomijane.
 
-    python3 katalog/kandydaci.py            # zapisuje katalog/kandydaci/W*.csv i podsumowanie
+    python3 katalog-pojec/kandydaci.py            # zapisuje katalog-pojec/kandydaci/W*.csv i podsumowanie
 """
 
 import collections

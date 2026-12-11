@@ -1,6 +1,6 @@
 """S009: testy bramek G1, G3, G4, G5 i G8.
 
-    python3 -m unittest katalog/test_katalog.py
+    python3 -m unittest katalog-pojec/test_katalog.py
 
 G2 (determinizm) sprawdzamy osobno, przez dwukrotne uruchomienie `kandydaci.py` i
 `pokrycie.py` i porównanie SHA-256 plików wynikowych (wynik w `wyniki/raport.md`).

@@ -21,12 +21,12 @@ Katalog zwrotów, którymi polskie ustawy wyrażają normy: formuł, wyrazów mo
 ## Uruchomienie
 
 ```sh
-python3 katalog/kandydaci.py                 # kandydaci (ok. 1 min, 1,6 GB RAM)
-python3 katalog/przeglad.py stan             # stan przeglądu
-python3 katalog/przeglad.py scal             # katalog.csv
-python3 katalog/pokrycie.py                  # pokrycie (ok. 2 min)
-python3 katalog/pokrycie.py probka           # próba reszty z ziarnem z wyniki/ziarno.txt
-python3 -m unittest katalog/test_katalog.py  # bramki
+python3 katalog-pojec/kandydaci.py                 # kandydaci (ok. 1 min, 1,6 GB RAM)
+python3 katalog-pojec/przeglad.py stan             # stan przeglądu
+python3 katalog-pojec/przeglad.py scal             # katalog.csv
+python3 katalog-pojec/pokrycie.py                  # pokrycie (ok. 2 min)
+python3 katalog-pojec/pokrycie.py probka           # próba reszty z ziarnem z wyniki/ziarno.txt
+python3 -m unittest katalog-pojec/test_katalog.py  # bramki
 ```
 
 Wszystko działa na Pythonie 3 z biblioteką standardową, bez sieci i bez modeli językowych. Model językowy (Claude) występuje tylko w przeglądzie wpisów. Każda jego decyzja jest zapisana w `przeglad/wyniki/` z uzasadnieniem w `uwagi`.

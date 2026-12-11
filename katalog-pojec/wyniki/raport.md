@@ -12,7 +12,7 @@ i rolę, z kontrolą spójności i ślepą próbą.
 ## Korpus i fragmenty
 
 - Jednostki tekstu (teksty własne węzłów drzewa, wprowadzenia do wyliczeń, części wspólne, tytuły): **506 983 fragmenty**.
-- Kandydaci wydobyci automatycznie w warstwach W1–W12: **18 163** (progi per warstwa w `katalog/kandydaci/podsumowanie.json`).
+- Kandydaci wydobyci automatycznie w warstwach W1–W12: **18 163** (progi per warstwa w `katalog-pojec/kandydaci/podsumowanie.json`).
 
 ## Przegląd
 
@@ -40,7 +40,7 @@ i rolę, z kontrolą spójności i ślepą próbą.
 - Korekty po kontrolach: K01 (W4, partie P10–P13), K02 (nazwy organów i tryb), K03 (spójność),
   K04 (nasycenie, próba 1), K05 (nasycenie, próba 2). Łącznie **918 wierszy korekt**.
 
-## Katalog (`katalog/katalog.csv`)
+## Katalog (`katalog-pojec/katalog.csv`)
 
 | Miara | Wartość |
 | --- | ---: |
@@ -50,7 +50,7 @@ i rolę, z kontrolą spójności i ślepą próbą.
 | `do_przeglądu` | 0 |
 | Przyjęte z rolą `typ:*` | 5 041 |
 
-## Pokrycie (`katalog/wyniki/pokrycie.json`)
+## Pokrycie (`katalog-pojec/wyniki/pokrycie.json`)
 
 | Poziom | Fragmenty | ścieżka (typ z intro rodzica) |
 | --- | ---: | ---: |
@@ -73,7 +73,7 @@ dopisaniu objęłaby ≥ 100 fragmentów reszty. Ziarna wszystkich prób w histo
 
 Po próbie 3 kryterium nasycenia jest spełnione: katalog jest pełny w sensie, który się liczy —
 nie istnieje częsta (≥ 100) konstrukcja sygnalizująca typ, której katalog nie zna. Ocena próby 3:
-`katalog/wyniki/probka_3_ocena.csv` (częstości: `probka_3_ocena_czestosc.csv`).
+`katalog-pojec/wyniki/probka_3_ocena.csv` (częstości: `probka_3_ocena_czestosc.csv`).
 
 ## Bramki
 

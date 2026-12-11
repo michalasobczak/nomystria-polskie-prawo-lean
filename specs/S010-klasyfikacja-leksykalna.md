@@ -39,16 +39,16 @@ Historia decyzji: specyfikacja powstała jako S009 i 2026-12-11 została przenie
 | Artefakt | Rodzaj | Stan |
 | --- | --- | --- |
 | `specs/S010-klasyfikacja-leksykalna.md` | dokument | utworzony |
-| `klasyfikacja/README.md` | dokument: jak uruchomić, jak czytać wynik | do utworzenia |
-| `klasyfikacja/slownik.md` | dokument: typy, składniki i kolejność pierwszeństwa; sygnały z katalogu S009 (`katalog/katalog.csv`) | do utworzenia |
-| `katalog/drzewo.py` | kod S009: drzewo aktu z parsera S004, części wyliczeń, ścieżki odczytu | z S009, używany |
-| `klasyfikacja/reguly.py` | kod: reguły typów i składników, dziedziczenie | do utworzenia |
-| `klasyfikacja/klasyfikuj.py` | kod: polecenia `akt`, `korpus`, `ocena`, `proba` | do utworzenia |
-| `klasyfikacja/wzorzec/DU_2014_1195.csv`, `DU_2018_1540.csv` | dane: etykiety wzorcowe (Claude, bez wglądu w reguły); szablony `*.szablon.csv` z `sciezki.py` | do utworzenia |
-| `klasyfikacja/sciezki.py` | kod: ścieżki odczytu (wprowadzenia przodków, tytuły nadrzędne), szablon wzorca | do utworzenia |
-| `klasyfikacja/test_klasyfikacja.py` | kod: testy (`unittest`) | do utworzenia |
-| `klasyfikacja/wyniki/raport.md`, `statystyki.json` | wyniki generowane | do utworzenia |
-| `klasyfikacja/wyniki/korpus.jsonl` | wynik dla całego korpusu (duży) | poza repozytorium (`.gitignore`) |
+| `klasyfikacja-zapisow/README.md` | dokument: jak uruchomić, jak czytać wynik | do utworzenia |
+| `klasyfikacja-zapisow/slownik.md` | dokument: typy, składniki i kolejność pierwszeństwa; sygnały z katalogu S009 (`katalog-pojec/katalog.csv`) | do utworzenia |
+| `katalog-pojec/drzewo.py` | kod S009: drzewo aktu z parsera S004, części wyliczeń, ścieżki odczytu | z S009, używany |
+| `klasyfikacja-zapisow/reguly.py` | kod: reguły typów i składników, dziedziczenie | do utworzenia |
+| `klasyfikacja-zapisow/klasyfikuj.py` | kod: polecenia `akt`, `korpus`, `ocena`, `proba` | do utworzenia |
+| `klasyfikacja-zapisow/wzorzec/DU_2014_1195.csv`, `DU_2018_1540.csv` | dane: etykiety wzorcowe (Claude, bez wglądu w reguły); szablony `*.szablon.csv` z `sciezki.py` | do utworzenia |
+| `klasyfikacja-zapisow/sciezki.py` | kod: ścieżki odczytu (wprowadzenia przodków, tytuły nadrzędne), szablon wzorca | do utworzenia |
+| `klasyfikacja-zapisow/test_klasyfikacja.py` | kod: testy (`unittest`) | do utworzenia |
+| `klasyfikacja-zapisow/wyniki/raport.md`, `statystyki.json` | wyniki generowane | do utworzenia |
+| `klasyfikacja-zapisow/wyniki/korpus.jsonl` | wynik dla całego korpusu (duży) | poza repozytorium (`.gitignore`) |
 | `lean/generator/nomystria/korpus/` | kod S004 (parser) | bez zmian, używany |
 | `README.md` | dokument | zmieniony: wiersz w tabeli specyfikacji |
 
@@ -134,11 +134,11 @@ Dla każdej ścieżki zapisujemy:
 
 ### Wpływ na dane
 
-Brak. Parser S004, `dane/` i moduły Lean zostają bez zmian. Nowe pliki tylko w `klasyfikacja/`.
+Brak. Parser S004, `dane/` i moduły Lean zostają bez zmian. Nowe pliki tylko w `klasyfikacja-zapisow/`.
 
 ## 6. Critical Path
 
-1. Drzewo i ścieżki odczytu z S009 (`katalog/drzewo.py`); sprawdzenie na obu ustawach wzorcowych.
+1. Drzewo i ścieżki odczytu z S009 (`katalog-pojec/drzewo.py`); sprawdzenie na obu ustawach wzorcowych.
 2. `slownik.md`: typy, składniki i kolejność pierwszeństwa; sygnały biorą się z przyjętych wpisów katalogu S009.
 3. Wzorzec ustawy o petycjach (Claude, sesja bez wglądu w reguły).
 4. `reguly.py`: reguły i dziedziczenie, strojone na ustawie o petycjach.
@@ -167,7 +167,7 @@ Warunek ukończenia: G1–G8 zaliczone.
 - Zmierzone pokrycie i trafność reguł, z podziałem na typy, które reguły rozpoznają dobrze, i te, które wymagają warstwy AI.
 - Lista jednostek z terminem (`termin`) i skutkiem (`skutek`) w całym korpusie. To materiał wejściowy do modeli treści i do kryterium K-1.
 - Skutek uboczny: lista sygnałów sprzecznych i niejednoznacznych zwrotów, przydatna przy pisaniu promptu warstwy AI.
-- Wycofanie: usunięcie `klasyfikacja/` i wiersza w README; reszta repozytorium bez zmian.
+- Wycofanie: usunięcie `klasyfikacja-zapisow/` i wiersza w README; reszta repozytorium bez zmian.
 
 ## 9. Additional Information
 
