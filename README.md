@@ -151,15 +151,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 85 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 261 (waga wysoka: 4, średnia: 212, niska: 45)
+- **Przeanalizowano:** 86 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Problemy:** 264 (waga wysoka: 4, średnia: 214, niska: 46)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1)
-- **Następna:** o systemach homologacji pojazdów oraz ich wyposażenia (DU/2023/919)
+- **Następna:** o wykonaniu Umowy o handlu i współpracy między Unią Europejską i Europejską Wspólnotą Energii Atomowej, z jedn… (DU/2023/839)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2023-04-14 | [o systemach homologacji pojazdów oraz ich wyposażenia](analizy/DU_2023_919.md) | 3 | 2026-12-11 10:07 |
 | 2023-04-14 | [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 6 | 2026-12-11 09:54 |
 | 2023-04-14 | [o przygotowaniu i realizacji inwestycji w zakresie elektrowni szczytow…](analizy/DU_2023_1113.md) | 5 | 2026-12-11 09:38 |
 | 2023-04-14 | [o konsumenckiej pożyczce lombardowej](analizy/DU_2023_1285.md) | 4 | 2026-12-11 09:22 |
