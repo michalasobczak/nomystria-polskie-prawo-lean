@@ -17,9 +17,9 @@
 
 <p align="center">
   <a href="dane/indeks.csv"><img alt="prawo: Konstytucja RP + 1176 ustaw" src="https://img.shields.io/badge/prawo-Konstytucja%20RP%20%2B%201176%20ustaw-dc143c?style=for-the-badge"></a>
-  <a href="specs/S003-przebieg-analiz.md"><img alt="analiza ustaw: Claude Opus" src="https://img.shields.io/badge/analiza%20ustaw-Claude%20Opus-d97757?style=for-the-badge"></a>
-  <a href="specs/S007-niezalezna-weryfikacja-S006.md"><img alt="weryfikacja odesłań: GPT-6.2" src="https://img.shields.io/badge/weryfikacja%20odes%C5%82a%C5%84-GPT--6.2-10a37f?style=for-the-badge"></a>
-  <a href="specs/S013-weryfikacja-krzyzowa-gemini.md"><img alt="weryfikacja analiz: Gemini 4 Neon" src="https://img.shields.io/badge/weryfikacja%20analiz-Gemini%204%20Neon-4285f4?style=for-the-badge"></a>
+  <a href="specs/S003-przebieg-analiz.md"><img alt="analiza ustaw: Claude" src="https://img.shields.io/badge/analiza%20ustaw-Claude-d97757?style=for-the-badge"></a>
+  <a href="specs/S007-niezalezna-weryfikacja-S006.md"><img alt="weryfikacja odesłań: GPT" src="https://img.shields.io/badge/weryfikacja%20odes%C5%82a%C5%84-GPT-10a37f?style=for-the-badge"></a>
+  <a href="specs/S013-weryfikacja-krzyzowa-gemini.md"><img alt="weryfikacja analiz: Gemini" src="https://img.shields.io/badge/weryfikacja%20analiz-Gemini-4285f4?style=for-the-badge"></a>
   <img alt="LegalTech" src="https://img.shields.io/badge/LegalTech-1f6feb?style=for-the-badge">
   <a href="https://isap.sejm.gov.pl"><img alt="źródło: ISAP · API ELI Sejmu" src="https://img.shields.io/badge/%C5%BAr%C3%B3d%C5%82o-ISAP%20%C2%B7%20API%20ELI%20Sejmu-6e7781?style=for-the-badge"></a>
   <a href="CHANGELOG.md"><img alt="stan na: 2026-11-05" src="https://img.shields.io/badge/stan%20na-2026--11--05-6e7781?style=for-the-badge"></a>
