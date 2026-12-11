@@ -155,15 +155,16 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 111 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
-- **Problemy:** 337 (waga wysoka: 6, średnia: 266, niska: 65)
+- **Przeanalizowano:** 112 z 1176 ustaw (od najnowszej, kolejna 15 minut po poprzedniej)
+- **Problemy:** 343 (waga wysoka: 6, średnia: 271, niska: 66)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1)
-- **Następna:** o medycynie laboratoryjnej (DU/2022/2280)
+- **Następna:** o szczególnych rozwiązaniach w zakresie niektórych źródeł ciepła w związku z sytuacją na rynku paliw (DU/2022/1967)
 
 Najnowsza analiza na górze. „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie.
 
 | Data | Ustawa | Problemy | Analiza |
 | --- | --- | ---: | --- |
+| 2022-09-15 | [o medycynie laboratoryjnej](analizy/DU_2022_2280.md) | 6 | 2026-12-11 16:37 |
 | 2022-09-29 | [o zasadach realizacji programów wsparcia przedsiębiorców w związku z s…](analizy/DU_2022_2088.md) | 1 | 2026-12-11 16:21 |
 | 2022-09-29 | [o przedłużeniu kadencji organów jednostek samorządu terytorialnego](analizy/DU_2022_2418.md) | 0 | 2026-12-11 16:02 |
 | 2022-10-07 | [o szczególnych rozwiązaniach służących ochronie odbiorców energii elek…](analizy/DU_2022_2127.md) | 3 | 2026-12-11 15:54 |
