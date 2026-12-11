@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nomystria — katalog pojęć polskich ustaw</title>
+<style>
+:root {
+  --tlo: #fbfaf7; --panel: #ffffff; --tekst: #1d1c1a; --szary: #6b6860; --linia: #e4e1d9;
+  --akcent: #9a3b26; --typ: #b4532a; --typ-jasny: #f6e4da; --skl: #2f6c8f; --skl-jasny: #dcebf3;
+  --zaznacz: #fde9a6; --cien: 0 1px 2px rgba(0,0,0,.06), 0 2px 8px rgba(0,0,0,.04);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --tlo: #171614; --panel: #211f1c; --tekst: #ece9e2; --szary: #a29d92; --linia: #3a3732;
+    --akcent: #e58a6c; --typ: #e58a6c; --typ-jasny: #4a2e22; --skl: #7cb6d6; --skl-jasny: #1f3a4a;
+    --zaznacz: #6a5a1c; --cien: none;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--tlo); color: var(--tekst); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+header { padding: 20px 28px 0; }
+h1 { font-size: 22px; margin: 0 0 2px; letter-spacing: -.01em; }
+h1 span { color: var(--akcent); }
+.podtytul { color: var(--szary); margin: 0 0 14px; }
+nav { display: flex; gap: 4px; border-bottom: 1px solid var(--linia); padding: 0 28px; position: sticky; top: 0; background: var(--tlo); z-index: 5; }
+nav button { background: none; border: 0; border-bottom: 2px solid transparent; padding: 10px 14px; font: inherit; color: var(--szary); cursor: pointer; }
+nav button.aktywny { color: var(--tekst); border-bottom-color: var(--akcent); font-weight: 600; }
+main { padding: 20px 28px 40px; }
+.widok { display: none; } .widok.aktywny { display: block; }
+.liczby { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+.liczba { background: var(--panel); border: 1px solid var(--linia); border-radius: 8px; padding: 10px 14px; min-width: 140px; box-shadow: var(--cien); }
+.liczba b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
+.liczba small { color: var(--szary); }
+/* przeglądarka */
+.przegladarka { display: grid; grid-template-columns: 250px minmax(0, 1fr) minmax(0, 1.1fr); gap: 18px; align-items: start; }
+@media (max-width: 1100px) { .przegladarka { grid-template-columns: 1fr; } }
+.filtry, .lista, .karta { background: var(--panel); border: 1px solid var(--linia); border-radius: 10px; box-shadow: var(--cien); }
+.filtry { padding: 14px; position: sticky; top: 56px; max-height: calc(100vh - 70px); overflow: auto; }
+.filtry h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--szary); margin: 14px 0 6px; }
+.filtry h3:first-child { margin-top: 0; }
+input[type=search], select { width: 100%; font: inherit; padding: 7px 9px; border: 1px solid var(--linia); border-radius: 6px; background: var(--tlo); color: var(--tekst); }
+.chipy { display: flex; flex-wrap: wrap; gap: 4px; }
+.chip { border: 1px solid var(--linia); background: var(--tlo); color: var(--tekst); border-radius: 999px; padding: 2px 9px; font-family: inherit; font-size: 12.5px; line-height: 1.6; cursor: pointer; }
+.chip.typ.wl { background: var(--typ); border-color: var(--typ); color: #fff; }
+.chip.skl.wl { background: var(--skl); border-color: var(--skl); color: #fff; }
+.chip.warstwa.wl { background: var(--tekst); border-color: var(--tekst); color: var(--tlo); }
+.wyczysc { margin-top: 12px; background: none; border: 0; color: var(--akcent); cursor: pointer; padding: 0; font: inherit; }
+.lista { overflow: hidden; }
+.lista .naglowek { padding: 10px 14px; border-bottom: 1px solid var(--linia); color: var(--szary); font-size: 13px; display: flex; justify-content: space-between; }
+.wiersz { padding: 9px 14px; border-bottom: 1px solid var(--linia); cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; }
+.wiersz:hover { background: var(--tlo); }
+.wiersz.wybrany { background: var(--zaznacz); }
+.wiersz .zwrot { font-weight: 600; overflow-wrap: anywhere; }
+.wiersz .ile { text-align: right; font-variant-numeric: tabular-nums; color: var(--szary); font-size: 13px; }
+.wiersz .meta { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 4px; font-size: 12px; color: var(--szary); }
+.rola { display: inline-block; border-radius: 4px; padding: 0 6px; font-size: 12px; }
+.rola.typ { background: var(--typ-jasny); color: var(--typ); }
+.rola.skl { background: var(--skl-jasny); color: var(--skl); }
+.wiecej { display: block; width: 100%; padding: 10px; border: 0; background: none; color: var(--akcent); font: inherit; cursor: pointer; }
+.karta { padding: 18px 20px; position: sticky; top: 56px; max-height: calc(100vh - 70px); overflow: auto; }
+.karta h2 { margin: 0; font-size: 24px; overflow-wrap: anywhere; }
+.karta .warstwa-opis { color: var(--szary); margin-bottom: 10px; }
+.karta .opis-roli { margin: 4px 0; font-size: 14px; }
+.karta blockquote { margin: 12px 0 4px; padding: 10px 14px; border-left: 3px solid var(--akcent); background: var(--tlo); border-radius: 0 6px 6px 0; overflow-wrap: anywhere; }
+mark { background: var(--zaznacz); color: inherit; padding: 0 1px; border-radius: 2px; }
+.zrodlo { font-size: 13px; color: var(--szary); }
+a { color: var(--akcent); }
+.karta h4 { margin: 18px 0 6px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--szary); }
+.uwaga { font-size: 13px; color: var(--szary); }
+.pusto { color: var(--szary); padding: 30px 0; text-align: center; }
+.akty li { margin: 3px 0; }
+/* drzewo */
+.mapa { width: 100%; height: 420px; position: relative; margin-bottom: 18px; }
+.kafel { position: absolute; border: 1px solid var(--tlo); border-radius: 4px; padding: 6px 8px; overflow: hidden; cursor: pointer; color: #fff; font-size: 13px; line-height: 1.3; }
+.kafel b { display: block; font-size: 14px; }
+.kafel:hover { filter: brightness(1.08); }
+.drzewo details { margin: 2px 0; }
+.drzewo summary { cursor: pointer; padding: 5px 4px; border-radius: 5px; display: flex; gap: 10px; align-items: center; }
+.drzewo summary:hover { background: var(--panel); }
+.drzewo .poziom1 > summary { font-weight: 700; font-size: 16px; }
+.drzewo .poziom2 { margin-left: 18px; }
+.drzewo .poziom3 { margin-left: 22px; }
+.drzewo .pasek { flex: 0 0 160px; height: 8px; background: var(--linia); border-radius: 4px; overflow: hidden; }
+.drzewo .pasek i { display: block; height: 100%; }
+.drzewo .nazwa { min-width: 190px; }
+.drzewo .opis { color: var(--szary); font-size: 13px; }
+.drzewo .zwroty { margin: 4px 0 8px 46px; display: flex; flex-wrap: wrap; gap: 4px; }
+.drzewo .zwroty button { border: 1px solid var(--linia); background: var(--panel); color: var(--tekst); border-radius: 5px; padding: 1px 7px; font-family: inherit; font-size: 13px; cursor: pointer; }
+.drzewo .zwroty button small { color: var(--szary); }
+/* ciekawostki */
+.siatka { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.kafelek { background: var(--panel); border: 1px solid var(--linia); border-radius: 10px; padding: 14px 16px; box-shadow: var(--cien); }
+.kafelek h3 { margin: 0 0 4px; font-size: 15px; }
+.kafelek .uwaga { margin: 0 0 8px; }
+svg text { fill: var(--szary); font: 11px system-ui, sans-serif; }
+svg .wartosc { fill: var(--tekst); font-weight: 600; }
+.fakty li { margin: 6px 0; }
+.tabela { border-collapse: collapse; width: 100%; font-size: 14px; }
+.tabela td, .tabela th { border-bottom: 1px solid var(--linia); padding: 5px 8px; text-align: left; }
+.tabela td.l { text-align: right; font-variant-numeric: tabular-nums; }
+.o { max-width: 860px; }
+</style>
+</head>
+<body>
+<header>
+  <h1><span>Nomystria</span> · katalog pojęć polskich ustaw</h1>
+  <p class="podtytul">Zwroty, po których widać, czym jest przepis i z czego się składa. Wydobyte automatycznie z Konstytucji RP i 1176 ustaw, przejrzane przez AI, bez przeglądu prawnika.</p>
+</header>
+<nav>
+  <button data-widok="przegladarka" class="aktywny">Przeglądarka</button>
+  <button data-widok="drzewo">Drzewo i mapa ról</button>
+  <button data-widok="ciekawostki">Ciekawostki</button>
+  <button data-widok="o">O katalogu</button>
+</nav>
+<main>
+  <section id="przegladarka" class="widok aktywny">
+    <div class="liczby" id="liczby"></div>
+    <div class="przegladarka">
+      <aside class="filtry">
+        <h3>Szukaj</h3>
+        <input type="search" id="szukaj" placeholder="np. stosuje się, w terminie, może" autocomplete="off">
+        <h3>Typ przepisu</h3><div class="chipy" id="f-typy"></div>
+        <h3>Składnik</h3><div class="chipy" id="f-skladniki"></div>
+        <h3>Warstwa</h3><div class="chipy" id="f-warstwy"></div>
+        <h3>Wystąpienia co najmniej</h3>
+        <select id="f-min"><option value="0">dowolnie</option><option value="10">10</option><option value="100">100</option><option value="1000">1 000</option><option value="10000">10 000</option></select>
+        <h3>Sortuj</h3>
+        <select id="f-sort"><option value="n">najczęstsze</option><option value="u">w największej liczbie ustaw</option><option value="z">alfabetycznie</option><option value="dl">najdłuższe zwroty</option></select>
+        <button class="wyczysc" id="wyczysc">Wyczyść filtry</button>
+      </aside>
+      <div class="lista"><div class="naglowek"><span id="ile"></span><span>wystąpienia · ustawy</span></div><div id="wyniki"></div></div>
+      <article class="karta" id="karta"><p class="pusto">Wybierz zwrot z listy.</p></article>
+    </div>
+  </section>
+  <section id="drzewo" class="widok">
+    <p class="uwaga">Mapa: powierzchnia kafla to liczba fragmentów ustaw, w których występuje sygnał danej roli (jeden fragment może mieć kilka ról). Kliknij kafel, żeby rozwinąć rolę w drzewie poniżej.</p>
+    <div class="mapa" id="mapa"></div>
+    <div class="drzewo" id="drzewo-lista"></div>
+  </section>
+  <section id="ciekawostki" class="widok">
+    <p class="uwaga">Liczone automatycznie wzorcami na pełnym tekście ustaw. Dekada to rok uchwalenia ustawy, a tekst to jej obecne brzmienie po nowelizacjach, więc różnice między epokami są w rzeczywistości większe.</p>
+    <div class="siatka" id="siatka"></div>
+  </section>
+  <section id="o" class="widok"><div class="o" id="o-tresc"></div></section>
+</main>
+<script type="application/json" id="dane">/*__DANE__*/</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("dane").textContent);
+const W = D.wpisy;
+const fmt = n => n.toLocaleString("pl-PL");
+const proc = (a, b) => (100 * a / b).toLocaleString("pl-PL", {maximumFractionDigits: 1}) + "%";
+function el(tag, attrs, ...dzieci) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (k === "klasa") e.className = v;
+    else if (k === "tekst") e.textContent = v;
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else e.setAttribute(k, v);
+  }
+  for (const d of dzieci) if (d != null) e.append(d);
+  return e;
+}
+const svgNS = "http://www.w3.org/2000/svg";
+function svg(tag, attrs, tekst) {
+  const e = document.createElementNS(svgNS, tag);
+  for (const [k, v] of Object.entries(attrs || {})) e.setAttribute(k, v);
+  if (tekst != null) e.textContent = tekst;
+  return e;
+}
+const nazwaRoli = r => r.split(":")[1].replace(/_/g, " ");
+const klasaRoli = r => r.startsWith("typ:") ? "typ" : "skl";
+const pokazZwrot = w => w.w === "W3" ? w.z.replace("|", " / ") : w.z;
+const ROLE = Object.keys(D.role);
+const TYPY = ROLE.filter(r => r.startsWith("typ:")).sort((a, b) => (D.pokrycie.role_fragmentow[b] || 0) - (D.pokrycie.role_fragmentow[a] || 0));
+const SKLADNIKI = ROLE.filter(r => r.startsWith("skladnik:")).sort((a, b) => (D.pokrycie.role_fragmentow[b] || 0) - (D.pokrycie.role_fragmentow[a] || 0));
+const KOLOR_TYP = ["#9a3b26","#b4532a","#c96b3c","#a8472e","#d4834f","#8c3a2a","#bf5d34","#dc9963","#a14f36","#c8764a","#923f2c","#d08b5c","#b0603d","#e0a676","#9e4a30","#c56f45","#d9925f"];
+const KOLOR_SKL = ["#2f6c8f","#3b7ea3","#4a8fb4","#29607f","#5a9dc0","#336f92","#6aa8c9","#24566f"];
+const kolorRoli = r => r.startsWith("typ:") ? KOLOR_TYP[TYPY.indexOf(r) % KOLOR_TYP.length] : KOLOR_SKL[SKLADNIKI.indexOf(r) % KOLOR_SKL.length];
+
+// --- nawigacja ---
+function pokazWidok(nazwa) {
+  document.querySelectorAll("nav button").forEach(b => b.classList.toggle("aktywny", b.dataset.widok === nazwa));
+  document.querySelectorAll(".widok").forEach(s => s.classList.toggle("aktywny", s.id === nazwa));
+  if (nazwa === "drzewo") rysujMape();
+}
+document.querySelectorAll("nav button").forEach(b => b.addEventListener("click", () => pokazWidok(b.dataset.widok)));
+
+// --- liczby ---
+(function () {
+  const typowe = W.filter(w => w.r.some(r => r.startsWith("typ:"))).length;
+  const box = document.getElementById("liczby");
+  for (const [l, o] of [[W.length, "przyjętych zwrotów"], [TYPY.length, "typów przepisu"], [SKLADNIKI.length, "składników"],
+                        [typowe, "zwrotów wskazujących typ"], [proc(D.pokrycie.sciezka, 1), "fragmentów ustaw z typem"]])
+    box.append(el("div", {klasa: "liczba"}, el("b", {tekst: typeof l === "number" ? fmt(l) : l}), el("small", {tekst: o})));
+})();
+
+// --- filtry ---
+const stan = {q: "", role: new Set(), warstwy: new Set(), min: 0, sort: "n", limit: 150, wybrany: null};
+function chip(etykieta, klasa, zestaw, wartosc, tytul) {
+  const b = el("button", {klasa: "chip " + klasa, tekst: etykieta, title: tytul || ""});
+  b.addEventListener("click", () => { zestaw.has(wartosc) ? zestaw.delete(wartosc) : zestaw.add(wartosc); b.classList.toggle("wl"); stan.limit = 150; filtruj(); });
+  return b;
+}
+TYPY.forEach(r => document.getElementById("f-typy").append(chip(nazwaRoli(r), "typ", stan.role, r, D.role[r])));
+SKLADNIKI.forEach(r => document.getElementById("f-skladniki").append(chip(nazwaRoli(r), "skl", stan.role, r, D.role[r])));
+Object.keys(D.warstwy).forEach(w => document.getElementById("f-warstwy").append(chip(w, "warstwa", stan.warstwy, w, D.warstwy[w])));
+const norm = s => s.toLowerCase().normalize("NFC");
+const szukaj = document.getElementById("szukaj");
+szukaj.addEventListener("input", () => { stan.q = norm(szukaj.value.trim()); stan.limit = 150; filtruj(); });
+document.getElementById("f-min").addEventListener("change", e => { stan.min = +e.target.value; filtruj(); });
+document.getElementById("f-sort").addEventListener("change", e => { stan.sort = e.target.value; filtruj(); });
+document.getElementById("wyczysc").addEventListener("click", () => {
+  stan.q = ""; szukaj.value = ""; stan.role.clear(); stan.warstwy.clear(); stan.min = 0;
+  document.getElementById("f-min").value = "0";
+  document.querySelectorAll(".chip.wl").forEach(c => c.classList.remove("wl")); filtruj();
+});
+W.forEach(w => { w._s = norm(pokazZwrot(w)); });
+
+function filtruj() {
+  let lista = W.filter(w => w.n >= stan.min
+    && (!stan.q || w._s.includes(stan.q))
+    && (!stan.role.size || w.r.some(r => stan.role.has(r)))
+    && (!stan.warstwy.size || stan.warstwy.has(w.w)));
+  const s = stan.sort;
+  lista.sort(s === "z" ? (a, b) => a._s.localeCompare(b._s, "pl") : s === "dl" ? (a, b) => b.z.length - a.z.length || b.n - a.n
+           : (a, b) => b[s] - a[s] || a._s.localeCompare(b._s, "pl"));
+  document.getElementById("ile").textContent = fmt(lista.length) + " " + (lista.length === 1 ? "zwrot" : "zwrotów");
+  const box = document.getElementById("wyniki");
+  box.replaceChildren();
+  if (!lista.length) { box.append(el("p", {klasa: "pusto", tekst: "Nic nie pasuje do filtrów."})); return; }
+  for (const w of lista.slice(0, stan.limit)) {
+    const meta = el("div", {klasa: "meta"}, el("span", {tekst: w.w + " · " + D.warstwy[w.w]}));
+    w.r.forEach(r => meta.append(el("span", {klasa: "rola " + klasaRoli(r), tekst: nazwaRoli(r)})));
+    const wiersz = el("div", {klasa: "wiersz" + (stan.wybrany === w ? " wybrany" : ""), onclick: () => wybierz(w)},
+      el("span", {klasa: "zwrot", tekst: pokazZwrot(w)}), el("span", {klasa: "ile", tekst: fmt(w.n) + " · " + fmt(w.u)}), meta);
+    w._el = wiersz;
+    box.append(wiersz);
+  }
+  if (lista.length > stan.limit)
+    box.append(el("button", {klasa: "wiecej", tekst: "Pokaż więcej (" + fmt(lista.length - stan.limit) + ")", onclick: () => { stan.limit += 300; filtruj(); }}));
+}
+
+// --- podświetlenie zwrotu w przykładzie ---
+const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+function wzorceZwrotu(w) {
+  let z = w.z.replace(/^(spójnik|znak): /, "").replace(/^być \+ /, "");
+  const warianty = w.w === "W3" ? z.split("|") : [z];
+  return warianty.map(v => v.split(/\s+/).filter(Boolean).map(t => t === "<n>" ? "\\d+[a-z]*" : esc(t)));
+}
+function zaznacz(tekst, w) {
+  const frag = document.createDocumentFragment();
+  let re = null;
+  for (const tok of wzorceZwrotu(w)) {
+    if (!tok.length) continue;
+    const r = new RegExp("(?<![\\p{L}\\d])" + tok.join("[\\s\\-]+") + "(?![\\p{L}])", "giu");
+    if (r.test(tekst)) { re = r; break; }
+  }
+  if (!re) { frag.append(tekst); return frag; }
+  re.lastIndex = 0;
+  let i = 0, m;
+  while ((m = re.exec(tekst))) {
+    if (!m[0]) { re.lastIndex++; continue; }
+    frag.append(tekst.slice(i, m.index), el("mark", {tekst: m[0]}));
+    i = m.index + m[0].length;
+  }
+  frag.append(tekst.slice(i));
+  return frag;
+}
+
+// --- karta wpisu ---
+function wykresDekad(w) {
+  const wsk = w.d.map((x, i) => D.fragmenty_dekady[i] ? 1000 * x / D.fragmenty_dekady[i] : 0);
+  const max = Math.max(...wsk, 1e-9), sz = 440, wy = 130, kol = sz / 5;
+  const s = svg("svg", {viewBox: `0 0 ${sz} ${wy}`, width: "100%", role: "img", "aria-label": "Częstość według dekady uchwalenia ustawy"});
+  wsk.forEach((v, i) => {
+    const h = Math.round(80 * v / max), x = i * kol + 14;
+    s.append(svg("rect", {x, y: 96 - h, width: kol - 28, height: Math.max(h, 1), rx: 3, fill: "var(--akcent)", opacity: .85}));
+    s.append(svg("text", {x: x + (kol - 28) / 2, y: 90 - h, "text-anchor": "middle", class: "wartosc"}, v.toLocaleString("pl-PL", {maximumFractionDigits: 1})));
+    s.append(svg("text", {x: x + (kol - 28) / 2, y: 112, "text-anchor": "middle"}, D.dekady[i]));
+    s.append(svg("text", {x: x + (kol - 28) / 2, y: 126, "text-anchor": "middle"}, fmt(w.d[i]) + " fragm."));
+  });
+  return s;
+}
+function wybierz(w, przewin) {
+  if (stan.wybrany && stan.wybrany._el) stan.wybrany._el.classList.remove("wybrany");
+  stan.wybrany = w;
+  if (w._el) w._el.classList.add("wybrany");
+  try { history.replaceState(null, "", "#" + encodeURIComponent(w.id)); } catch (e) { /* file:// w części przeglądarek */ }
+  const k = document.getElementById("karta");
+  k.replaceChildren();
+  k.append(el("h2", {tekst: pokazZwrot(w)}), el("div", {klasa: "warstwa-opis", tekst: w.w + " · " + D.warstwy[w.w] + " · " + w.id}));
+  for (const r of w.r) k.append(el("div", {klasa: "opis-roli"}, el("span", {klasa: "rola " + klasaRoli(r), tekst: nazwaRoli(r)}), " " + D.role[r]));
+  const l = el("div", {klasa: "liczby"});
+  for (const [v, o] of [[w.n, "wystąpień"], [w.u, "ustaw"], [w.f, "fragmentów z trafieniem"]])
+    l.append(el("div", {klasa: "liczba"}, el("b", {tekst: fmt(v)}), el("small", {tekst: o})));
+  k.append(l);
+  k.append(el("h4", {tekst: "Przykład"}), el("blockquote", {}, zaznacz(w.p, w)));
+  const eli = w.pa.split(" ")[0], akt = D.akty[eli];
+  const zr = el("div", {klasa: "zrodlo"}, w.pa + (akt ? " · " + akt[0] + " (" + akt[1] + ")" : ""));
+  if (akt && akt[2]) zr.append(" · ", el("a", {href: akt[2], target: "_blank", rel: "noopener noreferrer", tekst: "ISAP"}));
+  k.append(zr);
+  if (w.uw) k.append(el("h4", {tekst: "Uzasadnienie przeglądu"}), el("p", {klasa: "uwaga", tekst: w.uw}));
+  k.append(el("h4", {tekst: "Częstość według dekady uchwalenia ustawy"}), el("p", {klasa: "uwaga", tekst: "Trafienia na 1000 fragmentów ustaw z danej dekady."}), wykresDekad(w));
+  if (w.t.length) {
+    const ul = el("ul", {klasa: "akty"});
+    for (const [e, c] of w.t) {
+      const a = D.akty[e];
+      const li = el("li", {}, el("b", {tekst: fmt(c) + "× "}), (a ? a[0] + " (" + a[1] + ") " : "") + e + " ");
+      if (a && a[2]) li.append(el("a", {href: a[2], target: "_blank", rel: "noopener noreferrer", tekst: "ISAP"}));
+      ul.append(li);
+    }
+    k.append(el("h4", {tekst: "Najwięcej trafień w ustawach"}), ul);
+  }
+  if (przewin) k.scrollIntoView({behavior: "smooth", block: "start"});
+}
+function otworzWpis(w) {
+  pokazWidok("przegladarka");
+  if (!stan.q || !w._s.includes(stan.q)) { stan.q = w._s; szukaj.value = pokazZwrot(w); }
+  filtruj(); wybierz(w, true);
+}
+
+// --- mapa ról (treemap) ---
+function squarify(dane, x, y, sz, wy) {
+  const out = [], suma = dane.reduce((s, d) => s + d.v, 0);
+  let el2 = dane.map(d => ({...d, a: d.v * sz * wy / suma}));
+  function najgorszy(rz, bok) {
+    const s = rz.reduce((t, d) => t + d.a, 0), mx = Math.max(...rz.map(d => d.a)), mn = Math.min(...rz.map(d => d.a));
+    return Math.max(bok * bok * mx / (s * s), (s * s) / (bok * bok * mn));
+  }
+  while (el2.length) {
+    const bok = Math.min(sz, wy);
+    let rz = [el2[0]], i = 1;
+    while (i < el2.length && najgorszy([...rz, el2[i]], bok) <= najgorszy(rz, bok)) { rz.push(el2[i]); i++; }
+    const s = rz.reduce((t, d) => t + d.a, 0);
+    if (sz >= wy) { const sz2 = s / wy; let yy = y; for (const d of rz) { const h = d.a / sz2; out.push({...d, x, y: yy, w: sz2, h}); yy += h; } x += sz2; sz -= sz2; }
+    else { const wy2 = s / sz; let xx = x; for (const d of rz) { const w = d.a / wy2; out.push({...d, x: xx, y, w, h: wy2}); xx += w; } y += wy2; wy -= wy2; }
+    el2 = el2.slice(i);
+  }
+  return out;
+}
+function rysujMape() {
+  const box = document.getElementById("mapa");
+  const sz = box.clientWidth, wy = box.clientHeight;
+  if (!sz) return;
+  const dane = ROLE.map(r => ({r, v: D.pokrycie.role_fragmentow[r] || 0})).filter(d => d.v > 0).sort((a, b) => b.v - a.v);
+  box.replaceChildren();
+  for (const k of squarify(dane, 0, 0, sz, wy)) {
+    const duzy = k.w > 90 && k.h > 38;
+    const kafel = el("div", {klasa: "kafel", title: nazwaRoli(k.r) + ": " + fmt(k.v) + " fragmentów · " + D.role[k.r],
+      onclick: () => rozwinRole(k.r)}, duzy ? el("b", {tekst: nazwaRoli(k.r)}) : null, duzy ? proc(k.v, D.pokrycie.fragmenty) : null);
+    Object.assign(kafel.style, {left: k.x + "px", top: k.y + "px", width: k.w + "px", height: k.h + "px", background: kolorRoli(k.r)});
+    box.append(kafel);
+  }
+}
+window.addEventListener("resize", () => { if (document.getElementById("drzewo").classList.contains("aktywny")) rysujMape(); });
+
+// --- drzewo ---
+const wezlyRol = {};
+(function () {
+  const box = document.getElementById("drzewo-lista");
+  const maxF = Math.max(...Object.values(D.pokrycie.role_fragmentow));
+  for (const [nazwa, role] of [["Typy przepisu — czym jest przepis", TYPY], ["Składniki — z czego się składa", SKLADNIKI]]) {
+    const g = el("details", {klasa: "poziom1", open: ""}, el("summary", {tekst: nazwa}));
+    for (const r of role) {
+      const wpisy = W.filter(w => w.r.includes(r));
+      const f = D.pokrycie.role_fragmentow[r] || 0;
+      const pasek = el("span", {klasa: "pasek"}, el("i"));
+      pasek.firstChild.style.width = (100 * f / maxF) + "%"; pasek.firstChild.style.background = kolorRoli(r);
+      const det = el("details", {klasa: "poziom2"}, el("summary", {}, pasek,
+        el("span", {klasa: "nazwa"}, el("b", {tekst: nazwaRoli(r)})),
+        el("span", {klasa: "opis", tekst: fmt(wpisy.length) + " zwrotów · " + proc(f, D.pokrycie.fragmenty) + " fragmentów · " + D.role[r]})));
+      let zbudowane = false;
+      det.addEventListener("toggle", () => {
+        if (!det.open || zbudowane) return;
+        zbudowane = true;
+        const wgW = {};
+        wpisy.forEach(w => (wgW[w.w] = wgW[w.w] || []).push(w));
+        for (const ww of Object.keys(wgW).sort((a, b) => wgW[b].length - wgW[a].length)) {
+          const lista = wgW[ww].sort((a, b) => b.n - a.n);
+          const d3 = el("details", {klasa: "poziom3"}, el("summary", {}, el("span", {tekst: ww + " · " + D.warstwy[ww]}), el("span", {klasa: "opis", tekst: fmt(lista.length) + " zwrotów"})));
+          const zw = el("div", {klasa: "zwroty"});
+          lista.slice(0, 60).forEach(w => zw.append(el("button", {onclick: () => otworzWpis(w), title: fmt(w.n) + " wystąpień"}, pokazZwrot(w) + " ", el("small", {tekst: fmt(w.n)}))));
+          if (lista.length > 60) zw.append(el("span", {klasa: "opis", tekst: "… i " + fmt(lista.length - 60) + " więcej w przeglądarce"}));
+          d3.append(zw);
+          det.append(d3);
+        }
+      });
+      wezlyRol[r] = det;
+      g.append(det);
+    }
+    box.append(g);
+  }
+})();
+function rozwinRole(r) {
+  const d = wezlyRol[r];
+  d.parentElement.open = true; d.open = true;
+  d.scrollIntoView({behavior: "smooth", block: "start"});
+}
+
+// --- ciekawostki ---
+function kafelek(tytul, opis, ...tresc) {
+  return el("div", {klasa: "kafelek"}, el("h3", {tekst: tytul}), opis ? el("p", {klasa: "uwaga", tekst: opis}) : null, ...tresc);
+}
+function linia(wartosci, etykiety) {
+  const sz = 300, wy = 120, max = Math.max(...wartosci) * 1.15 || 1;
+  const s = svg("svg", {viewBox: `0 0 ${sz} ${wy}`, width: "100%"});
+  const x = i => 22 + i * (sz - 44) / (wartosci.length - 1), y = v => 86 - 70 * v / max;
+  s.append(svg("polyline", {points: wartosci.map((v, i) => x(i) + "," + y(v)).join(" "), fill: "none", stroke: "var(--akcent)", "stroke-width": 2.5}));
+  wartosci.forEach((v, i) => {
+    s.append(svg("circle", {cx: x(i), cy: y(v), r: 3.5, fill: "var(--akcent)"}));
+    s.append(svg("text", {x: x(i), y: y(v) - 8, "text-anchor": "middle", class: "wartosc"}, v.toLocaleString("pl-PL")));
+    s.append(svg("text", {x: x(i), y: 104, "text-anchor": "middle"}, etykiety[i].replace("przed ", "<").replace("od ", "≥")));
+  });
+  return s;
+}
+function slupki(pary, format) {
+  const wiersz = 22, sz = 320, s = svg("svg", {viewBox: `0 0 ${sz} ${pary.length * wiersz + 4}`, width: "100%"});
+  const max = Math.max(...pary.map(p => p[1]));
+  pary.forEach(([k, v], i) => {
+    const y = i * wiersz;
+    s.append(svg("text", {x: 0, y: y + 15}, format ? format(k) : String(k)));
+    s.append(svg("rect", {x: 120, y: y + 4, width: Math.max(2, 150 * v / max), height: 14, rx: 3, fill: "var(--akcent)", opacity: .85}));
+    s.append(svg("text", {x: 124 + 150 * v / max, y: y + 15, class: "wartosc"}, fmt(v)));
+  });
+  return s;
+}
+(function () {
+  const C = D.ciekawostki, box = document.getElementById("siatka");
+  for (const t of C.trendy)
+    box.append(kafelek(t.nazwa, "Na 10 tys. słów ustaw uchwalonych w danej dekadzie (razem " + fmt(t.razem) + ").", linia(t.na10k, C.dekady)));
+  const top3 = C.dni.slice(0, 3).reduce((s, p) => s + p[1], 0);
+  box.append(kafelek("Ulubione terminy ustawodawcy", "„w terminie N dni”: " + fmt(C.dni_razem) + " wystąpień; trzy najczęstsze to " + proc(top3, C.dni_razem) + ".", slupki(C.dni, k => k + " dni")));
+  box.append(kafelek("Terminy w miesiącach", "„w terminie N miesięcy”.", slupki(C.miesiace, k => k + " mies.")));
+  box.append(kafelek("Rodzaje sankcji", "Wystąpienia w tekście ustaw.", slupki(C.sankcje)));
+  box.append(kafelek("Kara pozbawienia wolności", "Górna granica kary.", slupki(C.wiezienie)));
+  const ul = el("ul", {klasa: "fakty"});
+  ul.append(el("li", {tekst: "Najczęściej zmieniana: " + C.najczesciej_zmieniane[0][1] + " — " + fmt(C.najczesciej_zmieniane[0][2]) + " ustaw zmieniających."}));
+  C.najczesciej_zmieniane.slice(1).forEach(z => ul.append(el("li", {tekst: z[1] + " — " + fmt(z[2]) + " zmian."})));
+  ul.append(el("li", {tekst: fmt(C.bez_zmian) + " z " + fmt(C.liczba_ustaw) + " ustaw nie zmieniono ani razu."}));
+  ul.append(el("li", {tekst: "Najstarsza obowiązująca: " + C.najstarsza[1] + " (" + C.najstarsza[2] + ")."}));
+  ul.append(el("li", {tekst: "Najdłuższe oznaczenie artykułu: art. " + C.najdluzsze_oznaczenie[0] + " — " + C.najdluzsze_oznaczenie[2] + "."}));
+  box.append(kafelek("Ustawy w liczbach", null, ul));
+})();
+
+// --- o katalogu ---
+(function () {
+  const o = document.getElementById("o-tresc");
+  o.append(el("h2", {tekst: "Czym jest katalog pojęć"}),
+    el("p", {tekst: "Katalog to inwentarz zwrotów i konstrukcji, którymi polskie ustawy wyrażają, czym jest przepis (typ: obowiązek, definicja, sankcja…) i z czego się składa (składnik: warunek, termin, podmiot…). Kandydatów wydobyto automatycznie z całego korpusu w 12 warstwach, a każdy przejrzał model AI według spisanych reguł, z kontrolą zgodności i ślepą próbą. Wyniki nie były sprawdzane przez prawnika."}),
+    el("p", {tekst: "Zwrot mówi, jakie role może sygnalizować, a nie jaką rolę ma konkretny przepis: „podlega” bywa obowiązkiem albo sankcją, „stosuje się” zakresem albo odesłaniem. Rozstrzyga to klasyfikacja zapisów (S010)."}));
+  const t = el("table", {klasa: "tabela"}, el("tr", {}, el("th", {tekst: "Warstwa"}), el("th", {tekst: "Co wydobywa"}), el("th", {tekst: "Zwroty"})));
+  for (const [w, opis] of Object.entries(D.warstwy))
+    t.append(el("tr", {}, el("td", {tekst: w}), el("td", {tekst: opis}), el("td", {klasa: "l", tekst: fmt(W.filter(x => x.w === w).length)})));
+  o.append(el("h3", {tekst: "Warstwy"}), t);
+  o.append(el("h3", {tekst: "Pokrycie"}), el("p", {tekst: "Korpus ma " + fmt(D.pokrycie.fragmenty) + " fragmentów ustaw. " + proc(D.pokrycie.sciezka, 1) +
+    " z nich ma typ, licząc wprowadzenie do wyliczenia; " + fmt(D.pokrycie.reszta) + " fragmentów nie ma żadnego sygnału typu."}));
+  o.append(el("p", {klasa: "uwaga", tekst: "Źródła: katalog-pojec/katalog.csv, specyfikacje S009 i S014 w repozytorium Nomystria. Teksty ustaw: ISAP i API ELI Sejmu. Wiążą wyłącznie teksty ogłoszone w Dzienniku Ustaw."}));
+})();
+
+// --- start ---
+filtruj();
+const zHasha = decodeURIComponent(location.hash.slice(1));
+const start = W.find(w => w.id === zHasha) || [...W].sort((a, b) => b.n - a.n)[0];
+if (start) wybierz(start);
+</script>
+</body>
+</html>
