@@ -71,10 +71,10 @@ a { color: var(--akcent); }
 .pusto { color: var(--szary); padding: 30px 0; text-align: center; }
 .akty li { margin: 3px 0; }
 /* drzewo */
-.mapa { width: 100%; height: 420px; position: relative; margin-bottom: 18px; }
-.kafel { position: absolute; border: 1px solid var(--tlo); border-radius: 4px; padding: 6px 8px; overflow: hidden; cursor: pointer; color: #fff; font-size: 13px; line-height: 1.3; }
-.kafel b { display: block; font-size: 14px; }
-.kafel:hover { filter: brightness(1.08); }
+.ile-rol { margin: 6px 0 18px; }
+.ile-rol td, .ile-rol th { padding: 4px 10px; text-align: right; }
+.ile-rol td:first-child, .ile-rol th:first-child { text-align: left; }
+.drzewo .poziom1 > summary .opis { font-weight: 400; font-size: 13px; }
 .drzewo details { margin: 2px 0; }
 .drzewo summary { cursor: pointer; padding: 5px 4px; border-radius: 5px; display: flex; gap: 10px; align-items: center; }
 .drzewo summary:hover { background: var(--panel); }
@@ -88,14 +88,8 @@ a { color: var(--akcent); }
 .drzewo .zwroty { margin: 4px 0 8px 46px; display: flex; flex-wrap: wrap; gap: 4px; }
 .drzewo .zwroty button { border: 1px solid var(--linia); background: var(--panel); color: var(--tekst); border-radius: 5px; padding: 1px 7px; font-family: inherit; font-size: 13px; cursor: pointer; }
 .drzewo .zwroty button small { color: var(--szary); }
-/* ciekawostki */
-.siatka { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
-.kafelek { background: var(--panel); border: 1px solid var(--linia); border-radius: 10px; padding: 14px 16px; box-shadow: var(--cien); }
-.kafelek h3 { margin: 0 0 4px; font-size: 15px; }
-.kafelek .uwaga { margin: 0 0 8px; }
 svg text { fill: var(--szary); font: 11px system-ui, sans-serif; }
 svg .wartosc { fill: var(--tekst); font-weight: 600; }
-.fakty li { margin: 6px 0; }
 .tabela { border-collapse: collapse; width: 100%; font-size: 14px; }
 .tabela td, .tabela th { border-bottom: 1px solid var(--linia); padding: 5px 8px; text-align: left; }
 .tabela td.l { text-align: right; font-variant-numeric: tabular-nums; }
@@ -109,9 +103,7 @@ svg .wartosc { fill: var(--tekst); font-weight: 600; }
 </header>
 <nav>
   <button data-widok="przegladarka" class="aktywny">Przeglądarka</button>
-  <button data-widok="drzewo">Drzewo i mapa ról</button>
-  <button data-widok="ciekawostki">Ciekawostki</button>
-  <button data-widok="o">O katalogu</button>
+  <button data-widok="drzewo">Drzewo ról</button>
 </nav>
 <main>
   <section id="przegladarka" class="widok aktywny">
@@ -134,15 +126,9 @@ svg .wartosc { fill: var(--tekst); font-weight: 600; }
     </div>
   </section>
   <section id="drzewo" class="widok">
-    <p class="uwaga">Mapa: powierzchnia kafla to liczba fragmentów ustaw, w których występuje sygnał danej roli (jeden fragment może mieć kilka ról). Kliknij kafel, żeby rozwinąć rolę w drzewie poniżej.</p>
-    <div class="mapa" id="mapa"></div>
+    <div id="drzewo-wstep"></div>
     <div class="drzewo" id="drzewo-lista"></div>
   </section>
-  <section id="ciekawostki" class="widok">
-    <p class="uwaga">Liczone automatycznie wzorcami na pełnym tekście ustaw. Dekada to rok uchwalenia ustawy, a tekst to jej obecne brzmienie po nowelizacjach, więc różnice między epokami są w rzeczywistości większe.</p>
-    <div class="siatka" id="siatka"></div>
-  </section>
-  <section id="o" class="widok"><div class="o" id="o-tresc"></div></section>
 </main>
 <script type="application/json" id="dane">/*__DANE__*/</script>
 <script>
@@ -184,7 +170,6 @@ const kolorRoli = r => r.startsWith("typ:") ? KOLOR_TYP[TYPY.indexOf(r) % KOLOR_
 function pokazWidok(nazwa) {
   document.querySelectorAll("nav button").forEach(b => b.classList.toggle("aktywny", b.dataset.widok === nazwa));
   document.querySelectorAll(".widok").forEach(s => s.classList.toggle("aktywny", s.id === nazwa));
-  if (nazwa === "drzewo") rysujMape();
 }
 document.querySelectorAll("nav button").forEach(b => b.addEventListener("click", () => pokazWidok(b.dataset.widok)));
 
@@ -193,7 +178,7 @@ document.querySelectorAll("nav button").forEach(b => b.addEventListener("click",
   const typowe = W.filter(w => w.r.some(r => r.startsWith("typ:"))).length;
   const box = document.getElementById("liczby");
   for (const [l, o] of [[W.length, "przyjętych zwrotów"], [TYPY.length, "typów przepisu"], [SKLADNIKI.length, "składników"],
-                        [typowe, "zwrotów wskazujących typ"], [proc(D.pokrycie.sciezka, 1), "fragmentów ustaw z typem"]])
+                        [typowe, "zwrotów wskazujących typ"], [proc(D.pokrycie.fragmenty - D.pokrycie.ile_rol.typy[0], D.pokrycie.fragmenty), "fragmentów ustaw ma zwrot-sygnał typu"]])
     box.append(el("div", {klasa: "liczba"}, el("b", {tekst: typeof l === "number" ? fmt(l) : l}), el("small", {tekst: o})));
 })();
 
@@ -323,56 +308,33 @@ function otworzWpis(w) {
   filtruj(); wybierz(w, true);
 }
 
-// --- mapa ról (treemap) ---
-function squarify(dane, x, y, sz, wy) {
-  const out = [], suma = dane.reduce((s, d) => s + d.v, 0);
-  let el2 = dane.map(d => ({...d, a: d.v * sz * wy / suma}));
-  function najgorszy(rz, bok) {
-    const s = rz.reduce((t, d) => t + d.a, 0), mx = Math.max(...rz.map(d => d.a)), mn = Math.min(...rz.map(d => d.a));
-    return Math.max(bok * bok * mx / (s * s), (s * s) / (bok * bok * mn));
-  }
-  while (el2.length) {
-    const bok = Math.min(sz, wy);
-    let rz = [el2[0]], i = 1;
-    while (i < el2.length && najgorszy([...rz, el2[i]], bok) <= najgorszy(rz, bok)) { rz.push(el2[i]); i++; }
-    const s = rz.reduce((t, d) => t + d.a, 0);
-    if (sz >= wy) { const sz2 = s / wy; let yy = y; for (const d of rz) { const h = d.a / sz2; out.push({...d, x, y: yy, w: sz2, h}); yy += h; } x += sz2; sz -= sz2; }
-    else { const wy2 = s / sz; let xx = x; for (const d of rz) { const w = d.a / wy2; out.push({...d, x: xx, y, w, h: wy2}); xx += w; } y += wy2; wy -= wy2; }
-    el2 = el2.slice(i);
-  }
-  return out;
-}
-function rysujMape() {
-  const box = document.getElementById("mapa");
-  const sz = box.clientWidth, wy = box.clientHeight;
-  if (!sz) return;
-  const dane = ROLE.map(r => ({r, v: D.pokrycie.role_fragmentow[r] || 0})).filter(d => d.v > 0).sort((a, b) => b.v - a.v);
-  box.replaceChildren();
-  for (const k of squarify(dane, 0, 0, sz, wy)) {
-    const duzy = k.w > 90 && k.h > 38;
-    const kafel = el("div", {klasa: "kafel", title: nazwaRoli(k.r) + ": " + fmt(k.v) + " fragmentów · " + D.role[k.r],
-      onclick: () => rozwinRole(k.r)}, duzy ? el("b", {tekst: nazwaRoli(k.r)}) : null, duzy ? proc(k.v, D.pokrycie.fragmenty) : null);
-    Object.assign(kafel.style, {left: k.x + "px", top: k.y + "px", width: k.w + "px", height: k.h + "px", background: kolorRoli(k.r)});
-    box.append(kafel);
-  }
-}
-window.addEventListener("resize", () => { if (document.getElementById("drzewo").classList.contains("aktywny")) rysujMape(); });
-
 // --- drzewo ---
+(function () {
+  const N = D.pokrycie.fragmenty, ir = D.pokrycie.ile_rol;
+  const t = el("table", {klasa: "tabela ile-rol"}, el("tr", {}, el("th", {tekst: "Ile ról ma fragment"}),
+    ...["0", "1", "2", "3", "4 i więcej"].map(x => el("th", {tekst: x}))));
+  for (const [k, n] of [["typy", "typów"], ["skladniki", "składników"]])
+    t.append(el("tr", {}, el("td", {tekst: n}), ...ir[k].map(v => el("td", {klasa: "l", tekst: proc(v, N)}))));
+  document.getElementById("drzewo-wstep").append(
+    el("p", {tekst: "Typ i składnik to dwie osobne klasyfikacje. Typ mówi, czym jest przepis (obowiązek, definicja, sankcja…), składnik – z czego się składa (warunek, termin, podmiot…). Ustawy podzielono na " + fmt(N) + " fragmentów (ustęp, punkt, litera albo artykuł bez ustępów)."}),
+    el("p", {tekst: "Procent przy roli to odsetek wszystkich fragmentów, w których występuje co najmniej jeden zwrot z katalogu sygnalizujący tę rolę. To sygnał ze zwrotu, a nie rozstrzygnięcie, jaki to przepis – to robi dopiero klasyfikacja zapisów (S010). Jeden fragment może mieć kilka typów i kilka składników naraz, więc procenty nie sumują się do 100%:"}),
+    t);
+})();
 const wezlyRol = {};
 (function () {
   const box = document.getElementById("drzewo-lista");
-  const maxF = Math.max(...Object.values(D.pokrycie.role_fragmentow));
-  for (const [nazwa, role] of [["Typy przepisu — czym jest przepis", TYPY], ["Składniki — z czego się składa", SKLADNIKI]]) {
-    const g = el("details", {klasa: "poziom1", open: ""}, el("summary", {tekst: nazwa}));
+  const N = D.pokrycie.fragmenty, ir = D.pokrycie.ile_rol;
+  for (const [nazwa, role, k] of [["Typy przepisu — czym jest przepis", TYPY, "typy"], ["Składniki — z czego się składa", SKLADNIKI, "skladniki"]]) {
+    const g = el("details", {klasa: "poziom1", open: ""}, el("summary", {}, el("span", {tekst: nazwa}),
+      el("span", {klasa: "opis", tekst: "co najmniej jeden sygnał: " + proc(N - ir[k][0], N) + " fragmentów"})));
     for (const r of role) {
       const wpisy = W.filter(w => w.r.includes(r));
       const f = D.pokrycie.role_fragmentow[r] || 0;
       const pasek = el("span", {klasa: "pasek"}, el("i"));
-      pasek.firstChild.style.width = (100 * f / maxF) + "%"; pasek.firstChild.style.background = kolorRoli(r);
+      pasek.firstChild.style.width = (100 * f / N) + "%"; pasek.firstChild.style.background = kolorRoli(r);
       const det = el("details", {klasa: "poziom2"}, el("summary", {}, pasek,
         el("span", {klasa: "nazwa"}, el("b", {tekst: nazwaRoli(r)})),
-        el("span", {klasa: "opis", tekst: fmt(wpisy.length) + " zwrotów · " + proc(f, D.pokrycie.fragmenty) + " fragmentów · " + D.role[r]})));
+        el("span", {klasa: "opis", tekst: proc(f, N) + " fragmentów ma sygnał · " + fmt(wpisy.length) + " zwrotów w katalogu · " + D.role[r]})));
       let zbudowane = false;
       det.addEventListener("toggle", () => {
         if (!det.open || zbudowane) return;
@@ -395,72 +357,6 @@ const wezlyRol = {};
     box.append(g);
   }
 })();
-function rozwinRole(r) {
-  const d = wezlyRol[r];
-  d.parentElement.open = true; d.open = true;
-  d.scrollIntoView({behavior: "smooth", block: "start"});
-}
-
-// --- ciekawostki ---
-function kafelek(tytul, opis, ...tresc) {
-  return el("div", {klasa: "kafelek"}, el("h3", {tekst: tytul}), opis ? el("p", {klasa: "uwaga", tekst: opis}) : null, ...tresc);
-}
-function linia(wartosci, etykiety) {
-  const sz = 300, wy = 120, max = Math.max(...wartosci) * 1.15 || 1;
-  const s = svg("svg", {viewBox: `0 0 ${sz} ${wy}`, width: "100%"});
-  const x = i => 22 + i * (sz - 44) / (wartosci.length - 1), y = v => 86 - 70 * v / max;
-  s.append(svg("polyline", {points: wartosci.map((v, i) => x(i) + "," + y(v)).join(" "), fill: "none", stroke: "var(--akcent)", "stroke-width": 2.5}));
-  wartosci.forEach((v, i) => {
-    s.append(svg("circle", {cx: x(i), cy: y(v), r: 3.5, fill: "var(--akcent)"}));
-    s.append(svg("text", {x: x(i), y: y(v) - 8, "text-anchor": "middle", class: "wartosc"}, v.toLocaleString("pl-PL")));
-    s.append(svg("text", {x: x(i), y: 104, "text-anchor": "middle"}, etykiety[i].replace("przed ", "<").replace("od ", "≥")));
-  });
-  return s;
-}
-function slupki(pary, format) {
-  const wiersz = 22, sz = 320, s = svg("svg", {viewBox: `0 0 ${sz} ${pary.length * wiersz + 4}`, width: "100%"});
-  const max = Math.max(...pary.map(p => p[1]));
-  pary.forEach(([k, v], i) => {
-    const y = i * wiersz;
-    s.append(svg("text", {x: 0, y: y + 15}, format ? format(k) : String(k)));
-    s.append(svg("rect", {x: 120, y: y + 4, width: Math.max(2, 150 * v / max), height: 14, rx: 3, fill: "var(--akcent)", opacity: .85}));
-    s.append(svg("text", {x: 124 + 150 * v / max, y: y + 15, class: "wartosc"}, fmt(v)));
-  });
-  return s;
-}
-(function () {
-  const C = D.ciekawostki, box = document.getElementById("siatka");
-  for (const t of C.trendy)
-    box.append(kafelek(t.nazwa, "Na 10 tys. słów ustaw uchwalonych w danej dekadzie (razem " + fmt(t.razem) + ").", linia(t.na10k, C.dekady)));
-  const top3 = C.dni.slice(0, 3).reduce((s, p) => s + p[1], 0);
-  box.append(kafelek("Ulubione terminy ustawodawcy", "„w terminie N dni”: " + fmt(C.dni_razem) + " wystąpień; trzy najczęstsze to " + proc(top3, C.dni_razem) + ".", slupki(C.dni, k => k + " dni")));
-  box.append(kafelek("Terminy w miesiącach", "„w terminie N miesięcy”.", slupki(C.miesiace, k => k + " mies.")));
-  box.append(kafelek("Rodzaje sankcji", "Wystąpienia w tekście ustaw.", slupki(C.sankcje)));
-  box.append(kafelek("Kara pozbawienia wolności", "Górna granica kary.", slupki(C.wiezienie)));
-  const ul = el("ul", {klasa: "fakty"});
-  ul.append(el("li", {tekst: "Najczęściej zmieniana: " + C.najczesciej_zmieniane[0][1] + " — " + fmt(C.najczesciej_zmieniane[0][2]) + " ustaw zmieniających."}));
-  C.najczesciej_zmieniane.slice(1).forEach(z => ul.append(el("li", {tekst: z[1] + " — " + fmt(z[2]) + " zmian."})));
-  ul.append(el("li", {tekst: fmt(C.bez_zmian) + " z " + fmt(C.liczba_ustaw) + " ustaw nie zmieniono ani razu."}));
-  ul.append(el("li", {tekst: "Najstarsza obowiązująca: " + C.najstarsza[1] + " (" + C.najstarsza[2] + ")."}));
-  ul.append(el("li", {tekst: "Najdłuższe oznaczenie artykułu: art. " + C.najdluzsze_oznaczenie[0] + " — " + C.najdluzsze_oznaczenie[2] + "."}));
-  box.append(kafelek("Ustawy w liczbach", null, ul));
-})();
-
-// --- o katalogu ---
-(function () {
-  const o = document.getElementById("o-tresc");
-  o.append(el("h2", {tekst: "Czym jest katalog pojęć"}),
-    el("p", {tekst: "Katalog to inwentarz zwrotów i konstrukcji, którymi polskie ustawy wyrażają, czym jest przepis (typ: obowiązek, definicja, sankcja…) i z czego się składa (składnik: warunek, termin, podmiot…). Kandydatów wydobyto automatycznie z całego korpusu w 12 warstwach, a każdy przejrzał model AI według spisanych reguł, z kontrolą zgodności i ślepą próbą. Wyniki nie były sprawdzane przez prawnika."}),
-    el("p", {tekst: "Zwrot mówi, jakie role może sygnalizować, a nie jaką rolę ma konkretny przepis: „podlega” bywa obowiązkiem albo sankcją, „stosuje się” zakresem albo odesłaniem. Rozstrzyga to klasyfikacja zapisów (S010)."}));
-  const t = el("table", {klasa: "tabela"}, el("tr", {}, el("th", {tekst: "Warstwa"}), el("th", {tekst: "Nazwa"}), el("th", {tekst: "Co łapie (przykłady)"}), el("th", {tekst: "Zwroty"})));
-  for (const [w, opis] of WARSTWY.map(w => [w, D.warstwy[w]]))
-    t.append(el("tr", {}, el("td", {tekst: w}), el("td", {tekst: opis}), el("td", {tekst: D.warstwy_opis[w]}), el("td", {klasa: "l", tekst: fmt(W.filter(x => x.w === w).length)})));
-  o.append(el("h3", {tekst: "Warstwy"}), t);
-  o.append(el("h3", {tekst: "Pokrycie"}), el("p", {tekst: "Korpus ma " + fmt(D.pokrycie.fragmenty) + " fragmentów ustaw. " + proc(D.pokrycie.sciezka, 1) +
-    " z nich ma typ, licząc wprowadzenie do wyliczenia; " + fmt(D.pokrycie.reszta) + " fragmentów nie ma żadnego sygnału typu."}));
-  o.append(el("p", {klasa: "uwaga", tekst: "Źródła: katalog-pojec/katalog.csv, specyfikacje S009 i S014 w repozytorium Nomystria. Teksty ustaw: ISAP i API ELI Sejmu. Wiążą wyłącznie teksty ogłoszone w Dzienniku Ustaw."}));
-})();
-
 // --- start ---
 filtruj();
 const zHasha = decodeURIComponent(location.hash.slice(1));

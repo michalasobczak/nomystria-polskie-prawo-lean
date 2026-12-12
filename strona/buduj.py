@@ -2,7 +2,7 @@
 """S014: generator lokalnej strony katalogu pojęć.
 
 Czyta przyjęte wpisy `katalog-pojec/katalog.csv`, dopasowuje je do fragmentów korpusu tą samą
-metodą co `katalog-pojec/pokrycie.py`, liczy rozkłady i ciekawostki, a wynik wpisuje jako JSON
+metodą co `katalog-pojec/pokrycie.py`, liczy rozkłady, a wynik wpisuje jako JSON
 do `szablon.html`. Powstaje jeden plik `katalog-pojec.html`, który działa z dysku, bez serwera
 i bez sieci. Tylko biblioteka standardowa; nic nie zapisuje poza `strona/`.
 
@@ -75,20 +75,6 @@ ROLE = {
     "skladnik:skutek": "co z tego wynika", "skladnik:odesłanie": "wskazanie innego przepisu",
     "skladnik:podmiot": "kto: organ, osoba, instytucja", "skladnik:spójnik_wyliczenia": "i, oraz, lub, albo w wyliczeniu",
 }
-TRENDY = [  # (etykieta, wzorzec) – liczone na pełnym tekście ustaw, na 10 tys. słów
-    ("„może / mogą”", r"\bmoż[ea]\b|\bmogą\b"),
-    ("„nie może / nie mogą”", r"\bnie moż[ea]\b|\bnie mogą\b"),
-    ("„powinien”", r"\bpowin(?:ien|na|no|ni)\b"),
-    ("„obowiązany”", r"\bobowiązan[yaei]\b"),
-    ("„o którym mowa”", r"o któr\w+ mowa"),
-    ("„stosuje się odpowiednio”", r"stosuje się odpowiednio"),
-    ("„minister właściwy do spraw”", r"minist\w+ właściw\w+ do spraw"),
-    ("„elektroniczny”", r"\belektroniczn\w+"),
-    ("„Unii Europejskiej”", r"Unii Europejskiej"),
-    ("„niezwłocznie”", r"\bniezwłocznie\b"),
-]
-SANKCJE = [("kara pieniężna", r"\bkar\w* pieniężn\w*"), ("grzywna", r"\bgrzywn\w*"),
-           ("pozbawienie wolności", r"pozbawienia wolności"), ("ograniczenie wolności", r"ograniczenia wolności")]
 
 
 def dekada(rok):
@@ -110,69 +96,19 @@ def wczytaj_wpisy():
         return [r for r in csv.DictReader(f) if r["status"] == "przyjęty"]
 
 
-def tekst_ustawy(a):
-    with open(os.path.join(REPO, a["plik"]), encoding="utf-8") as f:
-        t = f.read()
-    if t.startswith("---\n"):
-        t = t[t.index("\n---\n", 4) + 5:]
-    return t
-
-
-def ciekawostki(akty):
-    """Statystyki pełnego tekstu ustaw (bez Konstytucji), liczone wzorcami."""
-    ustawy = [a for a in akty.values() if a["plik"].startswith("dane/ustawy")]
-    slowa = [0] * 5
-    trendy = {n: [0] * 5 for n, _ in TRENDY}
-    dni, miesiace = collections.Counter(), collections.Counter()
-    sankcje = collections.Counter()
-    wiezienie = collections.Counter()
-    oznaczenia = []
-    for a in sorted(ustawy, key=lambda a: a["eli"]):
-        t = tekst_ustawy(a)
-        d = dekada(int(a["data_aktu"][:4]))
-        slowa[d] += len(t.split())
-        for n, p in TRENDY:
-            trendy[n][d] += len(re.findall(p, t))
-        for m in re.finditer(r"\bw terminie (\d+) (dni|miesięcy|miesiąca|miesiące)\b", t):
-            (dni if m.group(2) == "dni" else miesiace)[int(m.group(1))] += 1
-        for n, p in SANKCJE:
-            sankcje[n] += len(re.findall(p, t))
-        for m in re.finditer(r"pozbawienia wolności(?: od [^,;]{1,30}?)? do (?:lat (\d+)|(\d+) lat|roku\b)", t):
-            lata = m.group(1) or m.group(2)
-            wiezienie["do roku" if not lata else "do %s lat" % lata] += 1
-        for x in re.findall(r"(?m)^(?:\*\*)?Art\. (\d+[a-z]*)\.", t):
-            oznaczenia.append((len(re.sub(r"\d", "", x)), x, a["eli"]))
-    zmiany = sorted(ustawy, key=lambda a: (-int(a["liczba_ustaw_zmieniajacych"] or 0), a["eli"]))
-    najstarsza = min(ustawy, key=lambda a: (a["data_aktu"], a["eli"]))
-    oznaczenie = max(oznaczenia)
-    return {
-        "dekady": DEKADY,
-        "slowa": slowa,
-        "trendy": [{"nazwa": n, "na10k": [round(10000 * trendy[n][i] / slowa[i], 1) for i in range(5)],
-                    "razem": sum(trendy[n])} for n, _ in TRENDY],
-        "dni": [[k, v] for k, v in dni.most_common(10)],
-        "dni_razem": sum(dni.values()),
-        "miesiace": [[k, v] for k, v in miesiace.most_common(6)],
-        "sankcje": [[n, sankcje[n]] for n, _ in SANKCJE],
-        "wiezienie": [[k, v] for k, v in sorted(wiezienie.items(), key=lambda x: (-x[1], x[0]))[:8]],
-        "najczesciej_zmieniane": [[a["eli"], krotki_tytul(a["tytul"]), int(a["liczba_ustaw_zmieniajacych"] or 0)]
-                                  for a in zmiany[:5]],
-        "bez_zmian": sum(1 for a in ustawy if not int(a["liczba_ustaw_zmieniajacych"] or 0)),
-        "najstarsza": [najstarsza["eli"], krotki_tytul(najstarsza["tytul"]), najstarsza["data_aktu"]],
-        "najdluzsze_oznaczenie": [oznaczenie[1], oznaczenie[2], krotki_tytul(akty[oznaczenie[2]]["tytul"])],
-        "liczba_ustaw": len(ustawy),
-    }
-
-
 def zbierz():
     akty = wczytaj_akty()
     wpisy = wczytaj_wpisy()
     frs, _, kat = P.przebieg()
     frag_dek = [0] * 5
+    ile_rol = {"typy": [0] * 5, "skladniki": [0] * 5}
     licz = collections.defaultdict(lambda: [0, [0] * 5, collections.Counter()])
     for f in frs:
         d = dekada(int(akty[f["eli"]]["data_aktu"][:4]))
         frag_dek[d] += 1
+        if f["rola"] != "tytul":  # ile typów i ile składników ma fragment (0, 1, 2, 3, 4+)
+            for klucz, prefiks in (("typy", "typ:"), ("skladniki", "skladnik:")):
+                ile_rol[klucz][min(4, sum(1 for r in f["role"] if r.startswith(prefiks)))] += 1
         for w, k in set(f["trafienia"]):
             x = licz[(w, k)]
             x[0] += 1
@@ -202,8 +138,8 @@ def zbierz():
         "wpisy": out,
         "pokrycie": {"fragmenty": pokrycie["fragmenty"], "reszta": pokrycie["reszta"],
                      "sciezka": pokrycie["poziomy"]["razem"]["odsetek_sciezka"],
-                     "role_fragmentow": dict(sorted(pokrycie["role_fragmentow"].items()))},
-        "ciekawostki": ciekawostki(akty),
+                     "role_fragmentow": dict(sorted(pokrycie["role_fragmentow"].items())),
+                     "ile_rol": ile_rol},
     }
 
 
