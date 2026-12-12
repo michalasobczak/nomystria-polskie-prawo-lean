@@ -166,16 +166,17 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 207 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
-- **Problemy:** 609 (waga wysoka: 10, średnia: 452, niska: 147)
+- **Przeanalizowano:** 208 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
+- **Problemy:** 612 (waga wysoka: 10, średnia: 454, niska: 148)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1), [o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytor…](analizy/DU_2022_583.md) (1), [o ochotniczych strażach pożarnych](analizy/DU_2021_2490.md) (1), [o kasach zapomogowo-pożyczkowych](analizy/DU_2021_1666.md) (1), [o Państwowej Komisji do spraw przeciwdziałania wykorzystaniu seksualne…](analizy/DU_2019_1820.md) (1)
-- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 334 z 348 ocenionych problemów potwierdzonych; zweryfikowano 105 z 191 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
-- **Następna:** o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych (DU/2019/848)
+- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 334 z 348 ocenionych problemów potwierdzonych; zweryfikowano 105 z 192 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
+- **Następna:** o wspieraniu działalności naukowej z Funduszu Polskiej Nauki (DU/2019/823)
 
 Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie. „Weryfikacja”: problemy potwierdzone przez drugi model w ślepej ocenie, z odsyłaczem do werdyktów; „–” gdy nie ma czego weryfikować (0 problemów), „czeka” gdy weryfikacja jeszcze nie objęła raportu.
 
 | Lp | Data | Nr ustawy | Problemy | Weryfikacja | Analiza |
 | ---: | --- | --- | ---: | ---: | --- |
+| 208 | 2019-04-04 | [DU/2019/848](analizy/DU_2019_848.md) | 3 | czeka | 2026-12-12 08:00 |
 | 207 | 2019-04-04 | [DU/2019/860](analizy/DU_2019_860.md) | 3 | czeka | 2026-12-12 07:54 |
 | 206 | 2019-04-12 | [DU/2019/1078](analizy/DU_2019_1078.md) | 2 | czeka | 2026-12-12 07:45 |
 | 205 | 2019-04-26 | [DU/2019/969](analizy/DU_2019_969.md) | 2 | czeka | 2026-12-12 07:38 |
