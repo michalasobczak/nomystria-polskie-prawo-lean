@@ -8,7 +8,9 @@
   <a href="CHANGELOG.md"><img alt="snapshot: 2026-11-05" src="https://img.shields.io/badge/snapshot-2026--11--05-6e7781?style=for-the-badge"></a>
 </p>
 
-# Nomystria — automated analysis of Polish law using AI
+# NOMYSTRIA
+
+**Automated analysis of Polish law using AI**
 
 [Polski](README.md) · **English**
 

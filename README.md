@@ -25,7 +25,9 @@
   <a href="CHANGELOG.md"><img alt="stan na: 2026-11-05" src="https://img.shields.io/badge/stan%20na-2026--11--05-6e7781?style=for-the-badge"></a>
 </p>
 
-# Nomystria — automatyczna analiza polskiego prawa za pomocą AI
+# NOMYSTRIA
+
+**Automatyczna analiza polskiego prawa za pomocą AI**
 
 **Polski** · [English](README.en.md)
 
