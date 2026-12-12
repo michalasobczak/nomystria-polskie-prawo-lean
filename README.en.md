@@ -16,15 +16,36 @@
 
 > Only the texts published in the Journal of Laws (Dziennik Ustaw) are legally binding. This is not an official source of law.
 
+## What it does
+
 Nomystria looks for defects in the Polish statutes in force that could be removed by amending the law. It works on the Constitution and every statute currently in force, converted from the official PDFs into plain text, and it approaches them in two different ways.
+
+## Structure check (Lean 4)
 
 The first is a check of structure. Every article, paragraph and point of every statute, together with every cross-reference between them, is recorded in Lean 4 and checked in a single run. This shows where a statute refers to a provision that has been repealed or never existed, and where numbering is duplicated. Each such finding is then reviewed in the context of the statute, and the reviews are cross-checked by a second, independent model.
 
 Lean, as used here, is not a formalisation of the law. It holds the structure of the acts and checks its consistency, which could equally be done with other tools, and what Lean does here could likewise be achieved by other means. It does not encode the substance of provisions: duties, conditions, deadlines or procedures. Attempts to formalise that substance, whether automatically or by hand, in Lean or in a domain-specific language, are still ahead of us, and their feasibility is being assessed.
 
+## Content analysis (AI)
+
 The second is an analysis of content. Statute by statute, Claude reads the text as a legislative drafter would and looks for places where the statute does not work as it assumes: a procedure with no end, a duty with no one responsible for it, two provisions that exclude each other, a deadline after which nothing is said to happen. Before reporting a defect it has to quote the provisions word for word, check the general rules that may already solve the problem, and try to argue the defect away. Every defect that survives comes with the proposed wording of an amendment and its justification.
 
+## What comes next
+
+Work on the substance of the provisions proceeds in four steps, in this order:
+
+1. **Identifying phrases (in progress).** A catalogue of the recurring phrases by which statutes signal what a provision is (a duty, a definition, a sanction) and what it is made of (a condition, a deadline, a reference).
+2. **Classification.** Assigning a type to every provision, based on the phrases it contains and its place in the statute.
+3. **Trees.** Building a tree of each statute in which every provision carries its type and its relations to other provisions.
+4. **Norms.** Only then, an attempt to express the norms themselves: who must or may do what, under which conditions and with what consequences.
+
+Each step depends on the previous one, so norms are the last step and not the starting point.
+
+## Status of the results
+
 None of the results has been reviewed by a lawyer. They are material for further review, not ready legislative proposals. The method, the prompts and every result are public, so each finding can be checked against its sources and the whole process can be repeated.
+
+## Repository
 
 The repository contains the statute texts and their metadata in [`dane/`](dane/), the Lean project and its results in [`lean/`](lean/), one analysis report per statute in [`analizy/`](analizy/), the analysis prompt in [`prompty/`](prompty/), the scripts in [`narzedzia/`](narzedzia/), and a specification of every change in [`specs/`](specs/), with delivered changes listed in the [CHANGELOG](CHANGELOG.md). All files, code identifiers and reports are in Polish; results, examples and the current table of analyses are in the [Polish README](README.md).
 
