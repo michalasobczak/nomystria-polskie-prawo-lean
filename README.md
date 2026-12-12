@@ -166,16 +166,17 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 169 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
-- **Problemy:** 510 (waga wysoka: 9, średnia: 390, niska: 111)
+- **Przeanalizowano:** 170 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
+- **Problemy:** 513 (waga wysoka: 9, średnia: 391, niska: 113)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1), [o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytor…](analizy/DU_2022_583.md) (1), [o ochotniczych strażach pożarnych](analizy/DU_2021_2490.md) (1), [o kasach zapomogowo-pożyczkowych](analizy/DU_2021_1666.md) (1)
-- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 334 z 348 ocenionych problemów potwierdzonych; zweryfikowano 105 z 158 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
-- **Następna:** o świadczeniu pieniężnym przysługującym osobom zesłanym lub deportowanym przez władze Związku Socjalistycznych… (DU/2020/1428)
+- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 334 z 348 ocenionych problemów potwierdzonych; zweryfikowano 105 z 159 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
+- **Następna:** o wsparciu rynku ubezpieczeń należności handlowych w związku z przeciwdziałaniem skutkom gospodarczym COVID-19 (DU/2020/1422)
 
 Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie. „Weryfikacja”: problemy potwierdzone przez drugi model w ślepej ocenie, z odsyłaczem do werdyktów; „–” gdy nie ma czego weryfikować (0 problemów), „czeka” gdy weryfikacja jeszcze nie objęła raportu.
 
 | Lp | Data | Nr ustawy | Problemy | Weryfikacja | Analiza |
 | ---: | --- | --- | ---: | ---: | --- |
+| 170 | 2020-08-14 | [DU/2020/1428](analizy/DU_2020_1428.md) | 3 | czeka | 2026-12-12 03:32 |
 | 169 | 2020-08-14 | [DU/2020/1454](analizy/DU_2020_1454.md) | 0 | – | 2026-12-12 03:25 |
 | 168 | 2020-08-14 | [DU/2020/1610](analizy/DU_2020_1610.md) | 1 | czeka | 2026-12-12 03:22 |
 | 167 | 2020-10-07 | [DU/2020/1875](analizy/DU_2020_1875.md) | 4 | czeka | 2026-12-12 03:16 |
