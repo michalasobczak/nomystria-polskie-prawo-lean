@@ -166,16 +166,17 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 214 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
-- **Problemy:** 623 (waga wysoka: 10, średnia: 457, niska: 156)
+- **Przeanalizowano:** 215 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
+- **Problemy:** 626 (waga wysoka: 10, średnia: 460, niska: 156)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1), [o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytor…](analizy/DU_2022_583.md) (1), [o ochotniczych strażach pożarnych](analizy/DU_2021_2490.md) (1), [o kasach zapomogowo-pożyczkowych](analizy/DU_2021_1666.md) (1), [o Państwowej Komisji do spraw przeciwdziałania wykorzystaniu seksualne…](analizy/DU_2019_1820.md) (1)
-- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 334 z 348 ocenionych problemów potwierdzonych; zweryfikowano 105 z 198 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
-- **Następna:** o Agencji Badań Medycznych (DU/2019/447)
+- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 334 z 348 ocenionych problemów potwierdzonych; zweryfikowano 105 z 199 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
+- **Następna:** o rodzicielskim świadczeniu uzupełniającym (DU/2019/303)
 
 Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie. „Weryfikacja”: problemy potwierdzone przez drugi model w ślepej ocenie, z odsyłaczem do werdyktów; „–” gdy nie ma czego weryfikować (0 problemów), „czeka” gdy weryfikacja jeszcze nie objęła raportu.
 
 | Lp | Data | Nr ustawy | Problemy | Weryfikacja | Analiza |
 | ---: | --- | --- | ---: | ---: | --- |
+| 215 | 2019-02-21 | [DU/2019/447](analizy/DU_2019_447.md) | 3 | czeka | 2026-12-12 08:46 |
 | 214 | 2019-02-21 | [DU/2019/534](analizy/DU_2019_534.md) | 4 | czeka | 2026-12-12 08:36 |
 | 213 | 2019-02-22 | [DU/2019/630](analizy/DU_2019_630.md) | 2 | czeka | 2026-12-12 08:28 |
 | 212 | 2019-03-15 | [DU/2019/620](analizy/DU_2019_620.md) | 1 | czeka | 2026-12-12 08:18 |
@@ -480,7 +481,7 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | [S011](specs/S011-budowa-drzewa.md) | Budowa drzewa | szkic |
 | [S012](specs/S012-testowa-implementacja-K1.md) | Testowa implementacja K-1 | szkic |
 | [S013](specs/S013-weryfikacja-krzyzowa-gemini.md) | Weryfikacja krzyżowa analiz S003 modelem Gemini 4 Neon: kalibracja 12 z 12, 348 werdyktów (334 potwierdzone, 6 odrzucone, 8 niepewne), kontrola ręczna 34 pozycji | dostarczona |
-| [S014](specs/S014-strona-katalogu-pojec.md) | Strona katalogu pojęć (lokalna): przeglądarka zwrotów z filtrami, drzewo ról; jeden plik HTML bez sieci | w realizacji |
+| [S014](specs/S014-strona-katalogu-pojec.md) | Strona katalogu pojęć (lokalna): przeglądarka zwrotów z filtrami, mapy cieplne warstw, typów i składników według dekady; jeden plik HTML bez sieci | w realizacji |
 
 ## Jak wyglądała poprzednia postać projektu?
 
