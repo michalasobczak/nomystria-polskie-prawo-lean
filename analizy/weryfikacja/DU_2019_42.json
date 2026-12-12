@@ -1,0 +1,159 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2019/42",
+ "raport": "analizy/DU_2019_42.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2019_42.md": "1c46ab324dca46a08faa91a5a4131436dc6f7c157fafccf28d2da44799f6792f",
+  "dane/ustawy/2019/2019-0042-o-promowaniu-energii-elektrycznej-z-wysokosprawnej-kogeneracji.md": "8f711f308268a612062741c8f997277dbbef202038db27c89d629ec39c590dba",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wszystkie trzy wskazane przepisy (art. 16 ust. 4 pkt 1, art. 29 ust. 2 pkt 1 i art. 36 ust. 2 pkt 1) wyznaczają górny limit energii objętej wsparciem przez odwołanie do ilości wytworzonej przy mocy „przewyższającej” maksymalną moc zainstalowaną czynną, co przy wykładni literalnej pozbawia limit określonej granicy górnej. Wewnętrzną niespójność potwierdza art. 10 ust. 2 pkt 2 tej samej ustawy, stosujący poprawne sformułowanie „z mocą równą mocy zainstalowanej elektrycznej”. Żaden inny przepis ustawy (w tym roczny limit z art. 78 ust. 1) ani przepis ogólny nie usuwa błędu w obliczaniu limitu dla okresu rozliczeniowego. W praktyce wadę koryguje wykładnia celowościowa, stąd niska waga, lecz przepis reguluje granice wypłat środków publicznych i błąd nie ma charakteru wyłącznie redakcyjnego.",
+   "cytaty": [
+    {
+     "tekst": "lecz nieprzewyższającą ilości energii elektrycznej, jaka mogłaby zostać wytworzona w tej jednostce przy założeniu, że jednostka ta pracowała w tym czasie z mocą przewyższającą maksymalną moc zainstalowaną czynną przy współczynniku mocy cos φ = 0,9;",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 16 ust. 4 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "przy założeniu, że jednostka ta pracowała w tym czasie z mocą równą mocy zainstalowanej elektrycznej.",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 10 ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja usuwa błąd logiczny w trzech przepisach zgodnie z konstrukcją z art. 10 ust. 2 pkt 2, choć przy okazji warto poprawić także formę gramatyczną wyrazu „nieprzewyższającą” na „nieprzewyższającej”.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa przewiduje brak rozstrzygnięcia aukcji (art. 23 ust. 2 pkt 2) oraz unieważnienie aukcji (art. 23 ust. 2 pkt 3 i ust. 3) i naboru (art. 50 ust. 5 pkt 2 i ust. 6), a także możliwość niewystąpienia rozstrzygnięcia naboru przy braku ofert (art. 46 ust. 4). Mimo to art. 23 ust. 4 i art. 50 ust. 7 regulują termin zwrotu kaucji wyłącznie dla zwycięzcy i wytwórcy, którego oferta nie wygrała, licząc termin od dnia rozstrzygnięcia. Pominięto też wytwórcę, który wniósł kaucję i nie złożył oferty lub ją wycofał. Przepisy o regulaminie (art. 20 ust. 6, art. 46 ust. 6), KPA oraz przepisy KC o nienależnym świadczeniu (art. 410 § 2, art. 455 KC) nie zastępują ustawowego terminu automatycznego zwrotu kaucji ani zwolnienia gwarancji bankowej.",
+   "cytaty": [
+    {
+     "tekst": "podaje do publicznej wiadomości na swojej stronie internetowej informację o braku rozstrzygnięcia aukcji w związku ze złożeniem mniej niż trzech ofert spełniających wymagania określone w ustawie, albo",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 23 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "14 dni od dnia rozstrzygnięcia aukcji – w przypadku wytwórcy, którego oferta nie wygrała aukcji.",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 23 ust. 4 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "14 dni od dnia rozstrzygnięcia naboru – w przypadku wytwórcy, którego oferta nie wygrała naboru.",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 50 ust. 7 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes URE, w terminie 90 dni od dnia zamknięcia naboru, rozstrzyga nabór",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 50 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W proponowanym art. 50 ust. 7 pkt 3 termin 14 dni od zamknięcia naboru „w którym nie złożono oferty spełniającej wymagania” koliduje z 90-dniowym okresem weryfikacji i unieważnienia z art. 50 ust. 5–6 (powinien dotyczyć wyłącznie braku złożenia jakiejkolwiek oferty), a w obu przepisach warto uwzględnić także skuteczne wycofanie oferty.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "O gwarancję pochodzenia może wystąpić każde przedsiębiorstwo wytwarzające energię w wysokosprawnej kogeneracji (art. 82 ust. 1 i ust. 3 pkt 5), w tym jednostki węglowe objęte rozszerzeniem definicji wyłącznie na potrzeby rozdziału 9 (art. 80a) oraz wytwórcy z premią 0 zł/MWh zwolnieni ze sprawozdania na mocy art. 77 ust. 5. Tymczasem art. 83 ust. 2 uzależnia bieg 60-dniowego terminu i podstawę ilościową gwarancji od sprawozdania z art. 77 ust. 1, do którego zobowiązani są wyłącznie uprawnieni do premii. Niespójność pogłębia art. 77 ust. 5, wymieniający rozdział 9 wśród systemów wsparcia. Odpowiednie stosowanie KPA o zaświadczeniach (art. 82 ust. 4 w zw. z art. 217 § 3 KPA) nie rozstrzyga jednoznacznie, czy art. 83 ust. 2 wyłącza termin 7-dniowy ani jak ustalić ilość energii z wysokosprawnej kogeneracji bez sprawozdania.",
+   "cytaty": [
+    {
+     "tekst": "Wytwórca energii elektrycznej z wysokosprawnej kogeneracji, który jest uprawniony do otrzymania premii kogeneracyjnej albo premii gwarantowanej, albo premii gwarantowanej indywidualnej, albo premii kogeneracyjnej indywidualnej, przedkłada Prezesowi URE do dnia 15 marca każdego roku sprawozdanie",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 77 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obowiązek złożenia sprawozdania, o którym mowa w ust. 1, nie dotyczy wytwórcy energii elektrycznej z wysokosprawnej kogeneracji, który nie uczestniczy w systemie wsparcia, o którym mowa w rozdziałach 3–5 i 9, oraz wytwórcy, dla którego wysokość premii gwarantowanej indywidualnej w okresie poprzedniego roku kalendarzowego wynosiła 0 złotych za 1 MWh.",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 77 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Gwarancję pochodzenia wydaje się na pisemny wniosek przedsiębiorstwa energetycznego zajmującego się wytwarzaniem energii elektrycznej w wysokosprawnej kogeneracji, zwany dalej „wnioskiem o wydanie gwarancji pochodzenia”.",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 82 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes URE wydaje gwarancję pochodzenia w terminie 60 dni od dnia otrzymania sprawozdania, o którym mowa w art. 77 ust. 1, wraz z wnioskiem o wydanie odpowiedniej liczby gwarancji pochodzenia w stosunku do rzeczywistej ilości energii elektrycznej wytworzonej w wysokosprawnej kogeneracji przez daną jednostkę kogeneracji w poprzednim roku kalendarzowym i wykazanej w tym sprawozdaniu.",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 83 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany art. 83 ust. 2 pkt 2 nieprecyzyjnie wiąże ilość energii z potwierdzeniem operatora z art. 82 ust. 6 (które obejmuje całą energię wprowadzoną do sieci, a nie jej część z wysokosprawnej kogeneracji), a ponadto pozostawia asymetrię weryfikacji i niedopasowanie pkt 1 do trybu składania wniosku przez operatora z art. 82 ust. 2 i 6.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "W art. 14 ust. 7 pkt 4 objaśnienie symbolu Csn określa, że nowa premia skorygowana obowiązuje od miesiąca następującego po miesiącu „złożenia oświadczenia, o którym mowa w ust. 6”, podczas gdy ust. 6 dotyczy pierwotnego oświadczenia składanego z ofertą lub wnioskiem o dopuszczenie, a nie aktualizacyjnego oświadczenia z ust. 7 składanego po uzyskaniu nowej pomocy inwestycyjnej. Pozostaje to w bezpośredniej sprzeczności z objaśnieniem symbolu Cs w tym samym punkcie oraz z art. 14 ust. 12, który dla części wytwórców w ogóle wyłącza stosowanie ust. 6 przy odpowiednim stosowaniu ust. 7. Potwierdzony jest też błąd fleksyjny „do przekazania … oświadczenie”. Brak przepisu ogólnego usuwającego ten błąd odesłania; mimo możliwości korekty wykładnią systemową dotyka on daty zmiany wysokości świadczeń pieniężnych i odpowiedzialności z art. 87 ust. 1 pkt 1.",
+   "cytaty": [
+    {
+     "tekst": "Oświadczenie zawarte w ofercie, o której mowa w art. 21 ust. 1, albo wniosku, o którym mowa w art. 30 ust. 1, zawiera informację o wartości udzielonej pomocy inwestycyjnej, o której mowa w ust. 1, oraz o wysokości premii kogeneracyjnej skorygowanej albo premii gwarantowanej skorygowanej, obliczonej zgodnie z ust. 5.",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 14 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "wytwórca ten jest obowiązany do przekazania Prezesowi URE, do dziesiątego dnia miesiąca następującego po miesiącu, w którym nastąpiło udzielenie takiej pomocy, oświadczenie zawierające następujące informacje:",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 14 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "złożenia oświadczenia, o którym mowa w ust. 6,",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 14 ust. 7 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "obowiązującą do końca miesiąca, w którym złożono oświadczenie,",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 14 ust. 7 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie usuwa błędne odesłanie i usterkę gramatyczną, a dla pełnej zgodności z ZTP wyliczenie zmian w jednym artykule należałoby oznaczyć punktami 1 i 2 zamiast literami a i b oraz rozważyć sprecyzowanie odesłania także w objaśnieniu symbolu Cs.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 124.4,
+ "tokeny_wejscia": 55193,
+ "tokeny_wyjscia": 19550,
+ "wyciag": true,
+ "proby": 1
+}

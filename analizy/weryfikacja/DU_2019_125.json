@@ -1,0 +1,171 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2019/125",
+ "raport": "analizy/DU_2019_125.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2019_125.md": "7396635e6df45f4a1a32a8dbb3b6184b6ab5dce3aa6a50261b7f3f002dd29007",
+  "dane/ustawy/2019/2019-0125-o-ochronie-danych-osobowych-przetwarzanych-w-zwiazku-z-zapobieganiem-i-zwalczani.md": "43acd569cdfad5c679ea52da67ec443806792875e0428ca12b346d49a02e1a8b",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Zestawienie art. 30 ust. 4 i ust. 7 potwierdza rozbieżność progów: ust. 4 upoważnia administratora do pobrania opłaty lub odmowy, gdy żądania są „nieuzasadnione lub nadmierne”, natomiast ust. 7 nakłada ciężar wykazania, że żądanie jest „w sposób oczywisty nieuzasadnione lub nadmierne”. W art. 5 ust. 2 ustawa stosuje konsekwentnie wyższy próg w obu zdaniach. Żaden przepis ustawy ani przepisy ogólne (art. 12 ogranicza stosowanie KPA do rozdziału 2) nie usuwają tej niezgodności. Choć wykładnia systemowa i prounijna (art. 12 ust. 4 dyrektywy 2016/680) przemawiają za wyższym progiem, literalne brzmienie ust. 4 stwarza realne ryzyko nieuprawnionego obciążania wnioskodawców opłatą lub odmowy realizacji praw, co wstrzymuje dostęp do danych (art. 30 ust. 5).",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli żądania osoby, której dane dotyczą, są nieuzasadnione lub nadmierne, zwłaszcza ze względu na ich powtarzalność, administrator może:",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 30 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obowiązek wykazania, że żądanie osoby, której dane dotyczą, jest w sposób oczywisty nieuzasadnione lub nadmierne, spoczywa na administratorze.",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 30 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli żądanie wykonania zadania jest w sposób oczywisty nieuzasadnione lub nadmierne, w szczególności ze względu na swoją powtarzalność, Prezes Urzędu może pobrać opłatę",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie ujednolica brzmienie art. 30 ust. 4 zdanie drugie z art. 30 ust. 7 oraz art. 5 ust. 2, zachowując poprawność legislacyjną.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 21 ust. 4 przewiduje ograniczenie przetwarzania z ust. 3 pkt 2 w dwóch przypadkach, które odpowiadają przesłankom z art. 25 ust. 1, podczas gdy art. 21 ust. 5 wyłącza stosowanie ust. 1–3 właśnie w przypadkach z art. 25 ust. 1. Skutkuje to wewnętrzną sprzecznością, czyniącą ust. 4 bezprzedmiotowym i znoszącą obowiązek z ust. 3 poinformowania organu, państwa trzeciego lub organizacji międzynarodowej o wadliwym przekazaniu danych. Art. 25 ust. 3 nie zamyka luki w pełni, ponieważ definicja odbiorcy w art. 4 pkt 7 wyłącza organy administracji publicznej otrzymujące dane w ramach konkretnego postępowania. Ponadto wyłączenie ust. 1–3 przy zagrożeniu praw i wolności jest wadliwie zredagowane zamiast jasnego zakazu udostępniania danych.",
+   "cytaty": [
+    {
+     "tekst": "Ograniczenie przetwarzania danych, o którym mowa w ust. 3 pkt 2, następuje, w przypadku gdy:",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 21 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisów ust. 1–3 nie stosuje się, w przypadku gdy przesłanie lub udostępnienie danych osobowych odbiorcy, o którym mowa w ust. 1, mogłoby stanowić zagrożenie praw i wolności człowieka i obywatela, a także w przypadkach, o których mowa w art. 25 ust. 1.",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 21 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Administrator bez zbędnej zwłoki informuje odbiorców o dokonanym sprostowaniu lub usunięciu danych osobowych, lub ograniczeniu ich przetwarzania.",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 25 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "z wyłączeniem organów administracji publicznej, które mogą otrzymywać dane osobowe w ramach konkretnego postępowania zgodnie z prawem Unii Europejskiej lub prawem państwa członkowskiego Unii Europejskiej",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 4 pkt 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja usuwa sprzeczność między art. 21 ust. 4 a ust. 5 i formułuje jasny zakaz przekazywania danych bez wyłączania obowiązków naprawczych z ust. 3.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wszystkie trzy wskazane odesłania wewnętrzne są błędne. Art. 11 ust. 3 odsyła do kontroli z art. 7, mimo że uprawnienie do kontroli ustanawia art. 6, a art. 7 reguluje jedynie prawo wglądu w toku kontroli. Art. 35 ust. 2 pkt 1 lit. d oraz ust. 4 pkt 1 lit. a odsyłają do art. 34 ust. 2 (obowiązki zabezpieczające) zamiast ust. 1 (powierzenie przetwarzania). Najistotniejszy jest błąd w art. 46 ust. 6: odsyła on przy zgłaszaniu wyznaczenia zastępcy inspektora do ust. 10 (zmiana danych i odwołanie) zamiast ust. 9 (zakres danych, forma elektroniczna, podpis i pełnomocnictwo). Art. 46 ust. 5 nie zamyka tej luki, gdyż dotyczy wykonywania obowiązków przez zastępcę, a nie zawiadomienia składanego przez administratora.",
+   "cytaty": [
+    {
+     "tekst": "Przeprowadzenie przez inspektora ochrony danych sprawdzenia w przypadku, o którym mowa w ust. 1, nie wyłącza prawa Prezesa Urzędu do przeprowadzenia kontroli, o której mowa w art. 7.",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 11 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "podmiotu przetwarzającego – w przypadku, o którym mowa w art. 34 ust. 2 i 6;",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 35 ust. 2 pkt 1 lit. d",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot, który wyznaczył osobę zastępującą inspektora, zawiadamia Prezesa Urzędu o jego wyznaczeniu w trybie określonym w ust. 10 oraz udostępnia jego dane zgodnie z ust. 11.",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 46 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zawiadomienie sporządza się w postaci elektronicznej i opatruje kwalifikowanym podpisem elektronicznym albo podpisem zaufanym.",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 46 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Administrator zawiadamia Prezesa Urzędu o każdej zmianie danych, o których mowa w ust. 9, oraz o odwołaniu inspektora ochrony danych, w terminie 14 dni od dnia zaistnienia zmiany lub odwołania.",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 46 ust. 10",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zmiany w pkt 1 i 2 są poprawne, natomiast w pkt 3 należy zredagować art. 46 ust. 6 w całości, aby zachować spójność rodzajową zaimków („jej” zamiast „jego”) i nie odsyłać do „trybu określonego w ust. 10”, skoro ust. 10 określa jedynie termin, a nie formę zawiadomienia.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 8 ust. 3 zd. 1 wyłącza możliwość nakazania usunięcia danych operacyjnych decyzją z ust. 2, po czym zd. 3 przyznaje Prezesowi Urzędu kompetencję do nakazania ich usunięcia bez określenia formy i trybu. O ile sama forma decyzji administracyjnej wynika z art. 12 w zw. z art. 104 § 1 KPA (co czyni zarzut co do formy mniej doniosłym), o tyle niejasny pozostaje tryb zaskarżenia i moment ostateczności aktu. Art. 9 ust. 1 i 2 ustanawia jednoinstancyjność wyłącznie dla spraw z art. 8 ust. 2. Przy literalnym wyłączeniu ust. 2 przez art. 8 ust. 3 zd. 1 wchodzi w grę reżim KPA (art. 15 i art. 127 § 3 KPA), czego nie usuwa art. 51 ust. 1 ani art. 52 § 3 PPSA.",
+   "cytaty": [
+    {
+     "tekst": "Decyzje Prezesa Urzędu, o których mowa w ust. 2, nie mogą nakazywać usunięcia danych osobowych zebranych w toku czynności operacyjno- -rozpoznawczych prowadzonych na podstawie przepisów prawa.",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 8 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niedopełnienia obowiązku usunięcia danych osobowych przez administratora Prezes Urzędu może nakazać ich usunięcie.",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 8 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Postępowanie w sprawach, o których mowa w art. 8 ust. 2, jest jednoinstancyjne.",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do postępowań w sprawach objętych zakresem regulacji niniejszego rozdziału stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2023 r. poz. 775), zwanej dalej „Kodeksem postępowania administracyjnego”, o ile przepisy niniejszej ustawy nie stanowią inaczej.",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 12",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja skutecznie rozstrzyga formę i jednoinstancyjny tryb wydawania nakazu z art. 8 ust. 3 zdanie trzecie, przy czym w art. 9 można doprecyzować odesłanie do „art. 8 ust. 3 zdanie trzecie”.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 127.0,
+ "tokeny_wejscia": 42388,
+ "tokeny_wyjscia": 19928,
+ "wyciag": false,
+ "proby": 1
+}

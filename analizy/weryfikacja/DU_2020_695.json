@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2020/695",
+ "raport": "analizy/DU_2020_695.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2020_695.md": "28118783a176bb6e4003c2165998b8e721952904c776291087f7d6de3aeeef84",
+  "dane/ustawy/2020/2020-0695-o-szczegolnych-instrumentach-wsparcia-w-zwiazku-z-rozprzestrzenianiem-sie-wirusa.md": "bf8a005834695f091b7e12562f54ae4aa661ec3b5360a48a8026bb06156baf11",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Tekst ustawy potwierdza rozbieżność: art. 108 ust. 1 obejmuje maksymalnym limitem wydatków budżetu państwa wszystkie zadania wynikające z ustawy i od 2021 r. ustala go na 0 zł, podczas gdy art. 12 ust. 1 (w zw. z art. 4), art. 89 ust. 1 oraz art. 117b przewidują wydatki z budżetu państwa w częściach innych dysponentów także po 2020 r. Jednocześnie art. 108 ust. 2–4 powierza monitorowanie i wdrażanie mechanizmu korygującego wyłącznie ministrowi właściwemu do spraw informatyzacji, który nie ma kompetencji do ograniczania wydatków innych dysponentów. Art. 50 ust. 1a i 4 ustawy o finansach publicznych nie zamyka tej sprzeczności; wykładnia zawężająca limit do zadań ministra informatyzacji przełamuje literalne brzmienie art. 108 ust. 1 i 3.",
+   "cytaty": [
+    {
+     "tekst": "Maksymalny limit wydatków budżetu państwa przeznaczonych na wykonywanie zadań wynikających z niniejszej ustawy wynosi w:",
+     "akt": "DU/2020/695",
+     "jednostka": "art. 108 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) 2021 r. – 0 zł;",
+     "akt": "DU/2020/695",
+     "jednostka": "art. 108 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "stosuje się mechanizm korygujący polegający na zmniejszeniu wydatków budżetu państwa będących skutkiem finansowym niniejszej ustawy.",
+     "akt": "DU/2020/695",
+     "jednostka": "art. 108 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organem właściwym do wdrożenia mechanizmu korygującego, o którym mowa w ust. 3, jest minister właściwy do spraw informatyzacji.",
+     "akt": "DU/2020/695",
+     "jednostka": "art. 108 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W okresie obowiązywania stanu zagrożenia epidemicznego albo stanu epidemii oraz w terminie 6 miesięcy po ogłoszeniu jego odwołania minister właściwy do spraw kultury fizycznej może przeznaczać środki budżetu państwa z części, której jest dysponentem",
+     "akt": "DU/2020/695",
+     "jednostka": "art. 89 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rekompensata jest udzielana z budżetu państwa, z części, której dysponentem jest Szef Krajowego Biura Wyborczego.",
+     "akt": "DU/2020/695",
+     "jednostka": "art. 117b",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 6,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projekt nie dostosowuje art. 108 ust. 3 do zawężonego zakresu ust. 1, a przypisanie całej kwoty 153,1 mln zł za 2020 r. wyłącznie ministrowi informatyzacji wymaga wcześniejszej weryfikacji w OSR i z uwzględnieniem art. 50 ustawy o finansach publicznych.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy: art. 10 ust. 4 zobowiązuje przedsiębiorcę do wyrażenia we wniosku zgody na pozyskiwanie danych przez organy oraz instytucje, o których mowa w ust. 5, podczas gdy art. 10 ust. 5 został uchylony. W ustawie brak reguły przenoszącej to odesłanie na dodany art. 10a ust. 1. Choć art. 10a ust. 1 daje Instytucji samoistną ustawową podstawę do uzyskiwania danych ze wskazanych tam źródeł, obowiązek zamieszczenia zgody we wniosku formalnie nadal wiąże wnioskodawców oraz ARP S.A. przy opracowywaniu wzoru wniosku z art. 10 ust. 7, pozostawiając zakres tej zgody nieokreślonym.",
+   "cytaty": [
+    {
+     "tekst": "We wniosku o udzielenie wsparcia przedsiębiorca wyraża zgodę na pozyskiwanie przez Instytucję danych dotyczących jego sytuacji finansowej, gromadzonych przez upoważnione do tego organy oraz instytucje, o których mowa w ust. 5.",
+     "akt": "DU/2020/695",
+     "jednostka": "art. 10 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "5. (uchylony)",
+     "akt": "DU/2020/695",
+     "jednostka": "art. 10 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W celu udzielania wsparcia Instytucja może uzyskiwać nieodpłatnie dane dotyczące sytuacji finansowej przedsiębiorcy ubiegającego się o wsparcie:",
+     "akt": "DU/2020/695",
+     "jednostka": "art. 10a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Odesłanie do art. 10a ust. 1 nie pasuje terminologicznie do wyrazów „organy oraz instytucje” z art. 10 ust. 4 i utrzymuje obowiązkową zgodę dla danych pozyskiwanych już z mocy ustawy, więc zamiast prostego zastąpienia odesłania należy rozważyć uchylenie ust. 4 po sprawdzeniu pierwotnego zakresu ust. 5.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Zastrzeżenie dotyczące wirusa SARS-CoV-2 w art. 3 pkt 6 stoi po wyrazach „inne stany nadzwyczajne”, co tworzy dwuznaczność co do tego, czy obejmuje ono również stan zagrożenia epidemicznego i stan epidemii z ustawy z dnia 5 grudnia 2008 r. Wątpliwość wzmacnia fakt, że art. 1 ogranicza zakres przedmiotowy ustawy jedynie do art. 2–12, a w dalszych przepisach ustawodawca niekonsekwentnie dopisał warunek COVID-19 lub SARS-CoV-2 (art. 90, 91, 92, 94, 96), pomijając go w art. 85, 89, 95, 96a i 98 (gdzie ponadto użyto pojęcia „zniesienia” zamiast „odwołania”). Ani art. 61 § 1 k.c., ani ustawa z 2008 r. nie usuwają tej niepewności, a powołanie się na tytuł ustawy pozostawia pole do sporu interpretacyjnego.",
+   "cytaty": [
+    {
+     "tekst": "stanie zagrożenia epidemicznego albo stanie epidemii – należy przez to rozumieć stan zagrożenia epidemicznego oraz stan epidemii, w rozumieniu ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2024 r. poz. 924 i 1897) oraz inne stany nadzwyczajne, o ile konieczność ich wprowadzenia związana będzie z zapobieganiem oraz zwalczaniem zakażenia wirusem SARS-CoV-2 i rozprzestrzenianiem się choroby zakaźnej u ludzi, wywołanej tym wirusem.",
+     "akt": "DU/2020/695",
+     "jednostka": "art. 3 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa w art. 2–12 określa zasady, warunki oraz tryb oferowania przedsiębiorcom",
+     "akt": "DU/2020/695",
+     "jednostka": "art. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nieodebranych pism podlegających doręczeniu za potwierdzeniem odbioru przez operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe, których termin odbioru określony w zawiadomieniu o pozostawieniu pisma wraz z informacją o możliwości jego odbioru przypadał w okresie stanu zagrożenia epidemicznego lub stanu epidemii, nie można uznać za doręczone w czasie obowiązywania stanu zagrożenia epidemicznego lub stanu epidemii oraz przed upływem 14 dni od dnia zniesienia tych stanów.",
+     "akt": "DU/2020/695",
+     "jednostka": "art. 98 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W okresie stanu zagrożenia epidemicznego lub stanu epidemii ogłoszonego z powodu COVID-19 usprawiedliwienie niestawiennictwa przed sądem z powodu choroby nie wymaga przedstawienia zaświadczenia lekarza sądowego",
+     "akt": "DU/2020/695",
+     "jednostka": "art. 91",
+     "zgodny": true
+    },
+    {
+     "tekst": "W okresie obowiązywania stanu zagrożenia epidemicznego albo stanu epidemii, od dnia ogłoszenia danego stanu, obowiązki wynikające z art. 38 oraz z art. 81 ustawy z dnia 21 listopada 2008 r. o służbie cywilnej (Dz. U. z 2024 r. poz. 409), mogą zostać zawieszone do czasu ustania przeszkód uniemożliwiających ich wykonanie.",
+     "akt": "DU/2020/695",
+     "jednostka": "art. 95 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja pozostawia niezgodne z rozdzielonym definiendum i art. 95 ust. 2 włączenie „innych stanów nadzwyczajnych” (które podlegają zniesieniu, a nie odwołaniu), nie usuwa dublujących się dopisków COVID-19 w art. 90–96 ani nie rozstrzyga terytorialnego zakresu art. 98 ust. 1 przy stanie lokalnym.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 146.0,
+ "tokeny_wejscia": 39341,
+ "tokeny_wyjscia": 23414,
+ "wyciag": false,
+ "proby": 1
+}

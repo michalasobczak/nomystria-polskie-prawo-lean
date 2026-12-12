@@ -1,0 +1,54 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2019/29",
+ "raport": "analizy/DU_2019_29.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2019_29.md": "2854f90fe6eff81a0860db23eeaaf0f1da413a6af05e9849c3a23feb7eb89afd",
+  "dane/ustawy/2019/2019-0029-o-swiadczeniu-rekompensacyjnym-z-tytulu-utraty-prawa-do-bezplatnego-wegla-oraz-z.md": "2c6254a79d048ea7b950388743f2a23785ae9333d63fb12f3ffd0285b5bb44bc",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z tekstu ustawy. Art. 4 ust. 3 wprowadza bezwarunkowy, 12-miesięczny termin wygaśnięcia roszczenia liczony od końca terminu na złożenie wniosku, nie wiążąc go z bezczynnością uprawnionego ani nie przewidując wstrzymania biegu na czas postępowania odwoławczego z art. 5 ust. 9. Ustawa nie wyznacza też przedsiębiorstwu wypłacającemu terminu na rozpatrzenie wniosku, wydanie odmowy (art. 5 ust. 7) czy jej sprostowania (art. 5 ust. 8), określając jedynie początek wypłat (art. 14). Żaden przepis ustawy ani prawa ogólnego nie zamyka tej luki: art. 123 § 1 KC dotyczy przedawnienia, a nie wygaśnięcia, zaś KPA i PPSA nie mają zastosowania do spółki będącej przedsiębiorstwem wypłacającym. Choć doktryna i prokonstytucyjna wykładnia (art. 45 ust. 1 Konstytucji) mogą chronić odwołanie wniesione przed upływem 12 miesięcy, nie usuwają problemu spóźnionej odmowy lub sprostowania doręczonych tuż przed albo po wygaśnięciu roszczenia.",
+   "cytaty": [
+    {
+     "tekst": "Roszczenie o świadczenie z tytułu wypłaty rekompensaty wygasa po upływie 12 miesięcy od dnia następującego po ostatnim dniu terminu, o którym mowa w art. 5 ust. 1.",
+     "akt": "DU/2019/29",
+     "jednostka": "art. 4 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od odmowy, o której mowa w ust. 7, przysługuje odwołanie do sądu pracy i ubezpieczeń społecznych w terminie 14 dni od dnia otrzymania odmowy lub jej sprostowania.",
+     "akt": "DU/2019/29",
+     "jednostka": "art. 5 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Realizacja wypłat rekompensat nastąpi od dnia 1 czerwca 2019 r.",
+     "akt": "DU/2019/29",
+     "jednostka": "art. 14",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projekt nie wyznacza przedsiębiorstwu wypłacającemu terminu na rozpatrzenie wniosku lub wydanie odmowy, wprowadza nieuregulowane w ustawie powództwo o wypłatę oraz powiela wadę art. 15, ograniczając limit wydatków w art. 3 tylko do jednego roku mimo wieloletniego czasu trwania postępowań sądowych.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 74.5,
+ "tokeny_wejscia": 23315,
+ "tokeny_wyjscia": 10200,
+ "wyciag": false,
+ "proby": 1
+}

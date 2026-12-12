@@ -1,0 +1,110 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2019/1532",
+ "raport": "analizy/DU_2019_1532.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2019_1532.md": "3af861838cd94fba7d2b05899462140543627b1858a99aa651f5bb8b28caa68f",
+  "dane/ustawy/2019/2019-1532-o-systemie-rekompensat-dla-sektorow-i-podsektorow-energochlonnych.md": "8646122d0b13aa42cfe696584e1c6d5b988d5e0d5c1957683c6c6389992dd5ec",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 14 wylicza podstawy zwrotu wraz z odsetkami według stopy zwrotu pomocy, wymieniając wprost przypadek z art. 13 pkt 4 (niewykonanie obowiązku z art. 12a), lecz pomijając art. 13 pkt 3 (zaprzestanie produkcji w instalacji). Ponieważ w chwili wypłaty rekompensata miała ważną podstawę prawną, a przypadek następczego naruszenia z art. 13 pkt 4 dodano do art. 14 odrębnie, wykładnia obejmująca pkt 3 pojęciem „bezpodstawnie pobranych rekompensat” jest sporna. Ustawa nie przesądza też, czy przy kilku instalacjach zwrot dotyczy całej decyzji, czy części przypadającej na zamkniętą instalację. Ani KPA, ani ustawa o finansach publicznych w zw. z Ordynacją podatkową (zapewniająca tylko odsetki za zwłokę po terminie płatności) nie zamykają tej luki.",
+   "cytaty": [
+    {
+     "tekst": "podmiotowi, który zaprzestał produkcji w instalacji, w okresie 2 lat następujących po roku kalendarzowym, w którym zostały mu przyznane rekompensaty",
+     "akt": "DU/2019/1532",
+     "jednostka": "art. 13 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zwrotowi podlega kwota wypłaconej zaliczki w przypadku nieuzyskania decyzji o przyznaniu rekompensat, kwota wypłaconej zaliczki w części przekraczającej kwotę przyznanych rekompensat, kwota rekompensat przyznanych podmiotowi, który nie wykonał obowiązku, o którym mowa w art. 12a ust. 1, bezpodstawnie pobranych rekompensat lub część rekompensat przekraczająca należną kwotę, wraz z odsetkami obliczonymi z zastosowaniem stopy zwrotu pomocy",
+     "akt": "DU/2019/1532",
+     "jednostka": "art. 14",
+     "zgodny": true
+    },
+    {
+     "tekst": "wysokość rekompensat, które będą wypłacone w danym roku kalendarzowym, podlega proporcjonalnemu obniżeniu",
+     "akt": "DU/2019/1532",
+     "jednostka": "art. 6 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga skorelowania z art. 13 pkt 3 oraz uwzględnienia proporcjonalnego obniżenia z art. 6 ust. 3, pomniejszenia z art. 7 ust. 9 i zwiększenia z art. 7a–7b, aby kwota zwrotu nie odbiegała od faktycznie przyznanej części rekompensaty.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z art. 7b ust. 1 i 4. Wzór określa zwiększenie jako różnicę między jedną trzecią rekompensaty bazowej (odpowiadającą 25% kosztu pośredniego przy Ait = 0,75) a 1,5% wartości dodanej brutto, bez dolnej i górnej granicy. O ile wynik ujemny da się wyeliminować wykładnią językową pojęcia „zwiększenie”, o tyle ujemna wartość dodana brutto (możliwa w świetle art. 7b ust. 4 np. przy wysokich kosztach materiałów, energii lub pozostałych kosztach operacyjnych) daje wynik dodatni przekraczający jedną trzecią rekompensaty bazowej, czyli ponad 100% kosztu pośredniego. Art. 5 pkt 3 nie wyklucza każdego podmiotu z jednoroczną ujemną wartością dodaną brutto, a art. 7a ust. 2 ogranicza wyłącznie łączną pulę wypłat, nie kwotę indywidualną.",
+   "cytaty": [
+    {
+     "tekst": "Wysokość zwiększenia, o którym mowa w art. 7a ust. 1, stanowi różnicę pomiędzy jedną trzecią wartości rekompensat obliczonych dla danego podmiotu zgodnie z art. 7 ust. 1–3 a wartością odpowiadającą 1,5 % wartości dodanej brutto tego podmiotu w roku kalendarzowym, za który są przyznawane rekompensaty.",
+     "akt": "DU/2019/1532",
+     "jednostka": "art. 7b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jako przychody netto ze sprzedaży i zrównane z nimi pomniejszone o koszty działalności operacyjnej po wyłączeniu kosztów amortyzacji, wynagrodzeń oraz ubezpieczeń społecznych i innych świadczeń na rzecz pracowników, powiększone o pozostałe przychody operacyjne i pomniejszone o pozostałe koszty operacyjne;",
+     "akt": "DU/2019/1532",
+     "jednostka": "art. 7b ust. 4 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie wprowadza dolną (0) i górną (jedna trzecia rekompensaty bazowej) granicę zwiększenia, zachowując spójność redakcyjną z art. 7a ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada jest oczywista w świetle art. 26 ust. 1 pkt 2 i ust. 3. Sankcja za odmowę wglądu do ksiąg lub przedstawienia dokumentów (art. 19) ma ustawowo określoną wysokość wyłącznie dla podmiotu innego niż wnioskodawca (10 000 zł) oraz dla wnioskodawcy, któremu przyznano zaliczkę albo rekompensatę, przy czym górna granica wynosi dwukrotność kwoty „bezpodstawnie uzyskanej”. Wnioskodawca nieposiadający zaliczki ani rekompensaty (np. wnioskujący pierwszy raz – art. 10a ust. 2 pkt 1) nie mieści się w żadnej kategorii, a u beneficjenta odmowa wglądu w postępowaniu zwrotowym uniemożliwia ustalenie kwoty bezpodstawnie uzyskanej (lub daje limit 0 zł przy prawidłowo uzyskanej pomocy). Przepisy KPA (art. 189b i 189d) nie zastępują brakującej ustawowej wysokości kary.",
+   "cytaty": [
+    {
+     "tekst": "wbrew obowiązkowi, o którym mowa w art. 19, nie zapewnił wglądu do ksiąg rachunkowych lub odmówił udzielenia informacji lub przedłożenia dokumentów;",
+     "akt": "DU/2019/1532",
+     "jednostka": "art. 26 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wnioskodawcy, któremu została przyznana zaliczka albo rekompensata – nie może być wyższa niż dwukrotność bezpodstawnie uzyskanej zaliczki albo rekompensaty;",
+     "akt": "DU/2019/1532",
+     "jednostka": "art. 26 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "podmiotu innego niż wnioskodawca – wynosi 10 000 zł.",
+     "akt": "DU/2019/1532",
+     "jednostka": "art. 26 ust. 3 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja prawidłowo usuwa lukę, powiązując karę z typem deliktu w zgodzie z istniejącą konstrukcją art. 26 ust. 3 pkt 2 i ust. 3a, choć dla dużych beneficjentów ustawodawca mógłby rozważyć wyższą granicę maksymalną zamiast sztywnej kwoty 10 000 zł.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 85.5,
+ "tokeny_wejscia": 48262,
+ "tokeny_wyjscia": 13251,
+ "wyciag": false,
+ "proby": 1
+}

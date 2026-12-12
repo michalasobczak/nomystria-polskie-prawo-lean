@@ -1,0 +1,295 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2018/1560",
+ "raport": "analizy/DU_2018_1560.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2018_1560.md": "c8729233424cb45c9489d821e76015255f50a7132fa67d7934b7264506afbec2",
+  "dane/ustawy/2018/2018-1560-o-krajowym-systemie-cyberbezpieczenstwa.md": "3b70cef14bca67db622cc9ca8afc53d070af750efe71b050181d38f5fbfd28eb",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 8,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 44e ust. 1 i 2 nakazują ogłaszanie komunikatu i informowanie Pełnomocnika o zawarciu porozumienia z art. 44b ust. 3, tymczasem art. 44b ust. 3 dotyczy wyłącznie komunikatu o decyzji ministra z ust. 2, a jedynym porozumieniem w tym artykule jest porozumienie ministrów z art. 44b ust. 4. Żaden inny przepis ustawy ani KPA (który nie reguluje porozumień między organami administracji) nie zamyka tej luki: art. 44 ust. 4 przewiduje tylko ogólne poinformowanie podmiotów i CSIRT-ów krajowych, bez publikacji w dzienniku urzędowym, wskazania adresu treści porozumienia, daty obowiązywania ani komunikatu Pełnomocnika w BIP. Waga niska jest adekwatna, gdyż art. 44 ust. 4 ogranicza skutki operacyjne.",
+   "cytaty": [
+    {
+     "tekst": "Komunikat o zawarciu porozumienia, o którym mowa w art. 44a ust. 3, art. 44b ust. 3 lub art. 44c ust. 2, ogłasza się w dzienniku urzędowym organu właściwego do spraw cyberbezpieczeństwa i wskazuje się:",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 44e ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komunikat o powierzeniu przez ministra będącego organem właściwym do spraw cyberbezpieczeństwa dla kilku sektorów lub podsektorów zadania lub zadań CSIRT sektorowego jednostce podległej albo nadzorowanej przez tego ministra ogłasza się w dzienniku urzędowym organu właściwego do spraw cyberbezpieczeństwa.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 44b ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ministrowie, którzy przejęli właściwość nadzorczą nad sektorami, dla których dotychczasowy minister wyznaczył wspólny CSIRT sektorowy, zawierają porozumienie, w którym wyznaczą jednostkę, która przejmie zadania CSIRT sektorowego dla poszczególnych sektorów lub podsektorów.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 44b ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie prostuje błędne odesłanie w art. 44e ust. 1 i 2, a dodanie publikacji w BIP decyzji z art. 44b ust. 2 jest spójne systemowo, choć wykracza poza samo naprawienie odesłania.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z8": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 53 ust. 11 wyznacza sądowi administracyjnemu miesięczny termin na rozstrzygnięcie sprawy „od dnia wniesienia skargi”, od czego zależy czas zawieszenia surowych środków z ust. 9. Zgodnie z art. 54 § 1 i 2 PPSA skargę wnosi się za pośrednictwem organu, który ma 30 dni od jej otrzymania na przekazanie skargi z aktami i odpowiedzią sądowi, a ustawa o KSC tego terminu nie skraca. W efekcie termin sądowy może upłynąć przed otrzymaniem akt przez sąd, zwłaszcza w lutym. Instrukcyjny charakter terminu sądowego ani ewentualna korygująca wykładnia nie usuwają 30-dniowego opóźnienia po stronie organu, które podważa cel szybkiego zakończenia zawieszenia środków nadzorczych.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku wniesienia przez podmiot kluczowy skargi do sądu administracyjnego, o której mowa w ust. 7 lub 8, środków, o których mowa w ust. 9, nie stosuje się do czasu rozstrzygnięcia sprawy przez ten sąd. Sąd rozstrzyga sprawę w terminie miesiąca od dnia wniesienia skargi.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 53 ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Postępowanie w sprawach, o którym mowa w ust. 5 pkt 2–8, jest jednoinstancyjne, a na decyzję organu właściwego do spraw cyberbezpieczeństwa przysługuje skarga do sądu administracyjnego.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 53 ust. 8",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zastąpienie jednego zdania dwoma wymaga korekty techniki legislacyjnej (zastąpienia zdania drugiego zdaniami drugim i trzecim), a bieg terminu dla sądu lepiej liczyć od wpływu skargi wraz z aktami niż uzależniać go także od odpowiedzi na skargę przy bardzo krótkim 7-dniowym terminie dla organu.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z6": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Dla dostawców wymienionych w art. 5a ust. 3 przepis ten jest lex specialis wobec ogólnego art. 5a ust. 1 i wiąże obowiązki z głównym miejscem prowadzenia działalności w UE (ust. 3–6), a wobec podmiotów spoza UE art. 5a ust. 9 uzależnia właściwość polskiego organu od wyznaczenia przedstawiciela w Polsce. Ustawa nie transponuje pełnej reguły jurysdykcji zastępczej przy braku przedstawiciela w UE, mimo że art. 73b ust. 1 pkt 5 i art. 74 ust. 1 przewidują karę za niewyznaczenie przedstawiciela. Nawet jeśli uznać art. 73b ust. 1 pkt 5 za samodzielną podstawę do nałożenia tej jednej kary, podmiot bez przedstawiciela wypada z zakresu właściwości dla pozostałych obowiązków i środków nadzorczych z art. 53, czego KPA ani przepisy ogólne nie uzupełniają.",
+   "cytaty": [
+    {
+     "tekst": "Podmiot, o którym mowa w ust. 3, który nie posiada jednostki organizacyjnej w jednym z państw członkowskich Unii Europejskiej, ale oferuje swoje usługi na terytorium Rzeczypospolitej Polskiej, wyznacza przedstawiciela posiadającego jednostkę organizacyjną na terytorium Rzeczypospolitej Polskiej, o ile nie wyznaczył przedstawiciela posiadającego jednostkę organizacyjną w innym państwie członkowskim Unii Europejskiej.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 5a ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot, o którym mowa w ust. 3, który nie posiada jednostki organizacyjnej w jednym z państw członkowskich Unii Europejskiej, ale oferuje swoje usługi na terytorium Rzeczypospolitej Polskiej, podlega właściwości polskiego organu właściwego do spraw cyberbezpieczeństwa, jeżeli wyznaczył przedstawiciela posiadającego jednostkę organizacyjną na terytorium Rzeczypospolitej Polskiej.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 5a ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "który nie wyznaczył przedstawiciela zgodnie z art. 5a ust. 7.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 73b ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Karę pieniężną, o której mowa w art. 73, art. 73a i art. 73b ust. 1 pkt 4 i 5, nakłada, w drodze decyzji, organ właściwy do spraw cyberbezpieczeństwa.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 74 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie zamyka lukę jurysdykcyjną wobec podmiotów spoza UE bez przedstawiciela, choć dla pełnej precyzji warto ujednolicić sformułowanie „na terytorium żadnego z państw członkowskich” oraz relację między „oferuje” z ust. 7 i „świadczy” z projektowanego ust. 9a.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "W art. 73 ust. 3 górna granica kary dla podmiotu kluczowego jest wyrażona alternatywą dwóch kwot z wyraźnym zastrzeżeniem „przy czym zastosowanie ma kwota wyższa”, natomiast w bliźniaczym art. 73 ust. 4 dla podmiotu ważnego tej reguły rozstrzygającej brakuje. Zdanie trzecie ust. 4 odsyła wyłącznie do ust. 3a (podstawa wymiaru przy braku przychodu), a ani art. 76a, ani dział IVa KPA nie uzupełniają tej luki. Przeciwnie, zasada rozstrzygania wątpliwości na korzyść strony z art. 7a § 1 KPA oraz wymóg określoności sankcji administracyjnych (art. 2 Konstytucji) sprzeciwiają się domniemywaniu surowszego limitu kary na niekorzyść strony na podstawie wykładni prounijnej dyrektywy NIS 2.",
+   "cytaty": [
+    {
+     "tekst": "lub 2 % przychodów osiągniętych przez podmiot kluczowy z działalności gospodarczej w roku obrotowym poprzedzającym wymierzenie kary, przy czym zastosowanie ma kwota wyższa.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 73 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "lub 1,4 % przychodów osiągniętych przez podmiot ważny z działalności gospodarczej w roku obrotowym poprzedzającym wymierzenie kary. Kara ta nie może być jednak niższa niż 15 000 zł.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 73 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jednoznacznie i minimalnie usuwa lukę zgodnie z konstrukcją art. 73 ust. 3, wymaga jedynie usunięcia drobnej nadmiarowej spacji przed przecinkiem w cytowanym dopisku.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  },
+  "Z5": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Zestawienie art. 9 ust. 1 pkt 1, ust. 2 i 3 z art. 73a ust. 1 pkt 6 potwierdza podwójną sprzeczność. Po pierwsze, w przepisie karnym zamieniono adresatów kontaktów: dla ogółu podmiotów art. 9 ust. 1 pkt 1 wymaga dwóch osób do kontaktu z podmiotami KSC, podczas gdy art. 73a ust. 1 pkt 6 karze brak dwóch osób do kontaktu z podmiotami kluczowymi lub ważnymi, a dla mikro- i małych przedsiębiorców odwrotnie. Po drugie, art. 73a ust. 1 pkt 6 całkowicie pomija wyjątek z art. 9 ust. 3 dla podmiotów ważnych będących podmiotami publicznymi (jedna osoba). Fakultatywność kary i art. 76a ust. 9 nie usuwają niezgodności opisu czynu zabronionego z treścią obowiązku ustawowego.",
+   "cytaty": [
+    {
+     "tekst": "wyznacza co najmniej dwie osoby odpowiedzialne za utrzymywanie kontaktów z podmiotami krajowego systemu cyberbezpieczeństwa;",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 9 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot kluczowy lub podmiot ważny będący mikro- lub małym przedsiębiorcą, o którym mowa w art. 2 ust. 1 załącznika I do rozporządzenia 651/2014/UE, wyznacza co najmniej jedną osobę odpowiedzialną za utrzymywanie kontaktów z innymi podmiotami kluczowymi lub podmiotami ważnymi.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 9 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot ważny będący podmiotem publicznym wyznacza co najmniej jedną osobę odpowiedzialną za utrzymywanie kontaktów z innymi podmiotami kluczowymi lub podmiotami ważnymi.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 9 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie wyznaczył co najmniej dwóch osób do kontaktu z podmiotami kluczowymi lub podmiotami ważnymi, albo w przypadku kierowania mikro- lub małym przedsiębiorcą, o którym mowa w art. 2 ust. 1 załącznika I do rozporządzenia 651/2014/UE, co najmniej jednej osoby do kontaktu z podmiotami krajowego systemu cyberbezpieczeństwa,",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 73a ust. 1 pkt 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja spójnie ujednolica adresata kontaktów z art. 4 i art. 7 ust. 2 pkt 11 oraz ściśle wiąże sankcję z liczbą osób wymaganą w art. 9 ust. 1 pkt 1, ust. 2 i 3.",
+   "oznaczenie_w_zapytaniu": "Z5"
+  },
+  "Z7": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wskazane niespójności terminologiczne rzeczywiście występują w tekście ustawy: art. 2 pkt 4e, 4f i 4h definiują odpowiednio „dostawcę chmury obliczeniowej”, „dostawcę platformy sieci usług społecznościowych” i „dostawcę usługi centrum przetwarzania danych”, natomiast art. 5a ust. 3, art. 7 ust. 2 pkt 15, art. 8b ust. 1, art. 49 ust. 4 i 7 oraz art. 73b ust. 1 pkt 5 i ust. 2 używają wariantów („dostawcy usług chmurowych”, „platformy usług sieci społecznościowych”, „dostawca usług centrum przetwarzania danych”). Brak przepisu utożsamiającego te warianty. Wada jest jednak czysto redakcyjna: stały kontekst zamkniętego wyliczenia nie budzi realnych wątpliwości interpretacyjnych co do kręgu adresatów, więc nie wywołuje praktycznych skutków dla podmiotów.",
+   "cytaty": [
+    {
+     "tekst": "dostawca platformy sieci usług społecznościowych – osobę fizyczną, osobę prawną albo jednostkę organizacyjną nieposiadającą osobowości prawnej",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 2 pkt 4f",
+     "zgodny": true
+    },
+    {
+     "tekst": "dostawca chmury obliczeniowej – osobę fizyczną",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 2 pkt 4e",
+     "zgodny": true
+    },
+    {
+     "tekst": "dostawca usługi centrum przetwarzania danych – osobę fizyczną",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 2 pkt 4h",
+     "zgodny": true
+    },
+    {
+     "tekst": "dostawcy usług chmurowych, dostawcy usługi centrum przetwarzania danych",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 8b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "dostawca chmury obliczeniowej, dostawca usług centrum przetwarzania danych, dostawca sieci dostarczania treści",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 73b ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "dostawca platformy usług sieci społecznościowych świadczący usługi na terytorium Rzeczypospolitej Polskiej, który nie wyznaczył przedstawiciela zgodnie z art. 5a ust. 7.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 73b ust. 1 pkt 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 6,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja dostosowuje kilkanaście przepisów do mniej poprawnej i niezgodnej z dyrektywą NIS 2 formy z art. 2 pkt 4f zamiast zmienić definicję, a w art. 49 ust. 7 zmienia nazwę platform, pomijając w tym samym zdaniu równie niespójnych „dostawców usług ośrodka przetwarzania danych”.",
+   "oznaczenie_w_zapytaniu": "Z6"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 67h zdanie drugie odsyła wprost do art. 67c ust. 2–5, które regulują wycofywanie produktów dostawcy wysokiego ryzyka oraz zakazy w zamówieniach publicznych i nie mają żadnego związku z wnioskiem o informacje o wykonaniu polecenia zabezpieczającego. Właściwym wzorcem proceduralnym w ustawie jest art. 67d ust. 2–5 (elementy wniosku, minimalny 7-dniowy termin, pouczenie o karze i przekazywanie informacji ministrowi). Ani inny przepis ustawy, ani KPA nie naprawiają tego błędu, a naruszenie art. 67h jest zagrożone karą pieniężną z art. 73 ust. 1 pkt 22. Korygowanie błędnego odesłania w drodze wykładni celowościowej przy sankcji administracyjnej naruszałoby zasadę określoności i art. 7a § 1 KPA.",
+   "cytaty": [
+    {
+     "tekst": "Podmioty, których dotyczy polecenie zabezpieczające, są obowiązane przekazać informacje na wniosek organów właściwych do spraw cyberbezpieczeństwa, o wykonywaniu polecenia zabezpieczającego. Przepisy art. 67c ust. 2–5 stosuje się.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 67h",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedsiębiorcy telekomunikacyjni, o których mowa w art. 67b ust. 1 pkt 2, wycofują w ciągu 4 lat od dnia ogłoszenia decyzji, o której mowa w art. 67b ust. 15, typy produktów ICT, rodzaje usług ICT, konkretne procesy ICT wskazane w decyzji i określone w wykazie kategorii funkcji krytycznych dla bezpieczeństwa sieci i usług w załączniku nr 3 do ustawy.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 67c ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wskazanie terminu przekazania informacji adekwatnego do zakresu tego żądania, niekrótszego niż 7 dni;",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 67d ust. 3 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie przekazuje informacji, o których mowa w art. 67h.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 73 ust. 1 pkt 22",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja prawidłowo kieruje odesłanie na odpowiednie stosowanie art. 67d ust. 2–5 oraz precyzyjnie dostosowuje wymagane elementy wniosku i pouczenie o karze z art. 73 ust. 1 pkt 22.",
+   "oznaczenie_w_zapytaniu": "Z7"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 67j ust. 2 nakazuje ministrowi niezwłoczne przekazywanie Prezesowi NBP informacji o decyzjach wydanych na podstawie „art. 67b ust. 15 oraz art. 67f ust. 1”. Tymczasem art. 67f nie dzieli się na ustępy i nie stanowi podstawy do wydawania jakichkolwiek decyzji, lecz dotyczy publikacji listy produktów na stronie BIP. Jedyną drugą decyzją wśród przepisów, spod których NBP jest wyłączony na mocy art. 67j ust. 1 (art. 67b, art. 67f i art. 67g), jest polecenie zabezpieczające z art. 67g ust. 1. Żaden inny przepis ustawy ani KPA nie nakłada obowiązku bezpośredniego informowania Prezesa NBP o poleceniach zabezpieczających, gdyż art. 67g ust. 15 przewiduje jedynie publiczne ogłoszenie komunikatu.",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw informatyzacji przekazuje niezwłocznie Prezesowi Narodowego Banku Polskiego informacje o decyzjach wydanych na podstawie art. 67b ust. 15 oraz art. 67f ust. 1.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 67j ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw informatyzacji publikuje na stronie podmiotowej Biuletynu Informacji Publicznej urzędu go obsługującego listę produktów ICT, usług ICT i konkretnych procesów ICT objętych decyzjami, o których mowa w art. 67b ust. 15.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 67f",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw informatyzacji w przypadku wystąpienia incydentu krytycznego może, w drodze decyzji, wydać polecenie zabezpieczające.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 67g ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja zwięźle i jednoznacznie zastępuje puste odesłanie właściwą podstawą prawną decyzji o poleceniu zabezpieczającym z art. 67g ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z8"
+  }
+ },
+ "czas_s": 200.1,
+ "tokeny_wejscia": 46632,
+ "tokeny_wyjscia": 28842,
+ "wyciag": true,
+ "proby": 1
+}

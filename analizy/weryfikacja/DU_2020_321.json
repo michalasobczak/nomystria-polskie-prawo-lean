@@ -1,0 +1,110 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2020/321",
+ "raport": "analizy/DU_2020_321.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2020_321.md": "c77a98d31f1294610483d6cf25f14b74b811fa4bb1ccc86bdbf62a4e90966fa8",
+  "dane/ustawy/2020/2020-0321-o-dodatkowym-rocznym-swiadczeniu-pienieznym-dla-emerytow-i-rencistow.md": "eac67712cb0bc6bc514d0c831502ed103b1a6f3dc256a624d7cba15710b3130d",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 9 ustawy rzeczywiście odsyła do art. 10 ust. 5 ustawy z dnia 27 czerwca 2003 r. o rencie socjalnej, który został uchylony z dniem 1 stycznia 2022 r. przez ustawę z dnia 24 czerwca 2021 r. (Dz. U. z 2021 r. poz. 1621). Obecnie zasady zawieszania i zmniejszania renty socjalnej reguluje jej art. 10 ust. 1 przez odesłanie do art. 104 ustawy o emeryturach i rentach z FUS, obejmującego przychód z działalności podlegającej ubezpieczeniu społecznemu, do którego dodatkowe roczne świadczenie nie należy. Żaden przepis ustawy ani przepis ogólny nie usuwa pustego odesłania. Ponieważ wada nie wywołuje skutków materialnych dla uprawnionych, ma charakter czysto porządkowy.",
+   "cytaty": [
+    {
+     "tekst": "Kwoty dodatkowego rocznego świadczenia pieniężnego nie wlicza się do przychodu, o którym mowa w art. 10 ust. 5 ustawy z dnia 27 czerwca 2003 r. o rencie socjalnej.",
+     "akt": "DU/2020/321",
+     "jednostka": "art. 9",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Uchylenie art. 9 usuwa puste odesłanie, przy czym redakcyjnie zgodnie z Zasadami techniki prawodawczej lepiej użyć szyku „uchyla się art. 9” i dodać przepis o wejściu w życie w razie samodzielnej nowelizacji.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Z tekstu ustawy wynika luka w relacji między art. 3 a art. 4 ust. 1–3. Wyłączenie z podziału świadczenia do renty rodzinnej obejmuje wprost wyłącznie osoby uprawnione do renty socjalnej. Po wprowadzeniu tzw. renty wdowiej (art. 95a ustawy o emeryturach i rentach z FUS, art. 33a ustawy o ubezpieczeniu społecznym rolników) małżonek współuprawniony z innymi osobami do jednej renty rodzinnej (art. 74 ust. 1–2 ustawy o emeryturach i rentach z FUS) może pobierać ją równocześnie z własnym świadczeniem. Art. 3 ogranicza go do jednego dodatkowego świadczenia, lecz nie określa, z którego tytułu, ani nie wyłącza go z podziału z art. 4 ust. 1, co grozi zmniejszeniem świadczenia pozostałych współuprawnionych (np. dzieci). Odesłanie z art. 13 ani przepisy ogólne nie zamykają tej luki.",
+   "cytaty": [
+    {
+     "tekst": "W razie zbiegu prawa do więcej niż jednego świadczenia, o którym mowa w art. 2 ust. 1, osobie uprawnionej przysługuje jedno dodatkowe roczne świadczenie pieniężne.",
+     "akt": "DU/2020/321",
+     "jednostka": "art. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do renty rodzinnej, do której uprawniona jest więcej niż jedna osoba, przysługuje jedno dodatkowe roczne świadczenie pieniężne, które podlega proporcjonalnemu podziałowi na osoby uprawnione do renty rodzinnej.",
+     "akt": "DU/2020/321",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli do renty rodzinnej uprawniona jest więcej niż jedna osoba i przynajmniej jedna z nich uprawniona jest do renty socjalnej, dodatkowe roczne świadczenie pieniężne z tytułu renty rodzinnej podlega podziałowi stosownie do liczby osób uprawnionych do renty rodzinnej, z wyłączeniem osoby lub osób uprawnionych do renty socjalnej.",
+     "akt": "DU/2020/321",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osobie lub osobom wyłączonym z liczby osób uprawnionych do renty rodzinnej, o których mowa w ust. 2, przysługuje dodatkowe roczne świadczenie pieniężne z tytułu przysługującego prawa do renty socjalnej.",
+     "akt": "DU/2020/321",
+     "jednostka": "art. 4 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzupełnienia o datę odniesienia z art. 2 (na dzień 31 marca), uregulowania przypadku wyłączenia wszystkich współuprawnionych, powiązania przepisu przejściowego z rokiem nabycia prawa zamiast daty wypłaty oraz sprawdzenia spójności z progiem dochodowym w ustawie z 2023 r.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Zestawienie art. 7 ust. 2 z art. 6 ust. 1 i 2 tworzy rzeczywistą niespójność. Art. 7 ust. 2 powierza wydanie decyzji i wypłatę ZUS przy każdym zbiegu świadczeń wypłacanych przez dwa organy emerytalno-rentowe, co obejmuje również zbiegi bez udziału ZUS (np. KRUS oraz organ emerytalny MSWiA lub MON na podstawie przepisów o rencie wdowiej). Wówczas ZUS nie wypłaca żadnego świadczenia podstawowego, więc nie może wykonać nakazu wypłaty „wraz ze świadczeniem” z art. 6 ust. 1 ani zastosować własnego kwietniowego terminu wypłaty z art. 6 ust. 2. Ani odesłanie z art. 13, ani przepisy KPA nie ustanawiają odrębnego terminu wypłaty; praktyczna wykładnia celowościowa łagodzi problem, ale nie usuwa braku ustawowej podstawy terminu.",
+   "cytaty": [
+    {
+     "tekst": "Dodatkowe roczne świadczenie pieniężne wypłaca się osobie uprawnionej z urzędu, wraz ze świadczeniem, o którym mowa w art. 2 ust. 1.",
+     "akt": "DU/2020/321",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dodatkowe roczne świadczenie pieniężne wypłaca się w terminie wypłaty świadczeń, o których mowa w art. 2 ust. 1, przypadającym w kwietniu, z wyjątkiem dodatkowego rocznego świadczenia pieniężnego przyznanego osobie uprawnionej do świadczeń, o których mowa w art. 2 ust. 1 pkt 10, które wypłaca się w terminie wypłaty świadczeń przypadającym w maju.",
+     "akt": "DU/2020/321",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie zbiegu prawa do świadczeń, które są wypłacane przez dwa organy emerytalno-rentowe, decyzje w sprawie dodatkowego rocznego świadczenia pieniężnego wydaje i świadczenie to wypłaca Zakład Ubezpieczeń Społecznych.",
+     "akt": "DU/2020/321",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja trafnie odwzorowuje rozwiązanie z ustawy z 2023 r., lecz powinna doprecyzować sformułowanie „w miesiącu, o którym mowa w ust. 2” (ust. 2 wymienia kwiecień i maj) na „odpowiednio w kwietniu albo w maju” oraz wyraźnie zharmonizować ust. 3 z nakazem wypłaty „wraz ze świadczeniem” z ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 149.6,
+ "tokeny_wejscia": 24713,
+ "tokeny_wyjscia": 22512,
+ "wyciag": false,
+ "proby": 1
+}

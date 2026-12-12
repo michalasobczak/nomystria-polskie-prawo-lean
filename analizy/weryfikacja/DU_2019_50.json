@@ -1,0 +1,202 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2019/50",
+ "raport": "analizy/DU_2019_50.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2019_50.md": "b24b013e48cae868af0725b83a2eaed35c63e8cc950488d0bad77c11941ef165",
+  "dane/ustawy/2019/2019-0050-o-finansowym-wspieraniu-produkcji-audiowizualnej.md": "8e4e3e3168cd134bf9fb69a5f996f9c1b24474fc7318ffb2e2fdcbc62da4a069",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "werdykty": {
+  "Z5": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 8 ust. 1 formułuje obowiązek przyznania wsparcia po spełnieniu przesłanek, lecz art. 20 ust. 1 nie określa formy rozstrzygnięcia odmownego, nie wymaga jego uzasadnienia (w przeciwieństwie np. do art. 20 ust. 3) ani nie przewiduje środka weryfikacji. Art. 17 ust. 1 reguluje wyłącznie pozytywne wydanie certyfikatu, pomijając nawet obowiązek pisemnego zawiadomienia o odmowie. Brak wskazania formy decyzji administracyjnej wyłącza stosowanie KPA (art. 1 pkt 1 i 2), a ewentualna skarga z art. 3 § 2 pkt 4 PPSA pozostaje sporna przy umownym trybie z art. 22 ust. 1 i nie zastępuje ustawowego wymogu uzasadnienia ani ochrony miejsca w kolejce z art. 20 ust. 6. Art. 417 § 1 KC daje jedynie roszczenie odszkodowawcze ex post.",
+   "cytaty": [
+    {
+     "tekst": "Instytut przyznaje wsparcie finansowe przedsiębiorcy będącemu producentem utworu audiowizualnego, koproducentem utworu audiowizualnego albo podmiotem świadczącym usługę na rzecz produkcji audiowizualnej, który:",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po pozytywnym rozpatrzeniu wniosku o wydanie certyfikatu Instytut wydaje certyfikat.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Instytut rozpatruje wniosek i informuje pisemnie wnioskodawcę o rozstrzygnięciu w terminie 28 dni kalendarzowych od dnia jego złożenia.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 20 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Instytut w terminie 28 dni kalendarzowych od dnia powiadomienia wnioskodawcy o przyznaniu wsparcia finansowego zawiera z wnioskodawcą umowę o wsparcie finansowe.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 22 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 20a nie przesądza drogi sądowej ani nie zabezpiecza rezerwy środków na czas ponownego rozpatrzenia wniosku, a w ust. 2 używa pojęcia „wnioskodawca” z art. 18 ust. 1 także w odniesieniu do „przedsiębiorcy” ubiegającego się o certyfikat z art. 16–17.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "W dostarczonym tekście ustawy art. 20 ust. 5 i art. 20 ust. 5a regulują w odmienny sposób początek biegu tego samego 28-dniowego terminu z ust. 1 dla tej samej sytuacji wezwania do modyfikacji kosztorysu z ust. 3. Ust. 5 wiąże start terminu ze złożeniem zmodyfikowanego kosztorysu (albo ustaleniem maksymalnej wysokości kosztu z ust. 4), natomiast ust. 5a uzależnia go od złożenia „prawidłowo sporządzonych dokumentów”, mimo że ust. 3 dotyczy jednego dokumentu. Powoduje to realną niepewność co do biegu terminu, gdy złożony kosztorys zostanie zakwestionowany przez Instytut, a ust. 4 obejmuje jedynie brak przedstawienia kosztorysu. Żaden inny przepis ustawy ani KPA nie usuwa tej wewnętrznej kolizji.",
+   "cytaty": [
+    {
+     "tekst": "Instytut przedstawia wnioskodawcy uwagi do kosztorysu wraz z pisemnym uzasadnieniem oraz wzywa wnioskodawcę do przedstawienia zmodyfikowanego kosztorysu w terminie wskazanym w wezwaniu nie dłuższym jednak niż 60 dni.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 20 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadkach, o których mowa w ust. 3 i 4, termin określony w ust. 1 biegnie od dnia złożenia przez wnioskodawcę zmodyfikowanego kosztorysu albo od dnia przedstawienia przez Instytut maksymalnej wysokości kosztu kwalifikowalnego podlegającej rozliczeniu w ramach wsparcia finansowego.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 20 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadkach, o których mowa w ust. 3, termin określony w ust. 1 biegnie od dnia złożenia przez wnioskodawcę prawidłowo sporządzonych dokumentów.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 20 ust. 5a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Wariant A nie dostosowuje art. 20 ust. 5 do przypadku złożenia kosztorysu nieuwzględniającego uwag (pozostawiając wątpliwość, czy termin biegnie już od jego złożenia), a wariant B odsyła do art. 18 ust. 7, który nie określa terminu ani trybu przedkładania dokumentów zastępczych.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "W art. 29 zachodzi ewidentna niespójność sekwencji terminów. Przedsiębiorca ma 14 dni od otrzymania protokołu na zgłoszenie zastrzeżeń przed jego podpisaniem (ust. 3), a kontrolujący kolejne 14 dni na ich analizę i ewentualną zmianę protokołu (ust. 4–5). Mimo to termin na złożenie pisemnego wyjaśnienia przyczyn odmowy podpisania protokołu wynosi zaledwie 7 dni od jego pierwotnego otrzymania (ust. 7). Upływa więc przed zakończeniem terminu na zastrzeżenia i przed poznaniem ostatecznej treści protokołu. Dodatkowo ust. 6 nie nakłada obowiązku poinformowania przedsiębiorcy o nieuwzględnieniu zastrzeżeń. Ani Prawo przedsiębiorców, ani KPA nie regulują tej procedury i nie zawieszają biegu terminu z ust. 7.",
+   "cytaty": [
+    {
+     "tekst": "Przedsiębiorca przed podpisaniem protokołu kontroli może zgłosić pisemne umotywowane zastrzeżenia do ustaleń zawartych w protokole kontroli w terminie 14 dni od dnia jego otrzymania.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 29 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoba upoważniona w przypadku zgłoszenia zastrzeżeń do ustaleń zawartych w protokole kontroli w terminie 14 dni od dnia ich otrzymania dokonuje analizy zastrzeżeń i w miarę potrzeby podejmuje dodatkowe czynności kontrolne.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 29 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku nieuwzględnienia zastrzeżeń do ustaleń zawartych w protokole kontroli w całości osoba upoważniona pozostawia protokół kontroli bez zmian.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 29 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedsiębiorca może odmówić podpisania protokołu kontroli, składając w terminie 7 dni od dnia jego otrzymania pisemne wyjaśnienie przyczyn odmowy.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 29 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzupełnienia art. 29 ust. 5 o obowiązek doręczenia zmienionego lub uzupełnionego protokołu oraz doprecyzowania ust. 7 w razie częściowego uwzględnienia zastrzeżeń, gdy przedsiębiorca otrzymuje zarówno zmieniony lub uzupełniony protokół, jak i informację z ust. 6.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Rozbieżność wynika wprost z zestawienia art. 18 ust. 4 pkt 7 i art. 19 ust. 1–2. Przepis materialny (art. 19) odnosi próg 75% do kosztów prac objętych wsparciem finansowym mieszczących się w katalogu art. 54 ust. 5 rozporządzenia nr 651/2014, a przy usłudze na rzecz produkcji zawęża go do kosztów prac objętych tą usługą. Tymczasem art. 18 ust. 4 pkt 7 wymaga dołączenia do planu finansowania całej produkcji dokumentów potwierdzających 75% „całkowitej wartości finansowania”. Przy rygorze zwrotu niekompletnego wniosku bez wezwania do uzupełnienia (art. 20 ust. 2) i wyłączeniu pkt 7 z wyjątków w art. 18 ust. 7 rozbieżność stwarza realne ryzyko dla wnioskodawców, zwłaszcza usługodawców. Wykładnia systemowa nie usuwa literalnej kolizji, a rozporządzenie z art. 31 ust. 1 pkt 4 nie może zmieniać wymogu ustawowego.",
+   "cytaty": [
+    {
+     "tekst": "plan finansowania produkcji audiowizualnej, wraz z kopiami dokumentów potwierdzającymi spełnianie warunków przyznania wsparcia finansowego tłumaczonymi na język polski przez tłumacza przysięgłego, potwierdzającymi przynajmniej 75% całkowitej wartości finansowania, w szczególności umów i decyzji o dofinansowaniu ze źródeł innych niż wsparcie finansowe;",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 18 ust. 4 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wnioskodawca może wystąpić z wnioskiem, jeżeli w momencie jego złożenia ma udokumentowane finansowanie na co najmniej 75% kosztów prac, które mają zostać objęte wsparciem finansowym, mieszczących się w katalogu określonym w art. 54 ust. 5 rozporządzenia nr 651/2014.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli wnioskodawca występuje z wnioskiem dotyczącym finansowania usługi na rzecz produkcji audiowizualnej, finansowanie to należy udokumentować co najmniej w wysokości 75% kosztów prac, które mają zostać objęte wsparciem finansowym, których dotyczy ta usługa, mieszczących się w katalogu określonym w art. 54 ust. 5 rozporządzenia nr 651/2014.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 19 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku złożenia wniosku, który nie spełnia wymogów, o których mowa w art. 18 ust. 3, lub niedołączenia do wniosku dokumentów, o których mowa w art. 18 ust. 4, Instytut zwraca wniosek wnioskodawcy i informuje go pisemnie o stwierdzonych brakach oraz o możliwości ponownego złożenia wniosku.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowane brzmienie zawiera pleonazm „potwierdzających udokumentowanie” i eliminuje dotychczasowy wymóg przedłożenia dokumentów potwierdzających spełnianie pozostałych warunków przyznania wsparcia, takich jak limity kumulacji pomocy publicznej z art. 13.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Kolizja między art. 12 a art. 20 ust. 6 jest realna. Art. 12 nakłada na Instytut obowiązek rezultatu („przyznaje co najmniej 10% wsparcia” na produkcję animacji), nie tworząc odrębnej puli w planie finansowym ani nie określając zasad postępowania przy niedoborze wniosków animacyjnych. Jednocześnie art. 20 ust. 6 nakazuje rozpatrywać wnioski według kolejności złożenia aż do wyczerpania całości środków z planu finansowego, a art. 20 ust. 8 wiąże listę rezerwową wyłącznie z rezygnacją beneficjenta. W razie wyczerpania 90% budżetu przez inne utwory oraz braku wystarczającej liczby wniosków animacyjnych Instytut stoi przed konfliktem między naruszeniem art. 12, naruszeniem art. 20 ust. 6 a zwrotem niewykorzystanej dotacji na podstawie art. 5 ust. 2 i ustawy o finansach publicznych. Żaden przepis ogólny nie rozstrzyga tej sprzeczności.",
+   "cytaty": [
+    {
+     "tekst": "W ramach wsparcia finansowego przewidzianego na dany rok Instytut przyznaje co najmniej 10% wsparcia na produkcję filmów animowanych i seriali animowanych.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "Instytut rozpatruje wnioski w kolejności ich złożenia do czasu wyczerpania środków przeznaczonych na wsparcie finansowe, przewidzianych w planie finansowym Instytutu na dany rok.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 20 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Instytut tworzy listę rezerwową wniosków, które zostaną rozpatrzone w przypadku rezygnacji przez wnioskodawcę z przyznanego mu wsparcia finansowego w danym roku kalendarzowym.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 20 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wypłata przez Instytut wsparcia finansowego pochodzącego z dotacji celowych, o których mowa w ust. 1 pkt 1, następuje w terminie do dnia 31 grudnia roku, w którym je przyznano. Rozliczenie dotacji celowych, w tym zwrot dotacji celowych niewykorzystanych do końca roku, następuje w terminie do dnia 31 stycznia roku następującego po roku, w którym je przyznano.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 12 ust. 3 nie zabezpiecza środków na wnioski animacyjne złożone do 30 września, lecz będące jeszcze w toku rozpatrywania, i wymaga jednoczesnego dostosowania art. 20 ust. 7 i 8 w zakresie zwrotu opłaty oraz przesłanek uruchomienia listy rezerwowej.",
+   "oznaczenie_w_zapytaniu": "Z5"
+  }
+ },
+ "czas_s": 137.9,
+ "tokeny_wejscia": 36808,
+ "tokeny_wyjscia": 21569,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,91 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2019/1078",
+ "raport": "analizy/DU_2019_1078.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2019_1078.md": "0de28ff036bf22bdc63a666d9908dee4bcf5802dfaa96005b6f4b9a48327470e",
+  "dane/ustawy/2019/2019-1078-o-opiece-zdrowotnej-nad-uczniami.md": "18a92be26cff39802a299f8b4bf97eabc2af0a57ddcc31a39165d80cbaef32a8",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 14 ust. 2 i art. 15 ust. 1 dopuszczają brak zespołu POZ, wskazując wtedy lekarza POZ, lecz art. 15 ust. 3 i art. 27 ust. 3 pomijają tę alternatywę. Ponadto art. 27 ust. 1 pkt 1 ogranicza przechowywanie dokumentacji do okresu nauki w danej szkole, a ust. 2 i 3 obejmują wyłącznie zmianę szkoły na objętą ustawą oraz ukończenie kształcenia przez absolwenta. Brakuje reguły dla ucznia przerywającego naukę, niemającego deklaracji POZ lub przechodzącego do szkoły wyłączonej w art. 1 ust. 2 albo zagranicznej. Test falsyfikacji nie zamyka luki: ustawa o POZ nie wymaga posiadania zespołu POZ, a art. 29 ustawy o prawach pacjenta (przez art. 26 ust. 1) określa ogólny okres przechowania, lecz nie wskazuje adresata przekazania ani nie usuwa kolizji z art. 27 ust. 1 pkt 1.",
+   "cytaty": [
+    {
+     "tekst": "a w przypadku gdy nie został utworzony zespół podstawowej opieki zdrowotnej – z lekarzem podstawowej opieki zdrowotnej.",
+     "akt": "DU/2019/1078",
+     "jednostka": "art. 14 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pielęgniarka środowiska nauczania i wychowania albo higienistka szkolna oraz członkowie zespołu podstawowej opieki zdrowotnej, po otrzymaniu pisemnej informacji, o której mowa w ust. 1 pkt 2, zapoznają się z nią i dołączają do dokumentacji medycznej ucznia.",
+     "akt": "DU/2019/1078",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "przez okres pobierania przez ucznia nauki w danej szkole;",
+     "akt": "DU/2019/1078",
+     "jednostka": "art. 27 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po zakończeniu kształcenia przez ucznia pielęgniarka środowiska nauczania i wychowania albo higienistka szkolna przekazuje, za pokwitowaniem, indywidualną dokumentację medyczną absolwenta zespołowi podstawowej opieki zdrowotnej, sprawującemu nad nim opiekę zdrowotną.",
+     "akt": "DU/2019/1078",
+     "jednostka": "art. 27 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W art. 27 ust. 3 i 4 należy zastąpić odwołanie do wyboru dokonanego przez ucznia formułą obejmującą też małoletnich (np. lekarza sprawującego opiekę), w ust. 1 pkt 1 dodać zastrzeżenie ust. 4, uregulować przekazanie do POZ przy przejściu do szkoły nieobjętej ustawą oraz usunąć zbędny adres publikacyjny ustawy o prawach pacjenta.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 7 ust. 3 używa sformułowań bezadresatowych („uzyskują informację”, „umieszcza się”), nie wskazując podmiotu obowiązanego do przygotowania, przekazania i wywieszenia informacji. Wykładnia systemowa (art. 4 pkt 1, art. 11 i art. 68 ust. 1 Prawa oświatowego) pozwala przypisać zadania organizacyjne dyrektorowi, lecz nie usuwa głównej luki: powiązanie obowiązku z pierwszym zebraniem rodziców i pierwszymi zajęciami z wychowawcą pomija rodziców nieobecnych, uczniów przyjętych w trakcie roku oraz uzyskujących pełnoletność w trakcie roku (choć małoletni od 16. roku życia mają prawo sprzeciwu z u.p.p.). Test falsyfikacji nie zamyka luki: ogłoszenie w szkole ma charakter pomocniczy („ponadto”), art. 17 ust. 1 pkt 1 lit. b nie obejmuje profilaktyki stomatologicznej ani prawa sprzeciwu, a u.p.p. (przez art. 7 ust. 6) nie określa procedury powiadamiania o modelu opt-out.",
+   "cytaty": [
+    {
+     "tekst": "Profilaktyczna opieka zdrowotna oraz opieka stomatologiczna nad uczniami w zakresie, o którym mowa w art. 9 ust. 1 pkt 2 i ust. 2 pkt 2, jest sprawowana w przypadku braku sprzeciwu rodziców albo pełnoletnich uczniów.",
+     "akt": "DU/2019/1078",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rodzice na pierwszym zebraniu rodziców oraz pełnoletni uczniowie na pierwszych zajęciach z wychowawcą w roku szkolnym uzyskują informację o zakresie opieki zdrowotnej oraz o prawie do wyrażenia sprzeciwu, o którym mowa w ust. 2, złożonego w formie pisemnej do świadczeniodawcy realizującego opiekę. Informację tę umieszcza się ponadto w miejscu ogólnie dostępnym w szkole.",
+     "akt": "DU/2019/1078",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "terminach i zakresie udzielania świadczeń profilaktycznej opieki zdrowotnej nad uczniami",
+     "akt": "DU/2019/1078",
+     "jednostka": "art. 17 ust. 1 pkt 1 lit. b",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Błąd techniki legislacyjnej polega na dodaniu ust. 3a w poleceniu nadającym nowe brzmienie ust. 3, a ponadto propozycja pomija nieobecnych pełnoletnich uczniów w pkt 2 oraz wielość świadczeniodawców (pielęgniarka i dentysta) i termin przekazania treści informacji dyrektorowi w ust. 3a.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 96.1,
+ "tokeny_wejscia": 28172,
+ "tokeny_wyjscia": 14810,
+ "wyciag": false,
+ "proby": 1
+}

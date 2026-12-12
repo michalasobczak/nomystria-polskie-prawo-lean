@@ -1,0 +1,110 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2018/646",
+ "raport": "analizy/DU_2018_646.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2018_646.md": "8f19ce2860cc6869f19f59d045d53c1d159d9e34add5d42be7cfc44e296dc650",
+  "dane/ustawy/2018/2018-0646-prawo-przedsiebiorcow.md": "7e8049487244e13da4b5b8f73aa4379c5098cec67c0b5ecc7388e024ecfa3342",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 34 ust. 13 rzeczywiście zawiera martwe odesłanie do uchylonego art. 46 § 4 KPA, wskutek czego przepis szczególny o terminowości doręczenia elektronicznego interpretacji indywidualnej nie może działać literalnie. Znalezisko niesłusznie twierdzi jednak, że rozdział 8a KPA nie reguluje chwili wydania decyzji doręczanej elektronicznie: stosowany z mocy art. 34 ust. 12 zdanie trzecie art. 122b KPA określa dzień wydania decyzji przy milczącym załatwieniu sprawy, w tym przy doręczeniu na adres do doręczeń elektronicznych, co częściowo łagodzi opisany scenariusz. Art. 122b KPA nie usuwa jednak samej wady: utrzymywanie martwego lex specialis w art. 34 ust. 13 rodzi spór interpretacyjny co do dopuszczalności sięgania po regułę ogólną, a ponadto art. 122b pkt 3 KPA nie obejmuje doręczeń na konto w systemie teleinformatycznym organu (np. PUE ZUS).",
+   "cytaty": [
+    {
+     "tekst": "W przypadku doręczenia interpretacji indywidualnej za pomocą środków komunikacji elektronicznej interpretację indywidualną uważa się za wydaną z zachowaniem terminu, o którym mowa w ust. 12, jeżeli zawiadomienie, o którym mowa w art. 46 § 4 Kodeksu postępowania administracyjnego, zostało przesłane przed upływem tego terminu.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 34 ust. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy działu II rozdziału 8a Kodeksu postępowania administracyjnego stosuje się.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 34 ust. 12",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja pomija adres publikacyjny (Dz. U.) ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych, powoływanej w Prawie przedsiębiorców po raz pierwszy, oraz wymaga zharmonizowania z art. 122b KPA i ustawową terminologią udostępniania pism na koncie w systemie teleinformatycznym.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z zestawienia art. 59 ust. 9, 11, 12 i 13. Ust. 12 przewiduje wygaśnięcie postanowienia o zabezpieczeniu dowodów już następnego dnia po doręczeniu postanowienia z ust. 7, nie wyłączając postanowienia o kontynuowaniu kontroli (ust. 7 pkt 2), na które przysługuje 3-dniowe zażalenie (ust. 9). Choć ust. 11 wiąże dopuszczalność kontynuacji kontroli dopiero z ostatecznością postanowienia, w dniu D+1 organ nie wie, czy przedsiębiorca wniesie zażalenie, a zatrzymanie dowodów na wypadek jego wniesienia nie ma podstawy w tekście. Przepisy KPA stosowane na podstawie art. 59 ust. 16 nie usuwają tej luki, bo moment wygaśnięcia uregulowano wprost w ust. 12; wykładnia ust. 13 jako lex specialis wymagałaby wstecznego uchylenia skutku wygaśnięcia, które nastąpiło ex lege w dniu D+1.",
+   "cytaty": [
+    {
+     "tekst": "Postanowienie, o którym mowa w ust. 6, wygasa w dniu następującym po dniu doręczenia przedsiębiorcy postanowienia, o którym mowa w ust. 7, a w przypadku, o którym mowa w ust. 8, w dniu następującym po dniu upływu terminu do rozpatrzenia sprzeciwu.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 59 ust. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na postanowienie, o którym mowa w ust. 7 pkt 2, przedsiębiorcy przysługuje zażalenie w terminie 3 dni od dnia doręczenia postanowienia.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 59 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku wniesienia przez przedsiębiorcę zażalenia, postanowienie, o którym mowa w ust. 6, wygasa w dniu następującym po dniu doręczenia przedsiębiorcy postanowienia, o którym mowa w ust. 9 pkt 1 lub 2, a w przypadku, o którym mowa w ust. 10, w dniu następującym po dniu upływu terminu do rozpatrzenia zażalenia.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 59 ust. 13",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie i czytelnie synchronizuje wygaśnięcie zabezpieczenia z upływem terminu na zażalenie oraz z art. 59 ust. 11 i 13, choć w pkt 2 warto byłoby doprecyzować wniesienie zażalenia w terminie albo powiązać wygaśnięcie bezpośrednio z ostatecznością postanowienia.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 51 ust. 2, 3 i 3a przewidują trzy odstępstwa od zasady miejsca kontroli z ust. 1 wymagające zgody przedsiębiorcy, lecz bezwarunkowy zakaz dowodowy w postępowaniu kontrolnym z art. 51 ust. 4 pomija ust. 3 (czynności w siedzibie organu). Niespójność wzmacnia art. 55 ust. 6a, który stawia czynności w siedzibie organu i tryb zdalny na równi jako wymagające co do zasady zgody. Luki nie zamykają inne przepisy: art. 46 ust. 3 wprowadza słabszy standard (wymaga wykazania istotnego wpływu na wyniki kontroli i dotyczy postępowań następczych), art. 59 ust. 1 zapewnia jedynie sprzeciw w krótkim terminie 3 dni roboczych bez skutku dowodowego, a ogólne przepisy KPA (art. 75 § 1) nie ustanawiają bezwarunkowego zakazu dowodowego w samej kontroli.",
+   "cytaty": [
+    {
+     "tekst": "Za zgodą przedsiębiorcy kontrola lub poszczególne czynności kontrolne mogą być przeprowadzane również w siedzibie organu kontroli, jeżeli może to usprawnić prowadzenie kontroli.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 51 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dokumenty oraz informacje zebrane w toku czynności wykonywanych przez organ kontroli z naruszeniem przepisów ust. 2 i 3a nie stanowią dowodu w postępowaniu kontrolnym.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 51 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Czynności te mogą być przeprowadzane w siedzibie organu kontroli lub w sposób zdalny, o którym mowa w art. 51 ust. 3a, bez zgody przedsiębiorcy.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 55 ust. 6a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jest legislacyjnie poprawna (zgodna z konwencją zakresu z art. 62 ust. 2 ustawy) i spójnie obejmuje zakazem z art. 51 ust. 4 wszystkie trzy tryby wymagające zgody bez naruszania wyjątku z art. 55 ust. 6a.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 171.4,
+ "tokeny_wejscia": 40157,
+ "tokeny_wyjscia": 25218,
+ "wyciag": false,
+ "proby": 1
+}

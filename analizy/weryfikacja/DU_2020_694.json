@@ -1,0 +1,60 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2020/694",
+ "raport": "analizy/DU_2020_694.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2020_694.md": "c98f9e0fe068e04ebadc783e44265f6f76773b87f53d98061a919575fac5d451",
+  "dane/ustawy/2020/2020-0694-o-szczegolnych-rozwiazaniach-wspierajacych-realizacje-programow-operacyjnych.md": "1065d28564e18d0cc38a8cdfea25087dacce49534f2306cccb06daf455308006",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 6 ust. 3 przewiduje jedynie nieostry termin zwrotu („niezwłocznie”), a art. 6 ust. 5 wyłącza cały art. 207 ufp – inaczej niż art. 27, wyłączający tylko sankcję z art. 207 ust. 4 pkt 3 – bez wskazania trybu zastępczego. Art. 34 nie obejmuje art. 6, więc przepis nadal działa przy trzyletnim monitorowaniu (art. 6 ust. 2). Przepisy ogólne nie zamykają luki: art. 60 pkt 6, art. 61 ust. 1 pkt 2 i art. 67 ust. 1 ufp w zw. z działem III Ordynacji podatkowej mogą posiłkowo otwierać drogę administracyjną, lecz nie rozstrzygają zbiegu z drogą umowną (art. 9 ust. 2 pkt 9 ustawy wdrożeniowej) ani nie pozwalają ustalić przy „niezwłocznie” daty powstania zaległości i biegu odsetek (art. 47 § 3, art. 51 § 1 i art. 53 § 4 OP).",
+   "cytaty": [
+    {
+     "tekst": "Środki odzyskane przez beneficjenta podlegają zwrotowi niezwłocznie, na rachunek bankowy wskazany przez właściwą instytucję.",
+     "akt": "DU/2020/694",
+     "jednostka": "art. 6 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 3, przepisów art. 207 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych nie stosuje się.",
+     "akt": "DU/2020/694",
+     "jednostka": "art. 6 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy art. 3, art. 4, art. 7–26, art. 28 i art. 29 stosuje się do dnia 31 grudnia 2023 r.",
+     "akt": "DU/2020/694",
+     "jednostka": "art. 34",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisu art. 207 ust. 4 pkt 3 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych nie stosuje się, jeżeli niedokonanie zwrotu środków przez beneficjenta było skutkiem wystąpienia COVID-19.",
+     "akt": "DU/2020/694",
+     "jednostka": "art. 27",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Odesłanie należy rozszerzyć o art. 207 ust. 12–12a ufp (tryb odwoławczy), usunąć sprzeczność wyłączenia ust. 1–2 z odesłaniem do ust. 8–9 (termin wykonania decyzji i pomniejszanie płatności) oraz uzależnić bieg 30-dniowego terminu od uprzedniego wskazania rachunku bankowego przez właściwą instytucję.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 93.4,
+ "tokeny_wejscia": 24275,
+ "tokeny_wyjscia": 13487,
+ "wyciag": false,
+ "proby": 1
+}

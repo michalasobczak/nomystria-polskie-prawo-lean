@@ -1,0 +1,147 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2020/2320",
+ "raport": "analizy/DU_2020_2320.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2020_2320.md": "12abf47e054fd028e2f4a8faccf41ee2a95c8605467c15534fb3fb012ade8468",
+  "dane/ustawy/2020/2020-2320-o-doreczeniach-elektronicznych.md": "6eb67d38f1fdd4c0f0c8469c051c04fa52bdba7c8895046aa2d3abf301d63b80",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 7 ust. 2 istotnie formułuje obowiązek informacyjny w stronie biernej („jest informowany”), nie wskazując adresata normy, mimo że wniosek lub dane trafiają do bazy wieloma kanałami (usługi online ministrów ds. informatyzacji i gospodarki, operator wyznaczony, KRS, CEIDG, kwalifikowani dostawcy usług zaufania). Inne przepisy ustawy (art. 15 ust. 6, art. 25 ust. 1) nie zamykają tej luki, gdyż dotyczą powiadomienia po utworzeniu adresu albo ogólnego utrzymania bazy. KPA (art. 9) nie ma zastosowania do czynności materialno-technicznej wpisu (art. 33 ust. 1) ani do podmiotów prywatnych, a obowiązki informacyjne dostawców z rozporządzenia 910/2014 (eIDAS) dotyczą samej usługi zaufania, a nie skutków wpisu do polskiej bazy (art. 7 ust. 1, art. 42 ust. 2).",
+   "cytaty": [
+    {
+     "tekst": "jest informowany o skutkach prawnych wpisu adresu do doręczeń elektronicznych do bazy adresów elektronicznych, w tym o prawach i obowiązkach z niego wynikających",
+     "akt": "DU/2020/2320",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wniosek o utworzenie adresu do doręczeń elektronicznych powiązanego z publiczną usługą rejestrowanego doręczenia elektronicznego może być złożony z wykorzystaniem usługi online udostępnianej przez operatora wyznaczonego – dla podmiotów niepublicznych.",
+     "akt": "DU/2020/2320",
+     "jednostka": "art. 15 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wpis do bazy adresów elektronicznych stanowi czynność materialno-techniczną i wywołuje skutki prawne od dnia jej dokonania.",
+     "akt": "DU/2020/2320",
+     "jednostka": "art. 33 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja trafnie przypisuje obowiązek prowadzącemu kanał, ale nie obejmuje składania wniosków poza usługą online (np. w placówce lub papierowo w CEIDG), nie rozstrzyga skutków braku pouczenia i budzi wątpliwości co do wiązania podmiotów prywatnych treścią z BIP.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Z tekstu ustawy wynika wyraźna asymetria: art. 23 ust. 2 uzależnia rezygnację podmiotu z art. 9 ust. 1 z publicznej usługi od zapewnienia adresu kwalifikowanego wpisanego do bazy, natomiast art. 35 ust. 1 pkt 4 lit. g oraz ust. 6 przewidują związany obowiązek wykreślenia adresu („wykreśla”) na wniosek podmiotu korzystającego z usługi kwalifikowanej bez takiego warunku. Ani art. 9 ust. 1, ani KPA nie dają ministrowi podstawy do wydania decyzji odmownej wbrew kategorycznemu brzmieniu art. 35 ust. 1. Brak także sankcji lub trybu przymusowego utworzenia adresu, a art. 36 ust. 2 potwierdza dopuszczalność wykreślenia na wniosek podmiotu z art. 9 ust. 1.",
+   "cytaty": [
+    {
+     "tekst": "Podmiot niepubliczny, o którym mowa w art. 9 ust. 1, może zrezygnować z publicznej usługi rejestrowanego doręczenia elektronicznego i powiązanej z nią skrzynki doręczeń pod warunkiem zapewnienia możliwości doręczania mu korespondencji na adres do doręczeń elektronicznych powiązany z kwalifikowaną usługą rejestrowanego doręczenia elektronicznego wpisany do bazy adresów elektronicznych.",
+     "akt": "DU/2020/2320",
+     "jednostka": "art. 23 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw informatyzacji wykreśla adres do doręczeń elektronicznych z bazy adresów elektronicznych, w drodze decyzji administracyjnej, w przypadku:",
+     "akt": "DU/2020/2320",
+     "jednostka": "art. 35 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wniosek o wykreślenie adresu do doręczeń elektronicznych z bazy adresów elektronicznych, o którym mowa w ust. 1 pkt 4 lit. g, podmiotu niepublicznego korzystającego z kwalifikowanej usługi rejestrowanego doręczenia elektronicznego może zostać złożony za pośrednictwem systemu teleinformatycznego kwalifikowanego dostawcy usług zaufania.",
+     "akt": "DU/2020/2320",
+     "jednostka": "art. 35 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Przesłanka posiadania „innego adresu” koliduje z zasadą jednego adresu (art. 32 ust. 1) i pozwala osobom z art. 32 ust. 2 wykreślić adres firmowy przy zachowaniu prywatnego, a samo wystąpienie o adres publiczny nie gwarantuje jego aktywacji i wpisu.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Obie wskazane niespójności wprost wynikają z tekstu ustawy. Po pierwsze, art. 11 pkt 2 lit. b, art. 14 ust. 4 i art. 16 ust. 1 pkt 3 obejmują przekazywanie przez operatora wyznaczonego danych wszystkich podmiotów niepublicznych (w tym z art. 14 ust. 2), podczas gdy art. 13 dopuszcza tryb z art. 11 pkt 2 wyłącznie dla podmiotów z KRS lub CEIDG oraz osób fizycznych, pomijając jednostki niepubliczne spoza KRS. Po drugie, art. 16 ust. 2 nakazuje wysłanie informacji o utworzeniu adresu tylko dla ścieżki KRS (ust. 1 pkt 1) i CEIDG (ust. 1 pkt 2), pomijając dane od operatora (ust. 1 pkt 3), mimo że wpis do bazy wymaga uprzedniej aktywacji (art. 16 ust. 3 pkt 1). Art. 15 ust. 6 dotyczy odrębnego trybu wnioskowego i nie usuwa luki w art. 16.",
+   "cytaty": [
+    {
+     "tekst": "operatora wyznaczonego – danych, o których mowa w art. 14 ust. 1 i 2, w przypadku podmiotów niepublicznych.",
+     "akt": "DU/2020/2320",
+     "jednostka": "art. 11 pkt 2 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw informatyzacji tworzy adres do doręczeń elektronicznych powiązany z publiczną usługą rejestrowanego doręczenia elektronicznego na wniosek podmiotu niepublicznego skierowany do tego ministra, a w przypadku podmiotów niepublicznych:",
+     "akt": "DU/2020/2320",
+     "jednostka": "art. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po utworzeniu adresu do doręczeń elektronicznych powiązanego z publiczną usługą rejestrowanego doręczenia elektronicznego i przyporządkowaniu do niego skrzynki doręczeń minister właściwy do spraw informatyzacji przesyła informację o jego utworzeniu na adres poczty elektronicznej, o którym mowa odpowiednio w ust. 1 pkt 1 lit. h albo w ust. 1 pkt 2 lit. g oraz h.",
+     "akt": "DU/2020/2320",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja spójnie rozszerza art. 13 o pozostałe podmioty niepubliczne w trybie art. 11 pkt 2 lit. b i uzupełnia art. 16 ust. 2 o właściwe adresy poczty elektronicznej z art. 14 ust. 1 pkt 8 i 9 oraz ust. 2 pkt 8.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 18 ust. 1 odsyła do trybów aktualizacji wyłącznie w zakresie danych podmiotów niepublicznych (art. 26 pkt 2 i 3), zaś art. 18 ust. 2 przewiduje dla podmiotu publicznego spoza KRS samodzielną aktualizację jedynie siedziby, adresu i adresu do korespondencji. Ustawa nie reguluje trybu, terminu ani weryfikacji reprezentacji przy aktualizacji nazwy, REGON, NIP oraz danych administratora skrzynki (art. 26 pkt 1 lit. a–c i j), choć administrator jest obowiązkowy i wyłącznie uprawniony do zarządzania skrzynką (art. 19 ust. 1 i ust. 3 pkt 1), a doręczenie następuje już z chwilą wpłynięcia (art. 42 ust. 1 pkt 2). Art. 27 ust. 2 przekazuje do bazy informację o zgonie administratora bez dalszej procedury, a art. 25 ust. 1 pkt 8 i art. 33 ust. 3 nie zastępują trybu aktualizacji.",
+   "cytaty": [
+    {
+     "tekst": "Do aktualizacji danych, o których mowa w art. 26 pkt 2 i 3, stosuje się odpowiednio przepisy art. 11 albo art. 28.",
+     "akt": "DU/2020/2320",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot publiczny, który nie jest wpisany do Krajowego Rejestru Sądowego, niezwłocznie samodzielnie aktualizuje dane dotyczące siedziby i adresu oraz adresu do korespondencji.",
+     "akt": "DU/2020/2320",
+     "jednostka": "art. 18 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy w rejestrze PESEL odnotowany został zgon osoby fizycznej, o której mowa w art. 26 pkt 2, lub administratora skrzynki doręczeń, informacja w tym zakresie jest automatycznie przekazywana do bazy adresów elektronicznych.",
+     "akt": "DU/2020/2320",
+     "jednostka": "art. 27 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany ust. 2a pomija zmianę administratora w podmiotach publicznych wpisanych do KRS (KRS nie przechowuje danych administratora) oraz aktualizację jego adresu e-mail, a także nie odsyła do usługi online z art. 15 ust. 1 pkt 2.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 105.7,
+ "tokeny_wejscia": 56078,
+ "tokeny_wyjscia": 16936,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,66 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2021/1641",
+ "raport": "analizy/DU_2021_1641.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2021_1641.md": "90735086108c808be2f601cbe217e98d0d923196637f258a8d2e4c6f8151c9d5",
+  "dane/ustawy/2021/2021-1641-o-otwartych-danych-i-ponownym-wykorzystywaniu-informacji-sektora-publicznego.md": "ce5afd249803a518ba2de1e9cae00ecab9e34691d7319e76f24099fe7599a90d",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy potwierdzają istnienie wady. Art. 25 ust. 2 dopuszcza opłaty za udostępnianie danych o wysokiej wartości przez podmioty z art. 3 pkt 5, muzea, biblioteki i archiwa, odsyłając wprost do rozdziału 4. Tymczasem w rozdziale 4 jedynie art. 19 (dla muzeów) obejmuje udostępnianie bez wniosku; art. 18 ust. 1 i 4 oraz art. 21 wymagają złożenia wniosku, a art. 20 zdanie drugie wprost wyłącza dane o wysokiej wartości udostępniane przez API. Wobec podmiotów z art. 3 pkt 5 art. 44 wyłącza cały rozdział 9, więc tryb wnioskowy w ogóle ich nie dotyczy, a przy udostępnianiu z urzędu przez API nie ma wniosku także w bibliotekach i archiwach. Luki nie zamykają art. 11 ust. 4, art. 12 ust. 2, art. 27, Kodeks cywilny ani dyrektywa 2019/1024; wykładnia celowościowa art. 18 nie dostarcza jednoznacznej miary opłaty.",
+   "cytaty": [
+    {
+     "tekst": "Podmioty, o których mowa w art. 3 pkt 5, oraz muzea państwowe, muzea samorządowe, biblioteki publiczne, biblioteki naukowe, biblioteki pedagogiczne oraz archiwa, w przypadku udostępniania danych o wysokiej wartości w celu ponownego wykorzystywania, mogą nałożyć opłaty za ponowne wykorzystywanie zgodnie z przepisami rozdziału 4.",
+     "akt": "DU/2021/1641",
+     "jednostka": "art. 25 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot zobowiązany może nałożyć opłatę za ponowne wykorzystywanie, jeżeli przygotowanie lub przekazanie informacji w sposób lub w formie wskazanych we wniosku o ponowne wykorzystywanie wymaga poniesienia dodatkowych kosztów.",
+     "akt": "DU/2021/1641",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Muzea państwowe i muzea samorządowe, w przypadku udostępniania lub przekazywania informacji sektora publicznego w celu ponownego wykorzystywania w celach innych niż niekomercyjne o charakterze badawczym, naukowym lub edukacyjnym, mogą nałożyć opłatę wyższą niż ustalona na podstawie art. 18.",
+     "akt": "DU/2021/1641",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisu zdania pierwszego nie stosuje się do danych dynamicznych i danych o wysokiej wartości udostępnianych przez API, zgodnie z przepisami rozdziału 5.",
+     "akt": "DU/2021/1641",
+     "jednostka": "art. 20 zdanie drugie",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisów niniejszego rozdziału nie stosuje się do informacji sektora publicznego będących w posiadaniu podmiotów, o których mowa w art. 3 pkt 5, oraz danych badawczych, o których mowa w art. 22.",
+     "akt": "DU/2021/1641",
+     "jednostka": "art. 44",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany limit opłaty odniesiony do sumy kosztów bezpośrednich udostępnienia przez API nie określa podziału kosztów na wielu użytkowników ani pułapu łącznych wpływów w okresie rozliczeniowym, koliduje z wyłączeniem z art. 20 zdanie drugie oraz pomija relację do celów niekomercyjnych wyłączonych z art. 19 ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 83.9,
+ "tokeny_wejscia": 34432,
+ "tokeny_wyjscia": 12408,
+ "wyciag": false,
+ "proby": 1
+}

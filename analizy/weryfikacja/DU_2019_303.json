@@ -1,0 +1,153 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2019/303",
+ "raport": "analizy/DU_2019_303.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2019_303.md": "8eb917b7c171b17eb82271fef8fd864a62055b1f75c97c3fdfc19b2bc44029bc",
+  "dane/ustawy/2019/2019-0303-o-rodzicielskim-swiadczeniu-uzupelniajacym.md": "28be3254fdf0df0551c69788bf06c94deb6db007b265106bf283bc41d0636c51",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy rzeczywiście wykazują redakcyjną niespójność. Art. 8 ust. 3 ogranicza naliczanie odsetek ustawowych za opóźnienie do przypadków z ust. 2 pkt 1, 2 i 4, świadomie pomijając pkt 3 (nieważność lub uchylenie decyzji w wyniku wznowienia postępowania). Tymczasem art. 8 ust. 7 nakazuje zwrot kwot nienależnie pobranego świadczenia łącznie z odsetkami bez zastrzeżenia odsyłającego do ust. 3. Żaden inny przepis ustawy ani przepisy ogólne (KPA, ustawa emerytalna) nie usuwają tej usterki redakcyjnej. Wykładnia systemowa i zakaz wykładni per non est w praktyce jednoznacznie wskazują, że ust. 3 określa zakres obowiązku odsetkowego, a ust. 7 jedynie tryb zwrotu i termin początkowy naliczania odsetek, dlatego wada ma charakter czysto redakcyjny i niską wagę.",
+   "cytaty": [
+    {
+     "tekst": "Od kwot nienależnie pobranego świadczenia, o którym mowa w ust. 2 pkt 1, 2 i 4, są naliczane odsetki ustawowe za opóźnienie w wysokości i na zasadach określonych przepisami prawa cywilnego.",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 8 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kwoty nienależnie pobranego świadczenia podlegają zwrotowi łącznie z odsetkami ustawowymi za opóźnienie na rachunek bankowy wskazany przez organ rentowy. Odsetki są naliczane od pierwszego dnia miesiąca następującego po dniu wypłaty świadczenia do dnia spłaty.",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 8 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie usuwa niespójność redakcyjną za pomocą zwięzłego odesłania wzorowanego na art. 8 ust. 7 ustawy o świadczeniu uzupełniającym dla osób niezdolnych do samodzielnej egzystencji.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 7 ust. 8 nakazuje podjęcie wypłaty na okres nie dłuższy niż wskazany w decyzji Prezesa ZUS lub Prezesa KRUS (art. 5 ust. 1 i 2), lecz ustawa nie przewiduje przyznawania świadczenia na czas określony — art. 7 ust. 3 określa wyłącznie początek prawa, a art. 7 ust. 5 nie wymienia okresu w elementach zawiadomienia. KPA nie daje podstawy do swobodnego dodawania terminu końcowego decyzji bez podstawy materialnoprawnej. Ponadto art. 7 ust. 8 nakazuje podjęcie wypłaty bez uchylenia lub zmiany nieprawomocnej decyzji z ust. 7 stwierdzającej ustanie prawa, nie regulując kolizji z jej późniejszym uprawomocnieniem się (art. 11 ust. 3 obejmuje tylko uwzględnienie odwołania).",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli ustaną przesłanki wstrzymania wypłaty świadczenia przed uprawomocnieniem decyzji, o której mowa w ust. 7, organ rentowy podejmuje wypłatę na okres nie dłuższy niż wskazany w decyzji organu, o którym mowa w art. 5 ust. 1 i 2.",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 7 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli ustaną okoliczności będące podstawą przyznania świadczenia, prawo do świadczenia ustaje. Organ rentowy stwierdza decyzją ustanie prawa do świadczenia i wstrzymuje jego wypłatę.",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 7 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawo do świadczenia powstaje od pierwszego dnia miesiąca, w którym wydano decyzję, nie wcześniej jednak niż od dnia osiągnięcia wieku, o którym mowa w art. 3 ust. 3.",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja nie uwzględnia sytuacji, w której przed uprawomocnieniem się decyzji z ust. 7 sprawa została już przekazana do sądu (art. 11 ust. 4), przez co jednostronne uchylenie zaskarżonej decyzji przez organ rentowy koliduje z procedurą z KPC, a ponadto pomija regułę daty wniosku przy wypłacie wstecznej.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka w ustawie jest rzeczywista. Art. 3 ust. 6 wprowadza przejściową przesłankę negatywną sformułowaną w czasie teraźniejszym („jest tymczasowo aresztowana lub odbywa karę”), a art. 3 ust. 8 nakłada obowiązek powiadomienia organu rentowego, jednak ustawa nie określa skutku dla już nabytego prawa. Z jednej strony art. 4 ust. 5 pkt 12 i art. 7 ust. 7 przemawiają za trwałym ustaniem prawa (co po zwolnieniu wymaga nowego wniosku, uznaniowej decyzji z art. 5 i powoduje lukę w wypłatach z art. 7 ust. 3). Z drugiej strony art. 7 ust. 4 i art. 8 ust. 5 sugerują samo wstrzymanie wypłaty. Odesłanie do przepisów emerytalnych nie zamyka luki, gdyż ustawa o emeryturach i rentach z FUS nie zna zawieszenia prawa z powodu aresztu ani kary pozbawienia wolności.",
+   "cytaty": [
+    {
+     "tekst": "Świadczenie nie przysługuje osobie, która jest tymczasowo aresztowana lub odbywa karę pozbawienia wolności.",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 3 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli ustaną okoliczności będące podstawą przyznania świadczenia, prawo do świadczenia ustaje. Organ rentowy stwierdza decyzją ustanie prawa do świadczenia i wstrzymuje jego wypłatę.",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 7 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wypłaty świadczenia stosuje się odpowiednio przepisy emerytalne",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 7 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "12) przebywanie lub nieprzebywanie w areszcie śledczym lub w zakładzie karnym;",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 4 ust. 5 pkt 12",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Wariant podstawowy przewiduje wznowienie miesięcznego świadczenia od konkretnego dnia po zwolnieniu bez określenia sposobu obliczania kwoty za niepełny miesiąc i bez ograniczenia wypłaty wstecznej w razie opóźnionego wniosku.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Opisana niespójność redakcyjna wynika wprost z art. 4 ust. 4 pkt 2 oraz ust. 5 pkt 1 i 4. W przeciwieństwie do sąsiedniego art. 4 ust. 4 pkt 1 (zawierającego warunek „jeżeli”) oraz ust. 5 pkt 3 i 7–12 (ujętych wariantowo), wskazane punkty sformułowano bezwarunkowo, mimo że dotyczą tylko części wnioskodawców, a w ust. 5 pkt 4 pominięto trzecią przesłankę uprawniającą ojca z art. 3 ust. 1 pkt 2 (długotrwałe zaprzestanie wychowywania dzieci przez matkę). Oświadczenie z ust. 5 składa się pod rygorem odpowiedzialności karnej (art. 4 ust. 8). Choć w praktyce art. 4 ust. 4 pkt 4, ust. 5 pkt 13, art. 6 ust. 1, KPA oraz zasada impossibilium nulla obligatio est zapobiegają absurdalnym odmowom, usterka redakcyjna w tekście pozostaje.",
+   "cytaty": [
+    {
+     "tekst": "2) orzeczenie sądu o powierzeniu sprawowania pieczy zastępczej nad dzieckiem;",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 4 ust. 4 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) urodzenie co najmniej czworga dzieci;",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 4 ust. 5 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) datę śmierci matki dzieci lub datę ich porzucenia przez matkę;",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 4 ust. 5 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) ojcu, który wychował co najmniej czworo dzieci, w przypadku śmierci matki dzieci albo porzucenia dzieci przez matkę lub w przypadku długotrwałego zaprzestania wychowywania dzieci przez matkę.",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 3 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja w art. 4 ust. 5 pkt 1 używa rozłącznego „albo” („urodzenie albo nieurodzenie dzieci, które wychowała”), co nie obejmuje matki wychowującej zarówno dzieci własne, jak i przysposobione lub w pieczy zastępczej, a nadto narusza technikę oznaczania jednostek redakcyjnych w nowelizacji (litery i tiret zamiast punktów i liter).",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 154.7,
+ "tokeny_wejscia": 30840,
+ "tokeny_wyjscia": 23679,
+ "wyciag": false,
+ "proby": 1
+}

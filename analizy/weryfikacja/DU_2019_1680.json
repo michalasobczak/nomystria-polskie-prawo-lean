@@ -1,0 +1,116 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2019/1680",
+ "raport": "analizy/DU_2019_1680.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2019_1680.md": "ca6d0db1febe218e3bd2471b2d55f8602bbaf0d263ea6489bcd5f13aaa2d6cc0",
+  "dane/ustawy/2019/2019-1680-o-przeciwdzialaniu-marnowaniu-zywnosci.md": "f949a400c5254b7eab499e5fb94e8991ff586b3c94778606b3abe769deffac02",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przepisy rzeczywiście rozdzielają właściwość wojewódzkich funduszy ochrony środowiska i gospodarki wodnej: opłatę z art. 5 ust. 8 wnosi się według siedziby sprzedawcy, natomiast sprawozdanie z art. 8 ust. 1 składa się według województwa prowadzenia sprzedaży. Mimo to art. 8 ust. 1 i 2 zakładają tożsamość adresata, wymagając wykazania w sprawozdaniu opłaty wpłacanej do tego funduszu i zestawiania jej w sprawozdaniu zbiorczym. Ustawa nie rozstrzyga też składania sprawozdań ani podziału całkowitej masy przy działalności w wielu województwach, choć niewykonanie obowiązku jest wykroczeniem z art. 9 ust. 1. Ani KPA (art. 21 nie reguluje składania sprawozdań poza postępowaniem administracyjnym, a art. 8 ust. 1 wprowadza własne kryterium), ani rozporządzenie z art. 8 ust. 3 (ograniczone do wzoru) nie zamykają tej luki.",
+   "cytaty": [
+    {
+     "tekst": "sprzedawca żywności wnosi, w terminie określonym w ust. 7, należną opłatę na rachunek bankowy wojewódzkiego funduszu ochrony środowiska i gospodarki wodnej na terenie województwa, w którym znajduje się siedziba sprzedawcy żywności",
+     "akt": "DU/2019/1680",
+     "jednostka": "art. 5 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sprzedawca żywności składa wojewódzkiemu funduszowi ochrony środowiska i gospodarki wodnej na terenie województwa, w którym prowadzi on działalność w zakresie sprzedaży żywności, pisemne roczne sprawozdanie o marnowanej żywności zawierające dane o całkowitej masie marnowanej żywności w danym roku oraz wysokości należnej opłaty wraz ze wskazaniem wysokości opłaty, która zostanie wpłacona do funduszu",
+     "akt": "DU/2019/1680",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto, wbrew obowiązkowi, o którym mowa w art. 7 ust. 2 i art. 8 ust. 1, nie składa sprawozdania, podlega karze grzywny.",
+     "akt": "DU/2019/1680",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja nie uwzględnia sprzedawców będących osobami fizycznymi (miejsce zamieszkania) ani podmiotów z siedzibą za granicą, a ponadto nie dostosowuje art. 8 ust. 2 do przekazywania danych w podziale na województwa z nowego ust. 1a.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 4 ust. 3 ustanawia limit 20% „środków pochodzących z opłaty” bez wskazania adresata. W pozostałych przepisach ustawy (art. 5 ust. 8, art. 6 ust. 1 i 2, art. 7 ust. 1) to pojęcie oznacza środki otrzymane już przez organizację pozarządową lub fundusz, a nie kwotę potrącaną przez sprzedawcę. Z kolei art. 5 ust. 4 pozwala sprzedawcy pomniejszyć opłatę o koszty kampanii bez zastrzeżenia limitu, natomiast odczytanie art. 4 ust. 3 jako normy dla organizacji koliduje z zamkniętym katalogiem przeznaczenia środków w art. 6 ust. 1. Niezależnie od wariantu wykładni brak też podstawy obliczenia 20% (przed czy po pomniejszeniach z art. 5 ust. 4–5). Ponieważ sprzedawca sam oblicza opłatę pod groźbą kary z art. 11 ust. 1, a żaden przepis ogólny (w tym dział IVa KPA) nie usuwa tej niejasności, wada jest rzeczywista.",
+   "cytaty": [
+    {
+     "tekst": "Na kampanie, o których mowa w ust. 1, można przeznaczyć nie więcej niż 20% środków pochodzących z opłaty, o której mowa w art. 5.",
+     "akt": "DU/2019/1680",
+     "jednostka": "art. 4 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Opłatę pomniejsza się o koszty poniesione przez sprzedawcę żywności na prowadzone kampanie edukacyjno-informacyjne, o których mowa w art. 4.",
+     "akt": "DU/2019/1680",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Środki pochodzące z opłaty organizacja pozarządowa przeznacza na wykonywanie zadań w zakresie określonym w art. 2 pkt 2, w tym na pokrywanie kosztów administracyjnych.",
+     "akt": "DU/2019/1680",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jednoznacznie przesądza adresata limitu i podstawę jego obliczania, choć redakcyjnie czytelniejsze byłoby przeniesienie limitu bezpośrednio do art. 5 ust. 4 i uchylenie art. 4 ust. 3 zamiast tworzenia krzyżowych odesłań.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Zgodnie z art. 5 ust. 1 i 6 „opłata” oznacza roczne świadczenie za marnowanie żywności obliczane na koniec roku kalendarzowego i należne organizacji pozarządowej albo wojewódzkiemu funduszowi (art. 5 ust. 7–8). Art. 12 ust. 3 nakazuje natomiast inspektorowi przy odstąpieniu od kary obligatoryjnie zwolnić sprzedawcę z opłaty „za okres do wydania decyzji o umorzeniu postępowania”. Sformułowanie to nie przystaje do rocznej opłaty obliczanej od masy żywności i nie określa granic czasowych zwolnienia. Ponadto art. 12 ust. 3 – odmiennie niż ust. 2 – obejmuje również kary z art. 10 za brak umowy, wygaszając należność podmiotu trzeciego w postępowaniu niedotyczącym opłaty. Przepisy ogólne (art. 28 oraz art. 189a–189f KPA) nie usuwają tej wadliwości, gdyż art. 12 ust. 3 stanowi przepis odrębny.",
+   "cytaty": [
+    {
+     "tekst": "wojewódzki inspektor ochrony środowiska odstępuje od wymierzenia kary pieniężnej, umarza postępowanie oraz zwalnia podmiot od wniesienia opłaty za okres do wydania decyzji o umorzeniu postępowania.",
+     "akt": "DU/2019/1680",
+     "jednostka": "art. 12 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Opłata jest obliczana na koniec roku kalendarzowego.",
+     "akt": "DU/2019/1680",
+     "jednostka": "art. 5 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kary pieniężne, o których mowa w art. 10 i art. 11, wymierza, w drodze decyzji, wojewódzki inspektor ochrony środowiska",
+     "akt": "DU/2019/1680",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja skutecznie usuwa wadę i przywraca spójność art. 12 ust. 3 z charakterem opłaty z art. 5, przy czym w poleceniu nowelizacyjnym warto dla precyzji redakcyjnej objąć także wyraz poprzedzający przecinek („pieniężnej”).",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 96.5,
+ "tokeny_wejscia": 13452,
+ "tokeny_wyjscia": 14518,
+ "wyciag": false,
+ "proby": 1
+}

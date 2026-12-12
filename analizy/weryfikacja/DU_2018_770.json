@@ -1,0 +1,85 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2018/770",
+ "raport": "analizy/DU_2018_770.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2018_770.md": "7936c5dea517800adde19c506af1856698bc8448ac2b32fb5965d70618667cdc",
+  "dane/ustawy/2018/2018-0770-o-kosztach-komorniczych.md": "d89c2437729ccfbca751b5ddb41220d7c8f358b230a9d847a1a18cf7b9408d05",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy rzeczywiście zawierają sprzeczność przesłanek zwrotu ryczałtu 50 zł. Art. 6 pkt 5 zalicza koszty utrwalania czynności do wydatków wyłącznie wtedy, gdy wierzyciel domagał się utrwalenia. Natomiast art. 15 ust. 3 formułuje samodzielne uprawnienie komornika bez odesłania do art. 6 pkt 5 i bez tego warunku, odwołując się do utrwalania w sposób przewidziany w art. 809¹ KPC, który obejmuje także utrwalanie obowiązkowe z mocy ustawy (§ 1) oraz na wniosek dłużnika (§ 2). Żaden inny przepis ustawy (w tym art. 5, który odsyła do całej ustawy) ani KPC (art. 770 i art. 767) jednoznacznie tej kolizji nie rozstrzyga. Choć wykładnia systemowa ograniczająca ryczałt do przypadków z art. 6 pkt 5 jest możliwa, nie usuwa ona rozbieżności normatywnej ani ryzyka sporów kosztowych.",
+   "cytaty": [
+    {
+     "tekst": "Komornikowi przysługuje zwrot niezbędnych wydatków poniesionych w toku postępowania albo w trakcie innych czynności wyłącznie w zakresie określonym ustawą.",
+     "akt": "DU/2018/770",
+     "jednostka": "art. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "zryczałtowane koszty utrwalania czynności odbywających się poza kancelarią oraz przechowywania zapisu obrazu i dźwięku, o ile wierzyciel domagał się utrwalenia czynności;",
+     "akt": "DU/2018/770",
+     "jednostka": "art. 6 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komornikowi, który podejmuje czynności poza siedzibą kancelarii i utrwala ich przebieg w sposób przewidziany w art. 8091 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, należy się zryczałtowany zwrot kosztów związanych z utrwalaniem oraz przechowywaniem zapisu obrazu i dźwięku, w wysokości 50 złotych, niezależnie od liczby czynności i objętości danych utrwalonych w sprawie.",
+     "akt": "DU/2018/770",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja usuwa z art. 15 ust. 3 wymóg utrwalania przebiegu czynności w sposób przewidziany w art. 809¹ KPC, który należy zachować obok odesłania do art. 6 pkt 5.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "W dostarczonym tekście art. 29 ust. 5 pkt 3 lit. a i b rzeczywiście odsyła do przepisów wydanych na podstawie art. 40 ust. 2 ustawy o statystyce publicznej. Rozstrzygnięcie, czy odesłanie jest obecnie martwe, wymaga jednak weryfikacji aktów spoza dostarczonego materiału, których dokładnej treści nie można potwierdzić na podstawie samego tekstu: aktualnego brzmienia ustawy o statystyce publicznej, przepisów przejściowych i dostosowujących ustawy przenoszącej upoważnienie do art. 40 ust. 7 (w tym ewentualnej reguły przekierowującej odesłania w innych ustawach), podstawy prawnej obowiązującego rozporządzenia w sprawie PKD i ewentualnego okresu równoczesnego stosowania dotychczasowej klasyfikacji, a także nowelizacji ustawy o kosztach komorniczych po 2024 r. Ponadto wykładnia celowościowa pozwala w praktyce stosować właściwą klasyfikację PKD, przez co ewentualna usterka ma charakter porządkowo-redakcyjny.",
+   "cytaty": [
+    {
+     "tekst": "W razie umorzenia postępowania egzekucyjnego z innych przyczyn niż wskazane w ust. 1 komornik pobiera od wierzyciela opłatę w wysokości 150 złotych, z wyjątkiem przypadków, o których mowa w art. 30.",
+     "akt": "DU/2018/770",
+     "jednostka": "art. 29 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "wydanych na podstawie art. 40 ust. 2 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2023 r. poz. 773) albo",
+     "akt": "DU/2018/770",
+     "jednostka": "art. 29 ust. 5 pkt 3 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "wydanych na podstawie art. 40 ust. 2 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej, o ile są wierzycielami pierwotnymi, a wierzytelność",
+     "akt": "DU/2018/770",
+     "jednostka": "art. 29 ust. 5 pkt 3 lit. b",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Technicznie zmiana jest poprawnie zredagowana, jednak jej zasadność wymaga uprzedniego potwierdzenia aktualnego brzmienia ustawy o statystyce publicznej, przepisów przejściowych jej nowelizacji oraz braku wcześniejszej zmiany art. 29 ust. 5 pkt 3 ustawy o kosztach komorniczych.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 97.9,
+ "tokeny_wejscia": 29637,
+ "tokeny_wyjscia": 14187,
+ "wyciag": false,
+ "proby": 1
+}

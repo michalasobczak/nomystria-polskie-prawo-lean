@@ -1,0 +1,79 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2022/684",
+ "raport": "analizy/DU_2022_684.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2022_684.md": "71e4e4606fd210cb884b42aefe2d458f1f96acbb0a955270d41aa535e17a7210",
+  "dane/ustawy/2022/2022-0684-o-szczegolnych-regulacjach-w-zakresie-transportu-i-gospodarki-morskiej-w-zwiazku.md": "7d49bb6beb7de6273aad3eb03b5eba0d567d239c1365a54e20ddfc05c01870a4",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Tekst ustawy potwierdza lukę proceduralną: w przeciwieństwie do art. 6 ust. 7 oraz art. 8 ust. 3 i 5 (terminy do 15 i 31 marca 2023 r.), art. 5 ust. 6 i art. 7 ust. 2 nie określają terminu złożenia wniosku, terminu wypłaty ani formy odmowy lub zamknięcia postępowania. Znalezisko przecenia obligatoryjność wypłaty, gdyż art. 5 ust. 5 i art. 7 ust. 1 używają zwrotu „może otrzymać”, a art. 9 ogranicza wypłaty do środków zarezerwowanych w planie Funduszu. Nie zamyka to jednak luki proceduralnej: przy braku środków w planie ani KPA (art. 1 pkt 1 – brak decyzji), ani PPSA (art. 3 § 2 pkt 4 i 8) nie wskazują, jak organ ma zakończyć procedurę. Choć przepisy DU/2026/203 o wygaszeniu Funduszu są poza dostarczonym tekstem, sama luka wynika już z DU/2022/684.",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw transportu dokonuje wypłaty środków z Funduszu w ramach finansowania, o którym mowa w ust. 5, na wniosek zarządcy infrastruktury kolejowej, na rachunek bankowy wskazany w tym wniosku.",
+     "akt": "DU/2022/684",
+     "jednostka": "art. 5 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw transportu dokonuje wypłaty środków z Funduszu w ramach finansowania, o którym mowa w ust. 1, na wniosek zarządcy infrastruktury kolejowej.",
+     "akt": "DU/2022/684",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw transportu może dokonać wypłaty środków z Funduszu w ramach finansowania, o którym mowa w ust. 1, do dnia 31 marca 2023 r., na wniosek przewoźnika kolejowego złożony nie później niż do dnia 15 marca 2023 r.",
+     "akt": "DU/2022/684",
+     "jednostka": "art. 6 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Środki, o których mowa w art. 5 ust. 5, art. 6 ust. 1, art. 7 ust. 1 i art. 8 ust. 2, są wypłacane do wysokości środków zarezerwowanych na ten cel w planie Funduszu",
+     "akt": "DU/2022/684",
+     "jednostka": "art. 9",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja powinna rozdzielić wcześniejszy termin złożenia wniosku od terminu wypłaty, uregulować w jednym spójnym wariancie los wniosków złożonych w terminie (z poszanowaniem zasady zaufania i zakazu retroakcji po 31 grudnia 2026 r.) oraz dostosować daty do faktycznego wejścia w życie nowelizacji.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Dostarczony tekst potwierdza, że art. 17 jako jedyny przepis materialny ustawy nie ma ograniczenia czasowego i wyłącza stosowanie art. 11 ust. 2 ustawy z dnia 12 marca 2022 r. o pomocy obywatelom Ukrainy (DU/2022/583). Samo istnienie wady zależy jednak wyłącznie od aktów spoza dostarczonego tekstu – dokładnego brzmienia DU/2022/583 oraz DU/2026/203 – których nie można tu zweryfikować. Bez pełnego tekstu DU/2026/203 (w tym przepisów przejściowych) i historycznego brzmienia art. 11 ust. 2 DU/2022/583 nie da się przesądzić, czy przepis ten nie działa jeszcze intertemporalnie do zdarzeń sprzed marca 2026 r. ani czy jego treść nie trafiła do innej ustawy, co wymagałoby zmiany odesłania zamiast uchylenia art. 17.",
+   "cytaty": [
+    {
+     "tekst": "Do marynarzy i rybaków nie stosuje się przepisu art. 11 ust. 2 ustawy z dnia 12 marca 2022 r. o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa.",
+     "akt": "DU/2022/684",
+     "jednostka": "art. 17",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Przed prostym uchyleniem art. 17 należy sprawdzić, czy norma z dawnego art. 11 ust. 2 DU/2022/583 nie wymaga przepisu przejściowego dla stanów sprzed uchylenia albo zastąpienia odesłaniem do odpowiednika w innej ustawie.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 189.7,
+ "tokeny_wejscia": 27910,
+ "tokeny_wyjscia": 25234,
+ "wyciag": false,
+ "proby": 1
+}

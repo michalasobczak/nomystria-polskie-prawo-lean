@@ -1,0 +1,202 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2022/974",
+ "raport": "analizy/DU_2022_974.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2022_974.md": "e87da07f593b75cd2f16377c481f8d48d187ab00a43d9151e046df2c02f3ec4f",
+  "dane/ustawy/2022/2022-0974-o-wyrobach-medycznych.md": "9dd38a4868b42bc6523072675d7d135a8b9bf77a4f13248705a717dc54a06a97",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "werdykty": {
+  "Z5": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Rozbieżność terminologiczna wynika bezpośrednio z tekstu ustawy: w art. 31 ust. 3 i art. 39 ust. 3 właściwość komisji oparto na miejscu prowadzenia badania przez koordynatora, a w ust. 5 obu artykułów na jego „siedzibie”, mimo że koordynator jest badaczem (osobą fizyczną). Dodatkowo art. 39 ust. 4 rzeczywiście pomija wskazanie koordynatora, inaczej niż art. 31 ust. 4. Żaden przepis ustawy ani art. 29 ustawy o zawodach lekarza i lekarza dentysty nie usuwa tej niespójności. W praktyce usuwa ją wykładnia systemowa (listę ośrodków zna wyłącznie komisja, do której złożono wniosek), dlatego wada ma charakter porządkowo-redakcyjny i niską wagę.",
+   "cytaty": [
+    {
+     "tekst": "do komisji bioetycznej właściwej ze względu na miejsce prowadzenia badania przez koordynatora badania klinicznego",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 31 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "O planowanym udziale danego ośrodka w badaniu klinicznym komisja bioetyczna właściwa ze względu na siedzibę koordynatora badania klinicznego informuje wszystkie komisje bioetyczne właściwe ze względu na miejsce prowadzenia badania klinicznego na terytorium Rzeczypospolitej Polskiej.",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 31 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Opinia komisji bioetycznej właściwej ze względu na miejsce prowadzenia badania działania dotyczy wszystkich ośrodków, w imieniu których sponsor wystąpił z wnioskiem o wydanie opinii.",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 39 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "O planowanym udziale danego ośrodka w badaniu działania komisja bioetyczna właściwa ze względu na siedzibę koordynatora badania działania informuje wszystkie komisje bioetyczne właściwe ze względu na miejsce prowadzenia badania działania na terytorium Rzeczypospolitej Polskiej.",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 39 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zastąpienie w ust. 5 odwołania do koordynatora odesłaniem do całego ust. 3 obejmuje literalnie także badania jednoośrodkowe, więc lepiej odwołać się wprost do komisji z ust. 4 (właściwej dla badania wieloośrodkowego).",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika jednoznacznie z ustawy. Obowiązek z art. 22 ust. 4 w ogóle nie ma określonego terminu wykonania, mimo że jego naruszenie zagrożone jest karą pieniężną do 200 000 zł (art. 100 ust. 1). Z kolei w art. 21 ust. 2 obowiązek wiąże się z pierwszym udostępnieniem wyrobu w Polsce, ale 7-dniowy termin z art. 21 ust. 5 liczy się wyłącznie od „sprowadzenia” wyrobu na terytorium RP, co pozostawia dystrybutorów nabywających wyroby w kraju bez terminu wpisu z ust. 4. Luki nie zamyka ani art. 25 (dotyczący zmian i korekt), ani KPA (art. 35 dotyczy terminów organu, a wpis nie jest postępowaniem kończonym decyzją).",
+   "cytaty": [
+    {
+     "tekst": "Dystrybutor, który po raz pierwszy udostępnia wyrób, system lub zestaw zabiegowy na terytorium Rzeczypospolitej Polskiej, składa do Prezesa Urzędu wniosek o wydanie kodu dostępu i hasła dostępu do wykazu dystrybutorów.",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 21 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dystrybutor wpisuje do wykazu dystrybutorów informacje, o których mowa w ust. 4, o każdym sprowadzonym po raz pierwszy wyrobie, systemie lub zestawie zabiegowym, w terminie 7 dni od dnia sprowadzenia pierwszego wyrobu na terytorium Rzeczypospolitej Polskiej.",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 21 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po uzyskaniu kodu dostępu i hasła dostępu do systemu informatycznego, o którym mowa w ust. 1, podmiot i osoba, o których mowa w ust. 2, wpisują do tego systemu informacje, o których mowa w ust. 3, oraz dla każdego wyrobu, systemu lub zestawu zabiegowego wpisują lub dołączają:",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 22 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto, będąc do tego obowiązanym, nie wywiązuje się z obowiązku określonego w art. 21 ust. 4 i 5, art. 22 ust. 4 lub art. 23 ust. 1 i 5, podlega karze pieniężnej w wysokości do 200 000 zł.",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 100 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W proponowanym art. 21 ust. 5 zabrakło zastrzeżenia na wypadek opóźnienia w otrzymaniu kodu i hasła dostępu (które uwzględniono w art. 22 ust. 5), a oba przepisy nadal nie wyznaczają terminu na złożenie samego wniosku o dane dostępowe.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 7 ust. 3 rozciąga obowiązek udostępniania danych z ust. 1 i 2 na przedsiębiorców komunikacji elektronicznej, lecz art. 95 ust. 1 i 2 ustanawia sankcję pieniężną wyłącznie dla „usługodawcy” w rozumieniu ustawy o świadczeniu usług drogą elektroniczną, która wyłącza świadczenie usług komunikacji elektronicznej przez przedsiębiorcę telekomunikacyjnego. Odesłanie z art. 7 ust. 3 obejmuje tylko ust. 1 i 2, a zakaz analogii na niekorzyść w prawie sankcyjnym wyklucza karanie na podstawie art. 95. Luki nie zamykają art. 102 ust. 1 i 2, Prawo komunikacji elektronicznej ani ogólna egzekucja administracyjna (która dotyczy także usługodawców). Fakt powołania w art. 95 całego art. 7 wskazuje na przeoczenie legislacyjne.",
+   "cytaty": [
+    {
+     "tekst": "Przepisy ust. 1 i 2 stosuje się odpowiednio do przedsiębiorców komunikacji elektronicznej w rozumieniu art. 2 pkt 39 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221).",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Usługodawca, który, wbrew obowiązkowi określonemu w art. 7, nie udostępnia danych, o których mowa w art. 7, dotyczących wyrobów, systemów lub zestawów zabiegowych, a także usług świadczonych za ich pomocą, oferowanych lub świadczonych drogą elektroniczną w rozumieniu art. 2 pkt 4 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną oraz podmiotów i osób oferujących takie wyroby, systemy, zestawy zabiegowe lub usługi, podlega karze pieniężnej w wysokości do 30 000 zł.",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 95 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy pomimo wcześniejszego ukarania usługodawca, o którym mowa w ust. 1, nie udostępnia danych, o których mowa w art. 7,",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 95 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga dostosowania w art. 95 ust. 1–2 fragmentu ograniczającego zakres sankcji do wyrobów i usług oferowanych drogą elektroniczną w rozumieniu u.ś.u.d.e. (co może wyłączyć np. oferty SMS) oraz użycia punktów 1) i 2) zamiast liter a) i b).",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z3": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Z tekstu ustawy rzeczywiście wynika 45-dniowy termin wydania opinii przez komisję bioetyczną, wymóg jej uzyskania do pozwolenia Prezesa Urzędu oraz brak szczególnego środka na bezczynność (odwołanie z art. 31 ust. 7 i art. 39 ust. 7 dotyczy wydanej opinii). Jednak rozstrzygnięcie, czy luka jest domknięta na gruncie przepisów ogólnych, wymaga analizy orzecznictwa sądów administracyjnych co do kwalifikacji uchwały komisji bioetycznej jako aktu z art. 3 § 2 pkt 4 PPSA (i dopuszczalności skargi na bezczynność z pkt 8 przy uwzględnieniu art. 53 § 2b PPSA) oraz pełnego brzmienia art. 29 ustawy o zawodach lekarza i lekarza dentysty wraz z rozporządzeniem wykonawczym z ust. 26.",
+   "cytaty": [
+    {
+     "tekst": "Komisja bioetyczna na wniosek sponsora, który zamierza prowadzić na terytorium Rzeczypospolitej Polskiej badanie kliniczne albo wprowadzić istotne zmiany w badaniu klinicznym prowadzonym na terytorium Rzeczypospolitej Polskiej, wydaje, w terminie nie dłuższym niż 45 dni od dnia złożenia wniosku wraz z kompletną dokumentacją, opinię o badaniu klinicznym albo opinię o istotnych zmianach w badaniu klinicznym.",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 31 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od opinii komisji bioetycznej przysługuje odwołanie do Odwoławczej Komisji Bioetycznej. W przypadku odwołania stosuje się przepisy wydane na podstawie art. 29 ust. 26 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty.",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 31 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Urzędu może wydać, w drodze decyzji administracyjnej, pozwolenie na prowadzenie badania klinicznego lub wprowadzenie istotnych zmian w badaniu klinicznym wyłącznie po uprzednim wydaniu pozytywnej opinii przez komisję bioetyczną albo Odwoławczą Komisję Bioetyczną.",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 34 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Urzędu może wydać, w drodze decyzji administracyjnej, pozwolenie na prowadzenie badania działania lub wprowadzenie istotnych zmian w badaniu działania wyłącznie po uprzednim wydaniu pozytywnej opinii przez komisję bioetyczną albo Odwoławczą Komisję Bioetyczną.",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 42 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja powinna wiązać utratę właściwości pierwotnej komisji z doręczeniem jej zawiadomienia, liczyć 45-dniowy termin OKB od otrzymania dokumentacji (z sankcją za jej nieprzekazanie) oraz uwzględnić odpowiednie stosowanie ust. 4 i 5 (badania wieloośrodkowe) i skorelowanie z art. 33 ust. 8 oraz art. 41 ust. 4.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 23 ust. 4 bez żadnego rozróżnienia podmiotowego ani formuły „stosuje się odpowiednio” nakazuje wszystkim wnioskodawcom z art. 23 ust. 1 — a więc również krajowemu producentowi wyrobu wykonanego na zamówienie — dołączyć dokumenty z art. 19 ust. 7. Tymczasem są to dokumenty zaprojektowane wyłącznie dla producenta spoza UE (art. 19 ust. 2): odpis z rejestru zalegalizowany przez polskiego konsula lub opatrzony apostille oraz wyznaczenie upoważnionego przedstawiciela z art. 11 ust. 1 rozporządzeń 2017/745 i 2017/746, którego producent z Polski nie ustanawia. Żaden przepis ustawy ani KPA nie uchyla tego wymogu, a niewykonanie obowiązku z art. 23 ust. 1 zagrożone jest karą do 200 000 zł (art. 100 ust. 1).",
+   "cytaty": [
+    {
+     "tekst": "Producent wyrobu wykonanego na zamówienie, upoważniony przedstawiciel producenta wyrobu wykonanego na zamówienie niemającego miejsca zamieszkania lub siedziby w państwie członkowskim oraz importer wyrobu wykonanego na zamówienie są obowiązani do złożenia wniosku o rejestrację prowadzonej działalności do Prezesa Urzędu przed wprowadzeniem do obrotu tego wyrobu. Obowiązek dotyczy podmiotów, które mają miejsce zamieszkania lub siedzibę na terytorium Rzeczypospolitej Polskiej.",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 23 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wniosku, o którym mowa w ust. 1, dołącza się dokumenty, o których mowa w art. 19 ust. 7. Przepis art. 19 ust. 8 stosuje się.",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 23 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "odpis z właściwego rejestru przedsiębiorców, zawierający informacje o wpisie producenta do rejestru i nazwę organu prowadzącego rejestr, sporządzony nie wcześniej niż 3 miesiące przed dniem dostarczenia Prezesowi Urzędu i zalegalizowany przez właściwego konsula Rzeczypospolitej Polskiej albo opatrzony apostille zgodnie z Konwencją znoszącą wymóg legalizacji zagranicznych dokumentów urzędowych, sporządzoną w Hadze dnia 5 października 1961 r. (Dz. U. z 2005 r. poz. 938), zwaną dalej „Konwencją haską”;",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 19 ust. 7 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wyznaczenie, o którym mowa w art. 11 ust. 1 rozporządzenia 2017/745 albo art. 11 ust. 1 rozporządzenia 2017/746.",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 19 ust. 7 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja usuwa wadę wobec krajowego producenta, ale nakłada na importera trudny do spełnienia obowiązek przedłożenia oryginałów dokumentów zagranicznego producenta i jego wyznaczenia upoważnionego przedstawiciela (art. 19 ust. 7 pkt 3), bez możliwości złożenia poświadczonych odpisów jak w art. 19 ust. 11.",
+   "oznaczenie_w_zapytaniu": "Z5"
+  }
+ },
+ "czas_s": 191.3,
+ "tokeny_wejscia": 43986,
+ "tokeny_wyjscia": 29526,
+ "wyciag": true,
+ "proby": 1
+}

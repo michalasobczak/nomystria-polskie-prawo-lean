@@ -1,0 +1,159 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2018/1716",
+ "raport": "analizy/DU_2018_1716.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2018_1716.md": "cd7199046d1b16cfea50807b2c969a76b936b639ba22a9a63aa5c7a1d1eeb130",
+  "dane/ustawy/2018/2018-1716-o-przeksztalceniu-prawa-uzytkowania-wieczystego-gruntow-zabudowanych-na-cele-mie.md": "a7de4dd4391431afac057aba8f5960453de15e5bdadc792a979418d0bf08b7e2",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy potwierdzają wadę. Art. 10 ust. 2 nakazuje zawiadomić właściciela o waloryzacji na adres z art. 4 ust. 6 z bezwarunkową fikcją doręczenia, bez klauzuli odpowiedniego stosowania. Tymczasem art. 4 ust. 6 odnosi się do pierwotnego zaświadczenia dla dotychczasowych użytkowników wieczystych i dopuszcza alternatywnie adresy korespondencyjne sprzed przekształcenia, pomijając adresy nabywców podawane we wnioskach z art. 11 ust. 1. Test falsyfikacji nie wykazuje przepisu zamykającego lukę: waloryzacja nie następuje w postępowaniu decyzyjnym, więc art. 41 KPA jej nie obejmuje, a ustawowa fikcja doręczenia wyłącza ogólne zasady z art. 61 § 1 KC. Wykładnia celowościowa nie usuwa dosłownego uprawnienia organu do skorzystania z adresu sprzed przekształcenia.",
+   "cytaty": [
+    {
+     "tekst": "O wysokości zwaloryzowanej opłaty właściwy organ zawiadamia właściciela nieruchomości, doręczając informację na piśmie na adres, o którym mowa w art. 4 ust. 6. Doręczenie na taki adres uważa się za dokonane.",
+     "akt": "DU/2018/1716",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściwy organ doręcza zaświadczenie dotychczasowym użytkownikom wieczystym na adresy wskazane w ewidencji gruntów i budynków lub inne adresy, na które przed dniem przekształcenia doręczano korespondencję dotyczącą użytkowania wieczystego.",
+     "akt": "DU/2018/1716",
+     "jednostka": "art. 4 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obowiązek wnoszenia opłaty przez okres 20 lat, licząc od dnia przekształcenia, obciąża każdoczesnego właściciela nieruchomości, w odniesieniu do której istnieje roszczenie o opłatę, począwszy od dnia 1 stycznia roku następującego po roku, w którym nastąpiło nabycie nieruchomości.",
+     "akt": "DU/2018/1716",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga doprecyzowania, że decyduje ostatni wskazany adres, oraz powiązania sankcji fikcji doręczenia za niezgłoszenie zmiany adresu z uprzednim pouczeniem i relacją do aktualizacji danych w ewidencji.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Sprzeczność wprost wynika z tekstu ustawy. Art. 1 ust. 2 definiuje grunty zabudowane wyłącznie budynkami mieszkalnymi i towarzyszącymi, a art. 1a obejmuje grunty, gdzie inne budynki nie przekraczają 30 % powierzchni użytkowej. Odesłanie w art. 2 ust. 1 do gruntu z art. 1 ust. 2 lub art. 1a przy jednoczesnym wymogu przekroczenia progu 30 % tworzy warunek literalnie niespełnialny. Żaden inny przepis nie koryguje tego błędu, choć w praktyce rozstrzyga się go wykładnią celowościową z wykorzystaniem sąsiedniego art. 1a, przez co wada ma charakter czysto redakcyjny i nie rodzi realnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Przez grunty zabudowane na cele mieszkaniowe należy rozumieć nieruchomości zabudowane wyłącznie budynkami:",
+     "akt": "DU/2018/1716",
+     "jednostka": "art. 1 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "o ile łączna powierzchnia użytkowa budynków innych niż określone w art. 1 ust. 2 nie przekracza 30 % powierzchni użytkowej wszystkich budynków położonych na tym gruncie.",
+     "akt": "DU/2018/1716",
+     "jednostka": "art. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy na gruncie, o którym mowa w art. 1 ust. 2 lub art. 1a, położone są także inne budynki niż określone w art. 1 ust. 2, których łączna powierzchnia użytkowa przekracza 30 % powierzchni użytkowej wszystkich budynków położonych na tym gruncie,",
+     "akt": "DU/2018/1716",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie przejmuje formułę z art. 1a i usuwa wewnętrzną sprzeczność hipotezy art. 2 ust. 1 bez zmiany zakresu normowania.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Kolizja wynika z tekstu ustawy. Przy przekształceniu z art. 13 ust. 1 obowiązek wnoszenia opłaty powstaje dopiero 1 stycznia roku następnego (art. 13 ust. 3), a zgłoszenie opłaty jednorazowej przysługuje w czasie trwania tego obowiązku (art. 7 ust. 7), podczas gdy bonifikata 60 % wymaga wniesienia opłaty w roku przekształcenia (art. 9 ust. 3 pkt 1). Odesłanie do odpowiedniego stosowania z art. 13 ust. 3 nie obejmuje art. 20 ust. 2, który dotyczy jedynie opóźnień po 30 listopada 2019 r., ani nie upoważnia do przesuwania ustawowej skali lat wbrew literalnemu brzmieniu. Wprawdzie wbrew twierdzeniu znaleziska właściciel ma drogę decyzyjną w sprawie kwoty po bonifikacie (art. 7 ust. 8a), nie usuwa to jednak samej kolizji materialnej.",
+   "cytaty": [
+    {
+     "tekst": "Obowiązek wnoszenia opłaty powstaje z dniem 1 stycznia roku następującego po roku, w którym nastąpiło przekształcenie.",
+     "akt": "DU/2018/1716",
+     "jednostka": "art. 13 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściciel gruntu w każdym czasie trwania obowiązku wnoszenia opłaty może zgłosić właściwemu organowi na piśmie zamiar jednorazowego jej wniesienia w kwocie pozostającej do spłaty (opłata jednorazowa).",
+     "akt": "DU/2018/1716",
+     "jednostka": "art. 7 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "60 % – w przypadku gdy opłata jednorazowa zostanie wniesiona w roku, w którym nastąpiło przekształcenie;",
+     "akt": "DU/2018/1716",
+     "jednostka": "art. 9 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli właściciel nie zgadza się z wysokością opłaty jednorazowej lub wysokością kwoty należnej do zapłaty, może złożyć do właściwego organu, w terminie 2 miesięcy od dnia doręczenia informacji, wniosek o ustalenie wysokości opłaty jednorazowej lub kwoty należnej do zapłaty w drodze decyzji.",
+     "akt": "DU/2018/1716",
+     "jednostka": "art. 7 ust. 8a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzupełnienia o wyższe stawki bonifikat z zarządzeń wojewody (art. 9 ust. 3a) oraz o termin złożenia wniosku o zaświadczenie z art. 13 ust. 2, aby uniemożliwić uzyskanie 60 % bonifikaty po wieloletniej zwłoce.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka proceduralna wynika z tekstu ustawy i art. 626[8] § 1 KPC. Art. 6 ust. 4 nakazuje organowi przekazać ostateczną decyzję do sądu wieczystoksięgowego i uznaje ją za podstawę wykreślenia roszczenia, lecz nie stanowi, że sąd działa z urzędu ani nie zwalnia z opłat, choć ta sama ustawa wyraźnie to czyni w art. 5 ust. 1, 3 i 4. Ani art. 626[2] § 5 KPC (dający organowi jedynie fakultatywne uprawnienie do złożenia wniosku na formularzu), ani art. 626[13] KPC (ograniczony do ostrzeżenia lub sprostowania usterek) nie zamykają luki. Brak też wyraźnego wyłączenia opłaty stałej 75 zł z art. 7 ust. 10 pkt 2.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku wydania decyzji potwierdzającej brak obowiązku wnoszenia opłaty właściwy organ przekazuje decyzję do sądu właściwego do prowadzenia księgi wieczystej, w terminie 14 dni od dnia, w którym decyzja stała się ostateczna. Decyzja stanowi podstawę wykreślenia w dziale III księgi wieczystej wpisu roszczenia o opłatę.",
+     "akt": "DU/2018/1716",
+     "jednostka": "art. 6 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd dokonuje z urzędu wpisu własności gruntu oraz wpisu roszczenia o opłatę w księgach wieczystych.",
+     "akt": "DU/2018/1716",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd z urzędu wykreśli roszczenie o opłatę z księgi wieczystej prowadzonej dla nieruchomości gruntowej, w przypadku gdy w dziale II tej księgi ujawnione zostaną wyłącznie udziały w nieruchomości wspólnej, jako prawa związane z własnością lokali.",
+     "akt": "DU/2018/1716",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od wniosku o wykreślenie wpisu, o którym mowa w art. 4 ust. 5, pobiera się opłatę stałą w wysokości:",
+     "akt": "DU/2018/1716",
+     "jednostka": "art. 7 ust. 10",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie domyka procedurę rozpoczętą przekazaniem decyzji przez organ, jednoznacznie przewidując wykreślenie z urzędu i brak opłat sądowych spójnie z art. 5 ust. 1 i 4.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 121.3,
+ "tokeny_wejscia": 34124,
+ "tokeny_wyjscia": 20161,
+ "wyciag": false,
+ "proby": 1
+}

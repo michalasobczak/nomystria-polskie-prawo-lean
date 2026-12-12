@@ -1,0 +1,153 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2018/317",
+ "raport": "analizy/DU_2018_317.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2018_317.md": "9b4160ae05c977fcc5300f238d78df9ba5cf752eede1d4989509424ed308fa15",
+  "dane/ustawy/2018/2018-0317-o-elektromobilnosci-i-paliwach-alternatywnych.md": "b4f66e857a79cd5e57f2e3d6ed2e90cc0560931196057b59bdd8844afde75f16",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z art. 12b ustawy. Choć ust. 4 i 5 wyznaczają 30-dniowe terminy na zlecenie ekspertyzy i rozpatrzenie wniosku, mechanizm z ust. 7 (prawo do instalacji po bezskutecznym upływie terminu) ograniczono wyłącznie do sytuacji braku obowiązku sporządzenia ekspertyzy. W typowych budynkach bez dedykowanej instalacji elektrycznej bezczynność zarządu na etapie zlecania ekspertyzy lub po jej otrzymaniu nie wywołuje skutku ustawowego. KPA i PPSA nie mają zastosowania, gdyż zgoda ma charakter cywilnoprawny (art. 12b ust. 2), a u.w.l. nie daje adekwatnego środka na bezczynność zarządu (art. 25 dotyczy uchwał, art. 26 jest środkiem nadzwyczajnym). Dochodzenie oświadczenia woli z art. 64 KC wymaga procesu, a art. 12b ust. 8 nie formułuje wprost roszczenia o zgodę.",
+   "cytaty": [
+    {
+     "tekst": "W terminie 30 dni od dnia złożenia wniosku, o którym mowa w ust. 1, podmiot, o którym mowa w ust. 1, zleca sporządzenie ekspertyzy dopuszczalności instalacji punktów ładowania, zwanej dalej „ekspertyzą”, i niezwłocznie po jej otrzymaniu udostępnia ją wnioskodawcy.",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 12b ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku braku obowiązku sporządzenia ekspertyzy oraz gdy wszelkie koszty związane z instalacją punktu ładowania, w tym koszt jego zakupu i montażu, zostaną pokryte przez wnioskodawcę, może on przystąpić do instalacji i eksploatacji tego punktu po bezskutecznym upływie terminu, o którym mowa w ust. 5.",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 12b ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku wspólnoty mieszkaniowej wydanie zgody na instalację i eksploatację punktu ładowania o mocy mniejszej niż 11 kW stanowi czynność zwykłego zarządu.",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 12b ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzupełnienia o obowiązek udostępnienia dokumentacji i dostępu do instalacji przez zarząd w trybie ust. 4a, skoordynowania milczącej zgody z wymogiem uchwały wspólnoty dla punktów od 11 kW oraz przesłankami z ust. 8 pkt 2–4 i ujednolicenia ust. 8a z ust. 9.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu art. 39 ust. 3a i art. 40. Sformułowanie „od dnia 1 stycznia roku następującego (…) rada gminy ustanawia” jest niejednoznaczne (nie przesądza, czy chodzi o datę wejścia strefy w życie, czy o początek obowiązku bez terminu końcowego). Ponadto art. 40 ust. 1 jest sformułowany jak dla strefy fakultatywnej, a art. 40 ust. 3–4 nie wyznaczają prezydentowi miasta terminu na przygotowanie i przekazanie projektu uchwały. Przepisy ogólne nie zamykają luki: art. 98a ustawy o samorządzie gminnym dotyczy wyłącznie enumeratywnie wskazanych obowiązków, art. 3 § 2 pkt 8 PPSA nie obejmuje bezczynności w stanowieniu aktów prawa miejscowego, a skarga z art. 101a u.s.g. wymaga wykazania indywidualnego interesu prawnego, co przy aktach prawa miejscowego jest w praktyce barierą.",
+   "cytaty": [
+    {
+     "tekst": "wykazała przekroczenie średniorocznego poziomu dopuszczalnego dwutlenku azotu w mieście, w którym liczba mieszkańców jest większa niż 100 000, to od dnia 1 stycznia roku następującego po roku, w którym prezydent tego miasta otrzymał wyniki oceny zgodnie z art. 89 ust. 1a tej ustawy, rada gminy ustanawia w drodze uchwały strefę czystego transportu w tym mieście.",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 39 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy rada gminy podejmie decyzję o ustanowieniu strefy czystego transportu, strefę tę ustanawia w drodze uchwały.",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 40 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada gminy podejmuje uchwałę, o której mowa w ust. 1, w terminie 60 dni od dnia otrzymania projektu, o którym mowa w ust. 4.",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 40 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja powinna dodatkowo określić termin wejścia strefy w życie i termin dla prezydenta miasta na przedłożenie projektu uchwały, a przy zarządzeniu zastępczym wojewody doprecyzować jego minimalny zakres wobec uznaniowych elementów uchwały oraz odesłać do odpowiedniego stosowania art. 40 ust. 2–6.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 34 ust. 2 pkt 1 (obowiązujący od 1 stycznia 2026 r. na mocy art. 86 pkt 3) wprost odsyła definicyjnie do ustawy z dnia 27 lipca 2001 r. o służbie zagranicznej, która utraciła moc 16 czerwca 2021 r. na podstawie art. 91 ustawy z dnia 21 stycznia 2021 r. o służbie zagranicznej. Nowa ustawa nie zawiera ogólnej klauzuli zastępującej odesłania do ustawy z 2001 r., a przypis 4 ma jedynie charakter informacyjny. Wada rzeczywiście występuje w tekście, jednak ma charakter wyłącznie porządkowy i nie wywołuje praktycznych skutków dla adresatów, gdyż nowa ustawa definiuje placówkę zagraniczną w zasadniczo tożsamym zakresie, co pozwala usunąć wątpliwość wykładnią systemową.",
+   "cytaty": [
+    {
+     "tekst": "ministra właściwego do spraw zagranicznych w zakresie pojazdów wykorzystywanych w placówkach zagranicznych Rzeczypospolitej Polskiej w rozumieniu ustawy z dnia 27 lipca 2001 r. o służbie zagranicznej (Dz. U. z 2020 r. poz. 1854)",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 34 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "art. 34, który wchodzi w życie z dniem 1 stycznia 2026 r.;",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 86 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa utraciła moc na podstawie art. 91 ustawy z dnia 21 stycznia 2021 r. o służbie zagranicznej (Dz. U. z 2026 r. poz. 788), która weszła w życie z dniem 16 czerwca 2021 r.",
+     "akt": "DU/2018/317",
+     "jednostka": "przypis 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jest legislacyjnie poprawna i precyzyjnie zastępuje nieaktualne odesłanie odesłaniem do obowiązującej definicji w ustawie z dnia 21 stycznia 2021 r. o służbie zagranicznej.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niespójność wynika bezpośrednio z porównania definicji z art. 2 pkt 8, 26 i 28 oraz art. 21 ust. 1 pkt 1 z treścią art. 23 pkt 5. Ustawa dopuszcza budowę i prowadzenie stacji gazu ziemnego obsługujących wyłącznie LNG, lecz w ustawowym katalogu obowiązków operatora (art. 23 pkt 5) wskazuje wyłącznie świadczenie usługi tankowania CNG, pomijając LNG. Choć dla stacji budowanych przez OSD gazowy zakres usług określa umowa (art. 22 ust. 1 w zw. z art. 23 pkt 3), nie znosi ona literalnego brzmienia art. 23 pkt 5. Ze względu na brak sankcji w art. 45 oraz regulację umowną wada nie wywołuje jednak realnych dolegliwości dla adresatów i ma charakter drobnego niedopatrzenia legislacyjnego.",
+   "cytaty": [
+    {
+     "tekst": "operator stacji gazu ziemnego – podmiot świadczący usługę tankowania gazu ziemnego w postaci sprężonego gazu ziemnego (CNG) lub skroplonego gazu ziemnego (LNG), w tym pochodzącego z biometanu;",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 2 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "buduje stację gazu ziemnego zgodnie z programem, o którym mowa w art. 20, w tym punkty tankowania sprężonego gazu ziemnego (CNG) lub punkty tankowania skroplonego gazu ziemnego (LNG);",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 21 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "świadczy usługę tankowania sprężonym gazem ziemnym (CNG).",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 23 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "prowadzi stację gazu ziemnego zgodnie z umową, o której mowa w art. 22 ust. 1;",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 23 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jest poprawna i spójnie dostosowuje obowiązek operatora do faktycznie zainstalowanych na stacji punktów tankowania przy użyciu ustawowej definicji z art. 2 pkt 28.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 111.1,
+ "tokeny_wejscia": 62447,
+ "tokeny_wyjscia": 16620,
+ "wyciag": false,
+ "proby": 1
+}

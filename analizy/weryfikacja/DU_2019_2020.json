@@ -1,0 +1,60 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2019/2020",
+ "raport": "analizy/DU_2019_2020.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2019_2020.md": "7bf9b1d97a2acc31ea0e5cabdd604a3889b9e09f602c9834ca107a5e2985f71a",
+  "dane/ustawy/2019/2019-2020-przepisy-wprowadzajace-ustawe-prawo-zamowien-publicznych.md": "a2622816827298274d46a1797cda77b1c851dbcad503404352a393a1ec2b1bd1",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy rzeczywiście zawierają sprzeczność logiczno-czasową: art. 108 ust. 3 i 7 nakazują ocenę wykorzystania limitu według stanu na koniec każdego kwartału, a zarazem nakazują dokonanie oceny wykorzystania limitu na koniec czwartego kwartału już 20 listopada. W rezultacie literalnie wymagają oceny stanu z 31 grudnia ponad miesiąc wcześniej, co rodzi też niespójność z art. 108 ust. 4 i 8 odwołującymi się do okresu od początku roku do dnia dokonania ostatniej oceny. Ani inne przepisy tej ustawy, ani art. 50 ustawy o finansach publicznych nie usuwają tej usterki. Wykładnia celowościowa pozwala w praktyce stosować przepis jako ocenę według stanu na 20 listopada, dlatego wada ma charakter redakcyjny (nieistotny praktycznie), a niska waga jest trafna; wskazane w scenariuszu ryzyko odpowiedzialności za naruszenie dyscypliny finansów publicznych jest jednak nadmiarowe.",
+   "cytaty": [
+    {
+     "tekst": "Prezes Urzędu Zamówień Publicznych monitoruje wykorzystanie limitu wydatków, o których mowa w ust. 2, i dokonuje oceny wykorzystania tego limitu według stanu na koniec każdego kwartału. Ocena wykorzystania limitu na koniec czwartego kwartału zostanie dokonana 20 listopada każdego roku.",
+     "akt": "DU/2019/2020",
+     "jednostka": "art. 108 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "w okresie od początku roku kalendarzowego do dnia dokonania ostatniej oceny, o której mowa w ust. 3, część limitu rocznego przypadającego proporcjonalnie na ten okres zostanie przekroczona co najmniej o 10%",
+     "akt": "DU/2019/2020",
+     "jednostka": "art. 108 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Prokuratorii Generalnej Rzeczypospolitej Polskiej monitoruje wykorzystanie limitu wydatków, o których mowa w ust. 6, i dokonuje oceny wykorzystania tego limitu według stanu na koniec każdego kwartału. Ocena wykorzystania limitu na koniec czwartego kwartału zostanie dokonana 20 listopada każdego roku.",
+     "akt": "DU/2019/2020",
+     "jednostka": "art. 108 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "w okresie od początku roku kalendarzowego do dnia dokonania ostatniej oceny, o której mowa w ust. 7, część limitu rocznego przypadającego proporcjonalnie na ten okres zostanie przekroczona co najmniej o 10%",
+     "akt": "DU/2019/2020",
+     "jednostka": "art. 108 ust. 8",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie usuwa sprzeczność czasową i porządkuje odniesienie w ust. 4 i 8 do dnia, na który ustalany jest stan wykorzystania limitu, choć dla pełnej przejrzystości warto scalić oba zdania w ust. 3 i 7 (lub dodać „z zastrzeżeniem zdania drugiego”) oraz wyznaczyć termin przeprowadzenia oceny za czwarty kwartał.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 83.6,
+ "tokeny_wejscia": 58116,
+ "tokeny_wyjscia": 12135,
+ "wyciag": false,
+ "proby": 1
+}

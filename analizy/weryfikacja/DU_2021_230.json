@@ -1,0 +1,66 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2021/230",
+ "raport": "analizy/DU_2021_230.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2021_230.md": "e3154ad282aa1cb525126c699cb99ed5d54d36474d041775c828c6c6ffe277a0",
+  "dane/ustawy/2021/2021-0230-o-zasadach-wspolpracy-prawnej-w-sprawach-karnych-miedzy-rzeczapospolita-polska-i.md": "cbff2d5eef70a1dab355c68a7fa27f26d8e99fa75777baa05c40a6b6c5f4ac77",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka wynika wprost z tekstu ustawy: art. 3 nakazuje ogłosić w Monitorze Polskim wyłącznie datę wejścia w życie Porozumienia, pomijając wypowiedzenie, dzień doręczenia oświadczenia i dzień utraty mocy obowiązującej, mimo że od tej daty zależy okres przejściowy z art. 19 ust. 2 załącznika (przy rozbieżności wersji polskiej „trzech miesięcy” i angielskiej „ninety days”). Art. 4 ust. 2 odnosi się do warunku wzajemności (stosowania na Tajwanie), nie wskazuje zdarzenia wyzwalającego ani obowiązku podania daty ustania mocy, a żaden z przepisów nie określa terminu obwieszczenia. Luki nie zamyka art. 2 ust. 1 ustawy ani ustawa o umowach międzynarodowych (ustawa tworzy autonomiczny tryb obwieszczeń Ministra Sprawiedliwości), ustawa o ogłaszaniu aktów normatywnych (art. 10 ust. 4 wymaga odrębnej podstawy), KPA ani art. 613 KPK.",
+   "cytaty": [
+    {
+     "tekst": "Minister Sprawiedliwości podaje do publicznej wiadomości, w drodze obwieszczenia ogłaszanego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, informację o dacie wejścia w życie Porozumienia.",
+     "akt": "DU/2021/230",
+     "jednostka": "art. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister Sprawiedliwości podaje do publicznej wiadomości, w drodze obwieszczenia ogłaszanego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, informację w przedmiocie stosowania Porozumienia na terytorium, do którego stosuje się prawo karne należące do właściwości Ministra Sprawiedliwości Tajwanu.",
+     "akt": "DU/2021/230",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W takim przypadku Porozumienie przestanie obowiązywać po upływie trzech miesięcy od dnia doręczenia oświadczenia.",
+     "akt": "DU/2021/230",
+     "jednostka": "załącznik, art. 19 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie wypowiedzenia współpraca i pomoc będą kontynuowane a informacje dostarczane zgodnie z niniejszym Porozumieniem dla wniosków złożonych przed dniem wejścia w życie wypowiedzenia.",
+     "akt": "DU/2021/230",
+     "jednostka": "załącznik, art. 19 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ilekroć w przepisach odrębnych jest mowa o umowie międzynarodowej, której Rzeczpospolita Polska jest stroną, należy przez to rozumieć również Porozumienie.",
+     "akt": "DU/2021/230",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W zdaniu wstępnym art. 1 błędnie pominięto rok publikatora (powinno być „Dz. U. z 2021 r. poz. 230”, ponieważ ustawę z 2020 r. ogłoszono w 2021 r.), a w art. 3 ust. 2 i art. 4 ust. 2 warto doprecyzować zdarzenie początkowe dla terminu „niezwłocznie” (powzięcie informacji przez Ministra Sprawiedliwości).",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 78.4,
+ "tokeny_wejscia": 22182,
+ "tokeny_wyjscia": 11045,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,85 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2018/2191",
+ "raport": "analizy/DU_2018_2191.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2018_2191.md": "c173666edd02b9bbaaf22149c0fd3028b4b5fe7c7ae402f97384c22df9a0e77b",
+  "dane/ustawy/2018/2018-2191-o-elektronicznym-fakturowaniu-w-zamowieniach-publicznych-koncesjach-na-roboty-bu.md": "2c3852c2c57c574c5a76ada68ac6137b98eadce3113c1e0399b0b2b13414a8f4",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka wynika z tekstu ustawy. Art. 2 pkt 5 w lit. a–c obejmuje wykonawców z PZP, ustawy o umowie koncesji i ustawy o PPP, natomiast w lit. d uwzględnia wyłącznie podwykonawców w rozumieniu PZP, choć art. 2 pkt 7 wyraźnie odróżnia zamówienia z PZP od umowy koncesji. Podwykonawca koncesjonariusza, wobec którego zamawiający przejął zobowiązania (art. 46 ust. 1 pkt 4 lit. c ustawy o umowie koncesji) lub odpowiada na podstawie art. 647¹ KC, nie jest „wykonawcą” w rozumieniu art. 2 pkt 5, więc nie obejmuje go art. 4 ust. 1. Luki nie zamykają przepisy ustawy ani regulacje ogólne (KC, KPA; obowiązek KSeF z ustawy o VAT nie obejmuje podmiotów zagranicznych). Zastrzeżenie: klauzula „jeżeli zgodnie z ustawą...” należy do lit. d, a nie stanowi części wspólnej pkt 5.",
+   "cytaty": [
+    {
+     "tekst": "podwykonawcę w rozumieniu ustawy – Prawo zamówień publicznych,",
+     "akt": "DU/2018/2191",
+     "jednostka": "art. 2 pkt 5 lit. d",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli zgodnie z ustawą, decyzją właściwego organu, orzeczeniem sądu lub umową jest uprawniony do domagania się zapłaty od zamawiającego;",
+     "akt": "DU/2018/2191",
+     "jednostka": "art. 2 pkt 5 lit. d",
+     "zgodny": true
+    },
+    {
+     "tekst": "umowę koncesji w rozumieniu art. 3 ust. 1 ustawy o umowie koncesji,",
+     "akt": "DU/2018/2191",
+     "jednostka": "art. 2 pkt 7 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zamawiający jest obowiązany do odbierania od wykonawcy ustrukturyzowanych faktur elektronicznych przesłanych za pośrednictwem platformy.",
+     "akt": "DU/2018/2191",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "bledna",
+   "uwaga_do_propozycji": "Zastąpienie lit. d bez powtórzenia należącego do niej warunku „jeżeli zgodnie z ustawą...” usunęłoby to ograniczenie i pozostawiło błędny przecinek, a sformułowanie „podwykonawcę koncesjonariusza w rozumieniu art. 2 pkt 3 ustawy o umowie koncesji” jest redakcyjnie niejednoznaczne.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niespójność wynika wprost z zestawienia art. 8 ust. 2 i ust. 4. Ustęp 2 dopuszcza powierzenie zadań krajowej jednostki zarządzającej OpenPEPPOL instytutowi badawczemu albo instytutowi działającemu w ramach Sieci Badawczej Łukasiewicz, lecz ust. 4 zobowiązuje ministra do współdziałania „w zakresie zadań, o których mowa w ust. 2” wyłącznie z „ministrem nadzorującym instytut badawczy”. Instytut Sieci Łukasiewicz nie ma ministra nadzorującego — nadzór nad nim sprawuje Prezes Centrum Łukasiewicz (art. 36 ustawy o Sieci Badawczej Łukasiewicz), a żadna ustawa nie nakazuje odpowiedniego stosowania pojęcia „ministra nadzorującego”. Przepisy ogólne (KC, KPA, PPSA, KK) nie zamykają tej niespójności, choć z uwagi na czysto organizacyjny charakter ust. 4 brak adresata nie blokuje współpracy ani nadzoru.",
+   "cytaty": [
+    {
+     "tekst": "lub instytutowi działającemu w ramach Sieci Badawczej Łukasiewicz w rozumieniu ustawy z dnia 21 lutego 2019 r. o Sieci Badawczej Łukasiewicz",
+     "akt": "DU/2018/2191",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw gospodarki, w zakresie zadań, o których mowa w ust. 2, współdziała z ministrem nadzorującym instytut badawczy.",
+     "akt": "DU/2018/2191",
+     "jednostka": "art. 8 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja prawidłowo uzupełnia art. 8 ust. 4 o Prezesa Centrum Łukasiewicz z zachowaniem terminologii z ust. 2, choć dla pełnej symetrii można by w pierwszej części wyraźnie zaznaczyć przypadek powierzenia zadań instytutowi badawczemu.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 227.6,
+ "tokeny_wejscia": 22726,
+ "tokeny_wyjscia": 30016,
+ "wyciag": false,
+ "proby": 1
+}

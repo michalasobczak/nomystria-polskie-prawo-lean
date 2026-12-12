@@ -1,0 +1,110 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2019/33",
+ "raport": "analizy/DU_2019_33.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2019_33.md": "10ecd2e042671061d68770917463ba4994a62115f41143fdaeeaad9f4a85b0e1",
+  "dane/ustawy/2019/2019-0033-o-restrukturyzacji-zadluzenia-podmiotow-prowadzacych-gospodarstwa-rolne.md": "e3e58f7d49408b8375c90c09d52821ed81fb30054589427b56ed33f30f681104",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 7 ust. 11 rzeczywiście wprowadza niespójność między dwoma zdaniami: zdanie pierwsze ogranicza wysokość przejmowanego długu do wartości nieruchomości pomniejszonej o sumę hipoteki (bez VAT), natomiast zdanie drugie odnosi zaspokojenie wierzycieli do wartości nieruchomości pomniejszonej o VAT (bez hipoteki). Ponadto sformułowanie „w wysokości proporcjonalnej do wartości przejętej nieruchomości rolnej” nie określa drugiego członu proporcji ani zasad podziału między wielu wierzycieli. Żaden inny przepis ustawy ani odesłanie z art. 7 ust. 17 pkt 1 do art. 519–525 KC (które nie regulują limitu ani podziału proporcjonalnego) ani art. 30 UGNRSP nie usuwają tej rozbieżności. Zgoda wierzycieli nie uchyla ustawowego limitu wiążącego KOWR, a obciążenie hipoteczne trwa mimo przeniesienia własności (art. 65 ust. 1 ukwh).",
+   "cytaty": [
+    {
+     "tekst": "Przejęty przez Krajowy Ośrodek dług, o którym mowa w ust. 1, nie może przekroczyć wartości nieruchomości rolnej, której własność jest przenoszona na rzecz Skarbu Państwa, pomniejszonej o wysokość sumy hipoteki ustanowionej na tej nieruchomości.",
+     "akt": "DU/2019/33",
+     "jednostka": "art. 7 ust. 11 zdanie pierwsze",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zaspokojenie wierzycieli z tytułu przejęcia długu, o którym mowa w ust. 1, następuje w wysokości proporcjonalnej do wartości przejętej nieruchomości rolnej, pomniejszonej o wartość podatku od towarów i usług.",
+     "akt": "DU/2019/33",
+     "jednostka": "art. 7 ust. 11 zdanie drugie",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do ustalania wartości nieruchomości rolnej, której własność jest przenoszona na rzecz Skarbu Państwa w związku z przejęciem długu, o którym mowa w ust. 1, stosuje się odpowiednio przepis art. 30 ustawy z dnia 19 października 1991 r. o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa.",
+     "akt": "DU/2019/33",
+     "jednostka": "art. 7 ust. 12",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga doprecyzowania relacji odliczenia VAT do wartości rynkowej z operatu (która co do zasady jest wartością netto) oraz uelastycznienia sztywnego podziału pro rata opartego na wszystkich długach objętych wnioskiem, w tym ewentualnych wierzytelności zabezpieczonych odliczoną już hipoteką.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "W art. 6 ust. 8, 9, 11, 12 zdaniu pierwszym oraz art. 10 ust. 3 i 4 ustawa konsekwentnie posługuje się nazwą „wniosek o zawarcie umowy o udzielenie gwarancji”, podczas gdy w art. 6 ust. 12 zdaniu drugim użyto określenia „wniosku o udzielenie gwarancji”. Niespójność terminologiczna w obrębie tego samego ustępu wynika wprost z tekstu ustawy. Wykładnia systemowa i kontekstowa jednoznacznie usuwa jednak wątpliwości w praktyce, ponieważ ustawa nie przewiduje żadnego innego wniosku dotyczącego gwarancji, w związku z czym wada ma charakter wyłącznie redakcyjny i nie rodzi realnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Wniosek o zawarcie umowy o udzielenie gwarancji pozostawia się bez rozpatrzenia, jeżeli nie spełnia wymagań określonych w ust. 8 lub nie dołączono do niego dokumentów wymienionych w ust. 9.",
+     "akt": "DU/2019/33",
+     "jednostka": "art. 6 ust. 12 zdanie pierwsze",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do rozpatrywania wniosku o udzielenie gwarancji przepis art. 5 ust. 7 stosuje się odpowiednio.",
+     "akt": "DU/2019/33",
+     "jednostka": "art. 6 ust. 12 zdanie drugie",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja w prosty i poprawny legislacyjnie sposób ujednolica terminologię w obrębie art. 6 ust. 12 z pozostałymi przepisami ustawy.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 7 ust. 6a wiąże zawieszenie postępowań egzekucyjnych z samym złożeniem wniosku i określa jego koniec jako „rozpatrzenie albo pozostawienie bez rozpatrzenia”, nie przewidując przy tym ani wykazu egzekucji we wniosku (art. 7 ust. 3), ani obowiązku zawiadomienia organu egzekucyjnego lub wierzyciela, ani formy i terminu negatywnego rozpatrzenia wniosku (w przeciwieństwie do art. 5 ust. 5, art. 6 ust. 11 i art. 3 ust. 6). Art. 7 ust. 7 wyznacza jedynie 60-dniowy termin zawarcia umowy. Luki nie zamykają KPA (sprawa ma charakter cywilnoprawny), KPC ani UPEA, które nie nakładają na KOWR obowiązku informowania o złożeniu i zakończeniu rozpoznania wniosku, co naraża wierzyciela m.in. na skutki art. 824 § 1 pkt 4 i § 1¹ KPC.",
+   "cytaty": [
+    {
+     "tekst": "Złożenie wniosku o przejęcie długu, o którym mowa w ust. 1, powoduje zawieszenie postępowań egzekucyjnych prowadzonych w sprawach długu objętego wnioskiem do czasu odpowiednio rozpatrzenia albo pozostawienia bez rozpatrzenia tego wniosku.",
+     "akt": "DU/2019/33",
+     "jednostka": "art. 7 ust. 6a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umowa przejęcia długu, o którym mowa w ust. 1, jest zawierana w terminie 60 dni od dnia złożenia wniosku o przejęcie tego długu.",
+     "akt": "DU/2019/33",
+     "jednostka": "art. 7 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wniosek ten jest rozpatrywany w terminie 45 dni od dnia jego złożenia.",
+     "akt": "DU/2019/33",
+     "jednostka": "art. 5 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzgodnienia momentu zawieszenia między zdaniem pierwszym i drugim projektowanego ust. 6a, wyłączenia wydawania zawiadomień z ust. 6b dla kolejnych wniosków o ten sam dług oraz dodania w art. 7 ust. 3 danych adresowych wierzycieli niezbędnych do wykonania obowiązku z ust. 6c.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 85.8,
+ "tokeny_wejscia": 28434,
+ "tokeny_wyjscia": 11896,
+ "wyciag": false,
+ "proby": 1
+}

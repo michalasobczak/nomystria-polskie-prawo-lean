@@ -1,0 +1,66 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2018/2192",
+ "raport": "analizy/DU_2018_2192.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2018_2192.md": "ed1fb94f75f9172ce671df6cbc2c824966ca55cc0c17debc433b0f6f1e2dc9f7",
+  "dane/ustawy/2018/2018-2192-o-funduszu-solidarnosciowym.md": "7bbbbb034a2f3ac6ffb53ddb3db3141e43f5c728d02cac13dcd3a804c0779954",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka wynika wprost z tekstu ustawy. Art. 15 ust. 1, art. 16 ust. 1 i art. 17 obejmują zamkniętym katalogiem wyłącznie nabór wniosków i otwarty konkurs ofert, pomijając tryb z art. 12 ust. 2. Odesłanie w art. 12 ust. 2 do art. 43, art. 47 i art. 151 ustawy o finansach publicznych (ufp) dotyczy tylko dostępu do zadań, oferty i treści umowy. Test falsyfikacji nie wykazuje przepisu zamykającego lukę: art. 169 ufp obejmuje wprost dotacje z budżetu państwa, art. 152 ust. 3 ufp nakazuje zwrot do budżetu państwa (nie do Funduszu) bez odsetek z art. 169 ufp i bez przesłanki pobrania nienależnego, a art. 152 ust. 1 ufp nie wymaga wyodrębnionego rachunku z art. 17. Rozporządzenie z art. 19 nie może zastąpić regulacji ustawowej. Pominięcie powoduje też niespójność z art. 18 ust. 1.",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw zabezpieczenia społecznego, jeżeli jest to niezbędne ze względu na ważny interes społeczny lub ważny interes publiczny, może zlecać realizację zadań z zakresu wsparcia społecznego lub zawodowego osób niepełnosprawnych z pominięciem trybu naboru wniosków lub otwartego konkursu ofert. Przepisy art. 43, art. 47 oraz art. 151 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych stosuje się odpowiednio.",
+     "akt": "DU/2018/2192",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do środków Funduszu przekazanych w trybie naboru wniosków oraz w trybie otwartego konkursu ofert przez ministra właściwego do spraw zabezpieczenia społecznego, właściwych ministrów lub Narodowy Fundusz Zdrowia stosuje się odpowiednio art. 60–67 i art. 169 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych",
+     "akt": "DU/2018/2192",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku realizacji zadań w trybie naboru wniosków lub w trybie otwartego konkursu ofert minister właściwy do spraw zabezpieczenia społecznego, właściwy minister lub Narodowy Fundusz Zdrowia sprawuje nadzór i kontrolę nad ich realizacją oraz koordynuje ich wykonanie.",
+     "akt": "DU/2018/2192",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmioty realizujące zadania wynikające z umów, o których mowa w art. 13 ust. 8 i 9 oraz art. 14 ust. 11, są obowiązane do posiadania wyodrębnionego rachunku bankowego dla środków Funduszu, prowadzenia wyodrębnionej ewidencji księgowej otrzymanych środków i dokonywanych z tych środków wydatków.",
+     "akt": "DU/2018/2192",
+     "jednostka": "art. 17",
+     "zgodny": true
+    },
+    {
+     "tekst": "Środki Funduszu na realizację programów oraz zadań, o których mowa w art. 6, przekazywane są podmiotom, o których mowa w art. 17, na wyodrębniony rachunek bankowy i stanowią koszty Funduszu.",
+     "akt": "DU/2018/2192",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Odesłanie w projektowanym zdaniu trzecim odnosi się wyłącznie do „środków Funduszu”, podczas gdy art. 16 ust. 1 dotyczy realizacji zadań, a art. 17 podmiotów realizujących umowy; lepiej uzupełnić wprost art. 15 ust. 1, art. 16 ust. 1 i art. 17 o tryb z art. 12 ust. 2, co automatycznie uspójni również art. 18 ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 79.2,
+ "tokeny_wejscia": 27213,
+ "tokeny_wyjscia": 11896,
+ "wyciag": false,
+ "proby": 1
+}

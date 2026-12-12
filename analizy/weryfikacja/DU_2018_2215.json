@@ -1,0 +1,159 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2018/2215",
+ "raport": "analizy/DU_2018_2215.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2018_2215.md": "ff8652afedc8ad0751768891c6a6ee8ec5f494aa1e3bf82a523350ba14bc02a0",
+  "dane/ustawy/2018/2018-2215-o-pracowniczych-planach-kapitalowych.md": "35f45e03d186f9d46568ecee11db51cd8eb4c00a6da5b9ee4bb555b4650a0624",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z niepełnej aktualizacji odesłań przy dodaniu art. 63 ust. 7a. Sam tekst ustawy o PPK potwierdza przeoczenie: ust. 7a uwzględniono w art. 63 ust. 11 i 12, lecz pominięto w art. 71 ust. 1 pkt 7. Art. 64 ust. 1 odsyła przy każdym usunięciu TFI lub PTE do art. 68a ustawy o funduszach inwestycyjnych i art. 64a ustawy o organizacji i funkcjonowaniu funduszy emerytalnych, które jednak wiążą przejęcie zarządzania wyłącznie z decyzjami z art. 63 ust. 4, 5 lub 7. Inaczej niż w art. 64 ust. 2 dla zakładów ubezpieczeń, brakuje więc reguły ciągłości zarządzania po usunięciu na wniosek. Uznaniowy charakter decyzji KNF („może wydać”) oraz art. 92–93 ograniczają ryzyko w praktyce, ale nie zamykają luki normatywnej.",
+   "cytaty": [
+    {
+     "tekst": "Organ nadzoru może wydać decyzję o usunięciu towarzystwa funduszy inwestycyjnych, PTE, pracowniczego towarzystwa emerytalnego lub zakładu ubezpieczeń z ewidencji PPK na wniosek odpowiednio towarzystwa funduszy inwestycyjnych, PTE, pracowniczego towarzystwa emerytalnego lub zakładu ubezpieczeń.",
+     "akt": "DU/2018/2215",
+     "jednostka": "art. 63 ust. 7a",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku usunięcia towarzystwa funduszy inwestycyjnych, PTE lub pracowniczego towarzystwa emerytalnego z ewidencji PPK stosuje się przepisy art. 68a ustawy o funduszach inwestycyjnych lub art. 64a ustawy o organizacji i funkcjonowaniu funduszy emerytalnych.",
+     "akt": "DU/2018/2215",
+     "jednostka": "art. 64 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Informację o wydaniu decyzji, o których mowa w ust. 4, 5, 7, 7a i 8, organ nadzoru przekazuje do PFR.",
+     "akt": "DU/2018/2215",
+     "jednostka": "art. 63 ust. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "informację o wydaniu decyzji, o której mowa w art. 63 ust. 4, 5 lub 7 oraz art. 64 ust. 2, oraz o wygaśnięciu wpisu do ewidencji zgodnie z art. 63 ust. 8.",
+     "akt": "DU/2018/2215",
+     "jednostka": "art. 71 ust. 1 pkt 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie domyka pominięte odesłania w trzech ustawach, choć warto dodatkowo rozważyć ustawowe uzależnienie decyzji z art. 63 ust. 7a od braku zarządzanych aktywów PPK, by zapobiec jednostronnemu przerzucaniu funduszy na wyznaczoną instytucję finansową.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niespójność w art. 66 ust. 2 i 3 jest oczywista w tekście ustawy. Ust. 2 obejmuje obowiązkiem tajemnicy dane uczestników PPK uzyskane przez PFR lub podmiot z art. 65, natomiast ust. 3 zawęża krąg zobowiązanych do osób mających dostęp do danych podmiotów obowiązanych do uiszczania opłat z art. 67 ust. 1, czyli wyłącznie instytucji finansowych (TFI, PTE, pracowniczych towarzystw emerytalnych i zakładów ubezpieczeń). Odesłanie z ust. 2 zdanie drugie do tajemnicy zawodowej z ustaw sektorowych działa tylko w zakresie nieuregulowanym, więc nie koryguje wadliwego kryterium z ust. 3. Obowiązki z RODO i art. 100 § 2 pkt 4 Kodeksu pracy łagodzą skutki praktyczne, ale nie tworzą ustawowej tajemnicy zawodowej dla wszystkich osób przetwarzających dane uczestników.",
+   "cytaty": [
+    {
+     "tekst": "Dane uczestników PPK uzyskane przez PFR lub podmiot, o którym mowa w art. 65, w wyniku realizacji zadań wynikających z ustawy podlegają obowiązkowi zachowania w tajemnicy.",
+     "akt": "DU/2018/2215",
+     "jednostka": "art. 66 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zobowiązani do zachowania tajemnicy, o której mowa w ust. 2, są osoby sprawujące funkcje kierownicze, pracownicy i osoby pozostające z PFR lub podmiotem, o którym mowa w art. 65, w stosunku zlecenia lub w innym stosunku prawnym o podobnym charakterze, mający dostęp do danych podmiotów obowiązanych do uiszczania opłat, o których mowa w art. 67 ust. 1.",
+     "akt": "DU/2018/2215",
+     "jednostka": "art. 66 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Towarzystwo funduszy inwestycyjnych, PTE, pracownicze towarzystwo emerytalne lub zakład ubezpieczeń umieszczone w ewidencji PPK wnosi na rzecz PFR miesięczną opłatę za prowadzenie ewidencji PPK oraz realizację obowiązków, o których mowa w art. 8 ust. 4 i 5.",
+     "akt": "DU/2018/2215",
+     "jednostka": "art. 67 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie usuwa błąd rzeczowy i dopasowuje krąg zobowiązanych do przedmiotu tajemnicy z ust. 2, choć alternatywnie można skreślić warunek dostępu na wzór art. 76 ust. 3.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 34 ust. 5 uzależnia zaewidencjonowanie zaległej dopłaty rocznej od tego, czy prawo do niej nie uległo przedawnieniu, lecz ustawa nie określa ani długości terminu, ani początku jego biegu. Art. 29 (odesłanie do Kodeksu cywilnego i 5-letni termin przedawnienia) obejmuje wyłącznie wpłaty dokonywane do PPK, podczas gdy ustawa wyraźnie odróżnia wpłaty od wpłaty powitalnej i dopłat rocznych (m.in. art. 28a ust. 1). Dopłata finansowana jest z Funduszu Pracy i przekazywana przez ministra, co budzi wątpliwości, czy w ogóle stosować art. 118 KC, a przy jego zastosowaniu – czy przyjąć termin 3-letni (świadczenie okresowe) czy 6-letni, jak też kiedy termin zaczyna biec (31 marca czy 15 kwietnia). Żaden przepis ogólny nie rozstrzyga tej niepewności.",
+   "cytaty": [
+    {
+     "tekst": "dopłatę roczną za ten rok ewidencjonuje się na rachunku PPK tego uczestnika PPK w roku następnym albo w kolejnych latach, na wniosek złożony przez tego uczestnika PPK, PFR, instytucję finansową lub podmiot zatrudniający – pod warunkiem, że prawo do tej dopłaty rocznej nie uległo przedawnieniu.",
+     "akt": "DU/2018/2215",
+     "jednostka": "art. 34 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wpłat dokonywanych do PPK w zakresie nieuregulowanym w ustawie stosuje się przepisy ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny.",
+     "akt": "DU/2018/2215",
+     "jednostka": "art. 29 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Roszczenia z tytułu wpłat ulegają przedawnieniu po upływie 5 lat, licząc od dnia, w którym wpłaty stały się wymagalne.",
+     "akt": "DU/2018/2215",
+     "jednostka": "art. 29 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wpłaty dokonywane do PPK, wpłata powitalna, o której mowa w art. 31, lub dopłaty roczne, o których mowa w art. 32, które okazały się nienależne w całości lub w części, podlegają zwrotowi na rzecz finansującego daną wpłatę, wpłatę powitalną lub dopłatę roczną.",
+     "akt": "DU/2018/2215",
+     "jednostka": "art. 28a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zwrot „od dnia, o którym mowa w art. 35 ust. 1” jest nieprecyzyjny (przepis wskazuje termin „niepóźniej niż do dnia 15 kwietnia”), a ponadto projekt nie rozstrzyga, czy dla zachowania terminu wystarczy złożenie wniosku z ust. 5 przed jego upływem, skoro zaewidencjonowanie następuje dopiero w roku następnym.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada redakcyjno-konstrukcyjna wynika wprost z art. 85 ust. 2, 4 i 5. Ustępy 2 i 4 statuują obowiązek instytucji finansowej dokonania wypłaty transferowej albo zwrotu w terminie 3 miesięcy, natomiast czynności małżonka (przedstawienie dokumentów, oświadczenia i dowodu) są tam ujęte jedynie jako przesłanka uruchomienia terminu, a nie jako odrębny obowiązek. Dosłowne brzmienie ust. 5 zwalnia zatem instytucję z odpowiedzialności za naruszenie jej własnych terminów, a zarazem nie określa jasno przesłanek zwolnienia z odpowiedzialności wobec osób uprawnionych z art. 86 w razie nieprawdziwego oświadczenia małżonka. W praktyce sądy wykluczą absurdalną wykładnię literalną przez wykładnię celowościową (jak na tle art. 131 ust. 5 ustawy o OFE), stąd waga wady jest niższa niż średnia.",
+   "cytaty": [
+    {
+     "tekst": "Wypłata transferowa jest dokonywana w terminie 3 miesięcy od dnia przedstawienia przez małżonka zmarłego uczestnika PPK odpisu aktu zgonu, aktu małżeństwa oraz oświadczenia, w postaci papierowej, o stosunkach majątkowych, które istniały między nim a zmarłym uczestnikiem PPK, oraz udokumentowania sposobu uregulowania tych stosunków, jeżeli między małżonkami nie istniała wspólność ustawowa.",
+     "akt": "DU/2018/2215",
+     "jednostka": "art. 85 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zwrot następuje w terminie 3 miesięcy od dnia przedstawienia dowodu, że środki zgromadzone na rachunku PPK zmarłego uczestnika PPK przypadły temu małżonkowi.",
+     "akt": "DU/2018/2215",
+     "jednostka": "art. 85 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Instytucja finansowa nie ponosi odpowiedzialności za skutki niedopełnienia lub nienależytego dopełnienia obowiązku, o którym mowa w ust. 2 i 4.",
+     "akt": "DU/2018/2215",
+     "jednostka": "art. 85 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie usuwa absurd wykładni literalnej i wiąże wyłączenie odpowiedzialności z działaniem na podstawie dokumentów małżonka przy zachowaniu należytej staranności, choć można doprecyzować, że chodzi o staranność ocenianą z uwzględnieniem zawodowego charakteru działalności instytucji.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 158.4,
+ "tokeny_wejscia": 44499,
+ "tokeny_wyjscia": 23795,
+ "wyciag": true,
+ "proby": 1
+}

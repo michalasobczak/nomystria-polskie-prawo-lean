@@ -1,0 +1,60 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2021/2290",
+ "raport": "analizy/DU_2021_2290.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2021_2290.md": "a85a3a27a21e4937f7571f47e4d23770b1e8c4cc23d8aea9bb1e7f274afbf2e7",
+  "dane/ustawy/2021/2021-2290-o-ulatwieniach-w-prowadzeniu-handlu-w-piatki-i-soboty-przez-rolnikow-i-ich-domow.md": "75660f5a4a11a895c7128c2baa2daf7e52e709bb2016d88cf31507d0e9977dfd",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Składnia art. 2 pkt 4 i art. 4 nie rozstrzyga, czy zwrot „wytworzonych w gospodarstwie rolnym” dotyczy tylko rękodzieła, czy też produktów rolnych lub spożywczych, ani czy chodzi o własne gospodarstwo sprzedawcy (inaczej niż art. 2 pkt 2, wskazujący na „jego” gospodarstwo). Jednocześnie art. 2 pkt 3 zalicza do tych produktów runo leśne i dziczyznę, których nie wytwarza się w gospodarstwie rolnym w rozumieniu art. 6 pkt 3 i 4 ustawy o ubezpieczeniu społecznym rolników; każda wykładnia koliduje więc z częścią tekstu albo z celem z art. 1. Żaden przepis ustawy ani prawa ogólnego nie zamyka tej luki: art. 2a Ordynacji podatkowej nakazywałby wykładnię na korzyść podatnika wbrew celowi ustawy, nie usuwając wady określoności zwolnienia podatkowego z art. 16 pkt 2 u.p.o.l. w świetle art. 217 Konstytucji.",
+   "cytaty": [
+    {
+     "tekst": "4) handel – proces sprzedaży polegający na wymianie produktów rolnych lub spożywczych oraz wyrobów rękodzieła wytworzonych w gospodarstwie rolnym na środki pieniężne.",
+     "akt": "DU/2021/2290",
+     "jednostka": "art. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedmiotem handlu na wyznaczonych miejscach, o których mowa w art. 3 ust. 1, mogą być tylko produkty rolne lub spożywcze oraz wyroby rękodzieła wytworzone w gospodarstwie rolnym.",
+     "akt": "DU/2021/2290",
+     "jednostka": "art. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "runo leśne i dziczyznę",
+     "akt": "DU/2021/2290",
+     "jednostka": "art. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) rolników i ich domowników prowadzących w piątki i soboty handel w rozumieniu art. 2 pkt 4",
+     "akt": "DU/2021/2290",
+     "jednostka": "art. 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga doprecyzowania wymogu pochodzenia składników w produktach przetworzonych (w tym z runa leśnego i dziczyzny), dostosowania lit. b do zasad nabywania i obrotu dziczyzną w prawie łowieckim oraz poprawy adresu publikacyjnego na „Dz. U. z 2021 r. poz. 2290”.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 80.8,
+ "tokeny_wejscia": 18293,
+ "tokeny_wyjscia": 11271,
+ "wyciag": false,
+ "proby": 1
+}

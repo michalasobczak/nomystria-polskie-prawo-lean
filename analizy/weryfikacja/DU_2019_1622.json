@@ -1,0 +1,60 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2019/1622",
+ "raport": "analizy/DU_2019_1622.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2019_1622.md": "4bd6edde449bb5e8e8c86359300ee930e813a19f96dded4679a756411dc7fc0a",
+  "dane/ustawy/2019/2019-1622-o-swiadczeniu-uzupelniajacym-dla-osob-niezdolnych-do-samodzielnej-egzystencji.md": "217d0249e7fa83596ee829951ecb3b3dc27f0b18e954bbe922cf92d81f40c0cc",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka wynika wprost z tekstu ustawy: przy zbiegu świadczeń z art. 2 ust. 2 jedyną normą właściwości jest art. 5 ust. 3, oparty na faktycznej wypłacie dodatku pielęgnacyjnego. Przy zbiegu dwóch świadczeń emerytalno-rentowych z różnych organów (np. ZUS i KRUS wg art. 33 ust. 2a ustawy o ubezpieczeniu społecznym rolników) dodatek pielęgnacyjny nie przysługuje w czasie pobytu w ZOL lub ZPO (art. 75 ust. 4 ustawy o emeryturach i rentach z FUS w zw. z art. 27 ust. 1 u.u.s.r.). Art. 3 ust. 1 wskazuje wtedy dwa organy, art. 7 ust. 1 nie dostarcza reguły kolizyjnej, a art. 22 § 1 pkt 8 KPA usuwa dopiero powstały spór o właściwość. Wykładnia celowościowa art. 5 ust. 3 nie rozwiązuje wszystkich układów zbiegu, a wybór organu wpływa też na źródło finansowania z art. 11 ust. 3.",
+   "cytaty": [
+    {
+     "tekst": "W razie zbiegu prawa do świadczeń, o których mowa w art. 2 ust. 2, decyzje w sprawie świadczenia uzupełniającego wydaje i świadczenie to wypłaca ten organ, który wypłaca dodatek pielęgnacyjny.",
+     "akt": "DU/2019/1622",
+     "jednostka": "art. 5 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustalenie prawa do świadczenia uzupełniającego następuje na wniosek osoby uprawnionej składany odpowiednio do organu wypłacającego świadczenie emerytalno-rentowe albo rentę socjalną, a w przypadku pozostałych osób uprawnionych – do Zakładu Ubezpieczeń Społecznych, zwanych dalej „organem właściwym”.",
+     "akt": "DU/2019/1622",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzje w sprawie świadczenia uzupełniającego wydaje i świadczenie to wypłaca organ właściwy.",
+     "akt": "DU/2019/1622",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku prawa do świadczeń, o których mowa w art. 2 ust. 2, lub ich zbiegu, wypłacanych przez organy właściwe inne niż Zakład Ubezpieczeń Społecznych lub Kasa Rolniczego Ubezpieczenia Społecznego, świadczenie uzupełniające oraz koszty, o których mowa w ust. 1, są finansowane ze środków budżetu państwa.",
+     "akt": "DU/2019/1622",
+     "jednostka": "art. 11 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W projektowanym art. 5 ust. 3a pkt 3 należy ograniczyć właściwość wyłącznie do organu właściwego w rozumieniu art. 3 ust. 1 i rozstrzygnąć złożenie wniosków do kilku organów (np. przez pierwszeństwo albo wskazanie ZUS), a we wprowadzeniu zastąpić kazuistyczne przesłanki ogólnym brakiem wypłaty dodatku pielęgnacyjnego.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 92.8,
+ "tokeny_wejscia": 12851,
+ "tokeny_wyjscia": 13736,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,233 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2021/1666",
+ "raport": "analizy/DU_2021_1666.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2021_1666.md": "81206a3e7a31aa44af3ce5303d3337ea9b67d1f7cbec10b2fd395af890714803",
+  "dane/ustawy/2021/2021-1666-o-kasach-zapomogowo-pozyczkowych.md": "3cf44b3143ec2d59f59cf1755a6e9b098fd1b9867d04592529e54188072a9297",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z rozdziału 5 ustawy. Art. 48 odnosi termin zakończenia likwidacji wyłącznie do okresu likwidacji pracodawcy, więc nie działa przy likwidacji z powodu spadku liczby członków poniżej 10 (art. 44 ust. 1 pkt 2), z inicjatywy walnego zebrania (art. 44 ust. 3) ani przy pracodawcy będącym osobą fizyczną. Ustawa posługuje się pojęciem dnia zakończenia likwidacji (art. 47 ust. 3), lecz nie określa aktu zamykającego, chwili ustania bytu KZP ani podmiotu przejmującego rolę administratora danych po likwidacji (art. 43 ust. 5 i 7). Art. 46 kieruje zawiadomienie tylko do członków, pomijając byłych członków i osoby uprawnione z art. 14 ust. 1. Choć art. 76 ust. 1 pkt 2 ustawy o rachunkowości reguluje przechowywanie ksiąg zlikwidowanej jednostki, nie usuwa to luki co do zakończenia likwidacji, skreślenia z REGON ani statusu administratora danych.",
+   "cytaty": [
+    {
+     "tekst": "Likwidacja KZP powinna być zakończona nie później niż do upływu okresu likwidacji pracodawcy.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 48",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komisja likwidacyjna, na wniosek członka KZP, może rozłożyć na raty niespłaconą część pożyczki, z zastrzeżeniem że jej całkowita spłata nastąpi przed dniem zakończenia likwidacji KZP.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 47 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchwałę o likwidacji KZP, z podaniem składu komisji likwidacyjnej i miejsca jej urzędowania, wezwaniem dłużników do spłaty należności oraz wyznaczeniem trzymiesięcznego terminu zgłaszania roszczeń przez wierzycieli, należy podać do wiadomości wszystkich członków KZP.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 46",
+     "zgodny": true
+    },
+    {
+     "tekst": "Administratorem danych osobowych jest KZP.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 43 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja zakłada składanie wniosku do REGON i przekazywanie dokumentów już po rozwiązaniu KZP (art. 48 ust. 3 i 4), pozwala komisji likwidacyjnej zatwierdzić własne sprawozdanie nawet w razie odmowy walnego zebrania i pomija zgodę osoby trzeciej na przejęcie roli administratora danych.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa przyznaje kompetencję do zwoływania zwyczajnych i nadzwyczajnych walnych zebrań wyłącznie zarządowi (art. 20 ust. 2 i 3, art. 24 pkt 10), nie przewidując żadnego organu zastępczego na wypadek bezczynności po upływie terminu z art. 20 ust. 4 albo przy żądaniu komisji rewizyjnej z art. 29. Ponieważ art. 18 ust. 3 przedłuża działanie zarządu do pierwszego posiedzenia nowo wybranego organu, zarząd może trwale zablokować własne odwołanie i wybory. Przepisy ogólne nie zamykają luki: KPA i PPSA nie mają zastosowania, art. 42 § 1 KC (przez art. 33¹ KC) dotyczy wyłącznie braku organu lub braków w jego składzie, a sankcja z art. 52 obejmuje tylko uniemożliwienie likwidacji. Odesłanie do statutu z art. 15 ust. 1 pkt 5 nie gwarantuje przekazania ustawowej kompetencji zarządu innemu podmiotowi.",
+   "cytaty": [
+    {
+     "tekst": "Zwyczajne walne zebranie członków zwołuje zarząd przynajmniej raz w roku.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nadzwyczajne walne zebranie członków zwołuje zarząd w razie potrzeby lub na wniosek:",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 20 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli komisja rewizyjna stwierdzi, że zarząd w swojej działalności finansowej nie przestrzega przepisów prawa lub że działalność zarządu jest sprzeczna z postanowieniami statutu KZP lub zasadami współżycia społecznego, występuje z żądaniem zwołania, w trybie natychmiastowym, nadzwyczajnego walnego zebrania członków, podczas którego składa wniosek o odwołanie zarządu.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 29",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zarząd i komisja rewizyjna działają do dnia pierwszego posiedzenia nowo wybranego zarządu i komisji rewizyjnej.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 18 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja uzależnia dostęp podmiotu zwołującego do danych członków od współdziałania tego samego biernego zarządu, nie dostosowuje art. 43 w zakresie podstawy przetwarzania danych i odsyła do już upłyniętego miesięcznego terminu z art. 20 ust. 4.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z6": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 9 ust. 1 wiąże nabycie zdolności prawnej KZP ze złożeniem podpisów pod statutem przez „wszystkie osoby, o których mowa w art. 7 ust. 1”. Podmiotem zdania w art. 7 ust. 1 są osoby wykonujące pracę zarobkową u danego pracodawcy, natomiast co najmniej 10 z nich to podzbiór deklarujący gotowość przynależności. Wykładnia systemowa z art. 7 ust. 2 wyklucza wprawdzie absurdalny wymóg podpisów całej załogi, ale słowo „wszystkie” nadal pozostawia realną wątpliwość, czy w razie zadeklarowania gotowości przez więcej niż 10 osób brak podpisu jednej z nich blokuje powstanie zdolności prawnej KZP. Żaden inny przepis ustawy ani art. 33¹ KC tej wątpliwości nie rozstrzyga, a waga słusznie została oceniona jako niska.",
+   "cytaty": [
+    {
+     "tekst": "Osoby wykonujące pracę zarobkową u danego pracodawcy mogą utworzyć KZP, jeżeli gotowość przynależności do niej zadeklaruje co najmniej 10 z tych osób.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoby, o których mowa w ust. 1, tworzą KZP, uchwalając statut KZP, potwierdzając jego przyjęcie przez złożenie pod nim swoich podpisów i dokonując wyboru organów przewidzianych w tym statucie.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "KZP, w zakresie niezbędnym do realizacji jej celów statutowych, może nabywać prawa i zaciągać zobowiązania, pozywać i być pozywana, od dnia złożenia pod statutem KZP podpisów przez wszystkie osoby, o których mowa w art. 7 ust. 1.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowana zmiana pozostawia bez korekty identyczne wadliwe odesłanie w art. 7 ust. 2, do którego sama się odwołuje, oraz nie doprecyzowuje relacji z art. 8 ust. 1 i art. 10 ust. 4.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa nie wyłącza uchwały o likwidacji KZP spod art. 20 ust. 7, który odracza skuteczność każdej uchwały walnego zebrania do bezskutecznego upływu miesięcznego terminu zaskarżenia albo prawomocnego oddalenia powództwa. Jednocześnie art. 44 ust. 7 łączy wstrzymanie przyjęć, wkładów i wypłat już z dniem podjęcia uchwały, art. 47 ust. 2 wiąże natychmiastową wymagalność pożyczek z niezdefiniowanym dniem przejścia KZP w stan likwidacji, a art. 45 nie określa chwili przejęcia kompetencji przez komisję likwidacyjną. Brakuje też reguł na wypadek późniejszego uchylenia uchwały o likwidacji. Przepisy ogólne, w tym art. 12 ust. 1 pkt 5 ustawy o rachunkowości, nie usuwają tej niespójności, gdyż same wymagają jednoznacznej daty otwarcia likwidacji.",
+   "cytaty": [
+    {
+     "tekst": "Uchwała walnego zebrania staje się skuteczna z dniem:",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 20 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z dniem podjęcia uchwały o likwidacji KZP nie są przyjmowani nowi członkowie ani miesięczne wkłady członkowskie, a także nie są wypłacane pożyczki ani zapomogi.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 44 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komisja likwidacyjna wstępuje w prawa i obowiązki zarządu oraz komisji rewizyjnej.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 45",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z dniem przejścia KZP w stan likwidacji niespłacona część pożyczki staje się natychmiast wymagalna.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 47 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja powiela art. 45 bez jego uchylenia oraz nie reguluje skutków czynności likwidacyjnych już dokonanych przed prawomocnym uchyleniem uchwały, takich jak zaliczenie wkładów na poczet pożyczek (art. 47 ust. 1) czy upływ pierwotnych terminów spłaty w trakcie procesu.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  },
+  "Z5": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przy przejściu zakładu pracy na podstawie art. 23¹ KP lub połączeniu spółek bez likwidacji (art. 493 § 1 i art. 494 § 1 KSH) stosunki prawne członków trwają nadal u nowego pracodawcy, więc nie zachodzą przesłanki skreślenia (art. 13 ust. 1 pkt 2) ani obowiązkowej likwidacji KZP (art. 44 ust. 1 pkt 1). KZP ma odrębną zdolność prawną (art. 9 ust. 1), zatem nie łączy się automatycznie z kasą działającą u pracodawcy przejmującego. Prowadzi to do kolizji z zasadą jednej KZP u pracodawcy i wiąże siedzibę z nieistniejącym pracodawcą (art. 7 ust. 3). Art. 21 pkt 9 dotyczy jedynie zmian wewnętrznej struktury jednej KZP i nie daje podstawy do połączenia dwóch odrębnych kas ani przejścia wkładów i umów pożyczek.",
+   "cytaty": [
+    {
+     "tekst": "U jednego pracodawcy może działać jedna KZP. Siedzibą i adresem KZP są siedziba i adres pracodawcy, u którego została ona utworzona.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "w razie ustania stosunku prawnego między członkiem KZP a pracodawcą, z wyjątkiem przejścia na emeryturę lub rentę;",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 13 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "podjęcie uchwały o dostosowaniu struktury organizacyjnej KZP w związku ze zmianą struktury organizacyjnej pracodawcy;",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 21 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "ogłoszenia upadłości lub likwidacji pracodawcy;",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 44 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany art. 7a ust. 3 koliduje z odroczeniem skuteczności uchwał z art. 20 ust. 7, ust. 4 nie rozstrzyga równej liczby członków ani odpowiedniego stosowania art. 44 ust. 5, a całość pomija przejście części zakładu, zleceniobiorców i podstawy przetwarzania danych z art. 43.",
+   "oznaczenie_w_zapytaniu": "Z5"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 20 ust. 6 wprowadza ogólne prawo zaskarżenia uchwały walnego zebrania w terminie miesiąca bez wskazania jakichkolwiek przesłanek merytorycznych, podczas gdy art. 20 ust. 8 zakłada trzy odrębne rozstrzygnięcia: ustalenie nieistnienia, ustalenie nieważności oraz uchylenie uchwały. Nawet jeśli dla nieważności i nieistnienia sięgnąć do art. 58 KC i art. 189 KPC, przepisy ogólne nie określają przesłanek konstytutywnego powództwa o uchylenie uchwały ani nie usuwają sprzeczności z art. 20 ust. 7, według którego każda niezaskarżona w ciągu miesiąca uchwała staje się skuteczna. Dodatkową wadą art. 20 ust. 7 pkt 2 jest ograniczenie go wyłącznie do oddalenia powództwa z pominięciem odrzucenia pozwu i umorzenia postępowania.",
+   "cytaty": [
+    {
+     "tekst": "Członek KZP ma prawo zaskarżyć do sądu uchwałę walnego zebrania w terminie miesiąca od dnia jej uchwalenia.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 20 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchwała walnego zebrania staje się skuteczna z dniem:",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 20 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Orzeczenie sądu ustalające nieistnienie albo nieważność uchwały walnego zebrania albo uchylające tę uchwałę ma moc prawną względem wszystkich członków KZP oraz wszystkich jej organów.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 20 ust. 8",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja dobrze rozgranicza nieważność i uchylenie uchwały oraz usuwa lukę dotyczącą umorzenia i odrzucenia pozwu, lecz w art. 20 ust. 7 powinna wyraźnie wyłączyć uchwały nieważne i nieistniejące, by uniknąć dosłownego nadania im skuteczności po upływie miesiąca.",
+   "oznaczenie_w_zapytaniu": "Z6"
+  }
+ },
+ "czas_s": 176.2,
+ "tokeny_wejscia": 39335,
+ "tokeny_wyjscia": 27862,
+ "wyciag": false,
+ "proby": 1
+}

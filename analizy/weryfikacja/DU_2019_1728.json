@@ -1,0 +1,54 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2019/1728",
+ "raport": "analizy/DU_2019_1728.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2019_1728.md": "a2fc3c7a690de621ae5455da3e44841692440697d5ecdc17531c2649a23e932f",
+  "dane/ustawy/2019/2019-1728-o-powszechnym-spisie-rolnym-w-2020-r.md": "0d458fcd67cd9b5c4d42b2102e4ce42024853c74e4c32a5ce9dffd6b92961c10",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Art. 8d ust. 1 pkt 1 rzeczywiście odsyła do „ankieterów statystycznych, o których mowa w art. 28 ust. 4 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej”. Rozstrzygnięcie wymaga jednak znajomości treści ustawy zewnętrznej spoza dostarczonego tekstu: aktualnego (Dz. U. z 2026 r. poz. 851) i obowiązującego w 2020 r. brzmienia art. 28 ustawy o statystyce publicznej oraz ewentualnych przepisów przejściowych ustawy nowelizującej dostosowujących odesłania. Niezależnie od tego scenariusz błędu jest przesadzony, ponieważ art. 8d ust. 1 pkt 1 obejmuje wyłącznie pracowników jednostek służb statystyki publicznej, co wyklucza rzeczoznawców na umowach cywilnoprawnych. Ponadto spis zakończył się 30 listopada 2020 r. (art. 1 ust. 2), a limit wydatków na lata 2022–2028 wynosi 0 zł (art. 26 ust. 1 pkt 4), więc przepis jest skonsumowany i ewentualna rozbieżność odesłania ma charakter czysto redakcyjny.",
+   "cytaty": [
+    {
+     "tekst": "pracownicy jednostek służb statystyki publicznej, w tym ankieterzy statystyczni, o których mowa w art. 28 ust. 4 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej, wyznaczeni przez zastępców właściwych wojewódzkich komisarzy spisowych do zebrania danych w ramach spisu rolnego od użytkowników gospodarstw rolnych",
+     "akt": "DU/2019/1728",
+     "jednostka": "art. 8d ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Spis rolny jest przeprowadzany na terytorium Rzeczypospolitej Polskiej w terminie od dnia 1 września do dnia 30 listopada 2020 r., według stanu na dzień 1 czerwca 2020 r.",
+     "akt": "DU/2019/1728",
+     "jednostka": "art. 1 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) 2022–2028 – 0 zł.",
+     "akt": "DU/2019/1728",
+     "jednostka": "art. 26 ust. 1 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga weryfikacji aktualnych adresów publikacyjnych obu ustaw i właściwego ustępu art. 28 ustawy o statystyce publicznej, a ponadto wykracza poza analizowaną ustawę (obejmując ustawę o NSP 2021) i nowelizuje przepisy już skonsumowane.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 115.7,
+ "tokeny_wejscia": 41785,
+ "tokeny_wyjscia": 18683,
+ "wyciag": false,
+ "proby": 1
+}

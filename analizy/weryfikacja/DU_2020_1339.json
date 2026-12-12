@@ -1,0 +1,116 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2020/1339",
+ "raport": "analizy/DU_2020_1339.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2020_1339.md": "d6d8b64b9d4460097ee39ee6522ee127db5cde5cae404a3ab28dd4c94ac8d254",
+  "dane/ustawy/2020/2020-1339-o-systemach-homologacji-typu-ue-i-nadzoru-rynku-silnikow-spalinowych-przeznaczon.md": "a4fee384e18833a566f1836d6eb8f26f92d24691331836af45ac97bdc328f4d1",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 34 ust. 5 uzależnia usunięcie wpisu z publicznego rejestru wyłącznie od wniosku właściwego organu nadzoru rynku, mimo że ciężar wykazania wykonania decyzji spoczywa na podmiocie gospodarczym. Ustawa nie nakłada na organ nadzoru rynku obowiązku ani terminu złożenia wniosku (art. 33 ust. 4 tego zadania nie przewiduje), a art. 35 ust. 1 nie odsyła do art. 61 ustawy z 13 kwietnia 2016 r., co pozbawia Prezesa UOKiK podstawy do działania z urzędu. Przepisów ogólnych nie da się tu skutecznie użyć: bez wniosku organu Prezes UOKiK nie popada w bezczynność w rozumieniu art. 3 § 2 pkt 8 PPSA, a skarga z art. 227 KPA nie kończy się rozstrzygnięciem o wykreśleniu. Dodatkowo zwrot „nie wcześniej jednak niż w terminie 3 miesięcy” jest wewnętrznie wadliwy względem „po upływie” w pkt 2.",
+   "cytaty": [
+    {
+     "tekst": "Prezes Urzędu Ochrony Konkurencji i Konsumentów na wniosek właściwego organu nadzoru rynku usuwa wpis z rejestru, w przypadku gdy podmiot gospodarczy:",
+     "akt": "DU/2020/1339",
+     "jednostka": "art. 34 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "wykaże, że wykonał decyzje, o których mowa w art. 84 ust. 2 ustawy z dnia 13 kwietnia 2016 r. o systemach oceny zgodności i nadzoru rynku, nie wcześniej jednak niż w terminie 3 miesięcy od dnia, w którym decyzje, na podstawie których dokonano wpisu, stały się ostateczne;",
+     "akt": "DU/2020/1339",
+     "jednostka": "art. 34 ust. 5 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach dotyczących kontroli i postępowań administracyjnych w systemie nadzoru rynku oraz współpracy między organami nadzoru rynku a organami Krajowej Administracji Skarbowej stosuje się przepisy art. 63, art. 64 ust. 3 i 4, art. 66–84, art. 86 i art. 87 ust. 1, 4 i 7–10 ustawy z dnia 13 kwietnia 2016 r. o systemach oceny zgodności i nadzoru rynku",
+     "akt": "DU/2020/1339",
+     "jednostka": "art. 35 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja skutecznie usuwa blokadę inicjatywy i wadliwy zwrot redakcyjny, choć warto rozważyć doprecyzowanie trybu potwierdzania wykonania decyzji przez organ nadzoru rynku oraz skoordynowanie z art. 85 ust. 4 w razie przyjęcia Z2.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z wewnętrznej niespójności odesłań w ustawie. Art. 33 ust. 2 przyznaje organom nadzoru rynku kompetencję do kontroli w zakresie stwarzania przez silniki zagrożenia, lecz ogranicza postępowania do silników niezgodnych z wymogami i niezgodności formalnych. Jednocześnie art. 35 ust. 1 nakazuje stosować art. 63, art. 66–84 i art. 86 ustawy z 13 kwietnia 2016 r., pomijając art. 85. W rezultacie art. 75 ust. 4 pkt 2 tej ustawy nakazuje przekazać akta w celu wszczęcia postępowania z art. 85 ust. 1 (dla wyrobu spełniającego wymogi, lecz stwarzającego zagrożenie), którego brak w katalogu z art. 35 ust. 1, a art. 86 ust. 1 odnosi się do kosztów decyzji z art. 85. Ani KPA (art. 1 pkt 1), ani obowiązek poinformowania Dyrektora TDT (art. 35 ust. 1 pkt 2) lub tryb zniszczenia na wniosek KAS (art. 35 ust. 3) tej niespójności nie usuwają.",
+   "cytaty": [
+    {
+     "tekst": "kontrolę w zakresie stwarzania przez te silniki zagrożenia lub kontrolę w zakresie niezgodności formalnych oraz postępowania w sprawie udostępnianych na rynku silników niezgodnych z wymogami i w sprawie niezgodności polegających na naruszeniu obowiązków określonych w tych przepisach prowadzą:",
+     "akt": "DU/2020/1339",
+     "jednostka": "art. 33 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "stosuje się przepisy art. 63, art. 64 ust. 3 i 4, art. 66–84, art. 86 i art. 87 ust. 1, 4 i 7–10 ustawy z dnia 13 kwietnia 2016 r. o systemach oceny zgodności i nadzoru rynku",
+     "akt": "DU/2020/1339",
+     "jednostka": "art. 35 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w zakresie niezbędnym do prowadzenia przez organy nadzoru rynku kontroli oraz postępowań, o których mowa w art. 76 ust. 1 i 1a ustawy z dnia 13 kwietnia 2016 r. o systemach oceny zgodności i nadzoru rynku.",
+     "akt": "DU/2020/1339",
+     "jednostka": "art. 36 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzupełnienia o dodanie art. 85 ust. 1 w art. 36 ust. 3 (dostęp do danych objętych tajemnicą celną) oraz uściślenia brzmienia art. 33 ust. 2 w ślad za art. 85 ust. 1 ustawy z 2016 r.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada jest bezsporna w świetle tekstu ustawy: art. 14 dzieli się na ust. 1 (zawierający pkt 1–4) oraz ust. 2, więc przywołana w art. 22 jednostka „art. 14 pkt 1 i 2” nie istnieje. Inne przepisy tej samej ustawy odsyłają poprawnie do art. 14 ust. 1 (np. art. 21 ust. 1 i art. 23 ust. 1). Jest to jednak oczywista usterka redakcyjna, której sens jednoznacznie odtwarza wykładnia systemowa – wyłącznie art. 14 ust. 1 pkt 1 i 2 dotyczy decyzji o wydaniu i zmianie świadectwa homologacji typu UE – dlatego wada nie wywołuje realnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Wymogi dotyczące badań, o których mowa w art. 19 ust. 1 zdanie drugie rozporządzenia 2016/1628, ustala Dyrektor TDT w decyzji, o której mowa w art. 14 pkt 1 i 2.",
+     "akt": "DU/2020/1339",
+     "jednostka": "art. 22",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektor TDT, w drodze decyzji, za opłatą:",
+     "akt": "DU/2020/1339",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektor TDT, za opłatą, wydaje duplikaty dokumentów, o których mowa w ust. 1.",
+     "akt": "DU/2020/1339",
+     "jednostka": "art. 14 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie koryguje błędne odesłanie bez naruszania treści normatywnej przepisu.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 108.3,
+ "tokeny_wejscia": 24603,
+ "tokeny_wyjscia": 16891,
+ "wyciag": false,
+ "proby": 1
+}

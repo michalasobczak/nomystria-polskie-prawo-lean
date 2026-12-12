@@ -1,0 +1,60 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2021/2430",
+ "raport": "analizy/DU_2021_2430.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2021_2430.md": "be359fb19e92318641dbb9c817b08d78b64ee962ba784b2940955e35dca97932",
+  "dane/ustawy/2021/2021-2430-o-jednorazowym-swiadczeniu-pienieznym-dla-dzialaczy-opozycji-antykomunistycznej.md": "0074cf885cfb13600d05f095e659ab4e894265a0f3f7537a4c0b0923d93a0030",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada rzeczywiście wynika z tekstu ustawy. Art. 2 ust. 1 przyznaje świadczenie bezwarunkowo z urzędu, lecz art. 4 ust. 1 i ust. 2 pkt 3 wyznaczają sztywne daty wypłaty (31 marca 2022 r.) oraz wskazania rachunku zagranicznego (28 lutego 2022 r.) bez określenia skutków ich upływu. Ustawa nie reguluje też ponownej wypłaty po zwrocie przekazu pocztowego (art. 4 ust. 2 pkt 2) ani wypłaty przy wskazaniu rachunku po terminie. Luki nie zamyka art. 11 odsyłający wyłącznie do KPA: KPA nie określa trybu wypłaty ani nie rozstrzyga, czy data 28 lutego 2022 r. jest terminem materialnoprawnym czy procesowym (co ogranicza stosowanie art. 58 KPA). Nie ma tu zastosowania Kodeks cywilny ani ustawa z 20 marca 2015 r. (brak odesłania ogólnego), a skarga do sądu administracyjnego na podstawie PPSA nie usuwa samej niejasności co do trwania prawa i sposobu jego realizacji.",
+   "cytaty": [
+    {
+     "tekst": "Jednorazowe świadczenie pieniężne przysługuje z urzędu osobie, której do dnia 31 grudnia 2021 r. wydano decyzję o potwierdzeniu statusu działacza opozycji antykomunistycznej lub osoby represjonowanej z powodów politycznych w rozumieniu przepisów ustawy z dnia 20 marca 2015 r. o działaczach opozycji antykomunistycznej oraz osobach represjonowanych z powodów politycznych (Dz. U. z 2021 r. poz. 1255).",
+     "akt": "DU/2021/2430",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jednorazowe świadczenie pieniężne wypłacane jest z urzędu przez Urząd do Spraw Kombatantów i Osób Represjonowanych do dnia 31 marca 2022 r.",
+     "akt": "DU/2021/2430",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "osobie niepobierającej świadczenia pieniężnego zamieszkałej za granicą – w państwie zamieszkania na rachunek bankowy tej osoby za granicą, wskazany do dnia 28 lutego 2022 r. przez osobę uprawnioną do jednorazowego świadczenia pieniężnego.",
+     "akt": "DU/2021/2430",
+     "jednostka": "art. 4 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nieuregulowanych w niniejszej ustawie stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2021 r. poz. 735, 1491 i 2052).",
+     "akt": "DU/2021/2430",
+     "jednostka": "art. 11",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzupełnienia roku publikacji w art. 1 („Dz. U. z 2021 r. poz. 2430”), wskazania organu przyjmującego wniosek, ograniczenia odpowiedniego stosowania art. 5 do przypadków bez uprzednio wydanej decyzji (ryzyko res iudicata z art. 156 § 1 pkt 3 KPA) oraz przeniesienia terminów liczonych od wejścia w życie nowelizacji do jej przepisów przejściowych.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 76.2,
+ "tokeny_wejscia": 9059,
+ "tokeny_wyjscia": 10765,
+ "wyciag": false,
+ "proby": 1
+}

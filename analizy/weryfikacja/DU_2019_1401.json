@@ -1,0 +1,79 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2019/1401",
+ "raport": "analizy/DU_2019_1401.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-12",
+ "sha256": {
+  "analizy/DU_2019_1401.md": "e8f660921c20c366fc4dd88563e6d4f67e0dcc98c69f448274552f6ac6cea3c1",
+  "dane/ustawy/2019/2019-1401-o-oznakowaniu-produktow-wytworzonych-bez-wykorzystania-organizmow-genetycznie-zm.md": "c1305ed24c3d9d3d65b55f15aa42c1bc2e8ae13266c6da6db5f902511ccb3300",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu art. 5 ust. 4: przepis nakazuje podawać w wykazie składników określenia z ust. 3 „w odniesieniu do poszczególnych składników”, nie precyzując jednak, których składników obowiązek dotyczy. W przeciwieństwie do ust. 5 brak tu kryterium spełniania warunków z art. 3, a dla pasz wieloskładnikowych nie istnieje nawet odpowiednik art. 4 ust. 1 ani ust. 5. Określenia z ust. 3 nie pasują do składników mineralnych czy wody, zaś oznaczanie składników bez odpowiedników GMO mogłoby naruszać art. 5 ust. 8 oraz art. 7 ust. 1 lit. c i art. 36 rozporządzenia (UE) nr 1169/2011 (dla pasz – art. 11 rozporządzenia (WE) nr 767/2009). Przepisy unijne i wykładnia systemowa ograniczają skrajne skutki, ale nie usuwają niejasności obowiązku obwarowanego karą z art. 11 ust. 3; art. 7a § 1 KPA działa dopiero w postępowaniu sankcyjnym.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku gdy żywność i pasza składają się więcej niż z jednego składnika i są oznakowane jako wolne od GMO, oprócz oznakowania, o którym mowa w ust. 2, na opakowaniu lub etykiecie w wykazie składników, w odniesieniu do poszczególnych składników, podaje się określenia, o których mowa w ust. 3.",
+     "akt": "DU/2019/1401",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "dopuszcza się umieszczenie określeń, o których mowa w ust. 3, na opakowaniu lub etykiecie w wykazie składników, w odniesieniu do poszczególnych składników, jeżeli składniki te spełniają warunki określone w art. 3 ust. 1 i 2, ust. 4 pkt 1 oraz ust. 5.",
+     "akt": "DU/2019/1401",
+     "jednostka": "art. 5 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga wyłączenia składników wytworzonych z GMO, lecz dopuszczalnych na mocy art. 3 ust. 3 in fine i art. 4 ust. 2 (które przy literalnym brzmieniu projektu musiałyby nosić określenie „bez GMO”), ograniczenia pkt 1 wyraźnie do żywności ze względu na art. 10 ust. 1 pkt 1 lit. c oraz dodania przepisów przejściowych i o wejściu w życie.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 3 ust. 3 istotnie używa alternatywy („nie zawiera, nie składa się lub nie została wyprodukowana z GMO”), w przeciwieństwie do koniunkcji („oraz”) w art. 3 ust. 1 pkt 2 i art. 4 ust. 1 pkt 3. Językowo przesłankę spełnia więc pasza przetworzona z GMO, która nie zawiera już żywych organizmów w rozumieniu art. 3 pkt 13 ustawy o mikroorganizmach i organizmach genetycznie zmodyfikowanych. Choć wykładnia systemowa i celowościowa (wsparta art. 3 ust. 4 pkt 2 oraz obowiązkami z art. 25 rozporządzenia (WE) nr 1829/2003 i zakazem wprowadzania w błąd z art. 11 rozporządzenia (WE) nr 767/2009) silnie przemawia za koniunkcją, żaden przepis ustawy nie usuwa tego błędu. Ponieważ art. 3 ust. 3 wyznacza znamiona kary pieniężnej z art. 10 ust. 1 pkt 1 lit. a, art. 7a § 1 KPA utrudnia przełamanie wykładni językowej na niekorzyść strony.",
+   "cytaty": [
+    {
+     "tekst": "Jako wolna od GMO może być oznakowana pasza, która zawiera, składa się lub została wyprodukowana z organizmów, dla których istnieją odpowiedniki wpisane do rejestru żywności i paszy GMO, jeżeli pasza ta nie zawiera, nie składa się lub nie została wyprodukowana z GMO",
+     "akt": "DU/2019/1401",
+     "jednostka": "art. 3 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli nie zawiera, nie składa się oraz nie została wyprodukowana z GMO.",
+     "akt": "DU/2019/1401",
+     "jednostka": "art. 3 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "pasza zawiera, składa się lub została wyprodukowana z GMO wpisanego do rejestru żywności i paszy GMO, dopuszcza się jej oznakowanie jako wolnej od GMO, jeżeli jest paszą, o której mowa w art. 24 ust. 2 rozporządzenia 1829/2003.",
+     "akt": "DU/2019/1401",
+     "jednostka": "art. 3 ust. 4 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zmiana w art. 1 projektu jest trafna, jednak art. 2 powinien zostać usunięty albo gruntownie przeredagowany, ponieważ posługuje się niezdefiniowanym w ustawie nowelizującej skrótem „rozporządzenia 178/2002” (wraz z błędnym odesłaniem do ust. 8 zamiast pkt 8) i na 6 miesięcy legalizowałby pozostawanie w obrocie pasz wytworzonych z GMO z oznakowaniem „bez GMO” wbrew prawu UE.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 103.5,
+ "tokeny_wejscia": 32589,
+ "tokeny_wyjscia": 15875,
+ "wyciag": false,
+ "proby": 1
+}
