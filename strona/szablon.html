@@ -326,7 +326,7 @@ const KROTKIE_DEKADY = ["<1990", "1990–99", "2000–09", "2010–19", "2020+"]
   const M = D.mapy, box = document.getElementById("mapy-siatka");
   const mapy = [
     ["Warstwy", "Fragmenty z trafieniem z warstwy (liczone z tytułami jednostek, stąd W12).", WARSTWY, M.warstwy, M.fragmenty_z_tytulami, "var(--tekst)", w => w + " · " + D.warstwy[w], w => D.warstwy_opis[w]],
-    ["Typy przepisu", "Czym jest przepis. Fragmenty (bez tytułów) ze zwrotem-sygnałem typu – sygnał, nie rozstrzygnięcie (to S010).", TYPY, M.role, M.fragmenty, "var(--typ)", nazwaRoli, r => D.role[r]],
+    ["Typy przepisu", "Czym jest przepis. Fragmenty (bez tytułów) ze zwrotem-sygnałem typu – sygnał, nie rozstrzygnięcie (to S010). Bez typu „uchylony”: katalog nie liczy jednostek uchylonych (ok. 16 tys. fragmentów, 3% wszystkich), więc ten wiersz byłby zawsze bliski zera.", TYPY.filter(r => r !== "typ:uchylony"), M.role, M.fragmenty, "var(--typ)", nazwaRoli, r => D.role[r]],
     ["Składniki", "Z czego składa się przepis. Fragmenty (bez tytułów) ze zwrotem-sygnałem składnika.", SKLADNIKI, M.role, M.fragmenty, "var(--skl)", nazwaRoli, r => D.role[r]],
   ];
   for (const [tytul, opis, klucze, dane, mian, kolor, nazwa, podpowiedz] of mapy) {
