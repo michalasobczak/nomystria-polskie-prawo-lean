@@ -77,5 +77,5 @@ Warunek ukończenia: bramki G1–G6 zaliczone.
 - Weryfikacja G2: `python3 strona/buduj.py` dwa razy i `sha256sum` wyniku; 2026-12-11 sumy identyczne.
 - Weryfikacja działania: brak przeglądarki na maszynie, więc strona uruchomiona w jsdom (Node.js w katalogu tymczasowym): wszystkie widoki, filtry, karta, drzewo i mapa bez błędów skryptu. Podświetlenie zwrotu w przykładzie działa w 86% wpisów (reszta to głównie wyrazy dzielone przeniesieniem z PDF).
 - 2026-12-11: same kody „W1”…„W12” były niezrozumiałe, więc filtry pokazują nazwę warstwy („W3 · czasowniki (lp | lm)”), a karta zwrotu i zakładka „O katalogu” – opis z przykładami (`WARSTWY_OPIS` w `buduj.py`); warstwy w kolejności W1…W12.
-- Podgląd lokalny: `python3 -m http.server` w katalogu z samą stroną, na adresie sieci maszyny wirtualnej.
+- Podgląd lokalny: `python3 -m http.server` w katalogu z samą stroną (`~/nomystria-strona/www/index.html` → dowiązanie do `strona/katalog-pojec.html`), port 8014. Maszyna nie ma systemd, więc od 2026-12-12 serwer pilnuje cron: co minutę `~/nomystria-strona/uruchom.sh`, który przez `flock -n` uruchamia serwer tylko wtedy, gdy nie działa. Po zmianie katalogu stronę trzeba przebudować (`python3 strona/buduj.py`); serwer podaje nowy plik bez restartu.
 - Otwarte pytania: publikacja i adres; czy pokazywać też wpisy odrzucone.
