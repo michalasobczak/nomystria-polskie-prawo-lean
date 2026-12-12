@@ -1,0 +1,60 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2017/2203",
+ "raport": "analizy/DU_2017_2203.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2017_2203.md": "211c6c765b42a6d0b086e4e940686efdabf77c3202e766e39cb70f47d5b9b787",
+  "dane/ustawy/2017/2017-2203-o-finansowaniu-zadan-oswiatowych.md": "2d14540352dcf827a5f495f55557a9772355ad7bd51e6878db7bfd40d97d6285",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 2 pkt 35 definiuje wyłącznie wskaźnik jednostkowy gminy, odsyłając do art. 24 ust. 3 ustawy z 1 października 2024 r. o dochodach JST (indywidualny wskaźnik zamożności), natomiast użyty w art. 70 ust. 4 i 5 „wskaźnik dochodów podatkowych dla wszystkich gmin” pozostał bez definicji i odesłania po uchyleniu ustawy o dochodach JST z 2003 r. Nowa ustawa nie zna wspólnego wskaźnika obejmującego gminy i miasta na prawach powiatu – w art. 2 pkt 4 i art. 24 ust. 4 rozdziela te kategorie, więc zwłaszcza dla miast na prawach powiatu brak spójnej wartości odniesienia. Luki nie zamyka delegacja z art. 70 ust. 6 (nie obejmuje ustawowych wyjątków od limitu 80% z art. 128 ust. 2 ustawy o finansach publicznych) ani przepisy ogólne.",
+   "cytaty": [
+    {
+     "tekst": "wskaźniku dochodów podatkowych na jednego mieszkańca w gminie – należy przez to rozumieć wskaźnik, o którym mowa w art. 24 ust. 3 ustawy o dochodach jednostek samorządu terytorialnego;",
+     "akt": "DU/2017/2203",
+     "jednostka": "art. 2 pkt 35",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gminy, w której wskaźnik dochodów podatkowych na jednego mieszkańca w gminie jest równy lub niższy od 40 % wskaźnika dochodów podatkowych dla wszystkich gmin, kwota dotacji, o której mowa w ust. 1, nie może przekroczyć 95 % kwoty świadczeń pomocy materialnej o charakterze socjalnym udzielonych w roku budżetowym przez gminę",
+     "akt": "DU/2017/2203",
+     "jednostka": "art. 70 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gminy, w której wskaźnik dochodów podatkowych na jednego mieszkańca w gminie jest równy lub niższy od 75 % i wyższy od 40 % wskaźnika dochodów podatkowych dla wszystkich gmin, kwota dotacji, o której mowa w ust. 1, nie może przekroczyć 90 % kwoty świadczeń pomocy materialnej o charakterze socjalnym udzielonych w roku budżetowym przez gminę",
+     "akt": "DU/2017/2203",
+     "jednostka": "art. 70 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "określi, w drodze rozporządzenia, terminy przekazywania gminom dotacji, o której mowa w ust. 1, oraz sposób ustalania wysokości tej dotacji",
+     "akt": "DU/2017/2203",
+     "jednostka": "art. 70 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja skutecznie usuwa lukę i zachowuje porównywalność baz dla miast na prawach powiatu, choć warto uprościć redakcję ust. 5a oraz doprecyzować w art. 2, że ust. 5a jest przepisem dodawanym, a nie otrzymującym nowe brzmienie.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 71.4,
+ "tokeny_wejscia": 40825,
+ "tokeny_wyjscia": 11506,
+ "wyciag": true,
+ "proby": 1
+}
