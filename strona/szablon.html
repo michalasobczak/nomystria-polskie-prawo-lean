@@ -19,24 +19,37 @@
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--tlo); color: var(--tekst); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-header { padding: 20px 28px 0; }
-h1 { font-size: 22px; margin: 0 0 2px; letter-spacing: -.01em; }
+/* układ: jeden niski pasek u góry, pod nim treść na całą resztę wysokości okna */
+header { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 22px; padding: 0 14px; border-bottom: 1px solid var(--linia); background: var(--tlo); }
+h1 { font-size: 16px; margin: 0; white-space: nowrap; cursor: help; }
 h1 span { color: var(--akcent); }
-.podtytul { color: var(--szary); margin: 0 0 14px; }
-nav { display: flex; gap: 4px; border-bottom: 1px solid var(--linia); padding: 0 28px; position: sticky; top: 0; background: var(--tlo); z-index: 5; }
-nav button { background: none; border: 0; border-bottom: 2px solid transparent; padding: 10px 14px; font: inherit; color: var(--szary); cursor: pointer; }
+nav { display: flex; gap: 2px; }
+nav button { background: none; border: 0; border-bottom: 2px solid transparent; padding: 10px 10px 8px; font: inherit; color: var(--szary); cursor: pointer; }
 nav button.aktywny { color: var(--tekst); border-bottom-color: var(--akcent); font-weight: 600; }
-main { padding: 20px 28px 40px; }
+header .liczby { display: flex; flex-wrap: wrap; gap: 2px 14px; margin-left: auto; font-size: 13px; color: var(--szary); }
+header .liczba { white-space: nowrap; }
+header .liczba b { color: var(--tekst); font-variant-numeric: tabular-nums; margin-right: 4px; }
+.karta .liczby { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.karta .liczba { background: var(--tlo); border: 1px solid var(--linia); border-radius: 8px; padding: 8px 12px; min-width: 110px; }
+.karta .liczba b { display: block; font-size: 20px; font-variant-numeric: tabular-nums; }
+.karta .liczba small { color: var(--szary); }
+main { padding: 12px 14px; }
 .widok { display: none; } .widok.aktywny { display: block; }
-.liczby { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
-.liczba { background: var(--panel); border: 1px solid var(--linia); border-radius: 8px; padding: 10px 14px; min-width: 140px; box-shadow: var(--cien); }
-.liczba b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
-.liczba small { color: var(--szary); }
 /* przeglądarka */
-.przegladarka { display: grid; grid-template-columns: 250px minmax(0, 1fr) minmax(0, 1.1fr); gap: 18px; align-items: start; }
-@media (max-width: 1100px) { .przegladarka { grid-template-columns: 1fr; } }
+.przegladarka { display: grid; grid-template-columns: 250px minmax(0, 1fr) minmax(0, 1.1fr); gap: 12px; align-items: start; }
 .filtry, .lista, .karta { background: var(--panel); border: 1px solid var(--linia); border-radius: 10px; box-shadow: var(--cien); }
-.filtry { padding: 14px; position: sticky; top: 56px; max-height: calc(100vh - 70px); overflow: auto; }
+.filtry { padding: 14px; overflow: auto; }
+.lista { display: flex; flex-direction: column; }
+#wyniki { flex: 1; min-height: 0; overflow: auto; }
+@media (min-width: 1101px) {
+  body { height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
+  main { flex: 1; min-height: 0; }
+  .widok.aktywny { height: 100%; }
+  #mapy { overflow: auto; }
+  .przegladarka { height: 100%; align-items: stretch; }
+  .filtry, .lista, .karta { min-height: 0; height: 100%; }
+}
+@media (max-width: 1100px) { .przegladarka { grid-template-columns: 1fr; } }
 .filtry h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--szary); margin: 14px 0 6px; }
 .filtry h3:first-child { margin-top: 0; }
 input[type=search], select { width: 100%; font: inherit; padding: 7px 9px; border: 1px solid var(--linia); border-radius: 6px; background: var(--tlo); color: var(--tekst); }
@@ -46,7 +59,6 @@ input[type=search], select { width: 100%; font: inherit; padding: 7px 9px; borde
 .chip.skl.wl { background: var(--skl); border-color: var(--skl); color: #fff; }
 .chip.warstwa.wl { background: var(--tekst); border-color: var(--tekst); color: var(--tlo); }
 .wyczysc { margin-top: 12px; background: none; border: 0; color: var(--akcent); cursor: pointer; padding: 0; font: inherit; }
-.lista { overflow: hidden; }
 .lista .naglowek { padding: 10px 14px; border-bottom: 1px solid var(--linia); color: var(--szary); font-size: 13px; display: flex; justify-content: space-between; }
 .wiersz { padding: 9px 14px; border-bottom: 1px solid var(--linia); cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; }
 .wiersz:hover { background: var(--tlo); }
@@ -58,7 +70,7 @@ input[type=search], select { width: 100%; font: inherit; padding: 7px 9px; borde
 .rola.typ { background: var(--typ-jasny); color: var(--typ); }
 .rola.skl { background: var(--skl-jasny); color: var(--skl); }
 .wiecej { display: block; width: 100%; padding: 10px; border: 0; background: none; color: var(--akcent); font: inherit; cursor: pointer; }
-.karta { padding: 18px 20px; position: sticky; top: 56px; max-height: calc(100vh - 70px); overflow: auto; }
+.karta { padding: 18px 20px; overflow: auto; }
 .karta h2 { margin: 0; font-size: 24px; overflow-wrap: anywhere; }
 .karta .warstwa-opis { color: var(--szary); margin-bottom: 10px; }
 .karta .opis-roli { margin: 4px 0; font-size: 14px; }
@@ -70,44 +82,37 @@ a { color: var(--akcent); }
 .uwaga { font-size: 13px; color: var(--szary); }
 .pusto { color: var(--szary); padding: 30px 0; text-align: center; }
 .akty li { margin: 3px 0; }
-/* drzewo */
-.ile-rol { margin: 6px 0 18px; }
-.ile-rol td, .ile-rol th { padding: 4px 10px; text-align: right; }
-.ile-rol td:first-child, .ile-rol th:first-child { text-align: left; }
-.drzewo .poziom1 > summary .opis { font-weight: 400; font-size: 13px; }
-.drzewo details { margin: 2px 0; }
-.drzewo summary { cursor: pointer; padding: 5px 4px; border-radius: 5px; display: flex; gap: 10px; align-items: center; }
-.drzewo summary:hover { background: var(--panel); }
-.drzewo .poziom1 > summary { font-weight: 700; font-size: 16px; }
-.drzewo .poziom2 { margin-left: 18px; }
-.drzewo .poziom3 { margin-left: 22px; }
-.drzewo .pasek { flex: 0 0 160px; height: 8px; background: var(--linia); border-radius: 4px; overflow: hidden; }
-.drzewo .pasek i { display: block; height: 100%; }
-.drzewo .nazwa { min-width: 190px; }
-.drzewo .opis { color: var(--szary); font-size: 13px; }
-.drzewo .zwroty { margin: 4px 0 8px 46px; display: flex; flex-wrap: wrap; gap: 4px; }
-.drzewo .zwroty button { border: 1px solid var(--linia); background: var(--panel); color: var(--tekst); border-radius: 5px; padding: 1px 7px; font-family: inherit; font-size: 13px; cursor: pointer; }
-.drzewo .zwroty button small { color: var(--szary); }
+/* mapy cieplne */
+.mapy { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; align-items: start; }
+@media (max-width: 1250px) { .mapy { grid-template-columns: minmax(0, 1fr); } }
+.mapa-ciepla { background: var(--panel); border: 1px solid var(--linia); border-radius: 10px; box-shadow: var(--cien); padding: 10px; min-width: 0; }
+.mapa-ciepla h2 { font-size: 16px; margin: 0 0 2px; }
+.mapa-ciepla table { border-collapse: separate; border-spacing: 1px; width: 100%; table-layout: fixed; font-size: 12px; font-variant-numeric: tabular-nums; }
+.mapa-ciepla col.etykieta { width: 34%; }
+.mapa-ciepla th { font-weight: 400; color: var(--szary); padding: 2px 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mapa-ciepla th.wiersz-m { text-align: left; color: var(--tekst); cursor: pointer; }
+.mapa-ciepla th.wiersz-m:hover { text-decoration: underline; }
+.mapa-ciepla td { text-align: center; padding: 3px 1px; border-radius: 3px; cursor: pointer; overflow: hidden; }
+.mapa-ciepla td.razem { border-left: 2px solid var(--linia); }
+.mapa-ciepla tr.stopka td { cursor: default; color: var(--szary); font-size: 12px; }
 svg text { fill: var(--szary); font: 11px system-ui, sans-serif; }
 svg .wartosc { fill: var(--tekst); font-weight: 600; }
 .tabela { border-collapse: collapse; width: 100%; font-size: 14px; }
 .tabela td, .tabela th { border-bottom: 1px solid var(--linia); padding: 5px 8px; text-align: left; }
 .tabela td.l { text-align: right; font-variant-numeric: tabular-nums; }
-.o { max-width: 860px; }
 </style>
 </head>
 <body>
 <header>
-  <h1><span>Nomystria</span> · katalog pojęć polskich ustaw</h1>
-  <p class="podtytul">Zwroty, po których widać, czym jest przepis i z czego się składa. Wydobyte automatycznie z Konstytucji RP i 1176 ustaw, przejrzane przez AI, bez przeglądu prawnika.</p>
+  <h1 title="Zwroty, po których widać, czym jest przepis i z czego się składa. Wydobyte automatycznie z Konstytucji RP i 1176 ustaw, przejrzane przez AI, bez przeglądu prawnika."><span>Nomystria</span> · katalog pojęć</h1>
+  <nav>
+    <button data-widok="przegladarka" class="aktywny">Przeglądarka</button>
+    <button data-widok="mapy">Mapy cieplne</button>
+  </nav>
+  <div class="liczby" id="liczby"></div>
 </header>
-<nav>
-  <button data-widok="przegladarka" class="aktywny">Przeglądarka</button>
-  <button data-widok="drzewo">Drzewo ról</button>
-</nav>
 <main>
   <section id="przegladarka" class="widok aktywny">
-    <div class="liczby" id="liczby"></div>
     <div class="przegladarka">
       <aside class="filtry">
         <h3>Szukaj</h3>
@@ -125,9 +130,9 @@ svg .wartosc { fill: var(--tekst); font-weight: 600; }
       <article class="karta" id="karta"><p class="pusto">Wybierz zwrot z listy.</p></article>
     </div>
   </section>
-  <section id="drzewo" class="widok">
-    <div id="drzewo-wstep"></div>
-    <div class="drzewo" id="drzewo-lista"></div>
+  <section id="mapy" class="widok">
+    <p class="uwaga">Kolumny: dekada uchwalenia ustawy (tekst w obecnym brzmieniu, po nowelizacjach). Komórka: odsetek fragmentów ustaw z tej dekady, w których jest zwrot-sygnał z katalogu. Im ciemniej, tym więcej – skala osobno dla każdej mapy. Jeden fragment może mieć kilka warstw, typów i składników, więc kolumny nie sumują się do 100%. Kliknij wiersz albo komórkę, żeby zobaczyć te zwroty w przeglądarce.</p>
+    <div class="mapy" id="mapy-siatka"></div>
   </section>
 </main>
 <script type="application/json" id="dane">/*__DANE__*/</script>
@@ -162,9 +167,6 @@ const ROLE = Object.keys(D.role);
 const WARSTWY = Object.keys(D.warstwy).sort((a, b) => +a.slice(1) - +b.slice(1));  // W1, W2, …, W12 (nie W1, W10)
 const TYPY = ROLE.filter(r => r.startsWith("typ:")).sort((a, b) => (D.pokrycie.role_fragmentow[b] || 0) - (D.pokrycie.role_fragmentow[a] || 0));
 const SKLADNIKI = ROLE.filter(r => r.startsWith("skladnik:")).sort((a, b) => (D.pokrycie.role_fragmentow[b] || 0) - (D.pokrycie.role_fragmentow[a] || 0));
-const KOLOR_TYP = ["#9a3b26","#b4532a","#c96b3c","#a8472e","#d4834f","#8c3a2a","#bf5d34","#dc9963","#a14f36","#c8764a","#923f2c","#d08b5c","#b0603d","#e0a676","#9e4a30","#c56f45","#d9925f"];
-const KOLOR_SKL = ["#2f6c8f","#3b7ea3","#4a8fb4","#29607f","#5a9dc0","#336f92","#6aa8c9","#24566f"];
-const kolorRoli = r => r.startsWith("typ:") ? KOLOR_TYP[TYPY.indexOf(r) % KOLOR_TYP.length] : KOLOR_SKL[SKLADNIKI.indexOf(r) % KOLOR_SKL.length];
 
 // --- nawigacja ---
 function pokazWidok(nazwa) {
@@ -177,15 +179,21 @@ document.querySelectorAll("nav button").forEach(b => b.addEventListener("click",
 (function () {
   const typowe = W.filter(w => w.r.some(r => r.startsWith("typ:"))).length;
   const box = document.getElementById("liczby");
-  for (const [l, o] of [[W.length, "przyjętych zwrotów"], [TYPY.length, "typów przepisu"], [SKLADNIKI.length, "składników"],
-                        [typowe, "zwrotów wskazujących typ"], [proc(D.pokrycie.fragmenty - D.pokrycie.ile_rol.typy[0], D.pokrycie.fragmenty), "fragmentów ustaw ma zwrot-sygnał typu"]])
-    box.append(el("div", {klasa: "liczba"}, el("b", {tekst: typeof l === "number" ? fmt(l) : l}), el("small", {tekst: o})));
+  const N = D.pokrycie.fragmenty, zTypem = N - D.pokrycie.ile_rol.typy[0];
+  for (const [l, o, opis] of [
+    [fmt(W.length), "zwrotów w katalogu", "Przyjęte wpisy katalogu pojęć."],
+    [TYPY.length + " + " + SKLADNIKI.length, "typów i składników", "17 typów przepisu (czym jest przepis) i 8 składników (z czego się składa)."],
+    [fmt(typowe), "zwrotów sygnalizuje typ", "Tyle zwrotów z katalogu wskazuje co najmniej jeden typ przepisu; pozostałe wskazują tylko składniki."],
+    [proc(zTypem, N), "fragmentów ustaw ma taki zwrot", fmt(zTypem) + " z " + fmt(N) + " fragmentów ustaw (ustęp, punkt, litera albo artykuł bez ustępów) zawiera co najmniej jeden zwrot sygnalizujący typ."]])
+    box.append(el("div", {klasa: "liczba", title: opis}, el("b", {tekst: l}), " ", el("small", {tekst: o})));
 })();
 
 // --- filtry ---
 const stan = {q: "", role: new Set(), warstwy: new Set(), min: 0, sort: "n", limit: 150, wybrany: null};
+const chipy = {};
 function chip(etykieta, klasa, zestaw, wartosc, tytul) {
   const b = el("button", {klasa: "chip " + klasa, tekst: etykieta, title: tytul || ""});
+  chipy[wartosc] = b;
   b.addEventListener("click", () => { zestaw.has(wartosc) ? zestaw.delete(wartosc) : zestaw.add(wartosc); b.classList.toggle("wl"); stan.limit = 150; filtruj(); });
   return b;
 }
@@ -300,63 +308,52 @@ function wybierz(w, przewin) {
     }
     k.append(el("h4", {tekst: "Najwięcej trafień w ustawach"}), ul);
   }
-  if (przewin) k.scrollIntoView({behavior: "smooth", block: "start"});
+  k.scrollTop = 0;
+  if (przewin) {
+    if (w._el) w._el.scrollIntoView({block: "nearest"});
+    if (window.matchMedia && matchMedia("(max-width: 1100px)").matches) k.scrollIntoView({behavior: "smooth", block: "start"});
+  }
 }
-function otworzWpis(w) {
+// --- mapy cieplne ---
+function pokazFiltr(wartosc) {
+  document.getElementById("wyczysc").click();
+  chipy[wartosc].click();
   pokazWidok("przegladarka");
-  if (!stan.q || !w._s.includes(stan.q)) { stan.q = w._s; szukaj.value = pokazZwrot(w); }
-  filtruj(); wybierz(w, true);
+  document.getElementById("wyniki").scrollTop = 0;
 }
-
-// --- drzewo ---
+const KROTKIE_DEKADY = ["<1990", "1990–99", "2000–09", "2010–19", "2020+"];
 (function () {
-  const N = D.pokrycie.fragmenty, ir = D.pokrycie.ile_rol;
-  const t = el("table", {klasa: "tabela ile-rol"}, el("tr", {}, el("th", {tekst: "Ile ról ma fragment"}),
-    ...["0", "1", "2", "3", "4 i więcej"].map(x => el("th", {tekst: x}))));
-  for (const [k, n] of [["typy", "typów"], ["skladniki", "składników"]])
-    t.append(el("tr", {}, el("td", {tekst: n}), ...ir[k].map(v => el("td", {klasa: "l", tekst: proc(v, N)}))));
-  document.getElementById("drzewo-wstep").append(
-    el("p", {tekst: "Typ i składnik to dwie osobne klasyfikacje. Typ mówi, czym jest przepis (obowiązek, definicja, sankcja…), składnik – z czego się składa (warunek, termin, podmiot…). Ustawy podzielono na " + fmt(N) + " fragmentów (ustęp, punkt, litera albo artykuł bez ustępów)."}),
-    el("p", {tekst: "Procent przy roli to odsetek wszystkich fragmentów, w których występuje co najmniej jeden zwrot z katalogu sygnalizujący tę rolę. To sygnał ze zwrotu, a nie rozstrzygnięcie, jaki to przepis – to robi dopiero klasyfikacja zapisów (S010). Jeden fragment może mieć kilka typów i kilka składników naraz, więc procenty nie sumują się do 100%:"}),
-    t);
-})();
-const wezlyRol = {};
-(function () {
-  const box = document.getElementById("drzewo-lista");
-  const N = D.pokrycie.fragmenty, ir = D.pokrycie.ile_rol;
-  for (const [nazwa, role, k] of [["Typy przepisu — czym jest przepis", TYPY, "typy"], ["Składniki — z czego się składa", SKLADNIKI, "skladniki"]]) {
-    const g = el("details", {klasa: "poziom1", open: ""}, el("summary", {}, el("span", {tekst: nazwa}),
-      el("span", {klasa: "opis", tekst: "co najmniej jeden sygnał: " + proc(N - ir[k][0], N) + " fragmentów"})));
-    for (const r of role) {
-      const wpisy = W.filter(w => w.r.includes(r));
-      const f = D.pokrycie.role_fragmentow[r] || 0;
-      const pasek = el("span", {klasa: "pasek"}, el("i"));
-      pasek.firstChild.style.width = (100 * f / N) + "%"; pasek.firstChild.style.background = kolorRoli(r);
-      const det = el("details", {klasa: "poziom2"}, el("summary", {}, pasek,
-        el("span", {klasa: "nazwa"}, el("b", {tekst: nazwaRoli(r)})),
-        el("span", {klasa: "opis", tekst: proc(f, N) + " fragmentów ma sygnał · " + fmt(wpisy.length) + " zwrotów w katalogu · " + D.role[r]})));
-      let zbudowane = false;
-      det.addEventListener("toggle", () => {
-        if (!det.open || zbudowane) return;
-        zbudowane = true;
-        const wgW = {};
-        wpisy.forEach(w => (wgW[w.w] = wgW[w.w] || []).push(w));
-        for (const ww of Object.keys(wgW).sort((a, b) => wgW[b].length - wgW[a].length)) {
-          const lista = wgW[ww].sort((a, b) => b.n - a.n);
-          const d3 = el("details", {klasa: "poziom3"}, el("summary", {}, el("span", {tekst: ww + " · " + D.warstwy[ww], title: D.warstwy_opis[ww]}), el("span", {klasa: "opis", tekst: fmt(lista.length) + " zwrotów"})));
-          const zw = el("div", {klasa: "zwroty"});
-          lista.slice(0, 60).forEach(w => zw.append(el("button", {onclick: () => otworzWpis(w), title: fmt(w.n) + " wystąpień"}, pokazZwrot(w) + " ", el("small", {tekst: fmt(w.n)}))));
-          if (lista.length > 60) zw.append(el("span", {klasa: "opis", tekst: "… i " + fmt(lista.length - 60) + " więcej w przeglądarce"}));
-          d3.append(zw);
-          det.append(d3);
-        }
+  const M = D.mapy, box = document.getElementById("mapy-siatka");
+  const mapy = [
+    ["Warstwy", "Fragmenty z trafieniem z warstwy (liczone z tytułami jednostek, stąd W12).", WARSTWY, M.warstwy, M.fragmenty_z_tytulami, "var(--tekst)", w => w + " · " + D.warstwy[w], w => D.warstwy_opis[w]],
+    ["Typy przepisu", "Czym jest przepis. Fragmenty (bez tytułów) ze zwrotem-sygnałem typu – sygnał, nie rozstrzygnięcie (to S010).", TYPY, M.role, M.fragmenty, "var(--typ)", nazwaRoli, r => D.role[r]],
+    ["Składniki", "Z czego składa się przepis. Fragmenty (bez tytułów) ze zwrotem-sygnałem składnika.", SKLADNIKI, M.role, M.fragmenty, "var(--skl)", nazwaRoli, r => D.role[r]],
+  ];
+  for (const [tytul, opis, klucze, dane, mian, kolor, nazwa, podpowiedz] of mapy) {
+    const suma = mian.reduce((a, b) => a + b, 0);
+    const wart = k => [...dane[k].map((v, i) => v / mian[i]), dane[k].reduce((a, b) => a + b, 0) / suma];
+    const max = Math.max(...klucze.flatMap(k => wart(k)));
+    const t = el("table", {}, el("colgroup", {}, el("col", {klasa: "etykieta"})),
+      el("tr", {}, el("th", {tekst: "% fragmentów"}), ...KROTKIE_DEKADY.map((d, i) => el("th", {tekst: d, title: D.dekady[i]})), el("th", {tekst: "razem"})));
+    for (const k of klucze) {
+      const tr = el("tr", {}, el("th", {klasa: "wiersz-m", tekst: nazwa(k), title: nazwa(k) + ": " + podpowiedz(k), onclick: () => pokazFiltr(k)}));
+      wart(k).forEach((v, i) => {
+        const p = Math.round(100 * v / max);
+        const td = el("td", {klasa: i === 5 ? "razem" : "", tekst: (100 * v).toLocaleString("pl-PL", {minimumFractionDigits: 1, maximumFractionDigits: 1}),
+          title: nazwa(k) + " · " + (i === 5 ? "cały korpus" : D.dekady[i]) + ": " + fmt(i === 5 ? dane[k].reduce((a, b) => a + b, 0) : dane[k][i]) + " z " + fmt(i === 5 ? suma : mian[i]) + " fragmentów",
+          onclick: () => pokazFiltr(k)});
+        td.style.background = "color-mix(in srgb, " + kolor + " " + p + "%, transparent)";
+        if (p > 55) td.style.color = "var(--tlo)";
+        tr.append(td);
       });
-      wezlyRol[r] = det;
-      g.append(det);
+      t.append(tr);
     }
-    box.append(g);
+    const tys = v => (v / 1000).toLocaleString("pl-PL", {maximumFractionDigits: 0}) + " tys.";
+    t.append(el("tr", {klasa: "stopka"}, el("td", {tekst: "fragmentów"}), ...mian.map(v => el("td", {tekst: tys(v), title: fmt(v)})), el("td", {klasa: "razem", tekst: tys(suma), title: fmt(suma)})));
+    box.append(el("div", {klasa: "mapa-ciepla"}, el("h2", {tekst: tytul}), el("p", {klasa: "uwaga", tekst: opis}), t));
   }
 })();
+
 // --- start ---
 filtruj();
 const zHasha = decodeURIComponent(location.hash.slice(1));

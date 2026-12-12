@@ -28,7 +28,7 @@ ZNACZNIK = "/*__DANE__*/"
 
 DEKADY = ["przed 1990", "1990–1999", "2000–2009", "2010–2019", "od 2020"]
 WARSTWY = {
-    "W1": "stałe zwroty", "W2": "czasowniki modalne", "W3": "czasowniki (lp | lm)",
+    "W1": "stałe zwroty", "W2": "czasowniki modalne", "W3": "czasowniki: stosuje|stosują",
     "W4": "być + imiesłów", "W5": "„… się”", "W6": "przeczenia", "W7": "początki zdań",
     "W8": "terminy i czas", "W9": "przed odesłaniem", "W10": "koniec elementu wyliczenia",
     "W11": "przed dwukropkiem", "W12": "tytuły jednostek",
@@ -39,7 +39,7 @@ WARSTWY_OPIS = {
           "Np. „o których mowa w”, „należy przez to rozumieć”, „stosuje się odpowiednio”, „wchodzi w życie po upływie”.",
     "W2": "Pojedyncze słowa nadające przepisowi moc: można, trzeba, wolno, przysługuje. "
           "Np. „może”, „mogą”, „obowiązany”, „należy”, „przysługuje”.",
-    "W3": "Czasowniki w 3. osobie, liczba pojedyncza i mnoga zapisane jako para „lp|lm”. "
+    "W3": "Czasowniki w 3. osobie zapisane jako para: liczba pojedyncza|liczba mnoga. "
           "Np. „stosuje|stosują”, „podlega|podlegają”, „przekazuje|przekazują”, „wykreśla|wykreślają”.",
     "W4": "Konstrukcja „być + imiesłów” (strona bierna i stany powinności), bez względu na formę „być”. "
           "Np. „jest obowiązany”, „są obowiązane”, „jest niezbędne”, „są prowadzone”.",
@@ -102,10 +102,19 @@ def zbierz():
     frs, _, kat = P.przebieg()
     frag_dek = [0] * 5
     ile_rol = {"typy": [0] * 5, "skladniki": [0] * 5}
+    # mapy cieplne: ile fragmentów z ustaw danej dekady ma sygnał roli / trafienie z warstwy
+    mapy = {"fragmenty": [0] * 5, "fragmenty_z_tytulami": frag_dek,
+            "role": {r: [0] * 5 for r in ROLE}, "warstwy": {w: [0] * 5 for w in WARSTWY}}
     licz = collections.defaultdict(lambda: [0, [0] * 5, collections.Counter()])
     for f in frs:
         d = dekada(int(akty[f["eli"]]["data_aktu"][:4]))
         frag_dek[d] += 1
+        for w in {w for w, _ in f["trafienia"]}:  # warstwy liczone także na tytułach (W12)
+            mapy["warstwy"][w][d] += 1
+        if f["rola"] != "tytul":
+            mapy["fragmenty"][d] += 1
+            for r in f["role"]:
+                mapy["role"][r][d] += 1
         if f["rola"] != "tytul":  # ile typów i ile składników ma fragment (0, 1, 2, 3, 4+)
             for klucz, prefiks in (("typy", "typ:"), ("skladniki", "skladnik:")):
                 ile_rol[klucz][min(4, sum(1 for r in f["role"] if r.startswith(prefiks)))] += 1
@@ -140,6 +149,7 @@ def zbierz():
                      "sciezka": pokrycie["poziomy"]["razem"]["odsetek_sciezka"],
                      "role_fragmentow": dict(sorted(pokrycie["role_fragmentow"].items())),
                      "ile_rol": ile_rol},
+        "mapy": mapy,
     }
 
 
