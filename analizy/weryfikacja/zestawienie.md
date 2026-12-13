@@ -2,11 +2,25 @@
 
 Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../../specs/S013-weryfikacja-krzyzowa-gemini.md).
 
-- Raporty z wynikiem: 356, bez wyniku (`brak`): 0.
-- Znaleziska ocenione: 1122. Potwierdzone 1079, odrzucone 15 (w tym udokumentowane 14), niepewne 28.
+- Raporty z wynikiem: 373, bez wyniku (`brak`): 0.
+- Znaleziska ocenione: 1178. Potwierdzone 1134, odrzucone 15 (w tym udokumentowane 14), niepewne 29.
 
 | Ustawa | Znaleziska | Potwierdzone / odrzucone / niepewne |
 | --- | --- | --- |
+| DU/2014/1146 | 2 | 2 / 0 / 0 |
+| DU/2014/1195 | 2 | 2 / 0 / 0 |
+| DU/2014/1200 | 4 | 4 / 0 / 0 |
+| DU/2014/1533 | 4 | 4 / 0 / 0 |
+| DU/2014/1585 | 3 | 3 / 0 / 0 |
+| DU/2014/1741 | 5 | 5 / 0 / 0 |
+| DU/2014/1822 | 2 | 2 / 0 / 0 |
+| DU/2014/1863 | 3 | 3 / 0 / 0 |
+| DU/2014/575 | 1 | 1 / 0 / 0 |
+| DU/2014/616 | 4 | 3 / 0 / 1 |
+| DU/2014/768 | 1 | 1 / 0 / 0 |
+| DU/2014/827 | 2 | 2 / 0 / 0 |
+| DU/2014/915 | 3 | 3 / 0 / 0 |
+| DU/2014/932 | 4 | 4 / 0 / 0 |
 | DU/2015/1087 | 2 | 2 / 0 / 0 |
 | DU/2015/1130 | 1 | 1 / 0 / 0 |
 | DU/2015/1223 | 3 | 3 / 0 / 0 |
@@ -31,7 +45,10 @@ Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../.
 | DU/2015/1925 | 4 | 4 / 0 / 0 |
 | DU/2015/1926 | 3 | 3 / 0 / 0 |
 | DU/2015/1994 | 5 | 5 / 0 / 0 |
+| DU/2015/21 | 4 | 4 / 0 / 0 |
+| DU/2015/222 | 6 | 6 / 0 / 0 |
 | DU/2015/2292 | 2 | 2 / 0 / 0 |
+| DU/2015/238 | 6 | 6 / 0 / 0 |
 | DU/2015/266 | 3 | 3 / 0 / 0 |
 | DU/2015/337 | 2 | 2 / 0 / 0 |
 | DU/2015/349 | 3 | 2 / 0 / 1 |

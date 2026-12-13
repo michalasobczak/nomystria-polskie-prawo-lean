@@ -1,0 +1,153 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2014/932",
+ "raport": "analizy/DU_2014_932.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2014_932.md": "60b140d322f0cc6d712c8cba869feebbe81c9fa09b457d1fa15419ffb9fd38c1",
+  "dane/ustawy/2014/2014-0932-o-niektorych-umowach-zawieranych-w-zwiazku-z-realizacja-zamowien-o-podstawowym-z.md": "61228d77aeb8e8ad17ecad9f5f6e05fdc8086e5639a5327b4e8c82ae3a6aa68a",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 23 ust. 1 wiąże wygaśnięcie umowy offsetowej z rozłączną alternatywą wykonania zobowiązań albo zapłaty kary umownej lub odszkodowania, podczas gdy ust. 2 i 3 obliczają karę osobno dla każdego zobowiązania. Ustawa nie reguluje przypadku mieszanego, gdy część zobowiązań wykonano i stwierdzono protokołami (art. 19 ust. 2), a za pozostałe zapłacono karę, ani nie przesądza relacji do odszkodowania uzupełniającego z ust. 4. Nawet przy wykładni systemowej wykluczającej wygaśnięcie całej umowy po zapłacie pierwszej kary (art. 3 ust. 2, art. 483 § 1 KC), otwarta pozostaje chwila wygaśnięcia przy rozliczeniu mieszanym oraz to, czy i w jakim zakresie znajduje wówczas zastosowanie zatwierdzenie stwierdzenia wykonania umowy przez Radę Ministrów (art. 29). Przepisy ogólne KC nie zastępują tej regulacji szczególnej.",
+   "cytaty": [
+    {
+     "tekst": "Umowa offsetowa wygasa, z zastrzeżeniem art. 29, z dniem stwierdzenia przez Ministra Obrony Narodowej wykonania zobowiązań offsetowych przez zagranicznego dostawcę albo w dniu zapłaty na rzecz Skarbu Państwa kary umownej lub odszkodowania z tytułu niewykonania lub nienależytego wykonania zobowiązań offsetowych.",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 23 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niewykonania zobowiązania offsetowego wysokość kary umownej stanowi równowartość niewykonanego zobowiązania offsetowego.",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 23 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wejście w życie umowy offsetowej oraz stwierdzenie jej wykonania wymaga zatwierdzenia przez Radę Ministrów.",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 29",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja dobrze rozstrzyga rozliczenie na poziomie pojedynczych zobowiązań i zakaz zwolnienia z pozostałych, lecz nie doprecyzowuje stosowania art. 29 przy rozliczeniu mieszanym ani zbiegu kary umownej z odszkodowaniem uzupełniającym z art. 23 ust. 4.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Definicja w art. 2 pkt 3 jest rzeczywiście kolista i wewnętrznie niespójna: obowiązek złożenia oferty offsetowej (art. 8 ust. 5) i zawarcia umowy (art. 3 ust. 1) spoczywa na zagranicznym dostawcy, lecz definicja wymaga, aby podmiot ten już był stroną umowy dostawy (choć nie można jej zawrzeć przed wejściem w życie umowy offsetowej — art. 8 ust. 11) i złożył ofertę offsetową. Ponadto definicja nie ustanawia żadnego kryterium zagraniczności ani innego kryterium podmiotowego, mimo że art. 11 ust. 1 opiera cały tryb oceny ofert na rozróżnieniu ofert podlegających i niepodlegających obowiązkowi offsetowemu. Ponieważ PZP nie stosuje się do zamówień z art. 346 TFUE, a pozostałe przepisy ustawy (w tym otwarty katalog z art. 8 ust. 3) nie określają kryterium ani sankcji za niezłożenie oferty offsetowej, luka nie jest domknięta.",
+   "cytaty": [
+    {
+     "tekst": "zagraniczny dostawca – stronę umowy dostawy lub inny podmiot, który wykonuje umowę offsetową za stronę umowy dostawy, w tym konsorcjum, rząd innego państwa lub agendę rządową, które ubiegają się o udzielenie zamówienia mającego na celu ochronę podstawowych interesów bezpieczeństwa państwa, i złożyła ofertę offsetową;",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zagraniczny dostawca składa ofertę offsetową Ministrowi Obrony Narodowej nie później niż w terminie złożenia zamawiającemu oferty na dostawę.",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 8 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy co najmniej jedna oferta na dostawę nie podlega obowiązkowi zawarcia umowy offsetowej, zamawiający dokonuje oceny wszystkich ofert bez uwzględniania kryterium offsetowego.",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Uzależnienie definicji zagranicznego dostawcy wyłącznie od założeń do oferty offsetowej pomija tryb z art. 9 i nie określa w ustawie żadnych wytycznych dla kryteriów z proponowanego art. 8 ust. 3 pkt 4, a człon po zawarciu umowy dostawy powinien zawężać krąg podmiotów do stron obowiązanych do offsetu.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 6 ust. 1 wyraźnie obejmuje zarówno postępowanie o zawarcie umowy offsetowej, jak i czynności związane z jej wykonaniem, które mogą trwać do 10 lat (art. 14 ust. 1) i obejmować nowych offsetobiorców lub offsetodawców (art. 21). Mimo to automatyczne przesłanki wyłączenia z art. 6 ust. 1 pkt 3, 4 i 8 liczą 3-letnią karencję wyłącznie wstecz od dnia złożenia oferty offsetowej, przez co zatrudnienie, umowy odpłatne lub wsparcie finansowe zaistniałe i zakończone po tej dacie nie podlegają tym przesłankom ani weryfikacji oświadczeń pod rygorem art. 233 KK. Klauzula generalna z pkt 6 nie zamyka tej luki, bo ma charakter ocenny, używa czasu teraźniejszego i nie obejmuje jednostek powiązanych ani przesłanki z pkt 8; nie uzupełnia jej też KPA ani przepisy antykorupcyjne.",
+   "cytaty": [
+    {
+     "tekst": "Osoby wykonujące w imieniu Skarbu Państwa czynności w postępowaniu o zawarcie umowy offsetowej lub związane z wykonaniem umowy offsetowej podlegają wyłączeniu od tych czynności, jeżeli:",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w ciągu 3 lat przed dniem złożenia oferty offsetowej pozostawały z offsetodawcą lub offsetobiorcą w stosunku pracy lub wykonywały w ich imieniu lub na ich rzecz umowy odpłatne lub inne zajęcia zarobkowe, w tym w formie działalności gospodarczej, lub były członkami organów zarządzających lub organów nadzorczych zagranicznego dostawcy, offsetobiorcy, offsetodawcy, jednostek powiązanych z nimi w rozumieniu przepisów ustawy z dnia 29 września 1994 r. o rachunkowości lub ich pełnomocnikiem;",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 6 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister Obrony Narodowej określa okres wykonania umowy offsetowej; okres ten nie może przekraczać 10 lat.",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowana zmiana poprawnie i spójnie redakcyjnie uzupełnia art. 6 ust. 1 pkt 3, 4 i 8 o 3-letni okres przed podjęciem czynności w fazie wykonania umowy, usuwając lukę bez naruszania dotychczasowego zakresu przepisu.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 8 ust. 12 przewiduje wykluczenie dostawcy wyłącznie przy braku porozumienia z przyczyn leżących po jego stronie, a art. 8 ust. 13 uzależnia przejście do kolejnej najkorzystniejszej oferty właśnie od zaistnienia przypadku z ust. 12. Jednocześnie art. 8 ust. 11 kategorycznie zakazuje zawarcia umowy dostawy przed wejściem w życie umowy offsetowej, zaś art. 29 wymaga zatwierdzenia jej wejścia w życie przez Radę Ministrów bez uregulowania skutków odmowy. W razie impasu negocjacyjnego bez winy dostawcy lub odmowy zatwierdzenia przez Radę Ministrów ustawa nie przewiduje ustawowej ścieżki dalszego postępowania (inaczej niż art. 11 ust. 2 dla negocjacji dostawy). PZP i KPA nie mają zastosowania, art. 72 § 2 KC reguluje jedynie odszkodowanie, a wewnętrzne akty MON nie mogą zastępować ustawowych przesłanek wykluczenia ani skutków odmowy RM.",
+   "cytaty": [
+    {
+     "tekst": "Umowa dostawy nie może być zawarta przed datą wejścia w życie umowy offsetowej.",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 8 ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku braku porozumienia co do postanowień umowy offsetowej w terminie określonym przez zamawiającego w warunkach postępowania, z przyczyn leżących po stronie zagranicznego dostawcy, Minister Obrony Narodowej informuje zagranicznego dostawcę o wykluczeniu go z postępowania.",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 8 ust. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 12, dalsze postępowanie prowadzi się z zastosowaniem procedury, o której mowa w ust. 8–12, z udziałem zagranicznego dostawcy, który przedstawił kolejną najkorzystniejszą ofertę zgodnie z oceną zamawiającego.",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 8 ust. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wejście w życie umowy offsetowej oraz stwierdzenie jej wykonania wymaga zatwierdzenia przez Radę Ministrów.",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 29",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W proponowanym ust. 15 brakuje odesłania do ust. 13 na wypadek, gdy MON nie skorzysta z fakultatywnej możliwości podjęcia ponownych negocjacji, a oba ustępy nie regulują sytuacji, w której kolejna oferta nie podlega obowiązkowi offsetowemu lub brak kolejnych ofert.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 107.5,
+ "tokeny_wejscia": 31853,
+ "tokeny_wyjscia": 16574,
+ "wyciag": false,
+ "proby": 1
+}

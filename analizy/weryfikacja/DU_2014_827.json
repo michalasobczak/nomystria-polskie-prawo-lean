@@ -1,0 +1,91 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2014/827",
+ "raport": "analizy/DU_2014_827.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2014_827.md": "7ec3dd9006b44ac75819d555785f4729568034c4d2a2f41de43e53f1dfa0caa6",
+  "dane/ustawy/2014/2014-0827-o-prawach-konsumenta.md": "60be018d92b3c6225e639f898e996f21fa70d556828a2dac5ba69344bc63a532",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z tekstu ustawy. Art. 15 ust. 3 pkt 2 bezwarunkowo nakazuje przedsiębiorcy wymagać przy każdej umowie poza lokalem oświadczenia konsumenta o przyjęciu do wiadomości utraty prawa odstąpienia po pełnym wykonaniu usługi, podczas gdy art. 38 ust. 2 wyłącza art. 38 ust. 1 pkt 1 dla nieumówionych wizyt i wycieczek. Sprzeczności nie usuwa art. 17a (zakazuje jedynie przyjęcia płatności, a nie wykonania usługi) ani art. 7 (chroni prawo odstąpienia w sferze prawnej, ale nie eliminuje obowiązku odbierania nieprawdziwego oświadczenia i jego efektu zniechęcającego, istotnego zwłaszcza wobec art. 35 ust. 2 zdanie drugie). Kolizję wzmacniają art. 35 ust. 1 i art. 36 pkt 1 lit. b, uzależniające prawo do proporcjonalnego wynagrodzenia od żądania złożonego „zgodnie z art. 15 ust. 3”, co stawia przedsiębiorcę między ryzykiem utraty wynagrodzenia a zarzutem wprowadzania konsumenta w błąd.",
+   "cytaty": [
+    {
+     "tekst": "2) że przyjął do wiadomości informację o utracie prawa do odstąpienia od umowy z chwilą jej pełnego wykonania przez przedsiębiorcę.",
+     "akt": "DU/2014/827",
+     "jednostka": "art. 15 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Przepisów ust. 1 pkt 1–3 i 5 nie stosuje się do umów zawieranych podczas nieumówionej wizyty przedsiębiorcy w miejscu zamieszkania lub zwykłego pobytu konsumenta albo wycieczki.",
+     "akt": "DU/2014/827",
+     "jednostka": "art. 38 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 35. 1. Jeżeli konsument wykonuje prawo odstąpienia od umowy po zgłoszeniu żądania zgodnie z art. 15 ust. 3 i art. 21 ust. 2, ma obowiązek zapłaty za świadczenia spełnione do chwili odstąpienia od umowy.",
+     "akt": "DU/2014/827",
+     "jednostka": "art. 35 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie usuwa kolizję przy zachowaniu działania art. 15 ust. 3 pkt 1 i art. 35, choć w razie rozszerzenia art. 3a ust. 2 o art. 38 ust. 2 (por. Z2) należałoby objąć odesłaniem także projektowany art. 15 ust. 4.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 3a ust. 2 odsyła do „art. 38 pkt 1, 3–6 i 8”, mimo że art. 38 dzieli się na ust. 1 (zawierający punkty) i ust. 2. Formalna wadliwość odesłania dowodzi, że nie uwzględnia ono podziału art. 38 na ustępy, co rodzi realną wątpliwość merytoryczną, czy wyłączenie wyjątków z art. 38 ust. 2 stosuje się do usług zdrowotnych. Wątpliwość pogłębia objęcie odesłaniem całego art. 27 (w tym 30-dniowego terminu z art. 27 ust. 2 dla nieumówionych wizyt i wycieczek). Luki nie zamyka art. 3a ust. 3, który dotyczy wyłącznie produktów wydanych z apteki na podstawie Prawa farmaceutycznego, ani przepisy ogólne. Ponieważ wada dotyka zakresu ochrony konsumenta przy umowach zdrowotnych zawieranych poza lokalem, nie ma charakteru czysto redakcyjnego.",
+   "cytaty": [
+    {
+     "tekst": "2. Do umów dotyczących usług zdrowotnych, o których mowa w ust. 1, zawieranych poza lokalem przedsiębiorstwa lub na odległość stosuje się przepisy art. 12 ust. 1 pkt 1–12 i ust. 2, art. 13, art. 14, art. 15 ust. 1 i 3, art. 19, art. 21–24, art. 26–37 oraz art. 38 pkt 1, 3–6 i 8.",
+     "akt": "DU/2014/827",
+     "jednostka": "art. 3a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 38. 1. Prawo odstąpienia od umowy zawartej poza lokalem przedsiębiorstwa lub na odległość nie przysługuje konsumentowi w odniesieniu do umów:",
+     "akt": "DU/2014/827",
+     "jednostka": "art. 38 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Przepisów ust. 1 pkt 1–3 i 5 nie stosuje się do umów zawieranych podczas nieumówionej wizyty przedsiębiorcy w miejscu zamieszkania lub zwykłego pobytu konsumenta albo wycieczki.",
+     "akt": "DU/2014/827",
+     "jednostka": "art. 38 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Jeżeli konsument zawarł umowę poza lokalem przedsiębiorstwa podczas nieumówionej wizyty przedsiębiorcy w miejscu zamieszkania lub zwykłego pobytu konsumenta albo wycieczki, termin do odstąpienia od umowy wynosi 30 dni.",
+     "akt": "DU/2014/827",
+     "jednostka": "art. 27 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Wariant podstawowy poprawnie porządkuje odesłanie i rozstrzyga wątpliwość, natomiast w wariancie alternatywnym lepiej użyć spójnika „i ust. 2” (jak w art. 12 ust. 1 pkt 1–12 i ust. 2) zamiast powtarzać „oraz” oraz zsynchronizować go ze zmianą z Z1.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 83.9,
+ "tokeny_wejscia": 46096,
+ "tokeny_wyjscia": 13004,
+ "wyciag": false,
+ "proby": 1
+}

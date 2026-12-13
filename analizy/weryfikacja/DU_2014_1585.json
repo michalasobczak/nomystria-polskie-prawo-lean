@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2014/1585",
+ "raport": "analizy/DU_2014_1585.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2014_1585.md": "24ab019e2a73ae4f0b5185438549468fbef3c105f25e36f432f11b32d71e3e3e",
+  "dane/ustawy/2014/2014-1585-o-odwroconym-kredycie-hipotecznym.md": "12b21c1edc939c1f1c3331364c41196677abfd178f1cf20911114a1e7aac8d3c",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa wyraźnie rozróżnia kuratora spadku (art. 27 pkt 3) oraz kuratora ustanawianego na wniosek banku, gdy nie zachodzą przesłanki ustanowienia kuratora spadku (art. 26 ust. 1 i art. 27 pkt 4). Wyłączenie art. 19 ust. 6 ustawy o podatku od spadków i darowizn w art. 26 ust. 5 dotyczy wyłącznie tego drugiego kuratora. Ani art. 668¹ KPC, ani ustawa podatkowa nie zawierają analogicznego wyłączenia dla kuratora spadku, mimo że przy przeniesieniu własności na bank w obu przypadkach sytuacja jest funkcjonalnie identyczna, a do stanu czynnego spadku zalicza się wyłącznie zwracaną nadwyżkę (art. 29). Konieczność uzyskiwania uznaniowej zgody naczelnika urzędu skarbowego wydłuża rozliczenie i powoduje dalszy przyrost odsetek (art. 23).",
+   "cytaty": [
+    {
+     "tekst": "W przypadku, o którym mowa w art. 20 ust. 1 pkt 2, oraz pod warunkiem że nie zachodzą przesłanki ustanowienia kuratora spadku, bank może wystąpić do sądu o ustanowienie kuratora.",
+     "akt": "DU/2014/1585",
+     "jednostka": "art. 26 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do przeniesienia przez kuratora własności nieruchomości lub prawa, o którym mowa w art. 4 ust. 2, stanowiących zabezpieczenie odwróconego kredytu hipotecznego, na rzecz banku nie stosuje się art. 19 ust. 6 ustawy z dnia 28 lipca 1983 r. o podatku od spadków i darowizn (Dz. U. z 2024 r. poz. 1837).",
+     "akt": "DU/2014/1585",
+     "jednostka": "art. 26 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "z kuratorem spadku, jeżeli został ustanowiony, a spadkobiercy nie uzyskali jeszcze stwierdzenia nabycia spadku albo poświadczenia dziedziczenia;",
+     "akt": "DU/2014/1585",
+     "jednostka": "art. 27 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wartości stanu czynnego spadku może zostać zaliczona wyłącznie kwota, którą bank zwraca spadkobiercom lub wykonawcy testamentu, albo kwota, którą bank złożył do depozytu sądowego, zgodnie z art. 28 ust. 2.",
+     "akt": "DU/2014/1585",
+     "jednostka": "art. 29",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja skutecznie usuwa asymetrię, choć dla czystości systemowej wyłączenie dotyczące obu kuratorów lepiej byłoby przenieść do art. 27 niż umieszczać w art. 26 regulującym wyłącznie kuratora z ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa przewiduje odrębną zasadę wymagalności dla umowy z kilkoma kredytobiorcami: rok od śmierci ostatniego z nich (art. 20 ust. 2), co wprost uwzględniono w art. 21 ust. 1. Tymczasem art. 26 ust. 1 odsyła wyłącznie do art. 20 ust. 1 pkt 2, pomijając art. 20 ust. 2, a art. 668¹ KPC odwołuje się jedynie do daty śmierci kredytobiorcy. Dodatkowo art. 25 ust. 1 nakazuje publikację ogłoszenia z terminem rozliczenia już po śmierci kredytobiorcy, co przy śmierci pierwszego ze współkredytobiorców jest niewykonalne i mylące, bo termin rozliczenia jeszcze nie biegnie. Brak przepisu o odpowiednim stosowaniu art. 25 i art. 26 do przypadku z art. 20 ust. 2 czyni lukę rzeczywistą.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku, o którym mowa w art. 7 ust. 2, całkowita kwota do zapłaty staje się wymagalna z upływem roku od dnia śmierci ostatniego z kredytobiorców.",
+     "akt": "DU/2014/1585",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Spadkobiercy, w terminie 12 miesięcy od dnia śmierci kredytobiorcy lub ostatniego z kredytobiorców, mogą dokonać spłaty całkowitej kwoty do zapłaty.",
+     "akt": "DU/2014/1585",
+     "jednostka": "art. 21 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Bank niezwłocznie po uzyskaniu informacji o śmierci kredytobiorcy zamieszcza na swojej stronie internetowej ogłoszenie zawierające:",
+     "akt": "DU/2014/1585",
+     "jednostka": "art. 25 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w art. 20 ust. 1 pkt 2, oraz pod warunkiem że nie zachodzą przesłanki ustanowienia kuratora spadku, bank może wystąpić do sądu o ustanowienie kuratora.",
+     "akt": "DU/2014/1585",
+     "jednostka": "art. 26 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja prawidłowo usuwa rozbieżności w art. 25, art. 26 ust. 1 i art. 668¹ KPC, przy czym w dodawanym art. 25 ust. 4 warto dla pełnej jasności objąć także fakultatywną publikację w dzienniku z art. 25 ust. 3.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Zgodnie z art. 20 ust. 1 pkt 1 i art. 22 po upływie okresu wypowiedzenia umowy za życia kredytobiorcy wymagalna staje się zarówno całkowita kwota do zapłaty, jak i roszczenie banku o przeniesienie własności nieruchomości lub prawa. Mimo to zamknięty katalog stron umowy o przeniesienie własności w art. 27 nie obejmuje żyjącego kredytobiorcy, a art. 28 ust. 1 i 2 nie przyznaje mu prawa do uzgodnienia rzeczoznawcy ani zwrotu nadwyżki wartości w terminie 30 dni. Ani art. 10 ust. 2 pkt 14, ani ograniczenie odpowiedzialności z art. 24 ust. 1, ani ogólne przepisy Kodeksu cywilnego o bezpodstawnym wzbogaceniu (art. 405 KC) nie zastępują ustawowego trybu i terminu rozliczenia nadwyżki.",
+   "cytaty": [
+    {
+     "tekst": "Całkowita kwota do zapłaty staje się wymagalna z upływem:",
+     "akt": "DU/2014/1585",
+     "jednostka": "art. 20 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) okresu wypowiedzenia umowy odwróconego kredytu hipotecznego;",
+     "akt": "DU/2014/1585",
+     "jednostka": "art. 20 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z dniem wymagalności całkowitej kwoty do zapłaty wymagalne staje się roszczenie o przeniesienie własności nieruchomości lub prawa, o którym mowa w art. 4 ust. 2, stanowiących zabezpieczenie odwróconego kredytu hipotecznego.",
+     "akt": "DU/2014/1585",
+     "jednostka": "art. 22",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umowę o przeniesienie własności nieruchomości lub prawa, o którym mowa w art. 4 ust. 2, stanowiących zabezpieczenie odwróconego kredytu hipotecznego, bank zawiera:",
+     "akt": "DU/2014/1585",
+     "jednostka": "art. 27",
+     "zgodny": true
+    },
+    {
+     "tekst": "W terminie 30 dni od dnia sporządzenia operatu szacunkowego bank zwraca osobie, o której mowa w art. 27 pkt 1, 2 albo 5, albo do depozytu sądowego, kwotę pieniężną stanowiącą różnicę pomiędzy wartością rynkową, o której mowa w ust. 1, a całkowitą kwotą do zapłaty, albo zawiadamia osoby, z którymi zawarł umowę, o której mowa w art. 27, że wartość jego wierzytelności jest wyższa od tej wartości rynkowej.",
+     "akt": "DU/2014/1585",
+     "jednostka": "art. 28 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W proponowanym art. 27 pkt 6 należy dodać zastrzeżenie na rzecz pkt 5 albo warunek przysługiwania prawa kredytobiorcy, aby uniknąć kolizji z osobą trzecią w przypadku wypowiedzenia umowy na podstawie art. 17 ust. 1 pkt 2.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 101.7,
+ "tokeny_wejscia": 28393,
+ "tokeny_wyjscia": 15628,
+ "wyciag": false,
+ "proby": 1
+}
