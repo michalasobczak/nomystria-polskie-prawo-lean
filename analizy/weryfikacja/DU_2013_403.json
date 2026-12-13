@@ -1,0 +1,122 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2013/403",
+ "raport": "analizy/DU_2013_403.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2013_403.md": "f3af0df72c53196c482b5134d5533c63ffb227c0f901f6afb4b3494fb056f3ff",
+  "dane/ustawy/2013/2013-0403-o-przeciwdzialaniu-nadmiernym-opoznieniom-w-transakcjach-handlowych.md": "a84b81a72c4e61822778ee12d6cb324e03a9ed05232add18b9eed31826d43a78",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 7 ust. 3a wiąże prawo odstąpienia albo wypowiedzenia umowy przy terminie przekraczającym 120 dni wyłącznie z naruszeniem ust. 2, pomijając ust. 2a (transakcje asymetryczne: duży dłużnik – wierzyciel MŚP). Jednocześnie ust. 2 zawiera zastrzeżenie „z wyłączeniem ust. 2a”, a art. 7 ust. 3, ust. 4 oraz art. 13 ust. 2 pkt 1 i 2 konsekwentnie traktują naruszenie ust. 2 i ust. 2a jako odrębne podstawy. Przy wykładni językowej i systemowej wierzyciel MŚP może zostać pozbawiony prawa wyjścia z umowy i przyspieszonej 7-dniowej wymagalności (ust. 3b). Żaden przepis ustawy ani KC (w tym art. 491 § 1 i art. 365¹ KC) nie daje równoważnego uprawnienia, a zastąpienie terminu z art. 13 ust. 2 pkt 2 działa identycznie jak przy ust. 2.",
+   "cytaty": [
+    {
+     "tekst": "Termin zapłaty określony w umowie nie może przekraczać 60 dni, liczonych od dnia doręczenia dłużnikowi faktury lub rachunku, potwierdzających dostawę towaru lub wykonanie usługi, chyba że strony w umowie wyraźnie ustalą inaczej i pod warunkiem że ustalenie to nie jest rażąco nieuczciwe wobec wierzyciela, z wyłączeniem ust. 2a.",
+     "akt": "DU/2013/403",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli termin zapłaty został określony w umowie niezgodnie z ust. 2 albo ust. 2a, wierzycielowi, który spełnił swoje świadczenie, po upływie 60 dni, liczonych od dnia doręczenia dłużnikowi faktury lub rachunku, potwierdzających dostawę towaru lub wykonanie usługi, przysługują odsetki, o których mowa w ust. 1.",
+     "akt": "DU/2013/403",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wierzyciel może odstąpić od umowy albo wypowiedzieć umowę, jeżeli termin zapłaty określony w umowie przekracza 120 dni, liczonych od dnia doręczenia dłużnikowi faktury lub rachunku, potwierdzających dostawę towaru lub wykonanie usługi, i został ustalony z naruszeniem przepisu ust. 2.",
+     "akt": "DU/2013/403",
+     "jednostka": "art. 7 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "art. 7 ust. 2a – stosuje się termin zapłaty 60 dni,",
+     "akt": "DU/2013/403",
+     "jednostka": "art. 13 ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie usuwa lukę w art. 7 ust. 3a, przy czym dla spójności redakcyjnej z ust. 3 można użyć zwrotu „ust. 2 albo ust. 2a” oraz rozważyć przepis przejściowy dla trwających umów.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Art. 13i ust. 3 rzeczywiście odsyła do przedziału „art. 105a ust. 3–5” ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów. Rozstrzygnięcie, czy art. 105a ust. 3 tej ustawy jest uchylony oraz czy jego ewentualne uchylenie pozostawiło lukę merytoryczną, wymaga jednak weryfikacji aktualnego tekstu ustawy o ochronie konkurencji i konsumentów, który nie został dostarczony w zapytaniu. Nawet w razie potwierdzenia uchylenia ust. 3 wada miałaby charakter czysto redakcyjny i porządkowy, bez praktycznych skutków dla adresatów, ponieważ przy odesłaniu dynamicznym część dotycząca uchylonej jednostki jest bezprzedmiotowa, a ust. 4 i 5 nadal obowiązują.",
+   "cytaty": [
+    {
+     "tekst": "Do upoważnień do przeprowadzenia kontroli lub do udziału w kontroli stosuje się odpowiednio przepisy art. 105a ust. 3–5 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów.",
+     "akt": "DU/2013/403",
+     "jednostka": "art. 13i ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Brzmienie zmiany jest redakcyjnie poprawne, ale przed jej przyjęciem należy zweryfikować aktualny tekst i dawną treść art. 105a ust. 3 ustawy o ochronie konkurencji i konsumentów.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka wynika bezpośrednio z tekstu ustawy. Art. 6 ust. 1 przyznaje wierzycielowi z umowy bez terminu zapłaty odsetki ustawowe za opóźnienie w transakcjach handlowych po 30 dniach od spełnienia świadczenia, bez wezwania. Art. 10 ust. 1 wiąże jednak rekompensatę za koszty odzyskiwania należności (a przez to także zwrot nadwyżki z art. 10 ust. 2) wyłącznie z nabyciem uprawnienia do odsetek z art. 7 ust. 1 lub art. 8 ust. 1, które wymagają nieotrzymania zapłaty „w terminie określonym w umowie”. Przepisy art. 12 ust. 1 i art. 13 ust. 1 wymieniają art. 6 ust. 1 odrębnie, co wyklucza proste utożsamienie tych podstaw. Ogólne przepisy KC (art. 481 § 3, art. 471) wymagają zwłoki i wykazania szkody, więc nie zastępują bezwarunkowego ryczałtu.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli strony transakcji handlowej nie przewidziały w umowie terminu zapłaty, wierzycielowi, bez wezwania, przysługują odsetki ustawowe za opóźnienie w transakcjach handlowych, po upływie 30 dni liczonych od dnia spełnienia przez niego świadczenia, do dnia zapłaty.",
+     "akt": "DU/2013/403",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wierzyciel nie otrzymał zapłaty w terminie określonym w umowie.",
+     "akt": "DU/2013/403",
+     "jednostka": "art. 7 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wierzycielowi, od dnia nabycia uprawnienia do odsetek, o których mowa w art. 7 ust. 1 lub art. 8 ust. 1, przysługuje od dłużnika, bez wezwania, rekompensata za koszty odzyskiwania należności, stanowiąca równowartość kwoty:",
+     "akt": "DU/2013/403",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Równowartość kwoty rekompensaty, o której mowa w ust. 1, jest ustalana przy zastosowaniu średniego kursu euro ogłoszonego przez Narodowy Bank Polski ostatniego dnia roboczego miesiąca poprzedzającego miesiąc, w którym świad-czenie pieniężne stało się wymagalne.",
+     "akt": "DU/2013/403",
+     "jednostka": "art. 10 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Oprócz kwoty, o której mowa w ust. 1, wierzycielowi przysługuje również zwrot, w uzasadnionej wysokości, poniesionych kosztów odzyskiwania należności przewyższających tę kwotę.",
+     "akt": "DU/2013/403",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Sama zmiana art. 10 ust. 1 nie wystarcza, ponieważ wymaga skorelowania art. 10 ust. 1a (przeliczającego kurs euro według miesiąca wymagalności, która przy art. 6 ust. 1 nie musi pokrywać się z upływem 30 dni bez wezwania) oraz dodania przepisu przejściowego.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 126.8,
+ "tokeny_wejscia": 36806,
+ "tokeny_wyjscia": 20102,
+ "wyciag": false,
+ "proby": 1
+}

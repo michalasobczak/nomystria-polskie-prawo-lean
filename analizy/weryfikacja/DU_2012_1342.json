@@ -1,0 +1,48 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2012/1342",
+ "raport": "analizy/DU_2012_1342.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2012_1342.md": "27bcb6519154c8665db92c44befb052d5abd64446b08fa7436b505a6f89d9945",
+  "dane/ustawy/2012/2012-1342-o-redukcji-niektorych-obciazen-administracyjnych-w-gospodarce.md": "5b6a736343413dc60aa177b84aaea3ddd7aa1a05aecb4aa3a183332f119d47bb",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Z dostarczonego tekstu wynika redakcyjna usterka: art. 21 odsyła do przepisów wydanych na podstawie art. 106 ust. 8 ustawy o VAT „w brzmieniu dotychczasowym”, mimo że art. 11 pkt 11 zmieniał wyłącznie art. 106 ust. 7. Główny zarzut Z1 dotyczy jednak następczej dezaktualizacji odesłania po uchyleniu art. 106 ustawy o VAT od 2014 r. oraz wpływu art. 21 na inne ustawy (zwrot akcyzy, PIT, Fundusz Ochrony Rolnictwa). Rozstrzygnięcie, czy luka faktycznie dziś istnieje, wymaga wiedzy spoza dostarczonego tekstu: sprawdzenia aktualnego obowiązywania art. 21, dokładnej treści przepisów dostosowujących ustawy z dnia 7 grudnia 2012 r. (Dz. U. z 2013 r. poz. 35) i późniejszych nowelizacji ustawy o VAT pod kątem nowej reguły interpretacyjnej lub uchylenia art. 21, a także praktyki organów i orzecznictwa, co potwierdza samo znalezisko.",
+   "cytaty": [
+    {
+     "tekst": "Art. 21. Ilekroć w odrębnych przepisach jest mowa o „fakturze VAT” lub „fakturze VAT w rozumieniu przepisów o podatku od towarów i usług”, należy przez to rozumieć fakturę zawierającą dane wymagane przepisami wydanymi na podstawie art. 106 ust. 8 ustawy zmienianej w art. 11, w brzmieniu dotychczasowym.",
+     "akt": "DU/2012/1342",
+     "jednostka": "art. 21",
+     "zgodny": true
+    },
+    {
+     "tekst": "11) w art. 106 ust. 7 otrzymuje brzmienie:",
+     "akt": "DU/2012/1342",
+     "jednostka": "art. 11 pkt 11",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga rozstrzygnięcia między wariantem A i B po weryfikacji późniejszych ustaw, dodania przepisu o wejściu w życie oraz rozważenia przeniesienia reguły do ustawy o VAT zamiast nowelizowania ustawy z 2012 r.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 66.7,
+ "tokeny_wejscia": 38178,
+ "tokeny_wyjscia": 9815,
+ "wyciag": false,
+ "proby": 1
+}
