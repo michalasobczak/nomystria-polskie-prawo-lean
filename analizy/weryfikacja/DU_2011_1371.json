@@ -1,0 +1,165 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2011/1371",
+ "raport": "analizy/DU_2011_1371.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2011_1371.md": "eb14be4bdfa727237c876e32199f5ad2cb49103287d229f757216cdb7403174b",
+  "dane/ustawy/2011/2011-1371-o-wymianie-informacji-z-organami-scigania-panstw-czlonkowskich-unii-europejskiej.md": "5d6d532430af4256b477ae3921d39cb6683d4c827f325d65150b3efd90fde189",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 15 ust. 1–2 ustanawia sztywne terminy (7 dni, 8 godzin, 3 dni), a jedyny wyjątek dotyczy dłuższego terminu we wniosku (ust. 3); zawieszenie biegu terminów przewidziano wyłącznie przy uzupełnianiu wniosku (art. 13 ust. 5). Jednocześnie art. 14 ust. 1a pkt 2 nakazuje przekazać informacje po uzyskaniu zgody organu prowadzącego postępowanie karne, a art. 23b pkt 4 zakłada przekraczanie terminów z art. 15 z tej przyczyny, bez wyraźnej podstawy do ich przedłużenia lub zawieszenia. Do tego art. 13 ust. 1 pkt 3 w zw. z ust. 4 nakazuje odmowę w terminach z art. 15, gdy organ „nie wyraził zgody”, co literalnie obejmuje także brak rozstrzygnięcia. Ani KPA (nie ma zastosowania), ani ustawa z 14 grudnia 2018 r. (art. 26), ani rozporządzenie z art. 10 nie mogą tej luki zamknąć.",
+   "cytaty": [
+    {
+     "tekst": "organ prowadzący postępowanie karne nie wyraził zgody na przekazanie informacji, jeżeli uzyskanie zgody jest wymagane zgodnie z przepisami prawa krajowego",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 13 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Bieg terminów, o których mowa w art. 15, ulega zawieszeniu od chwili doręczenia wniosku o uzupełnienie lub przekazanie wyjaśnień",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 13 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "po uzyskaniu zgody organu prowadzącego postępowanie karne przekazuje informacje punktowi kontaktowemu państwa członkowskiego Unii Europejskiej lub wyznaczonemu organowi ścigania",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 14 ust. 1a pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisów ust. 1 i 2 nie stosuje się w przypadku, gdy we wniosku o udzielenie informacji został określony dłuższy termin udzielenia odpowiedzi.",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "przypadków, w których nastąpiło przekroczenie terminów określonych w art. 15 ust. 1 i 2, ponieważ konieczne było uzyskanie zgody organu prowadzącego postępowanie karne zgodnie z art. 14 ust. 1",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 23b pkt 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany art. 15 ust. 4 reguluje wyłącznie udzielenie odpowiedzi po wyrażeniu zgody, pomijając przypadek odmowy zgody po upływie terminów z art. 15 w relacji do art. 13 ust. 4 oraz częściowo powielając art. 14 ust. 1a pkt 2.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z tekstu ustawy. Art. 3 pkt 6 definiuje „podmioty uprawnione” i tym pojęciem posługuje się cała ustawa, w tym art. 18a ust. 4 zd. 1 oraz pierwsza część zd. 2 („wystąpił do podmiotu uprawnionego lub punktu kontaktowego”). W drugiej części tego samego zdania użyto niezdefiniowanego określenia „organ uprawniony”, które nie występuje nigdzie indziej w ustawie. Żaden przepis tej ustawy ani przepis ogólny nie usuwa tej niespójności terminologicznej. Jest to jednak czysto redakcyjna omyłka: z początku tego samego zdania jednoznacznie wynika, że chodzi o podmiot uprawniony, do którego wystąpiono o zgodę, więc wada nie powoduje realnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "podmiotach uprawnionych – rozumie się przez to podmioty, o których mowa w art. 1 ust. 2 oraz art. 2 ust. 2",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 3 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli organ ścigania państwa członkowskiego Unii Europejskiej wystąpił do podmiotu uprawnionego lub punktu kontaktowego o zgodę na dalsze przekazanie danych osobowych uprzednio od nich otrzymanych do kolejnego państwa trzeciego lub organizacji międzynarodowej, organ uprawniony lub punkt kontaktowy może zezwolić na to dalsze przekazanie po należytym uwzględnieniu całokształtu sprawy",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 18a ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowane brzmienie prawidłowo przywraca spójność terminologiczną z art. 3 pkt 6, choć w uzasadnieniu omyłkowo wskazano Z1 zamiast Z3 jako zmianę dotyczącą art. 18a.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada konstrukcyjna wynika z tekstu art. 18a ust. 1. Wyliczenie pięciu punktów pozbawiono spójników oraz wskazania łączności, mimo że pkt 1–2 muszą zachodzić zawsze, pkt 4 i 5 (oraz lit. a i b w pkt 5) wykluczają się wzajemnie, a pkt 3 nie zawiera zastrzeżenia, że dotyczy wyłącznie danych pochodzących z innego państwa członkowskiego UE. Wykładnia systemowa (art. 18a ust. 2, art. 18a ust. 1 pkt 5 lit. a–b oraz art. 18b–18d) i prounijna (art. 35 dyrektywy 2016/680) pozwala ustalić sens przepisu, ale nie usuwa sprzecznej składni w podstawie legalności przekazywania danych poza UE (art. 51 ust. 5 Konstytucji). Ponieważ wykładnia systemowa z art. 18b–18d jest oczywista, praktyczne ryzyko blokady jest niewielkie, co czyni wagę średnią zawyżoną.",
+   "cytaty": [
+    {
+     "tekst": "Dane osobowe mogą zostać przekazane przez podmioty uprawnione lub punkt kontaktowy, o ile realizuje zadanie określone w art. 5 pkt 1, do państwa trzeciego lub organizacji międzynarodowej, jeżeli:",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 18a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "państwo członkowskie Unii Europejskiej, które przekazało dane osobowe, wyraziło uprzednią zgodę na ich przekazanie do państwa trzeciego lub organizacji międzynarodowej",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 18a ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komisja Europejska w przypadku, o którym mowa w art. 18b ust. 1, uznała, że państwo trzecie, terytorium lub przynajmniej jeden sektor w tym państwie trzecim, lub dana organizacja międzynarodowa zapewniają odpowiedni stopień ochrony danych osobowych",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 18a ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "w razie braku decyzji Komisji, o której mowa w art. 18b ust. 1:",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 18a ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przekazanie danych osobowych bez uprzedniej zgody innego państwa członkowskiego Unii Europejskiej, o której mowa w ust. 1 pkt 3, jest dozwolone wyłącznie wtedy",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 18a ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Umieszczenie zastrzeżenia o danych z innego państwa członkowskiego na początku pkt 3 zawęża także przesłankę dalszego przekazania, a końcowe „z zastrzeżeniem ust. 2” błędnie obejmuje dalsze przekazanie, dlatego oba warunki należy rozdzielić.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z zestawienia art. 11 ust. 12 i art. 11a ust. 7. Art. 11 ust. 12 wyłącza przekazanie kopii jedynie „w tym samym czasie, w którym są one przedkładane lub udzielane”, nie określając, czy i kiedy należy przekazać wstrzymaną kopię po ustaniu przeszkód z pkt 1–3. Natomiast art. 11a ust. 7 dla informacji przekazywanych z własnej inicjatywy odsyła do przypadków z art. 11 ust. 12 bez zastrzeżenia czasowego, co literalnie wyłącza przekazanie kopii na stałe. Ani ogólny obowiązek współdziałania (art. 4 ust. 1d), ani ustawa z 14 grudnia 2018 r. (art. 26), ani KPA nie rozstrzygają tej rozbieżności, co ma znaczenie dla obowiązków służb oraz kompletności danych w art. 23a i art. 23b.",
+   "cytaty": [
+    {
+     "tekst": "Kopii wniosków oraz kopii informacji, o których mowa w ust. 10 i 11, nie przekazuje się punktowi kontaktowemu lub punktowi kontaktowemu państwa członkowskiego Unii Europejskiej w tym samym czasie, w którym są one przedkładane lub udzielane, jeżeli ich przekazanie:",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 11 ust. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kopii informacji, o których mowa w ust. 1 lub 2, nie przekazuje się punktowi kontaktowemu lub punktowi kontaktowemu państwa członkowskiego Unii Europejskiej w przypadkach, o których mowa w art. 11 ust. 12.",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 11a ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmioty uprawnione współdziałają, w ramach swoich kompetencji, z punktem kontaktowym w zakresie niezbędnym do realizacji jego zadań.",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 4 ust. 1d",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja nakłada obowiązek późniejszego przekazania wrażliwych kopii także zagranicznemu punktowi kontaktowemu, choć bez weryfikacji dyrektywy (UE) 2023/977 nie przesądzono, czy właściwym rozwiązaniem nie jest trwałe wyłączenie przez usunięcie zastrzeżenia czasowego z art. 11 ust. 12.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 133.7,
+ "tokeny_wejscia": 40568,
+ "tokeny_wyjscia": 21198,
+ "wyciag": false,
+ "proby": 1
+}
