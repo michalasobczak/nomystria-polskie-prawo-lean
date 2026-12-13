@@ -1,0 +1,79 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2014/295",
+ "raport": "analizy/DU_2014_295.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2014_295.md": "3834e21481324674c65ecaec2b07ea894d5812b3baec8b3f924258f1ab68b9a3",
+  "dane/ustawy/2014/2014-0295-o-udziale-zagranicznych-funkcjonariuszy-lub-pracownikow-we-wspolnych-operacjach.md": "d4d8149472f6165674112fb4d336cdfc06c8053698d735e110809d1428063bea",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka kompetencyjna rzeczywiście wynika z tekstu ustawy. Art. 6 ust. 2 przewiduje, że we wspólnej operacji z udziałem więcej niż jednej służby koordynatora wyznacza minister, jednak wyliczenie w art. 9 ust. 1 pkt 5 lit. a–c wiąże uprawnienia z art. 15 ustawy o Policji, art. 11 ustawy o Straży Granicznej oraz art. 21 ustawy o SOP wyłącznie z koordynatorami z art. 6 ust. 1. Żaden inny przepis ustawy ani prawa ogólnego nie rozciąga tych uprawnień na koordynatora wyznaczonego przez ministra, a art. 7 Konstytucji RP wyklucza domniemywanie kompetencji władczych wobec obywateli. Nawet wyznaczenie przez ministra komendanta wojewódzkiego Policji albo komendanta oddziału SG nie rozwiązuje problemu w pełni, gdyż przypisuje uprawnienia jednej służby funkcjonariuszom działającym pod dowództwem innej.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli we wspólnej operacji uczestniczą funkcjonariusze lub pracownicy więcej niż jednej służby, osobę koordynującą wspólną operację wyznacza minister właściwy do spraw wewnętrznych.",
+     "akt": "DU/2014/295",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "koordynującym wspólną operację jest komendant wojewódzki Policji albo osoba wyznaczona przez Komendanta Głównego Policji,",
+     "akt": "DU/2014/295",
+     "jednostka": "art. 9 ust. 1 pkt 5 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zagraniczni funkcjonariusze biorący udział we wspólnej operacji korzystają z uprawnień, o których mowa w ust. 1 pkt 3–6, pod dowództwem i w obecności polskiego funkcjonariusza.",
+     "akt": "DU/2014/295",
+     "jednostka": "art. 9 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Dodanie lit. d wymaga wyłączenia zbiegu z lit. a–b (gdy minister wyznaczy komendanta wojewódzkiego Policji albo komendanta oddziału SG na podstawie art. 6 ust. 2) oraz korekty interpunkcji na końcu lit. c i d przed częścią wspólną pkt 5.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada proceduralna wynika z art. 4 ust. 4, choć dwuznaczność wyrażenia „brak zgody” jest w znacznej mierze usuwana wykładnią kontekstową zdania drugiego, które wprost dopuszcza wcześniejsze rozpoczęcie działań i wiąże 24-godzinny termin ich zakończenia z otrzymaniem informacji o braku zgody. Nieusuniętą luką pozostaje jednak brak jakiegokolwiek terminu na decyzję ministra (nawet „niezwłocznie”, jak w art. 4 ust. 5) oraz brak określenia skutku jego milczenia, przez co operacja w trybie pilnym może trwać bez ustawowo wymaganej zgody. Przepisy KPA o terminach i milczącym załatwieniu sprawy oraz PPSA nie mają zastosowania do wewnętrznego aktu w hierarchii administracji, a ogólna podległość służbowa komendantów nie zastępuje normy terminowej.",
+   "cytaty": [
+    {
+     "tekst": "Komendant Główny Policji albo Komendant Główny Straży Granicznej albo Komendant Główny Państwowej Straży Pożarnej – za uprzednią zgodą ministra właściwego do spraw wewnętrznych –",
+     "akt": "DU/2014/295",
+     "jednostka": "art. 4 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku braku zgody wspólna operacja lub wspólne działanie ratownicze nie mogą być prowadzone, a jeżeli zostały rozpoczęte, muszą zostać zakończone w terminie nie dłuższym niż 24 godziny od otrzymania przez organ wnioskujący informacji o braku zgody.",
+     "akt": "DU/2014/295",
+     "jednostka": "art. 4 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany termin 24 godzin ma charakter wyłącznie instrukcyjny i bez określenia skutku milczenia ministra nadal pozwala na bezterminowe prowadzenie działań bez zgody, a ostatnie zdanie nie odróżnia spóźnionej odmowy od cofnięcia zgody już udzielonej.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 102.5,
+ "tokeny_wejscia": 25679,
+ "tokeny_wyjscia": 14596,
+ "wyciag": false,
+ "proby": 1
+}

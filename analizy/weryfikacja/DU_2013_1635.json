@@ -1,0 +1,159 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2013/1635",
+ "raport": "analizy/DU_2013_1635.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2013_1635.md": "5bd537b69499252db9d2411c1515ad0c89db1bcf6a2ca871b53733b34d246ddd",
+  "dane/ustawy/2013/2013-1635-o-systemie-powiadamiania-ratunkowego.md": "fe6a769c3d5ddb3b93ca788832ffc4c9ff8a6647c0bb370e68c20a6c85ea83b2",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa dopuszcza włączanie do systemu numerów z art. 3 ust. 3 w trybie art. 5, lecz nie dostosowuje do tego obowiązków dostawców. Art. 20 ust. 1 pkt 2 lit. a nakazuje kierować do centrum wyłącznie połączenia na 112, 997 i 998, a inne numery alarmowe do właściwych służb; samo uzgodnienie z art. 5 ust. 1 nie uchyla ustawowego kierunku ani nie nakłada na dostawcę obowiązku zgody. Dodatkowo art. 14 ust. 1 zakłada dostęp centrum do lokalizacji dla innego numeru alarmowego przez centralny punkt z art. 337 ust. 4 pkt 1 Prawa komunikacji elektronicznej, podczas gdy przepis ten przekazuje tam dane wyłącznie dla 112 oraz numerów Policji, PSP i dyspozytorni medycznej, kierując dane pozostałych numerów bezpośrednio do innych służb (pkt 2). Rozporządzenie z art. 5 ust. 6 nie może zmienić tych regulacji ustawowych.",
+   "cytaty": [
+    {
+     "tekst": "W ramach systemu mogą być obsługiwane numery 991, 992, 993, 994 i 987 oraz inne niż wymienione w ust. 2 numery alarmowe podmiotów, do których zadań należy ochrona życia, zdrowia, bezpieczeństwa i porządku publicznego, mienia lub środowiska.",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 3 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmioty, których numery telefoniczne mogą być obsługiwane w ramach systemu na podstawie art. 3 ust. 3, uzgadniają z dostawcami publicznie dostępnych usług komunikacji interpersonalnej wykorzystujących numery z planu numeracji krajowej lub międzynarodowych planów numeracji i umożliwiających nawiązywanie połączeń z numerami z tych planów warunki techniczne obsługi użytkowanego numeru telefonicznego oraz własnego stanowiska kierowania, które umożliwią współpracę z systemem.",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "połączeń głosowych do numerów alarmowych 112, 997 i 998 do",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 20 ust. 1 pkt 2 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "właściwego terytorialnie centrum powiadamiania ratunkowego oraz połączeń głosowych do innych numerów alarmowych do właściwych terytorialnie jednostek służb ustawowo powołanych do niesienia pomocy",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 20 ust. 1 pkt 2 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Centrum uzyskuje nieodpłatnie, za pośrednictwem centralnego punktu systemu powiadamiania ratunkowego, o którym mowa w art. 337 ust. 4 pkt 1 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej, informacje dotyczące lokalizacji zakończenia sieci, z którego zostało wykonane połączenie do numeru alarmowego 112 albo innego numeru alarmowego",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projekt pozostawia bez zmian wymóg uprzedniego uzgodnienia z dostawcami w art. 5 ust. 1–2, przez co odmowa pojedynczego dostawcy nadal blokuje włączenie numeru, a dodany wyjątek w art. 337 ust. 4 pkt 1 PKE mógłby pozbawić centrum danych o lokalizacji mimo przejęcia obsługi numeru.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 20 ust. 1 ustanawia dwa odrębne obowiązki: zapewnienie bezpłatnych połączeń z numerami alarmowymi (pkt 1) oraz prawidłowe kierowanie połączeń głosowych i wiadomości SMS (pkt 2). Tymczasem art. 21 ust. 1 wiąże sankcję pieniężną literalnie wyłącznie z niewykonaniem obowiązku zapewnienia bezpłatnych połączeń, podczas gdy art. 21 ust. 8 liczy dwuletni termin wydania decyzji od stwierdzenia naruszenia obowiązku z całego art. 20 ust. 1. Ze względu na nakaz ścisłej wykładni przepisów sankcyjnych i wymóg ustawowej podstawy kary (art. 189b KPA) samo odesłanie z ust. 8 nie rozszerza deliktu z ust. 1, a katalog kar z art. 444 ust. 1 Prawa komunikacji elektronicznej ani uprawnienia pokontrolne Prezesa UKE nie usuwają wewnętrznej niespójności art. 21.",
+   "cytaty": [
+    {
+     "tekst": "swoim użytkownikom końcowym, w tym korzystającym z aparatów publicznych, bezpłatne połączenia z numerami alarmowymi;",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 20 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "który nie wykonuje obowiązku zapewnienia bezpłatnych połączeń z numerami alarmowymi, o którym mowa w art. 20, podlega karze pieniężnej.",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 21 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Urzędu Komunikacji Elektronicznej wydaje decyzję o wymierzeniu kary pieniężnej w terminie 2 lat od dnia stwierdzenia naruszenia obowiązku, o którym mowa w art. 20 ust. 1.",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 21 ust. 8",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja skutecznie usuwa rozbieżność w obu wariantach, przy czym w wariancie podstawowym lepiej użyć formuły „któregokolwiek z obowiązków” lub „obowiązku, o którym mowa w art. 20 ust. 1”, aby zachować pełną spójność z ust. 8 i uniknąć sporów przy naruszeniu tylko jednego z obowiązków.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wszystkie trzy wskazane wady wynikają wprost z brzmienia art. 28b. Po pierwsze, ust. 2 wyłącza art. 16a ust. 15, czyli jedyny przepis przewidujący wydanie certyfikatu i wskazujący jego wystawcę (KCMSPR), mimo że ust. 3 zakłada uzyskanie certyfikatu w tym trybie. Po drugie, ust. 1 obejmuje sytuację niebezpieczeństwa szerzenia się zakażenia bez ogłoszenia stanu nadzwyczajnego, natomiast ust. 3 wiąże utratę ważności wyłącznie z odwołaniem stanu zagrożenia epidemicznego albo stanu epidemii, co przy trzeciej przesłance nigdy nie nastąpi, a przy zastąpieniu jednego stanu drugim może spowodować wygaśnięcie ważności w trakcie epidemii. Po trzecie, art. 16 ust. 1 pkt 3 wymaga zdania egzaminu, a nie posiadania ważnego certyfikatu, więc skutki utraty jego ważności i zasady ponownego egzaminowania pozostają nieuregulowane.",
+   "cytaty": [
+    {
+     "tekst": "W okresie stanu zagrożenia epidemicznego, stanu epidemii albo w razie niebezpieczeństwa szerzenia się zakażenia lub choroby zakaźnej, które może stanowić zagrożenie dla zdrowia publicznego",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 28b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie stosuje się przepisów art. 16a ust. 4, 7 i 9–15.",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 28b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Certyfikat operatora numerów alarmowych uzyskany w przypadku, o którym mowa w ust. 1, traci ważność po upływie 90 dni po odwołaniu stanu zagrożenia epidemicznego albo stanu epidemii.",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 28b ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uzyskanie pozytywnego wyniku egzaminu potwierdza certyfikat operatora numerów alarmowych wydany przez KCMSPR.",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 16a ust. 15",
+     "zgodny": true
+    },
+    {
+     "tekst": "ukończyła szkolenie podstawowe dla operatorów numerów alarmowych i zdała egzamin;",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 16 ust. 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja spójnie domyka wszystkie trzy luki w art. 28b, a ewentualnego doprecyzowania wymagałaby jedynie sytuacja ogłoszenia stanu tylko na części województwa lub ogłoszenia takiego stanu w trakcie biegu 180-dniowego terminu.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 21 ust. 12 rzeczywiście przytacza dawną nazwę Działu IVd w Tytule VII Księgi pierwszej Kodeksu postępowania cywilnego („regulacji telekomunikacji i poczty”), mimo że wraz z wejściem w życie Prawa komunikacji elektronicznej (ustawą z dnia 12 lipca 2024 r. – Przepisy wprowadzające ustawę – Prawo komunikacji elektronicznej) nagłówek tego działu zmieniono na „Postępowanie w sprawach z zakresu regulacji komunikacji elektronicznej i poczty”. Odesłanie pozostaje jednak jednoznaczne dzięki wskazaniu numeracji Tytułu VII i Działu IVd KPC, wobec czego wada ma charakter wyłącznie redakcyjno-porządkowy i nie wywołuje praktycznych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Postępowanie w sprawie odwołania toczy się według przepisów Tytułu VII Działu IVd Postępowania w sprawach z zakresu regulacji telekomunikacji i poczty Kodeksu postępowania cywilnego.",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 21 ust. 12",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie i minimalnie aktualizuje brzmienie nazwy Działu IVd KPC przytoczonej w art. 21 ust. 12.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 122.9,
+ "tokeny_wejscia": 38144,
+ "tokeny_wyjscia": 19283,
+ "wyciag": false,
+ "proby": 1
+}

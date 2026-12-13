@@ -2,19 +2,29 @@
 
 Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../../specs/S013-weryfikacja-krzyzowa-gemini.md).
 
-- Raporty z wynikiem: 373, bez wyniku (`brak`): 0.
-- Znaleziska ocenione: 1178. Potwierdzone 1134, odrzucone 15 (w tym udokumentowane 14), niepewne 29.
+- Raporty z wynikiem: 383, bez wyniku (`brak`): 0.
+- Znaleziska ocenione: 1203. Potwierdzone 1159, odrzucone 15 (w tym udokumentowane 14), niepewne 29.
 
 | Ustawa | Znaleziska | Potwierdzone / odrzucone / niepewne |
 | --- | --- | --- |
+| DU/2013/1291 | 4 | 4 / 0 / 0 |
+| DU/2013/1635 | 4 | 4 / 0 / 0 |
+| DU/2013/1650 | 1 | 1 / 0 / 0 |
 | DU/2014/1146 | 2 | 2 / 0 / 0 |
 | DU/2014/1195 | 2 | 2 / 0 / 0 |
 | DU/2014/1200 | 4 | 4 / 0 / 0 |
 | DU/2014/1533 | 4 | 4 / 0 / 0 |
 | DU/2014/1585 | 3 | 3 / 0 / 0 |
+| DU/2014/169 | 2 | 2 / 0 / 0 |
 | DU/2014/1741 | 5 | 5 / 0 / 0 |
 | DU/2014/1822 | 2 | 2 / 0 / 0 |
 | DU/2014/1863 | 3 | 3 / 0 / 0 |
+| DU/2014/24 | 3 | 3 / 0 / 0 |
+| DU/2014/295 | 2 | 2 / 0 / 0 |
+| DU/2014/301 | 1 | 1 / 0 / 0 |
+| DU/2014/40 | 4 | 4 / 0 / 0 |
+| DU/2014/498 | 3 | 3 / 0 / 0 |
+| DU/2014/567 | 1 | 1 / 0 / 0 |
 | DU/2014/575 | 1 | 1 / 0 / 0 |
 | DU/2014/616 | 4 | 3 / 0 / 1 |
 | DU/2014/768 | 1 | 1 / 0 / 0 |
