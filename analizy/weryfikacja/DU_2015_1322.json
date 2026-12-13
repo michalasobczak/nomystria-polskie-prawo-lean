@@ -1,0 +1,97 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2015/1322",
+ "raport": "analizy/DU_2015_1322.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2015_1322.md": "138e9df2f8199f10a401605a609cdd0c0f6dc44069e119d9146c97a929f7eeaa",
+  "dane/ustawy/2015/2015-1322-o-agencji-mienia-wojskowego.md": "d283699bbd55f92602ce2e578f63ef09f69999b9df5ab3a8b2c872467a3f4de3",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 11 ust. 2 ustanawia 3-letnią kadencję Prezesa Agencji, lecz art. 11 ust. 3 wymienia jako przyczyny wygaśnięcia powołania wyłącznie śmierć, rezygnację i odwołanie, a art. 11 ust. 4 dopuszcza wskazanie zastępcy pełniącego obowiązki tylko z przyczyn określonych w ust. 3. Analogicznie art. 19 ust. 5, 6 i 6a nie przewidują reguły ciągłości po upływie 3-letniej kadencji Rady Nadzorczej. Test falsyfikacji nie wykazuje przepisu zamykającego lukę: z art. 68 § 1[1] Kodeksu pracy wynika wygaśnięcie stosunku pracy z upływem okresu powołania, ustawa o finansach publicznych nie zawiera ogólnej reguły przedłużania kadencji, art. 42 KC (kurator) nie obejmuje kompetencji organu administracji z art. 17 ust. 3–4 i art. 59 ust. 2 pkt 1, a analogia w normach kompetencyjnych narusza art. 7 Konstytucji. Statut (art. 5 ust. 5) jako rozporządzenie nie może przedłużyć ustawowej kadencji ani stosunku pracy.",
+   "cytaty": [
+    {
+     "tekst": "Kadencja Prezesa Agencji trwa 3 lata.",
+     "akt": "DU/2015/1322",
+     "jednostka": "art. 11 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po wygaśnięciu powołania Prezesa Agencji z przyczyn określonych w ust. 3 wskazany przez Ministra Obrony Narodowej zastępca Prezesa Agencji pełni obowiązki Prezesa Agencji do czasu objęcia obowiązków przez nowego Prezesa Agencji.",
+     "akt": "DU/2015/1322",
+     "jednostka": "art. 11 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kadencja Rady Nadzorczej trwa 3 lata.",
+     "akt": "DU/2015/1322",
+     "jednostka": "art. 19 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadkach, o których mowa w ust. 6, Rada Nadzorcza zachowuje zdolność wykonywania zadań i podejmowania uchwał z zastrzeżeniem, że w skład Rady Nadzorczej wchodzi nie mniej niż 5 osób.",
+     "akt": "DU/2015/1322",
+     "jednostka": "art. 19 ust. 6a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycję należy doprecyzować przez zharmonizowanie momentu końcowego w art. 11 ust. 2a z art. 11 ust. 4 („do czasu objęcia obowiązków przez nowego Prezesa Agencji”) i powiązanie go z art. 11 ust. 3 oraz określenie w art. 19 ust. 5a, czy ciągłość trwa do powołania pełnego składu czy co najmniej pięciu członków nowej kadencji (w tym Przewodniczącego).",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Według art. 95 ust. 6 starosta stwierdza wygaśnięcie trwałego zarządu przed zawarciem darowizny, a art. 96 ust. 1 czyni wojewodę reprezentantem Skarbu Państwa. Przy niezawarciu umowy w ciągu 2 miesięcy art. 96 ust. 2 stanowi jedynie, że nieruchomość „podlega przekazaniu do Ministra Obrony Narodowej”, nie określając podmiotu przekazującego, formy, terminu ani tytułu władania – podczas gdy minister jako organ nie jest jednostką organizacyjną mogącą mieć trwały zarząd na gruncie art. 43–45 ustawy o gospodarce nieruchomościami. Dla analogicznej sytuacji art. 98 ust. 7 wprost nakazuje przekazanie przez wojewodę do zasobu Agencji. Ani przepisy u.g.n., ani art. 43 i art. 54 ust. 1 pkt 5 ustawy nie rozstrzygają mechanizmu przejścia i reprezentacji w okresie przejściowym; przez art. 97 i art. 100 problem dotyczy też użytkowania wieczystego i lądowisk.",
+   "cytaty": [
+    {
+     "tekst": "Starosta właściwy ze względu na miejsce położenia nieruchomości, wykonujący zadanie z zakresu administracji rządowej, w terminie 7 dni od dnia powiadomienia go o wyrażeniu przez Prezesa Prokuratorii Generalnej Rzeczypospolitej Polskiej zgody, o której mowa w ust. 5, stwierdza z urzędu wygaśnięcie trwałego zarządu jednostki organizacyjnej podległej Ministrowi Obrony Narodowej lub przez niego nadzorowanej w stosunku do nieruchomości objętej darowizną.",
+     "akt": "DU/2015/1322",
+     "jednostka": "art. 95 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Reprezentantem Skarbu Państwa w stosunku do nieruchomości, o której mowa w art. 95 ust. 6, jest właściwy wojewoda.",
+     "akt": "DU/2015/1322",
+     "jednostka": "art. 96 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wojewoda oraz właściwa jednostka samorządu terytorialnego zawierają umowę darowizny nie później niż w terminie 2 miesięcy od dnia dokonania przez starostę czynności, o której mowa w art. 95 ust. 6. Jeżeli strony nie zawarły w tym terminie umowy darowizny, nieruchomość podlega przekazaniu do Ministra Obrony Narodowej. O sposobie zagospodarowania nieruchomości decyduje Minister Obrony Narodowej w porozumieniu z ministrem właściwym do spraw transportu.",
+     "akt": "DU/2015/1322",
+     "jednostka": "art. 96 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nieruchomości, o których mowa w ust. 5 i 6, podlegają przekazaniu przez wojewodę do zasobu nieruchomości Skarbu Państwa, którym gospodaruje Agencja.",
+     "akt": "DU/2015/1322",
+     "jednostka": "art. 98 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja zawiera wewnętrzną sprzeczność między nakazem „niezwłocznego” przekazania nieruchomości Agencji a 30-dniowym terminem dla Ministra Obrony Narodowej na wniosek o trwały zarząd, a ponadto nie określa formy decyzji administracyjnej dla ustanowienia trwałego zarządu przez wojewodę ani nie uwzględnia odpowiedniego stosowania art. 96 do użyczenia z art. 99 ust. 2.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 105.3,
+ "tokeny_wejscia": 60619,
+ "tokeny_wyjscia": 15019,
+ "wyciag": false,
+ "proby": 1
+}

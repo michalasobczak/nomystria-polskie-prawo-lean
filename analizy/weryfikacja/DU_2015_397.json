@@ -1,0 +1,141 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2015/397",
+ "raport": "analizy/DU_2015_397.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2015_397.md": "b9a643391504a142738b292789a74c9b1ef128908af1a966bdb82a78e8d094ae",
+  "dane/ustawy/2015/2015-0397-o-rzeczach-znalezionych.md": "2b9dc59abbf037bf5799c1ce4ac1991bd0d2092e22bfb3d90abf14ccc04c5434",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z tekstu ustawy. Art. 1 pkt 3, art. 19 ust. 2 i art. 25a (w powiązaniu z art. 187 § 2 KC) jednolicie traktują dokumenty zawierające dane osobowe oraz rzeczy umożliwiające dostęp do pomieszczeń i pojazdów, wyłączając ich nabycie przez znalazcę i nakazując zniszczenie po przejściu własności na powiat. Tymczasem art. 12 ust. 4 wyłącza prawo odmowy przyjęcia rzeczy poniżej progu 5 % minimalnego wynagrodzenia tylko wobec dokumentów z danymi osobowymi, pomijając klucze, karty dostępu i piloty. Odmowa na podstawie art. 12 ust. 4 uruchamia art. 12 ust. 5, pozwalając znalazcy lub zobowiązanemu do przekazania zarządcy (art. 7 ust. 1b) dowolnie postąpić z rzeczą, co niweczy ochronę właściciela i czyni art. 25a niewykonalnym. Przepisy ogólne (KC, KPA) tej luki nie zamykają.",
+   "cytaty": [
+    {
+     "tekst": "Właściwy starosta może odmówić przyjęcia rzeczy, której szacunkowa wartość nie przekracza 5 % minimalnego wynagrodzenia za pracę, o którym mowa w ustawie z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę, obowiązującego w dniu znalezienia rzeczy, chyba że jest to rzecz o wartości historycznej, naukowej lub artystycznej lub dokument zawierający dane osobowe.",
+     "akt": "DU/2015/397",
+     "jednostka": "art. 12 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku odmowy przyjęcia rzeczy przez właściwego starostę znalazca albo właściwy zarządca może postąpić z rzeczą według swojego uznania.",
+     "akt": "DU/2015/397",
+     "jednostka": "art. 12 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy rzecz znaleziona jest dokumentem zawierającym dane osobowe lub umożliwia dostęp do pomieszczeń, pojazdów i innych zamykanych przedmiotów, w szczególności klucze, karty dostępu i piloty, i stała się własnością powiatu, właściwy starosta dokonuje niezwłocznie zniszczenia rzeczy.",
+     "akt": "DU/2015/397",
+     "jednostka": "art. 25a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie usuwa niespójność w art. 12 ust. 4 przy użyciu terminologii z art. 19 ust. 2 i art. 25a, choć dla pełnej spójności systemowej warto przy okazji rozważyć objęcie tych rzeczy także obowiązkiem oddania z art. 5 ust. 3a.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 15 ust. 3 ustanawia termin trzech dni roboczych od odebrania zawiadomienia lub przyjęcia rzeczy dla obu przesłanek ogłoszenia w BIP, w tym dla braku możliwości doręczenia wezwania osobie uprawnionej. Przesłanka ta ujawnia się jednak dopiero po wykonaniu czynności z art. 15 ust. 1 i 2 (wystąpieniu do właściwych podmiotów o adres, wysłaniu wezwania i stwierdzeniu jego niedoręczenia), co w praktyce trwa znacznie dłużej niż trzy dni robocze. W rezultacie termin w tym wariancie upływa, zanim zaktualizuje się obowiązek ogłoszenia. Ani ustawa, ani KPA (ni mający tu zastosowania jako że czynność nie kończy się decyzją administracyjną z art. 1 pkt 1 KPA) nie przesuwają początku biegu tego terminu. Choć termin ma charakter instrukcyjny, literalna niewykonalność przepisu stanowi rzeczywistą wadę logiczną.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku gdy adres zamieszkania albo siedziby osoby uprawnionej do odbioru rzeczy nie jest znany, właściwy starosta występuje do właściwych podmiotów o udzielenie informacji umożliwiających ustalenie tego adresu.",
+     "akt": "DU/2015/397",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy brak jest możliwości doręczenia osobie uprawnionej wezwania do odbioru rzeczy lub osoba ta jest nieznana, a szacunkowa wartość rzeczy przekracza 5 % minimalnego wynagrodzenia za pracę, o którym mowa w ustawie z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę, obowiązującego w dniu znalezienia rzeczy, właściwy starosta dokonuje wezwania poprzez jego wywieszenie na tablicy, o której mowa w art. 14, przez okres 6 miesięcy, licząc od dnia znalezienia rzeczy, oraz zamieszcza ogłoszenie w Biuletynie Informacji Publicznej, na stronie podmiotowej urzędu go obsługującego, w terminie trzech dni roboczych od dnia odebrania zawiadomienia o znalezieniu rzeczy lub przyjęcia rzeczy.",
+     "akt": "DU/2015/397",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie wyznacza odrębny i wykonalny początek biegu terminu dla wariantu późniejszego stwierdzenia niemożności doręczenia wezwania, nie naruszając pozostałej struktury art. 15 ust. 3.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Z zestawienia art. 7 ust. 1 i 1b, art. 19 ust. 1 oraz art. 187 § 1 i 2 KC rzeczywiście wynika luka proceduralna. Przejście własności rzeczy na powiat następuje po upływie terminu do jej odbioru wyznaczonego znalazcy przez starostę, lecz ustawa nie przewiduje trybu zastępczego doręczenia wezwania z art. 19 ust. 1 dla znalazcy nieznanego (co jest częste przy rzeczach przekazywanych przez zarządców na podstawie art. 7 ust. 1b, gdyż ustawa nie nakazuje im zbierać danych znalazcy) ani dla znalazcy, który zmienił adres. Tryb z art. 15 ust. 3 dotyczy wyłącznie osoby uprawnionej. KPA nie ma tu zastosowania (art. 1 pkt 1 KPA, a art. 49 KPA i tak wymaga przepisu szczególnego), natomiast art. 61 § 1 KC nie rozwiązuje przypadku adresata nieznanego lub nieosiągalnego, co czyni moment nabycia własności przez powiat niepewnym.",
+   "cytaty": [
+    {
+     "tekst": "Po upływie 30 dni od dnia otrzymania rzeczy właściwy zarządca niezwłocznie przekazuje ją właściwemu staroście, chyba że w tym terminie zgłosi się osoba uprawniona do jej odbioru.",
+     "akt": "DU/2015/397",
+     "jednostka": "art. 7 ust. 1b",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy rzecz znaleziona nie została odebrana przez osobę uprawnioną do jej odbioru, w terminie określonym w art. 187 § 1 Kodeksu cywilnego, właściwy starosta zawiadamia o tym znalazcę oraz wzywa go do odbioru rzeczy w terminie, nie krótszym niż 2 tygodnie, z pouczeniem, że w przypadku nieodebrania rzeczy w tym terminie jej właścicielem stanie się powiat.",
+     "akt": "DU/2015/397",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy brak jest możliwości doręczenia osobie uprawnionej wezwania do odbioru rzeczy lub osoba ta jest nieznana",
+     "akt": "DU/2015/397",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 19 ust. 1a nie określa wymaganego czasu ekspozycji wezwania na tablicy i w BIP, nie uzupełnia odesłania w art. 19 ust. 2 oraz nie rozwiązuje problemu weryfikacji tożsamości anonimowego znalazcy zgłaszającego się po rzecz opisaną w publicznym ogłoszeniu.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada jest bezsporna i wynika wprost z tekstu ustawy. Art. 18 ust. 3 zdanie drugie nakazuje wysyłać zawiadomienie na adres wskazany w „wydanym znalazcy poświadczeniu”, tymczasem żaden przepis ustawy nie przewiduje wydawania poświadczenia. Zgodnie z art. 13 ust. 1 i 2 odebranie zawiadomienia lub przyjęcie rzeczy stwierdza się w protokole zawierającym adres znalazcy, a jego odpis wydaje się znalazcy jedynie na żądanie; art. 19 ust. 3 dotyczy zaś odrębnego zaświadczenia wydawanego dopiero po nabyciu własności. Żaden przepis ustawy ani aktu ogólnego nie usuwa tej rozbieżności terminologicznej. Ponieważ jednak adres znalazcy znajduje się w protokole z art. 13 ust. 2 i w praktyce organ posługuje się właśnie nim, wada ma charakter czysto redakcyjny bez realnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Zawiadomienie wysyła się na adres zamieszkania wskazany w wydanym znalazcy poświadczeniu.",
+     "akt": "DU/2015/397",
+     "jednostka": "art. 18 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odebranie zawiadomienia o znalezieniu rzeczy lub przyjęcie rzeczy przez właściwego starostę, starostę właściwego ze względu na miejsce zamieszkania znalazcy albo jednostkę organizacyjną Policji albo Żandarmerii Wojskowej stwierdza się w protokole.",
+     "akt": "DU/2015/397",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odpis protokołu wydaje się znalazcy na jego żądanie",
+     "akt": "DU/2015/397",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie i spójnie z terminologią ustawy zastępuje odesłanie do nieistniejącego poświadczenia odesłaniem do protokołu z art. 13 ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 121.5,
+ "tokeny_wejscia": 27858,
+ "tokeny_wyjscia": 18121,
+ "wyciag": false,
+ "proby": 1
+}

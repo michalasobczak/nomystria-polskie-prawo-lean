@@ -1,0 +1,227 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2015/1272",
+ "raport": "analizy/DU_2015_1272.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2015_1272.md": "488cd2aba6b4bc66a3e8d1d0d38da5119572dc691f75215150eb617aabcd27f9",
+  "dane/ustawy/2015/2015-1272-o-kontroli-niektorych-inwestycji.md": "68171a30e1e5cbb80f91f7675c889eec2190a8a310a05deac81c9cde5447c89e",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Z tekstu ustawy wynika realna kolizja między art. 12a ust. 2 a art. 12e ust. 5. Reżim art. 5–12 dotyczy wyłącznie podmiotów podlegających ochronie z wykazu (art. 1 pkt 1, art. 3 ust. 1 pkt 5), więc art. 12e ust. 5 może działać tylko wobec takich podmiotów, przyznając pierwszeństwo obowiązkowi z art. 12f. Tymczasem art. 12a ust. 2 wyłącza stosowanie art. 12b–12k w sprawach podmiotów z wykazu prowadzonych przez organy z art. 3 ust. 1 pkt 6. Żaden inny przepis ustawy ani KPA nie rozstrzyga pierwszeństwa, a próba zawężającej wykładni zwrotu o sprawach „prowadzonych” prowadzi do błędnego koła przy ustalaniu organu właściwego przed złożeniem zawiadomienia, grożąc nieważnością czynności i odpowiedzialnością karną.",
+   "cytaty": [
+    {
+     "tekst": "Przepisów art. 12b–12k nie stosuje się do spraw dotyczących podmiotu podlegającego ochronie, o którym mowa w art. 3 ust. 1 pkt 5, prowadzonych przez organ kontroli, o którym mowa w art. 3 ust. 1 pkt 6.",
+     "akt": "DU/2015/1272",
+     "jednostka": "art. 12a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obowiązek zawiadomienia, o którym mowa w art. 5, nie powstaje w przypadku, gdy zamiar lub nabycie lub osiągnięcie istotnego uczestnictwa albo nabycie dominacji skutkuje obowiązkiem zawiadomienia, o którym mowa w art. 12f ust. 1–4.",
+     "akt": "DU/2015/1272",
+     "jednostka": "art. 12e ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "skutkującym nabyciem lub osiągnięciem istotnego uczestnictwa albo nabyciem dominacji nad spółką, będącą podmiotem podlegającym ochronie",
+     "akt": "DU/2015/1272",
+     "jednostka": "art. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Wariant A wyłącza z kontroli transakcje wobec podmiotów z wykazu objęte tylko art. 12c (np. dzierżawę przedsiębiorstwa lub próg 40 %), a Wariant B dzieli kontrolę progów tego samego podmiotu między dwa różne organy.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa wyraźnie rozdziela termin na wydanie decyzji (90 albo 120 dni) od odrębnego terminu na jej doręczenie (2 albo 7 dni roboczych od wydania), uznając oba terminy za zachowane już z chwilą nadania przesyłki pocztowej (art. 9 ust. 5, art. 12h ust. 8). Z kolei obowiązek wstrzymania się od dokonania czynności ustaje z upływem terminu na wydanie decyzji (art. 9 ust. 8, art. 12h ust. 11). Dodatkowo postanowienie o wszczęciu postępowania kontrolnego z art. 12h ust. 5 pkt 2 nie ma żadnego terminu doręczenia. Art. 110 § 1 KPA ani klauzula warunku z art. 9 ust. 9 nie usuwają tego rozjazdu: powstaje luka czasowa, w której inwestor nie zna sprzeciwu, a skutek dokonanej transakcji pozostaje sporny.",
+   "cytaty": [
+    {
+     "tekst": "Decyzja w sprawie wszczętej zgodnie z ust. 1, jest wydawana niepóźniej niż w terminie 90 dni od dnia otrzymania zawiadomienia albo wszczęcia postępowania z urzędu, przy czym doręczana jest niepóźniej niż w terminie 2 dni roboczych od dnia jej wydania",
+     "akt": "DU/2015/1272",
+     "jednostka": "art. 9 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Terminy te uważa się za zachowane, jeżeli przed ich upływem decyzja została nadana w placówce pocztowej operatora wyznaczonego",
+     "akt": "DU/2015/1272",
+     "jednostka": "art. 9 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot składający zawiadomienie jest obowiązany do wstrzymania się od dokonania czynności objętej zawiadomieniem do czasu upływu terminu, w jakim decyzja powinna zostać wydana.",
+     "akt": "DU/2015/1272",
+     "jednostka": "art. 9 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzja w sprawie wszczętej zgodnie z ust. 5 pkt 2 jest wydawana niepóźniej niż w terminie 120 dni od dnia wszczęcia postępowania kontrolnego, przy czym jest doręczana niepóźniej niż w terminie 7 dni roboczych od dnia jej wydania",
+     "akt": "DU/2015/1272",
+     "jednostka": "art. 12h ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot składający zawiadomienie, o którym mowa w art. 12f ust. 1 i 2, jest obowiązany do wstrzymania się od dokonania czynności objętej zawiadomieniem do czasu upływu terminu, w jakim decyzja powinna zostać wydana.",
+     "akt": "DU/2015/1272",
+     "jednostka": "art. 12h ust. 11",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja nie domyka luki czasu doręczenia przesyłki pocztowej po nadaniu w ostatnim z 2 albo 7 dni roboczych, a zakończenie obowiązku z dniem doręczenia „decyzji kończącej postępowanie” dosłownie obejmuje także decyzję o sprzeciwie.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa statuuje obowiązek wstrzymania się od dokonania czynności (art. 9 ust. 8, art. 12h ust. 11), lecz katalog sankcji cywilnoprawnych w art. 12 ust. 1 i art. 12k ust. 1 obejmuje tylko brak zawiadomienia albo działanie „pomimo” już zgłoszonego sprzeciwu, a przepisy karne (art. 15, art. 16a) dotyczą wyłącznie braku zawiadomienia. Art. 58 § 1 KC nie zamyka tej luki w sposób pewny: z uwagi na wyczerpująco ujęte katalogi nieważności w art. 12 ust. 1 i art. 12k ust. 1 (powiązane z ust. 4 i 5) jego zastosowanie jest sporne, a gdyby miał działać obok ustawy, unieważniałby też transakcje bez zastrzeżeń organu, nadal bez instrumentów z art. 12 ust. 4–5.",
+   "cytaty": [
+    {
+     "tekst": "Podmiot składający zawiadomienie jest obowiązany do wstrzymania się od dokonania czynności objętej zawiadomieniem do czasu upływu terminu, w jakim decyzja powinna zostać wydana.",
+     "akt": "DU/2015/1272",
+     "jednostka": "art. 9 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "pomimo zgłoszenia sprzeciwu, o którym mowa w art. 11 ust. 1",
+     "akt": "DU/2015/1272",
+     "jednostka": "art. 12 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "pomimo wydania decyzji o sprzeciwie, o której mowa w art. 12j ust. 1",
+     "akt": "DU/2015/1272",
+     "jednostka": "art. 12k ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto bez złożenia zawiadomienia nabywa lub osiąga istotne uczestnictwo lub nabywa dominację",
+     "akt": "DU/2015/1272",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Uzależnienie nieważności wyłącznie od późniejszego sprzeciwu pozostawia naruszenie obowiązku wstrzymania się bez żadnej sankcji przy braku sprzeciwu i tworzy okres niepewności co do wstecznej nieważności czynności.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z5": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przepisy karne art. 16 ust. 2 i art. 16b ust. 2 uzależniają odpowiedzialność m.in. od tego, czy sprawca mógł się dowiedzieć o braku zawiadomienia „na podstawie danych udostępnianych na podstawie ustawy”. W całym tekście ustawy słowo „ustawa” bez dookreślenia oznacza samą ustawę o kontroli niektórych inwestycji, która nie przewiduje jednak żadnego jawnego rejestru ani mechanizmu udostępniania danych o złożonych zawiadomieniach lub stanie uczestnictwa (rozporządzenie z art. 4 ust. 2 dotyczy tylko wykazu podmiotów chronionych, a art. 14a–14b sprawozdawczości unijnej). Próba szerokiej wykładni odsyłającej do nieokreślonych innych ustaw narusza standard określoności czynu zabronionego z art. 42 ust. 1 Konstytucji.",
+   "cytaty": [
+    {
+     "tekst": "jeżeli o tej okoliczności wiedział albo mógł się dowiedzieć na podstawie danych udostępnianych na podstawie ustawy.",
+     "akt": "DU/2015/1272",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wykonuje prawa z udziałów albo akcji w imieniu podmiotu, który mimo obowiązku nie dokonał zawiadomienia o osiągnięciu znaczącego uczestnictwa w podmiocie objętym ochroną, jeżeli o tej okoliczności wiedział albo mógł się dowiedzieć na podstawie danych udostępnianych na podstawie ustawy.",
+     "akt": "DU/2015/1272",
+     "jednostka": "art. 16b ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Rejestry jawne i ujawnienia na podstawie przepisów odrębnych nie informują o tym, czy akcjonariusz złożył zawiadomienie organowi kontroli, więc lepszy jest wariant alternatywny polegający na skreśleniu wadliwego członu.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  },
+  "Z6": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 12a dzieli się na ust. 1 i ust. 2, przy czym pkt 1 wraz z literami a i b znajduje się w ust. 1. Oba odesłania w art. 12e ust. 1 i ust. 4 pomijają oznaczenie ustępu, wskazując nieistniejące jednostki „art. 12a pkt 1 lit. a albo b” oraz „art. 12a pkt 1”. Jest to niewątpliwy błąd redakcyjny wynikający bezpośrednio z tekstu ustawy. Ponieważ art. 12a ust. 2 nie zawiera punktów, kierunek odesłania da się jednoznacznie odtworzyć w drodze wykładni i wada nie wywołuje realnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "W związku z sytuacją wywołaną COVID-19 lub sytuacją międzynarodową zakłócającą rynek lub konkurencję, przepisy art. 12b–12k oraz art. 16a i art. 16b, określają:",
+     "akt": "DU/2015/1272",
+     "jednostka": "art. 12a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obowiązek zawiadomienia, o którym mowa w art. 12f ust. 1–4, powstaje w przypadku, w którym podmiot, określony w art. 12a pkt 1 lit. a albo b:",
+     "akt": "DU/2015/1272",
+     "jednostka": "art. 12e ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Spółki zależne od podmiotu, o którym mowa w art. 12a pkt 1, lub jego oddziały lub przedstawicielstwa będą uznawane za podmioty niemające swojej siedziby na terytorium państwa członkowskiego.",
+     "akt": "DU/2015/1272",
+     "jednostka": "art. 12e ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja dokładnie koryguje oba wadliwe odesłania, wymaga jedynie technicznej zmiany oznaczenia wyliczenia z liter „a)” i „b)” na punkty „1)” i „2)”.",
+   "oznaczenie_w_zapytaniu": "Z5"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Poza etapem wstępnym z art. 12h ust. 5 pkt 1 (decyzja o odmowie wszczęcia postępowania kontrolnego i braku sprzeciwu) ustawa nie przewiduje ani rozstrzygnięcia potwierdzającego brak sprzeciwu po pełnym postępowaniu (art. 9–11, art. 12h ust. 8–12j), ani wyraźnego skutku upływu terminu 90 albo 120 dni. Stosowany przez art. 11 ust. 5 KPA wymaga dla milczącego załatwienia wyraźnego przepisu szczególnego (art. 122a § 1 KPA), którego ustawa nie zawiera, a art. 104 § 1 i art. 105 § 1 KPA nie rozstrzygają ani o formie pozytywnego zakończenia sprawy, ani o tym, czy terminy na sprzeciw mają charakter zawity dla organu.",
+   "cytaty": [
+    {
+     "tekst": "Decyzja w sprawie wszczętej zgodnie z ust. 1, jest wydawana niepóźniej niż w terminie 90 dni od dnia otrzymania zawiadomienia albo wszczęcia postępowania z urzędu",
+     "akt": "DU/2015/1272",
+     "jednostka": "art. 9 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ kontroli, w drodze decyzji, zgłasza sprzeciw do nabycia udziałów albo akcji lub praw z udziałów albo akcji albo objęcia udziałów albo akcji spółki, będącej podmiotem podlegającym ochronie",
+     "akt": "DU/2015/1272",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "decyzję o odmowie wszczęcia postępowania kontrolnego i braku sprzeciwu wobec nabycia lub osiągnięcia znaczącego uczestnictwa albo nabycia dominacji, albo",
+     "akt": "DU/2015/1272",
+     "jednostka": "art. 12h ust. 5 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ kontroli, w drodze decyzji, zgłasza sprzeciw wobec nabycia lub osiągnięcia znaczącego uczestnictwa albo nabycia dominacji nad podmiotem objętym ochroną w rozumieniu art. 12d",
+     "akt": "DU/2015/1272",
+     "jednostka": "art. 12j ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 9 ust. 5a błędnie nazywa decyzję z art. 11 ust. 2 sprzeciwem, art. 12h ust. 8a nie wyłącza spraw wszczętych z urzędu i pomija termin 30 dni z ust. 5, a oba przepisy nie przewidują wcześniejszej decyzji o braku sprzeciwu.",
+   "oznaczenie_w_zapytaniu": "Z6"
+  }
+ },
+ "czas_s": 205.3,
+ "tokeny_wejscia": 44333,
+ "tokeny_wyjscia": 32433,
+ "wyciag": false,
+ "proby": 1
+}
