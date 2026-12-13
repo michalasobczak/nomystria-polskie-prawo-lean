@@ -171,7 +171,7 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 - **Przeanalizowano:** 440 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
 - **Problemy:** 1271 (waga wysoka: 20, średnia: 899, niska: 352)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1), [o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytor…](analizy/DU_2022_583.md) (1), [o ochotniczych strażach pożarnych](analizy/DU_2021_2490.md) (1), [o kasach zapomogowo-pożyczkowych](analizy/DU_2021_1666.md) (1), [o Państwowej Komisji do spraw przeciwdziałania wykorzystaniu seksualne…](analizy/DU_2019_1820.md) (1), [o Rzeczniku Małych i Średnich Przedsiębiorców](analizy/DU_2018_648.md) (1), [o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu](analizy/DU_2018_723.md) (1), [o Sądzie Najwyższym](analizy/DU_2018_5.md) (1), [o Prokuratorii Generalnej Rzeczypospolitej Polskiej](analizy/DU_2016_2261.md) (1), [o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym](analizy/DU_2016_2072.md) (1), [o statusie sędziów Trybunału Konstytucyjnego](analizy/DU_2016_2073.md) (1), [o inwestycjach w zakresie elektrowni wiatrowych](analizy/DU_2016_961.md) (1), [o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i och…](analizy/DU_2016_862.md) (1), [o ochronie zwierząt wykorzystywanych do celów naukowych lub edukacyjny…](analizy/DU_2015_266.md) (1), [o Polskiej Agencji Kosmicznej](analizy/DU_2014_1533.md) (1)
-- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 746 z 777 ocenionych problemów potwierdzonych; zweryfikowano 247 z 404 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
+- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 1216 z 1265 ocenionych problemów potwierdzonych; zweryfikowano 402 z 404 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
 - **Następna:** o przewozie towarów niebezpiecznych (DU/2011/1367)
 
 Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie. „Weryfikacja”: problemy potwierdzone przez drugi model w ślepej ocenie, z odsyłaczem do werdyktów; „–” gdy nie ma czego weryfikować (0 problemów), „czeka” gdy weryfikacja jeszcze nie objęła raportu.
@@ -181,179 +181,179 @@ Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); 
 | 440 | 2011-09-16 | [DU/2011/1370](analizy/DU_2011_1370.md) | 2 | czeka | 2026-12-13 21:53 |
 | 439 | 2011-09-16 | [DU/2011/1371](analizy/DU_2011_1371.md) | 4 | czeka | 2026-12-13 21:48 |
 | 438 | 2011-09-16 | [DU/2011/1378](analizy/DU_2011_1378.md) | 0 | – | 2026-12-13 21:42 |
-| 437 | 2011-09-16 | [DU/2011/1385](analizy/DU_2011_1385.md) | 5 | czeka | 2026-12-13 20:28 |
-| 436 | 2011-09-16 | [DU/2011/1386](analizy/DU_2011_1386.md) | 2 | czeka | 2026-12-13 20:17 |
-| 435 | 2012-03-02 | [DU/2012/362](analizy/DU_2012_362.md) | 3 | czeka | 2026-12-13 20:10 |
+| 437 | 2011-09-16 | [DU/2011/1385](analizy/DU_2011_1385.md) | 5 | [5/5 (100%)](analizy/weryfikacja/DU_2011_1385.json) | 2026-12-13 20:28 |
+| 436 | 2011-09-16 | [DU/2011/1386](analizy/DU_2011_1386.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2011_1386.json) | 2026-12-13 20:17 |
+| 435 | 2012-03-02 | [DU/2012/362](analizy/DU_2012_362.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2012_362.json) | 2026-12-13 20:10 |
 | 434 | 2012-03-16 | [DU/2012/459](analizy/DU_2012_459.md) | 0 | – | 2026-12-13 20:03 |
-| 433 | 2012-06-15 | [DU/2012/769](analizy/DU_2012_769.md) | 1 | czeka | 2026-12-13 20:01 |
-| 432 | 2012-06-28 | [DU/2012/891](analizy/DU_2012_891.md) | 2 | czeka | 2026-12-13 19:54 |
+| 433 | 2012-06-15 | [DU/2012/769](analizy/DU_2012_769.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2012_769.json) | 2026-12-13 20:01 |
+| 432 | 2012-06-28 | [DU/2012/891](analizy/DU_2012_891.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2012_891.json) | 2026-12-13 19:54 |
 | 431 | 2012-06-28 | [DU/2012/915](analizy/DU_2012_915.md) | 0 | – | 2026-12-13 19:48 |
 | 430 | 2012-07-27 | [DU/2012/969](analizy/DU_2012_969.md) | 0 | – | 2026-12-13 19:46 |
-| 429 | 2012-08-31 | [DU/2012/1068](analizy/DU_2012_1068.md) | 6 | czeka | 2026-12-13 19:44 |
-| 428 | 2012-09-14 | [DU/2012/1203](analizy/DU_2012_1203.md) | 1 | czeka | 2026-12-13 19:34 |
-| 427 | 2012-11-09 | [DU/2012/1512](analizy/DU_2012_1512.md) | 6 | czeka | 2026-12-13 19:27 |
-| 426 | 2012-11-09 | [DU/2012/1551](analizy/DU_2012_1551.md) | 3 | czeka | 2026-12-13 19:18 |
-| 425 | 2012-11-16 | [DU/2012/1342](analizy/DU_2012_1342.md) | 1 | czeka | 2026-12-13 19:11 |
-| 424 | 2012-11-23 | [DU/2012/1529](analizy/DU_2012_1529.md) | 6 | czeka | 2026-12-13 19:07 |
-| 423 | 2012-12-14 | [DU/2013/21](analizy/DU_2013_21.md) | 5 | czeka | 2026-12-13 18:59 |
-| 422 | 2013-03-08 | [DU/2013/403](analizy/DU_2013_403.md) | 3 | czeka | 2026-12-13 18:51 |
-| 421 | 2013-03-08 | [DU/2013/455](analizy/DU_2013_455.md) | 5 | czeka | 2026-12-13 18:43 |
-| 420 | 2013-05-24 | [DU/2013/628](analizy/DU_2013_628.md) | 3 | czeka | 2026-12-13 18:33 |
-| 419 | 2013-06-13 | [DU/2013/888](analizy/DU_2013_888.md) | 3 | czeka | 2026-12-13 18:24 |
-| 418 | 2013-08-30 | [DU/2013/1160](analizy/DU_2013_1160.md) | 2 | czeka | 2026-12-13 18:16 |
+| 429 | 2012-08-31 | [DU/2012/1068](analizy/DU_2012_1068.md) | 6 | [6/6 (100%)](analizy/weryfikacja/DU_2012_1068.json) | 2026-12-13 19:44 |
+| 428 | 2012-09-14 | [DU/2012/1203](analizy/DU_2012_1203.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2012_1203.json) | 2026-12-13 19:34 |
+| 427 | 2012-11-09 | [DU/2012/1512](analizy/DU_2012_1512.md) | 6 | [6/6 (100%)](analizy/weryfikacja/DU_2012_1512.json) | 2026-12-13 19:27 |
+| 426 | 2012-11-09 | [DU/2012/1551](analizy/DU_2012_1551.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2012_1551.json) | 2026-12-13 19:18 |
+| 425 | 2012-11-16 | [DU/2012/1342](analizy/DU_2012_1342.md) | 1 | [0/1 (0%)](analizy/weryfikacja/DU_2012_1342.json) | 2026-12-13 19:11 |
+| 424 | 2012-11-23 | [DU/2012/1529](analizy/DU_2012_1529.md) | 6 | [6/6 (100%)](analizy/weryfikacja/DU_2012_1529.json) | 2026-12-13 19:07 |
+| 423 | 2012-12-14 | [DU/2013/21](analizy/DU_2013_21.md) | 5 | [4/5 (80%)](analizy/weryfikacja/DU_2013_21.json) | 2026-12-13 18:59 |
+| 422 | 2013-03-08 | [DU/2013/403](analizy/DU_2013_403.md) | 3 | [2/3 (67%)](analizy/weryfikacja/DU_2013_403.json) | 2026-12-13 18:51 |
+| 421 | 2013-03-08 | [DU/2013/455](analizy/DU_2013_455.md) | 5 | [5/5 (100%)](analizy/weryfikacja/DU_2013_455.json) | 2026-12-13 18:43 |
+| 420 | 2013-05-24 | [DU/2013/628](analizy/DU_2013_628.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2013_628.json) | 2026-12-13 18:33 |
+| 419 | 2013-06-13 | [DU/2013/888](analizy/DU_2013_888.md) | 3 | [2/3 (67%)](analizy/weryfikacja/DU_2013_888.json) | 2026-12-13 18:24 |
+| 418 | 2013-08-30 | [DU/2013/1160](analizy/DU_2013_1160.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2013_1160.json) | 2026-12-13 18:16 |
 | 417 | 2013-08-30 | [DU/2013/1251](analizy/DU_2013_1251.md) | 0 | – | 2026-12-13 18:12 |
-| 416 | 2013-09-27 | [DU/2013/1304](analizy/DU_2013_1304.md) | 2 | czeka | 2026-12-13 18:09 |
-| 415 | 2013-10-11 | [DU/2013/1289](analizy/DU_2013_1289.md) | 3 | czeka | 2026-12-13 17:58 |
-| 414 | 2013-10-11 | [DU/2013/1291](analizy/DU_2013_1291.md) | 4 | czeka | 2026-12-13 17:52 |
-| 413 | 2013-11-22 | [DU/2013/1635](analizy/DU_2013_1635.md) | 4 | czeka | 2026-12-13 17:44 |
-| 412 | 2013-11-22 | [DU/2014/24](analizy/DU_2014_24.md) | 3 | czeka | 2026-12-13 17:34 |
-| 411 | 2013-12-12 | [DU/2013/1650](analizy/DU_2013_1650.md) | 1 | czeka | 2026-12-13 17:26 |
-| 410 | 2013-12-13 | [DU/2014/40](analizy/DU_2014_40.md) | 4 | czeka | 2026-12-13 17:20 |
-| 409 | 2013-12-13 | [DU/2014/169](analizy/DU_2014_169.md) | 2 | czeka | 2026-12-13 17:12 |
-| 408 | 2014-02-07 | [DU/2014/295](analizy/DU_2014_295.md) | 2 | czeka | 2026-12-13 17:03 |
-| 407 | 2014-02-21 | [DU/2014/301](analizy/DU_2014_301.md) | 1 | czeka | 2026-12-13 16:58 |
-| 406 | 2014-03-14 | [DU/2014/498](analizy/DU_2014_498.md) | 3 | czeka | 2026-12-13 16:52 |
-| 405 | 2014-04-04 | [DU/2014/567](analizy/DU_2014_567.md) | 1 | czeka | 2026-12-13 16:45 |
-| 404 | 2014-04-04 | [DU/2014/575](analizy/DU_2014_575.md) | 1 | czeka | 2026-12-13 15:01 |
-| 403 | 2014-04-04 | [DU/2014/616](analizy/DU_2014_616.md) | 4 | czeka | 2026-12-13 14:57 |
-| 402 | 2014-05-09 | [DU/2014/768](analizy/DU_2014_768.md) | 1 | czeka | 2026-12-13 14:48 |
-| 401 | 2014-05-09 | [DU/2014/915](analizy/DU_2014_915.md) | 3 | czeka | 2026-12-13 14:44 |
-| 400 | 2014-05-30 | [DU/2014/827](analizy/DU_2014_827.md) | 2 | czeka | 2026-12-13 14:39 |
+| 416 | 2013-09-27 | [DU/2013/1304](analizy/DU_2013_1304.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2013_1304.json) | 2026-12-13 18:09 |
+| 415 | 2013-10-11 | [DU/2013/1289](analizy/DU_2013_1289.md) | 3 | [2/3 (67%)](analizy/weryfikacja/DU_2013_1289.json) | 2026-12-13 17:58 |
+| 414 | 2013-10-11 | [DU/2013/1291](analizy/DU_2013_1291.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2013_1291.json) | 2026-12-13 17:52 |
+| 413 | 2013-11-22 | [DU/2013/1635](analizy/DU_2013_1635.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2013_1635.json) | 2026-12-13 17:44 |
+| 412 | 2013-11-22 | [DU/2014/24](analizy/DU_2014_24.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2014_24.json) | 2026-12-13 17:34 |
+| 411 | 2013-12-12 | [DU/2013/1650](analizy/DU_2013_1650.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2013_1650.json) | 2026-12-13 17:26 |
+| 410 | 2013-12-13 | [DU/2014/40](analizy/DU_2014_40.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2014_40.json) | 2026-12-13 17:20 |
+| 409 | 2013-12-13 | [DU/2014/169](analizy/DU_2014_169.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2014_169.json) | 2026-12-13 17:12 |
+| 408 | 2014-02-07 | [DU/2014/295](analizy/DU_2014_295.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2014_295.json) | 2026-12-13 17:03 |
+| 407 | 2014-02-21 | [DU/2014/301](analizy/DU_2014_301.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2014_301.json) | 2026-12-13 16:58 |
+| 406 | 2014-03-14 | [DU/2014/498](analizy/DU_2014_498.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2014_498.json) | 2026-12-13 16:52 |
+| 405 | 2014-04-04 | [DU/2014/567](analizy/DU_2014_567.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2014_567.json) | 2026-12-13 16:45 |
+| 404 | 2014-04-04 | [DU/2014/575](analizy/DU_2014_575.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2014_575.json) | 2026-12-13 15:01 |
+| 403 | 2014-04-04 | [DU/2014/616](analizy/DU_2014_616.md) | 4 | [3/4 (75%)](analizy/weryfikacja/DU_2014_616.json) | 2026-12-13 14:57 |
+| 402 | 2014-05-09 | [DU/2014/768](analizy/DU_2014_768.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2014_768.json) | 2026-12-13 14:48 |
+| 401 | 2014-05-09 | [DU/2014/915](analizy/DU_2014_915.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2014_915.json) | 2026-12-13 14:44 |
+| 400 | 2014-05-30 | [DU/2014/827](analizy/DU_2014_827.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2014_827.json) | 2026-12-13 14:39 |
 | 399 | 2014-06-10 | [DU/2014/1062](analizy/DU_2014_1062.md) | 0 | – | 2026-12-13 14:33 |
-| 398 | 2014-06-26 | [DU/2014/932](analizy/DU_2014_932.md) | 4 | czeka | 2026-12-13 14:31 |
-| 397 | 2014-07-11 | [DU/2014/1146](analizy/DU_2014_1146.md) | 2 | czeka | 2026-12-13 14:23 |
-| 396 | 2014-07-11 | [DU/2014/1195](analizy/DU_2014_1195.md) | 2 | czeka | 2026-12-13 14:15 |
-| 395 | 2014-08-29 | [DU/2014/1200](analizy/DU_2014_1200.md) | 4 | czeka | 2026-12-13 14:10 |
-| 394 | 2014-09-26 | [DU/2014/1533](analizy/DU_2014_1533.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 4 | czeka | 2026-12-13 14:02 |
-| 393 | 2014-10-23 | [DU/2014/1585](analizy/DU_2014_1585.md) | 3 | czeka | 2026-12-13 13:54 |
+| 398 | 2014-06-26 | [DU/2014/932](analizy/DU_2014_932.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2014_932.json) | 2026-12-13 14:31 |
+| 397 | 2014-07-11 | [DU/2014/1146](analizy/DU_2014_1146.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2014_1146.json) | 2026-12-13 14:23 |
+| 396 | 2014-07-11 | [DU/2014/1195](analizy/DU_2014_1195.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2014_1195.json) | 2026-12-13 14:15 |
+| 395 | 2014-08-29 | [DU/2014/1200](analizy/DU_2014_1200.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2014_1200.json) | 2026-12-13 14:10 |
+| 394 | 2014-09-26 | [DU/2014/1533](analizy/DU_2014_1533.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 4 | [4/4 (100%)](analizy/weryfikacja/DU_2014_1533.json) | 2026-12-13 14:02 |
+| 393 | 2014-10-23 | [DU/2014/1585](analizy/DU_2014_1585.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2014_1585.json) | 2026-12-13 13:54 |
 | 392 | 2014-11-07 | [DU/2014/1662](analizy/DU_2014_1662.md) | 0 | – | 2026-12-13 13:47 |
-| 391 | 2014-11-28 | [DU/2014/1741](analizy/DU_2014_1741.md) | 5 | czeka | 2026-12-13 13:44 |
-| 390 | 2014-11-28 | [DU/2014/1822](analizy/DU_2014_1822.md) | 2 | czeka | 2026-12-13 13:33 |
-| 389 | 2014-11-28 | [DU/2015/21](analizy/DU_2015_21.md) | 4 | czeka | 2026-12-13 13:26 |
-| 388 | 2014-12-05 | [DU/2014/1863](analizy/DU_2014_1863.md) | 3 | czeka | 2026-12-13 13:19 |
-| 387 | 2014-12-19 | [DU/2015/222](analizy/DU_2015_222.md) | 6 | czeka | 2026-12-13 13:11 |
-| 386 | 2015-01-15 | [DU/2015/238](analizy/DU_2015_238.md) | 6 | czeka | 2026-12-13 13:01 |
-| 385 | 2015-01-15 | [DU/2015/266](analizy/DU_2015_266.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 3 | czeka | 2026-12-13 12:51 |
-| 384 | 2015-01-15 | [DU/2015/337](analizy/DU_2015_337.md) | 2 | czeka | 2026-12-13 12:43 |
-| 383 | 2015-02-20 | [DU/2015/349](analizy/DU_2015_349.md) | 3 | czeka | 2026-12-13 12:38 |
-| 382 | 2015-02-20 | [DU/2015/378](analizy/DU_2015_378.md) | 4 | czeka | 2026-12-13 12:28 |
-| 381 | 2015-02-20 | [DU/2015/397](analizy/DU_2015_397.md) | 4 | czeka | 2026-12-13 12:19 |
-| 380 | 2015-02-20 | [DU/2015/478](analizy/DU_2015_478.md) | 4 | czeka | 2026-12-13 12:13 |
-| 379 | 2015-03-20 | [DU/2015/693](analizy/DU_2015_693.md) | 2 | czeka | 2026-12-13 12:04 |
-| 378 | 2015-05-15 | [DU/2015/881](analizy/DU_2015_881.md) | 2 | czeka | 2026-12-13 11:55 |
-| 377 | 2015-05-15 | [DU/2015/978](analizy/DU_2015_978.md) | 2 | czeka | 2026-12-13 11:48 |
-| 376 | 2015-05-27 | [DU/2015/1130](analizy/DU_2015_1130.md) | 1 | czeka | 2026-12-13 11:40 |
-| 375 | 2015-06-12 | [DU/2015/1223](analizy/DU_2015_1223.md) | 3 | czeka | 2026-12-13 11:34 |
-| 374 | 2015-06-25 | [DU/2015/1087](analizy/DU_2015_1087.md) | 2 | czeka | 2026-12-13 11:26 |
-| 373 | 2015-06-25 | [DU/2015/1274](analizy/DU_2015_1274.md) | 3 | czeka | 2026-12-13 11:18 |
-| 372 | 2015-07-10 | [DU/2015/1322](analizy/DU_2015_1322.md) | 2 | czeka | 2026-12-13 11:11 |
-| 371 | 2015-07-10 | [DU/2015/1358](analizy/DU_2015_1358.md) | 4 | czeka | 2026-12-13 11:04 |
-| 370 | 2015-07-24 | [DU/2015/1240](analizy/DU_2015_1240.md) | 5 | czeka | 2026-12-13 10:56 |
-| 369 | 2015-07-24 | [DU/2015/1265](analizy/DU_2015_1265.md) | 3 | czeka | 2026-12-13 10:47 |
-| 368 | 2015-07-24 | [DU/2015/1272](analizy/DU_2015_1272.md) | 6 | czeka | 2026-12-13 10:36 |
-| 367 | 2015-07-24 | [DU/2015/1485](analizy/DU_2015_1485.md) | 3 | czeka | 2026-12-13 10:26 |
-| 366 | 2015-08-05 | [DU/2015/1255](analizy/DU_2015_1255.md) | 5 | czeka | 2026-12-13 10:19 |
-| 365 | 2015-08-05 | [DU/2015/1348](analizy/DU_2015_1348.md) | 5 | czeka | 2026-12-13 10:11 |
-| 364 | 2015-08-05 | [DU/2015/1418](analizy/DU_2015_1418.md) | 1 | czeka | 2026-12-13 10:01 |
-| 363 | 2015-08-05 | [DU/2015/1513](analizy/DU_2015_1513.md) | 5 | czeka | 2026-12-13 09:56 |
-| 362 | 2015-08-05 | [DU/2015/1569](analizy/DU_2015_1569.md) | 4 | czeka | 2026-12-13 09:47 |
-| 361 | 2015-09-11 | [DU/2015/1688](analizy/DU_2015_1688.md) | 4 | czeka | 2026-12-13 09:36 |
-| 360 | 2015-09-11 | [DU/2015/1824](analizy/DU_2015_1824.md) | 1 | czeka | 2026-12-13 09:29 |
-| 359 | 2015-09-11 | [DU/2015/1844](analizy/DU_2015_1844.md) | 3 | czeka | 2026-12-13 09:23 |
-| 358 | 2015-09-11 | [DU/2015/1916](analizy/DU_2015_1916.md) | 3 | czeka | 2026-12-13 09:16 |
+| 391 | 2014-11-28 | [DU/2014/1741](analizy/DU_2014_1741.md) | 5 | [5/5 (100%)](analizy/weryfikacja/DU_2014_1741.json) | 2026-12-13 13:44 |
+| 390 | 2014-11-28 | [DU/2014/1822](analizy/DU_2014_1822.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2014_1822.json) | 2026-12-13 13:33 |
+| 389 | 2014-11-28 | [DU/2015/21](analizy/DU_2015_21.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2015_21.json) | 2026-12-13 13:26 |
+| 388 | 2014-12-05 | [DU/2014/1863](analizy/DU_2014_1863.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2014_1863.json) | 2026-12-13 13:19 |
+| 387 | 2014-12-19 | [DU/2015/222](analizy/DU_2015_222.md) | 6 | [6/6 (100%)](analizy/weryfikacja/DU_2015_222.json) | 2026-12-13 13:11 |
+| 386 | 2015-01-15 | [DU/2015/238](analizy/DU_2015_238.md) | 6 | [6/6 (100%)](analizy/weryfikacja/DU_2015_238.json) | 2026-12-13 13:01 |
+| 385 | 2015-01-15 | [DU/2015/266](analizy/DU_2015_266.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 3 | [3/3 (100%)](analizy/weryfikacja/DU_2015_266.json) | 2026-12-13 12:51 |
+| 384 | 2015-01-15 | [DU/2015/337](analizy/DU_2015_337.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2015_337.json) | 2026-12-13 12:43 |
+| 383 | 2015-02-20 | [DU/2015/349](analizy/DU_2015_349.md) | 3 | [2/3 (67%)](analizy/weryfikacja/DU_2015_349.json) | 2026-12-13 12:38 |
+| 382 | 2015-02-20 | [DU/2015/378](analizy/DU_2015_378.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2015_378.json) | 2026-12-13 12:28 |
+| 381 | 2015-02-20 | [DU/2015/397](analizy/DU_2015_397.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2015_397.json) | 2026-12-13 12:19 |
+| 380 | 2015-02-20 | [DU/2015/478](analizy/DU_2015_478.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2015_478.json) | 2026-12-13 12:13 |
+| 379 | 2015-03-20 | [DU/2015/693](analizy/DU_2015_693.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2015_693.json) | 2026-12-13 12:04 |
+| 378 | 2015-05-15 | [DU/2015/881](analizy/DU_2015_881.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2015_881.json) | 2026-12-13 11:55 |
+| 377 | 2015-05-15 | [DU/2015/978](analizy/DU_2015_978.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2015_978.json) | 2026-12-13 11:48 |
+| 376 | 2015-05-27 | [DU/2015/1130](analizy/DU_2015_1130.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2015_1130.json) | 2026-12-13 11:40 |
+| 375 | 2015-06-12 | [DU/2015/1223](analizy/DU_2015_1223.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2015_1223.json) | 2026-12-13 11:34 |
+| 374 | 2015-06-25 | [DU/2015/1087](analizy/DU_2015_1087.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2015_1087.json) | 2026-12-13 11:26 |
+| 373 | 2015-06-25 | [DU/2015/1274](analizy/DU_2015_1274.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2015_1274.json) | 2026-12-13 11:18 |
+| 372 | 2015-07-10 | [DU/2015/1322](analizy/DU_2015_1322.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2015_1322.json) | 2026-12-13 11:11 |
+| 371 | 2015-07-10 | [DU/2015/1358](analizy/DU_2015_1358.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2015_1358.json) | 2026-12-13 11:04 |
+| 370 | 2015-07-24 | [DU/2015/1240](analizy/DU_2015_1240.md) | 5 | [5/5 (100%)](analizy/weryfikacja/DU_2015_1240.json) | 2026-12-13 10:56 |
+| 369 | 2015-07-24 | [DU/2015/1265](analizy/DU_2015_1265.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2015_1265.json) | 2026-12-13 10:47 |
+| 368 | 2015-07-24 | [DU/2015/1272](analizy/DU_2015_1272.md) | 6 | [6/6 (100%)](analizy/weryfikacja/DU_2015_1272.json) | 2026-12-13 10:36 |
+| 367 | 2015-07-24 | [DU/2015/1485](analizy/DU_2015_1485.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2015_1485.json) | 2026-12-13 10:26 |
+| 366 | 2015-08-05 | [DU/2015/1255](analizy/DU_2015_1255.md) | 5 | [5/5 (100%)](analizy/weryfikacja/DU_2015_1255.json) | 2026-12-13 10:19 |
+| 365 | 2015-08-05 | [DU/2015/1348](analizy/DU_2015_1348.md) | 5 | [5/5 (100%)](analizy/weryfikacja/DU_2015_1348.json) | 2026-12-13 10:11 |
+| 364 | 2015-08-05 | [DU/2015/1418](analizy/DU_2015_1418.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2015_1418.json) | 2026-12-13 10:01 |
+| 363 | 2015-08-05 | [DU/2015/1513](analizy/DU_2015_1513.md) | 5 | [5/5 (100%)](analizy/weryfikacja/DU_2015_1513.json) | 2026-12-13 09:56 |
+| 362 | 2015-08-05 | [DU/2015/1569](analizy/DU_2015_1569.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2015_1569.json) | 2026-12-13 09:47 |
+| 361 | 2015-09-11 | [DU/2015/1688](analizy/DU_2015_1688.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2015_1688.json) | 2026-12-13 09:36 |
+| 360 | 2015-09-11 | [DU/2015/1824](analizy/DU_2015_1824.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2015_1824.json) | 2026-12-13 09:29 |
+| 359 | 2015-09-11 | [DU/2015/1844](analizy/DU_2015_1844.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2015_1844.json) | 2026-12-13 09:23 |
+| 358 | 2015-09-11 | [DU/2015/1916](analizy/DU_2015_1916.md) | 3 | [2/3 (67%)](analizy/weryfikacja/DU_2015_1916.json) | 2026-12-13 09:16 |
 | 357 | 2015-09-25 | [DU/2015/1770](analizy/DU_2015_1770.md) | 0 | – | 2026-12-13 09:06 |
-| 356 | 2015-09-25 | [DU/2015/1994](analizy/DU_2015_1994.md) | 5 | czeka | 2026-12-13 09:04 |
-| 355 | 2015-10-09 | [DU/2015/1712](analizy/DU_2015_1712.md) | 3 | czeka | 2026-12-13 08:50 |
-| 354 | 2015-10-09 | [DU/2015/1777](analizy/DU_2015_1777.md) | 3 | czeka | 2026-12-13 08:43 |
-| 353 | 2015-10-09 | [DU/2015/1925](analizy/DU_2015_1925.md) | 4 | czeka | 2026-12-13 08:36 |
-| 352 | 2015-10-09 | [DU/2015/1926](analizy/DU_2015_1926.md) | 3 | czeka | 2026-12-13 08:28 |
-| 351 | 2015-12-17 | [DU/2015/2292](analizy/DU_2015_2292.md) | 2 | czeka | 2026-12-13 08:20 |
-| 350 | 2015-12-22 | [DU/2016/64](analizy/DU_2016_64.md) | 6 | czeka | 2026-12-13 08:13 |
-| 349 | 2015-12-22 | [DU/2016/65](analizy/DU_2016_65.md) | 3 | czeka | 2026-12-13 08:03 |
-| 348 | 2016-01-15 | [DU/2016/68](analizy/DU_2016_68.md) | 2 | czeka | 2026-12-13 07:54 |
+| 356 | 2015-09-25 | [DU/2015/1994](analizy/DU_2015_1994.md) | 5 | [5/5 (100%)](analizy/weryfikacja/DU_2015_1994.json) | 2026-12-13 09:04 |
+| 355 | 2015-10-09 | [DU/2015/1712](analizy/DU_2015_1712.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2015_1712.json) | 2026-12-13 08:50 |
+| 354 | 2015-10-09 | [DU/2015/1777](analizy/DU_2015_1777.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2015_1777.json) | 2026-12-13 08:43 |
+| 353 | 2015-10-09 | [DU/2015/1925](analizy/DU_2015_1925.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2015_1925.json) | 2026-12-13 08:36 |
+| 352 | 2015-10-09 | [DU/2015/1926](analizy/DU_2015_1926.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2015_1926.json) | 2026-12-13 08:28 |
+| 351 | 2015-12-17 | [DU/2015/2292](analizy/DU_2015_2292.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2015_2292.json) | 2026-12-13 08:20 |
+| 350 | 2015-12-22 | [DU/2016/64](analizy/DU_2016_64.md) | 6 | [6/6 (100%)](analizy/weryfikacja/DU_2016_64.json) | 2026-12-13 08:13 |
+| 349 | 2015-12-22 | [DU/2016/65](analizy/DU_2016_65.md) | 3 | [2/3 (67%)](analizy/weryfikacja/DU_2016_65.json) | 2026-12-13 08:03 |
+| 348 | 2016-01-15 | [DU/2016/68](analizy/DU_2016_68.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2016_68.json) | 2026-12-13 07:54 |
 | 347 | 2016-01-15 | [DU/2016/188](analizy/DU_2016_188.md) | 0 | – | 2026-12-13 07:47 |
-| 346 | 2016-01-28 | [DU/2016/177](analizy/DU_2016_177.md) | 5 | czeka | 2026-12-13 07:43 |
-| 345 | 2016-01-28 | [DU/2016/178](analizy/DU_2016_178.md) | 2 | czeka | 2026-12-13 07:34 |
-| 344 | 2016-02-11 | [DU/2016/195](analizy/DU_2016_195.md) | 3 | czeka | 2026-12-13 07:28 |
+| 346 | 2016-01-28 | [DU/2016/177](analizy/DU_2016_177.md) | 5 | [5/5 (100%)](analizy/weryfikacja/DU_2016_177.json) | 2026-12-13 07:43 |
+| 345 | 2016-01-28 | [DU/2016/178](analizy/DU_2016_178.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2016_178.json) | 2026-12-13 07:34 |
+| 344 | 2016-02-11 | [DU/2016/195](analizy/DU_2016_195.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2016_195.json) | 2026-12-13 07:28 |
 | 343 | 2016-03-18 | [DU/2016/393](analizy/DU_2016_393.md) | 0 | – | 2026-12-13 07:21 |
-| 342 | 2016-04-01 | [DU/2016/744](analizy/DU_2016_744.md) | 4 | czeka | 2026-12-13 07:16 |
-| 341 | 2016-04-13 | [DU/2016/542](analizy/DU_2016_542.md) | 4 | czeka | 2026-12-13 07:08 |
-| 340 | 2016-04-13 | [DU/2016/669](analizy/DU_2016_669.md) | 1 | czeka | 2026-12-13 07:01 |
-| 339 | 2016-04-14 | [DU/2016/585](analizy/DU_2016_585.md) | 1 | czeka | 2026-12-13 06:57 |
+| 342 | 2016-04-01 | [DU/2016/744](analizy/DU_2016_744.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2016_744.json) | 2026-12-13 07:16 |
+| 341 | 2016-04-13 | [DU/2016/542](analizy/DU_2016_542.md) | 4 | [3/4 (75%)](analizy/weryfikacja/DU_2016_542.json) | 2026-12-13 07:08 |
+| 340 | 2016-04-13 | [DU/2016/669](analizy/DU_2016_669.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2016_669.json) | 2026-12-13 07:01 |
+| 339 | 2016-04-14 | [DU/2016/585](analizy/DU_2016_585.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2016_585.json) | 2026-12-13 06:57 |
 | 338 | 2016-04-29 | [DU/2016/781](analizy/DU_2016_781.md) | 0 | – | 2026-12-13 06:52 |
-| 337 | 2016-05-13 | [DU/2016/752](analizy/DU_2016_752.md) | 1 | czeka | 2026-12-13 06:46 |
-| 336 | 2016-05-13 | [DU/2016/862](analizy/DU_2016_862.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 5 | czeka | 2026-12-13 06:41 |
-| 335 | 2016-05-13 | [DU/2016/927](analizy/DU_2016_927.md) | 2 | czeka | 2026-12-13 06:31 |
-| 334 | 2016-05-20 | [DU/2016/831](analizy/DU_2016_831.md) | 6 | czeka | 2026-12-13 06:26 |
-| 333 | 2016-05-20 | [DU/2016/906](analizy/DU_2016_906.md) | 2 | czeka | 2026-12-13 06:17 |
-| 332 | 2016-05-20 | [DU/2016/961](analizy/DU_2016_961.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 5 | czeka | 2026-12-13 06:11 |
-| 331 | 2016-06-09 | [DU/2016/1202](analizy/DU_2016_1202.md) | 4 | czeka | 2026-12-13 06:00 |
-| 330 | 2016-06-10 | [DU/2016/868](analizy/DU_2016_868.md) | 3 | czeka | 2026-12-13 05:53 |
-| 329 | 2016-06-10 | [DU/2016/904](analizy/DU_2016_904.md) | 4 | czeka | 2026-12-13 05:47 |
-| 328 | 2016-06-10 | [DU/2016/996](analizy/DU_2016_996.md) | 6 | czeka | 2026-12-13 05:35 |
-| 327 | 2016-06-22 | [DU/2016/929](analizy/DU_2016_929.md) | 3 | czeka | 2026-12-13 05:23 |
-| 326 | 2016-07-06 | [DU/2016/1155](analizy/DU_2016_1155.md) | 1 | czeka | 2026-12-13 05:16 |
-| 325 | 2016-07-06 | [DU/2016/1206](analizy/DU_2016_1206.md) | 3 | czeka | 2026-12-13 05:12 |
-| 324 | 2016-07-19 | [DU/2016/1340](analizy/DU_2016_1340.md) | 3 | czeka | 2026-12-13 05:06 |
-| 323 | 2016-09-05 | [DU/2016/1444](analizy/DU_2016_1444.md) | 3 | czeka | 2026-12-13 05:00 |
-| 322 | 2016-09-05 | [DU/2016/1454](analizy/DU_2016_1454.md) | 1 | czeka | 2026-12-13 04:54 |
-| 321 | 2016-09-05 | [DU/2016/1579](analizy/DU_2016_1579.md) | 3 | czeka | 2026-12-13 04:48 |
-| 320 | 2016-09-23 | [DU/2016/1823](analizy/DU_2016_1823.md) | 6 | czeka | 2026-12-13 04:39 |
-| 319 | 2016-10-21 | [DU/2016/1920](analizy/DU_2016_1920.md) | 4 | czeka | 2026-12-13 04:30 |
-| 318 | 2016-11-04 | [DU/2016/1860](analizy/DU_2016_1860.md) | 2 | czeka | 2026-12-13 04:21 |
-| 317 | 2016-11-16 | [DU/2016/1947](analizy/DU_2016_1947.md) | 5 | czeka | 2026-12-13 04:14 |
-| 316 | 2016-11-16 | [DU/2016/1948](analizy/DU_2016_1948.md) | 2 | czeka | 2026-12-13 04:06 |
-| 315 | 2016-11-30 | [DU/2016/2072](analizy/DU_2016_2072.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 4 | czeka | 2026-12-13 04:00 |
-| 314 | 2016-11-30 | [DU/2016/2073](analizy/DU_2016_2073.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 5 | czeka | 2026-12-13 03:52 |
+| 337 | 2016-05-13 | [DU/2016/752](analizy/DU_2016_752.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2016_752.json) | 2026-12-13 06:46 |
+| 336 | 2016-05-13 | [DU/2016/862](analizy/DU_2016_862.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 5 | [5/5 (100%)](analizy/weryfikacja/DU_2016_862.json) | 2026-12-13 06:41 |
+| 335 | 2016-05-13 | [DU/2016/927](analizy/DU_2016_927.md) | 2 | [1/2 (50%)](analizy/weryfikacja/DU_2016_927.json) | 2026-12-13 06:31 |
+| 334 | 2016-05-20 | [DU/2016/831](analizy/DU_2016_831.md) | 6 | [6/6 (100%)](analizy/weryfikacja/DU_2016_831.json) | 2026-12-13 06:26 |
+| 333 | 2016-05-20 | [DU/2016/906](analizy/DU_2016_906.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2016_906.json) | 2026-12-13 06:17 |
+| 332 | 2016-05-20 | [DU/2016/961](analizy/DU_2016_961.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 5 | [5/5 (100%)](analizy/weryfikacja/DU_2016_961.json) | 2026-12-13 06:11 |
+| 331 | 2016-06-09 | [DU/2016/1202](analizy/DU_2016_1202.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2016_1202.json) | 2026-12-13 06:00 |
+| 330 | 2016-06-10 | [DU/2016/868](analizy/DU_2016_868.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2016_868.json) | 2026-12-13 05:53 |
+| 329 | 2016-06-10 | [DU/2016/904](analizy/DU_2016_904.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2016_904.json) | 2026-12-13 05:47 |
+| 328 | 2016-06-10 | [DU/2016/996](analizy/DU_2016_996.md) | 6 | [5/6 (83%)](analizy/weryfikacja/DU_2016_996.json) | 2026-12-13 05:35 |
+| 327 | 2016-06-22 | [DU/2016/929](analizy/DU_2016_929.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2016_929.json) | 2026-12-13 05:23 |
+| 326 | 2016-07-06 | [DU/2016/1155](analizy/DU_2016_1155.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2016_1155.json) | 2026-12-13 05:16 |
+| 325 | 2016-07-06 | [DU/2016/1206](analizy/DU_2016_1206.md) | 3 | [2/3 (67%)](analizy/weryfikacja/DU_2016_1206.json) | 2026-12-13 05:12 |
+| 324 | 2016-07-19 | [DU/2016/1340](analizy/DU_2016_1340.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2016_1340.json) | 2026-12-13 05:06 |
+| 323 | 2016-09-05 | [DU/2016/1444](analizy/DU_2016_1444.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2016_1444.json) | 2026-12-13 05:00 |
+| 322 | 2016-09-05 | [DU/2016/1454](analizy/DU_2016_1454.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2016_1454.json) | 2026-12-13 04:54 |
+| 321 | 2016-09-05 | [DU/2016/1579](analizy/DU_2016_1579.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2016_1579.json) | 2026-12-13 04:48 |
+| 320 | 2016-09-23 | [DU/2016/1823](analizy/DU_2016_1823.md) | 6 | [6/6 (100%)](analizy/weryfikacja/DU_2016_1823.json) | 2026-12-13 04:39 |
+| 319 | 2016-10-21 | [DU/2016/1920](analizy/DU_2016_1920.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2016_1920.json) | 2026-12-13 04:30 |
+| 318 | 2016-11-04 | [DU/2016/1860](analizy/DU_2016_1860.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2016_1860.json) | 2026-12-13 04:21 |
+| 317 | 2016-11-16 | [DU/2016/1947](analizy/DU_2016_1947.md) | 5 | [5/5 (100%)](analizy/weryfikacja/DU_2016_1947.json) | 2026-12-13 04:14 |
+| 316 | 2016-11-16 | [DU/2016/1948](analizy/DU_2016_1948.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2016_1948.json) | 2026-12-13 04:06 |
+| 315 | 2016-11-30 | [DU/2016/2072](analizy/DU_2016_2072.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 4 | [3/4 (75%)](analizy/weryfikacja/DU_2016_2072.json) | 2026-12-13 04:00 |
+| 314 | 2016-11-30 | [DU/2016/2073](analizy/DU_2016_2073.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 5 | [5/5 (100%)](analizy/weryfikacja/DU_2016_2073.json) | 2026-12-13 03:52 |
 | 313 | 2016-12-02 | [DU/2016/1984](analizy/DU_2016_1984.md) | 0 | – | 2026-12-13 03:44 |
-| 312 | 2016-12-02 | [DU/2017/32](analizy/DU_2017_32.md) | 5 | czeka | 2026-12-13 03:42 |
+| 312 | 2016-12-02 | [DU/2017/32](analizy/DU_2017_32.md) | 5 | [5/5 (100%)](analizy/weryfikacja/DU_2017_32.json) | 2026-12-13 03:42 |
 | 311 | 2016-12-13 | [DU/2016/2074](analizy/DU_2016_2074.md) | 0 | – | 2026-12-13 03:32 |
-| 310 | 2016-12-14 | [DU/2017/59](analizy/DU_2017_59.md) | 3 | czeka | 2026-12-13 03:29 |
-| 309 | 2016-12-14 | [DU/2017/60](analizy/DU_2017_60.md) | 2 | czeka | 2026-12-13 03:21 |
+| 310 | 2016-12-14 | [DU/2017/59](analizy/DU_2017_59.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2017_59.json) | 2026-12-13 03:29 |
+| 309 | 2016-12-14 | [DU/2017/60](analizy/DU_2017_60.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2017_60.json) | 2026-12-13 03:21 |
 | 308 | 2016-12-15 | [DU/2016/2140](analizy/DU_2016_2140.md) | 0 | – | 2026-12-13 03:14 |
 | 307 | 2016-12-15 | [DU/2016/2176](analizy/DU_2016_2176.md) | 0 | – | 2026-12-13 03:10 |
-| 306 | 2016-12-15 | [DU/2016/2244](analizy/DU_2016_2244.md) | 1 | czeka | 2026-12-13 03:07 |
-| 305 | 2016-12-15 | [DU/2016/2261](analizy/DU_2016_2261.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 3 | czeka | 2026-12-13 03:02 |
-| 304 | 2016-12-15 | [DU/2017/8](analizy/DU_2017_8.md) | 3 | czeka | 2026-12-13 02:54 |
-| 303 | 2016-12-16 | [DU/2016/2259](analizy/DU_2016_2259.md) | 4 | czeka | 2026-12-13 02:49 |
-| 302 | 2016-12-16 | [DU/2016/2260](analizy/DU_2016_2260.md) | 2 | czeka | 2026-12-13 02:41 |
-| 301 | 2017-02-10 | [DU/2017/623](analizy/DU_2017_623.md) | 1 | czeka | 2026-12-13 02:36 |
+| 306 | 2016-12-15 | [DU/2016/2244](analizy/DU_2016_2244.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2016_2244.json) | 2026-12-13 03:07 |
+| 305 | 2016-12-15 | [DU/2016/2261](analizy/DU_2016_2261.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 3 | [3/3 (100%)](analizy/weryfikacja/DU_2016_2261.json) | 2026-12-13 03:02 |
+| 304 | 2016-12-15 | [DU/2017/8](analizy/DU_2017_8.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2017_8.json) | 2026-12-13 02:54 |
+| 303 | 2016-12-16 | [DU/2016/2259](analizy/DU_2016_2259.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2016_2259.json) | 2026-12-13 02:49 |
+| 302 | 2016-12-16 | [DU/2016/2260](analizy/DU_2016_2260.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2016_2260.json) | 2026-12-13 02:41 |
+| 301 | 2017-02-10 | [DU/2017/623](analizy/DU_2017_623.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2017_623.json) | 2026-12-13 02:36 |
 | 300 | 2017-02-10 | [DU/2017/624](analizy/DU_2017_624.md) | 0 | – | 2026-12-13 02:31 |
-| 299 | 2017-02-24 | [DU/2017/599](analizy/DU_2017_599.md) | 3 | czeka | 2026-12-13 02:30 |
-| 298 | 2017-02-24 | [DU/2017/820](analizy/DU_2017_820.md) | 3 | czeka | 2026-12-13 02:22 |
-| 297 | 2017-03-09 | [DU/2017/648](analizy/DU_2017_648.md) | 3 | czeka | 2026-12-13 02:13 |
-| 296 | 2017-03-09 | [DU/2017/708](analizy/DU_2017_708.md) | 3 | czeka | 2026-12-13 02:05 |
-| 295 | 2017-03-09 | [DU/2017/718](analizy/DU_2017_718.md) | 4 | czeka | 2026-12-13 01:56 |
-| 294 | 2017-03-09 | [DU/2017/730](analizy/DU_2017_730.md) | 5 | czeka | 2026-12-13 01:47 |
-| 293 | 2017-03-23 | [DU/2017/819](analizy/DU_2017_819.md) | 4 | czeka | 2026-12-13 01:37 |
-| 292 | 2017-04-07 | [DU/2017/919](analizy/DU_2017_919.md) | 1 | czeka | 2026-12-13 01:28 |
-| 291 | 2017-04-07 | [DU/2017/973](analizy/DU_2017_973.md) | 2 | czeka | 2026-12-13 01:24 |
-| 290 | 2017-04-07 | [DU/2017/990](analizy/DU_2017_990.md) | 2 | czeka | 2026-12-13 01:20 |
-| 289 | 2017-04-07 | [DU/2017/993](analizy/DU_2017_993.md) | 2 | czeka | 2026-12-13 01:15 |
-| 288 | 2017-04-21 | [DU/2017/1051](analizy/DU_2017_1051.md) | 3 | czeka | 2026-12-13 01:10 |
-| 287 | 2017-04-21 | [DU/2017/1132](analizy/DU_2017_1132.md) | 2 | czeka | 2026-12-13 01:04 |
-| 286 | 2017-05-11 | [DU/2017/1089](analizy/DU_2017_1089.md) | 3 | czeka | 2026-12-13 00:54 |
-| 285 | 2017-05-25 | [DU/2017/1086](analizy/DU_2017_1086.md) | 3 | czeka | 2026-12-13 00:46 |
-| 284 | 2017-06-08 | [DU/2017/1473](analizy/DU_2017_1473.md) | 2 | czeka | 2026-12-13 00:37 |
+| 299 | 2017-02-24 | [DU/2017/599](analizy/DU_2017_599.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2017_599.json) | 2026-12-13 02:30 |
+| 298 | 2017-02-24 | [DU/2017/820](analizy/DU_2017_820.md) | 3 | [2/3 (67%)](analizy/weryfikacja/DU_2017_820.json) | 2026-12-13 02:22 |
+| 297 | 2017-03-09 | [DU/2017/648](analizy/DU_2017_648.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2017_648.json) | 2026-12-13 02:13 |
+| 296 | 2017-03-09 | [DU/2017/708](analizy/DU_2017_708.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2017_708.json) | 2026-12-13 02:05 |
+| 295 | 2017-03-09 | [DU/2017/718](analizy/DU_2017_718.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2017_718.json) | 2026-12-13 01:56 |
+| 294 | 2017-03-09 | [DU/2017/730](analizy/DU_2017_730.md) | 5 | [5/5 (100%)](analizy/weryfikacja/DU_2017_730.json) | 2026-12-13 01:47 |
+| 293 | 2017-03-23 | [DU/2017/819](analizy/DU_2017_819.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2017_819.json) | 2026-12-13 01:37 |
+| 292 | 2017-04-07 | [DU/2017/919](analizy/DU_2017_919.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2017_919.json) | 2026-12-13 01:28 |
+| 291 | 2017-04-07 | [DU/2017/973](analizy/DU_2017_973.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2017_973.json) | 2026-12-13 01:24 |
+| 290 | 2017-04-07 | [DU/2017/990](analizy/DU_2017_990.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2017_990.json) | 2026-12-13 01:20 |
+| 289 | 2017-04-07 | [DU/2017/993](analizy/DU_2017_993.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2017_993.json) | 2026-12-13 01:15 |
+| 288 | 2017-04-21 | [DU/2017/1051](analizy/DU_2017_1051.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2017_1051.json) | 2026-12-13 01:10 |
+| 287 | 2017-04-21 | [DU/2017/1132](analizy/DU_2017_1132.md) | 2 | [1/2 (50%)](analizy/weryfikacja/DU_2017_1132.json) | 2026-12-13 01:04 |
+| 286 | 2017-05-11 | [DU/2017/1089](analizy/DU_2017_1089.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2017_1089.json) | 2026-12-13 00:54 |
+| 285 | 2017-05-25 | [DU/2017/1086](analizy/DU_2017_1086.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2017_1086.json) | 2026-12-13 00:46 |
+| 284 | 2017-06-08 | [DU/2017/1473](analizy/DU_2017_1473.md) | 2 | [1/2 (50%)](analizy/weryfikacja/DU_2017_1473.json) | 2026-12-13 00:37 |
 | 283 | 2017-07-07 | [DU/2017/1491](analizy/DU_2017_1491.md) | 0 | – | 2026-12-13 00:31 |
-| 282 | 2017-07-07 | [DU/2017/1530](analizy/DU_2017_1530.md) | 3 | czeka | 2026-12-13 00:26 |
-| 281 | 2017-07-20 | [DU/2017/1529](analizy/DU_2017_1529.md) | 5 | czeka | 2026-12-13 00:18 |
-| 280 | 2017-07-20 | [DU/2017/1566](analizy/DU_2017_1566.md) | 3 | czeka | 2026-12-13 00:09 |
+| 282 | 2017-07-07 | [DU/2017/1530](analizy/DU_2017_1530.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2017_1530.json) | 2026-12-13 00:26 |
+| 281 | 2017-07-20 | [DU/2017/1529](analizy/DU_2017_1529.md) | 5 | [5/5 (100%)](analizy/weryfikacja/DU_2017_1529.json) | 2026-12-13 00:18 |
+| 280 | 2017-07-20 | [DU/2017/1566](analizy/DU_2017_1566.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2017_1566.json) | 2026-12-13 00:09 |
 | 279 | 2017-09-15 | [DU/2017/1774](analizy/DU_2017_1774.md) | 0 | – | 2026-12-13 00:01 |
-| 278 | 2017-09-15 | [DU/2017/1909](analizy/DU_2017_1909.md) | 3 | czeka | 2026-12-12 23:57 |
-| 277 | 2017-09-15 | [DU/2017/2111](analizy/DU_2017_2111.md) | 3 | czeka | 2026-12-12 23:51 |
-| 276 | 2017-10-12 | [DU/2017/1971](analizy/DU_2017_1971.md) | 3 | czeka | 2026-12-12 23:43 |
-| 275 | 2017-10-27 | [DU/2017/2184](analizy/DU_2017_2184.md) | 3 | czeka | 2026-12-12 23:36 |
-| 274 | 2017-10-27 | [DU/2017/2203](analizy/DU_2017_2203.md) | 1 | czeka | 2026-12-12 23:30 |
-| 273 | 2017-10-27 | [DU/2017/2217](analizy/DU_2017_2217.md) | 3 | czeka | 2026-12-12 23:23 |
-| 272 | 2017-11-09 | [DU/2017/2303](analizy/DU_2017_2303.md) | 2 | czeka | 2026-12-12 23:15 |
-| 271 | 2017-11-24 | [DU/2017/2361](analizy/DU_2017_2361.md) | 5 | czeka | 2026-12-12 23:08 |
+| 278 | 2017-09-15 | [DU/2017/1909](analizy/DU_2017_1909.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2017_1909.json) | 2026-12-12 23:57 |
+| 277 | 2017-09-15 | [DU/2017/2111](analizy/DU_2017_2111.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2017_2111.json) | 2026-12-12 23:51 |
+| 276 | 2017-10-12 | [DU/2017/1971](analizy/DU_2017_1971.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2017_1971.json) | 2026-12-12 23:43 |
+| 275 | 2017-10-27 | [DU/2017/2184](analizy/DU_2017_2184.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2017_2184.json) | 2026-12-12 23:36 |
+| 274 | 2017-10-27 | [DU/2017/2203](analizy/DU_2017_2203.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2017_2203.json) | 2026-12-12 23:30 |
+| 273 | 2017-10-27 | [DU/2017/2217](analizy/DU_2017_2217.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2017_2217.json) | 2026-12-12 23:23 |
+| 272 | 2017-11-09 | [DU/2017/2303](analizy/DU_2017_2303.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2017_2303.json) | 2026-12-12 23:15 |
+| 271 | 2017-11-24 | [DU/2017/2361](analizy/DU_2017_2361.md) | 5 | [5/5 (100%)](analizy/weryfikacja/DU_2017_2361.json) | 2026-12-12 23:08 |
 | 270 | 2017-12-08 | [DU/2017/2371](analizy/DU_2017_2371.md) | 0 | – | 2026-12-12 22:58 |
-| 269 | 2017-12-08 | [DU/2017/2383](analizy/DU_2017_2383.md) | 1 | czeka | 2026-12-12 22:56 |
-| 268 | 2017-12-08 | [DU/2018/5](analizy/DU_2018_5.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 3 | czeka | 2026-12-12 22:52 |
-| 267 | 2017-12-08 | [DU/2018/9](analizy/DU_2018_9.md) | 5 | czeka | 2026-12-12 22:44 |
-| 266 | 2017-12-08 | [DU/2018/138](analizy/DU_2018_138.md) | 6 | czeka | 2026-12-12 22:34 |
-| 265 | 2017-12-15 | [DU/2017/2486](analizy/DU_2017_2486.md) | 4 | czeka | 2026-12-12 22:24 |
+| 269 | 2017-12-08 | [DU/2017/2383](analizy/DU_2017_2383.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2017_2383.json) | 2026-12-12 22:56 |
+| 268 | 2017-12-08 | [DU/2018/5](analizy/DU_2018_5.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 3 | [3/3 (100%)](analizy/weryfikacja/DU_2018_5.json) | 2026-12-12 22:52 |
+| 267 | 2017-12-08 | [DU/2018/9](analizy/DU_2018_9.md) | 5 | [5/5 (100%)](analizy/weryfikacja/DU_2018_9.json) | 2026-12-12 22:44 |
+| 266 | 2017-12-08 | [DU/2018/138](analizy/DU_2018_138.md) | 6 | [5/6 (83%)](analizy/weryfikacja/DU_2018_138.json) | 2026-12-12 22:34 |
+| 265 | 2017-12-15 | [DU/2017/2486](analizy/DU_2017_2486.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2017_2486.json) | 2026-12-12 22:24 |
 | 264 | 2018-01-10 | [DU/2018/305](analizy/DU_2018_305.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2018_305.json) | 2026-12-12 16:00 |
 | 263 | 2018-01-11 | [DU/2018/317](analizy/DU_2018_317.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2018_317.json) | 2026-12-12 15:53 |
 | 262 | 2018-01-26 | [DU/2018/416](analizy/DU_2018_416.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2018_416.json) | 2026-12-12 15:45 |
