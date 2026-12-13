@@ -59,7 +59,7 @@ Historia decyzji: 2026-12-11 wybrano weryfikację W jako pierwszą, bo działa b
 ### Zapytanie
 
 - Jedno wywołanie na raport, jak w S005. Zapytanie zawiera prompt weryfikatora, tekst ustawy z `dane/` i znaleziska w losowej kolejności (ziarno = ELI raportu), oznaczone `Z1`, `Z2`… z pełną treścią: problem, scenariusz, przepisy, cytaty, sprawdzone przepisy ogólne, kontrargument, propozycja zmiany.
-- Tekst ustawy: cały plik do 300 tys. znaków; dla większych art. 1, słowniczek ustawowy i jednostki z pola „Przepisy” znalezisk z sąsiednimi jednostkami (jak w S005).
+- Tekst ustawy: cały plik do 300 tys. znaków; dla większych art. 1, słowniczek ustawowy i jednostki z pola „Przepisy” znalezisk z sąsiednimi jednostkami (jak w S005). Gdy i ten wyciąg przekracza limit zapytania, trzeci stopień: te same jednostki bez sąsiednich artykułów. Pole „Przepisy” obejmuje też zakresy „art. X–Y” (PR #10, 2026-12-13).
 - **Ślepa ocena:** bez nagłówka YAML raportu, nazwy modelu autora, numeru znaleziska z raportu i tabeli „Najlepsi kandydaci”.
 - Pierwsza linia promptu zabrania uruchamiania komend i narzędzi. Weryfikator nie potrzebuje narzędzi, bo cały materiał jest w zapytaniu.
 
