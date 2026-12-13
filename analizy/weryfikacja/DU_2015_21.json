@@ -1,0 +1,141 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2015/21",
+ "raport": "analizy/DU_2015_21.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2015_21.md": "ccc55abfe6a8dc1097b86853335a3de2aee5a26469c98e446a56b75d20802401",
+  "dane/ustawy/2015/2015-0021-o-ochronie-i-pomocy-dla-pokrzywdzonego-i-swiadka.md": "583f8248af21bcf49e9a08f21d4f09de0cefdce2524ebe686fefe3459bba11b1",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Z art. 16 ust. 1 i 2 w zw. z art. 12 ust. 3 wynika, że środki wygasają z upływem czasu oznaczonego, a komendant ma do 14 dni na rozpatrzenie wniosku o przedłużenie. Odesłanie w art. 16 ust. 2 celowo pomija art. 12 ust. 7, który ponadto dotyczy wniosku z art. 12 ust. 1 i wyłącza pomoc finansową z art. 7. Ustawa nie wyznacza też terminu wyprzedzającego na złożenie wniosku o przedłużenie, a art. 14 ust. 1 dotyczy zmiany środków, nie obejścia trybu z art. 16 ust. 2. Żaden przepis ogólny (KPA, KC ani ustawa o Policji) nie przedłuża z mocy prawa prawa do lokalu tymczasowego i pomocy finansowej po wygaśnięciu zarządzenia.",
+   "cytaty": [
+    {
+     "tekst": "Środki ochrony i pomocy stosuje się na czas oznaczony wskazany w zarządzeniu w przedmiocie środków ochrony i pomocy.",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli okoliczności uzasadniające udzielenie środka ochrony i pomocy nie ustały, właściwy komendant Policji, na wniosek osoby chronionej albo na wniosek sądu lub organu prowadzącego postępowanie przygotowawcze, może za zgodą osoby chronionej wydać zarządzenie o udzieleniu środków ochrony i pomocy na dalszy czas oznaczony. Przepisy art. 12 ust. 2–6 stosuje się odpowiednio.",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W szczególnie uzasadnionych przypadkach po złożeniu wniosku, o którym mowa w ust. 1, można stosować środki ochrony i pomocy do czasu jego rozpatrzenia. Przepisów art. 7 nie stosuje się.",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 12 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja powinna uzależnić tymczasowe przedłużenie na wniosek sądu lub organu od zgody osoby chronionej oraz wyraźnie zastrzec możliwość wcześniejszego uchylenia środków na podstawie art. 17.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Choć sama nazwa wniosku o ponowne rozpatrzenie sprawy w art. 12 ust. 5 pozwala w drodze wykładni wskazać ten sam organ, przepis rzeczywiście nie określa terminu jego rozpatrzenia ani trybu powiadomienia o wyniku, a termin z art. 12 ust. 3 odnosi się wyłącznie do pierwotnego wniosku. Stosowanie KPA do niejawnych zarządzeń (art. 18 ust. 2) pozostaje sporne i nie zamyka tej luki. Jeszcze wyraźniejsza jest luka w art. 14 ust. 1, który w przeciwieństwie do art. 17 ust. 5 nie odsyła do art. 12 ust. 4 i 5, pozbawiając osobę chronioną środka kontroli przy istotnym ograniczeniu ochrony lub pomocy finansowej, a sąd i prokuratora informacji o zmianie.",
+   "cytaty": [
+    {
+     "tekst": "Osoba, której odmówiono udzielenia środków ochrony i pomocy, może w terminie 7 dni od dnia powiadomienia o odmowie złożyć wniosek o ponowne rozpatrzenie sprawy.",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 12 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściwy komendant Policji, po wysłuchaniu osoby chronionej, może zmieniać zastosowane środki ochrony i pomocy, w tym wysokość pomocy finansowej, odpowiednio do okoliczności.",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do zarządzenia w przedmiocie uchylenia środków ochrony i pomocy stosuje się odpowiednio art. 12 ust. 4 i 5.",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 17 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W art. 14 ust. 1 brakuje wyraźnego wskazania formy zarządzenia dla zmiany środków, a ograniczenie powiadomienia z art. 12 ust. 4 wyłącznie do zmian zmniejszających zakres ochrony tworzy niepotrzebne pole do sporów ocennych i lukę informacyjną dla sądu lub prokuratora.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 17 ust. 3 bezwyjątkowo kończy z mocy prawa środki udzielone osobie najbliższej w każdym przypadku uchylenia środków wobec pokrzywdzonego lub świadka, w tym na skutek jego rezygnacji (art. 17 ust. 1 pkt 4) lub naruszenia zaleceń (art. 17 ust. 2 pkt 3), mimo dalszego istnienia zagrożenia wynikającego z udziału w postępowaniu (art. 1 ust. 1). Jednocześnie art. 12 ust. 1 nie przyznaje osobie najbliższej samodzielnej legitymacji wnioskowej ani prawa wyrażenia zgody na wniosek organu, co uniemożliwia ponowne lub nowe udzielenie jej ochrony przy braku zgody albo po śmierci świadka. Art. 52 § 1 KPK dotyczy wyłącznie pokrzywdzonego i nie zamyka tej luki.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku uchylenia środków ochrony i pomocy udzielonych pokrzywdzonemu lub świadkowi ustają również środki ochrony i pomocy udzielone osobie najbliższej.",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 17 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "organu prowadzącego czynności operacyjno-rozpoznawcze albo postępowanie sprawdzające lub postępowanie przygotowawcze albo sądu, złożony za zgodą pokrzywdzonego lub świadka.",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 12 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa określa zasady, warunki i zakres stosowania środków ochrony i pomocy dla pokrzywdzonego i świadka oraz osób im najbliższych, jeżeli w związku z toczącym się albo zakończonym postępowaniem karnym z udziałem pokrzywdzonego lub świadka albo postępowaniem karnym skarbowym z udziałem świadka istnieje zagrożenie dla życia lub zdrowia tych osób.",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 1 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany art. 17 ust. 3 nie określa terminu ani formy prawnej stwierdzenia trwania zagrożenia osoby najbliższej, co przy różnych komendantach właściwych z art. 3 ust. 2 grozi przerwą w ochronie i pozbawia osobę najbliższą gwarancji z art. 12 ust. 4 i 5.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 12 ust. 1 pkt 1 nakazuje złożyć wniosek pokrzywdzonego lub świadka za pośrednictwem sądu lub organu prowadzącego postępowanie albo czynności, nie wyznaczając mu żadnego terminu przekazania wniosku komendantowi Policji. Z kolei 14-dniowy termin z art. 12 ust. 3 biegnie dopiero od dnia otrzymania wniosku przez komendanta, a bez jego otrzymania komendant nie może też zastosować ochrony tymczasowej z art. 12 ust. 7. Przepisy ogólne nie zamykają tej luki: KPA nie obejmuje sądów ani organów postępowania karnego, KPK nie przewiduje ogólnego terminu dla tej czynności, a akty wewnętrzne nie mają rangi ustawowej ani nie wiążą wszystkich organów pośredniczących.",
+   "cytaty": [
+    {
+     "tekst": "pokrzywdzonego lub świadka, złożony za pośrednictwem organu prowadzącego czynności operacyjno-rozpoznawcze albo postępowanie sprawdzające lub postępowanie przygotowawcze albo sądu, który może przedstawić pisemną opinię w przedmiocie wniosku;",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 12 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zarządzenie w przedmiocie udzielenia środków ochrony i pomocy wydaje właściwy komendant Policji w terminie niedłuższym niż 14 dni od dnia otrzymania wniosku, po przeprowadzeniu oceny okoliczności uzasadniających udzielenie środków ochrony i pomocy odpowiednio do stopnia zagrożenia dla osób chronionych.",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 12 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie usuwa lukę przez ustanowienie maksymalnego 3-dniowego terminu i oddzielenie przekazania wniosku od sporządzenia fakultatywnej opinii, choć dla pełnej jasności można doprecyzować, by późniejsza opinia była przekazywana przed rozpatrzeniem wniosku.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 102.3,
+ "tokeny_wejscia": 27775,
+ "tokeny_wyjscia": 15366,
+ "wyciag": false,
+ "proby": 1
+}

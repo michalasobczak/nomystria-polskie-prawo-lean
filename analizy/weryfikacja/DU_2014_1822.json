@@ -1,0 +1,91 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2014/1822",
+ "raport": "analizy/DU_2014_1822.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2014_1822.md": "d64f70fb70445b3f792296137df881bec5fef3ff8ea2720aa6b78d398858bfba",
+  "dane/ustawy/2014/2014-1822-o-komisjach-lekarskich-podleglych-ministrowi-wlasciwemu-do-spraw-wewnetrznych.md": "59e70005338e6a232d81209da3353569a52918c58bd8d5534aad6d6d6dba4fd8",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 32 ust. 6 zakazuje wydania orzeczenia o zdolności do służby albo pracy w czasie ciąży do zakończenia leczenia lub urlopu macierzyńskiego. Zakres ten obejmuje również niepozostające w stosunku pracy ani służby kandydatki do służby (art. 2 ust. 1 pkt 1) oraz emerytki i rencistki badane w celu oceny zdolności do pracy dla ustalenia grupy inwalidzkiej (art. 2 ust. 1 pkt 4, art. 11 ust. 1). Ponieważ urlop macierzyński z art. 180 § 1 Kodeksu pracy przysługuje wyłącznie pracownicy, dla tych osób zdarzenie kończące odroczenie nie nastąpi. Ani ustawa, ani stosowany na podstawie art. 4 KPA nie usuwają tej luki, a rozbieżne wykładnie („zakończenie leczenia” po połogu wobec analogii do wymiaru z KP) prowadzą do niepewności i nierównego traktowania.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku ostrego schorzenia, konieczności rehabilitacji lub ciąży rejonowa komisja lekarska nie wydaje orzeczenia o zdolności do służby albo pracy do czasu zakończenia leczenia lub zakończenia urlopu macierzyńskiego.",
+     "akt": "DU/2014/1822",
+     "jednostka": "art. 32 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "kandydatów do służby w Policji, Straży Granicznej, Straży Marszałkowskiej, Państwowej Straży Pożarnej, Służbie Ochrony Państwa, Centralnym Biurze Antykorupcyjnym i Służbie Więziennej;",
+     "akt": "DU/2014/1822",
+     "jednostka": "art. 2 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W celu ustalenia grupy inwalidzkiej komisja lekarska ocenia, czy istnieje zdolność do pracy.",
+     "akt": "DU/2014/1822",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja pomija przypadek martwego urodzenia lub zgonu dziecka (art. 180¹ KP) oraz sztywno blokuje orzekanie wobec osób bez urlopu macierzyńskiego przez 20–37 tygodni, mimo braku przesłanek medycznych po zakończeniu połogu lub wniosku samej badanej.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Komisje orzekają o związku albo braku związku śmierci ze służbą także wobec byłych funkcjonariuszy, emerytów i rencistów (art. 1 ust. 1 pkt 8, art. 36) oraz o związku śmierci ze zdarzeniem wobec osób pomagających służbom (art. 1 ust. 1 pkt 5, art. 2 ust. 2 pkt 2). Tymczasem art. 42 ust. 2 przyznaje osobie zainteresowanej (rodzinie) odwołanie wyłącznie od orzeczenia „ustalającego związek śmierci” i tylko dla czynnych funkcjonariuszy z art. 2 ust. 1 pkt 2. Po śmierci brak „osoby badanej” z art. 42 ust. 1, a zamknięta regulacja art. 42 wyłącza uzupełnienie kręgu odwołujących przez art. 4 i KPA. Odrębna droga sądowa przeciwko decyzji emerytalnej lub odszkodowawczej nie zastępuje dwuinstancyjności postępowania orzeczniczego (art. 16).",
+   "cytaty": [
+    {
+     "tekst": "Prawo odwołania od orzeczenia rejonowej komisji lekarskiej ustalającego związek śmierci funkcjonariusza służb, o których mowa w art. 2 ust. 1 pkt 2, ze służbą przysługuje osobie zainteresowanej, o której mowa w art. 41 ust. 3.",
+     "akt": "DU/2014/1822",
+     "jednostka": "art. 42 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Orzekając o związku albo braku związku śmierci ze służbą funkcjonariusza Policji, Straży Granicznej, Straży Marszałkowskiej, Państwowej Straży Pożarnej, Biura Ochrony Rządu, Służby Ochrony Państwa, Centralnego Biura Antykorupcyjnego i Służby Więziennej, funkcjonariusza tych służb zwolnionego ze służby lub emeryta i rencisty, rejonowa komisja lekarska ustala jednocześnie, czy śmierć jest następstwem wypadku lub choroby, z tytułu których przysługuje świadczenie odszkodowawcze.",
+     "akt": "DU/2014/1822",
+     "jednostka": "art. 36",
+     "zgodny": true
+    },
+    {
+     "tekst": "oraz związku tego stopnia uszczerbku z tym zdarzeniem albo związku śmierci z tym zdarzeniem;",
+     "akt": "DU/2014/1822",
+     "jednostka": "art. 1 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od orzeczenia rejonowej komisji lekarskiej osobie badanej lub podmiotowi kierującemu tę osobę do rejonowej komisji lekarskiej w celu wydania orzeczenia przysługuje odwołanie.",
+     "akt": "DU/2014/1822",
+     "jednostka": "art. 42 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja usuwa wskazane luki podmiotowe i obejmuje orzeczenia negatywne, lecz pomija odrębną kategorię orzeczeń w sprawie związku albo braku związku śmierci z wypadkiem lub chorobą pozostającą w związku ze szczególnymi warunkami lub właściwościami służby (art. 1 ust. 1 pkt 4, art. 28 ust. 2, art. 36).",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 98.9,
+ "tokeny_wejscia": 36615,
+ "tokeny_wyjscia": 14578,
+ "wyciag": false,
+ "proby": 1
+}

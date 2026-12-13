@@ -1,0 +1,110 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2014/1863",
+ "raport": "analizy/DU_2014_1863.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2014_1863.md": "0ea9d4646ea00609d60eefa0f4066d4cbd5d5a36568234ebec70f31c4c8f29bf",
+  "dane/ustawy/2014/2014-1863-o-karcie-duzej-rodziny.md": "3577167465baf458f75316cbbae915921202379b98886be6aea9bc3a0145f3dc",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Tekst ustawy potwierdza wadę: art. 15 ust. 4 nadal odsyła do uchylonego art. 15 ust. 1 pkt 3, przez co przepis ma charakter pustego odesłania i jest pozbawiony treści normatywnej. Żaden inny przepis ustawy ani regulacje ogólne (KPA, KC, Konstytucja) nie naprawiają odesłania do uchylonej jednostki redakcyjnej. Kontrargument o nieszkodliwości martwego przepisu słusznie nie uchyla samej wady legislacyjnej, choć rzeczywiście ogranicza jej praktyczne skutki: wobec uchylenia pkt 3 nie istnieje obowiązek, którego realizacja byłaby zablokowana, a sprostowanie danych kontaktowych chroni bezpośrednio RODO. Wada ma więc charakter czysto redakcyjno-porządkowy.",
+   "cytaty": [
+    {
+     "tekst": "3) (uchylony)",
+     "akt": "DU/2014/1863",
+     "jednostka": "art. 15 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zmiana danych, o których mowa w ust. 1 pkt 3, może być przekazana wójtowi za pomocą usług udostępnianych w ramach karty elektronicznej.",
+     "akt": "DU/2014/1863",
+     "jednostka": "art. 15 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja przedstawia dwa alternatywne warianty i wymaga wyboru jednego z nich po ustaleniu historii uchylenia pkt 3, a w wariancie A także uzgodnienia pojęcia numeru telefonu z art. 21 ust. 1 pkt 15.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 21 ust. 4 i 5 rzeczywiście wiążą roczny okres przetwarzania i obowiązek niezwłocznego usunięcia danych wyłącznie z utratą prawa do korzystania z Karty oraz ostateczną decyzją odmawiającą prawa do Karty. Pominięto inne sposoby zakończenia postępowania bez przyznania Karty, w szczególności pozostawienie wniosku bez rozpoznania (art. 64 § 2 KPA) i umorzenie postępowania (art. 105 KPA), co w zbiegu z ustawą o narodowym zasobie archiwalnym i archiwach może prowadzić do dłuższego przechowywania danych niż przy decyzji odmownej. Zasada ograniczenia przechowywania z art. 5 ust. 1 lit. e RODO nie zamyka tej luki, bo nie wyznacza jednolitego terminu usuwania akt. Trafna jest też uwaga o niespójnym pojęciu „prawa do korzystania z Karty” wobec art. 16 ust. 2.",
+   "cytaty": [
+    {
+     "tekst": "Dane osobowe, o których mowa w ust. 1, są przetwarzane przez okres 1 roku od dnia utraty prawa do korzystania z Karty, z wyjątkiem informacji dotyczących osób, którym Karta nie została przyznana, które przetwarza się przez okres 1 roku od dnia, w którym decyzja odmawiająca prawa do Karty stała się ostateczna.",
+     "akt": "DU/2014/1863",
+     "jednostka": "art. 21 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dane osobowe, o których mowa w ust. 1, wraz z wnioskiem o przyznanie Karty i dokumentami potwierdzającymi prawo do przyznania Karty, usuwa się niezwłocznie po upływie okresów przetwarzania, o których mowa w ust. 4.",
+     "akt": "DU/2014/1863",
+     "jednostka": "art. 21 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie stwierdza się utraty prawa do posiadania Karty, w przypadku gdy Karta utraciła ważność.",
+     "akt": "DU/2014/1863",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycję warto uzupełnić o odmowę wszczęcia postępowania (art. 61a KPA) oraz zastrzec, że upływ okresu ważności Karty nie uruchamia terminu usunięcia danych, gdy członkowi rodziny przyznano kolejną Kartę.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wszystkie trzy zastrzeżenia znajdują oparcie w tekście ustawy. Art. 23 ust. 2 posługuje się stroną bierną („jest niezwłocznie przekazywany”), nie wskazując adresata obowiązku – instytucji czy nadzorującego ją ministra – i dotyczy wyłącznie przyznania uprawnień, pomijając ich zmiany i wycofanie. Jednocześnie art. 25 ust. 2 nakazuje aktualizację wykazu przy każdej zmianie uprawnień lub instytucji, a żaden przepis ustawy ani ustaw ogólnych nie nakłada skorelowanego obowiązku informacyjnego. Ponadto art. 20 używa reliktowego pojęcia „instytucje zgłoszone przez właściwych ministrów” z przepisów przejściowych (art. 39 i 40), niespójnego z art. 23 ust. 1 pkt 1. Praktyka międzyresortowa może problem łagodzić, ale nie usuwa luki normatywnej wpływającej na aktualność wykazu z art. 25.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku przyznania członkom rodzin wielodzietnych uprawnień przez instytucje, o których mowa w ust. 1 pkt 1, wykaz tych uprawnień oraz instytucji je przyznających jest niezwłocznie przekazywany ministrowi właściwemu do spraw rodziny.",
+     "akt": "DU/2014/1863",
+     "jednostka": "art. 23 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wykaz jest aktualizowany każdorazowo w przypadku zmiany uprawnień lub instytucji albo podmiotów, które uprawnienia te przyznały.",
+     "akt": "DU/2014/1863",
+     "jednostka": "art. 25 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "informacje na temat negocjacji przeprowadzonych z podmiotami innymi niż instytucje zgłoszone przez właściwych ministrów oraz umów zawartych z tymi podmiotami.",
+     "akt": "DU/2014/1863",
+     "jednostka": "art. 20",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowane brzmienie art. 23 ust. 2 powinno zostać uzupełnione o obowiązek zgłaszania także cofnięcia uprawnień oraz zmian dotyczących samych instytucji (odpowiednio do art. 25 ust. 2) i wyodrębnione redakcyjnie ze zdania warunkowego dotyczącego wyłącznie przyznania uprawnień.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 96.0,
+ "tokeny_wejscia": 33979,
+ "tokeny_wyjscia": 13909,
+ "wyciag": false,
+ "proby": 1
+}

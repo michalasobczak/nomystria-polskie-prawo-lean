@@ -1,0 +1,54 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2015/1130",
+ "raport": "analizy/DU_2015_1130.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2015_1130.md": "2a82f284c3e4e5d2eecf6f02514ea6b1ee2b1042551dbfaa8357a916166e005e",
+  "dane/ustawy/2015/2015-1130-o-finansowaniu-wspolnej-polityki-rolnej.md": "8861f73fa0904af2b514cd4e4df276582c77b1a89f4aa106a5b39f14e31e80d2",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 23 ust. 4 nakłada na ARiMR, KOWR i jednostki doradztwa rolniczego obowiązek zwrotu wyprzedzającego finansowania wraz z odsetkami liczonymi od dnia przekazania środków, ale nie określa ich stopy. Art. 16 ustala stopę jak dla zaległości podatkowych dla zamkniętego katalogu przepisów (w tym analogicznego art. 11 ust. 7), pomijając art. 23 ust. 4, podczas gdy art. 19 ust. 1 i art. 21 ust. 1 określają stopę wprost. Luki nie zamyka odesłanie z art. 23 ust. 2 do przepisów o finansach publicznych: art. 207 u.f.p. jest wyłączony przez art. 208 ust. 1 u.f.p., a art. 169 u.f.p. reguluje inne przesłanki i zasady naliczania odsetek. Stosowanie art. 359 § 2 k.c. w publicznoprawnym stosunku budżetowym oraz analogia na niekorzyść zobowiązanego są wątpliwe, co rodzi realny spór interpretacyjny.",
+   "cytaty": [
+    {
+     "tekst": "Wysokość odsetek, o których mowa w art. 11 ust. 7, art. 12 ust. 1, art. 14 ust. 3 i art. 15 ust. 1, jest określona jak dla zaległości podatkowych.",
+     "akt": "DU/2015/1130",
+     "jednostka": "art. 16",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie 60 dni od dnia otrzymania informacji o odmowie wypłaty środków, z tym że w przypadku gdy zwrot środków następuje z przyczyn leżących po stronie danej jednostki, o której mowa w ust. 1 pkt 3 i 4, te środki są zwracane wraz z odsetkami liczonymi od dnia ich przekazania.",
+     "akt": "DU/2015/1130",
+     "jednostka": "art. 23 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do planowania, wykorzystywania i rozliczania środków, o których mowa w ust. 1, mają zastosowanie przepisy o finansach publicznych oraz przepisy rozporządzenia nr 1305/2013.",
+     "akt": "DU/2015/1130",
+     "jednostka": "art. 23 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W art. 2 należy zastąpić zwrot „po dniu wejścia w życie” zwrotem „od dnia wejścia w życie”, aby uniknąć jednodniowej luki, oraz rozważyć dopisanie stopy odsetek wprost w art. 23 ust. 4 zamiast tworzenia odesłania w przód w art. 16.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 58.7,
+ "tokeny_wejscia": 30089,
+ "tokeny_wyjscia": 8968,
+ "wyciag": false,
+ "proby": 1
+}

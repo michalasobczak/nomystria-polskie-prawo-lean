@@ -1,0 +1,141 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2015/1925",
+ "raport": "analizy/DU_2015_1925.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2015_1925.md": "e97ccb9189d06fc38012170c0751289516d13b54df29cbbeb5c6aed98f16a8b4",
+  "dane/ustawy/2015/2015-1925-o-wsparciu-kredytobiorcow-ktorzy-zaciagneli-kredyt-mieszkaniowy-i-znajduja-sie-w.md": "ca85b0ae4252779bfaa256ea3bc59698ef74465c61fe2768c67aeba5bf6fc651",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 22 ust. 3 obejmuje na początku zwrot nienależnego wsparcia i nienależnej pożyczki na spłatę zadłużenia, ale początek biegu 30-dniowego terminu wiąże wyłącznie z doręczeniem informacji o uzyskaniu nienależnego wsparcia. Ustawa konsekwentnie rozróżnia oba świadczenia (art. 1 ust. 1, art. 22 ust. 2 i 2a), więc pominięcie pożyczki w końcowej części zdania stanowi rzeczywistą niespójność redakcyjną. Przepisy ogólne KC (art. 455 KC) nie usuwają tej usterki, gdyż prowadziłyby do innego terminu wymagalności niż 30 dni. Wykładnia celowościowa pozwala wprawdzie w praktyce objąć tym terminem także pożyczkę, co uzasadnia niską wagę i uznanie wady za czysto redakcyjną.",
+   "cytaty": [
+    {
+     "tekst": "Zwrot nienależnego wsparcia lub nienależnej pożyczki na spłatę zadłużenia następuje na rachunek wskazany przez kredytodawcę w terminie 30 dni od dnia doręczenia kredytobiorcy przez kredytodawcę pisemnej informacji o uzyskaniu nienależnego wsparcia.",
+     "akt": "DU/2015/1925",
+     "jednostka": "art. 22 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Za nienależną pożyczkę na spłatę zadłużenia uważa się pożyczkę na spłatę zadłużenia wypłaconą na podstawie nieprawdziwych informacji lub sfałszowanych dokumentów albo w innych przypadkach świadomego wprowadzenia w błąd przez osobę, której pożyczkę na spłatę zadłużenia przyznano.",
+     "akt": "DU/2015/1925",
+     "jednostka": "art. 22 ust. 2a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowana zmiana precyzyjnie usuwa usterkę redakcyjną i zachowuje pełną spójność terminologiczną z pozostałymi jednostkami art. 22 ustawy.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 18 ust. 2 ustanawia obowiązek zawieszenia udzielania wsparcia i pożyczki przez Radę Funduszu oraz zakaz rozpatrywania wniosków złożonych po dniu ogłoszenia informacji, nie przewidując żadnego trybu, aktu ani terminu zakończenia zawieszenia. W przeciwieństwie do zawieszenia wpłat (art. 17a ust. 4 i 5), ustawa nie zawiera symetrycznej kompetencji Rady do wznowienia udzielania pomocy. Ani KPA, ani PPSA nie zamykają tej luki, ponieważ wsparcie jest udzielane na podstawie umowy cywilnoprawnej (art. 8 ust. 1). Nawet utrata mocy rozporządzenia z art. 18 ust. 1 nie wyznacza jednoznacznego momentu ustania zakazu rozpatrywania wniosków ani ponownego osiągnięcia wypłacalności Funduszu.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku wydania rozporządzenia, o którym mowa w ust. 1, Rada Funduszu zawiesza udzielanie wsparcia lub pożyczki na spłatę zadłużenia z dniem wyczerpania środków Funduszu, informując o tym kredytodawców. Rada Funduszu ogłasza w dzienniku o zasięgu ogólnopolskim informację o zawieszeniu udzielania wsparcia lub pożyczki na spłatę zadłużenia. Wnioski o udzielenie wsparcia lub pożyczki na spłatę zadłużenia złożone po dniu ogłoszenia informacji, o której mowa w zdaniu drugim, nie podlegają rozpatrzeniu.",
+     "akt": "DU/2015/1925",
+     "jednostka": "art. 18 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada Funduszu, po wyrażeniu zgody przez ministra właściwego do spraw instytucji finansowych, postanawia o wznowieniu wnoszenia wpłat na Fundusz, jeżeli środki Funduszu zostaną wykorzystane w takim stopniu, że realizacja wsparcia lub pożyczki na spłatę zadłużenia bez wnoszenia kolejnych wpłat może być zagrożona.",
+     "akt": "DU/2015/1925",
+     "jednostka": "art. 17a ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany art. 18 ust. 4 powinien obejmować nie tylko uchylenie, lecz także wygaśnięcie czasowego rozporządzenia z ust. 1 oraz doprecyzować przesłankę wystarczalności środków Funduszu.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 22 ust. 1 nakazuje osobie, która otrzymała nienależne wsparcie, zwrot środków równych kwocie przyznanego wsparcia wraz z odsetkami ustawowymi od dnia przekazania środków przez BGK, podczas gdy art. 22 ust. 2 pkt 1 za nienależne uznaje wsparcie wypłacone pomimo zaistnienia podstaw wstrzymania z art. 12 ust. 1. Literalnie prowadzi to do obowiązku natychmiastowego zwrotu całej przyznanej (umownej) kwoty wsparcia z odsetkami od pierwszej raty, nawet przy jednorazowej nadpłacie wynikającej bez winy kredytobiorcy z opóźnień kredytodawcy lub PUP. Dodatkowo art. 12 ust. 1 pkt 6 i 7 nie określają dnia wstrzymania wypłaty, a analogiczny problem wyrazu przyznanego dotyczy art. 21 ust. 2. Art. 405 i 410 KC nie wypierają szczególnego art. 22 ust. 1, a uznaniowy art. 23 nie naprawia wadliwej podstawy długu.",
+   "cytaty": [
+    {
+     "tekst": "Osoba, która otrzymała nienależne wsparcie lub nienależną pożyczkę na spłatę zadłużenia, dokonuje zwrotu środków równych kwocie przyznanego wsparcia lub przyznanej pożyczki na spłatę zadłużenia wraz z odsetkami ustawowymi naliczonymi począwszy od dnia przekazania przez Bank Gospodarstwa Krajowego środków z tytułu wsparcia lub pożyczki na spłatę zadłużenia.",
+     "akt": "DU/2015/1925",
+     "jednostka": "art. 22 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "pomimo zaistnienia okoliczności stanowiących podstawę wstrzymania wypłaty wsparcia, o których mowa w art. 12 ust. 1;",
+     "akt": "DU/2015/1925",
+     "jednostka": "art. 22 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zwiększenia miesięcznych dochodów lub obniżenia miesięcznej raty prowadzących do niespełnienia przesłanki udzielenia wsparcia określonej w art. 3 ust. 1 pkt 2;",
+     "akt": "DU/2015/1925",
+     "jednostka": "art. 12 ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niedokonania płatności w terminie określonym w wezwaniu kredytobiorca jest obowiązany do niezwłocznego zwrotu przyznanego wsparcia lub przyznanej pożyczki na spłatę zadłużenia wraz z odsetkami ustawowymi naliczonymi począwszy od dnia wymagalności pierwszej raty zwrotu wsparcia lub pożyczki na spłatę zadłużenia.",
+     "akt": "DU/2015/1925",
+     "jednostka": "art. 21 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany art. 22 ust. 1 powinien uwzględniać pomniejszenie zwrotu o część już spłaconą, a wyłączenie z art. 12 ust. 2 zdanie drugie w art. 22 ust. 2 pkt 1 wymaga rozstrzygnięcia skutków odrzucenia bezzasadnego nowego wniosku.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Z zestawienia art. 12 ust. 2, art. 8 ust. 2 i 2d oraz art. 3 ust. 3 wynika bezpośrednia sprzeczność normatywna. Art. 12 ust. 2 uprawnia kredytobiorcę do złożenia nowego wniosku z art. 6 ust. 1 i zakazuje wstrzymania dotychczasowej wypłaty do czasu jego rozpatrzenia. W chwili weryfikacji wniosku na podstawie art. 8 ust. 2 kredytobiorca nadal otrzymuje wsparcie, więc nie spełnia warunku wyjątku z art. 3 ust. 3 zdanie pierwsze i wniosek podlega odrzuceniu z art. 8 ust. 2d. Z kolei pominięcie art. 3 ust. 3 w drodze wykładni celowościowej usuwa także limit łącznego okresu 40 miesięcy z jego zdania drugiego i pozostawia nieuregulowany los dotychczasowej umowy oraz termin rozpoczęcia zwrotu z art. 19 ust. 1. Żaden inny przepis ustawy ani reguły ogólne nie usuwają tej kolizji.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 1 pkt 1, 6 i 7, kredytobiorca jest uprawniony do złożenia nowego wniosku, o którym mowa w art. 6 ust. 1, jeżeli spełnia co najmniej jedną z przesłanek wskazanych w art. 3 ust. 1. Do czasu rozpatrzenia wniosku wypłaty wsparcia przyznanego na dotychczasowej podstawie nie wstrzymuje się.",
+     "akt": "DU/2015/1925",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wsparcie nie może być przyznane, jeżeli jeden z kredytobiorców uzyskał wsparcie na zasadach określonych w ustawie, chyba że wsparcie nie jest już udzielane, a okres udzielonego wsparcia nie przekroczył 39 miesięcy. W takim przypadku łączny okres wsparcia przyznanego kredytobiorcom na spłatę kredytu mieszkaniowego nie może przekroczyć 40 miesięcy.",
+     "akt": "DU/2015/1925",
+     "jednostka": "art. 3 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umowa, o której mowa w ust. 1, zawierana jest, z zastrzeżeniem art. 5b ust. 8, po dokonaniu przez kredytodawcę weryfikacji wniosku, o którym mowa w art. 6 ust. 1, i stwierdzeniu spełnienia warunków, o których mowa w art. 3 i art. 4.",
+     "akt": "DU/2015/1925",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Wyłączenie art. 3 ust. 3 zdanie pierwsze powinno zostać zawężone wyłącznie do kontynuowanego wsparcia na ten sam kredyt oraz uzupełnione o określenie chwili wstrzymania wypłaty i statusu wypłaconych rat w razie odrzucenia nowego wniosku.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 108.0,
+ "tokeny_wejscia": 36118,
+ "tokeny_wyjscia": 16592,
+ "wyciag": false,
+ "proby": 1
+}

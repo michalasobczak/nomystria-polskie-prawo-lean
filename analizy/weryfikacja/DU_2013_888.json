@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2013/888",
+ "raport": "analizy/DU_2013_888.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2013_888.md": "7f28320c273d62249b010ace44ede066dec4258587da8e5894d3d2e5973234ff",
+  "dane/ustawy/2013/2013-0888-o-gospodarce-opakowaniami-i-odpadami-opakowaniowymi.md": "196b68321c0316c54787bc43334f776c68e2f649a94389fe409c2630c015346e",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Dostarczony wyciąg ustawy (DU/2013/888) kończy się na art. 59 i nie zawiera załącznika nr 2, więc nie można zweryfikować dosłownego brzmienia ani pełnego kontekstu ust. 7 tego załącznika, w tym ewentualnych zastrzeżeń lub błędów konwersji sygnalizowanych w samym znalezisku. W dostarczonym tekście potwierdza się natomiast napięcie normatywne w samej ustawie: art. 40h ust. 2b odsyła dla poz. 3 do art. 34 ust. 2d (stawka zwykła), podczas gdy art. 34 ust. 2c przez odesłanie do art. 21a ust. 1 obejmuje cały załącznik nr 1a, a art. 40h ust. 2a ogranicza dobrowolność przystąpienia do systemu kaucyjnego do 31 grudnia 2028 r. Bez pełnego tekstu załącznika nr 2 nie da się jednoznacznie rozstrzygnąć, czy zdanie z ust. 7 rzeczywiście pozostaje w nieusuwalnej sprzeczności z art. 40h ust. 2b również po 2028 r.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku wprowadzającego produkty w opakowaniach na napoje, o których mowa w poz. 3 załącznika nr 1a do ustawy, lub wprowadzającego bezpośrednio produkty w opakowaniach na napoje przystąpienie do systemu kaucyjnego utworzonego przez podmiot reprezentujący jest dobrowolne w zakresie produktów w tych opakowaniach do dnia 31 grudnia 2028 r.",
+     "akt": "DU/2013/888",
+     "jednostka": "art. 40h ust. 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wprowadzającego produkty w opakowaniach na napoje, o których mowa w poz. 3 załącznika nr 1a do ustawy, który nie przystąpił do systemu kaucyjnego utworzonego przez podmiot reprezentujący, stosuje się odpowiednio art. 34 ust. 2d.",
+     "akt": "DU/2013/888",
+     "jednostka": "art. 40h ust. 2b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wprowadzający produkty w opakowaniach na napoje, który nie zawarł umowy wskazanej w art. 40h ust. 3 i nie wykonał obowiązku, o którym mowa w art. 21a ust. 1, jest obowiązany wnieść opłatę produktową obliczoną oddzielnie dla poszczególnych rodzajów opakowań w odniesieniu do nieosiągniętych wymaganych poziomów selektywnego zbierania opakowań i odpadów opakowaniowych, o których mowa w załączniku nr 1a do ustawy, z zastosowaniem potrójnej stawki opłaty produktowej określonej dla danego rodzaju opakowania na napoje.",
+     "akt": "DU/2013/888",
+     "jednostka": "art. 34 ust. 2c",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Samo skreślenie ostatniego zdania w załączniku nr 2 ust. 7 nie porządkuje relacji między art. 34 ust. 2c, czasowym wyłączeniem z art. 40h ust. 2a (do 31 grudnia 2028 r.) a art. 40h ust. 2b i wymaga uprzedniej weryfikacji oficjalnego tekstu załącznika.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy potwierdzają lukę. Art. 40j ust. 7 wylicza przesłanki odmowy zezwolenia na prowadzenie systemu kaucyjnego, odsyłając wyłącznie do art. 40g ust. 6 i ust. 1 oraz wykonalności harmonogramu, z pominięciem warunków podmiotowych i kapitałowych z art. 40g ust. 2 pkt 1–4 i 6. Jednocześnie ustawa w tym samym rozdziale wymaga oświadczeń o spełnieniu tych warunków we wniosku (art. 40j ust. 2a), czyni ich utratę podstawą cofnięcia zezwolenia (art. 40k ust. 1) i obejmuje je kontrolą WIOŚ (art. 53b ust. 1 pkt 2). Luki nie domyka ani art. 41 Prawa przedsiębiorców (odsyłający zasady wydawania zezwoleń do ustaw odrębnych), ani KPA (art. 64 § 2 dotyczy tylko braków formalnych, a art. 145 i 156 działają dopiero po wydaniu decyzji). Choć wykładnia systemowa przemawia za odmową na podstawie art. 40g ust. 2, zamknięta redakcja art. 40j ust. 7 tworzy realne ryzyko sporu.",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw klimatu odmawia, w drodze decyzji, wydania zezwolenia na prowadzenie systemu kaucyjnego w przypadku, gdy nie zostały spełnione warunki, o których mowa w art. 40g ust. 6, lub gdy z informacji, o których mowa w ust. 2 pkt 4, lub ze szczegółowego opisu, o którym mowa w ust. 2 pkt 6, wynika, że system kaucyjny nie będzie spełniał warunków, o których mowa w art. 40g ust. 1, a także gdy z informacji przedstawionych zgodnie z harmonogramem, o którym mowa w ust. 2 pkt 6a, wynika, że uruchomienie systemu kaucyjnego we wskazanym terminie nie jest możliwe.",
+     "akt": "DU/2013/888",
+     "jednostka": "art. 40j ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "oświadczenie o spełnieniu wymagań, o których mowa w art. 40g ust. 2 pkt 1–4 i 6;",
+     "akt": "DU/2013/888",
+     "jednostka": "art. 40j ust. 2a pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "lub przestał spełniać warunki, o których mowa w art. 40g ust. 2 pkt 1–4 lub 6 lub ust. 6",
+     "akt": "DU/2013/888",
+     "jednostka": "art. 40k ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "oraz spełnienia warunków, o których mowa w art. 40g ust. 1, 2 pkt 1–4 i 6 oraz ust. 6.",
+     "akt": "DU/2013/888",
+     "jednostka": "art. 53b ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie uzupełnia art. 40j ust. 7 o odesłanie do art. 40g ust. 2 pkt 1–4 i 6, choć dla pełnej jednoznaczności pod negacją lepiej użyć spójnika „lub” jak w art. 40k ust. 1 albo formuły „którykolwiek z warunków”.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Przepisy materialne ustanawiają odrębną ścieżkę wystawiania DPR i EDPR na wniosek podmiotu reprezentującego dla odpadów z systemu kaucyjnego (art. 23 ust. 5a i 6, art. 24 ust. 2b i 4) oraz obowiązek posiadacza odpadów złożenia takiego wniosku w imieniu podmiotu reprezentującego (art. 23 ust. 8, art. 24 ust. 7). Natomiast sankcje w art. 56 ust. 1 pkt 9, 10a i 10b odsyłają wyłącznie do starszych ścieżek (art. 23 ust. 4 i 5 oraz art. 24 ust. 2). Żaden inny punkt art. 56 nie sankcjonuje tych naruszeń. Zgodnie z art. 189b KPA administracyjna kara pieniężna musi być określona w ustawie, a wykładnia rozszerzająca przepisów sankcyjnych na niekorzyść przedsiębiorcy jest niedopuszczalna. Odpowiedzialność kontraktowa (KC) ani ewentualna odpowiedzialność karna za poświadczenie nieprawdy (art. 271 KK) nie zastępują publicznoprawnej sankcji WIOŚ, szczególnie za samo niewystawienie dokumentu lub niezłożenie wniosku.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku odpadów opakowaniowych pochodzących wyłącznie z systemu kaucyjnego dokument DPR jest sporządzany przez przedsiębiorcę prowadzącego recykling odpadów opakowaniowych na wniosek podmiotu reprezentującego złożony za pośrednictwem indywidualnego konta w BDO.",
+     "akt": "DU/2013/888",
+     "jednostka": "art. 23 ust. 5a",
+     "zgodny": true
+    },
+    {
+     "tekst": "wbrew przepisom art. 23 ust. 4 lub 5 i art. 24 ust. 2 nie wystawia:",
+     "akt": "DU/2013/888",
+     "jednostka": "art. 56 ust. 1 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "wbrew przepisowi art. 23 ust. 8 nie składa w imieniu wprowadzającego produkty w opakowaniach, organizacji odzysku opakowań, organizacji samorządu gospodarczego, o której mowa w art. 25 ust. 1, lub wnioskodawcy określonego w art. 23 ust. 5, wniosku, o którym mowa w art. 23 ust. 4 lub 5;",
+     "akt": "DU/2013/888",
+     "jednostka": "art. 56 ust. 1 pkt 10a",
+     "zgodny": true
+    },
+    {
+     "tekst": "wbrew przepisowi art. 24 ust. 7 nie składa w imieniu wprowadzającego produkty w opakowaniach, organizacji odzysku opakowań lub organizacji samorządu gospodarczego, o której mowa w art. 25 ust. 1, wniosku, o którym mowa w art. 24 ust. 2;",
+     "akt": "DU/2013/888",
+     "jednostka": "art. 56 ust. 1 pkt 10b",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie domyka brakujące odesłania w art. 56 ust. 1 pkt 9, 10a i 10b oraz spójnie wpisuje się w istniejące widełki kar z art. 57 i właściwość WIOŚ z art. 58 ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 148.0,
+ "tokeny_wejscia": 48574,
+ "tokeny_wyjscia": 25500,
+ "wyciag": true,
+ "proby": 1
+}

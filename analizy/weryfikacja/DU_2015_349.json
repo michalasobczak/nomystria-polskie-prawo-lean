@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2015/349",
+ "raport": "analizy/DU_2015_349.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2015_349.md": "42b1bf3f8daa4144b1ba0643848e03b41c930c1e53d65099e9348facf54ed827",
+  "dane/ustawy/2015/2015-0349-o-wspieraniu-rozwoju-obszarow-wiejskich-z-udzialem-srodkow-europejskiego-fundusz.md": "7631f053766644022eaeb7d3f43fa5edfe3ee8176ddd1b9f9e7cf1de1254fc19",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Dostarczony tekst ustawy rzeczywiście odsyła w art. 33 ust. 3 pkt 1 do przepisów wydanych na podstawie art. 18 pkt 1 ustawy o informatyzacji, a dochowanie tych formatów warunkuje sporządzenie elektronicznej kopii i nieodwracalne brakowanie papierowych akt z wyłączeniem przepisów archiwalnych (art. 33 ust. 1 i ust. 5 pkt 1). Rozstrzygnięcie, czy odesłanie stanie się martwe 23.02.2027 r., wymaga jednak znajomości pełnego tekstu ustawy nowelizującej z Dz. U. z 2025 r. poz. 1158 oraz ewentualnych późniejszych zmian, których nie dostarczono — w szczególności przepisów przejściowych utrzymujących czasowo w mocy dotychczasowe rozporządzenie lub reguł dostosowujących odesłania do art. 18 pkt 1. Bez tej wiedzy nie można definitywnie potwierdzić ani wykluczyć luki.",
+   "cytaty": [
+    {
+     "tekst": "w aktach sprawy pozostawia się elektroniczną kopię dokumentów powstałych w postaci papierowej, a uprzednio skopiowane elektronicznie dokumenty w postaci papierowej poddaje się brakowaniu.",
+     "akt": "DU/2015/349",
+     "jednostka": "art. 33 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) sporządza się w formatach danych określonych w przepisach wydanych na podstawie art. 18 pkt 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2023 r. poz. 57, 1123, 1234 i 1703);",
+     "akt": "DU/2015/349",
+     "jednostka": "art. 33 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) ze skopiowanymi elektronicznie dokumentami, o których mowa w ust. 1 i 2, nie stosuje się przepisów o narodowym zasobie archiwalnym i archiwach;",
+     "akt": "DU/2015/349",
+     "jednostka": "art. 33 ust. 5 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projekt wymaga weryfikacji niepotwierdzonych publikatorów z 2026 r. oraz dostosowania przepisu przejściowego do ewentualnych regulacji przejściowych nowelizacji z 2025 r. utrzymujących dotychczasowe rozporządzenie wykonawcze.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z tekstu ustawy. Wpis na listę i ujawnienie specjalizacji następują wyraźnie w drodze decyzji administracyjnej dyrektora CDR (art. 53 ust. 1, art. 53a ust. 6), natomiast przy skreśleniu (art. 53 ust. 3, art. 53a ust. 7) użyto bezosobowej formuły bez wskazania organu i formy, co w świetle art. 4 ustawy i art. 1 pkt 1 oraz art. 104 § 1 k.p.a. nie przesądza trybu zaskarżenia. Obowiązek z art. 52 ust. 7 obejmuje ukończenie szkolenia uzupełniającego i zdanie egzaminu, lecz art. 53 ust. 3 i art. 53a ust. 7 sankcjonują jedynie niezdanie egzaminu; nie można tej przesłanki rozszerzać w rozporządzeniu z art. 54 ani wykładnią na niekorzyść doradcy. Brak też przesłanki śmierci oraz obowiązku informowania CDR przez Dyrektora Generalnego Lasów Państwowych o wynikach egzaminów doradców leśnych.",
+   "cytaty": [
+    {
+     "tekst": "Wpisu na listę, o której mowa w art. 51 ust. 1–3, dokonuje dyrektor CDR, w drodze decyzji administracyjnej, na wniosek osoby ubiegającej się o wpis.",
+     "akt": "DU/2015/349",
+     "jednostka": "art. 53 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osobę wpisaną na listę, o której mowa w art. 51 ust. 1–3, skreśla się z tej listy na jej żądanie lub w przypadku niezdania egzaminu uzupełniającego, lub skazania prawomocnym wyrokiem za umyślne przestępstwo lub umyślne przestępstwo skarbowe.",
+     "akt": "DU/2015/349",
+     "jednostka": "art. 53 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoba wpisana na listę, o której mowa w art. 51 ust. 1–3, jest obowiązana ukończyć szkolenie uzupełniające i zdać egzamin uzupełniający z zakresu tego szkolenia.",
+     "akt": "DU/2015/349",
+     "jednostka": "art. 52 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Informację o specjalizacji danego doradcy rolniczego skreśla się z listy doradców rolniczych na żądanie tego doradcy lub w przypadku niezdania egzaminu uzupełniającego w zakresie danej specjalizacji.",
+     "akt": "DU/2015/349",
+     "jednostka": "art. 53a ust. 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany art. 53 ust. 3 pkt 2 błędnie odsyła do ogłoszenia z art. 52 ust. 8 zamiast art. 52 ust. 3 i 4 stosowanych odpowiednio na mocy ust. 8, a projektowany art. 53a ust. 7 niespójnie pomija doprecyzowanie terminów egzaminu uzupełniającego.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Sprzeczność wynika wprost z tekstu art. 50d. Ustęp 14 nakazuje stosować wprost (bez klauzuli odpowiedniości) przepisy ust. 5–12 do okresu następującego po okresie z ust. 5, mimo że sam ust. 5 ogranicza się do okresu 8 lat po okresie kwalifikowalności, a ust. 6 pkt 7 nakazuje określić warunki wycofania środków po upływie tego właśnie okresu. Ponadto istnieje niespójność merytoryczna między ust. 13, który przewiduje ponowne wykorzystanie środków w sposób wskazany przez dysponenta, a ust. 14, który przez bezpośrednie odesłanie do ust. 6 pkt 3, ust. 8 i ust. 12 narzuca wyłącznie formę instrumentu finansowego plus. Ani pozostałe przepisy ustawy, ani Kodeks cywilny, ani art. 45 rozporządzenia nr 1303/2013 nie usuwają tej sprzeczności ani nie określają okresu obowiązywania kolejnej umowy.",
+   "cytaty": [
+    {
+     "tekst": "Środki finansowe, odsetki i inne przychody, a także zyski, o których mowa w ust. 1, wykorzystuje się w okresie 8 lat po okresie kwalifikowalności w sposób i na warunkach określonych w umowie między ich dysponentem a podmiotem, który wdraża instrument finansowy, zgodnie z art. 45 rozporządzenia nr 1303/2013.",
+     "akt": "DU/2015/349",
+     "jednostka": "art. 50d ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "7) warunki i sposób wycofania środków finansowych, odsetek i innych przychodów, a także zysków, o których mowa w ust. 1, przez ich dysponenta po upływie okresu, o którym mowa w ust. 5;",
+     "akt": "DU/2015/349",
+     "jednostka": "art. 50d ust. 6 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "W okresie następującym po okresie, o którym mowa w ust. 5, środki finansowe, odsetki i inne przychody, a także zyski, o których mowa w ust. 1, wykorzystuje się ponownie na rzecz podmiotów, o których mowa w ust. 4, w sposób wskazany przez ich dysponenta.",
+     "akt": "DU/2015/349",
+     "jednostka": "art. 50d ust. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wykorzystywania środków finansowych, odsetek i innych przychodów, a także zysków, o których mowa w ust. 1, w okresie następującym po okresie, o którym mowa w ust. 5, stosuje się przepisy ust. 5–12.",
+     "akt": "DU/2015/349",
+     "jednostka": "art. 50d ust. 14",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja przesądza merytorycznie o zawężeniu ust. 13 do instrumentu finansowego plus i nieprecyzyjnie wiąże wycofanie środków z dniem upływu czasu umowy zamiast z okresem po jej upływie, pozostawiając też napięcie między warunkami wskazanymi przez dysponenta a warunkami umowy z ust. 5.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 90.4,
+ "tokeny_wejscia": 61247,
+ "tokeny_wyjscia": 13902,
+ "wyciag": false,
+ "proby": 1
+}

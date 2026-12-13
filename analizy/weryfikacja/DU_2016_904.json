@@ -1,0 +1,141 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2016/904",
+ "raport": "analizy/DU_2016_904.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2016_904.md": "a8c13dfc38cc317967f63ff0cd581622f91e56e5ed2b9ccd0b9672a416b2bec2",
+  "dane/ustawy/2016/2016-0904-o-dzialaniach-antyterrorystycznych.md": "c3a5c0be57c190bfdf58352c188f091068a5a8d44f616c7d4697dc5d234311b2",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 13 ust. 11 nakazuje staroście wszcząć postępowanie o ustalenie odszkodowania, lecz ustawa nie odsyła do przepisów ugn (art. 128–132), więc brakuje materialnych zasad ustalania wysokości odszkodowania (stanu nieruchomości, potrzeby wyceny rzeczoznawcy), terminu zapłaty oraz wprost wskazanego podmiotu zobowiązanego do wypłaty. Choć KPA (art. 104 § 1) przesądza formę decyzji, nie wypełnia luki materialnej. Ponadto art. 13 ust. 12 wskazuje wojewodę jako organ wyższego stopnia wyłącznie dla decyzji z ust. 7. Ponieważ art. 9a ugn działa tylko w sprawach z ugn, od decyzji odszkodowawczej z ust. 11 odwołanie na mocy art. 17 pkt 1 KPA i art. 38 ust. 3 ustawy o samorządzie powiatowym trafia do SKO, co rozbija jedną sprawę na dwa tory odwoławcze.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli do uzgodnienia nie dojdzie w terminie 30 dni, licząc od dnia, w którym upłynął termin udostępnienia nieruchomości, starosta wykonujący zadanie z zakresu administracji rządowej wszczyna postępowanie w sprawie ustalenia odszkodowania.",
+     "akt": "DU/2016/904",
+     "jednostka": "art. 13 ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organem wyższego stopnia w sprawie decyzji, o której mowa w ust. 7, jest wojewoda.",
+     "akt": "DU/2016/904",
+     "jednostka": "art. 13 ust. 12",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany ust. 11a powinien wprost odnosić się wyłącznie do braku uzgodnienia z ust. 11 zdanie drugie, zachować określenie „starosta wykonujący zadanie z zakresu administracji rządowej” oraz wskazać dzień, według którego ustala się stan i wartość nieruchomości.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 13 ust. 1 i 2 uprawniają do nałożenia kosztownego obowiązku na przedsiębiorcę telekomunikacyjnego „organ odpowiedzialny za bezpieczeństwo i porządek publiczny”, którego ustawa nie definiuje i nie wymienia w innych przepisach. Zadania w tym zakresie mają równolegle m.in. wójt (art. 7 ust. 1 pkt 14 usg), starosta (art. 4 ust. 1 pkt 15 usp), wojewoda (art. 22 pkt 2 ustawy o wojewodzie), Policja (art. 1 ust. 1 ustawy o Policji) oraz minister właściwy do spraw wewnętrznych. Brak precyzyjnego wskazania organu narusza wymóg określoności kompetencji (art. 7 Konstytucji) i rodzi ryzyko sprzecznych żądań. Nie określono też formy „żądania” — w przeciwieństwie do „decyzji” w ust. 7 — co rodzi wątpliwość między decyzją (art. 104 § 1 KPA) a innym aktem (art. 3 § 2 pkt 4 PPSA).",
+   "cytaty": [
+    {
+     "tekst": "operator telekomunikacyjny jest uprawniony, a na żądanie ministra właściwego do spraw informatyzacji lub organu odpowiedzialnego za bezpieczeństwo i porządek publiczny obowiązany, do:",
+     "akt": "DU/2016/904",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "na okres nie dłuższy niż 30 dni albo na okres nie dłuższy niż wskazany w żądaniu tego ministra lub organu.",
+     "akt": "DU/2016/904",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw informatyzacji lub organ odpowiedzialny za bezpieczeństwo i porządek publiczny, nakładając obowiązek, o którym mowa w ust. 1, bierze pod uwagę informacje operatorów telekomunikacyjnych",
+     "akt": "DU/2016/904",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja pomija część wspólną art. 13 ust. 1, gdzie pozostają słowa „w żądaniu tego ministra lub organu” niespójne po wprowadzeniu wojewody i formy decyzji w ust. 2a, a ponadto nie reguluje właściwości przy wydarzeniu obejmującym więcej niż jedno województwo.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Mimo że art. 13 ust. 6 przewiduje wniosek „o ustanowienie służebności”, a ust. 9 zakłada jej istnienie, art. 13 ust. 7 upoważnia starostę jedynie do wydania decyzji, która „zobowiązuje do ustanowienia służebności”. Taka decyzja nakłada obowiązek złożenia oświadczenia woli w formie aktu notarialnego (art. 245 § 2 KC), a zgodnie z art. 64 KC oświadczenie woli może zastąpić tylko prawomocne orzeczenie sądu, nie decyzja administracyjna. Choć obowiązki niepieniężne z decyzji starosty podlegają egzekucji administracyjnej z mocy art. 2 § 1 pkt 10 upea, przymuszenie do złożenia oświadczenia woli następuje wyłącznie grzywną (art. 119 § 1 upea), która nie tworzy służebności ani nie zapewnia fizycznego dostępu do nieruchomości w krótkim, najwyżej 30-dniowym terminie, czyniąc rygor natychmiastowej wykonalności (ust. 8) iluzorycznym.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli właściciel nieruchomości odmawia zawarcia umowy o ustanowienie służebności, o której mowa w ust. 5, operator telekomunikacyjny składa wniosek do właściwego miejscowo starosty o ustanowienie służebności.",
+     "akt": "DU/2016/904",
+     "jednostka": "art. 13 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Starosta, w drodze decyzji administracyjnej, zobowiązuje do ustanowienia służebności na okres, o którym mowa w ust. 1. Starosta wydaje decyzję nie później niż w terminie 7 dni, licząc od dnia złożenia wniosku.",
+     "akt": "DU/2016/904",
+     "jednostka": "art. 13 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzji, o której mowa w ust. 7, nadaje się rygor natychmiastowej wykonalności.",
+     "akt": "DU/2016/904",
+     "jednostka": "art. 13 ust. 8",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany ust. 7 powinien wprost nakładać na właściciela obowiązek udostępnienia nieruchomości i upoważniać starostę do określenia zakresu prac, aby odesłanie w ust. 8a do egzekucji administracyjnej obowiązku określonego w decyzji miało wyraźną podstawę w jej sentencji.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 20 ust. 3 wprowadza odpowiedzialność cywilną Skarbu Państwa za szkody wyrządzone wykorzystaniem uprawnień z ust. 1 pkt 7 i 8 „na zasadach określonych w Kodeksie cywilnym”, nie przesądzając zasady tej odpowiedzialności. W KC odpowiedzialność władzy publicznej za szkodę majątkową wymaga bezprawności (art. 417 § 1 KC), a odpowiedzialność za działania zgodne z prawem obejmuje wyłącznie szkodę na osobie ze względów słuszności (art. 417² KC); art. 142 KC nie obejmuje poleceń z pkt 8 i ma sporne zastosowanie do władczych uprawnień ustawowych. Art. 421 KC odsyła do przepisów szczególnych, ale brzmienie art. 20 ust. 3 nie rozstrzyga, czy tworzy on samodzielną odpowiedzialność za działania legalne (z KC stosowanym tylko do wysokości szkody), czy odsyła do reżimu art. 417 KC.",
+   "cytaty": [
+    {
+     "tekst": "żądać nieodpłatnego korzystania z nieruchomości lub nieodpłatnego przejęcia do używania ruchomości, w tym środków transportu, a także przedmiotów i urządzeń, koniecznych do przeprowadzenia działań kontrterrorystycznych;",
+     "akt": "DU/2016/904",
+     "jednostka": "art. 20 ust. 1 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Instytucje, organizacje, przedsiębiorcy i osoby fizyczne są obowiązani wykonać skierowane do nich polecenia i żądania kierującego działaniami wymienione w ust. 1.",
+     "akt": "DU/2016/904",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skarb Państwa ponosi odpowiedzialność cywilną za szkody wyrządzone wykorzystaniem uprawnień określonych w ust. 1 pkt 7 i 8 na zasadach określonych w ustawie z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2024 r. poz. 1061 i 1237).",
+     "akt": "DU/2016/904",
+     "jednostka": "art. 20 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "bledna",
+   "uwaga_do_propozycji": "Propozycja ogranicza odszkodowanie do straty majątkowej bez utraconych korzyści również dla działań niezgodnych z prawem („także wtedy, gdy… było zgodne z prawem”), co narusza art. 77 ust. 1 Konstytucji, a ponadto może wyłączać zadośćuczynienie za szkodę na osobie.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 132.3,
+ "tokeny_wejscia": 41731,
+ "tokeny_wyjscia": 21340,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,48 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2016/2244",
+ "raport": "analizy/DU_2016_2244.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2016_2244.md": "b89552ea837a2f2bd076eebaad2e04d55ae1ade0705550294d632ec00d11466c",
+  "dane/ustawy/2016/2016-2244-o-zasadach-unikania-podwojnego-opodatkowania-oraz-zapobiegania-uchylaniu-sie-od.md": "f8128614a9b0e9a287a867dfeafa7c9000814153acac1c1c35a1c7065872b3d1",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 3 ust. 1 uzależnia od warunku wzajemności stosowanie całej „ustawy”, co literalnie obejmuje też obowiązek z art. 3 ust. 2, a ten nie wyznacza terminu ogłoszenia ani nie nakazuje wprost podania dat rozpoczęcia i zaprzestania stosowania Porozumienia. Żaden przepis ustawy ani regulacje ogólne nie zamykają tej luki: ustawa o umowach międzynarodowych nie obejmuje porozumień biur handlowych (art. 2 pkt 1), ustawa o ogłaszaniu aktów normatywnych odsyła do ustaw szczególnych (art. 10 ust. 4), a KPA i PPSA nie dotyczą obwieszczeń w Monitorze Polskim. Wykładnia celowościowa pozwala wyłączyć art. 3 ust. 2 spod warunku z ust. 1 i objąć zwrotem „w przedmiocie stosowania” także zaprzestanie stosowania, więc waga średnia jest zawyżona, lecz brak terminu i jasnego zakresu obwieszczenia stwarza ryzyko dla płatników (art. 30 § 1 Ordynacji podatkowej).",
+   "cytaty": [
+    {
+     "tekst": "Ustawę stosuje się pod warunkiem stosowania Porozumienia na terytorium, do którego stosuje się prawo podatkowe należące do właściwości Ministra Finansów Tajwanu.",
+     "akt": "DU/2016/2244",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Informację w przedmiocie stosowania Porozumienia na terytorium, do którego stosuje się prawo podatkowe należące do właściwości Ministra Finansów Tajwanu, minister właściwy do spraw finansów publicznych podaje do publicznej wiadomości w drodze obwieszczenia ogłaszanego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”.",
+     "akt": "DU/2016/2244",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projekt wymaga uzupełnienia roku w publikatorze (Dz. U. z 2016 r. poz. 2244), dodania przepisu przejściowego względem już wydanego obwieszczenia o rozpoczęciu stosowania oraz rozważenia ochrony płatnika do dnia ogłoszenia obwieszczenia o zaprzestaniu stosowania.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 64.9,
+ "tokeny_wejscia": 18441,
+ "tokeny_wyjscia": 8978,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2015/1223",
+ "raport": "analizy/DU_2015_1223.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2015_1223.md": "ddf0d5b046e4f48cecd2c75ecd5885d6f9deea43191c533ce8abcc6b9a5e8313",
+  "dane/ustawy/2015/2015-1223-o-systemie-handlu-uprawnieniami-do-emisji-gazow-cieplarnianych.md": "96bf0b81b8fce85cc71a8e780c651a49847a4e07ef8300cf5a02a9e255a408bb",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa nakłada na operatora CORSIA obowiązek kompensacji emisji (art. 97a ust. 2) i złożenia zweryfikowanego raportu o anulowaniu jednostek (art. 97g), ale w zamkniętym katalogu kar z rozdziału 14 (art. 106 ust. 1) karze operatora CORSIA wyłącznie za brak planu monitorowania (art. 103) i brak raportu o emisjach (art. 105 ust. 1). Art. 104 ust. 1 dotyczy tylko rozliczenia z art. 92 przez prowadzącego instalację albo operatora statku powietrznego, a art. 97a ust. 1 nie odsyła do art. 94 ust. 1 pkt 2 ani ust. 3, więc Krajowy ośrodek nie przekazuje Inspekcji informacji o naruszeniu. Przepisy u.p.e.a. nie zamykają tej luki, gdyż brak wyraźnego wierzyciela, a wielkość kompensacji wynika z informacji Prezesa ULC, nie z decyzji.",
+   "cytaty": [
+    {
+     "tekst": "Operator CORSIA dokonuje kompensacji emisji z operacji CORSIA wykonywanych między:",
+     "akt": "DU/2015/1223",
+     "jednostka": "art. 97a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Operator CORSIA przedkłada Krajowemu ośrodkowi raport na temat anulowania jednostek emisji, o którym mowa w art. 7 ust. 1 rozporządzenia Komisji (UE) 2025/927, wraz ze sprawozdaniem z jego weryfikacji, w przypadku oraz w terminie, o których mowa w tym przepisie.",
+     "akt": "DU/2015/1223",
+     "jednostka": "art. 97g",
+     "zgodny": true
+    },
+    {
+     "tekst": "Administracyjne kary pieniężne, o których mowa w art. 102 ust. 1, art. 103 ust. 1–3, art. 104 ust. 1 i art. 105, nakłada, w drodze decyzji, organ Inspekcji.",
+     "akt": "DU/2015/1223",
+     "jednostka": "art. 106 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prowadzący instalację albo operator statku powietrznego, który nie dokonał rozliczenia wielkości emisji w terminie, o którym mowa w art. 92 ust. 1 lub 5, podlega administracyjnej karze pieniężnej",
+     "akt": "DU/2015/1223",
+     "jednostka": "art. 104 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja błędnie odsyła w art. 94 ust. 1 pkt 3 do rocznej informacji z art. 97b ust. 3 zamiast wyłącznie do ostatecznej z art. 97c ust. 3, nie rozszerza wprowadzenia do wyliczenia w art. 94 ust. 1 o operatorów CORSIA oraz nie dostosowuje terminu kursu euro z art. 104 ust. 3.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wszystkie trzy niespójności wynikają wprost z tekstu ustawy. Decyzję szacunkową wydaje się na podstawie art. 88 ust. 3, a mimo to art. 92 ust. 2 pkt 1 i 2 oraz ust. 6 odsyłają do nieistniejącej decyzji z art. 88 ust. 2. Ponadto art. 92 ust. 5 wymienia decyzję po wystąpieniu z art. 88 ust. 2, lecz przyznaje 14-dniowy termin uzupełniający wyłącznie przy umorzeniu na podstawie ust. 3 (który dotyczy tylko art. 87 ust. 1, podczas gdy w trybie art. 88 ust. 2 podmiot umarzał na podstawie ust. 1). Z kolei art. 94 ust. 2 pkt 2 nakazuje aktualizację wykazu nierozliczonych w przypadkach z art. 88 ust. 2 niezwłocznie po otrzymaniu ostatecznej decyzji, przed upływem terminu z art. 92 ust. 5. Żaden przepis ogólny nie usuwa tych kolizji przy normach sankcyjnych.",
+   "cytaty": [
+    {
+     "tekst": "W przypadkach, o których mowa w ust. 1 i 2, organ Inspekcji wydaje decyzję określającą szacunkową wielkość emisji z instalacji albo emisji z operacji lotniczej lub skutków innych niż emisja dwutlenku węgla (CO2) za rok okresu rozliczeniowego, którego dotyczyło wystąpienie Krajowego ośrodka.",
+     "akt": "DU/2015/1223",
+     "jednostka": "art. 88 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "szacunkowej wielkości emisji określonej w decyzji, o której mowa w art. 88 ust. 2, umorzenie to stanowi rozliczenie wielkości emisji;",
+     "akt": "DU/2015/1223",
+     "jednostka": "art. 92 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli liczba umorzonych uprawnień do emisji na podstawie ust. 3 jest mniejsza od liczby określonej zgodnie z ust. 1 powiększonej o liczbę uprawnień do emisji odpowiadającą szacunkowej wielkości emisji określonej w decyzji, o której mowa w art. 87 ust. 5, lub decyzji wydanej w związku z wystąpieniem, o którym mowa w art. 88 ust. 2, prowadzący instalację lub operator statku powietrznego dokonuje umorzenia brakującej liczby uprawnień do emisji w terminie 14 dni od dnia, w którym decyzja ta stała się ostateczna.",
+     "akt": "DU/2015/1223",
+     "jednostka": "art. 92 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadkach, o których mowa w art. 88 ust. 1 lub 2 – niezwłocznie po otrzymaniu kopii ostatecznej decyzji, o której mowa w art. 88 ust. 3.",
+     "akt": "DU/2015/1223",
+     "jednostka": "art. 94 ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany art. 92 ust. 5 dla umorzeń z ust. 1 (tryb art. 88 ust. 2) błędnie powiększa liczbę z ust. 1 o całą szacunkową wielkość emisji, co prowadzi do podwójnego naliczenia emisji za dany rok, skoro wielkość ta jest już ujęta w rejestrze Unii (art. 91 ust. 1 i 3–4).",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Błąd odesłania wewnętrznego wynika wprost z tekstu ustawy: art. 27 ust. 3 składa się z trzech zdań, przy czym zdanie drugie zawiera jedynie zakaz wydawania uprawnień za lata poprzedzające eksploatację, a dopiero zdanie trzecie reguluje sprzedaż niewydanych uprawnień w drodze aukcji. Mimo to art. 27 ust. 3a odsyła po zasady kierowania do aukcji do ust. 3 zdania drugiego, podobnie jak art. 49 ust. 2a wskazuje art. 27 ust. 3 zdanie drugie. Żaden inny przepis ustawy ani przepis ogólny tego nie koryguje. Ze względu na wygaśnięcie okresu 2013–2020 i terminu aukcji (31 grudnia 2019 r.) oraz jednoznaczny kontekst wada ma jednak charakter wyłącznie redakcyjny i nie rodzi obecnie skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Nie wydaje się uprawnień do emisji przydzielonych instalacji na lata poprzedzające rok, w którym rozpoczęto eksploatację instalacji.",
+     "akt": "DU/2015/1223",
+     "jednostka": "art. 27 ust. 3 zdanie drugie",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uprawnienia, które nie zostały wydane instalacji wytwarzającej energię elektryczną do roku rozpoczęcia eksploatacji, zostają sprzedane w drodze aukcji po zakończeniu roku, w którym powinny były zostać wydane tej instalacji, niepóźniej jednak niż do dnia 31 grudnia 2019 r.",
+     "akt": "DU/2015/1223",
+     "jednostka": "art. 27 ust. 3 zdanie trzecie",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku przedłożenia powyższej informacji uprawnienia do emisji są kierowane do aukcji na zasadach określonych w ust. 3 zdanie drugie.",
+     "akt": "DU/2015/1223",
+     "jednostka": "art. 27 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Środki uzyskane ze sprzedaży w drodze aukcji uprawnień do emisji, o których mowa w art. 27 ust. 3 zdanie drugie, przekazuje się w wysokości:",
+     "akt": "DU/2015/1223",
+     "jednostka": "art. 49 ust. 2a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Korekta odesłań jest technicznie prawidłowa, choć wobec upływu terminu aukcji z 2019 r. bardziej celowe może być uchylenie wyczerpanych przepisów po weryfikacji rozliczeń.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 104.8,
+ "tokeny_wejscia": 40262,
+ "tokeny_wyjscia": 16803,
+ "wyciag": true,
+ "proby": 1
+}

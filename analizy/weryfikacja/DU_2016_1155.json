@@ -1,0 +1,66 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2016/1155",
+ "raport": "analizy/DU_2016_1155.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2016_1155.md": "ad2bfb27eeda489acf5395574823536675785f2bd6827e3f906c15bb74576f11",
+  "dane/ustawy/2016/2016-1155-o-podatku-od-sprzedazy-detalicznej.md": "418136e44e81c10cd4da532d2ecbe26c6adba6d872dc80f0749603133e8481ee",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 3 pkt 5 definiuje sprzedaż detaliczną szeroko, a art. 7 i art. 11b używają tego samego pojęcia, wyłączając jedynie określoną sprzedaż z opodatkowania. Przepisy o progu 17 000 000 zł (art. 6 ust. 1, art. 8, art. 10 ust. 2) i o zwrotach towarów (art. 6 ust. 5) odnoszą się do przychodu ze sprzedaży detalicznej bez wyłączenia art. 7 i art. 11b, choć w art. 6 ust. 4 wprost wyłączono należny VAT. Ani inne przepisy ustawy, ani Ordynacja podatkowa nie rozstrzygają tej kwestii wprost. Wykładnia systemowa art. 5 i art. 7 silnie przemawia za pomijaniem sprzedaży wyłączonej, lecz w prawie podatkowym (art. 217 Konstytucji RP) rozbieżność między wykładnią językową a systemową przy podstawie opodatkowania, zwrotach i deklaracji stanowi realną wadę. Na marginesie: art. 54 § 1 KKS wymaga narażenia podatku na uszczuplenie.",
+   "cytaty": [
+    {
+     "tekst": "Podstawę opodatkowania podatkiem stanowi osiągnięta w danym miesiącu nadwyżka przychodów ze sprzedaży detalicznej ponad kwotę 17 000 000 zł.",
+     "akt": "DU/2016/1155",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przychód ze sprzedaży detalicznej nie obejmuje należnego podatku od towarów i usług.",
+     "akt": "DU/2016/1155",
+     "jednostka": "art. 6 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przychód osiągnięty w danym miesiącu pomniejsza się o kwoty wypłacone w tym miesiącu z tytułu zwrotu towarów po odliczeniu podatku od towarów i usług.",
+     "akt": "DU/2016/1155",
+     "jednostka": "art. 6 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie podlega opodatkowaniu podatkiem sprzedaż detaliczna:",
+     "akt": "DU/2016/1155",
+     "jednostka": "art. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sprzedawcy detaliczni, których miesięczny przychód ze sprzedaży detalicznej nie przekracza kwoty 17 000 000 zł, nie składają deklaracji podatkowej o wysokości podatku.",
+     "akt": "DU/2016/1155",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja trafnie rozwiązuje problem merytorycznie, ale wymaga dodania przepisu o wejściu w życie (do którego odsyła art. 2 projektu) oraz zastąpienia odesłania do wygasłego z dniem 30 czerwca 2023 r. art. 11b ogólnym odwołaniem do sprzedaży niepodlegającej opodatkowaniu.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 92.8,
+ "tokeny_wejscia": 9413,
+ "tokeny_wyjscia": 13912,
+ "wyciag": false,
+ "proby": 1
+}

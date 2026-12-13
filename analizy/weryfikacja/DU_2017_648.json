@@ -1,0 +1,122 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2017/648",
+ "raport": "analizy/DU_2017_648.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2017_648.md": "0c1d0cdb33749867d19be237489f4be226d4c5d6e0cd9332f4376bab1dca9475",
+  "dane/ustawy/2017/2017-0648-o-wymianie-informacji-podatkowych-z-innymi-panstwami.md": "4e93260c7afd0935a93cda68cf976e67a436dc653a34bbc38deb8947546a036a",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Oba zarzuty wynikają wprost z tekstu ustawy. Zwrot „niewcześniej niż przed upływem terminu” w art. 88zj ust. 2 jest językowo i logicznie sprzeczny z przesłanką cofnięcia numeru z art. 88zj ust. 1 pkt 4 („pomimo wezwań”). Dodatkowo 90-dniowy termin liczony od doręczenia pierwszego wezwania koliduje z sekwencją dwóch 30-dniowych terminów z art. 88zu ust. 1 i 2 oraz wymogami działu IV Ordynacji podatkowej (doręczenia, w tym art. 150 OP, wszczęcie postępowania, art. 200 § 1 OP). Odpowiednie stosowanie Ordynacji z art. 88zj ust. 9 nie usuwa wady, ponieważ termin jest uregulowany odrębnie, a art. 139 § 4 OP nie odnosi się do terminu z ustawy szczególnej. Nawet uznanie 90 dni za termin instrukcyjny nie likwiduje sprzeczności literalnej ani sporu o legalność natychmiast wykonalnej decyzji (art. 88zj ust. 10).",
+   "cytaty": [
+    {
+     "tekst": "operator kryptoaktywów nie zrealizował obowiązku, o którym mowa w art. 88l ust. 1, pomimo wezwań, o których mowa w art. 88zu.",
+     "akt": "DU/2017/648",
+     "jednostka": "art. 88zj ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzję o cofnięciu indywidualnego numeru operatora kryptoaktywów w przypadku, o którym mowa w ust. 1 pkt 4, podejmuje się w terminie 90 dni od dnia doręczenia wezwania, o którym mowa w art. 88zu ust. 1, lecz niewcześniej niż przed upływem terminu, o którym mowa w art. 88zu ust. 2.",
+     "akt": "DU/2017/648",
+     "jednostka": "art. 88zj ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niezastosowania się raportującego dostawcy usług w zakresie kryptoaktywów do wezwania Szef Krajowej Administracji Skarbowej ponownie wzywa raportującego dostawcę usług w zakresie kryptoaktywów do złożenia informacji o użytkownikach kryptoaktywów albo jej skorygowania w terminie 30 dni od dnia doręczenia wezwania.",
+     "akt": "DU/2017/648",
+     "jednostka": "art. 88zu ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja zawiera zbędne powtórzenie („nie wcześniej niż po upływie…” przed wskazaniem biegu terminu od dnia upływu), nie przesądza charakteru terminu (instrukcyjny czy prekluzyjny) i wymaga weryfikacji pod kątem zgodności 120-dniowego łącznego terminu od drugiego wezwania z limitem 90 dni wynikającym z dyrektywy DAC8.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa wyraźnie rozróżnia trzy kategorie podmiotów składających informację o grupie podmiotów: jednostkę dominującą (art. 83 ust. 1), wyznaczoną jednostkę (art. 84 ust. 4) oraz inną jednostkę zobowiązaną zastępczo na podstawie art. 84 ust. 1, co potwierdza wyliczenie w art. 86 ust. 1 pkt 1. Tymczasem art. 90 ust. 1 pkt 1 odsyła do obowiązków z art. 83 ust. 1, art. 84 i art. 85, lecz art. 90 ust. 2 zawęża podmiotowo karę pieniężną „wyłącznie” do jednostki dominującej albo wyznaczonej. Ze względu na zakaz wykładni rozszerzającej przepisów sankcyjnych jednostka składająca raport na podstawie art. 84 ust. 1 nie podlega karze pieniężnej, a grupa może wręcz uniknąć sankcji, nie wyznaczając żadnej jednostki z art. 84 ust. 4. KKS nie zamyka tej luki w administracyjnej odpowiedzialności samego podmiotu (art. 80d § 1 KKS dotyczy złożenia nieprawdziwej informacji, a ewentualny art. 80 § 1 KKS odnosi się wyłącznie do osób fizycznych).",
+   "cytaty": [
+    {
+     "tekst": "jest jednostką dominującą, wyznaczoną jednostką albo inną jednostką, składającą informację o grupie podmiotów zgodnie z art. 84 ust. 1 albo",
+     "akt": "DU/2017/648",
+     "jednostka": "art. 86 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "przekazania informacji o grupie podmiotów, o którym mowa w art. 83 ust. 1, art. 84 lub art. 85,",
+     "akt": "DU/2017/648",
+     "jednostka": "art. 90 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 1 pkt 1, karze pieniężnej podlega wyłącznie jednostka dominująca albo wyznaczona jednostka wchodząca w skład grupy podmiotów.",
+     "akt": "DU/2017/648",
+     "jednostka": "art. 90 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie powiązuje odpowiedzialność z wszystkimi podstawami obowiązku złożenia informacji (zachowując wyłączenie pozostałych spółek z grupy), przy czym dla pełnej symetrii z ust. 1 pkt 1 można rozważyć doprecyzowanie odesłania także o art. 85.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Oba błędy są bezsporne i wynikają wprost z tekstu ustawy. Art. 75t ust. 4 dotyczy operatora spełniającego warunki uznania za raportującego operatora platformy z Unii Europejskiej (art. 75t ust. 1), który z mocy definicji legalnej w art. 75a ust. 1 pkt 15 nie jest raportującym operatorem platformy spoza Unii Europejskiej; mimo to pkt 5 nakazuje podać TIN tego drugiego. Z kolei art. 88zj ust. 1 pkt 1 lit. e posługuje się niezdefiniowanym w dziale VB pojęciem „raportujący operator kryptoaktywów spoza Unii Europejskiej”, choć dział ten zna wyłącznie „operatora kryptoaktywów” (art. 88e ust. 1 pkt 4) i takiego terminu używa w art. 88zf ust. 3 pkt 1 lit. e. Mimo że wykładnia celowościowa i wzór w BIP w praktyce złagodzą problem, wada dotyczy ustawowego zakresu obowiązkowych danych formularzy.",
+   "cytaty": [
+    {
+     "tekst": "każdy TIN nadany raportującemu operatorowi platformy spoza Unii Europejskiej oraz, jeżeli jest dostępny, numer identyfikacji VAT;",
+     "akt": "DU/2017/648",
+     "jednostka": "art. 75t ust. 4 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "który nie jest raportującym operatorem platformy z Unii Europejskiej ani kwalifikowanym operatorem platformy spoza Unii Europejskiej;",
+     "akt": "DU/2017/648",
+     "jednostka": "art. 75a ust. 1 pkt 15",
+     "zgodny": true
+    },
+    {
+     "tekst": "każdy TIN nadany raportującemu operatorowi kryptoaktywów spoza Unii",
+     "akt": "DU/2017/648",
+     "jednostka": "art. 88zj ust. 1 pkt 1 lit. e",
+     "zgodny": true
+    },
+    {
+     "tekst": "każdy TIN nadany operatorowi kryptoaktywów,",
+     "akt": "DU/2017/648",
+     "jednostka": "art. 88zf ust. 3 pkt 1 lit. e",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja usuwa obie omyłki terminologiczne w sposób spójny z pozostałymi jednostkami art. 75t i art. 88zf–88zj bez zmiany merytorycznego zakresu przekazywanych danych.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 115.1,
+ "tokeny_wejscia": 39214,
+ "tokeny_wyjscia": 18010,
+ "wyciag": true,
+ "proby": 1
+}
