@@ -168,16 +168,39 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 303 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
-- **Problemy:** 882 (waga wysoka: 13, średnia: 632, niska: 237)
-- **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1), [o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytor…](analizy/DU_2022_583.md) (1), [o ochotniczych strażach pożarnych](analizy/DU_2021_2490.md) (1), [o kasach zapomogowo-pożyczkowych](analizy/DU_2021_1666.md) (1), [o Państwowej Komisji do spraw przeciwdziałania wykorzystaniu seksualne…](analizy/DU_2019_1820.md) (1), [o Rzeczniku Małych i Średnich Przedsiębiorców](analizy/DU_2018_648.md) (1), [o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu](analizy/DU_2018_723.md) (1), [o Sądzie Najwyższym](analizy/DU_2018_5.md) (1)
-- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 746 z 777 ocenionych problemów potwierdzonych; zweryfikowano 247 z 282 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
-- **Następna:** o ustanowieniu Krzyża Wschodniego (DU/2017/8)
+- **Przeanalizowano:** 326 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
+- **Problemy:** 941 (waga wysoka: 16, średnia: 671, niska: 254)
+- **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1), [o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytor…](analizy/DU_2022_583.md) (1), [o ochotniczych strażach pożarnych](analizy/DU_2021_2490.md) (1), [o kasach zapomogowo-pożyczkowych](analizy/DU_2021_1666.md) (1), [o Państwowej Komisji do spraw przeciwdziałania wykorzystaniu seksualne…](analizy/DU_2019_1820.md) (1), [o Rzeczniku Małych i Średnich Przedsiębiorców](analizy/DU_2018_648.md) (1), [o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu](analizy/DU_2018_723.md) (1), [o Sądzie Najwyższym](analizy/DU_2018_5.md) (1), [o Prokuratorii Generalnej Rzeczypospolitej Polskiej](analizy/DU_2016_2261.md) (1), [o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym](analizy/DU_2016_2072.md) (1), [o statusie sędziów Trybunału Konstytucyjnego](analizy/DU_2016_2073.md) (1)
+- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 746 z 777 ocenionych problemów potwierdzonych; zweryfikowano 247 z 301 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
+- **Następna:** o Radzie Mediów Narodowych (DU/2016/929)
 
 Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie. „Weryfikacja”: problemy potwierdzone przez drugi model w ślepej ocenie, z odsyłaczem do werdyktów; „–” gdy nie ma czego weryfikować (0 problemów), „czeka” gdy weryfikacja jeszcze nie objęła raportu.
 
 | Lp | Data | Nr ustawy | Problemy | Weryfikacja | Analiza |
 | ---: | --- | --- | ---: | ---: | --- |
+| 326 | 2016-07-06 | [DU/2016/1155](analizy/DU_2016_1155.md) | 1 | czeka | 2026-12-13 05:16 |
+| 325 | 2016-07-06 | [DU/2016/1206](analizy/DU_2016_1206.md) | 3 | czeka | 2026-12-13 05:12 |
+| 324 | 2016-07-19 | [DU/2016/1340](analizy/DU_2016_1340.md) | 3 | czeka | 2026-12-13 05:06 |
+| 323 | 2016-09-05 | [DU/2016/1444](analizy/DU_2016_1444.md) | 3 | czeka | 2026-12-13 05:00 |
+| 322 | 2016-09-05 | [DU/2016/1454](analizy/DU_2016_1454.md) | 1 | czeka | 2026-12-13 04:54 |
+| 321 | 2016-09-05 | [DU/2016/1579](analizy/DU_2016_1579.md) | 3 | czeka | 2026-12-13 04:48 |
+| 320 | 2016-09-23 | [DU/2016/1823](analizy/DU_2016_1823.md) | 6 | czeka | 2026-12-13 04:39 |
+| 319 | 2016-10-21 | [DU/2016/1920](analizy/DU_2016_1920.md) | 4 | czeka | 2026-12-13 04:30 |
+| 318 | 2016-11-04 | [DU/2016/1860](analizy/DU_2016_1860.md) | 2 | czeka | 2026-12-13 04:21 |
+| 317 | 2016-11-16 | [DU/2016/1947](analizy/DU_2016_1947.md) | 5 | czeka | 2026-12-13 04:14 |
+| 316 | 2016-11-16 | [DU/2016/1948](analizy/DU_2016_1948.md) | 2 | czeka | 2026-12-13 04:06 |
+| 315 | 2016-11-30 | [DU/2016/2072](analizy/DU_2016_2072.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 4 | czeka | 2026-12-13 04:00 |
+| 314 | 2016-11-30 | [DU/2016/2073](analizy/DU_2016_2073.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 5 | czeka | 2026-12-13 03:52 |
+| 313 | 2016-12-02 | [DU/2016/1984](analizy/DU_2016_1984.md) | 0 | – | 2026-12-13 03:44 |
+| 312 | 2016-12-02 | [DU/2017/32](analizy/DU_2017_32.md) | 5 | czeka | 2026-12-13 03:42 |
+| 311 | 2016-12-13 | [DU/2016/2074](analizy/DU_2016_2074.md) | 0 | – | 2026-12-13 03:32 |
+| 310 | 2016-12-14 | [DU/2017/59](analizy/DU_2017_59.md) | 3 | czeka | 2026-12-13 03:29 |
+| 309 | 2016-12-14 | [DU/2017/60](analizy/DU_2017_60.md) | 2 | czeka | 2026-12-13 03:21 |
+| 308 | 2016-12-15 | [DU/2016/2140](analizy/DU_2016_2140.md) | 0 | – | 2026-12-13 03:14 |
+| 307 | 2016-12-15 | [DU/2016/2176](analizy/DU_2016_2176.md) | 0 | – | 2026-12-13 03:10 |
+| 306 | 2016-12-15 | [DU/2016/2244](analizy/DU_2016_2244.md) | 1 | czeka | 2026-12-13 03:07 |
+| 305 | 2016-12-15 | [DU/2016/2261](analizy/DU_2016_2261.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 3 | czeka | 2026-12-13 03:02 |
+| 304 | 2016-12-15 | [DU/2017/8](analizy/DU_2017_8.md) | 3 | czeka | 2026-12-13 02:54 |
 | 303 | 2016-12-16 | [DU/2016/2259](analizy/DU_2016_2259.md) | 4 | czeka | 2026-12-13 02:49 |
 | 302 | 2016-12-16 | [DU/2016/2260](analizy/DU_2016_2260.md) | 2 | czeka | 2026-12-13 02:41 |
 | 301 | 2017-02-10 | [DU/2017/623](analizy/DU_2017_623.md) | 1 | czeka | 2026-12-13 02:36 |
