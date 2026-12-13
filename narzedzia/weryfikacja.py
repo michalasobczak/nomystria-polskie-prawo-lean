@@ -119,8 +119,11 @@ def artykuly(tekst):
     return [(nr, tekst[p:(pozycje[i + 1][1] if i + 1 < len(pozycje) else len(tekst))]) for i, (nr, p) in enumerate(pozycje)]
 
 
-def tekst_ustawy(plik, tresci_znalezisk, wymus_wyciag=False):
-    """Cały tekst ustawy albo wyciąg z S005: art. 1, słowniczek, przepisy z pól „Przepisy” z sąsiednimi artykułami."""
+def tekst_ustawy(plik, tresci_znalezisk, wymus_wyciag=False, sasiedzi=True):
+    """Cały tekst ustawy albo wyciąg z S005: art. 1, słowniczek, przepisy z pól „Przepisy”.
+
+    `sasiedzi=False` to ostatni stopień dla ustaw, których wyciąg z sąsiednimi artykułami nie mieści się w limicie zapytania.
+    """
     tekst = bez_naglowka(wczytaj(os.path.join(REPO, plik))).strip()
     if len(tekst) <= LIMIT_ZNAKOW and not wymus_wyciag:
         return tekst, False
@@ -132,12 +135,15 @@ def tekst_ustawy(plik, tresci_znalezisk, wymus_wyciag=False):
             potrzebne.add(nr)
     for t in tresci_znalezisk:
         for pole in RE_PRZEPISY.findall(t):
-            for nr in re.findall(r"art\. (\d+[a-z]*)", pole):
-                if nr in numery:
-                    i = numery.index(nr)
-                    potrzebne.update(numery[max(0, i - 1):i + 2])
+            for od, do in re.findall(r"art\. (\d+[a-z]*)(?:\s*[–-]\s*(\d+[a-z]*))?", pole):
+                if od not in numery:
+                    continue
+                i = numery.index(od)
+                j = numery.index(do) if do in numery and numery.index(do) >= i else i
+                potrzebne.update(numery[max(0, i - 1):j + 2] if sasiedzi else numery[i:j + 1])
     czesci = [tresc.strip() for nr, tresc in arty if nr in potrzebne]
-    return "[Wyciąg z ustawy: art. 1, przepisy ze słowniczkiem i przepisy wskazane w znaleziskach z sąsiednimi artykułami.]\n\n" + "\n\n[…]\n\n".join(czesci), True
+    opis = "z sąsiednimi artykułami" if sasiedzi else "bez sąsiednich artykułów"
+    return "[Wyciąg z ustawy: art. 1, przepisy ze słowniczkiem i przepisy wskazane w znaleziskach %s.]\n\n" % opis + "\n\n[…]\n\n".join(czesci), True
 
 
 def zapytanie(eli, plik, lista):
@@ -151,8 +157,8 @@ def zapytanie(eli, plik, lista):
         bloki.append(re.sub(r"^### Z\d+\. ", "### %s. " % nowe, tresc, count=1))
     prompt = re.sub(r"<!--.*?-->\n*", "", wczytaj(PROMPT), flags=re.S).strip()
     tresci = [t for _, t in lista]
-    for wymus in (False, True):
-        ustawa, wyciag = tekst_ustawy(plik, tresci, wymus)
+    for wymus, sasiedzi in ((False, True), (True, True), (True, False)):
+        ustawa, wyciag = tekst_ustawy(plik, tresci, wymus, sasiedzi)
         tekst = "%s\n\n## Tekst ustawy (%s)\n\n%s\n\n## Znaleziska do oceny\n\n%s\n" % (prompt, eli, ustawa, "\n\n".join(bloki))
         if len(tekst.encode("utf-8")) <= LIMIT_BAJTOW:
             break

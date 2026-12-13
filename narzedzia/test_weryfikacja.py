@@ -10,6 +10,7 @@ import contextlib
 import glob
 import io
 import json
+import re
 import os
 import shutil
 import stat
@@ -169,6 +170,31 @@ class TestBramkiS013(unittest.TestCase):
         self.atrapa.ustaw({"status": "SUCCESS", "response": odp})
         with self.assertRaises(W.BladWeryfikacji):
             self._zweryfikuj()
+
+    def test_wyciag_bez_sasiadow_gdy_wyciag_z_sasiadami_za_duzy(self):
+        sciezka = os.path.join(W.REPO, "analizy", "DU_2016_996.md")
+        meta = P.czytaj_naglowek(sciezka)
+        lista = W.znaleziska(W.wczytaj(sciezka))
+        tresci = [t for _, t in lista]
+        z_sasiadami, _ = W.tekst_ustawy(meta["plik"], tresci, True, True)
+        bez_sasiadow, _ = W.tekst_ustawy(meta["plik"], tresci, True, False)
+        self.assertLess(len(bez_sasiadow), len(z_sasiadami))
+        tekst, _, wyciag = W.zapytanie(meta["eli"], meta["plik"], lista)
+        self.assertTrue(wyciag)
+        self.assertIn("bez sąsiednich artykułów", tekst)
+        self.assertLessEqual(len(tekst.encode("utf-8")), W.LIMIT_BAJTOW)
+
+    def test_stopnie_wyciagu_na_sztucznej_ustawie(self):
+        plik = os.path.join(self.tmp, "ustawa.md")
+        with open(plik, "w", encoding="utf-8") as f:
+            f.write("\n\n".join("Art. %d. Treść artykułu numer %d." % (n, n) for n in range(1, 11)))
+        znalezisko = "### Z1. Tytuł [LUKA, waga: niska, pewność: niska]\n\n**Przepisy:** art. 5, art. 8–9\n"
+        def numery(tekst):
+            return re.findall(r"(?m)^Art\. (\d+)\.", tekst)
+        bez, _ = W.tekst_ustawy(plik, [znalezisko], True, False)
+        self.assertEqual(numery(bez), ["1", "5", "8", "9"])
+        z, _ = W.tekst_ustawy(plik, [znalezisko], True, True)
+        self.assertEqual(numery(z), ["1", "4", "5", "6", "7", "8", "9", "10"])
 
     def test_zapytanie_ponad_limit_dostaje_wyciag(self):
         meta = P.czytaj_naglowek(os.path.join(W.REPO, "analizy", "DU_2023_412.md"))
