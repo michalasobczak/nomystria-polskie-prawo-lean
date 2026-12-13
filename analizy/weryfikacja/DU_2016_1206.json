@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2016/1206",
+ "raport": "analizy/DU_2016_1206.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2016_1206.md": "2a17c2cc245e4bc939dc284a1e028bce7eec6440c95d43e112324cb9c1905684",
+  "dane/ustawy/2016/2016-1206-o-aktywizacji-przemyslu-okretowego-i-przemyslow-komplementarnych.md": "ba5c659d35c238a06c6d4583ebdadb3db68203c279d71f0650bea00961990752",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 5 ust. 4 i 5 uzależniają wsteczny powrót do PIT/CIT oraz koniec ochrony przed zaległością podatkową od „nieuzyskania certyfikatu, o którym mowa w art. 4 ust. 1”, nie definiując tego zdarzenia ani terminu złożenia wniosku o certyfikat. Art. 4 ust. 1 przewiduje certyfikaty zarówno dla samej budowy lub przebudowy, jak i dla ich zakończenia, lecz art. 5 ust. 4–5 nie rozstrzygają, który z nich wywołuje skutek i jak ustalić „miesiąc, w którym nie uzyskał certyfikatu”, gdy przedsiębiorca w ogóle nie złoży wniosku. Przepisy KPA (art. 217–219) regulują jedynie formę odmowy wydania zaświadczenia, nie zamykając tej luki; niespójny jest też opis początku okresu w ust. 4 i 5.",
+   "cytaty": [
+    {
+     "tekst": "Budowę statku oraz jej zakończenie, a także przebudowę statku oraz jej zakończenie stwierdza, w formie certyfikatu, na wniosek przedsiębiorcy okrętowego:",
+     "akt": "DU/2016/1206",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku nieuzyskania certyfikatu, o którym mowa w art. 4 ust. 1, przychód należny, o którym mowa w ust. 1, podlega opodatkowaniu zgodnie z przepisami o podatku dochodowym od osób fizycznych albo podatku dochodowym od osób prawnych od pierwszego dnia miesiąca roku podatkowego, w którym przedsiębiorca okrętowy wybrał opodatkowanie w formie zryczałtowanego podatku.",
+     "akt": "DU/2016/1206",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "o zaległości podatkowej za okres od pierwszego dnia miesiąca, w którym przedsiębiorca okrętowy wybrał opodatkowanie w formie zryczałtowanego podatku, do końca miesiąca, w którym",
+     "akt": "DU/2016/1206",
+     "jednostka": "art. 5 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie uzyskał certyfikatu, o którym mowa w art. 4 ust. 1.",
+     "akt": "DU/2016/1206",
+     "jednostka": "art. 5 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany art. 5 ust. 4a pkt 2 obejmuje wyłącznie brak wniosku o certyfikat budowy lub przebudowy, pomijając niezłożenie wniosku o certyfikat ich zakończenia (nie usuwa więc scenariusza ze znaleziska) oraz przypadek pozostawienia wniosku bez rozpoznania.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Z art. 8 ust. 1 i 2 oraz art. 15 rzeczywiście wynika, że trzyletni okres opodatkowania z zakazem zmiany formy może wykroczyć poza datę wygaśnięcia decyzji Komisji Europejskiej, gdyż art. 15 ogranicza w czasie wyłącznie dokonanie wyboru. Rozstrzygnięcie, czy prowadzi to do niezgodnej z prawem pomocy publicznej, wymaga jednak znajomości samej decyzji Komisji (czy w ogóle została wydana oraz czy obejmuje pełny trzyletni okres po wyborze, czy tylko lata podatkowe w okresie jej obowiązywania) oraz przepisów UE o pomocy państwa spoza dostarczonego tekstu. Twierdzenie, że decyzja i jej okres obowiązywania nie są nigdzie ogłaszane, jest nieścisłe, ponieważ decyzje Komisji podlegają publikacji w Dzienniku Urzędowym UE na podstawie rozporządzenia (UE) 2015/1589, choć brak ogłoszenia krajowego stanowi realną niedogodność.",
+   "cytaty": [
+    {
+     "tekst": "Okres opodatkowania przedsiębiorcy okrętowego zryczałtowanym podatkiem wynosi 3 kolejne lata podatkowe.",
+     "akt": "DU/2016/1206",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W okresie opodatkowania nie jest możliwa zmiana formy opodatkowania.",
+     "akt": "DU/2016/1206",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wyboru opodatkowania zryczałtowanym podatkiem można dokonać w okresie obowiązywania pozytywnej decyzji Komisji Europejskiej o zgodności zryczałtowanego podatku z rynkiem wewnętrznym.",
+     "akt": "DU/2016/1206",
+     "jednostka": "art. 15",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowane skrócenie okresu w art. 8 ust. 1 nie reguluje skutków wygaśnięcia decyzji Komisji w trakcie roku podatkowego ani zasad przejścia w środku roku na PIT lub CIT.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Sprzeczność wynika bezpośrednio z zestawienia art. 4 ust. 1 pkt 2, art. 4 ust. 3 pkt 2 i art. 4 ust. 6 oraz art. 2 ust. 1 pkt 5. Ustawa wprost obejmuje certyfikacją statki przeznaczone wyłącznie do żeglugi śródlądowej (właściwy jest dyrektor urzędu żeglugi śródlądowej), lecz do kompletnego wniosku o certyfikat zakończenia budowy lub przebudowy bez wyjątku wymaga dokumentów uznanej organizacji „wydanych na podstawie ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim”. Ustawa o bezpieczeństwie morskim (art. 3) nie stosuje się do statków wyłącznie śródlądowych, które podlegają reżimowi ustawy o żegludze śródlądowej. Nawet jeśli to samo towarzystwo działa w obu reżimach, dla statku wyłącznie śródlądowego nie wydaje dokumentów na podstawie ustawy o bezpieczeństwie morskim, a KPA (art. 218 § 2) nie znosi ustawowego wymogu załącznika.",
+   "cytaty": [
+    {
+     "tekst": "statku – oznacza to jednostkę pływającą używaną do żeglugi morskiej lub śródlądowej, o długości kadłuba powyżej 5 metrów, podlegającą nadzorowi technicznemu uznanej organizacji, o której mowa w ustawie z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim",
+     "akt": "DU/2016/1206",
+     "jednostka": "art. 2 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "dyrektor urzędu żeglugi śródlądowej właściwy terytorialnie dla miejsca budowy statku lub przebudowy statku – w przypadku statku przeznaczonego wyłącznie do żeglugi śródlądowej.",
+     "akt": "DU/2016/1206",
+     "jednostka": "art. 4 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "dokumenty uznanej organizacji wydane na podstawie ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim – w przypadku certyfikatu zakończenia budowy statku lub przebudowy statku.",
+     "akt": "DU/2016/1206",
+     "jednostka": "art. 4 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Certyfikat jest wydawany w terminie 30 dni od dnia złożenia kompletnego wniosku zgodnie z ust. 2 i 3.",
+     "akt": "DU/2016/1206",
+     "jednostka": "art. 4 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany art. 4 ust. 3 pkt 2 lit. b wskazuje jako alternatywę wyłącznie unijne świadectwo zdolności żeglugowej, co pomija mniejsze statki śródlądowe powyżej 5 m otrzymujące uproszczone świadectwo zdolności żeglugowej lub dokument z inspekcji technicznej (a także statki budowane na eksport), tworząc niespójność z proponowanym art. 2 ust. 1 pkt 5.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 134.3,
+ "tokeny_wejscia": 15903,
+ "tokeny_wyjscia": 18641,
+ "wyciag": false,
+ "proby": 1
+}

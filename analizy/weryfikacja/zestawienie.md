@@ -2,13 +2,28 @@
 
 Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../../specs/S013-weryfikacja-krzyzowa-gemini.md).
 
-- Raporty z wynikiem: 282, bez wyniku (`brak`): 0.
-- Znaleziska ocenione: 882. Potwierdzone 847, odrzucone 13 (w tym udokumentowane 13), niepewne 22.
+- Raporty z wynikiem: 301, bez wyniku (`brak`): 0.
+- Znaleziska ocenione: 941. Potwierdzone 904, odrzucone 14 (w tym udokumentowane 13), niepewne 23.
 
 | Ustawa | Znaleziska | Potwierdzone / odrzucone / niepewne |
 | --- | --- | --- |
+| DU/2016/1155 | 1 | 1 / 0 / 0 |
+| DU/2016/1206 | 3 | 2 / 0 / 1 |
+| DU/2016/1340 | 3 | 3 / 0 / 0 |
+| DU/2016/1444 | 3 | 3 / 0 / 0 |
+| DU/2016/1454 | 1 | 1 / 0 / 0 |
+| DU/2016/1579 | 3 | 3 / 0 / 0 |
+| DU/2016/1823 | 6 | 6 / 0 / 0 |
+| DU/2016/1860 | 2 | 2 / 0 / 0 |
+| DU/2016/1920 | 4 | 4 / 0 / 0 |
+| DU/2016/1947 | 5 | 5 / 0 / 0 |
+| DU/2016/1948 | 2 | 2 / 0 / 0 |
+| DU/2016/2072 | 4 | 3 / 1 / 0 |
+| DU/2016/2073 | 5 | 5 / 0 / 0 |
+| DU/2016/2244 | 1 | 1 / 0 / 0 |
 | DU/2016/2259 | 4 | 4 / 0 / 0 |
 | DU/2016/2260 | 2 | 2 / 0 / 0 |
+| DU/2016/2261 | 3 | 3 / 0 / 0 |
 | DU/2017/1051 | 3 | 3 / 0 / 0 |
 | DU/2017/1086 | 3 | 3 / 0 / 0 |
 | DU/2017/1089 | 3 | 3 / 0 / 0 |
@@ -27,12 +42,16 @@ Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../.
 | DU/2017/2361 | 5 | 5 / 0 / 0 |
 | DU/2017/2383 | 1 | 1 / 0 / 0 |
 | DU/2017/2486 | 4 | 4 / 0 / 0 |
+| DU/2017/32 | 5 | 5 / 0 / 0 |
+| DU/2017/59 | 3 | 3 / 0 / 0 |
 | DU/2017/599 | 3 | 3 / 0 / 0 |
+| DU/2017/60 | 2 | 2 / 0 / 0 |
 | DU/2017/623 | 1 | 1 / 0 / 0 |
 | DU/2017/648 | 3 | 3 / 0 / 0 |
 | DU/2017/708 | 3 | 3 / 0 / 0 |
 | DU/2017/718 | 4 | 4 / 0 / 0 |
 | DU/2017/730 | 5 | 5 / 0 / 0 |
+| DU/2017/8 | 3 | 3 / 0 / 0 |
 | DU/2017/819 | 4 | 4 / 0 / 0 |
 | DU/2017/820 | 3 | 2 / 0 / 1 |
 | DU/2017/919 | 1 | 1 / 0 / 0 |
