@@ -1,6 +1,6 @@
 # S015 — CI: kompilacja korpusu Lean w GitHub Actions
 
-- **Status:** w realizacji
+- **Status:** dostarczona
 - **Data:** 2026-12-13
 - **Powiązane:** S004 (struktura ustaw w Lean 4)
 
@@ -53,4 +53,4 @@ Zielony przebieg w zakładce Actions i odznaka „Lean: passing” w README; prz
 
 ## 9. Additional Information
 
-- 2026-12-13: workflow dodany; wynik pierwszego przebiegu poniżej.
+- 2026-12-13: workflow dodany. Pierwszy przebieg ([49164239175](https://github.com/michalasobczak/nomystria-polskie-prawo-lean/actions/runs/49164239175), commit `d3870ed`): `success`, `lake build` całego korpusu 18 min 19 s, całe zadanie 18 min 23 s na `ubuntu-latest`. G1 i G2 zaliczone.
