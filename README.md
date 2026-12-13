@@ -168,16 +168,38 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 326 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
-- **Problemy:** 941 (waga wysoka: 16, średnia: 671, niska: 254)
-- **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1), [o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytor…](analizy/DU_2022_583.md) (1), [o ochotniczych strażach pożarnych](analizy/DU_2021_2490.md) (1), [o kasach zapomogowo-pożyczkowych](analizy/DU_2021_1666.md) (1), [o Państwowej Komisji do spraw przeciwdziałania wykorzystaniu seksualne…](analizy/DU_2019_1820.md) (1), [o Rzeczniku Małych i Średnich Przedsiębiorców](analizy/DU_2018_648.md) (1), [o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu](analizy/DU_2018_723.md) (1), [o Sądzie Najwyższym](analizy/DU_2018_5.md) (1), [o Prokuratorii Generalnej Rzeczypospolitej Polskiej](analizy/DU_2016_2261.md) (1), [o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym](analizy/DU_2016_2072.md) (1), [o statusie sędziów Trybunału Konstytucyjnego](analizy/DU_2016_2073.md) (1)
-- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 746 z 777 ocenionych problemów potwierdzonych; zweryfikowano 247 z 301 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
-- **Następna:** o Radzie Mediów Narodowych (DU/2016/929)
+- **Przeanalizowano:** 348 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
+- **Problemy:** 1004 (waga wysoka: 18, średnia: 712, niska: 274)
+- **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1), [o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytor…](analizy/DU_2022_583.md) (1), [o ochotniczych strażach pożarnych](analizy/DU_2021_2490.md) (1), [o kasach zapomogowo-pożyczkowych](analizy/DU_2021_1666.md) (1), [o Państwowej Komisji do spraw przeciwdziałania wykorzystaniu seksualne…](analizy/DU_2019_1820.md) (1), [o Rzeczniku Małych i Średnich Przedsiębiorców](analizy/DU_2018_648.md) (1), [o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu](analizy/DU_2018_723.md) (1), [o Sądzie Najwyższym](analizy/DU_2018_5.md) (1), [o Prokuratorii Generalnej Rzeczypospolitej Polskiej](analizy/DU_2016_2261.md) (1), [o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym](analizy/DU_2016_2072.md) (1), [o statusie sędziów Trybunału Konstytucyjnego](analizy/DU_2016_2073.md) (1), [o inwestycjach w zakresie elektrowni wiatrowych](analizy/DU_2016_961.md) (1), [o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i och…](analizy/DU_2016_862.md) (1)
+- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 746 z 777 ocenionych problemów potwierdzonych; zweryfikowano 247 z 320 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
+- **Następna:** o zasadach uznawania kwalifikacji zawodowych nabytych w państwach członkowskich Unii Europejskiej (DU/2016/65)
 
 Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie. „Weryfikacja”: problemy potwierdzone przez drugi model w ślepej ocenie, z odsyłaczem do werdyktów; „–” gdy nie ma czego weryfikować (0 problemów), „czeka” gdy weryfikacja jeszcze nie objęła raportu.
 
 | Lp | Data | Nr ustawy | Problemy | Weryfikacja | Analiza |
 | ---: | --- | --- | ---: | ---: | --- |
+| 348 | 2016-01-15 | [DU/2016/68](analizy/DU_2016_68.md) | 2 | czeka | 2026-12-13 07:54 |
+| 347 | 2016-01-15 | [DU/2016/188](analizy/DU_2016_188.md) | 0 | – | 2026-12-13 07:47 |
+| 346 | 2016-01-28 | [DU/2016/177](analizy/DU_2016_177.md) | 5 | czeka | 2026-12-13 07:43 |
+| 345 | 2016-01-28 | [DU/2016/178](analizy/DU_2016_178.md) | 2 | czeka | 2026-12-13 07:34 |
+| 344 | 2016-02-11 | [DU/2016/195](analizy/DU_2016_195.md) | 3 | czeka | 2026-12-13 07:28 |
+| 343 | 2016-03-18 | [DU/2016/393](analizy/DU_2016_393.md) | 0 | – | 2026-12-13 07:21 |
+| 342 | 2016-04-01 | [DU/2016/744](analizy/DU_2016_744.md) | 4 | czeka | 2026-12-13 07:16 |
+| 341 | 2016-04-13 | [DU/2016/542](analizy/DU_2016_542.md) | 4 | czeka | 2026-12-13 07:08 |
+| 340 | 2016-04-13 | [DU/2016/669](analizy/DU_2016_669.md) | 1 | czeka | 2026-12-13 07:01 |
+| 339 | 2016-04-14 | [DU/2016/585](analizy/DU_2016_585.md) | 1 | czeka | 2026-12-13 06:57 |
+| 338 | 2016-04-29 | [DU/2016/781](analizy/DU_2016_781.md) | 0 | – | 2026-12-13 06:52 |
+| 337 | 2016-05-13 | [DU/2016/752](analizy/DU_2016_752.md) | 1 | czeka | 2026-12-13 06:46 |
+| 336 | 2016-05-13 | [DU/2016/862](analizy/DU_2016_862.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 5 | czeka | 2026-12-13 06:41 |
+| 335 | 2016-05-13 | [DU/2016/927](analizy/DU_2016_927.md) | 2 | czeka | 2026-12-13 06:31 |
+| 334 | 2016-05-20 | [DU/2016/831](analizy/DU_2016_831.md) | 6 | czeka | 2026-12-13 06:26 |
+| 333 | 2016-05-20 | [DU/2016/906](analizy/DU_2016_906.md) | 2 | czeka | 2026-12-13 06:17 |
+| 332 | 2016-05-20 | [DU/2016/961](analizy/DU_2016_961.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 5 | czeka | 2026-12-13 06:11 |
+| 331 | 2016-06-09 | [DU/2016/1202](analizy/DU_2016_1202.md) | 4 | czeka | 2026-12-13 06:00 |
+| 330 | 2016-06-10 | [DU/2016/868](analizy/DU_2016_868.md) | 3 | czeka | 2026-12-13 05:53 |
+| 329 | 2016-06-10 | [DU/2016/904](analizy/DU_2016_904.md) | 4 | czeka | 2026-12-13 05:47 |
+| 328 | 2016-06-10 | [DU/2016/996](analizy/DU_2016_996.md) | 6 | czeka | 2026-12-13 05:35 |
+| 327 | 2016-06-22 | [DU/2016/929](analizy/DU_2016_929.md) | 3 | czeka | 2026-12-13 05:23 |
 | 326 | 2016-07-06 | [DU/2016/1155](analizy/DU_2016_1155.md) | 1 | czeka | 2026-12-13 05:16 |
 | 325 | 2016-07-06 | [DU/2016/1206](analizy/DU_2016_1206.md) | 3 | czeka | 2026-12-13 05:12 |
 | 324 | 2016-07-19 | [DU/2016/1340](analizy/DU_2016_1340.md) | 3 | czeka | 2026-12-13 05:06 |
