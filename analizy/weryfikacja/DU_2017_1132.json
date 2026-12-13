@@ -1,0 +1,91 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2017/1132",
+ "raport": "analizy/DU_2017_1132.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2017_1132.md": "05c7ece6435c6503b9ef64015193186cfc801ff45fee43b54c9f5b3ea555e36c",
+  "dane/ustawy/2017/2017-1132-o-roszczeniach-o-naprawienie-szkody-wyrzadzonej-przez-naruszenie-prawa-konkurenc.md": "c446007804389a21e0ad0da4201c08f1a6552ce29b15a9d0af7c0afb4083f55f",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "W dostarczonym tekście DU/2017/1132 bezwzględna ochrona przed wyjawieniem i wykorzystaniem (art. 18 ust. 1, art. 29 ust. 1) faktycznie dotyczy tylko oświadczeń leniency odnoszących się do kartelu (porozumienia konkurentów, art. 2 pkt 3 i 6–7) oraz niewycofanych propozycji ugodowych, natomiast wycofane propozycje mogą być wyjawione po zakończeniu postępowania (art. 18 ust. 2), a art. 35 wyłączył jedynie zakazy z art. 73 ust. 1 i art. 89a ust. 12 UOKiK. Jednak druga strona domniemanej sprzeczności wynika z późniejszych przepisów innej ustawy (art. 4 pkt 5e, art. 70 ust. 1–2 i art. 108 ust. 5 UOKiK), której pełnego aktualnego tekstu nie dostarczono. Bez pełnego brzmienia art. 70 i art. 108 UOKiK (w tym pozostałych ustępów art. 70 i relacji do dyrektyw 2014/104/UE oraz 2019/1) nie można zweryfikować, czy zakaz obejmuje wycofane ugody ani czy inny przepis UOKiK nie zamyka kolizji.",
+   "cytaty": [
+    {
+     "tekst": "kartel – porozumienie lub praktyki uzgodnione przez co najmniej dwóch przedsiębiorców, którzy są wobec siebie konkurentami",
+     "akt": "DU/2017/1132",
+     "jednostka": "art. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Oświadczenia w ramach programu łagodzenia kar i propozycje ugodowe nie podlegają wyjawieniu.",
+     "akt": "DU/2017/1132",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wycofane propozycje ugodowe mogą być wyjawione jedynie po zakończeniu postępowania prowadzonego przez organ ochrony konkurencji.",
+     "akt": "DU/2017/1132",
+     "jednostka": "art. 18 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja ingeruje w inną ustawę i osłabia ochronę krajowych oświadczeń leniency w sprawach wertykalnych bez oceny zgodności z dyrektywami 2014/104/UE i 2019/1 oraz bez weryfikacji pełnego brzmienia art. 70 UOKiK.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy DU/2017/1132 rzeczywiście posługują się pojęciem „osoby fizycznej lub prawnej” w definicjach nabywców i dostawców (art. 2 pkt 13–16) oraz w przepisach o wyjawieniu i zakazach dowodowych (art. 18 ust. 2, art. 29 ust. 1–2), podczas gdy pojęcie „przedsiębiorcy” (art. 2 pkt 2 w zw. z art. 4 pkt 1 UOKiK) obejmuje także jednostki organizacyjne niebędące osobami prawnymi, którym ustawa przyznaje zdolność prawną. W zakresie materialnoprawnym (art. 4 i art. 5) lukę łagodzi art. 33¹ § 1 KC w zw. z art. 10 ustawy oraz wykładnia prounijna, choć argument a contrario z definicji legalnych pozostaje źródłem sporów. Natomiast w rozdziale 3 (art. 18 ust. 2, art. 29 ust. 1–2), gdzie art. 32 odsyła do KPC, brak odpowiednika art. 33¹ § 1 KC, a zakazów dowodowych nie należy rozszerzać w drodze analogii.",
+   "cytaty": [
+    {
+     "tekst": "nabywca bezpośredni – osobę fizyczną lub prawną, która nabyła bezpośrednio od sprawcy naruszenia produkty lub usługi, których dotyczy naruszenie prawa konkurencji;",
+     "akt": "DU/2017/1132",
+     "jednostka": "art. 2 pkt 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "Informacje sporządzone przez osobę fizyczną lub prawną specjalnie na potrzeby postępowania prowadzonego przez organ ochrony konkurencji",
+     "akt": "DU/2017/1132",
+     "jednostka": "art. 18 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "które osoba fizyczna lub prawna uzyskała wyłącznie przez dostęp do akt sprawy prowadzonej przez organ ochrony konkurencji.",
+     "akt": "DU/2017/1132",
+     "jednostka": "art. 29 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W zakresie nieuregulowanym w niniejszym rozdziale do postępowania o naprawienie szkody wyrządzonej przez naruszenie prawa konkurencji stosuje się przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego",
+     "akt": "DU/2017/1132",
+     "jednostka": "art. 32",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Klauzula w art. 2 trafnie usuwa lukę, ale art. 2 projektu wymaga korekty, ponieważ retroaktywnie rozciąga zmiany materialne i zakazy dowodowe na sprawy w toku (wbrew logice art. 36 ustawy), a projekt nie zawiera przepisu o wejściu w życie.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 118.8,
+ "tokeny_wejscia": 29445,
+ "tokeny_wyjscia": 18101,
+ "wyciag": false,
+ "proby": 1
+}

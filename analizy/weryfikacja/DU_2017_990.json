@@ -1,0 +1,73 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2017/990",
+ "raport": "analizy/DU_2017_990.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2017_990.md": "95226ada692a2cb42f09332fafba82e5da91ae92858299dd9392bcaaa47956e0",
+  "dane/ustawy/2017/2017-0990-o-inwestycjach-w-zakresie-budowy-lub-przebudowy-toru-wodnego-swinoujscie-szczeci.md": "64124039960c3cd4a5cee0ee016e9ac9d07f60969839381b51ec36e5db45f979",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 5 ustawy zawiera zamknięty katalog wyłączonych przepisów ustawy OOŚ (w tym art. 80 ust. 2) i nie obejmuje dodanego nowelizacją z 2023 r. (Dz. U. z 2023 r. poz. 1890) art. 59a, który nakłada na organ obowiązek wstępnej analizy zgodności z miejscowym planem zagospodarowania przestrzennego (ust. 1) i odmowy zgody w razie niezgodności (ust. 3 pkt 1). Żaden inny przepis ustawy (w tym deklaracja z art. 1 ani przepis przejściowy art. 8) ani katalog inwestycji strategicznych w art. 59a ust. 4 ustawy OOŚ nie zamyka tej luki, a wykładnia rozszerzająca wyjątków z art. 5 jest niedopuszczalna. Dla lądowych elementów inwestycji z art. 2 ust. 1 (np. pól refulacyjnych) niweczy to cel zwolnienia z art. 5.",
+   "cytaty": [
+    {
+     "tekst": "Do inwestycji nie stosuje się art. 64 ust. 2 pkt 3, art. 74 ust. 1 pkt 5, art. 77 ust. 2 pkt 3, art. 80 ust. 2 i art. 96 ust. 3 pkt 5 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko",
+     "akt": "DU/2017/990",
+     "jednostka": "art. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "mających charakter strategiczny dla gospodarki i bezpieczeństwa państwa",
+     "akt": "DU/2017/990",
+     "jednostka": "art. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "budowie nowych lub przebudowie istniejących pól refulacyjnych",
+     "akt": "DU/2017/990",
+     "jednostka": "art. 2 ust. 1 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie wyłącza art. 59a ust. 1 i ust. 3 pkt 1 ustawy OOŚ wraz z przepisem przejściowym, ale przed złożeniem należy dodać przepis o wejściu w życie ustawy oraz zweryfikować aktualność publikatora ustawy OOŚ.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 5 ustawy wprost wyłącza stosowanie art. 96 ust. 3 pkt 5 ustawy OOŚ. Przepis ten dotyczył przedkładania wypisu i wyrysu z miejscowego planu zagospodarowania przestrzennego w ramach oceny oddziaływania na obszar Natura 2000 i został uchylony nowelizacją z dnia 19 lipca 2019 r. (Dz. U. z 2019 r. poz. 1712) bez przenoszenia tego obowiązku do innej jednostki redakcyjnej. W konsekwencji odesłanie w art. 5 jest martwe, a żaden przepis ustawy ani reguła ogólna go nie usuwa. Ponieważ wyłączenie nieistniejącego przepisu nie wywołuje skutków prawnych dla adresatów, wada ma charakter czysto porządkowy (redakcyjny), co uzasadnia niską wagę i ocenę jako nieistotnej.",
+   "cytaty": [
+    {
+     "tekst": "art. 77 ust. 2 pkt 3, art. 80 ust. 2 i art. 96 ust. 3 pkt 5 ustawy z dnia 3 października 2008 r.",
+     "akt": "DU/2017/990",
+     "jednostka": "art. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zastąpienie wyrazów „art. 80 ust. 2 i art. 96 ust. 3 pkt 5” wyrazami „oraz art. 80 ust. 2” pozostawia błędny przecinek przed spójnikiem „oraz” (po „art. 77 ust. 2 pkt 3,”), więc zakres zastępowanego fragmentu należy rozszerzyć o „art. 77 ust. 2 pkt 3,”.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 108.2,
+ "tokeny_wejscia": 20858,
+ "tokeny_wyjscia": 16602,
+ "wyciag": false,
+ "proby": 1
+}

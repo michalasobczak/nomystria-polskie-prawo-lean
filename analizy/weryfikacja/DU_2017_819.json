@@ -1,0 +1,189 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2017/819",
+ "raport": "analizy/DU_2017_819.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2017_819.md": "f7bcde5f827ec2e5615325e669a533144913913207e0678b5c4962e19dbea7a6",
+  "dane/ustawy/2017/2017-0819-o-kredycie-hipotecznym-oraz-o-nadzorze-nad-posrednikami-kredytu-hipotecznego-i-a.md": "0a4ec7d922ba935ab285d8403b3c600f24aed89d65b924127ac50f105c8695e5",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 57 ust. 1 uzależnia rozpoczęcie działalności powiązanego pośrednika od wpisu do rejestru, lecz art. 57 ust. 7 reguluje tylko treść wniosku kredytodawcy – bez terminu wpisu oraz formy i przesłanek odmowy (inaczej niż art. 56 ust. 4–5 dla agentów). Art. 65 ust. 1 wiąże wykreślenie z cofnięciem zezwolenia, a art. 65 ust. 3 obejmuje tylko utratę wyłączności, nakłada obowiązek wyłącznie na pośrednika (używając niezdefiniowanego pojęcia „powiązany pośrednik kredytowy”) i nie daje podstawy do wykreślenia z urzędu ani na wniosek banku. Przepisy ogólne nie zamykają luki: czynność materialno-techniczna wpisu nie podlega wprost terminom z art. 35 k.p.a., a skarga z art. 3 § 2 pkt 4 i 8 p.p.s.a. oraz sankcyjny art. 69 ust. 4 pkt 5 nie zastępują terminu, trybu odmowy ani podstaw wykreślenia.",
+   "cytaty": [
+    {
+     "tekst": "Powiązany pośrednik kredytu hipotecznego może prowadzić działalność bez zezwolenia, jeżeli działa na rzecz wyłącznie jednego kredytodawcy, po uzyskaniu wpisu do rejestru pośredników kredytowych.",
+     "akt": "DU/2017/819",
+     "jednostka": "art. 57 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przed rozpoczęciem działalności przez powiązanego pośrednika kredytu hipotecznego, o którym mowa w ust. 1, kredytodawca składa wniosek do Komisji Nadzoru Finansowego o dokonanie wpisu powiązanego pośrednika kredytu hipotecznego do rejestru pośredników kredytowych obejmujący:",
+     "akt": "DU/2017/819",
+     "jednostka": "art. 57 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komisja Nadzoru Finansowego dokonuje wpisu, o którym mowa w ust. 1, w terminie 14 dni od dnia otrzymania wniosku pośrednika kredytu hipotecznego.",
+     "akt": "DU/2017/819",
+     "jednostka": "art. 56 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komisja Nadzoru Finansowego dokonuje wykreślenia pośrednika kredytu hipotecznego z rejestru pośredników kredytowych w przypadku cofnięcia zezwolenia.",
+     "akt": "DU/2017/819",
+     "jednostka": "art. 65 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy powiązany pośrednik kredytowy przestał spełniać warunek działania na rzecz wyłącznie jednego kredytodawcy, o którym mowa w art. 57 ust. 1, jest obowiązany niezwłocznie, nie później niż w terminie 7 dni, wystąpić do Komisji Nadzoru Finansowego o wykreślenie go z rejestru pośredników kredytowych albo aktualizację wpisu.",
+     "akt": "DU/2017/819",
+     "jednostka": "art. 65 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 57 ust. 7b przewiduje decyzję odmowną bezpośrednio za braki formalne wniosku bez trybu ich uzupełnienia (art. 64 § 2 k.p.a.), a ust. 7c nie określa formy prawnej wykreślenia bez wniosku pośrednika ani losu wpisu jego agentów.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z brzmienia art. 70. Ust. 2 nakłada na KNF obowiązek przekazania informacji organom nadzorczym innych państw członkowskich, a ust. 6 wylicza zamknięte podstawy odmowy. Tymczasem ust. 4 odsyła dwukrotnie do ust. 2 i czyni to samo przekazanie fakultatywnym oraz obwarowanym dodatkowymi warunkami (a ust. 3 pkt 1 dodatkowo ujmuje przypadki z ust. 2 jako uprawnienie). Zarazem udostępnienie informacji odbiorcom z ust. 3 pkt 2 i 3 (bankom centralnym, instytucjom polityki monetarnej, innym organom nadzoru i instytucjom UE) pozostaje całkowicie poza warunkami celowości i zgody na dalsze przekazanie. Przepisów ogólnych zamykających lukę brak: art. 16 ust. 1 ustawy o nadzorze nad rynkiem finansowym chroni wyłącznie tajemnice z odrębnych ustaw, a RODO obejmuje tylko dane osobowe.",
+   "cytaty": [
+    {
+     "tekst": "Komisja Nadzoru Finansowego przekazuje właściwemu organowi nadzorczemu odpowiednio macierzystego państwa członkowskiego albo goszczącego państwa członkowskiego, na żądanie lub z własnej inicjatywy, informacje niezbędne do osiągnięcia celów współpracy, o której mowa w ust. 1",
+     "akt": "DU/2017/819",
+     "jednostka": "art. 70 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komisja Nadzoru Finansowego może udzielać informacji uzyskanych w związku z wykonywaniem zadań wynikających z ustawy:",
+     "akt": "DU/2017/819",
+     "jednostka": "art. 70 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Udzielenie informacji, o których mowa w ust. 2, może nastąpić, jeżeli:",
+     "akt": "DU/2017/819",
+     "jednostka": "art. 70 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest zagwarantowane, że przekazywanie udzielonych informacji poza organy, o których mowa w ust. 2, jest możliwe wyłącznie po uprzednim uzyskaniu zgody Komisji Nadzoru Finansowego;",
+     "akt": "DU/2017/819",
+     "jednostka": "art. 70 ust. 4 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komisja Nadzoru Finansowego może odmówić przekazania informacji, o których mowa w ust. 2, właściwemu organowi nadzorczemu odpowiednio macierzystego państwa członkowskiego albo goszczącego państwa członkowskiego, jeżeli:",
+     "akt": "DU/2017/819",
+     "jednostka": "art. 70 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja usuwa warunki poufności i celowości z wymiany informacji między organami nadzoru (art. 70 ust. 2) oraz pomija niespójność między obligatoryjnym ust. 2 a fakultatywnym ust. 3 pkt 1.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z konstrukcji odesłania w art. 57 ust. 4 i ust. 6 pkt 1. Dla powiązanego pośrednika będącego osobą fizyczną ustawodawca świadomie pominął art. 49 ust. 1 pkt 1 lit. d (egzamin przed Komisją Egzaminacyjną KNF), zastępując go szkoleniem i egzaminem u kredytodawcy (art. 57 ust. 5, potwierdzonym jako odrębny wymóg w art. 87). Natomiast dla osób prawnych i spółek osobowych odesłano do całych pkt 2 i 3 art. 49 ust. 1, które w lit. a odsyłają do „pkt 1 lit. a–d”, przywracając egzamin KNF i bezprzedmiotowy termin 2 lat przed złożeniem wniosku o zezwolenie. Choć słowo „odpowiednio” pozwala bronić wykładni celowościowej, wyliczenie liter przy pkt 1 wspiera wykładnię literalną i a contrario, a żaden inny przepis ustawy ani prawa ogólnego nie rozstrzyga sporu.",
+   "cytaty": [
+    {
+     "tekst": "Kredytodawca jest obowiązany zapewnić, że powiązany pośrednik kredytu hipotecznego, o którym mowa w ust. 1, oraz jego agent spełniają odpowiednio warunki określone w art. 49 ust. 1 pkt 1 lit. a–c, e i f, pkt 2 i 3.",
+     "akt": "DU/2017/819",
+     "jednostka": "art. 57 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "której członkowie zarządu spełniają warunki, o których mowa w pkt 1 lit. a–d,",
+     "akt": "DU/2017/819",
+     "jednostka": "art. 49 ust. 1 pkt 2 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "o których mowa w pkt 1 lit. a–d, a w przypadku gdy wspólnikiem tej spółki jest osoba prawna – członkowie zarządu spełniają warunki, o których mowa",
+     "akt": "DU/2017/819",
+     "jednostka": "art. 49 ust. 1 pkt 3 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Powiązany pośrednik kredytu hipotecznego, o którym mowa w ust. 1, oraz jego agent przed rozpoczęciem działalności są obowiązani odbyć organizowane przez kredytodawcę szkolenie zakończone egzaminem obejmującym zagadnienia określone w art. 53 ust. 3 i 4.",
+     "akt": "DU/2017/819",
+     "jednostka": "art. 57 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "spełnianie przez powiązanych pośredników kredytu hipotecznego warunków, o których mowa odpowiednio w art. 49 ust. 1 pkt 1 lit. a–c, e i f, pkt 2 i 3;",
+     "akt": "DU/2017/819",
+     "jednostka": "art. 57 ust. 6 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowane zdanie drugie w art. 57 ust. 5 pomija agenta niebędącego osobą fizyczną (mimo że ust. 4 i 5 obejmują również agentów, a art. 63 ust. 1 pkt 4 lit. b dopuszcza agentów instytucjonalnych) oraz nie reguluje terminu szkolenia dla osób powoływanych do zarządu po rozpoczęciu działalności.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu art. 72a ust. 4–6 i ma charakter oczywistego błędu przeniesienia treści z art. 70 ust. 6–7. Art. 72a ust. 4 dotyczy wniosku organu państwa goszczącego o udział w kontroli prowadzonej przez KNF, jednak ust. 5 pkt 2 posługuje się sformułowaniem „żądanie udzielenia informacji”, które nie łączy się składniowo z wprowadzeniem „jeżeli jego wykonanie:” i nie odpowiada przedmiotowi regulacji. Analogicznie ust. 6 liczy 30-dniowy termin od „dnia otrzymania żądania”, choć w tym samym zdaniu mówi o organie, który „zwrócił się z wnioskiem”. Żaden przepis ustawy ani k.p.a. nie usuwa tej niespójności, jednak wada jest czysto redakcyjna – właściwy sens można jednoznacznie ustalić wykładnią celowościową i systemową, bez realnego wpływu na uprawnienia adresatów.",
+   "cytaty": [
+    {
+     "tekst": "W przeprowadzanej przez Komisję Nadzoru Finansowego kontroli, o której mowa w ust. 3, może uczestniczyć właściwy organ nadzorczy goszczącego państwa członkowskiego lub jego upoważniony przedstawiciel, jeżeli organ ten złoży taki wniosek.",
+     "akt": "DU/2017/819",
+     "jednostka": "art. 72a ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komisja Nadzoru Finansowego może nie uwzględnić wniosku, o którym mowa w ust. 4, jeżeli jego wykonanie:",
+     "akt": "DU/2017/819",
+     "jednostka": "art. 72a ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "żądanie udzielenia informacji dotyczy tych samych naruszeń przepisów prawa obowiązujących w innym niż Rzeczpospolita Polska państwie członkowskim przez ten sam podmiot",
+     "akt": "DU/2017/819",
+     "jednostka": "art. 72a ust. 5 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku odmowy, o której mowa w ust. 5, Komisja Nadzoru Finansowego powiadamia w terminie 30 dni od dnia otrzymania żądania o odmowie właściwy organ, który zwrócił się z wnioskiem.",
+     "akt": "DU/2017/819",
+     "jednostka": "art. 72a ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie usuwa błąd składniowy w art. 72a ust. 5 oraz ujednolica terminologię („kontrola”, „wniosek”) w ust. 5 i 6 bez zmiany zakresu uprawnień organów.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 141.9,
+ "tokeny_wejscia": 33939,
+ "tokeny_wyjscia": 23763,
+ "wyciag": true,
+ "proby": 1
+}
