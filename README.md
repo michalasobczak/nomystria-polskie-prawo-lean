@@ -168,16 +168,34 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 348 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
-- **Problemy:** 1004 (waga wysoka: 18, średnia: 712, niska: 274)
+- **Przeanalizowano:** 366 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
+- **Problemy:** 1064 (waga wysoka: 18, średnia: 749, niska: 297)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1), [o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytor…](analizy/DU_2022_583.md) (1), [o ochotniczych strażach pożarnych](analizy/DU_2021_2490.md) (1), [o kasach zapomogowo-pożyczkowych](analizy/DU_2021_1666.md) (1), [o Państwowej Komisji do spraw przeciwdziałania wykorzystaniu seksualne…](analizy/DU_2019_1820.md) (1), [o Rzeczniku Małych i Średnich Przedsiębiorców](analizy/DU_2018_648.md) (1), [o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu](analizy/DU_2018_723.md) (1), [o Sądzie Najwyższym](analizy/DU_2018_5.md) (1), [o Prokuratorii Generalnej Rzeczypospolitej Polskiej](analizy/DU_2016_2261.md) (1), [o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym](analizy/DU_2016_2072.md) (1), [o statusie sędziów Trybunału Konstytucyjnego](analizy/DU_2016_2073.md) (1), [o inwestycjach w zakresie elektrowni wiatrowych](analizy/DU_2016_961.md) (1), [o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i och…](analizy/DU_2016_862.md) (1)
-- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 746 z 777 ocenionych problemów potwierdzonych; zweryfikowano 247 z 320 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
-- **Następna:** o zasadach uznawania kwalifikacji zawodowych nabytych w państwach członkowskich Unii Europejskiej (DU/2016/65)
+- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 746 z 777 ocenionych problemów potwierdzonych; zweryfikowano 247 z 337 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
+- **Następna:** Prawo o zgromadzeniach (DU/2015/1485)
 
 Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie. „Weryfikacja”: problemy potwierdzone przez drugi model w ślepej ocenie, z odsyłaczem do werdyktów; „–” gdy nie ma czego weryfikować (0 problemów), „czeka” gdy weryfikacja jeszcze nie objęła raportu.
 
 | Lp | Data | Nr ustawy | Problemy | Weryfikacja | Analiza |
 | ---: | --- | --- | ---: | ---: | --- |
+| 366 | 2015-08-05 | [DU/2015/1255](analizy/DU_2015_1255.md) | 5 | czeka | 2026-12-13 10:19 |
+| 365 | 2015-08-05 | [DU/2015/1348](analizy/DU_2015_1348.md) | 5 | czeka | 2026-12-13 10:11 |
+| 364 | 2015-08-05 | [DU/2015/1418](analizy/DU_2015_1418.md) | 1 | czeka | 2026-12-13 10:01 |
+| 363 | 2015-08-05 | [DU/2015/1513](analizy/DU_2015_1513.md) | 5 | czeka | 2026-12-13 09:56 |
+| 362 | 2015-08-05 | [DU/2015/1569](analizy/DU_2015_1569.md) | 4 | czeka | 2026-12-13 09:47 |
+| 361 | 2015-09-11 | [DU/2015/1688](analizy/DU_2015_1688.md) | 4 | czeka | 2026-12-13 09:36 |
+| 360 | 2015-09-11 | [DU/2015/1824](analizy/DU_2015_1824.md) | 1 | czeka | 2026-12-13 09:29 |
+| 359 | 2015-09-11 | [DU/2015/1844](analizy/DU_2015_1844.md) | 3 | czeka | 2026-12-13 09:23 |
+| 358 | 2015-09-11 | [DU/2015/1916](analizy/DU_2015_1916.md) | 3 | czeka | 2026-12-13 09:16 |
+| 357 | 2015-09-25 | [DU/2015/1770](analizy/DU_2015_1770.md) | 0 | – | 2026-12-13 09:06 |
+| 356 | 2015-09-25 | [DU/2015/1994](analizy/DU_2015_1994.md) | 5 | czeka | 2026-12-13 09:04 |
+| 355 | 2015-10-09 | [DU/2015/1712](analizy/DU_2015_1712.md) | 3 | czeka | 2026-12-13 08:50 |
+| 354 | 2015-10-09 | [DU/2015/1777](analizy/DU_2015_1777.md) | 3 | czeka | 2026-12-13 08:43 |
+| 353 | 2015-10-09 | [DU/2015/1925](analizy/DU_2015_1925.md) | 4 | czeka | 2026-12-13 08:36 |
+| 352 | 2015-10-09 | [DU/2015/1926](analizy/DU_2015_1926.md) | 3 | czeka | 2026-12-13 08:28 |
+| 351 | 2015-12-17 | [DU/2015/2292](analizy/DU_2015_2292.md) | 2 | czeka | 2026-12-13 08:20 |
+| 350 | 2015-12-22 | [DU/2016/64](analizy/DU_2016_64.md) | 6 | czeka | 2026-12-13 08:13 |
+| 349 | 2015-12-22 | [DU/2016/65](analizy/DU_2016_65.md) | 3 | czeka | 2026-12-13 08:03 |
 | 348 | 2016-01-15 | [DU/2016/68](analizy/DU_2016_68.md) | 2 | czeka | 2026-12-13 07:54 |
 | 347 | 2016-01-15 | [DU/2016/188](analizy/DU_2016_188.md) | 0 | – | 2026-12-13 07:47 |
 | 346 | 2016-01-28 | [DU/2016/177](analizy/DU_2016_177.md) | 5 | czeka | 2026-12-13 07:43 |
