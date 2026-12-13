@@ -168,16 +168,17 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 370 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
-- **Problemy:** 1081 (waga wysoka: 18, średnia: 761, niska: 302)
+- **Przeanalizowano:** 371 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
+- **Problemy:** 1085 (waga wysoka: 18, średnia: 763, niska: 304)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1), [o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytor…](analizy/DU_2022_583.md) (1), [o ochotniczych strażach pożarnych](analizy/DU_2021_2490.md) (1), [o kasach zapomogowo-pożyczkowych](analizy/DU_2021_1666.md) (1), [o Państwowej Komisji do spraw przeciwdziałania wykorzystaniu seksualne…](analizy/DU_2019_1820.md) (1), [o Rzeczniku Małych i Średnich Przedsiębiorców](analizy/DU_2018_648.md) (1), [o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu](analizy/DU_2018_723.md) (1), [o Sądzie Najwyższym](analizy/DU_2018_5.md) (1), [o Prokuratorii Generalnej Rzeczypospolitej Polskiej](analizy/DU_2016_2261.md) (1), [o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym](analizy/DU_2016_2072.md) (1), [o statusie sędziów Trybunału Konstytucyjnego](analizy/DU_2016_2073.md) (1), [o inwestycjach w zakresie elektrowni wiatrowych](analizy/DU_2016_961.md) (1), [o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i och…](analizy/DU_2016_862.md) (1)
-- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 746 z 777 ocenionych problemów potwierdzonych; zweryfikowano 247 z 341 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
-- **Następna:** o wspieraniu zrównoważonego rozwoju sektora rybackiego z udziałem Europejskiego Funduszu Morskiego i Rybackieg… (DU/2015/1358)
+- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 746 z 777 ocenionych problemów potwierdzonych; zweryfikowano 247 z 342 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
+- **Następna:** o Agencji Mienia Wojskowego (DU/2015/1322)
 
 Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie. „Weryfikacja”: problemy potwierdzone przez drugi model w ślepej ocenie, z odsyłaczem do werdyktów; „–” gdy nie ma czego weryfikować (0 problemów), „czeka” gdy weryfikacja jeszcze nie objęła raportu.
 
 | Lp | Data | Nr ustawy | Problemy | Weryfikacja | Analiza |
 | ---: | --- | --- | ---: | ---: | --- |
+| 371 | 2015-07-10 | [DU/2015/1358](analizy/DU_2015_1358.md) | 4 | czeka | 2026-12-13 11:04 |
 | 370 | 2015-07-24 | [DU/2015/1240](analizy/DU_2015_1240.md) | 5 | czeka | 2026-12-13 10:56 |
 | 369 | 2015-07-24 | [DU/2015/1265](analizy/DU_2015_1265.md) | 3 | czeka | 2026-12-13 10:47 |
 | 368 | 2015-07-24 | [DU/2015/1272](analizy/DU_2015_1272.md) | 6 | czeka | 2026-12-13 10:36 |
