@@ -29,6 +29,8 @@
 
 **Automatyczna analiza polskiego prawa za pomocą AI**
 
+[![Lean](https://github.com/michalasobczak/nomystria-polskie-prawo-lean/actions/workflows/lean.yml/badge.svg)](https://github.com/michalasobczak/nomystria-polskie-prawo-lean/actions/workflows/lean.yml)
+
 **Polski** · [English](README.en.md)
 
 Automatyczna analiza Konstytucji RP i 1176 ustaw: Lean 4 sprawdza strukturę odesłań, Claude analizuje treść ustaw, a GPT niezależnie weryfikuje wyniki przeglądu odesłań. Stan korpusu: 2026-11-05; weryfikacja S007: 2026-12-10.
@@ -710,6 +712,7 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | [S012](specs/S012-testowa-implementacja-K1.md) | Testowa implementacja K-1 | szkic |
 | [S013](specs/S013-weryfikacja-krzyzowa-gemini.md) | Weryfikacja krzyżowa analiz S003 modelem Gemini 4 Neon: kalibracja 12 z 12, 348 werdyktów (334 potwierdzone, 6 odrzucone, 8 niepewne), kontrola ręczna 34 pozycji | dostarczona |
 | [S014](specs/S014-strona-katalogu-pojec.md) | Strona katalogu pojęć (lokalna): przeglądarka zwrotów z filtrami, mapy cieplne warstw, typów i składników według dekady; jeden plik HTML bez sieci | w realizacji |
+| [S015](specs/S015-ci-lean.md) | CI: `lake build` całego korpusu Lean w GitHub Actions przy zmianie `lean/`, co tydzień i na żądanie | w realizacji |
 
 ## Jak wyglądała poprzednia postać projektu?
 
