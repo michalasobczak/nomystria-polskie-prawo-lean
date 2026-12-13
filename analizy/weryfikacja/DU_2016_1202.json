@@ -1,0 +1,159 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2016/1202",
+ "raport": "analizy/DU_2016_1202.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-13",
+ "sha256": {
+  "analizy/DU_2016_1202.md": "1efcbfc7c8fafe3fca324c8d38ffb674e6b6ffedde21a901753fcf5916b440cc",
+  "dane/ustawy/2016/2016-1202-o-zasadach-ksztaltowania-wynagrodzen-osob-kierujacych-niektorymi-spolkami.md": "efebfa63bec63e3c9e3817ee88b16ac41f0d6ce4bf351df1af381109542d0934",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa obejmuje również spółki, w których prawa z akcji wykonują jednostki samorządu terytorialnego i komunalne osoby prawne (art. 1 ust. 1 pkt 2 i 4). Tymczasem art. 4 ust. 7 zdanie drugie nakazuje w każdym przypadku określić w spółce dominującej sporządzającej skonsolidowane sprawozdanie finansowe obowiązkowy cel warunkujący wypłatę części zmiennej w postaci realizacji art. 17–20, 22 i 23 ustawy o zasadach zarządzania mieniem państwowym. Przepisy te dotyczą wyłącznie podmiotów wykonujących prawa z akcji Skarbu Państwa i państwowych osób prawnych. Ustawa o gospodarce komunalnej (art. 10a ust. 5 i 7, art. 10b) przenosi na sektor komunalny tylko część wymogów dotyczących art. 19 i 22, bez art. 17 i 18. Ani ustawa, ani przepisy ogólne nie wyłączają ani nie modyfikują pkt 2 dla grup komunalnych, co rodzi realny spór przy rozliczaniu części zmiennej.",
+   "cytaty": [
+    {
+     "tekst": "jednostkom samorządu terytorialnego lub ich związkom",
+     "akt": "DU/2016/1202",
+     "jednostka": "art. 1 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W każdym przypadku jako odrębny cel, warunkujący możliwość otrzymania części zmiennej wynagrodzenia, stanowiącej wynagrodzenie uzupełniające za rok obrotowy spółki, określa się:",
+     "akt": "DU/2016/1202",
+     "jednostka": "art. 4 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "realizację obowiązków, o których mowa w art. 17–20, art. 22 i art. 23 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym.",
+     "akt": "DU/2016/1202",
+     "jednostka": "art. 4 ust. 7 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany pkt 2 wchodzi w zgrzyt redakcyjny ze sformułowaniem „W każdym przypadku” we wprowadzeniu do wyliczenia oraz niepotrzebnie powtarza adres publikacyjny ustawy już przywołanej w art. 1 ust. 3 pkt 9.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "W art. 4 ust. 2 progi finansowe w pkt 1 i pkt 2 rozdzielają spółki rozłącznie („niższy niż” oraz „co najmniej”), natomiast progi zatrudnienia („do 10 pracowników” i „co najmniej 11 pracowników”) pozostawiają przedział otwarty (10, 11). Ustawa nie definiuje sposobu obliczania średniorocznego zatrudnienia ani nie wprowadza reguły zaokrąglania, a w praktyce i w innych ustawach (Prawo przedsiębiorców, ustawa o rachunkowości) średnioroczne zatrudnienie przyjmuje wartości ułamkowe. Spółka mająca w obu ostatnich latach obrotowych średnioroczne zatrudnienie między 10 a 11 oraz jedną przesłankę finansową z pkt 1 i jedną z pkt 2 nie spełnia wymaganych dwóch przesłanek w żadnym punkcie art. 4 ust. 2, tracąc ustawowe widełki z art. 4 ust. 2 i limit z art. 10 ust. 1. Żaden przepis ogólny nie domyka tej luki.",
+   "cytaty": [
+    {
+     "tekst": "dla spółki, która w co najmniej jednym z dwóch ostatnich lat obrotowych spełniła przynajmniej dwie poniższe przesłanki:",
+     "akt": "DU/2016/1202",
+     "jednostka": "art. 4 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zatrudniała średniorocznie do 10 pracowników,",
+     "akt": "DU/2016/1202",
+     "jednostka": "art. 4 ust. 2 pkt 1 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "zatrudniała średniorocznie co najmniej 11 pracowników,",
+     "akt": "DU/2016/1202",
+     "jednostka": "art. 4 ust. 2 pkt 2 lit. a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Zastąpienie wyrazów „do 10 pracowników” wyrazami „mniej niż 11 pracowników” matematycznie domyka podział między pkt 1 i pkt 2 bez zmiany progu dla wartości całkowitych.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wszystkie przedziały w art. 4 ust. 2 pkt 1–5 wymagają spełnienia co najmniej dwóch przesłanek w jednym z dwóch ostatnich lat obrotowych, a więc zakładają istnienie zakończonego roku obrotowego. Spółka nowo utworzona przed zakończeniem pierwszego roku obrotowego nie mieści się w żadnym z tych punktów. Wyjątek z art. 4 ust. 3 pkt 5 („funkcjonuje krócej niż rok”) dotyczy wyłącznie części stałej wynagrodzenia zarządu, przy czym katalog z art. 4 ust. 3 jest otwarty, lecz nie ma zastosowania do art. 10 ust. 1. Limit wynagrodzenia rady nadzorczej z art. 10 ust. 1 odsyła wyłącznie do art. 4 ust. 2 pkt 1–5 bez żadnego wyjątku dla nowych spółek. Ani KSH (art. 392 § 1), ani Prawo przedsiębiorców (art. 7 ust. 4 dotyczący wyłącznie własnych definicji) nie zamykają tej luki.",
+   "cytaty": [
+    {
+     "tekst": "dla spółki, która w co najmniej jednym z dwóch ostatnich lat obrotowych spełniła przynajmniej dwie poniższe przesłanki:",
+     "akt": "DU/2016/1202",
+     "jednostka": "art. 4 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "funkcjonuje krócej niż rok,",
+     "akt": "DU/2016/1202",
+     "jednostka": "art. 4 ust. 3 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Projekt uchwały w sprawie zasad kształtowania wynagrodzeń członków organu nadzorczego, o którym mowa w art. 2 ust. 2 pkt 1, określa wysokość wynagrodzenia miesięcznego członków organu nadzorczego w wysokości nieprzekraczającej iloczynu podstawy wymiaru oraz mnożnika:",
+     "akt": "DU/2016/1202",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "przelicza się na złote według średniego kursu ogłaszanego przez Narodowy Bank Polski w ostatnim dniu danego roku obrotowego.",
+     "akt": "DU/2016/1202",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany ust. 2a posługuje się nieobecnym w ust. 2 pojęciem „grup” i nie określa dnia przeliczenia progów w euro na złote, skoro ostatni dzień pierwszego roku obrotowego jeszcze nie nastąpił.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa w art. 1 ust. 3 pkt 2 definiuje „członka organu zarządzającego” szeroko, obejmując m.in. dyrektora prostej spółki akcyjnej, członka rady administrującej spółki europejskiej i likwidatora, a art. 9 ust. 1 reguluje wynagrodzenie likwidatora. Mimo to art. 9 ust. 2 i 3 posługuje się niezdefiniowanym pojęciem „członek zarządu”, a ust. 3 odnosi się wręcz do „członka zarządu spółki postawionej w stan likwidacji”, choć w likwidacji funkcję sprawuje likwidator, a w monistycznej prostej spółce akcyjnej i spółce europejskiej zarząd w ogóle nie występuje. Dodatkowo identyczne nazwanie podstawy w ust. 2 i obniżonej części stałej w ust. 3 sprzyja sporom o podstawę premii likwidacyjnej. Odpowiednie stosowanie przepisów o zarządzie z KSH (art. 280, art. 466, art. 300^121 § 3) łagodzi problem tylko częściowo i nie usuwa niespójności w samym art. 9.",
+   "cytaty": [
+    {
+     "tekst": "członku organu zarządzającego – należy przez to rozumieć członka zarządu spółki kapitałowej, dyrektora w prostej spółce akcyjnej, członka rady administrującej uprawnionego do prowadzenia spraw spółki europejskiej, a także likwidatora;",
+     "akt": "DU/2016/1202",
+     "jednostka": "art. 1 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy projekty uchwał w sprawie wynagrodzeń odnoszą się do spółki w likwidacji, projekty takich uchwał określają, że wynagrodzenie likwidatora składa się z części stałej oraz premii likwidacyjnej.",
+     "akt": "DU/2016/1202",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "i stanowi iloczyn wysokości części stałej wynagrodzenia członka zarządu, określonej na podstawie art. 4, oraz liczby pełnych miesięcy liczonych od otwarcia do przewidzianego w harmonogramie likwidacji zakończenia likwidacji spółki.",
+     "akt": "DU/2016/1202",
+     "jednostka": "art. 9 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Część stała wynagrodzenia członka zarządu spółki postawionej w stan likwidacji stanowi 50% wysokości części stałej wynagrodzenia, określonej zgodnie z art. 4 ust. 2.",
+     "akt": "DU/2016/1202",
+     "jednostka": "art. 9 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Zmiana skutecznie ujednolica terminologię z art. 1 ust. 3 pkt 2 i przesądza podstawę premii, choć zwrot „ust. 3 niniejszego artykułu” lepiej zastąpić bardziej typowym w technice prawodawczej sformułowaniem „bez obniżenia, o którym mowa w ust. 3”.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 130.5,
+ "tokeny_wejscia": 28912,
+ "tokeny_wyjscia": 21035,
+ "wyciag": false,
+ "proby": 1
+}
