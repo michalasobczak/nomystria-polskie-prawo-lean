@@ -35,7 +35,7 @@ BLOKADA = os.path.join(LOKALNE, "blokada")
 PROBY = os.path.join(LOKALNE, "proby.json")
 
 MODEL = "claude-opus-5-5"
-WYSILEK = "high"
+WYSILEK = "low"
 LIMIT_S = 55 * 60
 MAX_PROB = 3  # po tylu nieudanych próbach ustawa trafia do dziennika jako błąd
 NARZEDZIA = "Read,Grep,Glob"
