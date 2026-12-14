@@ -1,0 +1,42 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2011/849",
+ "raport": "analizy/DU_2011_849.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2011_849.md": "12a71d040ada8ce96edf45f53e66fbf56a1eb1e8c21acf60653f130132a4638c",
+  "dane/ustawy/2011/2011-0849-o-finansowaniu-prawoslawnego-seminarium-duchownego-w-warszawie-z-budzetu-panstwa.md": "404c9d74aa0104b6bc4a7847f72992553e2d03075c8885308bb672b5f262912d",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z niedopasowania art. 1 ustawy z 2011 r. do systemu finansowania w Prawie o szkolnictwie wyższym i nauce (PSWN). Art. 1 wyłącza przedmiotowo „finansowanie kosztów realizacji inwestycji budowlanych”, nie wskazując formy przekazania środków. W PSWN inwestycje budowlane mogą być finansowane zarówno z odrębnej dotacji celowej (art. 365 pkt 4, art. 371 ust. 3, art. 373), jak i z ogólnej subwencji obejmującej realizację inwestycji (art. 365 pkt 1 lit. b i pkt 2 lit. b, art. 371 ust. 1). Ani analizowana ustawa, ani PSWN (w tym art. 8 ust. 1 i art. 409), ani ustawa o finansach publicznych czy przepisy wprowadzające PSWN nie rozstrzygają, czy wyjątek blokuje tylko dotację celową, czy także wydatkowanie subwencji na inwestycje budowlane. Kontrargument o algorytmicznej niepodzielności subwencji dotyczy jej przyznania, lecz nie wyklucza zakazu jej wydatkowania na cele budowlane.",
+   "cytaty": [
+    {
+     "tekst": "Prawosławne Seminarium Duchowne w Warszawie otrzymuje dotacje i inne środki z budżetu państwa na zasadach określonych dla uczelni publicznych, z wyjątkiem finansowania kosztów realizacji inwestycji budowlanych.",
+     "akt": "DU/2011/849",
+     "jednostka": "art. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projekt trafnie doprecyzowuje wyjątek dla wariantu wąskiego, ale pomija rok w publikatorze nowelizowanej ustawy (powinno być „Dz. U. z 2011 r. Nr 144, poz. 849”) i ogranicza ogólne odesłanie wyłącznie do PSWN, co może wykluczyć środki dla uczelni publicznych przewidziane w innych ustawach.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 87.6,
+ "tokeny_wejscia": 17873,
+ "tokeny_wyjscia": 12259,
+ "wyciag": false,
+ "proby": 1
+}

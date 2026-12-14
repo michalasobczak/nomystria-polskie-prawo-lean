@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2011/657",
+ "raport": "analizy/DU_2011_657.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2011_657.md": "46030200fb34e4cd5267790aa4aa6330d9cd854056fa25ae91d4fa2768583dd7",
+  "dane/ustawy/2011/2011-0657-o-systemie-informacji-w-ochronie-zdrowia.md": "1406a2bf6ea3df37cd1b70f80df941e08c930079af58cc4b8329f38cf02641c6",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Art. 8 ust. 1 istotnie odsyła do art. 2 ust. 1 i 2 ustawy o informatyzacji (z odnośnikiem do przypisu 8), a art. 19 ust. 1b i 2 dopuszczają zlecenie prowadzenia rejestru medycznego podmiotom niepublicznym. W dostarczonym tekście brak jednak treści przypisu 8, przepisów ustawy o informatyzacji oraz ustawy nowelizującej z 25 lipca 2025 r. (Dz. U. poz. 1158). Bez ich dokładnej treści nie można zweryfikować, czy nowelizacja nie wprowadziła przepisu dostosowującego nakazującego czytać dotychczasowe odesłania do art. 2 ust. 2 jako odesłania do art. 2 ust. 1a ani czy zakres uchylonego ust. 2 odpowiadał dokładnie obecnemu ust. 1a. Ponadto art. 8 ust. 2 już rozciąga odpowiednie stosowanie art. 14 ust. 1, art. 15–16 i przepisów z art. 18 ustawy o informatyzacji na wszystkie rejestry medyczne, co ogranicza skutki ewentualnej luki.",
+   "cytaty": [
+    {
+     "tekst": "Podmioty, o których mowa w art. 2 ust. 1 i 2",
+     "akt": "DU/2011/657",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do rejestrów medycznych i systemów teleinformatycznych używanych do prowadzenia rejestrów medycznych stosuje się odpowiednio przepisy art. 14 ust. 1 i art. 15–16 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne i przepisy wydane na ich podstawie oraz przepisy wydane na podstawie art. 18 tej ustawy.",
+     "akt": "DU/2011/657",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw zdrowia może zlecić prowadzenie rejestru medycznego określonego w przepisach wydanych na podstawie art. 20 ust. 1 podmiotom, o których mowa w ust. 1b.",
+     "akt": "DU/2011/657",
+     "jednostka": "art. 19 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jest formalnie poprawna legislacyjnie, lecz przed wdrożeniem wymaga potwierdzenia w treści ustawy z 25 lipca 2025 r. oraz ustawy o informatyzacji, że art. 2 ust. 1a dokładnie zastępuje dawny art. 2 ust. 2.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "W dostarczonym tekście ustawy ten sam rejestr występuje pod dwiema rozbieżnymi nazwami: w art. 5 ust. 3b pkt 3 i art. 11e ust. 2 pkt 3 jako Rejestr Udzielonych Zezwoleń na Prowadzenie Aptek Szpitalnych i Zakładowych, natomiast w art. 16 ust. 2 pkt 7 i art. 17c ust. 3 pkt 2 jako Rejestr Udzielonych Zgód na Prowadzenie Aptek Szpitalnych i Zakładowych. Wewnętrzna niespójność wynika wprost z tekstu ustawy, a późniejsze przepisy (art. 5 ust. 3b pkt 3 i art. 11e ust. 2 pkt 3) potwierdzają aktualną nazwę rejestru z wyrazem Zezwoleń. Żaden inny przepis nie usuwa tej rozbieżności. Na marginesie scenariusz błędnie odnosi art. 17c ust. 3 pkt 2 do apteki szpitalnej, gdyż art. 2 pkt 2a obejmuje wyłącznie aptekę ogólnodostępną i punkt apteczny; nie podważa to jednak samej wady nazewniczej.",
+   "cytaty": [
+    {
+     "tekst": "Krajowym Rejestrze Zezwoleń na Prowadzenie Aptek Ogólnodostępnych, Punktów Aptecznych oraz Rejestrze Udzielonych Zezwoleń na Prowadzenie Aptek Szpitalnych i Zakładowych, o którym mowa w ustawie z dnia 6 września 2001 r. – Prawo farmaceutyczne;",
+     "akt": "DU/2011/657",
+     "jednostka": "art. 5 ust. 3b pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "dat wpisu do Krajowego Rejestru Zezwoleń na Prowadzenie Aptek Ogólnodostępnych, Punktów Aptecznych oraz Rejestru Udzielonych Zgód na Prowadzenie Aptek Szpitalnych i Zakładowych",
+     "akt": "DU/2011/657",
+     "jednostka": "art. 16 ust. 2 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "dla aptek – unikalny identyfikator apteki nadany w Krajowym Rejestrze Zezwoleń na Prowadzenie Aptek Ogólnodostępnych, Punktów Aptecznych oraz Rejestrze Udzielonych Zgód na Prowadzenie Aptek Szpitalnych i Zakładowych;",
+     "akt": "DU/2011/657",
+     "jednostka": "art. 17c ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "apteka – aptekę ogólnodostępną i punkt apteczny w rozumieniu ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne",
+     "akt": "DU/2011/657",
+     "jednostka": "art. 2 pkt 2a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jest legislacyjnie poprawna i ujednolica nazwę rejestru w obu wskazanych przepisach z art. 5 ust. 3b pkt 3 oraz art. 11e ust. 2 pkt 3.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 17c ust. 2 określa identyfikator usługobiorcy, ale w części dotyczącej transgranicznej opieki zdrowotnej stanowi dosłownie, że identyfikator usługodawcy stanowi unijny identyfikator osoby fizycznej. Powoduje to bezpośrednią sprzeczność z definicjami usługodawcy (art. 2 pkt 15) i usługobiorcy (art. 2 pkt 16), z wyczerpującym katalogiem identyfikatorów usługodawcy w art. 17c ust. 3 oraz z art. 4 ust. 3 pkt 1 lit. i, który te same unijne identyfikatory zalicza do danych osobowych usługobiorcy. Żaden przepis ustawy ani przepis ogólny nie usuwa tej wady, a art. 18a zawiera jedynie fakultatywne upoważnienie do określenia innego sposobu identyfikacji w rozporządzeniu. Choć wykładnia systemowa pozwala ustalić intencję ustawodawcy, zamiana przeciwstawnych podmiotów w przepisie o identyfikacji osobowej wymaga korekty ustawowej.",
+   "cytaty": [
+    {
+     "tekst": "Identyfikator usługobiorcy stanowi numer PESEL usługobiorcy, a w przypadku osób, którym nie nadano numeru PESEL – seria i numer paszportu albo innego dokumentu stwierdzającego tożsamość, albo w przypadku transgranicznej opieki zdrowotnej identyfikator usługodawcy stanowi niepowtarzalny identyfikator nadany przez państwo członkowskie Unii Europejskiej dla celów transgranicznej identyfikacji, o którym mowa w rozporządzeniu wykonawczym Komisji (UE) 2015/1501",
+     "akt": "DU/2011/657",
+     "jednostka": "art. 17c ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Identyfikator usługodawcy stanowi:",
+     "akt": "DU/2011/657",
+     "jednostka": "art. 17c ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "i numer paszportu albo innego dokumentu stwierdzającego tożsamość albo niepowtarzalny identyfikator nadany przez państwo członkowskie Unii Europejskiej dla celów transgranicznej identyfikacji",
+     "akt": "DU/2011/657",
+     "jednostka": "art. 4 ust. 3 pkt 1 lit. i",
+     "zgodny": true
+    },
+    {
+     "tekst": "usługodawca – świadczeniodawcę, o którym mowa w art. 5 pkt 41 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, oraz aptekę;",
+     "akt": "DU/2011/657",
+     "jednostka": "art. 2 pkt 15",
+     "zgodny": true
+    },
+    {
+     "tekst": "usługobiorca – osobę fizyczną korzystającą lub uprawnioną do korzystania ze świadczeń opieki zdrowotnej",
+     "akt": "DU/2011/657",
+     "jednostka": "art. 2 pkt 16",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie usuwa błędny wyraz i zbędne powtórzenie czasownika, przy czym warto przy okazji rozważyć doprecyzowanie, czy końcowe wyliczenie identyfikatorów z rozporządzenia (UE) 2024/2977 ogranicza się do opieki transgranicznej.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 169.2,
+ "tokeny_wejscia": 44724,
+ "tokeny_wyjscia": 28120,
+ "wyciag": true,
+ "proby": 1
+}
