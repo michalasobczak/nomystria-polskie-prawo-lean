@@ -1,0 +1,97 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2008/730",
+ "raport": "analizy/DU_2008_730.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2008_730.md": "bbd0f6f6541281462ac025a73f869eb84692a539c6dfe26aae95594fc0fc17b8",
+  "dane/ustawy/2008/2008-0730-o-niektorych-formach-wspierania-dzialalnosci-innowacyjnej.md": "f24f240f56c6339117fa522c70f50d4d3f3228bf124ec46ad33c57fb81967e37",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka wynika wprost z art. 19 ust. 1 oraz art. 20 ust. 1 pkt 1 i 2 ustawy. Obowiązek corocznego złożenia dokumentów powstaje w terminie 2 miesięcy od zatwierdzenia sprawozdania finansowego, a pozbawienie statusu z pkt 2 wymaga uprzedniej analizy złożonych dokumentów. Jeśli organ zatwierdzający nie zatwierdzi sprawozdania, termin z art. 19 ust. 1 nie rozpoczyna biegu, więc minister nie ma jednoznacznej podstawy do zastosowania art. 20 ust. 1 pkt 1. Przepisy ogólne nie zamykają tej luki: ustawa o rachunkowości nakazuje zatwierdzenie w ciągu 6 miesięcy od dnia bilansowego (art. 53 ust. 1), lecz nie penalizuje samego niezatwierdzenia, a w art. 69 ust. 2 wprost przewiduje złożenie niezatwierdzonego sprawozdania do rejestru. Zastąpienie w drodze wykładni zdarzenia zatwierdzenia upływem terminu z innej ustawy pogarszałoby sytuację strony w postępowaniu o odebranie uprawnienia.",
+   "cytaty": [
+    {
+     "tekst": "Przedsiębiorca, który uzyskał status centrum badawczo-rozwojowego, składa ministrowi właściwemu do spraw gospodarki, nie później niż w terminie 2 miesięcy od zatwierdzenia sprawozdania finansowego za rok obrotowy:",
+     "akt": "DU/2008/730",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) przedsiębiorca nie spełni obowiązku, o którym mowa w art. 19 ust. 1;",
+     "akt": "DU/2008/730",
+     "jednostka": "art. 20 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) analiza dokumentów złożonych na podstawie art. 19 ust. 1 wykaże, że przedsiębiorca nie spełnia warunków, o których mowa w art. 17 ust. 2.",
+     "akt": "DU/2008/730",
+     "jednostka": "art. 20 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zamiast sztywnego terminu 8 miesięcy od dnia bilansowego należy odwołać się do 2 miesięcy od upływu terminu zatwierdzenia sprawozdania określonego w przepisach o rachunkowości, aby uwzględnić ewentualne wydłużenia tego terminu, oraz dodać przepis przejściowy.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada jest oczywistym przeoczeniem nowelizacyjnym wynikającym z pominięcia ust. 6a w odesłaniach w art. 4 ust. 1, art. 10 ust. 1 pkt 2 i art. 10 ust. 2. Przy literalnym odczytaniu art. 10 ust. 1 pkt 2 i ust. 2 wydatki z ust. 6a nie mieszczą się w katalogu wydatków objętych premią ani w jej łącznym limicie, co pozbawia znaczenia ust. 4a i 6a; przy odczytaniu dopuszczającym ich refundację nie podlegają one ustawowym warunkom (kwota netto bez VAT i akcyzy, zapłacone faktury, poniesienie po dniu wpływu wniosku) ani wymogowi wkładu własnego. Odesłanie z art. 3 ust. 2 do rozporządzenia Komisji nr 651/2014 tylko częściowo łagodzi problem (efekt zachęty, intensywność 50%), lecz nie zastępuje krajowej reguły bezwzględnego wyłączenia VAT i akcyzy ani nie usuwa sprzeczności z limitem z art. 10 ust. 1 pkt 2.",
+   "cytaty": [
+    {
+     "tekst": "Udział własny przedsiębiorcy realizującego inwestycję technologiczną w finansowaniu tej inwestycji nie może stanowić mniej niż 25% wydatków, o których mowa w art. 10 ust. 5 i 6.",
+     "akt": "DU/2008/730",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w odniesieniu do wydatków, o których mowa w ust. 5, oraz 50% wartości wydatków, o których mowa w ust. 6, z zastrzeżeniem ust. 2.",
+     "akt": "DU/2008/730",
+     "jednostka": "art. 10 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Premią technologiczną mogą być objęte, pomniejszone o podatek od towarów i usług oraz podatek akcyzowy, udokumentowane zapłaconymi fakturami, wydatki, o których mowa w ust. 5 i 6, poniesione po dniu wpływu wniosku",
+     "akt": "DU/2008/730",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Premia technologiczna przeznaczona na pokrycie wydatków, o których mowa w ust. 6a, wraz z wszelką inną pomocą, w tym pomocą de minimis, udzielaną na pokrycie tych samych wydatków, nie może przekroczyć 50% wartości tych wydatków.",
+     "akt": "DU/2008/730",
+     "jednostka": "art. 10 ust. 4a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wydatków na realizację inwestycji technologicznej zalicza się także koszty związane z uzyskiwaniem, walidacją i obroną patentów i innych wartości niematerialnych i prawnych, związanych z inwestycją technologiczną.",
+     "akt": "DU/2008/730",
+     "jednostka": "art. 10 ust. 6a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowane zmiany w art. 4 ust. 1 oraz art. 10 ust. 1 pkt 2 i ust. 2 usuwają lukę, ale nowelizacja wymaga dodania przepisu o wejściu w życie oraz rozszerzenia przepisu przejściowego na wnioski złożone przed dniem jej wejścia w życie.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 72.9,
+ "tokeny_wejscia": 30010,
+ "tokeny_wyjscia": 10703,
+ "wyciag": false,
+ "proby": 1
+}
