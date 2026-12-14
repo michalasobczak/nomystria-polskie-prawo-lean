@@ -170,16 +170,39 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 485 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
-- **Problemy:** 1414 (waga wysoka: 21, średnia: 978, niska: 415)
+- **Przeanalizowano:** 508 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
+- **Problemy:** 1469 (waga wysoka: 21, średnia: 1016, niska: 432)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1), [o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytor…](analizy/DU_2022_583.md) (1), [o ochotniczych strażach pożarnych](analizy/DU_2021_2490.md) (1), [o kasach zapomogowo-pożyczkowych](analizy/DU_2021_1666.md) (1), [o Państwowej Komisji do spraw przeciwdziałania wykorzystaniu seksualne…](analizy/DU_2019_1820.md) (1), [o Rzeczniku Małych i Średnich Przedsiębiorców](analizy/DU_2018_648.md) (1), [o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu](analizy/DU_2018_723.md) (1), [o Sądzie Najwyższym](analizy/DU_2018_5.md) (1), [o Prokuratorii Generalnej Rzeczypospolitej Polskiej](analizy/DU_2016_2261.md) (1), [o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym](analizy/DU_2016_2072.md) (1), [o statusie sędziów Trybunału Konstytucyjnego](analizy/DU_2016_2073.md) (1), [o inwestycjach w zakresie elektrowni wiatrowych](analizy/DU_2016_961.md) (1), [o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i och…](analizy/DU_2016_862.md) (1), [o ochronie zwierząt wykorzystywanych do celów naukowych lub edukacyjny…](analizy/DU_2015_266.md) (1), [o Polskiej Agencji Kosmicznej](analizy/DU_2014_1533.md) (1), [o samorządzie pielęgniarek i położnych](analizy/DU_2011_1038.md) (1)
-- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 1216 z 1265 ocenionych problemów potwierdzonych; zweryfikowano 402 z 444 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
-- **Następna:** o ochronie informacji niejawnych (DU/2010/1228)
+- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 1216 z 1265 ocenionych problemów potwierdzonych; zweryfikowano 402 z 460 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
+- **Następna:** o dochodzeniu roszczeń w postępowaniu grupowym (DU/2010/44)
 
 Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie. „Weryfikacja”: problemy potwierdzone przez drugi model w ślepej ocenie, z odsyłaczem do werdyktów; „–” gdy nie ma czego weryfikować (0 problemów), „czeka” gdy weryfikacja jeszcze nie objęła raportu.
 
 | Lp | Data | Nr ustawy | Problemy | Weryfikacja | Analiza |
 | ---: | --- | --- | ---: | ---: | --- |
+| 508 | 2010-02-12 | [DU/2010/226](analizy/DU_2010_226.md) | 6 | czeka | 2026-12-14 06:21 |
+| 507 | 2010-03-04 | [DU/2010/277](analizy/DU_2010_277.md) | 1 | czeka | 2026-12-14 06:08 |
+| 506 | 2010-03-04 | [DU/2010/337](analizy/DU_2010_337.md) | 0 | – | 2026-12-14 06:04 |
+| 505 | 2010-03-04 | [DU/2010/489](analizy/DU_2010_489.md) | 2 | czeka | 2026-12-14 06:02 |
+| 504 | 2010-03-18 | [DU/2010/404](analizy/DU_2010_404.md) | 4 | czeka | 2026-12-14 05:56 |
+| 503 | 2010-04-09 | [DU/2010/523](analizy/DU_2010_523.md) | 5 | czeka | 2026-12-14 05:49 |
+| 502 | 2010-04-09 | [DU/2010/530](analizy/DU_2010_530.md) | 4 | czeka | 2026-12-14 05:38 |
+| 501 | 2010-04-29 | [DU/2010/601](analizy/DU_2010_601.md) | 0 | – | 2026-12-14 05:31 |
+| 500 | 2010-04-29 | [DU/2010/707](analizy/DU_2010_707.md) | 0 | – | 2026-12-14 05:29 |
+| 499 | 2010-04-30 | [DU/2010/616](analizy/DU_2010_616.md) | 4 | czeka | 2026-12-14 05:27 |
+| 498 | 2010-04-30 | [DU/2010/617](analizy/DU_2010_617.md) | 3 | czeka | 2026-12-14 05:18 |
+| 497 | 2010-04-30 | [DU/2010/618](analizy/DU_2010_618.md) | 4 | czeka | 2026-12-14 05:11 |
+| 496 | 2010-04-30 | [DU/2010/619](analizy/DU_2010_619.md) | 5 | czeka | 2026-12-14 05:02 |
+| 495 | 2010-04-30 | [DU/2010/620](analizy/DU_2010_620.md) | 0 | – | 2026-12-14 04:51 |
+| 494 | 2010-05-06 | [DU/2010/674](analizy/DU_2010_674.md) | 1 | czeka | 2026-12-14 04:47 |
+| 493 | 2010-05-07 | [DU/2010/675](analizy/DU_2010_675.md) | 3 | czeka | 2026-12-14 04:43 |
+| 492 | 2010-06-10 | [DU/2010/941](analizy/DU_2010_941.md) | 0 | – | 2026-12-14 04:33 |
+| 491 | 2010-06-24 | [DU/2010/835](analizy/DU_2010_835.md) | 1 | czeka | 2026-12-14 04:31 |
+| 490 | 2010-06-25 | [DU/2010/857](analizy/DU_2010_857.md) | 4 | czeka | 2026-12-14 04:25 |
+| 489 | 2010-07-08 | [DU/2010/963](analizy/DU_2010_963.md) | 4 | czeka | 2026-12-14 04:17 |
+| 488 | 2010-07-23 | [DU/2010/1040](analizy/DU_2010_1040.md) | 0 | – | 2026-12-14 04:07 |
+| 487 | 2010-08-05 | [DU/2010/1117](analizy/DU_2010_1117.md) | 0 | – | 2026-12-14 04:05 |
+| 486 | 2010-08-05 | [DU/2010/1228](analizy/DU_2010_1228.md) | 4 | czeka | 2026-12-14 04:03 |
 | 485 | 2010-08-06 | [DU/2010/1131](analizy/DU_2010_1131.md) | 4 | czeka | 2026-12-14 03:54 |
 | 484 | 2010-08-12 | [DU/2010/992](analizy/DU_2010_992.md) | 2 | czeka | 2026-12-14 03:44 |
 | 483 | 2010-09-24 | [DU/2010/1427](analizy/DU_2010_1427.md) | 5 | czeka | 2026-12-14 03:38 |
