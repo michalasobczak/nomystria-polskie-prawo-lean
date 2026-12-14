@@ -2,11 +2,28 @@
 
 Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../../specs/S013-weryfikacja-krzyzowa-gemini.md).
 
-- Raporty z wynikiem: 525, bez wyniku (`brak`): 0.
-- Znaleziska ocenione: 1653. Potwierdzone 1591, odrzucone 21 (w tym udokumentowane 20), niepewne 41.
+- Raporty z wynikiem: 545, bez wyniku (`brak`): 0.
+- Znaleziska ocenione: 1706. Potwierdzone 1642, odrzucone 22 (w tym udokumentowane 21), niepewne 42.
 
 | Ustawa | Znaleziska | Potwierdzone / odrzucone / niepewne |
 | --- | --- | --- |
+| DU/2006/1199 | 3 | 3 / 0 / 0 |
+| DU/2006/1200 | 4 | 4 / 0 / 0 |
+| DU/2006/1225 | 4 | 4 / 0 / 0 |
+| DU/2006/1353 | 3 | 3 / 0 / 0 |
+| DU/2006/1354 | 2 | 2 / 0 / 0 |
+| DU/2006/1381 | 1 | 1 / 0 / 0 |
+| DU/2006/1410 | 2 | 2 / 0 / 0 |
+| DU/2006/1411 | 4 | 4 / 0 / 0 |
+| DU/2006/1537 | 2 | 2 / 0 / 0 |
+| DU/2006/1539 | 2 | 2 / 0 / 0 |
+| DU/2006/1592 | 4 | 4 / 0 / 0 |
+| DU/2006/1635 | 2 | 1 / 0 / 1 |
+| DU/2006/1658 | 3 | 3 / 0 / 0 |
+| DU/2006/1700 | 4 | 4 / 0 / 0 |
+| DU/2006/1824 | 2 | 2 / 0 / 0 |
+| DU/2006/1829 | 2 | 2 / 0 / 0 |
+| DU/2006/1844 | 4 | 4 / 0 / 0 |
 | DU/2007/1031 | 3 | 3 / 0 / 0 |
 | DU/2007/1033 | 3 | 2 / 1 / 0 |
 | DU/2007/1170 | 3 | 3 / 0 / 0 |
@@ -14,10 +31,13 @@ Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../.
 | DU/2007/1207 | 1 | 1 / 0 / 0 |
 | DU/2007/1219 | 3 | 3 / 0 / 0 |
 | DU/2007/1280 | 4 | 4 / 0 / 0 |
+| DU/2007/136 | 2 | 2 / 0 / 0 |
 | DU/2007/1365 | 1 | 1 / 0 / 0 |
 | DU/2007/1367 | 2 | 2 / 0 / 0 |
 | DU/2007/1378 | 2 | 1 / 0 / 1 |
 | DU/2007/1379 | 1 | 1 / 0 / 0 |
+| DU/2007/213 | 1 | 0 / 1 / 0 |
+| DU/2007/331 | 2 | 2 / 0 / 0 |
 | DU/2007/343 | 3 | 2 / 1 / 0 |
 | DU/2007/427 | 1 | 1 / 0 / 0 |
 | DU/2007/493 | 4 | 4 / 0 / 0 |

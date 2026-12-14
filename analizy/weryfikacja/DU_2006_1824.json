@@ -1,0 +1,91 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2006/1824",
+ "raport": "analizy/DU_2006_1824.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2006_1824.md": "79c8f9d6f68095a96cbad20719e5af82724ce4235bfd819c88a6eae72f4fc63a",
+  "dane/ustawy/2006/2006-1824-o-swiadczeniu-pienieznym-i-uprawnieniach-przyslugujacym-cywilnym-niewidomym-ofia.md": "f3fa16ec4a1c0b60c5b5dda6848683e914e9bc08944ec1c4cbfbfa6662baab7c",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z tekstu ustawy. Art. 10 ust. 2 pkt 1 odsyła do art. 39 ustawy z dnia 12 maja 2011 r. o refundacji leków, który reguluje import docelowy, a nie bezpłatne zaopatrzenie cywilnych niewidomych ofiar działań wojennych (podstawą są art. 46 ust. 1 pkt 7 i art. 47 ust. 1 ustawy o świadczeniach opieki zdrowotnej). Ponadto pkt 1 wymienia dwie ustawy, wskutek czego odesłania w pkt 2 i 3 do „ustawy, o której mowa w pkt 1” w liczbie pojedynczej są niejednoznaczne, zwłaszcza że art. 33 istnieje w obu ustawach. Żaden przepis ogólny nie usuwa tej wadliwości redakcyjnej. Waga niska jest trafna, a wada ma charakter czysto porządkowy, ponieważ materialne uprawnienia wynikają wprost z ustawy o świadczeniach.",
+   "cytaty": [
+    {
+     "tekst": "prawo do bezpłatnych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, na podstawie art. 39 ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz. U. z 2021 r. poz. 523, 1292 i 1559), art. 46 ust. 1 i art. 47 ust. 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2021 r. poz. 1285, 1292 i 1559);",
+     "akt": "DU/2006/1824",
+     "jednostka": "art. 10 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "na podstawie art. 57 ust. 2 pkt 10a ustawy, o której mowa w pkt 1;",
+     "akt": "DU/2006/1824",
+     "jednostka": "art. 10 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "na zasadach o których mowa w art. 33 ustawy, o której mowa w pkt 1;",
+     "akt": "DU/2006/1824",
+     "jednostka": "art. 10 ust. 2 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja merytorycznie usuwa obie wady, lecz zgodnie z ZTP pełny tytuł ustawy powinien pojawić się przy pierwszym odesłaniu (art. 46 ust. 1 pkt 7) z użyciem zwrotu „tej ustawy” przy art. 47 ust. 1 albo oba artykuły powinny poprzedzać tytuł ustawy.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada konstrukcyjna wynika z zestawienia art. 6 ust. 2 oraz art. 7 ust. 2 i 3. Art. 6 ust. 2 wprost włącza świadczenie o charakterze rentowym z instytucji zagranicznej do zakresu pojęcia „emerytura lub renta”. Przy jednolitym rozumieniu tego pojęcia w sąsiednim art. 7 ust. 2 nakazuje on niewykonalną wypłatę świadczenia wraz z rentą zagraniczną, a art. 7 ust. 3 literalnie pomija osobę pobierającą wyłącznie taką rentę. Odesłanie z art. 13 do ustawy o emeryturach i rentach z FUS nie zamyka wprost tej niespójności, bo dotyczy spraw nieuregulowanych. Ponieważ jednak oczywista wykładnia celowościowa pozwala organowi rentowemu zastosować art. 7 ust. 3, a grupa adresatów jest bardzo wąska, waga średnia jest zawyżona.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli osoba uprawniona pobiera emeryturę lub rentę, w tym świadczenie o charakterze rentowym z instytucji zagranicznej, wypłacaną kwotę świadczenia, o którym mowa w art. 5, zmniejsza się o 50% miesięcznie",
+     "akt": "DU/2006/1824",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli osoba uprawniona pobiera emeryturę bądź rentę, świadczenie wypłacane jest wraz z emeryturą lub rentą.",
+     "akt": "DU/2006/1824",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli osoba uprawniona nie pobiera emerytury lub renty, świadczenie wypłaca organ rentowy, który wydał decyzję o jego przyznaniu. Przepisy dotyczące wypłaty emerytur i rent z Funduszu Ubezpieczeń Społecznych stosuje się odpowiednio.",
+     "akt": "DU/2006/1824",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nieuregulowanych w ustawie stosuje się odpowiednio przepisy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych.",
+     "akt": "DU/2006/1824",
+     "jednostka": "art. 13",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jednoznacznie i spójnie z art. 6 ust. 2 wskazuje organ wypłacający oraz tryb wypłaty, choć w ust. 2 warto dla pełnej konsekwencji z art. 2 ust. 3 i 6 zachować kolejność „organ rentowy lub emerytalny”.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 124.2,
+ "tokeny_wejscia": 23281,
+ "tokeny_wyjscia": 18036,
+ "wyciag": false,
+ "proby": 1
+}

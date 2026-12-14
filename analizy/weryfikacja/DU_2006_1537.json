@@ -1,0 +1,79 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2006/1537",
+ "raport": "analizy/DU_2006_1537.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2006_1537.md": "3731dacd4e1c6bc0525a26efbe7c063d5813f3b0be802d68f94fffad5d47bb40",
+  "dane/ustawy/2006/2006-1537-o-likwidacji-niepodjetych-depozytow.md": "128ab9a15f93a75ff5ba9ea2c9d2f3e59bd38e98b3112bef708762b58dfea521",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 4 ust. 2 nie precyzuje, od którego dnia biegnie trzyletni termin odbioru w razie wezwania z art. 6 ust. 5: od pierwszego dnia wywieszenia, od upływu 6 miesięcy wywieszenia, czy od publikacji ogłoszenia w prasie lub BIP (dla depozytów powyżej 5 000 zł). Luki nie zamyka żaden przepis tej ustawy (art. 693[21] KPC dotyczy wyłącznie wezwania do udziału w postępowaniu sądowym) ani przepis ogólny: art. 49 KPA nie stosuje się poza postępowaniem administracyjnym, a art. 61 § 1 i art. 111–112 KC nie wyznaczają zdarzenia początkowego dla ogłoszenia publicznego. Ponieważ upływ terminu powoduje z mocy prawa utratę praw do depozytu, rozbieżność ma realne znaczenie dla uprawnionych i przechowujących.",
+   "cytaty": [
+    {
+     "tekst": "Termin do odbioru depozytu wynosi 3 lata od dnia doręczenia wezwania do odbioru uprawnionemu lub wezwania, o którym mowa w art. 6 ust. 5.",
+     "akt": "DU/2006/1537",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku braku możliwości doręczenia wezwania do odbioru depozytu lub nieustalenia uprawnionego, przechowujący depozyt jest obowiązany dokonać wezwania poprzez jego wywieszenie na tablicy informacyjnej w swojej siedzibie na okres 6 miesięcy. Jeżeli szacunkowa wartość depozytu przekracza kwotę 5 000 zł, przechowujący depozyt zamieszcza również ogłoszenie w dzienniku poczytnym w danej miejscowości lub w Biuletynie Informacji Publicznej.",
+     "akt": "DU/2006/1537",
+     "jednostka": "art. 6 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga doprecyzowania, od którego zdarzenia biegnie termin w razie spóźnionego ogłoszenia w prasie lub BIP oraz przez jaki minimalny okres ogłoszenie powinno być dostępne w BIP.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Rozbieżność terminologiczna rzeczywiście występuje w tekście: art. 2 pkt 1 obejmuje m.in. środki pieniężne i papiery wartościowe, a definicja z art. 2 pkt 3 określa likwidację jako przejście praw do depozytu, podczas gdy art. 10 mówi wąsko o przejściu na własność Skarbu Państwa (w świetle art. 45 i 140 KC własność dotyczy rzeczy, nie wierzytelności ze środków bezgotówkowych czy zdematerializowanych papierów). Drobna nieścisłość znaleziska polega na powołaniu art. 5 ust. 1 jako mówiącego o przejściu praw – przepis ten dotyczy korzyści i ciężarów. Żaden przepis nie usuwa samej niespójności pojęciowej, jednak wykładnia systemowa i przymusowe wykonanie orzeczenia (art. 693[22] KPC) sprawiają, że wada ma charakter czysto redakcyjny i nie wywołuje realnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "likwidacją niepodjętego depozytu jest przejście praw do tego depozytu na rzecz Skarbu Państwa.",
+     "akt": "DU/2006/1537",
+     "jednostka": "art. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z chwilą likwidacji niepodjętego depozytu na Skarb Państwa przechodzą wszelkie korzyści i ciężary, jakie przyniósł od dnia, w którym znalazł się w dyspozycji przechowującego depozyt.",
+     "akt": "DU/2006/1537",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Depozyt, który przeszedł na własność Skarbu Państwa, przechowujący depozyt przekazuje naczelnikowi właściwego urzędu skarbowego.",
+     "akt": "DU/2006/1537",
+     "jednostka": "art. 10",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowane brzmienie usuwa niezgodność terminologiczną z art. 2 pkt 3, warto jedynie ujednolicić zwrot na „na rzecz Skarbu Państwa” oraz dodać formułę nowelizacyjną.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 65.5,
+ "tokeny_wejscia": 25271,
+ "tokeny_wyjscia": 9351,
+ "wyciag": false,
+ "proby": 1
+}

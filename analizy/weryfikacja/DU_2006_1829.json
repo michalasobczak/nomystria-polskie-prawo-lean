@@ -1,0 +1,85 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2006/1829",
+ "raport": "analizy/DU_2006_1829.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2006_1829.md": "78d5cdc7d01d0dccb47dd5e51c515d1bcc262222b56cc29d3614d5318203dd65",
+  "dane/ustawy/2006/2006-1829-o-polskiej-agencji-zeglugi-powietrznej.md": "457379ca74191bbd0c365a9c8e5b9c70d1a4b2bca3cd0f5531874215eb920a86",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 9 ust. 3 posługuje się formą bezosobową („dokonuje się zmiany planu finansowego”), nie wskazując adresata obowiązku, terminu ani trybu zmiany. Plan finansowy stanowi część rocznego planu działalności (art. 5 ust. 2 pkt 2), którego projekt opiniuje Prezes ULC, a zatwierdza minister właściwy do spraw transportu (art. 5 ust. 3–4). Choć opracowanie zmiany można przypisać Prezesowi Agencji na podstawie art. 6 ust. 1 i ust. 2 pkt 3, ustawa nie rozstrzyga, czy zmiana w trakcie roku wymaga ponownej opinii Prezesa ULC i zatwierdzenia przez ministra, a stałe daty z art. 5 ust. 3–4 nie nadają się do stosowania w ciągu roku. Luki nie zamykają przepisy ustawy o finansach publicznych (art. 30 ust. 2 odsyła do ustawy o utworzeniu, a art. 52 ust. 3 nie określa trybu zatwierdzania dla PAŻP), KPA ani statut z art. 5 ust. 6.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli zatwierdzona przez EUROCONTROL podstawa kosztowa stawki jednostkowej opłaty trasowej jest inna niż wskazana w planie finansowym, o którym mowa w ust. 2, dokonuje się zmiany planu finansowego.",
+     "akt": "DU/2006/1829",
+     "jednostka": "art. 9 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "rocznym – w skład którego wchodzi plan finansowy obejmujący rok obrotowy pokrywający się z rokiem kalendarzowym",
+     "akt": "DU/2006/1829",
+     "jednostka": "art. 5 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Agencji przedstawia do zatwierdzenia ministrowi właściwemu do spraw transportu zaopiniowane przez Prezesa Urzędu Lotnictwa Cywilnego projekty planów, o których mowa w ust. 2, w terminie do dnia 1 grudnia każdego roku.",
+     "akt": "DU/2006/1829",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja nie określa obowiązku ani terminu przekazania projektu zmiany Prezesowi ULC (przez co 14-dniowy termin na opinię nie jest skoordynowany z 30-dniowym terminem przedstawienia ministrowi), a przy milczącej opinii nadal wymaga złożenia projektu „wraz z opinią” zamiast informacji o jej niewydaniu.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 5 ust. 3 i 4 nakładają na Prezesa Agencji dwa terminy: przedstawienia projektów planów Prezesowi ULC do 1 listopada oraz przedstawienia ministrowi projektów „zaopiniowanych” do 1 grudnia. Ustawa nie wyznacza jednak Prezesowi ULC żadnego terminu na wydanie opinii ani nie określa skutku jej niewydania, mimo że w tej samej ustawie dla opiniowania sprawozdań przewiduje termin miesięczny (art. 9 ust. 14). Luki nie zamyka KPA ani PPSA, ponieważ opiniowanie planów działalności nie jest sprawą indywidualną rozstrzyganą decyzją administracyjną (art. 1 pkt 1 KPA). Ogólny nadzór ministra nad Prezesem ULC z Prawa lotniczego oraz reguła tymczasowa z art. 5 ust. 5 (dotycząca tylko planu rocznego) nie usuwają niepewności co do terminowego wykonania obowiązku z art. 5 ust. 4 ani dopuszczalności zatwierdzenia planów bez opinii.",
+   "cytaty": [
+    {
+     "tekst": "Prezes Agencji przedstawia Prezesowi Urzędu Lotnictwa Cywilnego do zaopiniowania, do dnia 1 listopada każdego roku, projekt rocznego planu działalności na rok następny i projekt zaktualizowanego pięcioletniego planu działalności.",
+     "akt": "DU/2006/1829",
+     "jednostka": "art. 5 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Agencji przedstawia do zatwierdzenia ministrowi właściwemu do spraw transportu zaopiniowane przez Prezesa Urzędu Lotnictwa Cywilnego projekty planów, o których mowa w ust. 2, w terminie do dnia 1 grudnia każdego roku.",
+     "akt": "DU/2006/1829",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Urzędu Lotnictwa Cywilnego opiniuje sprawozdania, o których mowa w ust. 13, w terminie miesiąca od dnia ich otrzymania.",
+     "akt": "DU/2006/1829",
+     "jednostka": "art. 9 ust. 14",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja spójnie wyznacza 21-dniowy termin dla Prezesa ULC mieszczący się między 1 listopada a 1 grudnia, wprowadza fikcję opinii bez uwag i odpowiednio dostosowuje brzmienie art. 5 ust. 4.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 85.1,
+ "tokeny_wejscia": 27710,
+ "tokeny_wyjscia": 12011,
+ "wyciag": false,
+ "proby": 1
+}

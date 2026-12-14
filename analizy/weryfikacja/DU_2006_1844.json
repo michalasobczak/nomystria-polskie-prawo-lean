@@ -1,0 +1,153 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2006/1844",
+ "raport": "analizy/DU_2006_1844.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2006_1844.md": "df02460da17301d0c548ae1f4f6b7c6b2dcf6b4564325f2549f168ef532454cb",
+  "dane/ustawy/2006/2006-1844-o-finansowym-wsparciu-niektorych-przedsiewziec-mieszkaniowych.md": "a29a7b14b7b0b474aaf1d45312d74404d4e8cce26a20729ffbb12edb85a76eb0",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 21 ust. 4 uzależnia obowiązek wpłaty do Funduszu Dopłat od warunku, że bonifikata (B) jest niższa od otrzymanego wsparcia (W), ale jako wysokość wpłaty wskazuje różnicę między środkami uzyskanymi od nabywcy (P = cena − B) a wsparciem (W). Przy wsparciu do 95% kosztów przedsięwzięcia (art. 13 ust. 1 pkt 4) w szerokim przedziale bonifikat warunek B < W jest spełniony, podczas gdy P − W daje wynik ujemny, a przy braku bonifikaty nakazuje zwrot jedynie drobnej nadwyżki ceny ponad wsparcie. Z kolei interpretacja różnicy jako wartości bezwzględnej może przekroczyć całą cenę sprzedaży. Ani przepisy ustawy, ani ustawa o gospodarce nieruchomościami czy Kodeks cywilny nie zamykają tej sprzeczności.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku zbycia byłego mieszkania zakładowego, gdy bonifikata udzielona od ceny ustalonej zgodnie z art. 67 ust. 3 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami będzie niższa od otrzymanego finansowego wsparcia, beneficjent wsparcia wpłaca do Funduszu Dopłat kwotę stanowiącą różnicę między kwotą środków uzyskanych od nabywcy tego mieszkania a kwotą uzyskanego finansowego wsparcia z Funduszu Dopłat w terminie 14 dni od dnia wpłaty środków przez nabywcę.",
+     "akt": "DU/2006/1844",
+     "jednostka": "art. 21 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "95 % kosztów przedsięwzięcia – w przypadkach, o których mowa w art. 3 ust. 1 pkt 5 i 6, jeżeli przedmiotem zakupu jest byłe mieszkanie zakładowe, budynek mieszkalny z byłymi mieszkaniami zakładowymi albo udział we współwłasności budynku mieszkalnego, w którym się znajdują byłe mieszkania zakładowe;",
+     "akt": "DU/2006/1844",
+     "jednostka": "art. 13 ust. 1 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie uzgadnia wzór zwrotu z warunkiem z art. 21 ust. 4 i zabezpiecza gminę limitem ceny faktycznie uzyskanej od nabywcy.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 5c ust. 1a przyznaje powiatowi prawo do wsparcia infrastrukturalnego, a art. 5c ust. 2, 4 i 5 konsekwentnie odsyłają do ust. 1 i 1a. Tymczasem art. 13 ust. 6 we wprowadzeniu do wyliczenia liczy mnożnik wyłącznie od liczby przedsięwzięć lub inwestycji z art. 5c ust. 1, a w pkt 5 limituje wsparcie ceną nieruchomości zbytej „przez gminę”, choć przepis odsyła wprost do art. 5c ust. 1a pkt 2, gdzie zbywcą jest powiat. Ponadto art. 18 ust. 1 pkt 1 pomija art. 5c ust. 1a w obowiązku przedłożenia rozliczenia w terminie 60 dni, od którego zależą termin aktualizacji wsparcia (art. 13 ust. 9) i odstąpienie od umowy (art. 18 ust. 3 pkt 3). Żaden przepis ustawy ani ogólny nie usuwa tych pominięć.",
+   "cytaty": [
+    {
+     "tekst": "Finansowego wsparcia na pokrycie części kosztów przedsięwzięcia infrastrukturalnego udziela się również powiatowi, jeżeli realizacja tego przedsięwzięcia jest powiązana z realizacją:",
+     "akt": "DU/2006/1844",
+     "jednostka": "art. 5c ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wysokość finansowego wsparcia na realizację przedsięwzięcia infrastrukturalnego jest równa iloczynowi 10 % kosztów przedsięwzięcia infrastrukturalnego oraz liczby przedsięwzięć lub inwestycji, powiązanych z przedsięwzięciem infrastrukturalnym, o których mowa w art. 5c ust. 1, przy czym wysokość tego wsparcia nie może przekroczyć sumy:",
+     "akt": "DU/2006/1844",
+     "jednostka": "art. 13 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "ceny nieruchomości zbytej przez gminę na zasadach określonych w ustawie z dnia 16 grudnia 2020 r. o zbywaniu nieruchomości z rozliczeniem „lokal za grunt” – w przypadku, o którym mowa w art. 5c ust. 1 pkt 5 i ust. 1a pkt 2;",
+     "akt": "DU/2006/1844",
+     "jednostka": "art. 13 ust. 6 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "rozliczenie faktycznie poniesionych kosztów przedsięwzięcia, w terminie 60 dni od dnia jego zakończenia – w przypadku przedsięwzięć, o których mowa w art. 3 ust. 1, art. 4 ust. 1 i 2, art. 4a ust. 1, art. 5 ust. 1 oraz art. 5c ust. 1;",
+     "akt": "DU/2006/1844",
+     "jednostka": "art. 18 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja spójnie uzupełnia odesłania w art. 13 ust. 6 i art. 18 ust. 1 pkt 1 o art. 5c ust. 1a oraz dodaje powiat w art. 13 ust. 6 pkt 5.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Jednoosobowa spółka gminna jest odrębną osobą prawną i samodzielnym beneficjentem wsparcia (art. 2 pkt 5a lit. b), na której zgodnie z art. 21 ust. 1b ciąży obowiązek przeznaczenia części wartości zbytego lokalu na nowe przedsięwzięcia. Art. 21 ust. 1c nakazuje jednak tej spółce gromadzenie własnych środków na „wydzielonym rachunku bankowym gminy, o którym mowa w art. 7c ust. 6”, mimo że spółka nie może być posiadaczem rachunku gminy ani swobodnie przekazywać majątku wspólnikowi w świetle przepisów Kodeksu spółek handlowych i Prawa bankowego. Ponadto rachunek z art. 7c ust. 6 jest otwierany wyłącznie dla nadwyżek czynszowych gminy lub związku międzygminnego z art. 7c ust. 5 i w danej gminie może w ogóle nie istnieć.",
+   "cytaty": [
+    {
+     "tekst": "Kwotę stanowiącą odsetek wartości rynkowej lokalu mieszkalnego równy udziałowi uzyskanego finansowego wsparcia w kosztach budowy tego lokalu, uwzględniających wartość nieruchomości, gmina albo jednoosobowa spółka gminna przeznacza na realizację przedsięwzięć, o których mowa w art. 1 pkt 1.",
+     "akt": "DU/2006/1844",
+     "jednostka": "art. 21 ust. 1b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do dnia przeznaczenia na realizację przedsięwzięcia, o którym mowa w art. 1 pkt 1, środków, o których mowa w ust. 1b, gmina albo jednoosobowa spółka gminna gromadzi te środki na wydzielonym rachunku bankowym gminy, o którym mowa w art. 7c ust. 6.",
+     "akt": "DU/2006/1844",
+     "jednostka": "art. 21 ust. 1c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do dnia przeznaczenia na realizację przedsięwzięcia, o którym mowa w art. 1 pkt 1, lub zwrotu do Funduszu Dopłat środków, o których mowa w ust. 5, gmina albo związek międzygminny gromadzi te środki na wydzielonym rachunku bankowym. Otwarcie rachunku następuje niepóźniej niż po upływie 3 miesięcy od dnia uzyskania środków podlegających gromadzeniu na tym rachunku.",
+     "akt": "DU/2006/1844",
+     "jednostka": "art. 7c ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja prawidłowo rozdziela obowiązek prowadzenia wydzielonego rachunku między gminę a jednoosobową spółkę gminną, wprowadza trzymiesięczny termin jego otwarcia i zachowuje możliwość korzystania przez gminę z rachunku z art. 7c ust. 6.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa obejmuje wsparciem pomieszczenia dla studentów i doktorantów tworzone lub modernizowane przez uczelnię publiczną (art. 1 pkt 1 lit. ca, art. 4a ust. 1), ale definicja legalna „inwestora” w art. 2 pkt 5 pomija tę kategorię, choć w innych punktach była konsekwentnie rozszerzana o noclegownie, ogrzewalnie i infrastrukturę. Jednocześnie ustawa rozróżnia beneficjenta wsparcia i inwestora (art. 16 ust. 1b), a art. 13 ust. 3 uzależnia zaliczenie podatku VAT do kosztów kwalifikowalnych wyłącznie od sytuacji podatkowej „inwestora”, co przy możliwym częściowym odliczeniu VAT (np. w związku z udostępnianiem komercyjnym z art. 4a ust. 4) stwarza realną wątpliwość co do podstawy wyliczenia wsparcia; podobnie w art. 8 ust. 1a i art. 14 ust. 1 pkt 1 lit. a.",
+   "cytaty": [
+    {
+     "tekst": "inwestorze – należy przez to rozumieć podmiot, który w ramach działalności prowadzonej w zakresie budownictwa mieszkaniowego tworzy:",
+     "akt": "DU/2006/1844",
+     "jednostka": "art. 2 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Finansowego wsparcia udziela się uczelni publicznej, jako beneficjentowi wsparcia, na pokrycie części kosztów przedsięwzięcia polegającego na:",
+     "akt": "DU/2006/1844",
+     "jednostka": "art. 4a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Koszty, o których mowa w ust. 1 i 1a, są kosztami uwzględniającymi podatek od towarów i usług, o ile inwestorowi na podstawie odrębnych przepisów nie przysługuje prawo do obniżenia kwoty podatku należnego o kwotę podatku na-liczonego związanego z tym przedsięwzięciem lub zwrotu tego podatku.",
+     "akt": "DU/2006/1844",
+     "jednostka": "art. 13 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Finansowe wsparcie jest udzielane na realizację przedsięwzięcia, w przypadku którego beneficjent wsparcia lub inwestor ma prawo do prowadzenia robót budowlanych.",
+     "akt": "DU/2006/1844",
+     "jednostka": "art. 16 ust. 1b",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Sama dodana lit. ca w art. 2 pkt 5 nie usuwa w pełni wątpliwości dla uczelni publicznej, ponieważ wprowadzenie do pkt 5 nadal ogranicza definicję do podmiotów działających w zakresie budownictwa mieszkaniowego i wyłącznie tworzących (a nie modernizujących) pomieszczenia, dlatego warto również doprecyzować wprowadzenie lub wskazać beneficjenta wsparcia w art. 13 ust. 3.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 134.0,
+ "tokeny_wejscia": 54774,
+ "tokeny_wyjscia": 20701,
+ "wyciag": false,
+ "proby": 1
+}

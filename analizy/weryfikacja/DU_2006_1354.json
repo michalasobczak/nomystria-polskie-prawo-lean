@@ -1,0 +1,91 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2006/1354",
+ "raport": "analizy/DU_2006_1354.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2006_1354.md": "61e1c832c2c25d4961f56bba701ad324a972bce42b8bad9c6cea952784b36d89",
+  "dane/ustawy/2006/2006-1354-o-finansowym-wsparciu-rodzin-i-innych-osob-w-nabywaniu-wlasnego-mieszkania.md": "7afe1f3059c51df8e09f311511c6ea9a7af0629b949a8afa81c5ffae3b81985a",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 9 ust. 5 i 6 uzależnia początek 14-dniowego terminu wpłaty do Funduszu Dopłat oraz zasadę proporcjonalnego rozliczenia wyłącznie od zakończenia czynności egzekucyjnych i wyniku postępowania egzekucyjnego. Ustawa nie reguluje ani terminu, ani wysokości wpłaty w razie dobrowolnej spłaty po wypowiedzeniu, ugody, zbycia wierzytelności (art. 509 § 1 KC) czy upadłości kredytobiorcy (gdy egzekucja ulega zawieszeniu, a następnie umorzeniu z mocy art. 146 ust. 1 Prawa upadłościowego). Luki nie zamyka art. 455 KC ani umowa z BGK (art. 10 ust. 2) i rozporządzenie z art. 12, gdyż akty te nie mogą modyfikować ustawowej przesłanki proporcjonalnego zmniejszenia należności Funduszu z art. 9 ust. 6. Szeroka wykładnia funkcjonalna nie rozstrzyga zwłaszcza skutków sprzedaży wierzytelności poniżej nominału.",
+   "cytaty": [
+    {
+     "tekst": "Wpłata, o której mowa w ust. 4, następuje w terminie 14 dni od dnia zakończenia przez instytucję ustawowo upoważnioną do udzielania kredytów czynności związanych z egzekucją należności z tytułu kapitału kredytu preferencyjnego, odsetek, zastosowanych dopłat oraz kosztów postępowania egzekucyjnego.",
+     "akt": "DU/2006/1354",
+     "jednostka": "art. 9 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy w wyniku postępowania egzekucyjnego, o którym mowa w ust. 5, instytucja ustawowo upoważniona do udzielania kredytów nie odzyskała całości objętych tym postępowaniem należności, kwotę, o której mowa w ust. 4, instytucja ustawowo upoważniona do udzielania kredytów wpłaca w wysokości proporcjonalnej do odzyskanych należności.",
+     "akt": "DU/2006/1354",
+     "jednostka": "art. 9 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umowa określa zasady, tryb i terminy naliczania, przekazywania i rozliczania dopłat, a także zakres i terminy składania przez instytucje ustawowo upoważnione do udzielania kredytów informacji o udzielonych kredytach preferencyjnych.",
+     "akt": "DU/2006/1354",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja pomija spłaty uzyskiwane po zakończeniu postępowania upadłościowego lub restrukturyzacyjnego (w ramach planu spłaty albo układu), nie zabezpiecza wyceny przy zbyciu portfela wierzytelności oraz wadliwie ujmuje przepis przejściowy dla zdarzeń zaszłych przed wejściem ustawy w życie.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 9 ust. 5 zakłada egzekucję należności z tytułu zastosowanych dopłat od kredytobiorcy, lecz żaden przepis ustawy nie nakłada na niego obowiązku ich zwrotu; art. 2 pkt 2 i art. 7 ust. 1 określają dopłatę jako część odsetek pokrywaną przez Fundusz Dopłat, a art. 4 ust. 5 i 6 oraz art. 9 ust. 3b przewidują wyłącznie wypowiedzenie i natychmiastową wymagalność wierzytelności kredytowej. Luki nie zamykają przepisy ogólne: przed zapłatą do Funduszu (która następuje dopiero po egzekucji) bank nie ponosi zubożenia ani szkody (art. 405, 471 KC), art. 75 Prawa bankowego nie odnawia zapłaconych odsetek, a rozporządzenie z art. 12 dotyczy umów BGK z bankami, nie zaś obowiązków konsumenta. Wywodzenie sankcji wyłącznie z umowy kredytu naraża ją na kontrolę abuzywności (art. 385¹ KC).",
+   "cytaty": [
+    {
+     "tekst": "dopłata – część należnych instytucji ustawowo upoważnionej do udzielania kredytów odsetek od kredytu preferencyjnego, pokrywaną ze źródeł określonych w art. 10 ust. 1 i 4;",
+     "akt": "DU/2006/1354",
+     "jednostka": "art. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W okresie stosowania dopłat odsetki spłacane przez kredytobiorcę są równe kwocie odsetek naliczonych przez instytucję ustawowo upoważnioną do udzielania kredytów w oparciu o stopę procentową pomniejszonej o dopłatę należną za okres naliczenia odsetek.",
+     "akt": "DU/2006/1354",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Instytucja ustawowo upoważniona do udzielania kredytów wpłaca do Funduszu Dopłat kwotę stanowiącą równowartość zastosowanych dopłat w przypadku postawienia kredytu preferencyjnego w stan natychmiastowej wymagalności ze względu na:",
+     "akt": "DU/2006/1354",
+     "jednostka": "art. 9 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wpłata, o której mowa w ust. 4, następuje w terminie 14 dni od dnia zakończenia przez instytucję ustawowo upoważnioną do udzielania kredytów czynności związanych z egzekucją należności z tytułu kapitału kredytu preferencyjnego, odsetek, zastosowanych dopłat oraz kosztów postępowania egzekucyjnego.",
+     "akt": "DU/2006/1354",
+     "jednostka": "art. 9 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projekt wymaga doprecyzowania solidarnej odpowiedzialności małżonków i pozycji współkredytobiorców z art. 3 ust. 1a, powiązania wymagalności z powiadomieniem o wysokości dopłat oraz usunięcia ryzyka retroaktywnego obciążania już zawartych umów za naruszenia sprzed wejścia nowelizacji w życie.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 104.5,
+ "tokeny_wejscia": 26078,
+ "tokeny_wyjscia": 15360,
+ "wyciag": false,
+ "proby": 1
+}

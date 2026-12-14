@@ -1,0 +1,116 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2006/1353",
+ "raport": "analizy/DU_2006_1353.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2006_1353.md": "6eed1bdb811cfd98a8fbb200b3e6d785612118dcf6931a2a52d336fa3d4a74e7",
+  "dane/ustawy/2006/2006-1353-o-podatku-tonazowym.md": "cfdbb0040d3804a57820462535bd4fb45be8e52c03b0bc075d1b41514f9f0e10",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada jest rzeczywista, zwłaszcza w zakresie odsetek. Art. 13c ust. 3 ustala kwotę nienależnej pomocy rocznie, podczas gdy art. 12 ust. 1 przewiduje dwanaście miesięcznych terminów płatności podatku (nie zaliczek) bez odrębnego terminu płatności za cały rok. Zwrot „po dniu upływu terminu płatności podatku tonażowego” w art. 13c ust. 9 nie wskazuje, który z tych terminów uruchamia odsetki, i żaden przepis ogólny (w tym Ordynacja podatkowa, stosowana tylko w zakresie nieuregulowanym) tego nie rozstrzyga. W zakresie „dnia udzielenia tej pomocy” (art. 13c ust. 5) pomocniczo funkcjonuje definicja z art. 2 pkt 11 ustawy o postępowaniu w sprawach dotyczących pomocy publicznej, jednak bez odesłania nie usuwa ona sporu między terminem zeznania tonażowego a terminem zeznania CIT/PIT ani nie zamyka luki odsetkowej.",
+   "cytaty": [
+    {
+     "tekst": "Kwotę nienależnie udzielonej pomocy publicznej stanowi różnica między zapłaconym podatkiem tonażowym a podatkiem należnym za dany rok podatkowy",
+     "akt": "DU/2006/1353",
+     "jednostka": "art. 13c ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Należności z tytułu nienależnie udzielonej pomocy publicznej ulegają przedawnieniu z upływem 10 lat, licząc od dnia udzielenia tej pomocy.",
+     "akt": "DU/2006/1353",
+     "jednostka": "art. 13c ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odsetki są naliczane od dnia następującego po dniu upływu terminu płatności podatku tonażowego do dnia spłaty należności, o których mowa w ust. 5.",
+     "akt": "DU/2006/1353",
+     "jednostka": "art. 13c ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie do 20 dnia każdego miesiąca za miesiąc poprzedni, a za grudzień – w terminie złożenia zeznania.",
+     "akt": "DU/2006/1353",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zamiast terminu płatności za grudzień lepiej odwołać się do terminu złożenia zeznania z art. 12 ust. 2 (na wypadek zakończenia działalności w trakcie roku) oraz uzgodnić datę początkową odsetek z art. 16 ust. 2 rozporządzenia (UE) 2015/1589, art. 2 pkt 11 ustawy o pomocy publicznej i terminem płatności CIT/PIT.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "W przytoczonym tekście art. 9 ust. 10 rzeczywiście brakuje spójnika między niespełnieniem warunków materialnych a nieprzedłożeniem oświadczeń lub dowodów w terminie z wezwania (art. 9 ust. 9). Choć wykładnia systemowa (art. 3 ust. 1a i art. 9 ust. 9) przemawia za alternatywą, w przepisie sankcyjnym prawa podatkowego, wywołującym utratę preferencji i trzyletnią karencję z art. 10 ust. 4, literalna dwuznaczność stanowi realną wadę. Ponadto art. 9 ust. 10 nie zawiera zastrzeżenia art. 3 ust. 1c, przez co niespełnienie warunku banderowego dla całej floty wprost koliduje z regułą opodatkowania częściowego. Żaden przepis ogólny nie usuwa tych usterek.",
+   "cytaty": [
+    {
+     "tekst": "Przedsiębiorca żeglugowy opodatkowany podatkiem tonażowym, który nie spełni warunków, o których mowa w art. 3 ust. 1a albo art. 3 ust. 1a pkt 1 i 2 oraz ust. 1b, nie przedłoży oświadczeń lub dowodów, o których mowa w ust. 7 i 8, w terminie, o którym mowa w ust. 9, traci prawo do opodatkowania podatkiem tonażowym",
+     "akt": "DU/2006/1353",
+     "jednostka": "art. 9 ust. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli warunek, o którym mowa w ust. 1a pkt 3, nie jest spełniony w odniesieniu do całej floty statków eksploatowanych lub zarządzanych przez przedsiębiorcę żeglugowego, przedsiębiorca żeglugowy podlega opodatkowaniu podatkiem tonażowym w odniesieniu do takiej części swojej działalności, dla której ten warunek jest spełniony.",
+     "akt": "DU/2006/1353",
+     "jednostka": "art. 3 ust. 1c",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie rozdziela przesłanki spójnikiem „lub”, dodaje zastrzeżenie art. 3 ust. 1c i uzupełnia regułę czasową, choć w pkt 2 warto jeszcze wprost objąć brak uzupełnienia niewystarczających dowodów z ust. 9.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka dotycząca skutków popadnięcia w trudną sytuację ekonomiczną w trakcie okresu opodatkowania wynika wprost z tekstu. Art. 13b wyłącza takie podmioty bez ograniczenia czasowego, lecz art. 9 ust. 10 określa utratę prawa i moment przejścia na CIT/PIT wyłącznie dla warunków z art. 3 ust. 1a–1b, a art. 10 ust. 2 zakazuje zmiany formy opodatkowania w trakcie okresu. Ustawa nie przesądza więc, czy art. 13b działa tylko przy wejściu, czy także w trakcie okresu (i od jakiej daty), ani czy stosuje się art. 9 ust. 11 i art. 10 ust. 4. Nietrafne jest jedynie twierdzenie o całkowitym braku dostępu organu do informacji, gdyż art. 12 ust. 6 wymaga corocznego składania formularza pomocy publicznej (a zmian danych w oświadczeniu dotyczy art. 9 ust. 5), jednak nie zamyka to zasadniczej luki normatywnej.",
+   "cytaty": [
+    {
+     "tekst": "Opodatkowaniu podatkiem tonażowym nie podlegają przedsiębiorcy żeglugowi będący przedsiębiorstwami w trudnej sytuacji ekonomicznej zgodnie z wytycznymi Komisji Europejskiej dotyczącymi pomocy państwa na ratowanie i restrukturyzację przedsiębiorstw niefinansowych znajdujących się w trudnej sytuacji.",
+     "akt": "DU/2006/1353",
+     "jednostka": "art. 13b",
+     "zgodny": true
+    },
+    {
+     "tekst": "W okresie opodatkowania nie jest możliwa zmiana formy opodatkowania.",
+     "akt": "DU/2006/1353",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do dnia, w którym upływa termin złożenia zeznania, o którym mowa w ust. 2, przedsiębiorcy żeglugowi są obowiązani złożyć do naczelnika urzędu skarbowego właściwego w sprawach podatku tonażowego dokumenty przygotowane zgodnie z przepisami wydanymi na podstawie art. 37 ust. 6 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500).",
+     "akt": "DU/2006/1353",
+     "jednostka": "art. 12 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Dodanie zdania w art. 9 ust. 8 niejasno rozciąga rygor odpowiedzialności karnej na ocenę trudnej sytuacji ekonomicznej i dubluje formularz z art. 12 ust. 6, a wsteczna utrata prawa od początku roku w art. 13b ust. 2 wymaga weryfikacji z decyzją Komisji Europejskiej oraz pod kątem ryzyka celowego wyjścia z pięcioletniego okresu przy stracie.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 138.2,
+ "tokeny_wejscia": 29926,
+ "tokeny_wyjscia": 20505,
+ "wyciag": false,
+ "proby": 1
+}
