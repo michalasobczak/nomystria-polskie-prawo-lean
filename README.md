@@ -180,7 +180,7 @@ Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); 
 
 | Lp | Data | Nr ustawy | Problemy | Weryfikacja | Analiza |
 | ---: | --- | --- | ---: | ---: | --- |
-| 537 | 2008-12-19 | [DU/2008/1656](analizy/DU_2008_1656.md) | 4 | czeka | 2026-12-14 15:05 |
+| 537 | 2008-12-19 | [DU/2008/1656](analizy/DU_2008_1656.md) | 4 | czeka | 2026-12-14 15:06 |
 | 536 | 2008-12-19 | [DU/2009/100](analizy/DU_2009_100.md) | 2 | czeka | 2026-12-14 15:00 |
 | 535 | 2009-01-23 | [DU/2009/157](analizy/DU_2009_157.md) | 6 | czeka | 2026-12-14 14:56 |
 | 534 | 2009-01-23 | [DU/2009/206](analizy/DU_2009_206.md) | 2 | czeka | 2026-12-14 09:07 |
