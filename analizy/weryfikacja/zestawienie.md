@@ -2,16 +2,32 @@
 
 Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../../specs/S013-weryfikacja-krzyzowa-gemini.md).
 
-- Raporty z wynikiem: 444, bez wyniku (`brak`): 0.
-- Znaleziska ocenione: 1414. Potwierdzone 1362, odrzucone 17 (w tym udokumentowane 16), niepewne 35.
+- Raporty z wynikiem: 460, bez wyniku (`brak`): 0.
+- Znaleziska ocenione: 1469. Potwierdzone 1415, odrzucone 17 (w tym udokumentowane 16), niepewne 37.
 
 | Ustawa | Znaleziska | Potwierdzone / odrzucone / niepewne |
 | --- | --- | --- |
 | DU/2010/1131 | 4 | 4 / 0 / 0 |
+| DU/2010/1228 | 4 | 3 / 0 / 1 |
 | DU/2010/1395 | 2 | 2 / 0 / 0 |
 | DU/2010/1427 | 5 | 5 / 0 / 0 |
 | DU/2010/1591 | 3 | 3 / 0 / 0 |
 | DU/2010/1700 | 2 | 2 / 0 / 0 |
+| DU/2010/226 | 6 | 6 / 0 / 0 |
+| DU/2010/277 | 1 | 1 / 0 / 0 |
+| DU/2010/404 | 4 | 4 / 0 / 0 |
+| DU/2010/489 | 2 | 2 / 0 / 0 |
+| DU/2010/523 | 5 | 5 / 0 / 0 |
+| DU/2010/530 | 4 | 4 / 0 / 0 |
+| DU/2010/616 | 4 | 4 / 0 / 0 |
+| DU/2010/617 | 3 | 3 / 0 / 0 |
+| DU/2010/618 | 4 | 4 / 0 / 0 |
+| DU/2010/619 | 5 | 5 / 0 / 0 |
+| DU/2010/674 | 1 | 1 / 0 / 0 |
+| DU/2010/675 | 3 | 2 / 0 / 1 |
+| DU/2010/835 | 1 | 1 / 0 / 0 |
+| DU/2010/857 | 4 | 4 / 0 / 0 |
+| DU/2010/963 | 4 | 4 / 0 / 0 |
 | DU/2010/992 | 2 | 2 / 0 / 0 |
 | DU/2011/1029 | 2 | 2 / 0 / 0 |
 | DU/2011/1038 | 6 | 6 / 0 / 0 |

@@ -1,0 +1,60 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2010/277",
+ "raport": "analizy/DU_2010_277.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2010_277.md": "5a6c91c0aa08cfd66dfe9126b085a8229b46bfacc01b7ad556857ba2d224c282",
+  "dane/ustawy/2010/2010-0277-o-narodowym-spisie-powszechnym-ludnosci-i-mieszkan-w-2011-r.md": "0d3e5d5514ebb6323e04b2fe3e51df3b054aac1d39f919eaad1bd3f393e2cb44",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy potwierdzają treść znaleziska: wszystkie terminy prac spisowych i usunięcia danych identyfikacyjnych upłynęły do 2013 r., ustawa nie zawiera klauzuli wygaśnięcia, a art. 10 ust. 2 oraz art. 8 ust. 2 pkt 4 i załącznik nr 2 ust. 16 odsyłają do uchylonych ustaw — z 1997 r. o ochronie danych osobowych (uchylonej w 2018 r.) i z 2004 r. – Prawo telekomunikacyjne (uchylonej w 2024 r.). Ustawa nie jest w pełni bezprzedmiotowa, ponieważ art. 10 ust. 6 nakazał usunięcie tylko bezpośrednich identyfikatorów, więc zakazy z art. 10 ust. 1, 3 i 4 nadal dotyczą Bazy Danych NSP 2011. Bezpośrednie stosowanie RODO i art. 10 ustawy o statystyce publicznej zapobiegają luce ochronnej, ale nie usuwają martwych odesłań z tekstu ustawy; wada ma jednak wyłącznie porządkowo-redakcyjny charakter bez praktycznych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Dane, o których mowa w ust. 1, przetwarza się zgodnie z ustawą z dnia 29 sierpnia 1997 r. o ochronie danych osobowych",
+     "akt": "DU/2010/277",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przetwarzanie danych, o których mowa w ust. 1, nie może być powierzone innemu podmiotowi.",
+     "akt": "DU/2010/277",
+     "jednostka": "art. 10 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zgromadzone w spisie dane dotyczące imienia i nazwiska, numeru PESEL, numeru identyfikacji podatkowej (NIP) i numeru telefonu oraz adresu zostaną w sposób trwały usunięte z Bazy Danych NSP 2011, nie później niż po upływie 2 lat od dnia zakończenia spisu.",
+     "akt": "DU/2010/277",
+     "jednostka": "art. 10 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "dostawców publicznie dostępnych usług telekomunikacyjnych w rozumieniu ustawy z dnia 16 lipca 2004 r. – Prawo telekomunikacyjne",
+     "akt": "DU/2010/277",
+     "jednostka": "art. 8 ust. 2 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Art. 2 ust. 2 projektu błędnie sugeruje możliwość powierzenia przetwarzania Prezesowi GUS, choć jest on administratorem bazy, a ponadto uchylenie całej ustawy odrębnym aktem z nową normą trwałą zastępuje jeden szczątkowy akt innym i pomija przepisy przejściowe m.in. dla praw nabytych z art. 19 ust. 5 i tajemnicy z art. 11.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 80.3,
+ "tokeny_wejscia": 38484,
+ "tokeny_wyjscia": 11624,
+ "wyciag": false,
+ "proby": 1
+}

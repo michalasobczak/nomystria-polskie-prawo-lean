@@ -1,0 +1,66 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2010/674",
+ "raport": "analizy/DU_2010_674.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2010_674.md": "ccaae6793a230594cda2b0330800f0b30039b733b32475dc0f6421d9cc0e8ac7",
+  "dane/ustawy/2010/2010-0674-o-przywroceniu-terminu-do-wyplaty-swiadczen-pracowniczych-z-funduszu-gwarantowan.md": "a26d66a4bbe25d1cab24dad8c8e59960d52dc66a65f118443e4a3e4bdbe106ac",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wszystkie trzy luki wynikają z tekstu ustawy i nie zamyka ich żaden jej przepis (art. 5 odsyła jedynie do przepisów o wypłacie z ustawy z 1993 r.) ani przepisy ogólne. Po pierwsze, art. 6 odsyła wyłącznie do 10-letniego terminu z art. 291 § 5 KP, biegnącego od uprawomocnienia orzeczenia lub ugody, mimo że art. 1 ust. 3 wyłącza wymóg wyroku, a art. 2 go nie stawia; analogia do 3-letniego terminu z art. 291 § 1 KP pozbawiłaby te przepisy sensu dla roszczeń sprzed wejścia w życie ustawy z 2006 r., a wyłączenie art. 6 stawia osoby bez wyroku w lepszej sytuacji niż z wyrokiem. Po drugie, kategoryczne „nie podlega zaspokojeniu” bez odesłania do art. 293–295 KP nie przesądza, czy egzekucja wymagana w art. 1 ust. 4 przerywa bieg terminu. Po trzecie, przepis mówi o „zaspokojeniu”, nie wskazując daty złożenia wniosku jako rozstrzygającej.",
+   "cytaty": [
+    {
+     "tekst": "Po upływie terminu określonego w art. 291 § 5 ustawy z dnia 26 czerwca 1974 r. - Kodeks pracy",
+     "akt": "DU/2010/674",
+     "jednostka": "art. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "roszczenie pracownika nie podlega zaspokojeniu z Funduszu.",
+     "akt": "DU/2010/674",
+     "jednostka": "art. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy ust. 1 i 2 mają również zastosowanie, z wyłączeniem warunku prawomocnego wyroku sądu przeciwko syndykowi, likwidatorowi lub byłemu niewypłacalnemu pracodawcy",
+     "akt": "DU/2010/674",
+     "jednostka": "art. 1 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wniosku, o którym mowa w ust. 1, należy dołączyć prawomocne orzeczenie sądu oraz dokumenty potwierdzające bezskuteczność przeprowadzonej egzekucji lub bezskuteczność ich dochodzenia w postępowaniu likwidacyjnym lub upadłościowym prowadzonym wobec niewypłacalnego pracodawcy, z zastrzeżeniem ust. 3.",
+     "akt": "DU/2010/674",
+     "jednostka": "art. 1 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "przywraca termin do wypłaty świadczeń ze środków Funduszu z tytułu niezaspokojonych roszczeń",
+     "akt": "DU/2010/674",
+     "jednostka": "art. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja usuwa wszystkie trzy braki, ale termin liczony od wejścia w życie nowelizacji powinien znaleźć się w przepisie przejściowym zamiast w art. 6 ust. 2, odesłanie w ust. 1 zawęża art. 291 § 5 KP do orzeczenia sądu, a art. 2 pomija sprawy toczące się już przed sądami pracy po odmowie organu.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 109.0,
+ "tokeny_wejscia": 20791,
+ "tokeny_wyjscia": 16994,
+ "wyciag": false,
+ "proby": 1
+}
