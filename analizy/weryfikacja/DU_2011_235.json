@@ -1,0 +1,177 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2011/235",
+ "raport": "analizy/DU_2011_235.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2011_235.md": "f1e5e957544b05fdd8bfcaf1de213b869026bdacee9fa8e46ee1232f81b92121",
+  "dane/ustawy/2011/2011-0235-o-opiece-nad-dziecmi-w-wieku-do-lat-3.md": "5bbc20c8df1184ed78ee50c837321e6ecedec1fa560787e035c6ef89b3e710b3",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada w obu wariantach wynika wprost z tekstu ustawy. W wariancie (a) milcząca zgoda z art. 47u ust. 2 nie przełamuje bezwzględnego zakazu objęcia dziecka opieką przed wpisem opiekuna do części osobowej rejestru (art. 36b ust. 3), a samodzielne wprowadzanie danych z art. 47k ustawa rezerwuje dla podmiotu wpisanego do rejestru (art. 62a ust. 2 pkt 7, art. 47s pkt 1 lit. a). W wariancie (b) wezwanie do usunięcia wad lokalu po wizytacji (art. 42b ust. 2) nie jest wezwaniem do uzupełnienia wniosku o wpis, więc nie wstrzymuje biegu terminów z art. 47u ust. 1 i 2. Ani Prawo przedsiębiorców, ani KPA czy PPSA nie usuwają tych niespójności, gdyż wpis do rejestru jest czynnością materialno-techniczną.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli organ prowadzący rejestr nie dokona wpisu w terminie, o którym mowa w ust. 1, a od dnia wpływu wniosku do tego organu upłynęło 14 dni, podmiot może rozpocząć działalność. Nie dotyczy to przypadku, gdy organ wezwał podmiot do uzupełnienia wniosku o wpis niepóźniej niż przed upływem 7 dni od dnia jego otrzymania.",
+     "akt": "DU/2011/235",
+     "jednostka": "art. 47u ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dzienny opiekun może objąć dziecko opieką najwcześniej w dniu wpisu tego dziennego opiekuna do rejestru, o którym mowa w art. 47i ust. 1, w części dotyczącej danych o osobach zatrudnionych w punktach opieki dziennej oraz o dziennych opiekunach prowadzących działalność na własny rachunek.",
+     "akt": "DU/2011/235",
+     "jednostka": "art. 36b ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "dokonywania przez podmiot wpisany do rejestru samodzielnych zmian danych lub informacji",
+     "akt": "DU/2011/235",
+     "jednostka": "art. 62a ust. 2 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy lokal, w którym będzie prowadzony punkt opieki dziennej, nie spełnia warunków, o których mowa w art. 42 ust. 1, wójt, burmistrz lub prezydent miasta wzywa podmiot występujący o wpis do rejestru, o którym mowa w art. 47i ust. 1, w części dotyczącej danych o punktach opieki dziennej, do usunięcia nieprawidłowości w wyznaczonym terminie.",
+     "akt": "DU/2011/235",
+     "jednostka": "art. 42b ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Należy zsynchronizować zdanie trzecie art. 47u ust. 2 z dodawanym ust. 2a oraz w projektowanym art. 36b ust. 4 uwzględnić oświadczenie o weryfikacji z art. 47k pkt 10 lit. b i uzupełnić art. 62a ust. 2.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Sprzeczność wynika jednoznacznie z zestawienia art. 47r ust. 7 pkt 3, art. 18 ust. 1, art. 47k pkt 1 i 2 oraz art. 47zc ust. 1 pkt 1 lit. c i ust. 6 pkt 1 lit. f. Organ ma obowiązek weryfikować w KRK za pomocą systemu teleinformatycznego wszystkie osoby z art. 18 ust. 1 niebędące prowadzącymi (w tym dyrektorów, pielęgniarki, położne, wolontariuszy i pozostały personel), ale rejestr gromadzi dane identyfikacyjne wyłącznie opiekunów i dziennych opiekunów. O pozostałych osobach rejestr zawiera najwyżej dane statystyczne z art. 47k pkt 9 (bez wolontariuszy). Równoległy obowiązek podmiotu prowadzącego z art. 18 ust. 2 i oświadczenie z art. 47k pkt 10 lit. a nie zwalniają wójta z niewykonalnego obowiązku z art. 47r ust. 7 pkt 3, a rozporządzenie z art. 47s nie może rozszerzać katalogu danych osobowych w rejestrze.",
+   "cytaty": [
+    {
+     "tekst": "Wójt, burmistrz lub prezydent miasta jest obowiązany do weryfikacji, na podstawie danych dostępnych w Krajowym Rejestrze Karnym, za pomocą systemu teleinformatycznego, o którym mowa w art. 62a ust. 1, informacji w zakresie prawomocnych skazań za przestępstwo umyślne:",
+     "akt": "DU/2011/235",
+     "jednostka": "art. 47r ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "osób, o których mowa w art. 18 ust. 1, niebędących osobami prowadzącymi żłobki lub kluby dziecięce, oraz dziennych opiekunów.",
+     "akt": "DU/2011/235",
+     "jednostka": "art. 47r ust. 7 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektorem żłobka, osobą kierującą pracą klubu dziecięcego oraz osobą, o której mowa w art. 8 ust. 1 pkt 2, opiekunem, pielęgniarką, położną, wolontariuszem w żłobku lub klubie dziecięcym lub inną osobą zatrudnioną do wykonywania pracy lub świadczenia usług w żłobku lub klubie dziecięcym może być osoba, która:",
+     "akt": "DU/2011/235",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "imię (imiona) i nazwisko opiekuna w żłobku lub klubie dziecięcym oraz",
+     "akt": "DU/2011/235",
+     "jednostka": "art. 47k pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "art. 47k pkt 1 i 2 – w związku z weryfikacją, na podstawie danych",
+     "akt": "DU/2011/235",
+     "jednostka": "art. 47zc ust. 1 pkt 1 lit. c",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W art. 47zc ust. 9 trzeba dopisać zdarzenie rozpoczynające bieg 10-letniego terminu przechowywania danych dla wolontariuszy i usługodawców z pkt 2a oraz zharmonizować termin wejścia w życie z 1 kwietnia 2028 r. właściwym dla art. 47k pkt 1–5.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niejasność systemowa rzeczywiście istnieje. Choć samozatrudniony dzienny opiekun jest osobą fizyczną (art. 8 ust. 1 pkt 2), to definicja w art. 3 pkt 2 wymienia „osobę prowadzącą działalność na własny rachunek” obok „podmiotu, o którym mowa w art. 8 ust. 1”, a art. 36a ust. 3 dodatkowo przeciwstawia „osobę fizyczną” i „osobę prowadzącą działalność na własny rachunek”. Jednocześnie nowe brzmienie art. 60 ust. 1 i art. 47j pkt 13 lit. e pomija wyraźne wskazanie samozatrudnionych dziennych opiekunów, obecne w dotychczasowych art. 60 ust. 1 i art. 46 ust. 2 pkt 9 lit. e. Przy ścisłej wykładni przepisów o dotacjach ze środków publicznych (art. 60, art. 62) rodzi to realne ryzyko rozbieżnej praktyki gmin i sporów o prawo do dotacji.",
+   "cytaty": [
+    {
+     "tekst": "podmiocie prowadzącym punkt opieki dziennej – rozumie się przez to podmiot, o którym mowa w art. 8 ust. 1, oraz osobę prowadzącą działalność na własny rachunek, którzy tworzą i prowadzą punkt opieki dziennej;",
+     "akt": "DU/2011/235",
+     "jednostka": "art. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "prowadzić działalność na własny rachunek jako podmiot prowadzący punkt opieki dziennej.",
+     "akt": "DU/2011/235",
+     "jednostka": "art. 36a ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmioty, o których mowa w art. 8 ust. 1, prowadzące żłobek, klub dziecięcy lub punkt opieki dziennej mogą otrzymać na dziecko objęte opieką w żłobku, klubie dziecięcym lub punkcie opieki dziennej dotację celową z budżetu gminy.",
+     "akt": "DU/2011/235",
+     "jednostka": "art. 60 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Programy, o których mowa w ust. 1, kieruje się do podmiotów, o których mowa w art. 8 ust. 1, ze szczególnym uwzględnieniem gmin.",
+     "akt": "DU/2011/235",
+     "jednostka": "art. 62 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Oprócz zmiany art. 3 pkt 2 należy ujednolicić także art. 36a ust. 3 albo wprost posłużyć się zdefiniowanym pojęciem „podmiot prowadzący punkt opieki dziennej” w art. 47j pkt 13 lit. e, art. 60 ust. 1, art. 61 ust. 1 oraz art. 62 ust. 3 i 4.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z tekstu ustawy. Art. 47o ust. 1 pkt 14 nakazuje złożyć we wniosku o wpis oświadczenie o spełnianiu warunków z art. 25 ust. 4 lub 5 (oba dotyczą wyłącznie żłobka) albo art. 42a (punkt opieki dziennej), pomijając art. 25 ust. 6 nakładający na podmiot prowadzący klub dziecięcy obowiązek zapewnienia dostępu do placu zabaw. Ponadto użycie spójnika „lub” między ust. 4 i 5 sugeruje alternatywę zamiast łącznego spełnienia obu wymagań w przypadku żłobka. Zamknięty katalog elementów wniosku w art. 47o ust. 1 sprawia, że organ nie ma podstawy żądać tego oświadczenia od wnioskodawcy prowadzącego klub dziecięcy, mimo że sam obowiązek materialny z art. 25 ust. 6 pozostaje aktualny.",
+   "cytaty": [
+    {
+     "tekst": "oświadczenie o spełnianiu warunków, o których mowa odpowiednio w art. 25 ust. 4 lub 5 lub art. 42a;",
+     "akt": "DU/2011/235",
+     "jednostka": "art. 47o ust. 1 pkt 14",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot prowadzący żłobek jest obowiązany zapewnić na terenie,",
+     "akt": "DU/2011/235",
+     "jednostka": "art. 25 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot prowadzący klub dziecięcy jest obowiązany zapewnić dzieciom objętym opieką w tym klubie dziecięcym dostęp do placu zabaw dla dzieci w wieku do lat 3.",
+     "akt": "DU/2011/235",
+     "jednostka": "art. 25 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot prowadzący punkt opieki dziennej jest obowiązany zapewnić dzieciom objętym opieką w tym punkcie dostęp do miejsca odbywania zajęć na zewnątrz.",
+     "akt": "DU/2011/235",
+     "jednostka": "art. 42a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowane brzmienie jednoznacznie rozdziela obowiązki oświadczeniowe dla wszystkich trzech form opieki i usuwa mylącą alternatywę między art. 25 ust. 4 i 5.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 118.6,
+ "tokeny_wejscia": 51880,
+ "tokeny_wyjscia": 18569,
+ "wyciag": true,
+ "proby": 1
+}

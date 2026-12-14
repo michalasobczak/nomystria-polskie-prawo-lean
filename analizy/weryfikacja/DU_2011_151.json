@@ -1,0 +1,209 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2011/151",
+ "raport": "analizy/DU_2011_151.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2011_151.md": "ac82784f729b1af4b55f1f63476c22678441e1ab71558ca5294bc0afec58218a",
+  "dane/ustawy/2011/2011-0151-o-kierujacych-pojazdami.md": "c806cd5fe2747b8a8dad3d9ef6f1aef3657a377d8964b23aadb7ce9233d5d8a1",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "werdykty": {
+  "Z5": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niespójność wynika wprost z tekstu: art. 103 ust. 1 pkt 5 obejmuje zatrzymanie prawa jazdy na podstawie art. 102 ust. 1 pkt 9, podczas gdy wyliczenie w drugiej części art. 103 ust. 1a pomija pkt 9. Warto jednak doprecyzować tezę znaleziska: pierwsza część art. 103 ust. 1a odsyła do zasad KPA dla całego okresu z ust. 1 pkt 5 (obejmując więc także pkt 9), a sam pkt 5 wskazuje już początek biegu terminu („od dnia stwierdzenia tego zdarzenia”). Pominięcie pkt 9 w drugiej części ust. 1a stanowi więc oczywiste przeoczenie legislacyjne przy nowelizacji, które nie ma istotnych skutków praktycznych, lecz warto je usunąć dla spójności przepisu sankcyjnego.",
+   "cytaty": [
+    {
+     "tekst": "kierowania pojazdem silnikowym pomimo wydania decyzji o zatrzymaniu prawa jazdy w trybie art. 102 ust. 1 pkt 1a, 2, 4, 5, 7 lub 9 lub zatrzymania prawa jazdy na podstawie art. 135 ust. 1 pkt 2 lub 2a albo art. 135a ust. 1 pkt 2 lub 2a ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym – na okres 5 lat od dnia stwierdzenia tego zdarzenia;",
+     "akt": "DU/2011/151",
+     "jednostka": "art. 103 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Okres, o którym mowa w ust. 1 pkt 5, oblicza się na zasadach określonych w ustawie z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, przy czym dla ustalenia początku okresu jest właściwa data stwierdzenia kierowania pojazdem silnikowym pomimo wydania decyzji o zatrzymaniu prawa jazdy w trybie art. 102 ust. 1 pkt 1a, 2, 4, 5 lub 7",
+     "akt": "DU/2011/151",
+     "jednostka": "art. 103 ust. 1a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie wyrównuje wyliczenie w art. 103 ust. 1a z art. 103 ust. 1 pkt 5.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 86 ust. 7 nakazuje marszałkowi skreślać jednostki publiczne z ewidencji w drodze decyzji administracyjnej z urzędu lub na wniosek MON, nie określając żadnych przesłanek materialnych. Przesłanki z art. 88 ust. 4 i 5 dotyczą wyłącznie przedsiębiorców wpisanych do rejestru z art. 85, mimo że art. 88 ust. 9 powierza marszałkowi nadzór nad jednostkami z art. 83 ust. 1 pkt 3 i 4. Analogicznie art. 116 ust. 7 nie określa przesłanek skreślenia z ewidencji ODTJ przez wojewodę (choć pełnej oceny wniosków organów nadzoru wymagałoby sprawdzenie niedołączonych art. 89 i art. 118, brak przesłanek dla działania z urzędu jest wprost widoczny). Art. 7 Konstytucji i art. 6 KPA wymagają podstawy materialnej decyzji, więc luki nie zamykają.",
+   "cytaty": [
+    {
+     "tekst": "Marszałek województwa, w drodze decyzji administracyjnej, skreśla jednostki, o których mowa w ust. 1 i 1a, z ewidencji, o której mowa w ust. 4:",
+     "akt": "DU/2011/151",
+     "jednostka": "art. 86 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Marszałek województwa wydaje decyzję administracyjną o zakazie prowadzenia przez przedsiębiorcę pracowni psychologicznej w zakresie psychologii transportu, skreślając przedsiębiorcę z rejestru przedsiębiorców prowadzących pracownię psychologiczną, jeżeli przedsiębiorca:",
+     "akt": "DU/2011/151",
+     "jednostka": "art. 88 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wojewoda skreśla jednostkę, o której mowa w ust. 1, z ewidencji, o której mowa w ust. 4:",
+     "akt": "DU/2011/151",
+     "jednostka": "art. 116 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 86 ust. 7 pkt 2 błędnie uzależnia skreślenie jednostki z ust. 1a (nadzorowanej przez MON) od terminu wyznaczonego przez marszałka i bez zastrzeżenia „odpowiednio” odsyła do naruszeń działalności gospodarczej z art. 88 ust. 5, a w art. 116 ust. 7 pkt 3 pomija formę decyzji administracyjnej.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z6": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 115 ust. 1a (oczekujący na wejście w życie) posługuje się nazwą „Rejestr przedsiębiorców prowadzących ośrodek doskonalenia nauki jazdy”, podczas gdy ustawa ustanawia wyłącznie „rejestr przedsiębiorców prowadzących ośrodek doskonalenia techniki jazdy” (art. 114 ust. 1, art. 115 ust. 1). Jest to oczywista omyłka redakcyjna, której żaden inny przepis tekstu nie usuwa, choć wykładnia systemowa jednoznacznie pozwala zidentyfikować właściwy rejestr, dzięki czemu wada nie rodzi realnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Rejestr przedsiębiorców prowadzących ośrodek doskonalenia nauki jazdy jest prowadzony w systemie teleinformatycznym obsługującym centralną ewidencję kierowców.",
+     "akt": "DU/2011/151",
+     "jednostka": "art. 115 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organem prowadzącym rejestr przedsiębiorców prowadzących ośrodek doskonalenia techniki jazdy jest wojewoda właściwy ze względu na miejsce wykonywania działalności objętej wpisem.",
+     "akt": "DU/2011/151",
+     "jednostka": "art. 115 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja dokładnie koryguje omyłkę terminologiczną w art. 115 ust. 1a.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Brzmienie art. 12 ust. 2 pkt 2 i 3 oraz art. 18 ust. 2 pkt 2 (w powiązaniu z art. 18a) nie zostało dostosowane po zakresowych wyrokach TK (SK 23/21, Dz. U. z 2023 r. poz. 1312; K 36/15, Dz. U. z 2017 r. poz. 2418). Bezpośrednie działanie art. 190 ust. 1 Konstytucji deroguje normę w niekonstytucyjnym zakresie, ale nie tworzy procedury wydania lub zwrotu dokumentu prawa jazdy wyłącznie dla kategorii nieobjętych zakazem (wobec zakazu posiadania drugiego dokumentu z art. 12 ust. 1 pkt 4) ani nie usuwa kolizji z art. 18a. Art. 182 § 2 KKW i art. 18b (nieobejmujący np. zmiany nazwy ulicy) luki nie zamykają.",
+   "cytaty": [
+    {
+     "tekst": "Przepis ust. 1 pkt 2 stosuje się także wobec osoby ubiegającej się o wydanie lub zwrot zatrzymanego prawa jazdy, a także o przywrócenie uprawnienia w zakresie prawa jazdy kategorii:",
+     "akt": "DU/2011/151",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "AM, A1, A2, A, C1, C, D1 lub D – w okresie obowiązywania zakazu prowadzenia pojazdów mechanicznych obejmującego uprawnienie w zakresie prawa jazdy kategorii B;",
+     "akt": "DU/2011/151",
+     "jednostka": "art. 12 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "nowy dokument pod warunkiem zwrotu dokumentu wymagającego zmiany danych.",
+     "akt": "DU/2011/151",
+     "jednostka": "art. 18 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "rada powiatu może, w drodze uchwały, zmniejszyć opłatę za wydanie lub zwolnić od jej uiszczenia osoby obowiązane do ubiegania się o wydanie tych dokumentów.",
+     "akt": "DU/2011/151",
+     "jednostka": "art. 18a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 12 ust. 2c–2d ogranicza się do zwrotu zatrzymanego prawa jazdy (pomijając m.in. przedłużenie lub wymianę nieobjętych zakazem kategorii z art. 13 ust. 6 i tryb odzyskania kategorii po zakazie), nie usuwa kolizji z art. 12 ust. 1 pkt 4 ani nie uwzględnia elektronicznego zatrzymania w CEK.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Zgodnie z art. 84 ust. 2 i ust. 5 pkt 1 wniosek o ponowne badanie psychologiczne może złożyć zarówno osoba badana, jak i podmiot kierujący na badania. Art. 84 ust. 5 pkt 2 uzależnia jednak wstrzymanie wysyłki kopii orzeczenia staroście wyłącznie od złożenia wniosku przez osobę badaną, co przy wniosku złożonym tylko przez podmiot kierujący nakazuje przekazanie staroście nieostatecznego orzeczenia po 14 dniach i może zainicjować postępowanie o cofnięcie uprawnień lub skreślenie instruktora. Ponadto art. 84 ust. 6 wadliwie odsyła do ust. 3 zamiast do ust. 5 pkt 1 (inaczej niż art. 79 ust. 9). Przepisy KPA tej niespójności nie usuwają.",
+   "cytaty": [
+    {
+     "tekst": "jednostce wykonującej ponowne badanie, jeżeli osoba złożyła lub podmiot złożył wniosek o przeprowadzenie ponownego badania psychologicznego;",
+     "akt": "DU/2011/151",
+     "jednostka": "art. 84 ust. 5 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "staroście właściwemu ze względu na miejsce zamieszkania osoby badanej, po upływie 14 dni od daty badania, jeżeli osoba badana nie złożyła wniosku o przeprowadzenie ponownego badania albo orzeczenie psychologiczne zostało wydane w wyniku ponownego badania.",
+     "akt": "DU/2011/151",
+     "jednostka": "art. 84 ust. 5 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 3, do kopii orzeczenia psychologicznego uprawniony psycholog załącza kopię dokumentacji związanej z przeprowadzonym badaniem.",
+     "akt": "DU/2011/151",
+     "jednostka": "art. 84 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja usuwa obie niespójności wzorem art. 79 ust. 8 pkt 2 i ust. 9, przy czym dla większej precyzji logicznej w ust. 5 pkt 2 warto rozważyć spójnik „ani” zamiast „lub”.",
+   "oznaczenie_w_zapytaniu": "Z5"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 38 ust. 1 pkt 1 uznaje za wykładowcę osobę po kursie dla kandydatów na instruktorów lub wykładowców, lecz art. 38 ust. 2 pkt 1 i pkt 4 lit. a oraz art. 46 ust. 2 pkt 2 odsyłają do art. 33 ust. 1 pkt 6–8, gdzie pkt 6 obejmuje wyłącznie kurs dla kandydatów na instruktorów. Ani art. 35 ust. 7 (organizacja kursu), ani art. 38 ust. 7 (równoważność tylko dla egzaminu z pkt 7) tej sprzeczności nie zamykają, a decyzje z art. 38 ust. 2 są ostateczne (ust. 2b). Dodatkowo art. 46 ust. 6 zdanie pierwsze pozwala staroście skierować na ponowny egzamin (wymagany od obu zawodów w ust. 5) jedynie przy wniosku o wpis do ewidencji instruktorów, pomijając wykładowców mimo brzmienia zdania drugiego.",
+   "cytaty": [
+    {
+     "tekst": "spełnia wymagania, o których mowa w art. 33 ust. 1 pkt 7 i 8, oraz posiada zaświadczenie o ukończeniu z wynikiem pozytywnym kursu dla kandydatów na instruktorów lub wykładowców;",
+     "akt": "DU/2011/151",
+     "jednostka": "art. 38 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wpisuje do ewidencji, w drodze decyzji administracyjnej, za opłatą, osobę spełniającą wymagania, o których mowa w art. 33 ust. 1 pkt 6–8;",
+     "akt": "DU/2011/151",
+     "jednostka": "art. 38 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "niespełniania przez niego co najmniej jednego z wymagań określonych w art. 33 ust. 1 pkt 6–8;",
+     "akt": "DU/2011/151",
+     "jednostka": "art. 46 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Starosta kieruje osobę, o której mowa w ust. 5, na egzamin, o którym mowa w art. 33 ust. 1 pkt 7, jeżeli osoba ta wystąpiła o ponowny wpis do ewidencji instruktorów.",
+     "akt": "DU/2011/151",
+     "jednostka": "art. 46 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja spójnie usuwa obie wady, przy czym w art. 46 ust. 6 zdaniu pierwszym spójnik „lub” zamiast „albo” byłby bardziej konsekwentny wobec zdania drugiego.",
+   "oznaczenie_w_zapytaniu": "Z6"
+  }
+ },
+ "czas_s": 174.9,
+ "tokeny_wejscia": 53442,
+ "tokeny_wyjscia": 28711,
+ "wyciag": true,
+ "proby": 1
+}

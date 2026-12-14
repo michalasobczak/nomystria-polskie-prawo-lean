@@ -1,0 +1,177 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2010/1131",
+ "raport": "analizy/DU_2010_1131.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2010_1131.md": "a84aa56e8f086a36c6b9315032e524270806a52f30334bf099424ad1cdb01b75",
+  "dane/ustawy/2010/2010-1131-o-dowodach-osobistych.md": "0adddf426fe2cffe4478640cbc16188c8d0f81643886b840a60b22e4662bb591",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 12g ust. 1 nakazuje zachować ważność warstwy graficznej przy masowym unieważnieniu certyfikatów, natomiast art. 51 ust. 2 przewiduje unieważnienie dowodu z mocy prawa w wyniku unieważnienia certyfikatów i wyłącza wyłącznie art. 12g ust. 3 (przedłużenie ważności), co przy wykładni a contrario unieważnia dowody o dłuższym terminie ważności. Ponadto art. 50 ust. 1 obejmuje unieważnienie z przyczyny z art. 46 ust. 1 pkt 4a, lecz art. 50 ust. 3 pomija datę unieważnienia dla tej przesłanki (pkt 3 dotyczy tylko pkt 3 i 4b). Żaden przepis ustawy ani przepis ogólny nie zamyka tej sprzeczności ani luki.",
+   "cytaty": [
+    {
+     "tekst": "unieważnia certyfikaty, o których mowa w art. 12a ust. 1 pkt 2–4, przy zachowaniu ważności warstwy graficznej dowodu osobistego",
+     "akt": "DU/2010/1131",
+     "jednostka": "art. 12g ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dowód osobisty podlega unieważnieniu z mocy prawa na podstawie przekazanych przez rejestr PESEL do Rejestru Dowodów Osobistych informacji o utracie obywatelstwa polskiego lub zgonie posiadacza dowodu osobistego lub w wyniku unieważnienia certyfikatów, o których mowa w art. 12a ust. 1 pkt 2–4, z wyłączeniem przypadku, o którym mowa w art. 12g ust. 3.",
+     "akt": "DU/2010/1131",
+     "jednostka": "art. 51 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W okresie ważności dowód osobisty unieważnia się w przypadkach, o których mowa w art. 46 ust. 1 pkt 2–5b",
+     "akt": "DU/2010/1131",
+     "jednostka": "art. 50 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "z dniem przekazania posiadaczowi nowego dowodu osobistego, w przypadkach, o których mowa w art. 46 ust. 1 pkt 3 i 4b;",
+     "akt": "DU/2010/1131",
+     "jednostka": "art. 50 ust. 3 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie usuwa sprzeczność w art. 51 ust. 2 oraz uzupełnia datę unieważnienia w art. 50 ust. 3 pkt 3a bez naruszania reżimu art. 32c.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niespójność wynika z tekstu ustawy. Definicja z art. 2 ust. 1 pkt 11 zalicza do uszkodzenia dowodu osobistego naruszenie samej warstwy elektronicznej uniemożliwiające korzystanie z niej zgodnie z przeznaczeniem. Art. 47 ust. 1 nakłada bez wyjątków obowiązek niezwłocznego zgłoszenia uszkodzenia, co skutkuje unieważnieniem dowodu z dniem zgłoszenia (art. 50 ust. 3 pkt 1). Tymczasem art. 46 ust. 1 pkt 4 wiąże wymianę z uszkodzeniem utrudniającym lub uniemożliwiającym identyfikację, a niesprawność warstwy elektronicznej podpada pod fakultatywną wymianę z art. 46 ust. 1 pkt 4b lit. c, przy której dotychczasowy dowód pozostaje ważny do odbioru nowego (art. 50 ust. 3 pkt 3). Żaden przepis ogólny ani rozporządzenie nie usuwa tej kolizji.",
+   "cytaty": [
+    {
+     "tekst": "uszkodzenie dowodu osobistego – naruszenie warstwy graficznej lub warstwy elektronicznej dowodu osobistego, które podważa jego wiarygodność lub utrudnia identyfikację jego posiadacza, lub uniemożliwia korzystanie z warstwy elektronicznej zgodnie z jej przeznaczeniem;",
+     "akt": "DU/2010/1131",
+     "jednostka": "art. 2 ust. 1 pkt 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "utraty lub uszkodzenia dowodu osobistego w stopniu utrudniającym lub uniemożliwiającym identyfikację jego posiadacza;",
+     "akt": "DU/2010/1131",
+     "jednostka": "art. 46 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "uniemożliwiającego identyfikację i uwierzytelnienie lub złożenie podpisu osobistego,",
+     "akt": "DU/2010/1131",
+     "jednostka": "art. 46 ust. 1 pkt 4b lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Posiadacz dowodu osobistego, którego dowód został utracony lub uszkodzony, zgłasza ten fakt niezwłocznie osobiście w organie dowolnej gminy",
+     "akt": "DU/2010/1131",
+     "jednostka": "art. 47 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "z dniem zgłoszenia do organu dowolnej gminy lub konsula Rzeczypospolitej Polskiej utraty lub uszkodzenia dowodu osobistego przez jego posiadacza",
+     "akt": "DU/2010/1131",
+     "jednostka": "art. 50 ust. 3 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Wyłączenie powinno objąć także obowiązek zgłoszenia z art. 47 ust. 4 oraz tryby z ust. 3 i 3a, a odesłanie do art. 46 ust. 1 pkt 4b lit. c nie pokrywa wszystkich funkcji warstwy elektronicznej z art. 2 ust. 1 pkt 11 (np. potwierdzania obecności).",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka wynika z brzmienia ustawy. Art. 24 ust. 2a dopuszcza wniosek elektroniczny bez odwzorowania podpisu i odcisków palców, lecz art. 24 ust. 3f określa cel obowiązkowej wizyty w urzędzie w terminie 30 dni od złożenia wniosku wyłącznie jako złożenie i odwzorowanie podpisu, pomijając odciski palców. Z kolei art. 29c wiąże pobieranie odcisków palców z chwilą składania wniosku. Wobec wymogu ustawowej regulacji zasad i trybu gromadzenia informacji (art. 51 ust. 5 Konstytucji) ani wykładnia celowościowa oparta na art. 12a ust. 1 i art. 28 pkt 15, ani upoważnienie z art. 54 pkt 3 i 6 nie zastępują wyraźnej podstawy ustawowej.",
+   "cytaty": [
+    {
+     "tekst": "Wnioskodawca może złożyć wniosek o wydanie dowodu osobistego, niezawierający odwzorowania własnoręcznego podpisu oraz odcisków palców, przy użyciu usługi elektronicznej",
+     "akt": "DU/2010/1131",
+     "jednostka": "art. 24 ust. 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "osoba ubiegająca się o wydanie dowodu osobistego jest obowiązana w terminie 30 dni od dnia złożenia wniosku zgłosić się do organu gminy, w której złożyła wniosek, w celu złożenia i odwzorowania podpisu własnoręcznego w sposób, o którym mowa w ust. 3.",
+     "akt": "DU/2010/1131",
+     "jednostka": "art. 24 ust. 3f",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podczas składania wniosku o wydanie dowodu osobistego pobiera się odciski palców od osoby ubiegającej się o wydanie dowodu osobistego, z wyłączeniem osób, o których mowa w art. 12a ust. 1a.",
+     "akt": "DU/2010/1131",
+     "jednostka": "art. 29c",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Umieszczenie zastrzeżenia „z wyłączeniem osób, o których mowa w art. 12a ust. 1a” na końcu zdania pierwszego art. 24 ust. 3f powiela wyłączenie dzieci do 12. roku życia i rodzi wątpliwość, czy osoby z pkt 2–3 tego przepisu są zwolnione z samej wizyty w celu złożenia podpisu i weryfikacji niemożności pobrania odcisków.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka znajduje potwierdzenie w tekście ustawy. Ustawa odróżnia unieważnienie dowodu (art. 50–51) od stwierdzenia nieważności decyzją administracyjną (art. 52), lecz poza wpisem informacji o decyzji w Rejestrze Dowodów Osobistych (art. 55 ust. 6 pkt 1 lit. d, art. 56 ust. 1 pkt 4 lit. g) nie wiąże z art. 52 mechanizmów wycofania dokumentu z obrotu. Publiczny wykaz z art. 53 (art. 74 ust. 1), raport o niezgodności z art. 68 ust. 1b, zniszczenie z art. 53a ust. 1 oraz zatrzymanie dokumentu z art. 49 ust. 5 nie obejmują dowodów, których nieważność stwierdzono, a art. 49 nie nakłada obowiązku ich zwrotu. Przepisy KPA, KPK (ograniczone do postępowania karnego) ani rozporządzeń z art. 54 pkt 7 i art. 59 pkt 1 nie zastępują tych regulacji ustawowych.",
+   "cytaty": [
+    {
+     "tekst": "Stwierdza się nieważność dowodu osobistego wydanego osobie, która we wniosku o jego wydanie podała nieprawdziwe dane.",
+     "akt": "DU/2010/1131",
+     "jednostka": "art. 52 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw informatyzacji prowadzi w systemie teleinformatycznym wykaz zawieszonych i unieważnionych dowodów osobistych zawierający serie i numery zawieszonych i unieważnionych dokumentów oraz serie i numery błędnie spersonalizowanych lub utraconych blankietów dowodów osobistych.",
+     "akt": "DU/2010/1131",
+     "jednostka": "art. 53",
+     "zgodny": true
+    },
+    {
+     "tekst": "Funkcjonariusz publiczny w przypadku stwierdzenia, że dowód osobisty okazany przez jego posiadacza został zgłoszony jako utracony, jest obowiązany zatrzymać ten dokument i przekazać organowi, który go wydał.",
+     "akt": "DU/2010/1131",
+     "jednostka": "art. 49 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "a w przypadku gdy dokument jest unieważniony – informację o jego unieważnieniu.",
+     "akt": "DU/2010/1131",
+     "jednostka": "art. 68 ust. 1b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zniszczeniu podlegają unieważnione dowody osobiste, w szczególności:",
+     "akt": "DU/2010/1131",
+     "jednostka": "art. 53a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie domyka wykaz, raport, zwrot, zatrzymanie i zniszczenie dokumentu, choć w art. 49 ust. 3a warto rozważyć dopuszczenie zwrotu w dowolnej gminie lub u konsula (jak w ust. 3–4 i 6) oraz powiązanie art. 52 z unieważnieniem certyfikatów warstwy elektronicznej.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 162.1,
+ "tokeny_wejscia": 49869,
+ "tokeny_wyjscia": 26373,
+ "wyciag": false,
+ "proby": 1
+}
