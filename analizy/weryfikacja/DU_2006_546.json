@@ -1,0 +1,122 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2006/546",
+ "raport": "analizy/DU_2006_546.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2006_546.md": "43c42292f71385c57b0a3ca7685b18e02dd18583d05c64793e69f72966349c84",
+  "dane/ustawy/2006/2006-0546-o-administrowaniu-obrotem-uslugowym-z-zagranica.md": "13b252b5dafe4b7c965d447d3c7b12872be4e98b0c04b3fcd2c3183dbf233289",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 5 ust. 4 przesądza wyłącznie o poborze opłaty, a art. 6 ust. 1 pkt 7 przekazuje Radzie Ministrów określenie jej wysokości bez ustawowej granicy maksymalnej, kryteriów kalkulacji oraz jakichkolwiek wytycznych dla całego art. 6 (w przeciwieństwie do art. 10). Test falsyfikacji nie wykazuje przepisu zamykającego lukę: opłata za czynność urzędową jest daniną publiczną (art. 5 ust. 2 pkt 1 ustawy o finansach publicznych), co uruchamia wymogi art. 92 ust. 1 i art. 217 Konstytucji RP, zaś art. 3 ustawy o opłacie skarbowej wyłącza jej stosowanie przy odrębnej opłacie ustawowej. Przesłanki z art. 4 ust. 2 i odesłanie do Porozumienia WTO dotyczą ustanowienia ograniczenia, a nie wysokości opłaty.",
+   "cytaty": [
+    {
+     "tekst": "Za udzielenie pozwolenia pobierana jest opłata.",
+     "akt": "DU/2006/546",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada Ministrów w rozporządzeniu o ustanowieniu limitów usług albo rejestracji usług określa:",
+     "akt": "DU/2006/546",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "7) wysokość opłat za udzielenie pozwolenia.",
+     "akt": "DU/2006/546",
+     "jednostka": "art. 6 ust. 1 pkt 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga zastąpienia placeholdera konkretną kwotą maksymalną lub ustawowym miernikiem, objęcia wytycznymi w projektowanym ust. 5 również art. 6 ust. 3 oraz określenia zasad i terminu wnoszenia opłaty.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 4 ust. 1 pkt 1 i art. 5 ust. 1 ustanawiają zakaz obrotu oraz obowiązek uzyskania pozwolenia, lecz ustawa nie wskazuje organu kontrolnego ani sankcji za naruszenie zakazu lub działanie bez pozwolenia (art. 7 ust. 2 pkt 2 i ust. 5 dotyczą wyłącznie podmiotów posiadających pozwolenie). Test falsyfikacji potwierdza lukę: mimo definicji z art. 53 § 33 KKS typy czynów z rozdziału 7 KKS (art. 86–92) dotyczą towarów, art. 93 § 1 KKS jest uchylony, a art. 94 § 1 KKS karze jedynie za nieudostępnienie dokumentów. Zadania KAS (art. 2 ust. 1 pkt 18 ustawy o KAS) obejmują obrót towarowy, a ewentualna nieważność umowy z art. 58 § 1 KC nie zapewnia kontroli ani sankcji publicznoprawnej.",
+   "cytaty": [
+    {
+     "tekst": "1) zakaz obrotu usługami z zagranicą;",
+     "akt": "DU/2006/546",
+     "jednostka": "art. 4 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku ustanowienia ograniczenia w obrocie usługami z zagranicą jest wymagane uzyskanie pozwolenia na obrót usługami objętymi ograniczeniem.",
+     "akt": "DU/2006/546",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) organ odpowiedzialny za administrowanie usługami objętymi ograniczeniami w obrocie usługami z zagranicą;",
+     "akt": "DU/2006/546",
+     "jednostka": "art. 6 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Cofnięcie pozwolenia następuje, jeżeli wnioskodawca naruszył warunki, na jakich zostało ono mu udzielone.",
+     "akt": "DU/2006/546",
+     "jednostka": "art. 7 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 7a ust. 1 powierza kontrolę zakazu organowi z art. 6 ust. 1 pkt 1, którego Rada Ministrów nie wyznacza przy ustanawianiu zakazu z art. 4 ust. 1 pkt 1, a ponadto przepis karny umieszczono błędnie w rozdziale 4 zamiast w nowym rozdziale 3a i pominięto pozwolenia z art. 8 ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niespójność terminologiczna wynika bezpośrednio z tekstu: po częściowej nowelizacji art. 2 w pkt 1 i 5 posługuje się pojęciem „obszar celny Unii”, podczas gdy pkt 3 i 6 nadal odwołują się do nieistniejącej „Wspólnoty Europejskiej”, a art. 1 ust. 1, art. 3, tytuł rozdziału 3 oraz art. 8–11 do „prawa wspólnotowego”. Brak w polskim prawie ogólnym przepisu zmieniającego brzmienie tych definicji, więc usterka redakcyjna istnieje. Z uwagi na art. 1 akapit trzeci Traktatu o Unii Europejskiej w zw. z art. 91 Konstytucji RP (następstwo prawne UE po WE) wada nie rodzi jednak praktycznych skutków dla adresatów ustawy.",
+   "cytaty": [
+    {
+     "tekst": "1) obszar celny Unii – obszar celny w rozumieniu art. 4 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 952/2013",
+     "akt": "DU/2006/546",
+     "jednostka": "art. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) kraj trzeci – kraj niebędący członkiem Wspólnoty Europejskiej;",
+     "akt": "DU/2006/546",
+     "jednostka": "art. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "6) importer lub eksporter wspólnotowy usług – osobę, która ma siedzibę lub miejsce zamieszkania na terytorium Wspólnoty Europejskiej;",
+     "akt": "DU/2006/546",
+     "jednostka": "art. 2 pkt 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja pomija tytuł rozdziału 3 (gdzie również występują wyrazy „prawa wspólnotowego”), zbędnie wskazuje na użycie w różnych przypadkach oraz pozostawia przymiotnik „wspólnotowy” w nazwie definiowanej w art. 2 pkt 6.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 72.7,
+ "tokeny_wejscia": 23126,
+ "tokeny_wyjscia": 11518,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,147 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2005/1411",
+ "raport": "analizy/DU_2005_1411.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2005_1411.md": "7a317cd1ff8ce0a0a186492cbed07fa69dd840896354d22b415d19d424472abb",
+  "dane/ustawy/2005/2005-1411-o-pobieraniu-przechowywaniu-i-przeszczepianiu-komorek-tkanek-i-narzadow.md": "2c9eaed238e402cf62ee83d8f157c2fc65eaaa75b469be2578f7d3c02cdcfc82",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 39 ust. 5 wymaga dla Krajowego Centrum Bankowania Tkanek i Komórek pozwolenia, o którym mowa w art. 26 ust. 2, podczas gdy art. 39 ust. 6 wyłącza cały art. 26 ust. 2, w tym zdanie drugie wprowadzające pięcioletni okres ważności pozwolenia. Ani żaden inny przepis ustawy, ani KPA (art. 1 ust. 3 odsyła do KPA tylko w sprawach nieuregulowanych, a KPA nie przewiduje domyślnego terminu ważności decyzji) nie rozstrzyga, czy pozwolenie KCBTiK jest terminowe czy bezterminowe. Wprawdzie kwestia samokontroli z art. 35 ust. 2 ma mniejsze znaczenie praktyczne ze względu na fakultatywność zlecenia oraz ogólne zasady bezstronności, jednak sprzeczność odesłań w art. 39 ust. 5 i 6 jest realna.",
+   "cytaty": [
+    {
+     "tekst": "Krajowe Centrum Bankowania Tkanek i Komórek może wykonywać czynności, o których mowa w art. 25, wyłącznie w celach naukowych i dydaktycznych, po zaopiniowaniu przez Krajową Radę Transplantacyjną i uzyskaniu pozwolenia, o którym mowa w art. 26 ust. 2.",
+     "akt": "DU/2005/1411",
+     "jednostka": "art. 39 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wykonywania przez Krajowe Centrum Bankowania Tkanek i Komórek czynności, o których mowa w art. 25, stosuje się przepisy rozdziału 6, z wyjątkiem art. 26 ust. 1 i 2. Wniosek o uzyskanie pozwolenia składa się do ministra właściwego do spraw zdrowia.",
+     "akt": "DU/2005/1411",
+     "jednostka": "art. 39 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pozwolenia na wykonywanie czynności, o których mowa w art. 25, udziela się na okres pięciu lat.",
+     "akt": "DU/2005/1411",
+     "jednostka": "art. 26 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw zdrowia może zlecić Krajowemu Centrum Bankowania Tkanek i Komórek wykonywanie zadań, o których mowa w ust. 1.",
+     "akt": "DU/2005/1411",
+     "jednostka": "art. 35 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Art. 35 należy już do rozdziału 6, więc formuła „stosuje się przepisy rozdziału 6, z wyjątkiem [...], oraz art. 35, z wyjątkiem art. 35 ust. 2” jest wadliwa redakcyjnie i powinna przyjąć postać „z wyjątkiem art. 26 ust. 1 i ust. 2 zdanie pierwsze oraz art. 35 ust. 2”, przy czym warto też wprost wskazać odpowiednie stosowanie pozostałych przepisów rozdziału 6.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa przewiduje pięcioletni termin pozwolenia banku tkanek i komórek oraz możliwość dobrowolnego zaprzestania działalności, ale mechanizm przekazania zapasów w decyzji ministra (art. 27 ust. 5) i obowiązek poinformowania dawców (art. 32a ust. 3) odnosi wyłącznie do cofnięcia pozwolenia. Brakuje ustawowej podstawy do rozstrzygnięcia o losie przechowywanych tkanek i komórek (zwłaszcza allogenicznych, nieobjętych umowami z art. 32a) oraz 30-letniej dokumentacji z art. 34 ust. 1 po wygaśnięciu pozwolenia lub zaprzestaniu działalności, a dalsze przechowywanie koliduje literalnie z art. 45. Luki nie zamykają KPA (brak podstawy materialnej) ani art. 30a ustawy o prawach pacjenta (dotyczy tylko dokumentacji medycznej podmiotów udzielających świadczeń zdrowotnych, a nie wszystkich banków ani materiału biologicznego).",
+   "cytaty": [
+    {
+     "tekst": "Decyzja o cofnięciu pozwolenia podlega natychmiastowemu wykonaniu. W decyzji określa się sposób przekazania przechowywanych tkanek i komórek do innego banku lub banków tkanek i komórek posiadających pozwolenie.",
+     "akt": "DU/2005/1411",
+     "jednostka": "art. 27 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Bank tkanek i komórek informuje osoby, które oddały do przechowania komórki lub tkanki w tym banku tkanek i komórek, o cofnięciu pozwolenia przez ministra właściwego do spraw zdrowia.",
+     "akt": "DU/2005/1411",
+     "jednostka": "art. 32a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "– przez okres 30 lat od dnia wydania tkanek lub komórek w celu przeszczepienia lub zastosowania u ludzi, w sposób umożliwiający identyfikację dawców i biorców tkanek lub komórek.",
+     "akt": "DU/2005/1411",
+     "jednostka": "art. 34 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto, bez wymaganego pozwolenia, prowadzi działalność przewidzianą przepisami ustawy dla banku tkanek i komórek",
+     "akt": "DU/2005/1411",
+     "jednostka": "art. 45",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja powinna również uzupełnić art. 27 ust. 5 zdanie trzecie o przekazywanie dokumentacji z art. 34 ust. 1 przy cofnięciu pozwolenia, objąć ust. 5b przypadek nieprzekazania samej dokumentacji oraz uwzględnić w ust. 5c okres przejściowy po cofnięciu pozwolenia.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 19a ust. 4 zdanie drugie odsyła do ochrony na poziomie wysokim określonej w przepisach wykonawczych wydanych na podstawie art. 39a ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych, która utraciła moc wraz z tymi przepisami wykonawczymi (co potwierdza przypis 5 i ustawa z dnia 10 maja 2018 r. o ochronie danych osobowych). Odesłanie jest martwe, mimo że art. 19a ust. 5 odwołuje się do wymagań z ust. 4 jako przedmiotu kontroli podmiotów przetwarzających. Ponieważ jednak rozporządzenie (UE) 2016/679 (art. 32 RODO) obowiązuje bezpośrednio i obok zdania pierwszego ust. 4 wyznacza realny standard bezpieczeństwa, wada ma charakter porządkowy i nie wywołuje skutków materialnych dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Dane przetwarzane w rejestrach oraz liście, o której mowa w ust. 1, podlegają ochronie na poziomie wysokim, o którym mowa w przepisach wydanych na podstawie art. 39a ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych (Dz. U. z 2016 r. poz. 922 oraz z 2018 r. poz. 138 i 723)",
+     "akt": "DU/2005/1411",
+     "jednostka": "art. 19a ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Administrator danych, o którym mowa w ust. 1, może kontrolować podmioty, o których mowa w ust. 3, w zakresie realizacji wymagań, o których mowa w ust. 4, oraz sposobu realizacji celów powierzenia danych przetwarzanych w rejestrach, o których mowa w ust. 1.",
+     "akt": "DU/2005/1411",
+     "jednostka": "art. 19a ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja usuwa martwe odesłanie w sposób legislacyjnie spójny, choć prostszym rozwiązaniem, unikającym powielania bezpośrednio stosowanego art. 32 RODO, byłoby samo skreślenie zdania drugiego w art. 19a ust. 4.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 12 ust. 2 i ust. 3 zdanie pierwsze dopuszczają pobranie od małoletniego zarówno szpiku, jak i komórek krwiotwórczych krwi obwodowej, lecz zdanie drugie ust. 3 (zgoda małoletniego powyżej 13 lat) oraz zdanie drugie ust. 4 (obowiązek dołączenia orzeczenia lekarskiego do wniosku do sądu opiekuńczego) literalnie odnoszą się wyłącznie do szpiku. Przepisy ogólne nie zamykają tej luki: ustawa o zawodach lekarza i lekarza dentysty oraz ustawa o prawach pacjenta wymagają zgody małoletniego dopiero od ukończenia 16 lat, a art. 72 ust. 3 Konstytucji i art. 12 ust. 4 zd. 1 zapewniają wysłuchanie dziecka, ale nie jego wiążącą zgodę. Z kolei art. 12 ust. 1 pkt 4 nie tworzy wymogu formalnego wniosku sądowego ani tak ścisłego kryterium jak ust. 4 zd. 2.",
+   "cytaty": [
+    {
+     "tekst": "Pobranie szpiku lub komórek krwiotwórczych krwi obwodowej od małoletniego, który nie posiada pełnej zdolności do czynności prawnych, może być dokonane za zgodą przedstawiciela ustawowego po uzyskaniu zgody sądu opiekuńczego, właściwego ze względu na miejsce zamieszkania kandydata na dawcę. W przypadku gdy dawcą szpiku jest małoletni powyżej lat trzynastu, wymagana jest także jego zgoda.",
+     "akt": "DU/2005/1411",
+     "jednostka": "art. 12 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wniosku należy dołączyć orzeczenie lekarskie stwierdzające, że pobranie szpiku nie spowoduje dającego się przewidzieć upośledzenia organizmu dawcy.",
+     "akt": "DU/2005/1411",
+     "jednostka": "art. 12 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie i spójnie terminologicznie rozciąga obie gwarancje procesowo-materialne na pobranie komórek krwiotwórczych krwi obwodowej, usuwając lukę bez skutków ubocznych.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 96.0,
+ "tokeny_wejscia": 58107,
+ "tokeny_wyjscia": 15151,
+ "wyciag": false,
+ "proby": 1
+}

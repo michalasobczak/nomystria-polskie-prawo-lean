@@ -1,0 +1,122 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2006/651",
+ "raport": "analizy/DU_2006_651.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2006_651.md": "e0708825e2bcb6a542be05978d284e8d704324e2e0aaf3f16d88b9e65af92ab6",
+  "dane/ustawy/2006/2006-0651-o-spoldzielniach-socjalnych.md": "2bf171900233708b34aa7ee211704222775988fd3ea9683d7a2dcba7265f068e",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z treści art. 19 ust. 1 i 2 ustawy. Ustęp 1 wiąże obowiązek przekazania co najmniej 80% majątku na Fundusz Pracy z finansowaniem powstania spółdzielni z jakichkolwiek środków publicznych, natomiast ust. 2 uzależnia podział całości majątku między członków od niekorzystania ze środków Funduszu Pracy. Kryteria te nie są rozłączne: spółdzielnia założona za środki publiczne inne niż Fundusz Pracy (np. PFRON na podstawie art. 12a ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych lub dotację JST) spełnia hipotezy obu ustępów, rodząc nierozstrzygalną kolizję norm o tej samej randze. Przypadek odwrotny (brak środków publicznych przy założeniu, lecz późniejsze korzystanie z Funduszu Pracy, np. z art. 12 ust. 3a) wpada w lukę wypełnianą przez art. 125 § 5 i 6 Prawa spółdzielczego w zw. z art. 1 ust. 2 ustawy, jednak odesłanie to nie usuwa sprzeczności między ust. 1 i 2.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku likwidacji spółdzielni socjalnej, której powstanie zostało sfinansowane ze środków publicznych, środki pozostające po spłaceniu zobowiązań, złożeniu do depozytu stosownych sum zabezpieczających należności sporne lub niewymagalne i po wydzieleniu kwot przeznaczonych na wypłaty udziałów, dzieli się między jej członków, jednak niewięcej niż 20 % środków, w pozostałej części przekazuje się na Fundusz Pracy.",
+     "akt": "DU/2006/651",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku likwidacji spółdzielni socjalnej, która nie korzystała ze środków Funduszu Pracy, środki określone w ust. 1, dzieli się w całości pomiędzy jej członków.",
+     "akt": "DU/2006/651",
+     "jednostka": "art. 19 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie czyni art. 19 ust. 2 ścisłym dopełnieniem ust. 1, usuwając zarówno kolizję, jak i lukę, przy czym wybór kryterium (środki publiczne albo wyłącznie Fundusz Pracy) pozostaje decyzją ustawodawcy.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Sprzeczność między art. 5 ust. 6 zd. 2 a art. 18 pkt 3 jest rzeczywista i nie usuwa jej żaden przepis ustawy ani Prawa spółdzielczego. W Prawie spółdzielczym (stosowanym przez art. 1 ust. 2) „przejście w stan likwidacji” (art. 113) następuje z mocy prawa, natomiast „postawienie w stan likwidacji” (art. 114) wymaga fakultatywnej uchwały związku rewizyjnego, który w spółdzielni niezrzeszonej w ogóle nie występuje. Tymczasem art. 18 pkt 3 przewiduje automatyczne przejście w stan likwidacji bez okresu karencji, podczas gdy art. 5 ust. 6 zd. 2 wprowadza 6-miesięczny okres nieprzerwanego przekroczenia limitów i wiąże go jedynie z podstawą do postawienia w stan likwidacji. Dodatkowo odesłanie w art. 18 pkt 3 nie wymienia wprost art. 5 ust. 6a, mimo że odrębnie wyznacza on próg 70% dla przedsiębiorstw społecznych. Wykładnia harmonizująca wymagałaby pominięcia literalnego brzmienia jednej z norm w kwestii kluczowej dla bytu prawnego spółdzielni.",
+   "cytaty": [
+    {
+     "tekst": "Przekroczenie limitów, trwające nieprzerwanie przez okres 6 miesięcy, stanowi podstawę do postawienia spółdzielni w stan likwidacji.",
+     "akt": "DU/2006/651",
+     "jednostka": "art. 5 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku uzyskania przez spółdzielnię socjalną statusu przedsiębiorstwa społecznego, o którym mowa w ustawie z dnia 5 sierpnia 2022 r. o ekonomii społecznej, liczba osób, o których mowa w ust. 5, nie może być większa niż 70 % ogólnej liczby członków spółdzielni socjalnej.",
+     "akt": "DU/2006/651",
+     "jednostka": "art. 5 ust. 6a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Spółdzielnia socjalna przechodzi w stan likwidacji w przypadkach określonych w art. 113 § 1 pkt 1 i 3 ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze, a ponadto w przypadku:",
+     "akt": "DU/2006/651",
+     "jednostka": "art. 18",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) przekroczenia limitu, o którym mowa w art. 5 ust. 6;",
+     "akt": "DU/2006/651",
+     "jednostka": "art. 18 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie usuwa sprzeczność trybów i terminów likwidacji, skupiając regulację w art. 18 pkt 3, choć warto dodatkowo rozważyć objęcie tego przepisu przedłużeniem terminów z art. 29a.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Oba elementy wady znajdują pełne oparcie w tekście ustawy. Po pierwsze, art. 5 ust. 1 dopuszcza założenie spółdzielni przez cztery osoby fizyczne, lecz okres przejściowy z art. 5 ust. 1a literalnie odnosi się wyłącznie do przypadku „gdy założycielami spółdzielni socjalnej są trzy osoby fizyczne”; dla czterech założycieli powstaje niespójność z minimum pięciu członków z art. 5 ust. 2 i brak wyraźnej sankcji z art. 18 pkt 2 (wymagającego „zmniejszenia się” liczby członków) oraz pkt 6. Po drugie, ustawa przewiduje składy mieszane osób fizycznych i prawnych (art. 5 ust. 7, art. 5a ust. 2), ale w art. 5 ust. 1 i 2 oraz art. 18 pkt 2 określa progi rozdzielnie „w przypadku osób fizycznych” i „w przypadku osób prawnych”. Ponieważ art. 18 wyłącza art. 113 § 1 pkt 2 Prawa spółdzielczego, żaden przepis ogólny nie rozstrzyga, kiedy skład mieszany otwiera likwidację z mocy prawa.",
+   "cytaty": [
+    {
+     "tekst": "Liczba założycieli spółdzielni socjalnej nie może być mniejsza niż trzy, jeżeli założycielami są osoby fizyczne, i dwa, jeżeli założycielami są osoby prawne.",
+     "akt": "DU/2006/651",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy założycielami spółdzielni socjalnej są trzy osoby fizyczne, spółdzielnia socjalna jest obowiązana do przyjęcia w poczet członków oraz do zatrudnienia w spółdzielni co najmniej dwóch osób spośród osób wymienionych w art. 4 ust. 1, w terminie 12 miesięcy od dnia wpisu spółdzielni socjalnej do Krajowego Rejestru Sądowego.",
+     "akt": "DU/2006/651",
+     "jednostka": "art. 5 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Spółdzielnia socjalna liczy niemniej niż pięciu członków w przypadku osób fizycznych lub dwóch członków w przypadku osób prawnych i niewięcej niż pięćdziesięciu członków.",
+     "akt": "DU/2006/651",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) zmniejszenia się liczby członków poniżej pięciu w przypadku osób fizycznych i dwóch w przypadku osób prawnych, o ile trwa dłużej niż 3 miesiące, lub zwiększenia powyżej pięćdziesięciu, z zastrzeżeniem art. 5 ust. 3;",
+     "akt": "DU/2006/651",
+     "jednostka": "art. 18 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany art. 5 ust. 1a powinien wiązać liczbę nowo przyjmowanych osób z art. 4 ust. 1 z niedoborem w dniu wpisu do KRS, aby wykluczyć obejście obowiązku przez przyjęcie członków z art. 5 ust. 5 lub osób prawnych, a zastrzeżenie art. 5 ust. 1a w art. 18 pkt 2 wymaga doprecyzowania na wypadek spadku liczby członków poniżej minimum założycielskiego w okresie 12 miesięcy.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 105.0,
+ "tokeny_wejscia": 29310,
+ "tokeny_wyjscia": 17482,
+ "wyciag": false,
+ "proby": 1
+}

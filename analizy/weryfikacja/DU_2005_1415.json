@@ -1,0 +1,110 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2005/1415",
+ "raport": "analizy/DU_2005_1415.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2005_1415.md": "5791d09dcd3e8f86a6cd4dcc8fbb66d44c593f3da3256fe83aede9dbb30aca96",
+  "dane/ustawy/2005/2005-1415-o-panstwowej-kompensacie-przyslugujacej-ofiarom-niektorych-czynow-zabronionych.md": "8a530ec4f200788a998fd9acdd1f9900fe34056966f9e11cefe34d4600152901",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 13 ust. 1–4 przewiduje zwrot kompensaty przyznanej z naruszeniem przepisów ustawy oraz odrębne powództwo cywilne prokuratora, lecz nie wiąże obowiązku zwrotu z uprzednim uchyleniem lub zmianą prawomocnego postanowienia przyznającego kompensatę. Na mocy art. 8 ust. 1 w zw. z art. 13 § 2 KPC do postanowienia tego stosuje się art. 365 § 1 KPC (moc wiążąca prawomocnego orzeczenia) oraz art. 523 i art. 524 § 1 KPC (wzruszalność wyłącznie w trybie wznowienia lub na podstawie przepisu szczególnego). Żaden przepis ustawy ani KPC czy KC nie rozstrzyga, czy art. 13 stanowi wyjątek od art. 365 § 1 KPC, czy wymaga wcześniejszego wznowienia postępowania (gdzie zwrot reguluje art. 415 KPC). Powstaje rzeczywista kolizja procesowa oraz niepewność co do momentu skutecznego wezwania z art. 13 ust. 2.",
+   "cytaty": [
+    {
+     "tekst": "Osoba, której przyznano kompensatę z naruszeniem przepisów ustawy, jest obowiązana ją zwrócić.",
+     "akt": "DU/2005/1415",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Niezwłocznie po ujawnieniu się okoliczności, o których mowa w ust. 1, prokurator prowadzący postępowanie przygotowawcze w sprawie o czyn zabroniony, o którym mowa w art. 2 pkt 1, wzywa osobę, której przyznano kompensatę, do jej zwrotu w terminie 30 dni od dnia otrzymania wezwania.",
+     "akt": "DU/2005/1415",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W postępowaniu przed organem orzekającym w sprawach nieuregulowanych w ustawie stosuje się przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego",
+     "akt": "DU/2005/1415",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja odsyła do art. 10 ust. 6 wprowadzanego dopiero w Z3, nie określa statio fisci Skarbu Państwa jako wierzyciela egzekucji oraz zawęża zwrot do uchylenia lub zmiany postanowienia bez dodania szczególnej przesłanki wzruszenia poza wąskimi podstawami wznowienia z KPC.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 12 zd. 1 wskazuje jako płatnika wyłącznie sąd rejonowy, który wydał orzeczenie o przyznaniu kompensaty, nie uwzględniając orzeczenia reformatoryjnego sądu drugiej instancji. W postępowaniu nieprocesowym (art. 8 ust. 1) od postanowienia sądu rejonowego oddalającego wniosek przysługuje apelacja (art. 518 KPC), a sąd okręgowy może zmienić postanowienie i przyznać kompensatę (art. 386 § 1 w zw. z art. 13 § 2 KPC). Wówczas literalnie żaden sąd rejonowy nie wydał orzeczenia o przyznaniu świadczenia. Ani ustawa, ani przepisy KPC nie zawierają reguły usuwającej tę usterkę brzmienia. W praktyce lukę łatwo zamyka wykładnia celowościowa oparta na art. 8 ust. 1 (płaci sąd rejonowy jako organ orzekający pierwszej instancji), dlatego wada ma charakter porządkowo-redakcyjny i niską wagę.",
+   "cytaty": [
+    {
+     "tekst": "Kompensata wypłacana jest przez sąd rejonowy, który wydał orzeczenie o przyznaniu kompensaty, w terminie miesiąca od dnia uprawomocnienia się orzeczenia.",
+     "akt": "DU/2005/1415",
+     "jednostka": "art. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organem właściwym w sprawach o przyznanie kompensaty jest sąd rejonowy właściwy ze względu na miejsce stałego pobytu osoby uprawnionej, zwany dalej „organem orzekającym”.",
+     "akt": "DU/2005/1415",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Brzmienie poprawnie wskazuje płatnika niezależnie od instancji, choć przy orzeczeniu reformatoryjnym sądu okręgowego warto także rozważyć liczenie miesięcznego terminu wypłaty od zwrotu akt sądowi rejonowemu.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 10 ust. 1 i 5 oraz art. 13 ust. 2 wiążą kompetencje organu pomocniczego, obowiązek załączenia orzeczenia do akt oraz wezwanie do zwrotu kompensaty z „prokuratorem prowadzącym postępowanie przygotowawcze”. Tymczasem KPK wyraźnie rozróżnia prowadzenie postępowania przygotowawczego od nadzoru nad nim (art. 298 § 1, art. 326 § 1 KPK), a w typowych sprawach objętych art. 2 pkt 1 lit. b (np. art. 157 § 1, art. 177 § 1 KK) dochodzenie prowadzi Policja (art. 325a § 1 i art. 325b § 1 pkt 1 KPK). Ponadto w chwili ubiegania się o kompensatę lub jej zwrotu postępowanie przygotowawcze często jest już zakończone albo w ogóle nie zostało wszczęte. Przepisy ogólne (KPK, Prawo o prokuraturze) nie usuwają tej niespójności ustawowej, która ma znaczenie zwłaszcza dla skuteczności wezwania z art. 13 ust. 2.",
+   "cytaty": [
+    {
+     "tekst": "Organem pomocniczym w Rzeczypospolitej Polskiej właściwym w sprawie uzyskania kompensaty przez ofiarę czynu zabronionego popełnionego na terytorium Rzeczypospolitej Polskiej jest prokurator prowadzący postępowanie przygotowawcze w sprawie o czyn zabroniony, o którym mowa w art. 2 pkt 1.",
+     "akt": "DU/2005/1415",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prokurator prowadzący postępowanie przygotowawcze w sprawie o czyn zabroniony, o którym mowa w art. 2 pkt 1, załącza do akt postępowania przygotowawczego odpis prawomocnego orzeczenia w przedmiocie kompensaty.",
+     "akt": "DU/2005/1415",
+     "jednostka": "art. 10 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Niezwłocznie po ujawnieniu się okoliczności, o których mowa w ust. 1, prokurator prowadzący postępowanie przygotowawcze w sprawie o czyn zabroniony, o którym mowa w art. 2 pkt 1, wzywa osobę, której przyznano kompensatę, do jej zwrotu w terminie 30 dni od dnia otrzymania wezwania.",
+     "akt": "DU/2005/1415",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany art. 10 ust. 6 definiuje zwrot „prokurator właściwy w sprawie o czyn zabroniony…”, którego znowelizowane przepisy w ogóle nie używają (stosują odesłanie do ust. 6), a w art. 10 ust. 5 pozostawia niewykonalny obowiązek załączania orzeczenia do akt postępowania przygotowawczego po ich przekazaniu sądowi lub gdy postępowania nie wszczęto.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 80.0,
+ "tokeny_wejscia": 24510,
+ "tokeny_wyjscia": 12948,
+ "wyciag": false,
+ "proby": 1
+}

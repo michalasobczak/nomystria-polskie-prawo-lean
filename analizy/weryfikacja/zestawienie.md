@@ -2,11 +2,27 @@
 
 Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../../specs/S013-weryfikacja-krzyzowa-gemini.md).
 
-- Raporty z wynikiem: 551, bez wyniku (`brak`): 0.
-- Znaleziska ocenione: 1727. Potwierdzone 1663, odrzucone 22 (w tym udokumentowane 21), niepewne 42.
+- Raporty z wynikiem: 577, bez wyniku (`brak`): 0.
+- Znaleziska ocenione: 1803. Potwierdzone 1734, odrzucone 23 (w tym udokumentowane 22), niepewne 46.
 
 | Ustawa | Znaleziska | Potwierdzone / odrzucone / niepewne |
 | --- | --- | --- |
+| DU/2005/1200 | 1 | 1 / 0 / 0 |
+| DU/2005/1249 | 3 | 3 / 0 / 0 |
+| DU/2005/1398 | 2 | 2 / 0 / 0 |
+| DU/2005/1399 | 6 | 6 / 0 / 0 |
+| DU/2005/1411 | 4 | 4 / 0 / 0 |
+| DU/2005/1414 | 2 | 2 / 0 / 0 |
+| DU/2005/1415 | 3 | 3 / 0 / 0 |
+| DU/2005/1418 | 3 | 3 / 0 / 0 |
+| DU/2005/1459 | 1 | 1 / 0 / 0 |
+| DU/2005/1485 | 5 | 5 / 0 / 0 |
+| DU/2005/1493 | 4 | 4 / 0 / 0 |
+| DU/2005/1537 | 1 | 0 / 0 / 1 |
+| DU/2005/1538 | 2 | 2 / 0 / 0 |
+| DU/2005/1539 | 3 | 2 / 0 / 1 |
+| DU/2005/2251 | 2 | 2 / 0 / 0 |
+| DU/2005/2259 | 1 | 0 / 1 / 0 |
 | DU/2006/1043 | 3 | 3 / 0 / 0 |
 | DU/2006/1045 | 4 | 4 / 0 / 0 |
 | DU/2006/1076 | 2 | 2 / 0 / 0 |
@@ -16,6 +32,7 @@ Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../.
 | DU/2006/1199 | 3 | 3 / 0 / 0 |
 | DU/2006/1200 | 4 | 4 / 0 / 0 |
 | DU/2006/1225 | 4 | 4 / 0 / 0 |
+| DU/2006/127 | 3 | 3 / 0 / 0 |
 | DU/2006/1353 | 3 | 3 / 0 / 0 |
 | DU/2006/1354 | 2 | 2 / 0 / 0 |
 | DU/2006/1381 | 1 | 1 / 0 / 0 |
@@ -30,6 +47,15 @@ Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../.
 | DU/2006/1824 | 2 | 2 / 0 / 0 |
 | DU/2006/1829 | 2 | 2 / 0 / 0 |
 | DU/2006/1844 | 4 | 4 / 0 / 0 |
+| DU/2006/379 | 4 | 4 / 0 / 0 |
+| DU/2006/546 | 3 | 3 / 0 / 0 |
+| DU/2006/550 | 5 | 5 / 0 / 0 |
+| DU/2006/61 | 3 | 3 / 0 / 0 |
+| DU/2006/651 | 3 | 3 / 0 / 0 |
+| DU/2006/708 | 3 | 3 / 0 / 0 |
+| DU/2006/709 | 5 | 5 / 0 / 0 |
+| DU/2006/710 | 2 | 2 / 0 / 0 |
+| DU/2006/711 | 2 | 0 / 0 / 2 |
 | DU/2007/1031 | 3 | 3 / 0 / 0 |
 | DU/2007/1033 | 3 | 2 / 1 / 0 |
 | DU/2007/1170 | 3 | 3 / 0 / 0 |

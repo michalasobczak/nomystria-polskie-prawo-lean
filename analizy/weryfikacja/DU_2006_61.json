@@ -1,0 +1,122 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2006/61",
+ "raport": "analizy/DU_2006_61.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2006_61.md": "7ad39784cb56ef9a23d0863d46a5ff73a58726f305d827a01a6cab68e663f4c2",
+  "dane/ustawy/2006/2006-0061-o-funduszu-kolejowym.md": "879f0a904a766a5ed03bdfa37f1691ab033c94298a88ae2069a47c3e21fd6459",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Oba przepisy posługują się identycznym określeniem przedmiotu („Środki niewykorzystane przez województwa w danym roku budżetowym”), nie rozgraniczając środków przyznanych na zadania z art. 3 ust. 4 i 4a od środków z art. 3 ust. 9, mimo że art. 11a ust. 1 obejmuje wszystkie te podstawy łącznie. W rezultacie wobec środków niewykorzystanych na koniec 2021 r. powstaje realna kolizja między nakazem ich zwrotu na rachunek Funduszu (ust. 6) a uprawnieniem do ich dalszego wydatkowania w kolejnych latach na zadania z art. 3 ust. 9 (ust. 6a). Żaden inny przepis ustawy ani ustawy o finansach publicznych nie usuwa tej sprzeczności, a sam tekst ustawy nie pozwala jednoznacznie przesądzić pierwszeństwa regułami kolizyjnymi.",
+   "cytaty": [
+    {
+     "tekst": "Środki niewykorzystane przez województwa w danym roku budżetowym mogą być wykorzystane w latach następnych, jednakże nie później niż w 2021 r. Środki niewykorzystane do końca 2021 r. podlegają zwrotowi na rachunek Funduszu.",
+     "akt": "DU/2006/61",
+     "jednostka": "art. 11a ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Środki niewykorzystane przez województwa w danym roku budżetowym mogą być wykorzystane w latach następnych na realizację zadań, o których mowa w art. 3 ust. 9.",
+     "akt": "DU/2006/61",
+     "jednostka": "art. 11a ust. 6a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw transportu informuje pisemnie województwa o tym, w jakiej wysokości środki Funduszu przeznaczy na zadania, o których mowa w art. 3 ust. 4, 4a i 9, w danym roku budżetowym, do dnia 15 marca roku poprzedzającego dany rok budżetowy.",
+     "akt": "DU/2006/61",
+     "jednostka": "art. 11a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja przedstawia dwa alternatywne warianty, w wariancie podstawowym nie zawęża zakresu samego art. 11a ust. 6 do środków z art. 3 ust. 4 i 4a, a w przepisie przejściowym wprowadza retroaktywność bez uregulowania skutków wydatków już dokonanych po 2021 r.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 12 pkt 4 nakłada obowiązek określenia w umowie między ministrem właściwym do spraw transportu a Bankiem Gospodarstwa Krajowego zasad udzielania finansowania z art. 7 ust. 6, podczas gdy przepis ten został uchylony. W ustawie brak innego przepisu nadającego temu odesłaniu treść, przez co punkt ten stanowi martwe odesłanie. Wada jest niewątpliwa, jednak w praktyce bezprzedmiotowa i niewywołująca skutków dla adresatów, co odpowiada niskiej wadze oraz czysto redakcyjno-porządkowemu charakterowi usterki.",
+   "cytaty": [
+    {
+     "tekst": "4) zasady udzielania finansowania, o którym mowa w art. 7 ust. 6.",
+     "akt": "DU/2006/61",
+     "jednostka": "art. 12 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "6. (uchylony)",
+     "akt": "DU/2006/61",
+     "jednostka": "art. 7 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja skutecznie usuwa martwe odesłanie; przy okazji warto jedynie zweryfikować historycznie brak przeniesienia treści dawnego art. 7 ust. 6 oraz dostosować interpunkcję w art. 12 pkt 2.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 3 ust. 3k dopuszcza finansowanie z Funduszu budowy i przebudowy linii kolejowych przez Spółkę Celową CPK lub jej spółkę zależną z art. 15 ust. 1 ustawy o CPK, lecz nie dostosowano do niego przepisów wykonawczych ustawy. Jeżeli zadania te traktować jako objęte art. 3 ust. 1 pkt 1, barierą jest art. 4 ograniczający przekazywanie środków wyłącznie do zarządców udostępniających infrastrukturę przewoźnikom na podstawie rozdziału 6 ustawy o transporcie kolejowym. Jeśli zaś uznać art. 3 ust. 3k za podstawę odrębną, brakuje dla niej trybu umownego w art. 10 oraz tytułu wypłaty w zamkniętym katalogu art. 11. Ogólna norma z art. 9a ust. 5 nie zastępuje określenia strony umowy ani wnioskowania o wypłatę, więc ryzyko prawne przy wydatkowaniu środków publicznych jest realne.",
+   "cytaty": [
+    {
+     "tekst": "Środki Funduszu mogą być przeznaczone na przygotowanie oraz realizację budowy i przebudowy linii kolejowych przez Spółkę Celową, o której mowa w art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym (Dz. U. z 2024 r. poz. 545 i 834), lub spółkę, o której mowa w art. 15 ust. 1 tej ustawy.",
+     "akt": "DU/2006/61",
+     "jednostka": "art. 3 ust. 3k",
+     "zgodny": true
+    },
+    {
+     "tekst": "Środki przeznaczone na finansowanie zadań, o których mowa w art. 3 ust. 1 pkt 1, mogą być przekazywane tylko na rzecz zarządców infrastruktury kolejowej zapewniających przewoźnikom kolejowym dostęp do tej infrastruktury na podstawie przepisów rozdziału 6 ustawy z dnia 28 marca 2003 r. o transporcie kolejowym",
+     "akt": "DU/2006/61",
+     "jednostka": "art. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Bank Gospodarstwa Krajowego, na wniosek ministra właściwego do spraw transportu, dokonuje wypłat ze środków Funduszu na rzecz:",
+     "akt": "DU/2006/61",
+     "jednostka": "art. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) zarządców infrastruktury w wysokości i terminach wynikających z umów, o których mowa w art. 10 ust. 1;",
+     "akt": "DU/2006/61",
+     "jednostka": "art. 11 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Plan finansowy Funduszu stanowi podstawę dokonywania wypłat ze środków Funduszu oraz podstawę do zaciągnięcia kredytów i pożyczek oraz przeprowadzenia emisji obligacji, o których mowa w art. 7 ust. 1.",
+     "akt": "DU/2006/61",
+     "jednostka": "art. 9a ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie zamyka lukę dla spółek CPK, jednak w art. 11 pkt 4 lepiej użyć spójnika „lub” zamiast „albo” (spójnie z art. 3 ust. 3k) i rozważyć równoległe objęcie innych tytułów z art. 3 pominiętych w zamkniętym katalogu art. 11.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 88.9,
+ "tokeny_wejscia": 26877,
+ "tokeny_wyjscia": 14911,
+ "wyciag": false,
+ "proby": 1
+}
