@@ -2,11 +2,26 @@
 
 Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../../specs/S013-weryfikacja-krzyzowa-gemini.md).
 
-- Raporty z wynikiem: 460, bez wyniku (`brak`): 0.
-- Znaleziska ocenione: 1469. Potwierdzone 1415, odrzucone 17 (w tym udokumentowane 16), niepewne 37.
+- Raporty z wynikiem: 479, bez wyniku (`brak`): 0.
+- Znaleziska ocenione: 1527. Potwierdzone 1472, odrzucone 17 (w tym udokumentowane 16), niepewne 38.
 
 | Ustawa | Znaleziska | Potwierdzone / odrzucone / niepewne |
 | --- | --- | --- |
+| DU/2009/1052 | 3 | 3 / 0 / 0 |
+| DU/2009/1070 | 3 | 3 / 0 / 0 |
+| DU/2009/1240 | 2 | 2 / 0 / 0 |
+| DU/2009/1241 | 1 | 1 / 0 / 0 |
+| DU/2009/1540 | 4 | 4 / 0 / 0 |
+| DU/2009/1708 | 7 | 7 / 0 / 0 |
+| DU/2009/340 | 4 | 4 / 0 / 0 |
+| DU/2009/504 | 4 | 4 / 0 / 0 |
+| DU/2009/619 | 1 | 1 / 0 / 0 |
+| DU/2009/641 | 1 | 1 / 0 / 0 |
+| DU/2009/666 | 4 | 4 / 0 / 0 |
+| DU/2009/700 | 3 | 2 / 0 / 1 |
+| DU/2009/740 | 3 | 3 / 0 / 0 |
+| DU/2009/799 | 4 | 4 / 0 / 0 |
+| DU/2009/800 | 2 | 2 / 0 / 0 |
 | DU/2010/1131 | 4 | 4 / 0 / 0 |
 | DU/2010/1228 | 4 | 3 / 0 / 1 |
 | DU/2010/1395 | 2 | 2 / 0 / 0 |
@@ -16,6 +31,8 @@ Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../.
 | DU/2010/226 | 6 | 6 / 0 / 0 |
 | DU/2010/277 | 1 | 1 / 0 / 0 |
 | DU/2010/404 | 4 | 4 / 0 / 0 |
+| DU/2010/43 | 1 | 1 / 0 / 0 |
+| DU/2010/44 | 4 | 4 / 0 / 0 |
 | DU/2010/489 | 2 | 2 / 0 / 0 |
 | DU/2010/523 | 5 | 5 / 0 / 0 |
 | DU/2010/530 | 4 | 4 / 0 / 0 |
@@ -73,8 +90,10 @@ Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../.
 | DU/2012/1512 | 6 | 6 / 0 / 0 |
 | DU/2012/1529 | 6 | 6 / 0 / 0 |
 | DU/2012/1551 | 3 | 3 / 0 / 0 |
+| DU/2012/161 | 3 | 3 / 0 / 0 |
 | DU/2012/362 | 3 | 3 / 0 / 0 |
 | DU/2012/769 | 1 | 1 / 0 / 0 |
+| DU/2012/855 | 4 | 4 / 0 / 0 |
 | DU/2012/891 | 2 | 2 / 0 / 0 |
 | DU/2013/1160 | 2 | 2 / 0 / 0 |
 | DU/2013/1289 | 3 | 2 / 1 / 0 |

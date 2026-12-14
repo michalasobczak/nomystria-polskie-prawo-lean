@@ -1,0 +1,153 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2009/666",
+ "raport": "analizy/DU_2009_666.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2009_666.md": "97607f6cb417b8f7e70c9bb7282309dc736cdbe5e4d868b7463b4e8e718d7ab6",
+  "dane/ustawy/2009/2009-0666-o-bateriach-i-akumulatorach.md": "ce18ec3083557b642f9bf78341f23259ede03e0b5a5f306428aa016975b23ca7",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada rzeczywiście wynika z tekstu ustawy. Definicje marszałka województwa (art. 6 pkt 8) i urzędu marszałkowskiego (art. 6 pkt 18) pomijają sprzedawcę detalicznego, a art. 56 ust. 1 wiąże właściwość wyłącznie z „siedzibą” sprzedawcy, podczas gdy sprzedawcą może być osoba fizyczna (art. 6 pkt 14), dla której ta sama ustawa w art. 6 pkt 8 lit. a odróżnia siedzibę od miejsca zamieszkania (podobnie art. 25 i art. 41 KC). Luki nie zamyka art. 56 ust. 1a (odsyła tylko do działu III Ordynacji podatkowej, bez przepisów o właściwości z działu II) ani art. 21 § 1 pkt 3 KPA, który reguluje właściwość w postępowaniu administracyjnym, a nie wskazuje rachunku do ustawowej wpłaty opłaty depozytowej ani adresata sprawozdania. Przy sankcjach z art. 100a i art. 100b waga niska jest adekwatna, a wada jest istotna dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "właściwego ze względu na siedzibę lub miejsce zamieszkania wprowadzającego baterie lub akumulatory",
+     "akt": "DU/2009/666",
+     "jednostka": "art. 6 pkt 8 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "sprzedawca detaliczny – przedsiębiorcę, który w ramach wykonywanej działalności gospodarczej udostępnia odpłatnie lub nieodpłatnie baterie lub akumulatory w celu używania przez użytkowników końcowych",
+     "akt": "DU/2009/666",
+     "jednostka": "art. 6 pkt 14",
+     "zgodny": true
+    },
+    {
+     "tekst": "przekazuje nieodebraną opłatę depozytową na odrębny rachunek bankowy urzędu marszałkowskiego właściwego ze względu na siedzibę tego sprzedawcy",
+     "akt": "DU/2009/666",
+     "jednostka": "art. 56 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest obowiązany do sporządzenia i przedłożenia marszałkowi województwa, w terminie do dnia 15 marca roku następującego po roku, w którym nastąpiło pobranie opłaty, sprawozdania o wysokości pobranej opłaty depozytowej i przekazanej nieodebranej opłaty depozytowej.",
+     "akt": "DU/2009/666",
+     "jednostka": "art. 56 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja spójnie uzupełnia słowniczek w art. 6 pkt 8 i 18 oraz upraszcza art. 56 ust. 1, usuwając wątpliwość dla przedsiębiorców będących osobami fizycznymi i podmiotów bez siedziby w kraju.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada jest trafnie zidentyfikowana. Art. 4a ust. 2 pkt 2 uzależnia zwolnienie z całego ust. 1 (w tym pkt 2 dotyczącego baterii przemysłowych i samochodowych do 100 kg) od spełnienia warunków pomocy de minimis, a art. 4a ust. 3 wiąże wartość tej pomocy wyłącznie z wartością zwolnienia z opłaty produktowej obliczanej stawką dla baterii przenośnych. Tymczasem poziomy zbierania i opłata produktowa (art. 33 ust. 1, art. 38 ust. 2, art. 39 ust. 2, art. 40 ust. 1) w ogóle nie istnieją dla baterii przemysłowych i samochodowych. Ani ustawa o postępowaniu w sprawach dotyczących pomocy publicznej, ani ustawa o odpadach (art. 5), ani Ordynacja podatkowa (art. 43) nie dostarczają reguły wyceny takiego zwolnienia. W rezultacie organ nie ma ustawowej podstawy do określenia wartości pomocy w zaświadczeniu de minimis.",
+   "cytaty": [
+    {
+     "tekst": "wprowadzającego baterie lub akumulatory, który w danym roku kalendarzowym wprowadził do obrotu baterie przemysłowe lub akumulatory przemysłowe, baterie samochodowe lub akumulatory samochodowe o łącznej masie nieprzekraczającej 100 kg.",
+     "akt": "DU/2009/666",
+     "jednostka": "art. 4a ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wartość pomocy de minimis odpowiada wartości zwolnienia z opłaty produktowej, obliczanej z zastosowaniem stawki opłaty produktowej dla zużytych baterii przenośnych lub zużytych akumulatorów przenośnych, wskazanej w przepisach wydanych na podstawie art. 40 ust. 2.",
+     "akt": "DU/2009/666",
+     "jednostka": "art. 4a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli wprowadzający baterie przenośne lub akumulatory przenośne nie wykonał obowiązku, o którym mowa w art. 33, jest obowiązany do ponoszenia opłaty produktowej.",
+     "akt": "DU/2009/666",
+     "jednostka": "art. 38 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zastosowanie iloczynu masy baterii przemysłowych lub samochodowych i najniższej stawki opłaty produktowej dla baterii przenośnych tworzy arbitralną wartość niemającą związku z rezygnacją z dochodów publicznych ani ekwiwalentem dotacji brutto, dlatego należy raczej wyłączyć ust. 1 pkt 2 z reżimu pomocy de minimis albo powiązać wycenę z rzeczywistą korzyścią i wskazać podmiot udzielający pomocy.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niespójność terminologiczna wynika bezpośrednio z tekstu ustawy: art. 6 pkt 5 definiuje „decyzje związane z gospodarką odpadami” z odwołaniem do art. 41 ustawy o odpadach z 2012 r. oraz art. 181 ust. 1 pkt 1 i 4 POŚ (i tego pojęcia używają art. 36 ust. 3 oraz art. 64a ust. 4), natomiast art. 6 pkt 24 lit. a, art. 61 ust. 2 i art. 64 ust. 3 zachowały nieaktualne nazwy z uchylonej ustawy o odpadach z 2001 r. Żaden przepis przejściowy wprost ich nie ujednolica. Ponieważ jednak w praktyce art. 45 ust. 8–9 oraz art. 46 ust. 1 pkt 3 ustawy o odpadach w związku z art. 64 ust. 2 tej ustawy pozwalają osiągnąć ten sam skutek materialnoprawny, waga niska jest trafna, a wada ma charakter porządkowo-redakcyjny bez istotnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "decyzje związane z gospodarką odpadami – decyzje, o których mowa w art. 41 ustawy z dnia 14 grudnia 2012 r. o odpadach oraz w art. 181 ust. 1 pkt 1 i 4 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska",
+     "akt": "DU/2009/666",
+     "jednostka": "art. 6 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie może przekroczyć ilości odpadów dopuszczonych do odzysku w zezwoleniu na prowadzenie działalności w zakresie odzysku.",
+     "akt": "DU/2009/666",
+     "jednostka": "art. 61 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściwy organ odmawia wydania zezwolenia na prowadzenie działalności w zakresie odzysku i unieszkodliwiania odpadów prowadzącemu zakład przetwarzania zużytych baterii lub zużytych akumulatorów",
+     "akt": "DU/2009/666",
+     "jednostka": "art. 64 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W proponowanym brzmieniu art. 61 ust. 2 powstaje niespójność pojęciowa („Łączna ilość ... nie może przekroczyć masy”), a w art. 64 ust. 3 warto dodatkowo wyłączyć zakłady prowadzące wyłącznie sortowanie z art. 63 ust. 1 pkt 1, które same nie osiągają poziomów recyklingu z art. 15 ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Sprzeczność wynika z brzmienia przepisów: art. 31 ust. 1 nakazuje wprowadzającemu (pod rygorem grzywny z art. 81 pkt 1) odebrać od użytkownika końcowego w ciągu 30 dni wszelkie zużyte baterie przemysłowe inne niż kwasowo-ołowiowe, w tym niklowo-kadmowe, natomiast szczególny wobec ust. 2 art. 45 ust. 3 nakazuje użytkownikowi przekazanie zużytych baterii przemysłowych niklowo-kadmowych wyłącznie prowadzącemu zakład przetwarzania takich baterii, pomijając wprowadzającego. Art. 5 ustawy ani art. 27 ust. 2 ustawy o odpadach nie usuwają tej kolizji, bo art. 45 ust. 3 stanowi lex specialis. Waga średnia jest jednak zawyżona: art. 45 ust. 3 nie jest obwarowany sankcją, a w praktyce wprowadzający nieposiadający zezwolenia odpadowego i tak realizuje art. 31 ust. 1 przez zorganizowanie odbioru bezpośrednio do zakontraktowanego zakładu przetwarzania, co godzi oba przepisy.",
+   "cytaty": [
+    {
+     "tekst": "zużytych baterii przemysłowych lub zużytych akumulatorów przemysłowych, z wyjątkiem baterii kwasowo-ołowiowych i akumulatorów kwasowo-ołowiowych, wprowadzający baterie lub akumulatory, który wprowadził je do obrotu, jest obowiązany do odebrania od użytkownika końcowego, w terminie 30 dni od dnia zgłoszenia, tych baterii i akumulatorów",
+     "akt": "DU/2009/666",
+     "jednostka": "art. 31 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Użytkownik końcowy jest obowiązany do przekazania zużytych baterii przemysłowych niklowo-kadmowych i zużytych akumulatorów przemysłowych niklowo-kadmowych prowadzącemu zakład przetwarzania zużytych baterii niklowo- -kadmowych lub zużytych akumulatorów niklowo-kadmowych.",
+     "akt": "DU/2009/666",
+     "jednostka": "art. 45 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie odbiera od użytkownika końcowego zużytych baterii samochodowych, zużytych akumulatorów samochodowych, zużytych baterii przemysłowych lub zużytych akumulatorów przemysłowych,",
+     "akt": "DU/2009/666",
+     "jednostka": "art. 81 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja dopuszcza przekazanie baterii niklowo-kadmowych wprowadzającemu bez jednoczesnego uzupełnienia art. 31 ust. 1 o nakaz ich przekazania wyłącznie zakładowi przetwarzania baterii niklowo-kadmowych, mimo że powołany w uzasadnieniu art. 58 ust. 3 wiąże tylko zbierającego, a nie wprowadzającego.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 162.0,
+ "tokeny_wejscia": 49716,
+ "tokeny_wyjscia": 24067,
+ "wyciag": false,
+ "proby": 1
+}
