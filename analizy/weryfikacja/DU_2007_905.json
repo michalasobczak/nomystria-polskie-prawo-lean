@@ -1,0 +1,91 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2007/905",
+ "raport": "analizy/DU_2007_905.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2007_905.md": "269fcd638a179da65032c42fc5ef66e590c6e5210d14b487dd498aa2d80898fa",
+  "dane/ustawy/2007/2007-0905-o-zasadach-pokrywania-kosztow-powstalych-u-wytworcow-w-zwiazku-z-przedterminowym.md": "09bd4eae2292a7a205168bf5995f7e32b13097f6704fe82590b1a9ccfb8df1c9",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Oba przytoczone przepisy rzeczywiście wyłączają otrzymane środki z pojęcia dotacji i dopłat w rozumieniu art. 29 ust. 1 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług. Przepis ten został uchylony z dniem 1 stycznia 2014 r., a regulację podstawy opodatkowania wraz z dopłatami mającymi bezpośredni wpływ na cenę przeniesiono do art. 29a ust. 1 ustawy o VAT. Ani ustawa DU/2007/905, ani ustawa o VAT czy przepisy ogólne nie zawierają reguły automatycznie zastępującej odesłania do art. 29 ust. 1 odesłaniem do art. 29a ust. 1. Choć wykładnia funkcjonalna i przesłanka bezpośredniego wpływu na cenę ograniczają ryzyko praktyczne, w prawie podatkowym (art. 217 Konstytucji) puste odesłanie osłabia pewność prawa przy wciąż możliwych wypłatach korekt końcowych i zasądzonych roszczeń.",
+   "cytaty": [
+    {
+     "tekst": "Środki, o których mowa w ust. 1, nie stanowią dotacji, subwencji i innych dopłat o podobnym charakterze w rozumieniu art. 29 ust. 1 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług",
+     "akt": "DU/2007/905",
+     "jednostka": "art. 42 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Środki otrzymane przez wytwórcę na pokrycie kosztów, o których mowa w art. 44, nie stanowią dotacji, subwencji i innych dopłat o podobnym charakterze w rozumieniu art. 29 ust. 1 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług.",
+     "akt": "DU/2007/905",
+     "jednostka": "art. 45 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zastąpienie wyrazów zaczynających się od „w rozumieniu” ciągiem zaczynającym się od przecinka utworzy błędną spację przed przecinkiem w obu przepisach (należy objąć zmianą poprzedzający wyraz „charakterze”), a w pkt 1 dodatkowo wpisano niezweryfikowany i zbędny adres publikacyjny ustawy o VAT.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa określa cel opłaty przejściowej (art. 2 pkt 9) i środków dodatkowych z art. 19 ust. 1 oraz wyznacza kres poboru opłaty (art. 21 ust. 1 i 4), lecz nie reguluje losu salda pozostałego na rachunku opłaty przejściowej ani późniejszych wpływów (zwrotów z korekt ujemnych, kar z art. 58 ust. 3, odsetek) po wykonaniu wszystkich świadczeń. Test falsyfikacji nie wykazuje przepisu zamykającego lukę: art. 54 ust. 3–5 przewiduje jedynie fakultatywny mechanizm lokowania w certyfikaty inwestycyjne, ich zamiany na akcje i ewentualnego przekazania Skarbowi Państwa za zgodą walnego zgromadzenia, co nie rozstrzyga losu środków na rachunku. Art. 474 § 2 KSH (przez art. 48) wymagałby likwidacji spółki, utrudnionej przez art. 56 ust. 2, i oddałby środki operatorowi wbrew celowi opłaty, a art. 405 KC nie ma zastosowania wobec ustawowej podstawy poboru.",
+   "cytaty": [
+    {
+     "tekst": "opłata przejściowa – wynagrodzenie za usługę udostępniania krajowego systemu elektroenergetycznego, należne operatorowi, przeznaczane na pokrycie kosztów osieroconych, kosztów, o których mowa w art. 44, oraz kosztów działalności Zarządcy Rozliczeń S.A.;",
+     "akt": "DU/2007/905",
+     "jednostka": "art. 2 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "suma tych środków jest przeznaczana na pokrycie kosztów osieroconych.",
+     "akt": "DU/2007/905",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Opłatę przejściową pobiera się nie dłużej niż do końca czwartego roku kalendarzowego następującego po roku, w którym zakończył się najdłuższy okres korygowania, z zastrzeżeniem ust. 2.",
+     "akt": "DU/2007/905",
+     "jednostka": "art. 21 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw energii po otrzymaniu informacji, o której mowa w ust. 3, niezwłocznie ogłosi, w formie obwieszczenia, w dzienniku urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, rok, w którym wygaśnie obowiązek uiszczania opłaty przejściowej.",
+     "akt": "DU/2007/905",
+     "jednostka": "art. 21 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zarządca Rozliczeń S.A. może, za zgodą walnego zgromadzenia, akcje, o których mowa w ust. 4, nieodpłatnie przekazać na rzecz Skarbu Państwa.",
+     "akt": "DU/2007/905",
+     "jednostka": "art. 54 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany art. 21 ust. 5 może wyznaczać termin przekazania przed wygaśnięciem obowiązku uiszczania opłaty, pomija spłatę zadłużenia z art. 18 ust. 4 oraz rozliczenie lokat z art. 54, a ponadto wymaga spójnych zmian w art. 19 ust. 1 i w ustawie o rynku mocy (oraz przeniesienia adresu publikacyjnego tej ustawy z art. 56 ust. 2 pkt 4).",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 109.9,
+ "tokeny_wejscia": 60378,
+ "tokeny_wyjscia": 15179,
+ "wyciag": false,
+ "proby": 1
+}

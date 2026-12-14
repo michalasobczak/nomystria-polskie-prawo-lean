@@ -1,0 +1,66 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2009/11",
+ "raport": "analizy/DU_2009_11.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2009_11.md": "73f768a9be9dc696046140057c5ad83924b30fbae7a4ae765b731b4aede2bfcb",
+  "dane/ustawy/2009/2009-0011-o-podatku-akcyzowym.md": "1b66fe822ebc638e2f47b261cacf799c004373e187a8dcc4b4b78f3d20ee5de9",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy i nie zamykają jej inne przepisy (w tym Ordynacja podatkowa ani rozporządzenie wykonawcze, które nie może nakładać obowiązków ustawowych z uwagi na art. 217 Konstytucji RP). Zużywający podmiot gospodarczy jest podmiotem odbierającym z art. 2 ust. 1 pkt 32 lit. b, a art. 46j ust. 5 zakłada, że może nie być użytkownikiem Systemu i wymaga wówczas sporządzenia przez wysyłającego raportu odbioru na podstawie potwierdzenia odbioru (warunek stawki 0 zł z art. 89 ust. 2aa). Mimo to art. 46j ust. 2 ogranicza obowiązek potwierdzenia i jego przekazania wyłącznie do wyrobów zwolnionych, art. 46j ust. 3 i 5a odsyłają do siebie zwrotnie i pomijają pojedynczą dostawę z zerową stawką, art. 46i ust. 1a pomija zużywający podmiot gospodarczy przy informacji o kontroli, a art. 138q ust. 4 pomija te potwierdzenia w obowiązku przechowywania.",
+   "cytaty": [
+    {
+     "tekst": "Podmiot odbierający, o którym mowa w art. 2 ust. 1 pkt 32 lit. b, który nie jest użytkownikiem Systemu, potwierdza odbiór wyrobów akcyzowych objętych zwolnieniem od akcyzy ze względu na ich przeznaczenie i przekazuje potwierdzenie odbioru podmiotowi wysyłającemu, o którym mowa w art. 2 ust. 1 pkt 31 lit. b–d, niezwłocznie po:",
+     "akt": "DU/2009/11",
+     "jednostka": "art. 46j ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Potwierdzenia odbioru wyrobów akcyzowych, o których mowa w ust. 2 i 5a, mogą być dokonane:",
+     "akt": "DU/2009/11",
+     "jednostka": "art. 46j ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy podmiot odbierający, o którym mowa w art. 2 ust. 1 pkt 32 lit. b, nie jest użytkownikiem Systemu, podmiot wysyłający, o którym mowa w art. 2 ust. 1 pkt 31 lit. b i c, sporządza w Systemie projekt raportu odbioru na podstawie potwierdzenia odbioru wyrobów akcyzowych w terminie 5 dni roboczych, licząc od dnia potwierdzenia odbioru.",
+     "akt": "DU/2009/11",
+     "jednostka": "art. 46j ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy podmiot zużywający lub podmiot upoważniony do odbioru wyrobów akcyzowych, o którym mowa w art. 2 ust. 1 pkt 32 lit. b, nie jest użytkownikiem Systemu, informacja, o której mowa w ust. 1, jest wysyłana do podmiotu wysyłającego, o którym mowa w art. 2 ust. 1 pkt 31 lit. b lub c.",
+     "akt": "DU/2009/11",
+     "jednostka": "art. 46i ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadkach, o których mowa w art. 46j ust. 2 oraz art. 46k, wydruki e-DD, dokumenty zastępujące e-DD oraz elektroniczne potwierdzenia odbioru powinny być przechowywane do celów kontroli przez okres 5 lat, licząc od końca roku kalendarzowego, w którym zostały sporządzone.",
+     "akt": "DU/2009/11",
+     "jednostka": "art. 138q ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja usuwa główne luki, ale w art. 46j ust. 5a pozostawia wzajemne odesłanie do ust. 3 (wystarczy wzorować się na art. 46k bez odesłania do ust. 3) oraz nie nakłada obowiązku ani terminu potwierdzenia odbioru na odbiorców z art. 46d ust. 2 i 4 będących użytkownikami Systemu.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 133.6,
+ "tokeny_wejscia": 46098,
+ "tokeny_wyjscia": 20822,
+ "wyciag": true,
+ "proby": 1
+}

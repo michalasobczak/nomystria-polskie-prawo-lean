@@ -1,0 +1,66 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2010/43",
+ "raport": "analizy/DU_2010_43.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2010_43.md": "ac25f8245d3b965adab8be1e10722e34856f732e86365179c174e07219d130c7",
+  "dane/ustawy/2010/2010-0043-o-uregulowaniu-stanu-prawnego-niektorych-nieruchomosci-pozostajacych-we-wladaniu.md": "6084fe6ac0309aeb4f91812f8b316c9ee465bd02148c16183ff2d6d145dfc9f5",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z tekstu ustawy. Art. 4 ust. 3 i art. 5 ust. 3 uzależniają wypłatę odszkodowania wyłącznie od pisemnej akceptacji operatów, a ust. 7 reguluje jedynie przypadek negatywnej oceny operatu przez organizację zawodową rzeczoznawców majątkowych. Brakuje unormowania skutków oceny pozytywnej przy podtrzymaniu odmowy akceptacji, przez co procedura nie ma domknięcia. Ust. 7 odsyła przy tym tylko do ust. 4–6, pomijając termin wypłaty z ust. 3 (choć art. 7 odróżnia operaty z ust. 2 i 7), a ust. 6 nie ogranicza w czasie zlecenia oceny z inicjatywy ministra. Przepisy ogólne nie usuwają tej luki: art. 157 ugn nie nadaje pozytywnej ocenie skutku zastępującego akceptację, KPA nie stosuje się wobec braku formy decyzji, a droga cywilna (art. 2 § 1 KPC, art. 455 i 486 KC) nie rozstrzyga wymagalności ani związania sądu operatem z ust. 2.",
+   "cytaty": [
+    {
+     "tekst": "Odszkodowanie, o którym mowa w ust. 1, wypłaca się w terminie 30 dni od dnia otrzymania przez ministra pisemnej akceptacji Metropolii Przemysko- Warszawskiej obrządku greckokatolickiego (bizantyjsko-ukraińskiego) dla operatów szacunkowych określonych w ust. 2.",
+     "akt": "DU/2010/43",
+     "jednostka": "art. 4 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister może z własnej inicjatywy zlecić organizacji zawodowej rzeczoznawców majątkowych wykonanie oceny prawidłowości sporządzenia operatów szacunkowych.",
+     "akt": "DU/2010/43",
+     "jednostka": "art. 4 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku negatywnej oceny przez organizację zawodową rzeczoznawców majątkowych prawidłowości sporządzenia operatów szacunkowych, o których mowa w ust. 2, minister, w terminie 30 dni od dnia otrzymania oceny, zleca wykonanie nowych operatów. Przepisy ust. 4-6 stosuje się odpowiednio.",
+     "akt": "DU/2010/43",
+     "jednostka": "art. 4 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku negatywnej oceny przez organizację zawodową rzeczoznawców majątkowych prawidłowości sporządzenia operatu szacunkowego, o których mowa w ust. 2, minister, w terminie 30 dni od dnia otrzymania oceny, zleca wykonanie nowego operatu. Przepisy ust. 4-6 stosuje się odpowiednio.",
+     "akt": "DU/2010/43",
+     "jednostka": "art. 5 ust. 7",
+     "zgodny": false
+    },
+    {
+     "tekst": "Koszty związane ze sporządzeniem operatów szacunkowych, o których mowa w art. 4 ust. 2 i 7 oraz w art. 5 ust. 2 i 7, a także koszty związane z ewentualną oceną prawidłowości ich sporządzenia ponosi Skarb Państwa.",
+     "akt": "DU/2010/43",
+     "jednostka": "art. 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projekt zawiera błędny adres publikacyjny bez roku („Dz. U. Nr 7, poz. 43” zamiast „Dz. U. z 2010 r. Nr 7, poz. 43”), nie reguluje kolizji trwającej oceny z ust. 6 z późniejszą akceptacją ani nie dostosowuje ust. 2 do samodzielnego ustalania wysokości odszkodowania przez sąd w trybie proponowanego ust. 9.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 57.9,
+ "tokeny_wejscia": 21286,
+ "tokeny_wyjscia": 8566,
+ "wyciag": false,
+ "proby": 1
+}

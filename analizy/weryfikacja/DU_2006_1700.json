@@ -1,0 +1,159 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2006/1700",
+ "raport": "analizy/DU_2006_1700.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2006_1700.md": "7ddead47834a8041b9963466afa33eb950870a2451bf386f68901e48fc080eef",
+  "dane/ustawy/2006/2006-1700-o-systemie-oceny-zgodnosci-wyrobow-przeznaczonych-na-potrzeby-obronnosci-i-bezpi.md": "eb4998c742b4f22f627346b6189e2a744dfb35363860b82661b5c93786eebb47",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada konstrukcyjna rzeczywiście wynika z tekstu ustawy. Art. 3 pkt 4 definiuje deklarację zgodności OiB jako oświadczenie dostawcy, a art. 20 ust. 1 i 2 zakładają, że organ nadzoru nanosi (albo odmawia naniesienia) adnotacji na już istniejącej deklaracji. Jednocześnie art. 11 ust. 1 pkt 8 w zw. z ust. 5 uzależnia sam status dokumentu jako deklaracji zgodności OiB od zamieszczenia w nim tej adnotacji, co tworzy błędne koło definicyjne. Żaden przepis ustawy ani ustaw ogólnych nie usuwa tej niespójności redakcyjnej. W praktyce wada jest jednak neutralizowana wykładnią funkcjonalną oraz jednoznacznym zakazem z art. 20 ust. 3, dlatego nie wywołuje istotnych skutków dla adresatów, a jej niska waga jest trafna.",
+   "cytaty": [
+    {
+     "tekst": "deklaracji zgodności w zakresie obronności i bezpieczeństwa (deklaracji zgodności OiB) – należy przez to rozumieć oświadczenie dostawcy stwierdzające, na jego wyłączną odpowiedzialność, że wyrób jest zgodny ze specyfikacją techniczną;",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 3 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "adnotację, o której mowa w art. 20.",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 11 ust. 1 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Deklaracją zgodności OiB jest każdy dokument spełniający wymagania określone w ust. 1.",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 11 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "potwierdzają dane zawarte w deklaracji zgodności OiB wyrobu, organ sprawujący nadzór nad czynnościami związanymi z wyrobem stwierdza ten fakt stosowną adnotacją na tej deklaracji.",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 20 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja narusza zasady techniki prawodawczej przez użycie liter zamiast punktów przy zmianach w jednym artykule oraz niekonsekwentnie przekształca pkt 8 w „miejsce na adnotację”, wyłączając go jednocześnie z ust. 5 (prościej byłoby uchylić pkt 8).",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa obejmuje wyroby dostarczane zarówno na rzecz resortu obrony, jak i jednostek podległych ministrowi właściwemu do spraw wewnętrznych (art. 3 pkt 6 i 15), a w sprawach dotyczących konkretnych wyrobów konsekwentnie rozdziela kompetencje obu ministrów według właściwości (art. 10 ust. 1, art. 21). Tymczasem art. 8 ust. 9 i art. 9 ust. 8 odnoszą się do „wyrobów” bez zawężenia podmiotowego, ale warunek rozpoczęcia badań lub certyfikacji (zatwierdzenie dokumentacji technicznej do produkcji seryjnej) przypisują wyłącznie MON lub organowi przez niego wskazanemu. Odesłanie z art. 8 ust. 10 do odrębnych przepisów dotyczy wykonywania prac rozwojowych, lecz nie usuwa ustawowej niespójności kompetencyjnej. Brak przepisu ogólnego lub szczegółowego w ustawie, który zamyka tę lukę.",
+   "cytaty": [
+    {
+     "tekst": "wyrób przeznaczony na potrzeby obronności i bezpieczeństwa państwa, zaprojektowany zgodnie z wymaganiami określonymi w specyfikacji technicznej i wykonany na podstawie dokumentacji technicznej, bez względu na stopień jego przetworzenia.",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 3 pkt 15",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dla wyrobów wykonywanych w cyklu pracy rozwojowej i wdrożeniowej badania, o których mowa w ust. 1, podejmuje się po zatwierdzeniu dokumentacji technicznej do produkcji seryjnej przez Ministra Obrony Narodowej lub organ wskazany przez Ministra Obrony Narodowej.",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 8 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dla wyrobów wykonywanych w cyklu pracy rozwojowej i wdrożeniowej działania, o których mowa w ust. 5, podejmuje się po zatwierdzeniu przez Ministra Obrony Narodowej lub organ wskazany przez Ministra Obrony Narodowej dokumentacji technicznej do produkcji seryjnej.",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 9 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister Obrony Narodowej i minister właściwy do spraw wewnętrznych, każdy w zakresie swojej właściwości, określą, w drodze rozporządzeń:",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Należy poprawić niegramatyczne połączenie spójnika „albo” z wyrazem „każdego” na formułę „odpowiednio przez... albo..., w zakresie swojej właściwości” oraz uprzednio zweryfikować, czy w odrębnych przepisach dla resortu spraw wewnętrznych istnieje tryb zatwierdzania dokumentacji do produkcji seryjnej, by nie zablokować oceny zgodności.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 15 ust. 5 wiąże jedyne przewidziane w ustawie środki nadzorcze wobec jednostek (ograniczenie, zawieszenie albo cofnięcie akredytacji) wyłącznie z utratą spełniania wymogów z art. 14 ust. 1. Naruszenie ustawowych obowiązków z art. 25 ust. 1 ani nieprawidłowości stwierdzone w trybie art. 22 pkt 2 lit. b i c (np. działanie poza zakresem akredytacji) nie stanowią samodzielnej podstawy decyzji, a ustawa nie zawiera innych sankcji; KPA reguluje jedynie procedurę, a ustawa o systemach oceny zgodności i nadzoru rynku nie ma zastosowania do wyrobów OiB. Ponadto art. 15 ust. 5a ogranicza zawieszenie do 1 roku bez określenia skutku nieusunięcia naruszeń przed upływem tego terminu, a art. 25 ust. 1 pkt 2 nie precyzuje, o który certyfikat chodzi.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli po udzieleniu akredytacji OiB jednostka badawcza lub jednostka certyfikująca przestała spełniać którykolwiek z wymogów dotyczących udzielenia akredytacji OiB, o których mowa w art. 14 ust. 1, Minister Obrony Narodowej może ograniczyć zakres akredytacji, zawiesić albo cofnąć akredytację.",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 15 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Okres ograniczenia zakresu akredytacji OiB lub zawieszenia akredytacji OiB nie może być dłuższy niż 1 rok.",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 15 ust. 5a",
+     "zgodny": true
+    },
+    {
+     "tekst": "informowania organu nadzorującego jednostki badawcze i jednostki certyfikujące o zmianach dotyczących systemu zarządzania jakością oraz zmianach znacząco wpływających na działalność tych jednostek, a w szczególności dotyczących zmiany struktury własności, wyposażenia oraz składu personelu;",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 25 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "stosowania certyfikatu w działaniach związanych z prowadzeniem oceny zgodności wyrobów.",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 25 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany ust. 5b przewiduje jako skutek bezskutecznego upływu zawieszenia także ograniczenie zakresu akredytacji, lecz przy niezmienionym ust. 5a ograniczenie zakresu nadal może trwać maksymalnie 1 rok i pozostaje bez określonego skutku po upływie tego okresu.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 26 ust. 4a jest zredagowany wadliwie pod względem składniowym i kompetencyjnym. Przepis operuje pojęciem „maksymalnych wysokości opłat”, choć żaden przepis ustawy nie upoważnia ani MON, ani innego podmiotu do ich określenia — delegacja z art. 26 ust. 5 obejmuje jedynie „sposób ustalania opłat” zapewniający pokrycie kosztów. Jednocześnie zdanie podrzędne „które nie mogą przekroczyć 120% wysokości kosztów obliczonych z uwzględnieniem ust. 3 i 4” gramatycznie odnosi się do „uzasadnionych kosztów”, a nie wprost do opłaty pobieranej przez jednostkę od dostawcy, zaś zwrot „powinny uwzględniać” nie ustanawia jednoznacznego limitu samej opłaty. Rozporządzenie wykonawcze ani przepisy Kodeksu cywilnego nie mogą zastąpić ustawowej normy wyznaczającej górną granicę opłaty.",
+   "cytaty": [
+    {
+     "tekst": "Maksymalne wysokości opłat za czynności związane z badaniami na potrzeby oceny zgodności wyrobów lub certyfikacją, powinny uwzględniać uzasadnione koszty, które nie mogą przekroczyć 120% wysokości kosztów obliczonych z uwzględnieniem ust. 3 i 4.",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 26 ust. 4a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister Obrony Narodowej określi, w drodze rozporządzenia, sposób ustalania opłat pobieranych przez jednostkę badawczą lub certyfikującą, z uwzględnieniem okoliczności, że stawki opłat powinny zapewnić pokrycie kosztów przeprowadzenia badań lub certyfikacji.",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 26 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jasno ustanawia ustawowy górny limit samej opłaty i usuwa niezakotwiczone pojęcie „maksymalnych wysokości opłat”, choć warto dodatkowo rozważyć doprecyzowanie odesłania do ust. 3 i 4, które określają zasady różnicowania opłat, a nie zamkniętą metodę kalkulacji kosztów.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 140.8,
+ "tokeny_wejscia": 30017,
+ "tokeny_wyjscia": 21341,
+ "wyciag": false,
+ "proby": 1
+}

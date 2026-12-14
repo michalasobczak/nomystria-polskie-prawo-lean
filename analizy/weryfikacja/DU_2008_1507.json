@@ -1,0 +1,79 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2008/1507",
+ "raport": "analizy/DU_2008_1507.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2008_1507.md": "1137860cfa337a7959b2cec3354834aa58fe4981d8dec110aa3ff706e80f0538",
+  "dane/ustawy/2008/2008-1507-o-emeryturach-kapitalowych.md": "5996e393c191eb2845804e28807eb9cc8a9490ab1c2521b4ef84124bb9290000",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "ODRZUCAM",
+   "uzasadnienie": "Główną lukę wskazaną w Z1 zamyka art. 26c ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych, który znalezisko pominęło. Przepis ten wprost przewiduje ponowne obliczenie emerytury z FUS z urzędu po osiągnięciu wieku 65 lat przez osobę pobierającą okresową emeryturę kapitałową, z uwzględnieniem środków na subkoncie, określeniem podstawy obliczenia, dzielnika i gwarancji nieobniżenia świadczenia, a także reguluje przypadek zawieszenia z art. 103a FUS. Twierdzenie o stosowaniu ogólnego trybu wnioskowego (art. 116 ust. 1 FUS) i przepadku świadczeń za okres do wniosku (art. 133 ust. 1 pkt 1 FUS) jest zatem błędne. Art. 17a ust. 3 pełni funkcję korelującą z art. 26c FUS. Poboczny wątek literalnego pominięcia wstrzymania wypłaty (art. 134 ust. 1 FUS) dotyczy również redakcji art. 26c FUS i nie potwierdza podstawowej tezy znaleziska.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku osób, które do dnia wskazanego w art. 9 pkt 2 pobierały okresową emeryturę kapitałową lub nie pobierały tego świadczenia wskutek zawieszenia prawa do emerytury zgodnie z art. 103a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych, środki zewidencjonowane na subkoncie uwzględnia się przy ustalaniu wysokości emerytury z Funduszu Ubezpieczeń Społecznych.",
+     "akt": "DU/2008/1507",
+     "jednostka": "art. 17a ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": true,
+   "waga": "zawyzona",
+   "istotnosc": "nieistotne",
+   "propozycja": "bledna",
+   "uwaga_do_propozycji": "Proponowany ust. 4 dubluje i koliduje z art. 26c ustawy o emeryturach i rentach z FUS, a bezwarunkowy nakaz wypłaty od dnia ukończenia 65. roku życia stoi w sprzeczności z zawieszeniem prawa na podstawie art. 103a oraz wstrzymaniem wypłaty z art. 134 FUS.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy i nie zamyka jej żaden inny przepis tej ustawy ani ustaw ogólnych (art. 6 pkt 2 nie odsyła do art. 108 FUS, a art. 40a u.s.u.s. nie określa podstawy przeliczenia). Art. 25 ust. 1 zd. 2 odsyła do odpowiedniego stosowania art. 24 (wskazującego stan subkonta na dzień z art. 8 pkt 2, czyli przed pierwotnym przyznaniem emerytury), ale klauzula „z tym, że” zmienia wyłącznie dzielnik na wiek w dniu złożenia wniosku. Ustawa nie określa więc dnia ustalenia kwoty środków na subkoncie przy ponownym ustaleniu ani relacji między nowymi składkami a pomniejszeniami subkonta o wypłacone emerytury (art. 40a ust. 3 u.s.u.s.). Choć art. 25 ust. 3 sugeruje dzielenie bieżącego salda, w praktyce czyni to przeliczenie często bezskutecznym, a niejasność dnia i licznika pozostaje.",
+   "cytaty": [
+    {
+     "tekst": "Przepis art. 24 stosuje się odpowiednio – z tym, że wyrażone w miesiącach średnie dalsze trwanie życia ustala się dla wieku danego ubezpieczonego w dniu złożenia wniosku o ponowne ustalenie wysokości emerytury.",
+     "akt": "DU/2008/1507",
+     "jednostka": "art. 25 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wysokość okresowej emerytury kapitałowej stanowi iloraz kwoty środków zewidencjonowanych na subkoncie ustalonych na dzień, o którym mowa w art. 8 pkt 2, i średniego dalszego trwania życia, o którym mowa w art. 26 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych.",
+     "akt": "DU/2008/1507",
+     "jednostka": "art. 24",
+     "zgodny": true
+    },
+    {
+     "tekst": "kwota środków zewidencjonowanych na subkoncie, ustalona na ostatni dzień miesiąca poprzedzającego miesiąc, od którego zostanie przyznana emerytura, jest równa lub wyższa od dwudziestokrotności kwoty dodatku pielęgnacyjnego.",
+     "akt": "DU/2008/1507",
+     "jednostka": "art. 8 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli w wyniku ponownego ustalenia wysokości okresowej emerytury kapitałowej kwota świadczenia jest niższa niż dotychczas pobierana, okresową emeryturę kapitałową wypłaca się w dotychczasowej wysokości.",
+     "akt": "DU/2008/1507",
+     "jednostka": "art. 25 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga usunięcia niespójności między przyznaniem emerytury a podjęciem jej wypłaty, ograniczenia podstawy powiększenia do nowych składek z ich waloryzacją (aby uniknąć podwójnej waloryzacji całego subkonta i niejasnego wyłączania pomniejszeń z art. 40a ust. 3 u.s.u.s.) oraz rozważenia uchylenia zbędnego przy tej metodzie ust. 3.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 162.9,
+ "tokeny_wejscia": 24105,
+ "tokeny_wyjscia": 23367,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2009/700",
+ "raport": "analizy/DU_2009_700.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2009_700.md": "5c7699d3d002d981cb37b6ca8a7c70499f584441df64f35bbd4b51557c9bdc45",
+  "dane/ustawy/2009/2009-0700-o-inwestycjach-w-zakresie-terminalu-regazyfikacyjnego-skroplonego-gazu-ziemnego.md": "1ee591791af3c4a52c4d712a52c1099ec886509bf7fbe822bcae5dab39cb5e11",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Po uchyleniu art. 31 pojęcia „dostawy” i „usługi” nie występują nigdzie poza art. 1 ust. 2 pkt 4, a określenie „roboty budowlane” pojawia się wyłącznie w art. 10 ust. 2 oraz art. 19f ust. 1 w znaczeniu Prawa budowlanego. Ustawa nie zawiera przepisu ograniczającego zakres definicji z art. 1 ust. 2 pkt 4 do rozdziału 4, więc w tekście istnieje zbędna definicja legalna tworząca formalną niespójność terminologiczną. Jednocześnie odesłanie w art. 19f ust. 1 wprost do art. 29 ust. 1 i 3 oraz art. 31 ust. 1 Prawa budowlanego i utrwalona ustawowa nazwa uprawnień w art. 10 ust. 2 sprawiają, że w praktyce wada nie wywołuje skutków dla adresatów i ma charakter czysto porządkowy.",
+   "cytaty": [
+    {
+     "tekst": "roboty budowlane, dostawy, usługi – roboty budowlane, dostawy, usługi w rozumieniu ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych",
+     "akt": "DU/2009/700",
+     "jednostka": "art. 1 ust. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 31. (uchylony)",
+     "akt": "DU/2009/700",
+     "jednostka": "art. 31",
+     "zgodny": true
+    },
+    {
+     "tekst": "uprawnienia budowlane do projektowania i kierowania robotami budowlanymi bez ograniczeń w specjalności architektonicznej",
+     "akt": "DU/2009/700",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zgłoszenie dotyczące robót budowlanych, o których mowa w art. 29 ust. 1 i 3 i art. 31 ust. 1 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, w zakresie inwestycji w zakresie terminalu dokonywane jest organowi administracji architektoniczno-budowlanej",
+     "akt": "DU/2009/700",
+     "jednostka": "art. 19f ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja uchylenia art. 1 ust. 2 pkt 4 jest poprawna legislacyjnie i usuwa martwą definicję bez wpływu na art. 32 oraz pozostałe przepisy ustawy.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Z dostarczonego tekstu wynika wprawdzie, że art. 13 ust. 1 odsyła do art. 57 ust. 1 i 4 ustawy o planowaniu i zagospodarowaniu przestrzennym, a art. 13 ust. 2 nakazuje wojewodzie przekazywać decyzje jedynie wójtom, burmistrzom i prezydentom miast. Rozstrzygnięcie, czy 1 lipca 2029 r. powstanie opisana luka, wymaga jednak weryfikacji aktów spoza dostarczonego materiału: dokładnego, aktualnego brzmienia art. 57 i art. 67h upzp po reformie z 2023 r. i nowelizacjach odraczających z lat 2024–2026 (w tym zasad zasilania Rejestru Urbanistycznego) oraz sprawdzenia, czy któraś z tych ustaw nie zmieniła już art. 13 ust. 1 DU/2009/700 z odroczonym terminem wejścia w życie.",
+   "cytaty": [
+    {
+     "tekst": "Przepisy o planowaniu i zagospodarowaniu przestrzennym nie mają zastosowania w sprawach określonych w niniejszym rozdziale, z wyjątkiem art. 57 ust. 1 i 4 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym, które stosuje się do decyzji o ustaleniu lokalizacji inwestycji w zakresie terminalu.",
+     "akt": "DU/2009/700",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wojewoda przekazuje niezwłocznie wydane decyzje o ustaleniu lokalizacji inwestycji w zakresie terminalu właściwym wójtom (burmistrzom, prezydentom miasta).",
+     "akt": "DU/2009/700",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzgodnienia z docelowym brzmieniem art. 57 ust. 1 upzp oraz zasadami zasilania Rejestru Urbanistycznego po 1 lipca 2029 r., a także weryfikacji, czy art. 13 ust. 1 nie został już znowelizowany z odroczonym terminem wejścia w życie.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "W art. 27 ust. 2 i 5 ustawodawca wyraźnie odsyła do obu wariantów wycinki („ust. 1 lub 1a”), natomiast w art. 27 ust. 3 poprzestał na odesłaniu wyłącznie do ust. 1, co tworzy lukę dla wycinki dokonywanej na podstawie decyzji lokalizacyjnej dla inwestycji GAZ-SYSTEM. Ani zastrzeżenie „Z uwzględnieniem ust. 1a” w ust. 1, ani przepisy ogólne (art. 48 i art. 233 Kodeksu cywilnego, ustawa o lasach) nie zamykają jednoznacznie tej luki — zwłaszcza gdy inwestor nabywa użytkowanie wieczyste na podstawie art. 20 ust. 6a przed wygaszeniem zarządu Lasów Państwowych w trybie art. 22 ust. 1, ponosi koszty wycinki (art. 27 ust. 4), a w braku porozumienia decyzja wojewody z ust. 2 określa jedynie termin i warunki wycinki, nie rozstrzygając o własności drewna.",
+   "cytaty": [
+    {
+     "tekst": "Z uwzględnieniem ust. 1a, Państwowe Gospodarstwo Leśne Lasy Państwowe zarządzające, na podstawie ustawy z dnia 28 września 1991 r. o lasach, nieruchomościami objętymi pozwoleniem na budowę inwestycji w zakresie terminalu jest obowiązane do dokonania wycinki drzew i krzewów oraz ich uprzątnięcia",
+     "akt": "DU/2009/700",
+     "jednostka": "art. 27 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Państwowe Gospodarstwo Leśne Lasy Państwowe zarządzające, na podstawie ustawy z dnia 28 września 1991 r. o lasach, nieruchomościami objętymi decyzją o ustaleniu lokalizacji inwestycji w zakresie terminalu, w przypadku inwestycji w zakresie terminalu przygotowywanej przez Operatora Gazociągów przesyłowych GAZ-SYSTEM spółka akcyjna z siedzibą w Warszawie, jest obowiązane do dokonania wycinki drzew i krzewów oraz ich uprzątnięcia",
+     "akt": "DU/2009/700",
+     "jednostka": "art. 27 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "wystąpienia o zawarcie porozumienia, o którym mowa w ust. 1 lub 1a, nie dojdzie do jego zawarcia, termin oraz warunki wycinki drzew lub krzewów oraz ich uprzątnięcia ustala wojewoda w drodze decyzji.",
+     "akt": "DU/2009/700",
+     "jednostka": "art. 27 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Drewno pozyskane z wycinki drzew i krzewów, o której mowa w ust. 1, staje się, nieodpłatnie własnością Państwowego Gospodarstwa Leśnego Lasy Państwowe.",
+     "akt": "DU/2009/700",
+     "jednostka": "art. 27 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepis ust. 4 stosuje się odpowiednio do nieruchomości objętych decyzjami, o których mowa w ust. 1 lub 1a",
+     "akt": "DU/2009/700",
+     "jednostka": "art. 27 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W art. 2 propozycji zwrot „po dniu wejścia w życie” pomija sam dzień wejścia w życie ustawy (należy użyć „od dnia”), a konstrukcja artykułowa wymaga dodania przepisu o wejściu w życie.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 115.8,
+ "tokeny_wejscia": 53373,
+ "tokeny_wyjscia": 17156,
+ "wyciag": false,
+ "proby": 1
+}

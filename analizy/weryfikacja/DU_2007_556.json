@@ -1,0 +1,60 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2007/556",
+ "raport": "analizy/DU_2007_556.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2007_556.md": "9a6465ee8ab5e5f0aef6a980515e4acdc3f120a1d7aed8ed04f271d286dcb5bb",
+  "dane/ustawy/2007/2007-0556-o-kompatybilnosci-elektromagnetycznej.md": "7e6d1730f6ac8c3e57062c089dc60a75a1592f4d261fc9748fc19f2c5c142452",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy potwierdzają opisaną wadę. Art. 17 ust. 1 nakłada na wykonawcę instalacji stacjonarnej obowiązek oceny zgodności tej instalacji „przed wprowadzeniem aparatury do obrotu”, podczas gdy instalację stacjonarną oddaje się do użytku (art. 8 i art. 17 ust. 2), a aparatury nie wprowadza do obrotu wykonawca instalacji, lecz producent lub importer. W przypadku aparatury już kupionej na rynku termin upłynął przed montażem instalacji, a w przypadku aparatury z art. 17 ust. 3 nieudostępnionej jako samodzielny wyrób w ogóle nie następuje. Żaden inny przepis ustawy (w tym odesłanie z art. 2 do ustawy z dnia 13 kwietnia 2016 r. o systemach oceny zgodności i nadzoru rynku, działające tylko w zakresie nieuregulowanym) ani przepisy ogólne (KPA, KC, PPSA, KK) nie usuwają tej wadliwości bez wykładni przełamującej dosłowne brzmienie przepisu szczególnego, co ma znaczenie w postępowaniach nadzorczych z art. 21–22.",
+   "cytaty": [
+    {
+     "tekst": "Wykonawca instalacji stacjonarnej dokonuje oceny zgodności tej instalacji przed wprowadzeniem aparatury do obrotu; przepisy art. 9 ust. 2–5 oraz art. 11 stosuje się odpowiednio.",
+     "akt": "DU/2007/556",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Aparatura oraz instalacja stacjonarna przed wprowadzeniem do obrotu lub oddaniem do użytku podlegają obowiązkowej ocenie zgodności z zasadniczymi wymaganiami.",
+     "akt": "DU/2007/556",
+     "jednostka": "art. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wykonawcą jest ten, kto dokonał połączenia instalacji stacjonarnej w sposób zapewniający spełnianie jej funkcji zgodne z przeznaczeniem przed oddaniem jej do użytku.",
+     "akt": "DU/2007/556",
+     "jednostka": "art. 17 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Aparatura przeznaczona wyłącznie do zamontowania w instalacji stacjonarnej i nieudostępniona na rynku jako samodzielny wyrób podlega ocenie zgodności wraz z instalacją stacjonarną, do której została wmontowana.",
+     "akt": "DU/2007/556",
+     "jednostka": "art. 17 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja prawidłowo i zgodnie z techniką legislacyjną usuwa błąd w art. 17 ust. 1, ujednolicając go z art. 8 i art. 17 ust. 2, choć warto dodatkowo rozważyć doprecyzowanie chwili oceny dla modyfikacji instalacji już oddanej do użytku (art. 17 ust. 2 zdanie drugie).",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 55.4,
+ "tokeny_wejscia": 24230,
+ "tokeny_wyjscia": 7877,
+ "wyciag": false,
+ "proby": 1
+}

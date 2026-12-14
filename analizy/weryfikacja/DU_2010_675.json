@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2010/675",
+ "raport": "analizy/DU_2010_675.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2010_675.md": "3afd2a5b2c992079362142c74de6070e4c47f29737cc47f9267e716e21527e03",
+  "dane/ustawy/2010/2010-0675-o-wspieraniu-rozwoju-uslug-i-sieci-telekomunikacyjnych.md": "e9170532a45ebaaa7422caeee2add9a0b35e339389d3eda899ad18bc54e891fe",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "W dostarczonym tekście DU/2010/675 art. 29b ust. 1 pkt 5 rzeczywiście odsyła do art. 39b ust. 3 ustawy o lasach, a w tym samym punkcie widać też wewnętrzną niespójność między art. 18 ust. 7 (publikacja na stronie) a art. 35a ust. 7 (przekazanie adresu Prezesowi UKE zamiast publikacji z art. 35a ust. 6). Wyciąg nie zawiera jednak tekstu ustawy o lasach (w wersji z 2025/2026 r.), a bez znajomości dokładnego aktualnego brzmienia art. 39b ust. 1, 3, 9 i 10 tej ustawy nie można niezależnie potwierdzić, czy ust. 3 istotnie dotyczy wyłącznie projektów umów ani czy ust. 9 jest właściwą jednostką redakcyjną. Nawet przy założeniu trafności cytatów znaleziska wada ma charakter czysto porządkowy, ponieważ obowiązek przekazania adresu wynika z odrębnego przepisu.",
+   "cytaty": [
+    {
+     "tekst": "5) o stronach internetowych, na których zostały zamieszczone warunki dostępu, o których mowa w art. 18 ust. 7 i art. 35a ust. 7 niniejszej ustawy oraz art. 39b ust. 3 ustawy z dnia 28 września 1991 r. o lasach (Dz. U. z 2025 r. poz. 567 i 1795);",
+     "akt": "DU/2010/675",
+     "jednostka": "art. 29b ust. 1 pkt 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Przed wprowadzeniem zmiany należy zweryfikować aktualną numerację ustępów w art. 39b ustawy o lasach oraz rozważyć jednoczesne ujednolicenie w tym samym punkcie odesłania z art. 35a ust. 7 na art. 35a ust. 6.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z porównania art. 18 ust. 2–3 oraz art. 35a ust. 2–3 tej samej ustawy. Art. 18 ust. 2 nie określa terminu ani wyraźnego obowiązku udzielenia informacji, a art. 18 ust. 3 uzależnia wydanie decyzji od ich uprzedniego przedstawienia, bez alternatywy w postaci upływu terminu przewidzianej w art. 35a ust. 3. Ten sam brak obejmuje zmianę decyzji (art. 18 ust. 10) i sieci finansowane ze środków publicznych (art. 27 ust. 4). Test falsyfikacji nie zamyka luki: KPA (art. 7, 50, 77) nie uchyla ustawowej przesłanki kompetencyjnej przy tak wyraźnym argumencie a contrario z art. 35a, a sankcja pieniężna i żądanie informacji z PKE (art. 19 i 444) jedynie dyscyplinują operatora, nie zastępując przesłanki wydania decyzji z art. 18 ust. 3. Wykładnia celowościowa może ograniczać ryzyko, lecz nie usuwa niepewności prawnej.",
+   "cytaty": [
+    {
+     "tekst": "Prezes UKE może wezwać operatora sieci do przedstawienia informacji w sprawie warunków zapewnienia dostępu do infrastruktury technicznej.",
+     "akt": "DU/2010/675",
+     "jednostka": "art. 18 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po przedstawieniu przez operatora sieci informacji w sprawie warunków zapewnienia dostępu telekomunikacyjnego do infrastruktury technicznej Prezes UKE może, w drodze decyzji, określić obiektywne, przejrzyste, proporcjonalne i niedyskryminacyjne warunki, na jakich powinien być zapewniany dostęp do infrastruktury technicznej.",
+     "akt": "DU/2010/675",
+     "jednostka": "art. 18 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmioty, o których mowa w ust. 1, są obowiązane do przedstawienia informacji Prezesowi UKE w terminie 30 dni od dnia otrzymania wezwania.",
+     "akt": "DU/2010/675",
+     "jednostka": "art. 35a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po przedstawieniu informacji, o której mowa w ust. 1, lub upływie terminu, o którym mowa w ust. 2, Prezes UKE, kierując się potrzebą zapewnienia skutecznej konkurencji oraz zapewnienia telekomunikacji, może, w drodze decyzji, określić obiektywne, przejrzyste, proporcjonalne i niedyskryminacyjne warunki zapewnienia dostępu, o którym mowa w art. 30 ust. 1 i 3 lub art. 33 ust. 1.",
+     "akt": "DU/2010/675",
+     "jednostka": "art. 35a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do zapewnienia dostępu, o którym mowa w ust. 1, stosuje się przepisy działu III rozdziału 3 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej oraz art. 18 ust. 2, 3, 6–8 i 11, art. 19 ust. 1 i 2a oraz art. 24 ust. 1 niniejszej ustawy",
+     "akt": "DU/2010/675",
+     "jednostka": "art. 27 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie umieszcza 30-dniowy termin w art. 18 ust. 2 (zachowując spójność z odesłaniem w art. 27 ust. 4) i dodaje przesłankę upływu terminu w ust. 3, choć warto rozważyć dopisanie w ust. 2 wyraźnego obowiązku przedstawienia informacji na wzór art. 35a ust. 2.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 61 ust. 1 zdanie pierwsze przyznaje wojewodzie kompetencję do zezwolenia na usunięcie drzew wyłącznie w pozwoleniu na budowę i dla nieruchomości objętych decyzją lokalizacyjną, podczas gdy zdanie drugie bezwarunkowo wyłącza rozdział 4 ustawy o ochronie przyrody (w tym art. 83) dla całych inwestycji w zakresie lokalizacji regionalnej sieci szerokopasmowej, pozostawiając w mocy m.in. kary z art. 88. Przy realizacji sieci na podstawie zgłoszenia do wojewody (art. 60 ust. 1a i 2) albo przy rozbudowie lub przebudowie niewymagającej decyzji lokalizacyjnej (art. 50 ust. 6) brakuje organu właściwego do wydania zezwolenia i ustalenia opłat. Przepisów tych nie zamyka Prawo budowlane ani ustawa o ochronie przyrody, ponieważ dobrowolne wystąpienie o pozwolenie na budowę nie usuwa luki przy wyborze zgłoszenia ani przy braku decyzji lokalizacyjnej z art. 50 ust. 6 pkt 1.",
+   "cytaty": [
+    {
+     "tekst": "W pozwoleniu na budowę regionalnej sieci szerokopasmowej wojewoda zezwala, w zakresie niezbędnym do realizacji inwestycji, na usunięcie drzew lub krzewów znajdujących się na nieruchomościach objętych decyzją o ustaleniu lokalizacji inwestycji regionalnej sieci szerokopasmowej. Do inwestycji w zakresie lokalizacji regionalnej sieci szerokopasmowej nie stosuje się przepisów rozdziału 4 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2026 r. poz. 13 i 426), z wyjątkiem art. 83f ust. 1 oraz art. 84–89 tej ustawy.",
+     "akt": "DU/2010/675",
+     "jednostka": "art. 61 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku budowy regionalnej sieci szerokopasmowej polegającej na wykonaniu robót zwolnionych z obowiązku uzyskania pozwolenia na budowę, wymaganego przepisami ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, dla których wymagane jest zgłoszenie, organem właściwym do przyjęcia zgłoszenia robót jest wojewoda.",
+     "akt": "DU/2010/675",
+     "jednostka": "art. 60 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie wymagają wydania decyzji o ustaleniu lokalizacji regionalnej sieci szerokopasmowej roboty budowlane:",
+     "akt": "DU/2010/675",
+     "jednostka": "art. 50 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) polegające na rozbudowie lub przebudowie sieci, jeżeli nie powodują zmiany sposobu zagospodarowania terenu i użytkowania obiektu budowlanego oraz zmiany formy architektonicznej, a także nie są zaliczone do przedsięwzięć wymagających przeprowadzenia postępowania w sprawie oceny oddziaływania na środowisko, lub",
+     "akt": "DU/2010/675",
+     "jednostka": "art. 50 ust. 6 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) niewymagające pozwolenia na budowę.",
+     "akt": "DU/2010/675",
+     "jednostka": "art. 50 ust. 6 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Sformułowanie „w zakresie objętym zezwoleniem” wymaga doprecyzowania na etap postępowania o pozwolenie na budowę i pogodzenia z wyjątkiem dotyczącym art. 83f ust. 1, a także weryfikacji publikatora ustawy o ochronie przyrody.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 195.3,
+ "tokeny_wejscia": 29720,
+ "tokeny_wyjscia": 29673,
+ "wyciag": true,
+ "proby": 1
+}

@@ -1,0 +1,177 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2007/590",
+ "raport": "analizy/DU_2007_590.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2007_590.md": "e09be533ea880fa31f5dc14aa3352e0ecba2821693e98d17daa03d3b97743b1f",
+  "dane/ustawy/2007/2007-0590-o-zarzadzaniu-kryzysowym.md": "b9fc7880363621709c5f86619de6be7ea07ae69e26d5b38a926caf12fbf144ee",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy rzeczywiście zawierają niekonsekwencję terminologiczną: art. 3 pkt 3a definiuje „operatora infrastruktury krytycznej”, a art. 6ze ust. 5 zdanie drugie używa niezdefiniowanego określenia „operator ochrony infrastruktury krytycznej”. Podobnie art. 6zi ust. 1 tworzy funkcję „koordynatora ochrony infrastruktury krytycznej” i jego zastępcy, natomiast art. 6zi ust. 3 pomija wyraz „ochrony”. Żaden inny przepis ustawy nie nadaje tym wariantom odrębnego znaczenia. Ze względu na bezpośrednie sąsiedztwo zdań w art. 6ze ust. 5 oraz ust. 1–2 i 4–8 w art. 6zi wykładnia systemowa jednoznacznie usuwa wątpliwości w praktyce, dlatego wada ma charakter czysto redakcyjny i nie rodzi realnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "operatorze infrastruktury krytycznej – należy przez to rozumieć właściciela lub posiadacza obiektu, urządzenia, instalacji, sieci, systemu lub usługi lub połączonych ze sobą funkcjonalnie obiektów, urządzeń, instalacji, sieci, systemów lub usług wpisanych do wykazu infrastruktury krytycznej;",
+     "akt": "DU/2007/590",
+     "jednostka": "art. 3 pkt 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przy zawieraniu umów operator ochrony infrastruktury krytycznej żąda od usługodawców:",
+     "akt": "DU/2007/590",
+     "jednostka": "art. 6ze ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "operator infrastruktury krytycznej wyznacza koordynatora ochrony infrastruktury krytycznej oraz zastępcę koordynatora ochrony infrastruktury krytycznej.",
+     "akt": "DU/2007/590",
+     "jednostka": "art. 6zi ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zastępca koordynatora infrastruktury krytycznej zastępuje koordynatora infrastruktury krytycznej w czasie jego nieobecności lub czasowej niemożności wykonywania przez niego obowiązków.",
+     "akt": "DU/2007/590",
+     "jednostka": "art. 6zi ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowana nowelizacja precyzyjnie ujednolica terminologię w art. 6ze ust. 5 i art. 6zi ust. 3 z definicją z art. 3 pkt 3a oraz resztą art. 6zi.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 6zzq nakłada bezpośrednio na dostawcę krytycznego ustawowy obowiązek zgłaszania incydentów istotnych i poddania się audytowi „za pośrednictwem podmiotu krytycznego”, lecz nie określa terminu, formy, jednoznacznego adresata zgłoszenia ani zasad audytu. Art. 6zzo nakłada na podmiot krytyczny obowiązek identyfikacji dostawców i prowadzenia rejestru bez obowiązku zawiadomienia dostawcy o jego statusie, a pojęcie „incydentu istotnego” (art. 3 pkt 1g) odnosi się do usługi kluczowej podmiotu krytycznego, co utrudnia samodzielną ocenę po stronie dostawcy. Luki tej nie zamyka art. 6zzp, który nie daje podstawy do jednostronnej zmiany umów zawartych wcześniej (zasada pacta sunt servanda w KC), ani KPA czy PPSA, które nie regulują relacji między podmiotami prywatnymi.",
+   "cytaty": [
+    {
+     "tekst": "dostawcy krytycznym – należy przez to rozumieć podmiot dostarczający produkty, usługi lub technologie, których zakłócenie może spowodować incydent istotny u podmiotu krytycznego;",
+     "akt": "DU/2007/590",
+     "jednostka": "art. 3 pkt 1b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot krytyczny jest obowiązany do identyfikacji dostawców krytycznych, prowadzenia ich rejestru oraz przeprowadzania oceny ryzyka co najmniej raz w roku.",
+     "akt": "DU/2007/590",
+     "jednostka": "art. 6zzo",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot krytyczny zapewnia opracowanie planów awaryjnych, możliwość zastąpienia dostawcy krytycznego i minimalne wymagania bezpieczeństwa wobec dostawców krytycznych.",
+     "akt": "DU/2007/590",
+     "jednostka": "art. 6zzp",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dostawca krytyczny zgłasza incydenty istotne oraz podlega audytowi za pośrednictwem podmiotu krytycznego.",
+     "akt": "DU/2007/590",
+     "jednostka": "art. 6zzq",
+     "zgodny": true
+    },
+    {
+     "tekst": "zgłaszania incydentu istotnego niezwłocznie, niepóźniej niż w terminie 24 godzin od momentu jego wystąpienia lub wykrycia:",
+     "akt": "DU/2007/590",
+     "jednostka": "art. 6zv ust. 1 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projekt nadal nie określa formy zgłoszenia, pozostawia dostawcy ocenę wpływu zdarzenia na incydent istotny u podmiotu krytycznego, nie reguluje granic i kosztów audytu ani skutków odmowy zmiany dotychczasowej umowy.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 6zze znajduje się w rozdziale 11 i ustanawia 10-miesięczny termin na ocenę ryzyka wyłącznie dla podmiotów krytycznych sektora bankowości i infrastruktury rynków finansowych. Tymczasem art. 6zzw wyłącza wobec tego samego sektora stosowanie całych rozdziałów 11–15 z zamkniętym katalogiem wyjątków, w którym mieści się art. 6zt ust. 3 (termin 9-miesięczny w ramach „ust. 2–11”), a pominięto art. 6zze. Literalnie art. 6zze staje się więc przepisem pustym, a banki wiąże termin 9 miesięcy. Reguła lex specialis nie usuwa kolizji, bo oba przepisy adresowane są do tego samego sektora, zaś ratowanie art. 6zze zakazem wykładni per non est wymaga przełamania jednoznacznego wyliczenia z art. 6zzw.",
+   "cytaty": [
+    {
+     "tekst": "Podmiot krytyczny przeprowadza ocenę ryzyka, o której mowa w ust. 1 pkt 1, w terminie 9 miesięcy od dnia otrzymania informacji o wpisie do wykazu podmiotów krytycznych.",
+     "akt": "DU/2007/590",
+     "jednostka": "art. 6zt ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmioty krytyczne sektora bankowości i infrastruktury rynków finansowych przeprowadzają ocenę ryzyka, o której mowa w art. 6zt ust. 1 pkt 1, w terminie 10 miesięcy od dnia otrzymania informacji o wpisie do wykazu podmiotów krytycznych.",
+     "akt": "DU/2007/590",
+     "jednostka": "art. 6zze",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do podmiotów krytycznych z sektora bankowości i infrastruktury rynków finansowych nie stosuje się przepisów rozdziałów 11–15, z wyjątkiem art. 6zt ust. 1 pkt 1, pkt 2 lit. b–d, f, h oraz i, pkt 3 oraz ust. 2–11, art. 6zu ust. 1, ust. 2 pkt 3, 4 i 6 oraz ust. 3–6, art. 6zx, art. 6zy, art. 6zzb oraz art. 6zzd.",
+     "akt": "DU/2007/590",
+     "jednostka": "art. 6zzw",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Dodanie zastrzeżenia w art. 6zt ust. 3 oraz uzupełnienie katalogu wyjątków w art. 6zzw o art. 6zze skutecznie usuwa sprzeczność przy założeniu woli utrzymania terminu 10-miesięcznego.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Rozdziały 5 i 6 regulują wyłącznie wpis do wykazu infrastruktury krytycznej i wykazu potencjalnej infrastruktury krytycznej, nie przewidując trybu wykreślenia, aktualizacji danych ani przeniesienia wpisu przy zmianie właściciela lub posiadacza, w przeciwieństwie do wykazu podmiotów krytycznych (art. 6zs). Wpis nie jest decyzją administracyjną, więc nie działają tryby KPA; skarga na bezczynność z PPSA wymaga istnienia ustawowego obowiązku dokonania czynności; KC daje co najwyżej roszczenie odszkodowawcze; niejawna uchwała Rady Ministrów z art. 6r ust. 5 jako akt wewnętrzny (art. 93 Konstytucji) nie może regulować praw i obowiązków operatorów. Wobec niejawności wykazu (art. 6r ust. 3) i powiązania terminów z otrzymaniem informacji o wpisie (art. 6ze ust. 2, art. 6zf ust. 5, art. 6zi ust. 2) luka ma istotne skutki praktyczne.",
+   "cytaty": [
+    {
+     "tekst": "operatorze infrastruktury krytycznej – należy przez to rozumieć właściciela lub posiadacza obiektu, urządzenia, instalacji, sieci, systemu lub usługi lub połączonych ze sobą funkcjonalnie obiektów, urządzeń, instalacji, sieci, systemów lub usług wpisanych do wykazu infrastruktury krytycznej;",
+     "akt": "DU/2007/590",
+     "jednostka": "art. 3 pkt 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wykaz infrastruktury krytycznej jest prowadzony w postaci papierowej lub elektronicznej. Wykaz jest dokumentem niejawnym.",
+     "akt": "DU/2007/590",
+     "jednostka": "art. 6r ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektor Centrum informuje właściciela lub posiadacza obiektu, urządzenia, instalacji, sieci, systemu lub usługi lub połączonych ze sobą funkcjonalnie obiektów, urządzeń, instalacji, sieci, systemów lub usług o dokonaniu wpisu do wykazu infrastruktury krytycznej oraz obowiązkach wynikających z przepisów rozdziału 7, w terminie 30 dni od dnia wpisu do wykazu.",
+     "akt": "DU/2007/590",
+     "jednostka": "art. 6w ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Operator infrastruktury krytycznej przeprowadza analizę zagrożeń, o której mowa w ust. 1 pkt 1, w terminie 6 miesięcy od dnia otrzymania informacji o dokonaniu wpisu do wykazu infrastruktury krytycznej.",
+     "akt": "DU/2007/590",
+     "jednostka": "art. 6ze ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku zakończenia świadczenia usługi kluczowej przez podmiot krytyczny organ do spraw podmiotów krytycznych składa wniosek o wykreślenie podmiotu krytycznego z wykazu podmiotów krytycznych, zawierający dane, o których mowa w art. 6zo ust. 2 pkt 1–9.",
+     "akt": "DU/2007/590",
+     "jednostka": "art. 6zs ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projekt pomija formę i niejawność wniosków o wykreślenie oraz aktualizację pozostałych danych z wykazu, zbyt szeroko formułuje wygaśnięcie obowiązków rozdziału 7 (bez ograniczenia do wykreślonej infrastruktury), w ust. 6 zawęża odesłanie do „obiektu” i nie przewiduje aktualizacji wyciągów dla wojewodów ani zawiadamiania organu do spraw podmiotów krytycznych.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 128.7,
+ "tokeny_wejscia": 39601,
+ "tokeny_wyjscia": 18777,
+ "wyciag": true,
+ "proby": 1
+}

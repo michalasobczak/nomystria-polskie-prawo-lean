@@ -1,0 +1,67 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2007/1367",
+ "raport": "analizy/DU_2007_1367.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2007_1367.md": "a2b84fdb63ee17639e6230b2ef7b50b2344c178a5b00549645bbc1151c2b1ab3",
+  "dane/ustawy/2007/2007-1367-o-zasadach-nabywania-od-skarbu-panstwa-akcji-w-procesie-konsolidacji-spolek-sekt.md": "9c1f7b8d2ead9808a1e2c67948bf7e1c32675d913a688be0c284619eec10501a",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Definicja legalna z art. 2 pkt 5 rzeczywiście odsyła do art. 38b ust. 2 ustawy z dnia 30 sierpnia 1996 r. o komercjalizacji i niektórych uprawnieniach pracowników, który reguluje wyłącznie wyłączenie ograniczeń przy podziale spółki, podczas gdy ekwiwalent prawa do nieodpłatnego nabycia akcji ustanawia art. 38b ust. 3 tej ustawy. Żaden inny przepis badanej ustawy ani przepis ogólny nie usuwa błędu odesłania w samym tekście definicji, na której opierają się art. 3 ust. 2, art. 6 i art. 8 ust. 2. W praktyce wadę można przezwyciężyć wykładnią systemową, ponieważ art. 2 pkt 5 nazywa instytucję wprost, a art. 3 ust. 2 powtarza hipotezę art. 38b ust. 3, co ogranicza realne ryzyko odmowy uprawnienia, ale nie znosi samego błędu w definicji.",
+   "cytaty": [
+    {
+     "tekst": "5) prawie do ekwiwalentu – rozumie się przez to ekwiwalent prawa do nieodpłatnego nabycia akcji, o którym mowa w art. 38b ust. 2 ustawy z dnia 30 sierpnia 1996 r. o komercjalizacji i niektórych uprawnieniach pracowników.",
+     "akt": "DU/2007/1367",
+     "jednostka": "art. 2 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. W przypadku wniesienia przez Skarb Państwa wszystkich akcji spółki konsolidowanej na pokrycie kapitału zakładowego spółki konsolidującej będącej jednoosobową spółką Skarbu Państwa uprawnieni pracownicy, w miejsce prawa do ekwiwalentu, mogą skorzystać z prawa do nieodpłatnego nabycia akcji spółki konsolidującej.",
+     "akt": "DU/2007/1367",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Brzmienie zmiany poprawnie koryguje odesłanie w art. 2 pkt 5 zgodnie z zasadami techniki prawodawczej, przy czym przed wniesieniem projektu warto zweryfikować aktualność publikatora tekstu jednolitego i ewentualną potrzebę przepisu przejściowego.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 10 ust. 1 rzeczywiście wyłącza ograniczenie zbywalności akcji aportowych wynikające z art. 336 § 1 i 2 Kodeksu spółek handlowych, podczas gdy art. 336 KSH został uchylony z dniem 1 marca 2021 r. w związku z dematerializacją akcji (ustawa z dnia 30 sierpnia 2019 r. o zmianie KSH). Przepis stał się zatem martwym odesłaniem bez przedmiotu, a żadna inna norma badanej ustawy ani KSH nie przywraca mu znaczenia na przyszłość. Zgodnie z oceną w znalezisku waga jest niska, a wada ma charakter czysto porządkowy bez realnych skutków prawnych dla adresatów, gdyż art. 337 § 1 KSH wyraża zasadę zbywalności akcji.",
+   "cytaty": [
+    {
+     "tekst": "Art. 10. 1. Do zbywania przez Skarb Państwa akcji spółek konsolidujących objętych w zamian za aport w postaci akcji spółek konsolidowanych ograniczenia wynikającego z art. 336 § 1 i 2 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych nie stosuje się.",
+     "akt": "DU/2007/1367",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Formuła uchylenia ust. 1 w art. 10 bez zmiany numeracji ust. 2 jest poprawna legislacyjnie, jednak przy wspólnym procedowaniu ze zmianą z Z1 obie nowelizacje tej samej ustawy należy połączyć w jeden artykuł.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 206.5,
+ "tokeny_wejscia": 21192,
+ "tokeny_wyjscia": 29305,
+ "wyciag": false,
+ "proby": 1
+}

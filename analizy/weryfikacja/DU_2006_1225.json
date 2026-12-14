@@ -1,0 +1,165 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2006/1225",
+ "raport": "analizy/DU_2006_1225.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2006_1225.md": "019c82fc775dbc23a51e71ea13adcfd8d212a9284c277aa7638c7bfc5a009064",
+  "dane/ustawy/2006/2006-1225-o-bezpieczenstwie-zywnosci-i-zywienia.md": "93931501b78118be471eb10134146ee4dcc4bbfbc8cc47a1a22200b305328a09",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Zestawienie art. 32 ust. 1 z art. 30 ust. 1 i 4 ujawnia realną lukę proceduralną. Decyzja powiatowego lub granicznego inspektora sanitarnego o czasowym wstrzymaniu lub wycofaniu z obrotu obowiązuje do czasu zakończenia postępowania z art. 30 ust. 1, które prowadzi inny organ (GIS), ma charakter fakultatywny i wymaga uprzedniego powiadomienia z art. 29 ust. 1. Ustawa nie nakłada obowiązku przekazania decyzji do GIS, wszczęcia przez GIS postępowania ani powiadomienia inspektora o jego wyniku. Przepisy ogólne KPA (art. 35, 37, 154, 155, 162), PPSA (art. 3 § 2 pkt 8), art. 27 ustawy o Państwowej Inspekcji Sanitarnej ani art. 138 rozporządzenia (UE) 2017/625 nie zamykają tej luki w konstrukcji samego środka z art. 32 ust. 1.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku podejrzenia, że środek spożywczy, o którym mowa w art. 29 ust. 1, niespełniający wymagań określonych dla tego środka, znajduje się w obrocie, właściwy państwowy powiatowy lub graniczny inspektor sanitarny podejmuje decyzję o czasowym wstrzymaniu wprowadzania tego środka spożywczego do obrotu lub wycofaniu z obrotu do czasu zakończenia postępowania, o którym mowa w art. 30 ust. 1.",
+     "akt": "DU/2006/1225",
+     "jednostka": "art. 32 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po otrzymaniu powiadomienia, o którym mowa w art. 29 ust. 1, Główny Inspektor Sanitarny może przeprowadzić postępowanie mające na celu wyjaśnienie",
+     "akt": "DU/2006/1225",
+     "jednostka": "art. 30 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot, o którym mowa w art. 29 ust. 1, jest powiadamiany pisemnie o wynikach przeprowadzonego postępowania, z zastrzeżeniem art. 31.",
+     "akt": "DU/2006/1225",
+     "jednostka": "art. 30 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 32 ust. 1c pomija przypadek stwierdzenia, że produkt spełnia wymagania produktu leczniczego, kosmetycznego lub wyrobu medycznego (art. 30 ust. 1 pkt 2), nie jest zsynchronizowany z art. 32 ust. 2 i nakazuje uchylać decyzję wygasającą już według ust. 1 z chwilą zakończenia postępowania.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy rzeczywiście zawierają błędne odesłania wewnątrzustawowe. Art. 41 ust. 3 odsyła w zakresie uprawnień klasyfikatorów grzybów i grzyboznawców do art. 44 pkt 4 (który dotyczy warunków skupu, przechowywania, sprzedaży i przetwarzania grzybów), zamiast do art. 44 pkt 6 (warunki i tryb uzyskiwania uprawnień). Z kolei art. 42 ust. 4 i 5 odsyłają w sprawie wzorów atestów na grzyby do art. 44 pkt 3 (wykaz i wymagania dla przetworów grzybowych), zamiast do art. 44 pkt 5 (wzory atestów). Żaden przepis ustawy ani ogólny tego błędu nie koryguje, choć ze względu na wydawanie jednego rozporządzenia na podstawie całego art. 44 wada ma charakter czysto redakcyjny i w praktyce nie wywołuje skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Grzyby świeże i suszone są dopuszczane do obrotu przez klasyfikatorów grzybów lub grzyboznawców, których uprawnienia określają przepisy wydane na podstawie art. 44 pkt 4.",
+     "akt": "DU/2006/1225",
+     "jednostka": "art. 41 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dopuszczenie do obrotu grzybów świeżych rosnących w warunkach naturalnych potwierdzane jest atestem na grzyby świeże, wydanym przez klasyfikatora grzybów lub grzyboznawcę, według wzoru określonego na podstawie art. 44 pkt 3.",
+     "akt": "DU/2006/1225",
+     "jednostka": "art. 42 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "5) wzory atestów na grzyby świeże i grzyby suszone,",
+     "akt": "DU/2006/1225",
+     "jednostka": "art. 44 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "6) warunki i tryb uzyskiwania uprawnień klasyfikatora grzybów i grzyboznawcy, w tym ramowe programy kursów specjalistycznych,",
+     "akt": "DU/2006/1225",
+     "jednostka": "art. 44 pkt 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie koryguje błędne numery punktów w art. 41 ust. 3 oraz art. 42 ust. 4 i 5, przywracając ich zgodność z obecną strukturą art. 44.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 67 ust. 1 pkt 5 określa jedną z danych wpisywanych do rejestru zakładów poprzez odesłanie do art. 64 ust. 3 pkt 3, który jest uchylony. Odpowiadająca mu dana została przeniesiona do art. 64 ust. 2 pkt 1b pod nazwą „numer identyfikacyjny w ewidencji gospodarstw rolnych” (zamiast „numer wpisu”). Jest to bezsporne martwe odesłanie i niespójność terminologiczna, której żaden inny przepis ustawy ani przepis ogólny nie usuwa. Ponieważ podmiot prowadzący dostawy bezpośrednie i tak podaje ten numer we wniosku na podstawie art. 64 ust. 2 pkt 1b, wada ma charakter redakcyjny i niską wagę, choć z punktu widzenia precyzji podstawy prawnej wpisu do rejestru wymaga korekty.",
+   "cytaty": [
+    {
+     "tekst": "5) numer wpisu do ewidencji gospodarstw rolnych, o którym mowa w art. 64 ust. 3 pkt 3;",
+     "akt": "DU/2006/1225",
+     "jednostka": "art. 67 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) (uchylony)",
+     "akt": "DU/2006/1225",
+     "jednostka": "art. 64 ust. 3 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "1b) numer identyfikacyjny w ewidencji gospodarstw rolnych, w rozumieniu przepisów o krajowym systemie ewidencji producentów, ewidencji gospodarstw rolnych oraz ewidencji wniosków o przyznanie płatności – w odniesieniu do podmiotów działających na rynku spożywczym prowadzących działalność w zakresie dostaw bezpośrednich;",
+     "akt": "DU/2006/1225",
+     "jednostka": "art. 64 ust. 2 pkt 1b",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie usuwa martwe odesłanie w art. 67 ust. 1 pkt 5 i ujednolica nazwę danych z art. 64 ust. 2 pkt 1b.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 61 i art. 62 ust. 1 pkt 2 przyznają kompetencję do zawieszania i cofania zatwierdzenia zakładów równorzędnie powiatowemu i granicznemu inspektorowi sanitarnemu, jednak art. 66 ust. 1 wymienia wyłącznie inspektora powiatowego. Powoduje to realną asymetrię skutków decyzji granicznego inspektora: brak obligatoryjnego rygoru natychmiastowej wykonalności z art. 66 ust. 2, brak bezpośredniej podstawy wykreślenia z rejestru w art. 65 ust. 3 pkt 2 (w odróżnieniu od pkt 3) oraz lukę w sankcji administracyjnej z art. 103 ust. 1 pkt 6, gdzie zakaz wykładni rozszerzającej na niekorzyść strony nie pozwala karać za naruszenie decyzji niewskazanej w art. 66 ust. 1. Analogicznie art. 32 ust. 3 pomija granicznego inspektora przy obowiązku powiadomienia WIF. Przepisy ustawy o PIS i art. 108 KPA tej luki nie zamykają.",
+   "cytaty": [
+    {
+     "tekst": "Państwowy powiatowy inspektor sanitarny lub państwowy graniczny inspektor sanitarny są organami właściwymi w sprawach rejestracji oraz zatwierdzania, warunkowego zatwierdzania, przedłużania warunkowego zatwierdzenia, zawieszania oraz cofania zatwierdzenia zakładów, które:",
+     "akt": "DU/2006/1225",
+     "jednostka": "art. 61",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadkach określonych w art. 31 ust. 2 lit. e rozporządzenia nr 882/2004 właściwy państwowy powiatowy inspektor sanitarny wydaje decyzję w sprawie:",
+     "akt": "DU/2006/1225",
+     "jednostka": "art. 66 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzjom, o których mowa w ust. 1, nadaje się rygor natychmiastowej wykonalności.",
+     "akt": "DU/2006/1225",
+     "jednostka": "art. 66 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "prowadzi działalność w zakresie produkcji lub obrotu żywnością wbrew decyzji o cofnięciu lub zawieszeniu zatwierdzenia zakładu, o której mowa w art. 66 ust. 1",
+     "akt": "DU/2006/1225",
+     "jednostka": "art. 103 ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku wydania decyzji, o której mowa w ust. 2, państwowy powiatowy inspektor sanitarny, za pośrednictwem państwowego wojewódzkiego inspektora sanitarnego, powiadamia właściwego wojewódzkiego inspektora farmaceutycznego przesyłając kopię wydanej decyzji.",
+     "akt": "DU/2006/1225",
+     "jednostka": "art. 32 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja prawidłowo i spójnie usuwa wskazane pominięcia, obejmując automatycznie także art. 66 ust. 2 i art. 103 ust. 1 pkt 6, a przy okazji nowelizacji art. 66 ust. 1 warto jedynie rozważyć aktualizację odesłania do uchylonego rozporządzenia nr 882/2004.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 95.1,
+ "tokeny_wejscia": 45825,
+ "tokeny_wyjscia": 14294,
+ "wyciag": true,
+ "proby": 1
+}

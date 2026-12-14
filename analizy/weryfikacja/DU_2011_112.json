@@ -1,0 +1,153 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2011/112",
+ "raport": "analizy/DU_2011_112.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2011_112.md": "393b9c6618a50f50a4469202be19a93b1ed9ee46bbeea8f5850c99424138a0f5",
+  "dane/ustawy/2011/2011-0112-kodeks-wyborczy.md": "63a04a8d22cb39a5338aebfb94488a0958c93d12bc8dc71946964754656195fd",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Sprzeczność wynika wprost z tekstu Kodeksu wyborczego. Art. 148 § 1 i 3 przewidują, że po odrzuceniu sprawozdania finansowego przez PKW dotacja z art. 151 nadal przysługuje i ulega pomniejszeniu maksymalnie o 75 %. Tymczasem art. 151 § 3 ogranicza dotację w wyborach do PE wyłącznie do wydatków ze sprawozdania przyjętego przez PKW, przy czym termin „przyjęcie” w całym rozdziale oznacza uchwałę z art. 144 § 1 pkt 1 albo 2, a nie samo złożenie dokumentu. Przy odrzuceniu sprawozdania warunek ten nie jest spełniony, co prowadziłoby do utraty całej dotacji i pozbawienia normatywnej treści odesłań do art. 151 w art. 148. Żaden inny przepis Kodeksu ani ustaw ogólnych nie rozstrzyga tej kolizji.",
+   "cytaty": [
+    {
+     "tekst": "Dotacja podmiotowa przysługuje wyłącznie do wysokości wydatków uwidocznionej w sprawozdaniu finansowym przyjętym przez Państwową Komisję Wyborczą.",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 151 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "przysługująca partii politycznej lub komitetowi wyborczemu wyborców dotacja, o której mowa w art. 150 lub art. 151, pomniejszona zostaje o kwotę stanowiącą równowartość trzykrotności wysokości środków pozyskanych lub wydatkowanych z naruszeniem przepisów, o których mowa w art. 144 § 1 pkt 3.",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 148 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pomniejszenie wysokości dotacji lub subwencji, o którym mowa w § 1 i 2, nie może przekraczać 75 % wysokości dotacji, o której mowa w art. 150 § 1 albo art. 151 § 1",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 148 § 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Skreślenie wskazanego zwrotu jednoznacznie usuwa sprzeczność i ujednolica treść art. 151 § 3 z art. 150 § 3.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka jest rzeczywista i wynika z pominięcia art. 492 § 1 pkt 4 zarówno w kompetencjach rady gminy (art. 492 § 2), jak i komisarza wyborczego (art. 492 § 2a) oraz w katalogu zaskarżalnych aktów (art. 493 § 1). Art. 492a § 2 dotyczy wyłącznie obwieszczenia wydawanego w ciągu 14 dni od doręczenia odpisu prawomocnego orzeczenia sądu z art. 10 § 2 lub art. 11 § 2. Dla pozasądowych przyczyn braku lub utraty prawa wybieralności wójta (utrata obywatelstwa polskiego, wiek poniżej 25 lat, naruszenie limitu kadencji z art. 11 § 4) ustawa nie wskazuje organu stwierdzającego wygaśnięcie mandatu ani trybu odwoławczego. Luki nie zamyka art. 98a ustawy o samorządzie gminnym (obejmuje tylko obowiązki z art. 492 § 2 i 5), KPA ani PPSA.",
+   "cytaty": [
+    {
+     "tekst": "Wygaśnięcie mandatu wójta z przyczyn, o których mowa w § 1 pkt 1, 2 i 5 – z wyjątkiem powodów wskazanych w art. 27 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, stwierdza rada gminy, w drodze uchwały, w terminie miesiąca od dnia wystąpienia przyczyny wygaśnięcia mandatu.",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 492 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wygaśnięcie mandatu wójta z dniem wystąpienia przyczyny, o której mowa w § 1 pkt 3, 4a i 5 – w zakresie powodów wskazanych w art. 27 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, oraz pkt 5a–7, stwierdza niezwłocznie komisarz wyborczy w drodze postanowienia.",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 492 § 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "O wygaśnięciu mandatu wójta z przyczyny, o której mowa w art. 492 § 1 pkt 4, informuje komisarz wyborczy, w drodze obwieszczenia, w terminie 14 dni od dnia doręczenia odpisu, o którym mowa w § 1.",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 492a § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od uchwały rady gminy albo postanowienia komisarza wyborczego o wygaśnięciu mandatu wójta z przyczyn, o których mowa w art. 492 § 1 pkt 1–3 oraz pkt 5 i 6, zainteresowanemu przysługuje skarga do sądu administracyjnego",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 493 § 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja spójnie przenosi sprawdzony mechanizm z przepisów o wygaśnięciu mandatu radnego (art. 383–384) i automatycznie uruchamia nadzór wojewody z art. 98a ustawy o samorządzie gminnym.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z nieprecyzyjnej konstrukcji art. 148 § 1 i 2 w zestawieniu z art. 145 i art. 150 § 6. Alternatywa „odrzucenia sprawozdania finansowego lub odrzucenia skargi” literalnie uruchamia pomniejszenie już z chwilą postanowienia PKW (mimo toku postępowania przed SN) oraz używa błędnego procesowo pojęcia „odrzucenia” zamiast uznania skargi za niezasadną (jak w art. 145 § 7). Ponadto suma terminów złożenia i badania sprawozdania (3 + 6 miesięcy) zbiega się z 9-miesięcznym terminem wypłaty dotacji (art. 150 § 6, art. 151 § 5), więc skarga do SN jest rozpoznawana po tym terminie, a ustawa nie reguluje ani wstrzymania wypłaty, ani wyrównania po uwzględnieniu skargi. Luki nie usuwają KPC, KPA ani ustawa o partiach politycznych.",
+   "cytaty": [
+    {
+     "tekst": "W razie odrzucenia przez Państwową Komisję Wyborczą sprawozdania finansowego lub odrzucenia skargi, o której mowa w art. 145 § 1",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 148 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po bezskutecznym upływie terminu do wniesienia skargi, o której mowa w § 1, lub odwołania, o którym mowa w § 5, albo po wydaniu orzeczenia, o którym mowa w § 2 lub 5, uznającego odwołanie lub skargę pełnomocnika finansowego za niezasadne",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 145 § 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dotacja podmiotowa jest wypłacana w terminie 9 miesięcy od dnia wyborów.",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 150 § 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projekt nie nakłada na PKW obowiązku ani terminu przekazania ministrowi informacji o wniesieniu i rozstrzygnięciu skargi, pomija sytuację bezskutecznego upływu terminu do jej wniesienia oraz umorzenia postępowania wskutek cofnięcia skargi, a także nie wyraża wprost relacji § 4 do terminów z art. 150 § 6 i art. 151 § 5.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka logiczna wynika wprost z art. 157 § 2 pkt 3 i § 4a–4c w zw. z art. 158 § 1a i art. 161 § 4. Wszystkie 7 miejsc wskazywanych przez Sejm obsadza się spośród kandydatów klubów przy sztywnym limicie maksymalnie 3 członków z jednego klubu, natomiast tryb awaryjny z § 4c dotyczy wyłącznie sytuacji istnienia dokładnie dwóch klubów. Przy jednym klubie można obsadzić najwyżej 3 z 7 miejsc, a przy braku klubów – żadnego, co po wygaśnięciu kadencji poprzednich członków (art. 158 § 1a) sprowadza skład PKW do 2–5 osób i uniemożliwia osiągnięcie quorum 2/3 pełnego składu (6 osób). Konstytucja nie reguluje składu PKW, a Regulamin Sejmu nie może przełamać ograniczeń ustawowych.",
+   "cytaty": [
+    {
+     "tekst": "Liczba członków powołanych w skład Państwowej Komisji Wyborczej, spośród wskazanych przez jeden klub parlamentarny lub poselski, nie może być większa niż 3, z zastrzeżeniem § 4c.",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 157 § 4b",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy w danej kadencji Sejmu są dwa kluby parlamentarne lub poselskie, pozostałego kandydata do części Państwowej Komisji Wyborczej, o której mowa w § 2 pkt 3, wyłania się w drodze losowania przeprowadzonego przez Prezydium Sejmu",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 157 § 4c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchwały Państwowej Komisji Wyborczej zapadają większością głosów w obecności co najmniej 2/3 jej pełnego składu, w tym przewodniczącego Komisji lub jednego z jego zastępców, na posiedzeniu jawnym.",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 161 § 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja nie określa terminu, po upływie którego uznaje się, że klub nie skorzystał z prawa wskazania kandydata lub zgłoszenia do losowania, i nie obejmuje przypadku, gdy liczba osób zgłoszonych do losowania jest większa od zera, lecz mniejsza od liczby brakujących miejsc.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 162.7,
+ "tokeny_wejscia": 41208,
+ "tokeny_wyjscia": 24927,
+ "wyciag": true,
+ "proby": 1
+}

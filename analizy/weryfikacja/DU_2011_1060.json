@@ -1,0 +1,92 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2011/1060",
+ "raport": "analizy/DU_2011_1060.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2011_1060.md": "1856a6780db0ba62d64ef02b72188a144846334b711859396894ab7b8b158294",
+  "dane/ustawy/2011/2011-1060-o-krajowym-systemie-ekozarzadzania-i-audytu-emas.md": "293153a00de2aa967dce527943d9ee5d343deafbf1447ad8556b6dfd4e7b611d",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 7 ust. 1 wiąże opłatę rejestracyjną z samym wpisem do rejestru EMAS („za wpis”), natomiast art. 7 ust. 4 nakazuje wnieść ją już przy złożeniu wniosku. Ustawa przewiduje decyzję o odmowie wpisu (art. 6 ust. 5 pkt 1), lecz milczy co do zwrotu opłaty przy odmowie, wycofaniu wniosku, umorzeniu postępowania lub pozostawieniu podania bez rozpoznania. Przepisy ogólne nie usuwają tej niepewności: art. 60 pkt 7 i art. 67 ust. 1 ustawy o finansach publicznych odsyłają wprawdzie odpowiednio do działu III Ordynacji podatkowej (nadpłata z art. 72 § 1 pkt 1), ale jest to wyłącznie tryb zwrotu należności nienależnej, a nie rozstrzygnięcie materialnoprawne, czy po odmowie wpisu opłata staje się nienależna. Ustawa o opłacie skarbowej nie ma tu zastosowania, a KPA (art. 261) dotyczy wyłącznie opłat nieuiszczonych. Luka rzeczywiście istnieje i sprzyja sporom interpretacyjnym.",
+   "cytaty": [
+    {
+     "tekst": "Za wpis do rejestru EMAS Generalny Dyrektor Ochrony Środowiska pobiera opłatę rejestracyjną.",
+     "akt": "DU/2011/1060",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organizacja, która składa wniosek o wpis do rejestru EMAS, wnosi opłatę rejestracyjną na rachunek bankowy prowadzony przez Generalnego Dyrektora Ochrony Środowiska.",
+     "akt": "DU/2011/1060",
+     "jednostka": "art. 7 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku, o którym mowa w art. 13 ust. 4 rozporządzenia (WE) nr 1221/2009, odmawia wpisu organizacji do rejestru EMAS;",
+     "akt": "DU/2011/1060",
+     "jednostka": "art. 6 ust. 5 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 7 ust. 4a pomija inne przypadki niedokonania wpisu (pozostawienie wniosku bez rozpoznania na podstawie art. 64 § 2 KPA, odmowę wszczęcia postępowania oraz umorzenie z przyczyn innych niż wycofanie wniosku) i nie precyzuje, czy zwrot następuje z urzędu.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 5 ust. 2 pkt 1 rzeczywiście odsyła przy budowie numeru w rejestrze EMAS do oznaczenia województwa zgodnego z „nomenklaturą określoną w przepisach wydanych na podstawie art. 40 ust. 2 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej”. Odesłanie to jest nieaktualne i puste: rozporządzenie Rady Ministrów z dnia 14 listopada 2007 r. w sprawie wprowadzenia Nomenklatury Jednostek Terytorialnych do Celów Statystycznych (NTS), wydane na tej podstawie, zostało uchylone z dniem 1 stycznia 2018 r. (Dz. U. z 2017 r. poz. 2490), a dla celów statystycznych stosuje się unijną klasyfikację NUTS (rozporządzenie (WE) nr 1059/2003), zaś dla rejestrów urzędowych rejestr TERYT (art. 47 ustawy o statystyce publicznej). Nawet niezależnie od późniejszej przebudowy art. 40 tej ustawy i jej przepisów przejściowych żaden przepis nie utrzymuje uchylonej nomenklatury NTS ani nie przekierowuje odesłania z ustawy EMAS.",
+   "cytaty": [
+    {
+     "tekst": "numer w rejestrze EMAS, składający się z oznaczenia „PL”, spacji, oznaczenia województwa zgodnego z nomenklaturą określoną w przepisach wydanych na podstawie art. 40 ust. 2 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2022 r. poz. 459 i 830), poziomej kreski, trzycyfrowego numeru porządkowego właściwego dla województwa, w którym mieści się siedziba organizacji, oraz liczby porządkowej rejestru EMAS;",
+     "akt": "DU/2011/1060",
+     "jednostka": "art. 5 ust. 2 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja prawidłowo opiera numerację na stabilnym systemie TERYT i zachowuje dotychczasowe numery w przepisie przejściowym, wymagając jedynie weryfikacji aktualnego publikatora przy składaniu projektu.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 10 odsyła do prowadzenia akredytacji weryfikatorów środowiskowych przez PCA zgodnie z ustawą z dnia 30 sierpnia 2002 r. o systemie oceny zgodności. Tymczasem rozdziały 4 i 5 tej ustawy, regulujące akredytację i status PCA, zostały uchylone przez art. 102 ustawy z dnia 13 kwietnia 2016 r. o systemach oceny zgodności i nadzoru rynku, która przejęła tę materię (rozdziały 4 i 6). Ustawa z 2016 r. nie znowelizowała art. 10 ustawy EMAS ani nie zawiera ogólnej normy przekierowującej odesłania do ustawy z 2002 r. na ustawę z 2016 r., gdyż ustawa z 2002 r. nadal obowiązuje w pozostałym zakresie. Rozporządzenie (WE) nr 1221/2009 nie zamyka luki, ponieważ krajowe kwestie proceduralne, opłaty oraz tryb odwoławczy przed Komitetem Odwoławczym PCA wymagają podstawy w prawie krajowym, a zakres podmiotowy ustawy z 2016 r. wymaga odpowiedniego dostosowania do weryfikatorów EMAS.",
+   "cytaty": [
+    {
+     "tekst": "Polskie Centrum Akredytacji prowadzi akredytację weryfikatorów środowiskowych zgodnie z przepisami ustawy z dnia 30 sierpnia 2002 r. o systemie oceny zgodności (Dz. U. z 2021 r. poz. 1344 oraz z 2022 r. poz. 974) oraz przepisami rozporządzenia (WE) nr 1221/2009.",
+     "akt": "DU/2011/1060",
+     "jednostka": "art. 10",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Ograniczenie odesłania wyłącznie do rozdziału 4 ustawy z 2016 r. pomija zawarte w jej rozdziale 6 przepisy o opłatach za akredytację oraz o organizacji Komitetu Odwoławczego PCA, a art. 2 nie reguluje postępowań akredytacyjnych będących w toku.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 147.9,
+ "tokeny_wejscia": 25163,
+ "tokeny_wyjscia": 22756,
+ "wyciag": false,
+ "proby": 1
+}

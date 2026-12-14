@@ -1,0 +1,147 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2007/1280",
+ "raport": "analizy/DU_2007_1280.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2007_1280.md": "c6d9729b9c717e0522f946f6b174e49e2dd449df9d535f5db77d8fd7f4f5fc27",
+  "dane/ustawy/2007/2007-1280-o-karcie-polaka.md": "8aa8006a313e53b47131426748d52b2055471dd41dc0f1ef890ca84f7cc5f3e8",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Tekst ustawy przewiduje w art. 19a ust. 4 decyzję o odmowie przedłużenia ważności Karty Polaka oraz w art. 19a ust. 1 opiniowanie przez ABW pod kątem art. 19 pkt 5 i 6, ale żaden przepis nie określa przesłanek tej odmowy. Art. 19 odnosi się wyłącznie do odmowy przyznania Karty, a art. 17 ust. 2 nie wskazuje podstaw odmowy ani skutków złożenia wniosku przedwcześnie lub po wygaśnięciu Karty. Test falsyfikacji nie zamyka luki: ani KPA (w tym art. 61a § 1 i art. 105 § 1), ani Prawo konsularne nie tworzą materialnych podstaw odmowy, zaś art. 20 ust. 1 pkt 2 wymaga odrębnego postępowania o unieważnienie i nie obejmuje fałszerstwa w postępowaniu o przedłużenie, ponieważ art. 19 pkt 2 mówi tylko o przyznaniu.",
+   "cytaty": [
+    {
+     "tekst": "Konsul lub w przypadku, o którym mowa w art. 12 ust. 4 – wojewoda, wydaje decyzję o odmowie przyznania Karty Polaka w przypadku, gdy:",
+     "akt": "DU/2007/1280",
+     "jednostka": "art. 19",
+     "zgodny": true
+    },
+    {
+     "tekst": "wydaje decyzję o przyznaniu albo odmowie przyznania Karty Polaka lub decyzję o przedłużeniu ważności Karty Polaka albo odmowie przedłużenia jej ważności",
+     "akt": "DU/2007/1280",
+     "jednostka": "art. 19a ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli posiadacz Karty Polaka złoży wniosek o przedłużenie jej ważności, ważność Karty Polaka jest przedłużana na okres kolejnych 10 lat. Wniosek może zostać złożony nie wcześniej niż 6 miesięcy przed upływem terminu jej ważności.",
+     "akt": "DU/2007/1280",
+     "jednostka": "art. 17 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Nowy przepis należy dodać po art. 19a zamiast po art. 19, dostosować odesłanie do art. 19 pkt 2 (obejmującego obecnie tylko postępowanie o przyznanie) oraz uregulować naruszenie 3-miesięcznego terminu z art. 17 ust. 4.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 2 ust. 2 łączy pkt 1–3 spójnikiem „lub”, przez co literalnie stanowi tautologię: obywatel polski spełnia pkt 2 (nie ma zezwolenia na pobyt stały), a cudzoziemiec z pobytem stałym spełnia pkt 1 (nie ma obywatelstwa polskiego). Jednocześnie bezwzględny art. 19 pkt 4 nakazuje odmowę w obu tych przypadkach, a art. 20 ust. 1a wiąże z nimi utratę ważności Karty z mocy prawa. Chociaż art. 19 pkt 4 zapewnia prawidłowy wynik postępowania, nie usuwa wewnętrznej sprzeczności ani mylącej redakcji art. 2 ust. 2 i skorelowanego z nim art. 13 ust. 2. Wada stanowi rzeczywisty błąd logiczny w tekście ustawy, lecz bez wpływu na ostateczny krąg uprawnionych.",
+   "cytaty": [
+    {
+     "tekst": "nieposiadającej w dniu złożenia wniosku o wydanie Karty Polaka oraz w dniu przyznania Karty Polaka obywatelstwa polskiego lub",
+     "akt": "DU/2007/1280",
+     "jednostka": "art. 2 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nieposiadającej zezwolenia na pobyt stały na terytorium Rzeczypospolitej Polskiej, lub",
+     "akt": "DU/2007/1280",
+     "jednostka": "art. 2 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wnioskodawca nabył obywatelstwo polskie albo uzyskał zezwolenie na pobyt stały na terytorium Rzeczypospolitej Polskiej;",
+     "akt": "DU/2007/1280",
+     "jednostka": "art. 19 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowane brzmienie usuwa błędną alternatywę i zbędny pkt 3 bez wykluczania bezpaństwowców oraz ujednolica terminologię z art. 12 ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 24 ust. 3 ustanawia dziesięcioletni okres przechowywania danych w rejestrach, ale nie określa zdarzenia początkowego ani nie przesądza, czy obejmuje rejestr świadczeń pieniężnych z art. 23 ust. 2a. Zderza się to z art. 17 ust. 2 (przedłużanie Karty) oraz art. 17 ust. 2a (Karta na czas nieoznaczony dla osób powyżej 65 lat): liczenie terminu od wpisu prowadziłoby do usuwania danych ważnych Kart i paraliżowało weryfikację z art. 24 ust. 1–1a, a liczenie od wygaśnięcia – do przechowywania bez końca. Luki nie zamykają inne przepisy ustawy (art. 23 ust. 2d odsyła wyłącznie do trybu udostępniania), RODO ani rozporządzenie z art. 24 ust. 2, które w świetle art. 51 ust. 5 i art. 92 ust. 1 Konstytucji nie może samodzielnie wyznaczać okresu retencji danych.",
+   "cytaty": [
+    {
+     "tekst": "Ustala się dziesięcioletni okres przechowywania danych w rejestrach.",
+     "akt": "DU/2007/1280",
+     "jednostka": "art. 24 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Karta Polaka przyznana osobie, która ukończyła 65 lat, jest ważna na czas nieoznaczony.",
+     "akt": "DU/2007/1280",
+     "jednostka": "art. 17 ust. 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wojewoda oraz minister właściwy do spraw wewnętrznych prowadzą w systemie teleinformatycznym, każdy w zakresie swojej właściwości, rejestr złożonych wniosków o przyznanie świadczenia pieniężnego oraz decyzji i postanowień wydanych w tych sprawach.",
+     "akt": "DU/2007/1280",
+     "jednostka": "art. 23 ust. 2a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany pkt 1 nadal nie określa zdarzenia kończącego przechowywanie danych dla bezterminowej Karty z art. 17 ust. 2a (np. śmierci posiadacza), a pkt 4 nieprecyzyjnie używa spójnika „albo” i pomija wnioski pozostawione bez rozpoznania oraz skargi do sądu administracyjnego.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 20 ust. 1a przewiduje wygaśnięcie Karty Polaka z mocy prawa zarówno wskutek uzyskania zezwolenia na pobyt stały, jak i nabycia obywatelstwa polskiego, które może nastąpić bezpośrednio bez pobytu stałego (np. w trybie nadania wspieranym przez art. 5a). Tymczasem art. 16 ust. 4 utrzymuje fikcję posiadania Karty dla potrzeb wniosku z art. 16 ust. 1 wyłącznie przy „pozwoleniu na pobyt stały” (używając przy tym niespójnej nazwy wobec „zezwolenia” w art. 2 ust. 2 pkt 2, art. 19 pkt 4 i art. 20 ust. 1a). Luki nie zamyka ustawa o obywatelstwie polskim (art. 7 ust. 2 i art. 8), ponieważ nabycie obywatelstwa przez jednego rodzica nie rozciąga się automatycznie na małoletniego przy braku zgody drugiego rodzica lub 16-latka.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli rodzic małoletniego posiadał Kartę Polaka, ale utraciła ona ważność z powodu uzyskania pozwolenia na pobyt stały, przepis ust. 1 stosuje się tak, jakby rodzic posiadał kartę.",
+     "akt": "DU/2007/1280",
+     "jednostka": "art. 16 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli posiadacz Karty Polaka nabył obywatelstwo polskie albo uzyskał zezwolenie na pobyt stały na terytorium Rzeczypospolitej Polskiej, posiadana przez niego Karta Polaka traci ważność z mocy prawa z dniem wydania dokumentu potwierdzającego nabycie obywatelstwa polskiego albo uzyskania zezwolenia na pobyt stały.",
+     "akt": "DU/2007/1280",
+     "jednostka": "art. 20 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Posiadacz Karty Polaka jest zwolniony z opłat konsularnych za przyjęcie wniosku i opracowanie dokumentacji w sprawie o nadanie obywatelstwa polskiego.",
+     "akt": "DU/2007/1280",
+     "jednostka": "art. 5a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Odesłanie do art. 20 ust. 1a zamyka lukę i ujednolica terminologię, przy zachowaniu wykluczenia z art. 19 pkt 4 wobec małoletniego, który sam nabył obywatelstwo polskie lub zezwolenie na pobyt stały.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 141.8,
+ "tokeny_wejscia": 30625,
+ "tokeny_wyjscia": 21392,
+ "wyciag": false,
+ "proby": 1
+}

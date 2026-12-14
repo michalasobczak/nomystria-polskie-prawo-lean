@@ -1,0 +1,110 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2007/343",
+ "raport": "analizy/DU_2007_343.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2007_343.md": "3c19303e1247ebee164c1ed78d9000270aae4b3e8f1036aadeee727f255b4204",
+  "dane/ustawy/2007/2007-0343-o-zapasach-ropy-naftowej-produktow-naftowych-i-gazu-ziemnego-oraz-zasadach-poste.md": "264750451596bf67845f5b5a18cc45397b88178a8a5024df22c155ba08958b1e",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 63 ust. 4b uzależnia górną granicę kary pieniężnej dla osoby kierującej działalnością przedsiębiorstwa lub podmiotu z art. 31 ust. 1 od „300 % przeciętnego wynagrodzenia tej osoby”, nie określając okresu rozliczeniowego (miesiąc, kwartał, rok), sposobu wyliczenia średniej ani zasady zastępczej dla osób niepobierających wynagrodzenia (np. przedsiębiorcy będącego osobą fizyczną czy nieodpłatnego członka zarządu). Sąsiedni art. 63 ust. 4a posługuje się precyzyjnym miernikiem przeciętnego miesięcznego wynagrodzenia w sektorze przedsiębiorstw, co uwypukla brak w ust. 4b. Luki tej nie zamykają dział IVa KPA (regulujący dyrektywy wymiaru, a nie ustawowe maksimum sankcji), Ordynacja podatkowa ani Kodeks pracy, który nie obejmuje wszystkich form zarządzania przedsiębiorstwem.",
+   "cytaty": [
+    {
+     "tekst": "Niezależnie od kary, o której mowa w ust. 1 pkt 6a i 6aa, minister właściwy do spraw gospodarki surowcami energetycznymi może nałożyć także karę pieniężną na osobę kierującą działalnością przedsiębiorstwa lub podmiotu, o którym mowa w art. 31 ust. 1, z tym że kara ta może być wymierzona w kwocie niewiększej niż 300 % przeciętnego wynagrodzenia tej osoby.",
+     "akt": "DU/2007/343",
+     "jednostka": "art. 63 ust. 4b",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 1 pkt 6a i 6aa, kara pieniężna wynosi od dziesięciokrotnego do trzydziestokrotnego przeciętnego miesięcznego wynagrodzenia w sektorze przedsiębiorstw, obowiązującego w kwartale, w którym nastąpiło niedopełnienie obowiązku.",
+     "akt": "DU/2007/343",
+     "jednostka": "art. 63 ust. 4a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Odesłanie do zasad obliczania ekwiwalentu za urlop wypoczynkowy zakłada stosunek pracy, więc przy osobach zarządzających na podstawie powołania lub kontraktu menedżerskiego wymaga doprecyzowania, aby uniknąć niejasności co do stosowania reguły zastępczej.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 21b ust. 7 nakłada na poprzedniego producenta lub handlowca obowiązek przekazania producentowi gazu płynnego (LPG) oświadczenia o obliczeniu i zapłacie opłaty zapasowej „w przypadku, o którym mowa w ust. 3”. Tymczasem art. 21b ust. 3 dotyczy wyłącznie paliw z wyłączeniem LPG, a właściwym przepisem dla LPG jest art. 21b ust. 6. Żaden inny przepis ustawy ani odesłanie do Ordynacji podatkowej z art. 21b ust. 13 nie ustanawia odrębnego obowiązku wystawienia takiego oświadczenia. Choć wykładnia celowościowa i dalsza treść ust. 7 (wskazująca wprost na LPG) pozwalają skorygować błąd w praktyce, wadliwe odesłanie w normie nakładającej obowiązek związany z daniną publiczną stanowi rzeczywistą wadę tekstu.",
+   "cytaty": [
+    {
+     "tekst": "Producent paliw, z wyłączeniem gazu płynnego (LPG), przetwarzający je poprzez procesy mieszania, które nabył od poprzedniego producenta lub handlowca",
+     "akt": "DU/2007/343",
+     "jednostka": "art. 21b ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Producent gazu płynnego (LPG), przetwarzający go poprzez procesy mieszania, który nabył od poprzedniego producenta lub handlowca gaz płynny (LPG)",
+     "akt": "DU/2007/343",
+     "jednostka": "art. 21b ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 3, poprzedni producent lub handlowiec przekazuje producentowi gazu płynnego (LPG), przetwarzającemu go przez procesy mieszania oświadczenie o obliczeniu i zapłacie opłaty zapasowej zawierające w szczególności:",
+     "akt": "DU/2007/343",
+     "jednostka": "art. 21b ust. 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie i zgodnie z zasadami techniki prawodawczej zastępuje błędne odesłanie do ust. 3 odesłaniem do ust. 6 we wprowadzeniu do wyliczenia.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "ODRZUCAM",
+   "uzasadnienie": "Znalezisko pomija art. 6a ustawy z dnia 6 kwietnia 1990 r. o Policji, który ustanawia ogólne domniemanie właściwości rzeczowej: w postępowaniu administracyjnym, w sprawach związanych z wykonywaniem zadań i kompetencji Policji, jeżeli ustawy nie stanowią inaczej, organem właściwym jest komendant powiatowy (miejski) Policji (a na obszarze m.st. Warszawy – komendant rejonowy Policji). Ponieważ art. 64 ust. 1 pkt 4 i ust. 5 nie wskazują innego organu Policji, a art. 43 ust. 2 pkt 2 dotyczy wyłącznie uprawnień kontrolnych, domniemanie z art. 6a ustawy o Policji zamyka rzekomą lukę kompetencyjną. Właściwość miejscową wyznacza art. 21 KPA, zaś organem odwoławczym jest organ wyższego stopnia (komendant wojewódzki Policji, a w Warszawie Komendant Stołeczny Policji) na podstawie art. 127 § 2 w zw. z art. 17 pkt 3 KPA.",
+   "cytaty": [
+    {
+     "tekst": "pkt 10 i pkt 12 lit. a oraz pkt 13–15 – wymierza właściwy organ Policji;",
+     "akt": "DU/2007/343",
+     "jednostka": "art. 64 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściwy organ Policji wymierza kary, o których mowa w art. 63 ust. 1 pkt 10, pkt 12 lit. a oraz pkt 13–15, w drodze decyzji.",
+     "akt": "DU/2007/343",
+     "jednostka": "art. 64 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "wojewódzki komendant Policji lub wójt, burmistrz lub prezydent miasta, w zakresie ograniczeń, o których mowa w art. 41.",
+     "akt": "DU/2007/343",
+     "jednostka": "art. 43 ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": true,
+   "waga": "zawyzona",
+   "istotnosc": "nieistotne",
+   "propozycja": "bledna",
+   "uwaga_do_propozycji": "Propozycja jest zbędna wobec domniemania z art. 6a ustawy o Policji i bez uzasadnienia przenosi pierwszoinstancyjne wymierzanie nawet drobnych kar (500–1000 zł z art. 63 ust. 1 pkt 12 lit. a) na komendanta wojewódzkiego Policji, a odwołania na Komendanta Głównego Policji.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 119.1,
+ "tokeny_wejscia": 35101,
+ "tokeny_wyjscia": 18054,
+ "wyciag": true,
+ "proby": 1
+}

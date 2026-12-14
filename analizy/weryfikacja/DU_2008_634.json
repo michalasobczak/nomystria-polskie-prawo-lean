@@ -1,0 +1,110 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2008/634",
+ "raport": "analizy/DU_2008_634.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2008_634.md": "1ad098797dec65f6ce23e8b791e287c1f9bb78c10acfbc8377285b5a8f71570f",
+  "dane/ustawy/2008/2008-0634-o-agencji-restrukturyzacji-i-modernizacji-rolnictwa.md": "ba9263de57aa5605c0c8f113134387aae7cdae8bde44e59c82742eefa6827d7d",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Art. 10c ust. 7 pkt 2 lit. b rzeczywiście odsyła do przepisów wydanych na podstawie art. 18 pkt 3 ustawy o informatyzacji. Jednak rozstrzygnięcie, czy od 23 lutego 2027 r. powstanie luka, wymaga sprawdzenia aktów spoza dostarczonego tekstu: nowelizacji Dz. U. z 2025 r. poz. 1158 oraz pełnego brzmienia ustawy o informatyzacji. Bez ich lektury nie można potwierdzić dokładnej daty wejścia w życie i brzmienia nowego art. 18 (samo znalezisko wskazuje na zniekształconą adnotację), ani wykluczyć, że Dz. U. z 2025 r. poz. 1158 zawiera przepisy przejściowe utrzymujące dotychczasowe rozporządzenie lub przekierowujące odesłania, albo nowelizuje ustawę o ARiMR z odroczonym terminem wejścia w życie.",
+   "cytaty": [
+    {
+     "tekst": "i opatrzonych przez tę osobę podpisem własnoręcznym, zapisane w formacie określonym w przepisach wydanych na podstawie art. 18 pkt 3 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów",
+     "akt": "DU/2008/634",
+     "jednostka": "art. 10c ust. 7 pkt 2 lit. b",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zastąpienie odesłania do art. 18 pkt 3 odesłaniem do art. 18 działałoby już przed 23 lutego 2027 r., więc zbędny i wadliwy legislacyjnie jest warunkowy jednodniowy termin wejścia w życie.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 40 ust. 1 zdanie drugie wyłącza art. 239 ustawy o finansach publicznych z 2005 r., która utraciła moc 1 stycznia 2010 r. (przypis 7). Ustawa wprowadzająca z 2009 r. nie zawiera ogólnej reguły przekierowania odesłań na nową ustawę o finansach publicznych, której art. 49 ust. 2 nakłada na ministra właściwego do spraw aktywów państwowych obowiązek przejęcia akcji i udziałów państwowych osób prawnych (art. 2 ust. 1 ustawy o ARiMR, art. 9 pkt 14 u.f.p.) bez zastrzeżenia odrębnych ustaw. Potrzebę wyraźnego wyłączenia potwierdza a contrario art. 21a ust. 3. Waga jest jednak zawyżona z uwagi na zamknięty, historyczny zakres art. 40 i brak potwierdzenia, że Agencja nadal posiada takie akcje lub udziały.",
+   "cytaty": [
+    {
+     "tekst": "Przepisu art. 239 ustawy z dnia 30 czerwca 2005 r. o finansach publicznych",
+     "akt": "DU/2008/634",
+     "jednostka": "art. 40 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa utraciła moc na podstawie art. 85 ustawy z dnia 27 sierpnia 2009 r. – Przepisy wprowadzające ustawę o finansach publicznych",
+     "akt": "DU/2008/634",
+     "jednostka": "przypis 7 do art. 40 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Agencja może posiadać i obejmować udziały w spółce. Przepisu art. 49 ust. 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, 1844 i 1846 oraz z 2026 r. poz. 426, 635 i 680) nie stosuje się.",
+     "akt": "DU/2008/634",
+     "jednostka": "art. 21a ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Przed złożeniem projektu należy wybrać jeden wariant na podstawie stanu posiadania akcji i udziałów przez Agencję, a w wariancie nowelizującym pominąć zbędny adres publikacyjny ustawy o finansach publicznych przywołany już w art. 21a ust. 3.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy i nie zamyka jej żaden inny przepis. Art. 39a ust. 2 przyznaje prawo do umorzenia samych odsetek osobom niespełniającym przesłanek z ust. 1, a więc także niemającym prawa do emerytury lub renty. Mimo to art. 39a ust. 6 pkt 1 nakazuje dołączać dokumenty potwierdzające prawo do takiego świadczenia do obu wniosków (ust. 1 i 2), bez zawężenia zastosowanego w sąsiednim pkt 2. Ponieważ umorzenie następuje w formie cywilnoprawnego oświadczenia (art. 39a ust. 7 i 9), KPA nie ma zastosowania (art. 10a ust. 1, art. 1 pkt 1 KPA). Choć wykładnia celowościowa łagodzi problem, literalna sprzeczność utrudnia dochodzenie obowiązkowego umorzenia.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli warunki, o których mowa w ust. 1, nie są spełnione, wierzytelności, o których mowa w art. 39, podlegają umorzeniu na wniosek osoby, która była stroną umowy o kredyt udzielony ze środków Funduszu Restrukturyzacji i Oddłużenia Rolnictwa, umowy o spłatę zrestrukturyzowanego długu, umowy o kredyt udzielony ze środków budżetowych lub umowy o kredyt z gwarancją Ministerstwa Rolnictwa i Gospodarki Żywnościowej, albo jej następcy prawnego, jeżeli wyłączną wierzytelnością jest wierzytelność z tytułu odsetek.",
+     "akt": "DU/2008/634",
+     "jednostka": "art. 39a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wniosków, o których mowa w ust. 1 i 2, dołącza się:",
+     "akt": "DU/2008/634",
+     "jednostka": "art. 39a ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "dokumenty potwierdzające ustalenie prawa do emerytury lub renty z tytułu niezdolności do pracy na podstawie przepisów o ubezpieczeniu społecznym rolników lub prawa do emerytury lub renty z tytułu niezdolności do pracy z Funduszu Ubezpieczeń Społecznych;",
+     "akt": "DU/2008/634",
+     "jednostka": "art. 39a ust. 6 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umorzenie wierzytelności, o których mowa w art. 39, następuje na podstawie złożonego na piśmie oświadczenia Prezesa Agencji.",
+     "akt": "DU/2008/634",
+     "jednostka": "art. 39a ust. 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie zawęża wymóg załącznika do wniosku z ust. 1 w konwencji redakcyjnej przyjętej już w art. 39a ust. 6 pkt 2.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 133.3,
+ "tokeny_wejscia": 46247,
+ "tokeny_wyjscia": 20115,
+ "wyciag": false,
+ "proby": 1
+}

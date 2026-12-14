@@ -1,0 +1,116 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2007/1219",
+ "raport": "analizy/DU_2007_1219.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2007_1219.md": "ca465ba42a87472815842d8166df6b5dd1f7b9ed8ed88d41f10d0690a8ea34ef",
+  "dane/ustawy/2007/2007-1219-o-przygotowaniu-finalowego-turnieju-mistrzostw-europy-w-pilce-noznej-uefa-euro-2.md": "5a491f55faa0cdaa7eb76cae6a5102d8e619c657dd99a5d43d3d4aebb75961dd",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy: po uchyleniu art. 8 ust. 1 przepisy art. 8 ust. 2 i 3 zawierają puste odesłanie, przez co nie określają zakresu uprawnień wykonywanych „wyłącznie” przez prezydenta miasta albo zarząd województwa śląskiego. Luki tej nie zamykają przepisy ogólne: art. 156 KSH (stosowany przez art. 16 ustawy) nie wskazuje organu jednostki samorządu terytorialnego, a art. 12 ust. 4 ustawy o gospodarce komunalnej powierza organowi wykonawczemu funkcję zgromadzenia wspólników, lecz nie przesądza relacji słowa „wyłącznie” z art. 8 ust. 2 i 3 do kompetencji rady gminy (art. 18 ust. 2 pkt 9 lit. f i g u.s.g.) ani sejmiku województwa (art. 18 pkt 19 lit. e u.s.w.), m.in. przy rozwiązaniu spółki lub zbyciu udziałów. Problem pozostaje aktualny wobec spółek celowych zarządzających obiektami na podstawie art. 11 ust. 3.",
+   "cytaty": [
+    {
+     "tekst": "Art. 8. 1. (uchylony)",
+     "akt": "DU/2007/1219",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W stosunku do spółki celowej utworzonej przez miasta, o których mowa w art. 7 ust. 6, uprawnienia, o których mowa w ust. 1, wykonuje wyłącznie prezydent miasta.",
+     "akt": "DU/2007/1219",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W stosunku do spółki celowej utworzonej przez województwo śląskie uprawnienia, o których mowa w ust. 1, wykonuje wyłącznie zarząd województwa śląskiego.",
+     "akt": "DU/2007/1219",
+     "jednostka": "art. 8 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Spółki celowej nie rozwiązuje się, jeżeli Skarb Państwa albo podmiot, o którym mowa w art. 7 ust. 6, powierzył spółce celowej przez siebie utworzonej zarządzanie obiektami budowlanymi powstałymi w wyniku realizacji przedsięwzięć Euro 2012.",
+     "akt": "DU/2007/1219",
+     "jednostka": "art. 11 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Wariant podstawowy powinien wprost rozstrzygnąć relację słowa „wyłącznie” do kompetencji rady gminy i sejmiku województwa (oraz art. 12 ust. 4 u.g.k.), a wariant alternatywny powinien uchylać cały art. 8 zamiast samych ust. 2 i 3.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Oba przepisy zawierają nieaktualne odesłania do ustaw, które utraciły moc: art. 17 ust. 4 wyłącza stosowanie uchylonej ustawy z 29 stycznia 2004 r. – Prawo zamówień publicznych (uchylonej art. 89 Przepisów wprowadzających Pzp z 2019 r. bez ogólnej klauzuli przeliczeniowej dla odesłań), a art. 24i przyznaje właściwość w sprawach pozwoleń wodnoprawnych marszałkowi województwa i staroście oraz odsyła do uchylonego Prawa wodnego z 2001 r. (art. 573 Prawa wodnego z 2017 r.). Obowiązujące Prawo wodne (art. 397 ust. 1) powierza wydawanie zgód wodnoprawnych organom Wód Polskich i nie zawiera ogólnej normy przenoszącej na nie kompetencji wskazanych w nienowelizowanych specustawach. Wada dotyczy właściwości organów i zakresu wyłączenia Pzp, nie jest więc czysto redakcyjna, lecz jej praktyczne znaczenie po zakończeniu EURO 2012 jest ograniczone, co uzasadnia niską wagę.",
+   "cytaty": [
+    {
+     "tekst": "Do powierzenia spółce celowej zadań związanych z przygotowaniem lub wykonaniem przedsięwzięć Euro 2012 określonych w rozporządzeniu wydanym na podstawie art. 4 ust. 1 nie stosuje się przepisów ustawy z dnia 29 stycznia 2004 r. – Prawo zamówień publicznych (Dz. U. z 2019 r. poz. 1843 oraz z 2020 r. poz. 1086).",
+     "akt": "DU/2007/1219",
+     "jednostka": "art. 17 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli realizacja przedsięwzięcia Euro 2012 wymaga wydania pozwolenia wodnoprawnego, odpowiednio marszałek województwa albo starosta wydają to pozwolenie w terminie nie dłuższym niż 30 dni od dnia złożenia wniosku o jego wydanie. Dla ustalenia stanu prawnego nieruchomości, o których mowa w art. 132 ust. 2 pkt 2 lit. c ustawy z dnia 18 lipca 2001 r. – Prawo wodne (Dz. U. z 2017 r. poz. 1121), siedziby i adresy właścicieli tych nieruchomości określa się według katastru nieruchomości.",
+     "akt": "DU/2007/1219",
+     "jednostka": "art. 24i",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W propozycji brzmienia art. 24i należy użyć pełnej nazwy „Państwowego Gospodarstwa Wodnego Wody Polskie” zamiast niezdefiniowanego w ustawie skrótu „Wód Polskich” (oraz poprawić formułę pkt 1 na „w art. 17 ust. 4 otrzymuje brzmienie:”), przy czym wariant alternatywny jest bezpieczniejszy ze względu na wątpliwą dziś potrzebę wyłączenia Pzp.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada terminologiczna wynika wprost z tekstu: art. 9 ust. 3 wskazuje „ministra właściwego do spraw sportu”, podczas gdy ustawa o działach administracji rządowej nie zna działu „sport” (art. 5 pkt 10 wymienia dział „kultura fizyczna”, a art. 15 pkt 1 zalicza do niego sprawy sportu), zaś sama ustawa w pozostałych przepisach (art. 7 ust. 2, art. 13 ust. 4 pkt 4, art. 17 ust. 1, art. 18 ust. 2 pkt 1, art. 19) używa poprawnej nazwy „minister właściwy do spraw kultury fizycznej”. Opisany w znalezisku scenariusz rozdzielenia spraw sportu od reszty działu rozporządzeniem Prezesa Rady Ministrów jest jednak prawnie niemożliwy (art. 4 ust. 2–4 ustawy o działach i art. 33 ust. 1–1a ustawy o Radzie Ministrów nie pozwalają dzielić działu). Ponieważ wykładnia jednoznacznie wskazuje właściwego ministra, wada ma charakter czysto redakcyjny i nie wywołuje realnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "W skład rady nadzorczej spółki celowej wchodzi osoba zgłoszona przez ministra właściwego do spraw finansów publicznych oraz osoba zgłoszona przez ministra właściwego do spraw sportu.",
+     "akt": "DU/2007/1219",
+     "jednostka": "art. 9 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Oświadczenie woli o utworzeniu spółki celowej i objęciu udziału albo udziałów w tej spółce składa w imieniu Skarbu Państwa minister właściwy do spraw kultury fizycznej, w formie aktu notarialnego.",
+     "akt": "DU/2007/1219",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Powierzenie spółce celowej zadań związanych z przygotowaniem lub wykonywaniem albo koordynowaniem i kontrolą przedsięwzięć Euro 2012 oraz innych przygotowań do finałowego turnieju Mistrzostw Europy w Piłce Nożnej UEFA EURO 2012 następuje w drodze umowy zawartej pomiędzy ministrem właściwym do spraw kultury fizycznej a spółką celową.",
+     "akt": "DU/2007/1219",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie i zwięźle ujednolica terminologię z pozostałymi przepisami ustawy oraz ustawą o działach administracji rządowej, wymagając jedynie dodania formuły wstępnej ze wskazaniem zmienianej ustawy w razie przygotowania odrębnego projektu.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 156.4,
+ "tokeny_wejscia": 31884,
+ "tokeny_wyjscia": 24114,
+ "wyciag": false,
+ "proby": 1
+}

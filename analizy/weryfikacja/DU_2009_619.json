@@ -1,0 +1,78 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2009/619",
+ "raport": "analizy/DU_2009_619.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-14",
+ "sha256": {
+  "analizy/DU_2009_619.md": "c74acc4b72e2d80e6c498bdff6570e042d37f7dc614691af13f47a9f6b043dee",
+  "dane/ustawy/2009/2009-0619-o-wspieraniu-zrownowazonego-rozwoju-sektora-rybackiego-z-udzialem-europejskiego.md": "e557785662452826635f8221c2453b986f17953158ba45335b275e0b3012786d",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Błąd odesłania wewnętrznego w art. 27 ust. 2 pkt 2 rzeczywiście występuje w tekście ustawy. Przepis ten dotyczy m.in. nadpłaty ponad kwotę określoną w decyzji, lecz odsyła do art. 9 pkt 4 lit. b, który reguluje przyznawanie pomocy na podstawie umowy o dofinansowanie, podczas gdy decyzję przewiduje art. 9 pkt 4 lit. a (na co konsekwentnie wskazują art. 12 ust. 1 pkt 2 i art. 21 pkt 3). Żaden inny przepis nie zmienia treści tego odesłania, więc wada redakcyjna istnieje. Jednocześnie test falsyfikacji potwierdza ocenę z samego znaleziska, że wada nie rodzi realnych skutków dla adresatów: katalog z art. 27 ust. 2 jest otwarty („w szczególności”), przepis obejmuje też pomoc wypłaconą bez podstawy prawnej, a art. 27 ust. 3 odsyła do ustawy o finansach publicznych (art. 207 ust. 1 pkt 3), zapewniającej samodzielną podstawę zwrotu.",
+   "cytaty": [
+    {
+     "tekst": "2) wypłacona bez podstawy prawnej lub w wysokości wyższej niż określona na realizację operacji w umowie o dofinansowanie lub w decyzji, o której mowa w art. 9 pkt 4 lit. b;",
+     "akt": "DU/2009/619",
+     "jednostka": "art. 27 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "a) decyzji – w przypadku środków, o których mowa w art. 3 pkt 1 lit. a i b oraz",
+     "akt": "DU/2009/619",
+     "jednostka": "art. 9 pkt 4 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "b) umowy o dofinansowanie – w przypadku środków, o których mowa w art. 3:",
+     "akt": "DU/2009/619",
+     "jednostka": "art. 9 pkt 4 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) wypłacie premii lub rekompensaty określonej w decyzji, o której mowa w art. 9 pkt 4 lit. a.",
+     "akt": "DU/2009/619",
+     "jednostka": "art. 12 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) decyzji, o której mowa w art. 9 pkt 4 lit. a – zgodnie z terminami wypłaty pomocy ustalonymi w tej decyzji.",
+     "akt": "DU/2009/619",
+     "jednostka": "art. 21 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Pomocą pobraną nienależnie, jest w szczególności pomoc:",
+     "akt": "DU/2009/619",
+     "jednostka": "art. 27 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Do pomocy pobranej nienależnie lub wykorzystanej niezgodnie z przeznaczeniem stosuje się przepisy ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2021 r. poz. 305) dotyczące zwrotu środków pochodzących z budżetu Unii Europejskiej i innych środków pochodzących ze źródeł zagranicznych, które nie podlegają zwrotowi.",
+     "akt": "DU/2009/619",
+     "jednostka": "art. 27 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 7,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie i precyzyjnie usuwa błędne odesłanie zgodnie z zasadami techniki prawodawczej, wymagając jedynie weryfikacji aktualnego publikatora przy ewentualnym włączeniu do nowelizacji.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 65.2,
+ "tokeny_wejscia": 27045,
+ "tokeny_wyjscia": 8620,
+ "wyciag": false,
+ "proby": 1
+}
