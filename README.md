@@ -950,3 +950,23 @@ Do 2026-12-08 Nomystria była projektem „prawa, które da się sprawdzić jak 
 - Kod i prompty (`lean/generator/`, definicje Lean w `lean/Nomystria.lean` i `lean/Nomystria/Podstawy.lean`, `narzedzia/`, `prompty/`): [MIT](LICENSE).
 - Teksty ustaw w `dane/` nie podlegają prawu autorskiemu (art. 4 pkt 1 ustawy o prawie autorskim i prawach pokrewnych). Konwersja do Markdown, `dane/indeks.csv` oraz pliki wygenerowane w `lean/Nomystria/Akty/`, `lean/Nomystria/Odeslania/` i `lean/wyniki/`: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.pl).
 - Analizy w `analizy/`, specyfikacje w `specs/` i dokumentacja: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pl).
+
+## Jak cytować repozytorium?
+
+Proponowane cytowanie:
+
+> Sobczak, Michał. *Nomystria: automatyczna analiza polskiego prawa za pomocą AI*. GitHub, 2026. https://github.com/michalasobczak/nomystria-polskie-prawo-lean (dostęp: 2026-12-15).
+
+W formacie BibTeX:
+
+```bibtex
+@software{sobczak_nomystria_2026,
+  author  = {Sobczak, Michał},
+  title   = {Nomystria: automatyczna analiza polskiego prawa za pomocą AI},
+  year    = {2026},
+  url     = {https://github.com/michalasobczak/nomystria-polskie-prawo-lean},
+  urldate = {2026-12-15}
+}
+```
+
+Jeśli cytujesz konkretne wyniki, wskaż również użyty plik i datę jego stanu. Dla odtwarzalności podaj hash commita lub link do konkretnego commita, ponieważ zawartość repozytorium jest aktualizowana.
