@@ -1,0 +1,159 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2005/728",
+ "raport": "analizy/DU_2005_728.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2005_728.md": "9774333ef83f293bfab4e702ac7581e3850952efea6e4466299e160cde9e0069",
+  "dane/ustawy/2005/2005-0728-o-oplatach-abonamentowych.md": "d35cfe0f0eae0f2c34b114e5d5e8e75da712c38e6f7f1295dd6c27008810f63a",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Sprzeczność wynika wprost z ustawy: art. 2 ust. 3 wiąże powstanie obowiązku opłaty wyłącznie z pierwszym dniem miesiąca po rejestracji odbiornika, natomiast art. 5 ust. 4 zakłada obowiązek bieżącej opłaty „za okres od dnia stwierdzenia” używania niezarejestrowanego odbiornika, mimo że art. 3 ust. 1 i 4 przewidują wyłącznie opłatę miesięczną bez mechanizmu proporcjonalnego liczenia niepełnego miesiąca. Ponadto art. 7 ust. 6 przewiduje jedynie nakaz rejestracji w decyzji, a nie rejestrację z urzędu, więc przy niewykonaniu nakazu lub w toku odwołania powstaje luka co do chwili powstania obowiązku. Ani u.p.e.a. (dotycząca samej egzekucji), ani Ordynacja podatkowa (stosowana w art. 7 ust. 4 tylko do wysokości odsetek), ani ustawa o radiofonii i telewizji tej kolizji nie usuwają.",
+   "cytaty": [
+    {
+     "tekst": "Obowiązek uiszczania opłaty abonamentowej powstaje z pierwszym dniem miesiąca następującego po miesiącu, w którym dokonano rejestracji odbiornika radiofonicznego lub telewizyjnego.",
+     "akt": "DU/2005/728",
+     "jednostka": "art. 2 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uiszczenie opłaty, o której mowa w ust. 3, nie zwalnia od obowiązku uiszczania bieżącej opłaty abonamentowej za okres od dnia stwierdzenia używania niezarejestrowanego odbiornika.",
+     "akt": "DU/2005/728",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Opłatę abonamentową uiszcza się z góry do 25. dnia miesiąca, za który opłata jest należna.",
+     "akt": "DU/2005/728",
+     "jednostka": "art. 3 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku stwierdzenia używania niezarejestrowanego odbiornika radiofonicznego lub telewizyjnego kierownik jednostki operatora wyznaczonego przeprowadzający kontrolę, wydaje decyzję, w której nakazuje rejestrację odbiornika oraz ustala opłatę za używanie niezarejestrowanego odbiornika radiofonicznego lub telewizyjnego, o której mowa w art. 5 ust. 3.",
+     "akt": "DU/2005/728",
+     "jednostka": "art. 7 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Powiązanie obowiązku z samym faktem stwierdzenia niezależnie od rejestracji wymaga doprecyzowania relacji do ostateczności decyzji z art. 7 ust. 6 oraz wprowadzenia rejestracji z urzędu lub dostosowania art. 5 ust. 5, bo bez rejestracji zobowiązany nie może zgłosić wyrejestrowania odbiornika.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z brzmienia art. 3. Ustęp 1 określa sztywne kwoty jako wysokość opłaty „w danym roku kalendarzowym”, mimo że ust. 1a nakazuje ich coroczną waloryzację. Ustępy 2 i 5 odsyłają wyłącznie do ust. 1, pomijając ust. 1a. Przepis nie przesądza przy tym, z której ustawy budżetowej należy brać wskaźnik (do 31 maja nie istnieje ustawa budżetowa na rok następny) ani czy waloryzacja jest kumulatywna oraz czy jej podstawą jest kwota przed czy po zaokrągleniu z ust. 3 albo obniżeniu z ust. 5. Przypis redakcyjny nie ma mocy normatywnej, a żaden przepis ogólny nie uzupełnia tej luki; przy daninie publicznej (art. 217 Konstytucji) mechanizm ustalania stawki powinien wynikać wprost z ustawy.",
+   "cytaty": [
+    {
+     "tekst": "Wysokość miesięcznej opłaty abonamentowej w danym roku kalendarzowym wynosi:",
+     "akt": "DU/2005/728",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kwoty, o których mowa w ust. 1, są waloryzowane w każdym roku średniorocznym wskaźnikiem cen towarów i usług konsumpcyjnych ogółem, ustalonym w ustawie budżetowej.",
+     "akt": "DU/2005/728",
+     "jednostka": "art. 3 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Krajowa Rada Radiofonii i Telewizji do dnia 31 maja każdego roku ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” stawki kwotowe opłat abonamentowych na następny rok kalendarzowy obliczone zgodnie z ust. 1, z zastrzeżeniem ust. 5.",
+     "akt": "DU/2005/728",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Krajowa Rada Radiofonii i Telewizji może określić do dnia 31 lipca każdego roku, w drodze rozporządzenia, niższą niż ustaloną w ust. 1 wysokość opłat abonamentowych na następny rok kalendarzowy",
+     "akt": "DU/2005/728",
+     "jednostka": "art. 3 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga przepisu przejściowego albo aktualizacji kwot bazowych w ust. 1 (ponieważ niezaokrąglone kwoty z roku poprzedniego nie są ogłaszane) oraz poprawy redakcji w pkt 4 („obliczoną zgodnie z ust. 1–3” zamiast „obliczona zgodnie z ust. 1 i 1a”).",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka wynika z tekstu art. 4. Ustęp 3 wiąże początek zwolnienia wyłącznie ze złożeniem oświadczenia i przedstawieniem dokumentów w placówce pocztowej, a dodany ust. 3b dopuszczający przekazanie oświadczenia i skanów na „dedykowany adres poczty elektronicznej” nie odsyła do ust. 3 ani nie wskazuje, czy decyduje data wysłania czy wpływu wiadomości. Ustawa nie określa też, kto i w jaki sposób udostępnia ten adres, a art. 4 ust. 4 nakazuje zgłaszać zmiany w ciągu 30 dni wyłącznie w placówce pocztowej, nawet przy zaprzestaniu ich działania. KPA nie ma zastosowania do czynności materialno-technicznych przed operatorem wyznaczonym, a przepisy KC ani Prawa pocztowego nie określają skutków publicznoprawnych zwolnienia (art. 217 Konstytucji).",
+   "cytaty": [
+    {
+     "tekst": "Zwolnienia określone w ust. 1 pkt 1 i 3–8 przysługują od pierwszego dnia miesiąca następującego po miesiącu, w którym złożono w placówce pocztowej operatora wyznaczonego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2025 r. poz. 366, 820 i 1456) oświadczenie o spełnianiu warunków do korzystania z tych zwolnień i przedstawiono dokumenty potwierdzające uprawnienie do tych zwolnień.",
+     "akt": "DU/2005/728",
+     "jednostka": "art. 4 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W okresie obowiązywania stanu zagrożenia epidemicznego albo stanu epidemii lub w przypadku zaprzestania działania placówek operatora pocztowego świadczącego usługi powszechne oświadczenie o spełnianiu warunków do korzystania ze zwolnień od opłat abonamentowych wraz z cyfrowym odwzorowaniem dokumentów potwierdzających uprawnienie do tych zwolnień może zostać przekazane operatorowi wyznaczonemu na dedykowany adres poczty elektronicznej.",
+     "akt": "DU/2005/728",
+     "jednostka": "art. 4 ust. 3b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoby korzystające ze zwolnień od opłat abonamentowych z wyjątkiem osób, o których mowa w ust. 1 pkt 2, obowiązane są zgłosić placówce pocztowej operatora wyznaczonego, o której mowa w ust. 3, zmiany stanu prawnego lub faktycznego, które mają wpływ na uzyskane zwolnienia, w terminie 30 dni od dnia, w którym taka zmiana nastąpiła.",
+     "akt": "DU/2005/728",
+     "jednostka": "art. 4 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Należy poprawić redakcję pkt 2 (zwrot „zgłosić placówce..., albo w sposób, o którym mowa w ust. 3b” jest niespójny składniowo i odsyła do trybu składania dokumentów na zwolnienie zamiast prostego zawiadomienia operatora) oraz dodać obowiązek potwierdzenia wpływu e-maila.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Zastrzeżenia są w zasadniczej części trafne. W przeciwieństwie do art. 7 ust. 6 i 7, art. 10 nie przesądza formy decyzji administracyjnej (w ust. 3 mówi o „dokumencie”), nie wskazuje organu wydającego i podpisującego rozstrzygnięcie w imieniu kolegialnej KRRiT ani nie określa środka zaskarżenia. W praktyce orzeczniczej część tych braków łagodzi KPA (domniemanie decyzji z art. 1 pkt 1 i art. 104 § 1, terminy z art. 35, PPSA art. 3 § 2 pkt 1 oraz rozszerzająca wykładnia art. 5 § 2 pkt 4 w zw. z art. 127 § 3 KPA), jednak literalnie art. 5 § 2 pkt 4 dotyczy kierowników urzędów, a nie organu kolegialnego. Żaden przepis ogólny nie zamyka też wady art. 10 ust. 3, przerzucającego na dłużnika 14-dniowy obowiązek dostarczenia dokumentu operatorowi bez określenia skutków uchybienia i bez obowiązku zawiadomienia operatora przez KRRiT.",
+   "cytaty": [
+    {
+     "tekst": "W wyjątkowych sytuacjach, jeżeli przemawiają za tym szczególne względy społeczne lub przypadki losowe, Krajowa Rada Radiofonii i Telewizji może umorzyć lub rozłożyć na raty zaległości w płatności opłat abonamentowych, odsetki za zwłokę w ich uiszczaniu, opłatę, o której mowa w art. 5 ust. 3, oraz odsetki za zwłokę w jej uiszczeniu.",
+     "akt": "DU/2005/728",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot zobowiązany do uiszczania opłat abonamentowych składa w placówce pocztowej operatora wyznaczonego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe dokument stwierdzający umorzenie lub rozłożenie na raty należności wymienionych w ust. 1, w terminie 14 dni od dnia jego otrzymania.",
+     "akt": "DU/2005/728",
+     "jednostka": "art. 10 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wydaje decyzję, w której nakazuje rejestrację odbiornika oraz ustala opłatę za używanie niezarejestrowanego odbiornika radiofonicznego lub telewizyjnego, o której mowa w art. 5 ust. 3.",
+     "akt": "DU/2005/728",
+     "jednostka": "art. 7 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzgodnienia art. 10 ust. 1–2 z kompetencją Przewodniczącego KRRiT, rozstrzygnięcia, czy ponowne rozpatrzenie sprawy z ust. 2b wymaga nowej uchwały KRRiT, oraz rezygnacji z warunku ostateczności decyzji w ust. 3, by natychmiastowo wstrzymać egzekucję po korzystnym rozstrzygnięciu (por. art. 130 § 4 KPA).",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 175.5,
+ "tokeny_wejscia": 28147,
+ "tokeny_wyjscia": 27462,
+ "wyciag": false,
+ "proby": 1
+}

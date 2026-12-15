@@ -2,11 +2,13 @@
 
 Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../../specs/S013-weryfikacja-krzyzowa-gemini.md).
 
-- Raporty z wynikiem: 577, bez wyniku (`brak`): 0.
-- Znaleziska ocenione: 1803. Potwierdzone 1734, odrzucone 23 (w tym udokumentowane 22), niepewne 46.
+- Raporty z wynikiem: 583, bez wyniku (`brak`): 0.
+- Znaleziska ocenione: 1820. Potwierdzone 1751, odrzucone 23 (w tym udokumentowane 22), niepewne 46.
 
 | Ustawa | Znaleziska | Potwierdzone / odrzucone / niepewne |
 | --- | --- | --- |
+| DU/2005/1022 | 1 | 1 / 0 / 0 |
+| DU/2005/1111 | 4 | 4 / 0 / 0 |
 | DU/2005/1200 | 1 | 1 / 0 / 0 |
 | DU/2005/1249 | 3 | 3 / 0 / 0 |
 | DU/2005/1398 | 2 | 2 / 0 / 0 |
@@ -23,6 +25,10 @@ Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../.
 | DU/2005/1539 | 3 | 2 / 0 / 1 |
 | DU/2005/2251 | 2 | 2 / 0 / 0 |
 | DU/2005/2259 | 1 | 0 / 1 / 0 |
+| DU/2005/719 | 4 | 4 / 0 / 0 |
+| DU/2005/728 | 4 | 4 / 0 / 0 |
+| DU/2005/759 | 3 | 3 / 0 / 0 |
+| DU/2005/852 | 1 | 1 / 0 / 0 |
 | DU/2006/1043 | 3 | 3 / 0 / 0 |
 | DU/2006/1045 | 4 | 4 / 0 / 0 |
 | DU/2006/1076 | 2 | 2 / 0 / 0 |
