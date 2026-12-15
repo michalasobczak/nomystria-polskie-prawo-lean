@@ -1,0 +1,60 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2003/1268",
+ "raport": "analizy/DU_2003_1268.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2003_1268.md": "fc85fb079222df67d5bad9c0c36150afb36e9d40528bbb4ded039599cbc8b8ba",
+  "dane/ustawy/2003/2003-1268-o-rencie-socjalnej.md": "e8828a084b892f67151f3c2b23e6bf6de881d23cdbf80b2730e074e5338be437",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 14 ust. 3 w zw. z art. 3 pkt 2 przewiduje finansowanie z budżetu państwa zasiłku pogrzebowego wypłacanego przez organy emerytalno-rentowe inne niż ZUS i KRUS, natomiast jedyny przepis kompetencyjny (art. 12a ust. 2) przyznaje właściwość wyłącznie jednostce organizacyjnej ZUS albo KRUS, nie określając przy tym kryterium podziału kompetencji między nimi. Luki tej nie zamykają art. 12 ust. 3 i 3a (obejmują tylko rentę socjalną i dodatek dopełniający), art. 15 pkt 1 (odesłanie do art. 78–81 ustawy o emeryturach i rentach z FUS dotyczy zasad, wysokości i wygaśnięcia prawa, nie właściwości organu), ani KPA (art. 22 § 1 pkt 8 KPA rozstrzyga spory o właściwość, lecz nie ustanawia reguły właściwości). Choć art. 13 ust. 3 przez „odpowiednie” stosowanie jest argumentem słabszym, art. 14 ust. 3 jednoznacznie potwierdza niespójność.",
+   "cytaty": [
+    {
+     "tekst": "Decyzję w sprawie przyznania zasiłku pogrzebowego wydaje oraz zasiłek wypłaca jednostka organizacyjna Zakładu albo Kasa Rolniczego Ubezpieczenia Społecznego.",
+     "akt": "DU/2003/1268",
+     "jednostka": "art. 12a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Renta socjalna, dodatek dopełniający, zasiłek pogrzebowy oraz koszty ich obsługi wypłacane przez organy emerytalno-rentowe, z wyłączeniem Kasy Rolniczego Ubezpieczenia Społecznego, są finansowane ze środków budżetu państwa.",
+     "akt": "DU/2003/1268",
+     "jednostka": "art. 14 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "organ emerytalno-rentowy – organ wypłacający rentę rodzinną inny niż Zakład Ubezpieczeń Społecznych.",
+     "akt": "DU/2003/1268",
+     "jednostka": "art. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy ust. 1–3 stosuje się odpowiednio do przyznania i wypłaty dodatku dopełniającego.",
+     "akt": "DU/2003/1268",
+     "jednostka": "art. 12 ust. 3a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Sformułowanie „jednostka organizacyjna Zakładu albo organ emerytalno-rentowy, który wypłacał rentę socjalną osobie zmarłej” gramatycznie ogranicza warunek wyłącznie do organu emerytalno-rentowego, więc nie wyłącza jednoznacznie właściwości ZUS w razie wypłaty renty przez inny organ ani nie wskazuje, która jednostka organizacyjna ZUS jest właściwa.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 69.9,
+ "tokeny_wejscia": 25446,
+ "tokeny_wyjscia": 10907,
+ "wyciag": false,
+ "proby": 1
+}
