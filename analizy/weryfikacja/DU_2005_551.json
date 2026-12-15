@@ -1,0 +1,116 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2005/551",
+ "raport": "analizy/DU_2005_551.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2005_551.md": "7c4c58e326509f96bd8b7daaff36970fa31b3449b84b3090f6bb321b2ed295cf",
+  "dane/ustawy/2005/2005-0551-o-europejskim-zgrupowaniu-interesow-gospodarczych-i-spolce-europejskiej.md": "8ae85ab8a652108cde58a648c43f06c6abdccd794dfd9dd16ae06470a1b6d7e7",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 132 penalizuje dopuszczenie do wydania dokumentów uprawniających do wykonywania praw z akcji, mimo że po dematerializacji akcji (art. 328 § 1 KSH, w mocy od 1 marca 2021 r.) akcje nie mają formy dokumentu. Przepis nie obejmuje natomiast przedwczesnej rejestracji akcji SE w rejestrze akcjonariuszy lub depozycie papierów wartościowych (odpowiednika art. 592 § 2 KSH). Żaden inny przepis ustawy o SE ani przepis ogólny nie zamyka tej luki: art. 592 § 2 KSH dotyczy wyłącznie spółki akcyjnej i spółki komandytowo-akcyjnej, a rozszerzenie odpowiedzialności karnej na organy SE (zwłaszcza radę administrującą i dyrektorów wykonawczych) na podstawie art. 9–10 rozporządzenia 2157/2001 lub art. 29 ust. 1 ustawy naruszałoby art. 42 ust. 1 Konstytucji RP. Dodanie art. 123 ust. 1 pkt 1a potwierdza ponadto, że ustawodawca dostosowuje przepisy sankcyjne ustawy odrębnie, lecz pominął art. 132.",
+   "cytaty": [
+    {
+     "tekst": "Kto, będąc członkiem zarządu, członkiem rady administrującej lub dyrektorem wykonawczym SE, dopuszcza do wydania dokumentów uprawniających do wykonywania praw z akcji:",
+     "akt": "DU/2005/551",
+     "jednostka": "art. 132",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie prowadzi się rejestru akcjonariuszy zgodnie z Kodeksem spółek handlowych lub nie rejestruje się akcji w depozycie papierów wartościowych w rozumieniu ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi,",
+     "akt": "DU/2005/551",
+     "jednostka": "art. 123 ust. 1 pkt 1a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie odwzorowuje art. 592 § 2 KSH dla organów SE, przy czym redakcyjnie warto uprościć pkt 2 i spójnie z art. 123 ust. 1 pkt 1a doprecyzować odesłanie do depozytu papierów wartościowych.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 17 ust. 2 wymaga złożenia wraz z żądaniem wykupu dokumentu uprawniającego do wykonywania praw z akcji, mimo że art. 17 ust. 3 został już dostosowany do dematerializacji i wymaga imiennego świadectwa rejestrowego albo depozytowego, a od 1 marca 2021 r. akcje nie mają formy dokumentu (art. 328 § 1 KSH). Analogicznie art. 18 ust. 6 nakazuje spółce wydanie nabywcom dokumentów akcji, natomiast wyjątek z art. 18 ust. 7 dotyczy wyłącznie akcji w depozycie papierów wartościowych, pomijając akcje zarejestrowane w rejestrze akcjonariuszy. Przez art. 48 luka obejmuje także przeniesienie siedziby SE i wpływa na wykazywanie dowodu wykupu przed sądem rejestrowym (art. 20 ust. 2 pkt 3, art. 52 ust. 2 pkt 3). Ogólne przepisy KSH o rejestrze akcjonariuszy (art. 328^4, art. 328^9) nie nakładają na spółkę terminu ani obowiązku żądania wpisu w procedurze wykupu i nie usuwają niemożliwych wymagań art. 17 ust. 2 oraz art. 18 ust. 6.",
+   "cytaty": [
+    {
+     "tekst": "Akcjonariusze składają spółce pisemne żądanie wykupu wraz z dokumentem uprawniającym do wykonywania praw z akcji w terminie dziesięciu dni od dnia podjęcia uchwały o połączeniu.",
+     "akt": "DU/2005/551",
+     "jednostka": "art. 17 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Akcjonariusze wraz z żądaniem, o którym mowa w ust. 2, składają imienne świadectwo rejestrowe wystawione zgodnie z Kodeksem spółek handlowych albo imienne świadectwo depozytowe",
+     "akt": "DU/2005/551",
+     "jednostka": "art. 17 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W terminie 14 dni od upływu terminu określonego w ust. 4, spółka wypłaca cenę wykupu akcjonariuszom, o których mowa w art. 17 ust. 2, oraz wydaje nabywcom dokumenty uprawniające do wykonywania praw z akcji, z zastrzeżeniem ust. 7.",
+     "akt": "DU/2005/551",
+     "jednostka": "art. 18 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy art. 16–18 stosuje się odpowiednio.",
+     "akt": "DU/2005/551",
+     "jednostka": "art. 48",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Po skreśleniu wydania dokumentów w art. 18 ust. 6 zastrzeżenie ust. 6a i 7 odnosi się niezręcznie do wypłaty ceny, a projektowany ust. 6a nie reguluje wykupu akcji własnych przez spółkę (art. 18 ust. 2), podstawy wpisu ani zwrotu blokującego rozporządzanie świadectwa rejestrowego (art. 328^6 § 4 KSH).",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wszystkie trzy wskazane przepisy odsyłają do uchylonych albo zmienionych jednostek redakcyjnych KSH, co potwierdza sam tekst ujednolicony (przypisy 5 i 6): art. 578 KSH i art. 341 KSH zostały uchylone z dniem 1 marca 2021 r., a art. 388 § 4 KSH z dniem 31 marca 2020 r. Ponadto art. 563 KSH po nowelizacji z 2019 r. dzieli się na § 1 (pkt 1–5) i § 2, wobec czego odesłanie w art. 21 ust. 1 do art. 563 pkt 1–2 i 4–6 wskazuje nieistniejący pkt 6 oraz rodzi realną wątpliwość co do stosowania obecnego art. 563 § 1 pkt 3 KSH (dawny pkt 4). Żaden inny przepis nie koryguje tych odesłań, a pozostawienie martwego art. 123 ust. 1 pkt 1 obok pkt 1a osłabia określoność przepisu sankcyjnego.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku przekształcenia spółki akcyjnej w SE stosuje się odpowiednio przepisy art. 552–557, art. 558 § 2 pkt 1–3, art. 560, 561, art. 563 pkt 1–2 i 4–6 oraz art. 567–570 i 578[^5]–580 Kodeksu spółek handlowych.",
+     "akt": "DU/2005/551",
+     "jednostka": "art. 21 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie stosuje się przepisów art. 378, 381–384, art. 385 § 1–2, art. 386–387, art. 388 § 1 i 4[^6] oraz art. 389–391 Kodeksu spółek handlowych.",
+     "akt": "DU/2005/551",
+     "jednostka": "art. 29 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie prowadzi się księgi akcyjnej zgodnie z przepisem art. 341 § 15) Kodeksu spółek handlowych,",
+     "akt": "DU/2005/551",
+     "jednostka": "art. 123 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W pkt 1 propozycji błędnie pominięto obecny art. 563 § 1 pkt 3 KSH, który po uchyleniu dawnego pkt 3 w 2019 r. odpowiada dawnemu pkt 4, więc odesłanie powinno obejmować art. 563 § 1 pkt 1–5 KSH.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 123.0,
+ "tokeny_wejscia": 45731,
+ "tokeny_wyjscia": 19710,
+ "wyciag": false,
+ "proby": 1
+}

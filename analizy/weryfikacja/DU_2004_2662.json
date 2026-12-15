@@ -1,0 +1,54 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2004/2662",
+ "raport": "analizy/DU_2004_2662.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2004_2662.md": "cbd60c6fdb01e864656c78afc11bd8f745606d8106a9fc17dd89cfa423eb8a8f",
+  "dane/ustawy/2004/2004-2662-o-ustanowieniu-medalu-za-zaslugi-dla-strazy-granicznej.md": "fa4cbf295fd637b387867124c62dffa940a0a4e77eddc4586f80a71952a0615f",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 11 rzeczywiście odsyła do art. 27 ust. 1 ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych, która utraciła moc na podstawie art. 175 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych (ostatecznie w zakresie art. 27 z dniem 6 lutego 2019 r.). Żaden przepis ustawy z 2004 r. ani aktów ogólnych (ustawy z 2018 r. o ochronie danych osobowych, RODO) nie przekierowuje tego odesłania, a w obecnym porządku prawnym nie istnieje pojedynczy odpowiednik art. 27 ust. 1 ani mechanizm oparty na wyłączaniu wymogu zgody dla danych o skazaniach. W praktyce prowadzenie ewidencji z art. 9 ust. 2 pkt 8 opiera się na art. 6 ust. 1 lit. c i art. 10 RODO, więc wada nie paraliżuje stosowania ustawy, lecz pozostawia martwy, mylący przepis (waga niska jest trafna).",
+   "cytaty": [
+    {
+     "tekst": "Przechowywanie w ewidencji danych dotyczących podstawy decyzji o pozbawieniu Medalu, o których mowa w art. 27 ust. 1 ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych (Dz. U. z 2002 r. Nr 101, poz. 926 i Nr 153, poz. 1271 oraz z 2004 r. Nr 25, poz. 219 i Nr 33, poz. 285), nie wymaga zgody osoby, której dane dotyczą.",
+     "akt": "DU/2004/2662",
+     "jednostka": "art. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "numer i datę decyzji o pozbawieniu Medalu oraz określenie aktu stanowiącego podstawę tej decyzji.",
+     "akt": "DU/2004/2662",
+     "jednostka": "art. 9 ust. 2 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw wewnętrznych pozbawia Medalu osobę wyróżnioną w przypadku wymierzenia jej przez sąd prawomocnym orzeczeniem środka karnego pozbawienia praw publicznych.",
+     "akt": "DU/2004/2662",
+     "jednostka": "art. 8",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja usuwa martwe odesłanie, lecz ograniczenie przetwarzania słowem „wyłącznie” do dokumentowania pozbawienia Medalu jest zbyt wąskie (może kolidować np. z weryfikacją przy kolejnych wnioskach lub archiwizacją), a ponadto warto użyć pełnej kategorii z art. 10 RODO oraz rozważyć uregulowanie okresu przechowywania albo przyjęcie wariantu minimalnego z uchyleniem art. 11.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 63.9,
+ "tokeny_wejscia": 20270,
+ "tokeny_wyjscia": 8662,
+ "wyciag": false,
+ "proby": 1
+}

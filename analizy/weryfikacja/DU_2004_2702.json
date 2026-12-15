@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2004/2702",
+ "raport": "analizy/DU_2004_2702.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2004_2702.md": "145b599d7bc268a36b9e858843359f9bf288132e31cdd7ef1248106d58639c3a",
+  "dane/ustawy/2004/2004-2702-o-zawodzie-tlumacza-przysieglego.md": "e00c77adf53520c8d52a9230a69d7b6b4147788bc2b5f0ed11857109289879d5",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 27 nakazuje przesłanie Ministrowi Sprawiedliwości odpisu prawomocnego orzeczenia o karze z art. 21 ust. 2 pkt 4 (zawieszenie) w celu skreślenia z listy, mimo że art. 12 pkt 4 wiąże skreślenie z karą pozbawienia prawa wykonywania zawodu (art. 21 ust. 2 pkt 5), a art. 12 pkt 5 dotyczy wyłącznie zawieszenia z art. 11. Zarazem ustawa nie nakłada obowiązku przekazywania orzeczeń o karach z pkt 1–3 i 5, choć Minister ma wpisywać wszystkie kary na listę (art. 8 ust. 1 pkt 9) i usuwać je po zatarciu (art. 23 ust. 2). Odpowiednie stosowanie KPK (art. 28) ani obowiązek zgłaszania zmian przez tłumacza (art. 8 ust. 2) nie usuwają błędnego odesłania w art. 27 ani luki w obiegu orzeczeń sądów apelacyjnych.",
+   "cytaty": [
+    {
+     "tekst": "Odpis prawomocnego orzeczenia o karze określonej w art. 21 ust. 2 pkt 4 organ, który je wydał, przesyła niezwłocznie Ministrowi Sprawiedliwości w celu skreślenia tłumacza przysięgłego z listy.",
+     "akt": "DU/2004/2702",
+     "jednostka": "art. 27",
+     "zgodny": true
+    },
+    {
+     "tekst": "zawieszenie prawa wykonywania zawodu tłumacza przysięgłego na okres od 3 miesięcy do roku;",
+     "akt": "DU/2004/2702",
+     "jednostka": "art. 21 ust. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "prawomocnego orzeczenia kary pozbawienia prawa wykonywania zawodu tłumacza przysięgłego;",
+     "akt": "DU/2004/2702",
+     "jednostka": "art. 12 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "informację o orzeczonych karach z tytułu odpowiedzialności zawodowej tłumacza przysięgłego;",
+     "akt": "DU/2004/2702",
+     "jednostka": "art. 8 ust. 1 pkt 9",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja usuwa błędne odesłanie i zapewnia przekazywanie wszystkich orzeczeń o karach, choć redakcyjnie lepiej odwołać się do zamieszczenia na liście informacji, o której mowa w art. 8 ust. 1 pkt 9, niż do „dokonania wpisu”.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 20 ust. 2 przyznaje wojewodzie uprawnienie do żądania okazania repertorium i udzielenia wyjaśnień, ale nie formułuje wprost obowiązku tłumacza ani terminu jego wykonania, a zamknięty katalog deliktów zawodowych w art. 21 ust. 1 pomija art. 20. Test falsyfikacji nie wykazuje przepisu zamykającego lukę: art. 14 ust. 1 pkt 1 dotyczy „powierzonych mu zadań” tłumacza i w postępowaniu o charakterze represyjnym nie powinien być wykładany rozszerzająco (czyniłoby to zresztą zbędnym wyliczenie pozostałych artykułów w art. 21 ust. 1). Nie mają zastosowania art. 225 KK, KW ani ustawa o kontroli w administracji rządowej, a brak wyraźnego obowiązku lub podstawy do wydania decyzji blokuje egzekucję administracyjną. W postępowaniu przed Komisją wyłączono środki przymusu z KPK (art. 28), więc kontrola zależy od dobrej woli kontrolowanego.",
+   "cytaty": [
+    {
+     "tekst": "W ramach sprawowanej kontroli wojewoda może żądać:",
+     "akt": "DU/2004/2702",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "okazania przez tłumacza przysięgłego repertorium;",
+     "akt": "DU/2004/2702",
+     "jednostka": "art. 20 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Tłumacz przysięgły niewypełniający obowiązków, o których mowa w art. 8 ust. 2, art. 14, art. 15, art. 17 ust. 1 i art. 18 ust. 2 albo wypełniający te obowiązki nienależycie lub nierzetelnie podlega odpowiedzialności zawodowej.",
+     "akt": "DU/2004/2702",
+     "jednostka": "art. 21 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wykonywania powierzonych mu zadań ze szczególną starannością i bezstronnością, zgodnie z zasadami wynikającymi z przepisów prawa;",
+     "akt": "DU/2004/2702",
+     "jednostka": "art. 14 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Nowelizacja art. 21 ust. 1 tworzy błąd składniowy w postaci powtórzonego spójnika („i art. 18 ust. 2 i art. 20 ust. 2a”), a w ust. 2a lepiej powiązać obowiązek z zakresem konkretnego żądania wojewody zamiast używać sztywnego spójnika „oraz”.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 26 ustanawia odwołanie do sądu apelacyjnego od orzeczenia Komisji Odpowiedzialności Zawodowej wydawanego w formie uchwały (art. 25 ust. 2), ale nie określa terminu, sposobu wniesienia ani zasad doręczania orzeczenia z uzasadnieniem. Odesłanie do odpowiedniego stosowania KPK (art. 28) nie usuwa luki jednoznacznie, ponieważ KPK nie zna środka „odwołanie” i różnicuje termin oraz tryb między apelacją od wyroku (7 dni na wniosek o uzasadnienie i 14 dni na apelację – art. 422 § 1 i art. 445 § 1 KPK) a zażaleniem na postanowienie (7 dni – art. 460 KPK), co szczególnie komplikuje zaskarżanie umorzeń i uprawnienie Ministra z art. 26 ust. 2, gdy nie był wnioskodawcą. Tymczasem art. 78 Konstytucji wymaga ustawowego określenia trybu zaskarżania, a kasacja jest wyłączona (art. 26 ust. 3).",
+   "cytaty": [
+    {
+     "tekst": "Orzeczenia Komisji Odpowiedzialności Zawodowej zapadają w formie uchwały, podejmowanej bezwzględną większością głosów w obecności co najmniej połowy jej członków.",
+     "akt": "DU/2004/2702",
+     "jednostka": "art. 25 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od orzeczenia Komisji Odpowiedzialności Zawodowej tłumaczowi przysięgłemu oraz podmiotowi, który złożył wniosek o wszczęcie postępowania w sprawie odpowiedzialności zawodowej, przysługuje odwołanie do sądu apelacyjnego właściwego ze względu na miejsce zamieszkania tłumacza przysięgłego.",
+     "akt": "DU/2004/2702",
+     "jednostka": "art. 26 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od orzeczenia umarzającego postępowanie Minister Sprawiedliwości może wnieść odwołanie, chociażby nie złożył wniosku o wszczęcie postępowania w sprawie odpowiedzialności zawodowej.",
+     "akt": "DU/2004/2702",
+     "jednostka": "art. 26 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nieuregulowanych w ustawie do postępowania z tytułu odpowiedzialności zawodowej stosuje się odpowiednio przepisy ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego",
+     "akt": "DU/2004/2702",
+     "jednostka": "art. 28",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Dodawany ust. 1a w art. 26 powinien znaleźć się po ust. 2 jako ust. 2a z wyraźnym odesłaniem do odwołań z ust. 1 i 2, aby jednoznacznie objąć również odwołanie Ministra Sprawiedliwości, a także warto określić termin przekazania odwołania z aktami sądowi apelacyjnemu.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 106.9,
+ "tokeny_wejscia": 26451,
+ "tokeny_wyjscia": 16336,
+ "wyciag": false,
+ "proby": 1
+}

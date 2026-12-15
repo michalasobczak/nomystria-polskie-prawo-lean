@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2005/202",
+ "raport": "analizy/DU_2005_202.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2005_202.md": "a49313313d494f2e5e804837e5973aca55f7e1e50b6b28b10c84bb1c420e0c13",
+  "dane/ustawy/2005/2005-0202-o-recyklingu-pojazdow-wycofanych-z-eksploatacji.md": "7d7660ed9435c4bf4fa691cfbb99ca8b488e55ed4bfb3a02073f2eed5ccd3bd1",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy i jej styku z Prawem o ruchu drogowym. Art. 3 pkt 4 zalicza motorowery trójkołowe kategorii L2e do pojęcia pojazdu, jednak art. 2 ust. 1a ogranicza stosowanie ustawy do tych pojazdów do zamkniętego katalogu przepisów, pomijając art. 24–27 oraz art. 33–34 (wydawanie zaświadczeń o demontażu i o przyjęciu niekompletnego pojazdu). Jednocześnie art. 79 ust. 2 Prawa o ruchu drogowym nakłada obowiązek wydania zaświadczenia wyłącznie dla pojazdów innych niż określone w art. 3 pkt 4 ustawy o recyklingu. Motorower L2e wypada więc z obu reżimów, co blokuje wyrejestrowanie na podstawie art. 79 ust. 1 pkt 1 Prawa o ruchu drogowym i wygaszenie umowy OC (art. 33 pkt 2 ustawy o ubezpieczeniach obowiązkowych). Pozostałe podstawy wyrejestrowania ani przepisy o odpadach czy KPA tej luki nie zamykają.",
+   "cytaty": [
+    {
+     "tekst": "w przepisach o ruchu drogowym, stosuje się przepisy art. 11, art. 13–17, art. 18,",
+     "akt": "DU/2005/202",
+     "jednostka": "art. 2 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "art. 19, art. 21, art. 22, art. 23 ust. 1 oraz art. 39–41.",
+     "akt": "DU/2005/202",
+     "jednostka": "art. 2 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "trójkołowe zaliczone do kategorii L2e, określonych w przepisach o ruchu",
+     "akt": "DU/2005/202",
+     "jednostka": "art. 3 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) wydania zaświadczenia o demontażu pojazdu.",
+     "akt": "DU/2005/202",
+     "jednostka": "art. 24 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Preferowany wariant A poprawnie i spójnie z zasadami dla pozostałych motorowerów zamyka lukę w art. 79 ust. 2 Prawa o ruchu drogowym, natomiast wariant B wymagałby uzupełnienia m.in. o art. 24 ust. 1 pkt 1 i ust. 2–3, art. 25 oraz art. 33–34.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 28 ust. 2a określa zakres zwolnienia niektórych pojazdów specjalnych z wymogów poziomów odzysku i recyklingu (art. 28 ust. 1) wyłącznie poprzez odesłanie do przepisów wykonawczych wydanych na podstawie art. 70zm ust. 1 pkt 1 Prawa o ruchu drogowym. Przepis ten mieścił się w rozdziale 1a działu III Prawa o ruchu drogowym, uchylonym z dniem 1 lipca 2023 r. ustawą z dnia 14 kwietnia 2023 r. o systemach homologacji pojazdów oraz ich wyposażenia (art. 72 pkt 6), której przepisy przejściowe nie utrzymały w mocy rozporządzeń wydanych na podstawie art. 70zm ani nie znowelizowały ustawy o recyklingu. W efekcie odesłanie stało się puste, co tworzy realną niepewność przy samoobliczaniu opłaty z art. 28a przez stacje demontażu; ani przepisy o odpadach, ani wykładnia historyczna nie zastępują brakującej normy ustawowej.",
+   "cytaty": [
+    {
+     "tekst": "2a. Przepisów ust. 1 nie stosuje się do niektórych pojazdów specjalnych,",
+     "akt": "DU/2005/202",
+     "jednostka": "art. 28 ust. 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "o których mowa w przepisach wydanych na podstawie art. 70zm ust. 1 pkt 1 ustawy",
+     "akt": "DU/2005/202",
+     "jednostka": "art. 28 ust. 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "kalendarzowym nie wykonał obowiązku, o którym mowa w art. 28 ust. 1, jest",
+     "akt": "DU/2005/202",
+     "jednostka": "art. 28a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projekt wymaga uzupełnienia pustego miejsca na jednostkę redakcyjną rozporządzenia (UE) 2018/858 (art. 3 pkt 31 i załącznik I część A pkt 5) oraz weryfikacji, czy dokładnie zachowuje zakres zwolnienia z art. 3 ust. 4 dyrektywy 2000/53/WE.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z wewnętrznej niespójności ustawy. Art. 39 ust. 2 wyraźnie dopuszcza wskazanie w zezwoleniu punktu zbierania kilku przedsiębiorców prowadzących stacje demontażu, natomiast art. 36 ust. 3 przewiduje wygaśnięcie zezwolenia z mocy prawa z dniem rozwiązania lub wygaśnięcia „umowy z przedsiębiorcą prowadzącym stację demontażu”, nie zastrzegając, że chodzi o jedyną lub ostatnią umowę. Ustawa nie reguluje też aktualizacji wykazu stacji w zezwoleniu po ustaniu jednej z kilku umów. Ani art. 162 § 1 pkt 1 KPA (dotyczący stwierdzenia wygaśnięcia decyzji bezprzedmiotowej), ani art. 155 KPA (wymagający istnienia decyzji i zgody strony), ani art. 11 ust. 1 Prawa przedsiębiorców nie usuwają ryzyka uznania, że zezwolenie wygasło ex lege, co przy sankcji z art. 194 ust. 4 ustawy o odpadach ma istotne skutki dla przedsiębiorcy.",
+   "cytaty": [
+    {
+     "tekst": "punkt zbierania pojazdów wygasa z dniem zakończenia działalności lub rozwiązania",
+     "akt": "DU/2005/202",
+     "jednostka": "art. 36 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "lub wygaśnięcia umowy z przedsiębiorcą prowadzącym stację demontażu.",
+     "akt": "DU/2005/202",
+     "jednostka": "art. 36 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "ochrony środowiska określa przedsiębiorcę lub przedsiębiorców prowadzących stację",
+     "akt": "DU/2005/202",
+     "jednostka": "art. 39 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "obowiązany w terminie 14 dni złożyć staroście właściwemu miejscowo do wydania",
+     "akt": "DU/2005/202",
+     "jednostka": "art. 36 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzupełnienia art. 36 ust. 1 o regionalnego dyrektora ochrony środowiska (który w projektowanym ust. 4 ma działać na podstawie zawiadomienia z ust. 1), doprecyzowania zakazu przekazywania pojazdów wobec aut już przyjętych w imieniu tej stacji oraz wyłączenia procedury z art. 39 ust. 1 przy zmianie z urzędu.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 137.3,
+ "tokeny_wejscia": 40147,
+ "tokeny_wyjscia": 21036,
+ "wyciag": false,
+ "proby": 1
+}

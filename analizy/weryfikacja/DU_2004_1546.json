@@ -1,0 +1,60 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2004/1546",
+ "raport": "analizy/DU_2004_1546.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2004_1546.md": "c4aea67816db34be03b9c509fcad24140908936f4fbc590c83d79bb673b9e22f",
+  "dane/ustawy/2004/2004-1546-o-funduszach-inwestycyjnych-i-zarzadzaniu-alternatywnymi-funduszami-inwestycyjny.md": "e94fb76be384ecd54a6234731c91c6aec7d1a8e96f9170f1989b17a49ead669e",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Po cofnięciu samego zezwolenia na zarządzanie AFI (art. 228 ust. 1c pkt 2) art. 68 ust. 1c odsyła wyłącznie do ust. 1–1b. Pomija tym samym ust. 1d, który wiąże wejście depozytariusza w umowę o zarządzanie portfelem wprost z cofnięciem lub wygaśnięciem zezwolenia na wykonywanie działalności, tworząc bezsporną lukę. Ponadto ust. 1c nie obejmuje ust. 2–4, co w zestawieniu z wyraźnym powołaniem ust. 1c w art. 68 ust. 5–7 i art. 228a oraz odrębnym uregulowaniem 3-miesięcznego terminu rozwiązania i odpowiedniego stosowania art. 68 ust. 3 i 4 przy łagodniejszej sankcji w art. 228 ust. 1cg rodzi istotną niepewność co do losu zwykłych SFIO i FIZ. Art. 68a dotyczy wyłącznie funduszy PPK, art. 246 ust. 1 pkt 2 jedynie powiela odesłanie do art. 68, a przepisy ogólne (KC, KPA) luki nie zamykają.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku cofnięcia zezwolenia na zarządzanie alternatywnymi funduszami inwestycyjnymi przepisy ust. 1–1b stosuje się w odniesieniu do specjalistycznego funduszu inwestycyjnego otwartego oraz funduszu inwestycyjnego zamkniętego, z zastrzeżeniem art. 68a.",
+     "akt": "DU/2004/1546",
+     "jednostka": "art. 68 ust. 1c",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy towarzystwo zawarło umowę, której przedmiotem jest zlecenie zarządzania portfelem inwestycyjnym funduszu lub jego częścią, depozytariusz wchodzi w prawa i obowiązki wynikające z tej umowy z dniem wydania decyzji o cofnięciu towarzystwu zezwolenia na wykonywanie działalności lub wygaśnięcia tego zezwolenia.",
+     "akt": "DU/2004/1546",
+     "jednostka": "art. 68 ust. 1d",
+     "zgodny": true
+    },
+    {
+     "tekst": "Fundusz inwestycyjny ulega rozwiązaniu, jeżeli w terminie 3 miesięcy od dnia wydania decyzji o cofnięciu zezwolenia lub od dnia wygaśnięcia zezwolenia inne towarzystwo nie przejmie zarządzania funduszem inwestycyjnym, z zastrzeżeniem art. 68a.",
+     "akt": "DU/2004/1546",
+     "jednostka": "art. 68 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Alternatywny fundusz inwestycyjny, o którym mowa w ust. 1cf, ulega rozwiązaniu, jeżeli w terminie 3 miesięcy od dnia wydania decyzji ograniczającej zakres wykonywanej działalności zarządzania alternatywnymi funduszami inwestycyjnymi inne towarzystwo nie przejmie zarządzania tym alternatywnym funduszem inwestycyjnym. Przepisy art. 68 ust. 3 i 4 stosuje się odpowiednio.",
+     "akt": "DU/2004/1546",
+     "jednostka": "art. 228 ust. 1cg",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Odesłanie w ust. 1c do „ust. 1–4” błędnie obejmuje sam ust. 1c (powinno brzmieć „ust. 1–1b oraz 1d–4”), a ponadto ust. 1d nie określa terminu, lecz dzień wstąpienia depozytariusza w umowę.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 48.6,
+ "tokeny_wejscia": 38788,
+ "tokeny_wyjscia": 7373,
+ "wyciag": true,
+ "proby": 1
+}
