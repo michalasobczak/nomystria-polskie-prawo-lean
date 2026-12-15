@@ -170,16 +170,44 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 722 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
-- **Problemy:** 1943 (waga wysoka: 25, średnia: 1327, niska: 591)
-- **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1), [o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytor…](analizy/DU_2022_583.md) (1), [o ochotniczych strażach pożarnych](analizy/DU_2021_2490.md) (1), [o kasach zapomogowo-pożyczkowych](analizy/DU_2021_1666.md) (1), [o Państwowej Komisji do spraw przeciwdziałania wykorzystaniu seksualne…](analizy/DU_2019_1820.md) (1), [o Rzeczniku Małych i Średnich Przedsiębiorców](analizy/DU_2018_648.md) (1), [o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu](analizy/DU_2018_723.md) (1), [o Sądzie Najwyższym](analizy/DU_2018_5.md) (1), [o Prokuratorii Generalnej Rzeczypospolitej Polskiej](analizy/DU_2016_2261.md) (1), [o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym](analizy/DU_2016_2072.md) (1), [o statusie sędziów Trybunału Konstytucyjnego](analizy/DU_2016_2073.md) (1), [o inwestycjach w zakresie elektrowni wiatrowych](analizy/DU_2016_961.md) (1), [o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i och…](analizy/DU_2016_862.md) (1), [o ochronie zwierząt wykorzystywanych do celów naukowych lub edukacyjny…](analizy/DU_2015_266.md) (1), [o Polskiej Agencji Kosmicznej](analizy/DU_2014_1533.md) (1), [o samorządzie pielęgniarek i położnych](analizy/DU_2011_1038.md) (1), [o nauczycielskich świadczeniach kompensacyjnych](analizy/DU_2009_800.md) (1), [o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi](analizy/DU_2008_1570.md) (1), [o ochronie przyrody](analizy/DU_2004_880.md) (1), [o ochronie zabytków i opiece nad zabytkami](analizy/DU_2003_1568.md) (1)
-- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 1663 z 1727 ocenionych problemów potwierdzonych; zweryfikowano 551 z 627 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
-- **Następna:** o ochronie prawnej odmian roślin (DU/2003/1300)
+- **Przeanalizowano:** 750 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
+- **Problemy:** 2005 (waga wysoka: 27, średnia: 1367, niska: 611)
+- **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1), [o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytor…](analizy/DU_2022_583.md) (1), [o ochotniczych strażach pożarnych](analizy/DU_2021_2490.md) (1), [o kasach zapomogowo-pożyczkowych](analizy/DU_2021_1666.md) (1), [o Państwowej Komisji do spraw przeciwdziałania wykorzystaniu seksualne…](analizy/DU_2019_1820.md) (1), [o Rzeczniku Małych i Średnich Przedsiębiorców](analizy/DU_2018_648.md) (1), [o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu](analizy/DU_2018_723.md) (1), [o Sądzie Najwyższym](analizy/DU_2018_5.md) (1), [o Prokuratorii Generalnej Rzeczypospolitej Polskiej](analizy/DU_2016_2261.md) (1), [o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym](analizy/DU_2016_2072.md) (1), [o statusie sędziów Trybunału Konstytucyjnego](analizy/DU_2016_2073.md) (1), [o inwestycjach w zakresie elektrowni wiatrowych](analizy/DU_2016_961.md) (1), [o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i och…](analizy/DU_2016_862.md) (1), [o ochronie zwierząt wykorzystywanych do celów naukowych lub edukacyjny…](analizy/DU_2015_266.md) (1), [o Polskiej Agencji Kosmicznej](analizy/DU_2014_1533.md) (1), [o samorządzie pielęgniarek i położnych](analizy/DU_2011_1038.md) (1), [o nauczycielskich świadczeniach kompensacyjnych](analizy/DU_2009_800.md) (1), [o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi](analizy/DU_2008_1570.md) (1), [o ochronie przyrody](analizy/DU_2004_880.md) (1), [o ochronie zabytków i opiece nad zabytkami](analizy/DU_2003_1568.md) (1), [o szczególnych zasadach przygotowania i realizacji inwestycji w zakres…](analizy/DU_2003_721.md) (1), [o planowaniu i zagospodarowaniu przestrzennym](analizy/DU_2003_717.md) (1)
+- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 1663 z 1727 ocenionych problemów potwierdzonych; zweryfikowano 551 z 649 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
+- **Następna:** o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych (DU/2002/1673)
 
 Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie. „Weryfikacja”: problemy potwierdzone przez drugi model w ślepej ocenie, z odsyłaczem do werdyktów; „–” gdy nie ma czego weryfikować (0 problemów), „czeka” gdy weryfikacja jeszcze nie objęła raportu.
 
 | Lp | Data | Nr ustawy | Problemy | Weryfikacja | Analiza |
 | ---: | --- | --- | ---: | ---: | --- |
+| 750 | 2002-10-30 | [DU/2002/1674](analizy/DU_2002_1674.md) | 3 | czeka | 2026-12-15 23:04 |
+| 749 | 2002-10-30 | [DU/2002/1682](analizy/DU_2002_1682.md) | 0 | – | 2026-12-15 22:58 |
+| 748 | 2002-10-30 | [DU/2002/1800](analizy/DU_2002_1800.md) | 3 | czeka | 2026-12-15 22:54 |
+| 747 | 2002-11-22 | [DU/2002/1955](analizy/DU_2002_1955.md) | 0 | – | 2026-12-15 22:49 |
+| 746 | 2002-11-23 | [DU/2002/1956](analizy/DU_2002_1956.md) | 3 | czeka | 2026-12-15 22:48 |
+| 745 | 2002-12-04 | [DU/2003/151](analizy/DU_2003_151.md) | 0 | – | 2026-12-15 22:43 |
+| 744 | 2002-12-05 | [DU/2002/1922](analizy/DU_2002_1922.md) | 2 | czeka | 2026-12-15 22:42 |
+| 743 | 2003-02-14 | [DU/2003/363](analizy/DU_2003_363.md) | 1 | czeka | 2026-12-15 22:38 |
+| 742 | 2003-02-14 | [DU/2003/449](analizy/DU_2003_449.md) | 2 | czeka | 2026-12-15 22:36 |
+| 741 | 2003-02-27 | [DU/2003/533](analizy/DU_2003_533.md) | 0 | – | 2026-12-15 22:33 |
+| 740 | 2003-02-27 | [DU/2003/534](analizy/DU_2003_534.md) | 0 | – | 2026-12-15 22:31 |
+| 739 | 2003-02-28 | [DU/2003/535](analizy/DU_2003_535.md) | 3 | czeka | 2026-12-15 22:29 |
+| 738 | 2003-03-13 | [DU/2003/844](analizy/DU_2003_844.md) | 2 | czeka | 2026-12-15 22:23 |
+| 737 | 2003-03-14 | [DU/2003/507](analizy/DU_2003_507.md) | 2 | czeka | 2026-12-15 22:18 |
+| 736 | 2003-03-14 | [DU/2003/594](analizy/DU_2003_594.md) | 1 | czeka | 2026-12-15 22:11 |
+| 735 | 2003-03-14 | [DU/2003/598](analizy/DU_2003_598.md) | 1 | czeka | 2026-12-15 22:05 |
+| 734 | 2003-03-27 | [DU/2003/717](analizy/DU_2003_717.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 3 | czeka | 2026-12-15 22:02 |
+| 733 | 2003-03-28 | [DU/2003/621](analizy/DU_2003_621.md) | 1 | czeka | 2026-12-15 21:55 |
+| 732 | 2003-03-28 | [DU/2003/789](analizy/DU_2003_789.md) | 6 | czeka | 2026-12-15 21:52 |
+| 731 | 2003-04-10 | [DU/2003/721](analizy/DU_2003_721.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 5 | czeka | 2026-12-15 21:43 |
+| 730 | 2003-04-11 | [DU/2003/592](analizy/DU_2003_592.md) | 3 | czeka | 2026-12-15 21:35 |
+| 729 | 2003-04-24 | [DU/2003/873](analizy/DU_2003_873.md) | 2 | czeka | 2026-12-15 21:29 |
+| 728 | 2003-04-24 | [DU/2003/874](analizy/DU_2003_874.md) | 0 | – | 2026-12-15 21:24 |
+| 727 | 2003-05-22 | [DU/2003/1152](analizy/DU_2003_1152.md) | 3 | czeka | 2026-12-15 21:22 |
+| 726 | 2003-05-22 | [DU/2003/1153](analizy/DU_2003_1153.md) | 2 | czeka | 2026-12-15 21:17 |
+| 725 | 2003-06-13 | [DU/2003/1143](analizy/DU_2003_1143.md) | 6 | czeka | 2026-12-15 21:14 |
+| 724 | 2003-06-13 | [DU/2003/1176](analizy/DU_2003_1176.md) | 3 | czeka | 2026-12-15 21:07 |
+| 723 | 2003-06-26 | [DU/2003/1300](analizy/DU_2003_1300.md) | 5 | czeka | 2026-12-15 21:01 |
 | 722 | 2003-06-27 | [DU/2003/1268](analizy/DU_2003_1268.md) | 1 | czeka | 2026-12-15 20:55 |
 | 721 | 2003-07-09 | [DU/2003/1608](analizy/DU_2003_1608.md) | 3 | czeka | 2026-12-15 20:49 |
 | 720 | 2003-07-23 | [DU/2003/1568](analizy/DU_2003_1568.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 6 | czeka | 2026-12-15 20:44 |
