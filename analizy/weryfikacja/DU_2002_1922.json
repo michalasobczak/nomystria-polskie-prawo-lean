@@ -1,0 +1,97 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2002/1922",
+ "raport": "analizy/DU_2002_1922.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2002_1922.md": "0a223cd11364dd4e55267df04cd5b94442fc058f0c86b703ad8baa4049fb246b",
+  "dane/ustawy/2002/2002-1922-o-doplatach-do-oprocentowania-kredytow-mieszkaniowych-o-stalej-stopie-procentowe.md": "d9e8fed49d90d97adfddf3a0fa0e9b23cd90f41cf3a49d985f45d3c4c4c4bc5a",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada rzeczywiście wynika z tekstu ustawy. Dodając art. 8 ust. 3a, ustawodawca uzupełnił o niego odesłania w art. 8 ust. 4 i 5, ale pominął pięć pozostałych odesłań do „nadwyżek, o których mowa w art. 8 ust. 3” (art. 5 ust. 2 pkt 1, art. 9 ust. 3, art. 10 ust. 1 pkt 1, art. 11 ust. 3, art. 12 ust. 2). Ponieważ art. 8 ust. 3a nie używa pojęcia „nadwyżki”, a ust. 4 i 5 traktują oba przypadki odrębnie, literalna wykładnia wyłącza środki z ust. 3a z pomniejszenia zwrotu dopłat (art. 9 ust. 3), warunku wcześniejszej spłaty i obowiązku informacyjnego banku (art. 10 ust. 1 pkt 1 i ust. 3) oraz delegacji z art. 12 ust. 2. Przepisy ogólne (KC) nie usuwają tej niespójności w rozliczeniach z Funduszem. Niska waga jest trafna, gdyż sytuacja wymaga ujemnej stopy referencyjnej.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli w danym miesiącu stopa referencyjna jest ujemna, przekazaniu do Funduszu podlegają środki wpłacone przez kredytobiorcę do banku w kwocie odpowiadającej wysokości odsetek naliczonych według stałej stopy procentowej.",
+     "akt": "DU/2002/1922",
+     "jednostka": "art. 8 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Środki wpłacone przez kredytobiorcę, o których mowa w ust. 3 i 3a, pomniejszają kwotę dopłat ewidencjonowanych przez bank na rachunku tego kredytobiorcy.",
+     "akt": "DU/2002/1922",
+     "jednostka": "art. 8 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest obowiązany zwrócić do Funduszu uzyskane dopłaty pomniejszone o ewentualne nadwyżki, o których mowa w art. 8 ust. 3, w terminie 6 miesięcy od dnia wypowiedzenia umowy kredytu przez bank.",
+     "akt": "DU/2002/1922",
+     "jednostka": "art. 9 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "łączna kwota nadwyżek, o których mowa w art. 8 ust. 3, przekroczy łączną kwotę zastosowanych dopłat lub",
+     "akt": "DU/2002/1922",
+     "jednostka": "art. 10 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowany art. 8 ust. 3b skutecznie ujednolica wszystkie pięć odesłań, choć bezpośrednie uzupełnienie tych przepisów o art. 8 ust. 3a byłoby czytelniejsze niż wprowadzanie fikcji prawnej.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka wynika z tekstu ustawy: art. 2 pkt 4 i 5 wiążą stopę referencyjną wyłącznie z WIBOR trzymiesięcznym bez klauzuli zastępczej, choć kredyty udzielone do końca 2005 r. (art. 14) na 20–25 lat (art. 3 ust. 4 pkt 1) mogą być spłacane do ok. 2030 r. Przepisy ogólne nie zamykają tej luki: art. 23b–23c rozporządzenia (UE) 2016/1011 oraz krajowe regulacje o zamienniku (art. 61c ustawy o nadzorze makroostrożnościowym, art. 85 ustawy z 2022 r.) dotyczą umów i instrumentów finansowych, a rozporządzenie nie może zmienić definicji ustawowej (art. 92 Konstytucji RP). Scenariusz nietrafnie zakłada jednak wątpliwości co do terminowości raty kredytobiorcy (art. 9 ust. 1), gdyż kredytobiorca płaci według stałej stopy (art. 4 ust. 1). Waga jest zawyżona wobec wygasającego portfela zamkniętego w 2005 r.",
+   "cytaty": [
+    {
+     "tekst": "równą przeciętnej stopie WIBOR trzymiesięczny, obliczanej jako średnia arytmetyczna notowań w kwartale poprzedzającym dany kwartał",
+     "akt": "DU/2002/1922",
+     "jednostka": "art. 2 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "na cele określone w ust. 2 pkt 1 – na okres od 20 do 25 lat;",
+     "akt": "DU/2002/1922",
+     "jednostka": "art. 3 ust. 4 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Stała stopa procentowa wynosi 7 % w stosunku rocznym, z zastrzeżeniem ust. 2.",
+     "akt": "DU/2002/1922",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kredytów o stałej stopie procentowej udziela się do dnia 31 grudnia 2005 r.",
+     "akt": "DU/2002/1922",
+     "jednostka": "art. 14",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja pomija zamiennik wyznaczany przez Komisję Europejską na podstawie art. 23b rozporządzenia (UE) 2016/1011, nie określa sposobu obliczenia średniej z art. 2 pkt 5 dla kwartału następującego po zmianie wskaźnika w trakcie kwartału oraz nie precyzuje znaczenia „ostatnich dostępnych notowań” w ust. 3.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 122.3,
+ "tokeny_wejscia": 23838,
+ "tokeny_wyjscia": 19330,
+ "wyciag": false,
+ "proby": 1
+}

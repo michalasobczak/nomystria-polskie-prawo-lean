@@ -1,0 +1,54 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2003/363",
+ "raport": "analizy/DU_2003_363.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2003_363.md": "28c9a4fadeef4ed32ed5fb5b4c33e2152b8c92a7e69d4468cb129c252c3b9665",
+  "dane/ustawy/2003/2003-0363-o-przenoszeniu-tresci-ksiegi-wieczystej-do-struktury-ksiegi-wieczystej-prowadzon.md": "d852d33516826df75c971de704e56dfe9cde3eb910f864a1212a6d6c548e71a4",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Przytoczone przepisy rzeczywiście nie przewidują zawiadomienia uprawnionych o zamknięciu nieczytelnej księgi wieczystej z art. 12 ust. 3, a zamknięcie nie jest orzeczeniem ani wpisem, więc art. 626[10] § 1 KPC nie ma wprost zastosowania. Jednak rozstrzygnięcie wymaga sprawdzenia aktów spoza dostarczonego tekstu. Art. 10 ust. 3 i ust. 4 pkt 3 odsyłają do rozporządzenia Ministra Sprawiedliwości mającego określić sposób postępowania w razie przeszkód w migracji księgi wieczystej; ponadto zasady zamykania ksiąg regulują rozporządzenia wydane na podstawie art. 58 ustawy o księgach wieczystych i hipotece. Bez weryfikacji tych rozporządzeń, ewentualnych późniejszych nowelizacji ustawy oraz praktyki wykonywania z urzędu czynności ustalających treść księgi (art. 12 ust. 3) nie można przesądzić, czy luka rzeczywiście istnieje w systemie prawnym. Waga jest zawyżona, bo problem dotyczy dziś marginalnych przypadków z art. 19.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli w wyniku prowadzonych czynności wyjaśniających nie doszło do określenia treści księgi wieczystej, sędzia lub referendarz sądowy niezwłocznie z urzędu podejmuje czynności zmierzające do ustalenia treści dotychczasowej księgi wieczystej, a w razie ich bezskuteczności księgę zamyka. Zamknięcie księgi wieczystej nie jest orzeczeniem i nie podlega zaskarżeniu.",
+     "akt": "DU/2003/363",
+     "jednostka": "art. 12 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "sposób postępowania w razie wystąpienia przeszkód w migracji księgi wieczystej.",
+     "akt": "DU/2003/363",
+     "jednostka": "art. 10 ust. 4 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sprostowania błędów powstałych podczas migracji ksiąg wieczystych dokonuje sąd z urzędu lub na wniosek zainteresowanego w postępowaniu nieprocesowym.",
+     "akt": "DU/2003/363",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga usunięcia lub skorygowania pouczenia o wniosku z art. 18 ust. 1, który dotyczy sprostowania błędów w przeniesionej treści, a nie wzruszenia zamknięcia księgi z art. 12 ust. 3, oraz ujednolicenia wskazania kompetencji sądu i referendarza sądowego.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 89.7,
+ "tokeny_wejscia": 22342,
+ "tokeny_wyjscia": 12902,
+ "wyciag": false,
+ "proby": 1
+}

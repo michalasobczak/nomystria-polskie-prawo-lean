@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2003/1152",
+ "raport": "analizy/DU_2003_1152.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2003_1152.md": "44e2b35b624422d6e0bec96a36932bfda2aad9a66c2ee871fb7c6ae515d208dc",
+  "dane/ustawy/2003/2003-1152-o-ubezpieczeniach-obowiazkowych-ubezpieczeniowym-funduszu-gwarancyjnym-i-polskim.md": "c7a344ccdeb1b2bea8d9a8630f2f8641845f70996e0326796a663bf1424d18ec",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 83b ust. 1 i 3 ustawy określa wyłącznie termin podjęcia czynności (60 dni) oraz najwcześniejszy moment udzielenia odpowiedzi i wypłaty odszkodowania („niewcześniej niż po upływie 60 dni”), nie wyznaczając żadnego terminu końcowego. Luki nie zamyka art. 127 (dotyczy tylko art. 123), art. 125a (dotyczy art. 83e) ani art. 126 ust. 1 (sankcja dotyczy wyłącznie art. 125 ust. 1). Nie mają tu zastosowania KPA ani PPSA, bo Biuro nie wydaje decyzji administracyjnych, a art. 19 ust. 3 i art. 83c wykluczają bezpośrednie roszczenie cywilne wobec Biura (więc art. 455 KC nie działa). Ustawa o rozpatrywaniu reklamacji reguluje tylko tryb reklamacyjny, a art. 24 ust. 2 dyrektywy 2009/103/WE nie zakazuje krajowego terminu końcowego.",
+   "cytaty": [
+    {
+     "tekst": "Organ odszkodowawczy podejmuje czynności w celu ustalenia odpowiedzialności za spowodowanie szkody i wysokości odszkodowania w terminie 60 dni od dnia otrzymania żądania odszkodowawczego.",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 83b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ odszkodowawczy udziela odpowiedzi na zgłoszone żądanie odszkodowawcze i wypłaca odszkodowanie lub jego bezsporną część niewcześniej niż po upływie 60 dni od dnia otrzymania żądania odszkodowawczego.",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 83b ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Poszkodowany może dochodzić roszczeń bezpośrednio od Polskiego Biura Ubezpieczycieli Komunikacyjnych w przypadkach, o których mowa w art. 83e i art. 123.",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 19 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niedopełnienia obowiązków, o których mowa w art. 125 ust. 1, minister właściwy do spraw instytucji finansowych może, w drodze decyzji, nałożyć na Biuro karę pieniężną",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 126 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 83b ust. 4 wyznacza termin wyłącznie na udzielenie odpowiedzi, pomijając termin wypłaty odszkodowania i maksymalny termin po przedłużeniu postępowania, a w art. 126 ust. 1 spójnik „oraz” lepiej zastąpić spójnikiem „lub”.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada jednoznacznie wynika z tekstu ustawy: art. 11 ust. 3 przyznaje UFG regres za odszkodowanie wypłacone z tytułu ubezpieczeń z art. 4 pkt 4, ale odsyła do przypadków z art. 98 ust. 2 pkt 1, które obejmują wyłącznie ubezpieczenia z art. 4 pkt 2 i 3. Ubezpieczenia z art. 4 pkt 4 są objęte art. 98 ust. 2 pkt 2, więc norma regresowa dla Funduszu w art. 11 ust. 3 ma pusty zakres zastosowania. Luki nie zamyka art. 110 ust. 1 (dotyczy tylko art. 98 ust. 1 pkt 3 i ust. 1a), przepisy o roszczeniach do masy upadłości ani art. 828 § 1 i art. 518 § 1 KC, gdyż nietypowy regres wobec ubezpieczonego wymaga wyraźnej podstawy ustawowej i podlega ścisłej wykładni.",
+   "cytaty": [
+    {
+     "tekst": "Zakładowi ubezpieczeń oraz Ubezpieczeniowemu Funduszowi Gwarancyjnemu, w przypadkach określonych w art. 98 ust. 2 pkt 1, przysługuje prawo dochodzenia od ubezpieczonego lub osób, za które ponosi on odpowiedzialność, zwrotu wypłaconego z tytułu ubezpieczeń obowiązkowych, o których mowa w art. 4 pkt 4, odszkodowania za szkody określone w ust. 2",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 11 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "umów ubezpieczeń obowiązkowych, o których mowa w art. 4 pkt 2 i 3, za szkody powstałe na terytorium Rzeczypospolitej Polskiej, w granicach określonych na podstawie przepisów rozdziałów 3 i 4;",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 98 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "umów ubezpieczeń obowiązkowych, o których mowa w art. 4 pkt 4, oraz umów ubezpieczenia na życie, w wysokości 50 % wierzytelności",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 98 ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowana zmiana precyzyjnie zastępuje błędne odesłanie do art. 98 ust. 2 pkt 1 odesłaniem do art. 98 ust. 2 pkt 2, przy czym zakres art. 11 ust. 3 nadal ogranicza regres wyłącznie do ubezpieczeń z art. 4 pkt 4.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 76 ust. 1 pkt 4 wiąże zwrot składki po wypowiedzeniu podwójnej umowy z art. 62a ust. 1 wyłącznie z wypowiedzeniem „przez osobę obejmującą gospodarstwo rolne w posiadanie”, podczas gdy art. 62a ust. 1 przyznaje to prawo każdemu posiadaczowi budynków rolniczych, a art. 63 ust. 1 wyłącza wobec nabywcy gospodarstwa stosowanie klauzuli automatycznego przedłużenia z art. 62. W bliźniaczych przepisach (art. 41 ust. 1 pkt 7 i art. 56 ust. 1 pkt 5) tego zawężenia brak. Art. 813 § 1 KC w zw. z art. 22 ust. 1 nie usuwa wady w pełni, ponieważ art. 76 ust. 1 uregulował tę materię jako przepis szczególny, a kodeks cywilny nie zapewnia 14-dniowego terminu zwrotu z art. 76 ust. 2.",
+   "cytaty": [
+    {
+     "tekst": "rozwiązania umowy w związku z jej wypowiedzeniem przez osobę obejmującą gospodarstwo rolne w posiadanie w przypadku określonym w art. 62a ust. 1 – zwrot składki przysługuje z uwzględnieniem prawa zakładu ubezpieczeń do żądania zapłaty składki za okres świadczonej ochrony.",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 76 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli posiadacz budynków rolniczych w tym samym czasie jest ubezpieczony w dwóch lub więcej zakładach ubezpieczeń, przy czym co najmniej jedna z umów ubezpieczenia budynków rolniczych została zawarta w trybie art. 62 ust. 1, umowa zawarta w tym trybie może zostać przez niego wypowiedziana na piśmie.",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 62a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisów art. 62 nie stosuje się.",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 63 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do umów ubezpieczenia obowiązkowego, w sprawach nieuregulowanych w ustawie, stosuje się przepisy Kodeksu cywilnego.",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 22 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowane brzmienie usuwa błędne zawężenie podmiotowe i w pełni ujednolica art. 76 ust. 1 pkt 4 z analogicznymi regulacjami w art. 41 ust. 1 pkt 7 oraz art. 56 ust. 1 pkt 5.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 87.0,
+ "tokeny_wejscia": 33356,
+ "tokeny_wyjscia": 14161,
+ "wyciag": true,
+ "proby": 1
+}
