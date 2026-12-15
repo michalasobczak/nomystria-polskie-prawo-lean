@@ -170,16 +170,35 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 668 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
-- **Problemy:** 1820 (waga wysoka: 23, średnia: 1251, niska: 546)
+- **Przeanalizowano:** 687 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
+- **Problemy:** 1855 (waga wysoka: 23, średnia: 1271, niska: 561)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1), [o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytor…](analizy/DU_2022_583.md) (1), [o ochotniczych strażach pożarnych](analizy/DU_2021_2490.md) (1), [o kasach zapomogowo-pożyczkowych](analizy/DU_2021_1666.md) (1), [o Państwowej Komisji do spraw przeciwdziałania wykorzystaniu seksualne…](analizy/DU_2019_1820.md) (1), [o Rzeczniku Małych i Średnich Przedsiębiorców](analizy/DU_2018_648.md) (1), [o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu](analizy/DU_2018_723.md) (1), [o Sądzie Najwyższym](analizy/DU_2018_5.md) (1), [o Prokuratorii Generalnej Rzeczypospolitej Polskiej](analizy/DU_2016_2261.md) (1), [o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym](analizy/DU_2016_2072.md) (1), [o statusie sędziów Trybunału Konstytucyjnego](analizy/DU_2016_2073.md) (1), [o inwestycjach w zakresie elektrowni wiatrowych](analizy/DU_2016_961.md) (1), [o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i och…](analizy/DU_2016_862.md) (1), [o ochronie zwierząt wykorzystywanych do celów naukowych lub edukacyjny…](analizy/DU_2015_266.md) (1), [o Polskiej Agencji Kosmicznej](analizy/DU_2014_1533.md) (1), [o samorządzie pielęgniarek i położnych](analizy/DU_2011_1038.md) (1), [o nauczycielskich świadczeniach kompensacyjnych](analizy/DU_2009_800.md) (1), [o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi](analizy/DU_2008_1570.md) (1)
-- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 1663 z 1727 ocenionych problemów potwierdzonych; zweryfikowano 551 z 583 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
-- **Następna:** o pomocy publicznej i restrukturyzacji publicznych zakładów opieki zdrowotnej (DU/2005/684)
+- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 1663 z 1727 ocenionych problemów potwierdzonych; zweryfikowano 551 z 599 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
+- **Następna:** o postępowaniu w sprawach dotyczących pomocy publicznej (DU/2004/1291)
 
 Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie. „Weryfikacja”: problemy potwierdzone przez drugi model w ślepej ocenie, z odsyłaczem do werdyktów; „–” gdy nie ma czego weryfikować (0 problemów), „czeka” gdy weryfikacja jeszcze nie objęła raportu.
 
 | Lp | Data | Nr ustawy | Problemy | Weryfikacja | Analiza |
 | ---: | --- | --- | ---: | ---: | --- |
+| 687 | 2004-05-27 | [DU/2004/1546](analizy/DU_2004_1546.md) | 1 | czeka | 2026-12-15 18:06 |
+| 686 | 2004-06-17 | [DU/2004/1843](analizy/DU_2004_1843.md) | 2 | czeka | 2026-12-15 18:02 |
+| 685 | 2004-07-01 | [DU/2004/1844](analizy/DU_2004_1844.md) | 0 | – | 2026-12-15 17:58 |
+| 684 | 2004-07-22 | [DU/2004/1962](analizy/DU_2004_1962.md) | 0 | – | 2026-12-15 17:57 |
+| 683 | 2004-07-30 | [DU/2004/1925](analizy/DU_2004_1925.md) | 1 | czeka | 2026-12-15 17:55 |
+| 682 | 2004-08-27 | [DU/2004/2135](analizy/DU_2004_2135.md) | 3 | czeka | 2026-12-15 17:52 |
+| 681 | 2004-10-08 | [DU/2004/2414](analizy/DU_2004_2414.md) | 1 | czeka | 2026-12-15 17:46 |
+| 680 | 2004-10-08 | [DU/2004/2662](analizy/DU_2004_2662.md) | 1 | czeka | 2026-12-15 17:44 |
+| 679 | 2004-10-22 | [DU/2004/2507](analizy/DU_2004_2507.md) | 3 | czeka | 2026-12-15 17:41 |
+| 678 | 2004-11-25 | [DU/2004/2702](analizy/DU_2004_2702.md) | 3 | czeka | 2026-12-15 17:35 |
+| 677 | 2004-12-17 | [DU/2005/67](analizy/DU_2005_67.md) | 2 | czeka | 2026-12-15 17:31 |
+| 676 | 2004-12-17 | [DU/2005/114](analizy/DU_2005_114.md) | 3 | czeka | 2026-12-15 17:27 |
+| 675 | 2005-01-06 | [DU/2005/141](analizy/DU_2005_141.md) | 3 | czeka | 2026-12-15 17:20 |
+| 674 | 2005-01-20 | [DU/2005/202](analizy/DU_2005_202.md) | 3 | czeka | 2026-12-15 17:15 |
+| 673 | 2005-02-17 | [DU/2005/565](analizy/DU_2005_565.md) | 4 | czeka | 2026-12-15 17:08 |
+| 672 | 2005-03-03 | [DU/2005/448](analizy/DU_2005_448.md) | 1 | czeka | 2026-12-15 17:02 |
+| 671 | 2005-03-04 | [DU/2005/551](analizy/DU_2005_551.md) | 3 | czeka | 2026-12-15 16:59 |
+| 670 | 2005-03-04 | [DU/2005/784](analizy/DU_2005_784.md) | 1 | czeka | 2026-12-15 16:52 |
+| 669 | 2005-04-15 | [DU/2005/684](analizy/DU_2005_684.md) | 0 | – | 2026-12-15 16:49 |
 | 668 | 2005-04-15 | [DU/2005/719](analizy/DU_2005_719.md) | 4 | czeka | 2026-12-15 00:34 |
 | 667 | 2005-04-21 | [DU/2005/728](analizy/DU_2005_728.md) | 4 | czeka | 2026-12-15 00:29 |
 | 666 | 2005-04-21 | [DU/2005/755](analizy/DU_2005_755.md) | 0 | – | 2026-12-15 00:24 |
@@ -950,3 +969,23 @@ Do 2026-12-08 Nomystria była projektem „prawa, które da się sprawdzić jak 
 - Kod i prompty (`lean/generator/`, definicje Lean w `lean/Nomystria.lean` i `lean/Nomystria/Podstawy.lean`, `narzedzia/`, `prompty/`): [MIT](LICENSE).
 - Teksty ustaw w `dane/` nie podlegają prawu autorskiemu (art. 4 pkt 1 ustawy o prawie autorskim i prawach pokrewnych). Konwersja do Markdown, `dane/indeks.csv` oraz pliki wygenerowane w `lean/Nomystria/Akty/`, `lean/Nomystria/Odeslania/` i `lean/wyniki/`: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.pl).
 - Analizy w `analizy/`, specyfikacje w `specs/` i dokumentacja: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pl).
+
+## Jak cytować repozytorium?
+
+Proponowane cytowanie:
+
+> Sobczak, Michał. *Nomystria: automatyczna analiza polskiego prawa za pomocą AI*. GitHub, 2026. https://github.com/michalasobczak/nomystria-polskie-prawo-lean (dostęp: 2026-12-15).
+
+W formacie BibTeX:
+
+```bibtex
+@software{sobczak_nomystria_2026,
+  author  = {Sobczak, Michał},
+  title   = {Nomystria: automatyczna analiza polskiego prawa za pomocą AI},
+  year    = {2026},
+  url     = {https://github.com/michalasobczak/nomystria-polskie-prawo-lean},
+  urldate = {2026-12-15}
+}
+```
+
+Jeśli cytujesz konkretne wyniki, wskaż również użyty plik i datę jego stanu. Dla odtwarzalności podaj hash commita lub link do konkretnego commita, ponieważ zawartość repozytorium jest aktualizowana.
