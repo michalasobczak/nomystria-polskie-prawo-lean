@@ -2,11 +2,21 @@
 
 Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../../specs/S013-weryfikacja-krzyzowa-gemini.md).
 
-- Raporty z wynikiem: 599, bez wyniku (`brak`): 0.
-- Znaleziska ocenione: 1855. Potwierdzone 1786, odrzucone 23 (w tym udokumentowane 22), niepewne 46.
+- Raporty z wynikiem: 624, bez wyniku (`brak`): 0.
+- Znaleziska ocenione: 1933. Potwierdzone 1860, odrzucone 24 (w tym udokumentowane 23), niepewne 49.
 
 | Ustawa | Znaleziska | Potwierdzone / odrzucone / niepewne |
 | --- | --- | --- |
+| DU/2003/1611 | 2 | 2 / 0 / 0 |
+| DU/2003/1612 | 5 | 5 / 0 / 0 |
+| DU/2003/1936 | 4 | 4 / 0 / 0 |
+| DU/2003/2221 | 1 | 1 / 0 / 0 |
+| DU/2003/2230 | 2 | 2 / 0 / 0 |
+| DU/2003/2255 | 3 | 2 / 0 / 1 |
+| DU/2004/1205 | 4 | 4 / 0 / 0 |
+| DU/2004/1207 | 3 | 2 / 1 / 0 |
+| DU/2004/1252 | 2 | 2 / 0 / 0 |
+| DU/2004/1291 | 2 | 2 / 0 / 0 |
 | DU/2004/1546 | 1 | 1 / 0 / 0 |
 | DU/2004/1843 | 2 | 2 / 0 / 0 |
 | DU/2004/1925 | 1 | 1 / 0 / 0 |
@@ -15,6 +25,21 @@ Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../.
 | DU/2004/2507 | 3 | 3 / 0 / 0 |
 | DU/2004/2662 | 1 | 1 / 0 / 0 |
 | DU/2004/2702 | 3 | 3 / 0 / 0 |
+| DU/2004/287 | 5 | 5 / 0 / 0 |
+| DU/2004/386 | 3 | 3 / 0 / 0 |
+| DU/2004/535 | 1 | 1 / 0 / 0 |
+| DU/2004/593 | 3 | 3 / 0 / 0 |
+| DU/2004/622 | 4 | 3 / 0 / 1 |
+| DU/2004/625 | 5 | 5 / 0 / 0 |
+| DU/2004/76 | 4 | 3 / 0 / 1 |
+| DU/2004/871 | 1 | 1 / 0 / 0 |
+| DU/2004/879 | 3 | 3 / 0 / 0 |
+| DU/2004/880 | 5 | 5 / 0 / 0 |
+| DU/2004/881 | 3 | 3 / 0 / 0 |
+| DU/2004/897 | 3 | 3 / 0 / 0 |
+| DU/2004/95 | 5 | 5 / 0 / 0 |
+| DU/2004/963 | 4 | 4 / 0 / 0 |
+| DU/2004/964 | 1 | 1 / 0 / 0 |
 | DU/2005/1022 | 1 | 1 / 0 / 0 |
 | DU/2005/1111 | 4 | 4 / 0 / 0 |
 | DU/2005/114 | 3 | 3 / 0 / 0 |

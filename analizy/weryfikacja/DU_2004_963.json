@@ -1,0 +1,141 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2004/963",
+ "raport": "analizy/DU_2004_963.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2004_963.md": "b6001174ef926d9e32a277e6c4c9b7d437a23474871e0bd8c19a453c6d19bcbb",
+  "dane/ustawy/2004/2004-0963-o-administrowaniu-obrotem-towarowym-z-zagranica.md": "acacfd282e77736a7596676dbcab6c3bd65da3f81451aed17c2e67d32bd24b19",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa zawiera dwie identyczne klauzule wyłączające szereg przepisów KPA (m.in. art. 10, 75, 78–88, w tym art. 81a): art. 4 ust. 1 w dziale II i art. 11 w rozdziale ogólnym działu III. Odrębny dział IIIA (art. 39a) nie zawiera własnej reguły, mimo że kara pieniężna wymierzana jest decyzją administracyjną. Choć wykładnia systemowa i zasada exceptiones non sunt extendendae przemawiają za pełnym stosowaniem KPA na podstawie art. 1 pkt 1 KPA, to literalne brzmienie art. 11 („Jeżeli przepisy ustawy nie stanowią inaczej, w sprawach indywidualnych…”) oraz powiązanie kary z obowiązkami z działu II (art. 8f, 8g) rodzą realną wątpliwość interpretacyjną. Dział IVa KPA (art. 189a i n.) nie reguluje postępowania dowodowego ani czynnego udziału strony, więc nie zamyka luki.",
+   "cytaty": [
+    {
+     "tekst": "Z zastrzeżeniem warunków i zasad określonych w przepisach prawa wspólnotowego oraz z zastrzeżeniem ust. 2 w sprawach indywidualnych rozstrzyganych w drodze decyzji administracyjnej stosuje się przepisy Kodeksu postępowania administracyjnego, z wyłączeniem art. 10, art. 57 § 5, art. 58–60, art. 75, art. 76 § 2 i 3, art. 77 § 2–4, art. 78–88 oraz art. 97–103.",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli przepisy ustawy nie stanowią inaczej, w sprawach indywidualnych rozstrzyganych w drodze decyzji administracyjnej stosuje się przepisy Kodeksu postępowania administracyjnego, z wyłączeniem art. 10, art. 57 § 5, art. 58–60, art. 75, art. 76 § 2 i 3, art. 77 § 2–4, art. 78–88 oraz art. 97–103.",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wysokość kary pieniężnej ustala, w drodze decyzji administracyjnej, Dyrektor Generalny Krajowego Ośrodka Wsparcia Rolnictwa.",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 39a ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jednoznacznie rozstrzyga wątpliwość, choć zdanie pierwsze jest zbędne wobec art. 1 pkt 1 KPA, a odesłanie lepiej odnieść do spraw z ust. 1 niż z ust. 3.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wszystkie cztery wskazane przepisy mają wadliwą składnię: wyjątek wprowadzony zwrotem „chyba że” łączy spójnikiem „a” określenie innego terminu w rozporządzeniu z brakiem wniosku o okres krótszy. W brzmieniu dosłownym złożenie wniosku o okres krótszy wyłącza zastosowanie wyjątku i przywraca 120-dniowy termin bazowy, a ponadto ustawa nigdzie nie wskazuje wprost, że wówczas obowiązuje okres wskazany we wniosku (art. 29 ust. 1 i 3 tej kwestii nie regulują). Jest to jednak wyłącznie usterka redakcyjno-składniowa, której sens bez trudu koryguje oczywista wykładnia celowościowa, więc w praktyce nie wywołuje ona realnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "okres ważności pozwolenia wynosi 120 dni, chyba że w rozporządzeniu o ustanowieniu automatycznej rejestracji określono inny termin, a wnioskodawca nie wystąpił o udzielenie pozwolenia na krótszy okres, z zastrzeżeniem art. 29 ust. 3.",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 14 ust. 3 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "okres ważności pozwolenia wynosi 120 dni, chyba że w rozporządzeniu o ustanowieniu kontyngentu określono inny termin, a wnioskodawca nie wystąpił o udzielenie pozwolenia na krótszy okres, z zastrzeżeniem art. 29 ust. 3.",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 19 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Spójnik „albo” nie wyraża pierwszeństwa okresu z rozporządzenia przed 120 dniami ani punktu odniesienia dla „okresu krótszego”, a w pkt 2 pominięto zróżnicowaną numerację nowelizowanych punktów.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa przewiduje kontyngenty zarówno w przywozie, jak i w wywozie (art. 2 pkt 6, art. 9 pkt 2) oraz konsekwentnie obejmuje definicjami i zasadami rozdysponowania z art. 17 ust. 4 i art. 21 importerów i eksporterów. Wyłącznie art. 17 ust. 5 ogranicza fakultatywne upoważnienie do określenia wielkości transzy przy sposobie z art. 18 ust. 1 pkt 3 do „importerów nietradycyjnych”. Luki nie zamyka ani art. 17 ust. 2 (dotyczy tylko art. 18 ust. 1 pkt 1), ani art. 18 ust. 2, ani art. 16 ust. 1 (inne wytyczne i zakres upoważnienia). Ze względu na art. 92 ust. 1 Konstytucji RP upoważnienia do wydania rozporządzenia nie wolno rozszerzać w drodze analogii na eksporterów nietradycyjnych.",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw gospodarki, określając sposób rozdysponowania kontyngentu, stosownie do art. 18 ust. 1 pkt 3, może określić wielkość transzy dla importerów nietradycyjnych.",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 17 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "kontyngent jest rozdysponowywany na rzecz importerów lub eksporterów nietradycyjnych do wysokości kwoty gwarantowanej, według kolejności otrzymania wniosków;",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 21 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw gospodarki, określając sposób rozdysponowania kontyngentu, stosownie do art. 18 ust. 1 pkt 3, określi okres odniesienia, kwotę gwarantowaną oraz minimalną ilość lub wartość towarów, którymi obrót z zagranicą w okresie odniesienia jest warunkiem uznania za importera lub eksportera tradycyjnego.",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 17 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jest precyzyjna, poprawna legislacyjnie i w pełni spójna z terminologią art. 2 pkt 12 oraz art. 21 pkt 5–7 ustawy.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 9a ust. 1 przewiduje możliwość ustanowienia automatycznej rejestracji przez organ celny dla towarów podobnych lub konkurencyjnych wobec towarów objętych środkami ochronnymi z art. 8j ust. 1, nie wskazuje jednak ani organu, ani formy aktu prawnego. Art. 9a ust. 2 wskazuje ministra i wytyczną, ale nadal nie ustanawia upoważnienia do wydania rozporządzenia. Jedyna delegacja w dziale III – art. 12 ust. 1 – odnosi się wyłącznie do „przypadków, o których mowa w art. 9”. Przypadek z art. 9a nie mieści się w art. 9, ponieważ art. 8j obejmuje m.in. środki antydumpingowe i antysubsydyjne z rozporządzeń nieujętych w art. 9, a art. 6 ust. 1 i art. 15 ust. 3 mają inny zakres. W świetle art. 92 ust. 1 Konstytucji RP brakuje szczegółowego upoważnienia do ustanowienia tego środka.",
+   "cytaty": [
+    {
+     "tekst": "W celu zapewnienia skutecznego stosowania przepisów prawa wspólnotowego automatyczna rejestracja polegająca na rejestracji przez organ celny przywozu towarów z krajów trzecich może być ustanowiona na przywóz towarów podobnych lub konkurencyjnych w stosunku do towarów objętych środkami ochronnymi ustanowionymi na podstawie przepisów, o których mowa w art. 8j ust. 1.",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 9a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw gospodarki, ustanawiając automatyczną rejestrację na przywóz towarów podobnych lub konkurencyjnych w stosunku do towarów objętych środkami ochronnymi ustanowionymi na podstawie przepisów, o których mowa w art. 8j, kieruje się potrzebą wyeliminowania przypadków klasyfikacji towarowej mającej na celu uniknięcie zastosowania środków ochronnych.",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 9a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw gospodarki w porozumieniu z ministrem właściwym do spraw finansów publicznych, po zasięgnięciu opinii Prezesa Urzędu Ochrony Konkurencji i Konsumentów, może określić, w drodze rozporządzenia, z uwzględnieniem ust. 2, w przypadkach, o których mowa w art. 9:",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Dopisanie „art. 9a ust. 1” we wprowadzeniu do wyliczenia w art. 12 ust. 1 błędnie rozszerza upoważnienie na kontyngent, zakaz oraz automatyczną rejestrację z pozwoleniem w sprzeczności z art. 9a ust. 1, dlatego delegację dla art. 9a należy wyodrębnić w osobnym ustępie ograniczonym do rejestracji przez organ celny.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 161.8,
+ "tokeny_wejscia": 33601,
+ "tokeny_wyjscia": 24211,
+ "wyciag": false,
+ "proby": 1
+}

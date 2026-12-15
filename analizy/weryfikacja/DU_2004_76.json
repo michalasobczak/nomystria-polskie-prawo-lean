@@ -1,0 +1,141 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2004/76",
+ "raport": "analizy/DU_2004_76.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2004_76.md": "4ffc81d037c57df96417955305079f7735b8d73185cd18ee028ffa2b725ac8cd",
+  "dane/ustawy/2004/2004-0076-o-krajowym-systemie-ewidencji-producentow-ewidencji-gospodarstw-rolnych-oraz-ewi.md": "a50bef9fe88fdb5ad3ac1e905f25b8f0dda04d603d71d55b3d0366ad6023d025",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Art. 14a ust. 3 pkt 1 rzeczywiście odsyła do przepisów wydanych na podstawie „art. 18 pkt 1” ustawy o informatyzacji. Weryfikacja wady wymaga jednak znajomości dokładnego brzmienia tej ustawy od 23.02.2027 r. oraz pełnej treści nowelizacji (Dz. U. z 2025 r. poz. 1158), w szczególności jej przepisów przejściowych i dostosowujących (np. utrzymania w mocy dotychczasowego rozporządzenia lub reguły przekierowania odesłań), których nie dostarczono i których samo znalezisko nie sprawdziło. Nawet gdyby zmiana struktury art. 18 nastąpiła bez przepisu dostosowującego, waga średnia jest zawyżona, ponieważ w praktyce wykładnia celowościowa i systemowa pozwoliłaby wskazać właściwe rozporządzenie o formatach danych, a problem dotyczy przede wszystkim wewnętrznego brakowania akt po 2027 r.",
+   "cytaty": [
+    {
+     "tekst": "w formatach danych określonych w przepisach wydanych na podstawie art. 18 pkt 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne;",
+     "akt": "DU/2004/76",
+     "jednostka": "art. 14a ust. 3 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja powtarza zwrot „formatach danych”, wymaga weryfikacji ostatecznego brzmienia nowego art. 13 i art. 18 ustawy o informatyzacji oraz zastosowania prawidłowej, jednoznacznej formuły wejścia w życie bez warunkowego zerowego vacatio legis.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 10 obejmuje wszystkie dane zawarte w systemie (w tym ewidencję producentów, ewidencję gospodarstw rolnych, LPIS i system monitorowania obszarów z art. 4) oraz całą dokumentację z art. 4 pkt 4, lecz wiąże bieg 5-letniego terminu wyłącznie z rokiem rejestracji bliżej nieokreślonego „wniosku”. Dla danych przestrzennych LPIS czy systemu monitorowania obszarów taki wniosek w ogóle nie istnieje, a dla czynnych producentów (zwłaszcza posiadaczy zwierząt lub zakładów utylizacyjnych nieskładających wniosków o płatności) przepis nie wyznacza spójnego zdarzenia początkowego. Sztywny termin nie uwzględnia też toczących się postępowań zwrotowych i sankcyjnych (art. 5 ust. 1 pkt 3–4), dla których biegną odrębne terminy przedawnienia. Ani RODO (art. 5 ust. 1 lit. e), ani ustawa archiwalna, ani unijne minimalne okresy przechowywania dokumentów płatniczych nie usuwają tej wewnętrznej niejasności, istotnej z perspektywy art. 51 ust. 5 Konstytucji.",
+   "cytaty": [
+    {
+     "tekst": "Dane zawarte w systemie oraz dokumentację, o której mowa w art. 4 pkt 4, przechowuje się przez okres 5 lat, licząc od dnia 1 stycznia roku następującego po roku, w którym wniosek został zarejestrowany w systemie.",
+     "akt": "DU/2004/76",
+     "jednostka": "art. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "postępowania w sprawie zwrotu nienależnie wypłaconych płatności;",
+     "akt": "DU/2004/76",
+     "jednostka": "art. 5 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "dokumentacji związanej z prowadzeniem ewidencji i systemów, o których mowa w pkt 1–3b.",
+     "akt": "DU/2004/76",
+     "jednostka": "art. 4 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 10 pomija dokumentację (art. 4 pkt 4) dotyczącą rejestrów z ust. 3 oraz dokumentację zmian i wykreśleń z ust. 2, nie precyzuje charakteru zakończenia postępowania (ostateczne czy prawomocne) i wymaga uzgodnienia z okresami audytowymi z rozporządzenia (UE) 2021/2116.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa wprost zakłada istnienie odrębnych postępowań i decyzji w sprawach o wykreślenie z ewidencji producentów (art. 10a oraz art. 14a ust. 1), a w art. 14a ust. 2 odróżnia je od trybów nadzwyczajnych KPA, w tym uchylenia i stwierdzenia wygaśnięcia decyzji. Mimo to żaden przepis materialny ani proceduralny nie określa przesłanek wykreślenia, trybu jego dokonania (na wniosek albo z urzędu) ani jego skutków, kończąc regulację na wpisie (art. 11) i zmianie danych (art. 14). Ogólne tryby z art. 155 i art. 162 KPA nie zamykają tej luki, gdyż są uznaniowe lub uzależnione od klauzul generalnych, nie obejmują wprost wykreślenia po śmierci strony czy ustaniu bytu prawnego i są systemowo odrębne od decyzji o wykreśleniu przewidzianej w art. 14a. Brak podstawy materialnej rodzi realne wątpliwości w świetle art. 7 Konstytucji.",
+   "cytaty": [
+    {
+     "tekst": "Właściwy w sprawach dotyczących wpisu do ewidencji producentów i wykreślenia z tej ewidencji jest kierownik biura powiatowego Agencji, właściwy ze względu na miejsce zamieszkania lub siedzibę wnioskodawcy.",
+     "akt": "DU/2004/76",
+     "jednostka": "art. 10a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po zakończeniu postępowań w sprawach dotyczących wpisu do ewidencji producentów oraz wykreślenia z tej ewidencji ostatecznymi decyzjami administracyjnymi",
+     "akt": "DU/2004/76",
+     "jednostka": "art. 14a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "stwierdzenie wygaśnięcia decyzji",
+     "akt": "DU/2004/76",
+     "jednostka": "art. 14a ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Numer identyfikacyjny, o którym mowa w ust. 1, jest niepowtarzalny i nie przechodzi na następcę prawnego.",
+     "akt": "DU/2004/76",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany art. 14b ust. 1 nakazuje bezwarunkowe wykreślenie na wniosek nawet przy utrzymywaniu statusu zobowiązującego do wpisu (np. posiadacza zwierząt), ust. 2 pomija rozwiązanie spółki cywilnej i utratę statusu producenta, a nowelizacja powinna dodawać art. 14b po art. 14a bez dublowania art. 12 ust. 2.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Z tekstu ustawy wprost wynika niespójność katalogu podmiotów w art. 7 ust. 3 z odesłaniami „z zastrzeżeniem ust. 3” zamieszczonymi w art. 7 ust. 1 pkt 5 (osoba uprawniona do reprezentacji), ust. 1a pkt 1 (małżonek producenta), ust. 1a pkt 2 (współposiadacze gospodarstwa rolnego) i ust. 1b pkt 1 (wspólnicy spółki cywilnej). Ust. 3 wymienia bowiem wyłącznie producenta, pełnomocnika i członka organizacji producentów. Żaden inny przepis ustawy ani prawa ogólnego nie usuwa tej luki, a rozporządzenie z art. 17 nie może uzupełniać zamkniętego wyliczenia ustawowego. Waga średnia jest jednak zawyżona: wyraźne zastrzeżenie „z zastrzeżeniem ust. 3” w samych przepisach odsyłających ułatwia wykładnię celowościową w praktyce, choć w rejestrze publicznym (art. 7 i art. 51 ust. 5 Konstytucji) wada zasługuje na usunięcie.",
+   "cytaty": [
+    {
+     "tekst": "imię i nazwisko oraz określenie miejsca zamieszkania i adres pełnomocnika, jeżeli został ustanowiony, albo osoby uprawnionej do reprezentacji, wraz z numerem identyfikacji podatkowej (NIP) oraz numerem ewidencyjnym powszechnego elektronicznego systemu ewidencji ludności (PESEL), z zastrzeżeniem ust. 3;",
+     "akt": "DU/2004/76",
+     "jednostka": "art. 7 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "imię i nazwisko oraz numer ewidencyjny powszechnego elektronicznego systemu ewidencji ludności (PESEL) małżonka producenta, z zastrzeżeniem ust. 3;",
+     "akt": "DU/2004/76",
+     "jednostka": "art. 7 ust. 1a pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli producentem, pełnomocnikiem lub członkiem organizacji producentów jest osoba fizyczna nieposiadająca obywatelstwa polskiego, ewidencja producentów zamiast numeru ewidencyjnego powszechnego elektronicznego systemu ewidencji ludności (PESEL) zawiera numer paszportu tej osoby lub innego dokumentu stwierdzającego jej tożsamość.",
+     "akt": "DU/2004/76",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowane brzmienie art. 7 ust. 3 prawidłowo i kompletnie obejmuje wszystkie sześć jednostek redakcyjnych art. 7 odsyłających do ust. 3, przy czym warto rozważyć wariant oparty na nieposiadaniu numeru PESEL zamiast braku obywatelstwa polskiego.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 116.8,
+ "tokeny_wejscia": 33430,
+ "tokeny_wyjscia": 17791,
+ "wyciag": false,
+ "proby": 1
+}

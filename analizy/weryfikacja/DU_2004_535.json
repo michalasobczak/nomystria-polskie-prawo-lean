@@ -1,0 +1,66 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2004/535",
+ "raport": "analizy/DU_2004_535.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2004_535.md": "019b94b7ba6b6c1d77bc67033b059d62155fef73e5f66e7e7ebd6c3ac8482b16",
+  "dane/ustawy/2004/2004-0535-o-podatku-od-towarow-i-uslug.md": "ef6470ee85d5a95c1d5bbc240d8452116d503f08505e649b9ab2dbf7c563a342",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 120 ust. 8 wiąże czas obowiązkowego stosowania marży globalnej z ust. 5 z końcem okresu z ust. 13 (2 lata od zawiadomienia). Tymczasem ust. 5 dotyczy wyłącznie przedmiotów kolekcjonerskich, natomiast zawiadomienie z ust. 13 jest warunkiem stosowania wyłącznie ust. 11, który obejmuje jedynie dzieła sztuki. W efekcie przy nabyciach przedmiotów kolekcjonerskich (art. 120 ust. 10) zawiadomienie z ust. 13 w ogóle nie występuje, a okres związania z ust. 8 pozostaje bez punktu początkowego. Ani art. 120 ust. 9 i 14, ani przejściowy art. 173, ani Ordynacja podatkowa nie usuwają tej luki, a wyprowadzanie okresu związania przez analogię (np. od zgody naczelnika urzędu skarbowego) narusza standard określoności z art. 217 Konstytucji.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli rodzaj poszczególnych przedmiotów kolekcjonerskich lub specyfika ich dostaw czyni skomplikowanym lub niemożliwym określenie marży zgodnie z ust. 4, podatnik może, za zgodą naczelnika urzędu skarbowego, obliczać marżę jako różnicę pomiędzy łączną wartością dostaw a łączną wartością nabyć określonego rodzaju przedmiotów kolekcjonerskich w okresie rozliczeniowym.",
+     "akt": "DU/2004/535",
+     "jednostka": "art. 120 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli podatnik oblicza marżę zgodnie z ust. 5, obowiązany jest on do stosowania takiego sposobu obliczania marży od określonych przedmiotów kolekcjonerskich do końca okresu, o którym mowa w ust. 13.",
+     "akt": "DU/2004/535",
+     "jednostka": "art. 120 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "dzieł sztuki nabytych od podatnika, o którym mowa w art. 15, innego niż podatnik, o którym mowa w ust. 4 i 5,",
+     "akt": "DU/2004/535",
+     "jednostka": "art. 120 ust. 11 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "dzieł sztuki nabytych od podatnika podatku od wartości dodanej innego niż dokonujący dostawy towarów na zasadach odpowiadających regulacjom zawartym w ust. 4 i 5",
+     "akt": "DU/2004/535",
+     "jednostka": "art. 120 ust. 11 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepis ust. 11 stosuje się w przypadku, gdy podatnik zawiadomił na piśmie naczelnika urzędu skarbowego o przyjętym sposobie opodatkowania zgodnie z ust. 4 i 5 przed dokonaniem dostawy. Zawiadomienie jest ważne przez okres 2 lat, licząc od końca miesiąca, w którym podatnik zawiadomił naczelnika urzędu skarbowego.",
+     "akt": "DU/2004/535",
+     "jednostka": "art. 120 ust. 13",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Należy usunąć wariant odsyłający do zawiadomienia z ust. 13 (ponieważ ust. 11 dotyczy wyłącznie dzieł sztuki, więc zawiadomienie złożone dla dzieł sztuki przypadkowo skracałoby lub znosiło związanie dla przedmiotów kolekcjonerskich) oraz doprecyzować początek biegu okresu w razie ponownego skorzystania z metody po przerwie z ust. 9.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 65.0,
+ "tokeny_wejscia": 21912,
+ "tokeny_wyjscia": 9799,
+ "wyciag": true,
+ "proby": 1
+}
