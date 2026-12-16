@@ -1,0 +1,79 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2005/1414",
+ "raport": "analizy/DU_2005_1414.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2005_1414.md": "ba0ad7d26ee3609418c7f986ede5f2aaf843d3fab5dc7a48316e08f65005fcd1",
+  "dane/ustawy/2005/2005-1414-o-dzialalnosci-lobbingowej-w-procesie-stanowienia-prawa.md": "c916737b4ec767d81c0e55553a032caa79e66cb7a2502ba83e4bc30b351096a0",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa przewiduje wykreślenie z rejestru wyłącznie na wniosek podmiotu wpisanego (art. 11 ust. 9) oraz w razie prawomocnego orzeczenia zakazu z art. 41 Kodeksu karnego (art. 13). Brak podstawy prawnej do wykreślenia z urzędu podmiotu, który przestał istnieć wskutek wykreślenia z KRS lub śmierci, przez co nieaktualne wpisy pozostają w jawnym rejestrze i w BIP (art. 10 ust. 4 i 5). Luki nie zamykają przepisy ogólne: KPA nie daje samoistnej kompetencji materialnoprawnej, Prawo przedsiębiorców (art. 43) nie ma tu zastosowania (działalność lobbingowa nie jest działalnością regulowaną, a rejestr obejmuje także osoby niebędące przedsiębiorcami), a delegacja z art. 11 ust. 10 pkt 1 dotycząca sposobu aktualizacji wpisów nie może w świetle art. 92 ust. 1 Konstytucji tworzyć nowych ustawowych przesłanek wykreślenia.",
+   "cytaty": [
+    {
+     "tekst": "Organ prowadzący rejestr na wniosek podmiotu wpisanego do rejestru wykreśla ten podmiot z rejestru.",
+     "akt": "DU/2005/1414",
+     "jednostka": "art. 11 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku wydania na podstawie art. 41 Kodeksu karnego prawomocnego orzeczenia zakazującego wykonywania zawodowej działalności lobbingowej, organ prowadzący rejestr wykreśla z rejestru przedsiębiorcę albo osobę fizyczną, których dotyczy to orzeczenie. Wykreślenie z rejestru następuje w drodze decyzji administracyjnej.",
+     "akt": "DU/2005/1414",
+     "jednostka": "art. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "Informacje zawarte w rejestrze podlegają udostępnieniu w Biuletynie Informacji Publicznej, z wyjątkiem adresów osób fizycznych.",
+     "akt": "DU/2005/1414",
+     "jednostka": "art. 10 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projekt dobrze rozwiązuje główną lukę, jednak wymaga doprecyzowania pkt 1 o utratę statusu przedsiębiorcy wskutek wykreślenia z rejestru przedsiębiorców KRS (przy pozostaniu w rejestrze stowarzyszeń) oraz skoordynowania pkt 3 z art. 11 ust. 3 pkt 2 w zakresie złożenia kopii dokumentu tożsamości przy przejściu na działalność osoby fizycznej niebędącej przedsiębiorcą.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "W art. 7 ust. 5 pkt 2 zachodzi wewnętrzna niespójność między hipotezą a dyspozycją: przepis obejmuje każdą osobę prawną zarejestrowaną w Krajowym Rejestrze Sądowym, lecz wymaga wyciągu albo oświadczenia o wpisie do rejestru przedsiębiorców w KRS. Tymczasem zgodnie z art. 1 ust. 2 ustawy o KRS stowarzyszenia, fundacje czy SPZOZ nieprowadzące działalności gospodarczej są osobami prawnymi wpisanymi wyłącznie do odrębnego rejestru, nie figurują więc w rejestrze przedsiębiorców. Spełnienie literalnego wymogu jest dla nich niemożliwe, a złożenie oświadczenia o wpisie do rejestru przedsiębiorców narażałoby na odpowiedzialność karną z art. 7 ust. 5a. Żaden przepis ustawy ani przepis ogólny (w tym KPA czy ustawa o KRS) nie usuwa tej rozbieżności bez wykładni korygującej, co rodzi niepewność m.in. przy kwalifikacji do wysłuchania publicznego (art. 9 ust. 3).",
+   "cytaty": [
+    {
+     "tekst": "w przypadku gdy podmiot dokonujący zgłoszenia występuje na rzecz osoby prawnej zarejestrowanej w Krajowym Rejestrze Sądowym – wyciąg albo oświadczenie o wpisie do rejestru przedsiębiorców w Krajowym Rejestrze Sądowym dotyczącym tej osoby prawnej.",
+     "akt": "DU/2005/1414",
+     "jednostka": "art. 7 ust. 5 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Oświadczenia, o których mowa w ust. 5, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań.",
+     "akt": "DU/2005/1414",
+     "jednostka": "art. 7 ust. 5a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja skutecznie ujednolica hipotezę i dyspozycję art. 7 ust. 5 pkt 2, choć dla pełnej precyzji językowej warto w niej dopisać źródło dokumentu („wyciąg z Krajowego Rejestru Sądowego”).",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 74.1,
+ "tokeny_wejscia": 23162,
+ "tokeny_wyjscia": 11364,
+ "wyciag": false,
+ "proby": 1
+}

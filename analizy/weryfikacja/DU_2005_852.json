@@ -1,0 +1,72 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2005/852",
+ "raport": "analizy/DU_2005_852.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2005_852.md": "659bf20a04c39cc7ec496a80ff58dd90fc002e25428fdc02c1c3c9e5f59ca853",
+  "dane/ustawy/2005/2005-0852-o-dodatku-pienieznym-dla-niektorych-emerytow-rencistow-i-osob-pobierajacych-swia.md": "9a3b0ce1247a098bfef2b33dbfa7e9f41b10e587a7347ec20dd06ef02aa7071c",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy potwierdzają wszystkie trzy niespójności: tytuł ogranicza ustawę do 2007 r., podczas gdy art. 2 ust. 1 mówi o marcu „danego roku kalendarzowego”, a art. 8 ust. 2 o „kwietniowym terminie wypłaty” bez wskazania roku; część wspólna art. 2 ust. 1 oraz art. 2 ust. 3 używają pojęcia „dodatku” zamiast zdefiniowanej „zapomogi”; art. 23 ust. 3 odsyła do uchylonych art. 11 i 12. Żaden inny przepis ustawy (w tym odesłanie z art. 22 do ustawy o emeryturach i rentach z FUS) ani przepisy ogólne nie usuwają tych wad redakcyjnych. Ponieważ tytuł ustawy jest jej integralną częścią i wiąże przy wykładni, zakres czasowy jest w praktyce ograniczony do 2007 r., a ustawa uległa wyczerpaniu. Wada ma więc charakter czysto redakcyjno-porządkowy bez realnych skutków dla adresatów, co potwierdza ocenę niskiej wagi.",
+   "cytaty": [
+    {
+     "tekst": "o zapomodze pieniężnej dla niektórych emerytów, rencistów i osób pobierają-cych świadczenie przedemerytalne albo zasiłek przedemerytalny w 2007 r.",
+     "akt": "DU/2005/852",
+     "jednostka": "tytuł",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zapomoga pieniężna, zwana dalej „zapomogą”, przysługuje osobom, które w marcu danego roku kalendarzowego mają prawo do:",
+     "akt": "DU/2005/852",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli wysokość tych świadczeń nie przekracza, na dzień 31 marca roku, w którym ustala się prawo do dodatku, kwoty 1 200,00 zł miesięcznie.",
+     "akt": "DU/2005/852",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "przy ustalaniu wysokości świadczeń na dzień 31 marca roku, w którym ustala się prawo do dodatku",
+     "akt": "DU/2005/852",
+     "jednostka": "art. 2 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zapomogę wypłaca się w kwietniowym terminie wypłaty świadczeń, o których mowa w art. 2.",
+     "akt": "DU/2005/852",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W 2005 r. termin wyznaczony na złożenie oświadczenia, o którym mowa w art. 11, oraz wniosku, o którym mowa w art. 12, upływa w dniu 31 lipca tego roku.",
+     "akt": "DU/2005/852",
+     "jednostka": "art. 23 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 6,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Uchylenie zwolnienia podatkowego w art. 2 bez przepisu przejściowego koliduje z art. 3 (wypłata w sprawach w toku po wejściu w życie ustawy pozbawiłaby świadczenie zwolnienia z PIT, bo przychód powstaje kasowo), a w wariancie alternatywnym dodanie „2007 r.” po „kwietniowym” tworzy niepoprawną składniowo frazę „w kwietniowym 2007 r. terminie”.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 73.9,
+ "tokeny_wejscia": 23488,
+ "tokeny_wyjscia": 11570,
+ "wyciag": false,
+ "proby": 1
+}

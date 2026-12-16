@@ -1,0 +1,110 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2003/2255",
+ "raport": "analizy/DU_2003_2255.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2003_2255.md": "b9a039228baddcb02eeda1388980da9b2993ccbca280340682fb0f022fbdd145",
+  "dane/ustawy/2003/2003-2255-o-swiadczeniach-rodzinnych.md": "868be6e108b06f4c0877576d9069bd808ae359bc12054ccfcfa4c075a037b145",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Dostarczony tekst ustawy potwierdza, że art. 23 ust. 6 pkt 1 odsyła do art. 13 ust. 2 pkt 2 lit. a ustawy o informatyzacji oraz zawiera w tym miejscu znacznik przypisu, jednak wyciąg nie obejmuje ani treści przypisu 7, ani brzmienia ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne i jej nowelizacji z 25 lipca 2025 r. (Dz. U. poz. 1158). Bez wglądu w tamte akty nie można niezależnie zweryfikować uchylenia odesłanej litery, sprawdzić braku przepisów dostosowujących ani ocenić adekwatności proponowanego odesłania do art. 18 ustawy o informatyzacji, zwłaszcza wobec przyszłych zmian z 2027 r. Wada ma charakter redakcyjno-systemowy w delegacji ministerialnej.",
+   "cytaty": [
+    {
+     "tekst": "zestawienie struktur dokumentów elektronicznych, formatów danych oraz protokołów komunikacyjnych i szyfrujących, o których mowa w art. 13 ust. 2 pkt 2 lit. a",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 23 ust. 6 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zmiana treści upoważnienia w art. 23 ust. 6 pkt 1 wymaga przepisu przejściowego utrzymującego w mocy dotychczasowe rozporządzenie zgodnie z § 32 ust. 2 ZTP oraz weryfikacji konkretnej jednostki w art. 18 ustawy o informatyzacji i końcowej części wytycznych ust. 6.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z dostarczonego tekstu ustawy. Art. 11a ust. 6 wyłącza dodatek z ust. 1 w razie wyboru dodatku z tytułu samotnego wychowywania dziecka i utraty prawa do zasiłku dla bezrobotnych, podczas gdy art. 11 jest uchylony, a art. 59b zachował to świadczenie jedynie do końca 3-letniego okresu pobierania dla osób uprawnionych do dnia 31 sierpnia 2005 r. W przeciwieństwie do ust. 5 i 7, art. 11a ust. 6 nie ma daty końcowej obowiązywania, a żaden inny przepis ustawy ani przepis ogólny nie uchyla tej martwej normy. Z uwagi na jej bezprzedmiotowość w praktyce (po wygaśnięciu praw z art. 59b najpóźniej w 2008 r.) wada ma charakter porządkowo-redakcyjny i niską wagę.",
+   "cytaty": [
+    {
+     "tekst": "Art. 11. (uchylony)",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku wyboru dodatku z tytułu samotnego wychowywania dziecka i utraty prawa do zasiłku dla bezrobotnych na skutek upływu ustawowego okresu jego pobierania, dodatek, o którym mowa w ust. 1, nie przysługuje na żadne dziecko w rodzinie.",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 11a ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoba otrzymująca dodatek do zasiłku rodzinnego z tytułu samotnego wychowywania dziecka i utraty prawa do zasiłku dla bezrobotnych do dnia 31 sierpnia 2005 r. zachowuje do niego prawo, do zakończenia 3-letniego okresu jego pobierania, jeżeli spełnia dotychczasowe warunki.",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 59b",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowane uchylenie art. 11a ust. 6 jest legislacyjnie poprawne i bez skutków ubocznych usuwa martwą normę z aktywnego artykułu.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niespójność wynika wprost z tekstu ustawy. Art. 28 ust. 4 nakazuje po przeprowadzeniu wywiadu z ust. 2 lub udzieleniu wyjaśnień z ust. 3 wypłacać świadczenia rodzinne jedynie do końca okresu zasiłkowego (zdefiniowanego w art. 3 pkt 10 jako okres do 31 października). Tymczasem art. 28 ust. 2 dotyczy wyłącznie świadczenia pielęgnacyjnego, które z mocy art. 24 ust. 1 i 4 nigdy nie jest ustalane na okres zasiłkowy, lecz na czas nieokreślony lub do końca miesiąca ważności orzeczenia; podobnie ust. 3 obejmuje zasiłek pielęgnacyjny oraz świadczenie rodzicielskie (52–71 tygodni z art. 17c ust. 3). Zasada trwałości decyzji ostatecznej z art. 16 k.p.a. nie usuwa tej wady, gdyż wymaga wykładni korygującej wbrew literalnemu brzmieniu art. 28 ust. 4.",
+   "cytaty": [
+    {
+     "tekst": "Wypłata świadczenia pielęgnacyjnego podlega wstrzymaniu, jeżeli osoba pobierająca to świadczenie uniemożliwiła przeprowadzenie wywiadu, o którym mowa w art. 23 ust. 4aa, lub nie udzieliła podczas tego wywiadu wyjaśnień.",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 28 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku przeprowadzenia wywiadu lub udzielenia wyjaśnień, o których mowa w ust. 2 i 3, świadczenia rodzinne wypłaca się od miesiąca, w którym przeprowadzono wywiad lub wpłynęły wyjaśnienia, do końca okresu zasiłkowego, jeżeli osoba spełnia warunki określone w ustawie.",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 28 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawo do świadczeń rodzinnych ustala się na okres zasiłkowy, z wyjątkiem świadczeń, o których mowa w art. 9, art. 14, art. 15, art. 15a, art. 15b, art. 16, art. 17 i art. 17c.",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 24 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawo do zasiłku pielęgnacyjnego lub świadczenia pielęgnacyjnego ustala się na czas nieokreślony, chyba że orzeczenie o niepełnosprawności lub orzeczenie o stopniu niepełnosprawności zostało wydane na czas określony.",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 24 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zwrot „do końca okresu, na który ustalono prawo do tych świadczeń” nie pasuje do świadczeń przyznanych na czas nieokreślony z art. 24 ust. 4, więc lepiej pominąć określenie daty końcowej (jak w art. 28 ust. 11) albo użyć formuły obejmującej także czas nieokreślony.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 140.3,
+ "tokeny_wejscia": 44752,
+ "tokeny_wyjscia": 21310,
+ "wyciag": true,
+ "proby": 1
+}

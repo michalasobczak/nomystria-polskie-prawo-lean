@@ -1,0 +1,147 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2005/565",
+ "raport": "analizy/DU_2005_565.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2005_565.md": "fccce12edad5803da00ff9962c515f66dbc2a08ef07314acd2332af7c5e5ea0d",
+  "dane/ustawy/2005/2005-0565-o-informatyzacji-dzialalnosci-podmiotow-realizujacych-zadania-publiczne.md": "176f2496d523e6a5fcba0711b70336f1f3f795c25362055a8667d803331774d4",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 17b ust. 1 uzależnia realizację i finansowanie przedsięwzięcia ze środków publicznych od pozytywnej opinii Komitetu, nie określając terminu jej wydania ani skutku bezczynności (w przeciwieństwie do art. 17a ust. 5 i art. 17 ust. 4). Wyłączenia z art. 17b ust. 1 nie obejmują m.in. sądów powszechnych, uczelni czy ZUS. Luki nie zamykają przepisy ogólne: KPA nie ma zastosowania do tej procedury (brak decyzji indywidualnej), a regulamin zatwierdzany uchwałą Rady Ministrów (art. 17j) jako akt prawa wewnętrznego (art. 93 Konstytucji) nie może wiązać podmiotów niepodległych rządowi ani przełamywać ustawowego warunku z art. 17b ust. 1.",
+   "cytaty": [
+    {
+     "tekst": "pozytywna opinia Komitetu dotycząca założeń przedsięwzięcia stanowi warunek niezbędny do realizacji takiego przedsięwzięcia informatycznego oraz jego finansowania ze środków publicznych.",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 17b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przewodniczący Komitetu zwalnia przedsięwzięcie informatyczne o publicznym zastosowaniu z monitorowania lub opiniowania, o którym mowa w ust. 1 pkt 3, albo odmawia jego zwolnienia, w terminie 14 dni od dnia otrzymania wniosku, o którym mowa w ust. 2.",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 17a ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Szczegółowy sposób i tryb działania Komitetu jest określony w regulaminie przyjętym przez Komitet i zatwierdzonym uchwałą Rady Ministrów.",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 17j",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja powinna zawieszać, a nie każdorazowo resetować bieg 60-dniowego terminu przy wezwaniu do uzupełnienia, określić skutek nieuzupełnienia założeń oraz rozważyć ryzyko automatycznej fikcji pozytywnej opinii dla wielomilionowych przedsięwzięć.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 19a ust. 2b odsyła do banku krajowego lub innego przedsiębiorcy, „o którym mowa w ust. 1”, podczas gdy ust. 1 dotyczy wyłącznie zapewniania funkcjonowania ePUAP, a podmioty te wprowadza dopiero ust. 2a. Bliźniaczy art. 20c ust. 9 zawiera prawidłowe odesłanie do ust. 8. Żaden przepis ustawy ani regulacje ogólne nie korygują tej usterki redakcyjnej. W praktyce kontekst ust. 2a–2c pozwala jednak jednoznacznie zrekonstruować adresata normy w drodze wykładni systemowej, więc wada ma charakter czysto redakcyjny i nie wywołuje realnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw informatyzacji zapewnia funkcjonowanie ePUAP.",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 19a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw informatyzacji może sprawdzać, czy bank krajowy lub inny przedsiębiorca, o którym mowa w ust. 1, spełnia warunki, o których mowa w przepisach wydanych na podstawie ust. 3.",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 19a ust. 2b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw informatyzacji cofa zgodę, o której mowa w ust. 2a, w przypadku gdy bank krajowy lub inny przedsiębiorca nie spełnia warunków określonych w przepisach wydanych na podstawie ust. 3.",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 19a ust. 2c",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie i zgodnie z zasadami techniki prawodawczej koryguje błędne odesłanie w art. 19a ust. 2b.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 20m ust. 2 uzależnia udostępnienie danych z rejestru danych kontaktowych od łącznego spełnienia trzech warunków, w tym rozliczalności (pkt 1) i zabezpieczeń danych osobowych (pkt 2). Zamknięty katalog przesłanek cofnięcia dostępu w art. 20n ust. 2 odsyła w pkt 3 wyłącznie do art. 20m ust. 2 pkt 3, pomijając pkt 1 i 2. Ponieważ udostępnienie następuje czynnością materialno-techniczną (art. 20n ust. 1 pkt 1), nie działają tryby wzruszania decyzji z KPA, a ogólny obowiązek z art. 20i ust. 1 pkt 1 nie zastępuje ustawowej przesłanki decyzji o cofnięciu dostępu (art. 7 Konstytucji); kompetencje Prezesa UODO z RODO nie wyposażają ministra w podstawę do własnej decyzji.",
+   "cytaty": [
+    {
+     "tekst": "posiada zabezpieczenia techniczne i organizacyjne właściwe dla przetwarzania danych osobowych, w szczególności uniemożliwiające dostęp osób nieuprawnionych do przetwarzania danych osobowych i wykorzystanie danych niezgodnie z celem ich udostępnienia;",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 20m ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "odmawia udostępniania tych danych albo cofa dostęp do nich – w drodze decyzji administracyjnej.",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 20n ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli nie zostały spełnione warunki, o których mowa w art. 20m ust. 2 pkt 3.",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 20n ust. 2 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zamiast sformułowania „przestały być spełniane warunki” bezpieczniejsze jest wskazanie, że podmiot nie spełnia któregokolwiek z warunków z art. 20m ust. 2, aby objąć także przypadki pierwotnego niespełnienia choćby jednego z nich.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 61 ust. 2 pkt 3 wyłącza stosowanie reguły interpretacyjnej z ust. 1 wobec ustawy z dnia 12 września 2002 r. o elektronicznych instrumentach płatniczych, która zgodnie z przypisem 7 utraciła moc 7 października 2013 r. Żaden inny przepis nie usuwa tego martwego odesłania. Przepis nie wywołuje jednak współcześnie żadnych skutków prawnych dla adresatów, więc wada ma charakter wyłącznie redakcyjno-porządkowy.",
+   "cytaty": [
+    {
+     "tekst": "Przepisu ust. 1 nie stosuje się do przepisów:",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 61 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "ustawy z dnia 12 września 2002 r. o elektronicznych instrumentach płatniczych (Dz. U. z 2012 r. poz. 1232)",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 61 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa utraciła moc z dniem 7 października 2013 r. na podstawie art. 38 ustawy z dnia 12 lipca 2013 r. o zmianie ustawy o usługach płatniczych oraz niektórych innych ustaw (Dz. U. poz. 1036), która weszła w życie z dniem 7 października 2013 r.",
+     "akt": "DU/2005/565",
+     "jednostka": "przypis 7 do art. 61 ust. 2 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Uchylenie pkt 3 poprawnie usuwa martwe odesłanie, przy czym przy ewentualnej nowelizacji warto osobno rozstrzygnąć, czy wyłączenie powinno zostać przeniesione na ustawę o usługach płatniczych.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 110.5,
+ "tokeny_wejscia": 57022,
+ "tokeny_wyjscia": 17185,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,147 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2005/1111",
+ "raport": "analizy/DU_2005_1111.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2005_1111.md": "8d90867ac4068130751f2b62b612fbcebc0c5cbbfba256d2aabef51feb7452a1",
+  "dane/ustawy/2005/2005-1111-o-kinematografii.md": "a651864c6b5f86844f432fae8a7757de009b3ba205907b5d8b63a263c4a9e436",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa przewiduje powołanie członków Rady na 3 lata (art. 15 ust. 1), a jedyny wyjątek pozwalający powołać następcę do końca kadencji dotyczy odwołania członka (art. 16 ust. 2), przy czym katalog przesłanek odwołania w art. 16 ust. 1 nie obejmuje śmierci. Choć śmierć naturalnie kończy członkostwo, ustawa nie daje wprost podstawy do powołania nowego członka na okres krótszy niż 3 lata ani nie określa zachowania parytetu środowiskowego z art. 15 ust. 2 przy powołaniu uzupełniającym. Statut (art. 11 ust. 2 pkt 3) jest zarządzeniem o charakterze wewnętrznym i nie może modyfikować ustawowej kadencji, a przepisy KPA ani art. 42 KC tej luki nie zamykają. W praktyce prawdopodobne jest sięgnięcie po analogię z art. 16 ust. 2, jednak na gruncie zasady legalizmu (art. 7 Konstytucji) luka jest realna.",
+   "cytaty": [
+    {
+     "tekst": "Rada składa się z jedenastu członków powoływanych na okres 3 lat przez ministra.",
+     "akt": "DU/2005/1111",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister może odwołać członka Rady przed upływem kadencji w przypadku:",
+     "akt": "DU/2005/1111",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku odwołania członka Rady przed upływem kadencji minister powołuje nowego członka Rady na okres do końca tej kadencji.",
+     "akt": "DU/2005/1111",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zamiast sformułowania „w trybie art. 15 ust. 2” lepiej wskazać na zachowanie zasad reprezentacji określonych w art. 15 ust. 2, ponieważ przepis ten ustala parytet podmiotów zgłaszających, a nie sam tryb powołania (ponadto w pkt 5 nie występuje zgłoszenie).",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 19a ust. 3 pkt 1 wyznacza termin przekazania dziennych danych za poniedziałek–czwartek wstecz od soboty, na dzień niebędący dniem wolnym od pracy ją poprzedzający. Gdy piątek jest dniem wolnym od pracy, termin przesuwa się na czwartek, a więc przed zakończeniem dnia, za który należy zaraportować kompletne dane. Gdy wolne są również czwartek i piątek (np. 24–25 grudnia lub układ 25–26 grudnia), termin przypada przed rozpoczęciem dni objętych raportem. Zwolnienie z art. 19a ust. 3a dotyczy wyłącznie braku przychodów i zerowych danych, tymczasem kina w święta działają. Art. 57 § 4 KPA nie obejmuje terminów materialnoprawnych tego typu, a art. 189e i 189f KPA łagodzą jedynie odpowiedzialność z art. 19b ust. 1, nie usuwając logicznie niewykonalnego brzmienia ustawowego terminu.",
+   "cytaty": [
+    {
+     "tekst": "pkt 1, są przekazywane dwa razy w tygodniu: w pierwszym dniu, który nie jest dniem wolnym od pracy, następującym po każdej niedzieli – za piątek, sobotę i niedzielę, oraz w dniu, który nie jest dniem wolnym od pracy, poprzedzającym każdą sobotę – za poniedziałek, wtorek, środę i czwartek,",
+     "akt": "DU/2005/1111",
+     "jednostka": "art. 19a ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot prowadzący kino, który nie przekaże danych, o których mowa w art. 19a, albo nie przekaże ich w terminie – podlega karze pieniężnej w wysokości od 1000 do 100 000 zł.",
+     "akt": "DU/2005/1111",
+     "jednostka": "art. 19b ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowane brzmienie usuwa błąd kalendarzowy, trafnie wyłączając sobotę przy przesunięciu terminu po wolnym piątku i utrzymując spójność z pierwszym członem przepisu.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 5 pkt 2 uzależnia definicję filmu niskobudżetowego – istotną dla przekroczenia limitu 50% dofinansowania z art. 23 ust. 2 – od maksymalnej kwoty dofinansowania filmu ustalonej na dany rok przez Radę. W ustawie brak jednak wyraźnego przepisu przyznającego Radzie tę kompetencję (katalog z art. 17 ust. 1 ma charakter otwarty, lecz tej kwestii nie wymienia), a także terminu podjęcia uchwały, obowiązku jej publikacji oraz reguły zastępczej na wypadek braku uchwały lub stwierdzenia jej nieważności przez ministra na podstawie art. 10 ust. 2. Statut (zarządzenie z art. 11 ust. 2) jako akt wewnętrzny nie może uzupełniać ustawowej definicji wiążącej wnioskodawców, a upoważnienie do wydania rozporządzenia z art. 23 ust. 6 pkt 1 nie obejmuje kompetencji organów Instytutu ani reguł przejściowych dla definicji ustawowej.",
+   "cytaty": [
+    {
+     "tekst": "film niskobudżetowy – film, którego koszt produkcji jest niższy niż dwukrotność maksymalnej kwoty dofinansowania filmu ustalonej na dany rok przez Radę Polskiego Instytutu Sztuki Filmowej;",
+     "akt": "DU/2005/1111",
+     "jednostka": "art. 5 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dofinansowanie przedsięwzięcia nie może przekroczyć 50% budżetu filmu, z wyjątkiem filmów, których treść i forma mają charakter ambitny artystycznie i które mają ograniczone walory komercyjne lub debiutów reżyserskich (film trudny) oraz filmów niskobudżetowych.",
+     "akt": "DU/2005/1111",
+     "jednostka": "art. 23 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do zadań Rady należy w szczególności:",
+     "akt": "DU/2005/1111",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister, w terminie 30 dni, bada uchwały podejmowane przez Radę Instytutu i przesyłane mu niezwłocznie przez ten organ, w zakresie zgodności z prawem, i stwierdza nieważność uchwały w całości lub w części, jeżeli narusza ona prawo lub stwarza zagrożenie wystąpienia ujemnego wyniku finansowego.",
+     "akt": "DU/2005/1111",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Należy zsynchronizować niezwłoczne ogłoszenie kwoty w BIP (ust. 1a) z 30-dniowym terminem nadzoru ministra z art. 10 ust. 2 oraz doprecyzować w ust. 1b stosowanie kwoty z roku poprzedniego także po stwierdzeniu nieważności uchwały.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 23 ust. 5 nakłada obowiązek zwrotu dofinansowania w razie osiągnięcia zysku „na zasadach określonych w przepisach o finansach publicznych”. Ustawa o finansach publicznych nie zawiera jednak żadnych zasad zwrotu dotacji z tytułu osiągnięcia zysku (art. 168 i 169 regulują zwrot dotacji niewykorzystanych, wykorzystanych niezgodnie z przeznaczeniem, pobranych nienależnie lub w nadmiernej wysokości), a ponadto dofinansowanie udzielane przez Instytut w drodze umowy cywilnoprawnej (art. 23 ust. 3) z własnych środków nie mieści się w definicji dotacji z art. 126 tej ustawy. Dodatkowo art. 23 ust. 5 obejmuje ogólnie „dofinansowanie przedsięwzięcia”, czyli również pożyczkę i poręczenie (art. 23 ust. 1), wobec których zwrot uzależniony od zysku jest bezprzedmiotowy. Delegacja z art. 23 ust. 6 pkt 2 ani art. 27 ustawy tej wady nie zamykają.",
+   "cytaty": [
+    {
+     "tekst": "Podmiot otrzymujący dofinansowanie przedsięwzięcia jest zobowiązany, w przypadku osiągnięcia zysku z przedsięwzięcia, do zwrotu dofinansowania przedsięwzięcia na zasadach określonych w przepisach o finansach publicznych.",
+     "akt": "DU/2005/1111",
+     "jednostka": "art. 23 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dofinansowanie przedsięwzięcia odbywa się w formie dotacji, a w odniesieniu do przedsięwzięć z zakresu przygotowania projektów filmowych i produkcji filmów również w formie udzielenia pożyczki lub poręczenia.",
+     "akt": "DU/2005/1111",
+     "jednostka": "art. 23 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Instytut udziela dofinansowania przedsięwzięcia w drodze umowy cywilnoprawnej, którą w imieniu Instytutu zawiera Dyrektor, po zasięgnięciu opinii ekspertów.",
+     "akt": "DU/2005/1111",
+     "jednostka": "art. 23 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Wyrażenie „w wysokości nieprzekraczającej kwoty tego zysku” wyznacza jedynie górny limit zwrotu, nie precyzując jego dokładnej wysokości (np. równej zyskowi albo proporcjonalnej do udziału dotacji) ani nie obejmując zasad ustalania tej kwoty zakresem umowy i rozporządzenia.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 103.3,
+ "tokeny_wejscia": 31924,
+ "tokeny_wyjscia": 15807,
+ "wyciag": false,
+ "proby": 1
+}

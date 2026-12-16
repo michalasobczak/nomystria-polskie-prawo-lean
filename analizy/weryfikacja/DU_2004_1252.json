@@ -1,0 +1,79 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2004/1252",
+ "raport": "analizy/DU_2004_1252.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2004_1252.md": "eb73382de3d4486cf2ae382bf9333124c3cf7e4bbb94a8fda3cd879c434f7734",
+  "dane/ustawy/2004/2004-1252-o-swiadczeniach-przedemerytalnych.md": "4e2bff34328e2dac3b683cadea75cf1a38e51be290a23beda954bf4c26c754fb",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 2 ust. 3 pkt 2 uzależnia bieg 30-dniowego terminu od wydania „dokumentu poświadczającego 180-dniowy okres pobierania zasiłku dla bezrobotnych”, natomiast art. 7 ust. 3 wymienia alternatywnie „decyzję o utracie prawa do zasiłku dla bezrobotnych” albo „informację o upływie 180 dni”. Ustawa nie przesądza relacji między tymi dokumentami ani tego, który otwiera termin, gdy oba zostaną wydane w różnym czasie (np. przy zasiłku 365-dniowym). Nadto liczenie terminu materialnoprawnego od „dnia wydania”, a nie doręczenia, naraża wnioskodawcę na jego upływ bez wiedzy o dokumencie. Test falsyfikacji nie wykazał przepisu usuwającego lukę: KPA (art. 217, art. 129 § 2) nie zmienia materialnoprawnej daty początkowej z art. 2 ust. 3 pkt 2, a przywrócenie terminu z art. 2 ust. 4 ma charakter uznaniowy i wyjątkowy.",
+   "cytaty": [
+    {
+     "tekst": "złoży wniosek o przyznanie świadczenia przedemerytalnego w terminie nieprzekraczającym 30 dni od dnia wydania przez powiatowy urząd pracy dokumentu poświadczającego 180-dniowy okres pobierania zasiłku dla bezrobotnych.",
+     "akt": "DU/2004/1252",
+     "jednostka": "art. 2 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wniosku dołącza się dowody uzasadniające prawo do świadczenia przedemerytalnego, w tym decyzję o utracie prawa do zasiłku dla bezrobotnych lub informację o upływie 180 dni pobierania zasiłku dla bezrobotnych, o którym mowa w art. 2 ust. 3",
+     "akt": "DU/2004/1252",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W szczególnie uzasadnionych przypadkach Zakład Ubezpieczeń Społecznych, na wniosek osoby zainteresowanej, może przywrócić termin złożenia wniosku, o którym mowa w ust. 3 pkt 2.",
+     "akt": "DU/2004/1252",
+     "jednostka": "art. 2 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zasada liczenia terminu „od doręczenia pierwszego z tych dokumentów” może pozbawić prawa osoby pobierające zasiłek dłużej niż 180 dni (wbrew „co najmniej 180 dni” z art. 2 ust. 3), a zmiana nie rozstrzyga też trybu wydawania dokumentu ani odwołania w art. 2 ust. 5 pkt 2.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Kolizja wynika bezpośrednio z zestawienia art. 2 ust. 3 pkt 1 i art. 2 ust. 5 pkt 2. Pierwszy przepis wymaga kumulatywnie, aby wnioskodawca „nadal” był zarejestrowany jako bezrobotny, podczas gdy drugi wlicza do 180 dni okres zatrudnienia lub innej pracy zarobkowej i dopuszcza złożenie wniosku w ciągu 30 dni od ustania pracy kończącej się po upływie 180 dni. Podjęcie zatrudnienia co do zasady wyłącza status bezrobotnego na gruncie ustawy o rynku pracy i służbach zatrudnienia, więc spełnienie wymogu ciągłości rejestracji jest niemożliwe. Ustawa nie rozstrzyga, czy art. 2 ust. 5 pkt 2 wyłącza warunek z ust. 3 pkt 1, czy wymaga ponownej rejestracji; nie czynią tego również art. 11 ani przepisy ogólne (KPA, PPSA).",
+   "cytaty": [
+    {
+     "tekst": "nadal jest zarejestrowana jako bezrobotny;",
+     "akt": "DU/2004/1252",
+     "jednostka": "art. 2 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku gdy zatrudnienie lub inna praca zarobkowa ustanie po upływie 180-dniowego okresu, o którym mowa w ust. 3 pkt 2, prawo do świadczenia przedemerytalnego przysługuje, jeżeli wniosek o przyznanie tego świadczenia zostanie złożony w terminie nieprzekraczającym 30 dni od dnia ustania zatrudnienia lub innej pracy zarobkowej, w rozumieniu przepisów ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia, albo zatrudnienia w ramach prac interwencyjnych lub robót publicznych.",
+     "akt": "DU/2004/1252",
+     "jednostka": "art. 2 ust. 5 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja powinna uwzględniać przywrócenie terminu z art. 2 ust. 5a oraz zatrudnienie w ramach prac interwencyjnych i robót publicznych, a wymóg dokumentowy przenieść do art. 7 ust. 3–4, by zgrać go z art. 7 ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 87.6,
+ "tokeny_wejscia": 28262,
+ "tokeny_wyjscia": 13547,
+ "wyciag": false,
+ "proby": 1
+}

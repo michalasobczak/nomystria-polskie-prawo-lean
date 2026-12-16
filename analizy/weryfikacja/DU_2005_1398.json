@@ -1,0 +1,109 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2005/1398",
+ "raport": "analizy/DU_2005_1398.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2005_1398.md": "7103bd1a2e70080d5ca6a2a6a1c007e7898372e5170015d6a06ff7010cfc9ea4",
+  "dane/ustawy/2005/2005-1398-o-kosztach-sadowych-w-sprawach-cywilnych.md": "bd574ddb9354891c7a1e1237bb834fe0dadd5183008614f2647b91fe5b7eb1c8",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Kolizja wynika bezpośrednio z tekstu ustawy. Art. 36a, umieszczony w rozdziale o sprawach z zakresu prawa pracy i ubezpieczeń społecznych, nakazuje pobrać opłatę stałą 200 zł od odwołania z art. 14b ust. 8 ustawy o PIP oraz od apelacji i skargi o stwierdzenie niezgodności z prawem. Tymczasem art. 96 ust. 1 pkt 4 zwalnia od kosztów sądowych stronę wnoszącą odwołanie do sądu pracy i ubezpieczeń społecznych bez zastrzeżenia dla art. 36a, choć takie zastrzeżenie zawiera dla art. 35 ust. 1 zdanie drugie; dodatkowo art. 96 ust. 1 pkt 8 zwalnia GIP. Jednocześnie art. 35 ust. 1 i art. 36 ust. 1 przewidują jedynie opłatę podstawową od środków zaskarżenia. Choć w praktyce art. 36a może przeważyć jako przepis szczególny i późniejszy, żaden przepis ustawy ani ustawy ogólnej nie usuwa samej sprzeczności tekstowej.",
+   "cytaty": [
+    {
+     "tekst": "Opłatę stałą w kwocie 200 złotych pobiera się od odwołania, o którym mowa w art. 14b ust. 8 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy",
+     "akt": "DU/2005/1398",
+     "jednostka": "art. 36a",
+     "zgodny": true
+    },
+    {
+     "tekst": "pracownik wnoszący powództwo albo składający wniosek o wszczęcie postępowania nieprocesowego, z zastrzeżeniem art. 35 ust. 1 zdanie drugie, lub strona wnosząca odwołanie do sądu pracy i ubezpieczeń społecznych",
+     "akt": "DU/2005/1398",
+     "jednostka": "art. 96 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach z zakresu prawa pracy od pracodawcy pobiera się opłatę podstawową wyłącznie od apelacji, zażalenia, skargi kasacyjnej i skargi o stwierdzenie niezgodności z prawem prawomocnego orzeczenia.",
+     "akt": "DU/2005/1398",
+     "jednostka": "art. 35 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach z zakresu ubezpieczeń społecznych i w sprawach odwołań rozpoznawanych przez sąd pracy i ubezpieczeń społecznych pobiera się opłatę podstawową wyłącznie od apelacji, zażalenia, skargi kasacyjnej i skargi o stwierdzenie niezgodności z prawem prawomocnego orzeczenia.",
+     "akt": "DU/2005/1398",
+     "jednostka": "art. 36 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Główny Inspektor Pracy, okręgowy inspektor pracy oraz związki zawodowe w sprawach z zakresu prawa pracy",
+     "akt": "DU/2005/1398",
+     "jednostka": "art. 96 ust. 1 pkt 8",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja pomija wyłączenie stosowania art. 36 ust. 1 wobec spraw z art. 36a, a w proponowanym art. 96 ust. 1 pkt 4 niezręcznie zestawia wyłączenie przedmiotowe pism ze zwolnieniem podmiotowym strony zamiast użyć spójnej z ustawą formuły „z zastrzeżeniem art. 36a”.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka wynika wprost z przepisów tytułu V. Art. 1 i art. 120 ust. 1 przewidują odroczenie terminu zapłaty należności sądowych, a art. 120 ust. 2 ich cofnięcie oraz cofnięcie rozłożenia na raty. Jednak art. 119 określa przesłanki wyłącznie dla rozłożenia na raty i umorzenia, zaś art. 123 i art. 124 wskazują prezesa sądu, formę zarządzenia i ostateczność rozstrzygnięcia wyłącznie dla rat i umorzenia. Art. 125 zakłada udział prezesa sądu w sprawach odroczenia, lecz nie ustanawia jego kompetencji ani nie obejmuje cofnięcia ulgi. Luki nie zamykają KPC (art. 8 ust. 1), KPA, KKW ani przepisy o finansach publicznych (art. 55 i 60–67 u.f.p.), gdyż tytuł V stanowi odrębną regulację należności sądowych. Analogia i reguła actus contrarius nie rozstrzygają zwłaszcza ostateczności zarządzeń o odroczeniu i cofnięciu ulgi.",
+   "cytaty": [
+    {
+     "tekst": "może być rozłożona na raty albo umorzona, jeżeli natychmiastowe ich ściągnięcie byłoby połączone z niewspółmiernymi trudnościami lub groziłoby dłużnikowi zbyt ciężkimi skutkami.",
+     "akt": "DU/2005/1398",
+     "jednostka": "art. 119",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zapłata należności sądowych może być na wniosek dłużnika rozłożona na raty lub odroczona na okres do dwóch lat, a w wyjątkowych wypadkach na okres do trzech lat.",
+     "akt": "DU/2005/1398",
+     "jednostka": "art. 120 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rozłożenie na raty lub odroczenie terminu zapłaty może być cofnięte w razie stwierdzenia, że nie istnieją już okoliczności, które je uzasadniały.",
+     "akt": "DU/2005/1398",
+     "jednostka": "art. 120 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "O rozłożeniu na raty lub umorzeniu należności sądowych orzeczonych w postępowaniu przed sądami powszechnymi oraz przed Sądem Najwyższym rozstrzyga ostatecznie prezes sądu właściwego do rozpoznania sprawy w pierwszej instancji.",
+     "akt": "DU/2005/1398",
+     "jednostka": "art. 123",
+     "zgodny": true
+    },
+    {
+     "tekst": "Czynności w sprawach odroczenia lub rozłożenia na raty należności sądowych może – na zarządzenie prezesa sądu rejonowego lub okręgowego – wykonywać referendarz sądowy. Na zarządzenie referendarza przysługuje skarga do sądu.",
+     "akt": "DU/2005/1398",
+     "jednostka": "art. 125",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja usuwa luki w art. 119, 123 i 124, ale rozciąga niepodlegającą zaskarżeniu „ostateczność” zarządzenia prezesa na wydawane z urzędu i niekorzystne dla dłużnika cofnięcie ulgi oraz nie rozstrzyga, czy art. 125 obejmuje także cofnięcie ulgi przez referendarza i jak usunąć asymetrię zaskarżalności między prezesem a referendarzem.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 142.8,
+ "tokeny_wejscia": 48969,
+ "tokeny_wyjscia": 22652,
+ "wyciag": false,
+ "proby": 1
+}

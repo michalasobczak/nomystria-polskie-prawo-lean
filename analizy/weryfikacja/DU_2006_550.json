@@ -1,0 +1,178 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2006/550",
+ "raport": "analizy/DU_2006_550.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2006_550.md": "aba4e0008899778ffdf8cdac8067cdb1f62309cba09337683466a2e148a025b8",
+  "dane/ustawy/2006/2006-0550-o-informowaniu-pracownikow-i-przeprowadzaniu-z-nimi-konsultacji.md": "d0add85768b71f3bc8b0f7ab5cfea08725f2d839965899e321e315b941ab89d3",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy: jedyna reguła obliczania zatrudnienia (art. 7 ust. 1) odwołuje się do okresu 6 miesięcy przed dniem powiadomienia o wyborach, choć informacja pracodawcy o osiągnięciu progu 50 pracowników (art. 7 ust. 5) i wniosek 10% załogi (art. 8 ust. 1) poprzedzają to powiadomienie. Żaden inny przepis ustawy ani ogólne przepisy Kodeksu pracy nie ustanawiają odrębnej metody liczenia stanu zatrudnienia na te etapy. Wykładnia przyjmująca bieżącą średnią kroczącą ma charakter pozatekstowy, co przy wykroczeniu z art. 19 ust. 1 pkt 2 narusza zasadę określoności czynu zabronionego (art. 1 § 1 Kodeksu wykroczeń). Waga średnia jest adekwatna, a wada istotna.",
+   "cytaty": [
+    {
+     "tekst": "Liczbę zatrudnionych u pracodawcy pracowników ustala się na podstawie przeciętnej liczby zatrudnionych w ramach stosunku pracy w okresie ostatnich 6 miesięcy przed dniem powiadomienia o wyborach członków rady pracowników.",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po osiągnięciu wielkości zatrudnienia, o której mowa w art. 1 ust. 2, pracodawca niezwłocznie podaje tę informację do wiadomości pracowników w sposób przyjęty u danego pracodawcy.",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 7 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wybory członków rady pracowników organizuje pracodawca na pisemny wniosek grupy co najmniej 10% pracowników, powiadamiając o terminie ich przeprowadzenia oraz terminie zgłoszenia kandydatów na członków rady pracowników w sposób przyjęty u danego pracodawcy.",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany ust. 1a wymaga doprecyzowania odniesienia do pracodawców działających krócej niż 6 miesięcy (kolizja z ust. 4), kolejności odesłania („ust. 5 oraz art. 1 ust. 2”) oraz sposobu ustalania stanów miesięcznych.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 12 ust. 2 posługuje się bezosobową formą i odsyła wyłącznie do art. 9 i 10, pomijając art. 8 oraz art. 4 ust. 4. Choć z art. 6, art. 10 ust. 2 i art. 19 ust. 1 pkt 3 można w drodze wykładni systemowej wywieść, że organizatorem wyborów uzupełniających jest pracodawca, ustawa nie określa żadnego terminu ich wszczęcia ani przeprowadzenia i nie rozstrzyga, czy wymagany jest wniosek z art. 8 ust. 1. Luki nie zamykają KPA ani PPSA (pracodawca nie jest organem administracji), ani Kodeks pracy, a brak terminu osłabia egzekwowanie odpowiedzialności z art. 19 ust. 1 pkt 3 (art. 1 § 1 Kodeksu wykroczeń).",
+   "cytaty": [
+    {
+     "tekst": "W przypadkach, o których mowa w ust. 1, przeprowadza się wybory uzupełniające na zasadach określonych w art. 9 i 10.",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skład i zasady powoływania oraz tryb działania komisji wyborczej określa regulamin ustalony przez pracodawcę i uzgodniony z pracownikami wyłonionymi w trybie przyjętym u danego pracodawcy.",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie organizuje wyborów rady pracowników lub je utrudnia,",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 19 ust. 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga dodania maksymalnego terminu przeprowadzenia samych wyborów (art. 8 ust. 2 wyznacza tylko minimalne wyprzedzenie powiadomienia), uregulowania trybu zgłaszania kandydatów (art. 4 ust. 4) oraz przemyślenia progu 3 członków w ust. 2a dla rad 3-osobowych.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 13 ust. 3 wymienia równorzędnie formę pisemną, dokumentową i elektroniczną, a zdanie drugie uzależnia „wybór formy” od uprzedniej akceptacji rady pracowników, nie czyniąc formy pisemnej domyślną. W razie braku porozumienia z art. 5 ust. 1 pkt 1b norma rezerwowa z art. 5 ust. 4 odsyła z powrotem do art. 13 ust. 3, co tworzy impas. Przepisy Kodeksu cywilnego o formach czynności prawnych nie wskazują formy domyślnej dla tej ustawy, art. 14 ust. 3 dotyczy konsultacji, a klauzula nadużycia prawa z art. 8 Kodeksu pracy nie usuwa niepewności ex ante przy odpowiedzialności wykroczeniowej z art. 19 ust. 1 pkt 4.",
+   "cytaty": [
+    {
+     "tekst": "Pracodawca przekazuje informacje na piśmie lub w formie dokumentowej lub elektronicznej, w terminie i zakresie umożliwiającym radzie pracowników zapoznanie się ze sprawą, przeanalizowanie tych informacji, a w sprawach, o których mowa w ust. 1 pkt 2 i 3, przygotowanie się do konsultacji. Wybór formy wymaga uprzedniej akceptacji rady pracowników.",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 13 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niedokonania ustaleń, o których mowa w ust. 1 i 2, stosuje się przepisy ustawy.",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "formę przekazania informacji, o których mowa w art. 13 ust. 1;",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 5 ust. 1 pkt 1b",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Sformułowanie „w braku akceptacji albo ustaleń” używa alternatywy zamiast koniunkcji, przez co literalnie nakazuje formę pisemną także wtedy, gdy istnieje jedna z tych dwóch podstaw.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z5": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Objaśnienie do pkt 4 załącznika nakazuje wskazać podstawę prawną liczby członków rady jako „art. 3 ust. 1 pkt 1, 2 lub 3”, pomijając wyraźne zastrzeżenie z art. 3 ust. 1 odsyłające do porozumienia z art. 5 ust. 2 pkt 1. Przy wyborze kolejnej rady w liczebności ustalonej porozumieniem (lub dokonaniu takich ustaleń przed zgłoszeniem z art. 18) zamknięte wyliczenie w objaśnieniu jest niespójne z ustawą. Ponieważ jednak art. 18 ma charakter informacyjno-statystyczny, nie jest obwarowany sankcją w art. 19, a pkt 5–6 wzoru odnotowują ustalenia z art. 5 ust. 2, wada ma charakter czysto redakcyjny i nie rodzi skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Ad 4 - wskazać podstawę prawną, tj. art. 3 ust. 1 pkt 1, 2 lub 3.",
+     "akt": "DU/2006/550",
+     "jednostka": "załącznik, objaśnienie",
+     "zgodny": true
+    },
+    {
+     "tekst": "W skład rady pracowników wchodzi u pracodawcy zatrudniającego, z zastrzeżeniem art. 5 ust. 2 pkt 1:",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "liczbę członków rady pracowników inną niż określona w art. 3 ust. 1, nie mniej jednak niż 3 członków rady pracowników;",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 5 ust. 2 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie i bez skutków ubocznych uzupełnia zamknięte wyliczenie w objaśnieniu załącznika o brakującą podstawę z art. 5 ust. 2 pkt 1.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Po złożeniu pisemnego wniosku 10% pracowników z art. 8 ust. 1 ustawa nie uruchamia żadnego terminu: art. 8 ust. 2 liczy 30 dni wstecz od dnia wyborów, a terminy z art. 10 ust. 2 i 3 biegną dopiero od przekazania i ustalenia regulaminu komisji wyborczej. Ponadto art. 10 ust. 6 wyznacza jedynie dolną granicę dla ponownych wyborów („po upływie 30 dni”), bez terminu końcowego. Luki nie wypełniają KPA, PPSA ani Kodeks pracy, zaś brak obiektywnego terminu utrudnia wykazanie wykroczenia z art. 19 ust. 1 pkt 3 (art. 1 § 1 Kodeksu wykroczeń), choć dla wyborów przejściowych ustawodawca termin wyznaczył (art. 25 ust. 3).",
+   "cytaty": [
+    {
+     "tekst": "Powiadomienie, o którym mowa w ust. 1, następuje nie później niż na 30 dni przed dniem wyborów. Termin zgłoszenia kandydatów na członków rady pracowników wynosi 21 dni.",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku nieuzgodnienia regulaminu w terminie 30 dni od dnia jego przekazania regulamin ustala pracodawca, uwzględniając ustalenia dokonane w trakcie jego uzgadniania.",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy w wyborach nie wzięło udziału co najmniej 50% pracowników, po upływie 30 dni od dnia tych wyborów przeprowadza się ponowne wybory, które uznaje się za ważne bez względu na liczbę pracowników, którzy wzięli w nich udział.",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 10 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga rozwiązania sytuacji, w której pracownicy nie wyłonią jeszcze przedstawicieli do uzgodnienia regulaminu w ciągu 14 dni, oraz doprecyzowania relacji 90-dniowego limitu z ponownymi wyborami z art. 10 ust. 6.",
+   "oznaczenie_w_zapytaniu": "Z5"
+  }
+ },
+ "czas_s": 135.8,
+ "tokeny_wejscia": 29538,
+ "tokeny_wyjscia": 22924,
+ "wyciag": false,
+ "proby": 1
+}

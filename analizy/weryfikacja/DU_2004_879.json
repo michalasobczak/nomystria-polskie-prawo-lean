@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2004/879",
+ "raport": "analizy/DU_2004_879.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2004_879.md": "f95d1a27013542bc28f38dabf27278abd0d57f7cdfe24e0cdc5db392221ddf59",
+  "dane/ustawy/2004/2004-0879-o-czasie-pracy-kierowcow.md": "68a9c7260d41263b2f90f2be930b40f730263f90298411f56c24e39af047b197",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Rozdział 4a obejmuje kierowców niebędących pracownikami, w tym przedsiębiorców z art. 1 pkt 1a lit. b osobiście wykonujących przewozy regularne do 50 km. Choć rozkład czasu pracy jest obowiązkowy (art. 31e ust. 1) i wyznacza dzienny czas prowadzenia pojazdu (art. 31a ust. 2), art. 31e ust. 3 wskazuje wyłącznie pracodawcę oraz podmiot, na rzecz którego kierowca wykonuje przewozy. Na tle systematyki ustawy (por. art. 26d ust. 1–2 i art. 31 ust. 4) pomija to przedsiębiorcę działającego na własny rachunek i rodzi ryzyko przypisania obowiązku organizatorowi publicznego transportu zbiorowego (art. 2 pkt 3). Luka nie jest domknięta przez Kodeks pracy (art. 4 nie dotyczy stosunków niepracowniczych) ani ustawę o transporcie drogowym.",
+   "cytaty": [
+    {
+     "tekst": "1a) czas pracy przedsiębiorców osobiście wykonujących:",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 1 pkt 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "b) przewozy regularne, których trasa nie przekracza 50 km;",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 1 pkt 1a lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Dzienny czas prowadzenia pojazdu oznacza łączny czas prowadzenia pojazdu określony w rozkładzie czasu pracy kierowcy na daną dobę, zgodnie z ustalonym rozkładem jazdy.",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 31a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Rozkład czasu pracy kierowcy ustala i podpisuje pracodawca lub podmiot, na rzecz którego kierowca wykonuje przewozy.",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 31e ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ewidencję czasu pracy przedsiębiorcy, o którym mowa w art. 1 pkt 1a, prowadzi ten przedsiębiorca.",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 26d ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zastrzeżenie „niebędące przewozami na rzecz innego podmiotu” nie usuwa ryzyka obciążenia organizatora publicznego transportu zbiorowego i odbiega od spójnego podziału z art. 26d ust. 1–2, gdzie przedsiębiorca z art. 1 pkt 1a zawsze wykonuje obowiązek samodzielnie.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada logiczna wynika bezpośrednio z brzmienia art. 26i pkt 1 lit. a i b. Ustawodawca podzielił kierowców delegowanych według kryterium miesięcznego przychodu na dwie grupy: o przychodzie niższym niż przeciętne wynagrodzenie (lit. a) oraz wyższym niż przeciętne wynagrodzenie (lit. b), pomijając przypadek równości. Ani inne przepisy ustawy (art. 26g wprowadza wyłącznie próg jednostronny), ani art. 85 § 2 Kodeksu pracy nie zamykają tej luki w ramach wyjątku z art. 26i. Ponieważ przewoźnicy często kształtują przychód kierowców na poziomie przeciętnego wynagrodzenia (ze względu na art. 26g), niejednoznaczność co do dopuszczalności wypłaty w ratach lub minimalnej wysokości pierwszej raty ma realne znaczenie praktyczne, choć przy niewielkiej skali.",
+   "cytaty": [
+    {
+     "tekst": "może być płatne w dwóch ratach, w stałym i ustalonym z góry terminie:",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 26i",
+     "zgodny": true
+    },
+    {
+     "tekst": "a) w przypadku kierowców, których miesięczny przychód jest niższy niż",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 26i pkt 1 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "b) w przypadku kierowców, których miesięczny przychód jest wyższy niż",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 26i pkt 1 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "przeciętne wynagrodzenie – w wysokości przeciętnego wynagrodzenia;",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 26i pkt 1 lit. b",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Zastąpienie zwrotu „jest niższy niż” zwrotem „nie jest wyższy niż” poprawnie domyka podział i zachowuje spójność z progiem z art. 26g oraz sensem płatności w dwóch ratach.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy i nie jest w pełni zamykana przez przepisy ogólne. Art. 2 pkt 6a definiuje porę nocną jako cztery godziny w przedziale 00.00–07.00 wyłącznie dla celów ustalania czasu pracy, ale nie wskazuje ani podmiotu i trybu ich wyznaczenia, ani okresu domyślnego (ani nawet ciągłości tych czterech godzin). Choć u pracodawców bez regulaminu pracy w grę mogłaby wchodzić analogia z informacji o warunkach zatrudnienia z art. 29 § 3 pkt 1 lit. m Kodeksu pracy (pominiętego w znalezisku), przepis ten dotyczy 8-godzinnej kodeksowej pory nocnej i nie obejmuje kierowców niebędących pracownikami (art. 1 pkt 1a i 1b), wobec których limit 10 godzin z art. 21 stosuje się odpowiednio na mocy art. 26c ust. 4.",
+   "cytaty": [
+    {
+     "tekst": "6a) pora nocna – okres czterech godzin pomiędzy godziną 00.00 i godziną 07.00; definicję pory nocnej zawartą w tym przepisie stosuje się wyłącznie do celów ustalania czasu pracy;",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 2 pkt 6a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 18. 1. Systemy i rozkłady czasu pracy oraz przyjęte okresy rozliczeniowe czasu pracy ustala się w układzie zbiorowym pracy lub w regulaminie pracy albo w obwieszczeniu, jeżeli pracodawca nie jest objęty układem zbiorowym pracy lub nie jest obowiązany do ustalenia regulaminu pracy.",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 21. W przypadku gdy praca jest wykonywana w porze nocnej, czas pracy kierowcy nie może przekraczać 10 godzin między dwoma kolejnymi okresami dziennego odpoczynku albo dziennego i tygodniowego okresu odpoczynku.",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 21",
+     "zgodny": true
+    },
+    {
+     "tekst": "4. Przepisy art. 13 ust. 1, art. 21 i art. 27 ust. 4 stosuje się odpowiednio.",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 26c ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzupełnienia o wyraźne uwzględnienie pory nocnej w treści art. 18 ust. 1 zamiast ukrywania kompetencji w definicji oraz rozszerzenia przepisu przejściowego na porę nocną określoną dotąd w informacji z art. 29 § 3 Kodeksu pracy lub art. 24 ust. 1 pkt 1 ustawy.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 111.4,
+ "tokeny_wejscia": 30729,
+ "tokeny_wyjscia": 16517,
+ "wyciag": false,
+ "proby": 1
+}

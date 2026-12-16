@@ -1,0 +1,66 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2003/2221",
+ "raport": "analizy/DU_2003_2221.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2003_2221.md": "7d1410aef0b8fe63da88dc926461bbb29cc9a9016266c31802a9aba9a96490c1",
+  "dane/ustawy/2003/2003-2221-o-organizacji-rynkow-owocow-i-warzyw-oraz-rynku-chmielu.md": "250e385c2da9169311087dbc2a683abc02b5a739032d60ccb90c1a4e6f9b8c64",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 40 ust. 4 pkt 1 lit. b odsyła do obowiązku z art. 13 ust. 1 pkt 4 (informacje o zmianach programu operacyjnego niewymagających zatwierdzenia), podczas gdy opis czynu odpowiada wyłącznie obowiązkowi z art. 13 ust. 1 pkt 6 (informacje o szacunkowych kwotach wkładów do funduszu operacyjnego). Test falsyfikacji nie wykazał przepisu zamykającego tę lukę: art. 2 ust. 2 pkt 1 i ust. 2a sankcjonują jedynie naruszenie art. 13 ust. 1 pkt 2–5, a w prawie wykroczeń zasada określoności czynu zabronionego (art. 42 ust. 1 Konstytucji RP, art. 1 § 1 Kodeksu wykroczeń) sprzeciwia się korygującej wykładni na niekorzyść obwinionego. Choć art. 1 ust. 1a ogranicza obecnie stosowanie ustawy do wybranych programów operacyjnych, przepis pozostaje w mocy i rodzi realne ryzyko bezskuteczności sankcji oraz rozbieżnego orzecznictwa.",
+   "cytaty": [
+    {
+     "tekst": "4) informacje o zmianach programu operacyjnego wprowadzonych w danym roku jego realizacji, które nie wymagają zatwierdzenia;",
+     "akt": "DU/2003/2221",
+     "jednostka": "art. 13 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "6) informacje o szacunkowych kwotach wkładu Unii Europejskiej oraz wkładów członków organizacji lub samej organizacji do funduszu operacyjnego – do dnia 15 września danego roku.",
+     "akt": "DU/2003/2221",
+     "jednostka": "art. 13 ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) działając w imieniu lub interesie organizacji producentów lub zrzeszenia organizacji producentów, wbrew obowiązkowi określonemu w art. 13 ust. 1:",
+     "akt": "DU/2003/2221",
+     "jednostka": "art. 40 ust. 4 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "b) pkt 4 – nie przekazuje informacji o szacunkowych kwotach wkładu Unii",
+     "akt": "DU/2003/2221",
+     "jednostka": "art. 40 ust. 4 pkt 1 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) organizacja producentów albo ich zrzeszenie nie przekazuje informacji, o których mowa w art. 13 ust. 1 pkt 2–5;",
+     "akt": "DU/2003/2221",
+     "jednostka": "art. 2 ust. 2 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Brzmienie przepisu nowelizującego poprawnie i zgodnie z techniką prawodawczą usuwa sprzeczność odesłania z opisem czynu, a w pełnym projekcie ustawy wymagałoby jedynie dodania przepisu o wejściu w życie.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 46.9,
+ "tokeny_wejscia": 32296,
+ "tokeny_wyjscia": 6727,
+ "wyciag": false,
+ "proby": 1
+}
