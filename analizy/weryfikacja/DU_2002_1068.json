@@ -1,0 +1,48 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2002/1068",
+ "raport": "analizy/DU_2002_1068.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-16",
+ "sha256": {
+  "analizy/DU_2002_1068.md": "a010ec18b5be32609a73082c0c7156b84ab0822ec633ac2b083900dff13f94de",
+  "dane/ustawy/2002/2002-1068-o-ochronie-niektorych-uslug-swiadczonych-droga-elektroniczna-opartych-lub-polega.md": "ec3cfb2b8df3373b5ae2e473c5726b8b09b0ace7f157d908f86c50e1185822aa",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada rzeczywiście wynika z zestawienia art. 7 ust. 1 i 2. Typ podstawowy obejmuje zarówno posiadanie, jak i używanie urządzenia niedozwolonego w celu osiągnięcia korzyści majątkowej (w świetle art. 115 § 4 k.k. i orzecznictwa obejmuje to także zaoszczędzenie wydatku na abonament dla siebie). Typ uprzywilejowany w ust. 2, nawiązujący do ust. 1 zwrotem „Jeżeli sprawca”, ogranicza jednak łagodniejsze zagrożenie (wyłącznie grzywna) do samego używania na własne potrzeby, pomijając posiadanie. Powoduje to odwróconą gradację zagrożenia karą: czyn mniej zaawansowany (samo posiadanie) zagrożony jest karą pozbawienia wolności do roku, a dokonane używanie — wyłącznie grzywną. Test falsyfikacji nie wykazał przepisu tej ustawy ani Kodeksu karnego, który zamyka tę lukę; koncepcja czynu współukaranego uprzedniego nie działa, gdy nie udowodniono używania, a możliwość wymierzenia grzywny z ust. 1 nie usuwa wyższego ustawowego zagrożenia.",
+   "cytaty": [
+    {
+     "tekst": "Kto, w celu osiągnięcia korzyści majątkowej, posiada lub używa urządzenie niedozwolone, podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do roku.",
+     "akt": "DU/2002/1068",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli sprawca używa urządzenia niedozwolonego wyłącznie na własne potrzeby, podlega grzywnie.",
+     "akt": "DU/2002/1068",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie usuwa asymetrię zagrożenia karą między ust. 1 i 2, warto jednak uniknąć powielenia z ust. 1 błędu rekcji („używa urządzenie”) i sformułować przepis jako „posiada urządzenie niedozwolone lub używa go wyłącznie na własne potrzeby”.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 69.7,
+ "tokeny_wejscia": 18016,
+ "tokeny_wyjscia": 10365,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,85 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2001/1381",
+ "raport": "analizy/DU_2001_1381.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-16",
+ "sha256": {
+  "analizy/DU_2001_1381.md": "64dd56971ae5dbd2ed4932a97ed4e1759ad86a91cf93a58e6375896b00a218d0",
+  "dane/ustawy/2001/2001-1381-prawo-farmaceutyczne.md": "762ac2708f8588ccd5f302aa477457dd6ea53f243cc27b3f916855cb0e6eef6b",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "W dostarczonym tekście DU/2001/1381 art. 83 ust. 5 i art. 107 ust. 8 rzeczywiście zawierają odesłanie do art. 13 ust. 2 pkt 2 lit. a ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne, opatrzone odnośnikiem do przypisu 11. Wyciąg nie obejmuje jednak ani treści przypisu 11, ani brzmienia art. 13 ustawy o informatyzacji, ani nowelizacji z dnia 25 lipca 2025 r. (Dz. U. poz. 1158). Bez sprawdzenia tej ustawy zewnętrznej (w tym ewentualnych przepisów przejściowych lub dostosowujących dotyczących dotychczasowych odesłań) nie można jednoznacznie potwierdzić wady. Przy założeniu, że uchylenie lit. a nastąpiło bez przepisu przejściowego, wada ma charakter czysto porządkowy: opis zakresu upoważnienia w obu przepisach jest zrozumiały samodzielnie, więc kontrargument trafnie uzasadnia niską wagę i brak skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "zestawienie struktur dokumentów elektronicznych, formatów danych oraz protokołów komunikacyjnych i szyfrujących, o których mowa w art. 13 ust. 2 pkt 2 lit. a",
+     "akt": "DU/2001/1381",
+     "jednostka": "art. 83 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "w tym zestawienie struktur dokumentów elektronicznych, formatów danych oraz protokołów komunikacyjnych i szyfrujących, o których mowa w art. 13 ust. 2 pkt 2 lit. a",
+     "akt": "DU/2001/1381",
+     "jednostka": "art. 107 ust. 8",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Skreślenie odesłania w upoważnieniach ustawowych wymaga rozważenia przepisu przejściowego utrzymującego w mocy dotychczasowe rozporządzenia (§ 32 ust. 2 i § 33 ZTP) oraz wcześniejszego sprawdzenia docelowego brzmienia art. 13 ustawy o informatyzacji.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "W dostarczonym tekście ustawy art. 116 ust. 2 rzeczywiście odsyła do zadań określonych w art. 65 ust. 8, a jednostka ta jest oznaczona jako uchylona. Żaden inny przepis ustawy ani przepis ogólny nie usuwa tej wady redakcyjnej. Test falsyfikacji pokazuje jednak, że udział laboratoriów kontroli jakości leków w kontroli seryjnej wstępnej wynika samodzielnie z art. 65 ust. 5 oraz rozporządzeń wydawanych na podstawie art. 65 ust. 10 pkt 2 i 2a, zaś pozostałe zadania laboratoriów WIF wymienia dalsza część art. 116 ust. 2. Kontrargument trafnie wskazuje, że luka nie pozbawia laboratoriów kompetencji i ma wyłącznie charakter porządkowy, bez praktycznych skutków dla adresatów, co potwierdza niską wagę wady.",
+   "cytaty": [
+    {
+     "tekst": "W skład wojewódzkiego inspektoratu farmaceutycznego wchodzą, z zastrzeżeniem ust. 3, laboratoria kontroli jakości leków wykonujące zadania, określone w art. 65 ust. 8",
+     "akt": "DU/2001/1381",
+     "jednostka": "art. 116 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "8. (uchylony)",
+     "akt": "DU/2001/1381",
+     "jednostka": "art. 65 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kontrolę seryjną wstępną, o której mowa w ust. 4, wykonują instytuty badawcze oraz laboratoria kontroli jakości leków.",
+     "akt": "DU/2001/1381",
+     "jednostka": "art. 65 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "laboratoria kontroli jakości leków specjalizujące się w badaniach produktów, o których mowa w ust. 4 pkt 4",
+     "akt": "DU/2001/1381",
+     "jednostka": "art. 65 ust. 10 pkt 2a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zastąpienie odesłania do art. 65 ust. 8 odesłaniem do art. 65 ust. 5 wymaga weryfikacji pierwotnej treści uchylonego przepisu oraz uwzględnienia, że kontrolę seryjną wstępną prowadzą tylko laboratoria wyznaczone na podstawie art. 65 ust. 10 pkt 2 i 2a, a nie każde laboratorium WIF.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 120.8,
+ "tokeny_wejscia": 25017,
+ "tokeny_wyjscia": 19246,
+ "wyciag": true,
+ "proby": 1
+}

@@ -1,0 +1,48 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2002/361",
+ "raport": "analizy/DU_2002_361.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-16",
+ "sha256": {
+  "analizy/DU_2002_361.md": "4abdc0fd355f3198219d69ef86430600d8eec2e7d795c482d90560c2faa8b2f4",
+  "dane/ustawy/2002/2002-0361-o-ustroju-miasta-stolecznego-warszawy.md": "432dd70d9fa54fada1270f7c28d966899f08e6dff9e8ccf36c7359618acc753d",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy i pozostaje otwarta po teście falsyfikacji. Art. 7 ust. 4 powierza podział dzielnic na okręgi wyborcze Radzie m.st. Warszawy, podczas gdy znowelizowany Kodeks wyborczy (art. 419 § 2, § 4–5, art. 420 § 1) wiąże ogłoszenie, podstawę wpisu do Centralnego Rejestru Wyborców oraz 3-dniową skargę do NSA wyłącznie z postanowieniem komisarza wyborczego. Odesłanie do odpowiedniego stosowania z art. 7 ust. 2 nie usuwa luki: wywodzenie wyjątkowej, jednoinstancyjnej właściwości NSA wobec uchwały rady w drodze analogii jest wadliwe, a w art. 420 § 1 legitymację ma „zainteresowana rada gminy”, nie rada dzielnicy. Przepisy ogólne (art. 91 i art. 101 u.s.g., art. 13 ustawy o ogłaszaniu aktów normatywnych) nie zapewniają wyborczego trybu zaskarżenia ani podstawy wpisu do CRW, tworząc przy tym zbieg niezsynchronizowanych trybów kontroli.",
+   "cytaty": [
+    {
+     "tekst": "Do wyborów do rady dzielnicy stosuje się odpowiednio przepisy ustawy z dnia 5 stycznia 2011 r. – Kodeks wyborczy (Dz. U. z 2018 r. poz. 754, 1000 i 1349) dotyczące wyboru radnych do rady gminy w gminie liczącej powyżej 20 000 mieszkańców",
+     "akt": "DU/2002/361",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podziału dzielnic na okręgi wyborcze dokonuje Rada m.st. Warszawy.",
+     "akt": "DU/2002/361",
+     "jednostka": "art. 7 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Wariant podstawowy nie rozstrzyga kolizji z nadzorem wojewody (art. 91 u.s.g., mimo obowiązku przekazania mu uchwały) i skargą z art. 101 u.s.g. oraz wadliwie powierza czynności organu w postępowaniu skargowym Przewodniczącemu Rady zamiast Radzie m.st. Warszawy, a wariant alternatywny nie precyzuje legitymacji rady dzielnicy w art. 420 § 1 Kodeksu wyborczego.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 80.0,
+ "tokeny_wejscia": 25133,
+ "tokeny_wyjscia": 10811,
+ "wyciag": false,
+ "proby": 1
+}

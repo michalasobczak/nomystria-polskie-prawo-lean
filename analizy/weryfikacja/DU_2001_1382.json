@@ -1,0 +1,48 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2001/1382",
+ "raport": "analizy/DU_2001_1382.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-16",
+ "sha256": {
+  "analizy/DU_2001_1382.md": "b2b3abfe1fa23bc0f25dff59e42e9616f10de59b1ddb5e14f96cec2bf8b3c942",
+  "dane/ustawy/2001/2001-1382-przepisy-wprowadzajace-ustawe-prawo-farmaceutyczne-ustawe-o-wyrobach-medycznych.md": "0f35a66b7a094957bb48ebfda2d32f28224f5836ee62d6490e291f513d9d3604",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 26 ust. 2 rzeczywiście odsyła do uchylonej ustawy z 27 lipca 2001 r. o wyrobach medycznych (zastąpionej ustawami z 2004 r., 2010 r. i 7 kwietnia 2022 r. oraz rozporządzeniami UE 2017/745 i 2017/746). Ani przepisy badanej ustawy, ani ogólne regulacje (Konstytucja, KC, KPA, PPSA, KK) nie przekształcają automatycznie odesłań do uchylonych ustaw; ewentualna klauzula z ustaw z 2004 r. lub 2010 r. nie przeniosłaby odesłania na reżim z 2022 r., który zmienił zakres pojęcia. Zastrzeżenie budzi natomiast drugi zarzut: w przepisach wprowadzających zwrot „w obowiązujących przepisach” wykładnia systemowa odnosi standardowo do stanu na 1 października 2002 r., więc ryzyko ingerencji w późniejsze ustawy (np. KKW) jest znikome. Wada martwego odesłania jednak realnie istnieje i uzasadnia niską wagę.",
+   "cytaty": [
+    {
+     "tekst": "Ilekroć w obowiązujących przepisach jest mowa o sprzęcie, aparaturze medycz-nej i materiałach medycznych rozumie się przez to wyroby medyczne, o których mowa w ustawie z dnia 27 lipca 2001 r. o wyrobach medycznych (Dz.U. Nr 126, poz. 1380).",
+     "akt": "DU/2001/1382",
+     "jednostka": "art. 26 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ilekroć w obowiązujących przepisach jest mowa o środkach farmaceutycznych lub lekach rozumie się przez to produkty lecznicze w rozumieniu ustawy z dnia 6 września 2001 r. - Prawo farmaceutyczne (Dz.U. Nr 126, poz. 1381).",
+     "akt": "DU/2001/1382",
+     "jednostka": "art. 26 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja odsyła do art. 1 ust. 2 pkt 1 ustawy z 2022 r., który nie jest definicją wyrobu medycznego i obejmuje również niemedyczne produkty z załącznika XVI rozporządzenia 2017/745, a ponadto pomija przepis o wejściu w życie i rodzi wątpliwości co do przepisów sprzed 2002 r. nowelizowanych później.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 86.6,
+ "tokeny_wejscia": 26332,
+ "tokeny_wyjscia": 13006,
+ "wyciag": false,
+ "proby": 1
+}

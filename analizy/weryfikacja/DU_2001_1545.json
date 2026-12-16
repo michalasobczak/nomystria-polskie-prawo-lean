@@ -1,0 +1,103 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2001/1545",
+ "raport": "analizy/DU_2001_1545.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-16",
+ "sha256": {
+  "analizy/DU_2001_1545.md": "2feb624704164d93f5197f3f01b32b1c9b33db4b7d913705c61e80e7e1a6c61c",
+  "dane/ustawy/2001/2001-1545-kodeks-morski.md": "6ffd4f14a4efded150649d458f2e2cb674aea7f7743c762bf9afa91123376302",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy potwierdzają lukę. Art. 24 § 2 i art. 73a dopuszczają wpis do polskiego rejestru okrętowego (w tym księgi rejestru stałego) statków właścicieli z UE, co skutkuje wydaniem certyfikatu okrętowego będącego dowodem polskiej przynależności (art. 36 § 1 i 2). Tymczasem zamknięty katalog z art. 10 § 1 nie obejmuje takich statków poza wąskim przypadkiem transferu z pkt 2a, art. 10 § 2 rozciąga przepisy działu tylko na statki z art. 73 § 3, a art. 25 pkt 1 zawęża rejestr stały do statków stanowiących lub uważanych za polską własność. Ani inne przepisy Kodeksu, ani wykładnia prounijna czy przepisy ogólne nie usuwają tej sprzeczności, istotnej przy odesłaniach z ustaw szczególnych (np. art. 7 ustawy o rybołówstwie morskim) i dla uprawnienia do podnoszenia bandery (art. 9 § 1). Waga średnia jest adekwatna.",
+   "cytaty": [
+    {
+     "tekst": "Statkiem o polskiej przynależności jest:",
+     "akt": "DU/2001/1545",
+     "jednostka": "art. 10 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do rejestrów, o których mowa w art. 23, może być wpisany statek będący własnością obywatela państwa członkowskiego Unii Europejskiej lub osoby prawnej mającej siedzibę w państwie członkowskim Unii Europejskiej, z zastrzeżeniem art. 73a.",
+     "akt": "DU/2001/1545",
+     "jednostka": "art. 24 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) stanowiących polską własność i uważanych za stanowiące polską własność (rejestr stały);",
+     "akt": "DU/2001/1545",
+     "jednostka": "art. 25 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Certyfikat okrętowy stanowi dowód polskiej przynależności statku.",
+     "akt": "DU/2001/1545",
+     "jednostka": "art. 36 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Za statek, o którym mowa w art. 24 § 2, uważa się również statek:",
+     "akt": "DU/2001/1545",
+     "jednostka": "art. 73a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany pkt 2b pomija statki z art. 24 § 2 rejestrowane w rejestrze z art. 23 § 3, powiela zbędne przywołanie art. 73a obok art. 24 § 2 (niekonsekwentnie wobec art. 25 pkt 1) i posługuje się pojęciem rejestru stałego przed jego zdefiniowaniem w art. 25.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 282 § 3 uzależnia sprzedaż wydobytego mienia od niezgłoszenia się właściciela po odbiór „w wyznaczonym terminie”, lecz art. 282 § 1 i 2 nie przewidują wyznaczania terminu do odbioru mienia ani wezwania właściciela (terminy z § 1 dotyczą wyłącznie zgłoszenia i zakończenia wydobywania przez właściciela). Kontrastuje to z art. 284 § 1, który wprost nakazuje wyznaczyć stosowny termin do odbioru, oraz z art. 289 przewidującym wezwanie i termin sześciomiesięczny. Luki nie zamyka KPA ani delegacja z art. 291 (obejmująca mienie nieznanego właściciela oraz tryb rozliczeń i sprzedaży, a nie ustawową przesłankę pozbawienia własności wymaganą przez art. 64 ust. 3 Konstytucji). Choć w praktyce organ może wyznaczać termin na podstawie wykładni § 3, brak wyraźnej normy stwarza ryzyko sporów, co uzasadnia niską wagę.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli właściciel mienia w terminie określonym w § 1 nie zgłosił zamiaru wydobycia mienia albo nie ukończył wydobywania mienia w terminie określonym przez siebie lub wyznaczonym przez dyrektora urzędu morskiego, dyrektor urzędu morskiego może zarządzić wydobycie mienia na koszt właściciela.",
+     "akt": "DU/2001/1545",
+     "jednostka": "art. 282 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli właściciel mienia w wyznaczonym terminie nie zgłosi się po odbiór mienia albo nie uiści kosztów jego usunięcia, dyrektor urzędu morskiego może sprzedać mienie i z sumy uzyskanej ze sprzedaży pokryć swoje koszty oraz wydatki za przechowywanie i przeprowadzenie sprzedaży, a resztę złożyć do depozytu sądowego w celu wydania jej osobie uprawnionej.",
+     "akt": "DU/2001/1545",
+     "jednostka": "art. 282 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli mienie zatopione bądź opuszczone znajdujące się na mieliźnie lub na powierzchni wody utrudnia żeglugę lub pracę w porcie, na redzie lub drodze wodnej albo zagraża żegludze, dyrektor urzędu morskiego może zarządzić usunięcie przeszkody na koszt właściciela, wyznaczając mu stosowny termin do odbioru mienia za zwrotem poniesionych kosztów.",
+     "akt": "DU/2001/1545",
+     "jednostka": "art. 284 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Postanowienie art. 282 § 3 stosuje się odpowiednio.",
+     "akt": "DU/2001/1545",
+     "jednostka": "art. 284 § 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Wyznaczanie terminu odbioru już w decyzji o zarządzeniu wydobycia (zanim mienie zostanie faktycznie wydobyte i znane będą koszty) jest niepraktyczne, a dodanie odesłania do art. 284 § 1 w art. 282 § 3 powiela mechanizm z art. 284 § 2 i nie ujednolica terminologii („usunięcie” zamiast „wydobycie”).",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 89.4,
+ "tokeny_wejscia": 23823,
+ "tokeny_wyjscia": 13615,
+ "wyciag": true,
+ "proby": 1
+}
