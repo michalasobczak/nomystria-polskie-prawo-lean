@@ -1,0 +1,110 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2001/1198",
+ "raport": "analizy/DU_2001_1198.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-16",
+ "sha256": {
+  "analizy/DU_2001_1198.md": "162d90e36476dfe03fd501ca7b9792bc23bbae521ad4156fc3a49e2b87abc396",
+  "dane/ustawy/2001/2001-1198-o-dostepie-do-informacji-publicznej.md": "af17ad00d082bdf53ad892e82b46adf352af40fef5c2f44983e9616dae71789b",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 15 ust. 1 i 2 nie określa terminu uiszczenia opłaty, skutku jej niezapłacenia ani nie uzależnia udostępnienia informacji od zapłaty, nakazując udostępnienie po 14 dniach, chyba że wnioskodawca zmieni lub wycofa wniosek. Art. 16 ust. 1 przewiduje decyzję o umorzeniu tylko w przypadku art. 14 ust. 2, a art. 16 ust. 2 ogranicza stosowanie KPA (w tym art. 261 KPA) wyłącznie do decyzji. Wbrew tezie znaleziska orzecznictwo dopuszcza kontrolę powiadomienia o opłacie na podstawie art. 3 § 2 pkt 4 PPSA także wobec podmiotów niebędących organami władzy publicznej (art. 21 ustawy), jednak ten środek nie zamyka luki co do terminu zapłaty, skutku jej braku ani egzekucji opłaty.",
+   "cytaty": [
+    {
+     "tekst": "Udostępnienie informacji zgodnie z wnioskiem następuje po upływie 14 dni od dnia powiadomienia wnioskodawcy, chyba że wnioskodawca dokona w tym terminie zmiany wniosku w zakresie sposobu lub formy udostępnienia informacji albo wycofa wniosek.",
+     "akt": "DU/2001/1198",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odmowa udostępnienia informacji publicznej oraz umorzenie postępowania o udostępnienie informacji w przypadku określonym w art. 14 ust. 2 przez organ władzy publicznej następują w drodze decyzji.",
+     "akt": "DU/2001/1198",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do decyzji, o których mowa w ust. 1, stosuje się przepisy Kodeksu postępowania administracyjnego, z tym że:",
+     "akt": "DU/2001/1198",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymusza doprowadzenie do umorzenia postępowania jako jedyną drogę zakwestionowania opłaty (bez możliwości jej podważenia przed umorzeniem lub po zapłacie) oraz nie określa terminu udostępnienia informacji po zmianie wniosku.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada w pełni wynika z tekstu ustawy. Art. 4 ust. 1 pkt 5 i art. 6 ust. 1 pkt 5 lit. e określają dominację podmiotu publicznego przez odesłania do dwóch różnych ustaw, z których żadna nie zawiera adekwatnej definicji. Ustawa o ochronie konkurencji i konsumentów (art. 4 pkt 10) przez „pozycję dominującą” rozumie siłę rynkową przedsiębiorcy, a nie kontrolę korporacyjną (tę regulują art. 4 pkt 3 i 4). Z kolei KSH (art. 4 § 1 pkt 4) definiuje „spółkę dominującą”, którą może być wyłącznie spółka handlowa, a nie Skarb Państwa ani JST. Ponadto lit. e wadliwie odsyła do „podmiotów, o których mowa w lit. a–c”, choć lit. a–c wyliczają kategorie majątku. Żaden przepis ogólny ani samej ustawy nie usuwa tej rozbieżności, którą w praktyce koryguje dopiero wykładnia funkcjonalna sądów.",
+   "cytaty": [
+    {
+     "tekst": "oraz osoby prawne, w których Skarb Państwa, jednostki samorządu terytorialnego lub samorządu gospodarczego albo zawodowego mają pozycję dominującą w rozumieniu przepisów o ochronie konkurencji i konsumentów.",
+     "akt": "DU/2001/1198",
+     "jednostka": "art. 4 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "mowa w lit. a–c, mają pozycję dominującą w rozumieniu przepisów Kodeksu spółek handlowych",
+     "akt": "DU/2001/1198",
+     "jednostka": "art. 6 ust. 1 pkt 5 lit. e",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 4 ust. 4 ogranicza definicję do „osoby prawnej” i używa nieadekwatnego dla spółek pojęcia „organu stanowiącego”, przez co nie pasuje do osobowych spółek handlowych objętych art. 6 ust. 1 pkt 5 lit. e, a przy formule „Ilekroć w ustawie jest mowa” odesłania „w rozumieniu ust. 4” są zbędne.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niejasność rzeczywiście wynika z zestawienia tekstu ustawy i PPSA. Art. 21 odsyła do PPSA bez wyłączenia art. 53 § 2b PPSA, który bezwarunkowo uzależnia wniesienie skargi na bezczynność lub przewlekłość od uprzedniego ponaglenia, podczas gdy art. 16 ust. 2 ogranicza stosowanie KPA (w tym art. 37 KPA o ponagleniu) do decyzji, a wiele podmiotów z art. 4 nie ma organu wyższego stopnia. Wprawdzie art. 52 § 1 i 2 PPSA ogranicza wymóg wyczerpania środków do środków przysługujących w danym postępowaniu i na tej podstawie ukształtowała się jednolita linia NSA niewymagająca ponaglenia przy bezczynności w udostępnieniu informacji, jednak w samym tekście ustawy rozbieżność z bezwarunkowym brzmieniem art. 53 § 2b PPSA pozostaje nieusunięta. Ze względu na utrwaloną praktykę sądową waga wady jest zawyżona.",
+   "cytaty": [
+    {
+     "tekst": "Udostępnianie informacji publicznej na wniosek następuje bez zbędnej zwłoki, nie później jednak niż w terminie 14 dni od dnia złożenia wniosku, z zastrzeżeniem ust. 2 i art. 15 ust. 2.",
+     "akt": "DU/2001/1198",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do decyzji, o których mowa w ust. 1, stosuje się przepisy Kodeksu postępowania administracyjnego, z tym że:",
+     "akt": "DU/2001/1198",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do skarg rozpatrywanych w postępowaniach o udostępnienie informacji publicznej stosuje się przepisy ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2022 r. poz. 329), z tym że:",
+     "akt": "DU/2001/1198",
+     "jednostka": "art. 21",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Uzależnienie wniesienia skargi od upływu terminu z art. 13 błędnie blokowałoby skargę na przewlekłość przed jego upływem oraz pomijało terminy z art. 15 ust. 2 i art. 16 ust. 2 pkt 1 (gdzie w postępowaniu odwoławczym stosuje się KPA).",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 125.4,
+ "tokeny_wejscia": 26743,
+ "tokeny_wyjscia": 19167,
+ "wyciag": false,
+ "proby": 1
+}

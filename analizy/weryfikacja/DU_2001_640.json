@@ -1,0 +1,79 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2001/640",
+ "raport": "analizy/DU_2001_640.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-16",
+ "sha256": {
+  "analizy/DU_2001_640.md": "033a96500ffa90b4939c9f3833c7ad4b79e638f0422f6a3a69749a73d15ff66a",
+  "dane/ustawy/2001/2001-0640-o-skutkach-wprowadzania-w-niektorych-panstwach-czlonkowskich-unii-europejskiej-w.md": "87bbfdd3f2fcfcf0e89bcbf51c1d5c8b73f1ba6b6308bdf05041e157cb6d5009",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada rzeczywiście występuje w tekście: art. 2 pkt 3 (także w znowelizowanym brzmieniu z 2026 r.) wymaga od banku i oddziału z państwa trzeciego nieistniejącego od 2002 r. „upoważnienia do wykonywania czynności obrotu dewizowego”, które zniosła ustawa z dnia 27 lipca 2002 r. – Prawo dewizowe (art. 61). Ani jej art. 60, ani art. 57 ust. 2 nie dostosowują tej definicji dla podmiotów powstałych po 2002 r. Wada jest jednak praktycznie nieistotna: art. 3 ust. 2, art. 4 ust. 2 i art. 7 są wyczerpane czasowo, a scenariusz znaleziska z art. 6 ust. 2 jest odwrócony. Wyłączenie statusu „banku” pozbawiłoby podmiot wyjątku z art. 6 ust. 2 i objęło go surowszym zakazem zmiany oprocentowania z art. 6 ust. 1, na korzyść klienta.",
+   "cytaty": [
+    {
+     "tekst": "oraz oddział z państwa trzeciego w rozumieniu art. 4 ust. 1 pkt 20a tej ustawy, które posiadają upoważnienie do wykonywania czynności obrotu dewizowego.",
+     "akt": "DU/2001/640",
+     "jednostka": "art. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepis ust. 1 nie dotyczy zmiany oprocentowania depozytów bankowych istniejących w dniu wejścia w życie ustawy, z tym że zmiana ta nie może powodować dla klientów banków pogorszenia efektywnych warunków oprocentowania depozytów.",
+     "akt": "DU/2001/640",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja zawęża dawny zakres obrotu dewizowego wyłącznie do skupu i sprzedaży wartości dewizowych (art. 5 ust. 2 pkt 7 Prawa bankowego), pomijając rozliczenia w obrocie dewizowym z art. 5 ust. 2 pkt 10 (do których odsyła przywołany jako wzorzec art. 2 ust. 1 pkt 20 Prawa dewizowego), oraz dubluje zwrot „tej ustawy”.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niespójność wynika wprost z tekstu: art. 2 pkt 1 definiuje „walutę narodową” dynamicznie w czasie teraźniejszym bez daty odniesienia, natomiast art. 5 ust. 1 nakazuje stosować wyłącznie zamkniętą tabelę dwunastu walut z załącznika. Żaden przepis ustawy nie wiąże definicji z dniem 1 stycznia 2002 r. ani z załącznikiem, przez co dwanaście walut wycofanych w 2002 r. literalnie wypadło z definicji, a waluty kolejnych państw strefy euro w okresie podwójnego obiegu literalnie mieszczą się w art. 2 pkt 1 i art. 3 ust. 1 bez kursu w załączniku. Waga jest jednak zawyżona, a wada praktycznie nieistotna: dla starych zobowiązań wystarcza wykładnia systemowa i czas przeszły w art. 3 ust. 1 („wyrażona została”), a wobec nowych państw strefy euro pierwszeństwo mają bezpośrednio stosowane rozporządzenia UE dotyczące euro i kursów przeliczeniowych (art. 91 ust. 3 Konstytucji) oraz zasada lex monetae.",
+   "cytaty": [
+    {
+     "tekst": "1) waluta narodowa - walutę wymienialną będącą prawnym środkiem płatniczym w państwie członkowskim Unii Europejskiej należącym do Unii Gospodarczej i Walutowej,",
+     "akt": "DU/2001/640",
+     "jednostka": "art. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli wartość świadczenia pieniężnego, w tym wartość zabezpieczenia spełnienia świadczenia, podlegającego wykonaniu na terytorium Rzeczypospolitej Polskiej wyrażona została w walucie narodowej, a termin spełnienia tego świadczenia przypada po dniu 31 grudnia 2001 r., świadczenie to, z zastrzeżeniem ust. 2, powinno być spełnione w euro.",
+     "akt": "DU/2001/640",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wykonanie zobowiązania w sposób określony w art. 3 ust. 1 oraz wykonanie obowiązku określonego w art. 4 następuje z zastosowaniem kursów euro w stosunku do walut narodowych, wskazanych w tabeli zawartej w załączniku do ustawy.",
+     "akt": "DU/2001/640",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowane sformułowanie „walutę wymienioną w tabeli zawartej w załączniku do ustawy” obejmuje literalnie również euro („1 EUR” w tabeli), dlatego należy je doprecyzować jako walutę inną niż euro lub walutę, której kurs w stosunku do euro określono w tabeli.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 165.5,
+ "tokeny_wejscia": 20464,
+ "tokeny_wyjscia": 25764,
+ "wyciag": false,
+ "proby": 1
+}

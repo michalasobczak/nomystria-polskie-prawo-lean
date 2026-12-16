@@ -1,0 +1,135 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2001/733",
+ "raport": "analizy/DU_2001_733.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-16",
+ "sha256": {
+  "analizy/DU_2001_733.md": "b5e6cc01092b63881719bc899795de53b1988a0630b3e513e7f2fb5a7db5d340",
+  "dane/ustawy/2001/2001-0733-o-ochronie-praw-lokatorow-mieszkaniowym-zasobie-gminy-i-o-zmianie-kodeksu-cywiln.md": "d7bf0df9e9b2cb93dda9357ffa8d043f809069bab6477412522f8bc8f14527c7",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z tekstu ustawy. Art. 19s nakazuje stosować art. 19i do umowy najmu instytucjonalnego z dojściem do własności wprost, a nie odpowiednio. Tymczasem art. 19i ust. 5 odsyła do aktu notarialnego z art. 19f ust. 3 (odrębnego załącznika do zwykłego najmu instytucjonalnego), który przy umowie z art. 19k nie powstaje, ponieważ oświadczenie o poddaniu się egzekucji jest elementem samej umowy w formie aktu notarialnego (art. 19k ust. 3, art. 19m pkt 11). Choć art. 777 § 1 pkt 4 KPC i wykładnia celowościowa pozwalają nadać klauzulę wykonalności samej umowie, nie usuwa to usterki odesłania w formalnym postępowaniu klauzulowym i nie przesądza wprost o stosowaniu wymogów z art. 19i ust. 4–6.",
+   "cytaty": [
+    {
+     "tekst": "Do umowy najmu instytucjonalnego z dojściem do własności stosuje się przepisy art. 2, art. 6 ust. 3, art. 10 ust. 1–3, art. 18 ust. 1 i 2, art. 19h ust. 2, art. 19i oraz art. 25d pkt 5.",
+     "akt": "DU/2001/733",
+     "jednostka": "art. 19s",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku bezskutecznego upływu terminu, o którym mowa w ust. 3 pkt 3, właściciel składa do sądu wniosek o nadanie klauzuli wykonalności aktowi notarialnemu, o którym mowa w art. 19f ust. 3.",
+     "akt": "DU/2001/733",
+     "jednostka": "art. 19i ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umowa najmu instytucjonalnego z dojściem do własności zawierana jest w formie aktu notarialnego. Umowa zawiera w swej treści oświadczenie najemcy, w którym najemca poddał się egzekucji",
+     "akt": "DU/2001/733",
+     "jednostka": "art. 19k ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Warto równocześnie zmienić odesłanie w art. 19s na odpowiednie stosowanie art. 19i albo dostosować również art. 19i ust. 1–3, które nadal mówią wyłącznie o umowie najmu instytucjonalnego lokalu.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 7 ust. 10 zd. 2 uzależnia odstąpienie od stosowania wcześniej udzielonej obniżki czynszu od upływu terminu, w którym wnioskodawca powinien dostarczyć deklarację lub zaświadczenie z urzędu skarbowego. Tymczasem ani art. 7 ust. 4, ani art. 7 ust. 6 nie określają takiego terminu ani nie upoważniają właściciela do jego wyznaczenia, w przeciwieństwie do późniejszych art. 21b ust. 1a i art. 21c ust. 2a. Odpowiednie stosowanie przepisów o dodatkach mieszkaniowych z art. 7 ust. 5 nie zamyka tej luki w odniesieniu do żądania zaświadczenia z urzędu skarbowego, a art. 455 KC nie wyznacza precyzyjnej daty utraty obniżki; brak też upoważnienia do normowania tego terminu w uchwale rady gminy.",
+   "cytaty": [
+    {
+     "tekst": "W razie wątpliwości, co do wiarygodności danych zawartych w przedstawionej deklaracji właściciel może żądać od wnioskodawcy dostarczenia zaświadczenia naczelnika właściwego miejscowo urzędu skarbowego o wysokości dochodów uzyskanych przez tę osobę oraz innych członków jej gospodarstwa domowego.",
+     "akt": "DU/2001/733",
+     "jednostka": "art. 7 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "A jeśli wnioskodawca korzysta z obniżek udzielonych wcześniej, odstępuje się od stosowania obniżek po upływie terminu, w którym powinien on dostarczyć deklarację lub zaświadczenie.",
+     "akt": "DU/2001/733",
+     "jednostka": "art. 7 ust. 10",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowane zdanie drugie art. 7 ust. 10 nie powtarza przesłanki niedostarczenia zaświadczenia w terminie i odwołuje się wyłącznie do terminu z ust. 6, nie obejmując przypadku niezłożenia deklaracji ze zdania pierwszego.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z zestawienia art. 18 ust. 3, art. 18 ust. 3a, art. 17 ust. 1a oraz art. 2 ust. 1 pkt 1. Art. 18 ust. 3a zd. 1 obejmuje wszystkie osoby uprawnione do najmu socjalnego lokalu, a więc także osoby, które zajęły lokal bez tytułu prawnego i uzyskały to uprawnienie na podstawie art. 17 ust. 1a. Jednak art. 18 ust. 3a zd. 2 oblicza dopłatę gminy za pomocą odesłania do art. 18 ust. 3 (czynszu, jaki obowiązywałby, gdyby stosunek prawny nie wygasł) i posługuje się pojęciem „byłego lokatora”. Wobec osób bez uprzedniego odpłatnego tytułu prawnego miara ta nie istnieje. Art. 18 ust. 5 w zw. z art. 417 KC daje odrębne roszczenie deliktowe, ale nie usuwa konstrukcyjnej luki w obowiązku z art. 18 ust. 3a zd. 2.",
+   "cytaty": [
+    {
+     "tekst": "Osoby uprawnione do lokalu zamiennego, jeżeli sąd orzekł o wstrzymaniu wykonania opróżnienia lokalu do czasu dostarczenia im takiego lokalu, uiszczają odszkodowanie w wysokości czynszu albo innych opłat za używanie lokalu, jakie byłyby obowiązane opłacać, gdyby stosunek prawny nie wygasł.",
+     "akt": "DU/2001/733",
+     "jednostka": "art. 18 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obowiązek pokrycia właścicielowi różnicy między wysokością odszkodowania, o której mowa w ust. 3, a wysokością odszkodowania uiszczanego przez byłego lokatora, ciąży na gminie.",
+     "akt": "DU/2001/733",
+     "jednostka": "art. 18 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd może orzec o uprawnieniu do zawarcia umowy najmu socjalnego lokalu wobec osoby, która dokonała zajęcia lokalu bez tytułu prawnego, jeżeli przyznanie tego uprawnienia byłoby w świetle zasad współżycia społecznego szczególnie usprawiedliwione.",
+     "akt": "DU/2001/733",
+     "jednostka": "art. 17 ust. 1a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja ma nieczytelną konstrukcję („między…, a…, a…”), pomija tytuły nieodpłatne (np. użyczenie) i wprowadza dysproporcję, w której gmina dopłacałaby na podstawie ust. 3a do czynszu rynkowego za osoby bez tytułu, lecz tylko do dawnego czynszu za byłych najemców.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z2": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Dostarczony tekst ustawy rzeczywiście używa pojęcia „przemoc w rodzinie” w art. 17 ust. 1 i art. 25d pkt 1 bez własnej definicji i bez odesłania do ustawy z 2005 r. Rozstrzygnięcie, czy stanowi to aktualną wadę niespójności systemowej, wymaga jednak znajomości aktów spoza dostarczonego materiału: przede wszystkim pełnej treści ustawy z dnia 9 marca 2023 r. o zmianie ustawy o przeciwdziałaniu przemocy w rodzinie oraz niektórych innych ustaw (Dz. U. poz. 535), w tym sprawdzenia, czy znowelizowała ona tę ustawę po dacie stanu prawnego dostarczonego tekstu (przypisy kończą się na Dz. U. z 2023 r. poz. 403) lub czy zawiera ogólną normę dostosowującą nakazującą rozumieć „przemoc w rodzinie” jako „przemoc domową”, a także analizy aktualnego orzecznictwa.",
+   "cytaty": [
+    {
+     "tekst": "Przepisów art. 14 i art. 16 nie stosuje się, gdy powodem opróżnienia lokalu jest stosowanie przemocy w rodzinie",
+     "akt": "DU/2001/733",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "z tytułu wykonawczego wynika, że nakazanie opróżnienia lokalu zostało orzeczone z powodu stosowania przemocy w rodzinie",
+     "akt": "DU/2001/733",
+     "jednostka": "art. 25d pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W art. 25d pkt 1 należy dodać odesłanie do definicji przywołanej w art. 17 ust. 1 (np. „o której mowa w art. 17 ust. 1”) oraz zweryfikować aktualny adres publikacyjny ustawy z dnia 29 lipca 2005 r.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 129.8,
+ "tokeny_wejscia": 47554,
+ "tokeny_wyjscia": 19464,
+ "wyciag": false,
+ "proby": 1
+}

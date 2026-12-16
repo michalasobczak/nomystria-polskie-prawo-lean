@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2001/734",
+ "raport": "analizy/DU_2001_734.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-16",
+ "sha256": {
+  "analizy/DU_2001_734.md": "8f462ebf570628a9d09641abdc76a3acfc128cecd0bf12f29970be92abb5dc22",
+  "dane/ustawy/2001/2001-0734-o-dodatkach-mieszkaniowych.md": "3e41d29096f2a02cf7dcb52fd8f2c8a6ab7cb2c0e330cfdbe4da5d868068301c",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 7 ust. 9 nakłada obowiązek zwrotu podwójnej kwoty nienależnie pobranego dodatku „wraz z odsetkami”, nie wskazując formy prawnej ustalenia kwoty, terminu zapłaty ani rodzaju odsetek i daty, od której się je nalicza. Art. 8 ust. 4 określa wprawdzie dwumiesięczny termin zwrotu przez zarządcę (czego znalezisko nie dostrzegło), lecz w przeciwieństwie do kary z art. 8a ust. 1 nie określa ani trybu ustalenia należności decyzją, ani drogi jej egzekwowania. Przepisy ogólne nie zamykają tej luki: art. 60 ustawy o finansach publicznych ma katalog otwarty i nie kwalifikuje tych zwrotów wprost, art. 3 § 1 u.p.e.a. nie rozstrzyga sporu o wysokość ani o odsetki, a KPA nie tworzy samoistnej podstawy do określenia rodzaju i biegu odsetek.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli w wyniku wznowienia postępowania stwierdzono, że dodatek mieszkaniowy przyznano na podstawie nieprawdziwych danych zawartych w deklaracji lub wniosku, o których mowa w ust. 1, osoba otrzymująca dodatek mieszkaniowy jest obowiązana do zwrotu nienależnie pobranych kwot w podwójnej wysokości. Należności te wraz z odsetkami i kosztami egzekucyjnymi podlegają przymusowemu ściągnięciu w trybie postępowania egzekucyjnego w administracji.",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 7 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niedopełnienia tego obowiązku zarządca budynku albo inna osoba uprawniona do pobierania należności za lokale mieszkalne zwraca organowi przyznającemu dodatek mieszkaniowy kwoty dodatków wypłaconych za miesiące, w których występowały zaległości w tych opłatach. Zarządca budynku albo inna osoba uprawniona do pobierania należności za lokal mieszkalny zwraca organowi te kwoty w terminie kolejnych 2 miesięcy, jeżeli gospodarstwo domowe, któremu przyznano dodatek mieszkaniowy, nie uiści zaległych opłat w terminie miesiąca od powstania obowiązku zawiadomienia organu o powstaniu zaległości.",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 8 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niewykonania obowiązku zawiadomienia organu przyznającego dodatek mieszkaniowy o wystąpieniu zaległości, o którym mowa w art. 8 ust. 4, organ uprawniony do przyznania dodatku mieszkaniowego nakłada w drodze decyzji na zarządcę budynku albo inną osobę uprawnioną do pobierania należności za lokal mieszkalny karę pieniężną w wysokości 500 zł.",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 8a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 7 ust. 9a pozostaje w kolizji z ustawowym dwumiesięcznym terminem zwrotu z art. 8 ust. 4 zdanie trzecie, a ponadto nadal nie określa chwili, od której nalicza się odsetki za zwłokę, ani ustawowego terminu zwrotu z art. 7 ust. 9.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada logiczna wynika wprost z zestawienia przytoczonych przepisów. Art. 6 ust. 4 pkt 7 zalicza wydatek stanowiący podstawę obliczania ryczałtu na zakup opału do katalogu wydatków, o których mowa w art. 6 ust. 3. Następnie art. 6a ust. 2 nakazuje zsumować wydatki z art. 6 ust. 3 z wydatkami z art. 6a ust. 1, czyli ponownie z tą samą podstawą ryczałtu. Żaden przepis ustawy ani prawa ogólnego nie wyłącza art. 6 ust. 4 pkt 7 z tego odesłania. Choć wykładnia celowościowa pozwala uniknąć podwójnego liczenia, literalne zastosowanie wzoru zaniża wskaźnik z art. 6a ust. 2, a przez to zmniejsza część dodatku wypłacaną wnioskodawcy jako ryczałt (art. 6a ust. 3) oraz zmienia podstawę ewentualnego zwrotu przez zarządcę (art. 8 ust. 4).",
+   "cytaty": [
+    {
+     "tekst": "Wydatkami, o których mowa w ust. 3, są:",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 6 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "wydatek stanowiący podstawę obliczania ryczałtu na zakup opału.",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 6 ust. 4 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "W celu ustalenia wysokości ryczałtu na zakup opału wydatki wnioskodawcy, o których mowa w art. 6 ust. 3, sumuje się z wydatkami, o których mowa w ust. 1, a następnie oblicza się wskaźnik procentowy odpowiadający udziałowi wydatków, o których mowa w ust. 1, w łącznej kwocie wydatków.",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 6a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kwota ryczałtu na zakup opału będąca częścią dodatku mieszkaniowego, która jest wypłacana wnioskodawcy, stanowi iloczyn dodatku mieszkaniowego i wskaźnika procentowego, o którym mowa w ust. 2.",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 6a ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja zwięźle i jednoznacznie usuwa podwójne wliczanie podstawy ryczałtu w art. 6a ust. 2 bez naruszania pozostałych elementów wzoru.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 7 ust. 1c pkt 10 czyni potwierdzenie danych przez zarządcę albo inną osobę uprawnioną (w tym wynajmującego – art. 7 ust. 7b) obowiązkowym elementem wniosku, lecz art. 7 ust. 1b nie wyznacza terminu wykonania tego obowiązku, sankcja z art. 8a ust. 1 go nie obejmuje, a ścieżka zastępcza w postaci oświadczenia z art. 7 ust. 2 dotyczy wyłącznie właściciela domu jednorodzinnego. Przepisy KPA (art. 7, art. 75 § 2, art. 77 § 1) nie zamykają luki wprost: przy literalnym stosowaniu art. 7 ust. 1c pkt 10 organ wzywa do uzupełnienia braku formalnego z art. 64 § 2 KPA, a spór lub zwłoka wynajmującego grożą utratą kolejnych miesięcy świadczenia (art. 7 ust. 5).",
+   "cytaty": [
+    {
+     "tekst": "Na żądanie wnioskodawcy zarządca budynku albo inna osoba uprawniona do pobierania należności za lokal mieszkalny potwierdza podpisem prawdziwość informacji we wniosku o przyznanie dodatku mieszkaniowego, o których mowa w ust. 1c pkt 2–5 oraz 7 i 9.",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 7 ust. 1b",
+     "zgodny": true
+    },
+    {
+     "tekst": "potwierdzenie informacji, o których mowa w pkt 2–5 oraz 7 i 9, przez zarządcę budynku albo inną osobę uprawnioną do pobierania należności za lokal mieszkalny.",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 7 ust. 1c pkt 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściciel domu jednorodzinnego jest obowiązany dołączyć do wniosku, o którym mowa w ust. 1, dokumenty albo oświadczenie o wielkości powierzchni użytkowej, w tym łącznej powierzchni pokoi i kuchni, oraz o wyposażeniu technicznym domu.",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niewykonania obowiązku zawiadomienia organu przyznającego dodatek mieszkaniowy o wystąpieniu zaległości, o którym mowa w art. 8 ust. 4, organ uprawniony do przyznania dodatku mieszkaniowego nakłada w drodze decyzji na zarządcę budynku albo inną osobę uprawnioną do pobierania należności za lokal mieszkalny karę pieniężną w wysokości 500 zł.",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 8a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycję warto doprecyzować tak, aby oświadczenie z art. 7 ust. 1ba obejmowało również fakt zwrócenia się do zarządcy i jego odmowę lub bezczynność oraz aby ujednolicić jego status między dołączaniem do wniosku a treścią wniosku w art. 7 ust. 1c pkt 10.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 125.6,
+ "tokeny_wejscia": 28131,
+ "tokeny_wyjscia": 19931,
+ "wyciag": false,
+ "proby": 1
+}

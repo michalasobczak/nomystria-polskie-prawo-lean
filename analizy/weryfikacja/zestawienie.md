@@ -2,18 +2,42 @@
 
 Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../../specs/S013-weryfikacja-krzyzowa-gemini.md).
 
-- Raporty z wynikiem: 674, bez wyniku (`brak`): 0.
-- Znaleziska ocenione: 2073. Potwierdzone 1989, odrzucone 31 (w tym udokumentowane 30), niepewne 53.
+- Raporty z wynikiem: 698, bez wyniku (`brak`): 0.
+- Znaleziska ocenione: 2155. Potwierdzone 2068, odrzucone 31 (w tym udokumentowane 30), niepewne 56.
 
 | Ustawa | Znaleziska | Potwierdzone / odrzucone / niepewne |
 | --- | --- | --- |
+| DU/2001/1051 | 2 | 2 / 0 / 0 |
+| DU/2001/1070 | 6 | 6 / 0 / 0 |
+| DU/2001/1071 | 5 | 5 / 0 / 0 |
+| DU/2001/1085 | 1 | 1 / 0 / 0 |
+| DU/2001/1148 | 4 | 4 / 0 / 0 |
+| DU/2001/1189 | 4 | 3 / 0 / 1 |
+| DU/2001/1196 | 5 | 5 / 0 / 0 |
+| DU/2001/1198 | 3 | 3 / 0 / 0 |
+| DU/2001/1351 | 4 | 4 / 0 / 0 |
+| DU/2001/1353 | 2 | 1 / 0 / 1 |
 | DU/2001/1371 | 6 | 6 / 0 / 0 |
 | DU/2001/1381 | 2 | 1 / 0 / 1 |
 | DU/2001/1382 | 1 | 1 / 0 / 0 |
+| DU/2001/1402 | 4 | 4 / 0 / 0 |
 | DU/2001/1545 | 2 | 2 / 0 / 0 |
+| DU/2001/636 | 3 | 3 / 0 / 0 |
+| DU/2001/639 | 3 | 3 / 0 / 0 |
+| DU/2001/640 | 2 | 2 / 0 / 0 |
+| DU/2001/726 | 2 | 2 / 0 / 0 |
+| DU/2001/733 | 4 | 3 / 0 / 1 |
+| DU/2001/734 | 3 | 3 / 0 / 0 |
+| DU/2001/747 | 4 | 4 / 0 / 0 |
+| DU/2001/761 | 5 | 5 / 0 / 0 |
+| DU/2001/811 | 6 | 6 / 0 / 0 |
+| DU/2001/812 | 1 | 1 / 0 / 0 |
+| DU/2001/906 | 4 | 4 / 0 / 0 |
+| DU/2001/907 | 2 | 2 / 0 / 0 |
 | DU/2002/1007 | 5 | 5 / 0 / 0 |
 | DU/2002/1068 | 1 | 1 / 0 / 0 |
 | DU/2002/1069 | 3 | 2 / 1 / 0 |
+| DU/2002/110 | 3 | 3 / 0 / 0 |
 | DU/2002/1112 | 2 | 2 / 0 / 0 |
 | DU/2002/1178 | 3 | 2 / 1 / 0 |
 | DU/2002/1184 | 1 | 1 / 0 / 0 |
