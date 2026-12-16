@@ -1,0 +1,48 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2002/1184",
+ "raport": "analizy/DU_2002_1184.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-16",
+ "sha256": {
+  "analizy/DU_2002_1184.md": "bb78d025f0a6638ffe3bcbc9d3c6607da319ec3366f7655e6cb69359d09ef8f4",
+  "dane/ustawy/2002/2002-1184-o-utworzeniu-uniwersytetu-medycznego-w-lodzi.md": "49c6e31658947fb9b07c2c22e920b7dd11e15eb29e4e0d5a3e70c7990d9d37be",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada rzeczywiście występuje w tekście ustawy. Art. 2 ust. 3 odsyła do „przepisów o zakładach opieki zdrowotnej”, mimo że ustawa z dnia 30 sierpnia 1991 r. o zakładach opieki zdrowotnej została uchylona z dniem 1 lipca 2011 r. przez art. 220 pkt 1 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej, a sąsiedni art. 2 ust. 2 używa już aktualnego pojęcia „działalność lecznicza”. Test falsyfikacji nie wykazał przepisu zamykającego tę dezaktualizację: art. 218 ust. 2 ustawy o działalności leczniczej odnosi się wyłącznie do terminu „zakład opieki zdrowotnej”, nie zaś do odesłania do „przepisów o zakładach opieki zdrowotnej”. W praktyce wykładnia dynamiczna oraz bezpośrednie stosowanie art. 89 ustawy o działalności leczniczej i art. 454 ust. 1 Prawa o szkolnictwie wyższym i nauce eliminują negatywne skutki dla adresatów, co uzasadnia niską wagę i czysto porządkowy charakter wady.",
+   "cytaty": [
+    {
+     "tekst": "Uniwersytet uczestniczy w sprawowaniu opieki zdrowotnej na zasadach określonych w przepisach o zakładach opieki zdrowotnej.",
+     "akt": "DU/2002/1184",
+     "jednostka": "art. 2 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uniwersytet prowadzi działalność leczniczą z uwzględnieniem przepisów o szkolnictwie wyższym.",
+     "akt": "DU/2002/1184",
+     "jednostka": "art. 2 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Merytoryczne brzmienie art. 2 ust. 3 jest poprawne, jednak we wprowadzeniu do zmiany należy uzupełnić numer Dziennika Ustaw z 2002 r. (Nr 141) i zweryfikować kompletność wykazu wcześniejszych nowelizacji.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 47.2,
+ "tokeny_wejscia": 19354,
+ "tokeny_wyjscia": 6771,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2003/535",
+ "raport": "analizy/DU_2003_535.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2003_535.md": "607247809e6ae2fef249581a27109ece62d5bf313286d00b1f3fb95040782f30",
+  "dane/ustawy/2003/2003-0535-prawo-upadlosciowe.md": "504d3b79cc947d74938d5bb2f0bcd84f3203ea2754edc69fcc7de622961c8eb3",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Rozbieżność wynika wprost z tekstu ustawy: art. 491[21] ust. 1 umarza wyłącznie zobowiązania powstałe przed dniem ogłoszenia upadłości, natomiast ust. 3 wprowadza trwały zakaz wszczynania egzekucji wobec wierzytelności powstałych przed dniem ustalenia planu spłaty. Wierzytelności powstałe między ogłoszeniem upadłości a ustaleniem planu (np. nowe długi konsumenckie albo niezaspokojone w planie inne zobowiązania masy upadłości z art. 491[15] ust. 2) nie wygasają, lecz stają się trwale nieegzekwowalne. Przepisy ogólne (KC, KPC) ani art. 370f ust. 4 (wyłączony przez odrębną regulację w tytule V zgodnie z art. 491[2] ust. 1) nie usuwają tej niespójności. Dodatkowo odesłanie z art. 491[16] ust. 3 przy umorzeniu bez planu odsyła do nieistniejącego dnia ustalenia planu. Kontrargument o zamierzonej ochronie konsumenta nie wyjaśnia, dlaczego długów tych nie umorzono ani skąd wynika zróżnicowanie względem art. 370f ust. 4.",
+   "cytaty": [
+    {
+     "tekst": "Po wykonaniu przez upadłego obowiązków określonych w planie spłaty wierzycieli sąd wydaje postanowienie o stwierdzeniu wykonania planu spłaty wierzycieli i umorzeniu zobowiązań upadłego powstałych przed dniem ogłoszenia upadłości i niewykonanych w wyniku wykonania planu spłaty wierzycieli.",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 491[21] ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po wydaniu postanowienia, o którym mowa w ust. 1, niedopuszczalne jest wszczęcie postępowania egzekucyjnego dotyczącego wierzytelności powstałej przed dniem ustalenia planu spłaty wierzycieli z wyjątkiem wierzytelności wynikających z zobowiązań, o których mowa w ust. 2.",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 491[21] ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po wydaniu postanowienia, o którym mowa w ust. 1, niedopuszczalne jest wszczęcie postępowania egzekucyjnego dotyczącego wierzytelności wynikających z zobowiązań upadłego, o których mowa w art. 369 ust. 1, z wyjątkiem wierzytelności wynikających z zobowiązań, o których mowa w ust. 2.",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 370f ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy art. 491[21] ust. 2 i 3 stosuje się odpowiednio.",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 491[16] ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zamiast ponownego odesłania do „zobowiązań, o których mowa w ust. 1” (ograniczonego do zobowiązań niewykonanych w planie spłaty, co komplikuje odpowiednie stosowanie w art. 491[16] ust. 3), prościej i spójniej jest wprost wskazać w ust. 3 wierzytelności powstałe przed dniem ogłoszenia upadłości.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu art. 369 ust. 2–2h i art. 491[16] ust. 2a–2i. Choć wykładnia systemowa ust. 2a pozwala twierdzić, że wniosek oddalony lub odrzucony nie spełnia warunku uchylenia warunkowego umorzenia, to ust. 2i (i art. 369 ust. 2h) wiąże skutek umorzenia oraz wydanie postanowienia stwierdzającego wyłącznie z niezłożeniem wniosku. Co kluczowe, art. 491[16] ust. 2b i art. 369 ust. 2a wyraźnie przewidują rozpoznanie terminowego wniosku po upływie pięciu lat, lecz zakaz egzekucji z art. 491[16] ust. 2f i art. 369 ust. 2e obowiązuje wyłącznie w okresie pięciu lat. W okresie rozpoznawania wniosku po upływie pięciu lat ustawa nie rozstrzyga statusu zobowiązań ani nie chroni przed egzekucją, a art. 491[16] ust. 3 ani przepisy KC i KPC tej luki nie zamykają.",
+   "cytaty": [
+    {
+     "tekst": "Na podstawie złożonego w terminie, o którym mowa w ust. 2a, wniosku upadłego lub wierzyciela, o którym mowa w ust. 2a, sąd może uchylić postanowienie o warunkowym umorzeniu zobowiązań upadłego bez ustalenia planu spłaty wierzycieli i ustalić plan spłaty wierzycieli również po upływie pięciu lat od dnia uprawomocnienia się postanowienia o warunkowym umorzeniu zobowiązań upadłego bez ustalenia planu spłaty wierzycieli.",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 491[16] ust. 2b",
+     "zgodny": true
+    },
+    {
+     "tekst": "W okresie, o którym mowa w ust. 2c, przepis art. 491[15] ust. 6 stosuje się odpowiednio.",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 491[16] ust. 2f",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli upadły ani żaden z wierzycieli nie złoży wniosku, o którym mowa w ust. 2a, zobowiązania upadłego ulegają umorzeniu z upływem pięciu lat od dnia uprawomocnienia się postanowienia o warunkowym umorzeniu zobowiązań upadłego bez ustalenia planu spłaty wierzycieli.",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 491[16] ust. 2i",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli upadły ani żaden z wierzycieli nie złoży wniosku, o którym mowa w ust. 2, zobowiązania upadłego, o których mowa w ust. 1, ulegają umorzeniu z upływem pięciu lat od dnia uprawomocnienia się postanowienia o warunkowym umorzeniu zobowiązań upadłego bez ustalenia planu spłaty wierzycieli.",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 369 ust. 2h",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Warto doprecyzować, że chodzi o sytuację, gdy żaden ze złożonych wniosków prawomocnie nie doprowadził do uchylenia warunkowego umorzenia (obejmując też odrzucenie wniosku lub umorzenie postępowania), oraz w dodawanych ust. 2i/2j zastrzec, że postanowienie stwierdzające umorzenie wydaje się tylko wówczas, gdy nie doszło do uchylenia warunkowego umorzenia.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 168 ust. 5 ustanawia trzydziestodniowy termin prekluzyjny na wniesienie zarzutów do wydatków ze sprawozdań syndyka i jego zastępcy pod rygorem pozostawienia ich bez rozpoznania, lecz w ogóle nie wskazuje zdarzenia rozpoczynającego jego bieg. W dostarczonym tekście żaden inny przepis nie uzupełnia tego braku: art. 168 ust. 5b określa jedynie dwumiesięczny termin dla sędziego-komisarza liczony od złożenia sprawozdania, art. 219 ust. 1b zapewnia tylko dostęp do akt, a art. 224 ust. 5 dotyczy czynności podlegających zaskarżeniu, dla których zamieszcza się pouczenie w systemie teleinformatycznym (czego art. 168 nie przewiduje). Przepisy ogólne KPC i KC regulują sposób obliczania terminów, ale nie zastępują brakującego zdarzenia początkowego. Choć w praktyce można bronić wykładni systemowej z ust. 5b, przy rygorze pozostawienia zarzutów bez rozpoznania początek biegu terminu powinien wynikać wprost z ustawy.",
+   "cytaty": [
+    {
+     "tekst": "W terminie 30 dni upadły i wierzyciele mogą wnosić zarzuty dotyczące wydatków poniesionych przez syndyka lub zastępcę syndyka, wskazanych w sprawozdaniach, o których mowa w ust. 1 i 2. Zarzuty wniesione po upływie terminu lub nieodpowiadające wymogom formalnym pisma procesowego pozostawia się bez rozpoznania.",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 168 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sędzia-komisarz w wyniku rozpoznania zarzutów lub z urzędu w terminie dwóch miesięcy od dnia złożenia sprawozdania odmawia uznania w całości lub części określonego wydatku oraz orzeka o zwrocie do masy upadłości kwoty poniesionej z tytułu wydatku, którego uznania odmówiono.",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 168 ust. 5b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Termin do zaskarżenia czynności rady wierzycieli oraz syndyka i innych organów, które zgodnie z przepisami ustawy podlegają zaskarżeniu, biegnie od dnia zamieszczenia w systemie teleinformatycznym obsługującym postępowanie sądowe pouczenia o terminie i sposobie wniesienia środka zaskarżenia.",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 224 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jednoznacznie określa początek biegu terminu i jest spójna z art. 224 ust. 1, a dodatkowo eliminuje wątpliwość co do sprawozdań zastępcy syndyka z ust. 2; warto jedynie rozważyć zharmonizowanie z nią sformułowania „od dnia złożenia sprawozdania” w ust. 5b.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 152.5,
+ "tokeny_wejscia": 44716,
+ "tokeny_wyjscia": 24646,
+ "wyciag": true,
+ "proby": 1
+}

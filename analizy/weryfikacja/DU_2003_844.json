@@ -1,0 +1,79 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2003/844",
+ "raport": "analizy/DU_2003_844.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2003_844.md": "7a3f34714e25dc876518770c024d5994ee7594e264795f480c44847235613406",
+  "dane/ustawy/2003/2003-0844-o-szczegolnych-zasadach-rozwiazywania-z-pracownikami-stosunkow-pracy-z-przyczyn.md": "ac91ae36aceac1bdcc6e81e578ad54f752e94511fbde24992b0c770aa800dedf",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "W dostarczonym tekście DU/2003/844 art. 3 ust. 6 ogranicza się do odesłania do wpisu informacji o porozumieniu do KEUZP na zasadach ustawy z dnia 5 listopada 2025 r. o układach zbiorowych pracy i porozumieniach zbiorowych (Dz. U. poz. 1661), podczas gdy art. 4 ust. 1, art. 5 ust. 2 i art. 6 ust. 1–2 wiążą procedurę z samym zawarciem porozumienia. Wskazywana kolizja wynika wyłącznie z nieprzedłożonej ustawy z 2025 r., cytowanej w znalezisku jedynie wyrywkowo (bez pełnego brzmienia art. 16, 30, 34 i 52 ust. 1–3). Bez znajomości dokładnego tekstu tej ustawy nie można zweryfikować, czy rygor z art. 34 ust. 1 oraz odesłanie z art. 52 ust. 3 zdanie trzecie dotyczą w ogóle skuteczności porozumienia z art. 3 DU/2003/844 ani czy inne jej przepisy lub uruchomienie KEUZP (art. 53) nie zamykają luki.",
+   "cytaty": [
+    {
+     "tekst": "Informacja o porozumieniu, o którym mowa w ust. 1 i 3, podlega wpisowi do Krajowej Ewidencji Układów Zbiorowych Pracy na zasadach określonych w ustawie z dnia 5 listopada 2025 r. o układach zbiorowych pracy i porozumieniach zbiorowych (Dz. U. poz. 1661).",
+     "akt": "DU/2003/844",
+     "jednostka": "art. 3 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracodawca – po zawarciu porozumienia, a w razie niezawarcia porozumienia po spełnieniu obowiązku, o którym mowa w art. 3 ust. 4 lub 5 – zawiadamia na piśmie właściwy powiatowy urząd pracy",
+     "akt": "DU/2003/844",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie niezawarcia porozumienia, o którym mowa w art. 3, przy wypowiadaniu pracownikom stosunków pracy, a także warunków pracy i płacy, stosuje się art. 38 Kodeksu pracy.",
+     "akt": "DU/2003/844",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja ogranicza wyłączenie skutków braku zgłoszenia wyłącznie do art. 4–6 (pomijając materialnoprawną moc wiążącą porozumienia z art. 3 ust. 2), zamieszcza w stałym przepisie wyłączenie przepisu przejściowego innej ustawy i zmienia przedmiot zgłoszenia z informacji o porozumieniu na samo porozumienie.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 10 ust. 1 odsyła do odpowiedniego stosowania art. 5 ust. 3–6, co przy wykładni językowej i regułach oznaczania przedziałów nie obejmuje dodanego po ust. 6 art. 5 ust. 6a o ciężarze dowodu przy wypowiedzeniu zmieniającym wobec pracownicy w ciąży lub pracownika wnioskującego o wskazane urlopy. Test falsyfikacji nie wykazuje przepisu zamykającego lukę: art. 5 ust. 6a dotyczy wprost zwolnień grupowych, a przez art. 12 nie zastępuje go ani art. 177 § 4¹ Kodeksu pracy (dotyczy przyczyn z art. 177 § 1 pkt 2 i § 4, nie wypowiedzenia zmieniającego na podstawie art. 5 ust. 5 pkt 1), ani art. 18³b § 1 Kodeksu pracy (odmienna konstrukcja przy dyskryminacji). Wymóg wyłączności przyczyny z art. 10 ust. 1 i wykładnia prounijna (dyrektywa 2019/1158) łagodzą wadę w sporze, lecz nie usuwają pominięcia w odesłaniu.",
+   "cytaty": [
+    {
+     "tekst": "Przepisy art. 5 ust. 3–6 i art. 8 stosuje się odpowiednio w razie konieczności rozwiązania przez pracodawcę zatrudniającego co najmniej 20 pracowników stosunków pracy z przyczyn niedotyczących pracowników, jeżeli przyczyny te stanowią wyłączny powód uzasadniający wypowiedzenie stosunku pracy lub jego rozwiązanie na mocy porozumienia stron, a zwolnienia w okresie nieprzekraczającym 30 dni obejmują mniejszą liczbę pracowników niż określona w art. 1.",
+     "akt": "DU/2003/844",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku rozwiązania umowy o pracę z pracownicą w ciąży, pracownikiem od dnia złożenia wniosku o udzielenie urlopu macierzyńskiego, urlopu na warunkach urlopu macierzyńskiego, uzupełniającego urlopu macierzyńskiego, urlopu rodzicielskiego, urlopu ojcowskiego oraz urlopu opiekuńczego, o których mowa w ust. 5 pkt 1, z powodu odmowy przyjęcia przez tę pracownicę albo tego pracownika zaproponowanych warunków pracy lub płacy i rozwiązania umowy o pracę z upływem okresu dokonanego wypowiedzenia, pracodawca udowodni, że przy wypowiadaniu dotychczasowych warunków pracy i płacy kierował się innymi powodami.",
+     "akt": "DU/2003/844",
+     "jednostka": "art. 5 ust. 6a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jest zwięzła, poprawna legislacyjnie i bezpośrednio usuwa pominięcie art. 5 ust. 6a w odesłaniu zawartym w art. 10 ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 113.0,
+ "tokeny_wejscia": 24321,
+ "tokeny_wyjscia": 17777,
+ "wyciag": false,
+ "proby": 1
+}

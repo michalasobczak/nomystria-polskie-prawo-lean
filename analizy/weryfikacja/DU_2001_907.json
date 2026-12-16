@@ -1,0 +1,103 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2001/907",
+ "raport": "analizy/DU_2001_907.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-16",
+ "sha256": {
+  "analizy/DU_2001_907.md": "4c45c7e9883b08dcbc4d8739dfc5d9d69a8368ff111ad1b1ea48fa8e86edef7b",
+  "dane/ustawy/2001/2001-0907-o-szczegolnych-rozwiazaniach-prawnych-zwiazanych-z-usuwaniem-skutkow-powodzi-z-l.md": "a1f8d695ecc0cd31fa485d185af3e3d4d942856abb86ff2593f64ace306e15f3",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 36 nakazuje odpowiednie stosowanie ustawy do osób poszkodowanych wskutek osuwisk ziemnych lub huraganów bez określenia ram czasowych i terytorialnych, podczas gdy art. 1 pkt 1 ogranicza do lipca i sierpnia 2001 r. jedynie pojęcie powodzi, a art. 33 pkt 1 wyraźnie datuje osuwiska od 2000 r. Część przepisów, m.in. art. 15 ust. 1 i art. 25 ust. 1, nie ma własnej daty końcowej ani nie zależy od wykazu z art. 2. Żaden przepis ustawy ani przepis ogólny nie zamyka wprost tej luki. W praktyce wykładnia celowościowa i systemowa ustawy epizodycznej z 2001 r. niemal na pewno wykluczyłaby stosowanie jej do zdarzeń współczesnych, dlatego waga średnia jest zawyżona, ale sama wada tekstowa istnieje i stwarza spór o granice czasowe art. 36.",
+   "cytaty": [
+    {
+     "tekst": "Przepisy niniejszej ustawy stosuje się odpowiednio do osób poszkodowanych wsku-tek osuwisk ziemnych lub huraganów.",
+     "akt": "DU/2001/907",
+     "jednostka": "art. 36",
+     "zgodny": true
+    },
+    {
+     "tekst": "powódź - zalanie wodami śródlądowymi w następstwie opadów atmosfe-rycznych, jakie miało miejsce w lipcu i sierpniu 2001 r.,",
+     "akt": "DU/2001/907",
+     "jednostka": "art. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw administracji publicznej określa, w drodze rozporządze-nia, wykaz gmin lub miejscowości dotkniętych powodzią, z uwzględnieniem art. 36, a także biorąc pod uwagę dane przekazane przez właściwych wojewodów.",
+     "akt": "DU/2001/907",
+     "jednostka": "art. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "usuwanie skutków osuwisk ziemnych, które miały miejsce począwszy od 2000 r.;",
+     "akt": "DU/2001/907",
+     "jednostka": "art. 33 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członkom rodziny osoby, która zmarła w związku z powodzią, przysługuje jed-norazowe świadczenie pieniężne w wysokości jednorazowego odszkodowania przewidzianego ustawą z dnia 12 czerwca 1975 r. o świadczeniach z tytułu wy-padków przy pracy i chorób zawodowych",
+     "akt": "DU/2001/907",
+     "jednostka": "art. 25 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja tworzy błędne koło odesłań z art. 2 (art. 2 uwzględnia art. 36, a projektowany art. 36 odsyła do wykazu z art. 2) i bez weryfikacji aktu wykonawczego arbitralnie ogranicza zakres do 2001 r. oraz do wykazu gmin.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 15 ust. 2 i 4 dostosowano do dwuinstancyjnego sądownictwa administracyjnego, wskazując ogólnie sąd administracyjny oraz wojewódzkie sądy administracyjne, lecz w art. 15 ust. 3 pozostawiono kompetencję do wymierzenia grzywny wyłącznie Naczelnemu Sądowi Administracyjnemu. Tymczasem zgodnie z art. 3 § 1 Prawa o ustroju sądów administracyjnych skargę na bezczynność w pierwszej instancji rozpoznaje WSA. Choć art. 149 § 2 w zw. z art. 154 § 6 PPSA przyznaje WSA ogólne uprawnienie do wymierzenia grzywny do dziesięciokrotności przeciętnego wynagrodzenia, art. 15 ust. 3 jako przepis szczególny (z limitem jednokrotności i osobnym trybem egzekucji) nie został uchylony i rodzi niespójność co do właściwego sądu oraz pułapu grzywny. Waga niska jest trafna z uwagi na epizodyczny charakter ustawy z 2001 r. i dostępność reżimu PPSA.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku niedotrzymania terminu, o którym mowa w ust. 1, stronie służy skarga do sądu administracyjnego na bezczynność organu.",
+     "akt": "DU/2001/907",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku stwierdzenia bezczynności organu Naczelny Sąd Administracyjny może wymierzyć temu organowi grzywnę.",
+     "akt": "DU/2001/907",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Grzywnę wymierza się do wysokości przeciętnego wynagrodzenia miesięcznego w gospodarce narodowej w roku poprzednim, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie odrębnych przepisów.",
+     "akt": "DU/2001/907",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd Najwyższy, Naczelny Sąd Administracyjny, sądy powszechne i wojewódz-kie sądy administracyjne rozpoznają sprawy związane z usuwaniem skutków powodzi w pierwszej kolejności.",
+     "akt": "DU/2001/907",
+     "jednostka": "art. 15 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Uchylenie art. 15 ust. 3 czysto usuwa niespójność kompetencyjną i rozbieżność pułapów, pozostawiając sprawę w ogólnym reżimie art. 149 § 2 PPSA bez naruszania odesłań w pozostałej części ustawy.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 76.8,
+ "tokeny_wejscia": 30243,
+ "tokeny_wyjscia": 11438,
+ "wyciag": false,
+ "proby": 1
+}

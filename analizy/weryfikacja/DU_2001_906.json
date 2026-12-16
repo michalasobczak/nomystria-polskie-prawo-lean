@@ -1,0 +1,147 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2001/906",
+ "raport": "analizy/DU_2001_906.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-16",
+ "sha256": {
+  "analizy/DU_2001_906.md": "0e5059cc15c8e2c72bf9b51ac527a52612304680c81510154d4b1a1140012b75",
+  "dane/ustawy/2001/2001-0906-o-szczegolnych-zasadach-odbudowy-remontow-przebudowy-i-rozbiorek-obiektow-budowl.md": "7548e5018c52573fc01dc71f295583cd13310107706dc238193ac91b8e7c8405",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 13ia pkt 2 zawiera wewnętrzną sprzeczność: odsyła wprost do obiektu z art. 29 ust. 1 pkt 1a Prawa budowlanego, który z definicji ma powierzchnię zabudowy do 70 m2, a jednocześnie dodaje limit do 140 m2. Ponadto nakazuje stosować wprost (a nie odpowiednio) art. 64 ust. 1 pkt 1 lit. a, pkt 2 i 3 oraz art. 64a u.p.z.p., które same odsyłają wyłącznie do budynków z art. 29 ust. 1 pkt 1a Prawa budowlanego. Ani ta ustawa, ani przepisy ogólne nie rozstrzygają tej kolizji. Ponieważ art. 64a u.p.z.p. pozbawia sąsiadów statusu strony (wyjątek od art. 28 KPA), wykładnia rozszerzająca budzi istotne ryzyko wznowienia postępowania na podstawie art. 145 § 1 pkt 4 KPA. Waga średnia jest adekwatna.",
+   "cytaty": [
+    {
+     "tekst": "Do decyzji o warunkach zabudowy i zagospodarowania terenu, o której mowa w art. 1 pkt 3, stosuje się przepisy ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym, z tym że:",
+     "akt": "DU/2001/906",
+     "jednostka": "art. 13ia wprowadzenie do wyliczenia",
+     "zgodny": true
+    },
+    {
+     "tekst": "przepisy art. 64 ust. 1 pkt 1 lit. a, pkt 2 i 3 oraz art. 64a tej ustawy stosuje się do decyzji o warunkach zabudowy dotyczącej obiektu budowlanego, o którym mowa w art. 29 ust. 1 pkt 1a ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, o powierzchni zabudowy do 140 m2.",
+     "akt": "DU/2001/906",
+     "jednostka": "art. 13ia pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Wariant główny poprawnie usuwa sprzeczność przez wyliczenie cech budynku i dodanie odpowiedniego stosowania, natomiast wariant alternatywny pozostawia zbędny pkt 2 powielający odesłanie z wprowadzenia do art. 13ia zamiast go uchylić.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 11 ust. 1 pkt 4 uzależnia wydanie pozwolenia na odbudowę od posiadania opinii Zespołu Opiniowania Dokumentacji, a art. 13 ust. 2 wyznacza 14 dni na wydanie decyzji, lecz art. 10 nie określa ani terminu wydania opinii, ani skutku milczenia Zespołu (inaczej niż art. 8 ust. 1e i art. 13d ust. 8). Luki nie zamyka art. 106 KPA: Zespół działa przy samym organie i nie jest innym organem w rozumieniu tego przepisu, a dwutygodniowy termin z art. 106 § 3 KPA pochłonąłby cały termin z art. 13 ust. 2 bez skutku milczącej zgody. Art. 11 ust. 2 wyłącza ponadto art. 35 Prawa budowlanego, w tym karę za zwłokę, a ponaglenie z art. 37 KPA nie pozwala wydać decyzji bez opinii.",
+   "cytaty": [
+    {
+     "tekst": "Przy właściwym organie administracji architektoniczno-budowlanej działa, powołany przez ten organ, Zespół Opiniowania Dokumentacji",
+     "akt": "DU/2001/906",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zespół, o którym mowa w ust. 1, opiniuje projekty architektoniczno- -budowlane i zgłoszenia, w zakresie określonym w odrębnych przepisach.",
+     "akt": "DU/2001/906",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "posiadanie opinii Zespołu Opiniowania Dokumentacji.",
+     "akt": "DU/2001/906",
+     "jednostka": "art. 11 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzję, o której mowa w ust. 1, wydaje się w terminie 14 dni od dnia złożenia wniosku.",
+     "akt": "DU/2001/906",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wykonania robót budowlanych można przystąpić, jeżeli w terminie 7 dni od dnia doręczenia zgłoszenia organ administracji architektoniczno-budowlanej nie wniósł, w drodze decyzji, sprzeciwu.",
+     "akt": "DU/2001/906",
+     "jednostka": "art. 8 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Siedmiodniowy termin dla Zespołu liczony od przedłożenia zgłoszenia koliduje z siedmiodniowym terminem organu na wniesienie sprzeciwu z art. 8 ust. 3, a zastąpienie odrębnych przepisów zakresem właściwości organów może nadmiernie poszerzyć obowiązek opiniowania.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 13fa nakazuje stosować odpowiednio do miejscowego planu odbudowy rozdziały 1a, 5 i 5a u.p.z.p., z których rozdziały 1a (art. 8h ust. 1 pkt 5) i 5a (art. 67a ust. 1a) wymagają czynności w Rejestrze Urbanistycznym, lecz pomija rozdział 5b regulujący ten Rejestr (art. 67h–67i). Miejscowy plan odbudowy nie mieści się w zamkniętej definicji aktu planowania przestrzennego z art. 2 pkt 22 u.p.z.p., więc bez odesłania do rozdziału 5b brak podstawy do udostępniania w Rejestrze jego projektu i uchwalonej treści oraz do nałożenia obowiązku wprowadzania danych z art. 67i. Żaden inny przepis ustawy nie zamyka tej luki, a porozumienie ministrów z art. 67h ust. 7 u.p.z.p. jest fakultatywne. Waga niska jest trafna, gdyż moc obowiązującą zapewnia dziennik urzędowy województwa.",
+   "cytaty": [
+    {
+     "tekst": "Do miejscowego planu odbudowy w zakresie nieuregulowanym w ustawie stosuje się odpowiednio przepisy rozdziałów 1a, 5 oraz 5a ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym dotyczące aktów planowania przestrzennego.",
+     "akt": "DU/2001/906",
+     "jednostka": "art. 13fa",
+     "zgodny": true
+    },
+    {
+     "tekst": "Niezwłocznie po wystąpieniu o opinie, o których mowa w ust. 6 i 7, wójt, burmistrz albo prezydent miasta ogłasza o rozpoczęciu konsultacji społecznych.",
+     "akt": "DU/2001/906",
+     "jednostka": "art. 13d ust. 12",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Dopisanie rozdziału 5b w art. 13fa zamyka lukę systemową, choć przed złożeniem projektu warto dodatkowo zweryfikować zasadność pozostawienia odesłania do rozdziału 5 u.p.z.p., który dotyczy decyzji, a nie aktów planowania przestrzennego.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 10 ust. 1 pkt 2 i 6 posługuje się nieaktualnymi nazwami instytucji: Inspekcja Sanitarna od 2002 r. nosi nazwę Państwowej Inspekcji Sanitarnej (co sygnalizuje jedynie nienormatywny przypis redakcyjny), a Służba Ochrony Zabytków została zlikwidowana w 2003 r. ustawą o ochronie zabytków i opiece nad zabytkami, której art. 147 ust. 1 nie zawiera ogólnej reguły dostosowującej nazewnictwo w innych ustawach. Wykładnia systemowa (art. 89 ustawy o ochronie zabytków, a także art. 8 ust. 1c–1e i art. 9 ust. 1b niniejszej ustawy wskazujące wojewódzkiego konserwatora zabytków) pozwala jednak bez realnych trudności ustalić właściwy organ, dlatego wada ma charakter czysto terminologiczny i nie wywołuje praktycznych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "w skład którego wchodzi po jednym przedstawicielu właściwych miejscowo organów:",
+     "akt": "DU/2001/906",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) Inspekcji Sanitarnej1);",
+     "akt": "DU/2001/906",
+     "jednostka": "art. 10 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "6) Służby Ochrony Zabytków;",
+     "akt": "DU/2001/906",
+     "jednostka": "art. 10 ust. 1 pkt 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie dostosowuje nazewnictwo do art. 89 ustawy o ochronie zabytków oraz składni art. 10 ust. 1 i wymaga jedynie korekty techniczno-legislacyjnej oznaczenia punktów z liter na cyfry.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 158.0,
+ "tokeny_wejscia": 33330,
+ "tokeny_wyjscia": 24093,
+ "wyciag": false,
+ "proby": 1
+}

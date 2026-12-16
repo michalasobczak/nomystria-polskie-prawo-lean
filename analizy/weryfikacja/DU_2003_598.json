@@ -1,0 +1,66 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2003/598",
+ "raport": "analizy/DU_2003_598.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-15",
+ "sha256": {
+  "analizy/DU_2003_598.md": "c088b6db8934cc1d0808fce9ba57227aa228f7b3a70a9cc2e54533ff0eafa8b5",
+  "dane/ustawy/2003/2003-0598-o-dokonywaniu-europejskich-zgloszen-patentowych-oraz-skutkach-patentu-europejski.md": "50e8b1346447e322ddf071daf60d83a8e1d1a35a53b8e98faea928f3021400cf",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. W art. 6 ust. 4 i art. 7 ust. 1 ustawodawca wymienia oba tłumaczenia (art. 6 ust. 2 i 3), lecz w art. 7 ust. 2 (autentyczność węższego tłumaczenia, od której zależy też ochrona z art. 7 ust. 4) oraz art. 7 ust. 5 (opłata za publikację) odsyła wyłącznie do art. 6 ust. 2, a art. 7 ust. 6 rozszerza ust. 5 tylko na tłumaczenie poprawione. Art. 6 ust. 3 rozciąga odpowiednio sam obowiązek z art. 6 ust. 2, nie zastępując odesłań w art. 7. Luki nie zamyka Konwencja o patencie europejskim (art. 70 ust. 1 ustanawia jako zasadę autentyczność języka postępowania, a art. 70 ust. 3 i art. 65 ust. 2 są fakultatywne) ani Prawo własności przemysłowej; dla opłaty brak wyraźnej podstawy ustawowej osłabia też zgodność z art. 217 Konstytucji.",
+   "cytaty": [
+    {
+     "tekst": "Przepis ust. 2 stosuje się odpowiednio, jeżeli w wyniku rozpatrzenia sprzeciwu przez Europejski Urząd Patentowy patent europejski zostanie zmieniony lub, na wniosek uprawnionego, zostanie ograniczony.",
+     "akt": "DU/2003/598",
+     "jednostka": "art. 6 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Tłumaczenie patentu europejskiego, o którym mowa w art. 6 ust. 2 i 3, Urząd Patentowy publikuje niezwłocznie po otrzymaniu tego tłumaczenia",
+     "akt": "DU/2003/598",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy zakres przedmiotowy patentu europejskiego określony w tłumaczeniu, o którym mowa w art. 6 ust. 2, jest węższy od jego zakresu określonego w języku postępowania przed Europejskim Urzędem Patentowym, przyjmuje się, że tekstem autentycznym patentu europejskiego jest, z wyjątkiem postępowania o unieważnienie patentu europejskiego, jego tłumaczenie.",
+     "akt": "DU/2003/598",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uprawniony z patentu europejskiego jest obowiązany uiścić opłatę za publikację tłumaczenia, o którym mowa w art. 6 ust. 2, w terminie trzech miesięcy od daty doręczenia wezwania",
+     "akt": "DU/2003/598",
+     "jednostka": "art. 7 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepis ust. 5 stosuje się odpowiednio do każdego tłumaczenia poprawionego, o którym mowa w ust. 3.",
+     "akt": "DU/2003/598",
+     "jednostka": "art. 7 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie i spójnie uzupełnia odesłania w art. 7 ust. 2 i 5 (co automatycznie obejmuje też ust. 4); przy wnoszeniu projektu warto jedynie dodać przepis przejściowy dla tłumaczeń złożonych przed wejściem zmiany w życie i zweryfikować aktualny publikator tekstu jednolitego.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 70.5,
+ "tokeny_wejscia": 19469,
+ "tokeny_wyjscia": 11123,
+ "wyciag": false,
+ "proby": 1
+}

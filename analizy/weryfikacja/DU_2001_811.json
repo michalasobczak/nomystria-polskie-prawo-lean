@@ -1,0 +1,203 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2001/811",
+ "raport": "analizy/DU_2001_811.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-16",
+ "sha256": {
+  "analizy/DU_2001_811.md": "1286bb0119816318aa764bca0a6e048afaed068fd98b1617e033134405f176ed",
+  "dane/ustawy/2001/2001-0811-o-mikroorganizmach-i-organizmach-genetycznie-zmodyfikowanych.md": "aab8193bbc6cf45e36726db122bf9088a45f0c43b3b0c096a6ded5ec6e2726b1",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa konsekwentnie rozdziela zamknięte użycie GMM (art. 1 pkt 1, art. 3 pkt 21, rozdział 2a) i zamknięte użycie GMO (art. 1 pkt 2, art. 3 pkt 22, rozdział 3). Art. 57 ust. 1 obejmuje szczególną odpowiedzialnością na zasadzie ryzyka oraz legitymacją dla szkody w środowisku (ust. 2) i roszczeniem informacyjnym (ust. 5) wyłącznie zamknięte użycie GMO (najwyżej kategoria II – niewielkie zagrożenia), pomijając zamknięte użycie GMM, w tym kategorii III i IV, mimo wymogu zabezpieczania roszczeń odszkodowawczych z art. 15r. Luki tej nie zamykają przepisy ogólne: art. 435 KC nie dotyczy każdego laboratorium ani szkody w środowisku jako dobru wspólnym, art. 323 POŚ nie daje roszczenia odszkodowawczego, a ustawa o zapobieganiu szkodom w środowisku ustanawia wyłącznie reżim administracyjnoprawny.",
+   "cytaty": [
+    {
+     "tekst": "Użytkownik ponosi przewidzianą prawem cywilnym odpowiedzialność za szkodę na osobie, w mieniu lub środowisku, wyrządzoną na skutek przeprowadzenia działania zamkniętego użycia GMO, działań polegających na zamierzonym uwolnieniu GMO do środowiska, w tym wprowadzeniu produktów GMO do obrotu",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 57 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli szkoda dotyczy środowiska jako dobra wspólnego, z roszczeniem odszkodowawczym może wystąpić Skarb Państwa, jednostka samorządu terytorialnego, a także organizacja ekologiczna.",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 57 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "minister właściwy do spraw środowiska w zgodzie na zamknięte użycie GMM zaliczonych do III lub IV kategorii określa wysokość i termin wniesienia zabezpieczenia na pokrycie kosztów usunięcia skutków awarii lub na pokrycie ewentualnych roszczeń z tytułu wyrządzenia szkody.",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 15r ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie usuwa lukę w art. 57 ust. 1, choć dla lepszej redakcji warto użyć spójnika „lub” między zamkniętym użyciem GMM i GMO oraz ujednolicić pojęcie „użytkownika” z „dokonującym zamkniętego użycia GMM”.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 15b ust. 2 wymaga dołączenia oświadczenia o wpisaniu zakładu do „wykazu jednostek hodowlanych” prowadzonego na podstawie przepisów o doświadczeniach na zwierzętach. Terminologia ta pochodzi z uchylonej ustawy z 2005 r. o doświadczeniach na zwierzętach. Obowiązująca ustawa z 15 stycznia 2015 r. o ochronie zwierząt wykorzystywanych do celów naukowych lub edukacyjnych (art. 26 i art. 29 ust. 1) przewiduje jednolity rejestr hodowców, dostawców i użytkowników, do którego wpisuje się podmioty, a nie „zakłady”, w określonym charakterze. Choć wykładnia dynamiczna pozwala odnieść odesłanie do obecnego rejestru, literalne brzmienie przepisu budzi wątpliwości co do wymaganej kategorii wpisu (użytkownik a hodowca) i uniemożliwia dosłowne spełnienie wymogu.",
+   "cytaty": [
+    {
+     "tekst": "dołącza się oświadczenie o wpisaniu tego zakładu do wykazu jednostek hodowlanych, prowadzonego przez ministra właściwego do spraw szkolnictwa wyższego i nauki na podstawie przepisów o doświadczeniach na zwierzętach.",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 15b ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja powinna doprecyzować, że chodzi o wpis wnioskodawcy w charakterze hodowcy lub użytkownika (odpowiednio do planowanych czynności z wykorzystaniem zwierząt objętych ustawą z 2015 r.), gdyż sam wpis jako dostawca byłby niewystarczający.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Hipoteza przepisu karnego art. 61 niemal dosłownie powtarza hipotezę art. 38 ust. 1 dotyczącego zamierzonego uwolnienia GMO, który nakłada trzy obowiązki (działania ochronne, weryfikację środków bezpieczeństwa i poinformowanie ministra). Art. 61 odsyła jednak do art. 32 z rozdziału o zamkniętym użyciu GMO, który dotyczy wyłącznie obowiązku informowania o zmianie warunków zamkniętego użycia lub danych wnioskowych i w ogóle nie przewiduje działań ochronnych ani informowania o nowych zagrożeniach bez zmiany warunków. Ponadto art. 61 (podobnie jak art. 36 ust. 5) używa pojęcia „zezwolenie na uwolnienie”, podczas gdy ustawa przewiduje „zgodę”. W świetle konstytucyjnej zasady określoności czynu zabronionego (art. 42 ust. 1 Konstytucji) wady tej nie usuwa odpowiednie odesłanie z art. 36 ust. 1.",
+   "cytaty": [
+    {
+     "tekst": "Kto, wbrew obowiązkowi, w przypadku gdy po uzyskaniu zezwolenia na uwolnienie GMO do środowiska nastąpi jakakolwiek zmiana w przygotowaniu lub w procesie uwalniania GMO do środowiska, mogąca spowodować zagrożenia dla zdrowia ludzi lub dla środowiska albo w razie powzięcia nowych informacji o takich zagrożeniach, nie podejmuje działań, o których mowa w art. 32,",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 61",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dokonujący zamkniętego użycia GMO jest obowiązany do niezwłocznego poinformowania ministra właściwego do spraw środowiska o:",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 32",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy po uzyskaniu zgody nastąpi zmiana w przygotowaniu lub w procesie uwalniania GMO do środowiska mogąca spowodować zagrożenia dla zdrowia ludzi lub środowiska albo gdy wnioskodawca uzyska nowe informacje o takich zagrożeniach, ma on obowiązek:",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 38 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wzór wniosku o wydanie zezwolenia na zamierzone uwolnienie GMO do środowiska",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 36 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W proponowanym art. 61 należy wyeliminować zdublowane odesłanie do art. 38 ust. 1 oraz – wzorem art. 60 – wymienić alternatywnie ze spójnikiem „lub” poszczególne zaniechania z art. 38 ust. 1 pkt 1–3, aby uniknąć sporu, czy niewykonanie jednego z nich wyczerpuje znamiona przestępstwa.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z5": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Oba wskazane błędy odesłań w pełni potwierdza tekst ustawy. Art. 41 nie dzieli się na ustępy, więc powołanie „art. 41 ust. 1” w art. 44a ust. 2 wskazuje nieistniejącą jednostkę redakcyjną. Z kolei art. 14a ust. 5 odsyła do niewyrażenia opinii „o której mowa w ust. 4, w terminie tam wskazanym”, podczas gdy art. 14a ust. 4 nie zawiera żadnego terminu – 7-dniowy termin na przedstawienie opinii określa wyłącznie art. 14a ust. 3. Oba uchybienia są bezspornymi błędami techniki prawodawczej, jednak ze względu na jednoznaczność kontekstu łatwo poddają się korekcie w drodze wykładni i mają charakter wyłącznie redakcyjny.",
+   "cytaty": [
+    {
+     "tekst": "użytkownik powiadamia ministra właściwego do spraw środowiska w terminie 9 miesięcy przed wygaśnięciem pierwotnego zezwolenia, udzielonego na podstawie art. 41 ust. 1.",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 44a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 41. Wprowadzenie do obrotu wymaga uzyskania zezwolenia ministra właściwego do spraw środowiska, wydawanego na wniosek zainteresowanego.",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 41",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zgłaszający lub wnioskodawca przedstawia swoją opinię w terminie 7 dni od dnia otrzymania wystąpienia ministra właściwego do spraw środowiska.",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 14a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niewyrażenia opinii, o której mowa w ust. 4, w terminie tam wskazanym, wymóg zasięgnięcia opinii uznaje się za spełniony.",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 14a ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jest precyzyjna, poprawna pod względem zasad techniki prawodawczej i dokładnie usuwa oba błędne odesłania.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wpis do Rejestru Upraw GMO wydawany jest na okres do 5 lat (art. 49e ust. 15), a brak zakazów z art. 49b ust. 2 i art. 49c ust. 1 badany jest wyłącznie na etapie wpisu (art. 49e ust. 3). Zamknięty katalog przesłanek wykreślenia wpisu w art. 49h obejmuje jedynie zawieszenie lub cofnięcie zezwolenia na wprowadzenie do obrotu oraz naruszenie warunków wpisu, pomijając późniejsze wejście w życie zakazu uprawy (art. 49b ust. 2, art. 49c ust. 1) oraz wygaśnięcie zezwolenia. Dopóki wpis figuruje w rejestrze, WIORiN nie ma w art. 49k ust. 1 podstawy do nakazania zniszczenia uprawy. Tryb z art. 162 § 1 pkt 1 KPA nie zamyka luki, gdyż zmiana stanu prawnego nie powoduje automatycznie bezprzedmiotowości decyzji o prawach nabytych, a decyzja wygaszająca nie ma ustawowej natychmiastowej wykonalności jak wykreślenie z art. 49i ust. 3.",
+   "cytaty": [
+    {
+     "tekst": "Do Rejestru Upraw GMO może być wpisana wyłącznie uprawa rośliny GMO, która została wprowadzona do obrotu z przeznaczeniem do uprawy oraz wobec której nie obowiązują zakazy, o których mowa w art. 49b ust. 2 i art. 49c ust. 1.",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 49e ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "uprawa dotyczy rośliny GMO wprowadzonej do obrotu z przeznaczeniem do uprawy, w przypadku gdy zezwolenie na wprowadzenie do obrotu z przeznaczeniem do uprawy zostało zawieszone albo cofnięte;",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 49h pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy w wyniku kontroli zostanie stwierdzone, że uprawa GMO jest prowadzona bez wpisu do Rejestru Upraw GMO lub niezgodnie z warunkami lub sposobem prowadzenia danej uprawy GMO określonymi we wpisie do Rejestru Upraw GMO, wojewódzki inspektor ochrony roślin i nasiennictwa właściwy ze względu na miejsce prowadzenia danej uprawy nakazuje, w drodze decyzji administracyjnej, zniszczenie roślin lub produktów roślinnych pochodzących z tej uprawy.",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 49k ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzupełnienia o wyłączenie natychmiastowego wykreślenia i nakazu zniszczenia wobec upraw legalnie zasianych przed wejściem w życie zakazu (wymóg art. 26b ust. 6 dyrektywy 2001/18/WE) oraz o zastrzeżenie dla wygaśnięcia zezwolenia w toku procedury jego odnowienia (por. art. 44a ust. 6).",
+   "oznaczenie_w_zapytaniu": "Z5"
+  },
+  "Z6": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "W art. 49e zachodzi bezpośrednia rozbieżność między ust. 2 pkt 2 a ust. 11. Pierwszy przepis wymaga zasięgnięcia opinii rady gminy, rady powiatu oraz sejmiku województwa w zakresie zgodności wpisu z dokumentami strategicznymi „odpowiednio gminy, powiatu lub województwa”. Natomiast ust. 11, określający merytoryczne kryterium akceptacji lub odmowy akceptacji dla wszystkich trzech organów, wymienia wyłącznie „dokumenty strategiczne gminy”. Ponieważ odmowa akceptacji któregokolwiek z tych organów wiąże ministra i obliguje do odmowy wpisu (art. 49e ust. 17 pkt 2), a postanowienie opiniujące podlega zaskarżeniu w trybie art. 106 § 5 KPA, rozbieżność nie jest czysto redakcyjna i może rodzić spory proceduralne, choć wykładnia systemowa przemawia za łącznym odczytywaniem obu ustępów.",
+   "cytaty": [
+    {
+     "tekst": "rady gminy, rady powiatu oraz sejmiku województwa w zakresie zgodności dokonania wpisu uprawy GMO do Rejestru Upraw GMO z polityką przestrzenną, strategią rozwoju i innymi dokumentami strategicznymi odpowiednio gminy, powiatu lub województwa",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 49e ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada gminy, rada powiatu oraz sejmik województwa w opinii, o której mowa w ust. 2 pkt 2, akceptuje albo odmawia akceptacji dokonania wpisu uprawy GMO do Rejestru Upraw GMO, kierując się zgodnością dokonania wpisu uprawy GMO do Rejestru Upraw GMO z polityką przestrzenną, strategią rozwoju i innymi dokumentami strategicznymi gminy,",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 49e ust. 11",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja w pełni i precyzyjnie uzgadnia brzmienie art. 49e ust. 11 z art. 49e ust. 2 pkt 2 zgodnie z zasadami techniki prawodawczej.",
+   "oznaczenie_w_zapytaniu": "Z6"
+  }
+ },
+ "czas_s": 155.9,
+ "tokeny_wejscia": 59676,
+ "tokeny_wyjscia": 24288,
+ "wyciag": false,
+ "proby": 1
+}

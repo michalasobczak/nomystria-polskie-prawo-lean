@@ -1,0 +1,116 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2002/110",
+ "raport": "analizy/DU_2002_110.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-16",
+ "sha256": {
+  "analizy/DU_2002_110.md": "e2d99023842cbab52e2ee6469b968788fb5add07082f844dcafbafe18cebad23",
+  "dane/ustawy/2002/2002-0110-o-uslugach-detektywistycznych.md": "295dd18ab6614acfed786f4df739bc249cb8702d7421d473036d5096800d070b",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 35 ust. 1 oraz art. 39a ust. 1 powierzają sprawy licencji osób niemających miejsca zamieszkania w RP Komendantowi Stołecznemu Policji, natomiast art. 39 nakłada na organy ścigania obowiązek powiadomienia wyłącznie komendanta wojewódzkiego Policji właściwego ze względu na miejsce zamieszkania detektywa. Ponadto art. 39 obejmuje tylko wszczęcie postępowania karnego (pomijając nawet wyraźne wskazanie w końcówce postępowania w sprawie o przestępstwo skarbowe oraz w ogóle nie przewidując informacji o prawomocnym ukończeniu postępowania). Żaden przepis ogólny tej luki nie zamyka: art. 21 § 1 k.p.k. nie obejmuje detektywów, art. 6 ust. 4 ustawy o Policji określa właściwość KSP wyłącznie terytorialnie, a dostęp do KRK nie zapewnia informacji o dacie uprawomocnienia orzeczenia ani o uniewinnieniu lub umorzeniu kończącym zawieszenie z art. 38 ust. 1.",
+   "cytaty": [
+    {
+     "tekst": "Organy uprawnione do prowadzenia postępowań karnych oraz postępowań w sprawach o przestępstwa skarbowe mają obowiązek powiadomić komendanta wojewódzkiego Policji właściwego ze względu na miejsce zamieszkania detektywa o wszczęciu postępowania karnego przeciwko osobie posiadającej licencję.",
+     "akt": "DU/2002/110",
+     "jednostka": "art. 39",
+     "zgodny": true
+    },
+    {
+     "tekst": "a w przypadku osoby niemającej miejsca zamieszkania na terytorium Rzeczypospolitej Polskiej – Komendant Stołeczny Policji.",
+     "akt": "DU/2002/110",
+     "jednostka": "art. 35 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zawiesza prawa wynikające z licencji do czasu wydania prawomocnego orzeczenia w sprawie.",
+     "akt": "DU/2002/110",
+     "jednostka": "art. 38 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga korekty interpunkcyjnej w pkt 2 (wprowadza zdublowany przecinek w art. 38 ust. 1–3), objęcia ujednoliceniem również art. 37 ust. 1 oraz wyraźnego wskazania sądów jako podmiotów zawiadamiających o prawomocnym ukończeniu postępowania.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa nakłada w art. 41 obowiązek poddawania się okresowym badaniom lekarskim i psychologicznym, ale nie wskazuje organu, któremu detektyw ma przedstawić orzeczenie, ani terminu jego przedłożenia. Nie ustanawia też przesłanki cofnięcia lub zawieszenia licencji za samo uchylenie się od badań: art. 37 ust. 2 pkt 1 odsyła jedynie do utraty warunku z art. 29 ust. 1 pkt 9 (zdolności psychicznej stwierdzonej orzeczeniem lekarskim). Zgodnie z art. 65 ust. 1 i art. 92 ust. 1 Konstytucji rozporządzenie wydane na podstawie art. 42 ust. 1 nie może samoistnie wprowadzać sankcji cofnięcia licencji. Luki nie zamyka ani kontrola przedsiębiorcy z art. 27 (nie obejmuje każdego posiadacza licencji), ani Kodeks pracy (art. 229 § 1 i 2 k.p. wyłącza art. 41a), ani przepisy karne z art. 44–46.",
+   "cytaty": [
+    {
+     "tekst": "Osoby posiadające licencję są obowiązane poddawać się okresowym badaniom lekarskim i psychologicznym.",
+     "akt": "DU/2002/110",
+     "jednostka": "art. 41",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komendant wojewódzki Policji cofa i zatrzymuje licencję, jeżeli detektyw:",
+     "akt": "DU/2002/110",
+     "jednostka": "art. 37 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "przestał spełniać jeden z warunków, o których mowa w art. 29 ust. 1 pkt 4, 6 lub 9;",
+     "akt": "DU/2002/110",
+     "jednostka": "art. 37 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "posiada zdolność psychiczną do wykonywania czynności, o których mowa w art. 2 ust. 1, stwierdzoną orzeczeniem lekarskim;",
+     "akt": "DU/2002/110",
+     "jednostka": "art. 29 ust. 1 pkt 9",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja pomija konieczne zmiany dostosowujące w art. 39a ust. 3 (zgłaszanie cofnięcia licencji z nowego art. 37 ust. 3 do rejestru detektywów) oraz art. 41a pkt 2, a także nie synchronizuje niezwłocznego zawiadomienia z trybem odwoławczym od orzeczeń i niespójnie używa liczby pojedynczej „orzeczenie” wobec badań lekarskich i psychologicznych.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 19c ust. 1 liczy trzyletni zakaz uzyskania ponownego wpisu od dnia wydania decyzji o zakazie wykonywania działalności objętej wpisem z art. 19b ust. 1. Art. 19c ust. 2 nakazuje stosować ust. 1 odpowiednio do przedsiębiorcy wykonującego działalność bez wpisu, wobec którego jednak decyzji z art. 19b ust. 1 nie wydaje się (dotyczy ona wyłącznie działalności objętej wpisem). Ustawa nie określa, od jakiego zdarzenia biegnie trzyletni okres karencji (zaprzestania działalności, jej ujawnienia, odmowy wpisu czy skazania z art. 46 ust. 1). Luki nie usuwa odesłanie z art. 28 do Prawa przedsiębiorców, którego art. 43 ust. 3 pkt 2 również wiąże termin 3 lat wyłącznie z decyzją o zakazie, a pkt 3 odsyła z powrotem do ustaw odrębnych. W świetle art. 22 Konstytucji brak ustawowej daty początkowej ograniczenia wolności gospodarczej stanowi istotną wadę.",
+   "cytaty": [
+    {
+     "tekst": "Przedsiębiorca, którego wykreślono z rejestru, może uzyskać ponowny wpis do rejestru w tym samym zakresie działalności gospodarczej nie wcześniej niż po upływie 3 lat od dnia wydania decyzji, o której mowa w art. 19b ust. 1.",
+     "akt": "DU/2002/110",
+     "jednostka": "art. 19c ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepis ust. 1 stosuje się odpowiednio do przedsiębiorcy, który wykonywał działalność gospodarczą bez wpisu do rejestru. Nie dotyczy to sytuacji określonej w art. 19a ust. 2.",
+     "akt": "DU/2002/110",
+     "jednostka": "art. 19c ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jednoznacznie i spójnie zamyka lukę, choć w praktyce ustalenie dokładnego dnia zaprzestania nielegalnej działalności może rodzić trudności dowodowe po stronie organu rejestrowego.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 94.6,
+ "tokeny_wejscia": 29707,
+ "tokeny_wyjscia": 14132,
+ "wyciag": false,
+ "proby": 1
+}
