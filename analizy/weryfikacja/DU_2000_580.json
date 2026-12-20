@@ -1,0 +1,121 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2000/580",
+ "raport": "analizy/DU_2000_580.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_2000_580.md": "f4994c0a55b8601164b596d253bc8dafc229d587fd934e5f1376830a77d69a45",
+  "dane/ustawy/2000/2000-0580-o-krajowym-rejestrze-karnym.md": "66237a5b1d918ffb6d42f192689160f581c590f39b2f1a92b35f2fcf8e22340b",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "W dostarczonym tekście ustawy o KRK art. 14 ust. 3 rzeczywiście dzieli odesłania do art. 43 KKS między pkt 1 (usunięcie po 3 latach od uchylenia: art. 43 § 1 pkt 1 i § 2 KKS) i pkt 2 (usunięcie po 3 latach od wykonania: art. 43 § 1 pkt 2–5 KKS), zaś art. 5 zakazuje usuwania danych bez podstawy ustawowej. Rozbicie art. 43 § 1 KKS między oba tryby budzi poważne wątpliwości, ponieważ dotyczy on przepadku przedmiotów jako środka zabezpieczającego. Jednak pełna weryfikacja znaleziska wymaga sprawdzenia aktualnego tekstu KKS (którego nie dostarczono), w szczególności czy zakaz z KKS wynika odrębnie z art. 43 § 4–5 KKS, czy z odpowiedniego stosowania art. 99 KK na podstawie art. 20 § 2 KKS (co zamykałoby lukę w zakresie zakazu), oraz jaka jest treść pominiętego art. 43 § 3 i ewentualnych innych przepisów KKS.",
+   "cytaty": [
+    {
+     "tekst": "w Rejestrze nie mogą być z niego usunięte, chyba że ustawa stanowi inaczej.",
+     "akt": "DU/2000/580",
+     "jednostka": "art. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) z upływem 3 lat od uchylenia środka zabezpieczającego, o którym mowa",
+     "akt": "DU/2000/580",
+     "jednostka": "art. 14 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w art. 93a § 1, art. 99 Kodeksu karnego lub art. 43 § 1 pkt 1 i § 2 Kodeksu",
+     "akt": "DU/2000/580",
+     "jednostka": "art. 14 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) z upływem 3 lat od wykonania przepadku lub środka zabezpieczającego",
+     "akt": "DU/2000/580",
+     "jednostka": "art. 14 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "orzeczonego na podstawie art. 45a Kodeksu karnego lub art. 43 § 1 pkt 2–",
+     "akt": "DU/2000/580",
+     "jednostka": "art. 14 ust. 3 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga zweryfikowania aktualnej numeracji i pełnego katalogu środków zabezpieczających w KKS (w tym pominiętego art. 43 § 3 i ewentualnych innych przepisów) oraz uzupełnienia o publikator ustawy zmienianej i przepis o wejściu w życie.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wprost wynika z dostarczonego tekstu ustawy. Art. 12 ust. 2a określa treść zawiadomienia dotyczącego podmiotu zbiorowego przez odesłanie do „ust. 1a pkt 1, 2 i 7”, podczas gdy art. 12 ust. 1a jest jednostką bez punktów dotyczącą numeru ze zbioru biometrycznego w karcie rejestracyjnej osoby fizycznej. Dane identyfikujące podmiot zbiorowy, sąd i osobę sporządzającą zawierają natomiast pkt 1, 2 i 7 w art. 12 ust. 1b. Test falsyfikacji nie wykazał żadnego przepisu ustawy ani regulacji ogólnej usuwających ten błąd: art. 12 ust. 3 upoważnia ministra wyłącznie do określenia szczegółowości danych wskazanych w ustawie, a KPA (art. 9) nie reguluje treści dokumentów rejestrowych. Choć wykładnia systemowa pozwala w praktyce ustalić właściwe odesłanie, tekst ustawy zawiera odesłanie do nieistniejącej jednostki redakcyjnej i ma charakter czysto redakcyjnej omyłki po przenumerowaniu.",
+   "cytaty": [
+    {
+     "tekst": "2a. Zawiadomienie dotyczące podmiotu zbiorowego zawiera dane, o których",
+     "akt": "DU/2000/580",
+     "jednostka": "art. 12 ust. 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "mowa w ust. 1a pkt 1, 2 i 7, oraz informacje o:",
+     "akt": "DU/2000/580",
+     "jednostka": "art. 12 ust. 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "1a. W karcie rejestracyjnej dotyczącej osoby, o której mowa",
+     "akt": "DU/2000/580",
+     "jednostka": "art. 12 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "1b. W karcie rejestracyjnej dotyczącej podmiotu zbiorowego umieszcza się:",
+     "akt": "DU/2000/580",
+     "jednostka": "art. 12 ust. 1b",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) oznaczenie podmiotu zbiorowego oraz jego siedziby;",
+     "akt": "DU/2000/580",
+     "jednostka": "art. 12 ust. 1b pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) oznaczenie sądu, który wydał wyrok, oraz sygnaturę akt sprawy;",
+     "akt": "DU/2000/580",
+     "jednostka": "art. 12 ust. 1b pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "7) nazwisko, imię, stanowisko oraz podpis osoby sporządzającej.",
+     "akt": "DU/2000/580",
+     "jednostka": "art. 12 ust. 1b pkt 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 7,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Przepis zmieniający jest precyzyjny i poprawny jako poprawka w ramach szerszej nowelizacji porządkowej, natomiast jako samodzielny projekt wymagałby dodania publikatora ustawy zmienianej i przepisu o wejściu w życie.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 193.8,
+ "tokeny_wejscia": 42413,
+ "tokeny_wyjscia": 29683,
+ "wyciag": false,
+ "proby": 1
+}

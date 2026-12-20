@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1998/872",
+ "raport": "analizy/DU_1998_872.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1998_872.md": "6a1a82bec81481d490789c33fa496ba6d33ca544a289df2e931813cb801b62af",
+  "dane/ustawy/1998/1998-0872-przepisy-wprowadzajace-ustawy-reformujace-administracje-publiczna.md": "ee61de12cb7c6f509252b97155293cd6029b494b842c6222e5b2f0f10b4d8ae6",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy i ustaw szczególnych. Po reformie z 2002 r. (art. 92 ust. 1 pkt 2 ustawy o samorządzie powiatowym, art. 26 ust. 1 ustawy o samorządzie gminnym) prezydent miasta na prawach powiatu jest jednoosobowym organem wykonawczym, więc określenia z art. 2 pkt 7 i art. 17 ust. 6 są nieaktualne; choć wykładnia funkcjonalna łagodzi ten problem, nie usuwa go z tekstu. Istotniejsza jest niespójność z art. 13 ust. 2 ustawy o PSP i art. 6c ust. 8 ustawy o Policji: art. 34 i art. 30 ust. 5 pkt 1 nakazują odpowiednie stosowanie art. 17 ust. 6 (30 dni od zwolnienia stanowiska i przejęcie uprawnień przez wojewodę), co koliduje z terminami liczonymi od przedstawienia kandydatury lub wniosku o opinię (30 i 14 dni w PSP, 14 dni w Policji) oraz skutkami ich upływu. Art. 34 nie zawiera przy tym zastrzeżenia pierwszeństwa ustaw odrębnych.",
+   "cytaty": [
+    {
+     "tekst": "staroście - rozumie się przez to także przewodniczącego zarządu miasta na prawach powiatu.",
+     "akt": "DU/1998/872",
+     "jednostka": "art. 2 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie braku porozumienia, o którym mowa w ust. 5, w ciągu 30 dni od dnia zwolnienia stanowiska albo od dnia pisemnego poinformowania współdziałającego przewodniczącego zarządu o zamiarze odwołania z funkcji, uprawnienia prezydenta miasta i starosty przejmuje wojewoda.",
+     "akt": "DU/1998/872",
+     "jednostka": "art. 17 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "przepis art. 17 ust. 5-7 stosuje się odpowiednio,",
+     "akt": "DU/1998/872",
+     "jednostka": "art. 30 ust. 5 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepis art. 17 ust. 6 stosuje się odpowiednio.",
+     "akt": "DU/1998/872",
+     "jednostka": "art. 34",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Dodanie ogólnego zastrzeżenia pierwszeństwa ustaw odrębnych w samym art. 17 ust. 6 nie rozstrzyga jednoznacznie jego relacji do art. 30 ust. 5 pkt 1 i art. 34 (które wprost odsyłają do art. 17 ust. 6), więc relację terminów należy uregulować bezpośrednio w tych przepisach odsyłających.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy rzeczywiście zawierają martwe odesłania. Art. 30 ust. 5 pkt 2 odsyła do komisji konkursowej z art. 6h ust. 4 pkt 2 ustawy o Policji, mimo że art. 6h został uchylony, a konkurs na stanowisko komendanta powiatowego (miejskiego) Policji nie istnieje. Art. 30 ust. 5 pkt 1 odsyła z kolei do nieistniejącego art. 6e ust. 2 pkt 2 ustawy o Policji — obecny art. 6e ust. 2 nie dzieli się na punkty i reguluje możliwość odwołania komendanta po upływie 14 dni bez opinii, a kompetencja opiniodawcza starosty przy powołaniu i odwołaniu wynika z art. 6c ust. 1. Żaden przepis ustawy ani akt ogólny nie usuwa tej usterki, ale wobec zachowania prawidłowego odesłania do art. 6c ust. 1 ma ona charakter wyłącznie porządkowy i nie zmienia sytuacji prawnej adresatów.",
+   "cytaty": [
+    {
+     "tekst": "uprawnienia określone w art. 6c ust. 1 i art. 6e ust. 2 pkt 2 ustawy o Policji, wykonywane są wspólnie, w drodze porozumienia, przez prezydenta miasta na prawach powiatu i starostę",
+     "akt": "DU/1998/872",
+     "jednostka": "art. 30 ust. 5 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w skład komisji konkursowej, o której mowa w art. 6h ust. 4 pkt 2 ustawy o Policji, wchodzą jako przedstawiciele władz samorządowych",
+     "akt": "DU/1998/872",
+     "jednostka": "art. 30 ust. 5 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Uchylenie pkt 2 pozostawia jednopunktowe wyliczenie w ust. 5 zakończone przecinkiem zamiast kropki, dlatego należałoby nadać całemu art. 30 ust. 5 nowe brzmienie bez podziału na punkty.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z porównania nieuchylonego art. 32 ustawy z obowiązującą ustawą o Policji oraz ustawą o ustroju m.st. Warszawy. Art. 32 ust. 5 i ust. 10 pkt 1 przypisują Komendantowi Stołecznemu Policji kompetencje komendanta powiatowego i wskazują komendanta wojewódzkiego jako organ wyższego stopnia, podczas gdy art. 6 ust. 4a i art. 6a ust. 2 pkt 1a ustawy o Policji powierzają kompetencje powiatowe w Warszawie komendantom rejonowym, z Komendantem Stołecznym jako organem wyższego stopnia. Art. 32 ust. 6 koliduje z art. 6b ust. 2 ustawy o Policji co do organu powołującego i opinii, ust. 7 z art. 6b ust. 4 (liczba zastępców), a ust. 8 i 9 odwołują się do uchylonego konkursu oraz zniesionych organów (Zgromadzenie Warszawskiego Zespołu Miejskiego, starosta warszawski). Choć praktyka stosuje regułę lex posterior, formalna sprzeczność norm kompetencyjnych i instancyjnych pozostaje w systemie.",
+   "cytaty": [
+    {
+     "tekst": "zadania i kompetencje odpowiadające zadaniom i kompetencjom komendanta komendy powiatowej i wojewódzkiej Policji.",
+     "akt": "DU/1998/872",
+     "jednostka": "art. 32 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komendant Główny Policji powołuje Komendanta Stołecznego Policji, na wniosek wojewody mazowieckiego, i odwołuje go po zaopiniowaniu przez tego wojewodę.",
+     "akt": "DU/1998/872",
+     "jednostka": "art. 32 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "w skład komisji konkursowej wchodzi zamiast przedstawiciela sejmiku województwa przedstawiciel Zgromadzenia Warszawskiego Zespołu Miejskiego.",
+     "akt": "DU/1998/872",
+     "jednostka": "art. 32 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kompetencje starosty warszawskiego w stosunku do Komendanta Stołecznego Policji określone w ustawie o samorządzie powiatowym i w ustawie o Policji wykonuje wojewoda mazowiecki.",
+     "akt": "DU/1998/872",
+     "jednostka": "art. 32 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "komendant powiatowy Policji - organem wyższego stopnia w stosunku do Komendanta Stołecznego Policji jest komendant komendy wojewódzkiej, o której mowa w ust. 1,",
+     "akt": "DU/1998/872",
+     "jednostka": "art. 32 ust. 10 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie uchyla ust. 5–10 (w tym pominięty w opisie ust. 7, również zastąpiony przez ustawę o Policji) oraz ust. 12, przy czym przed uchwaleniem należy potwierdzić brak obowiązującego rozporządzenia z ust. 12.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 144.7,
+ "tokeny_wejscia": 53324,
+ "tokeny_wyjscia": 22409,
+ "wyciag": false,
+ "proby": 1
+}

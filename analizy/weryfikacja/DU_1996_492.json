@@ -1,0 +1,110 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1996/492",
+ "raport": "analizy/DU_1996_492.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1996_492.md": "ecdf3aabf8cd1c73b02d0a7a601b38e4914c3198963911c862931757e9a21d31",
+  "dane/ustawy/1996/1996-0492-o-radzie-ministrow.md": "9884a33ac9d38929f8f806a2773a3ece008149d72ad890cf2b8f4faa1c02b41a",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa rzeczywiście powierza sekretarzowi Rady Ministrów przygotowanie i obsługę posiedzeń (art. 18 ust. 1) oraz czyni jego podpis warunkiem podpisania rozstrzygnięć Rady przez Prezesa Rady Ministrów (art. 24 ust. 2), nie określając jednak, kto wyznacza sekretarza, kto może pełnić tę funkcję ani kto go zastępuje. Odmiennie uregulowano zbliżoną funkcję Sekretarza do Spraw Parlamentarnych (art. 9b ust. 2). Test falsyfikacji nie wykazuje przepisu rangi ustawowej lub konstytucyjnej zamykającego lukę: Konstytucja RP (art. 146 ust. 4 pkt 12) oraz art. 2 ust. 3 i art. 31 ustawy odsyłają do aktów wewnętrznych (regulaminu pracy Rady Ministrów i statutu KPRM), które jako akty podustawowe z art. 93 Konstytucji RP nie mogą modyfikować ustawowego wymogu z art. 24 ust. 2 przez wprowadzenie podpisu innej osoby ani rozstrzygać na poziomie ustawowym o kompetencji do obsadzania funkcji.",
+   "cytaty": [
+    {
+     "tekst": "Posiedzenie Rady Ministrów przygotowuje i obsługuje sekretarz Rady Ministrów, do którego należą również sprawy związane z:",
+     "akt": "DU/1996/492",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rozstrzygnięcia Rady Ministrów podpisuje Prezes Rady Ministrów po ich przedstawieniu i podpisaniu przez sekretarza Rady Ministrów.",
+     "akt": "DU/1996/492",
+     "jednostka": "art. 24 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Funkcję Sekretarza do Spraw Parlamentarnych pełni wyznaczony przez Prezesa Rady Ministrów minister, sekretarz stanu albo podsekretarz stanu w Kancelarii Prezesa Rady Ministrów albo pracownik Kancelarii Prezesa Rady Ministrów.",
+     "akt": "DU/1996/492",
+     "jednostka": "art. 9b ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W projektowanym art. 18 ust. 3 użyto skrótu „Kancelarii” przed jego wprowadzeniem w art. 26 ust. 1 (należy użyć pełnej nazwy „Kancelarii Prezesa Rady Ministrów”, jak w art. 9b ust. 2) i warto objąć zastępstwem także inną czasową niemożność wykonywania obowiązków.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niespójność terminologiczna wynika wprost z tekstu: art. 33 ust. 2 przewiduje utratę mocy rozporządzeń z mocy prawa, natomiast art. 33 ust. 3 wiąże przejęcie zadań ministra przez Prezesa Rady Ministrów wyłącznie z „uchyleniem” tych przepisów. W technice prawodawczej utrata mocy ex lege i uchylenie to różne zdarzenia, a żaden inny przepis ustawy (w tym art. 36, który dotyczy nieobsadzenia stanowiska lub czasowej niezdolności ministra, a nie braku rozporządzenia dla obsadzonego ministra) ani przepis ogólny nie usuwa tej rozbieżności na poziomie językowym. Choć w praktyce wykładnia systemowa i celowościowa jednoznacznie rozciąga art. 33 ust. 3 na przypadki z ust. 2, usterka jest realna, lecz czysto redakcyjna i pozbawiona realnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Przepisy, o których mowa w ust. 1, tracą moc:",
+     "akt": "DU/1996/492",
+     "jednostka": "art. 33 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W wypadku uchylenia przepisów określonych w ust. 1, do dnia wejścia w życie nowych przepisów Prezes Rady Ministrów wykonuje zadania ministra, którego uchylony przepis dotyczy.",
+     "akt": "DU/1996/492",
+     "jednostka": "art. 33 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie usuwa rozbieżność z ust. 2 i obejmuje pojęciem utraty mocy także ewentualne uchylenie, choć stylistycznie lepiej zastąpić końcową frazę sformułowaniem „którego te przepisy dotyczyły”.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Z art. 6 ust. 1 wynika, że zastępstwo wiceprezesa w kierowaniu pracami Rady Ministrów wymaga wyznaczenia przez Prezesa Rady Ministrów, a wobec braku wiceprezesa nie określono trybu wskazania „jednego z ministrów”. Ustawa nie przewiduje reguły domyślnej, gdy Prezes Rady Ministrów nie wyznaczył zastępcy i nagle nie może tego uczynić, podczas gdy zwoływanie posiedzeń (art. 17 ust. 1) i zarządzenie trybu obiegowego (art. 5 pkt 3) należą wyłącznie do Prezesa Rady Ministrów. Luki nie zamyka ani art. 36 ustawy (dotyczący wyłącznie ministrów), ani Konstytucja RP (art. 148 i art. 162 nie regulują zastępstwa Prezesa RM). Regulamin pracy Rady Ministrów (art. 2 ust. 3 ustawy, art. 146 ust. 4 pkt 12 Konstytucji) jako akt wewnętrzny nie może przełamywać ustawowego warunku wyznaczenia przez Prezesa RM ani przenosić jego ustawowych kompetencji bez podstawy ustawowej.",
+   "cytaty": [
+    {
+     "tekst": "W razie nieobecności Prezesa Rady Ministrów lub w innym wypadku czasowej niemożności wykonywania przez niego obowiązków w Radzie Ministrów, pracami Rady Ministrów kieruje wiceprezes Rady Ministrów wyznaczony przez Prezesa Rady Ministrów lub jeden z ministrów, jeżeli wiceprezes Rady Ministrów nie został powołany.",
+     "akt": "DU/1996/492",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Rady Ministrów zwołuje posiedzenia Rady Ministrów, ustala ich porządek i im przewodniczy.",
+     "akt": "DU/1996/492",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zarządzić przeprowadzenie korespondencyjnego uzgodnienia stanowisk członków Rady Ministrów;",
+     "akt": "DU/1996/492",
+     "jednostka": "art. 5 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 6 ust. 1a pomija przypadek, gdy Prezes Rady Ministrów dokonał wyznaczenia, lecz osoba wyznaczona również nie może wykonywać obowiązków, a katalog w ust. 1b rodzi ryzyko wykładni a contrario wyłączającej inne uprawnienia prowadzącego posiedzenie (np. z art. 22 ust. 1a i 2 oraz art. 24 ust. 2).",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 81.8,
+ "tokeny_wejscia": 34905,
+ "tokeny_wyjscia": 11846,
+ "wyciag": false,
+ "proby": 1
+}

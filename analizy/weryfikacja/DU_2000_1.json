@@ -1,0 +1,54 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2000/1",
+ "raport": "analizy/DU_2000_1.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_2000_1.md": "b34990f1b17de50785876f3181cec329af24d88a13a2b874f57623060106a835",
+  "dane/ustawy/2000/2000-0001-o-narodowym-spisie-powszechnym-ludnosci-i-mieszkan-w-2001-r.md": "701a9437e2d0ae1651b5513282a110abbc5494fffd2ed1a2ff65af53d1964d05",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa ma charakter epizodyczny — regulowała spis z 2002 r. (art. 1), spis próbny z 2000 r. (art. 18), kontrolny z 2002 r. (art. 19) i rozliczenie do 30 października 2002 r. (art. 13 ust. 4) — lecz nie została uchylona. Art. 9 zachowuje aktualność wobec archiwalnych danych spisowych, ale nakazuje ich opracowywanie wyłącznie według uchylonego art. 35 ustawy o statystyce publicznej, a art. 16 ust. 3 odsyła do ustawy wypadkowej z 1975 r., uchylonej art. 61 pkt 2 ustawy z 30 października 2002 r. Mimo że merytoryczną ochronę i przetwarzanie danych zapewniają dziś art. 10 i rozdział 4a (art. 35a i nast.) ustawy o statystyce publicznej oraz RODO, żaden przepis ogólny ani reguła kolizyjna nie usuwa martwych odesłań z tekstu ustawy. Wada jest czysto porządkowa i nie rodzi realnych skutków dla adresatów, stąd niska waga i brak istotności.",
+   "cytaty": [
+    {
+     "tekst": "w dniach od 21 maja 2002 r. do 8 czerwca 2002 r., według stanu w dniu 20 maja 2002 r. o godzinie 2400.",
+     "akt": "DU/2000/1",
+     "jednostka": "art. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "dane te mogą być opracowywane wyłącznie z zastosowaniem zasad podanych w art. 35 powołanej ustawy.",
+     "akt": "DU/2000/1",
+     "jednostka": "art. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "sporządzają dokumentację w trybie określonym ustawą z dnia 12 czerwca 1975 r. o świadczeniach z tytułu wypadków przy pra-cy i chorób zawodowych",
+     "akt": "DU/2000/1",
+     "jednostka": "art. 16 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projekt uchylający wymaga dodania przepisu o wejściu w życie, poprawienia adresów publikacyjnych sprzed 2012 r. o numery Dziennika Ustaw (Nr 1, Nr 93, Nr 74) oraz wskazania adresu publikacyjnego ustawy o statystyce publicznej w art. 2.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 101.2,
+ "tokeny_wejscia": 25544,
+ "tokeny_wyjscia": 14828,
+ "wyciag": false,
+ "proby": 1
+}

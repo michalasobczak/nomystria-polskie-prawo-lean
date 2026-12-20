@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1997/681",
+ "raport": "analizy/DU_1997_681.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1997_681.md": "543721e0b5254043644e3c0240c7ccba9d72d06865916b2eca69c3d4e0e3f1df",
+  "dane/ustawy/1997/1997-0681-o-publicznej-sluzbie-krwi.md": "255d8eadb26223dc3ef22d91e81a9da71f5098cd7dee5d40693884759d947b88",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niespójność wynika wprost z tekstu ustawy. Definicja legalna dawcy krwi w art. 5 pkt 3 obejmuje każdą osobę oddającą krew lub jej składniki w celu innym niż badania diagnostyczne, a więc także osobę poddawaną pobraniu autologicznemu z art. 5 pkt 14 (art. 1a pkt 3 lit. c go nie wyłącza, gdyż służy przetoczeniu biorcy). Art. 6 ust. 1 przyznaje tytuł „Honorowy Dawca Krwi” każdemu dawcy krwi, co uruchamia legitymację z art. 6 ust. 2 i uprawnienia pracownicze oraz finansowe z art. 9 ust. 1. Tymczasem art. 5 pkt 5 wyłącza przetoczenia autologiczne z pojęcia kandydata na dawcę, a art. 17 ust. 5 pkt 10 odróżnia dawcę honorowego od autologicznego. Żaden przepis ustawy ani Kodeksu pracy nie zamyka tej luki, więc wyłączenie wymaga wykładni celowościowej wbrew definicji legalnej.",
+   "cytaty": [
+    {
+     "tekst": "3) dawca krwi – osobę, która oddała krew lub jej składniki do celów innych niż badania diagnostyczne;",
+     "akt": "DU/1997/681",
+     "jednostka": "art. 5 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "5) kandydat na dawcę krwi – osobę, która zgłosiła się do jednostki organizacyjnej publicznej służby krwi, o której mowa w art. 4 ust. 3 pkt 2–4, po raz pierwszy, z zamiarem oddania krwi lub jej składników do celów innych niż badania diagnostyczne lub przetoczenia autologiczne;",
+     "akt": "DU/1997/681",
+     "jednostka": "art. 5 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 6. 1. Dawcy krwi przysługuje tytuł „Honorowy Dawca Krwi”.",
+     "akt": "DU/1997/681",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "10) typ dawcy krwi: honorowy, autologiczny, pierwszorazowy, wielokrotny stały i wielokrotny powtórny;",
+     "akt": "DU/1997/681",
+     "jednostka": "art. 17 ust. 5 pkt 10",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Nowelizacja wyłącznie art. 6 ust. 1 nie wyłącza pobrań autologicznych z progów objętościowych w art. 6 ust. 3–5 (gdzie nadal użyto szerokiego pojęcia „dawcy krwi”) ani z uprawnień z art. 9 ust. 1 u osoby mającej już tytuł HDK z wcześniejszych donacji.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Błąd odesłania w art. 28 wynika bezpośrednio z tekstu ustawy. Przepis ten ma rozgraniczać kompetencje służby krwi od ogólnych przepisów o nadzorze nad podmiotami leczniczymi oraz o wykonywaniu zawodów lekarza, pielęgniarki i położnej, lecz wskazuje art. 25 pkt 8 dotyczący technicznego zasilania systemu e-krew danymi, które z tymi reżimami kolidować nie może. Jednocześnie pomija art. 29, będący właściwą podstawą kontroli i oceny działalności podmiotów leczniczych przez jednostki publicznej służby krwi, w tym Instytut (co potwierdzają art. 29 ust. 3 i art. 32a). Żaden inny przepis ustawy nie usuwa wadliwego odesłania. Ponieważ jednak art. 28 ma charakter deklaratoryjny, a art. 29 ust. 1 sam odsyła do zasad z przepisów o działalności leczniczej, wada jest czysto redakcyjna i nie wywołuje realnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Art. 28. Przepisy art. 25 pkt 8 i 9 oraz art. 27 ust. 1 pkt 12 nie naruszają przepisów o nadzorze nad podmiotami leczniczymi i kontroli tych podmiotów oraz przepisów o wykonywaniu zawodu lekarza lub przepisów o wykonywaniu zawodów pielęgniarki i położnej.",
+     "akt": "DU/1997/681",
+     "jednostka": "art. 28",
+     "zgodny": true
+    },
+    {
+     "tekst": "8) zasilanie systemu e-krew danymi wynikającymi z zadań określonych w ustawie;",
+     "akt": "DU/1997/681",
+     "jednostka": "art. 25 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 29. 1. Jednostki organizacyjne publicznej służby krwi, w celu wykonywania nadzoru specjalistycznego, dokonują kontroli i oceny działalności podmiotu leczniczego oraz innego podmiotu prowadzącego działalność w dziedzinie krwiolecznictwa na zasadach określonych w przepisach o działalności leczniczej, w szczególności w zakresie:",
+     "akt": "DU/1997/681",
+     "jednostka": "art. 29 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Przed zmianą art. 28 należy zweryfikować katalog zadań Instytutu i rozważyć objęcie odesłaniem także art. 25 pkt 10 (konsultacje lecznicze) oraz art. 25 pkt 2 i art. 29b ust. 2 zamiast arbitralnego zachowania wyłącznie art. 25 pkt 9.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niespójność i luka wynikają wprost z ustawy. W art. 6 ust. 9 pkt 2, art. 7 ust. 4 pkt 1 lit. b, art. 16 ust. 6 pkt 1 lit. c oraz art. 17 ust. 5 pkt 2 (i przez odesłanie w art. 17 ust. 8 pkt 2 lit. b oraz pkt 3 lit. b) ustawodawca przewidział dane zastępcze dla osób bez numeru PESEL. Brak tego zastrzeżenia w art. 27 ust. 3 (zamówienie na produkty krwiopochodne, czynniki krzepnięcia i desmopresynę) oraz art. 9a ust. 4 pkt 3 (zaświadczenie o donacjach). Ustawa nie ma ogólnej klauzuli zastępowania PESEL, KPA nie pozwala pominąć ustawowego elementu dokumentu, a rozporządzenie z art. 27 ust. 5 nie może zmienić zakresu danych określonych w ustawie. Utrudnia to zgodne z prawem zamawianie ratujących życie leków np. dla cudzoziemców lub noworodków przed nadaniem PESEL.",
+   "cytaty": [
+    {
+     "tekst": "Zamówienie zawiera imię i nazwisko pacjenta, jego numer PESEL i datę urodzenia, wskazanie do stosowania oraz rodzaj i ilość produktu leczniczego.",
+     "akt": "DU/1997/681",
+     "jednostka": "art. 27 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) numer PESEL dawcy krwi;",
+     "akt": "DU/1997/681",
+     "jednostka": "art. 9a ust. 4 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) numer PESEL, a w przypadku osób, które nie mają nadanego numeru PESEL",
+     "akt": "DU/1997/681",
+     "jednostka": "art. 17 ust. 5 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "b) dane określone w ust. 5 pkt 1–5, dotyczące pacjenta,",
+     "akt": "DU/1997/681",
+     "jednostka": "art. 17 ust. 8 pkt 3 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "5. Minister właściwy do spraw zdrowia określi, w drodze rozporządzenia, szczegółowy wzór zamówienia, o którym mowa w ust. 3, mając na względzie zapewnienie jednolitości zamówień oraz uwzględniając zakres danych objętych ustawą.",
+     "akt": "DU/1997/681",
+     "jednostka": "art. 27 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W art. 27 ust. 3 warto rozbić wyliczenie na punkty lub przenieść „datę urodzenia” przed „numer PESEL” (ujednolicając też liczbę gramatyczną i uwzględniając noworodki bez dokumentu tożsamości), aby usunąć dwuznaczność zasięgu wtrącenia po myślniku.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 100.3,
+ "tokeny_wejscia": 43450,
+ "tokeny_wyjscia": 15574,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1998/1117",
+ "raport": "analizy/DU_1998_1117.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1998_1117.md": "577423b55339c4381af919e16e9cb25fb6e1e4bba3b01ad7d2bdd2e5b00df808",
+  "dane/ustawy/1998/1998-1117-o-zasadach-uzycia-lub-pobytu-sil-zbrojnych-rzeczypospolitej-polskiej-poza-granic.md": "65bf55acc034a08781e4dc75f37305bd53fda1adac288d10e2488b4aac480a06",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 2 rozgranicza pojęcia „użycia” (art. 3) i „pobytu” (art. 4), tymczasem art. 5 ust. 2 mówi wyłącznie o przedłużeniu lub skróceniu „okresu użycia”, odsyłając jednocześnie do „art. 3 lub art. 4”. Ponieważ art. 4 dotyczy tylko pobytu, literalnie odesłanie to jest bezprzedmiotowe, a zmiana okresu pobytu nie została wprost nazwana. Żaden inny przepis ustawy ani KPA (który nie obejmuje aktów kierownictwa wobec sił zbrojnych) nie reguluje tej kwestii. W praktyce zakaz wykładni per non est pozwala bez trudu odczytać przepis jako obejmujący także okres pobytu, więc usterka ma charakter czysto redakcyjny i niską wagę.",
+   "cytaty": [
+    {
+     "tekst": "O użyciu jednostek wojskowych poza granicami państwa postanawia Prezydent Rzeczypospolitej Polskiej, na wniosek:",
+     "akt": "DU/1998/1117",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "O pobycie Sił Zbrojnych Rzeczypospolitej Polskiej poza granicami państwa decyzję podejmuje:",
+     "akt": "DU/1998/1117",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku konieczności przedłużenia lub skrócenia okresu użycia jednostek wojskowych poza granicami państwa, przepisy art. 3 lub art. 4 stosuje się odpowiednio.",
+     "akt": "DU/1998/1117",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie rozdziela odesłania do art. 3 i art. 4 odpowiednio dla użycia oraz pobytu, usuwając niezgodność terminologiczną bez zmiany kompetencji organów.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Sprzeczność wynika z tekstu ustawy i art. 2 ust. 2 ustawy o obszarach morskich RP i administracji morskiej. Art. 1 zakreśla przedmiot ustawy do obecności poza granicami państwa, natomiast art. 7d ust. 1 pkt 2 lit. a obejmuje wprost „obszary morskie RP” (w tym wody wewnętrzne i morze terytorialne, będące terytorium RP), a pkt 1 nie zawiera ograniczenia terytorialnego. Żaden przepis ustawy ani ustawy o obronie Ojczyzny nie wprowadza reguły kolizyjnej z art. 11a tej drugiej ustawy, który na terytorium RP w czasie operacji wojskowej przewiduje odmienne przesłanki (brak wymogu zgody Dowódcy Operacyjnego z art. 7d ust. 6). Wykładnia lex specialis łagodzi problem, lecz przy przepisach o użyciu broni zakres terytorialny i relacja reżimów wymagają ustawowej jasności.",
+   "cytaty": [
+    {
+     "tekst": "Ustawa dotyczy użycia lub pobytu poza granicami państwa związków operacyjnych i taktycznych oraz oddziałów i pododdziałów, zwanych dalej „jednostkami wojskowymi”.",
+     "akt": "DU/1998/1117",
+     "jednostka": "art. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jednostkę pływającą Marynarki Wojennej, Policji lub Straży Granicznej albo statek powietrzny Sił Zbrojnych Rzeczypospolitej Polskiej, Policji lub Straży Granicznej",
+     "akt": "DU/1998/1117",
+     "jednostka": "art. 7d ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "obszarów morskich Rzeczypospolitej Polskiej",
+     "akt": "DU/1998/1117",
+     "jednostka": "art. 7d ust. 1 pkt 2 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "wymagane jest uzyskanie przez dowódcę jednostki pływającej Marynarki Wojennej lub dowódcę statku powietrznego Sił Zbrojnych Rzeczypospolitej Polskiej uprzedniej zgody Dowódcy Operacyjnego Rodzajów Sił Zbrojnych na użycie broni lub innego uzbrojenia.",
+     "akt": "DU/1998/1117",
+     "jednostka": "art. 7d ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzupełnienia o wyraźną regułę kolizyjną zamiast klauzuli „nie naruszają”, a także rozstrzygnięcia zakresu terytorialnego art. 7d ust. 1 pkt 1 i otwartego katalogu infrastruktury krytycznej nad terytorium lądowym.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka wynika bezpośrednio z zestawienia art. 2a ust. 1–2 z art. 7a. Ustawa dopuszcza użycie sił zbrojnych poza granicami bez udziału organizacji międzynarodowej (samoobrona z art. 51 KNZ, zaproszenie lub zgoda państwa, pilna ewakuacja obywateli), lecz art. 7a wiąże sposób i granice użycia siły z zasadami organu organizacji międzynarodowej, któremu jednostkę podporządkowano. Art. 7b obejmuje tylko samoobronę i enumeratywne sytuacje obronno-porządkowe, a art. 11 ust. 5 ustawy o obronie Ojczyzny odsyła z powrotem do warunków tej ustawy. Niepublikowane zarządzenie MON z art. 7c ma charakter wewnętrzny (art. 93 ust. 1 Konstytucji) i w pkt 1 również zakłada plan operacji organizacji międzynarodowej, więc nie zastępuje ustawowych granic z art. 117 Konstytucji.",
+   "cytaty": [
+    {
+     "tekst": "Użycie Sił Zbrojnych Rzeczypospolitej Polskiej poza granicami państwa może nastąpić na podstawie niezbywalnego prawa do samoobrony, o którym mowa w art. 51 Karty Narodów Zjednoczonych, decyzji właściwego organu organizacji międzynarodowej, której Rzeczpospolita Polska jest członkiem, a także zaproszenia lub zgody państwa przyjmującego.",
+     "akt": "DU/1998/1117",
+     "jednostka": "art. 2a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "może nastąpić mimo braku decyzji, zaproszenia lub zgody, o której mowa w ust. 1, jeżeli zwłoka spowodowałaby nieodwracalne skutki.",
+     "akt": "DU/1998/1117",
+     "jednostka": "art. 2a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w sposób oraz w granicach zasad określonych przez organ organizacji międzynarodowej, któremu jednostka została podporządkowana na czas operacji, z uwzględnieniem celu jej użycia poza granicami państwa oraz zastrzeżeń zgłoszonych przez upoważniony organ państwowy.",
+     "akt": "DU/1998/1117",
+     "jednostka": "art. 7a",
+     "zgodny": true
+    },
+    {
+     "tekst": "planu operacji opracowanego przez organizację międzynarodową odpowiedzialną za jej prowadzenie",
+     "akt": "DU/1998/1117",
+     "jednostka": "art. 7c pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga doprecyzowania podmiotu zdania drugiego („żołnierze ci”), zachowania wymogu dozwolenia uzbrojenia prawem międzynarodowym oraz zharmonizowania z art. 7c pkt 1 bez traktowania niepublikowanego zarządzenia jako źródła ustawowych granic użycia siły.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 97.4,
+ "tokeny_wejscia": 28119,
+ "tokeny_wyjscia": 14857,
+ "wyciag": false,
+ "proby": 1
+}

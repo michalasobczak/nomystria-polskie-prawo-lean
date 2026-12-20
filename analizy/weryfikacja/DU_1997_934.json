@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1997/934",
+ "raport": "analizy/DU_1997_934.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1997_934.md": "f38de634d4203fbad3d34ee6e37116c3b643dcfb74c5aaeaae8e39478074d66e",
+  "dane/ustawy/1997/1997-0934-o-organizacji-i-funkcjonowaniu-funduszy-emerytalnych.md": "2e6b316f1d4b53e44d114395e067269ccc8c7caa388b786732614a2aaa458b43",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Oba elementy wady wynikają wprost z tekstu ustawy. Część wspólna art. 207c ust. 1 ogranicza obowiązek publikacji do sankcji, wobec których nie złożono w terminie wniosku o ponowne rozpatrzenie sprawy, co koliduje z art. 207c ust. 4 wiążącym ten obowiązek z ostatecznością decyzji. Na gruncie art. 16 § 1 i art. 127 § 3 KPA decyzja utrzymana po ponownym rozpatrzeniu jest ostateczna, lecz literalnie wypada poza zakres ust. 1, a dodatkowo powiadomienia z pkt 2 nie podlegają wnioskowi o ponowne rozpatrzenie, lecz zastrzeżeniom z art. 204 ust. 4. Równie jednoznaczne jest pominięcie w art. 207c ust. 1 pkt 1 kary z art. 204j ust. 2, mimo ujęcia analogicznej kary z art. 204 ust. 9 oraz powiadomienia z art. 204j ust. 1. Ani KPA, ani ustawa o nadzorze nad rynkiem finansowym nie zamykają tej luki.",
+   "cytaty": [
+    {
+     "tekst": "kary pieniężnej, o której mowa w art. 62 ust. 2 i 5, art. 156, art. 197 ust. 6, art. 198, art. 204 ust. 8 i 9 i art. 204c,",
+     "akt": "DU/1997/934",
+     "jednostka": "art. 207c ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "– wobec których nie złożono w terminie wniosku o ponowne rozpatrzenie sprawy.",
+     "akt": "DU/1997/934",
+     "jednostka": "art. 207c ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obowiązek publikacji informacji, o której mowa w ust. 1, powstaje w dniu, w którym decyzja o nałożeniu sankcji stała się ostateczna.",
+     "akt": "DU/1997/934",
+     "jednostka": "art. 207c ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku stwierdzenia w wyniku kontroli rażących nieprawidłowości, organ nadzoru może nałożyć na kontrolowanego przedsiębiorcę albo podmiot karę pieniężną w wysokości do 500 000 zł, bezpośrednio po ich stwierdzeniu.",
+     "akt": "DU/1997/934",
+     "jednostka": "art. 204j ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projekt dubluje regulację terminu między ust. 1 i ust. 4, używa niestandardowego odesłania do „części wspólnej ust. 1” oraz nakazuje publikację powiadomienia po rozpatrzeniu zastrzeżeń także w razie ich pełnego uwzględnienia z art. 204 ust. 5 pkt 1.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa rzeczywiście pozostawia dobrowolny fundusz emerytalny niebędący funduszem zdefiniowanej daty bez procedury zamknięcia po cofnięciu zezwolenia powszechnemu towarzystwu. Art. 64 ust. 1 powierza jego reprezentację i zarządzanie depozytariuszowi, zakazując przyjmowania nowych członków, natomiast przymusowe przejęcie z art. 64 ust. 5–9 dotyczy wyłącznie otwartego funduszu, art. 64a i art. 72a–72e tylko funduszu zdefiniowanej daty, a likwidacja z art. 73–78 jedynie pracowniczego funduszu. Likwidacja z art. 69 ust. 1 wymaga uprzedniego zezwolenia na przejęcie zarządzania albo połączenie towarzystw. Przy nieograniczonym czasie trwania funduszu (art. 11) brak chętnego towarzystwa utrwala tymczasowy zarząd depozytariusza. Luki nie zamykają ani art. 42 KC, ani KPA, ani ustawa o IKE i IKZE (art. 14 i art. 33a zakładają istnienie postępowania likwidacyjnego, ale go nie tworzą).",
+   "cytaty": [
+    {
+     "tekst": "Czas trwania funduszu jest nieograniczony.",
+     "akt": "DU/1997/934",
+     "jednostka": "art. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od dnia wejścia w życie decyzji o cofnięciu zezwolenia na utworzenie towarzystwa fundusz jest reprezentowany i zarządzany przez depozytariusza, z zastrzeżeniem art. 64a. W tym czasie fundusz nie może przyjmować nowych członków.",
+     "akt": "DU/1997/934",
+     "jednostka": "art. 64 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli w okresie 3 miesięcy od dnia wejścia w życie decyzji o cofnięciu zezwolenia zarządzanie otwartym funduszem nie zostanie przejęte przez inne powszechne towarzystwo, zgodnie z art. 66 ust. 3, przejęcia zarządzania tym funduszem dokonuje powszechne towarzystwo zarządzające otwartym funduszem, który osiągnął najwyższą stopę zwrotu za ostatnie 36 miesięcy, o której mowa w art. 172.",
+     "akt": "DU/1997/934",
+     "jednostka": "art. 64 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Likwidacja pracowniczego funduszu, którym zarządzanie nie zostało przejęte przez inne pracownicze towarzystwo, następuje z zachowaniem przepisów art. 74–78.",
+     "akt": "DU/1997/934",
+     "jednostka": "art. 73",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany art. 72f ust. 2–3 pomija dobrowolne fundusze prowadzące OKI (od 1.01.2027 r. zgodnie z nowym brzmieniem art. 13 ust. 4a pkt 1 i art. 88a), nie wyłącza wyraźnie art. 69 i art. 71–72 oraz niedostatecznie rozgranicza wypłatę transferową z art. 14 ustawy o IKE i IKZE od bezpośredniej wypłaty członkom.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wskazana luka proceduralna wynika wprost z zestawienia art. 64a i art. 72a. Art. 64a ust. 2 zobowiązuje depozytariusza jedynie do niezwłocznego podjęcia czynności zmierzających do przejęcia zarządzania funduszem zdefiniowanej daty przez inne towarzystwo z ewidencji PPK, bez terminu końcowego, mechanizmu przymusowego przejęcia (art. 64a ust. 7 wyłącza art. 64) i bez sankcji niepowodzenia. Z kolei art. 72a ust. 1 wiąże rozwiązanie takiego funduszu wyłącznie z ustaniem funkcji depozytariusza, pomijając przesłankę nieprzejęcia zarządzania, a art. 72a ust. 4 wyłącza dla pracowniczych funduszy zdefiniowanej daty likwidację z art. 73–78. Luki nie domyka ustawa o PPK: art. 64 ust. 1 odsyła zwrotnie do art. 64a, wyznaczona instytucja finansowa nie może przejąć funduszu emerytalnego, a art. 87 ust. 9 blokuje rozwiązanie funduszu przed zdefiniowaną datą w razie zastosowania art. 72a ust. 1.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 1, depozytariusz funduszu emerytalnego, o którym mowa w ust. 1, niezwłocznie podejmuje czynności zmierzające do przejęcia zarządzania funduszem przez inne towarzystwo wpisane do ewidencji PPK.",
+     "akt": "DU/1997/934",
+     "jednostka": "art. 64a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do przejęcia zarządzania funduszem emerytalnym, o którym mowa w ust. 1, nie stosuje się przepisów art. 25 ust. 2, art. 64, art. 66 i art. 68–72.",
+     "akt": "DU/1997/934",
+     "jednostka": "art. 64a ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rozwiązanie funduszu emerytalnego będącego funduszem zdefiniowanej daty powoduje:",
+     "akt": "DU/1997/934",
+     "jednostka": "art. 72a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "upływ okresu wypowiedzenia umowy o przechowywanie aktywów funduszu, jeżeli do dnia upływu tego okresu fundusz nie zawarł umowy o przechowywanie aktywów funduszu z innym depozytariuszem.",
+     "akt": "DU/1997/934",
+     "jednostka": "art. 72a ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do likwidacji pracowniczego funduszu emerytalnego będącego funduszem zdefiniowanej daty nie stosuje się przepisów art. 69 oraz art. 71–78.",
+     "akt": "DU/1997/934",
+     "jednostka": "art. 72a ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja spójnie wprowadza trzymiesięczny termin, przesłankę rozwiązania w art. 72a ust. 1 pkt 3 oraz korektę art. 87 ust. 9 ustawy o PPK, przy czym powiązanie biegu terminu ogólnie z dniem objęcia reprezentacji przez depozytariusza usunęłoby ewentualne wątpliwości przy odpowiednim stosowaniu na podstawie art. 68a ust. 5.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 131.9,
+ "tokeny_wejscia": 37072,
+ "tokeny_wyjscia": 20610,
+ "wyciag": true,
+ "proby": 1
+}

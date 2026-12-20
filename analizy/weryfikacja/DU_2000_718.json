@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2000/718",
+ "raport": "analizy/DU_2000_718.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_2000_718.md": "705ba41cd9d0e370d0d442af244a5e62b2bf08a795c97ab3a955132c86952a17",
+  "dane/ustawy/2000/2000-0718-o-oglaszaniu-aktow-normatywnych-i-niektorych-innych-aktow-prawnych.md": "d8b3d33e8a4a45a9076f436bcf04dfd12a862bd8c983e36b995b9b07769d9d10",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 1 ust. 3 przekazuje zasady i tryb ogłaszania aktów UE oraz wydawania Dziennika UE prawu Unii, tymczasem art. 29a opisuje w polskiej ustawie wydawcę i zawartość serii L, C i S Dziennika UE, zawierając przy tym elementy dezaktualizujące się poza kontrolą polskiego ustawodawcy (np. Phare, Tacis, seria C E). Przepis nie ustanawia normy postępowania dla żadnego adresata, a art. 29b ust. 1 funkcjonuje niezależnie od niego. Żaden przepis ustawy ani prawa ogólnego nie usuwa tej niespójności systemowej; prawo UE jedynie rozstrzyga ewentualną kolizję merytoryczną. Wada nie wywołuje jednak skutków dla praw i obowiązków adresatów, więc jest nieistotna, a niska waga zgodna.",
+   "cytaty": [
+    {
+     "tekst": "Zasady i tryb ogłaszania aktów normatywnych i niektórych aktów prawnych Unii Europejskiej oraz zasady i tryb wydawania Dziennika Urzędowego Unii Europejskiej, zwanego dalej „Dziennikiem UE”, określają przepisy Unii Europejskiej.",
+     "akt": "DU/2000/718",
+     "jednostka": "art. 1 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dziennik Urzędowy Unii Europejskiej wydawany przez Urząd Oficjalnych Publikacji Komisji Europejskiej, zawiera:",
+     "akt": "DU/2000/718",
+     "jednostka": "art. 29a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Terenowe organy administracji rządowej udostępniają nieodpłatnie zbiory Dziennika UE w języku polskim w postaci elektronicznej.",
+     "akt": "DU/2000/718",
+     "jednostka": "art. 29b ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Uchylenie art. 29a czysto usuwa nienormatywny przepis bez naruszania art. 1 ust. 3 i art. 29b, wymaga jedynie wcześniejszego sprawdzenia ewentualnych odesłań w innych aktach prawnych.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka wynika z zestawienia przepisów ustawy. Art. 9 ust. 1 odróżnia Konstytucję (pkt 1) od ustaw (pkt 2), przewidując jednocześnie ogłaszanie tekstu jednolitego obu kategorii aktów (pkt 5). Art. 16 ust. 1 powierza Marszałkowi Sejmu wyłącznie teksty jednolite ustaw, natomiast art. 16 ust. 3 wskazuje organ właściwy do wydania aktu, a dla regulaminów parlamentarnych wymienia tylko Sejm i Senat (pkt 1). Dla Konstytucji nie istnieje jeden organ właściwy do jej wydania (zmianę reguluje art. 235 Konstytucji), a Zgromadzenie Narodowe na mocy art. 114 ust. 1 Konstytucji obraduje wyłącznie w przypadkach w niej określonych, więc nie może zbierać się w celu wykonania obowiązku z art. 16 ust. 3. Test falsyfikacji nie wykazał przepisu usuwającego tę lukę.",
+   "cytaty": [
+    {
+     "tekst": "teksty jednolite aktów określonych w pkt 1–4;",
+     "akt": "DU/2000/718",
+     "jednostka": "art. 9 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "regulaminu Zgromadzenia Narodowego,",
+     "akt": "DU/2000/718",
+     "jednostka": "art. 10 ust. 2 pkt 1 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Marszałek Sejmu ogłasza tekst jednolity ustawy nie rzadziej niż raz na 12 miesięcy, jeżeli była ona nowelizowana.",
+     "akt": "DU/2000/718",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Teksty jednolite aktów normatywnych innych niż ustawa ogłasza organ właściwy do wydania aktu normatywnego, a w przypadku:",
+     "akt": "DU/2000/718",
+     "jednostka": "art. 16 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "regulaminów Sejmu i Senatu – odpowiednio Marszałek Sejmu i Marszałek Senatu;",
+     "akt": "DU/2000/718",
+     "jednostka": "art. 16 ust. 3 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja formalnie zamyka lukę kompetencyjną, choć z uwagi na odmienną rangę Konstytucji i regulaminu Zgromadzenia Narodowego lepiej rozdzielić te akty w osobnych jednostkach i rozważyć przepis przejściowy dla wcześniejszych zmian Konstytucji.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z tekstu ustawy: art. 20b ust. 5 nakazuje wieczyście przechowywać oryginały aktów, o których mowa w ust. 2, podczas gdy art. 20b ust. 2 jest uchylony. Odesłanie jest zatem puste, a art. 20b ust. 1 nie określa okresu przechowywania dokumentów elektronicznych będących obecnie podstawą ogłoszenia (art. 15 ust. 1 i 4); ustawa nie rozstrzyga też okresu przechowywania papierowych podstaw ogłoszenia z trybu nadzwyczajnego (art. 23a ust. 2 pkt 1). Ogólne przepisy ustawy o narodowym zasobie archiwalnym i archiwach (art. 5 ust. 1) nie usuwają tej wady, lecz wzmacniają wątpliwość co do tego, czy art. 20b ust. 5 stanowi wobec nich lex specialis. Wada ma realne skutki dla obowiązków archiwizacyjnych organów wydających dzienniki urzędowe.",
+   "cytaty": [
+    {
+     "tekst": "Organ wydający dziennik urzędowy przechowuje akty normatywne i inne akty prawne ogłoszone w tym dzienniku w formie dokumentów elektronicznych, o których mowa w art. 15 ust. 1 i 4.",
+     "akt": "DU/2000/718",
+     "jednostka": "art. 20b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. (uchylony)",
+     "akt": "DU/2000/718",
+     "jednostka": "art. 20b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dzienniki w formie wydruków, o których mowa w ust. 3, oraz oryginały aktów, o których mowa w ust. 2, przechowuje się wieczyście.",
+     "akt": "DU/2000/718",
+     "jednostka": "art. 20b ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "podstawą do ogłoszenia może być akt prawny w postaci papierowej, podpisany przez upoważniony do jego wydania organ i opatrzony pieczęcią urzędową tego organu;",
+     "akt": "DU/2000/718",
+     "jednostka": "art. 23a ust. 2 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie usuwa puste odesłanie i obejmuje obecne podstawy ogłoszenia, warto jedynie rozważyć przepis przejściowy dotyczący historycznych oryginałów papierowych zgromadzonych przed uchyleniem ust. 2 oraz doprecyzowanie relacji do przekazywania dokumentacji archiwom państwowym.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 107.4,
+ "tokeny_wejscia": 30046,
+ "tokeny_wyjscia": 15644,
+ "wyciag": false,
+ "proby": 1
+}

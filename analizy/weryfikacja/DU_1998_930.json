@@ -1,0 +1,85 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1998/930",
+ "raport": "analizy/DU_1998_930.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1998_930.md": "d13b163023976d55d5666d5d3e9952631f2ae17246bcc755b2fbb3b9f0e1fc7f",
+  "dane/ustawy/1998/1998-0930-o-zryczaltowanym-podatku-dochodowym-od-niektorych-przychodow-osiaganych-przez-os.md": "bb4a0aef7b2a4d9eb90f3c55c57abb121f1c254ac391deaf975eafc7ba13660f",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wprost wynika z tekstu ustawy. Art. 21b ust. 1 i 3 określają górny limit przekazania na rzecz organizacji pożytku publicznego na 1,5 % podatku należnego, natomiast art. 57h ust. 1 dla spóźnionego wniosku składanego w razie nieodwołania stanu epidemii COVID-19 nadal wskazuje kwotę nieprzekraczającą 1 %. Art. 57h ust. 2 odsyła do art. 21b wyłącznie w zakresie nieuregulowanym w ust. 1, dlatego limit 1 % z przepisu szczególnego nie zostaje zastąpiony stawką 1,5 %. Żaden inny przepis ustawy ani regulacja ogólna nie usuwa tej niespójności. Choć stan epidemii z powodu COVID-19 został odwołany w 2022 r., art. 57h nie zawiera daty końcowej i pozostaje w mocy, więc w razie ponownego ogłoszenia takiego stanu ograniczyłby przekazanie do 1 %. Uzasadnia to potwierdzenie wady przy niskiej wadze.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli do końca miesiąca poprzedzającego miesiąc, w którym upływa termin do złożenia zeznania podatkowego za rok podatkowy, nie zostanie odwołany stan epidemii ogłoszony z powodu COVID-19, przekazanie kwoty nieprzekraczającej 1 % podatku należnego następuje również w przypadku, gdy wniosek, o którym mowa w art. 21b ust. 3, zostanie złożony po terminie do jego złożenia",
+     "akt": "DU/1998/930",
+     "jednostka": "art. 57h ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W zakresie nieuregulowanym w ust. 1 do przekazania kwoty na rzecz organizacji pożytku publicznego stosuje się odpowiednio przepisy art. 21b.",
+     "akt": "DU/1998/930",
+     "jednostka": "art. 57h ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "kwotę w wysokości nieprzekraczającej 1,5 % podatku należnego wynikającego:",
+     "akt": "DU/1998/930",
+     "jednostka": "art. 21b ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie usuwa niespójność poprzez ujednolicenie limitu do 1,5 % (albo alternatywnie uchylenie nieaktywnego przepisu), a do kompletności projektu brakuje jedynie przepisu o wejściu w życie.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy oraz obowiązującego stanu prawnego. Art. 36 ust. 4 pkt 1 i ust. 8 uzależniają możliwość zwiększenia zatrudnienia o sześciu pracowników na karcie podatkowej od umieszczenia gminy w odrębnych przepisach określających wykaz gmin zagrożonych szczególnie wysokim bezrobociem strukturalnym. Dawne upoważnienie do wydania takiego wykazu (art. 37h ustawy z 1994 r. o zatrudnieniu i przeciwdziałaniu bezrobociu) zostało uchylone w 2004 r. wraz z wejściem w życie ustawy o promocji zatrudnienia, wskutek czego rozporządzenie wykonawcze utraciło moc (art. 92 ust. 1 Konstytucji). Ani ustawa z 2004 r., ani ustawa z 2025 r. o rynku pracy i służbach zatrudnienia nie wprowadziły nowego upoważnienia do określenia takiego wykazu gmin. Odesłanie jest więc puste i może wprowadzać podatników w błąd co do istnienia preferencji, choć w opisanym scenariuszu po terminowym zawiadomieniu sankcja nie musiałaby wynikać z art. 40 ust. 1 pkt 3.",
+   "cytaty": [
+    {
+     "tekst": "1) nie więcej niż o sześciu pracowników – jeżeli podatnik prowadzi działalność na terenie gmin wymienionych w odrębnych przepisach, określających wykaz gmin zagrożonych szczególnie wysokim bezrobociem strukturalnym oraz zawiadomi o tym naczelnika urzędu skarbowego, albo",
+     "akt": "DU/1998/930",
+     "jednostka": "art. 36 ust. 4 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "5. Podatnikowi spełniającemu równocześnie warunki określone w ust. 4 pkt 1–4 przysługuje prawo do przekroczenia stanu zatrudnienia nie więcej niż o sześciu pracowników.",
+     "akt": "DU/1998/930",
+     "jednostka": "art. 36 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "8. Jeżeli w trakcie roku podatkowego gmina zostanie wyłączona z wykazu gmin zagrożonych szczególnie wysokim bezrobociem strukturalnym, preferencje, o których mowa w ust. 4 pkt 1 i w ust. 5, podatnik zachowuje do dnia 31 grudnia danego roku podatkowego.",
+     "akt": "DU/1998/930",
+     "jednostka": "art. 36 ust. 8",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projekt wymaga dopracowania, ponieważ art. 2 przyznałby przejściową ochronę podatnikom mimo braku wykazu gmin, brakuje przepisu o wejściu w życie, a w art. 1 błędnie użyto liter zamiast punktów i pozostawiono wygasłe pkt 3 i 4 w art. 36 ust. 4.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 129.2,
+ "tokeny_wejscia": 63831,
+ "tokeny_wyjscia": 18575,
+ "wyciag": true,
+ "proby": 1
+}

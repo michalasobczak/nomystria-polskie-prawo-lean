@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2000/1037",
+ "raport": "analizy/DU_2000_1037.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_2000_1037.md": "d1faf690df1dcf034f840c774504c18c39ef39eef3981b31705e63f6d169c89d",
+  "dane/ustawy/2000/2000-1037-kodeks-spolek-handlowych.md": "159e6e62c5af13b531c1a32e26738bc220268d9a638e7f48b102dd0e56640b1a",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 630 KSH odsyła wprost do art. 632 KSH, który został uchylony (ustawą z 14 lutego 2003 r. o zmianie KC). Powoduje to istnienie pustego odesłania w regule konwersji. Art. 629 KSH obejmuje wyłącznie odesłania do przepisów Kodeksu handlowego o spółkach, a art. 86 ustawy o KRS rozwiązuje problem jedynie w zakresie rejestru handlowego. Brak natomiast wyraźnej ustawowej reguły konwersji dla odesłań w starszych ustawach do przepisów Kodeksu handlowego o firmie i prokurze, choć w praktyce wykładnia systemowa kieruje wprost do art. 43¹–43¹⁰ i art. 109¹–109⁹ KC. Wada wynika więc z tekstu ustawy, lecz ma charakter wyłącznie porządkowy i nie wywołuje realnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli obowiązujące przepisy powołują się na dotyczące rejestru handlowego, firmy lub prokury przepisy rozporządzenia Prezydenta Rzeczypospolitej, uchylonego przepisem art. 631 pkt 1, albo odsyłają ogólnie do przepisów o rejestrze handlowym, firmie lub prokurze, stosuje się w tym zakresie przepis art. 632.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 630",
+     "zgodny": true
+    },
+    {
+     "tekst": "(uchylony)",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 632",
+     "zgodny": true
+    },
+    {
+     "tekst": "albo odsyłają ogólnie do przepisów Kodeksu handlowego o spółkach jawnych, spółkach komandytowych, spółkach z ograniczoną odpowiedzialnością lub spółkach akcyjnych, stosuje się w tym zakresie właściwe przepisy ustawy.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 629",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Wzorem art. 629 KSH warto dodać słowo „właściwe” przed „przepisy”, uzgodnić odesłanie z art. 86 ustawy o KRS (ewentualnie rozważyć samo uchylenie art. 630) oraz zachować spójny sposób powoływania przepisów o KRS jak w art. 327 § 2 KSH.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Z art. 328 § 1 KSH (oraz art. 300²⁹ § 1 KSH dla PSA) wynika, że akcje nie mają formy dokumentu, a art. 589² KSH penalizuje samo dopuszczenie do wydania dokumentów na akcje. Mimo to art. 590 pkt 1–2 i art. 591 pkt 1–3 KSH nadal zawierają znamiona odwołujące się do „dokumentu akcji” oraz „zaświadczenia o złożeniu dokumentu akcji”, czyli instytucji zniesionych wraz z dematerializacją akcji 1 marca 2021 r. Żaden inny przepis KSH ani KK nie usuwa tej niespójności, a ustawodawca sam porządkuje analogiczną pozostałość w art. 592 § 1 (uchylenie od 18.02.2027 r.). W praktyce są to martwe znamiona (czyny sprzed marca 2021 r. co do zasady przedawniły się po 5 latach na mocy art. 101 § 1 pkt 4 KK, z zastrzeżeniem art. 102 § 1 KK), więc waga jest niska, a wada ma charakter porządkowy.",
+   "cytaty": [
+    {
+     "tekst": "Akcje nie mają formy dokumentu.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 328 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "dopuszcza do wydania przez spółkę dokumentów na akcje",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 589²",
+     "zgodny": true
+    },
+    {
+     "tekst": "wystawia fałszywe zaświadczenie o złożeniu dokumentu akcji uprawniającej do głosowania lub fałszywe świadectwo rejestrowe,",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 590 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "użycza innemu dokumentu akcji, która nie uprawnia jej właściciela do głosowania,",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 590 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "fałszywym zaświadczeniem o złożeniu dokumentu akcji uprawniającej do głosowania lub fałszywym świadectwem rejestrowym,",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 591 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "cudzym dokumentem akcji bez zgody właściciela,",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 591 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 6,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja prawidłowo usuwa martwe znamiona dotyczące dokumentów akcji, zachowując nadal aktualne świadectwo rejestrowe i pozostałe typy czynów, przy czym przed uchwaleniem należy jedynie zweryfikować wpływ art. 4 § 1 KK na ewentualne niezakończone postępowania o czyny sprzed marca 2021 r.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 299 § 2 KSH zawiera zamknięty katalog przesłanek egzoneracyjnych, który nie uwzględnia wyroku zakresowego TK z 12 kwietnia 2023 r. (P 5/19, przypis 4), uznającego ten przepis za niekonstytucyjny w zakresie, w jakim nie pozwala byłemu członkowi zarządu sp. z o.o. wykazać nieistnienia wierzytelności stwierdzonej orzeczeniem zapadłym w postępowaniu wszczętym po utracie przez niego funkcji. Wyrok nie został dotąd wykonany przez ustawodawcę, a jego stosowanie w praktyce zderza się z mocą wiążącą prawomocnych orzeczeń (art. 365 § 1 KPC). Ponadto analogiczny art. 300¹³² § 2 KSH dla prostej spółki akcyjnej (wobec której art. 4 § 2¹ KSH zrównuje członków zarządu z dyrektorami) powtarza konstrukcję art. 299 § 2, a formalnie nie był objęty kontrolą TK. Żaden przepis ogólny (w tym art. 2 KSH ani KPC) nie zamyka tej luki.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli egzekucja przeciwko spółce okaże się bezskuteczna, członkowie zarządu odpowiadają solidarnie za jej zobowiązania.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 299 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członek zarządu może się uwolnić od odpowiedzialności, o której mowa w § 1, jeżeli wykaże, że we właściwym czasie zgłoszono wniosek o ogłoszenie upadłości lub w tym samym czasie wydano postanowienie o otwarciu postępowania restrukturyzacyjnego albo o zatwierdzeniu układu w postępowaniu w przedmiocie zatwierdzenia układu, albo że niezgłoszenie wniosku o ogłoszenie upadłości nastąpiło nie z jego winy, albo że pomimo niezgłoszenia wniosku o ogłoszenie upadłości oraz niewydania postanowienia o otwarciu postępowania restrukturyzacyjnego albo niezatwierdzenia układu w postępowaniu w przedmiocie zatwierdzenia układu wierzyciel nie poniósł szkody.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 299 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uznany za niezgodny z Konstytucją z dniem 19 kwietnia 2023 r. w zakresie, w jakim nie przewiduje możliwości, aby pozwany były członek zarządu spółki z ograniczoną odpowiedzialnością uwolnił się od odpowiedzialności poprzez wykazanie, że wierzytelność, stwierdzona orzeczeniem, na podstawie którego wszczęto przeciwko spółce bezskuteczną egzekucję, nie istnieje, w sytuacji, w której orzeczenie zapadło w postępowaniu wszczętym po dacie utraty przez pozwanego statusu członka zarządu spółki, na podstawie wyroku Trybunału Konstytucyjnego z dnia 12 kwietnia 2023 r. sygn. akt P 5/19 (Dz. U. poz. 739).",
+     "akt": "DU/2000/1037",
+     "jednostka": "przypis 4 do art. 299 § 1 i § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do likwidatorów spółki z ograniczoną odpowiedzialnością, z wyjątkiem likwidatorów ustanowionych przez sąd, przepis art. 299 stosuje się odpowiednio.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 299¹",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Sformułowania „tytułem egzekucyjnym, na podstawie którego prowadzono bezskuteczną egzekucję” oraz „jeżeli tytuł ten wydano w postępowaniu wszczętym” wymagają doprecyzowania terminologicznego względem art. 776–777 KPC, ponieważ egzekucję prowadzi się na podstawie tytułu wykonawczego, a nie każdy tytuł egzekucyjny (np. akt notarialny czy ugoda) jest wydawany w postępowaniu.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 140.7,
+ "tokeny_wejscia": 32712,
+ "tokeny_wyjscia": 21053,
+ "wyciag": true,
+ "proby": 1
+}

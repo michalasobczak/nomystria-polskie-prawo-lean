@@ -1,0 +1,97 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1997/687",
+ "raport": "analizy/DU_1997_687.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1997_687.md": "dae1a3eaf9c5297512510a524e0e0c5e5d1936aa9d79849276a62c9d3c6c096b",
+  "dane/ustawy/1997/1997-0687-o-polskiej-agencji-prasowej.md": "d6d0ac7325a1360af1a743d5ba55c6c16e9e41ca16238487489bd5718ea245fe",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy ustawy o PAP powierzają Radzie Mediów Narodowych powoływanie i odwoływanie Zarządu oraz Rady Nadzorczej (art. 8 ust. 2, art. 9 ust. 1), ograniczają wykonywanie praw z akcji na Walnym Zgromadzeniu (art. 7 ust. 4) i odsyłają do KSH (art. 5), lecz całkowicie milczą o rozwiązaniu i likwidacji Spółki. Test falsyfikacji nie usuwa luki: wprawdzie art. 463 § 1 KSH jako przepis rozdziału o likwidacji wyłącza w tym zakresie art. 466 KSH, ale zderzenie odesłania z art. 5 z art. 2 ust. 1 ustawy o RMN (składy osobowe organów) oraz zakazem z art. 7 ust. 4 tworzy realny spór o właściwość i reprezentację Spółki, którego nie zamyka KSH, KC ani ustawa o zasadach zarządzania mieniem państwowym. Odpowiedź na kontrargument trafnie wykazuje istnienie kolizji.",
+   "cytaty": [
+    {
+     "tekst": "Do Spółki stosuje się przepisy ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2019 r. poz. 505), chyba że ustawa stanowi inaczej.",
+     "akt": "DU/1997/687",
+     "jednostka": "art. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na Walnym Zgromadzeniu wszelkie prawa z akcji Spółki są wykonywane w taki sposób, aby nie zagrażało to zdolności Spółki do wykonywania zadań określonych w art. 1.",
+     "akt": "DU/1997/687",
+     "jednostka": "art. 7 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członków Zarządu, w tym Prezesa Zarządu, powołuje i odwołuje Rada Mediów Narodowych.",
+     "akt": "DU/1997/687",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada Nadzorcza, powoływana przez Radę Mediów Narodowych, liczy 3 członków.",
+     "akt": "DU/1997/687",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzupełnienia o rozstrzygnięcie relacji rozwiązania Spółki do zakazu z art. 7 ust. 4, w wariancie A także o wyłączenie kolizji z sądowym powoływaniem i odwoływaniem likwidatorów (art. 463 § 2–3 KSH), a w wariancie B o objęcie odwoływania likwidatorów i usunięcie niezgodnego z ZTP zwrotu „niniejszej ustawy”.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy potwierdzają obie wskazane luki: art. 4 ust. 6 pkt 3 nie nazywa adresata sprawozdań kwartalnych i rocznych, a art. 4 ust. 7a używa formy bezosobowej („udostępnia się”), nie określając, czy obowiązek wobec RMN obciąża Spółkę, czy ministra, ani w jakim terminie ma zostać wykonany. Test falsyfikacji każe odróżnić obie kwestie: dla ust. 6 pkt 3 adresat (minister właściwy do spraw kultury) wynika w drodze wykładni systemowej z art. 4 ust. 4 i 7 i może być doprecyzowany w rozporządzeniu z art. 4 ust. 8. Natomiast w przypadku art. 4 ust. 7a delegacja z ust. 8 obejmuje wyłącznie tryb przyznawania i rozliczania dotacji, nie rozstrzyga więc ustawowego podziału obowiązku udostępniania dokumentów RMN; luki tej nie zamykają też art. 12 ustawy o RMN ani ustawa o finansach publicznych.",
+   "cytaty": [
+    {
+     "tekst": "składania sprawozdań kwartalnych i rocznych z realizacji zadań objętych dotacją i wykorzystania dotacji.",
+     "akt": "DU/1997/687",
+     "jednostka": "art. 4 ust. 6 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Spółka przedstawia ministrowi właściwemu do spraw kultury i ochrony dziedzictwa narodowego rozliczenie z otrzymanej dotacji.",
+     "akt": "DU/1997/687",
+     "jednostka": "art. 4 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sprawozdania, o których mowa w ust. 6 pkt 3, i rozliczenie, o którym mowa w ust. 7, udostępnia się także Radzie Mediów Narodowych.",
+     "akt": "DU/1997/687",
+     "jednostka": "art. 4 ust. 7a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw kultury i ochrony dziedzictwa narodowego w porozumieniu z ministrem właściwym do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy tryb przyznawania i rozliczania dotacji, uwzględniając w szczególności rzeczywiste koszty ponoszone przez Spółkę na cele określone w art. 1 i zakres danych, które powinny być zawarte we wniosku o udzielenie dotacji.",
+     "akt": "DU/1997/687",
+     "jednostka": "art. 4 ust. 8",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja prawidłowo usuwa obie luki, przy czym dla pełnej spójności terminologicznej w ust. 7a warto zastąpić słowo „udostępnia” wyrazem „przekazuje” oraz odnieść termin odpowiednio do złożenia sprawozdań i przedstawienia rozliczenia.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 112.2,
+ "tokeny_wejscia": 23698,
+ "tokeny_wyjscia": 16244,
+ "wyciag": false,
+ "proby": 1
+}

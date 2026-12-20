@@ -1,0 +1,48 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1999/1063",
+ "raport": "analizy/DU_1999_1063.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1999_1063.md": "cebfa757f3ab7b1daf8dcbac54b595217f5c60420c223bdedca963c1ebe2be4c",
+  "dane/ustawy/1999/1999-1063-o-zasadach-pobytu-wojsk-obcych-na-terytorium-rzeczypospolitej-polskiej-zasadach.md": "ff8ee7e31669e5b6ec18b09c3fd7ae46328cbce0408e859f8f31507f57061ed9",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy rzeczywiście przewidują w art. 11 ust. 3 wyłącznie pozytywne zakończenie trybu komisyjnego (protokół uzgadniający kwotę i decyzja o wypłacie) oraz otwierają powództwo przeciwko Skarbowi Państwa literalnie tylko „w przypadku braku porozumienia co do wysokości odszkodowania”, bez terminu załatwienia sprawy i bez regulacji odmowy co do zasady ani bezczynności. Test falsyfikacji nie zamyka luki: tryb ma charakter cywilnoprawno-ugodowy, więc KPA i PPSA nie zapewniają skargi na bezczynność, art. 417 § 1 KC nie obejmuje działań wojsk obcych niewykonujących polskiej władzy publicznej, a rozporządzenie z art. 11 ust. 4 nie może samodzielnie określać przesłanek odpowiedzialności Skarbu Państwa. Prokonstytucyjna wykładnia (art. 45 ust. 1 i art. 77 ust. 2 Konstytucji) może objąć odmowę co do zasady, lecz nie ustanawia terminu przy bezczynności. Słusznie wskazano też niespójność „osoba poszkodowana” i „podmiot poszkodowany”.",
+   "cytaty": [
+    {
+     "tekst": "przygotowuje protokół, w którym w porozumieniu z osobą poszkodowaną określa wysokość odszkodowania; na podstawie tego protokołu Minister Obrony Narodowej podejmuje decyzję o wypłaceniu odszkodowania;",
+     "akt": "DU/1999/1063",
+     "jednostka": "art. 11 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku braku porozumienia co do wysokości odszkodowania podmiot poszkodowany może skierować roszczenie przeciwko Skarbowi Państwa.",
+     "akt": "DU/1999/1063",
+     "jednostka": "art. 11 ust. 3 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzupełnienia art. 11 ust. 3 pkt 2 o kompetencję komisji do sporządzenia i doręczenia protokołu odmawiającego odszkodowania (do którego odsyła projektowany pkt 4 lit. b) oraz uregulowania wpływu 6-miesięcznego postępowania na bieg przedawnienia roszczenia.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 65.6,
+ "tokeny_wejscia": 28055,
+ "tokeny_wyjscia": 8956,
+ "wyciag": false,
+ "proby": 1
+}

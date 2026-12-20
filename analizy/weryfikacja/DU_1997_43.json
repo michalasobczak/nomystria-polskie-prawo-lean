@@ -1,0 +1,73 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1997/43",
+ "raport": "analizy/DU_1997_43.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1997_43.md": "3913a4e56a1efb86090b542743d7325c1a04c4438c011dbbfb7bb8b3d33d480a",
+  "dane/ustawy/1997/1997-0043-o-gospodarce-komunalnej.md": "4cbe3b3b0e70d08caa2fbd59b72619417026b84ea1754b6a560b0a2bdb4e48ea",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Tekst ustawy potwierdza niespójność redakcyjną i systemową. Art. 12 ust. 2 nakazuje odpowiednie stosowanie art. 11–16 ustawy o zasadach zarządzania mieniem państwowym (u.z.z.m.p.) do zbycia zarówno akcji, jak i udziałów, przy czym w u.z.z.m.p. pojęcie „akcje” obejmuje udziały (art. 2 pkt 2), a brak zgody skutkuje nieważnością (art. 16 ust. 1). Tymczasem art. 12 ust. 3 w pierwszym członie wymienia „akcje i udziały”, lecz wymóg zgody organu stanowiącego odnosi literalnie tylko do „akcji”, mimo że pozostałe przepisy ustawy konsekwentnie rozróżniają oba pojęcia. Test falsyfikacji nie wykazuje przepisu zamykającego lukę: art. 18 ust. 2 pkt 9 lit. g u.s.g. (i odpowiedniki w u.s.p. i u.s.w.) dotyczy określania ogólnych zasad, a nie zgody indywidualnej, zaś art. 58 § 1 KC jedynie potwierdza sankcję nieważności przy naruszeniu wymogu ustawowego. Rozbieżność stwarza realne ryzyko kwestionowania ważności zbycia udziałów w spółkach komunalnych.",
+   "cytaty": [
+    {
+     "tekst": "Do zbycia akcji i udziałów w spółkach, o których mowa w art. 9, stosuje się odpowiednio przepisy art. 11–16 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym.",
+     "akt": "DU/1997/43",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Akcje i udziały w spółkach, o których mowa w art. 9, zbywa przewodniczący zarządu jednostki samorządu terytorialnego, a w przypadku gminy wójt (burmistrz, prezydent miasta), przy czym zgodę na zbycie akcji należących do jednostki samorządu terytorialnego wyraża organ stanowiący tej jednostki.",
+     "akt": "DU/1997/43",
+     "jednostka": "art. 12 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie i minimalnie usuwa niejednoznaczność przez ujednolicenie brzmienia obu członów art. 12 ust. 3 z zakresem art. 12 ust. 2.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z zestawienia art. 22 ust. 1 i art. 23 ust. 2 ustawy z ustawą o gospodarce nieruchomościami (u.g.n.) oraz ustawą o finansach publicznych (u.f.p.). Art. 23 ust. 2 odwołuje się do nieistniejącego od 1998 r. „prawa zarządu gruntem”, zastąpionego trwałym zarządem (art. 43 ust. 1 i art. 199 ust. 2 u.g.n.), bez ogólnej reguły przekładającej dawną nazwę w innych ustawach. Przekształcenie wymaga likwidacji zakładu (art. 22 ust. 1, art. 16 ust. 5 u.f.p.), która wygasza trwały zarząd (art. 49 ust. 1 u.g.n.), a wyjątek z art. 49 ust. 2 dotyczy tylko jednostek bez osobowości prawnej (art. 4 pkt 10 u.g.n.), nie spółek. Brak też wskazania chwili przekształcenia i podstawy wpisu do księgi wieczystej, czego nie zamykają art. 23 ust. 1 i 3 ani art. 16 ust. 3 u.f.p.",
+   "cytaty": [
+    {
+     "tekst": "Organ stanowiący jednostki samorządu terytorialnego może, w drodze uchwały, zdecydować o likwidacji samorządowego zakładu budżetowego w celu zawiązania spółki akcyjnej albo spółki z ograniczoną odpowiedzialnością przez wniesienie na pokrycie kapitału spółki wkładu w postaci mienia samorządowego zakładu budżetowego pozostałego po jego likwidacji.",
+     "akt": "DU/1997/43",
+     "jednostka": "art. 22 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawo zarządu gruntem samorządowego zakładu budżetowego przekształconego w spółkę staje się prawem użytkowania wieczystego spółki.",
+     "akt": "DU/1997/43",
+     "jednostka": "art. 23 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja pozostawia lukę co do podmiotu trwałego zarządu między likwidacją zakładu a wpisem spółki do KRS, nie wyłącza art. 49 ust. 2 u.g.n. oraz nie reguluje okresu użytkowania wieczystego, statusu budynków ani dokumentu stanowiącego podstawę wpisu do księgi wieczystej.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 111.2,
+ "tokeny_wejscia": 26613,
+ "tokeny_wyjscia": 16757,
+ "wyciag": false,
+ "proby": 1
+}

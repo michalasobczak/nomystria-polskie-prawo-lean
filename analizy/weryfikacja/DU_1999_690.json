@@ -1,0 +1,97 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1999/690",
+ "raport": "analizy/DU_1999_690.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1999_690.md": "3b489e8a0a2cd2d917655db817fbd2f689d07cfe479a0c21a9a0b1075f600f0c",
+  "dane/ustawy/1999/1999-0690-o-doplatach-do-oprocentowania-kredytow-bankowych-udzielonych-na-usuwanie-skutkow.md": "159761a66d4946de48c318f47e8ed34a6f31dc93cbbdb37a808926ac02ae01f8",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Dostarczony tekst ustawy rzeczywiście wskazuje Prezesa Urzędu Mieszkalnictwa i Rozwoju Miast jako organ przekazujący środki na dopłaty (art. 8 ust. 1) i stronę rozliczeń z BGK w wytycznych do rozporządzenia (art. 9 pkt 1). Mimo że UMiRM został zniesiony późniejszą ustawą, bez znajomości dokładnego brzmienia aktu znoszącego ten urząd oraz późniejszych nowelizacji DU/1999/690 nie da się rozstrzygnąć, czy luka kompetencyjna realnie istnieje. Ustawy likwidujące organy centralne zawierają zazwyczaj przepisy bezpośrednio nowelizujące ustawy szczególne albo ogólną klauzulę przejęcia zadań i kompetencji przez właściwego ministra, co usuwałoby spór o właściwość i ograniczało problem do kwestii czytelności. Do oceny propozycji potrzebna jest też aktualna treść ustawy o działach administracji rządowej.",
+   "cytaty": [
+    {
+     "tekst": "Dopłaty będą dokonywane ze środków budżetowych przekazywanych przez Prezesa Urzędu Mieszkalnictwa i Rozwoju Miast na wyodrębniony rachunek w Banku Gospodarstwa Krajowego.",
+     "akt": "DU/1999/690",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zapewniając terminowość otrzymywania przez Bank Gospodarstwa Krajowego środków na dopłaty i prowizję oraz terminowość rozliczeń tego Banku z Prezesem Urzędu Mieszkalnictwa i Rozwoju Miast,",
+     "akt": "DU/1999/690",
+     "jednostka": "art. 9 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga zweryfikowania aktualnej nazwy działu w ustawie o działach administracji rządowej oraz dodania przepisu utrzymującego w mocy dotychczasowe rozporządzenie wykonawcze, ponieważ zmiana wytycznych w art. 9 pkt 1 powoduje jego utratę mocy.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 3 ust. 2 dopuszcza dopłaty do kredytów dla gmin na budowę lub zakup mieszkań komunalnych, lecz dalsze przepisy pomijają zakup. W art. 4 ust. 1 pkt 2 lit. b wskazano wyłącznie budowę, choć praktycznie łagodzi to art. 5 ust. 1 pkt 2 ograniczający kredyt z dopłatą do ceny nabycia. Istotniejsze luki występują w art. 6: utrata i zwrot dopłat za nieprzydzielenie mieszkań powodzianom dotyczą wprost tylko lokali wybudowanych (ust. 1 pkt 2), a zakaz podwójnego finansowania z ust. 4 rozciągnięto w ust. 5 wyłącznie na zakup z art. 3 ust. 1 pkt 6. Zamknięcie luki przez art. 6 ust. 1 pkt 1 jest sporne wobec zakazu wykładni per non est i sankcyjnego charakteru regulacji, a przepisy ogólne jej nie usuwają.",
+   "cytaty": [
+    {
+     "tekst": "Dopłaty mogą być stosowane do oprocentowania kredytów udzielonych gminom na budowę lub zakup mieszkań komunalnych dla osób, które w wyniku powodzi utraciły lokal lub budynek mieszkalny i nie mają możliwości ich odbudowy z własnych środków.",
+     "akt": "DU/1999/690",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "odtworzenie budynku mieszkalnego albo jego części, o której mowa w art. 3 ust. 1 pkt 3, lub budowę mieszkań komunalnych,",
+     "akt": "DU/1999/690",
+     "jednostka": "art. 4 ust. 1 pkt 2 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "kwota kredytu nie przekracza odpowiednio ceny nabycia albo wartości kosztorysowej przedsięwzięcia, o którym mowa w art. 3 ust. 1 i 2,",
+     "akt": "DU/1999/690",
+     "jednostka": "art. 5 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wybudowane przez gminę mieszkania komunalne nie zostały przydzielone osobom, które w wyniku powodzi utraciły lokal mieszkalny lub budynek mieszkalny.",
+     "akt": "DU/1999/690",
+     "jednostka": "art. 6 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dopłaty nie mogą być stosowane do oprocentowania kredytu udzielonego na roboty, o których mowa w art. 3 ust. 1 i 2,",
+     "akt": "DU/1999/690",
+     "jednostka": "art. 6 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepis ust. 4 stosuje się odpowiednio w przypadku kredytu na zakup lokalu mieszkalnego albo budynku mieszkalnego, o którym mowa w art. 3 ust. 1 pkt 6.",
+     "akt": "DU/1999/690",
+     "jednostka": "art. 6 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 6,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie usuwa wszystkie trzy niespójności w przepisach merytorycznych, warto jednak rozważyć dodanie przepisu przejściowego wyłączającego stosowanie rozszerzonych przesłanek utraty dopłat do kredytów udzielonych przed wejściem w życie nowelizacji.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 121.4,
+ "tokeny_wejscia": 22702,
+ "tokeny_wyjscia": 17638,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,178 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2000/1099",
+ "raport": "analizy/DU_2000_1099.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_2000_1099.md": "03cb105c48c9262d4b93cb86c557ba4d17e9563de7b174060fba39a10a0042b2",
+  "dane/ustawy/2000/2000-1099-o-gieldach-towarowych.md": "f7e25a377140f1a30bd178718861cb5a286e8bc53d7d1b361f351af5b5284dfc",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "werdykty": {
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wszystkie trzy wskazane przepisy rzeczywiście zawierają martwe odesłania do uchylonych jednostek redakcyjnych: art. 15 ust. 7 odsyła do uchylonego art. 15 ust. 1, art. 53 ust. 1 pkt 4 do uchylonego art. 53 ust. 1 pkt 2a, a art. 38f ust. 3 do art. 73a ust. 5 ustawy o obrocie instrumentami finansowymi, którego uchylenie potwierdza przypis 5. Żaden inny przepis ustawy ani prawa powszechnego nie usuwa tych odesłań z tekstu prawnego. Ponieważ pozostałe człony odesłań zachowują skuteczność, a odesłanie do przepisu uchylonego jest bezprzedmiotowe, wada ma charakter wyłącznie redakcyjno-porządkowy i nie wywołuje negatywnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Art. 15. 1. (uchylony)",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w zakresie niezbędnym do realizacji zadań określonych w ust. 1",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 15 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do działalności, o której mowa w ust. 2, przepisy art. 73 ust. 4–5e i 5g–6a, art. 73a ust. 5",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 38f ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) osoby pozostające z podmiotami, o których mowa w pkt 2a",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 53 ust. 1 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie usuwa wszystkie trzy martwe odesłania, choć przed uchwaleniem pkt 2 należy potwierdzić, czy normy z uchylonego art. 73a ust. 5 ustawy o obrocie instrumentami finansowymi nie przeniesiono do innej jednostki.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Kolizja w obrębie art. 9 wynika wprost z tekstu ustawy. Art. 9 ust. 2 w zw. z art. 2 pkt 3 i art. 5 ust. 3a dopuszcza jako strony transakcji giełdowych podmioty niebędące członkami giełdy z art. 9 ust. 3, w szczególności zleceniodawców (art. 2 pkt 3 lit. b), podmioty uczestniczące w obrocie transgranicznym w ramach łączenia rynków (art. 2 pkt 3 lit. c), izby rozrachunkowe, Krajowy Depozyt, zagraniczne giełdy i izby oraz samą spółkę prowadzącą giełdę w celu rozliczeń. Tymczasem art. 9 ust. 10 obwarowuje sankcją nieważności każdą transakcję dokonaną przez podmioty inne niż określone w ust. 3. Ani ustawa, ani Kodeks cywilny nie zawierają reguły usuwającej tę sprzeczność, a argument o rozróżnieniu „dokonania” transakcji od bycia stroną nie ratuje m.in. podmiotów z art. 2 pkt 3 lit. c.",
+   "cytaty": [
+    {
+     "tekst": "Z zastrzeżeniem art. 5 ust. 3a, stronami transakcji giełdowych mogą być wyłącznie podmioty, o których mowa w art. 2 pkt 3, oraz giełdowa izba rozrachunkowa, Krajowy Depozyt Papierów Wartościowych S.A.",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 9 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "c) inne podmioty uprawnione do uczestniczenia w obrocie transgranicznym w ramach łączenia rynków;",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 2 pkt 3 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "10. Transakcja giełdowa dokonana przez podmioty inne niż określone w ust. 3 lub z naruszeniem ust. 6–9 jest nieważna.",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 9 ust. 10",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zastąpienie odesłania zwrotem „inne niż określone w ust. 2 i 3 oraz w art. 5 ust. 3a” jest redakcyjnie nadmiarowe wobec ust. 3 i pomija ograniczenie celowe z art. 5 ust. 3a, dlatego lepiej odnieść sankcję do transakcji zawartej z naruszeniem art. 5 ust. 3a lub art. 9 ust. 2, 3 lub 6–9.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa wymaga zezwolenia ministra na prowadzenie giełdowej izby rozrachunkowej (art. 14 ust. 1), ale art. 25 w zakresie nadzoru odsyła wyłącznie do art. 22 i 23, pomijając art. 24 dotyczący cofnięcia zezwolenia i nałożenia kary pieniężnej (który odnosi się tylko do spółki prowadzącej giełdę). Luki nie zamykają przepisy KPA (art. 145 i 156 dotyczą wyłącznie wad pierwotnych decyzji, art. 155 wymaga zgody strony, a art. 163 odsyła do przepisów szczególnych), ustawa o nadzorze nad rynkiem kapitałowym (która w art. 37 zakłada wręcz możliwość cofnięcia zezwolenia izbie, lecz sama nie tworzy podstawy jego cofnięcia ani ogólnej kary za naruszenie ustawy) ani odpowiedzialność karna z art. 57. Luka dotyczy izb działających na podstawie zezwolenia z art. 14 (nie obejmuje podmiotów z art. 18).",
+   "cytaty": [
+    {
+     "tekst": "Art. 14. 1. Prowadzenie giełdowej izby rozrachunkowej wymaga zezwolenia, które wydaje minister właściwy do spraw gospodarki na wniosek spółki zaopiniowany przez Komisję.",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 24. 1. Minister właściwy do spraw gospodarki, na wniosek Komisji, może cofnąć zezwolenie na prowadzenie giełdy, w przypadku gdy spółka prowadząca giełdę:",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 24 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 25. W zakresie nadzoru nad działalnością giełdowych izb rozrachunkowych stosuje się przepisy art. 22 i 23.",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 25",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Ze względu na standard określoności surowych sankcji administracyjnych zamiast „odpowiedniego stosowania” art. 24 (odnoszącego się do prowadzenia giełdy i zasad uczciwego obrotu) należy sformułować wprost przesłanki cofnięcia zezwolenia i karania giełdowej izby rozrachunkowej.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada jest oczywista i wynika bezpośrednio z zestawienia art. 61 ust. 2 z art. 39 ust. 2 oraz art. 42 ust. 2. Art. 61 ust. 2 penalizuje jako wykroczenie (art. 61 ust. 5) nieprzekazanie kopii dokumentów lub nośników informacji albo nieudzielenie wyjaśnień wbrew obowiązkowi m.in. z art. 39 ust. 2, podczas gdy art. 39 ust. 2 zawiera jedynie wykaz załączników do wniosku o zezwolenie. Odpowiednikiem art. 22 ust. 2 dla towarowych domów maklerskich jest art. 42 ust. 2 (analogicznie do art. 61 ust. 1, który poprawnie zestawia art. 22 ust. 1 z art. 42 ust. 1). Zakaz wykładni rozszerzającej na niekorzyść sprawcy (art. 42 ust. 1 Konstytucji, art. 1 § 1 Kodeksu wykroczeń) uniemożliwia pociągnięcie osoby fizycznej do odpowiedzialności za naruszenie art. 42 ust. 2, a sankcje administracyjne wobec samej spółki (art. 43) tej luki nie zastępują.",
+   "cytaty": [
+    {
+     "tekst": "2. Tej samej karze podlega, kto działając w imieniu lub w interesie osoby prawnej wbrew obowiązkowi, o którym mowa w art. 22 ust. 2, art. 25 w związku z art. 22 ust. 2 oraz art. 39 ust. 2, nie przekazuje niezwłocznie kopii dokumentów lub innych nośników informacji albo nie udziela wyjaśnień.",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 61 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Do wniosku dołącza się:",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 39 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Na żądanie Komisji lub jej upoważnionego przedstawiciela towarowy dom maklerski jest obowiązany do niezwłocznego sporządzenia i przekazania kopii dokumentów i innych nośników informacji oraz do udzielenia pisemnych lub ustnych wyjaśnień.",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 42 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie i w minimalnym zakresie naprawia błędne odesłanie w przepisie wykroczeniowym, przywracając symetrię z art. 61 ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  },
+  "Z5": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niespójność redakcyjna między art. 51a ust. 1 a ust. 4 rzeczywiście występuje w tekście ustawy: ust. 1 nakłada obowiązek przekazania zgłoszenia zarówno Prezesowi URE, jak i Agencji do spraw Współpracy Organów Regulacji Energetyki (ACER), natomiast ust. 4 dosłownie zakazuje informowania o fakcie i treści zgłoszenia podmiotów innych niż Prezes URE, przewidując wyjątek wyłącznie dla obowiązków z „innych ustaw”. Żaden inny przepis tej ustawy nie koryguje brzmienia ust. 4. W praktyce jednak wada nie wywołuje skutków dla adresatów, gdyż wykładnia systemowo-celowościowa w połączeniu z bezpośrednim stosowaniem i pierwszeństwem rozporządzenia (UE) nr 1227/2011 (art. 91 ust. 3 Konstytucji) wyklucza uznanie zgłoszenia do ACER za naruszenie zakazu z ust. 4.",
+   "cytaty": [
+    {
+     "tekst": "przekazania Prezesowi Urzędu Regulacji Energetyki i Agencji do spraw Współpracy Organów Regulacji Energetyki informacji o każdym uzasadnionym podejrzeniu manipulacji na rynku lub próby manipulacji na rynku",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 51a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "4. Podmiot wykonujący obowiązek, o którym mowa w ust. 1, zarówno o fakcie dokonania zgłoszenia, jak i jego treści, nie może informować podmiotów innych niż Prezes Urzędu Regulacji Energetyki, w szczególności osób, na których rachunek transakcje przeprowadzono, lub podmiotów powiązanych z tymi osobami, z wyłączeniem przypadków, w których obowiązek przekazania tych informacji wynika z przepisów innych ustaw.",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 51a ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zmiana w ust. 4 jest zasadna (warto przy tym objąć wyjątkiem także obowiązki wynikające z prawa UE), natomiast pkt 1 jest wadliwy systemowo, ponieważ polska ustawa nie powinna przyznawać agencji UE (ACER) uprawnienia proceduralnego do żądania pisemnego potwierdzenia.",
+   "oznaczenie_w_zapytaniu": "Z5"
+  }
+ },
+ "czas_s": 150.5,
+ "tokeny_wejscia": 57159,
+ "tokeny_wyjscia": 23171,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,79 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1997/254",
+ "raport": "analizy/DU_1997_254.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1997_254.md": "c62730eb72d5300d014800fb9f489f9dc26a87286ebced6380615a5b2f92a643",
+  "dane/ustawy/1997/1997-0254-o-stosunku-panstwa-do-kosciola-zielonoswiatkowego-w-rzeczypospolitej-polskiej.md": "7af98d937446a09cde0d065a26c7c9f81b46d229cf6741363bba1fa275c0c858",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 10 zawiera rzeczywistą niespójność wewnętrzną: zdanie pierwsze nakazuje zasięgnięcie opinii ministra, co wskazuje na formę niewiążącą, natomiast zdanie drugie łączy brak zastrzeżeń z fikcją wyrażenia zgody, sugerując charakter wiążący i możliwość zablokowania utworzenia jednostki za granicą. Ponadto termin 60 dni liczony jest od daty powiadomienia, choć zdanie pierwsze nie przewiduje powiadomienia ani nie rozstrzyga, czy decyduje data wysłania, czy doręczenia. Żaden inny przepis ustawy (w tym art. 1 ust. 2 i art. 6) ani przepisy ogólne (art. 25 ust. 3 Konstytucji RP, KPA) nie usuwają tej dwuznaczności tekstowej, a prokonstytucyjna wykładnia nie zastępuje jasnego brzmienia przepisu.",
+   "cytaty": [
+    {
+     "tekst": "Przed utworzeniem jednostki organizacyjnej Kościoła poza granicami Rzeczypospolitej Polskiej Naczelna Rada Kościoła zasięga opinii Ministra Spraw Wewnętrznych i Administracji",
+     "akt": "DU/1997/254",
+     "jednostka": "art. 10 zdanie pierwsze",
+     "zgodny": true
+    },
+    {
+     "tekst": "Niezgłoszenie zastrzeżeń w terminie 60 dni od daty powiadomienia uważa się za wyrażenie zgody.",
+     "akt": "DU/1997/254",
+     "jednostka": "art. 10 zdanie drugie",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W propozycji użyto niepełnej, niezgodnej z ustawą o działach administracji rządowej nazwy organu – zamiast „ministra właściwego do spraw wyznań religijnych” należy wpisać „ministra właściwego do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych”.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 17 ust. 2 chroni absolwentów teologii przez dwa lata przygotowań do ordynacji przed powołaniem do „przeszkolenia wojskowego”, tj. instytucji zniesionej jeszcze pod rządami dawnej ustawy o powszechnym obowiązku obrony i nieznanej obowiązującej ustawie z dnia 11 marca 2022 r. o obronie Ojczyzny. W obecnym stanie prawnym absolwent po kwalifikacji wojskowej nie korzysta już z odroczenia na czas nauki (art. 17 ust. 1 ustawy; art. 158 ust. 1 pkt 6 ustawy o obronie Ojczyzny) ani jeszcze z ochrony przysługującej duchownym (art. 17 ust. 3 ustawy; art. 168 ust. 1 ustawy o obronie Ojczyzny), a katalog wyłączeń z ćwiczeń wojskowych pasywnej rezerwy (art. 248 ust. 5) nie obejmuje kandydatów do ordynacji. Ochrona z art. 17 ust. 2 stała się więc normą pustą, a wykładnia celowościowa wyjątków od obowiązku obrony jest zawodna.",
+   "cytaty": [
+    {
+     "tekst": "Nie powołuje się absolwentów studiów, o których mowa w ust. 1, do odbywania przeszkolenia wojskowego w okresie przygotowań do ordynacji w ciągu dwóch lat od zakończenia studiów.",
+     "akt": "DU/1997/254",
+     "jednostka": "art. 17 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Studenci teologii otrzymują na czas studiów odroczenie odbywania zasadniczej służby wojskowej",
+     "akt": "DU/1997/254",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ordynowani duchowni są przenoszeni do rezerwy i nie odbywają ćwiczeń wojskowych w czasie pokoju.",
+     "akt": "DU/1997/254",
+     "jednostka": "art. 17 ust. 3 zdanie pierwsze",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie zastępuje nieistniejącą instytucję pojęciami ustawy o obronie Ojczyzny i ogranicza zwolnienie do czasu pokoju, choć dla pełnej spójności terminologicznej w obrębie art. 17 warto byłoby równolegle doprecyzować także ust. 1 przez wskazanie „obowiązkowej zasadniczej służby wojskowej”.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 100.0,
+ "tokeny_wejscia": 28731,
+ "tokeny_wyjscia": 14218,
+ "wyciag": false,
+ "proby": 1
+}

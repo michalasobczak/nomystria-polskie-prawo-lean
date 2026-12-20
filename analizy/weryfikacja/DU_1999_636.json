@@ -1,0 +1,91 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1999/636",
+ "raport": "analizy/DU_1999_636.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1999_636.md": "5339e438cf94f69d0b76150c9f4e9cefa2c37611e98b6ea5f25096b4491cc60f",
+  "dane/ustawy/1999/1999-0636-o-swiadczeniach-pienieznych-z-ubezpieczenia-spolecznego-w-razie-choroby-i-macier.md": "348f50b5e83ace0b80ec7fb3c4a0ecf7685b5985de8e3830a143b4c14388d84a",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z zestawienia art. 54 ust. 3 oraz art. 60 ust. 4 i 5 ustawy. Art. 60 ust. 5 poddaje decyzje z art. 54 przepisom KPA na równi z decyzjami o cofnięciu lub wygaśnięciu upoważnienia (art. 60 ust. 1–2a), jednak art. 60 ust. 4 przyznaje wniosek o ponowne rozpatrzenie sprawy do Prezesa ZUS wyłącznie od decyzji z ust. 1–2a. Przepisy ogólne nie zamykają tej luki jednoznacznie: art. 66 ust. 2 ustawy o systemie ubezpieczeń społecznych wyłącza nadzór ministra nad sprawami indywidualnymi ZUS (co podważa zastosowanie art. 17 pkt 3 i art. 127 § 2 KPA), art. 127 § 3 KPA nie obejmuje ZUS bez przepisu szczególnego, a art. 83 ust. 2 u.s.u.s. w zw. z art. 476 § 2 KPC dotyczy spraw z zakresu ubezpieczeń społecznych, do których ustawodawca nie zaliczył analogicznych decyzji z art. 60 ust. 1–2a.",
+   "cytaty": [
+    {
+     "tekst": "Upoważnienia, o którym mowa w ust. 1, Zakład Ubezpieczeń Społecznych udziela w formie decyzji.",
+     "akt": "DU/1999/636",
+     "jednostka": "art. 54 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od decyzji, o której mowa w ust. 1–2a, stronie przysługuje prawo do wniesienia wniosku do Prezesa Zakładu Ubezpieczeń Społecznych o ponowne rozpatrzenie sprawy, na zasadach dotyczących decyzji wydanej w pierwszej instancji przez ministra.",
+     "akt": "DU/1999/636",
+     "jednostka": "art. 60 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do decyzji, o których mowa w ust. 1–2a i art. 54, stosuje się przepisy Kodeksu postępowania administracyjnego.",
+     "akt": "DU/1999/636",
+     "jednostka": "art. 60 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie ujednolica tryb zaskarżenia decyzji z art. 54 z decyzjami z art. 60 ust. 1–2a i wyłącza art. 83 ust. 2 u.s.u.s., choć warto dodatkowo w art. 54 ust. 3 wprost wymienić decyzję o odmowie udzielenia upoważnienia.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Zgodnie z art. 61 ust. 1 pkt 1 i art. 3 pkt 2 zasiłki wypłacają również płatnicy składek niebędący pracodawcami w rozumieniu art. 3 KP (np. zleceniodawcy zgłaszający powyżej 20 ubezpieczonych). Mimo to art. 59 ust. 11 nakazuje przesłać kopię decyzji o braku prawa do zasiłku wyłącznie pracodawcy ubezpieczonego, choć w innych jednostkach tego samego artykułu ustawa konsekwentnie posługuje się pojęciem płatnika składek (np. art. 59 ust. 9c i 9e). W przypadku z art. 59 ust. 6 (uniemożliwienie badania) nie wystawia się zaświadczenia lekarza orzecznika z ust. 8, więc decyzja z ust. 10 jest jedyną podstawą informacji o utracie ważności zwolnienia. Ani przepisy KPA (płatnik nie jest stroną tej decyzji), ani późniejsze mechanizmy zwrotu nienależnych świadczeń (art. 66 ust. 2, art. 84 u.s.u.s.) nie zamykają tej luki.",
+   "cytaty": [
+    {
+     "tekst": "Kopię decyzji, o której mowa w ust. 10, Zakład Ubezpieczeń Społecznych przesyła pracodawcy ubezpieczonego, którego ta decyzja dotyczy.",
+     "akt": "DU/1999/636",
+     "jednostka": "art. 59 ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "płatnicy składek na ubezpieczenie chorobowe, którzy zgłaszają do ubezpieczenia chorobowego powyżej 20 ubezpieczonych, z zastrzeżeniem pkt 2 lit. d;",
+     "akt": "DU/1999/636",
+     "jednostka": "art. 61 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie uniemożliwienia badania lub niedostarczenia posiadanych wyników badań w terminie, o którym mowa w ust. 5, zaświadczenie lekarskie traci ważność od dnia następującego po tym terminie.",
+     "akt": "DU/1999/636",
+     "jednostka": "art. 59 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zaświadczenie, o którym mowa w ust. 8, jest udostępniane płatnikowi składek na zasadach określonych dla zaświadczenia lekarskiego.",
+     "akt": "DU/1999/636",
+     "jednostka": "art. 59 ust. 9c",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Sformułowanie „przesyła (...), a jeżeli (...) posiada profil (...), udostępnia” nie przesądza jasno, że udostępnienie na profilu zastępuje wysyłkę, a ponadto pomija przypadki płatnika składek na własne ubezpieczenia oraz decyzji dotyczących okresu po ustaniu tytułu ubezpieczenia.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 123.3,
+ "tokeny_wejscia": 58783,
+ "tokeny_wyjscia": 19012,
+ "wyciag": false,
+ "proby": 1
+}

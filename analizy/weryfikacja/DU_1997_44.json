@@ -1,0 +1,166 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1997/44",
+ "raport": "analizy/DU_1997_44.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1997_44.md": "1d18e4375f21e4dfdadb06e3bf3635a227a6048729907619fa5d53480a0a6c35",
+  "dane/ustawy/1997/1997-0044-o-portach-i-przystaniach-morskich.md": "bf86cf3deca75ca77f696b06390a653b50358cce92dcc0d57538a8234933bebe",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "werdykty": {
+  "Z5": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 3 ust. 2c rzeczywiście odsyła do przepisów całego rozdziału 2, a jednocześnie wyłącza „ust. 2 oraz ust. 4 pkt 2”, czyli jednostki redakcyjne występujące w art. 3, nie zaś w rozdziale. Rozdział 2 obejmuje m.in. art. 3b–4c dotyczące zupełnie innych instytucji (statusu podmiotu dominującego, pierwokupu, trwałego zarządu), które nie dotyczą wniosku z art. 3 ust. 2b. Żaden przepis ustawy ani ogólny nie usuwa tej niespójności redakcyjnej. Klauzula „stosuje się odpowiednio” oraz kontekst wniosku z ust. 2b pozwalają jednak w praktyce bez trudu ograniczyć odesłanie do art. 3, stąd wada ma charakter czysto redakcyjny i niską wagę.",
+   "cytaty": [
+    {
+     "tekst": "Do złożenia wniosku dotyczącego zgody, o której mowa w ust. 2a, uprawniony jest podmiot zarządzający.",
+     "akt": "DU/1997/44",
+     "jednostka": "art. 3 ust. 2b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wniosku, o którym mowa w ust. 2b, stosuje się odpowiednio przepisy niniejszego rozdziału, z wyjątkiem ust. 2 oraz ust. 4 pkt 2.",
+     "akt": "DU/1997/44",
+     "jednostka": "art. 3 ust. 2c",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Zastąpienie wyrazów „niniejszego rozdziału” wyrazami „niniejszego artykułu” dokładnie usuwa wadę bez naruszania zakresu art. 3a, który odnosi się wprost do art. 3 ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynikająca z zestawienia art. 4 ust. 2 i art. 4 ust. 5 jest trafna: prawo Skarbu Państwa powstaje dopiero w razie nieskorzystania z praw przez podmiot zarządzający, lecz termin 6 miesięcy dotyczy łącznie wszystkich uprawnionych i brak jest obowiązku wcześniejszego oświadczenia się przez podmiot zarządzający. Jeśli podmiot zarządzający milczy do końca terminu, prawo Skarbu Państwa wygasa w chwili, gdy dopiero mogłoby się zaktualizować; analogiczny problem dotyczy pierwszeństwa jednostek MON z art. 4 ust. 3a. Ani art. 110 u.g.n. (przez art. 4 ust. 7), ani art. 598 § 2 KC nie dzielą łącznego terminu. Nietrafna jest natomiast poboczna teza znaleziska o art. 4 ust. 3d, gdyż tam termin 3 miesięcy dla Skarbu Państwa biegnie od odrębnego wezwania syndyka po bezskutecznym upływie terminu pierwszego uprawnionego.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku nieskorzystania z praw określonych w ust. 1 przez podmiot zarządzający portem lub przystanią morską prawo to przysługuje Skarbowi Państwa.",
+     "akt": "DU/1997/44",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Termin 6 miesięcy dotyczy łącznie wszystkich uprawnionych podmiotów.",
+     "akt": "DU/1997/44",
+     "jednostka": "art. 4 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy uprawniony nie skorzysta z przysługującego mu prawa albo syndykowi w wyznaczonym terminie nie zostanie doręczone oświadczenie w tej sprawie, przepis ust. 2 stosuje się odpowiednio, przy czym Skarb Państwa może złożyć oświadczenie w formie aktu notarialnego o skorzystaniu z przysługującego mu prawa w terminie 3 miesięcy od dnia doręczenia przez syndyka wezwania.",
+     "akt": "DU/1997/44",
+     "jednostka": "art. 4 ust. 3d",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja nie uwzględnia pierwszeństwa jednostek podległych lub nadzorowanych przez MON z art. 4 ust. 3a przed podmiotem zarządzającym i gminą, nie wskazuje organu reprezentującego Skarb Państwa do doręczenia wypisu ani sposobu powiadomienia Skarbu Państwa o dacie rozpoczęcia i upływu terminu pierwszego uprawnionego.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 4 ust. 3b rzeczywiście pomija termin, formę i adresata oświadczenia o wykonaniu praw z art. 4 ust. 1 w egzekucji sądowej, skutek bezczynności oraz wstrzymanie terminu zapłaty ceny licytacyjnej z art. 967 KPC. Wyraźny kontrast z art. 4 ust. 3c i 3d (3 miesiące) oraz ust. 5 (6 miesięcy od wypisu aktu notarialnego, którego w licytacji sądowej brak) tworzy realną niepewność. Odesłanie z art. 4 ust. 7 do u.g.n. dotyczy czynności prawnych i prowadzi do art. 110 ust. 2 u.g.n. opartego na zawiadomieniu o umowie sprzedaży, a art. 598 § 2 KC ani u.g.n. nie wstrzymują terminu z art. 967 KPC; z kolei art. 1069 § 1 KPC obejmuje wyłącznie nieruchomości rolne. Brakuje też odniesienia do uprawnionych z ust. 2, 3 i 3a.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku gdy prawo własności lub użytkowania wieczystego nieruchomości położonej w granicach portu lub przystani morskiej, lub udział w takim prawie, jest przedmiotem egzekucji sądowej, postanowienie o przybiciu po jego uprawomocnieniu się sąd doręcza uprawnionemu do wykonania praw określonych w ust. 1. W przypadku gdy uprawniony wykona swoje prawo, sąd uchyla postanowienie o przybiciu i udziela przybicia na rzecz uprawnionego.",
+     "akt": "DU/1997/44",
+     "jednostka": "art. 4 ust. 3b",
+     "zgodny": true
+    },
+    {
+     "tekst": "W zakresie nieuregulowanym w ustawie do czynności prawnych, o których mowa w ust. 1–6 oraz art. 4a, stosuje się odpowiednio przepisy ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2023 r. poz. 344 i 1113).",
+     "akt": "DU/1997/44",
+     "jednostka": "art. 4 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja słusznie wprowadza termin i zawieszenie biegu terminu z art. 967 KPC, lecz pomija uprawnionych z art. 4 ust. 3 (gminę) i ust. 3a (jednostki MON), nie określa formy oświadczenia ani sposobu poinformowania Skarbu Państwa o dacie doręczenia przybicia i bezskutecznym upływie terminu pierwszego uprawnionego.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Zarówno art. 3b ust. 1, jak i art. 3c ust. 1 posługują się wewnętrznie sprzecznym określeniem „jednostki organizacyjnej nieposiadającej zdolności prawnej, której ustawa przyznaje zdolność prawną”, zamiast poprawnego zwrotu „nieposiadającej osobowości prawnej” użytego w art. 3b ust. 2 i odpowiadającego art. 33[1] § 1 KC. Żaden przepis ustawy nie usuwa tej sprzeczności językowej. Choć wykładnia systemowa i celowościowa (zwłaszcza art. 3b ust. 2 pkt 3 mówiący o spółce osobowej) pozwala w praktyce na korektę tej oczywistej omyłki, to wada dotyczy zakresu obowiązku administracyjnego obwarowanego sankcją nieważności uchwał i czynności reprezentacji (art. 3b ust. 6–8, art. 3c ust. 3), co stwarza zbędne ryzyko sporów co do stosowania tych przepisów wobec spółek osobowych.",
+   "cytaty": [
+    {
+     "tekst": "względem osoby prawnej lub jednostki organizacyjnej nieposiadającej zdolności prawnej, której ustawa przyznaje zdolność prawną, będącej użytkownikiem wieczystym lub współużytkownikiem wieczystym nieruchomości położonych w granicach portów i przystani morskich.",
+     "akt": "DU/1997/44",
+     "jednostka": "art. 3b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Status podmiotu dominującego, o którym mowa w ust. 1, posiada osoba fizyczna, osoba prawna lub jednostka organizacyjna nieposiadająca osobowości prawnej, której ustawa przyznaje zdolność prawną, która:",
+     "akt": "DU/1997/44",
+     "jednostka": "art. 3b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "względem osoby prawnej lub jednostki organizacyjnej nieposiadającej zdolności prawnej, której ustawa przyznaje zdolność prawną",
+     "akt": "DU/1997/44",
+     "jednostka": "art. 3c ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowana zamiana jednego wyrazu w obu przepisach w pełni przywraca spójność z art. 3b ust. 2 oraz art. 33[1] § 1 KC.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wskazana kolizja jest rzeczywista: w małych portach i przystaniach bez powołanego podmiotu zarządzającego, gdzie większość gruntów należy do Skarbu Państwa, art. 25 ust. 2 (i analogicznie art. 23a ust. 2) przekazuje zadania i uprawnienia podmiotu zarządzającego dyrektorowi urzędu morskiego (co pośrednio obejmuje art. 4 ust. 1, jak potwierdza art. 25 ust. 5), podczas gdy art. 4 ust. 3 przyznaje prawo pierwokupu gminie położenia nieruchomości i jednocześnie pomija prawo pierwszeństwa z art. 4 ust. 1 pkt 2. Reguła lex specialis nie rozstrzyga kolizji jednoznacznie, ponieważ oba przepisy krzyżują się zakresowo, a art. 4 ust. 4 przewiduje sankcję bezwzględnej nieważności umowy. Niejasne pozostaje też stosowanie subsydiarnego prawa Skarbu Państwa z art. 4 ust. 2, gdy zadania wykonuje organ Skarbu Państwa.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku niepowołania podmiotu zarządzającego portem lub przystanią morską prawo pierwokupu przysługuje gminie właściwej ze względu na położenie nieruchomości.",
+     "akt": "DU/1997/44",
+     "jednostka": "art. 4 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "zadania i uprawnienia podmiotu zarządzającego wykonuje właściwy dyrektor urzędu morskiego.",
+     "akt": "DU/1997/44",
+     "jednostka": "art. 25 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "z tym że w przypadku powierzenia zadań i uprawnień podmiotu zarządzającego koncesjonariuszowi lub partnerowi prywatnemu uprawnienia, o których mowa w art. 4 ust. 1 oraz art. 4a, przysługują odpowiednio gminie lub Skarbowi Państwa.",
+     "akt": "DU/1997/44",
+     "jednostka": "art. 25 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja błędnie przypisuje cywilnoprawne prawa z art. 4 ust. 1 dyrektorowi urzędu morskiego zamiast Skarbowi Państwa reprezentowanemu przez tego dyrektora (wbrew art. 25 ust. 5), uzależnia stosowanie art. 23a ust. 2 wyłącznie od niepowołania podmiotu zarządzającego oraz pomija prawo pierwszeństwa dla „pozostałych przypadków”.",
+   "oznaczenie_w_zapytaniu": "Z5"
+  }
+ },
+ "czas_s": 129.2,
+ "tokeny_wejscia": 41088,
+ "tokeny_wyjscia": 19473,
+ "wyciag": false,
+ "proby": 1
+}

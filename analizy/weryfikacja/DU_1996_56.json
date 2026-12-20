@@ -1,0 +1,54 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1996/56",
+ "raport": "analizy/DU_1996_56.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1996_56.md": "6de4d613bca794e58c5e26475e1a0eaaa2e3ea4440f7850193f04c4b7edd0a85",
+  "dane/ustawy/1996/1996-0056-o-urzedzie-ministra-obrony-narodowej.md": "6e49766ada3e822fd51035d2213e2a09318678fbdac06a30aeff88fa66d291dd",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy ustawy z 1995 r. rzeczywiście pomijają Wojska Obrony Cyberprzestrzeni: art. 5 ust. 1 wymienia jako bezpośrednio podległych MON tylko Szefa SG WP i Dowódcę WOT, art. 8 ust. 1 pkt 1 wyłącza spod dowodzenia Szefa SG WP wyłącznie WOT, a art. 7a ust. 2 nie odsyła do tego wyłączenia. W świetle art. 15 ust. 4 pkt 2 i art. 23 ust. 1 pkt 1 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny WOC wchodzą w skład Sił Zbrojnych, lecz ich dowódca podlega bezpośrednio MON. Jest to rzeczywista niespójność międzyustawowa, choć w praktyce kolizję usuwają reguły lex posterior i lex specialis oraz zwierzchność MON z art. 9 ust. 2 ustawy o urzędzie MON. Z tego powodu waga niska jest zgodna, a wada ma charakter czysto porządkowy bez realnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "dowodzenie Siłami Zbrojnymi, z wyłączeniem Wojsk Obrony Terytorialnej – do czasu osiągnięcia pełnej zdolności do działania przez Wojska Obrony Terytorialnej;",
+     "akt": "DU/1996/56",
+     "jednostka": "art. 8 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Szef Sztabu Generalnego Wojska Polskiego do czasu mianowania Naczelnego Dowódcy Sił Zbrojnych i przejęcia przez niego dowodzenia dowodzi Siłami Zbrojnymi przy pomocy dowódców rodzajów Sił Zbrojnych.",
+     "akt": "DU/1996/56",
+     "jednostka": "art. 7a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W stosunku do osób pełniących czynną służbę wojskową, w tym Szefa Sztabu Generalnego Wojska Polskiego, decyzje Ministra Obrony Narodowej mają moc rozkazu wojskowego.",
+     "akt": "DU/1996/56",
+     "jednostka": "art. 9 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja pozostawia w art. 8 ust. 1 pkt 1 zamknięty katalog wyłączeń, nadal pomijając m.in. Żandarmerię Wojskową (wchodzącą w skład Sił Zbrojnych i podległą MON na podstawie art. 5 ust. 2) oraz inne podmioty bezpośrednio podległe Ministrowi, dlatego zamiast dopisywać pojedyncze komponenty lepiej dodać ogólną klauzulę odsyłającą do odrębnych ustaw.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 155.0,
+ "tokeny_wejscia": 22298,
+ "tokeny_wyjscia": 23479,
+ "wyciag": false,
+ "proby": 1
+}

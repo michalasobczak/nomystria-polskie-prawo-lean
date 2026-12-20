@@ -1,0 +1,60 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1996/722",
+ "raport": "analizy/DU_1996_722.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1996_722.md": "16194621f085786f240d723de981ceb6df3a9e02a71669ef01259aa150657b6e",
+  "dane/ustawy/1996/1996-0722-o-obowiazkowych-egzemplarzach-bibliotecznych.md": "252e52e7690ade01da5af9604269266961b80aa4c85ad897f40a168e4777f582",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy i nie usuwają jej przepisy ogólne. Art. 3 ust. 1 wiąże pojęcie „egzemplarze obowiązkowe” z publikacjami przekazywanymi uprawnionym bibliotekom (art. 5 ust. 1–3), podczas gdy art. 6 zobowiązuje producenta do przekazania „egzemplarza kopii filmu”, bez tej nazwy i bez odesłania do art. 3 ust. 1 ani 5. Choć zakaz wykładni per non est broniłby objęcia kopii filmu sankcją z art. 8 ust. 1, w prawie represyjnym (art. 42 ust. 1 Konstytucji) taka nieścisłość budzi zastrzeżenia. Przede wszystkim jednak brakuje terminu przekazania dla fabularnych filmów telewizyjnych: delegacja z art. 3 ust. 5 dotyczy wyłącznie bibliotek, a termin z art. 30 ustawy o kinematografii ich nie obejmuje (art. 4 ust. 1 tej ustawy). Ponadto art. 6 i art. 30 dublują się przy filmach kinowych bez reguły kolizyjnej, czego KPA, KC ani KW nie zamykają.",
+   "cytaty": [
+    {
+     "tekst": "Wydawca, który udostępnia publicznie egzemplarze publikacji na obszarze Rzeczypospolitej Polskiej lub za granicą, obowiązany jest do nieodpłatnego przekazania uprawnionym bibliotekom liczby egzemplarzy publikacji (egzemplarze obowiązkowe), określonej w art. 5 ust. 1–3.",
+     "akt": "DU/1996/722",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wykaz bibliotek uprawnionych do otrzymywania egzemplarzy obowiązkowych poszczególnych rodzajów publikacji oraz zasady i tryb ich przekazywania.",
+     "akt": "DU/1996/722",
+     "jednostka": "art. 3 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "przekazuje się po jednym egzemplarzu kopii filmu kinowego i telewizyjnego. Obowiązek ten ciąży na producencie filmu. Przepisy art. 2 ust. 1 oraz art. 3 ust. 2 i 4 stosuje się odpowiednio.",
+     "akt": "DU/1996/722",
+     "jednostka": "art. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto uchyla się od obowiązku przekazania uprawnionej bibliotece lub państwowej instytucji kultury wyspecjalizowanej w zakresie ochrony narodowego dziedzictwa kulturalnego w dziedzinie kinematografii, o której mowa w art. 28 ust. 1 ustawy z dnia 30 czerwca 2005 r. o kinematografii, egzemplarza obowiązkowego, podlega karze grzywny.",
+     "akt": "DU/1996/722",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Kierunek zmiany usuwa wszystkie trzy wady, ale projekt wymaga dodania adresu publikacyjnego ustawy o kinematografii w art. 6 ust. 1, przepisów przejściowych dla filmów już ukończonych i przepisu o wejściu w życie oraz doprecyzowania momentu rozpoczęcia rozpowszechniania przy emisji telewizyjnej.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 61.5,
+ "tokeny_wejscia": 21517,
+ "tokeny_wyjscia": 8941,
+ "wyciag": false,
+ "proby": 1
+}

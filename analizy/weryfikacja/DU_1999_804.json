@@ -1,0 +1,85 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1999/804",
+ "raport": "analizy/DU_1999_804.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1999_804.md": "da7f7cb1b6dc6467f28aab875cd6be666ffa0d25e2cd8a9e85f59b7977843b77",
+  "dane/ustawy/1999/1999-0804-o-szczegolnych-zasadach-warunkach-i-trybie-mianowania-na-wyzsze-stopnie-wojskowe.md": "3163e968a9987345cdfe3bded1e5aaed3457b21bccd58797f48010af3cb1aee6",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z art. 3 ust. 2 i 3 ustawy: mimo obligatoryjnego charakteru mianowania (art. 1 ust. 1) przepis reguluje wyłącznie pozytywne przekazanie wniosku Ministrowi Obrony Narodowej, pomijając formę odmowy przez Szefa UdSKiOR, obowiązek zawiadomienia wnioskodawcy oraz jakiekolwiek terminy załatwienia sprawy. Art. 3 ust. 3 nie wskazuje też organu wzywającego ani kryterium wyboru między zwrotem wniosku a jego merytorycznym rozpatrzeniem. Luki nie zamykają przepisy ogólne: odesłanie z art. 4 do ustawy o obronie Ojczyzny nie określa trybu weryfikacji przez Szefa UdSKiOR, a art. 122 ust. 2 pkt 1 tej ustawy wyłącza tryb odwoławczy i skargę do sądu w sprawach mianowania. KPA nie ma tu wprost zastosowania z uwagi na brak formy decyzji, zaś dopuszczalność skargi z art. 3 § 2 pkt 4 PPSA pozostaje sporna i nie usuwa braku terminów ani rygorów.",
+   "cytaty": [
+    {
+     "tekst": "Wnioski o mianowanie żołnierza składa się do Szefa Urzędu do Spraw Kombatantów i Osób Represjonowanych, który po sprawdzeniu, czy odpowiadają one warunkom określonym w ustawie, przedstawia je Ministrowi Obrony Narodowej.",
+     "akt": "DU/1999/804",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli wniosek nie zawiera niezbędnych danych, które mogą mieć wpływ na mianowanie na odpowiedni stopień wojskowy, wzywa się wnioskodawcę do uzupełnienia wniosku w terminie 3 miesięcy pod rygorem zwrotu wniosku lub rozpatrzenia go z uwzględnieniem wyłącznie danych w nim zawartych.",
+     "akt": "DU/1999/804",
+     "jednostka": "art. 3 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nieuregulowanych mają zastosowanie przepisy ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2025 r. poz. 825, 1014 i 1080 oraz z 2026 r. poz. 26 i 426).",
+     "akt": "DU/1999/804",
+     "jednostka": "art. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga doprecyzowania startu terminu 30 dni po bezskutecznym upływie terminu na uzupełnienie, określenia statusu strony (gdy wnioskodawcą jest organ, np. szef WCR), wyraźnego wyłączenia art. 122 ust. 2 pkt 1 ustawy o obronie Ojczyzny dla decyzji odmownej oraz uregulowania uprawnienia Ministra Obrony Narodowej w razie stwierdzenia niespełnienia warunków mimo przedstawienia wniosku.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wewnętrzna niespójność wynika bezpośrednio z tekstu ustawy: art. 3 ust. 1 pkt 2 posługuje się aktualną nazwą „wojskowych centrów rekrutacji”, podczas gdy stanowiący część ustawy załącznik (art. 3 ust. 4) w pkt 4 nadal odsyła do zniesionych „WSzW i WKU”. Przepisy przejściowe ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (art. 777 ust. 3 i art. 782) przekształcają WKU w WCR, a WSzW w jedno Centralne Wojskowe Centrum Rekrutacji oraz przenoszą zadania organów, co pozwala wypełnić pole w drodze wykładni, lecz nie zmienia brzmienia ustawowego wzoru ani nie tworzy odpowiednika „WSzW właściwego dla miejsca zamieszkania”. Z uwagi na czysto informacyjny i porządkowy charakter uchybienia waga niska jest zgodna, a sama wada jest nieistotna dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "szefów wojskowych centrów rekrutacji właściwych ze względu na miejsce stałego pobytu żołnierza lub jego czasowego pobytu trwającego ponad trzy miesiące – w odniesieniu do żołnierzy nienależących do żadnej organizacji kombatanckiej;",
+     "akt": "DU/1999/804",
+     "jednostka": "art. 3 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wzór wniosku o mianowanie żołnierza stanowi załącznik do ustawy.",
+     "akt": "DU/1999/804",
+     "jednostka": "art. 3 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "4. Adres zamieszkania i WSzW i WKU właściwe dla miejsca zamieszkania",
+     "akt": "DU/1999/804",
+     "jednostka": "załącznik pkt 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie ujednolica nazewnictwo z art. 3 ust. 1 pkt 2, choć przy nowelizacji wzoru dokumentu warto rozważyć nadanie nowego brzmienia całemu załącznikowi po weryfikacji jego układu w tekście jednolitym.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 75.8,
+ "tokeny_wejscia": 22436,
+ "tokeny_wyjscia": 11154,
+ "wyciag": false,
+ "proby": 1
+}

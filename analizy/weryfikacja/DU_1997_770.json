@@ -1,0 +1,91 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1997/770",
+ "raport": "analizy/DU_1997_770.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1997_770.md": "34e38ead301d0458bc9249ce484b7e7abcdd433affa2fc5c96ec9add1d4b0980",
+  "dane/ustawy/1997/1997-0770-przepisy-wprowadzajace-ustawe-o-krajowym-rejestrze-sadowym.md": "09cf35dc527fd0b061cb301b3f48b71db952c7e02392e987e1eedd25514b53af",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy: art. 1a ust. 2 i 3 wyznaczają terminy oraz treść obowiązków przez odesłanie do „ustawy, o której mowa w ust. 1”, podczas gdy art. 1a ust. 1 jest uchylony. Żaden inny przepis ustawy ani przepis ogólny nie usuwa tego martwego odesłania. Choć opis znaleziska mylnie sugeruje, że sam art. 1a odsyła w innych miejscach do art. 1 (czynią to inne artykuły ustawy, a uchylony ust. 1 dotyczył odrębnej ustawy), nie podważa to istnienia wady. Wykładnia historyczna pozwala odtworzyć dawne brzmienie, lecz nie usuwa błędu z obowiązującego tekstu. Ponieważ obowiązki z 2001 r. są wyczerpane, niska waga jest trafna, a wada nieistotna dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Art. 1a. 1. (uchylony).",
+     "akt": "DU/1997/770",
+     "jednostka": "art. 1a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoby fizyczne, które do dnia 31 grudnia 2000 r. wykonywały działalność gospodarczą nieobjętą obowiązkiem ewidencjonowania, są obowiązane w terminie 6 miesięcy od dnia wejścia w życie ustawy, o której mowa w ust. 1, zgłosić wykonywanie tej działalności do ewidencji działalności gospodarczej.",
+     "akt": "DU/1997/770",
+     "jednostka": "art. 1a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoby fizyczne, które do dnia 31 grudnia 2000 r. wykonywały działalność gospodarczą jako wspólnicy spółek cywilnych, są obowiązane w terminie 3 miesięcy od dnia wejścia w życie ustawy, o której mowa w ust. 1, dostosować formę wykonywanej działalności do wymogów tej ustawy.",
+     "akt": "DU/1997/770",
+     "jednostka": "art. 1a ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Uchylenie wyczerpanego art. 1a usuwa martwe odesłanie bez naruszania skutków z 2001 r., wymaga jedynie uzupełnienia prawidłowego adresu publikacyjnego ustawy oraz przepisu o wejściu w życie w razie samodzielnego uchwalania.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy i stanowi rzeczywistą lukę po wyroku TK P 13/18. Wskutek utraty mocy art. 9 ust. 2b zdania trzeciego prawa wspólników, członków spółdzielni i innych uprawnionych do majątku likwidacyjnego nie wygasły, podczas gdy Skarb Państwa nadal nabywa mienie na podstawie art. 9 ust. 2b zdania pierwszego. Ustawa nie określa jednak treści, trybu, terminu ani kolejności dochodzenia tych praw. Ponadto art. 9 ust. 2i ogranicza przesłanki zaświadczenia starosty i wykreślenia użytkowania wieczystego do roszczeń wierzycieli z ust. 2c. Luki nie zamykają przepisy ogólne: art. 25e ustawy o KRS dotyczy podmiotów wykreślonych z KRS (a jego roczny termin upłynąłby przed wyrokiem TK), art. 405 KC napotyka ważną podstawę nabycia z ust. 2b, zaś art. 417¹ KC daje tylko roszczenie odszkodowawcze i nie zmienia art. 9 ust. 2i.",
+   "cytaty": [
+    {
+     "tekst": "Z dniem 1 stycznia 2016 r. Skarb Państwa nabywa nieodpłatnie z mocy prawa mienie podmiotów, o których mowa w ust. 2a. Skarb Państwa ponosi odpowiedzialność z nabytego mienia za zobowiązania podmiotów, o których mowa w ust. 2a.",
+     "akt": "DU/1997/770",
+     "jednostka": "art. 9 ust. 2b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zdanie trzecie utraciło moc z dniem 17 grudnia 2019 r. na podstawie wyroku TK z dnia 11 grudnia 2019 r. sygn. akt P 13/18 (Dz. U. poz. 2421).",
+     "akt": "DU/1997/770",
+     "jednostka": "przypis 1 do art. 9 ust. 2b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Roszczenia wierzycieli podmiotów, o których mowa w ust. 2a, wygasają, jeżeli nie będą dochodzone przeciwko Skarbowi Państwa w terminie roku od chwili nabycia mienia przez Skarb Państwa.",
+     "akt": "DU/1997/770",
+     "jednostka": "art. 9 ust. 2c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli nie ma praw obciążających użytkowanie wieczyste lub prawa takie wygasły ani nie zostało wszczęte postępowanie w celu dochodzenia lub zaspokojenia roszczeń określonych w ust. 2c, Skarb Państwa może złożyć wniosek o wykreślenie prawa użytkowania wieczystego z księgi wieczystej. Do wniosku należy dołączyć zaświadczenie starosty o wygaśnięciu lub nieistnieniu praw obciążających użytkowanie wieczyste oraz o nieistnieniu lub wygaśnięciu roszczeń określonych w ust. 2c.",
+     "akt": "DU/1997/770",
+     "jednostka": "art. 9 ust. 2i",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga określenia biegu terminu dla nabyć następujących po wejściu w życie nowelizacji (art. 9 ust. 2a zdanie drugie), rozstrzygnięcia wyboru między wydaniem mienia a zapłatą wartości oraz trybu realizacji roszczeń pojedynczych uprawnionych, a także dostosowania art. 9 ust. 2j i 2k oraz formalnego usunięcia zdania trzeciego w ust. 2b.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 92.3,
+ "tokeny_wejscia": 48150,
+ "tokeny_wyjscia": 13887,
+ "wyciag": false,
+ "proby": 1
+}

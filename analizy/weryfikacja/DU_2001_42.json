@@ -1,0 +1,153 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2001/42",
+ "raport": "analizy/DU_2001_42.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_2001_42.md": "aada055425f4371377577186442b7d5694b4c13c3f369c45ca21e05fe6c1773e",
+  "dane/ustawy/2001/2001-0042-o-samorzadach-zawodowych-architektow-oraz-inzynierow-budownictwa.md": "3cd61c37a2419e8c7a73151f8155e86bad331ed47523746fba08c21d1bdb2aec",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przytoczone przepisy potwierdzają istnienie luki proceduralnej. Art. 29 ust. 6 i 7 przyznają wskazanym podmiotom uprawnienie do żądania zwołania Nadzwyczajnego Krajowego Zjazdu Izby w terminie 2 miesięcy, lecz ustawa nie przewiduje żadnego mechanizmu zastępczego ani sankcji w razie bierności Krajowej Rady Izby. Na szczeblu okręgowym odpowiedni mechanizm istnieje (art. 33 pkt 16), natomiast na szczeblu krajowym go brak. Żaden przepis ogólny nie zamyka tej luki: art. 12 ust. 2 i art. 40 ust. 2 dotyczą zaskarżania uchwał, a nie bezczynności; art. 11 ust. 1 wyklucza stosowanie KPA do spraw organizacyjnych; art. 42 § 1 KC nie ma zastosowania przy obsadzonym organie, a statut nie może przełamać ustawowej kompetencji z art. 29 ust. 6 ani nadać uprawnień ministrowi.",
+   "cytaty": [
+    {
+     "tekst": "Nadzwyczajny Krajowy Zjazd Izby zwołuje Krajowa Rada Izby z własnej inicjatywy lub na wniosek Krajowej Komisji Rewizyjnej, co najmniej 1/3 ogólnej liczby członków okręgowych rad izb, co najmniej 1/5 wszystkich członków okręgowych izb albo ministra właściwego do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa.",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 29 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nadzwyczajny Krajowy Zjazd Izby powinien być zwołany w terminie 2 miesięcy od dnia wpływu wniosku o zwołanie zjazdu.",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 29 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa może zaskarżyć, w terminie 30 dni od dnia otrzymania, uchwały organów okręgowych izb do właściwych organów Krajowych Izb, a uchwały organów Krajowych Izb do sądu administracyjnego.",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzupełnienia o tryb zawiadomienia ministra (gdy wnioskodawcą był inny podmiot niż minister) oraz o termin, w jakim minister powinien zwołać zjazd.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 19 ust. 2 pkt 3 i art. 42 ust. 3 regulują przesłanki i tryb zawieszenia w prawach członka, także z przyczyn niedyscyplinarnych (zaległe składki, wniosek członka), co skutkuje ustawowym zakazem wykonywania zawodu (art. 43 ust. 3). Ustawa nie określa jednak przesłanek, formy ani terminu ustania tego zawieszenia, w przeciwieństwie do ponownego wpisu po skreśleniu (art. 42 ust. 2a). Dodatkowo art. 43 ust. 1 uzależnia odzyskanie praw wyborczych od zatarcia kary zawieszenia, która przy zawieszeniu z art. 42 ust. 3 pkt 3 i 4 w ogóle nie występuje. Luki tej nie zamykają art. 154 KPA (tryb uznaniowy) ani akty wewnętrzne izb, ponieważ ograniczenia wykonywania zawodu wymagają regulacji ustawowej (art. 65 ust. 1 Konstytucji).",
+   "cytaty": [
+    {
+     "tekst": "zawieszenia w prawach członka, w terminie 30 dni od dnia powzięcia wiadomości o zaistnieniu zdarzenia, o którym mowa w art. 42 ust. 3 pkt 1, 3 albo 4.",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 19 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członkowi izby zawieszonemu w prawach członka izby, do czasu zatarcia kary zawieszenia w prawach członka, nie przysługuje czynne i bierne prawo wyborcze.",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 43 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zawieszenie w prawach członka izby powoduje zakaz wykonywania samodzielnych funkcji technicznych w budownictwie, o których mowa w art. 12 ust. 1 pkt 1–5 ustawy – Prawo budowlane, na okres zawieszenia.",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 43 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 42 ust. 4 pkt 1 pomija wymóg złożenia egzaminu powiązany z karą z art. 96 ust. 1 pkt 3 Prawa budowlanego, a art. 19 ust. 2 pkt 4 odsyła do całego art. 42 ust. 4 zamiast wyłącznie do przypadków wymagających uchwały, przy jednoczesnym pominięciu ust. 3 pkt 2 oraz braku dostosowania art. 19 ust. 5.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wszystkie wskazane braki wynikają z ustawy. Tytuł rzeczoznawcy nadaje się na czas określony (art. 8b ust. 2) członkowi izby (art. 8b ust. 1 pkt 3), a wpis na listę warunkuje podjęcie czynności (art. 8b ust. 3). Zamknięty katalog skreśleń (art. 8b ust. 5) obejmuje jednak tylko decyzję o pozbawieniu tytułu i śmierć, pomijając upływ ważności tytułu, a art. 8b ust. 4 nie uwzględnia utraty członkostwa ani kary dyscyplinarnej skreślenia z izby. Na liście (art. 8c ust. 1) brakuje też okresu ważności tytułu. Ponadto art. 36 ust. 1 pkt 3 daje Krajowej Komisji Kwalifikacyjnej wyłącznie kompetencję do nadania tytułu, bez wskazania organu pozbawiającego go (art. 20 KPA), a art. 162 § 1 pkt 1 KPA nie wypełnia przesłanki z art. 8b ust. 5 pkt 1.",
+   "cytaty": [
+    {
+     "tekst": "Właściwy organ samorządu zawodowego, na wniosek zainteresowanego, orzeka, w drodze decyzji, o nadaniu tytułu rzeczoznawcy budowlanego, określając zakres rzeczoznawstwa oraz okres do kiedy tytuł zachowuje ważność.",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 8b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "na podstawie ostatecznej decyzji o pozbawieniu tytułu rzeczoznawcy budowlanego;",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 8b ust. 5 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w razie śmierci rzeczoznawcy.",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 8b ust. 5 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wydaje decyzje w sprawie nadania tytułu rzeczoznawcy budowlanego;",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 36 ust. 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W art. 8b ust. 4 pkt 4 lepiej wskazać utratę członkostwa w izbie (aby uniknąć skutku przy zmianie okręgowej izby), a zmiana w art. 8c ust. 2 na „pkt 1, 5–9a i 10–13” jest zbędna, ponieważ zakres „5–13” już obejmuje pkt 9a.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka wynika bezpośrednio z tekstu ustawy. Art. 37 ust. 1 pkt 2 przekazuje Krajowemu Sądowi Dyscyplinarnemu w pierwszej instancji sprawy dyscyplinarne członków organów Krajowej Izby i okręgowych izb, lecz art. 38 pkt 1 i art. 47 ust. 2 wyznaczają Krajowego Rzecznika Odpowiedzialności Zawodowej jako oskarżyciela przed tym sądem wyłącznie w sprawach członków organów Krajowej Izby. Okręgowy rzecznik ma natomiast legitymację przed okręgowym sądem dyscyplinarnym (art. 47 ust. 2), a gdy sam jest obwiniony (art. 14 ust. 1 pkt 6), nawet rozszerzająca wykładnia art. 26 pkt 1 zawodzi. Nadto art. 54 ust. 1 i 2 adresują katalog kar oraz uprawnienie do przesłuchiwania świadków i biegłych wyłącznie do okręgowego sądu dyscyplinarnego. Rozporządzenie z art. 56 nie może rozszerzać ustawowych kompetencji oskarżyciela ani katalogu kar (art. 92 ust. 1 i art. 42 ust. 1 Konstytucji).",
+   "cytaty": [
+    {
+     "tekst": "rozpatruje jako sąd pierwszej instancji sprawy członków organów Krajowej Izby i okręgowych izb z zakresu odpowiedzialności dyscyplinarnej oraz z zakresu odpowiedzialności zawodowej członków izb architektów oraz inżynierów budownictwa;",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 37 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Oskarżycielem w postępowaniu dyscyplinarnym przed okręgowym sądem dyscyplinarnym jest okręgowy rzecznik odpowiedzialności zawodowej, a przed Krajowym Sądem Dyscyplinarnym w sprawach członków organów Krajowej Izby – Krajowy Rzecznik Odpowiedzialności Zawodowej.",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 47 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Okręgowy sąd dyscyplinarny w sprawach dyscyplinarnych może orzekać następujące kary:",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 54 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie usuwa obie luki, warto jedynie w art. 26 pkt 1 wyraźnie wyłączyć sprawy należące do Krajowego Rzecznika oraz w art. 47 ust. 2 użyć wprost sformułowania „w sprawach członków organów Krajowej Izby i okręgowych izb” zamiast odesłania do art. 37 ust. 1 pkt 2 obejmującego też odpowiedzialność zawodową.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 161.9,
+ "tokeny_wejscia": 43744,
+ "tokeny_wyjscia": 25140,
+ "wyciag": false,
+ "proby": 1
+}
