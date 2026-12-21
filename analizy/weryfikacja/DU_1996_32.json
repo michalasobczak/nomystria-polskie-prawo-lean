@@ -1,0 +1,110 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1996/32",
+ "raport": "analizy/DU_1996_32.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1996_32.md": "6360dca03c7c1f7d18be3bcda1ec22cef5293cb8ae46aee2cb84f14b5f9594bf",
+  "dane/ustawy/1996/1996-0032-o-pomocy-panstwa-w-splacie-niektorych-kredytow-mieszkaniowych-udzielaniu-premii.md": "b3692999306ae13797633b497a2a6d0dbd7426b86b3103a1a4e844e76e446892",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 3 ust. 5 rzeczywiście ogranicza termin na uzupełnienie braków formalnych do 30 dni od dnia złożenia wniosku, bez określenia terminu na jego weryfikację i wezwanie przez bank oraz bez minimalnego czasu dla wnioskodawcy. Po upływie tego terminu przepis nakazuje zwrot wniosku bez rozpatrzenia, co w połączeniu z 90-dniowym terminem zawitym z art. 3 ust. 4 grozi utratą premii z przyczyn leżących po stronie banku. W ustawie brak przepisu korygującego ten mechanizm. KPA nie ma zastosowania do banku, a ogólne normy KC (art. 354, art. 471 KC) nie przedłużają ustawowego terminu ani nie chronią, gdy bank bez zawinionej zwłoki wezwie pod koniec 30-dniowego okna, pozostawiając wnioskodawcy jedynie kilka dni na zdobycie dokumentów.",
+   "cytaty": [
+    {
+     "tekst": "Z zastrzeżeniem art. 3d ust. 3, warunkiem wypłaty premii gwarancyjnej jest złożenie przez właściciela książeczki mieszkaniowej wniosku o jej likwidację i wypłatę premii gwarancyjnej w terminie 90 dni od dnia dokonania czynności wymienionej w ust. 1.",
+     "akt": "DU/1996/32",
+     "jednostka": "art. 3 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku nienależytego udokumentowania wniosku, bank, o którym mowa w ust. 3, wyznacza termin na uzupełnienie dokumentów, nie dłuższy niż 30 dni, licząc od dnia złożenia wniosku. Po upływie tego terminu bank zwraca wniosek bez rozpatrzenia.",
+     "akt": "DU/1996/32",
+     "jednostka": "art. 3 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie usuwa wadę, choć warto dodatkowo doprecyzować sposób doręczania wezwania przez bank oraz skutek ewentualnego przekroczenia 14-dniowego terminu instrukcyjnego na wysłanie wezwania.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "W ustawie rzeczywiście istnieje luka co do losu zwróconej równowartości premii po upływie 6-miesięcznego okresu z art. 3a ust. 5 i 5a albo gdy ponowna wypłata jest wyłączona na podstawie art. 3a ust. 6. Art. 3a ust. 7 reguluje przechowywanie środków na nieoprocentowanym rachunku jedynie do upływu terminu, a ustawa nie wskazuje wprost adresata zwrotu, terminu ani trybu przekazania środków przez bank do budżetu państwa czy potrącenia z refundacją z art. 3c ust. 1. Fakultatywna umowa z art. 3c ust. 2 nie zamyka tej luki ustawowej (art. 216 ust. 1 Konstytucji), a przepisy ogólne KC i ustawy o finansach publicznych nie określają procedury tego rozliczenia. Choć z art. 3a ust. 5 i 5a a contrario wynika brak prawa właściciela do ponownej wypłaty po terminie, luka po stronie rozliczeń banku z budżetem pozostaje.",
+   "cytaty": [
+    {
+     "tekst": "Ponowna wypłata premii gwarancyjnej, przekazanie tej premii wskazanemu inwestorowi albo wskazanej instytucji ustawowo upoważnionej do udzielania kredytów, zgodnie z ust. 5 lub 5a, mogą być dokonane tylko raz, w wysokości równowartości premii gwarancyjnej zwróconej na zasadach określonych w ust. 3 i 4 lub w ust. 3a i 4a.",
+     "akt": "DU/1996/32",
+     "jednostka": "art. 3a ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do czasu upływu terminu, o którym mowa w ust. 5 lub 5a, zwrócona równowartość przekazanej premii gwarancyjnej jest przechowywana na nieoprocentowanym rachunku bankowym w banku, o którym mowa w art. 3 ust. 3.",
+     "akt": "DU/1996/32",
+     "jednostka": "art. 3a ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa, minister właściwy do spraw finansów publicznych oraz bank, o którym mowa w art. 3 ust. 3, mogą, w drodze umowy, określić okresy rozliczeniowe, terminy przekazywania środków oraz terminy rozliczeń z tytułu refundacji wypłaconych premii gwarancyjnych.",
+     "akt": "DU/1996/32",
+     "jednostka": "art. 3c ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Uzależnienie wygaśnięcia prawa od niedokonania samej wypłaty w 6-miesięcznym terminie (zamiast niespełnienia warunków lub niezłożenia wniosku) pozbawia premii wnioskodawców z wnioskiem w toku, a alternatywa między pomniejszeniem wniosku o refundację w 30 dni a przelewem jest nieprecyzyjna.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Brzmienie art. 3e ust. 2 zd. 2 jest bezwarunkowe i nakazuje liczyć 90-dniowy termin z art. 3 ust. 4 od 1 stycznia roku następującego po roku rejestracji książeczki, bez zastrzeżenia, że dotyczy to wyłącznie czynności dokonanych przed tą datą. Jednocześnie art. 3 ust. 4 zastrzega jedynie art. 3d ust. 3, pomijając art. 3e ust. 2, mimo że sam ustawodawca w analogicznym art. 3d ust. 3 wyraźnie ograniczył przesunięcie terminu do czynności dokonanych przed uzyskaniem uprawnienia. Żaden inny przepis ustawy ani przepis ogólny nie usuwa tej wady redakcyjno-logicznej. Choć wykładnia systemowa (w zw. z art. 3 ust. 1, który wiąże prawo do premii z dokonaniem czynności) i celowościowa silnie przemawiają przeciwko literalnemu odczytaniu przepisu, wada wynika wprost z tekstu i rodzi ryzyko sporów z bankiem.",
+   "cytaty": [
+    {
+     "tekst": "Uprawnienie do złożenia wniosku o likwidację książeczki mieszkaniowej i wypłatę premii gwarancyjnej właściciel książeczki mieszkaniowej uzyskuje w dniu 1 stycznia roku następującego po roku rejestracji tej książeczki. Termin, o którym mowa w art. 3 ust. 4, liczony jest od dnia uzyskania tego uprawnienia.",
+     "akt": "DU/1996/32",
+     "jednostka": "art. 3e ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z zastrzeżeniem art. 3d ust. 3, warunkiem wypłaty premii gwarancyjnej jest złożenie przez właściciela książeczki mieszkaniowej wniosku o jej likwidację i wypłatę premii gwarancyjnej w terminie 90 dni od dnia dokonania czynności wymienionej w ust. 1.",
+     "akt": "DU/1996/32",
+     "jednostka": "art. 3 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, gdy czynność uprawniająca do uzyskania premii gwarancyjnej na podstawie art. 3 ust. 1 pkt 11 i 12 została dokonana po dniu 1 kwietnia 2009 r., a przed uzyskaniem przez właściciela książeczki mieszkaniowej uprawnienia do złożenia wniosku o likwidację książeczki mieszkaniowej i wypłatę premii gwarancyjnej zgodnie z ust. 1",
+     "akt": "DU/1996/32",
+     "jednostka": "art. 3d ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowane brzmienie art. 3e ust. 2 zd. 2 nie wprowadza dolnej granicy czasowej dla wcześniejszych czynności, przez co mogłoby reaktywować 90-dniowy termin dla czynności dokonanych wiele lat przed rejestracją książeczki.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 97.9,
+ "tokeny_wejscia": 37226,
+ "tokeny_wyjscia": 14455,
+ "wyciag": false,
+ "proby": 1
+}

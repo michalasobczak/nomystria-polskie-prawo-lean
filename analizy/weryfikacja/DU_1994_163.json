@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1994/163",
+ "raport": "analizy/DU_1994_163.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1994_163.md": "584d034675407d456a0a8b68d7ad02ed229001cb6eb97c52b20749750d754eda",
+  "dane/ustawy/1994/1994-0163-o-zakladowym-funduszu-swiadczen-socjalnych.md": "bd9d28e962c13183f00a7d1f631e9e2c8cf7cc95ce889b73acbbb63bfde0439c",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy: art. 5 ust. 8a i art. 6 ust. 2 odsyłają do pominiętych w tekście jednolitym przepisów zmieniających (art. 13 i 14), przy czym art. 14 nowelizował nieobowiązującą ustawę z 12 września 1990 r. o szkolnictwie wyższym. Mimo dostosowania art. 5 ust. 8 pkt 1 w 2018 r. ustawodawca pozostawił nieaktualne odesłania w art. 5 ust. 8a i art. 6 ust. 2. Przepisy szczególne (art. 53 ust. 3 i 5 Karty Nauczyciela oraz art. 144 ust. 4 i 7 Prawa o szkolnictwie wyższym i nauce) zapewniają wprawdzie jedność funduszu i odpowiednie stosowanie ustawy o ZFŚS, ale nie usuwają wadliwych odesłań z tekstu art. 5 ust. 8a i art. 6 ust. 2 (tworząc odesłanie zwrotne). Ponieważ w praktyce przepisy szczególne eliminują realne skutki dla adresatów, wada ma charakter porządkowy, a waga średnia jest zawyżona.",
+   "cytaty": [
+    {
+     "tekst": "uczelni publicznych działających na podstawie przepisów o szkolnictwie wyższym i nauce;",
+     "akt": "DU/1994/163",
+     "jednostka": "art. 5 ust. 8 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odpisy i zwiększenia, o których mowa w art. 5, 13[^3] i 14[^4], u pracodawcy tworzą jeden Fundusz.",
+     "akt": "DU/1994/163",
+     "jednostka": "art. 5 ust. 8a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Równowartość dokonanych odpisów i zwiększeń naliczonych zgodnie z art. 5,",
+     "akt": "DU/1994/163",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "133) i 144) na dany rok kalendarzowy pracodawca przekazuje na rachunek bankowy Funduszu w terminie do dnia 30 września tego roku",
+     "akt": "DU/1994/163",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 14. (pominięty)",
+     "akt": "DU/1994/163",
+     "jednostka": "art. 14",
+     "zgodny": true
+    },
+    {
+     "tekst": "Artykuł 14 zawiera zmiany do ustawy z dnia 12 września 1990 r. o szkolnictwie wyższym.",
+     "akt": "DU/1994/163",
+     "jednostka": "przypis 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 6,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja zawiera niezweryfikowane statyczne adresy publikacyjne z 2026 r., niezręczną składnię w art. 6 ust. 2 oraz nie rozstrzyga relacji nowych odesłań do majowej raty 75% z końcowej części art. 6 ust. 2.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy i nie jest zamykana przepisami ogólnymi. Art. 3 ust. 3a obejmuje wyłącznie pracodawców z ust. 3 nieobjętych układem zbiorowym pracy i niezobowiązanych do wydania regulaminu wynagradzania, zaś art. 3 ust. 3b dotyczy wyłącznie zatrudniających co najmniej 50 pracowników. Poza obydwoma przepisami pozostają pracodawcy zatrudniający poniżej 50 pracowników (i poniżej 50 etatów), którzy są objęci układem zbiorowym albo obowiązani do wydania regulaminu wynagradzania na wniosek związku zawodowego (art. 77² § 1² Kodeksu pracy). Ponadto zdanie drugie art. 3 ust. 3b odwołuje się do „takich pracodawców” ze zdania pierwszego (objętych układem zbiorowym), u których jednocześnie pracownicy nie są objęci układem zbiorowym, co tworzy sprzeczność redakcyjno-logiczną i literalnie pomija pracodawców bez układu. Luka ma znaczenie dla obowiązków informacyjnych pracodawcy i odpowiedzialności z art. 12a.",
+   "cytaty": [
+    {
+     "tekst": "Pracodawcy, o których mowa w ust. 3, nieobjęci układem zbiorowym pracy oraz niezobowiązani do wydania regulaminu wynagradzania, informacje w sprawie nietworzenia Funduszu i niewypłacania świadczenia urlopowego przekazują pracownikom w pierwszym miesiącu danego roku kalendarzowego, w sposób przyjęty u danego pracodawcy.",
+     "akt": "DU/1994/163",
+     "jednostka": "art. 3 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "U pracodawców, o których mowa w ust. 3, zatrudniających co najmniej 50 pracowników, objętych układem zbiorowym pracy, postanowienia w sprawie nietworzenia Funduszu i niewypłacania świadczenia urlopowego zawiera się w układzie zbiorowym pracy. Jeżeli u takich pracodawców pracownicy nie są objęci układem zbiorowym pracy, postanowienia w sprawie nietworzenia Funduszu i niewypłacania świadczenia urlopowego zawiera się w regulaminie wynagradzania; art. 4 ust. 3 stosuje się odpowiednio.",
+     "akt": "DU/1994/163",
+     "jednostka": "art. 3 ust. 3b",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja błędnie nakłada na samego pracodawcę obowiązek „zamieszczania” postanowień w układzie zbiorowym pracy zamiast zachować bezosobową formułę „zawiera się”, gdyż układ jest aktem dwustronnym.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z brzmienia ustawy. Art. 3 ust. 3 określa swoją grupę wyłącznie kryterium zatrudnienia poniżej 50 etatów, bez zastrzeżenia ust. 1c i 2, przez co literalnie obejmuje także pracodawców zobowiązanych do tworzenia Funduszu na wniosek związku zawodowego (art. 3 ust. 1c) oraz małe jednostki budżetowe i samorządowe zakłady budżetowe (art. 3 ust. 2). Art. 6 ust. 2a zwalnia zaś całą kategorię z art. 3 ust. 3 z terminów przekazania odpisu (art. 6 ust. 2) i obowiązku odrębnego rachunku bankowego (art. 12 ust. 1). Wykładnia systemowa (odwołująca się do słów „mogą tworzyć” w ust. 3 oraz wyodrębnienia ust. 1c i 2 w art. 6a ust. 1a) przemawia za wyłączeniem funduszy obowiązkowych, jednak nie usuwa niejasności tekstu, istotnej dla wymagalności roszczeń z art. 8 ust. 3 i określoności czynu z art. 12a (art. 42 ust. 1 Konstytucji).",
+   "cytaty": [
+    {
+     "tekst": "Pracodawcy zatrudniający według stanu na dzień 1 stycznia danego roku, co najmniej 20 i mniej niż 50 pracowników w przeliczeniu na pełne etaty, tworzą Fundusz na wniosek zakładowej organizacji związkowej.",
+     "akt": "DU/1994/163",
+     "jednostka": "art. 3 ust. 1c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracodawcy prowadzący działalność w formie jednostek budżetowych i samorządowych zakładów budżetowych tworzą Fundusz, bez względu na liczbę zatrudnianych pracowników.",
+     "akt": "DU/1994/163",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracodawcy zatrudniający według stanu na dzień 1 stycznia danego roku mniej niż 50 pracowników w przeliczeniu na pełne etaty mogą tworzyć Fundusz do wysokości i na zasadach określonych w art. 5 lub mogą wypłacać świadczenie urlopowe, o którym mowa w ust. 4–6.",
+     "akt": "DU/1994/163",
+     "jednostka": "art. 3 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisów ust. 2 oraz art. 12 ust. 1 nie stosuje się do pracodawców, o których mowa w art. 3 ust. 3.",
+     "akt": "DU/1994/163",
+     "jednostka": "art. 6 ust. 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto, będąc pracodawcą lub będąc odpowiedzialnym, w imieniu pracodawcy, za wykonywanie przepisów ustawy, nie wykonuje przepisów ustawy albo podejmuje działania niezgodne z przepisami ustawy, podlega karze grzywny.",
+     "akt": "DU/1994/163",
+     "jednostka": "art. 12a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jednoznacznie usuwa wątpliwość w art. 6 ust. 2a, choć systemowo czytelniejsze byłoby dodanie zastrzeżenia „z zastrzeżeniem ust. 1c i 2” już w art. 3 ust. 3 oraz użycie konsekwentnego w ustawie terminu „zobowiązanych”.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 148.4,
+ "tokeny_wejscia": 30631,
+ "tokeny_wyjscia": 23070,
+ "wyciag": false,
+ "proby": 1
+}

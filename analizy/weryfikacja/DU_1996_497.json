@@ -1,0 +1,54 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1996/497",
+ "raport": "analizy/DU_1996_497.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1996_497.md": "a858e17fe9716f60f798b0ff4f6502b57476fba8400cd8320a7bab6f9e58f269",
+  "dane/ustawy/1996/1996-0497-przepisy-wprowadzajace-ustawy-reformujace-funkcjonowanie-gospodarki-i-administra.md": "fe0285eedcc5703aeb3ac086a4dcc01230f6ccf13a69155a86d87e39709989f6",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Przytoczone fragmenty art. 17 i art. 30 pkt 9 są zgodne z dostarczonym tekstem ustawy z 8 sierpnia 1996 r., lecz wykazanie realnej sprzeczności wymaga weryfikacji aktów spoza materiału. Kolizję wywiedziono z ustawy z 30 sierpnia 1996 r. o komercjalizacji i niektórych uprawnieniach pracowników, ustawy z 16 grudnia 2016 r. – Przepisy wprowadzające ustawę o zasadach zarządzania mieniem państwowym oraz ustawy o działach administracji rządowej. Bez ich pełnych przepisów przejściowych i kompetencyjnych nie można wykluczyć istnienia reguł następstwa po zniesionym Ministrze Skarbu Państwa ani odesłań zamykających problem. Ponadto dostarczony tekst nie potwierdza stanu prawnego ustawy DU/1996/497 po 2005 r., więc nie wiadomo, czy art. 17 nie został już uchylony lub zmieniony. Bez sprawdzenia wykazu z 1993 r. i rejestru KRS nie da się też ustalić, czy istnieje jeszcze jakiekolwiek przedsiębiorstwo objęte tym przejściowym przepisem.",
+   "cytaty": [
+    {
+     "tekst": "zgodnie z przepisami, o których mowa w art. 30 pkt 9, do mających szczególne znaczenie dla gospodarki państwa dokonuje Minister Skarbu Państwa",
+     "akt": "DU/1996/497",
+     "jednostka": "art. 17",
+     "zgodny": true
+    },
+    {
+     "tekst": "W tym przypadku przepisy o prywatyzacji przedsiębiorstw państwowych stosuje się odpowiednio.",
+     "akt": "DU/1996/497",
+     "jednostka": "art. 17",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z dniem wejścia w życie ustaw, o których mowa w art. 1 pkt 2-7, tracą moc ustawy:",
+     "akt": "DU/1996/497",
+     "jednostka": "art. 30",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projekt wymaga uzupełnienia adresów publikacyjnych przywoływanych ustaw (w art. X brakuje roku i numeru: Dz. U. z 1996 r. Nr 106, poz. 497, a w art. Y adresu publikacyjnego ustawy o komercjalizacji), weryfikacji obowiązywania art. 17 po 2005 r. oraz uregulowania losu czynności dokonanych w ewentualnych postępowaniach w toku.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 113.7,
+ "tokeny_wejscia": 26246,
+ "tokeny_wyjscia": 16546,
+ "wyciag": false,
+ "proby": 1
+}

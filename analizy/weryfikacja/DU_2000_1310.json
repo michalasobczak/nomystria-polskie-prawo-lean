@@ -1,0 +1,60 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2000/1310",
+ "raport": "analizy/DU_2000_1310.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_2000_1310.md": "6b32d76db17208a77dc8620bc8943508bab67c3faddc883025cebb532df4f2d8",
+  "dane/ustawy/2000/2000-1310-o-objeciu-poreczeniami-skarbu-panstwa-splaty-kredytow-mieszkaniowych.md": "9998a4747b30e919a9ee436864587d8bcf0ace8122c3ac9ad3f1152ac06713e1",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 5 ust. 3 rzeczywiście tworzy napięcie między pułapem „do 3% wyegzekwowanej kwoty” a dolną granicą rzeczywistych kosztów oraz wskazuje wyłącznie jeden mechanizm zaspokojenia – potrącenie z wyegzekwowanej kwoty. Scenariusz bezskutecznej lub mało skutecznej egzekucji jest realny, co pośrednio potwierdza art. 5 ust. 1b. Ani art. 5 ust. 4 (dotyczący jedynie sposobu ustalenia wynagrodzenia), ani delegacja z art. 6 ust. 2 pkt 5 (ograniczona do środków na realizację poręczeń) nie przesądzają źródła pokrycia nadwyżki kosztów. Ogólne przepisy Kodeksu cywilnego o zleceniu i potrąceniu (art. 498 § 2, art. 735, art. 742, art. 750 KC) nie zamykają luki, ponieważ nie rozstrzygają, czy zdanie drugie art. 5 ust. 3 ogranicza finansowanie wyłącznie do wyegzekwowanej kwoty, czy dopuszcza dopłatę z budżetu. Jedynie wątpliwość co do art. 5 ust. 6 jest słabsza, bo po potrąceniu całej wyegzekwowanej kwoty brak środków do przekazania.",
+   "cytaty": [
+    {
+     "tekst": "Wynagrodzenie, o którym mowa w ust. 2, przysługuje w wysokości do 3% wyegzekwowanej kwoty, nie może ono być jednak niższe od rzeczywistych kosztów uzasadnionych działań windykacyjnych. Wynagrodzenie potrącane jest z wyegzekwowanej kwoty.",
+     "akt": "DU/2000/1310",
+     "jednostka": "art. 5 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister, w imieniu Skarbu Państwa, w przypadkach gdy zachodzi uzasadnione przypuszczenie, że w postępowaniu egzekucyjnym nie uzyska się kwoty wyższej od kosztów dochodzenia i egzekucji tej należności lub postępowanie egzekucyjne okazało się nieskuteczne, może umorzyć całość lub część zadłużenia wobec Skarbu Państwa z tytułu wykonania umowy poręczenia.",
+     "akt": "DU/2000/1310",
+     "jednostka": "art. 5 ust. 1b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sposób ustalenia wynagrodzenia, o którym mowa w ust. 3, określą umowy.",
+     "akt": "DU/2000/1310",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "tryb, terminy i warunki przekazywania bankom środków budżetowych na realizację poręczeń, o których mowa w pkt 1.",
+     "akt": "DU/2000/1310",
+     "jednostka": "art. 6 ust. 2 pkt 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Wariant A jest zasadniczo poprawny (warto jedynie zsynchronizować go z art. 5 ust. 6 co do przekazywania kwoty po potrąceniu), natomiast wariant B błędnie odwraca górny pułap „do 3%” w dolne minimum „nie mniej niż 3% wyegzekwowanej kwoty”, co zwiększałoby wynagrodzenie banków kosztem wpływów budżetu.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 67.5,
+ "tokeny_wejscia": 22607,
+ "tokeny_wyjscia": 9755,
+ "wyciag": false,
+ "proby": 1
+}

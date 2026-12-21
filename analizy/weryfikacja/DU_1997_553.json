@@ -1,0 +1,73 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1997/553",
+ "raport": "analizy/DU_1997_553.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1997_553.md": "03ebdb4271f3937c36cca80662b72788ff156df1aea6132c3814605047f8b5cd",
+  "dane/ustawy/1997/1997-0553-kodeks-karny.md": "fedb3b0eaf09bfd4872ec6f84d1db3a1dcba55f5f0e31175f328e3f29c04d6b1",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 41a § 1a zdanie drugie przewiduje możliwość połączenia zakazu lub nakazu orzekanego na wniosek pokrzywdzonego z obowiązkiem zgłaszania się do Policji lub innego wyznaczonego organu, analogicznie do § 1 i § 2. Jednak art. 43 § 1a określa czas trwania tego obowiązku (od 3 do 12 miesięcy, w miesiącach) wyłącznie dla art. 41a § 1 zdanie drugie i § 2 zdanie drugie. Luki tej nie zamyka art. 43 § 1, dotyczący wyłącznie zakazów i nakazów z art. 39, ani przepisy KKW (art. 183a § 1 reguluje tylko odstępy czasu zgłaszania się) czy zasady ogólne KK. Kontrargument o dziedziczeniu czasu zakazu słusznie odrzucono, gdyż przy § 1 i § 2 ustawodawca wprowadził odrębny, krótszy wymiar. Brak ustawowych granic dolegliwości narusza wymóg określoności sankcji z art. 42 ust. 1 Konstytucji i prowadzi do rozbieżności orzeczniczych.",
+   "cytaty": [
+    {
+     "tekst": "Obowiązek, o którym mowa w art. 41a § 1 zdanie drugie i § 2 zdanie drugie, orzeka się w miesiącach, najkrócej na 3 miesiące, najdłużej na 12 miesięcy.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 43 § 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zakaz lub nakaz może być połączony z obowiązkiem zgłaszania się do Policji lub innego wyznaczonego organu w określonych odstępach czasu, a zakaz zbliżania się do pokrzywdzonego – również kontrolowany w systemie dozoru elektronicznego.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 41a § 1a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie uzupełnia pominięte odesłanie w art. 43 § 1a, ujednolicając granice czasowe tego samego obowiązku bez naruszania pozostałej struktury przepisu.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "W dostarczonym wyciągu art. 87 § 1 zawiera odnośnik do przypisu 3, lecz nie jego treść; jednak wyrok zakresowy TK z 11 czerwca 2019 r. (P 20/17, Dz. U. poz. 1135) ma moc powszechnie obowiązującą z art. 190 ust. 1 Konstytucji. Mimo utraty mocy obowiązku łączenia kary pozbawienia wolności z karą ograniczenia wolności art. 87 § 1 nadal brzmi obligatoryjnie („sąd wymierza”), a ustawodawca nie określił przesłanek fakultatywnego łączenia kar różnorodzajowych ani relacji z progami z art. 87 § 2. Choć przy pojedynczych karach różnych rodzajów postępowanie o wyrok łączny podlega umorzeniu (art. 572 KPK), a wielość kar jednorodzajowych podlega łączeniu z art. 85 § 1 KK, żaden przepis ogólny nie zastępuje regulacji następczej po wyroku TK ani nie usuwa rozbieżności w stosowaniu art. 87 § 1.",
+   "cytaty": [
+    {
+     "tekst": "W razie skazania za zbiegające się przestępstwa na kary pozbawienia wolności i ograniczenia wolności sąd wymierza karę łączną pozbawienia wolności, przyjmując, że miesiąc ograniczenia wolności równa się 15 dniom pozbawienia wolności.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 87 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli za zbiegające się przestępstwa wymierzono kary pozbawienia wolności oraz ograniczenia wolności i kara łączna pozbawienia wolności nie przekroczyłaby 6 miesięcy, a kara łączna ograniczenia wolności – 2 lat, sąd może orzec te kary łączne jednocześnie, jeżeli cele kary zostaną w ten sposób spełnione.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 87 § 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "bledna",
+   "uwaga_do_propozycji": "Projektowany § 3 jest wadliwy, ponieważ nakazuje wymierzyć dwie odrębne kary łączne także przy pojedynczych karach każdego rodzaju (jak w scenariuszu znaleziska) oraz czyni bezprzedmiotowymi progi z art. 87 § 2, a samo odesłanie do art. 85a w § 1 nie ustanawia przesłanek fakultatywnej zamiany kary nieizolacyjnej na pozbawienie wolności.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 82.6,
+ "tokeny_wejscia": 26750,
+ "tokeny_wyjscia": 12253,
+ "wyciag": true,
+ "proby": 1
+}

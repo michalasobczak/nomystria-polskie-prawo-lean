@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1995/654",
+ "raport": "analizy/DU_1995_654.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1995_654.md": "4a54ce0d25736e1c3b93022214a22b1e2e26e90cd211a21dfb270190838d6d49",
+  "dane/ustawy/1995/1995-0654-o-spolecznych-formach-rozwoju-mieszkalnictwa.md": "29ce44e4a2011c9c69a4f8209deff735b0c4c9e2f52fb221a1f49ff2dcdc4ed9",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 22c ust. 1 obejmuje cztery rodzaje przedmiotu umowy dzierżawy, w tym budynek inny niż mieszkalny albo jego część, natomiast art. 22c ust. 4 pkt 2 zastrzega minimalny roczny okres wypowiedzenia wyłącznie dla właściciela lokalu mieszkalnego lub budynku mieszkalnego jednorodzinnego. Ponieważ zgodnie z art. 22j do dzierżawy stosuje się odpowiednio przepisy Kodeksu cywilnego, a art. 673 § 3 i art. 704 KC mają charakter dyspozytywny (ustawa o ochronie praw lokatorów nie reguluje zaś dzierżawy), umowa może przewidzieć krótszy okres wypowiedzenia przez właściciela. Wskutek art. 22f ust. 2 kończy to najem wraz z dzierżawą, udaremniając trzymiesięczną ochronę lokatora z art. 22f ust. 3 i narażając inwestycję SAN z art. 22d. Wykładnia dynamiczna po przebudowie nie chroni etapu remontu ani części budynku niemieszkalnego.",
+   "cytaty": [
+    {
+     "tekst": "Umowę dzierżawy między właścicielem lokalu mieszkalnego, budynku mieszkalnego jednorodzinnego, budynku innego niż mieszkalny albo części takiego budynku, a SAN, zwaną dalej „umową dzierżawy”, zawiera się na czas oznaczony.",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 22c ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "rocznego okresu wypowiedzenia – w przypadku gdy umowę dzierżawy wypowiada właściciel lokalu mieszkalnego lub budynku mieszkalnego jednorodzinnego.",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 22c ust. 4 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umowa najmu ulega rozwiązaniu najpóźniej z dniem zakończenia umowy dzierżawy.",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 22f ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku wypowiedzenia umowy dzierżawy SAN wypowiada umowę najmu z zachowaniem co najmniej trzymiesięcznego okresu wypowiedzenia.",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 22f ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie zrównuje zakres art. 22c ust. 4 pkt 2 z art. 22c ust. 1 i zawiera właściwy przepis przejściowy, a jako samodzielny projekt wymagałaby jedynie dodania przepisu o wejściu w życie.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy i nie usuwają jej przepisy ogólne. Art. 22e ust. 1 zawiera zamknięty katalog spraw przekazywanych radzie gminy do uregulowania w akcie prawa miejscowego i nie obejmuje ani dopuszczenia kwalifikowania najemców przez SAN, ani określenia sposobu wyboru najemców przez SAN. Jednocześnie art. 22b ust. 1 pkt 5 uzależnia treść umowy o współpracy od dopuszczenia takiej możliwości przez radę gminy bez wskazania formy tego aktu, a art. 22f ust. 1 odsyła zarówno do tego przepisu jako podstawy dopuszczenia, jak i do sposobu wyboru określonego w uchwale z art. 22e ust. 1. W świetle art. 94 Konstytucji RP oraz art. 40 ust. 1 i art. 91 ust. 1 ustawy o samorządzie gminnym brak wyraźnej delegacji rodzi realne ryzyko stwierdzenia nieważności uchwały przez organ nadzoru.",
+   "cytaty": [
+    {
+     "tekst": "zasady kwalifikowania przez SAN osób fizycznych ubiegających się o zawarcie umowy najmu z SAN, o ile rada gminy dopuszcza taką możliwość.",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 22b ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada gminy określa, w drodze uchwały stanowiącej akt prawa miejscowego:",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 22e ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "a w przypadku dopuszczenia przez radę gminy możliwości kwalifikowania przez SAN osób fizycznych do zawarcia umowy na podstawie art. 22b ust. 1 pkt 5 – umowę najmu SAN zawiera na czas oznaczony z osobą fizyczną wybraną w sposób określony w uchwale, o której mowa w art. 22e ust. 1.",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 22f ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Fakultatywne dopuszczenie kwalifikowania przez SAN należy przenieść do odrębnego ust. 1a (by nie obciążać gmin niekorzystających z tej opcji obligatoryjnym elementem delegacji) oraz zaktualizować błędne odesłanie do art. 22b ust. 1 pkt 5 w art. 22f ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z brzmienia art. 33db ust. 1 pkt 2, który przez art. 33dh i art. 33dk ust. 1 warunkuje wszystkie trzy formy rozliczenia partycypacji. Połączenie imiesłowu „niezalegający” z górną granicą „niedłuższy niż 3 miesiące” tworzy podwójne przeczenie o odwróconym sensie literalnym, a określenie ramy czasowej jako „w okresie co najmniej 5 lat poprzedzających złożenie wniosku” nie wyznacza górnej granicy badanego okresu, pozwalając na spory o zaległości sprzed wielu lat. Ani art. 33 ustawy, ani przepisy Kodeksu cywilnego czy ustawy o ochronie praw lokatorów nie zamykają tej wady. Nawet jeśli podwójne przeczenie można skorygować wykładnią celowościową, nieokreślony okres badania pozostaje źródłem realnej niepewności prawnej.",
+   "cytaty": [
+    {
+     "tekst": "będący przez co najmniej 5 lat stroną obowiązującej umowy w sprawie partycypacji w kosztach budowy tego lokalu oraz",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 33db ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "niezalegający w okresie co najmniej 5 lat poprzedzających złożenie wniosku z:",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 33db ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "– za miesiąc przez łączny okres niedłuższy niż 3 miesiące.",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 33db ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "– za miesiąc przez łączny okres co najmniej 3 miesięcy.",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 29 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja narusza równoległość składniową z pkt 1 („najemca będący ... oraz który ...”) i pozostawia niejasne sformułowanie „za miesiąc” oraz brak spójnika „lub” między lit. a–c, które warto ujednolicić.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 127.9,
+ "tokeny_wejscia": 47832,
+ "tokeny_wyjscia": 17509,
+ "wyciag": false,
+ "proby": 1
+}

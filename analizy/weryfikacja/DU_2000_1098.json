@@ -1,0 +1,110 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2000/1098",
+ "raport": "analizy/DU_2000_1098.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_2000_1098.md": "d1fa1af86b8f7bb7eb26fdfb3a7fd5b6cded993c83488f370731c025982695ca",
+  "dane/ustawy/2000/2000-1098-o-polskim-rejestrze-statkow.md": "c71168167916d67150a7e8bcc1de1016c7a34ff9fcc2bf2fc9731b8d310ddd6b",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 15 rzeczywiście używa zwrotu „przepisy prawa miejscowego” w znaczeniu prawa właściwego dla miejsca założenia spółki (lex loci), podczas gdy w polskim porządku konstytucyjnym (art. 87 ust. 2 i art. 94 Konstytucji RP) akty prawa miejscowego to akty organów samorządu i terenowej administracji rządowej, niemogące regulować zakładania spółek. Odesłanie do KSH w art. 14 oraz kontekst („w kraju i za granicą”) pozwalają bez trudu ustalić właściwy sens przepisu w drodze wykładni systemowej, więc usterka nie wywołuje praktycznych skutków dla adresatów, lecz pozostaje realną niespójnością terminologiczną w tekście ustawy.",
+   "cytaty": [
+    {
+     "tekst": "PRS SA może realizować swoje zadania poprzez oddziały, filie i przedstawicielstwa w kraju i za granicą i zakładać spółki zgodnie z przepisami prawa miejscowego.",
+     "akt": "DU/2000/1098",
+     "jednostka": "art. 15",
+     "zgodny": true
+    },
+    {
+     "tekst": "PRS SA działa na podstawie przepisów Kodeksu spółek handlowych, chyba że ustawa stanowi inaczej.",
+     "akt": "DU/2000/1098",
+     "jednostka": "art. 14",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja usuwa kolizję z konstytucyjnym pojęciem prawa miejscowego, przy czym dla większej precyzji językowej po liczbie mnogiej „spółki” warto doprecyzować „zakładana spółka” albo „spółki te”.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 16 ust. 4 wprowadza ustawowy wymóg zgody PRS SA na zbycie akcji, nie określając terminu, trybu ani skutków odmowy lub milczenia spółki. Odesłanie do KSH z art. 14 nie domyka tej luki w sposób pewny: choć kompetencję zarządu można wywieść z art. 368 § 1 KSH, to mechanizm ochronny z art. 337 § 3–5 KSH dotyczy zgody zastrzeżonej w statucie, a skutek zbycia „bez ograniczenia” z art. 337 § 4 KSH koliduje z bezwzględnie ustawową ceną z art. 16 ust. 4 i 5. Również art. 63 KC ani art. 596 KC nie zapewniają akcjonariuszowi wyjścia z impasu przy odmowie lub milczeniu spółki, a stosowanie art. 337 § 5 KSH w egzekucji pozostaje sporne.",
+   "cytaty": [
+    {
+     "tekst": "Zbycie akcji PRS SA następuje po cenie ich nabycia i wymaga zgody PRS SA.",
+     "akt": "DU/2000/1098",
+     "jednostka": "art. 16 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracownicy, którzy nabyli akcje nieodpłatnie, na zasadach określonych w ustawie, o której mowa w art. 4 ust. 2, mogą je zbyć po cenie nominalnej. Prawo pierwokupu akcji przysługuje PRS SA.",
+     "akt": "DU/2000/1098",
+     "jednostka": "art. 16 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "PRS SA działa na podstawie przepisów Kodeksu spółek handlowych, chyba że ustawa stanowi inaczej.",
+     "akt": "DU/2000/1098",
+     "jednostka": "art. 14",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany ust. 4b nie określa terminu zapłaty przez wskazanego nabywcę (w przeciwieństwie do art. 337 § 4 KSH), błędnie łączy odmowę zgody na etapie zamiaru zbycia z prawem pierwokupu (art. 597 § 1 KC wymaga zawartej umowy sprzedaży) zamiast samodzielnego nabycia akcji własnych, a ust. 4a niespójnie operuje „sprzeciwem” obok „odmowy zgody”.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 16 ust. 6 posługuje się terminem „kapitał akcyjny” (pozostałością terminologii Kodeksu handlowego z 1934 r. obowiązującego jeszcze w chwili uchwalania ustawy), mimo że PRS SA jest spółką akcyjną (art. 2 ust. 1) działającą na podstawie KSH (art. 14). W KSH spółka akcyjna ma „kapitał zakładowy” (art. 308 § 1, art. 442 § 1 KSH), natomiast „kapitał akcyjny” oznacza od 2021 r. odrębną instytucję prostej spółki akcyjnej (art. 300³ § 1 KSH). Żaden przepis ustawy ani KSH nie eliminuje tej niespójności, choć ma ona charakter czysto porządkowy i nie rodzi realnych trudności w stosowaniu prawa.",
+   "cytaty": [
+    {
+     "tekst": "Podwyższenie kapitału akcyjnego PRS SA może nastąpić także ze środków zakumulowanych w kapitale zapasowym.",
+     "akt": "DU/2000/1098",
+     "jednostka": "art. 16 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "„Polski Rejestr Statków Spółka Akcyjna” jest spółką akcyjną z siedzibą w Gdańsku.",
+     "akt": "DU/2000/1098",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "PRS SA działa na podstawie przepisów Kodeksu spółek handlowych, chyba że ustawa stanowi inaczej.",
+     "akt": "DU/2000/1098",
+     "jednostka": "art. 14",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie dostosowuje brzmienie art. 16 ust. 6 do terminologii KSH dla spółki akcyjnej bez ingerencji w potencjalny zakres lex specialis względem art. 442 KSH.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 84.8,
+ "tokeny_wejscia": 22789,
+ "tokeny_wyjscia": 12291,
+ "wyciag": false,
+ "proby": 1
+}

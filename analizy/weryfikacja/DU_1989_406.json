@@ -1,0 +1,66 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1989/406",
+ "raport": "analizy/DU_1989_406.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1989_406.md": "a3360c18c614c7d07bad6f5e3f71f1c03a57b7188020c1d2cf149f6c7baa6605",
+  "dane/ustawy/1989/1989-0406-o-funduszu-daru-narodowego.md": "9a870cc5e405814d18b39d5d9876a08a91f8a67c833609671679bcc4e6aae1f8",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada rzeczywiście wynika z tekstu ustawy: przyjmuje ona epizodyczny charakter Funduszu (dary tylko do 11 listopada 1990 r.) i upoważnia Radę Nadzorczą do ustalenia sposobu i terminu zakończenia jego działalności, lecz nie określa skutków likwidacji, losu pozostałych środków, depozytów w NBP ani tytułu własności dzieł sztuki przechowywanych w muzeach, bibliotekach i archiwach, a także nie znosi ustawowych obowiązków Kancelarii Sejmu i Senatu ani samej ustawy. Sama uchwała Rady z art. 9 ust. 2 pkt 7 nie może uchylić ustawy ani przenieść własności mienia po ustaniu organów. Luki nie zamykają przepisy ogólne: KC nie daje reżimu likwidacji jednostki bez osobowości prawnej, a ustawa o finansach publicznych nie obejmuje tak skonstruowanego funduszu; jedynie w zakresie dokumentacji (Księgi Darów) lukę częściowo łagodzi ustawa o narodowym zasobie archiwalnym. Po 36 latach ma to jednak głównie charakter porządkowy, więc waga średnia jest zawyżona.",
+   "cytaty": [
+    {
+     "tekst": "ustalenie sposobu i terminu zakończenia działalności Funduszu.",
+     "akt": "DU/1989/406",
+     "jednostka": "art. 9 ust. 2 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dary w postaci biżuterii, złota, platyny, srebra i inne dary rzeczowe o szczególnej wartości oraz papiery wartościowe przechowywane są w formie depozytu w Narodowym Banku Polskim.",
+     "akt": "DU/1989/406",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dzieła sztuki przechowywane są w muzeach i bibliotekach, których wykaz ustali Minister Kultury i Sztuki, oraz w archiwach, których wykaz ustali Minister Edukacji Narodowej.",
+     "akt": "DU/1989/406",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obsługę administracyjną i techniczno-organizacyjną Funduszu zapewniają Kancelaria Sejmu i Kancelaria Senatu.",
+     "akt": "DU/1989/406",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dary mogą być składane do dnia 11 listopada 1990 r.",
+     "akt": "DU/1989/406",
+     "jednostka": "art. 14",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W art. 2 ust. 3 błędnie zastosowano instytucję trwałego zarządu do ruchomości (dzieł sztuki), gdyż dotyczy ona wyłącznie nieruchomości, a art. 2 ust. 2 pomija ewentualne inne składniki mienia niebędące depozytem w NBP oraz prawa i zobowiązania Funduszu.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 111.1,
+ "tokeny_wejscia": 21552,
+ "tokeny_wyjscia": 15726,
+ "wyciag": false,
+ "proby": 1
+}

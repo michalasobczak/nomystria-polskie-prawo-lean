@@ -1,0 +1,213 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1994/414",
+ "raport": "analizy/DU_1994_414.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1994_414.md": "36afb2896d329272ce0c71c77ee37cda9bfee0624f35035f8e89c7ded2d12b56",
+  "dane/ustawy/1994/1994-0414-prawo-budowlane.md": "1ced376c545d82c36018ab99511a42fceef449652b4f52adc27463f51be5ec73",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 82 ust. 3 pkt 5c wyznacza właściwość pierwszoinstancyjną wojewody (a przez art. 83 ust. 3 – wojewódzkiego inspektora nadzoru budowlanego) dla „inwestycji KZN”, nie definiując tego pojęcia, nie odsyłając do ustawy o Krajowym Zasobie Nieruchomości (inaczej niż sąsiednie pkt 5a i 5b) ani nawet nie wprowadzając skrótu „KZN” w Prawie budowlanym (art. 81 ust. 1 pkt 2a używa pełnej nazwy). Również ustawa o KZN nie zawiera definicji „inwestycji KZN”. Test falsyfikacji nie zamyka luki: art. 19 i art. 22 KPA wymagają istnienia wyraźnej normy kompetencyjnej, a jej naruszenie grozi nieważnością decyzji na podstawie art. 156 § 1 pkt 1 KPA. Kontrargument o wykładni systemowej nie usuwa sporu co do inwestycji spółek celowych, SIM i nabywców nieruchomości z Zasobu.",
+   "cytaty": [
+    {
+     "tekst": "Wojewoda jest organem administracji architektoniczno-budowlanej wyższego stopnia w stosunku do starosty oraz organem pierwszej instancji w sprawach obiektów i robót budowlanych:",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 82 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "5c) inwestycji KZN.",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 82 ust. 3 pkt 5c",
+     "zgodny": true
+    },
+    {
+     "tekst": "współpraca z Prezesem Krajowego Zasobu Nieruchomości w realizacji zadań określonych w art. 5 ustawy z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości;",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 81 ust. 1 pkt 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do właściwości wojewódzkiego inspektora nadzoru budowlanego, jako organu pierwszej instancji, należą zadania i kompetencje określone w ust. 1, w sprawach, o których mowa w art. 82 ust. 3 i 4",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 83 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany pkt 5c wprowadza niezdefiniowane pojęcie „inwestycji towarzyszących” bez odesłania do definicji ustawowej, nie zgrywa się składniowo ze wstępem ust. 3 (warto użyć formy „dotyczących...”, jak w pkt 5a) oraz dokonuje zawężenia podmiotowego wymagającego decyzji legislacyjnej co do inwestycji spółek z udziałem KZN.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Przebudowa jest robotą budowlaną (art. 3 pkt 7), więc z mocy art. 28 ust. 1 wymaga pozwolenia na budowę, o ile nie mieści się w wyliczeniach art. 29 ust. 3 pkt 1 lub ust. 4 pkt 1. Wyliczenia te pomijają obiekty z art. 29 ust. 1 pkt 1b, 3c, 30a, 31–34 i 40. Powoduje to rzeczywisty paradoks: przebudowa wnętrza dużego budynku wznoszonego na pozwolenie (ust. 4 pkt 1 lit. a) lub małego budynku rolniczego z ust. 2 pkt 33 nie wymaga formalności, podczas gdy przebudowa wnętrza obiektu z pkt 1b lub pkt 32 wymaga pozwolenia. Ponadto pkt 22 lit. b widnieje jednocześnie w ust. 3 pkt 1 lit. b i w zakresie „14–29” ust. 4 pkt 1 lit. b. Wyjątków od art. 28 ust. 1 nie można rozszerzać wykładnią a maiori ad minus (jedynie w scenariuszu nietrafnie nazwano budynek z pkt 32 „inwentarskim” zamiast „gospodarczym”).",
+   "cytaty": [
+    {
+     "tekst": "Roboty budowlane można rozpocząć jedynie na podstawie decyzji o pozwoleniu na budowę, z zastrzeżeniem art. 29–31.",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 28 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "b) obiektów, o których mowa w ust. 1 pkt 2, 3–3b, 9, 11–13, 22 lit. b, 30 i 35– 38,",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 29 ust. 3 pkt 1 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "a) budynków, których budowa wymaga uzyskania decyzji o pozwoleniu na",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 29 ust. 4 pkt 1 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "budowę, oraz budynków mieszkalnych jednorodzinnych, z wyłączeniem przebudowy przegród zewnętrznych oraz elementów konstrukcyjnych,",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 29 ust. 4 pkt 1 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "b) obiektów, o których mowa w ust. 1 pkt 4–8, 10, 14–29 i 39 oraz w ust. 2,",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 29 ust. 4 pkt 1 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "1b) wolno stojących, niewięcej niż dwukondygnacyjnych budynków użyteczności publicznej o powierzchni użytkowej niewiększej niż 200 m2, których obszar oddziaływania mieści się w całości na działce lub działkach, na których zostały zaprojektowane;",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 29 ust. 1 pkt 1b",
+     "zgodny": true
+    },
+    {
+     "tekst": "32) jednokondygnacyjnych budynków gospodarczych i wiat o prostej konstrukcji, związanych z produkcją rolną, o powierzchni zabudowy do 300 m2",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 29 ust. 1 pkt 32",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 7,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Przeniesienie przebudowy konstrukcji i przegród obiektów z pkt 1b, 3c, 30a, 32–34 i 40 do zwykłego zgłoszenia w nowym art. 29 ust. 3 pkt 1 lit. g bez zastrzeżenia o obszarze oddziaływania (dla pkt 1b i 32) oraz bez korekty art. 30 i art. 42 pozbawia te roboty wymogu dokumentacji projektowej, uzgodnień przeciwpożarowych i kierownika budowy.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 48 ust. 1 pkt 2 obejmuje samowolną budowę każdego obiektu wymagającego zgłoszenia, a art. 49 ust. 2a i ust. 4 czynią ustalenie i uiszczenie opłaty legalizacyjnej koniecznym warunkiem wydania decyzji o legalizacji. Tymczasem art. 49d ust. 1 określa stawki wyłącznie dla pozwolenia na budowę oraz art. 29 ust. 1 pkt 1–3, 4–21, 28 i 29 (i instalowania z ust. 3 pkt 3 lit. a i b), pomijając pkt 3a–3c, 22–27, 30–40 i nie zawierając klauzuli domykającej (jaką ma art. 48b ust. 3). Luki nie zamykają art. 49c ust. 1 (Ordynacja podatkowa), art. 49d ust. 2 (art. 59g) ani art. 49f (dotyczy tylko obiektów co najmniej 20-letnich). Art. 217 i art. 2 Konstytucji wykluczają ustalanie opłaty przez analogię, co blokuje zgodne z prawem zakończenie postępowania legalizacyjnego.",
+   "cytaty": [
+    {
+     "tekst": "2) bez wymaganego zgłoszenia albo pomimo wniesienia sprzeciwu do tego zgłoszenia.",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 48 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku stwierdzenia braku nieprawidłowości lub wykonania postanowienia, o którym mowa w ust. 1a, organ nadzoru budowlanego wydaje postanowienie o ustaleniu opłaty legalizacyjnej.",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 49 ust. 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po uiszczeniu opłaty legalizacyjnej organ nadzoru budowlanego wydaje decyzję o legalizacji, która:",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 49 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) budowy wymagającej decyzji o pozwoleniu na budowę lub budowy, o której mowa w art. 29 ust. 1 pkt 1–3 – oblicza się zgodnie z przepisem art. 59f, z tym że stawka opłaty podlega pięćdziesięciokrotnemu podwyższeniu;",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 49d ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "a) pkt 4–10, 12 oraz 14–18 i 29 – wynosi 5000 zł,",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 49d ust. 1 pkt 2 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "b) pkt 11, 13, 19–21 i 28 – wynosi 2500 zł;",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 49d ust. 1 pkt 2 lit. b",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 6,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zanizona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W projektowanym art. 49d ust. 1 pkt 2 lit. c użyto niepoprawnego gramatycznie sformułowania „innych niż wymienione” przy liczbie pojedynczej „budowy” we wprowadzeniu (powinno być „innej niż wymieniona” albo „w przypadkach innych niż wymienione”), a ponadto należy rozważyć, czy obiekty wymagające projektu budowlanego (zwłaszcza pkt 3a–3c) powinny mieć stawkę ryczałtową 5000 zł zamiast formuły z pkt 1.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Dla przebudowy przegród zewnętrznych i elementów konstrukcyjnych przydomowej budowli ochronnej (art. 29 ust. 3 pkt 1 lit. aa) ustawa wymaga złożenia i sprawdzenia projektu (art. 30 ust. 4c) oraz ustanowienia kierownika budowy (art. 42 ust. 1 pkt 2 lit. c), lecz pomija lit. aa w przepisach o ostemplowaniu projektu (art. 30 ust. 5e), istotnym odstąpieniu od zgłoszonego projektu (art. 36a ust. 1a i ust. 5 pkt 6 lit. b) oraz sporządzeniu projektu technicznego (art. 42 ust. 1 pkt 1 lit. c). W konsekwencji nie działa też tryb naprawczy projektu zamiennego z art. 51 ust. 1a. Choć art. 50 ust. 1 pkt 4 pozwala wstrzymać roboty niezgodne z projektem, nie zastępuje on trybu z art. 36a ust. 1a i art. 51 ust. 1a. Jest to ewidentne przeoczenie nowelizacyjne.",
+   "cytaty": [
+    {
+     "tekst": "Do zgłoszenia przebudowy, o której mowa w art. 29 ust. 3 pkt 1 lit. a i aa, oraz instalowania, o którym mowa w art. 29 ust. 3 pkt 3 lit. d, należy dołączyć dokumenty, o których mowa w art. 33 ust. 2 pkt 1, 2 i 4.",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 30 ust. 4c",
+     "zgodny": true
+    },
+    {
+     "tekst": "oraz przebudowy, o której mowa w art. 29 ust. 3 pkt 1 lit. a, oraz instalowania, o którym mowa w art. 29 ust. 3 pkt 3 lit. d, podlegają ostemplowaniu.",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 30 ust. 5e",
+     "zgodny": true
+    },
+    {
+     "tekst": "lub przebudowy, o której mowa w art. 29 ust. 3 pkt 1 lit. a, oraz instalowania, o którym mowa w art. 29 ust. 3 pkt 3 lit. d, wobec którego organ administracji architektoniczno-budowlanej nie wniósł sprzeciwu, jest dopuszczalne jedynie po uzyskaniu decyzji o pozwoleniu na budowę dla całego zamierzenia budowlanego albo dokonaniu ponownego zgłoszenia.",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 36a ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "c) przebudowy, o której mowa w art. 29 ust. 3 pkt 1 lit. a,",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 42 ust. 1 pkt 1 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "c) przebudowy, o której mowa w art. 29 ust. 3 pkt 1 lit. a i aa,",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 42 ust. 1 pkt 2 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku istotnego odstąpienia od projektu zagospodarowania działki lub terenu lub projektu architektoniczno-budowlanego z naruszeniem art. 36a ust. 1a, przepisy ust. 1 pkt 3 oraz ust. 4 i 5 stosuje się odpowiednio.",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 51 ust. 1a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 6,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie i spójnie uzupełnia wszystkie cztery pominięte odesłania (automatycznie uruchamiając art. 51 ust. 1a), przy czym wbrew sugestii w uzasadnieniu nie należy dodawać lit. aa do art. 30a, gdyż budowle ochronne z art. 29 ust. 1 pkt 2a celowo wyłączono z publikacji w BIP.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 169.8,
+ "tokeny_wejscia": 53594,
+ "tokeny_wyjscia": 27406,
+ "wyciag": true,
+ "proby": 1
+}

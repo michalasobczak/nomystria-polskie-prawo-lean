@@ -1,0 +1,54 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1999/96",
+ "raport": "analizy/DU_1999_96.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1999_96.md": "fc82e9d1611e3a4634bdb976abec9b17a21371f78cf307d826bf4dc532dfe5dc",
+  "dane/ustawy/1999/1999-0096-przepisy-wprowadzajace-reforme-ustroju-szkolnego.md": "260b27c25af809fc5ea3ef625363aa28a59bf9eb96123f2825c080d1c27c0761",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 12 ust. 1 i 1a nie mają granicy czasowej (inaczej niż ust. 3 ograniczony do 31 grudnia 2001 r.), a ust. 1a zawiera martwe odesłanie do art. 90 ustawy z dnia 7 września 1991 r. o systemie oświaty, uchylonego od 1 stycznia 2018 r. przez art. 80 pkt 16 ustawy z dnia 27 października 2017 r. o finansowaniu zadań oświatowych (u.f.z.o.). Żaden przepis DU/1999/96 ani późniejszych ustaw (w tym u.f.z.o. i Przepisów wprowadzających Prawo oświatowe) nie uchylił wyraźnie art. 12, a reguła lex posterior nie usuwa z tekstu martwego odesłania. Scenariusz roszczenia o 100% dotacji jest jednak przerysowany: art. 12 ust. 1 nie ustala wysokości dotacji, bez art. 90 u.s.o. nie da się jej wyliczyć, a kompleksowa u.f.z.o. wyłącza jego stosowanie. Wada jest rzeczywista, lecz czysto porządkowa i bez realnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Nowo utworzone i istniejące w dniu 1 stycznia 1999 r.:",
+     "akt": "DU/1999/96",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do dotacji, o których mowa w ust. 1, stosuje się odpowiednio przepisy art. 90 ustawy, o której mowa w art. 1 ust. 1.",
+     "akt": "DU/1999/96",
+     "jednostka": "art. 12 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do dnia 31 grudnia 2001 r. niepubliczne szkoły artystyczne o uprawnieniach szkół publicznych otrzymują",
+     "akt": "DU/1999/96",
+     "jednostka": "art. 12 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Uchylenie całego art. 12 jest merytorycznie zasadne, ale w art. 1 projektu należy podać numer Dziennika Ustaw wymagany dla ustaw sprzed 2012 r., tj. „(Dz. U. Nr 12, poz. 96, z późn. zm.)”.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 106.0,
+ "tokeny_wejscia": 25702,
+ "tokeny_wyjscia": 16159,
+ "wyciag": false,
+ "proby": 1
+}

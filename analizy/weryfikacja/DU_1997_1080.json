@@ -1,0 +1,60 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1997/1080",
+ "raport": "analizy/DU_1997_1080.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1997_1080.md": "63105c5b7da124814e93c8f9274a02c3c1473ee82eee0f1c7797ab9cdac66b8c",
+  "dane/ustawy/1997/1997-1080-o-dodatkowym-wynagrodzeniu-rocznym-dla-pracownikow-jednostek-sfery-budzetowej.md": "ed6610ac149d58196032062b4daf17a4f424f67cb3f1f1847b6c404bd2737375",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Ustawa obejmuje pracowników zatrudnionych na różnych podstawach (m.in. z mianowania), co potwierdza posługiwanie się pojęciem „stosunek pracy” (art. 2 ust. 3 pkt 4 i 7, art. 5 ust. 3) oraz objęcie wydalenia „ze służby” (art. 3 pkt 3). Tymczasem art. 3 pkt 4 ogranicza utratę prawa do wynagrodzenia rocznego wyłącznie do „rozwiązania umowy o pracę bez wypowiedzenia z winy pracownika”. Test falsyfikacji nie wykazuje przepisu zamykającego lukę: w przeciwieństwie do pracowników z powołania (art. 70 § 3 KP), brak fikcji zrównującej rozwiązanie stosunku pracy z mianowania bez wypowiedzenia z winy pracownika (np. art. 71 ust. 7 ustawy o służbie cywilnej, art. 14 ust. 1 ustawy o pracownikach urzędów państwowych) z rozwiązaniem umowy o pracę. Ponieważ art. 3 odbiera świadczenie, wykładnia rozszerzająca na niekorzyść pracownika budzi poważne wątpliwości.",
+   "cytaty": [
+    {
+     "tekst": "rozwiązania umowy o pracę bez wypowiedzenia z winy pracownika.",
+     "akt": "DU/1997/1080",
+     "jednostka": "art. 3 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "wymierzenia pracownikowi kary dyscyplinarnej wydalenia z pracy lub ze służby;",
+     "akt": "DU/1997/1080",
+     "jednostka": "art. 3 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "rozwiązania stosunku pracy w związku z:",
+     "akt": "DU/1997/1080",
+     "jednostka": "art. 2 ust. 3 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracownikowi, z którym rozwiązano stosunek pracy w związku z likwidacją pracodawcy, wynagrodzenie roczne wypłaca się w dniu rozwiązania stosunku pracy.",
+     "akt": "DU/1997/1080",
+     "jednostka": "art. 5 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Merytoryczna zmiana w art. 1 projektu jest trafna, jednak art. 2 w związku z art. 3 (wejście w życie 1 stycznia) niepotrzebnie utrzymuje przepisy dotychczasowe także dla całego roku wejścia ustawy w życie, odraczając jej skutki o dodatkowy rok.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 70.5,
+ "tokeny_wejscia": 21174,
+ "tokeny_wyjscia": 10333,
+ "wyciag": false,
+ "proby": 1
+}

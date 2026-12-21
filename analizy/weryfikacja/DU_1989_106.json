@@ -1,0 +1,116 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1989/106",
+ "raport": "analizy/DU_1989_106.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1989_106.md": "82dfac0676953695aa19008dfdd60cfffc3bef2ff1ccefbd81f031a20422d723",
+  "dane/ustawy/1989/1989-0106-o-zwiazkach-zawodowych-rolnikow-indywidualnych.md": "c3bd4c22bf1d6f1f4e773c390f259c2eceda00f3f06ecfa26cb1b24487695f01",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z tekstu ustawy. Art. 5 ust. 1 wiąże nabycie osobowości prawnej z wpisem do KRS, natomiast art. 9 ust. 4 i 5 odwracają kolejność: sąd najpierw orzeka o skreśleniu związku z rejestru, a dopiero w ciągu 3 miesięcy od uprawomocnienia się tego orzeczenia skreślony związek ma dokonać likwidacji. Brakuje wskazania likwidatora (mimo możliwego wcześniejszego zawieszenia organu z art. 9 ust. 3), a użyty w ust. 5 zwrot „rejestr związków” jest nieaktualny. Test falsyfikacji nie wykazuje przepisu zamykającego lukę: art. 35 i art. 42 § 1 KC nie rozwiązują problemu podmiotu już wykreślonego, a art. 25e ust. 1 ustawy o KRS przewiduje przejście pozostałego mienia na Skarb Państwa z chwilą wykreślenia niezależnie od przyczyny, co udaremnia statutową likwidację po skreśleniu.",
+   "cytaty": [
+    {
+     "tekst": "Związek uzyskuje osobowość prawną z chwilą wpisania do Krajowego Rejestru Sądowego, zwanego dalej „rejestrem”.",
+     "akt": "DU/1989/106",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli środki określone w ust. 1–3 okażą się bezskuteczne, sąd rejestrowy orzeka o skreśleniu związku z rejestru.",
+     "akt": "DU/1989/106",
+     "jednostka": "art. 9 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Związek zawodowy rolników indywidualnych skreślony z rejestru związków jest zobowiązany niezwłocznie zaprzestać swojej działalności, a w terminie 3 miesięcy od uprawomocnienia się orzeczenia o skreśleniu z rejestru dokonać swojej likwidacji w sposób przewidziany w statucie.",
+     "akt": "DU/1989/106",
+     "jednostka": "art. 9 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja właściwie odwraca kolejność na rozwiązanie, likwidację i wykreślenie, ale wymaga uzupełnienia o zakres kompetencji likwidatora, pokrycie kosztów likwidacji, wpis otwarcia likwidacji do KRS oraz wyraźną podstawę wykreślenia związku po jej zakończeniu (spójną z art. 6).",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka wynika z brzmienia art. 8c ustawy. Ust. 1 przewiduje coroczne sporządzenie i publikację listy do końca lutego, a ust. 6 pkt 3 wskazuje, że zawiera ona numer rachunku bankowego lub w SKOK. Ustawa nie nakłada jednak na wpisany związek obowiązku zgłaszania zmian danych (np. rachunku, nazwy, siedziby) w trakcie roku podatkowego ani nie daje ministrowi wyraźnej podstawy do aktualizacji listy. Przepisy ogólne (KC, KPA) ani art. 6d ustawy o podatku rolnym nie zamykają tej luki, gdyż wpis na listę jest czynnością materialno-techniczną, a obowiązek informacyjny dla podmiotu prywatnego wymaga podstawy ustawowej. Choć w praktyce ministerstwo może aktualizować listę po dobrowolnym zgłoszeniu, brak regulacji rodzi niepewność przy przekazywaniu 1,5% podatku.",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw rolnictwa sporządza co roku listę związków zawodowych rolników indywidualnych spełniających warunki określone w art. 8b ust. 1, zwaną dalej „listą”, i umieszcza ją na stronie internetowej urzędu obsługującego tego ministra w terminie do ostatniego dnia lutego danego roku podatkowego.",
+     "akt": "DU/1989/106",
+     "jednostka": "art. 8c ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) numer rachunku bankowego związku zawodowego rolników indywidualnych albo rachunku tego związku w spółdzielczej kasie oszczędnościowo-kredytowej.",
+     "akt": "DU/1989/106",
+     "jednostka": "art. 8c ust. 6 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) podpis osoby albo osób uprawnionych do reprezentowania związku zawodowego rolników indywidualnych.",
+     "akt": "DU/1989/106",
+     "jednostka": "art. 8c ust. 3 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany ust. 7 błędnie odsyła do wszystkich danych z art. 8c ust. 3, podczas gdy pkt 4 dotyczy podpisu osób reprezentujących, a lista obejmuje wyłącznie dane z ust. 6 (tj. ust. 3 pkt 1–3), ponadto warto określić tryb usunięcia związku z listy w razie jego rozwiązania.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada jest jednoznaczna i wynika wprost z art. 3 ust. 2 w związku z reformą podziału terytorialnego z 1998 r., potwierdzoną przypisem 1 do tekstu ustawy. Przepis wymaga od założycieli związku ogólnokrajowego po 30 rolników z co najmniej 25 województw, podczas gdy od 1 stycznia 1999 r. istnieje 16 województw (art. 2 ust. 1 ustawy z 24 lipca 1998 r. o wprowadzeniu zasadniczego trójstopniowego podziału terytorialnego państwa). Żaden przepis tej ustawy ani ustaw wprowadzających reformę administracyjną nie przelicza progu województw, a art. 6 pkt 2 dodatkowo wiąże obowiązek wykreślenia z niespełnieniem liczby z art. 3. Wykładnia celowościowa nie usuwa wady, ponieważ wymagałaby arbitralnego ustalenia nowej liczby przez sąd rejestrowy, naruszając pewność prawa i art. 59 ust. 1 Konstytucji RP.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku związku o ogólnokrajowym zakresie działania założycieli nie może być mniej niż po 30 rolników mających miejsce zamieszkania w co najmniej 25",
+     "akt": "DU/1989/106",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obecnie w Rzeczypospolitej Polskiej jest 16 województw utworzonych na podstawie art. 2 ust. 1 ustawy z dnia 24 lipca 1998 r. o wprowadzeniu zasadniczego trójstopniowego podziału terytorialnego państwa",
+     "akt": "DU/1989/106",
+     "jednostka": "przypis 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli liczba członków związku jest mniejsza od liczby określonej w art. 3.",
+     "akt": "DU/1989/106",
+     "jednostka": "art. 6 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jest legislacyjnie poprawna i przywraca wykonalność przepisu z zachowaniem pierwotnej proporcji około połowy województw, przy czym sam wybór progu (np. 8 lub 9 województw albo „co najmniej połowa województw”) należy do uznania ustawodawcy.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 105.7,
+ "tokeny_wejscia": 24532,
+ "tokeny_wyjscia": 15837,
+ "wyciag": false,
+ "proby": 1
+}

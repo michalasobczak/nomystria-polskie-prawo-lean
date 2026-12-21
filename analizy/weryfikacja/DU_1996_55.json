@@ -1,0 +1,122 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1996/55",
+ "raport": "analizy/DU_1996_55.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1996_55.md": "8e7166d151f9c590dd16459573c9f824418c46e5d81e6455be1325c35e46a54c",
+  "dane/ustawy/1996/1996-0055-o-ochronie-zdrowia-przed-nastepstwami-uzywania-tytoniu-i-wyrobow-tytoniowych.md": "85160db06282355805387c259496f38ddcd5bd9159b2cb997492a7496fa4803f",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z tekstu ustawy i stanowi błąd redakcyjny polegający na skopiowaniu katalogu adresatów z art. 10aa ust. 10 do art. 10b ust. 5. W rezultacie art. 10b ust. 5 nakłada obowiązek aktualizacji dokumentów z ust. 4 na podmioty systemu identyfikowalności, które w ogóle tych dokumentów nie składają, natomiast całkowicie pomija jedynych adresatów ust. 4, czyli dostawców elementów potwierdzających autentyczność i ich podwykonawców. Żaden inny przepis ustawy tej luki nie zamyka, a decyzja wykonawcza Komisji (UE) 2018/576 jako akt skierowany do państw członkowskich nie usuwa niespójności krajowego przepisu ustawowego ani nie może samodzielnie nakładać na podmioty prywatne egzekwowalnego obowiązku w miejsce wadliwej implementacji.",
+   "cytaty": [
+    {
+     "tekst": "Dostawcy elementów potwierdzających autentyczność, a także w stosownych przypadkach ich podwykonawcy, zgodnie z decyzją wykonawczą Komisji (UE) 2018/576, dostarczają co roku, najpóźniej do dnia 19 maja, ministrowi właściwemu do spraw finansów publicznych, dokumenty niezbędne do oceny spełnienia kryteriów niezależności, o których mowa w art. 8 ust. 1 tej decyzji",
+     "akt": "DU/1996/55",
+     "jednostka": "art. 10b ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku wystąpienia okoliczności mających wpływ na treść informacji zawartych w dokumentach, o których mowa w ust. 4, podmiot wydający identyfikatory, dostawcy usług gromadzenia i przechowywania danych w ośrodku oraz dostawcy elementów uniemożliwiających naruszenie opakowania, a także w stosownych przypadkach ich podwykonawcy składają zaktualizowane dokumenty, o których mowa w ust. 4, niepóźniej niż w terminie miesiąca od dnia wystąpienia okoliczności mających wpływ na ich treść.",
+     "akt": "DU/1996/55",
+     "jednostka": "art. 10b ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku wystąpienia okoliczności mających wpływ na treść informacji zawartych w dokumentach, o których mowa w ust. 9, podmiot wydający identyfikatory, dostawcy usług gromadzenia i przechowywania danych w ośrodku oraz dostawcy elementów uniemożliwiających naruszenie opakowania, a także w stosownych przypadkach ich podwykonawcy składają zaktualizowane dokumenty, o których mowa w ust. 9",
+     "akt": "DU/1996/55",
+     "jednostka": "art. 10aa ust. 10",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie uzgadnia krąg adresatów art. 10b ust. 5 z ust. 4 oraz koryguje usterkę pisowni wyrazu „nie później”.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 5 ust. 4 upoważnia radę gminy wyłącznie do ustalenia miejsc jako „stref wolnych od dymu”, nie statuując wprost zakazu palenia jak czyni to ust. 1. Choć w praktyce sądy bywają skłonne wywodzić zakaz i odpowiedzialność z art. 13 ust. 2 („wbrew postanowieniom art. 5”), przy normie represyjnej (art. 1 § 1 k.w., art. 42 ust. 1 Konstytucji) brak wyraźnego sformułowania zakazu w ustawie stanowi realną wadę, a art. 54 k.w. w zw. z art. 40 ust. 3 ustawy o samorządzie gminnym nie stanowi pewnego zamiennika. Jednoznaczna jest też luka co do oznakowania: art. 5 ust. 1a obciąża wyłącznie właściciela lub zarządzającego „obiektem lub środkiem transportu”, nie obejmując otwartych terenów publicznych wyznaczonych uchwałą gminy.",
+   "cytaty": [
+    {
+     "tekst": "Rada gminy może ustalić, w drodze uchwały, dla terenu gminy inne niż wymienione w ust. 1 miejsca przeznaczone do użytku publicznego jako strefy wolne od dymu tytoniowego, pary z papierosów elektronicznych i substancji uwalnianych za pomocą nowatorskiego wyrobu tytoniowego.",
+     "akt": "DU/1996/55",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściciel lub zarządzający obiektem lub środkiem transportu, w którym obowiązuje zakaz palenia wyrobów tytoniowych i palenia papierosów elektronicznych, jest obowiązany umieścić w widocznych miejscach odpowiednie oznaczenie słowne i graficzne informujące o zakazie palenia wyrobów tytoniowych i palenia papierosów elektronicznych na terenie obiektu lub w środku transportu, zwane dalej „informacją o zakazie palenia”.",
+     "akt": "DU/1996/55",
+     "jednostka": "art. 5 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto pali wyroby tytoniowe, nowatorskie wyroby tytoniowe lub papierosy elektroniczne wbrew postanowieniom art. 5,",
+     "akt": "DU/1996/55",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Dodawany ust. 5 pomija wymóg umieszczenia oznaczenia „w widocznych miejscach”, posługuje się skrótem „informacja o zakazie palenia” zdefiniowanym w ust. 1a wyłącznie dla obiektów i środków transportu (i bez nowatorskich wyrobów) oraz nie reguluje oznaczania otwartych terenów niebędących własnością gminy.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Oba zastrzeżenia znajdują pełne oparcie w tekście ustawy. W art. 7c ust. 1 pkt 2 konstrukcja „zawierających dodatki, w tym takie ich ilości lub stężenia, które zwiększają…” przy szerokiej definicji dodatku z art. 2 pkt 4 literalnie obejmuje zakazem wszelkie dodatki, mimo że art. 7d ust. 1 pkt 4, ust. 7 i 9 oraz art. 8aa zakładają zakaz tylko dodatków zwiększających szkodliwość; w świetle sankcji karnej z art. 12c pkt 2 i art. 42 ust. 1 Konstytucji konieczność korygowania literalnego brzmienia wykładnią systemową jest istotną wadą. Trafna jest też ocena art. 7c ust. 2: wyłączenie z zakazu aromatu charakterystycznego (ust. 1 pkt 1) obwarowane warunkiem, że dodatek nie nadaje takiego aromatu, ma logicznie pusty zakres i nie ogranicza zakazu z ust. 1 pkt 2.",
+   "cytaty": [
+    {
+     "tekst": "dodatek – substancję inną niż tytoń, dodaną do wyrobu tytoniowego, jego opakowania jednostkowego lub opakowania zbiorczego;",
+     "akt": "DU/1996/55",
+     "jednostka": "art. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "zawierających dodatki, w tym takie ich ilości lub stężenia, które zwiększają znacznie lub w wymiernym stopniu właściwości uzależniające, toksyczność lub właściwości CMR wyrobu tytoniowego na etapie spożycia.",
+     "akt": "DU/1996/55",
+     "jednostka": "art. 7c ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zakaz, o którym mowa w ust. 1 pkt 1, nie dotyczy dodatków niezbędnych w produkcji wyrobów tytoniowych, w szczególności cukru, który zastępuje cukier tracony podczas procesu suszenia, jeżeli zastosowanie tych dodatków nie prowadzi do nadania wyrobowi aromatu charakterystycznego i nie zwiększa znacznie lub w wymiernym stopniu właściwości uzależniających, toksyczności lub właściwości CMR wyrobu tytoniowego.",
+     "akt": "DU/1996/55",
+     "jednostka": "art. 7c ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "produkuje lub importuje w celu wprowadzenia do obrotu wyroby tytoniowe wbrew zakazom, o których mowa w art. 7c ust. 1, 3 lub 4,",
+     "akt": "DU/1996/55",
+     "jednostka": "art. 12c pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zmiana pkt 2 prawidłowo zawęża zakaz, ale proponowany ust. 2 powiela ten sam błąd pustego wyłączenia, ponieważ po zawężeniu pkt 2 oba zakazy z ust. 1 i tak nie obejmują dodatków nienadających aromatu charakterystycznego i niezwiększających szkodliwości, więc przepis należałoby sformułować jako normę zezwalającą zamiast wyłączenia.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 112.4,
+ "tokeny_wejscia": 53299,
+ "tokeny_wyjscia": 17040,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,141 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1997/940",
+ "raport": "analizy/DU_1997_940.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1997_940.md": "88cb443256f527a498f205fd3b6cb4baec698666efeb1aa5165fb03dcfa787f4",
+  "dane/ustawy/1997/1997-0940-o-listach-zastawnych-i-bankach-hipotecznych.md": "9e277768d4d68e5be4c71068c8146786dfedee2ccc5347b5f82baf33801e69aa",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 30 ust. 1 pkt 2 rzeczywiście odsyła do regulaminu z art. 22 ust. 2, podczas gdy art. 22 ust. 2 dotyczy wyłącznie ekspertyzy, a regulamin ustalania bankowo-hipotecznej wartości nieruchomości uregulowano w art. 22 ust. 5 (do którego prawidłowo odsyłają art. 12a ust. 3 pkt 2 lit. a oraz art. 34 ust. 3). Żaden przepis ustawy ani przepis ogólny nie usuwa samego błędu odesłania. W praktyce wykładnia systemowa jednoznacznie pozwala ustalić właściwy dokument, ponieważ art. 22 przewiduje tylko jeden regulamin, więc wada ma charakter czysto porządkowy i nie rodzi realnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "przyjęta przez bank hipoteczny bankowo-hipoteczna wartość nieruchomości ustalona została zgodnie z regulaminem, o którym mowa w art. 22 ust. 2;",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 30 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Bankowo-hipoteczną wartość nieruchomości ustala bank hipoteczny na podstawie ekspertyzy.",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 22 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Szczegółowe zasady ustalania bankowo-hipotecznej wartości nieruchomości określa regulamin wydawany przez bank hipoteczny.",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 22 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie i zgodnie z zasadami techniki prawodawczej poprawia błędne odesłanie bez ingerencji w treść normy.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa nakazuje powołać co najmniej jednego zastępcę powiernika (dostosowując ich liczbę do skali działalności banku) i zakłada wykonywanie przez niego zadań (art. 28 ust. 1 pkt 5, art. 32 ust. 1a), ale wszystkie kompetencje — w tym uprzednią pisemną zgodę na rozporządzenie wierzytelnością z rejestru (art. 24 ust. 3) oraz zgodę na wykreślenie wpisu (art. 31 ust. 3) — przypisuje wyłącznie powiernikowi. Brakuje normy określającej przesłanki zastępstwa, możliwość równoległego podziału zadań przy większej skali działalności oraz kolejność działania kilku zastępców. Luki tej nie zamykają Prawo bankowe ani Kodeks cywilny (art. 63 § 1 KC nie zastępuje wymogu zgody uprzedniej, a art. 42 § 1 KC nie dotyczy powiernika).",
+   "cytaty": [
+    {
+     "tekst": "Przy każdym banku hipotecznym powołuje się powiernika oraz co najmniej jednego zastępcę powiernika, przy czym liczbę zastępców powiernika dostosowuje się do skali działalności banku hipotecznego.",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 27 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Czynność rozporządzająca banku hipotecznego, której przedmiotem jest wierzytelność hipoteczna wpisana do rejestru zabezpieczenia listów zastawnych, wymaga uprzedniej pisemnej zgody powiernika.",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 24 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Powiernikowi i jego zastępcy, w związku z wykonywaniem ich zadań, bank hipoteczny, w zakresie określonym w ust. 1, udziela informacji stanowiących tajemnicę bankową.",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 32 ust. 1a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany ust. 1a pomija przypadek upływu kadencji powiernika oraz zrównanie skutków czynności wykonywanych w ramach równoległego podziału zadań, a ust. 1b niespójnie ogranicza możliwość podziału zadań wyłącznie do sytuacji powołania więcej niż jednego zastępcy.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 32 ust. 3 oraz art. 34 ust. 1 odsyłają do przepisów o Narodowym Banku Polskim jako źródła uprawnień nadzorczych KNF i zasad wykonywania nadzoru nad bankami hipotecznymi. Rozdział 4 ustawy o NBP („Nadzór bankowy”, art. 25–30) został w całości uchylony z dniem 1 stycznia 2008 r. wraz z przejęciem nadzoru bankowego przez KNF na podstawie ustawy o nadzorze nad rynkiem finansowym, a ustawa o NBP nie przyznaje KNF uprawnień nadzorczych wobec banków. Jest to relikt legislacyjny stanowiący martwe odesłanie; nie wywołuje ono realnych skutków dla adresatów, gdyż pełne kompetencje nadzorcze KNF wynikają z Prawa bankowego i samej ustawy.",
+   "cytaty": [
+    {
+     "tekst": "W celu usunięcia stwierdzonych nieprawidłowości Komisja Nadzoru Finansowego może skorzystać z uprawnień nadzorczych, określonych przepisami Prawa bankowego oraz przepisami o Narodowym Banku Polskim.",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 32 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W zakresie nieuregulowanym niniejszą ustawą nadzór nad bankami hipotecznymi wykonywany jest zgodnie z przepisami Prawa bankowego oraz przepisami o Narodowym Banku Polskim.",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 34 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Skreślenie martwego odesłania w obu przepisach poprawnie usuwa wadę bez uszczuplenia kompetencji nadzorczych KNF.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 27 ust. 2 ustanawia 6-letnią kadencję powiernika i zastępcy oraz uzależnia ich powołanie wyłącznie od wniosku rady nadzorczej banku, nie przewidując ani pełnienia funkcji do czasu powołania następcy, ani terminu złożenia wniosku, ani możliwości powołania z urzędu przez KNF. W razie opóźnienia wniosku, odmowy powołania kandydata przez KNF lub nagłego wakatu powstaje luka blokująca rozporządzenia wierzytelnościami z rejestru (art. 24 ust. 3), wykreślenia wpisów (art. 31 ust. 3) i miesięczne odpisy dla KNF (art. 31 ust. 2). Terminy z KPA (art. 35 § 3), środki nadzorcze z Prawa bankowego (art. 138) ani art. 42 § 1 KC nie zapewniają ciągłości mandatu powiernika.",
+   "cytaty": [
+    {
+     "tekst": "Powiernika i jego zastępcę powołuje na okres 6 lat, na wniosek rady nadzorczej banku hipotecznego, Komisja Nadzoru Finansowego.",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 27 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wykreślenie wpisów w rejestrze zabezpieczenia listów zastawnych może nastąpić jedynie za pisemną zgodą powiernika",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 31 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do 7 dnia każdego miesiąca powiernik przekazuje Komisji Nadzoru Finansowego zatwierdzony przez siebie, aktualny odpis wpisów w rejestrze zabezpieczenia listów zastawnych za miesiąc poprzedni.",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 31 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W ust. 2b 14-dniowy termin po odwołaniu lub śmierci powinien biec od powzięcia wiadomości albo doręczenia decyzji (a nie od dnia zdarzenia) i nie nakładać bezwarunkowego obowiązku zastąpienia każdego z wielu zastępców, jeśli po odwołaniu pozostaje ich liczba odpowiadająca art. 27 ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 109.4,
+ "tokeny_wejscia": 43169,
+ "tokeny_wyjscia": 16410,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,91 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1936/283",
+ "raport": "analizy/DU_1936_283.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1936_283.md": "37f6890e6de19dcebae3a986ca57af5d622d8ed74c269c7a20dfee941ca6cd2b",
+  "dane/ustawy/1936/1936-0283-prawo-czekowe.md": "04e5683e6c1df17be802d49f54b9fb4948b25483fc0fa339a7a26f1b7c31de66",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 54 Prawa czekowego definiuje „bankiera” przy użyciu kategorii z 1936 r. nieistniejących w obecnym systemie prawnym, podczas gdy status bankiera przesądza m.in. o ważności czeku wystawionego i płatnego w Polsce (art. 3 ust. 2), dopuszczalności domicylu (art. 8) i obrocie czekami zakreślonymi (art. 38). Test falsyfikacji nie wykazuje przepisu tej ustawy ani przepisów ogólnych (w tym Prawa bankowego z 1997 r. i ustawy o SKOK), który wprost przekładałby pojęcie „bankiera” na obecne kategorie podmiotów rynku finansowego, w szczególności co do oddziałów instytucji kredytowych, oddziałów banków zagranicznych, NBP czy SKOK-ów. Wykładnia dynamiczna łagodzi problem w praktyce, ale nie usuwa niepewności w sferze objętej sankcją nieważności z mocy ustawy. Przy marginalnej dziś skali obrotu czekowego waga średnia jest adekwatna.",
+   "cytaty": [
+    {
+     "tekst": "Wyraz „bankier” w rozumieniu prawa niniejszego oznacza:",
+     "akt": "DU/1936/283",
+     "jednostka": "art. 54",
+     "zgodny": true
+    },
+    {
+     "tekst": "a) państwowe i samorządowe zakłady kredytowe i kasy oszczędności;",
+     "akt": "DU/1936/283",
+     "jednostka": "art. 54 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "b) przedsiębiorstwa bankowe z wyjątkiem kantorów wymiany i zakładów zastawniczych.",
+     "akt": "DU/1936/283",
+     "jednostka": "art. 54 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "W czekach, wystawionych i płatnych w Polsce, można jako trasata wskazać jedynie bankiera. Polecenie zapłaty, które nie odpowiada temu przepisowi, jest jako czek nieważne.",
+     "akt": "DU/1936/283",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Odesłanie wyłącznie do art. 2 Prawa bankowego oraz oddziałów działających w Polsce pomija zagraniczne banki i instytucje kredytowe (istotne dla art. 3 ust. 1, art. 8 i art. 38) oraz rodzi wątpliwości co do statusu Banku Gospodarstwa Krajowego.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 84 Prawa czekowego powierza określenie izb rozrachunkowych rozporządzeniu Ministra Skarbu w porozumieniu z Ministrem Sprawiedliwości bez żadnych wytycznych, a status takiej izby wywołuje istotne skutki prawne w art. 31, art. 38 ust. 3 i art. 40 pkt 3. Minister Skarbu nie istnieje, a brak wytycznych uniemożliwia wydanie nowego rozporządzenia w zgodzie z art. 92 ust. 1 Konstytucji RP. Test falsyfikacji nie wskazuje przepisu zamykającego lukę: ustawa o działach administracji rządowej nie uzupełnia brakujących wytycznych, a art. 67 Prawa bankowego i ustawa o ostateczności rozrachunku posługują się pojęciem „izby rozliczeniowej” bez powiązania go z Prawem czekowym. Przedwojenne rozporządzenie dotyczyło nieistniejących izb przy Banku Polskim. Ponieważ posiadacz może nadal skorzystać z oświadczenia trasata lub protestu notarialnego, waga średnia jest adekwatna.",
+   "cytaty": [
+    {
+     "tekst": "Rozporządzenie Ministra Skarbu, wydane w porozumieniu z Ministrem Sprawiedliwości, ustali, które instytucje są izbami rozrachunkowemi.",
+     "akt": "DU/1936/283",
+     "jednostka": "art. 84",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedstawienie w izbie rozrachunkowej jest równoznaczne z przedstawieniem do zapłaty.",
+     "akt": "DU/1936/283",
+     "jednostka": "art. 31",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) albo oświadczeniem izby rozrachunkowej, datowanem i stwierdzającem, że czek został we właściwym czasie złożony do rozrachunku i że go nie wykupiono.",
+     "akt": "DU/1936/283",
+     "jednostka": "art. 40 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzupełnienia o przepis o wejściu w życie, usunięcia zbędnego art. 3 oraz rozważenia objęcia systemów rozliczeń prowadzonych przez NBP i doprecyzowania, że chodzi o izby prowadzące rozrachunek czeków.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 63.5,
+ "tokeny_wejscia": 31236,
+ "tokeny_wyjscia": 9093,
+ "wyciag": false,
+ "proby": 1
+}

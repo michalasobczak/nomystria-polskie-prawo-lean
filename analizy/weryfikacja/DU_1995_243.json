@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1995/243",
+ "raport": "analizy/DU_1995_243.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1995_243.md": "856107285ab54b66b2ad18f29203cc44c18f28128af11b2331d9d4438840ebb7",
+  "dane/ustawy/1995/1995-0243-o-zapobieganiu-zanieczyszczaniu-morza-przez-statki.md": "1a615d5526a32ed1919bd7d9b086fe2f82ca55e0df8a5631764512b86405ff1e",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wskazane błędy odesłań wynikają bezpośrednio z tekstu ustawy. Art. 36a pkt 11 penalizuje nieinformowanie o odpadach „zgodnie z art. 10 ust. 7”, mimo że obowiązek informowania wynika z art. 10 ust. 2 i 3, a ust. 7 dotyczy zdawania odpadów. Z kolei art. 37 pkt 23 penalizuje niezdanie odpadów „zgodnie z art. 10 ust. 6”, który jest wyłącznie upoważnieniem do wydania rozporządzenia. Żaden inny przepis ustawy ani prawa ogólnego nie usuwa wady: art. 28a ust. 1 to środek prewencyjny, art. 37 pkt 8 dotyczy tylko kapitana lub członka załogi i łączy oba naruszenia spójnikiem „i”, a przepisy sankcyjne wymagają ścisłej określoności (art. 2 i 7 Konstytucji). Obrona kary wyłącznie wykładnią korygującą tworzy realne ryzyko uchylania decyzji.",
+   "cytaty": [
+    {
+     "tekst": "11) nie informuje portu lub przystani morskiej o odpadach ze statków znajdujących się na statku zgodnie z art. 10 ust. 7",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 36a pkt 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "23) nie zdaje odpadów ze statków do portowych urządzeń do odbioru odpadów ze statków zgodnie z art. 10 ust. 6",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 37 pkt 23",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Kapitan statku lub jego przedstawiciel przed zawinięciem do portu lub przystani morskiej znajdującej się na terytorium Rzeczypospolitej Polskiej powiadamia podmiot zarządzający portem lub przystanią morską o zamiarze zdania odpadów ze statków, informując o odpadach ze statków znajdujących się na statku za pomocą Krajowego Pojedynczego Punktu Kontaktowego.",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "6. Minister właściwy do spraw gospodarki morskiej określi, w drodze rozporządzenia, wzór formularza, o którym mowa w ust. 2, mając na względzie konieczność zapewnienia organizacji procesu odbioru odpadów ze statków w sposób niepowodujący nieuzasadnionych opóźnień w ruchu statków.",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 10 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "7. Statek podczas postoju w porcie lub przystani morskiej albo w stoczni znajdujących się na terytorium Rzeczypospolitej Polskiej jest obowiązany zdać do portowych urządzeń do odbioru odpadów ze statków wszystkie odpady ze statków, których zrzut do Morza Bałtyckiego jest niedozwolony.",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 10 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja usuwa błędne odesłania, choć przy nowelizacji warto również uporządkować dublujący się art. 37 pkt 8 oraz rozbieżność między armatorem z art. 36a a kapitanem lub jego przedstawicielem z art. 10 ust. 2.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa nakłada identyczny obowiązek przekazania wyników testów metod redukcji emisji w terminie 5 miesięcy od ich zakończenia na armatora posiadającego polskie pozwolenie (art. 13df ust. 1) oraz na armatora statku o obcej przynależności testującego na podstawie dokumentu państwa bandery (art. 13da ust. 2b). Art. 36aa ust. 3 przewiduje jednak karę pieniężną do 100 000 SDR wyłącznie za naruszenie art. 13da ust. 2b. Żaden inny przepis rozdziału 7 nie sankcjonuje naruszenia art. 13df ust. 1, a cofnięcie pozwolenia z art. 13dd nie dotyczy obowiązku sprawozdawczego i po zakończeniu testów jest bezprzedmiotowe. Egzekucja administracyjna (u.p.e.a.) nie zastępuje sankcji za przekroczenie terminu, co utrudnia też wykonanie 6-miesięcznego terminu z art. 13j ust. 2 pkt 2.",
+   "cytaty": [
+    {
+     "tekst": "1. Armator przekazuje wyniki testów metod redukcji emisji dyrektorowi urzędu morskiego, który wydał pozwolenie na ich przeprowadzenie, w terminie nie później niż po upływie 5 miesięcy od dnia ich zakończenia.",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 13df ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2b. W przypadku, o którym mowa w ust. 2a, armator przekazuje wyniki testów metod redukcji emisji dyrektorowi urzędu morskiego właściwemu dla obszaru, na którym przeprowadzono testy, nie później niż po upływie 5 miesięcy od dnia ich zakończenia.",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 13da ust. 2b",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Jeżeli armator statku nie przekazuje wyników testów metod redukcji emisji zgodnie z art. 13da ust. 2b, podlega karze pieniężnej do wysokości 100 000 SDR.",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 36aa ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 13dd. Dyrektor urzędu morskiego cofa, w drodze decyzji, pozwolenie na przeprowadzenie testów metod redukcji emisji, w przypadku gdy armator nie spełnia warunków, o których mowa w art. 13da ust. 1.",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 13dd",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jest zwięzła, precyzyjna i prawidłowo zrównuje odpowiedzialność obu grup armatorów za naruszenie tego samego obowiązku.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 13g ust. 6a–6e rzeczywiście nie reguluje zakończenia zakazu wyjścia z portu ani losu kaucji, gdy wyniki badań potwierdzą naruszenie. Zgoda z ust. 6b przysługuje tylko wtedy, gdy wyniki nie są jeszcze znane, a cofnięcie zakazu i zwrot kaucji z ust. 6d–6e obejmują wyłącznie wynik negatywny. Art. 34 ust. 2 dotyczy zatrzymania statku w postępowaniu z rozdziału 6 (art. 34 ust. 1 pkt 4), a nie cofnięcia decyzji z art. 13g ust. 6a. Z kolei art. 154 KPA wymaga decyzji ostatecznej i jest uznaniowy, zaś art. 162 § 1 pkt 1 KPA nie czyni zakazu automatycznie bezprzedmiotowym wskutek potwierdzenia naruszenia. Brak także ustawowej podstawy do zaliczenia kaucji z ust. 6b na poczet kary oraz jej rozliczenia po zakończeniu postępowania.",
+   "cytaty": [
+    {
+     "tekst": "6a. W przypadku uzasadnionego podejrzenia użycia przez statek paliwa żeglugowego o zawartości siarki większej niż dopuszczalna na danym obszarze morskim lub spowodowania zanieczyszczenia dyrektor urzędu morskiego właściwy dla obszaru położenia portu wydaje kapitanowi statku, w drodze decyzji, zakaz wyjścia statku z portu oraz określa wysokość kaucji lub innego odpowiedniego zabezpieczenia finansowego na poczet ewentualnej kary.",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 13g ust. 6a",
+     "zgodny": true
+    },
+    {
+     "tekst": "6b. Statkowi, w stosunku do którego wydano zakaz, o którym mowa w ust. 6a, dyrektor urzędu morskiego właściwy dla obszaru położenia portu może udzielić, w drodze decyzji, zgody na opuszczenie portu, w przypadku gdy nie są jeszcze znane wyniki badań pobranej ze statku próbki paliwa lub próbki substancji ropopochodnych pobranych z powierzchni wody wokół statku lub ze statku, pod warunkiem wpłacenia kaucji lub złożenia innego odpowiedniego zabezpieczenia finansowego na poczet ewentualnej kary dyrektorowi urzędu morskiego właściwemu dla obszaru położenia portu.",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 13g ust. 6b",
+     "zgodny": true
+    },
+    {
+     "tekst": "6d. W przypadku uzyskania wyników badań próbek niepotwierdzających podejrzenia użycia przez statek paliwa żeglugowego o zawartości siarki większej niż dopuszczalna na danym obszarze morskim lub spowodowania zanieczyszczenia, o których mowa w ust. 6b, dyrektor urzędu morskiego właściwy dla obszaru położenia portu, w drodze decyzji, cofa zakaz wyjścia statku z portu oraz niezwłocznie zwraca kaucję lub inne zabezpieczenie finansowe armatorowi statku, o którym mowa w ust. 6a.",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 13g ust. 6d",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Jeżeli postępowanie wykaże naruszenie postanowień ustawy, z zastrzeżeniem art. 26 pkt 1 lit. c, statek zostanie niezwłocznie zwolniony po wpłaceniu kaucji lub złożeniu innego odpowiedniego zabezpieczenia finansowego.",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 34 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W projektowanym ust. 6db termin zwrotu całości kaucji w razie nienałożenia kary błędnie uzależniono wyłącznie od ostateczności „decyzji w sprawie kary”, co pomija niewszczęcie lub umorzenie postępowania oraz nie wskazuje podmiotu uprawnionego do zwrotu.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 93.7,
+ "tokeny_wejscia": 65087,
+ "tokeny_wyjscia": 14483,
+ "wyciag": false,
+ "proby": 1
+}

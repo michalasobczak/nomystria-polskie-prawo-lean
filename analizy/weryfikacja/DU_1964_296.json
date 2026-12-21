@@ -1,0 +1,60 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1964/296",
+ "raport": "analizy/DU_1964_296.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1964_296.md": "f611e3ec7fdb80c0e7976ca81c560dd32ed33fadf1f87c1ab63cb69ca934c709",
+  "dane/ustawy/1964/1964-0296-kodeks-postepowania-cywilnego.md": "a206410a0e4635e805097f485b0fa6b11bec92c33ed10ddaad5112c07c4fa2c6",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 831 § 1 pkt 5 KPC przekazuje określenie granic wyłączenia świadczeń ubezpieczeniowych spod egzekucji do rozporządzenia bez żadnych wytycznych treściowych oraz przewiduje wspólne rozporządzenie „Ministrów Finansów i Sprawiedliwości”. Narusza to art. 92 ust. 1 Konstytucji (brak wytycznych i niedopuszczalność wspólnego rozporządzenia dwóch ministrów). Wprawdzie teza o „nieistniejących organach” jest przesadzona (Minister Sprawiedliwości istnieje, a właściwość Ministra Finansów przekształca ustawa o działach administracji rządowej), a rozporządzenie z 4 lipca 1986 r. (Dz. U. Nr 26, poz. 128) nadal obowiązuje, więc nie występuje opisany w scenariuszu brak granic wyłączenia, jednak nie zamyka to wady ustawy. Upoważnienie uniemożliwia zgodną z Konstytucją zmianę lub zastąpienie aktu z 1986 r. i pozostaje narażone na uchylenie przez TK. Żaden inny przepis KPC (art. 929 § 2 dotyczy tylko nieruchomości) ani ustawa ogólna wady nie usuwa.",
+   "cytaty": [
+    {
+     "tekst": "Art. 831. § 1. Nie podlegają egzekucji:",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 831 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "świadczenia z ubezpieczeń osobowych oraz odszkodowania z ubezpieczeń majątkowych, w granicach określonych w drodze rozporządzenia przez Ministrów Finansów",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 831 § 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "i Sprawiedliwości; nie dotyczy to egzekucji mającej na celu zaspokojenie roszczeń z tytułu alimentów;",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 831 § 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do odszkodowania z ubezpieczeń majątkowych przepisu art. 831 § 1 pkt 5 nie stosuje się, a uzyskane w toku egzekucji świadczenia wchodzą w skład sumy uzyskanej w egzekucji.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 929 § 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Granice wyłączenia spod egzekucji ograniczają prawa majątkowe wierzycieli (art. 31 ust. 3 i art. 64 ust. 3 Konstytucji), więc powinny zostać określone co najmniej ramowo w samej ustawie (wzorem art. 831 § 1 pkt 1a i 7 KPC), zamiast pozostawiać je w całości rozporządzeniu opartemu na ogólnikowo wyważających wytycznych.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 100.7,
+ "tokeny_wejscia": 42661,
+ "tokeny_wyjscia": 14549,
+ "wyciag": true,
+ "proby": 1
+}

@@ -1,0 +1,172 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1966/151",
+ "raport": "analizy/DU_1966_151.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1966_151.md": "13d6f849888082d6ac69cac0430949e337b6a73b9a913c0ab4f9f42c6656463e",
+  "dane/ustawy/1966/1966-0151-o-postepowaniu-egzekucyjnym-w-administracji.md": "dad9d6ae570dc6a2314067f7ab3554fe273ec93f9f2edc5e2fca619defcf3a3d",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 168b § 2 obejmuje odesłaniem cały art. 2 § 1 pkt 8 i 9, uznając centralne biuro łącznikowe za wierzyciela także w sprawach, w których biuro nie działa. Dla należności z pkt 8 lit. g oraz i sama ustawa w art. 5 § 2a wskazuje jako wierzyciela Państwową Inspekcję Pracy, a dla należności z lit. h (dochodzonych na podstawie jednolitego instrumentu) właściwym organem pośredniczącym jest Prezes UOKiK (art. 1a pkt 4ba i art. 64c § 8a u.p.e.a. oraz art. 113s ustawy o ochronie konkurencji i konsumentów). Ponadto art. 168b § 2 błędnie odsyła do „ust. 1” zamiast „§ 1”. Art. 417 § 1 KC zapewnia odpowiedzialność Skarbu Państwa, ale nie usuwa ustawowej sprzeczności co do właściwej jednostki organizacyjnej (statio fisci).",
+   "cytaty": [
+    {
+     "tekst": "W przypadku należności pieniężnych określonych w art. 2 § 1 pkt 8 i 9 przez wierzyciela, o którym mowa w ust. 1, rozumie się centralne biuro łącznikowe.",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 168b § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uprawniona do żądania wykonania, w drodze egzekucji administracyjnej, obowiązków, o których mowa w art. 2 § 1 pkt 8 lit. g oraz i, jest Państwowa Inspekcja Pracy.",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 5 § 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy koszty egzekucyjne powstałe w postępowaniu egzekucyjnym wszczętym na podstawie jednolitego instrumentu nie mogą być wyegzekwowane od zobowiązanego, organ egzekucyjny zwraca się do Prezesa Urzędu Ochrony Konkurencji i Konsumentów o wystąpienie do państwa członkowskiego z wnioskiem o ich pokrycie.",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 64c § 8a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Punkt 3 projektu jest zbędnym powtórzeniem, bo Państwowa Inspekcja Pracy jest już wierzycielem na mocy art. 5 § 2a (wystarczy wyłączyć lit. g i i z § 2), a przy pkt 2 należy doprecyzować relację odpowiedzialności Prezesa UOKiK do organu państwa członkowskiego.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z5": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 80 § 2a pkt 2 wyłącza spod zajęcia rachunku bankowego środki pochodzące ze świadczeń z art. 80 ust. 1 i 1a ustawy o wspieraniu rodziny i systemie pieczy zastępczej. Art. 80 ust. 1a tej ustawy (dotyczący dodatku wychowawczego w pieczy zastępczej) został uchylony z dniem 1 stycznia 2022 r. przez ustawę z dnia 17 września 2021 r. o zmianie ustawy o pomocy państwa w wychowywaniu dzieci oraz niektórych innych ustaw. W równoległym art. 10 § 5 u.p.e.a. ustawodawca usunął odesłanie do ust. 1a, pozostawiając je omyłkowo w art. 80 § 2a pkt 2. Żaden przepis ogólny nie usuwa tej niespójności, choć wada ma charakter wyłącznie porządkowy i nie wywołuje istotnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "świadczeń, dodatków i innych kwot, o których mowa w art. 31 ust. 1, art. 80 ust. 1 i 1a",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 80 § 2a pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie podlegają egzekucji świadczenia, dodatki i inne kwoty, o których mowa w art. 31 ust. 1, art. 80 ust. 1, art. 81",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 10 § 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie usuwa martwe odesłanie i ujednolica art. 80 § 2a pkt 2 z art. 10 § 5.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 96g § 1 zawiera zamknięty katalog praw własności przemysłowej, wymieniając w pkt 4 nieaktualne prawo z rejestracji wzoru zdobniczego zamiast obowiązującego od 2001 r. na gruncie Prawa własności przemysłowej prawa z rejestracji wzoru przemysłowego. W konsekwencji prawo z rejestracji wzoru przemysłowego nie jest wprost objęte trybem zajęcia z art. 96g § 1–2 ani wnioskiem o wpis zajęcia w rejestrze Urzędu Patentowego z § 5 pkt 4, mimo że PWP (art. 118 ust. 1 w zw. z art. 67 ust. 5) taki wpis przewiduje. Luki nie zamyka art. 1a pkt 12 lit. a (wskazuje tylko nazwę środka) ani art. 96l (wymaga dokumentu warunkującego wykonywanie prawa albo oznaczonego dłużnika zobowiązanego, co nie pasuje do prawa bezwzględnego z rejestracji). Rozszerzająca wykładnia podstawy ingerencji egzekucyjnej narusza wymóg pewności prawa.",
+   "cytaty": [
+    {
+     "tekst": "prawa z rejestracji wzoru zdobniczego,",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 96g § 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zajęcie praw, o których mowa w § 1 pkt 2–5, 7 i 8, może również nastąpić przez przesłanie do Urzędu Patentowego Rzeczypospolitej Polskiej zawiadomienia o zajęciu prawa.",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 96g § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ egzekucyjny dokonuje zajęcia innych praw majątkowych niż określone w art. 89–96k, przez:",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 96l",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie zastępuje wygasłą instytucję wzoru zdobniczego prawem z rejestracji wzoru przemysłowego i automatycznie uruchamia odesłania z § 2 i § 5 pkt 4, choć przy okazji warto zaktualizować też inne przestarzałe nazwy w art. 96g § 1 (np. pkt 5).",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Po nowelizacji art. 33–34 ustawa posługuje się pojęciem „wniesienia zarzutu w sprawie egzekucji administracyjnej” oraz zażalenia na postanowienie w sprawie tego zarzutu. Tymczasem art. 61 § 5 pkt 3 oraz przepisy o egzekucji obowiązków niepieniężnych (art. 122 § 3, art. 128 § 4, art. 139 § 2, art. 143 § 2 i art. 150 § 2) zachowały dawną terminologię („zgłoszenie zarzutów/zarzutu w sprawie prowadzenia postępowania egzekucyjnego/egzekucji administracyjnej”), a cztery z nich sugerują odrębne „zażalenie w sprawie prowadzenia postępowania egzekucyjnego”. Niespójność jest realna, lecz ma charakter redakcyjno-terminologiczny: nawiasowe odesłania „(art. 33 i 34)” oraz zasada oceny pism strony według ich treści (KPA w zw. z art. 18 u.p.e.a.) sprawiają, że wada nie pozbawia zobowiązanych środków ochrony.",
+   "cytaty": [
+    {
+     "tekst": "Zobowiązanemu przysługuje prawo wniesienia do wierzyciela, za pośrednictwem organu egzekucyjnego, zarzutu w sprawie egzekucji administracyjnej.",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 33 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "pouczenie o prawie zgłoszenia zarzutu w sprawie prowadzenia egzekucji administracyjnej.",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 61 § 5 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zobowiązanemu służy prawo zgłoszenia zarzutów i wniesienia zażalenia w sprawie prowadzenia postępowania egzekucyjnego (art. 33 i 34) oraz prawo wniesienia zażalenia na postanowienie o nałożeniu grzywny.",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 122 § 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja konsekwentnie ujednolica terminologię ze znowelizowanymi art. 33 i 34, choć w art. 61 § 5 pkt 3 można rozważyć pełniejsze zsynchronizowanie zakresu pouczenia z art. 27 § 1 pkt 9.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa nie określa treści ani skutków prawnych postanowienia uwzględniającego skargę na bezczynność wierzyciela (art. 6 § 1a) oraz skargę na przewlekłość postępowania egzekucyjnego (art. 54a). W art. 54a § 2 odesłano wyłącznie do art. 54 § 4 i 5 (z pominięciem § 6), wskutek czego organ egzekucyjny jedynie formalnie uwzględnia skargę na własną przewlekłość, bez ustawowego obowiązku wyznaczenia terminu czynności czy ustalenia osób winnych. Luki nie zamyka art. 18 u.p.e.a. w zw. z art. 37 § 6 KPA: oba środki są uregulowane odmiennie od ponaglenia z KPA, a przy art. 54a skargę rozpatruje sam organ egzekucyjny, nie zaś organ wyższego stopnia, co czyni odpowiednie stosowanie art. 37 § 6 KPA konstrukcyjnie problematycznym. Uprawnień do nakazania konkretnych czynności nie daje też art. 23 § 6 ani kontrola sądowa z art. 3 § 2 pkt 3 PPSA.",
+   "cytaty": [
+    {
+     "tekst": "Postanowienie w sprawie skargi wydaje organ wyższego stopnia. Na postanowienie oddalające skargę przysługuje zażalenie.",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 6 § 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do skargi na przewlekłość postępowania egzekucyjnego przepisy art. 54 § 4 i 5 stosuje się odpowiednio.",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 54a § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku uwzględnienia skargi na czynność egzekucyjną organ egzekucyjny:",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 54 § 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 6 § 1aa pomija sytuację, gdy wierzyciel podjął już czynności przed rozpatrzeniem skargi, a art. 54a § 3 narzuca sztywny 30-dniowy termin ograniczony do „czynności egzekucyjnych” i tworzy nowy wniosek do organu nadzoru bez określenia formy jego rozstrzygnięcia i trybu zaskarżenia.",
+   "oznaczenie_w_zapytaniu": "Z5"
+  }
+ },
+ "czas_s": 148.2,
+ "tokeny_wejscia": 55012,
+ "tokeny_wyjscia": 23271,
+ "wyciag": true,
+ "proby": 1
+}

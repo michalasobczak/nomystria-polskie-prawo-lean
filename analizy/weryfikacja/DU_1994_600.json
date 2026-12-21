@@ -1,0 +1,73 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1994/600",
+ "raport": "analizy/DU_1994_600.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1994_600.md": "88fd24c9da87e6d7be3fa42e64d45756e4bdc0ec2ff2c6c7bc2996936c121866",
+  "dane/ustawy/1994/1994-0600-o-specjalnych-strefach-ekonomicznych.md": "f664e8c34b6c53644d08656b26dc096cd55d4b6a49aa362e50a2d84a28c80425",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada rzeczywiście wynika z tekstu ustawy. Art. 12b ust. 1–3, art. 16 ust. 4 i art. 19 ust. 3 posługują się wyłącznie pojęciem cofnięcia zezwolenia, natomiast art. 12b ust. 4 wyznacza koniec okresu naliczania odsetek na dzień wydania „decyzji o uchyleniu”, której ustawa nie przewiduje (jest to omyłkowe przeniesienie terminu z ustawy o wspieraniu nowych inwestycji), a dodatkowo zawiera błąd gramatyczny „a zakresie”. Żaden inny przepis ustawy o specjalnych strefach ekonomicznych, KPA, Ordynacji podatkowej ani ustaw o PIT i CIT nie zamyka tej niejasności. Nawet przy wykładni systemowej zastępującej „uchylenie” „cofnięciem” niejednoznaczne pozostaje, czy odsetki biegną do dnia wydania nieostatecznej decyzji pierwszej instancji, czy decyzji ostatecznej po wniosku o ponowne rozpatrzenie sprawy z art. 127 § 3 KPA, co bezpośrednio wpływa na wysokość obciążenia przedsiębiorcy.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku cofnięcia zezwolenia, o którym mowa w art. 16 ust. 1, przedsiębiorca jest obowiązany do zwrotu pomocy publicznej, udzielonej zgodnie z ustawą.",
+     "akt": "DU/1994/600",
+     "jednostka": "art. 12b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "odsetki liczone są za okres od dnia udzielenia pomocy publicznej do dnia wydania decyzji o uchyleniu, a zakresie pozostałej pomocy publicznej podlegającej zwrotowi do dnia jej zwrotu.",
+     "akt": "DU/1994/600",
+     "jednostka": "art. 12b ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw gospodarki cofa i zmienia zezwolenie.",
+     "akt": "DU/1994/600",
+     "jednostka": "art. 16 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zatrzymanie biegu odsetek już w dniu wydania nieostatecznej decyzji w pierwszej instancji tworzy lukę odsetkową do chwili jej ostateczności (wymagalności podatku z PIT i CIT), a ponadto w projekcie brakuje oznaczenia art. 1 oraz przepisu o wejściu w życie.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada jest trafna i wynika z anachronicznego brzmienia art. 15 ust. 1, niedostosowanego do podziału kompetencji w Prawie budowlanym po 1998 r. oraz późniejszych nowelizacji. Zgodnie z art. 82 ust. 2 i art. 83 ust. 1 Prawa budowlanego przyjmowanie zawiadomień o zakończeniu budowy (art. 54), wydawanie pozwoleń na użytkowanie (art. 59) oraz nakazanie kontroli i żądanie ekspertyzy (art. 62 ust. 3) należą do powiatowego inspektora nadzoru budowlanego, a nie do starosty. Zmiana sposobu użytkowania wymaga zgłoszenia, nie pozwolenia (art. 71 ust. 2), zaś pozwolenie na budowę wygasa z mocy prawa (art. 37 ust. 1; ewentualnie deklaratoryjnie w trybie art. 162 § 1 pkt 1 KPA). Żaden przepis szczególny nie nadaje staroście kompetencji do przekazywania zadań inspektora, a decyzje wydane przez zarządzającego z przekroczeniem właściwości są zagrożone nieważnością na podstawie art. 156 § 1 pkt 1 KPA.",
+   "cytaty": [
+    {
+     "tekst": "Na wniosek zarządzającego starosta, wykonujący zadania z zakresu administracji rządowej, właściwy ze względu na położenie strefy może, za zgodą wojewody, powierzyć zarządzającemu prowadzenie, w tym wydawanie decyzji administracyjnych w pierwszej instancji, następujących spraw z zakresu prawa budowlanego dotyczących terenu strefy: wydawanie decyzji o pozwoleniu na budowę, przenoszenie pozwolenia na budowę na inną osobę, orzekanie o utracie ważności pozwolenia na budowę, przyjmowanie zawiadomień o zakończeniu budowy, wydawanie pozwoleń na użytkowanie obiektu budowlanego, udzielanie pozwolenia na zmianę sposobu użytkowania obiektu budowlanego lub jego części, nakazanie przeprowadzenia kontroli obiektu budowlanego i żądanie przedstawienia ekspertyzy stanu technicznego obiektu budowlanego.",
+     "akt": "DU/1994/600",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Warto dostosować pkt 2 do terminologii art. 40 ust. 1 Prawa budowlanego („innego podmiotu” zamiast „innego inwestora”), doprecyzować w pkt 3 objęcie wszystkich czynności z art. 71 oraz uzupełnić art. 2 o los postępowań w toku i precyzyjne przełożenie dotychczasowych powierzeń na nowe kategorie spraw.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 82.8,
+ "tokeny_wejscia": 30212,
+ "tokeny_wyjscia": 12100,
+ "wyciag": false,
+ "proby": 1
+}

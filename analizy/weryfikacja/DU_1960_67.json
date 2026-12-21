@@ -1,0 +1,60 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1960/67",
+ "raport": "analizy/DU_1960_67.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1960_67.md": "a5dca06d64bd5296eb5206d6c43db2d9f241edff7dc87b46f7a147c9dd59b6f3",
+  "dane/ustawy/1960/1960-0067-o-utracie-mocy-prawnej-niektorych-ksiag-wieczystych.md": "6d4256bd291998745608cf0b1bf618f07718003dc297f89aaa6cac958db78fb6",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy z 1960 r. w zestawieniu z art. 29 ust. 1a–2 ustawy z 1982 r. o scalaniu i wymianie gruntów. Brak reguły kolizyjnej tworzy dwa rozbieżne tryby (zawiadomienie z mapą i rejestrem oraz zamknięcie i założenie księgi z urzędu wobec wniosku po aktualizacji ewidencji z wypisami i wyrysami). Istotna sprzeczność dotyczy obciążeń: art. 4 ust. 3 wyłącza z wpisu z urzędu m.in. hipoteki („tylko na wniosek”), mimo że art. 29 ust. 2 ustawy z 1982 r. przenosi obciążenia na nowe grunty. Art. 2 ust. 3 nakazuje zawiadomić wpisanych uprawnionych o zamknięciu księgi, co osłabia tezę o niewiedzy wierzyciela, lecz nie usuwa luki — przed złożeniem wniosku nowa księga nie ujawnia hipoteki, narażając ją na rękojmię (art. 5 u.k.w.h.). Rozporządzenie MS z 14 lipca 1986 r. nie uchyliło wszystkich ksiąg sprzed 1947 r.",
+   "cytaty": [
+    {
+     "tekst": "Prowadzone dotychczas księgi wieczyste, założone przed dniem 1 stycznia 1947 r. dla nieruchomości ziemskich objętych postępowaniem scaleniowym lub wymianą gruntów, tracą moc prawną i podlegają zamknięciu z chwilą podjęcia ostatecznej decyzji o zatwierdzeniu projektu scalenia lub wymiany gruntów.",
+     "akt": "DU/1960/67",
+     "jednostka": "art. 1 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "O utracie mocy prawnej księgi wieczystej i o jej zamknięciu sąd zawiadamia z urzędu wpisanego w niej właściciela nieruchomości oraz wszystkie inne osoby, na rzecz których figurują w księdze wieczystej jakiekolwiek wpisy.",
+     "akt": "DU/1960/67",
+     "jednostka": "art. 2 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podstawę wpisu prawa własności oraz wpisu dotyczącego oznaczenia nieruchomości w zakładanych księgach wieczystych stanowi decyzja o zatwierdzeniu projektu scalenia lub decyzja o wymianie gruntów oraz sporządzone w toku postępowania scaleniowego lub postępowania o wymianę gruntów dokumenty pomiarowe: mapa (plan) i rejestr gruntów (opis nieruchomości) z operatu ewidencji gruntów.",
+     "akt": "DU/1960/67",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Inne wpisy, które figurowały w dawniejszych księgach wieczystych, wciąga się tylko na wniosek osób uprawnionych lub właściciela nieruchomości.",
+     "akt": "DU/1960/67",
+     "jednostka": "art. 4 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Kierunek zmian jest trafny, lecz w art. 4 ust. 2 pozostawiono niespójne zastrzeżenie „sporządzone w toku postępowania scaleniowego lub postępowania o wymianę gruntów” przed wypisami i wyrysami z operatu ewidencyjnego (wydawanymi po decyzji i aktualizacji ewidencji), a w art. 2 ust. 2 pozostawiono zwrot „również na skutek zawiadomienia” mimo zamiany zawiadomienia na wniosek w ust. 1 oraz zawężono odesłanie z art. 1 do art. 1 ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 128.1,
+ "tokeny_wejscia": 22073,
+ "tokeny_wyjscia": 20087,
+ "wyciag": false,
+ "proby": 1
+}

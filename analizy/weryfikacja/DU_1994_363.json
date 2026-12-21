@@ -1,0 +1,110 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1994/363",
+ "raport": "analizy/DU_1994_363.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1994_363.md": "619084f44282020e5fa5c12bd4c72d2e69bd0f4c108cbc7fc312c45f71306bef",
+  "dane/ustawy/1994/1994-0363-o-zagospodarowaniu-nieruchomosci-skarbu-panstwa-przejetych-od-wojsk-federacji-ro.md": "254d6d3d83dccb388451433e40b06516563a0685f90f0104063bb7bca85e9269",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 15 ust. 1 przewiduje zwolnienie wyłącznie z podatku od nieruchomości, rolnego i leśnego, dla których na podstawie ustaw podatkowych i art. 13 § 1 pkt 1 Ordynacji podatkowej jedynym organem podatkowym jest wójt (burmistrz, prezydent miasta). Mimo uchylenia ust. 2 w art. 15 ust. 3 pozostało sformułowanie o porozumieniu z „organem gminy lub właściwym organem skarbowym”. Pojęcie „organ skarbowy” nie występuje w Ordynacji podatkowej, spójnik „lub” literalnie pozwala pominąć gminę kosztem jej dochodów własnych, a przepis nie rozstrzyga, czy właściwy jest wójt czy rada gminy. Wykładnia systemowa z kontrargumentu nie usuwa tych dwuznaczności z tekstu ustawy.",
+   "cytaty": [
+    {
+     "tekst": "Podmioty, które przez zagospodarowanie nieruchomości zgodnie z umową przyczynią się znacznie do powstania nowych miejsc pracy albo poprawy stanu środowiska lub rozwoju infrastruktury technicznej i socjalnej, mogą być zwolnione, na okres 3 lat, od podatku od nieruchomości, podatku rolnego i podatku leśnego.",
+     "akt": "DU/1994/363",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Warunki zwolnienia oraz ulgi, o których mowa w ust. 1 i 2, określa się w umowie, po porozumieniu z organem gminy lub właściwym organem skarbowym.",
+     "akt": "DU/1994/363",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja powinna określić formę prawną i termin wyrażenia zgody przez wójta (przy umowie cywilnoprawnej nie działa automatycznie art. 106 k.p.a.), uwzględnić przypadek nieruchomości położonej w kilku gminach oraz skorygować w uzasadnieniu błędne odesłanie do Z2 zamiast Z3.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "W obowiązującym tekście ustawy art. 4 nadal ustanawia pierwszeństwo dla „osób uprawnionych, o których mowa w art. 16 ust. 1”, a art. 23 wyłącza odpowiednie stosowanie art. 16, mimo że art. 16 został uchylony. Ani sama ustawa, ani przepisy ogólne (w tym art. 240 ust. 1 ustawy o gospodarce nieruchomościami) nie dostosowują tych odesłań. Ponieważ zbiór z uchylonego art. 16 jest pusty, martwe odesłania są bezprzedmiotowe w stosowaniu i nie zmieniają sytuacji prawnej adresatów, jednak naruszają zasady techniki prawodawczej i czytelność regulacji pierwszeństwa, co potwierdza niską wagę wady.",
+   "cytaty": [
+    {
+     "tekst": "Przy gospodarowaniu nieruchomościami uwzględnia się, w pierwszej kolejności, potrzeby państwowych jednostek organizacyjnych nieposiadających osobowości prawnej oraz osób uprawnionych, o których mowa w art. 16 ust. 1.",
+     "akt": "DU/1994/363",
+     "jednostka": "art. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 16. (uchylony)",
+     "akt": "DU/1994/363",
+     "jednostka": "art. 16",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do nieruchomości przekazanych jednostce samorządu terytorialnego na własność stosuje się odpowiednio przepisy niniejszej ustawy, z wyjątkiem art. 16.",
+     "akt": "DU/1994/363",
+     "jednostka": "art. 23",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jest technicznie i gramatycznie poprawna, choć przed jej wniesieniem należy zweryfikować ewentualne przepisy przejściowe ustawy uchylającej art. 16 pod kątem spraw w toku.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 15 ust. 1 przewiduje wyłącznie trzyletnie zwolnienie od wskazanych podatków lokalnych, a ust. 2 został uchylony. Mimo to art. 15 ust. 3 odsyła do „zwolnienia oraz ulgi, o których mowa w ust. 1 i 2”, a ust. 5 do „ulg, o których mowa w ust. 1”. Żaden przepis ustawy ani ustaw podatkowych nie ustanawia takich ulg, a w świetle art. 217 Konstytucji sama wzmianka o ulgach bez ustawowych zasad ich przyznawania jest bezskuteczna. Wada nie wywołuje więc realnych skutków prawnych dla adresatów i ma niską wagę, lecz stanowi zbędną i mylącą pozostałość redakcyjną w przepisie podatkowym.",
+   "cytaty": [
+    {
+     "tekst": "2. (uchylony)",
+     "akt": "DU/1994/363",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Warunki zwolnienia oraz ulgi, o których mowa w ust. 1 i 2, określa się w umowie, po porozumieniu z organem gminy lub właściwym organem skarbowym.",
+     "akt": "DU/1994/363",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zwolnienia oraz ulgi, o których mowa w ust. 1, nie powodują ograniczeń w przyznawaniu subwencji dla gmin.",
+     "akt": "DU/1994/363",
+     "jednostka": "art. 15 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycję należy uzupełnić o właściwą numerację punktową zamiast literowej zgodnie z ZTP, rozważyć dostosowanie art. 15 ust. 4 (odsyłającego do „ust. 1–3”) oraz poprawić w komentarzu błędne odwołanie do Z3 zamiast Z1.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 77.9,
+ "tokeny_wejscia": 24079,
+ "tokeny_wyjscia": 11003,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,103 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2000/1321",
+ "raport": "analizy/DU_2000_1321.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_2000_1321.md": "7c7bee38338f81b38268f7a633da218fbfcf0134c82da6ccb06c7a7153f01450",
+  "dane/ustawy/2000/2000-1321-o-dozorze-technicznym.md": "8e3abc91ed523045c506d6887a05b14cad7e4289881af6482b3daebc40335673",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy i nie zamykają jej przepisy ogólne. Art. 63 ust. 2 pkt 2 posługuje się niezdefiniowanym pojęciem „przerabia” i wymaga „zgody”, podczas gdy art. 17 ust. 1 nakłada obowiązek „uprzedniego uzgodnienia” dla „naprawy lub modernizacji” (zdefiniowanych w art. 4 pkt 5 i 6). W świetle konstytucyjnej zasady określoności czynu zabronionego (art. 42 ust. 1 Konstytucji RP) i zakazu wykładni rozszerzającej w prawie karnym pozostawia to realną wątpliwość, czy nieuzgodniona naprawa jest przestępstwem. Z kolei art. 63 ust. 1 pkt 1 używa niewystępującej w ustawie nazwy „decyzji o dopuszczeniu urządzenia do eksploatacji” zamiast „decyzji zezwalającej na eksploatację” (art. 14 ust. 1) i literalnie nie wyłącza urządzeń w dozorze uproszczonym (art. 15 ust. 1, art. 16 ust. 2), dla których żadna decyzja nie jest obowiązkowa.",
+   "cytaty": [
+    {
+     "tekst": "bez otrzymania decyzji organu właściwej jednostki dozoru technicznego o dopuszczeniu urządzenia do eksploatacji lub obrotu,",
+     "akt": "DU/2000/1321",
+     "jednostka": "art. 63 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "przerabia urządzenie techniczne bez zgody organu właściwej jednostki dozoru technicznego.",
+     "akt": "DU/2000/1321",
+     "jednostka": "art. 63 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Urządzenia techniczne objęte dozorem technicznym, z wyjątkiem urządzeń, o których mowa w art. 15 ust. 1, mogą być eksploatowane tylko na podstawie decyzji zezwalającej na ich eksploatację, wydanej przez organ właściwej jednostki dozoru technicznego.",
+     "akt": "DU/2000/1321",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dokonanie naprawy lub modernizacji urządzenia technicznego, z wyjątkiem urządzeń, o których mowa w art. 15 ust. 1, wymaga uprzedniego uzgodnienia z organem właściwej jednostki dozoru technicznego.",
+     "akt": "DU/2000/1321",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W proponowanym art. 63 ust. 2 pkt 2 należy dodać wyraz „wymaganego” przed „uprzedniego uzgodnienia”, aby jednoznacznie wyłączyć urządzenia z art. 15 ust. 1 i nieobjęte dozorem, a w ust. 1 pkt 1 rozważyć, czy odpowiedzialność za brak decyzji z art. 16 ust. 1 ma ciążyć na eksploatującym zamiast na wprowadzającym do obrotu.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka wynika z tekstu ustawy i nie zamykają jej przepisy ogólne ani akty podustawowe. Ustawa ustanawia Dyrektora TDT i Szefa WDT jednoosobowymi organami w rozumieniu KPA (art. 7 ust. 3 i 4), lecz – odmiennie niż dla Prezesa UDT (art. 38 ust. 7–9) – nie przewiduje pełnienia ich obowiązków w razie wakatu. Art. 268a KPA nie obejmuje udzielania nowych upoważnień ani kompetencji niedecyzyjnych organu (np. art. 23 ust. 2, art. 46 ust. 2, art. 61 ust. 5), a art. 42 KC dotyczy tylko reprezentacji cywilnoprawnej TDT. Zarządzenie ze statutu TDT (art. 47) ani rozporządzenie z art. 53 nie mogą przenieść ustawowej kompetencji organu (art. 87, art. 92 ust. 1 i art. 93 Konstytucji RP). Waga jest jednak zawyżona: powołanie obu organów nie wymaga naboru (art. 45 ust. 1, art. 51 ust. 1), więc minister może obsadzić wakat niezwłocznie.",
+   "cytaty": [
+    {
+     "tekst": "W sprawach należących do zakresu działania Transportowego Dozoru Technicznego, o którym mowa w art. 42 ust. 1, organem właściwym, w rozumieniu przepisów Kodeksu postępowania administracyjnego, jest Dyrektor Transportowego Dozoru Technicznego, a organem wyższego stopnia – minister właściwy do spraw transportu.",
+     "akt": "DU/2000/1321",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach należących do zakresu działania Wojskowego Dozoru Technicznego, o którym mowa w art. 48, organem właściwym, w rozumieniu przepisów Kodeksu postępowania administracyjnego, jest Szef Wojskowego Dozoru Technicznego, a organem wyższego stopnia – Minister Obrony Narodowej.",
+     "akt": "DU/2000/1321",
+     "jednostka": "art. 7 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wiceprezes UDT pełni obowiązki Prezesa do czasu powołania nowego Prezesa.",
+     "akt": "DU/2000/1321",
+     "jednostka": "art. 38 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organem TDT jest Dyrektor, powoływany i odwoływany przez ministra właściwego do spraw transportu.",
+     "akt": "DU/2000/1321",
+     "jednostka": "art. 45 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organem WDT jest Szef WDT, powoływany i odwoływany przez Ministra Obrony Narodowej.",
+     "akt": "DU/2000/1321",
+     "jednostka": "art. 51 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja w każdym przypadku wymaga wskazania przez ministra (zamiast automatycznego zastępstwa jedynego zastępcy jak w art. 38 ust. 7) oraz nie przewiduje w art. 51 ust. 4 rozwiązania zastępczego na wypadek nieobsadzenia stanowisk szefa Biura WDT i szefów delegatur.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 93.3,
+ "tokeny_wejscia": 44088,
+ "tokeny_wyjscia": 13786,
+ "wyciag": false,
+ "proby": 1
+}

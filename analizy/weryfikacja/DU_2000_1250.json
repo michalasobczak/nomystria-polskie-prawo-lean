@@ -1,0 +1,159 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2000/1250",
+ "raport": "analizy/DU_2000_1250.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_2000_1250.md": "f9a50ffdec68b1bf2de819e02e9ed49a14d314474c0569ae76154c9f3536c262",
+  "dane/ustawy/2000/2000-1250-o-obrocie-z-zagranica-towarami-technologiami-i-uslugami-o-znaczeniu-strategiczny.md": "b3dc7d7166a702eb8be93c70a18e672c5182a6c98a446a70a1f6cc90bdeeb6a4",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "ODRZUCAM",
+   "uzasadnienie": "Znalezisko pomija art. 8 w zw. z art. 116 Kodeksu karnego: występek można popełnić nieumyślnie tylko wtedy, gdy ustawa tak stanowi. W przeciwieństwie do art. 33 ust. 1 („chociażby nieumyślnie”) i ust. 2 („działa nieumyślnie”), art. 33 ust. 3 nie zawiera klauzuli nieumyślności, więc „dopuszczenie” jest wyłącznie przestępstwem umyślnym. Nieumyślne zaniedbanie nadzoru ze scenariusza w ogóle nie wypełnia znamion art. 33 ust. 3. Z kolei umyślne dopuszczenie słusznie podlega karze z ust. 1 (1–10 lat), tak samo jak umyślny sprawca bezpośredni z ust. 1, który mimo przywrócenia stanu zgodnego z prawem nie korzysta z ust. 2. Odesłanie w ust. 3 do „ust. 1 lub 2” zapobiega luce, gdy czyn nieumyślnego pracownika kwalifikuje się z ust. 2 jako lex specialis.",
+   "cytaty": [
+    {
+     "tekst": "Kto dokonuje obrotu bez zezwolenia lub, chociażby nieumyślnie, wbrew warunkom określonym w zezwoleniu, podlega karze pozbawienia wolności od roku do lat 10.",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 33 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli sprawca, dokonujący obrotu wbrew warunkom określonym w zezwoleniu, działa nieumyślnie i przywrócił stan, o którym mowa w art. 31 ust. 1, podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do lat 2.",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 33 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Karze określonej w ust. 1 podlega, kto dopuszcza do popełnienia czynu określonego w ust. 1 lub 2.",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 33 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": true,
+   "waga": "zawyzona",
+   "istotnosc": "nieistotne",
+   "propozycja": "bledna",
+   "uwaga_do_propozycji": "Propozycja obniżałaby zagrożenie karą dla sprawcy umyślnie dopuszczającego z art. 33 ust. 3 wyłącznie ze względu na nieumyślność i naprawcze działanie pracownika, stawiając go w lepszej sytuacji niż umyślnego sprawcę bezpośredniego z ust. 1.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 17b zawiera zamknięte wyliczenie decyzji doręczanych przez system PIP, obejmujące dla uzbrojenia zarówno odmowę obligatoryjną, jak i fakultatywną (art. 16 ust. 1 i 2), a dla produktów podwójnego zastosowania wyłącznie odmowę obligatoryjną (art. 15 ust. 1), z pominięciem odmowy fakultatywnej (art. 15 ust. 2) oraz odmowy z art. 22 ust. 1b. Przepisy ogólne (art. 39 KPA w zw. z art. 5 ustawy) zapewniają doręczenie inną drogą, ale nie usuwają niespójności: w tym samym postępowaniu wszczętym przez PIP różne decyzje odmowne trafiają do strony różnymi kanałami, co rodzi ryzyko dla terminów zaskarżenia oraz wadliwości doręczenia w razie omyłkowego użycia PIP.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku złożenia wniosku o zezwolenie w sposób określony w art. 9 ust. 7b doręczenie decyzji administracyjnej, o której mowa w art. 12 ust. 1, art. 15 ust. 1 oraz art. 16 ust. 1 i 2, następuje za pośrednictwem systemu PIP w przypadku, gdy wnioskodawca wybierze elektroniczną formę komunikacji z organem kontroli obrotu.",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 17b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ kontroli obrotu może odmówić, w drodze decyzji administracyjnej, wydania zezwolenia indywidualnego lub zezwolenia globalnego na obrót produktami podwójnego zastosowania, jeżeli:",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ kontroli obrotu może odmówić wydania zezwolenia na obrót z zagranicą towarami o znaczeniu strategicznym objęty oświadczeniem końcowego użytkownika mającego siedzibę albo miejsce zamieszkania w Rzeczypospolitej Polskiej, jeżeli nie zostaną spełnione warunki i ograniczenia określone przez właściwe organy kraju zagranicznego eksportera lub zagranicznego dostawcy.",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 22 ust. 1b",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja usuwa pominięcie w art. 17b, choć dla pełnej spójności redakcyjnej warto również w art. 22 ust. 1b wyraźnie wskazać formę decyzji administracyjnej.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 8 ust. 6 wyłącza 14-dniowy termin uprzedzenia z ust. 3 na podstawie ocennej przesłanki z zakresu interesu państwa („bezpieczeństwo”, „obronność”), ale ustawa nie wskazuje ani organu potwierdzającego tę przesłankę przed rozpoczęciem obrotu, ani trybu i terminu takiego potwierdzenia. Luki nie zamykają KPA (złożenie oświadczenia nie wszczyna sprawy rozstrzyganej decyzją, a decyzja z art. 8 ust. 5 dotyczy tylko odmowy przyjęcia oświadczenia), art. 10 ust. 1 (inny przedmiot i termin 3–6 miesięcy) ani upoważnienie z art. 8 ust. 2 (dotyczące materialnych warunków zezwolenia, a nie kompetencji proceduralnych). Przedsiębiorca ocenia więc przesłankę na własne ryzyko pod groźbą obligatoryjnej kary do 100 000 zł (art. 37b) oraz potencjalnej odpowiedzialności z art. 33 ust. 1 (w zw. z art. 3 pkt 8j).",
+   "cytaty": [
+    {
+     "tekst": "Prowadzenie obrotu na podstawie krajowego zezwolenia generalnego wymaga złożenia organowi kontroli obrotu oświadczenia o terminie rozpoczęcia obrotu co najmniej na 14 dni przed jego rozpoczęciem.",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 8 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy oświadczenie o terminie rozpoczęcia obrotu na podstawie krajowego zezwolenia generalnego nie spełnia wymogów, o których mowa w ust. 3, lub zostało złożone przez podmiot nieuprawniony do korzystania z danego krajowego zezwolenia generalnego, organ kontroli obrotu odmawia przyjęcia takiego oświadczenia. Odmowa następuje w drodze decyzji administracyjnej.",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 8 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Terminu, o którym mowa w ust. 3, nie stosuje się, jeżeli rozpoczęcie obrotu na podstawie krajowego zezwolenia generalnego jest uzasadnione ze względu na ważny interes publiczny, w tym istotne interesy państwa, a w szczególności jego bezpieczeństwa, obronności lub porządku publicznego.",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 8 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiotowi, który nie wypełnia obowiązków, o których mowa w art. 8 ust. 3, art. 22 ust. 3a, art. 25 ust. 1 i art. 27a ust. 1, organ kontroli obrotu wymierza, w drodze decyzji administracyjnej, karę pieniężną w wysokości do 100 000 zł.",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 37b",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja nie określa formy prawnej zgody i odmowy (wobec art. 5 i KPA), skutku bezczynności organu po upływie 3 dni roboczych ani relacji odmowy zgody do decyzji o odmowie przyjęcia oświadczenia z art. 8 ust. 5.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 16 ust. 2 pkt 3 lit. c rzeczywiście odsyła do nieistniejącej jednostki „ust. 1 pkt 1 lit. b”, ponieważ art. 16 ust. 1 pkt 1 nie dzieli się na litery, a wymienione konwencje znajdują się w art. 16 ust. 1 pkt 2 lit. b (do którego prawidłowo odsyłają art. 6b i art. 23 ust. 5). Żaden przepis ustawy nie usuwa tego błędu redakcyjnego. Ponieważ jednak w całym art. 16 ust. 1 istnieje tylko jedna lit. b, a wyliczenie w ust. 2 pkt 3 lit. c ma charakter przykładowy („w szczególności”), wada jest czysto redakcyjna, jednoznacznie usuwalna w drodze wykładni i pozbawiona realnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "1) wymagają tego potrzeby obronności lub bezpieczeństwa Rzeczypospolitej Polskiej;",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 16 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w ramach Układu o nierozprzestrzenianiu broni jądrowej, sporządzonego",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 16 ust. 1 pkt 2 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "kontroli zbrojeń i rozbrojenia, w szczególności nie podpisało, nie ratyfikowało lub nie wprowadziło w życie Układu o nierozprzestrzenianiu broni jądrowej i konwencji, o których mowa w ust. 1 pkt 1 lit. b;",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 16 ust. 2 pkt 3 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "w tym porozumień, o których mowa w art. 16 ust. 1 pkt 2 lit. b i c.",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 6b",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja dokładnie i bez skutków ubocznych poprawia błędne odesłanie na właściwą jednostkę redakcyjną.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 142.8,
+ "tokeny_wejscia": 53700,
+ "tokeny_wyjscia": 21533,
+ "wyciag": false,
+ "proby": 1
+}

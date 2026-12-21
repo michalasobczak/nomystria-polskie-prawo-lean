@@ -1,0 +1,42 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1997/556",
+ "raport": "analizy/DU_1997_556.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1997_556.md": "1d1195faf61c37f8e44504137307c8434f5a6dd3d928a67ed5642623250f8547",
+  "dane/ustawy/1997/1997-0556-przepisy-wprowadzajace-kodeks-postepowania-karnego.md": "b01122ce9ec00dd3859e369882cd09e3b9c7486c56ed39569d4fb02432000d86",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 11a wiąże możliwość przekazania sprawy z niemożnością jej rozpoznania w terminie zabezpieczającym uniknięcie przedawnienia karalności określonym w art. 101 KK. Tymczasem w chwili trafienia sprawy do sądu postępowanie zostało już wszczęte, więc o rzeczywistym przedawnieniu karalności przesądza termin przedłużony z art. 102 KK (z uwzględnieniem spoczywania biegu z art. 104 KK), a nie sam art. 101 KK. Test falsyfikacji nie wykazał przepisu zamykającego lukę: ani ustawa wprowadzająca, ani Kodeks karny nie ustanawiają reguły rozszerzającej odesłanie do art. 101 KK na art. 102 i 104 KK, natomiast art. 37 KPK jest odrębną instytucją w gestii Sądu Najwyższego. Ponieważ przepis statuuje wyjątek od właściwości miejscowej sądu, rozbieżność między wykładnią językową a celowościową nie jest czysto redakcyjna, lecz jej praktyczna waga jest niska.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli rozpoznanie sprawy w sądzie miejscowo właściwym nie jest możliwe w ter-minie zabezpieczającym uniknięcie przedawnienia karalności przestępstwa określo-nym w art. 101 Kodeksu karnego, uwzględniając wniosek sądu właściwego, sąd ape-lacyjny może przekazać taką sprawę do rozpoznania innemu sądowi równorzędne-mu.",
+     "akt": "DU/1997/556",
+     "jednostka": "art. 11a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zamiast wyliczać art. 101, art. 102 i art. 104 KK (co pomija m.in. przepisy szczególne o przedawnieniu, w tym art. 44 KKS, oraz utrzymuje nieprecyzyjną konstrukcję terminu zabezpieczającego wynikającego z tych artykułów), lepiej całkowicie skreślić odesłanie do art. 101 KK albo odwołać się ogólnie do upływu terminu przedawnienia karalności przestępstwa.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 83.2,
+ "tokeny_wejscia": 21399,
+ "tokeny_wyjscia": 11582,
+ "wyciag": false,
+ "proby": 1
+}

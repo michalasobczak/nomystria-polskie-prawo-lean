@@ -1,0 +1,141 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1939/210",
+ "raport": "analizy/DU_1939_210.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1939_210.md": "32e4d217c7158b9064ff1d5b54943f82e5e131b767066df44f6af1722900a1e5",
+  "dane/ustawy/1939/1939-0210-o-pozyczkach-premiowych.md": "45f79712f71334832bacc9c1173a2cb1d8dcbcb71bb8839cbd394bbdfdbb64a4",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 9 odsyła do art. 196–199 przedwojennego prawa karnego skarbowego (dekretu Prezydenta RP z 3 listopada 1936 r.), który dawno utracił moc, a obecny Kodeks karny skarbowy nie tylko kończy się przed art. 196, lecz także zastrzega w art. 53 § 1 zd. 2, że czyny skarbowe określa się wyłącznie w tym kodeksie. W świetle art. 42 ust. 1 Konstytucji RP i art. 1 § 1 KKS ani art. 9, ani zrównanie z art. 4 nie mogą stanowić podstawy odpowiedzialności karnej. KKS nie penalizuje obrotu skarbowymi obligacjami premiowymi (do ich emisji nie stosuje się przepisów o grach hazardowych na mocy art. 84 ustawy o finansach publicznych), a sankcja z art. 58 § 1 KC ma wyłącznie charakter cywilny. Wada realnie wynika z tekstu i wprowadza w błąd co do karalności.",
+   "cytaty": [
+    {
+     "tekst": "Odpowiedzialność karną za naruszenie przepisów ustawy niniejszej określa prawo karne skarbowe (art. 196 – 199).",
+     "akt": "DU/1939/210",
+     "jednostka": "art. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przywóz z zagranicy obligacyj pożyczek premiowych, które w myśl ustawy niniejszej nie mogą być przedmiotem obrotu prawnego, jest zakazany i będzie traktowany na równi z uczestnictwem w niedozwolonych transakcjach obcokrajowymi papierami premiowymi.",
+     "akt": "DU/1939/210",
+     "jednostka": "art. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Wariant A jest zasadniczo poprawny (choć pomija analogiczną klauzulę z art. 6 ust. 3), natomiast wariant B pomija zakazy z art. 6 i 7, nie podaje adresu publikacyjnego KKS oraz pozostawia zbędne odesłanie informacyjne w art. 9.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 6 ust. 2 upoważnia ministra do określania w drodze zarządzeń maksymalnych korzyści majątkowych zastrzeganych przez sprzedawców w umowach cywilnoprawnych sprzedaży ratalnej. W zamkniętym systemie źródeł prawa z art. 87 ust. 1 Konstytucji RP zarządzenie ministra ma wyłącznie charakter wewnętrzny i wiąże tylko jednostki organizacyjnie podległe (art. 93 ust. 1 i 2 Konstytucji RP), więc nie może wiązać stron umów ani podmiotów zewnętrznych. Brak przepisu ogólnego przekształcającego przedkonstytucyjne upoważnienia do zarządzeń w upoważnienia do rozporządzeń, a ogólne przepisy Kodeksu cywilnego o odsetkach maksymalnych (art. 359 § 2¹ KC) i wyzysku (art. 388 KC) nie zastępują kompetencji do limitowania wszelkich korzyści majątkowych sprzedawcy. Przepis jest niekonstytucyjny i niewykonalny.",
+   "cytaty": [
+    {
+     "tekst": "2. Minister Skarbu ustalać będzie w drodze zarządzeń granicę największych",
+     "akt": "DU/1939/210",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "korzyści majątkowych, jakie wolno będzie sprzedającym wymawiać sobie",
+     "akt": "DU/1939/210",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w umowach sprzedaży.",
+     "akt": "DU/1939/210",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projekt pomija aktualizację nazwy ministra w art. 6 ust. 1 zd. 3 (co tworzy wewnętrzną sprzeczność w tym samym ustępie), nie podaje adresu publikacyjnego nowelizowanej ustawy oraz budzi wątpliwości co do przekazania limitowania marży umownej do rozporządzenia przy bardzo ogólnych wytycznych.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 3, art. 6 ust. 1 i 2 oraz art. 12 powierzają kompetencje wykonawcze i orzecznicze nieistniejącemu urzędowi Ministra Skarbu. Nawet przy uwzględnieniu historycznego przekształcenia urzędu Ministra Skarbu w urząd Ministra Finansów (ustawa z 7 marca 1950 r.), po wejściu w życie ustawy z 4 września 1997 r. o działach administracji rządowej materia ustawy dzieli się między dwa odrębne działy: finanse publiczne (art. 8 – m.in. dług publiczny i gry losowe) oraz instytucje finansowe (art. 12 – m.in. bankowość i obrót papierami wartościowymi). Ustawa o działach nie zawiera reguły przeliczeniowej dla nazwy samego ministra (art. 90 dotyczy wyłącznie ministerstwa), a przepisy o likwidacji Ministra Skarbu Państwa z 2016 r. nie obejmują ustawy z 1939 r., co rodzi realną niepewność co do właściwości organu.",
+   "cytaty": [
+    {
+     "tekst": "Wykonanie ustawy niniejszej porucza się Ministrowi Skarbu.",
+     "akt": "DU/1939/210",
+     "jednostka": "art. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "tylko na warunkach, które ustali w drodze rozporządzenia Minister Skarbu w porozumieniu z Ministrem Sprawiedliwości, i tylko przez te instytucje i przedsiębiorstwa bankowe, wymienione w art. 5, które uzyskają na taką sprzedaż szczególne zezwolenie Ministra Skarbu.",
+     "akt": "DU/1939/210",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli zostaną one ostemplowane w czasie i w sposób, ustalony przez Ministra Skarbu, który może oznaczyć opłatę manipulacyjną za stemplowanie.",
+     "akt": "DU/1939/210",
+     "jednostka": "art. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "bledna",
+   "uwaga_do_propozycji": "Propozycja jest błędna, ponieważ pomija trzy wystąpienia „Ministra Skarbu” w art. 6 ust. 1 zd. 1 oraz art. 6 ust. 2, zawiera w tekście nowelizacji wadliwą uwagę redakcyjną odsyłającą do samego Z3 oraz utrzymuje zbędny przepis wykonawczy w art. 12.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 5 ogranicza zawodowy obrót obligacjami premiowymi do katalogu podmiotów z 1939 r., z których niemal wszystkie nie istnieją (m.in. Bank Polski, Pocztowa Kasa Oszczędnościowa, Centralna Małopolska Kasa Oszczędności we Lwowie), oraz odsyła do uchylonego rozporządzenia Prezydenta RP z 17 marca 1928 r. o prawie bankowym. Wprawdzie wbrew zbyt kategorycznemu stwierdzeniu w znalezisku kategoria „banków państwowych” nadal istnieje w Prawie bankowym (obecnie BGK), jednak nie usuwa to luki: banki krajowe w formie spółek akcyjnych, banki spółdzielcze, firmy inwestycyjne i NBP nie mieszczą się literalnie w katalogu, a brak przepisu przeliczeniowego z prawa z 1928 r. ani derogacji w ustawie o obrocie instrumentami finansowymi. Przekłada się to bezpośrednio na krąg podmiotów mogących uzyskać zezwolenie z art. 6 ust. 1.",
+   "cytaty": [
+    {
+     "tekst": "Zawodowa sprzedaż lub kupno celem odprzedaży obligacyj pożyczek premiowych dozwolona jest wyłącznie Bankowi Polskiemu, bankom państwowym, pocztowej kasie Oszczędnościowej, komunalnym kasom oszczędności, centralnej małopolskiej Kasie Oszczędności we Lwowie, gminnym kasom pożyczkowo-oszczędnościowym, Centralnej Kasie Spółek Rolniczych oraz przedsiębiorstwom bankowym, wymienionym w art. 2,3,4 i 6 rozporządzenia Prezydenta",
+     "akt": "DU/1939/210",
+     "jednostka": "art. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rzeczypospolitej z dnia 17 marca 1928 r. o prawie bankowym (Dz.U. R.P. Nr 34 poz. 321).",
+     "akt": "DU/1939/210",
+     "jednostka": "art. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "i tylko przez te instytucje i przedsiębiorstwa bankowe, wymienione w art. 5, które uzyskają na taką sprzedaż szczególne zezwolenie Ministra Skarbu.",
+     "akt": "DU/1939/210",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga doprecyzowania o adresy publikacyjne przywoływanych ustaw, dostosowania terminologii w art. 6 ust. 1 („instytucje i przedsiębiorstwa bankowe” wobec firm inwestycyjnych) oraz weryfikacji wyłączenia unijnych instytucji kredytowych przy jednoczesnym dopuszczeniu zagranicznych firm inwestycyjnych.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 113.9,
+ "tokeny_wejscia": 24534,
+ "tokeny_wyjscia": 17013,
+ "wyciag": false,
+ "proby": 1
+}

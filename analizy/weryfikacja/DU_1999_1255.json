@@ -1,0 +1,54 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1999/1255",
+ "raport": "analizy/DU_1999_1255.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1999_1255.md": "5bb210037902aad73a0fd8a73038147a10bd73c9156adff082e4afed2577fd21",
+  "dane/ustawy/1999/1999-1255-o-ksztaltowaniu-wynagrodzen-w-panstwowej-sferze-budzetowej-oraz-o-zmianie-niekto.md": "8f9814e0bfedbb4c0e7371538b22184e614426ef9f5203f72f6644edd05b0494",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Kolizja wynika z tekstu ustawy: art. 2 pkt 2 włącza funkcjonariuszy Straży Marszałkowskiej do definicji „pracowników”, a art. 5 pkt 1 lit. d do pracowników państwowej sfery budżetowej, podczas gdy art. 3 pkt 1 wyłącza stosowanie ustawy do „pracowników zatrudnionych w urzędach (...) wymienionych w art. 139 ust. 2 ustawy o finansach publicznych”, przewidując wyjątek tylko dla art. 5 pkt 1 lit. b i c. Kancelaria Sejmu figuruje w art. 139 ust. 2 ustawy o finansach publicznych, a Straż Marszałkowska jest jej komórką organizacyjną (art. 7 ust. 1 ustawy o Straży Marszałkowskiej). Żaden przepis ustawy ani ustaw szczególnych nie zamyka tej kolizji wprost. Rozróżnienie „osób zatrudnionych” i „funkcjonariuszy” (art. 2 pkt 2 i 3) oraz zakaz wykładni per non est wobec nowelizacji z 2018 r. ograniczają jednak ryzyko praktyczne, co czyni wagę „średnia” zawyżoną.",
+   "cytaty": [
+    {
+     "tekst": "pracownicy – rozumie się osoby zatrudnione w jednostkach, o których mowa w pkt 1, oraz żołnierzy zawodowych, funkcjonariuszy Policji, Straży Granicznej, Straży Marszałkowskiej",
+     "akt": "DU/1999/1255",
+     "jednostka": "art. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "pracowników zatrudnionych w urzędach organów władzy publicznej, kontroli, ochrony prawa oraz sądach i trybunałach, wymienionych w art. 139 ust. 2 ustawy o finansach publicznych, z wyjątkiem pracowników, o których mowa w art. 5 pkt 1 lit. b i c;",
+     "akt": "DU/1999/1255",
+     "jednostka": "art. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "żołnierze zawodowi i funkcjonariusze, o których mowa w art. 2 pkt 2;",
+     "akt": "DU/1999/1255",
+     "jednostka": "art. 5 pkt 1 lit. d",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Końcowy człon „, oraz funkcjonariuszy Straży Marszałkowskiej” po zdaniu podrzędnym tworzy dwuznaczność składniową (można go odczytać jako wyłączenie z ustawy zamiast wyjątku od wyłączenia), dlatego należy zapisać „z wyjątkiem funkcjonariuszy Straży Marszałkowskiej oraz pracowników, o których mowa w art. 5 pkt 1 lit. b i c”.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 121.2,
+ "tokeny_wejscia": 22611,
+ "tokeny_wyjscia": 18203,
+ "wyciag": false,
+ "proby": 1
+}

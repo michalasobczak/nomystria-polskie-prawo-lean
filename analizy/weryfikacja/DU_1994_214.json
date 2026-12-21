@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1994/214",
+ "raport": "analizy/DU_1994_214.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1994_214.md": "1babb82a7bb5b8c057e7f872de6a287a2a81198221586e6e1b2ce387648b193b",
+  "dane/ustawy/1994/1994-0214-o-zaopatrzeniu-emerytalnym-funkcjonariuszy-policji-agencji-bezpieczenstwa-wewnet.md": "1643169d68b6f29d693eefe71580ff3c5d746460b33006e54cf4d9863374e313",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 46 ust. 3 odsyła do „okresu jednego miesiąca lub trzech lat”, podczas gdy ust. 1 nie przewiduje żadnego okresu jednego miesiąca (stanowi jedynie o wznowieniu wypłaty „od miesiąca, w którym zgłoszono wniosek”), a trzyletni limit wynika z ust. 2. Przepis posługuje się też nieaktualnym w procedurze cywilnej (art. 32 ust. 4) pojęciem „kasacji” zamiast „skargi kasacyjnej”. Żaden przepis ustawy ani art. 133 ust. 2 ustawy o emeryturach i rentach z FUS (stosowany przez art. 11 tylko w sprawach nieuregulowanych) nie usuwa tej niespójności. Wada ma jednak charakter czysto redakcyjny, ponieważ wykładnia systemowa pozwala odtworzyć właściwy sens normy (miesiąc wniesienia środka zaskarżenia albo wniosku o wznowienie), co uzasadnia ocenę wagi jako niskiej i uznanie wady za nieistotną.",
+   "cytaty": [
+    {
+     "tekst": "Przepisy ust. 1 i 2 stosuje się odpowiednio w razie ponownego ustalenia prawa do świadczeń lub ich wysokości, z tym że w przypadku wznowienia postępowania albo wskutek kasacji okres jednego miesiąca lub trzech lat liczy się od miesiąca, w którym wniesiono wniosek o wznowienie postępowania lub wniesiono kasację.",
+     "akt": "DU/1994/214",
+     "jednostka": "art. 46 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie ustania przyczyny powodującej wstrzymanie wypłaty świadczeń wypłatę wznawia się od miesiąca, w którym przyczyna ta ustała, niewcześniej jednak niż od miesiąca, w którym zgłoszono wniosek o wznowienie wypłaty lub wydano decyzję z urzędu.",
+     "akt": "DU/1994/214",
+     "jednostka": "art. 46 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli wstrzymanie wypłaty świadczeń nastąpiło na skutek błędu organu emerytalnego, wypłatę wznawia się poczynając od miesiąca, w którym ją wstrzymano, jednak za okres niedłuższy niż trzy lata wstecz, licząc od miesiąca, w którym zgłoszono wniosek o wznowienie wypłaty lub wydano decyzję z urzędu.",
+     "akt": "DU/1994/214",
+     "jednostka": "art. 46 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja usuwa nieistniejący „okres jednego miesiąca”, zastępuje „kasację” „skargą kasacyjną” i obejmuje zarówno skargę, jak i wniosek o wznowienie postępowania, zachowując przy tym zasady z ust. 1 i 2.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 42 ust. 3 zawiera zamknięty katalog formacji, których funkcjonariuszom nie wypłaca się emerytury ani renty inwalidzkiej za okres pobierania uposażenia lub świadczenia pieniężnego przysługującego po zwolnieniu ze służby. Mimo objęcia ustawą funkcjonariuszy Straży Marszałkowskiej (art. 1 ust. 1) i uwzględnienia jej m.in. w art. 33a, 33b i 40a, formacja ta została w art. 42 ust. 3 pominięta. Test falsyfikacji nie wykazuje przepisu zamykającego lukę: art. 7 ust. 1 dotyczy zbiegu z innymi świadczeniami (m.in. uposażeniem w stanie spoczynku), art. 41 ust. 1 i 4 nie obejmuje uposażenia po zwolnieniu ani emerytur stanowiących co najmniej 75% podstawy wymiaru, a ustawa o Straży Marszałkowskiej (art. 29 ust. 2 pkt 3 i art. 32 ust. 2) przyznaje uposażenie po zwolnieniu bez własnej reguły antykumulacyjnej. Stosowanie art. 42 ust. 3 per analogiam na niekorzyść świadczeniobiorcy byłoby wątpliwe.",
+   "cytaty": [
+    {
+     "tekst": "Emerytury lub renty inwalidzkiej oraz dodatków nie wypłaca się za okres, za który funkcjonariusz otrzymał uposażenie lub świadczenie pieniężne przysługujące po zwolnieniu ze służby",
+     "akt": "DU/1994/214",
+     "jednostka": "art. 42 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej lub Służby Więziennej, chyba że emerytura lub renta inwalidzka byłaby korzystniejsza.",
+     "akt": "DU/1994/214",
+     "jednostka": "art. 42 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej",
+     "akt": "DU/1994/214",
+     "jednostka": "art. 1 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisów ust. 1 i 3 nie stosuje się wobec osób, których emerytura stanowi co najmniej 75 % podstawy jej wymiaru",
+     "akt": "DU/1994/214",
+     "jednostka": "art. 41 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowane dodanie Straży Marszałkowskiej w art. 42 ust. 3 jest poprawne redakcyjnie i merytorycznie, przy czym zgodnie z uzasadnieniem wymaga uzupełnienia w projekcie o przepis przejściowy dla okresów sprzed wejścia w życie nowelizacji.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 18h ust. 3 odsyła do art. 15b ust. 1 pkt 1, który został uchylony, a ponadto wyznacza krąg podmiotów przez art. 2 ustawy lustracyjnej z 2006 r., podczas gdy pozostałe przepisy ustawy (art. 8a, 13b, 15c, 22a, 24a) posługują się kategorią służby na rzecz totalitarnego państwa z art. 13b. Luki nie zamyka art. 18h ust. 2 w zw. z art. 13 ust. 1 pkt 1c, ponieważ dotyczą one jedynie zaliczania okresów równorzędnych do wysługi i nie przesądzają, czy wobec emerytury obliczanej według rozdziału 1a (art. 18e–18g) stosuje się pełny reżim art. 15c, w tym limit przeciętnej emerytury z FUS (art. 15c ust. 3, odnoszący się literalnie do emerytury ustalonej zgodnie z ust. 1 i 2) oraz wyłączenia z ust. 5–6. Puste odesłanie tworzy realną niepewność co do wysokości świadczenia.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku osoby, która pełniła służbę w organach bezpieczeństwa państwa, o których mowa w art. 2 ustawy z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944–1990 oraz treści tych dokumentów, przepis art. 15b ust. 1 pkt 1 stosuje się.",
+     "akt": "DU/1994/214",
+     "jednostka": "art. 18h ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 15b. (uchylony)",
+     "akt": "DU/1994/214",
+     "jednostka": "art. 15b",
+     "zgodny": true
+    },
+    {
+     "tekst": "okresy służby na rzecz totalitarnego państwa, o której mowa w art. 13b, na zasadach określonych w art. 15c, z wyjątkiem służby określonej w ust. 2;",
+     "akt": "DU/1994/214",
+     "jednostka": "art. 13 ust. 1 pkt 1c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wysokość emerytury ustalonej zgodnie z ust. 1 i 2 nie może być wyższa niż miesięczna kwota przeciętnej emerytury wypłaconej przez Zakład Ubezpieczeń Społecznych z Funduszu Ubezpieczeń Społecznych, ogłoszonej przez Prezesa Zakładu Ubezpieczeń Społecznych.",
+     "akt": "DU/1994/214",
+     "jednostka": "art. 15c ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Wariant A przez ogólne odpowiednie odesłanie do całego art. 15c nie rozstrzyga kolizji między stawką 2,6% z art. 15c ust. 1 pkt 2 a formułą rozdziału 1a z art. 18e ust. 1 ani nie dostosowuje art. 8a ust. 2, natomiast wariant B (samo uchylenie ust. 3) pozostawia nierozstrzygnięty zakres stosowania limitu z art. 15c ust. 3 do emerytur z rozdziału 1a.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 142.5,
+ "tokeny_wejscia": 63610,
+ "tokeny_wyjscia": 21297,
+ "wyciag": false,
+ "proby": 1
+}

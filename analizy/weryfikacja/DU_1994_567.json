@@ -1,0 +1,67 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1994/567",
+ "raport": "analizy/DU_1994_567.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1994_567.md": "6e29ef3946eca6a2b9db3c6ef9e7ae0a846f8aaf36b7fd918d302fb3363791e5",
+  "dane/ustawy/1994/1994-0567-o-zasadach-przekazywania-zakladowych-budynkow-mieszkalnych-przez-przedsiebiorstw.md": "d8748f5bce06614b1df960a0cb407e1af57fd3b49c2aa690c5413147bdea2e54",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 9 ust. 2 ustawy zobowiązuje spółdzielnię do dokonania na rzecz członków „przydziału” lokali i ustanowienia „lokatorskich praw”. Od wejścia w życie ustawy z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych (art. 9 ust. 1 i 4) spółdzielcze lokatorskie prawo do lokalu mieszkalnego powstaje wyłącznie w drodze umowy, a instytucja przydziału nie istnieje. Ani ustawa analizowana, ani ustawa o spółdzielniach mieszkaniowych czy Prawo spółdzielcze nie zawierają przepisu nakazującego rozumieć „przydział” w innych ustawach jako zawarcie umowy. Ponadto po reformie z 2017 r. (art. 3 ust. 3² pkt 4 u.s.m.) członkostwo powstaje dopiero z chwilą zawarcia umowy, nie przed nią. Wykładnia systemowa mogłaby złagodzić spór przed sądem, lecz nie zamyka niespójności tekstu ani odesłania do „członków”. Waga niska jest trafna (w opisie znaleziska jest jedynie drobna omyłka w odesłaniu „Z1” zamiast „Z2”).",
+   "cytaty": [
+    {
+     "tekst": "Spółdzielnia mieszkaniowa, o której mowa w art. 1 ust. 1 pkt 2, zobowiązana jest dokonać na rzecz członków, będących dotychczasowymi najemcami lokali mieszkalnych położonych w przekazywanych nieruchomościach, przydziału tych lokali i ustanowić na ich rzecz lokatorskie prawa do tych lokali.",
+     "akt": "DU/1994/567",
+     "jednostka": "art. 9 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zastąpienie jednostronnego przydziału obowiązkiem zawarcia dwustronnej umowy wymaga powiązania go z żądaniem najemcy (albo określenia terminu i skutków niewniesienia wkładu mieszkaniowego) oraz użycia pełnej nazwy „spółdzielcze lokatorskie prawo do lokalu mieszkalnego”.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 1 ust. 1 pkt 2 uzależnia przekazanie nieruchomości spółdzielni mieszkaniowej od tego, by wszyscy najemcy lokali mieszkalnych byli już jej członkami w dniu złożenia oferty przejęcia. Po nowelizacji z 2017 r. art. 1 ust. 9 ustawy o spółdzielniach mieszkaniowych wyłączył przyjmowanie w poczet członków na podstawie deklaracji, a art. 3 ust. 1 i 3² u.s.m. ustanowił zamknięty katalog tytułów członkostwa. Przed przejęciem budynku najemca lokalu przedsiębiorstwa państwowego nie spełnia przesłanek z art. 3 ust. 3⁴ w zw. z art. 48 ust. 1 u.s.m. (dotyczących lokali już spółdzielczych), co blokuje przekazanie istniejącej spółdzielni. Ścieżka założycielska (art. 3 ust. 3² pkt 7 u.s.m., art. 6 § 2 Prawa spółdzielczego) wymaga co najmniej 10 założycieli i nie otwiera drogi spółdzielniom istniejącym. Ani art. 9 ust. 1, ani przepisy ogólne nie usuwają tej przeszkody.",
+   "cytaty": [
+    {
+     "tekst": "spółdzielniom mieszkaniowym, których członkami są wszystkie osoby będące w dniu złożenia oferty przejęcia nieruchomości przez spółdzielnię najemcami lokali mieszkalnych położonych w przekazywanych nieruchomościach.",
+     "akt": "DU/1994/567",
+     "jednostka": "art. 1 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy art. 3, art. 4 oraz art. 7 ust. 1–3 stosuje się odpowiednio w przypadku nieodpłatnego przeniesienia własności nieruchomości na rzecz spółdzielni mieszkaniowych, o których mowa w art. 1 ust. 1 pkt 2.",
+     "akt": "DU/1994/567",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie zastępuje wymóg uprzedniego członkostwa pisemną zgodą najemców (zgodną z art. 3 ust. 3² pkt 4 u.s.m.), jednak wymaga jednoczesnej zmiany art. 9 ust. 2 usuwającej odwołanie do „członków” oraz warto w niej doprecyzować adresata i termin złożenia zgody.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 123.5,
+ "tokeny_wejscia": 23250,
+ "tokeny_wyjscia": 17192,
+ "wyciag": false,
+ "proby": 1
+}

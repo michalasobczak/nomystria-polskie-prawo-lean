@@ -1,0 +1,73 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1989/10",
+ "raport": "analizy/DU_1989_10.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1989_10.md": "a77360ee51c7f2482e97b7e61a1b101b5ce14584ad846421e0b4fea1770ae0b1",
+  "dane/ustawy/1989/1989-0010-o-gospodarce-finansowej-przedsiebiorstw-panstwowych.md": "b77719b9bf96ce54c16f52fbace2ea54adccc6e5b0cba02ae28a066745737326",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 25 rzeczywiście przyznaje wojewodzie kompetencję do określania części zysku przedsiębiorstw państwowych prowadzących terenowe gry liczbowe oraz nakazuje odliczenie „dywidendy”. W tekście ustawy pojęcie „dywidendy” nigdzie poza art. 25 nie występuje — obecnym obciążeniem zysku na rzecz budżetu państwa są wpłaty z zysku z art. 12 ust. 1, a podział pozostałego zysku reguluje art. 11. Zgodnie z art. 5 ust. 1 i 2 ustawy z dnia 19 listopada 2009 r. o grach hazardowych gry liczbowe są objęte monopolem państwa wykonywanym wyłącznie przez jednoosobowe spółki Skarbu Państwa, więc przedsiębiorstwo państwowe nie może prowadzić takiej działalności. Żaden przepis ustawy ani przepis ogólny nie przywraca spójności art. 25; jest to martwy anachronizm, niemający praktycznych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "W przedsiębiorstwach państwowych prowadzących terenowe gry liczbowe wojewoda określa część zysku osiągniętego przez te przedsiębiorstwa, która ma być przeznaczona na cele społeczne i rozwój gospodarki narodowej, po opodatkowaniu zweryfikowanego zysku i odliczeniu dywidendy oraz uwzględnieniu własnych potrzeb przedsiębiorstwa.",
+     "akt": "DU/1989/10",
+     "jednostka": "art. 25",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedsiębiorstwa są obowiązane do dokonywania wpłat z zysku po opodatkowaniu podatkiem dochodowym na rzecz budżetu państwa.",
+     "akt": "DU/1989/10",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja uchylenia art. 25 jest legislacyjnie poprawna i wprost usuwa martwy, niespójny z resztą ustawy przepis.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 12 ust. 2b zwalnia przedsiębiorstwa z wpłat z zysku za rok obrotowy, w którym wystąpił stan zagrożenia epidemicznego lub stan epidemii, oraz za rok poprzedzający, nie określając jednak obszaru obowiązywania tego stanu ani jego podstawy prawnej. Zgodnie z art. 2 pkt 22 i 23 oraz art. 46 ust. 1 i 2 ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi stany te wprowadza się na danym obszarze, w tym przez wojewodę na części jednego województwa. Ani pozostałe przepisy ustawy (w tym odesłanie z art. 15 ust. 1 do działu III Ordynacji podatkowej), ani przepisy ogólne nie rozstrzygają, czy lokalny stan zwalnia wszystkie przedsiębiorstwa w kraju, czy tylko z objętego nim obszaru, co osłabia standard określoności zwolnień z art. 217 Konstytucji.",
+   "cytaty": [
+    {
+     "tekst": "Przedsiębiorstwa są obowiązane do dokonywania wpłat z zysku po opodatkowaniu podatkiem dochodowym na rzecz budżetu państwa.",
+     "akt": "DU/1989/10",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z wpłat, o których mowa w ust. 1, zwolnione są także przedsiębiorstwa za okres roku obrotowego, w którym wystąpił stan zagrożenia epidemicznego lub stan epidemii, oraz za okres roku obrotowego poprzedzającego rok obrotowy, w którym wystąpił którykolwiek z wyżej wymienionych stanów.",
+     "akt": "DU/1989/10",
+     "jednostka": "art. 12 ust. 2b",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja usuwa niejasność terytorialną i precyzuje podstawę prawną stanu, ale wymaga dodania przepisu przejściowego określającego rok obrotowy pierwszego zastosowania oraz doprecyzowania chwili ustalania siedziby przedsiębiorstwa w razie jej zmiany w trakcie roku (albo przyjęcia wariantu ogólnokrajowego).",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 80.1,
+ "tokeny_wejscia": 24120,
+ "tokeny_wyjscia": 10252,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,60 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1986/126",
+ "raport": "analizy/DU_1986_126.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1986_126.md": "1176bd53327d8a6197674bf43e119fbfc269ecd839062374afd874195280461a",
+  "dane/ustawy/1986/1986-0126-o-szczegolnym-postepowaniu-wobec-sprawcow-niektorych-przestepstw.md": "9bda150fdc33dc0b088e435ad16a91797c5b96ade7e7cc7b37ddea261b211d19",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Tekst art. 4 faktycznie nie określa terminu końcowego orzekania, obejmuje też inne przestępstwa sprzed 17 lipca 1986 r. i posługuje się nazwą Prokuratora Generalnego PRL (podobnie art. 17). Nieścisłe jest jednak twierdzenie, że tylko art. 4 nie ma granicy czasowej – nie zawierają jej też art. 1–2, 5, 6 i 9 (art. 16 wyznacza jedynie termin zwolnienia osadzonych). Rozstrzygnięcie wymaga danych spoza dostarczonego tekstu: weryfikacji oficjalnego brzmienia art. 4 (silne błędy OCR), potwierdzenia, czy ustawa nadal obowiązuje, dokładnej treści przepisów przejściowych ustawy z 22 marca 1990 r. o zmianie ustawy o Prokuraturze PRL oraz przepisów wprowadzających Prawo o prokuraturze z 2016 r. (czy zamknęły problem nazwy organu), a także orzecznictwa SN i oceny relacji darowania kary z art. 4 do wyłączności prawa łaski Prezydenta z art. 139 Konstytucji RP.",
+   "cytaty": [
+    {
+     "tekst": "o' przestępstwo PQpełriio.ne przed dniem 17 lipca",
+     "akt": "DU/1986/126",
+     "jednostka": "art. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "womocnie orzeczoną karę za takie pJZest~pstwo,",
+     "akt": "DU/1986/126",
+     "jednostka": "art. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "ralny Polskiej Rzeczypospolitej Ludowej mogą wydawać",
+     "akt": "DU/1986/126",
+     "jednostka": "art. 17",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 5.1. W sprawach '~ przestępstwa inne niż wy-",
+     "akt": "DU/1986/126",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W art. 2 ust. 1 projektu błędnie przewidziano składanie wniosku w postępowaniach już wszczętych, pominięto inne przepisy ustawy bez terminu końcowego, a wariant minimalny pozostawia w art. 17 niekonstytucyjne zarządzenia wykonawcze.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 404.7,
+ "tokeny_wejscia": 28124,
+ "tokeny_wyjscia": 32271,
+ "wyciag": false,
+ "proby": 1
+}

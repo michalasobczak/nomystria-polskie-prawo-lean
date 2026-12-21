@@ -1,0 +1,91 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1997/628",
+ "raport": "analizy/DU_1997_628.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1997_628.md": "8497274d63a28bc1a2bfb05fcd8b879713428158ba80bc064f81b20280befb6e",
+  "dane/ustawy/1997/1997-0628-o-zakazie-stosowania-wyrobow-zawierajacych-azbest.md": "324308dc9aaac0374c18209f089f54a156a3757f9ed87795f35441e2c4ce3f7d",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 7a ust. 6 przyznaje uprawnienia do bezpłatnych leków i leczenia uzdrowiskowego pracownikom zakładów, które „zgodnie z art. 1 ust. 3, produkują wyroby zawierające azbest”. Tymczasem art. 1 ust. 1 bezwarunkowo zakazuje produkcji takich wyrobów (co wzmacnia sankcja z art. 7b ust. 2), a obecny art. 1 ust. 3 dopuszcza wyłącznie wprowadzanie do obrotu i stosowanie diafragm oraz stosowanie wałów, nie zaś produkcję. Odesłanie w art. 7a ust. 6 ma więc pusty zakres zastosowania. Żaden inny przepis ustawy ani przepisy ogólne (w tym ustawa o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych) nie usuwają tej niespójności. Ponieważ choroby azbestozależne ujawniają się po dekadach, niejasność podmiotowa ma realne skutki dla byłych pracowników i NFZ.",
+   "cytaty": [
+    {
+     "tekst": "Uprawnienia, o których mowa w ust. 1 pkt 2 i 3, przysługują również pracownikom zatrudnionym w zakładach, które, zgodnie z art. 1 ust. 3, produkują wyroby zawierające azbest.",
+     "akt": "DU/1997/628",
+     "jednostka": "art. 7a ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zakazuje się produkcji wyrobów zawierających azbest.",
+     "akt": "DU/1997/628",
+     "jednostka": "art. 1 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "dopuszcza się wprowadzanie do obrotu i stosowanie diafragm do istniejących instalacji elektrolitycznych zawierających azbest chryzotylowy oraz stosowanie wałów z azbestu chryzotylowego stosowanych do ciągnienia szkła",
+     "akt": "DU/1997/628",
+     "jednostka": "art. 1 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja zawiera niewypełnione odesłanie do ustawy nowelizującej i nie wiąże okresu zatrudnienia z czasem faktycznej produkcji wyrobów z azbestem, przez co objęłaby osoby zatrudnione długo po jej zakończeniu, a pominęłaby zatrudnionych przed 28 września 1997 r. poza załącznikiem nr 4.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z brzmienia ustawy. Art. 7b ust. 1 uzależnia odpowiedzialność karną za wprowadzanie azbestu lub wyrobów zawierających azbest na terytorium RP od działania „wbrew przepisom ustawy”, lecz po nowelizacjach ustawa nie zawiera zakazu przywozu – zakazuje wyłącznie produkcji (art. 1 ust. 1). W świetle art. 42 ust. 1 Konstytucji RP i art. 1 § 1 k.k. brakującego zakazu nie wolno domniemywać a contrario z zezwolenia w art. 1 ust. 3 ani zastępować odesłaniem do REACH; częściowe kryminalizowanie naruszeń załącznika XVII REACH przez art. 36 ust. 2 ustawy o substancjach chemicznych (z niższą karą) nie naprawia pustego znamienia w art. 7b ust. 1. Z kolei art. 7b ust. 2 penalizuje wszelki obrót bez zastrzeżenia bezprawności, literalnie obejmując dozwolone przez art. 1 ust. 3 wprowadzanie do obrotu diafragm.",
+   "cytaty": [
+    {
+     "tekst": "Kto wbrew przepisom ustawy wprowadza na terytorium Rzeczypospolitej Polskiej azbest lub wyroby zawierające azbest, podlega grzywnie, karze ograniczenia wolności albo karze pozbawienia wolności od 3 miesięcy do lat 5.",
+     "akt": "DU/1997/628",
+     "jednostka": "art. 7b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Tej samej karze podlega, kto produkuje wyroby zawierające azbest lub dokonuje obrotu azbestem lub wyrobami zawierającymi azbest.",
+     "akt": "DU/1997/628",
+     "jednostka": "art. 7b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zakazuje się produkcji wyrobów zawierających azbest.",
+     "akt": "DU/1997/628",
+     "jednostka": "art. 1 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "dopuszcza się wprowadzanie do obrotu i stosowanie diafragm do istniejących instalacji elektrolitycznych zawierających azbest chryzotylowy",
+     "akt": "DU/1997/628",
+     "jednostka": "art. 1 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzgodnienia siatki pojęciowej z załącznikiem XVII REACH (który reguluje wprowadzanie do obrotu i stosowanie, a nie wprowadzanie na terytorium RP ani obrót) oraz uregulowania relacji z art. 36 ust. 2 ustawy o substancjach chemicznych i ich mieszaninach przewidującym niższą karę.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 80.6,
+ "tokeny_wejscia": 26045,
+ "tokeny_wyjscia": 11621,
+ "wyciag": false,
+ "proby": 1
+}

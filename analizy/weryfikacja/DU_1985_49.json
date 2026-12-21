@@ -1,0 +1,203 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1985/49",
+ "raport": "analizy/DU_1985_49.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1985_49.md": "3b0c8191bd7c3f6f103d0add5c0a88b51b078e4270f0fc8959549203ace26cef",
+  "dane/ustawy/1985/1985-0049-o-panstwowej-inspekcji-sanitarnej.md": "dc2ce6544a7daae8632da616fffad1462419b7e4f2a41d0882aefd80a8899a06",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "werdykty": {
+  "Z6": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 37azb ust. 2 wskazuje alternatywnie PPIS, PGIS i PWIS bez kryterium rozgraniczenia właściwości rzeczowej i miejscowej. Tymczasem art. 37ag ust. 4 nakazuje przekazywać sprawozdania wyłącznie PPIS lub PGIS, a art. 37ah ust. 1 przyznaje uprawnienia kontrolne nad laboratorium tylko tym dwóm organom. Włączenie PWIS tworzy równoległą właściwość dwóch szczebli, od czego zależy organ odwoławczy (PWIS albo GIS według art. 12 ust. 2). Art. 12 ust. 1 i 1a ani art. 37av ust. 1–2 nie rozstrzygają tej kolizji, bo zadania nadzorcze obu szczebli w zakresie wody się pokrywają, a art. 22 KPA służy rozstrzyganiu sporów o właściwość, nie zaś zastępowaniu ustawowego kryterium kompetencji w przepisie sankcyjnym.",
+   "cytaty": [
+    {
+     "tekst": "Karę pieniężną wymierza, w drodze decyzji, właściwy państwowy powiatowy lub państwowy graniczny, lub państwowy wojewódzki inspektor sanitarny.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37azb ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "przekazują sprawozdanie z badań jakości tej wody podmiotowi zlecającemu wykonanie tych badań, a ponadto właściwemu państwowemu powiatowemu lub państwowemu granicznemu inspektorowi sanitarnemu w przypadku:",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37ag ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściwy państwowy powiatowy lub państwowy graniczny inspektor sanitarny może przeprowadzić kontrolę laboratorium w zakresie wykonywania obowiązków, o których mowa w art. 37af i art. 37ag.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37ah ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja odsyła do informacji z art. 37ag ust. 5, mimo że art. 37azb ust. 1 penalizuje wyłącznie naruszenie art. 37ag ust. 3 i 4, a kryterium siedziby laboratorium nie uwzględnia właściwości PGIS ani laboratoriów spoza Polski.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z5": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 28 ust. 2 wiąże ze zgłoszeniem sprzeciwu natychmiastowe wstrzymanie działań do czasu wydania decyzji przez „państwowego inspektora sanitarnego wyższego stopnia”, lecz ustawa nie określa formy sprzeciwu, obowiązku i terminu jego przekazania organowi wyższego stopnia, terminu załatwienia sprawy ani treści rozstrzygnięcia. Ponadto definicja z art. 10 ust. 7 wyłącza Głównego Inspektora Sanitarnego z pojęcia „państwowego inspektora sanitarnego”, co tworzy niespójność z art. 12 ust. 2 pkt 2 w sprawach, w których sprzeciw zgłasza PWIS (np. art. 12 ust. 1a). Przepisy KPA (art. 35, art. 61) stosowane przez art. 37 ust. 1 ani przepisy Prawa budowlanego (ograniczone do odbioru obiektów) nie wypełniają tych luk proceduralnych.",
+   "cytaty": [
+    {
+     "tekst": "Zgłoszenie sprzeciwu wstrzymuje dalsze działania w sprawach, o których mowa w ust. 1, do czasu wydania decyzji przez państwowego inspektora sanitarnego wyższego stopnia.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 28 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ilekroć w dalszych przepisach ustawy jest mowa o państwowym inspektorze sanitarnym bez bliższego rozróżnienia, to przepisy te odnoszą się do państwowego wojewódzkiego, państwowego powiatowego i państwowego granicznego inspektora sanitarnego.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 10 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "w stosunku do państwowego wojewódzkiego inspektora sanitarnego – Główny Inspektor Sanitarny.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 12 ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja powinna doprecyzować formę i moment skuteczności sprzeciwu (z chwilą zawiadomienia podmiotu), skutek upływu 14-dniowego terminu oraz charakter instancyjny decyzji z ust. 3 w świetle art. 127 KPA.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "W art. 37ab ust. 2 odesłanie „zgłoszenia, o którym mowa w ust. 1 pkt 4” odsyła wewnątrz tego samego artykułu do art. 37ab ust. 1 pkt 4, który wymienia państwowych granicznych inspektorów sanitarnych jako administratorów danych, zamiast do art. 37aa ust. 1 pkt 4 regulującego zgłoszenie laboratorium do ewidencji. Żaden inny przepis nie zmienia tego brzmienia, więc błąd odesłania obiektywnie istnieje. Jednocześnie bezpośrednie sąsiedztwo odesłania do art. 37aa ust. 2 oraz sformułowanie „datę przyjęcia zgłoszenia” pozwalają bez trudu odtworzyć właściwy sens, przez co wada ma charakter czysto redakcyjny bez realnych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Na stronie podmiotowej w Biuletynie Informacji Publicznej urzędu obsługującego Głównego Inspektora Sanitarnego publikuje się dane, o których mowa w art. 37aa ust. 2 pkt 1, 3–5, 7–9 i 11, oraz datę przyjęcia zgłoszenia, o którym mowa w ust. 1 pkt 4, lub adres strony internetowej, na której są dostępne te dane oraz ta data.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37ab ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "państwowi graniczni inspektorzy sanitarni.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37ab ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "zostały zgłoszone do ewidencji laboratoriów wykonujących badania wody w sposób określony w ust. 3.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37aa ust. 1 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie zastępuje błędne odesłanie właściwym wskazaniem art. 37aa ust. 1 pkt 4.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Rozdział 3a reguluje wpis do ewidencji, aktualizację danych (art. 37ad) i prostowanie oczywistych błędów lub niezgodności danych (art. 37ac), ale nie przewiduje podstawy ani trybu wykreślenia laboratorium z ewidencji (ani na wniosek, ani z urzędu). Choć art. 37an zobowiązuje PCA do informowania GIS o zawieszeniu lub cofnięciu akredytacji, ustawa nie łączy z tą informacją żadnej czynności rejestrowej, a art. 37aa ust. 5 pkt 3 nakazuje odrzucić ponowne zgłoszenie uprzednio przyjęte. Prostowanie z art. 37ac nie zastępuje kompetencji do wykreślenia (art. 7 Konstytucji), KPA jest wyłączony przez art. 37aa ust. 7, a wpis wywołuje skutki prawne m.in. w art. 37aa ust. 1 pkt 4 i art. 37ax ust. 3.",
+   "cytaty": [
+    {
+     "tekst": "odrzuca zgłoszenie – jeżeli wnioskodawca nie uzupełnił w terminie braków, o których mowa w pkt 2, albo zgłoszenie uprzednio zostało przyjęte, albo jest przedmiotem procedury określonej w pkt 2.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37aa ust. 5 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Główny Inspektor Sanitarny prostuje z urzędu oczywiste błędy lub niezgodności ze stanem faktycznym w zakresie danych wpisanych do ewidencji, o której mowa w art. 37aa ust. 2.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37ac",
+     "zgodny": true
+    },
+    {
+     "tekst": "Polskie Centrum Akredytacji przekazuje odpowiednio Głównemu Inspektorowi Sanitarnemu lub Głównemu Inspektorowi Sanitarnemu Wojska Polskiego informację o udzielonych akredytacjach, zmianach zakresu tych akredytacji, ich zawieszeniu albo cofnięciu, w terminie 14 dni odpowiednio od dnia ich udzielenia, zmiany, zawieszenia lub cofnięcia.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37an",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Punkt 2 propozycji odwołuje się do nieistniejącego jeszcze w art. 37ab ust. 2 brzmienia z „art. 37aa”, a brak zmiany art. 37aa ust. 7 (wyłączającego KPA tylko dla rozpatrywania zgłoszenia) pozostawia wątpliwość, czy wykreślenie następuje w trybie KPA czy czynnością spoza KPA.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Zestawienie równoległych wyliczeń w art. 37aa ust. 2 pkt 9 i ust. 3 pkt 9 ujawnia wyraźną rozbieżność: zgłoszenie obejmuje badania biegłości lub porównawcze zrealizowane „niewcześniej niż w terminie 2 lat przed dniem wystąpienia z tym zgłoszeniem”, natomiast ewidencja ma zawierać badania zrealizowane „niepóźniej niż w terminie 2 lat od dnia wystąpienia ze zgłoszeniem”. Żaden inny przepis (w tym art. 37ad dotyczący zgłaszania zmian danych) nie nakłada obowiązku okresowego wykonywania badań po wpisie ani nie wyjaśnia tej różnicy. Ponieważ dane z ust. 2 pkt 9 podlegają publikacji w BIP (art. 37ab ust. 2) i aktualizacji (art. 37ad), niespójność rodzi wątpliwość co do zakresu wpisywanych i aktualizowanych informacji.",
+   "cytaty": [
+    {
+     "tekst": "informacje o udziale w badaniach biegłości wraz ze wskazaniem uzyskanej oceny lub w przypadku gdy badania biegłości nie są dostępne – informacje o udziale w międzylaboratoryjnych badaniach porównawczych, zrealizowanych niepóźniej niż w terminie 2 lat od dnia wystąpienia ze zgłoszeniem, o którym mowa w ust. 1 pkt 4;",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37aa ust. 2 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "informacje o udziale w badaniach biegłości wraz ze wskazaniem uzyskanej oceny lub w przypadku gdy badania biegłości nie są dostępne – informacje o udziale w międzylaboratoryjnych badaniach porównawczych, zrealizowanych niewcześniej niż w terminie 2 lat przed dniem wystąpienia z tym zgłoszeniem;",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37aa ust. 3 pkt 9",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Dopisek „oraz informacje przekazane na podstawie art. 37ad” umieszczony na końcu pkt 9 jest zbyt szeroki (art. 37ad dotyczy zmian wszystkich danych z ust. 2) i składniowo wiąże się jedynie z drugim członem alternatywy po „lub”.",
+   "oznaczenie_w_zapytaniu": "Z5"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Uzyskanie atestu NIZP PZH – PIB warunkuje wprowadzanie do obrotu i stosowanie chemikaliów oraz materiałów filtracyjnych (art. 37as ust. 2, art. 37at ust. 1), a postępowanie podlega wysokiej opłacie. Mimo wyznaczenia terminu dla wnioskodawcy (6 miesięcy w ust. 13 pkt 2) i na odwołanie (14 dni w ust. 16), ustawa nie ustanawia terminu na dokonanie oceny ani skutków niewniesienia opłaty w wyznaczonym terminie lub nieprzedstawienia dokumentacji i próbek. Art. 37as ust. 25 wprost wyłącza stosowanie KPA, więc art. 35, art. 37 i art. 64 KPA nie zamykają luki, a ewentualna skarga do WSA z art. 3 § 2 pkt 8 PPSA nie zastępuje ustawowego terminu ani reguł zakończenia postępowania. Niespójne jest też odesłanie w ust. 13 pkt 2 do ust. 5 zamiast ust. 6.",
+   "cytaty": [
+    {
+     "tekst": "Postępowanie, o którym mowa w ust. 5, kończy się oceną pozytywną skutkującą wydaniem atestu albo oceną negatywną skutkującą odmową wydania atestu.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37as ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "przedstawić w terminie 6 miesięcy od dnia złożenia wniosku, o którym mowa w ust. 5, dokumentację dotyczącą chemikaliów do uzdatniania wody lub materiałów filtracyjnych do kontaktu z wodą do spożycia, będących przedmiotem tego postępowania, oraz próbki tych chemikaliów lub materiałów, a także wyniki wykonanych badań.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37as ust. 13 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do postępowań w sprawie wydania, zmiany albo unieważnienia atestu nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37as ust. 25",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany ust. 13a pomija niewykonanie obowiązku udzielenia informacji z ust. 13 pkt 1 (co przy zawieszeniu biegu terminu w ust. 8a może bezterminowo blokować sprawę), a ust. 8a nie wymienia wyników badań wymaganych w ust. 13 pkt 2.",
+   "oznaczenie_w_zapytaniu": "Z6"
+  }
+ },
+ "czas_s": 347.5,
+ "tokeny_wejscia": 68751,
+ "tokeny_wyjscia": 24661,
+ "wyciag": false,
+ "proby": 1
+}

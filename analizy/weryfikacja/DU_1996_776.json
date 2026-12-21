@@ -1,0 +1,54 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1996/776",
+ "raport": "analizy/DU_1996_776.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_1996_776.md": "8d7e90b1e59f4d78981483739c1732862fe84d2e644e20652f00c3989d872aa9",
+  "dane/ustawy/1996/1996-0776-o-zasadach-realizacji-przedplat-na-samochody-osobowe.md": "11bd83a9b58cc285ec97ce106a55ecc91b24ec436bb3abc7782462af54a705a0",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 3 nie określa terminu wypłaty rekompensaty i uzależnia ją od kolejności według niewskazanych w żadnym przepisie „dotychczas przyjętych zasad” (podczas gdy ustawę z 1994 r. uchylił art. 9) oraz od dostępności środków w budżecie państwa, nie regulując skutków ich braku. Powstaje też napięcie z art. 1 ust. 4, który wiąże wysokość rekompensaty z dniem likwidacji rachunku. Test falsyfikacji potwierdza lukę: ustawa nie ma innych przepisów procedury wypłaty, KPA i PPSA nie obejmują cywilnoprawnej realizacji świadczenia przez bank, a art. 455 KC nie usuwa ustawowego ograniczenia z art. 3 (kolejność i limit budżetowy mogą wyłączać niezwłoczną wymagalność oraz zwłokę z art. 476 KC). Ustawa o finansach publicznych również nie wyznacza terminu ani zasad kolejności. Mimo niewielkiej, zamkniętej grupy adresatów wada dotyczy egzekwowalności świadczenia pieniężnego, więc jest istotna, a średnia waga jest adekwatna.",
+   "cytaty": [
+    {
+     "tekst": "Rekompensatę określoną w ust. 1 wypłaca bank prowadzący rachunek przedpłaty, w wysokości obowiązującej w dniu likwidacji rachunku.",
+     "akt": "DU/1996/776",
+     "jednostka": "art. 1 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wypłata rekompensat następuje w kolejności wynikającej z dotychczas przyjętych zasad oraz w ramach środków przeznaczonych w budżecie państwa na dotacje przedmiotowe do samochodów osobowych sprzedawanych w ramach przedpłat.",
+     "akt": "DU/1996/776",
+     "jednostka": "art. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Traci moc ustawa z dnia 21 stycznia 1994 r. o zasadach realizacji przedpłat na samochody osobowe (Dz. U. Nr 36, poz. 132).",
+     "akt": "DU/1996/776",
+     "jednostka": "art. 9",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 3 ust. 1 nakazuje wypłatę rekompensaty przy każdym wniosku o likwidację rachunku bez wyłączenia przypadków rezygnacji z rekompensaty na podstawie art. 4 i art. 6, a ust. 2 nie rozstrzyga, jak bank ma zrealizować wypłatę w terminie 30 dni, gdy wnioski w danym roku przekroczą zaplanowaną dotację.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 63.1,
+ "tokeny_wejscia": 20532,
+ "tokeny_wyjscia": 8652,
+ "wyciag": false,
+ "proby": 1
+}

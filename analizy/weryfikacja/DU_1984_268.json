@@ -1,0 +1,97 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1984/268",
+ "raport": "analizy/DU_1984_268.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1984_268.md": "756d8ff1c10a3e71a27eb6b2ad5f1b4a26defb642b99da1f5ea83e8c8d303813",
+  "dane/ustawy/1984/1984-0268-o-podatku-rolnym.md": "db2a253a435c2c483f0b8baa2a635c0ec246dd67d8ee076b61925aeac3ad7a3c",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 6d ust. 3 oraz art. 6f ust. 1 wyraźnie rozróżniają kwoty z art. 6d ust. 1 i ust. 2, podczas gdy art. 6e ust. 1 i 2 – regulujący zaokrąglanie, potrącanie kosztów przelewu, termin przekazania do 31 grudnia oraz odsetki ustawowe – odsyła wyłącznie do art. 6d ust. 1. Żaden inny przepis ustawy (w tym delegacja z art. 6f ust. 2 dotycząca jedynie zwrotu dochodów gminom) ani przepisy ogólne (Ordynacja podatkowa, KPA, PPSA, KC) nie zamykają tej luki; przy roszczeniu o odsetki art. 359 § 1 KC wymaga wyraźnej podstawy ustawowej. Choć wykładnia celowościowa może rozciągać art. 6e na ust. 2, zestawienie z art. 6d ust. 3 i art. 6f ust. 1 daje silny argument a contrario, rodząc realne spory między gminami a podmiotami uprawnionymi.",
+   "cytaty": [
+    {
+     "tekst": "Warunkiem przekazania kwoty, o której mowa w ust. 1 lub 2, jest zapłata w pełnej wysokości podatku należnego stanowiącego podstawę obliczenia tej kwoty.",
+     "akt": "DU/1984/268",
+     "jednostka": "art. 6d ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kwotę, o której mowa w art. 6d ust. 1, zaokrągloną do pełnych dziesiątek groszy w dół, organ podatkowy przekazuje na rachunek bankowy lub rachunek w spółdzielczej kasie oszczędnościowo-kredytowej wybranego przez podatnika podmiotu uprawnionego, jednorazowo w terminie do dnia 31 grudnia roku podatkowego, z tym że tę kwotę pomniejsza się o koszty przelewu bankowego.",
+     "akt": "DU/1984/268",
+     "jednostka": "art. 6e ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli kwota, o której mowa w art. 6d ust. 1, nie zostanie przekazana podmiotowi uprawnionemu w terminie, o którym mowa w ust. 1, przysługują mu odsetki ustawowe.",
+     "akt": "DU/1984/268",
+     "jednostka": "art. 6e ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z tytułu przekazania kwot, o których mowa w art. 6d ust. 1 i 2, na rzecz podmiotów uprawnionych gminom przysługuje z budżetu państwa zwrot utraconych dochodów.",
+     "akt": "DU/1984/268",
+     "jednostka": "art. 6f ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja jest merytorycznie poprawna i ujednolica odesłania w art. 6d–6f, choć redakcyjnie warto ją uprościć zgodnie z ZTP do formuły „w art. 6e w ust. 1 i 2 wyrazy…” zamiast podziału na lit. a i b.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 6d ust. 3 uzależnia przekazanie 1,5% podatku od zapłaty należnego podatku w pełnej wysokości, lecz nie określa terminu spełnienia tego warunku, podczas gdy art. 6e ust. 1 nakazuje jednorazowe przekazanie do 31 grudnia roku podatkowego, a art. 6e ust. 2 przewiduje odsetki ustawowe za uchybienie temu terminowi. Terminy rat z art. 6a ust. 6 i ust. 8 pkt 3 nie rozstrzygają skutków zapłaty po terminie, pod koniec grudnia ani po 31 grudnia (także przy późnym doręczeniu decyzji z art. 6a ust. 6–7 lub odroczeniu płatności z Ordynacji podatkowej). Luki nie zamykają Ordynacja podatkowa, KC ani rozporządzenie z art. 6f ust. 2. W przeciwieństwie do art. 45c ust. 2 ustawy o PIT brak tu wyraźnej cezury czasowej, czego nie usuwa sama wykładnia celowościowa.",
+   "cytaty": [
+    {
+     "tekst": "Podatek jest płatny w ratach proporcjonalnych do czasu trwania obowiązku podatkowego w terminach do dnia 15 marca, 15 maja, 15 września i 15 listopada roku podatkowego.",
+     "akt": "DU/1984/268",
+     "jednostka": "art. 6a ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Warunkiem przekazania kwoty, o której mowa w ust. 1 lub 2, jest zapłata w pełnej wysokości podatku należnego stanowiącego podstawę obliczenia tej kwoty.",
+     "akt": "DU/1984/268",
+     "jednostka": "art. 6d ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kwotę, o której mowa w art. 6d ust. 1, zaokrągloną do pełnych dziesiątek groszy w dół, organ podatkowy przekazuje na rachunek bankowy lub rachunek w spółdzielczej kasie oszczędnościowo-kredytowej wybranego przez podatnika podmiotu uprawnionego, jednorazowo w terminie do dnia 31 grudnia roku podatkowego, z tym że tę kwotę pomniejsza się o koszty przelewu bankowego.",
+     "akt": "DU/1984/268",
+     "jednostka": "art. 6e ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli kwota, o której mowa w art. 6d ust. 1, nie zostanie przekazana podmiotowi uprawnionemu w terminie, o którym mowa w ust. 1, przysługują mu odsetki ustawowe.",
+     "akt": "DU/1984/268",
+     "jednostka": "art. 6e ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Wariant podstawowy nie uwzględnia przypadków późnego doręczenia decyzji ustalającej podatek (art. 6a ust. 6–7) z terminem płatności przypadającym po 30 listopada, a wariant alternatywny pomija zastrzeżenie w art. 6e ust. 1, odesłanie w art. 6e ust. 2 do odsetek oraz zawiera niejednoznaczny zwrot „po upływie tego dnia”.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 94.2,
+ "tokeny_wejscia": 32166,
+ "tokeny_wyjscia": 14165,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,48 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/2000/1188",
+ "raport": "analizy/DU_2000_1188.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-20",
+ "sha256": {
+  "analizy/DU_2000_1188.md": "4873be85fd12972dea1ae5c9e50cbc4a4160171cdd136d5bf2daa875229889ce",
+  "dane/ustawy/2000/2000-1188-o-sposobie-obliczania-wartosci-rocznego-produktu-krajowego-brutto.md": "833b6bfcbdb2fe87a4934fc44fd1656af8228c0a711b8dec5b89d0f9bb16fce6",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 6 ustawy o sposobie obliczania wartości rocznego PKB nakłada na Prezesa GUS obowiązek obliczenia i ogłoszenia trzyletniej średniej wartości PKB na mieszkańca wyłącznie dla jednostek na poziomach NUTS 1, NUTS 2 i NUTS 3. W rozporządzeniu (WE) nr 1059/2003 Polska jest podzielona na poziomie NUTS 1 na makroregiony, więc terytorium całego kraju nie jest jednostką żadnego z wymienionych poziomów. Pozostałe przepisy ustawy (art. 1–3 i art. 5) dotyczą wyłącznie łącznej wartości rocznego PKB, a nie średniej na mieszkańca. Tymczasem ustawa o refundacji leków (m.in. art. 12 pkt 13 i art. 19 ust. 2 pkt 7) opiera ogólnokrajowy próg opłacalności na wartości ogłaszanej na podstawie art. 6. Żaden przepis ogólny, w tym ustawa o statystyce publicznej, nie nakłada takiego obowiązku; dotychczasowa praktyka publikowania wiersza „Polska” nie zastępuje podstawy ustawowej w świetle art. 7 Konstytucji RP.",
+   "cytaty": [
+    {
+     "tekst": "Prezes Głównego Urzędu Statystycznego oblicza średnią wartość PKB na jednego mieszkańca za okres ostatnich trzech lat dla obszarów jednostek terytorialnych na poziomach NUTS 1, NUTS 2 i NUTS 3",
+     "akt": "DU/2000/1188",
+     "jednostka": "art. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Głównego Urzędu Statystycznego oblicza wartość rocznego PKB w sposób, o którym mowa w art. 2 i art. 3",
+     "akt": "DU/2000/1188",
+     "jednostka": "art. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Główna zmiana w art. 6 trafnie i precyzyjnie usuwa lukę, natomiast w opcjonalnym art. 2 należy zgodnie z ZTP rozdzielić nowelizację art. 12 i art. 19 na dwa odrębne punkty oraz uzupełnić projekt o przepis o wejściu w życie.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 127.0,
+ "tokeny_wejscia": 20274,
+ "tokeny_wyjscia": 17915,
+ "wyciag": false,
+ "proby": 1
+}
