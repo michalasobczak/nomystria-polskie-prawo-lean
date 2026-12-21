@@ -2,11 +2,25 @@
 
 Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../../specs/S013-weryfikacja-krzyzowa-gemini.md).
 
-- Raporty z wynikiem: 972, bez wyniku (`brak`): 0.
-- Znaleziska ocenione: 2955. Potwierdzone 2841, odrzucone 38 (w tym udokumentowane 37), niepewne 76.
+- Raporty z wynikiem: 986, bez wyniku (`brak`): 0.
+- Znaleziska ocenione: 2990. Potwierdzone 2876, odrzucone 38 (w tym udokumentowane 37), niepewne 76.
 
 | Ustawa | Znaleziska | Potwierdzone / odrzucone / niepewne |
 | --- | --- | --- |
+| DU/1920/178 | 2 | 2 / 0 / 0 |
+| DU/1933/311 | 4 | 4 / 0 / 0 |
+| DU/1936/240 | 5 | 5 / 0 / 0 |
+| DU/1936/241 | 3 | 3 / 0 / 0 |
+| DU/1936/282 | 3 | 3 / 0 / 0 |
+| DU/1936/283 | 2 | 2 / 0 / 0 |
+| DU/1938/242 | 1 | 1 / 0 / 0 |
+| DU/1939/210 | 4 | 4 / 0 / 0 |
+| DU/1947/265 | 3 | 3 / 0 / 0 |
+| DU/1947/266 | 2 | 2 / 0 / 0 |
+| DU/1949/118 | 1 | 1 / 0 / 0 |
+| DU/1950/139 | 1 | 1 / 0 / 0 |
+| DU/1950/336 | 2 | 2 / 0 / 0 |
+| DU/1950/87 | 2 | 2 / 0 / 0 |
 | DU/1951/28 | 2 | 2 / 0 / 0 |
 | DU/1956/243 | 1 | 1 / 0 / 0 |
 | DU/1959/62 | 5 | 5 / 0 / 0 |

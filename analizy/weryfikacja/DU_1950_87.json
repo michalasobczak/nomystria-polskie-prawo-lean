@@ -1,0 +1,85 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1950/87",
+ "raport": "analizy/DU_1950_87.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1950_87.md": "3575b4215d482a39d2590ca9e0ac924a82641092ef18ddadabd1e95473edbcac",
+  "dane/ustawy/1950/1950-0087-o-przejeciu-przez-panstwo-dobr-martwej-reki-poreczeniu-proboszczom-posiadania-go.md": "51058f2a0245d971becd4fd170f6a96d1cd1979b854ad788efd85232a4f15b5b",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa rzeczywiście wskazuje nieistniejące organy z 1950 r. (Ministra Administracji Publicznej oraz Ministra Rolnictwa i Reform Rolnych), w tym w ciągle stosowanym art. 10 ust. 1 dotyczącym nadzoru nad Funduszem Kościelnym (ponadto z błędem gramatycznym „Funduszu Kościelny”). Ustawa o działach administracji rządowej nie zawiera ogólnej reguły przeliczeniowej dla dawnych nazw ministrów – jej art. 90 dotyczy wyłącznie ministerstwa jako urzędu. Choć w praktyce właściwość ustala się w drodze wykładni funkcjonalnej (art. 23 i art. 30 ustawy o działach) oraz historycznych ustaw reorganizacyjnych (m.in. z 1950 r., 1989 r. i 1996 r.), nie zamyka to wady tekstu i nie wyklucza sporów kompetencyjnych w postępowaniach nadzwyczajnych dotyczących dawnych orzeczeń z art. 4 ust. 4–5.",
+   "cytaty": [
+    {
+     "tekst": "Funduszu Kościelny podlega nadzorowi Ministra Administracji Publicznej.",
+     "akt": "DU/1950/87",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "O określeniu nadwyżki, podlegającej przejęciu (ust. 3), orzeka Minister Rolnictwa i Reform Rolnych w porozumieniu z Ministrem Administracji Publicznej.",
+     "akt": "DU/1950/87",
+     "jednostka": "art. 4 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wykonanie ustawy porucza się Ministrom: Administracji Publicznej, Rolnictwa i Reform Rolnych, Sprawiedliwości i Finansów.",
+     "akt": "DU/1950/87",
+     "jednostka": "art. 13",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja używa niepełnej nazwy działu z art. 30 ustawy o działach (powinno być „wyznań religijnych oraz mniejszości narodowych i etnicznych”), pomija rok w adresie publikacyjnym ustawy oraz wprowadza bezprzedmiotowe art. 12a pkt 3–4 po jednoczesnej nowelizacji art. 13 (jedynego przepisu wymieniającego Ministrów Sprawiedliwości i Finansów).",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 1 ust. 5 odsyła do nieistniejących już „norm Państwowego Funduszu Ziemi”, mimo że mienie PFZ przejął Zasób Własności Rolnej Skarbu Państwa na mocy ustawy z 1991 r. o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa, a sam PFZ przestał funkcjonować. Żaden przepis analizowanej ustawy ani ustawy z 1991 r. nie uchylił art. 1 ust. 5 ani nie zastąpił wskazanego miernika innym, podczas gdy art. 1 ust. 4, art. 8 i art. 10 ust. 3 zachowują formę trwałych reguł finansowania i rozliczania Funduszu Kościelnego. Praktyczne finansowanie Funduszu wyłącznie dotacjami budżetowymi (m.in. w związku z ustawą o systemie ubezpieczeń społecznych) obniża wagę wady do niskiej, lecz nie usuwa pustego odesłania z tekstu ustawy.",
+   "cytaty": [
+    {
+     "tekst": "Minister Rolnictwa i Reform Rolnych ustali szacunek dochodów, o których mowa w ust. 4, według norm Państwowego Funduszu Ziemi.",
+     "akt": "DU/1950/87",
+     "jednostka": "art. 1 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dochód z nieruchomości ziemskich, przejętych na mocy niniejszej ustawy, oraz dotacje państwowe, uchwalane przez Radę Ministrów, tworzą Fundusz Kościelny.",
+     "akt": "DU/1950/87",
+     "jednostka": "art. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Statut Funduszu Kościelnego zabezpieczy przeznaczenie na cele danego związku wyznaniowego dochodów, płynących z nieruchomości, przejętych od tego związku",
+     "akt": "DU/1950/87",
+     "jednostka": "art. 10 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja posługuje się niepełną nazwą działu („wyznań religijnych” zamiast „wyznań religijnych oraz mniejszości narodowych i etnicznych”), pomija rok w cytowaniu Dziennika Ustaw oraz wprowadza obligatoryjne rozporządzenie szacujące dochody z przejętych w 1950 r. gruntów bez uregulowania losu nieruchomości zbytych lub zwróconych ani organu dokonującego szacunku.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 130.0,
+ "tokeny_wejscia": 22817,
+ "tokeny_wyjscia": 19107,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,98 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1936/282",
+ "raport": "analizy/DU_1936_282.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1936_282.md": "1077eca3eb4ba0c43d776e70fbb68c104ad905c9e6a137847b6b613729f077ea",
+  "dane/ustawy/1936/1936-0282-prawo-wekslowe.md": "98b9c5a84e22d8c6619da0b820505a89cf462c3f26d5e820619f5bfaffe8172b",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 48 ust. 2 rzeczywiście nakazuje obliczać dyskonto przy zwrotnym poszukiwaniu przed płatnością według stopy dyskontowej nieistniejącego Banku Polskiego, a art. 103 ust. 1 rozciąga to odesłanie na weksel własny. Ani Konstytucja (art. 227 ust. 1), ani ustawa o NBP, ani akty likwidacyjne Banku Polskiego nie zawierają ogólnej reguły zastępującej to odesłanie konkretną stopą NBP. Choć doktryna i praktyka w drodze wykładni funkcjonalnej podstawiają NBP (RPP ustala obecnie stopę dyskontową weksli, lecz w przeszłości przejściowo jej nie ogłaszała), wada nadal wynika z tekstu ustawy i tworzy niepewność co do parametru wyliczenia kwoty regresu. Ponieważ w praktyce wykładnia funkcjonalna usuwa spór co do instytucji, a zwrotne poszukiwanie przed terminem płatności jest rzadkie, waga średnia jest zawyżona.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku zwrotnego poszukiwania przed płatnością będzie potrącone dyskonto od sumy wekslowej. Dyskonto oblicza się według stopy dyskontowej Banku Polskiego w dniu zwrotnego poszukiwania w miejscu zamieszkania posiadacza.",
+     "akt": "DU/1936/282",
+     "jednostka": "art. 48 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "zwrotnego poszukiwania spowodu niezapłacenia (art. 43–50, 52–54);",
+     "akt": "DU/1936/282",
+     "jednostka": "art. 103 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Usunięcie łącznika miejsca zamieszkania posiadacza może naruszać art. 48 ust. 2 jednolitej ustawy genewskiej wobec posiadaczy zagranicznych, a odesłanie wyłącznie do stopy dyskontowej weksli NBP wymaga weryfikacji na wypadek jej okresowego nieustalania przez RPP.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 75 ust. 1 uzależnia ważność podpisu złożonego za osobę niepiśmienną lub niemogącą pisać od uwierzytelnienia przez notariusza albo „władzę gminną”, a art. 103 ust. 1 stosuje tę regułę do weksla własnego. Ustawa o samorządzie gminnym nie posługuje się pojęciem „władzy gminnej” (wskazuje radę gminy i wójta) i nie rozstrzyga kompetencji do uwierzytelniania podpisów na wekslach. Art. 79 KC wymienia wprost wójta (burmistrza, prezydenta miasta), starostę i marszałka województwa, lecz jako przepis ogólny nie uchyla lex specialis z art. 75 Prawa wekslowego. Przy formalizmie prawa wekslowego (art. 7) rozbieżność ta stwarza realne ryzyko nieważności zobowiązania osoby niemogącej pisać, mimo że w praktyce dostępna jest alternatywa w postaci notariusza.",
+   "cytaty": [
+    {
+     "tekst": "Za niepiśmiennych lub niemogących pisać może podpisać się na wekslu inna osoba, której podpis winien być uwierzytelniony przez notarjusza lub władzę gminną z zaznaczeniem, że osoba ta podpisała się na życzenie niepiśmiennego lub niemogącego pisać.",
+     "akt": "DU/1936/282",
+     "jednostka": "art. 75 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli na wekslu znajdują się podpisy osób, niezdolnych do zaciągania zobowiązań wekslowych, podpisy fałszywe, podpisy osób nieistniejących albo podpisy, które z jakiejkolwiek innej przyczyny nie zobowiązują osób, które weksel podpisały lub których nazwiskiem weksel został podpisany, nie uchybia to ważności innych podpisów.",
+     "akt": "DU/1936/282",
+     "jednostka": "art. 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie usuwa archaiczne pojęcie i ujednolica krąg organów z art. 79 KC, przy czym dla pełnego usunięcia wątpliwości ze scenariusza można rozważyć doprecyzowanie dopuszczalności działania upoważnionego pracownika urzędu.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 38 ust. 2 zrównuje przedstawienie weksla w izbie rozrachunkowej z przedstawieniem do zapłaty, natomiast art. 107 przekazuje określenie tych izb rozporządzeniu nieistniejącego Ministra Skarbu w porozumieniu z Ministrem Sprawiedliwości. Upoważnienie to nie zawiera żadnych wytycznych dotyczących treści aktu wymaganych przez art. 92 ust. 1 Konstytucji, a ustawa o działach administracji rządowej nie przenosi kompetencji przedwojennego Ministra Skarbu na aktualnego ministra. W rezultacie na podstawie art. 107 nie można wydać nowego rozporządzenia, a nawet przy założeniu formalnego obowiązywania przedwojennego rozporządzenia z 1936 r. dotyczyło ono zlikwidowanych izb Banku Polskiego, nie zaś izb rozliczeniowych z art. 67 Prawa bankowego. Wada jest realna i nie ma charakteru czysto redakcyjnego, choć jej waga jest niska wobec możliwości bezpośredniego przedstawienia weksla.",
+   "cytaty": [
+    {
+     "tekst": "Przedstawienie wekslu w izbie rozrachunkowej jest równoznaczne z przedstawieniem do zapłaty.",
+     "akt": "DU/1936/282",
+     "jednostka": "art. 38 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rozporządzenie Ministra Skarbu, wydane w porozumieniu z Ministrem Sprawiedliwości, ustali, które instytucje są izbami rozrachunkowemi.",
+     "akt": "DU/1936/282",
+     "jednostka": "art. 107",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Warunkowy przepis uchylający rozporządzenie („jeżeli dotychczas obowiązywało”) narusza zasady techniki prawodawczej, a samo odesłanie do izb rozliczeniowych z art. 67 Prawa bankowego wymaga uprzedniego sprawdzenia, czy obsługują one fizyczne przedstawianie weksli (art. 39).",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 399.4,
+ "tokeny_wejscia": 38232,
+ "tokeny_wyjscia": 32913,
+ "wyciag": false,
+ "proby": 1
+}
