@@ -1,0 +1,91 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1991/236",
+ "raport": "analizy/DU_1991_236.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1991_236.md": "51a2babe8e5a930d7b112c512556df83b4e2e89bae35f9f280cb83b16337e948",
+  "dane/ustawy/1991/1991-0236-o-rozwiazywaniu-sporow-zbiorowych.md": "86cf5f27aee4b90f5694e1511afee96f5f8e10e850c6c28c5cbde7e38827133e",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 11 ust. 2 wyznacza stronom 5-dniowy termin na uzgodnienie mediatora, lecz nie nakłada żadnego terminu na ministra właściwego do spraw pracy przy wskazaniu mediatora na wniosek strony. Ponieważ mediacja jest warunkiem koniecznym legalnego strajku (art. 15 oraz art. 17 ust. 2 zdanie pierwsze), a wyjątek z art. 17 ust. 2 zdanie drugie dotyczy wyłącznie bezprawnego działania pracodawcy lub zwolnienia działacza związkowego, zwłoka ministra może blokować przejście do strajku. Przepisy ogólne nie zamykają tej luki: wskazanie mediatora nie jest decyzją administracyjną w rozumieniu art. 1 pkt 1 KPA (nie stosuje się więc wprost terminów z art. 35 KPA), zaś ewentualna skarga na bezczynność z art. 3 § 2 pkt 4 i 8 PPSA nie ma ustawowego punktu odniesienia ani nie zwalnia z wymogu przeprowadzenia mediacji.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli strony sporu zbiorowego nie porozumieją się w ciągu 5 dni w sprawie wyboru mediatora, dalsze postępowanie jest prowadzone z udziałem mediatora wskazanego, na wniosek jednej ze stron, przez ministra właściwego do spraw pracy z listy, o której mowa w ust. 1.",
+     "akt": "DU/1991/236",
+     "jednostka": "art. 11 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nieosiągnięcie porozumienia rozwiązującego spór zbiorowy w postępowaniu mediacyjnym uprawnia do podjęcia akcji strajkowej.",
+     "akt": "DU/1991/236",
+     "jednostka": "art. 15",
+     "zgodny": true
+    },
+    {
+     "tekst": "Strajk jest środkiem ostatecznym i nie może być ogłoszony bez uprzedniego wyczerpania możliwości rozwiązania sporu według zasad określonych w art. 7–14. Strajk może być zorganizowany bez zachowania tych zasad, jeżeli bezprawne działanie pracodawcy uniemożliwiło przeprowadzenie rokowań lub mediacji, a także w wypadku, gdy pracodawca rozwiązał stosunek pracy z prowadzącym spór działaczem związkowym.",
+     "akt": "DU/1991/236",
+     "jednostka": "art. 17 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Proponowany 7-dniowy termin ma charakter wyłącznie instrukcyjny i nie określa skutku bezczynności ministra ani terminu na oświadczenie mediatora o przyjęciu lub odmowie udziału, więc w razie zwłoki przejście do strajku nadal pozostaje zablokowane.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 5 definiuje „pracodawcę” jako podmiot ustawy, natomiast art. 13 ust. 2 obciąża kosztami ekspertyzy „zakład pracy” (w liczbie pojedynczej), co jest anachroniczną niespójnością terminologiczną wobec braku podmiotowości prawnej zakładu pracy. Przez odesłanie z art. 16 ust. 5 przepis ten stosuje się odpowiednio także w sporach wielozakładowych przed Kolegium Arbitrażu Społecznego przy Sądzie Najwyższym (art. 16 ust. 2), w których występuje wielu pracodawców, mogących działać przez organizację pracodawców (art. 2 ust. 2). W przeciwieństwie do art. 11[1] ust. 4 ustawa nie zawiera reguły podziału kosztów ekspertyzy. Art. 379 § 1 KC nie zamyka tej luki w pełni, bo zakłada wcześniejsze ustalenie kręgu dłużników (pracodawcy czy organizacja pracodawców) i dopuszcza odstępstwo wynikające z okoliczności, a ponadto nie usuwa niezgodności pojęciowej z art. 5.",
+   "cytaty": [
+    {
+     "tekst": "Pracodawcą w rozumieniu ustawy jest podmiot, o którym mowa w art. 1[1] pkt 2 ustawy z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2025 r. poz. 440 i 1661).",
+     "akt": "DU/1991/236",
+     "jednostka": "art. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli strony nie postanowią inaczej, koszty ekspertyzy obciążają zakład pracy.",
+     "akt": "DU/1991/236",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepis art. 13 ust. 2 zdanie drugie stosuje się odpowiednio.",
+     "akt": "DU/1991/236",
+     "jednostka": "art. 16 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Koszty postępowania mediacyjnego, o których mowa w ust. 2, ponoszą strony sporu zbiorowego w równych częściach, chyba że uzgodnią inny ich podział.",
+     "akt": "DU/1991/236",
+     "jednostka": "art. 11[1] ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie ujednolica terminologię zdania drugiego z art. 5 i wprowadza przejrzystą regułę dyspozytywną spójną z art. 11[1] ust. 4 oraz art. 16 ust. 5, choć dla pełnej spójności warto rozważyć także zastąpienie „zakładu pracy” w zdaniu pierwszym art. 13 ust. 2.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 85.5,
+ "tokeny_wejscia": 24309,
+ "tokeny_wyjscia": 12493,
+ "wyciag": false,
+ "proby": 1
+}

@@ -2,14 +2,38 @@
 
 Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../../specs/S013-weryfikacja-krzyzowa-gemini.md).
 
-- Raporty z wynikiem: 868, bez wyniku (`brak`): 0.
-- Znaleziska ocenione: 2642. Potwierdzone 2540, odrzucone 35 (w tym udokumentowane 34), niepewne 67.
+- Raporty z wynikiem: 892, bez wyniku (`brak`): 0.
+- Znaleziska ocenione: 2722. Potwierdzone 2616, odrzucone 37 (w tym udokumentowane 36), niepewne 69.
 
 | Ustawa | Znaleziska | Potwierdzone / odrzucone / niepewne |
 | --- | --- | --- |
+| DU/1991/131 | 4 | 4 / 0 / 0 |
+| DU/1991/149 | 2 | 2 / 0 / 0 |
+| DU/1991/179 | 6 | 5 / 0 / 1 |
+| DU/1991/234 | 3 | 3 / 0 / 0 |
+| DU/1991/235 | 3 | 3 / 0 / 0 |
+| DU/1991/236 | 2 | 2 / 0 / 0 |
+| DU/1991/266 | 2 | 2 / 0 / 0 |
+| DU/1991/287 | 3 | 3 / 0 / 0 |
+| DU/1991/335 | 3 | 3 / 0 / 0 |
+| DU/1991/350 | 2 | 2 / 0 / 0 |
+| DU/1991/351 | 6 | 5 / 1 / 0 |
+| DU/1991/373 | 1 | 1 / 0 / 0 |
+| DU/1991/400 | 4 | 4 / 0 / 0 |
+| DU/1991/425 | 4 | 4 / 0 / 0 |
+| DU/1991/444 | 4 | 4 / 0 / 0 |
+| DU/1991/464 | 4 | 4 / 0 / 0 |
+| DU/1991/493 | 4 | 4 / 0 / 0 |
+| DU/1991/75 | 2 | 2 / 0 / 0 |
+| DU/1991/91 | 4 | 4 / 0 / 0 |
+| DU/1992/254 | 4 | 3 / 1 / 0 |
+| DU/1992/428 | 3 | 3 / 0 / 0 |
+| DU/1992/450 | 3 | 3 / 0 / 0 |
+| DU/1992/86 | 2 | 1 / 0 / 1 |
 | DU/1993/154 | 2 | 2 / 0 / 0 |
 | DU/1993/200 | 1 | 1 / 0 / 0 |
 | DU/1993/211 | 4 | 4 / 0 / 0 |
+| DU/1993/34 | 5 | 5 / 0 / 0 |
 | DU/1993/78 | 4 | 4 / 0 / 0 |
 | DU/1993/82 | 2 | 2 / 0 / 0 |
 | DU/1994/163 | 3 | 3 / 0 / 0 |

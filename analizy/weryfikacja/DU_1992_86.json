@@ -1,0 +1,85 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1992/86",
+ "raport": "analizy/DU_1992_86.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1992_86.md": "8c980d28d241ba6679e1b473bc4b7f6693543edd4f94dfe5c32901f9969e478b",
+  "dane/ustawy/1992/1992-0086-o-podatku-dochodowym-od-osob-prawnych.md": "607e58707097111d14cd4777220f84055a4bab17e29f1884f9fb343df89a4891",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 28t ust. 3 ustawy o CIT wyznacza termin zapłaty ryczałtu od rozdysponowanego dochodu z tytułu zysku netto na dzień poprzedzający dzień zaistnienia zdarzenia. W przypadku zdarzeń niezależnych od podatnika (np. ogłoszenie upadłości na wniosek wierzyciela, likwidacja z orzeczenia sądu, nagłe zaprzestanie działalności) termin upływa wstecznie, zanim podatnik może poznać jego datę, co rodzi zaległość podatkową i odsetki za zwłokę (art. 51 § 1 i art. 53 § 4 Ordynacji podatkowej) bez możliwości terminowej zapłaty. Dodatkowo przesłanka „znacznie ograniczy zakres tej działalności” nie ma ustawowych kryteriów ani uchwytnej daty, co uniemożliwia ustalenie dnia upływu terminu. Ani Ordynacja podatkowa, ani art. 91 ust. 1 Prawa upadłościowego (wymagalność dopiero z dniem ogłoszenia upadłości) nie usuwają tej wady, a art. 28r ust. 3 nie zawiera nawet zastrzeżenia odsyłającego do art. 28t ust. 3.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli przed terminem zapłaty ryczałtu, o którym mowa w ust. 1 pkt 2, podatnik zostanie postawiony w stan likwidacji albo upadłości, zostanie przejęty przez inny podmiot lub zaprzestanie prowadzenia działalności z jakiejkolwiek innej przyczyny, albo znacznie ograniczy zakres tej działalności, termin zapłaty tego ryczałtu upływa z dniem poprzedzającym dzień zaistnienia jednego z tych zdarzeń.",
+     "akt": "DU/1992/86",
+     "jednostka": "art. 28t ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "ryczałtu od rozdysponowanego dochodu z tytułu zysku netto – do końca trzeciego miesiąca roku podatkowego następującego po roku, w którym dokonano w całości lub w części wypłaty tego dochodu lub rozdysponowano nim w jakiejkolwiek innej formie;",
+     "akt": "DU/1992/86",
+     "jednostka": "art. 28t ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podatnik, z zastrzeżeniem art. 28t ust. 2, który osiągnął dochód z tytułu zysku netto i w okresie następującym po zakończeniu stosowania opodatkowania ryczałtem rozdysponuje tym dochodem w całości lub w części, jest obowiązany złożyć do urzędu skarbowego deklarację, o której mowa w ust. 1, i wpłacić ryczałt należny od wartości rozdysponowanego dochodu z tytułu zysku netto w terminie do końca trzeciego miesiąca roku podatkowego następującego po roku, w którym ta dyspozycja została dokonana.",
+     "akt": "DU/1992/86",
+     "jednostka": "art. 28r ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja nie usuwa problemu nieprzewidywalnej daty przejęcia (wpis do KRS), pomija likwidację z innych przyczyn niż uchwała lub orzeczenie sądu, a wyznaczenie terminu zapłaty po ogłoszeniu upadłości koliduje z art. 91 ust. 1 Prawa upadłościowego i nie dostosowuje art. 28r ust. 3.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Z dostarczonego tekstu ustawy o CIT wynika, że art. 27 ust. 1 wyłącza z obowiązku składania zeznania podatników zwolnionych na podstawie przepisów ustawy wymienionej w art. 40 ust. 2 pkt 8, tj. ustawy z dnia 13 grudnia 2013 r. o rodzinnych ogrodach działkowych, oraz że art. 40 ust. 1 był przepisem derogacyjnym z 1992 r. Rozstrzygnięcie, czy oba odesłania prowadzą do pustego zbioru, wymaga jednak weryfikacji pełnego i aktualnego tekstu ustawy o rodzinnych ogrodach działkowych (w tym jej przepisów przejściowych i dostosowujących oraz art. 53–64), którego nie dostarczono w zapytaniu i którego dokładnego brzmienia nie można potwierdzić bez dostępu do tego aktu. Również samo znalezisko wskazuje na pominięcie art. 53–64 tej ustawy w swoim korpusie.",
+   "cytaty": [
+    {
+     "tekst": "Podatnicy, z wyjątkiem zwolnionych od podatku na podstawie art. 6 ust. 1, z zastrzeżeniem ust. 1d i 1da, art. 17 ust. 1 pkt 4a lit. a oraz przepisów ustawy wymienionej w art. 40 ust. 2 pkt 8, są obowiązani, z zastrzeżeniem ust. 2a, składać urzędom skarbowym zeznanie, według ustalonego wzoru, o wysokości dochodu osiągniętego (straty poniesionej) w roku podatkowym",
+     "akt": "DU/1992/86",
+     "jednostka": "art. 27 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchyla się, z zastrzeżeniem ust. 2, przepisy ustaw szczególnych przyznające ulgi i zwolnienia od podatku dochodowego od osób prawnych oraz znosi się przyznane na podstawie tych przepisów ulgi i zwolnienia.",
+     "akt": "DU/1992/86",
+     "jednostka": "art. 40 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "ustawy z dnia 13 grudnia 2013 r. o rodzinnych ogrodach działkowych (Dz. U. z 2021 r. poz. 1073).",
+     "akt": "DU/1992/86",
+     "jednostka": "art. 40 ust. 2 pkt 8",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Uchylenie przepisu formułuje się jako „uchyla się pkt 8”, a nie przez nadanie mu brzmienia „8) (uchylony)”, ponadto przed jego usunięciem należy zweryfikować treść całej ustawy o ROD oraz brak innych odesłań do art. 40 ust. 2 pkt 8 w ustawie o CIT.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 146.2,
+ "tokeny_wejscia": 33322,
+ "tokeny_wyjscia": 22210,
+ "wyciag": true,
+ "proby": 1
+}
