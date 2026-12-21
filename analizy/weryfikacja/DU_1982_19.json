@@ -1,0 +1,178 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1982/19",
+ "raport": "analizy/DU_1982_19.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1982_19.md": "b78d97eb99e2e5a813d699ba4cb7bb6294d2bacbb766d5a3a1d53495d515b040",
+  "dane/ustawy/1982/1982-0019-karta-nauczyciela.md": "52749378813112ca705cc71460b50d9f0849f2b6a7281190a54be573e198f2e2",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 85m ust. 2 odsyła do przepisów KPC o apelacji, gdzie w razie jej uwzględnienia zasadą z art. 386 § 1 KPC jest zmiana, a nie uchylenie zaskarżonego orzeczenia. Tymczasem art. 85z ust. 3 pkt 1 przewiduje zawiadomienie i usunięcie danych z rejestru wyłącznie przy uchyleniu orzeczenia odwoławczej komisji dyscyplinarnej. Ustawa nie przewiduje ani obowiązku zawiadomienia, ani trybu aktualizacji wpisu po wyroku zmieniającym (zarówno przy złagodzeniu lub zamianie kary, jak i przy uniewinnieniu). Przepisy ogólne (KPC, KPA, art. 16–17 RODO) nie nakładają na przewodniczącego komisji obowiązku zgłoszenia zmiany z urzędu i nie regulują modyfikacji wpisu.",
+   "cytaty": [
+    {
+     "tekst": "Do rozpatrzenia odwołania, o którym mowa w ust. 1, stosuje się przepisy Kodeksu postępowania cywilnego o apelacji.",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 85m ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "o uchyleniu prawomocnego orzeczenia odwoławczej komisji dyscyplinarnej przez sąd apelacyjny – sąd pracy i ubezpieczeń społecznych, o którym mowa w art. 85m ust. 1, sporządzonego przez przewodniczącego odwoławczej komisji dyscyplinarnej i przesłanego do rejestru niezwłocznie po uchyleniu orzeczenia;",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 85z ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zawiadomienia, o których mowa w ust. 1 i 3, przesyła się do rejestru w postaci elektronicznej.",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 85z ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga rozszerzenia odesłania w art. 85z ust. 5 na dodawany ust. 3a oraz uregulowania przypadku, gdy dopiero sąd apelacyjny w wyniku odwołania rzecznika wymierza karę z art. 76 ust. 1 pkt 3 albo 4.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada niejednoznaczności tekstu rzeczywiście występuje, choć znalezisko nieściśle opisuje tryb z art. 23 ust. 1 pkt 5 jako rozwiązanie z mocy prawa, podczas gdy ust. 2 pkt 5 wyraźnie wskazuje na wypowiedzenie. Mimo to art. 23 ust. 2 pkt 5 wiąże bieg trzymiesięcznego wypowiedzenia z otrzymaniem negatywnej oceny pracy bez zastrzeżenia jej ostateczności, odmiennie niż w sąsiednim pkt 3 wymagającym ostatecznego orzeczenia lekarskiego. Art. 6a ust. 10c określa jako ostateczną jedynie ocenę ustaloną przez organ odwoławczy, nie rozstrzygając statusu oceny niezaskarżonej ani skutków uchylenia i przekazania sprawy z ust. 10a pkt 3 i 10d. Żaden przepis ustawy ani przepisy ogólne (KPA, KP) nie zamykają tej luki wprost.",
+   "cytaty": [
+    {
+     "tekst": "z końcem tego miesiąca, w którym upływa trzymiesięczne wypowiedzenie, licząc od otrzymania przez nauczyciela negatywnej oceny pracy;",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 23 ust. 2 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "z końcem miesiąca, w którym dyrektor szkoły otrzymał ostateczne orzeczenie lekarskie o niezdolności nauczyciela do wykonywania dotychczasowej pracy;",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 23 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ocena pracy ustalona przez organ, o którym mowa w ust. 9, jest ostateczna.",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 6a ust. 10c",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja powinna określić także dzień uzyskania ostateczności przez nową ocenę ustaloną na podstawie art. 6a ust. 10a pkt 2 (np. dzień doręczenia) oraz doprecyzować relację między datą złożenia wypowiedzenia a dniem ostateczności oceny.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada w pełni wynika z tekstu ustawy. Art. 85u ust. 4 uzależnia zwrot zatrzymanego wynagrodzenia od zakończenia postępowania karnego lub dyscyplinarnego umorzeniem z braku dowodów winy albo uniewinnieniem. Karta Nauczyciela nie przewiduje jednak umorzenia postępowania dyscyplinarnego z braku dowodów — w tej sytuacji komisja wydaje orzeczenie o uniewinnieniu (art. 85j ust. 5 pkt 2 lit. a). Natomiast wcześniejsze etapy, na których nauczyciel może już być zawieszony (art. 85t ust. 1), kończą się umorzeniem postępowania wyjaśniającego (art. 85 ust. 4 pkt 1) albo odmową wszczęcia postępowania dyscyplinarnego (art. 85b ust. 1 pkt 2 lit. a i b). Również obecny KPK nie zna pojęcia umorzenia z braku dowodów winy, a Kodeks pracy nie reguluje tej instytucji.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli postępowanie karne lub postępowanie dyscyplinarne zakończy się umorzeniem z braku dowodów winy albo wydaniem wyroku lub orzeczenia uniewinniającego, nauczycielowi oraz nauczycielowi pełniącemu funkcję dyrektora szkoły należy zwrócić zatrzymane kwoty wynagrodzenia.",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 85u ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "postępowanie wyjaśniające nie potwierdziło popełnienia przez nauczyciela czynu uchybiającego godności zawodu nauczyciela lub obowiązkom, o których mowa w art. 6;",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 85 ust. 4 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "postępowanie dyscyplinarne nie potwierdziło popełnienia przez nauczyciela zarzucanego mu czynu,",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 85j ust. 5 pkt 2 lit. a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja powinna dodać wymóg ostateczności postanowień w pkt 2 i 5 (z uwagi na zażalenia z art. 85 ust. 5 i art. 85t ust. 9) oraz uwzględnić w pkt 1 brak znamion czynu zabronionego z art. 17 § 1 pkt 2 KPK analogicznie do pkt 3.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z5": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada jednoznacznie wynika z tekstu ustawy. Art. 91b ust. 2 pkt 3 i 4 odsyła do przepisów wydanych na podstawie art. 70a ust. 9, podczas gdy art. 70a ust. 9 jest uchylony. Obecna delegacja z art. 70d dotyczy wyłącznie środków z art. 70a ust. 1 i szkoleń branżowych, a nie art. 70a ust. 4 i 7, więc puste odesłanie nie może zostać zastąpione odesłaniem do art. 70d. Jest to jednak usterka czysto porządkowa i redakcyjna, niewywołująca skutków materialnoprawnych dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "art. 86, art. 88, art. 88a i art. 90 oraz przepisy wydane na podstawie art. 70a ust. 9",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 91b ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "art. 70a ust. 4 i 7, art. 88 i art. 88a oraz przepisy wydane na podstawie art. 70a ust. 9",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 91b ust. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "9. (uchylony)",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 70a ust. 9",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie i bez skutków ubocznych usuwa martwe odesłanie w obu punktach art. 91b ust. 2.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka wynika bezpośrednio z tekstu ustawy. Art. 9fa ust. 11 i 13 oraz art. 9g ust. 7b nakazują przeprowadzenie zajęć przed komisją w ostatnim roku dodatkowego przygotowania do zawodu, odsyłając odpowiednio wyłącznie do art. 9fa ust. 6–9, z pominięciem ust. 10 i 11. Ustawa nie rozstrzyga więc, czy po negatywnej opinii uzyskanej w dodatkowym przygotowaniu nauczycielowi przysługuje wniosek o ponowne zajęcia, kolejne dodatkowe przygotowanie, czy też droga do awansu zostaje zamknięta; brak też regulacji dla negatywnej oceny pracy w ostatnim roku dodatkowego przygotowania. Przepisy ogólne (KPA) ani delegacja z art. 9g ust. 10 tej luki nie zamykają.",
+   "cytaty": [
+    {
+     "tekst": "W ostatnim roku odbywania dodatkowego przygotowania do zawodu nauczyciela nauczyciel, który w tym okresie uzyskał co najmniej dobrą ocenę pracy, ponownie przeprowadza zajęcia, w wymiarze 1 godziny, w obecności komisji powołanej przez dyrektora szkoły. Przepisy ust. 6–9 i art. 9ca ust. 8, 9 i 11 stosuje się odpowiednio.",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 9fa ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "W ostatnim roku odbywania dodatkowego przygotowania do zawodu nauczyciela w innej szkole nauczyciel, który w tym okresie uzyskał co najmniej dobrą ocenę pracy, przeprowadza zajęcia, w wymiarze 1 godziny, w obecności komisji powołanej przez dyrektora szkoły. Przepisy ust. 6–9 oraz art. 9ca ust. 8, 9 i 11 stosuje się odpowiednio.",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 9fa ust. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy art. 9ca ust. 8, 9 i 11 oraz art. 9fa ust. 6–9 stosuje się odpowiednio.",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 9g ust. 7b",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja pomija zajęcia przeprowadzane w ramach dodatkowego przygotowania z art. 9g ust. 7b zdanie drugie oraz używa nieustawowego zwrotu „ocenę pracy niższą niż dobra” zamiast „negatywną ocenę pracy”.",
+   "oznaczenie_w_zapytaniu": "Z5"
+  }
+ },
+ "czas_s": 117.3,
+ "tokeny_wejscia": 54490,
+ "tokeny_wyjscia": 18719,
+ "wyciag": true,
+ "proby": 1
+}

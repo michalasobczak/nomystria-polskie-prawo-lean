@@ -1,0 +1,190 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1985/91",
+ "raport": "analizy/DU_1985_91.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1985_91.md": "2b025dd030576b8e844ffd80209084de0bf4374fb6f8bf597ae6e067ccb58583",
+  "dane/ustawy/1985/1985-0091-o-rybactwie-srodladowym.md": "2e363aab4e874266120062c0bc327e5507f05e48e89d698b0d312b5b98f5c7e1",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "werdykty": {
+  "Z5": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 4 ust. 5 istotnie odsyła do „umowy, o której mowa w ust. 6”, mimo że ust. 6 nie ustanawia żadnej umowy, lecz dotyczy dawnych umów z Agencją Nieruchomości Rolnych i sam odsyła do umowy z ust. 4 (zawieranej w ramach prawa pierwszeństwa). Żaden przepis ustawy ani aktów ogólnych nie usuwa tego błędu redakcyjnego. Ponieważ jednak odesłanie piętrowe z ust. 6 prowadzi jednoznacznie do umowy z ust. 4, sens normy można bez trudu odtworzyć w wykładni, więc wada ma charakter czysto redakcyjny i nie rodzi realnych skutków materialnych dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku gdy dotychczasowa umowa została zawarta na podstawie art. 6d ust. 2, określona w umowie, o której mowa w ust. 6, stawka opłaty rocznej za użytkowanie obwodu rybackiego oraz równowartość nakładów rzeczowych na zarybienia nie ulegają zmianie.",
+     "akt": "DU/1985/91",
+     "jednostka": "art. 4 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy dotychczasowa umowa została zawarta z Agencją Nieruchomości Rolnych, określone w umowie, o której mowa w ust. 4:",
+     "akt": "DU/1985/91",
+     "jednostka": "art. 4 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Poprawka precyzyjnie i zgodnie z zasadami techniki prawodawczej ujednolica odesłanie w art. 4 ust. 5 z ust. 6.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 6e ust. 1 odsyła do przepisów wydanych na podstawie art. 6d ust. 27, podczas gdy ust. 27 zawiera jedynie wytyczne do rozporządzenia z ust. 26. Co więcej, upoważnienie z art. 6d ust. 26 dotyczy ogłoszenia, elementów ofert, sposobu ich oceny, czynności komisji i maksymalnej stawki opłaty, a nie minimalnych kwalifikacji następcy prawnego poza konkursem. Również sformułowanie „nie był skazany prawomocnym wyrokiem sądowym na podstawie art. 27” jest wadliwe gramatycznie i terminologicznie, bo art. 27 przewiduje wykroczenia (art. 27 ust. 2 i 4 mówią o ukaraniu), choć sama ustawa w art. 7 ust. 7b pkt 2 też posługuje się „skazaniem” za wykroczenie. Odpowiednie stosowanie KC (art. 6d ust. 7) luki nie zamyka.",
+   "cytaty": [
+    {
+     "tekst": "Następca prawny uprawnionego do rybactwa, któremu oddano w użytkowanie obwód rybacki, posiadający kwalifikacje i doświadczenie zawodowe w zakresie rybactwa, określone w przepisach wydanych na podstawie art. 6d ust. 27, oraz nie był skazany prawomocnym wyrokiem sądowym na podstawie art. 27 w okresie ostatnich 3 lat, przejmuje prawa i obowiązki wynikające z umowy, o której mowa w art. 4 ust. 1 pkt 2.",
+     "akt": "DU/1985/91",
+     "jednostka": "art. 6e ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw rybołówstwa w porozumieniu z ministrem właściwym do spraw gospodarki wodnej określi, w drodze rozporządzenia, wymogi dotyczące ogłoszenia o konkursie ofert, o którym mowa w ust. 8, elementy ofert i sposób ich oceny, czynności komisji, a także maksymalną stawkę opłaty rocznej za 1 ha powierzchni obwodu rybackiego.",
+     "akt": "DU/1985/91",
+     "jednostka": "art. 6d ust. 26",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister, wydając rozporządzenie, o którym mowa w ust. 26:",
+     "akt": "DU/1985/91",
+     "jednostka": "art. 6d ust. 27",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie ukarania za wykroczenia określone w ust. 1, sąd orzeka o podaniu orzeczenia o ukaraniu do publicznej wiadomości, na koszt ukaranego.",
+     "akt": "DU/1985/91",
+     "jednostka": "art. 27 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja pomija kwalifikacje pracowników w przypadku następcy będącego osobą prawną (które dopuszcza art. 6d ust. 14 pkt 3) i wprowadza ocenną przesłankę gwarancji do przejęcia umowy z mocy prawa bez określenia trybu jej weryfikacji.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Zestawienie art. 17a ust. 1 i 2 z art. 27c ust. 1 pkt 7 potwierdza błąd konstrukcyjny. Przepis karny penalizuje wyłącznie „przegradzanie łożyska” bez zezwolenia z art. 17a ust. 1 lub 2 albo niezgodnie z nim, pomijając próg „więcej niż połowy szerokości” z ust. 1. Tymczasem zezwolenie z ust. 2 nie dotyczy przegradzania (wykluczonego na wodach żeglownych przez ust. 1), lecz ustawiania sieci na szlaku żeglownym lub w jego bezpośrednim sąsiedztwie. Zakaz wykładni rozszerzającej na niekorzyść sprawcy (art. 42 ust. 1 Konstytucji, art. 1 § 1 KK) wyklucza podciągnięcie ustawiania sieci pod „przegradzanie”, a ustawa nie zawiera innej sankcji; ewentualne przepisy żeglugowe z art. 62 ustawy o żegludze śródlądowej nie sankcjonują naruszenia zezwolenia starosty ani nie dają PSR uprawnień z art. 23 pkt 4.",
+   "cytaty": [
+    {
+     "tekst": "Przegradzanie sieciowymi rybackimi narzędziami połowowymi więcej niż połowy szerokości łożyska wody płynącej jest możliwe wyłącznie na wodach niezaliczonych do wód śródlądowych żeglownych i wymaga zezwolenia starosty.",
+     "akt": "DU/1985/91",
+     "jednostka": "art. 17a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawianie sieciowych rybackich narzędzi połowowych na wodach śródlądowych żeglownych na szlaku żeglownym lub w bezpośrednim jego sąsiedztwie wymaga zezwolenia starosty, wydanego w uzgodnieniu z właściwą terytorialnie administracją wód śródlądowych żeglownych oraz organem administracji żeglugi śródlądowej.",
+     "akt": "DU/1985/91",
+     "jednostka": "art. 17a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "przegradza łożysko wody płynącej sieciowymi rybackimi narzędziami połowowymi bez zezwolenia, o którym mowa w art. 17a ust. 1 lub 2, albo przegradza to łożysko niezgodnie z tym zezwoleniem",
+     "akt": "DU/1985/91",
+     "jednostka": "art. 27c ust. 1 pkt 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie rozdziela oba znamiona i przywraca próg szerokości z art. 17a ust. 1, przy czym dla pełnej ścisłości z art. 17a ust. 2 można dodać zwrot „na wodach śródlądowych żeglownych”.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 6c ust. 1 dokładnie wskazuje początek zawieszenia uprawnienia do prowadzenia gospodarki rybackiej z mocy prawa, ale ani ten artykuł, ani żaden inny przepis ustawy nie określa momentu ani trybu jego ustania – ani po spóźnionym przekazaniu operatu i uzyskaniu pozytywnej opinii, ani po sporządzeniu nowego operatu na podstawie ust. 2. Wprawdzie podmiot sporządzający operat wynika z ogólnego art. 6a ust. 1, ale art. 6c ust. 2 nie wyznacza terminu sporządzenia nowego operatu, a ust. 3 daje dyrektorowi RZGW jedynie fakultatywne prawo rozwiązania umowy. Skoro zawieszenie powstaje z mocy prawa bez decyzji, luki nie zamyka KPA ani rozporządzenie z art. 6a ust. 6, co ma istotne znaczenie wobec sankcji wykroczeniowej z art. 27 ust. 1 pkt 2.",
+   "cytaty": [
+    {
+     "tekst": "uprawnienie do prowadzenia gospodarki rybackiej w obwodzie rybackim zawiesza się, z mocy prawa, odpowiednio od dnia upływu terminu przekazania operatu do ponownego zaopiniowania albo od dnia doręczenia uprawnionemu do rybactwa negatywnej opinii.",
+     "akt": "DU/1985/91",
+     "jednostka": "art. 6c ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku negatywnej opinii sporządza się nowy operat rybacki w porozumieniu z organem administracji publicznej wykonującym uprawnienia właściciela wód w zakresie rybactwa śródlądowego.",
+     "akt": "DU/1985/91",
+     "jednostka": "art. 6c ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "korzysta z wód obwodu rybackiego bez wymaganego operatu rybackiego lub wbrew założeniom tego operatu lub prowadzi gospodarkę rybacką z naruszeniem przepisu art. 6c",
+     "akt": "DU/1985/91",
+     "jednostka": "art. 27 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja powinna objąć także termin przekazania nowego operatu do zaopiniowania (oraz przypadek kolejnej opinii negatywnej jako podstawy z ust. 3) i powiadamianie organu oraz marszałka województwa o ustaniu zawieszenia.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Środki karne z art. 27 ust. 3 oraz art. 27c ust. 3 pkt 4 obejmują wyłącznie „zakaz składania oferty do konkursu ofert na oddanie w użytkowanie obwodu rybackiego”. Tymczasem art. 4 ust. 2–4 przyznaje dotychczasowemu użytkownikowi bezwarunkowe prawo pierwszeństwa, przy którym organ „zawiera” nową umowę bez konkursu ofert. Zakaz wykładni rozszerzającej sankcji (art. 42 ust. 1 Konstytucji) nie pozwala rozciągnąć zakazu konkursowego na oświadczenie z art. 4 ust. 3. Luki nie zamyka art. 6d ust. 6, który jest fakultatywny i dotyczy tylko nierealizowania operatu, a nie wszystkich czynów z art. 27 i 27c; również klauzula nadużycia prawa z art. 5 KC (stosowanego przez art. 6d ust. 7) nie zastępuje ustawowego wyłączenia, jakie ustawodawca wprowadził przy sukcesji w art. 6e ust. 1.",
+   "cytaty": [
+    {
+     "tekst": "Uprawnionemu do rybactwa na podstawie umowy, o której mowa w ust. 1 pkt 2, przysługuje prawo pierwszeństwa w zawarciu umowy na dalszy okres.",
+     "akt": "DU/1985/91",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli uprawniony do rybactwa, o którym mowa w ust. 2, złoży w terminie oświadczenie, o którym mowa w ust. 3, organ administracji publicznej wykonujący uprawnienia właściciela wód w zakresie rybactwa śródlądowego zawiera z tym uprawnionym umowę, o której mowa w art. 6d ust. 2.",
+     "akt": "DU/1985/91",
+     "jednostka": "art. 4 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W szczególnie rażących przypadkach, sąd może dodatkowo orzec zakaz składania oferty do konkursu ofert na oddanie w użytkowanie obwodu rybackiego, na okres od roku do 3 lat.",
+     "akt": "DU/1985/91",
+     "jednostka": "art. 27 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "zakaz składania oferty do konkursu ofert na oddanie w użytkowanie obwodu rybackiego na okres od roku do 3 lat.",
+     "akt": "DU/1985/91",
+     "jednostka": "art. 27c ust. 3 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku nierealizowania założeń zawartych w operacie rybackim dyrektor regionalnego zarządu gospodarki wodnej Państwowego Gospodarstwa Wodnego Wody Polskie może rozwiązać umowę użytkowania w każdym czasie i bez odszkodowania.",
+     "akt": "DU/1985/91",
+     "jednostka": "art. 6d ust. 6",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Uzależnienie wyłączenia wyłącznie od obowiązywania zakazu w dniu złożenia oświadczenia (który można wybrać z wyprzedzeniem) pozwala obejść przepis przed jego uprawomocnieniem, więc zakaz powinien wyłączać zawarcie umowy także wtedy, gdy obowiązuje w dniu jej zawarcia.",
+   "oznaczenie_w_zapytaniu": "Z5"
+  }
+ },
+ "czas_s": 448.8,
+ "tokeny_wejscia": 49643,
+ "tokeny_wyjscia": 41666,
+ "wyciag": false,
+ "proby": 1
+}

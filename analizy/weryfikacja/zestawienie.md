@@ -2,11 +2,36 @@
 
 Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../../specs/S013-weryfikacja-krzyzowa-gemini.md).
 
-- Raporty z wynikiem: 918, bez wyniku (`brak`): 0.
-- Znaleziska ocenione: 2798. Potwierdzone 2690, odrzucone 38 (w tym udokumentowane 37), niepewne 70.
+- Raporty z wynikiem: 943, bez wyniku (`brak`): 0.
+- Znaleziska ocenione: 2883. Potwierdzone 2774, odrzucone 38 (w tym udokumentowane 37), niepewne 71.
 
 | Ustawa | Znaleziska | Potwierdzone / odrzucone / niepewne |
 | --- | --- | --- |
+| DU/1982/124 | 5 | 5 / 0 / 0 |
+| DU/1982/145 | 3 | 3 / 0 / 0 |
+| DU/1982/147 | 2 | 2 / 0 / 0 |
+| DU/1982/19 | 5 | 5 / 0 / 0 |
+| DU/1982/210 | 3 | 3 / 0 / 0 |
+| DU/1982/214 | 2 | 2 / 0 / 0 |
+| DU/1982/217 | 4 | 4 / 0 / 0 |
+| DU/1982/230 | 4 | 4 / 0 / 0 |
+| DU/1982/80 | 3 | 3 / 0 / 0 |
+| DU/1982/84 | 5 | 5 / 0 / 0 |
+| DU/1983/163 | 5 | 5 / 0 / 0 |
+| DU/1983/173 | 3 | 3 / 0 / 0 |
+| DU/1983/207 | 4 | 4 / 0 / 0 |
+| DU/1984/24 | 3 | 3 / 0 / 0 |
+| DU/1984/268 | 2 | 2 / 0 / 0 |
+| DU/1984/272 | 2 | 2 / 0 / 0 |
+| DU/1984/97 | 3 | 3 / 0 / 0 |
+| DU/1985/142 | 2 | 2 / 0 / 0 |
+| DU/1985/49 | 6 | 6 / 0 / 0 |
+| DU/1985/60 | 4 | 4 / 0 / 0 |
+| DU/1985/85 | 3 | 3 / 0 / 0 |
+| DU/1985/90 | 3 | 3 / 0 / 0 |
+| DU/1985/91 | 5 | 5 / 0 / 0 |
+| DU/1986/126 | 1 | 0 / 0 / 1 |
+| DU/1987/123 | 3 | 3 / 0 / 0 |
 | DU/1989/10 | 2 | 2 / 0 / 0 |
 | DU/1989/104 | 3 | 3 / 0 / 0 |
 | DU/1989/106 | 3 | 3 / 0 / 0 |

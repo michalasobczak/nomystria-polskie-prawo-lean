@@ -1,0 +1,141 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1983/207",
+ "raport": "analizy/DU_1983_207.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1983_207.md": "2673344d07bea18572abff255ae76a218b637dbec64c5219b28c737715153dc7",
+  "dane/ustawy/1983/1983-0207-o-podatku-od-spadkow-i-darowizn.md": "dc0e16c4ffc60bef9fcca2aa8a34149dfdc9aace574a5753b26a61868ea86095",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 19 ust. 5 nakłada solidarną odpowiedzialność za „dopuszczenie do wypłaty z naruszeniem przepisów ust. 1–4”, lecz ust. 2 i 3 są uchylone, a ust. 1 (i stosowany odpowiednio ust. 4) ustanawia wyłącznie następczy obowiązek informacyjny w terminie 14 dni od dnia wypłaty. Sama wypłata nie może więc naruszyć tych przepisów, a przepis zawiera martwe odesłanie. Przepisy ogólne nie zamykają tej wady: art. 107 § 1 i art. 108 § 1 Ordynacji podatkowej nie określają przesłanek tej odpowiedzialności, zaś art. 80 § 1 KKS przewiduje odrębną sankcję karną skarbową. W świetle art. 217 Konstytucji odpowiedzialność majątkowa za cudzy podatek wymaga jednoznacznej przesłanki ustawowej, a obecne brzmienie prowadzi do sporu, czy przepis jest pusty, czy sankcjonuje brak informacji.",
+   "cytaty": [
+    {
+     "tekst": "są obowiązani przekazać naczelnikowi urzędu skarbowego właściwemu ze względu na miejsce zamieszkania wierzyciela, informację o dokonanych wypłatach (zwrocie długu) i ich wysokości, w terminie 14 dni od dnia wypłaty.",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepis ust. 1 stosuje się odpowiednio przy wypłacie przez spadkobierców należności w gotówce przypadającej z tytułu zapisu, dalszego zapisu lub polecenia testamentowego.",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 19 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoby, które dopuściły do wypłaty z naruszeniem przepisów ust. 1–4, odpowiadają za zobowiązania podatkowe solidarnie z podatnikiem do wysokości wypłaconych kwot.",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 19 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Wariant podstawowy powinien posługiwać się pojęciem podmiotów zamiast osób, ograniczyć odpowiedzialność do zaległości podatkowej z odpowiednim odesłaniem do rozdziału 15 Ordynacji podatkowej oraz rozważyć proporcjonalność sankcji przy niewielkim opóźnieniu informacji (wariant uchylenia ust. 5 jest poprawny technicznie).",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 4b ust. 1 obejmuje zwolnieniem nabycie przedsiębiorstwa w drodze dziedziczenia lub zapisu windykacyjnego (dopuszczalnego w świetle art. 981¹ § 2 pkt 3 KC), jednak pkt 1 liczy 6-miesięczny termin zgłoszenia wyłącznie od orzeczenia stwierdzającego nabycie spadku, aktu poświadczenia dziedziczenia lub europejskiego poświadczenia spadkowego. Pomija natomiast postanowienie częściowe stwierdzające nabycie przedmiotu zapisu windykacyjnego (art. 677 § 3 KPC), mimo że art. 6 ust. 1 pkt 2b tej samej ustawy wymienia je jako odrębne zdarzenie rodzące obowiązek podatkowy. Ani Ordynacja podatkowa, ani inne przepisy ustawy (w tym art. 4a ust. 1 pkt 1 dotyczący tylko najbliższej rodziny) nie usuwają tej niespójności, co utrudnia ustalenie początku terminu zgłoszenia i terminu zeznania z art. 17a ust. 1a.",
+   "cytaty": [
+    {
+     "tekst": "zgłoszenia przez nabywcę nabycia własności przedsiębiorstwa lub udziału w nim właściwemu naczelnikowi urzędu skarbowego w terminie 6 miesięcy od dnia uprawomocnienia się orzeczenia sądu stwierdzającego nabycie spadku, zarejestrowania aktu poświadczenia dziedziczenia lub wydania europejskiego poświadczenia spadkowego;",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 4b ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "przy nabyciu w drodze zapisu windykacyjnego – z chwilą uprawomocnienia się orzeczenia sądu stwierdzającego nabycie spadku, postanowienia częściowego stwierdzającego nabycie przedmiotu zapisu windykacyjnego, zarejestrowania aktu poświadczenia dziedziczenia lub wydania europejskiego poświadczenia spadkowego;",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 6 ust. 1 pkt 2b",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niezgłoszenia nabycia własności rzeczy lub praw majątkowych w terminie, o którym mowa w art. 4a ust. 1 pkt 1 albo ust. 2 albo art. 4b ust. 1 pkt 1, termin do złożenia zeznania podatkowego wynosi miesiąc od dnia upływu tego terminu",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 17a ust. 1a",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Wtrącenie w środku wyliczenia klauzuli o postanowieniu częściowym zaburza składnię dalszej części przepisu dotyczącej aktu poświadczenia dziedziczenia i europejskiego poświadczenia spadkowego, więc lepiej użyć wyliczenia z art. 6 ust. 1 pkt 2b albo odesłać do dnia powstania obowiązku podatkowego z art. 6 ust. 1 pkt 1 i 2b.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "W art. 17 ust. 1 i 3 jednoznacznie rozdzielono kwoty zwolnione od podatku (art. 4 ust. 1 pkt 5) oraz kwoty niepodlegające opodatkowaniu (art. 9 ust. 1), natomiast w upoważnieniu z art. 17 ust. 4 pominięto odesłanie do art. 4 ust. 1 pkt 5, łącząc obie kategorie jednym odesłaniem do art. 9 ust. 1, który nie zawiera zwolnień. Żaden przepis ustawy ani przepis ogólny nie usuwa tej rozbieżności (przypis urzędowy nie ma mocy normatywnej). Jednocześnie wada ma charakter czysto redakcyjny: ust. 4 wyraźnie wymienia kwoty zwolnione od podatku i nakazuje uwzględnić ust. 1–3, a podwyższanie limitów zwolnienia działa wyłącznie na korzyść podatników, więc praktyczne ryzyko sporu jest iluzoryczne.",
+   "cytaty": [
+    {
+     "tekst": "Kwoty wartości rzeczy i praw majątkowych zwolnione od podatku, określone w art. 4 ust. 1 pkt 5, oraz niepodlegające opodatkowaniu, określone w art. 9 ust. 1",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw finansów publicznych ustala, w drodze rozporządzenia, kwoty wartości rzeczy i praw majątkowych zwolnione od podatku i niepodlegające opodatkowaniu, o których mowa w art. 9 ust. 1, oraz skale podatkowe, o których mowa w art. 15 ust. 1, z uwzględnieniem zasad określonych w ust. 1–3.",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 17 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie uzupełnia pominięte odesłanie do art. 4 ust. 1 pkt 5 i przywraca pełną spójność art. 17 ust. 4 z ust. 1 i 3 oraz standardem określoności upoważnienia z art. 92 ust. 1 Konstytucji.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 6 ust. 3 zd. 2 ogranicza skutek spełnienia się warunku rozwiązującego w ciągu 3 lat do stwierdzenia, że decyzja ustalająca „podlega uchyleniu”, bez wskazania organu, inicjatywy i trybu, podczas gdy Ordynacja podatkowa wyłącza tu art. 253–253a (art. 253b pkt 1 OP), a art. 240 § 1 pkt 5, art. 254 § 1 i art. 258 § 1 pkt 1 OP nie przystają wprost. Przepis pomija też podatek pobrany przez płatnika (art. 18 ust. 1 i ust. 2 pkt 2), gdzie nie ma decyzji do uchylenia, a podatek w chwili poboru był należny (co utrudnia zastosowanie art. 72 § 1 pkt 2 OP). Scenariusz z darowizną nieruchomości pod warunkiem jest wprawdzie niemożliwy na mocy art. 157 § 1 KC, lecz luka realnie dotyczy notarialnych darowizn ruchomości lub praw oraz ustanowienia służebności albo użytkowania.",
+   "cytaty": [
+    {
+     "tekst": "Nabycie pod warunkiem rozwiązującym uważa się w rozumieniu ustawy za nabycie bezwarunkowe. W razie spełnienia się warunku rozwiązującego w ciągu 3 lat od dnia nabycia, decyzja ustalająca zobowiązanie podatkowe podlega uchyleniu.",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 6 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obowiązek składania zeznań podatkowych nie dotyczy przypadków, w których podatek jest pobierany przez płatnika.",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 17a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "pobrać należny podatek z chwilą sporządzenia aktu notarialnego, z zastrzeżeniem ust. 3;",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 18 ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W projektowanym art. 6 ust. 3 warto dodać umorzenie postępowania podatkowego (analogicznie do art. 4c ust. 2) oraz objąć przypadek spełnienia się warunku przed wydaniem decyzji, a w ust. 3a doprecyzować tryb stwierdzenia nadpłaty na podstawie Ordynacji podatkowej.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 427.8,
+ "tokeny_wejscia": 37973,
+ "tokeny_wyjscia": 38016,
+ "wyciag": false,
+ "proby": 1
+}
