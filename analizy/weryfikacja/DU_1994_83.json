@@ -1,0 +1,79 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1994/83",
+ "raport": "analizy/DU_1994_83.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1994_83.md": "43ff3109642ea2e3a332ad66ed35ded0b4b184ac8cdfc789a65377d3fb33e15a",
+  "dane/ustawy/1994/1994-0083-o-prawie-autorskim-i-prawach-pokrewnych.md": "92da87c86008ed1373c9db647b292c075d7fb46429ad1e1aab12f213d9bdab99",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Dostarczony wyciąg z DU/1994/83 potwierdza wyłącznie brzmienie art. 28 ust. 1, który odsyła do art. 50 ust. 3 ustawy o PAN oraz art. 2 ust. 3 ustawy o instytutach badawczych. W wyciągu brakuje natomiast kluczowego art. 35⁵ ust. 2 (a także art. 35⁷ i art. 116) oraz tekstu art. 50 ust. 3–4 ustawy o PAN (DU/2010/619), co uniemożliwia zweryfikowanie na podstawie dostarczonego materiału, czy odesłanie do art. 50 ust. 4 nadal figuruje w aktualnym brzmieniu art. 35⁵ ust. 2. Merytorycznie, przy założeniu zgodności cytatów z obowiązującym stanem prawnym, byłaby to realna wada legislacyjna: po nowelizacji z 2018 r. art. 50 ust. 4 ustawy o PAN dotyczy skutku ewaluacji, nie zaś działalności edukacyjnej, a wyjątki od praw wyłącznych nie powinny opierać się na korygującej wykładni celowościowej.",
+   "cytaty": [
+    {
+     "tekst": "instytuty badawcze prowadzące działalność, o której mowa w art. 2 ust. 3 ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z 2024 r. poz. 534), instytuty naukowe Polskiej Akademii Nauk prowadzące działalność, o której mowa w art. 50 ust. 3 ustawy z dnia 30 kwietnia 2010 r. o Polskiej Akademii Nauk (Dz. U. z 2020 r. poz. 1796)",
+     "akt": "DU/1994/83",
+     "jednostka": "art. 28 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowane zastąpienie odesłania jest redakcyjnie poprawne i spójne z art. 28 ust. 1, wymaga jedynie weryfikacji dokładnego aktualnego brzmienia art. 35⁵ ust. 2 w pełnym tekście ustawy.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Dostarczony wyciąg z DU/1994/83 nie zawiera żadnego z trzech przepisów wskazanych w znalezisku (art. 35⁷ ust. 1, art. 35¹⁶ ust. 1 ani art. 35¹⁷ ust. 6), więc nie da się potwierdzić na podstawie samego tekstu, czy rozbieżność nazw nadal występuje w ustawie. Merytorycznie, jeśli cytaty oddają aktualne brzmienie, jest to rzeczywista, lecz czysto redakcyjna niekonsekwencja terminologiczna: Urząd Harmonizacji Rynku Wewnętrznego został przemianowany na Urząd Unii Europejskiej ds. Własności Intelektualnej bezpośrednio stosowanym rozporządzeniem (UE) 2015/2424 (obecnie rozporządzenie (UE) 2017/1001) z zachowaniem ciągłości podmiotowej. Wada nie pozbawia adresatów żadnych uprawnień ani nie zmienia obowiązków, zwłaszcza że rejestracji w bazie dokonuje minister, a nie bezpośrednio uprawniony podmiot.",
+   "cytaty": [],
+   "cytaty_zgodne": 0,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie ujednolica nazwę urzędu z art. 35¹⁶ ust. 1, przy czym przed złożeniem należy potwierdzić dokładne brzmienie art. 35⁷ ust. 1 oraz oficjalną polską pisownię nazwy obserwatorium w prawie UE.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Dostarczony tekst art. 79 ust. 1 pkt 3 lit. b rzeczywiście nadal zawiera fragment o trzykrotności stosownego wynagrodzenia przy zawinionym naruszeniu (oznaczony jedynie przypisem redakcyjnym). Wyrok Trybunału Konstytucyjnego z 23 czerwca 2015 r. (SK 32/14, Dz. U. poz. 932) pozbawił ten fragment mocy z dniem 1 lipca 2015 r. na podstawie art. 190 ust. 1 i 3 Konstytucji, jednak jako wyrok zakresowy nie usunął słów z ustawy. Art. 190 ust. 1 Konstytucji zapobiega zasądzaniu trzykrotności przez sądy (co uzasadnia niską wagę), ale nie usuwa wady niezgodności tekstu z obowiązującą normą, która wprowadza w błąd adresatów w wezwaniach i pozwach (ryzyko kosztów procesu) oraz tworzy formalną niejasność dla praw pokrewnych objętych art. 101.",
+   "cytaty": [
+    {
+     "tekst": "dwukrotności, a w przypadku gdy naruszenie jest zawinione – trzykrotności stosownego wynagrodzenia, które w chwili jego dochodzenia byłoby należne tytułem udzielenia przez uprawnionego zgody na korzystanie",
+     "akt": "DU/1994/83",
+     "jednostka": "art. 79 ust. 1 pkt 3 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do przedmiotów praw pokrewnych stosuje się odpowiednio przepisy art. 1 ust. 4, art. 6–63, art. 8 ust. 2, art. 15, art. 221–228, art. 355–3525, art. 35a–35e, art. 39, art. 51 ust. 3, art. 79 i art. 80.",
+     "akt": "DU/1994/83",
+     "jednostka": "art. 101",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Nowe brzmienie lit. b poprawnie wykonuje wyrok TK w sprawie SK 32/14 (z zachowaniem dwukrotności potwierdzonej wyrokami TSUE C-367/15 i TK P 14/19) oraz usuwa formalną wątpliwość dotyczącą praw pokrewnych z art. 101.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 170.1,
+ "tokeny_wejscia": 28272,
+ "tokeny_wyjscia": 26256,
+ "wyciag": true,
+ "proby": 1
+}

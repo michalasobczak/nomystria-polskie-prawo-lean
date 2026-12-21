@@ -1,0 +1,73 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1994/225",
+ "raport": "analizy/DU_1994_225.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1994_225.md": "92965b65f51b4b6d96a3c325384fb4a1311a2cf45eb464db019d60cc557b13a8",
+  "dane/ustawy/1994/1994-0225-o-utworzeniu-uniwersytetu-opolskiego.md": "670bf59e66628a9938d2e7e4db64b175eeaf3d5f316a14b556416b63af8fef46",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 6 ustawy rzeczywiście nakłada obowiązek majątkowy na „Kościół Katolicki”, który jako całość nie ma osobowości prawnej w świetle art. 33 KC oraz art. 5–10 ustawy z dnia 17 maja 1989 r. o stosunku Państwa do Kościoła Katolickiego w RP (osobowość mają poszczególne jednostki, np. diecezje, metropolie, Konferencja Episkopatu Polski). Ani inne przepisy ustawy (w tym art. 5 ust. 1 przenoszący mienie obu łączonych jednostek na Uniwersytet), ani przepisy ogólne (KC, PSWN, art. 5 ust. 2 ustawy z 1989 r.) nie wskazują właściwego dłużnika ani zakresu pokrywanych kosztów (bieżące czy remontowo-inwestycyjne). Ewentualna umowa Rządu z KEP (art. 15 ust. 3 Konkordatu) lub umowa uczelni z diecezją może łagodzić problem w praktyce, ale nie jest ustawą i nie usuwa wadliwości samego art. 6.",
+   "cytaty": [
+    {
+     "tekst": "Koszty związane z utrzymaniem i funkcjonowaniem obiektów użytkowanych przez Wydział Teologiczny będą pokrywane przez Kościół Katolicki.",
+     "akt": "DU/1994/225",
+     "jednostka": "art. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Mienie, obejmujące własność i inne prawa majątkowe jednostek wymienionych w art. 3 ust. 1, staje się mieniem Uniwersytetu z dniem jego utworzenia.",
+     "akt": "DU/1994/225",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja zawiera sprzeczność między ust. 1 (obciążenie diecezji całością kosztów) a ust. 2 (umowny podział kosztów i ich zakresu bez reguły na wypadek braku umowy), zawęża dłużnika do diecezji z art. 7 ust. 1 pkt 3 bez uwzględnienia ewentualnej archidiecezji (pkt 2) oraz pomija tryb umowny z art. 15 ust. 3 Konkordatu.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 4 ust. 1 ustawy nadal imiennie przypisuje nadzór nad Uniwersytetem „Ministrowi Edukacji Narodowej”, co jest niespójne z art. 26 ust. 1 ustawy o działach administracji rządowej (dział „szkolnictwo wyższe i nauka”) oraz art. 426 ust. 1 pkt 1 i art. 433 Prawa o szkolnictwie wyższym i nauce. Brak przepisu ogólnego automatycznie przeliczającego imienne nazwy ministrów (art. 90 ustawy o działach dotyczy wyłącznie „ministerstwa”), a Przepisy wprowadzające PSWN z 2018 r. ujednoliciły analogiczne przepisy innych ustaw założycielskich (m.in. art. 44 i 45), pomijając ustawę opolską. Choć w praktyce wykładnia systemowa i dorozumiana derogacja na rzecz PSWN usuwają spór kompetencyjny — stąd niska waga i czysto porządkowy charakter wady — formalna kolizja lex prior specialis z lex posterior generalis pozostaje w tekście ustawy.",
+   "cytaty": [
+    {
+     "tekst": "Nadzór nad Uniwersytetem sprawuje Minister Edukacji Narodowej.",
+     "akt": "DU/1994/225",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wydział Teologiczny Uniwersytetu pozostaje ponadto pod nadzorem władz Kościoła Katolickiego w zakresie ustalonym przez statut uczelni.",
+     "akt": "DU/1994/225",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Proponowane brzmienie jest spójne z art. 426 ust. 1 pkt 1 PSWN oraz wzorcem zastosowanym w art. 44 i 45 Przepisów wprowadzających PSWN i zachowuje logiczne powiązanie ze zwrotem „ponadto” w art. 4 ust. 2.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 112.1,
+ "tokeny_wejscia": 21947,
+ "tokeny_wyjscia": 16638,
+ "wyciag": false,
+ "proby": 1
+}
