@@ -170,16 +170,58 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 
 > Wyniki analizy AI (Claude Opus 5.5) promptem [S002](prompty/analiza-ustawy.md), niesprawdzone przez prawnika. To materiał do przeglądu, a nie gotowe inicjatywy. Przebieg: [S003](specs/S003-przebieg-analiz.md).
 
-- **Przeanalizowano:** 1114 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
-- **Problemy:** 2883 (waga wysoka: 40, średnia: 1920, niska: 923)
+- **Przeanalizowano:** 1156 z 1176 ustaw (od najnowszej, kolejna do minuty po zakończeniu poprzedniej)
+- **Problemy:** 2955 (waga wysoka: 40, średnia: 1964, niska: 951)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1), [o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytor…](analizy/DU_2022_583.md) (1), [o ochotniczych strażach pożarnych](analizy/DU_2021_2490.md) (1), [o kasach zapomogowo-pożyczkowych](analizy/DU_2021_1666.md) (1), [o Państwowej Komisji do spraw przeciwdziałania wykorzystaniu seksualne…](analizy/DU_2019_1820.md) (1), [o Rzeczniku Małych i Średnich Przedsiębiorców](analizy/DU_2018_648.md) (1), [o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu](analizy/DU_2018_723.md) (1), [o Sądzie Najwyższym](analizy/DU_2018_5.md) (1), [o Prokuratorii Generalnej Rzeczypospolitej Polskiej](analizy/DU_2016_2261.md) (1), [o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym](analizy/DU_2016_2072.md) (1), [o statusie sędziów Trybunału Konstytucyjnego](analizy/DU_2016_2073.md) (1), [o inwestycjach w zakresie elektrowni wiatrowych](analizy/DU_2016_961.md) (1), [o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i och…](analizy/DU_2016_862.md) (1), [o ochronie zwierząt wykorzystywanych do celów naukowych lub edukacyjny…](analizy/DU_2015_266.md) (1), [o Polskiej Agencji Kosmicznej](analizy/DU_2014_1533.md) (1), [o samorządzie pielęgniarek i położnych](analizy/DU_2011_1038.md) (1), [o nauczycielskich świadczeniach kompensacyjnych](analizy/DU_2009_800.md) (1), [o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi](analizy/DU_2008_1570.md) (1), [o ochronie przyrody](analizy/DU_2004_880.md) (1), [o ochronie zabytków i opiece nad zabytkami](analizy/DU_2003_1568.md) (1), [o szczególnych zasadach przygotowania i realizacji inwestycji w zakres…](analizy/DU_2003_721.md) (1), [o planowaniu i zagospodarowaniu przestrzennym](analizy/DU_2003_717.md) (1), [o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawod…](analizy/DU_2002_1673.md) (1), [o Instytucie Pamięci Narodowej - Komisji Ścigania Zbrodni przeciwko Na…](analizy/DU_1998_1016.md) (1), [o samorządzie powiatowym](analizy/DU_1998_578.md) (1), [o Narodowym Banku Polskim](analizy/DU_1997_938.md) (1), [o stosunku Państwa do gmin wyznaniowych żydowskich w Rzeczypospolitej…](analizy/DU_1997_251.md) (1), [o Radzie Ministrów](analizy/DU_1996_492.md) (1), [o dopłatach do oprocentowania niektórych kredytów bankowych](analizy/DU_1995_60.md) (1), [o Najwyższej Izbie Kontroli](analizy/DU_1995_59.md) (1), [o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczaln…](analizy/DU_1993_78.md) (1), [Prawo o notariacie](analizy/DU_1991_91.md) (1), [o związkach zawodowych rolników indywidualnych](analizy/DU_1989_106.md) (1), [o Rzeczniku Praw Obywatelskich](analizy/DU_1987_123.md) (1), [o Trybunale Stanu](analizy/DU_1982_84.md) (1)
-- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 2079 z 2166 ocenionych problemów potwierdzonych; zweryfikowano 701 z 943 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
-- **Następna:** o samorządzie załogi przedsiębiorstwa państwowego (DU/1981/123)
+- **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 2079 z 2166 ocenionych problemów potwierdzonych; zweryfikowano 701 z 972 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
+- **Następna:** o zawodzie felczera (DU/1950/336)
 
 Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie. „Weryfikacja”: problemy potwierdzone przez drugi model w ślepej ocenie, z odsyłaczem do werdyktów; „–” gdy nie ma czego weryfikować (0 problemów), „czeka” gdy weryfikacja jeszcze nie objęła raportu.
 
 | Lp | Data | Nr ustawy | Problemy | Weryfikacja | Analiza |
 | ---: | --- | --- | ---: | ---: | --- |
+| 1156 | 1951-01-08 | [DU/1951/1](analizy/DU_1951_1.md) | 0 | – | 2026-12-21 11:35 |
+| 1155 | 1951-01-08 | [DU/1951/39](analizy/DU_1951_39.md) | 0 | – | 2026-12-21 11:33 |
+| 1154 | 1951-01-18 | [DU/1951/28](analizy/DU_1951_28.md) | 2 | czeka | 2026-12-21 11:32 |
+| 1153 | 1952-11-22 | [DU/1952/309](analizy/DU_1952_309.md) | 0 | – | 2026-12-21 11:29 |
+| 1152 | 1956-04-27 | [DU/1956/57](analizy/DU_1956_57.md) | 0 | – | 2026-12-21 11:27 |
+| 1151 | 1956-09-11 | [DU/1956/188](analizy/DU_1956_188.md) | 0 | – | 2026-12-21 11:25 |
+| 1150 | 1956-11-15 | [DU/1956/243](analizy/DU_1956_243.md) | 1 | czeka | 2026-12-21 11:24 |
+| 1149 | 1957-05-29 | [DU/1957/137](analizy/DU_1957_137.md) | 0 | – | 2026-12-21 11:22 |
+| 1148 | 1958-02-25 | [DU/1958/37](analizy/DU_1958_37.md) | 0 | – | 2026-12-21 11:21 |
+| 1147 | 1958-03-12 | [DU/1958/71](analizy/DU_1958_71.md) | 0 | – | 2026-12-21 11:20 |
+| 1146 | 1958-03-12 | [DU/1958/72](analizy/DU_1958_72.md) | 0 | – | 2026-12-21 11:18 |
+| 1145 | 1959-01-31 | [DU/1959/62](analizy/DU_1959_62.md) | 5 | czeka | 2026-12-21 11:17 |
+| 1144 | 1960-02-17 | [DU/1960/67](analizy/DU_1960_67.md) | 1 | czeka | 2026-12-21 11:12 |
+| 1143 | 1960-06-14 | [DU/1960/168](analizy/DU_1960_168.md) | 4 | czeka | 2026-12-21 11:08 |
+| 1142 | 1961-12-01 | [DU/1961/320](analizy/DU_1961_320.md) | 2 | czeka | 2026-12-21 11:01 |
+| 1141 | 1963-06-29 | [DU/1963/169](analizy/DU_1963_169.md) | 4 | czeka | 2026-12-21 10:56 |
+| 1140 | 1964-02-25 | [DU/1964/59](analizy/DU_1964_59.md) | 1 | czeka | 2026-12-21 10:51 |
+| 1139 | 1964-02-25 | [DU/1964/60](analizy/DU_1964_60.md) | 0 | – | 2026-12-21 10:47 |
+| 1138 | 1964-04-22 | [DU/1964/86](analizy/DU_1964_86.md) | 1 | czeka | 2026-12-21 10:46 |
+| 1137 | 1964-04-23 | [DU/1964/93](analizy/DU_1964_93.md) | 3 | czeka | 2026-12-21 10:44 |
+| 1136 | 1964-04-23 | [DU/1964/94](analizy/DU_1964_94.md) | 2 | czeka | 2026-12-21 10:38 |
+| 1135 | 1964-11-16 | [DU/1964/276](analizy/DU_1964_276.md) | 3 | czeka | 2026-12-21 10:34 |
+| 1134 | 1964-11-17 | [DU/1964/296](analizy/DU_1964_296.md) | 1 | czeka | 2026-12-21 10:30 |
+| 1133 | 1964-11-17 | [DU/1964/297](analizy/DU_1964_297.md) | 1 | czeka | 2026-12-21 10:26 |
+| 1132 | 1966-06-17 | [DU/1966/151](analizy/DU_1966_151.md) | 5 | czeka | 2026-12-21 10:22 |
+| 1131 | 1968-04-09 | [DU/1968/65](analizy/DU_1968_65.md) | 1 | czeka | 2026-12-21 10:14 |
+| 1130 | 1969-07-21 | [DU/1969/151](analizy/DU_1969_151.md) | 0 | – | 2026-12-21 10:11 |
+| 1129 | 1971-05-20 | [DU/1971/114](analizy/DU_1971_114.md) | 4 | czeka | 2026-12-21 10:09 |
+| 1128 | 1971-05-20 | [DU/1971/115](analizy/DU_1971_115.md) | 1 | czeka | 2026-12-21 10:01 |
+| 1127 | 1971-06-23 | [DU/1971/156](analizy/DU_1971_156.md) | 0 | – | 2026-12-21 09:58 |
+| 1126 | 1973-06-23 | [DU/1973/152](analizy/DU_1973_152.md) | 2 | czeka | 2026-12-21 09:56 |
+| 1125 | 1974-05-29 | [DU/1974/117](analizy/DU_1974_117.md) | 3 | czeka | 2026-12-21 09:50 |
+| 1124 | 1974-06-26 | [DU/1974/141](analizy/DU_1974_141.md) | 3 | czeka | 2026-12-21 09:45 |
+| 1123 | 1974-06-26 | [DU/1974/142](analizy/DU_1974_142.md) | 2 | czeka | 2026-12-21 09:39 |
+| 1122 | 1974-07-18 | [DU/1974/159](analizy/DU_1974_159.md) | 0 | – | 2026-12-21 09:36 |
+| 1121 | 1977-12-17 | [DU/1977/163](analizy/DU_1977_163.md) | 1 | czeka | 2026-12-21 09:34 |
+| 1120 | 1978-12-21 | [DU/1978/130](analizy/DU_1978_130.md) | 4 | czeka | 2026-12-21 09:31 |
+| 1119 | 1980-01-31 | [DU/1980/18](analizy/DU_1980_18.md) | 3 | czeka | 2026-12-21 09:27 |
+| 1118 | 1981-05-06 | [DU/1981/58](analizy/DU_1981_58.md) | 1 | czeka | 2026-12-21 09:22 |
+| 1117 | 1981-07-31 | [DU/1981/101](analizy/DU_1981_101.md) | 3 | czeka | 2026-12-21 09:19 |
+| 1116 | 1981-09-25 | [DU/1981/122](analizy/DU_1981_122.md) | 3 | czeka | 2026-12-21 09:14 |
+| 1115 | 1981-09-25 | [DU/1981/123](analizy/DU_1981_123.md) | 5 | czeka | 2026-12-21 09:09 |
 | 1114 | 1982-01-26 | [DU/1982/19](analizy/DU_1982_19.md) | 5 | czeka | 2026-12-21 09:04 |
 | 1113 | 1982-03-26 | [DU/1982/80](analizy/DU_1982_80.md) | 3 | czeka | 2026-12-21 08:56 |
 | 1112 | 1982-03-26 | [DU/1982/84](analizy/DU_1982_84.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 5 | czeka | 2026-12-21 08:51 |
