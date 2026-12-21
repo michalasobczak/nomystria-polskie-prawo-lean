@@ -1,0 +1,122 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1964/93",
+ "raport": "analizy/DU_1964_93.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1964_93.md": "dd142ae5b133393c41339a99c2dcf48fb32d042f2aff9f3e74ba1fe63b9f2fe6",
+  "dane/ustawy/1964/1964-0093-kodeks-cywilny.md": "d29e411c202a0b02374858d50b7278d654618b15a96a72b88682ce06e7ac1333",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada rzeczywiście wynika z tekstu ustawy: mimo utraty mocy przez art. 1059, 1060, 1062, 1064 i 1087 KC w zakresie spadków otwartych od 14 lutego 2001 r. na skutek wyroku TK (P 4/99), przepisy te pozostają w kodeksie, a zakres ich obowiązywania wskazują wyłącznie nienormatywne przypisy redakcyjne. Art. 1063 nie ma nawet takiego przypisu, choć odwołuje się do warunków dziedziczenia gospodarstwa rolnego, a art. 1058 wciąż zapowiada zmiany wynikające z przepisów poniższych. Art. 190 ust. 1 i 3 Konstytucji RP przesądza o skutku wyroku TK w systemie prawa, więc nie ma luki materialnoprawnej ani zmiany stanu prawnego, ale nie usuwa mylącej redakcji kodeksu. Wada ma charakter czysto porządkowy i redakcyjny, dlatego waga niska jest zgodna, a istotność nieistotna.",
+   "cytaty": [
+    {
+     "tekst": "Do dziedziczenia z ustawy gospodarstw rolnych obejmujących grunty rolne o powierzchni przekraczającej 1 ha stosuje się przepisy tytułów poprzedzających księgi niniejszej ze zmianami wynikającymi z przepisów poniższych.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 1058",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli ani małżonek spadkodawcy, ani żaden z jego krewnych powołanych do dziedziczenia z ustawy nie odpowiada warunkom przewidzianym dla dziedziczenia gospodarstwa rolnego albo jeżeli uprawnionymi do dziedziczenia są wyłącznie osoby, które w chwili otwarcia spadku są trwale niezdolne do pracy, gospodarstwo dziedziczą spadkobiercy na zasadach ogólnych.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 1063",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy tytułu niniejszego stosuje się odpowiednio w wypadku, gdy do spadku należy wkład gruntowy w rolniczej spółdzielni produkcyjnej, o ile przepisy poniższe nie stanowią inaczej.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 1086",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzupełnienia o utrzymanie w mocy rozporządzenia wydanego na podstawie uchylanego art. 1064 dla spadków otwartych przed 14 lutego 2001 r. oraz dostosowania art. 1058 i art. 1086, w którym zwrot „o ile przepisy poniższe nie stanowią inaczej” po uchyleniu art. 1087 staje się pusty.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu art. 313, 537 § 1, 538, 539 i 629 KC, które uzależniają cywilnoprawne skutki cen regulowanych (oraz odpowiednio w art. 613 § 3 i 628 § 2 KC) od obowiązywania „zarządzenia”. W świetle art. 87 i art. 93 ust. 1–2 Konstytucji RP zarządzenie jest aktem prawa wewnętrznego i nie może wiązać stron umów ani stanowić podstawy decyzji wobec podmiotów spoza podległości organizacyjnej. Żaden przepis ogólny nie przekłada tego anachronizmu z 1964 r. na akty powszechnie obowiązujące, a art. 58 KC nie zastępuje mechanizmów z art. 537–541 KC (w tym korekty ceny i rocznego przedawnienia z art. 541). Choć wykładnia celowościowa łagodzi problem, ryzyko sporów o ważność umowy czyni wadę istotną przy niskiej wadze.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli w miejscu i czasie zawarcia umowy sprzedaży obowiązuje zarządzenie, według którego za rzeczy danego rodzaju lub gatunku może być zapłacona jedynie cena ściśle określona (cena sztywna), cena ta wiąże strony bez względu na to, jaką cenę w umowie ustaliły.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 537 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli w miejscu i czasie zawarcia umowy sprzedaży obowiązuje zarządzenie, według którego za rzeczy danego rodzaju lub gatunku nie może być zapłacona cena wyższa od ceny określonej (cena maksymalna), kupujący nie jest obowiązany do zapłaty ceny wyższej, a sprzedawca, który otrzymał cenę wyższą, obowiązany jest zwrócić kupującemu pobraną różnicę.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 538",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli przedmiotem zastawu są rzeczy mające określoną przez zarządzenie właściwego organu państwowego cenę sztywną",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 313",
+     "zgodny": true
+    },
+    {
+     "tekst": "a w toku wykonywania dzieła zarządzenie właściwego organu państwowego zmieniło wysokość cen lub stawek obowiązujących dotychczas w obliczeniach kosztorysowych",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 629",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Zastąpienie „zarządzenia” ogólnym zwrotem „przepisy prawa” nie precyzuje, że chodzi o prawo powszechnie obowiązujące, a zarazem może wyłączyć ceny urzędowe i taryfy ustalane w drodze decyzji administracyjnych wydawanych na podstawie ustawy.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z tekstu art. 118 i art. 442[1] § 1 KC. Umieszczenie reguły końca roku jako zdania drugiego art. 118, po zdaniu pierwszym ograniczonym zastrzeżeniem „Jeżeli przepis szczególny nie stanowi inaczej”, budzi wątpliwość co do jej zakresu wobec terminów szczególnych (m.in. art. 125 § 1 KC i ustaw szczególnych). Choć wyłączenie terminów krótszych niż dwa lata silnie wspiera stosowanie tej reguły także do terminów szczególnych, nie rozstrzyga ono kolizji z art. 442[1] § 1 zd. 2 KC, który kategorycznie stanowi, że termin „nie może być dłuższy niż dziesięć lat”. Ani pozostałe przepisy tytułu VI, ani art. 112 KC nie zamykają tej rozbieżności, a w sprawach z udziałem konsumentów (art. 117 § 2[1] KC) sąd bada przedawnienie z urzędu.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli przepis szczególny nie stanowi inaczej, termin przedawnienia wynosi sześć lat, a dla roszczeń o świadczenia okresowe oraz roszczeń związanych z prowadzeniem działalności gospodarczej – trzy lata. Jednakże koniec terminu przedawnienia przypada na ostatni dzień roku kalendarzowego, chyba że termin przedawnienia jest krótszy niż dwa lata.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 118",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jednakże termin ten nie może być dłuższy niż dziesięć lat od dnia, w którym nastąpiło zdarzenie wywołujące szkodę.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 442[1] § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po upływie terminu przedawnienia nie można domagać się zaspokojenia roszczenia przysługującego przeciwko konsumentowi.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 117 § 2[1]",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja trafnie rozstrzyga spór, lecz brakuje w niej niezbędnego przepisu przejściowego dla roszczeń w toku, a podział art. 118 na paragrafy wymaga przeglądu odesłań do „art. 118 zdanie drugie” oraz rozważenia relacji do art. 442[1] § 2 i § 4 KC.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 116.9,
+ "tokeny_wejscia": 28725,
+ "tokeny_wyjscia": 18174,
+ "wyciag": true,
+ "proby": 1
+}

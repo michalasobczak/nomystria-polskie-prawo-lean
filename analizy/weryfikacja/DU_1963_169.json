@@ -1,0 +1,135 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1963/169",
+ "raport": "analizy/DU_1963_169.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1963_169.md": "431440df6268115d4e3dcfd4e24eb7980a1d0c2d534d9c04e118158ada34eafc",
+  "dane/ustawy/1963/1963-0169-o-zagospodarowaniu-wspolnot-gruntowych.md": "06a33776c4c69c44aebd6794af276086341d3765d3379110b9c4e59aa2a9ea57",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Z tekstu ustawy rzeczywiście wynika luka proceduralna w drugim etapie ustalania uprawnionych. Art. 8c ust. 1 określa tryb wnioskowy, a art. 8c ust. 4 wyznacza minimalny termin na składanie wniosków, jednak ustawa nie wskazuje skutków jego bezskutecznego upływu, podstawy ani terminu do wszczęcia z urzędu postępowania z art. 8e ani losu wniosków spóźnionych. Kontrastuje to z art. 8k pkt 1, gdzie brak wniosku gminy w terminie wprost uruchamia decyzję wojewody. Test falsyfikacji nie wykazał przepisu zamykającego lukę: art. 61 § 1 i 2 KPA nie rozstrzyga trybu przy braku strony, art. 35 i 37 KPA oraz art. 3 § 2 pkt 8 PPSA zakładają toczące się postępowanie, a gmina przed decyzją z art. 8e nie ma legitymacji do jego wymuszenia.",
+   "cytaty": [
+    {
+     "tekst": "następuje na wniosek uprawnionego do udziału we wspólnocie gruntowej, o którym mowa w art. 6a.",
+     "akt": "DU/1963/169",
+     "jednostka": "art. 8c ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy nie jest możliwe ustalenie uprawnionych do udziału we wspólnocie gruntowej, o których mowa w art. 6a, starosta wydaje decyzję o nieustaleniu wykazu uprawnionych do udziału we wspólnocie.",
+     "akt": "DU/1963/169",
+     "jednostka": "art. 8e",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie, o którym mowa w art. 8h ust. 2, gmina nie złożyła wniosku albo",
+     "akt": "DU/1963/169",
+     "jednostka": "art. 8k pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W projektowanym art. 8e ust. 2 i 3 należy odesłać do terminu wyznaczonego na podstawie art. 8c ust. 2 (nie tylko ust. 4), zastąpić pozostawienie spóźnionego wniosku bez rozpoznania zaskarżalną odmową wszczęcia postępowania (art. 61a § 1 KPA) oraz dodać przepis przejściowy dla terminów już upłyniętych.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z zestawienia art. 30b i art. 30c. Art. 30c uznaje prawomocne orzeczenie sądu wydane na podstawie art. 30a ust. 2 za samodzielną, alternatywną wobec uchwały podstawę wpisu współwłasności do księgi wieczystej i ewidencji gruntów, co oznacza, że po orzeczeniu sądu nie podejmuje się odrębnej uchwały. Mimo to art. 30b wiąże otwarcie likwidacji spółki wyłącznie z dniem podjęcia uchwały z art. 30a ust. 1. Ani art. 199 zdanie drugie KC, ani art. 17 pkt 7 ustawy nie określają chwili otwarcia likwidacji spółki w razie przekształcenia na mocy orzeczenia sądu. Choć lukę da się w praktyce wypełnić wykładnią celowościową, w tekście ustawy brakuje jednoznacznej daty przejścia spółki w stan likwidacji.",
+   "cytaty": [
+    {
+     "tekst": "Z dniem podjęcia uchwały, o której mowa w art. 30a ust. 1, następuje otwarcie likwidacji spółki, o której mowa w art. 14.",
+     "akt": "DU/1963/169",
+     "jednostka": "art. 30b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchwała, o której mowa w art. 30a ust. 1, albo prawomocne orzeczenie sądu w przypadku, o którym mowa w art. 30a ust. 2, stanowi podstawę do dokonania wpisu w księdze wieczystej oraz ewidencji gruntów i budynków.",
+     "akt": "DU/1963/169",
+     "jednostka": "art. 30c",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie zrównuje art. 30b z art. 30c i uwzględnia brak obowiązku wcześniejszego utworzenia spółki, choć dodatkowo warto rozważyć objęcie jej zakresem także spółki przymusowej utworzonej na podstawie art. 25.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "W tekście ustawy zachodzi wyraźna sprzeczność kompetencyjna: art. 18 ust. 1 powierza zatwierdzanie statutu spółki staroście w drodze decyzji i wiąże z jej ostatecznością nabycie osobowości prawnej, natomiast art. 25 ust. 1 nakazuje wójtowi utworzenie spółki przymusowej i nadanie jej statutu, jeżeli statutu nie przedstawiono do zatwierdzenia właśnie wójtowi. Ustawa nie przewiduje też mechanizmu informowania wójta przez starostę ani nie określa formy prawnej utworzenia spółki przymusowej i momentu nabycia przez nią osobowości prawnej. Kontrargument oparty na wykładni korygującej upada, ponieważ w art. 25 ust. 1 zwrot „organ ten utworzy” jednoznacznie odnosi się do wójta, a art. 15 ust. 1 ani KPA nie wskazują chwili powstania osobowości prawnej spółki przymusowej.",
+   "cytaty": [
+    {
+     "tekst": "Statut spółki, jego zmiany, zatwierdza starosta w drodze decyzji. Z dniem, w którym decyzja o zatwierdzeniu statutu spółki stała się ostateczna, spółka nabywa osobowość prawną.",
+     "akt": "DU/1963/169",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli uprawnieni do udziału we wspólnocie gruntowej w terminie trzech miesięcy od dnia ustalenia wykazu uprawnionych nie przedstawią do zatwierdzenia właściwemu wójtowi (burmistrzowi, prezydentowi miasta) statutu spółki, organ ten utworzy spółkę przymusową, nada jej statut oraz wyznaczy organy spółki spośród osób uprawnionych do udziału we wspólnocie gruntowej.",
+     "akt": "DU/1963/169",
+     "jednostka": "art. 25 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja trafnie usuwa kolizję organów i określa moment nabycia osobowości prawnej, ale wymaga uzupełnienia o szczególny tryb doręczania decyzji wójta (analogiczny do art. 8b), przypadek ostatecznej odmowy zatwierdzenia statutu przez starostę oraz obowiązek przekazania ostatecznej decyzji staroście do wpisu w ewidencji gruntów (art. 18 ust. 2).",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wszystkie trzy wskazane usterki występują w tekście ustawy. Po pierwsze, art. 6a ma ust. 1 (z pkt 1 i 2) oraz ust. 2, więc odesłania w art. 9 ust. 2 i 3 do „art. 6a pkt 1” i „art. 6a pkt 2” są niepełne. Po drugie, art. 9 ust. 3 in fine reguluje podział udziałów osób, które utraciły uprawnienia z powodu niekorzystania, wyłącznie w odniesieniu do art. 6 ust. 2, pomijając analogiczną przesłankę wyłączającą z art. 6a ust. 1 pkt 2. Po trzecie, art. 8f obejmuje „sprawy, o których mowa w art. 6a oraz art. 8e”, nie wymieniając art. 8d (odmiennie niż precyzyjny art. 8b). Ponieważ doręczenie przez ogłoszenie z art. 8f jest wyjątkiem w rozumieniu art. 49 KPA, żaden przepis ogólny nie usuwa tych wątpliwości.",
+   "cytaty": [
+    {
+     "tekst": "Decyzje, postanowienia oraz inne pisma w sprawach, o których mowa w art. 6a oraz art. 8e, doręcza się poprzez ogłoszenie w sposób zwyczajowo przyjęty w danej miejscowości, wywieszenie w urzędzie gminy oraz starostwa na okres 14 dni. Po upływie tego okresu pismo uważa się za doręczone.",
+     "akt": "DU/1963/169",
+     "jednostka": "art. 8f",
+     "zgodny": true
+    },
+    {
+     "tekst": "połowę wspólnoty dzieli się pomiędzy uprawnionych, o których mowa w art. 6 ust. 1 oraz art. 6a pkt 1, w równych częściach",
+     "akt": "DU/1963/169",
+     "jednostka": "art. 9 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wielkość udziałów we wspólnocie gruntowej, o której mowa w art. 6 ust. 2 oraz art. 6a pkt 2, ustala się na podstawie dokumentów, a w razie ich braku – według stanu faktycznego; udziały osób, które stosownie do przepisów art. 6 ust. 2 utraciły uprawnienia do korzystania ze wspólnoty, dzieli się pomiędzy uprawnionych w równych częściach.",
+     "akt": "DU/1963/169",
+     "jednostka": "art. 9 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie usuwa wszystkie trzy wskazane niespójności odesłań i zakresu doręczenia przez ogłoszenie, porządkując art. 8f na wzór art. 8b oraz uzupełniając art. 9 ust. 2 i 3.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  }
+ },
+ "czas_s": 127.3,
+ "tokeny_wejscia": 31690,
+ "tokeny_wyjscia": 19556,
+ "wyciag": false,
+ "proby": 1
+}

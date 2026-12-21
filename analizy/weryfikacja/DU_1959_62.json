@@ -1,0 +1,178 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1959/62",
+ "raport": "analizy/DU_1959_62.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1959_62.md": "3a9482a4bf875b6d72947e1a30ddd73a8c189f54c3e204ed7b2cd4b66b70c5f8",
+  "dane/ustawy/1959/1959-0062-o-cmentarzach-i-chowaniu-zmarlych.md": "1d63a25c180e6b5e28bcd54df55e467838e645f9bd44406f4095b27f5da1a5fc",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "werdykty": {
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Luka wynika wprost z ustawy. Art. 14 ust. 4 przewiduje sprowadzenie zwłok i szczątków z zagranicy w celu ich pochowania, jednak jedyną podstawę przyjęcia na cmentarz określa art. 8 ust. 1 odsyłający do karty zgonu (art. 11 ust. 4b) i ewentualnego zezwolenia prokuratora (art. 11 ust. 9), a art. 11 ust. 6 wymaga karty zgonu z adnotacją USC o zarejestrowaniu zgonu. Przy zgonie za granicą polska karta zgonu z art. 11 ust. 1, 2 i 4 nie powstaje. Ani Prawo o aktach stanu cywilnego (art. 101 i 104 prowadzą do aktu zgonu, nie karty zgonu), ani rozporządzenia z art. 14 ust. 7 czy art. 20 ust. 2 i 3 nie mogą zmienić ustawowego katalogu dokumentów (art. 92 ust. 1 Konstytucji). Wada ma realne skutki dla rodzin i zarządców cmentarzy.",
+   "cytaty": [
+    {
+     "tekst": "Przyjęcie zwłok do pochowania na cmentarz następuje po przedstawieniu dokumentów określonych w art. 11 ust. 4b i 9.",
+     "akt": "DU/1959/62",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pochowanie zwłok lub przekazanie ich uczelni lub federacji podmiotów systemu szkolnictwa wyższego i nauki, o których mowa w art. 10 ust. 2, wymaga uprzedniego stwierdzenia zgonu i jego przyczyn w karcie zgonu zawierającej",
+     "akt": "DU/1959/62",
+     "jednostka": "art. 11 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na sprowadzenie zwłok i szczątków z zagranicy w celu ich pochowania należy uzyskać:",
+     "akt": "DU/1959/62",
+     "jednostka": "art. 14 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "W art. 8 ust. 1 należy dodać zastrzeżenie na rzecz ust. 1a, a w ust. 1a doprecyzować wymóg uwierzytelnionego tłumaczenia dokumentu zagranicznego oraz relację do zezwolenia prokuratora z art. 11 ust. 9.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z4": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 15 ust. 3 zakazuje ekshumacji w razie zgonu na choroby zakaźne, których wykaz ustala minister właściwy do spraw zdrowia, lecz – inaczej niż art. 14 ust. 5 – nie odsyła do wykazu z art. 9 ust. 3a. Jako samodzielne upoważnienie przepis ten narusza art. 92 ust. 1 Konstytucji (brak wskazania formy rozporządzenia i wytycznych), a zakaz jest sankcjonowany wykroczeniowo na podstawie art. 18 ust. 1. Choć wykładnia systemowa skłania do sięgnięcia po wykaz wydany na podstawie art. 9 ust. 3a, brzmienie art. 9 ust. 3a (odnoszące się tylko do ust. 3) oraz kontrast z art. 14 ust. 5 utrzymują niejednoznaczność, której nie usuwają przepisy ogólne.",
+   "cytaty": [
+    {
+     "tekst": "Zwłoki osób zmarłych na choroby zakaźne, których wykaz ustala minister właściwy do spraw zdrowia, nie mogą być ekshumowane w przypadkach przewidzianych w ust. 1 pkt 1, przed upływem 2 lat od dnia zgonu.",
+     "akt": "DU/1959/62",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw zdrowia określi, w drodze rozporządzenia, wykaz chorób zakaźnych, o których mowa w ust. 3, ze szczególnym uwzględnieniem chorób zakaźnych występujących w krajach tropikalnych.",
+     "akt": "DU/1959/62",
+     "jednostka": "art. 9 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku zgonu na skutek choroby zakaźnej wymienionej w wykazie, o którym mowa w art. 9 ust. 3a, pozwoleń, o których mowa w ust. 1 i ust. 4 pkt 1, nie wydaje się przed upływem dwóch lat od dnia zgonu.",
+     "akt": "DU/1959/62",
+     "jednostka": "art. 14 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie ujednolica odesłanie ze wzorcem z art. 14 ust. 5, usuwając wątpliwość co do właściwego wykazu i wadliwego upoważnienia.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wewnętrzna sprzeczność wynika wprost z tekstu ustawy. Art. 11 ust. 3c pkt 7, ust. 4a, 4b i 5b oraz art. 8 ust. 1 przewidują pochówek na podstawie karty zgonu z adnotacją USC o zgłoszeniu zgonu w razie niedostępności rejestru stanu cywilnego (z późniejszym złożeniem odpisu aktu zgonu). Tymczasem art. 11 ust. 6 bez wyjątku wymaga adnotacji o zarejestrowaniu zgonu – zarówno do pochowania, jak i do przekazania zwłok uczelni lub federacji (gdzie art. 8 ust. 1 i art. 11 ust. 4b w ogóle nie działają). Żaden przepis ustawy ani Prawa o aktach stanu cywilnego nie wyłącza wprost ust. 6 w razie awarii rejestru, a naruszenie ustawy podlega karze z art. 18 ust. 1, co stwarza ryzyko odmowy pochówku.",
+   "cytaty": [
+    {
+     "tekst": "Pochowanie zwłok lub przekazanie ich uczelni lub federacji podmiotów systemu szkolnictwa wyższego i nauki, o których mowa w art. 10 ust. 2, wymaga uprzedniego stwierdzenia zgonu i jego przyczyn w karcie zgonu zawierającej",
+     "akt": "DU/1959/62",
+     "jednostka": "art. 11 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "urzędu stanu cywilnego o zarejestrowaniu zgonu.",
+     "akt": "DU/1959/62",
+     "jednostka": "art. 11 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "oraz zawierającą adnotację o zarejestrowaniu zgonu lub zgłoszeniu zgonu, administracji cmentarza w celu pochowania zwłok.",
+     "akt": "DU/1959/62",
+     "jednostka": "art. 11 ust. 4b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli w związku z niedostępnością rejestru stanu cywilnego zgon nie został zarejestrowany w dniu jego zgłoszenia, zgłaszający zgon składa administracji cmentarza, niezwłocznie po otrzymaniu, odpis skrócony aktu zgonu lub odpis zupełny aktu zgonu osoby o nieustalonej tożsamości.",
+     "akt": "DU/1959/62",
+     "jednostka": "art. 11 ust. 5b",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Warto doprecyzować odesłanie do przesłanki niedostępności rejestru z ust. 4a (zamiast ogólnego „w przypadku, o którym mowa w ust. 4a”) oraz uzupełnić ust. 5b o obowiązek złożenia odpisu aktu zgonu także uczelni lub federacji.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  },
+  "Z5": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Niespójność wynika wprost z tekstu ustawy. Art. 10 ust. 2 przewiduje przekazywanie niepochowanych zwłok zarówno uczelni, jak i federacji podmiotów systemu szkolnictwa wyższego i nauki, lecz art. 10 ust. 7 obciąża kosztami transportu wyłącznie uczelnię. Na gruncie art. 167 ust. 1 Prawa o szkolnictwie wyższym i nauce federacja posiada odrębną osobowość prawną i nie mieści się w pojęciu uczelni. Upoważnienie z art. 10 ust. 2a pkt 3 dotyczy jedynie sposobu ponoszenia kosztów, więc rozporządzenie nie może wskazać innego podmiotu zobowiązanego (art. 92 ust. 1 Konstytucji), a art. 10 ust. 4 dotyczy tylko pochówku z ust. 3. Wada ma niewielki zasięg praktyczny, ale dotyczy ustawowego obowiązku finansowego adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Zwłoki niepochowane przez podmioty wymienione w ust. 1 mogą być przekazane do celów dydaktycznych i naukowych uczelni medycznej lub innej uczelni prowadzącej działalność dydaktyczną i naukową w zakresie nauk medycznych lub federacji podmiotów systemu szkolnictwa wyższego i nauki prowadzącej działalność naukową w zakresie nauk medycznych.",
+     "akt": "DU/1959/62",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Koszty transportu zwłok w przypadkach, o których mowa w ust. 2 i 6, ponosi uczelnia.",
+     "akt": "DU/1959/62",
+     "jednostka": "art. 10 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja poprawnie rozszerza obowiązek ponoszenia kosztów transportu na federację przy zachowaniu spójności z art. 10 ust. 2 i 6.",
+   "oznaczenie_w_zapytaniu": "Z4"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada jest bezsporna w tekście ustawy. Art. 7 ust. 6 zdanie drugie odsyła do art. 6 ust. 4, który po nowelizacji z 1991 r. dotyczy zachowania zabytków i nie może mieć zastosowania do zwłok; właściwym przepisem o przeniesieniu szczątków na koszt nabywcy lub nowego użytkownika terenu jest obecnie art. 6 ust. 7. Przypis redakcyjny w tekście jednolitym nie ma mocy normatywnej. Wada ma jednak charakter czysto redakcyjny i nie wywołuje realnych skutków dla adresatów, ponieważ art. 6 ust. 7 i tak obejmuje wszystkie szczątki zwłok znajdujące się na terenie cmentarnym przy zmianie jego przeznaczenia, a art. 15 ust. 2 uzupełnia go w razie wywłaszczenia.",
+   "cytaty": [
+    {
+     "tekst": "Przy zmianie przeznaczenia terenu cmentarnego przepis art. 6 ust. 4",
+     "akt": "DU/1959/62",
+     "jednostka": "art. 7 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Użycie terenu cmentarnego na inny cel jest dopuszczalne pod warunkiem zachowania znajdujących się na jego terenie zabytków, które mogą być przeniesione w inne miejsce po uzyskaniu pozwolenia wojewódzkiego konserwatora zabytków.",
+     "akt": "DU/1959/62",
+     "jednostka": "art. 6 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przy zmianie przeznaczenia terenu cmentarnego szczątki zwłok znajdujące się na tym terenie powinny być przeniesione na inny cmentarz na koszt nabywcy terenu lub nowego jego użytkownika.",
+     "akt": "DU/1959/62",
+     "jednostka": "art. 6 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie naprawia błędne odesłanie w art. 7 ust. 6, przy czym przed wniesieniem projektu należy jedynie zweryfikować aktualny adres publikacyjny tekstu jednolitego.",
+   "oznaczenie_w_zapytaniu": "Z5"
+  }
+ },
+ "czas_s": 149.2,
+ "tokeny_wejscia": 32900,
+ "tokeny_wyjscia": 22933,
+ "wyciag": false,
+ "proby": 1
+}

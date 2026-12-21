@@ -1,0 +1,60 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1964/59",
+ "raport": "analizy/DU_1964_59.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1964_59.md": "29723f7c5217653a5d58ade324058c5aa9aeb4b39df659ff449658b49dbc7624",
+  "dane/ustawy/1964/1964-0059-kodeks-rodzinny-i-opiekunczy.md": "c62ce3bdbeafcd9b1a6c9d0126ac42662a2fa1e45e07e6bf3eebc377003d48d5",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada rzeczywiście wynika z art. 179 § 1 KRO. Gdy osoba niepełnosprawna bez odpowiednich dochodów lub majątku sama wnosi o ustanowienie kuratora (art. 183 § 1 KRO i art. 600 § 1 KPC), reguła zastępcza obciąża ponownie ją samą, a przy ustanowieniu kuratora z urzędu (art. 600 § 2 KPC oraz art. 181 KRO w zw. z art. 558 § 1 KPC) w ogóle nie wskazuje płatnika. Luki nie zamyka art. 178 § 2 w zw. z art. 162 § 3 KRO, ponieważ art. 179 § 1 reguluje źródło wynagrodzenia kuratora wprost, a ustawa o pomocy społecznej (art. 18 ust. 1 pkt 9 i art. 53a) przewiduje wypłaty wyłącznie za sprawowanie opieki. Nie wypełniają jej też przepisy u.k.s.c., które dotyczą kuratorów procesowych. Choć orzecznictwo Sądu Najwyższego doraźnie obciąża Skarb Państwa przy kurateli z urzędu, w samej ustawie luka pozostaje nieusunięta.",
+   "cytaty": [
+    {
+     "tekst": "Wynagrodzenie pokrywa się z dochodów lub z majątku osoby, dla której kurator jest ustanowiony, a jeżeli osoba ta nie ma odpowiednich dochodów lub majątku, wynagrodzenie pokrywa ten, kto żądał ustanowienia kuratora.",
+     "akt": "DU/1964/59",
+     "jednostka": "art. 179 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W zakresie nieuregulowanym przez przepisy, które przewidują ustanowienie kuratora, stosuje się odpowiednio do kurateli przepisy o opiece z zachowaniem przepisów poniższych.",
+     "akt": "DU/1964/59",
+     "jednostka": "art. 178 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wynagrodzenie pokrywa się z dochodów lub z majątku osoby, dla której opieka została ustanowiona, a jeżeli osoba ta nie ma odpowiednich dochodów lub majątku, wynagrodzenie jest pokrywane ze środków publicznych na podstawie przepisów o pomocy społecznej.",
+     "akt": "DU/1964/59",
+     "jednostka": "art. 162 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli pełnoletnia osoba niepełnosprawna potrzebuje wsparcia w prowadzeniu wszelkich spraw, spraw określonego rodzaju albo załatwieniu określonej sprawy, ustanawia się dla niej kuratora.",
+     "akt": "DU/1964/59",
+     "jednostka": "art. 183 § 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja trafnie wzoruje się na mechanizmie z art. 162 § 3 KRO, lecz wymaga uzupełnienia o przepis o wejściu w życie ustawy, dostosowanie katalogu świadczeń w art. 36 pkt 1 lit. h ustawy o pomocy społecznej oraz rozważenie objęcia finansowaniem publicznym także innych kurateli ustanawianych z urzędu (np. z art. 182 KRO).",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 77.1,
+ "tokeny_wejscia": 54639,
+ "tokeny_wyjscia": 12346,
+ "wyciag": false,
+ "proby": 1
+}

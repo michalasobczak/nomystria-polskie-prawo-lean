@@ -1,0 +1,103 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1961/320",
+ "raport": "analizy/DU_1961_320.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1961_320.md": "f0435c877ed265b5b572ec17732d870ffed3cbeeb74825e9cec4faf27f27f263",
+  "dane/ustawy/1961/1961-0320-o-izbach-morskich.md": "d580a32a128ce6827e7d0354c0a59349b134571fb4e24c992f6324b908caf391",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa przyznaje organowi administracji morskiej legitymację do złożenia wniosku o wszczęcie postępowania (art. 22), odróżniając go od zainteresowanego mającego interes prawny (art. 24). Jednocześnie art. 23 ust. 3 przewiduje doręczenie postanowienia o odmowie wszczęcia lub umorzeniu wyłącznie delegatowi, państwowemu inspektorowi pracy (w sprawach z art. 15 ust. 4) oraz zainteresowanemu, który wniósł o rozpoznanie sprawy, a art. 41 zamyka katalog podmiotów uprawnionych do środków odwoławczych bez uwzględnienia organu administracji morskiej. Z uwagi na zastrzeżenie z art. 20 odpowiednie stosowanie art. 305 § 4 i art. 306 § 1 pkt 2 KPK nie przełamuje tych szczególnych regulacji. Nawet przy wspólnej podległości organów i delegata ministrowi, w razie poparcia odmowy przez delegata wnioskujący organ nie otrzymuje rozstrzygnięcia i nie może go zaskarżyć.",
+   "cytaty": [
+    {
+     "tekst": "Izba morska wszczyna postępowanie na wniosek zainteresowanego lub organu administracji morskiej.",
+     "akt": "DU/1961/320",
+     "jednostka": "art. 22",
+     "zgodny": true
+    },
+    {
+     "tekst": "Postanowienie o odmowie wszczęcia lub o umorzeniu postępowania doręcza się delegatowi oraz zainteresowanemu, który wniósł o rozpoznanie sprawy.",
+     "akt": "DU/1961/320",
+     "jednostka": "art. 23 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Środki odwoławcze służą delegatowi i zainteresowanym, a w sprawach określonych w art. 15 ust. 4 również państwowemu inspektorowi pracy.",
+     "akt": "DU/1961/320",
+     "jednostka": "art. 41",
+     "zgodny": true
+    },
+    {
+     "tekst": "O ile przepisy ustawy niniejszej nie stanowią inaczej, do postępowania przed izbami morskimi w sprawach wypadków morskich stosuje się odpowiednio przepisy kodeksu postępowania karnego.",
+     "akt": "DU/1961/320",
+     "jednostka": "art. 20",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie domyka doręczenie i legitymację zażaleniową bez nadawania organowi pełnego statusu uczestnika, choć w art. 23 ust. 3 lepiej użyć spójnika „lub” zamiast „albo” na wypadek równoczesnych wniosków.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Zawieszenie uprawnień z art. 35 ust. 3 trwa do ostatecznego zakończenia postępowania i wygasa z mocy prawa, gdy postępowanie zakończy się bez środka z art. 35 ust. 1; postanowienie nie jest wtedy uchylane ani nie biegnie okres pozbawienia, więc katalog zwrotu dokumentu z art. 46d ust. 2 nie obejmuje tego przypadku. Art. 46c ust. 1 nakazuje doręczać organowi wykonującemu tylko rozstrzygnięcia podlegające wykonaniu z art. 46a, a art. 39 nie wymienia tego organu, przez co brak podstawy oficjalnego zawiadomienia go o zakończeniu sprawy. Ponadto art. 46d ust. 1 wprost przewiduje zatrzymanie dokumentu bez wydania zastępczego tylko przy najniższych uprawnieniach, pomijając pełne pozbawienie lub zawieszenie. Ani odesłanie do KPK z art. 20, ani KPA czy ustawa o bezpieczeństwie morskim nie zamykają tych luk.",
+   "cytaty": [
+    {
+     "tekst": "postanowić o zawieszeniu prawa wykonywania tych uprawnień przez zainteresowanego do czasu ostatecznego zakończenia postępowania, jeżeli uzasadniają to względy bezpieczeństwa żeglugi.",
+     "akt": "DU/1961/320",
+     "jednostka": "art. 35 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Orzeczenie lub postanowienie podlegające wykonaniu doręcza właściwemu organowi izba morska, która zastosowała środek, o którym mowa w art. 35 ust. 1 lub 2.",
+     "akt": "DU/1961/320",
+     "jednostka": "art. 46c ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ właściwy do wykonania orzeczenia lub postanowienia wyda zainteresowanemu w miejsce złożonego dokumentu inny dokument określający uprawnienia w żegludze morskiej stosownie do treści orzeczenia lub postanowienia albo zatrzyma złożony dokument, jeżeli uprawnienia były najniższe.",
+     "akt": "DU/1961/320",
+     "jednostka": "art. 46d ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli postanowienie o zawieszeniu prawa wykonywania uprawnień w żegludze morskiej zostało uchylone.",
+     "akt": "DU/1961/320",
+     "jednostka": "art. 46d ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od orzeczenia Odwoławczej Izby Morskiej przysługuje apelacja. Apelację wnosi się za pośrednictwem Odwoławczej Izby Morskiej do Sądu Apelacyjnego w Gdańsku w terminie 14 dni od daty doręczenia orzeczenia wraz z uzasadnieniem.",
+     "akt": "DU/1961/320",
+     "jednostka": "art. 45 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projektowany art. 46c ust. 1a pomija ostateczne zakończenie postępowania wyrokiem Sądu Apelacyjnego w Gdańsku (art. 45 ust. 1 i 6) i uzależnia obowiązek izby od wykonania postanowienia przez organ administracji zamiast od jego doręczenia organowi.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 99.9,
+ "tokeny_wejscia": 31152,
+ "tokeny_wyjscia": 15594,
+ "wyciag": false,
+ "proby": 1
+}

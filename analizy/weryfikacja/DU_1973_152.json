@@ -1,0 +1,73 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1973/152",
+ "raport": "analizy/DU_1973_152.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1973_152.md": "97d9c348d74637dd4464adbd7abf00468307900503310ab6351ce96cf62c8b43",
+  "dane/ustawy/1973/1973-0152-o-oplatach-w-sprawach-karnych.md": "bb642b2a88f568f68dae0fa325a12f3b61720e95f556c13ca3197c76970f8227",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 15 ust. 1 pkt 6 ustawy rzeczywiście przewiduje opłatę 100 zł od wniosku o warunkowe zawieszenie wykonania odroczonej kary pozbawienia wolności, uiszczaną wraz ze złożeniem wniosku (art. 15 ust. 2). Instytucja ta została jednak zniesiona wskutek uchylenia art. 152 Kodeksu karnego wykonawczego z dniem 1 stycznia 2023 r. Żaden inny przepis ustawy o opłatach ani aktów powiązanych (KK, KKW, KKS) nie przewiduje obecnie takiego wniosku; art. 336 KK dotyczy żołnierzy i przewiduje zwolnienie od kary, nie warunkowe zawieszenie. Choć art. 20 ust. 2 ustawy pośrednio zakłada możliwość zwrotu nienależnej opłaty, nie usuwa to głównej wady: w katalogu opłat pozostaje martwy przepis taryfowy mogący wprowadzać skazanych w błąd co do istnienia środka prawnego i powodować wnoszenie niedopuszczalnych wniosków z opłatą. Waga niska jest trafna.",
+   "cytaty": [
+    {
+     "tekst": "od wniosku o warunkowe zawieszenie wykonania odroczonej kary pozbawienia wolności – 100 zł;",
+     "akt": "DU/1973/152",
+     "jednostka": "art. 15 ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Opłaty wymienione w ust. 1 uiszcza się wraz ze złożeniem wniosku lub prośby.",
+     "akt": "DU/1973/152",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawo strony do żądania zwrotu opłaty przedawnia się z upływem 3 lat od dnia powstania tego prawa.",
+     "akt": "DU/1973/152",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Projekt wymaga dodania przepisu o wejściu w życie oraz doprecyzowania lub usunięcia art. 2, który w obecnym brzmieniu nie wskazuje konkretnego rodzaju wniosków i utrzymuje obowiązek opłaty nawet dla niedopuszczalnych wniosków złożonych po uchyleniu art. 152 KKW.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 15 ust. 1 pkt 4 ustawy określa opłatę 45 zł od wniosku o zwolnienie z odbywania reszty kary ograniczenia wolności albo środka karnego. Terminologia ta rzeczywiście nie odpowiada art. 84 § 1 i § 2a Kodeksu karnego oraz art. 179a i art. 186a Kodeksu karnego wykonawczego, które posługują się pojęciem uznania środka karnego za wykonany, a także art. 83 KK (zwolnienie od reszty kary, uznając ją za wykonaną). Żaden przepis ustawy ani przepis ogólny tej rozbieżności nie zamyka, a przy dożywotnim zakazie (art. 84 § 2a KK) określenie „reszta” środka karnego jest dodatkowo nietrafne. Ponieważ jednak art. 84 KK jest jedyną instytucją wcześniejszego zakończenia środka karnego, praktyka sądowa stosuje przepis bez realnego uszczerbku dla adresatów, co uzasadnia ocenę wady jako niskiej i w istocie redakcyjno-terminologicznej.",
+   "cytaty": [
+    {
+     "tekst": "od wniosku o zwolnienie z odbywania reszty kary ograniczenia wolności albo środka karnego – 45 zł;",
+     "akt": "DU/1973/152",
+     "jednostka": "art. 15 ust. 1 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja trafnie dostosowuje nazewnictwo obu wniosków do art. 83 i art. 84 KK bez zawężania zakresu na sprawy skarbowe, a przy włączaniu do pełnego projektu ustawy należy jedynie dodać przepis o wejściu w życie.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 115.4,
+ "tokeny_wejscia": 22233,
+ "tokeny_wyjscia": 16564,
+ "wyciag": false,
+ "proby": 1
+}

@@ -1,0 +1,85 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1951/28",
+ "raport": "analizy/DU_1951_28.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1951_28.md": "f2ce746afc4d9286b07d53f557e15d44e0d1d18edecfbc5566fcebed097d1d16",
+  "dane/ustawy/1951/1951-0028-o-dniach-wolnych-od-pracy.md": "22de383da414f53e4626b71655ddf02cc0cf9b00bdcb146c501f64e670f244ae",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 1a ust. 1 i 2 rzeczywiście nie określa zasięgu terytorialnego dnia wolnego, powiązania jego terminu z czasem trwania stanu zagrożenia epidemicznego lub stanu epidemii ani dopuszczalnej liczby takich dni. Ponieważ na podstawie art. 46 ust. 1 ustawy o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi stan ten może obejmować tylko województwo lub jego część, powstaje luka co do dopuszczalności terytorialnego ograniczenia dnia wolnego oraz granic czasowych rozporządzenia. Żaden inny przepis ustawy z 1951 r. ani przepisy ogólne (KC, KPA, PPSA, KK) tej luki nie zamykają, a art. 92 ust. 1 Konstytucji wzmacnia wymóg precyzji upoważnienia. Ogólna wytyczna z ust. 2 nie rozstrzyga ani zasięgu terytorialnego, ani ram czasowych.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku ogłoszenia stanu zagrożenia epidemicznego lub stanu epidemii, dniem wolnym od pracy jest także dzień określony przez Prezesa Rady Ministrów, w drodze rozporządzenia.",
+     "akt": "DU/1951/28",
+     "jednostka": "art. 1a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wydając rozporządzenie, o którym mowa w ust. 1, Prezes Rady Ministrów uwzględnia zapewnienie bezpieczeństwa zdrowotnego na terytorium Rzeczypospolitej Polskiej.",
+     "akt": "DU/1951/28",
+     "jednostka": "art. 1a ust. 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja nie określa łącznika terytorialnego dla lokalnego dnia wolnego (np. miejsce wykonywania pracy czy siedziba pracodawcy), nie reguluje skutków odwołania stanu przed nadejściem wyznaczonego dnia ani dopuszczalnej liczby takich dni.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Ustawa z 1951 r. nie posługuje się pojęciem święta, lecz wylicza dni w art. 1 pkt 1, niedziele w art. 1 pkt 2 oraz dzień określany rozporządzeniem w art. 1a ust. 1. Tymczasem Kodeks pracy (art. 130 § 2, art. 151[9] § 1, art. 151[11] § 1) wiąże obniżenie wymiaru czasu pracy i zasady pracy w dni wolne z niedzielami i świętami, a przepisy o terminach (np. art. 57 § 4 KPA, art. 115 KC) z dniem uznanym ustawowo za wolny od pracy. Ani ustawa z 1951 r., ani KP, KPA czy KC nie przesądzają jednoznacznie statusu dnia wyznaczonego rozporządzeniem z art. 1a, przez co jego skutki zależą od spornej wykładni celowościowej.",
+   "cytaty": [
+    {
+     "tekst": "Dniami wolnymi od pracy są:",
+     "akt": "DU/1951/28",
+     "jednostka": "art. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) dni niżej wymienione:",
+     "akt": "DU/1951/28",
+     "jednostka": "art. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) niedziele.",
+     "akt": "DU/1951/28",
+     "jednostka": "art. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku ogłoszenia stanu zagrożenia epidemicznego lub stanu epidemii, dniem wolnym od pracy jest także dzień określony przez Prezesa Rady Ministrów, w drodze rozporządzenia.",
+     "akt": "DU/1951/28",
+     "jednostka": "art. 1a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja używa nieostrego zwrotu o przepisach o obliczaniu terminów, nie odnosi się do skutków poza działem szóstym Kodeksu pracy ani do ewentualnego lokalnego zasięgu dnia wolnego oraz zawiera nieuzupełniony publikator.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 64.1,
+ "tokeny_wejscia": 21224,
+ "tokeny_wyjscia": 9217,
+ "wyciag": false,
+ "proby": 1
+}

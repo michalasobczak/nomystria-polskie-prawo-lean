@@ -1,0 +1,48 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1964/86",
+ "raport": "analizy/DU_1964_86.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1964_86.md": "c4cc7c4df0f65019f0bd8a69de8165e260deae5c09651c685a062d0b5f03f7a5",
+  "dane/ustawy/1964/1964-0086-w-sprawie-wstrzymania-biegu-przedawnienia-w-stosunku-do-sprawcow-najciezszych-zb.md": "57f9cf5e49d9083a168a96ee78a49d163c6505bea0bf09f636c980900c81bc37",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 1 ustawy z 1964 r. (mimo błędów OCR w dostarczonym tekście) rzeczywiście zawiera odesłanie do art. 86 i 87 k.k. z 1932 r., które regulowały przedawnienie ścigania i wyrokowania. Ustawa pozostała w mocy na podstawie art. 4 pkt 2 p.w.k.k. z 1997 r., lecz odesłania nie zaktualizowano, a w k.k. z 1997 r. art. 86 i 87 dotyczą kary łącznej. Test falsyfikacji nie zamyka wady: art. 12 § 1 p.w.k.k. z 1997 r. obejmuje literalnie tylko odesłania do k.k. z 1969 r. lub uchylonej ustawy szczególnej, a p.w.k.k. z 1969 r. zostały uchylone w 1997 r. Art. 43 Konstytucji, art. 105 § 1 k.k. i art. 4 ust. 1 pkt 1 ustawy o IPN nie uchylają ustawy z 1964 r. ani nie korygują jej tekstu. Ze względu na informacyjny charakter nawiasu i brak realnych skutków dla adresatów wada jest czysto redakcyjna.",
+   "cytaty": [
+    {
+     "tekst": "nienie(art. 86 f 87-,~kk) ' nie , bIe;gnie/",
+     "akt": "DU/1964/86",
+     "jednostka": "art. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie , prowadzono post-ępowania karnego;",
+     "akt": "DU/1964/86",
+     "jednostka": "art. 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga uzupełnienia o adres publikacyjny Kodeksu karnego z 1997 r. i przepis o wejściu w życie, weryfikacji dokładnej pisowni skrótu w oryginale Dziennika Ustaw oraz rozważenia pominięcia art. 102 k.k., gdyż dotyczy on przedłużenia przedawnienia po wszczęciu postępowania, podczas gdy art. 1 ustawy z 1964 r. odnosi się do sytuacji nieprowadzenia postępowania.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 82.8,
+ "tokeny_wejscia": 20909,
+ "tokeny_wyjscia": 12240,
+ "wyciag": false,
+ "proby": 1
+}

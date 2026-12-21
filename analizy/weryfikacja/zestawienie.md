@@ -2,11 +2,40 @@
 
 Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../../specs/S013-weryfikacja-krzyzowa-gemini.md).
 
-- Raporty z wynikiem: 943, bez wyniku (`brak`): 0.
-- Znaleziska ocenione: 2883. Potwierdzone 2774, odrzucone 38 (w tym udokumentowane 37), niepewne 71.
+- Raporty z wynikiem: 972, bez wyniku (`brak`): 0.
+- Znaleziska ocenione: 2955. Potwierdzone 2841, odrzucone 38 (w tym udokumentowane 37), niepewne 76.
 
 | Ustawa | Znaleziska | Potwierdzone / odrzucone / niepewne |
 | --- | --- | --- |
+| DU/1951/28 | 2 | 2 / 0 / 0 |
+| DU/1956/243 | 1 | 1 / 0 / 0 |
+| DU/1959/62 | 5 | 5 / 0 / 0 |
+| DU/1960/168 | 4 | 3 / 0 / 1 |
+| DU/1960/67 | 1 | 1 / 0 / 0 |
+| DU/1961/320 | 2 | 2 / 0 / 0 |
+| DU/1963/169 | 4 | 4 / 0 / 0 |
+| DU/1964/276 | 3 | 3 / 0 / 0 |
+| DU/1964/296 | 1 | 1 / 0 / 0 |
+| DU/1964/297 | 1 | 1 / 0 / 0 |
+| DU/1964/59 | 1 | 1 / 0 / 0 |
+| DU/1964/86 | 1 | 1 / 0 / 0 |
+| DU/1964/93 | 3 | 3 / 0 / 0 |
+| DU/1964/94 | 2 | 2 / 0 / 0 |
+| DU/1966/151 | 5 | 5 / 0 / 0 |
+| DU/1968/65 | 1 | 1 / 0 / 0 |
+| DU/1971/114 | 4 | 3 / 0 / 1 |
+| DU/1971/115 | 1 | 1 / 0 / 0 |
+| DU/1973/152 | 2 | 2 / 0 / 0 |
+| DU/1974/117 | 3 | 3 / 0 / 0 |
+| DU/1974/141 | 3 | 2 / 0 / 1 |
+| DU/1974/142 | 2 | 1 / 0 / 1 |
+| DU/1977/163 | 1 | 1 / 0 / 0 |
+| DU/1978/130 | 4 | 4 / 0 / 0 |
+| DU/1980/18 | 3 | 3 / 0 / 0 |
+| DU/1981/101 | 3 | 3 / 0 / 0 |
+| DU/1981/122 | 3 | 3 / 0 / 0 |
+| DU/1981/123 | 5 | 4 / 0 / 1 |
+| DU/1981/58 | 1 | 1 / 0 / 0 |
 | DU/1982/124 | 5 | 5 / 0 / 0 |
 | DU/1982/145 | 3 | 3 / 0 / 0 |
 | DU/1982/147 | 2 | 2 / 0 / 0 |

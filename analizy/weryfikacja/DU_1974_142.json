@@ -1,0 +1,67 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1974/142",
+ "raport": "analizy/DU_1974_142.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1974_142.md": "7092ecf07cc6ee5f9d28d78ce11f6729c0a8f7b770430e07863c5d48a074f176",
+  "dane/ustawy/1974/1974-0142-przepisy-wprowadzajace-kodeks-pracy.md": "403787cffa3246795f6deba9eba30a22e132d20e37e8cde285cf702991f80a22",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. XVII rzeczywiście zawiera odesłanie do art. 156 § 2 Kodeksu pracy, który został uchylony (materię wliczania poprzednich okresów zatrudnienia przejął art. 154¹ KP). Art. VIII ustawy nie usuwa tej wady, ponieważ dotyczy wyłącznie odesłań do uchylonych przepisów sprzed wejścia w życie Kodeksu pracy, a nie do uchylonych jednostek samego Kodeksu. Brak też w Kodeksie pracy lub przepisach ogólnych normy zastępującej to odesłanie. Wada ma jednak charakter czysto techniczno-redakcyjny: nawias pełni funkcję informacyjną przy zrozumiałym pojęciu „okresu pracy, od którego zależy wymiar urlopu”, a praktyczny zasięg przepisu po ponad 50 latach od 1975 r. jest znikomy.",
+   "cytaty": [
+    {
+     "tekst": "Okresy zatrudnienia przypadające przed dniem wejścia w życie Kodeksu pracy wli-cza się do okresu pracy, od którego zależy wymiar urlopu (art. 156 §2 Kodeksu pra-cy), według przepisów dotychczasowych.",
+     "akt": "DU/1974/142",
+     "jednostka": "art. XVII",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli obowiązujące przepisy powołują się na uchylone przepisy dotyczące przed-miotów unormowanych w Kodeksie pracy lub odsyłają ogólnie do powszechnie obowiązujących przepisów ustawodawstwa pracy lub przepisów prawa pracy, stosu-je się w tym zakresie przepisy Kodeksu pracy.",
+     "akt": "DU/1974/142",
+     "jednostka": "art. VIII",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja błędnie odsyła do art. 155 Kodeksu pracy (dotyczącego okresów nauki, a nie zatrudnienia) i utrzymuje kolizyjną regułę sprzed 1975 r.; właściwsze jest odesłanie wyłącznie do art. 154¹ KP albo uchylenie art. XVII.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z1": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "Art. XII § 2 rzeczywiście przewiduje grzywnę „do 5 000 złotych” w ustawie z 1974 r., bez wskazania w tekście późniejszych przeliczeń. Rozstrzygnięcie, czy w rzeczywistości obowiązuje inna górna granica niż 5 000 zł, wymaga jednak zweryfikowania źródeł spoza dostarczonego tekstu: pełnej historii zmian art. XII § 2 oraz treści kolejnych ustaw waloryzujących grzywny za wykroczenia (z lat 1982–1992, ustawy o denominacji z 1994 r., nowelizacji Kodeksu wykroczeń z 1998 r. oraz art. 3 ustawy z 12 lipca 1995 r., Dz.U. Nr 95, poz. 475). Powołany przez znalezisko przypis z innej ustawy nie przesądza, że art. 3 ust. 1 lit. a ustawy z 1995 r. obejmuje wykroczenie z art. XII § 2 ani jaką kwotę dla niego ustala.",
+   "cytaty": [
+    {
+     "tekst": "podlegają karze grzywny do 5 000 złotych. Orzekanie następuje w trybie przepisów o postępowaniu w sprawach o wykroczenia.",
+     "akt": "DU/1974/142",
+     "jednostka": "art. XII § 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Zastąpienie kwoty ogólnym odesłaniem do kary grzywny (uregulowanej w art. 24 § 1 KW) jest legislacyjnie poprawne, ale wymaga uprzedniego ustalenia obecnej granicy kary dla rzetelnej oceny skutków podwyższenia sankcji.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 151.4,
+ "tokeny_wejscia": 27107,
+ "tokeny_wyjscia": 22575,
+ "wyciag": false,
+ "proby": 1
+}

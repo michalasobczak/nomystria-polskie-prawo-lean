@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1974/141",
+ "raport": "analizy/DU_1974_141.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1974_141.md": "0f32179f040ec3a052d44ca32b2536408c6880a0b2a974c722d6cf53ffa6fe5f",
+  "dane/ustawy/1974/1974-0141-kodeks-pracy.md": "ea74b8c8241c507be2b34e2234645da9317843c7e18bae78f576e0d9602cb61a",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "werdykty": {
+  "Z2": {
+   "werdykt": "NIEPEWNE",
+   "uzasadnienie": "W dostarczonym tekście Kodeksu pracy art. 77[2] § 5 rzeczywiście odsyła do odpowiedniego stosowania m.in. art. 10 ust. 3 ustawy z dnia 5 listopada 2025 r. o układach zbiorowych pracy i porozumieniach zbiorowych. Brak jednak tekstu tej ustawy z 2025 r. oraz aktualnego tekstu art. 30 ustawy o związkach zawodowych uniemożliwia zweryfikowanie dokładnej treści art. 10 ust. 3 u.u.z.p., jego kontekstu systemowego, ewentualnych przepisów kolizyjnych oraz tego, czy nowelizacja z 2025 r. nie zmieniła relacji z art. 30 u.z.z. Nie można też rozstrzygnąć, czy klauzula odpowiedniego stosowania usuwa ewentualną kolizję z trybem z art. 30 ust. 6 u.z.z. oraz czy odesłanie jest omyłką legislacyjną wymagającą zastąpienia innym przepisem (np. odpowiednikiem dawnego art. 241[26] § 2 KP). Wymaga to weryfikacji zewnętrznych ustaw.",
+   "cytaty": [
+    {
+     "tekst": "Regulamin wynagradzania ustala pracodawca. Jeżeli u danego pracodawcy działa zakładowa organizacja związkowa, pracodawca uzgadnia z nią regulamin wynagradzania.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 77[2] § 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do regulaminu wynagradzania stosuje się odpowiednio przepisy art. 7 ust. 1, art. 10 ust. 3, art. 16 ust. 4–6 i art. 18 ust. 1 ustawy z dnia 5 listopada 2025 r. o układach zbiorowych pracy i porozumieniach zbiorowych.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 77[2] § 5",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 2,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Samo skreślenie odesłania do art. 10 ust. 3 u.u.z.p. wymaga uprzedniego sprawdzenia całej ustawy z 2025 r., czy w tym miejscu nie należy wskazać innego właściwego przepisu.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z3": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika bezpośrednio z tekstu ustawy. Nowy art. 94[3] § 12 KP przyznaje pracodawcy regres wobec sprawcy mobbingu proporcjonalnie do stopnia winy, bez wskazania limitu i bez odesłania do działu piątego. Jednocześnie art. 94[3] § 7 dopuszcza mobbing bez celu nękania, co obejmuje także winę nieumyślną, a § 8 wskazuje m.in. pracowników. Tymczasem wobec pracownika działającego przy wykonywaniu obowiązków art. 120 § 2 w zw. z art. 119 KP ogranicza odpowiedzialność za winę nieumyślną do trzymiesięcznego wynagrodzenia, a pełną odpowiedzialność wiąże z umyślnością (art. 122). Przy minimalnym zadośćuczynieniu wynoszącym sześciokrotność minimalnego wynagrodzenia (§ 11) rozbieżność jest realna. Reguły kolizyjne (lex specialis, lex posterior) jej nie zamykają, bo zakresy przepisów się krzyżują, a art. 300 KP nie rozstrzyga kolizji wewnątrz Kodeksu.",
+   "cytaty": [
+    {
+     "tekst": "Za mobbing uważa się także zachowania wobec pracownika, o których mowa w § 2, 4 i 6, choćby ich celem nie było uporczywe nękanie.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 94[3] § 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracodawca, który wypłacił pracownikowi zadośćuczynienie lub odszkodowanie z tytułu mobbingu, ma prawo dochodzić od osoby, od której pochodziły zachowania stanowiące mobbing, wyrównania poniesionej szkody w wysokości odpowiadającej stopniowi winy tej osoby i pracodawcy w powstaniu szkody.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 94[3] § 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odszkodowanie ustala się w wysokości wyrządzonej szkody, jednak nie może ono przewyższać kwoty trzymiesięcznego wynagrodzenia przysługującego pracownikowi w dniu wyrządzenia szkody.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 119",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wobec pracodawcy, który naprawił szkodę wyrządzoną osobie trzeciej, pracownik ponosi odpowiedzialność przewidzianą w przepisach niniejszego rozdziału.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 120 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli pracownik umyślnie wyrządził szkodę, jest obowiązany do jej naprawienia w pełnej wysokości.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 122",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Oba warianty warto uzupełnić o jednoznaczne odniesienie do całego rozdziału I działu piątego (w tym art. 118 i art. 121 KP), a nie wyłącznie do art. 119, art. 120 § 2 i art. 122 KP.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  },
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z zestawienia przepisów. Art. 94[3a] § 1 wymaga odrębnego regulaminu antymobbingowego dopiero wtedy, gdy reguły nie są określone w układzie zbiorowym lub regulaminie pracy, a art. 104[1] § 1 pkt 10 nakazuje zamieścić je w regulaminie pracy, chyba że wydano regulamin z art. 94[3a]. Dla odrębnego regulaminu art. 94[3a] § 2–5 przewiduje 30-dniowy tryb uzgodnień ze związkami, a w razie ich braku – z przedstawicielami pracowników. Tymczasem regulamin pracy pracodawca bez związków ustala samodzielnie (art. 104[2] § 2), przy czym dotyczy to zarówno pracodawców zatrudniających co najmniej 50 osób (art. 104 § 1[1]), jak i mniejszych, którzy mogą dobrowolnie wprowadzić regulamin pracy (art. 104 § 2). Żaden przepis KP ani ustaw szczególnych nie zamyka tej luki.",
+   "cytaty": [
+    {
+     "tekst": "naruszaniu zasady równego traktowania w zatrudnieniu, przeciwdziałania dyskryminacji oraz przeciwdziałania mobbingowi w regulaminie, jeżeli te reguły, procedury oraz częstotliwość działań nie są określone w układzie zbiorowym pracy lub w regulaminie pracy.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 94[3a] § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli u danego pracodawcy nie działają zakładowe organizacje związkowe, pracodawca uzgadnia treść regulaminu z przedstawicielami pracowników wyłonionymi w trybie przyjętym u danego pracodawcy. Przepis § 4 stosuje się odpowiednio.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 94[3a] § 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracodawca zatrudniający co najmniej 50 pracowników wprowadza regulamin pracy, chyba że w zakresie przewidzianym w § 1 obowiązują postanowienia układu zbiorowego pracy.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 104 § 1[1]",
+     "zgodny": true
+    },
+    {
+     "tekst": "– chyba że u pracodawcy wydany został regulamin, o którym mowa w art. 94[3a].",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 104[1] § 1 pkt 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie nieuzgodnienia treści regulaminu pracy z zakładową organizacją związkową w ustalonym przez strony terminie, a także w przypadku, gdy u danego pracodawcy nie działa zakładowa organizacja związkowa, regulamin pracy ustala pracodawca.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 104[2] § 2",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 5,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Oprócz dodania § 7 w art. 94[3a] należy wprowadzić wyraźne zastrzeżenie w art. 104[2] KP (i zharmonizować je z art. 30 ust. 6 pkt 4 u.z.z.), aby uniknąć kolizji trybów przy udziale związków zawodowych.",
+   "oznaczenie_w_zapytaniu": "Z3"
+  }
+ },
+ "czas_s": 107.2,
+ "tokeny_wejscia": 36278,
+ "tokeny_wyjscia": 18686,
+ "wyciag": true,
+ "proby": 1
+}
