@@ -1,0 +1,97 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1991/31",
+ "raport": "analizy/DU_1991_31.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1991_31.md": "d25b8f997da2af318190198a5e2195eccce15c3a86e59dcbce5816ac8be24cd7",
+  "dane/ustawy/1991/1991-0031-o-podatkach-i-oplatach-lokalnych.md": "1e4ff16f6efed67a6c7b458e1343cc51c62c7e38243f61c90f9688c35f433d3d",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika z tekstu ustawy w brzmieniu wchodzącym w życie 1 stycznia 2027 r. Art. 1c określa jedynie właściwość rzeczową, natomiast nowy art. 17 ust. 16 posługuje się pojęciem „właściwego organu podatkowego” i nakazuje wpłatę na jego rachunek, nie ustanawiając łącznika właściwości miejscowej (inaczej niż art. 6 ust. 7 i ust. 9 pkt 1, art. 9 ust. 7 oraz art. 19 pkt 5). Zgodnie z art. 17 § 1 Ordynacji podatkowej, gdy ustawa podatkowa nie stanowi inaczej, właściwość ustala się według siedziby płatnika, co dla podmiotów z obiektami w innych gminach koliduje z terytorialnym charakterem opłaty. Choć terytorialny zakres uchwał rady gminy (art. 87 ust. 2 Konstytucji, art. 17 ust. 1 i 19) pozwala bronić właściwości gminy położenia obiektu w drodze wykładni systemowej, luka nie jest zamknięta żadnym przepisem i stwarza realne ryzyko sporów o właściwość, zwłaszcza że informacja stanowi podstawę tytułu wykonawczego.",
+   "cytaty": [
+    {
+     "tekst": "Organem podatkowym właściwym w sprawach podatków i opłat unormowanych w niniejszej ustawie jest wójt (burmistrz, prezydent miasta).",
+     "akt": "DU/1991/31",
+     "jednostka": "art. 1c",
+     "zgodny": true
+    },
+    {
+     "tekst": "składa właściwemu organowi podatkowemu informację o wysokości opłaty miejscowej albo opłaty uzdrowiskowej pobranej w danym miesiącu oraz",
+     "akt": "DU/1991/31",
+     "jednostka": "art. 17 ust. 16 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wpłaca pobraną opłatę miejscową albo opłatę uzdrowiskową na rachunek właściwego organu podatkowego, pomniejszoną o przysługujące wynagrodzenie z tytułu terminowego wpłacania prawidłowo pobranej opłaty miejscowej albo opłaty uzdrowiskowej.",
+     "akt": "DU/1991/31",
+     "jednostka": "art. 17 ust. 16 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "organowi podatkowemu właściwemu ze względu na miejsce położenia przedmiotów opodatkowania",
+     "akt": "DU/1991/31",
+     "jednostka": "art. 6 ust. 9 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja usuwa lukę i prawidłowo wskazuje rachunek gminy jako adresata wpłaty, choć warto uprościć powtórzenie „organem podatkowym właściwym miejscowo (...) jest organ podatkowy właściwy ze względu na” na wzór art. 9 ust. 7 oraz rozważyć przypadek obiektu położonego na granicy gmin.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wada wynika wprost z tekstu ustawy. Art. 4 ust. 9 ustanawia dla wszystkich budowli usytuowanych na obszarze dwóch lub więcej gmin wyłącznie jedno kryterium podziału wartości – proporcję długości odcinka budowli. Tymczasem załącznik nr 4 obejmuje również budowle nieliniowe, np. składowiska odpadów (poz. 23), parkingi i place (poz. 24) czy płyty lotniskowe (poz. 15), dla których „długość odcinka” nie jest jednoznaczną miarą geometryczną. Żaden inny przepis ustawy ani Ordynacja podatkowa, KPA czy Kodeks cywilny nie zawierają reguły podziału podstawy opodatkowania podatku od nieruchomości między gminy, a przepisy o sporach o właściwość nie rozstrzygają podziału wartości między dwa odrębne zobowiązania podatkowe. Wykładnia celowościowa może w praktyce prowadzić do podziału powierzchniowego, lecz nie usuwa luki w ustawie i nie eliminuje ryzyka podwójnego opodatkowania przy rozbieżnych ustaleniach sąsiadujących gmin.",
+   "cytaty": [
+    {
+     "tekst": "Wartość części budowli położonych w danej gminie, w przypadku budowli usytuowanych na obszarze dwóch lub więcej gmin, określa się proporcjonalnie do długości odcinka budowli położonego na terenie danej gminy.",
+     "akt": "DU/1991/31",
+     "jednostka": "art. 4 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "występujące samodzielnie lub stanowiące element sieci obiekty, których charakterystycznym parametrem jest długość",
+     "akt": "DU/1991/31",
+     "jednostka": "załącznik nr 4 poz. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "składowisko odpadów",
+     "akt": "DU/1991/31",
+     "jednostka": "załącznik nr 4 poz. 23",
+     "zgodny": true
+    },
+    {
+     "tekst": "parking znajdujący się poza budynkiem, plac postojowy, plac składowy, plac pod śmietnik, podjazd, zadaszenie",
+     "akt": "DU/1991/31",
+     "jednostka": "załącznik nr 4 poz. 24",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Kryterium „budowli, których charakterystycznym parametrem nie jest długość” grozi sporami co do budowli liniowych spoza poz. 13 załącznika nr 4 (np. dróg, torów kolejowych, ogrodzeń), a nieostre pojęcie „powierzchni terenu zajętego przez budowlę” nie obejmuje jednoznacznie budowli podziemnych i odbiega od terminologii ustawy.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 89.6,
+ "tokeny_wejscia": 47695,
+ "tokeny_wyjscia": 13074,
+ "wyciag": false,
+ "proby": 1
+}

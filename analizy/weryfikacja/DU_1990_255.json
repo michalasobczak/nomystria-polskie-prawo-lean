@@ -1,0 +1,73 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1990/255",
+ "raport": "analizy/DU_1990_255.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1990_255.md": "1c8e805e232733decdff763b6a4ac9e5f733dc5ac6eeca3df58b26db650c07ca",
+  "dane/ustawy/1990/1990-0255-o-zwrocie-korzysci-uzyskanych-nieslusznie-kosztem-skarbu-panstwa-lub-innych-pans.md": "67647bb8494ecc95bf3ab96b6d3025880e231bd59c6a91c83e7fdd645f36508c",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 2 ust. 1 przyznaje legitymację procesową m.in. organowi założycielskiemu, radzie pracowniczej, Szefowi CBA, najemcy i organizacji społecznej, natomiast art. 2 ust. 2 nakazuje stosować przepisy KPC o prokuratorze wyłącznie do związków zawodowych i organów samorządu terytorialnego. Luki tej nie zamykają przepisy ogólne: art. 55–60 KPC wymagają wyraźnego odesłania ustawowego (jak art. 63² czy 63⁴ KPC), art. 61–62 KPC nie obejmują powództw o ochronę majątku państwowych osób prawnych, art. 691³ KPC ogranicza zdolność sądową rady pracowniczej do sporów z art. 691¹ KPC, a ustawa o CBA nie reguluje statusu procesowego Szefa CBA. Przy wyliczeniu w ust. 2 możliwa jest zarówno analogia, jak i wykładnia a contrario, co rodzi realną niepewność co do zawiadomienia poszkodowanej osoby prawnej, jej wstąpienia do sprawy oraz powagi rzeczy osądzonej.",
+   "cytaty": [
+    {
+     "tekst": "Do związków zawodowych i organów samorządu terytorialnego występujących do sądu z żądaniami, o których mowa w art. 1 stosuje się odpowiednio przepisy Ko-deksu postępowania cywilnego o prokuratorze.",
+     "akt": "DU/1990/255",
+     "jednostka": "art. 2 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "<5a) Szef Centralnego Biura Antykorupcyjnego,>",
+     "akt": "DU/1990/255",
+     "jednostka": "art. 2 ust. 1 pkt 5a",
+     "zgodny": true
+    },
+    {
+     "tekst": "osoba prawna, która poniosła stratę lub jej organ założycielski,",
+     "akt": "DU/1990/255",
+     "jednostka": "art. 2 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 3,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "istotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Propozycja wymaga korekty, ponieważ zawęża odesłanie wyłącznie do powództwa na rzecz oznaczonej osoby (wyłączając art. 57 KPC przydatny przy rozwiązaniu umowy przeciwko wszystkim jej stronom) oraz bez zróżnicowania obejmuje nim najemcę działającego we własnym interesie prawnym.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  },
+  "Z2": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Art. 3 rzeczywiście wskazuje „sąd wojewódzki”, który nie istnieje w obecnym ustroju sądów powszechnych określonym w art. 1 § 1 Prawa o ustroju sądów powszechnych z 2001 r. (sądy rejonowe, okręgowe i apelacyjne). Wskazany w znalezisku scenariusz sporu o właściwość rzeczową z art. 17 pkt 4 KPC nie wystąpi w praktyce, ponieważ ustawa z dnia 18 grudnia 1998 r. o zmianie ustawy – Prawo o ustroju sądów powszechnych przekształciła sądy wojewódzkie w sądy okręgowe i wprowadziła regułę konwersyjną nakazującą rozumieć dotychczasowe odesłania do sądu wojewódzkiego jako odesłania do sądu okręgowego. Mimo to sama wada opisana w znalezisku jako porządkowa (anachronizm nazewniczy wymagający sięgania do aktu nowelizującego z 1998 r.) rzeczywiście występuje w tekście ustawy, nie wywołując jednak praktycznych skutków dla adresatów.",
+   "cytaty": [
+    {
+     "tekst": "Sprawy określone w art. 1 rozpoznaje sąd wojewódzki właściwy ze względu na miejsce dokonania czynności prawnej lub siedzibę (miejsce zamieszkania) pozwane-go.",
+     "akt": "DU/1990/255",
+     "jednostka": "art. 3",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 1,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zgodna",
+   "istotnosc": "nieistotne",
+   "propozycja": "poprawna",
+   "uwaga_do_propozycji": "Propozycja precyzyjnie i poprawnie legislacyjnie zastępuje nieaktualną nazwę sądu nazwą „sąd okręgowy” w art. 3 ustawy.",
+   "oznaczenie_w_zapytaniu": "Z2"
+  }
+ },
+ "czas_s": 110.1,
+ "tokeny_wejscia": 20757,
+ "tokeny_wyjscia": 17078,
+ "wyciag": false,
+ "proby": 1
+}

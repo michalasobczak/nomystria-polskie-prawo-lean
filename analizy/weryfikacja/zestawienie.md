@@ -2,19 +2,44 @@
 
 Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../../specs/S013-weryfikacja-krzyzowa-gemini.md).
 
-- Raporty z wynikiem: 892, bez wyniku (`brak`): 0.
-- Znaleziska ocenione: 2722. Potwierdzone 2616, odrzucone 37 (w tym udokumentowane 36), niepewne 69.
+- Raporty z wynikiem: 918, bez wyniku (`brak`): 0.
+- Znaleziska ocenione: 2798. Potwierdzone 2690, odrzucone 38 (w tym udokumentowane 37), niepewne 70.
 
 | Ustawa | Znaleziska | Potwierdzone / odrzucone / niepewne |
 | --- | --- | --- |
+| DU/1989/10 | 2 | 2 / 0 / 0 |
+| DU/1989/104 | 3 | 3 / 0 / 0 |
+| DU/1989/106 | 3 | 3 / 0 / 0 |
+| DU/1989/154 | 4 | 4 / 0 / 0 |
+| DU/1989/155 | 4 | 4 / 0 / 0 |
+| DU/1989/163 | 5 | 5 / 0 / 0 |
+| DU/1989/194 | 1 | 1 / 0 / 0 |
+| DU/1989/195 | 3 | 3 / 0 / 0 |
+| DU/1989/390 | 1 | 1 / 0 / 0 |
+| DU/1989/406 | 1 | 1 / 0 / 0 |
+| DU/1989/440 | 1 | 1 / 0 / 0 |
+| DU/1989/92 | 5 | 5 / 0 / 0 |
+| DU/1990/179 | 5 | 5 / 0 / 0 |
+| DU/1990/191 | 1 | 1 / 0 / 0 |
+| DU/1990/198 | 1 | 0 / 1 / 0 |
+| DU/1990/255 | 2 | 2 / 0 / 0 |
+| DU/1990/306 | 1 | 1 / 0 / 0 |
+| DU/1990/310 | 3 | 3 / 0 / 0 |
+| DU/1990/461 | 6 | 6 / 0 / 0 |
+| DU/1990/462 | 4 | 4 / 0 / 0 |
+| DU/1990/95 | 5 | 4 / 0 / 1 |
 | DU/1991/131 | 4 | 4 / 0 / 0 |
 | DU/1991/149 | 2 | 2 / 0 / 0 |
+| DU/1991/17 | 2 | 2 / 0 / 0 |
 | DU/1991/179 | 6 | 5 / 0 / 1 |
 | DU/1991/234 | 3 | 3 / 0 / 0 |
 | DU/1991/235 | 3 | 3 / 0 / 0 |
 | DU/1991/236 | 2 | 2 / 0 / 0 |
+| DU/1991/24 | 3 | 3 / 0 / 0 |
 | DU/1991/266 | 2 | 2 / 0 / 0 |
+| DU/1991/27 | 7 | 7 / 0 / 0 |
 | DU/1991/287 | 3 | 3 / 0 / 0 |
+| DU/1991/31 | 2 | 2 / 0 / 0 |
 | DU/1991/335 | 3 | 3 / 0 / 0 |
 | DU/1991/350 | 2 | 2 / 0 / 0 |
 | DU/1991/351 | 6 | 5 / 1 / 0 |
@@ -24,6 +49,7 @@ Wygenerowane przez `narzedzia/weryfikacja.py --zestawienie`. Metoda: [S013](../.
 | DU/1991/444 | 4 | 4 / 0 / 0 |
 | DU/1991/464 | 4 | 4 / 0 / 0 |
 | DU/1991/493 | 4 | 4 / 0 / 0 |
+| DU/1991/72 | 1 | 1 / 0 / 0 |
 | DU/1991/75 | 2 | 2 / 0 / 0 |
 | DU/1991/91 | 4 | 4 / 0 / 0 |
 | DU/1992/254 | 4 | 3 / 1 / 0 |

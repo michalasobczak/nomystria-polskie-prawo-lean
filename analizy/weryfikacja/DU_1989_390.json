@@ -1,0 +1,60 @@
+{
+ "specyfikacja": "S013",
+ "eli": "DU/1989/390",
+ "raport": "analizy/DU_1989_390.md",
+ "model": "gemini-4-neon-high",
+ "dostawca": "Google",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-21",
+ "sha256": {
+  "analizy/DU_1989_390.md": "e1962bac38112f9297fa354c03ef23362bdf16c289e24d302710806e5c03b20c",
+  "dane/ustawy/1989/1989-0390-o-amnestii.md": "b72750f63af98683a7b51b730a7f21f7d024f4874f5c72a99c46abf963624707",
+  "prompty/weryfikacja-znaleziska.md": "a6cbf67c7d934ceef9032d4f6a989c7ea54c00de5a88f3b17da573232b9a9675"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "werdykty": {
+  "Z1": {
+   "werdykt": "POTWIERDZAM",
+   "uzasadnienie": "Wewnętrzna niespójność ustawy jest realna: art. 1 ust. 2 pomija wymóg prawomocności (oraz zawiera błędny średnik), podczas gdy sąsiednie przepisy o uchyleniu amnestii — art. 4 ust. 2 i art. 5 ust. 3 — wyraźnie wymagają prawomocnego skazania albo prawomocnego orzeczenia kary. Żaden inny przepis ustawy tej wady nie zamyka: art. 1 ust. 3 odsyła do art. 48 Kodeksu karnego z 1969 r. (przepadek rzeczy), a art. 14 dotyczy tylko procedury w zakresie nieuregulowanym. Art. 42 ust. 3 Konstytucji RP i art. 5 § 1 k.p.k. (domniemanie niewinności) pozwalają skorygować przepis wykładnią prokonstytucyjną i systemową, ale nie usuwają wady samego brzmienia. Waga „średnia” jest jednak zawyżona, a skutki dla adresatów nieistotne: ustawa ma charakter epizodyczny (art. 15 ogranicza ją do czynów sprzed 12 września 1989 r.), a drobne czyny z art. 1 ust. 1 uległy przedawnieniu.",
+   "cytaty": [
+    {
+     "tekst": "W wypadku popełnienia przez sprawcę w okresie 2 lat od zastosowania amnestii nowego umyślnego przestępstwa podobnego; za które orzeczono karę pozbawienia wolności, wydane orzeczenie w przedmiocie amnestii ulega uchyleniu i postępowanie karne podejmuje się na nowo.",
+     "akt": "DU/1989/390",
+     "jednostka": "art. 1 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Orzeczenie o zastosowaniu amnestii w wypadku, o którym mowa w ust. 1, może ulec uchyleniu, jeżeli sprawca w okresie roku od darowania kary popełnił przestępstwo umyślne, za które został prawomocnie skazany.",
+     "akt": "DU/1989/390",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Orzeczenie o zastosowaniu amnestii w wypadku, o którym mowa w ust. 1 pkt 1 i w ust. 2, ulega uchyleniu, jeżeli sprawca w okresie 2 lat od złagodzenia kary popełnił umyślne przestępstwo podobne, za które orzeczono prawomocnie karę pozbawienia wolności.",
+     "akt": "DU/1989/390",
+     "jednostka": "art. 5 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawę stosuje się do czynów popełnionych przed dniem 12 września 1989 r.",
+     "akt": "DU/1989/390",
+     "jednostka": "art. 15",
+     "zgodny": true
+    }
+   ],
+   "cytaty_zgodne": 4,
+   "odrzucenie_udokumentowane": false,
+   "waga": "zawyzona",
+   "istotnosc": "nieistotne",
+   "propozycja": "wymaga_zmian",
+   "uwaga_do_propozycji": "Brzmienie nowego art. 1 ust. 2 trafnie usuwa niespójność i błędny średnik, ale w art. 1 brakuje numeru Dziennika Ustaw („Dz. U. Nr 64, poz. 390” zamiast „Dz. U. poz. 390”), a w art. 2 warto doprecyzować „nie uchylono prawomocnie”, aby objąć toczące się postępowania zażaleniowe.",
+   "oznaczenie_w_zapytaniu": "Z1"
+  }
+ },
+ "czas_s": 141.1,
+ "tokeny_wejscia": 21242,
+ "tokeny_wyjscia": 21043,
+ "wyciag": false,
+ "proby": 1
+}
