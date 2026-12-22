@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2016/1340",
+ "tytul": "Ustawa z dnia 19 lipca 2016 r. o dostępie do zasobów genetycznych i podziale korzyści z ich wykorzystania",
+ "raport": "analizy/DU_2016_1340.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2016_1340.md": "53f419b9f4b93766f60f93f59ee4e46f2ac8cc9b1881c63a506a6642ba42bf85",
+  "dane/ustawy/2016/2016-1340-o-dostepie-do-zasobow-genetycznych-i-podziale-korzysci-z-ich-wykorzystania.md": "2d8b74dce2a94fa09d28ba0712a18797e4809005a619488043f1ee0124642382",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2016_1340.json": "145f189cf23366cd18c135e8ecfebf43deed87a465e7474ff83b2e3d0b705a23"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1960/168 art. 35 § 1 i 3, art. 37 § 1; DU/2002/1270 art. 3 § 2 pkt 4, 8 i 9",
+   "uzasadnienie": "Drobna luka, nie martwy punkt. Kryteria ocenia wojewódzki inspektor (art. 7), a zadania dotyczące rejestru art. 3 powierza Inspekcji. Minister dostaje wniosek dopiero po stwierdzeniu, że kryteria są spełnione; ustawa nie daje mu podstawy do ponownej oceny ani do odmowy. Wynik pozytywny jest zgodny z żądaniem, więc odwołanie nie jest potrzebne. Zwłokę inspektora obejmują art. 35 i 37 KPA, bo sprawa może skończyć się decyzją. Zwłokę ministra można próbować zaskarżyć na podstawie art. 3 § 2 pkt 8 albo 9 PPSA; pkt 9 obejmuje też czynności inne niż decyzje, podejmowane w postępowaniu administracyjnym. Brakuje terminu dla ministra i obowiązku zawiadomienia posiadacza. To warto dopisać przy okazji, ale szkoda wymagałaby nieuzasadnionej bierności ministra w wąskiej grupie spraw.",
+   "uwaga_do_kontroli": "Kontrola zawyżyła wagę i pominęła art. 3 § 2 pkt 9 PPSA, a brak podstawy do odmowy przez ministra uznała za wątpliwość, choć przemawia on za związaniem oceną inspektora.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przekazuje wniosek ministrowi właściwemu do spraw środowiska – w przypadku stwierdzenia, że kolekcja lub jej część spełniają kryteria",
+     "akt": "DU/2016/1340",
+     "jednostka": "art. 7 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wskazane w ustawie zadania dotyczące kontroli użytkowników oraz rejestru kolekcji wykonują organy Inspekcji Ochrony Środowiska",
+     "akt": "DU/2016/1340",
+     "jednostka": "art. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "bezczynność lub przewlekłe prowadzenie postępowania w sprawach dotyczących innych niż określone w pkt 1–3 aktów lub czynności z zakresu administracji publicznej dotyczących uprawnień lub obowiązków wynikających z przepisów prawa podjętych w ramach postępowania administracyjnego",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Załatwienie sprawy wymagającej postępowania wyjaśniającego powinno nastąpić nie później niż w ciągu miesiąca",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 35 § 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Pozytywna weryfikacja wniosku o włączenie kolekcji do rejestru nie kończy się żadnym rozstrzygnięciem, nie ma terminu ani drogi zaskarżenia",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "NIEROZSTRZYGNIETE",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2016/1340 art. 12 pkt 1 (kara za brak wymaganych informacji i dokumentów) oraz art. 5 ust. 3 (wezwanie do działań naprawczych)",
+   "uzasadnienie": "Wynik zależy od treści art. 4 ust. 5 rozporządzenia nr 511/2014, której nie ma w dane/. Art. 13 karze za wykorzystanie zasobów mimo braku zezwolenia „oraz” nieustanowienia warunków, a więc dosłownie za oba braki łącznie. Jeżeli rozporządzenie wymaga zezwolenia i warunków razem, brak samego zezwolenia narusza obowiązek, ale nie mieści się wprost w art. 13. Nie obejmuje go też art. 11, który dotyczy tylko warunków. Powstaje wtedy realny spór o karę od 10 000 zł do 200 000 zł. Jeżeli wystarcza jeden z elementów, art. 13 jest poprawny. Lukę może zmniejszać art. 12 pkt 1, gdy brak zezwolenia oznacza brak wymaganych dokumentów, ale to również zależy od rozporządzenia. Art. 5 ust. 3 pozwala wezwać do działań naprawczych, lecz nie jest karą.",
+   "uwaga_do_kontroli": "Kontrola przyjęła treść art. 4 ust. 5 rozporządzenia za pewną bez cytatu i odrzuciła art. 12 pkt 1 bez sprawdzenia, czy wymagane dokumenty obejmują zezwolenie na dostęp.",
+   "do_sprawdzenia": "Rozporządzenie (UE) nr 511/2014: art. 4 ust. 5 (czy zezwolenie i wzajemnie uzgodnione warunki są wymagane łącznie), art. 4 ust. 3 (czy wymagane informacje i dokumenty obejmują zezwolenie na dostęp) oraz art. 11 (zakres obowiązku ustanowienia sankcji).",
+   "cytaty": [
+    {
+     "tekst": "wykorzystuje zasoby genetyczne mimo nieuzyskania zezwolenia na dostęp lub jego równoważnika oraz nieustanowienia wzajemnie uzgodnionych warunków, podlega karze pieniężnej w wysokości od 10 000 zł do 200 000 zł",
+     "akt": "DU/2016/1340",
+     "jednostka": "art. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "bez wzajemnie uzgodnionych warunków lub niezgodnie z tymi warunkami, podlega karze pieniężnej w wysokości od 5000 zł do 100 000 zł",
+     "akt": "DU/2016/1340",
+     "jednostka": "art. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie uzyskuje, nie zachowuje lub nie przekazuje kolejnym użytkownikom informacji i dokumentów, o których mowa w tym przepisie",
+     "akt": "DU/2016/1340",
+     "jednostka": "art. 12 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kara z art. 13 obejmuje tylko łączny brak zezwolenia i wzajemnie uzgodnionych warunków, więc korzystanie bez zezwolenia przy istniejących warunkach nie ma sankcji",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168 art. 22 § 1 pkt 6, art. 156 § 1 pkt 3",
+   "uzasadnienie": "Usterka istnieje, ale ma małe znaczenie. Art. 16 wskazuje dwa możliwe łączniki bez reguły wyboru, inaczej niż art. 5 ust. 1. Rozsądna wykładnia jest jednak prosta: karę wymierza inspektor, który prowadził kontrolę, bo oba przepisy używają tych samych łączników, a plan kontroli wskazuje właściwego inspektora (art. 4 ust. 2 pkt 4). Każdy z dwóch inspektorów mieści się w art. 16, więc zarzut niewłaściwości byłby słaby. Spór rozstrzyga minister (art. 22 § 1 pkt 6 KPA), a druga decyzja w sprawie już ostatecznie rozstrzygniętej byłaby nieważna (art. 156 § 1 pkt 3 KPA). Pięcioletni termin z art. 21 ust. 1 liczy się od stwierdzenia naruszenia, więc spór raczej nie doprowadzi do jego upływu. Nikt nie traci istotnego prawa.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisała dwoistość art. 16, ale uznała ją za istotną, pomijając wykładnię łączącą art. 16 z art. 5 ust. 1 oraz ochronę przed drugą decyzją z art. 156 § 1 pkt 3 KPA.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Karę pieniężną wymierza, w drodze decyzji, wojewódzki inspektor właściwy ze względu na miejsce zamieszkania albo siedzibę użytkownika, albo miejsce prowadzenia działalności związanej z wykorzystaniem zasobów genetycznych.",
+     "akt": "DU/2016/1340",
+     "jednostka": "art. 16",
+     "zgodny": true
+    },
+    {
+     "tekst": "między wojewodami oraz organami administracji zespolonej w różnych województwach – minister właściwy do spraw administracji publicznej",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 22 § 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "dotyczy sprawy już poprzednio rozstrzygniętej inną decyzją ostateczną albo sprawy, którą załatwiono milcząco",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 156 § 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kary pieniężnej nie wymierza się po upływie 5 lat od dnia, w którym stwierdzono naruszenie.",
+     "akt": "DU/2016/1340",
+     "jednostka": "art. 21 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Właściwość do wymierzenia kary jest alternatywna i nie ma kryterium wyboru organu",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.483,
+ "proby": 1
+}

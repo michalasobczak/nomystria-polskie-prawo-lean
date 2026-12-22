@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/881",
+ "tytul": "Ustawa z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych",
+ "raport": "analizy/DU_2015_881.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_881.md": "551aa6042e84d9178c73dc4083c1479018ffa839550ceecd48c2a0d30ab52638",
+  "dane/ustawy/2015/2015-0881-o-substancjach-zubozajacych-warstwe-ozonowa-oraz-o-niektorych-fluorowanych-gazac.md": "e01b317df13d1273f708f526c9d4e214280722d39908d5950c5373b3174bffe6",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_881.json": "0326ad58ab0625e57d056f32139ab516bc8ff2dcb86ecaf68a5bb4735b72905d"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna co do błędnych odesłań, niezasadna co do zbiegu kar. Art. 48 pkt 31 karze za sprzedaż gazu bez sprawdzenia kupującego „zgodnie z wymogiem określonym w art. 13a ust. 1”. Ten przepis dotyczy umowy na instalowanie urządzenia, więc sprzedawca gazu nie dowie się z niego, jak ma sprawdzić kupującego. Art. 48 pkt 32 wymaga naruszenia art. 13a ust. 3 „oraz” rozporządzenia, a art. 13a ust. 3 dotyczy sprzedawcy urządzeń. Rdzeń obu czynów da się odczytać z reszty przepisu, ale wymaga to pominięcia części znamion przy karze od 4000 zł do 15 000 zł. To realna podstawa sporu. Zbieg z art. 49 pkt 8 jest pozorny: pkt 32 dotyczy dokumentacji nabywców gazów, a pkt 8 rejestru sprzedanych urządzeń. Art. 51 błędu nie usuwa.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła błędne odesłania, ale przyjęła ryzyko sporu na styku z art. 49 pkt 8, choć pkt 32 dotyczy dokumentacji nabywców gazów, a pkt 8 rejestru urządzeń.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "bez upewnienia się zgodnie z wymogiem określonym w art. 13a ust. 1, że kupujący posiada certyfikat dla personelu",
+     "akt": "DU/2015/881",
+     "jednostka": "art. 48 pkt 31",
+     "zgodny": true
+    },
+    {
+     "tekst": "nieprowadzenie, wbrew art. 13a ust. 3 oraz wbrew art. 6 ust. 3 rozporządzenia (UE) nr 517/2014, dokumentacji dotyczącej nabywców fluorowanych gazów cieplarnianych",
+     "akt": "DU/2015/881",
+     "jednostka": "art. 48 pkt 32",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest umowa na wykonanie usługi instalowania, zawierająca w szczególności dane pozwalające na identyfikację urządzenia, które ma zostać zainstalowane",
+     "akt": "DU/2015/881",
+     "jednostka": "art. 13a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sprzedawca niehermetycznie zamkniętych urządzeń napełnionych fluorowanymi gazami cieplarnianymi jest obowiązany do prowadzenia rejestru sprzedanych urządzeń",
+     "akt": "DU/2015/881",
+     "jednostka": "art. 13a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "nieprowadzenie, wbrew art. 13a ust. 3, rejestru sprzedanych niehermetycznie zamkniętych urządzeń napełnionych fluorowanymi gazami cieplarnianymi",
+     "akt": "DU/2015/881",
+     "jednostka": "art. 49 pkt 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kary za sprzedaż gazów F i za brak ewidencji nabywców odsyłają do wymogów, których art. 13a nie zawiera",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 35 ust. 2 wyznacza 4-letnią kadencję Komitetu, ale ustawa nie mówi, kto działa po jej upływie, ani nie daje ministrowi terminu na powołanie następców. Powołanie wymaga zgłoszenia kandydatów, opinii dwóch jednostek i porozumienia z drugim ministrem (art. 35 ust. 4 i 5), więc opóźnienie jest możliwe. Bez członków i przewodniczącego nie da się wyznaczyć zespołu (art. 22 ust. 8), a skarga do sądu przysługuje dopiero po oddaleniu odwołania (art. 22 ust. 10). Skarga na bezczynność nie zastąpi brakującego składu. W innych ustawach ustawodawca reguluje ciągłość wprost, np. w art. 119n Ordynacji podatkowej, więc nie można jej tu po prostu domniemywać. Traci osoba lub firma bez certyfikatu. Waga średnia, bo minister może powołać skład zawczasu, a luka ujawnia się tylko przy opóźnieniu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kadencja Komitetu Odwoławczego trwa 4 lata.",
+     "akt": "DU/2015/881",
+     "jednostka": "art. 35 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odwołanie rozpatruje trzyosobowy zespół, wyznaczony spośród członków Komitetu Odwoławczego przez Przewodniczącego Komitetu Odwoławczego, w terminie 30 dni od dnia doręczenia odwołania.",
+     "akt": "DU/2015/881",
+     "jednostka": "art. 22 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku oddalenia odwołania przysługuje skarga do sądu administracyjnego, za pośrednictwem Komitetu Odwoławczego",
+     "akt": "DU/2015/881",
+     "jednostka": "art. 22 ust. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada działa do dnia powołania Rady kolejnej kadencji",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 119n",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak reguły ciągłości działania Komitetu Odwoławczego po upływie kadencji",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 1.038,
+ "proby": 1
+}

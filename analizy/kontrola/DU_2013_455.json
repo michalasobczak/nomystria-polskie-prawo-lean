@@ -1,0 +1,216 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2013/455",
+ "tytul": "Ustawa z dnia 8 marca 2013 r. o środkach ochrony roślin",
+ "raport": "analizy/DU_2013_455.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2013_455.md": "d55e98bc8cd9f1fbed433b1fa3a9980968c246e06fb0063abab651737e2f0e9c",
+  "dane/ustawy/2013/2013-0455-o-srodkach-ochrony-roslin.md": "d44fd5692ce85513cbd2f39b53cab4293af0476d53a60d9f9200fc4657dfca3e",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2013_455.json": "758b91ea387653a524667842d0388258e40d3da961442bac26787eba352e0193"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada tekstowa jest rzeczywista: spójnik „albo” między dwoma zaprzeczeniami w art. 14 ust. 4 pkt 4 sprawia, że dosłownie każdy podmiot krajowy spełnia przesłankę (spółka z KRS nie podlega CEIDG, osoba z CEIDG nie ma KRS). Jednak fraza „prowadzonych w innym państwie” czyni cel przepisu oczywistym w wykładni, a równoległe przepisy (art. 10 ust. 5 pkt 5, art. 17 ust. 5 pkt 4) pokazują zamierzony wzór. Ryzyko praktyczne jest niskie, bo organ nie zażąda odpisu zagranicznego od podmiotu krajowego; poprawka jednym słowem („i” zamiast „albo”) przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przetłumaczony na język polski odpis z odpowiedniego rejestru albo ewidencji przedsiębiorców prowadzonych w innym państwie, w przypadku podmiotu, któremu na podstawie umowy zostały przekazane uprawnienia i obowiązki wynikające z zezwolenia na wprowadzanie środka ochrony roślin do obrotu, który nie posiada numeru w Krajowym Rejestrze Sądowym albo który nie podlega wpisowi do Centralnej Ewidencji i Informacji o Działalności Gospodarczej.",
+     "akt": "DU/2013/455",
+     "jednostka": "art. 14 ust. 4 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku wnioskodawcy, który zamierza czasowo świadczyć usługę na terytorium Rzeczypospolitej Polskiej.",
+     "akt": "DU/2013/455",
+     "jednostka": "art. 17 ust. 5 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw rolnictwa na podstawie powiadomienia, o którym mowa w ust. 2, oraz dołączonych do niego dokumentów, o których mowa w ust. 4, wydaje decyzję w sprawie stwierdzenia przejścia uprawnień i obowiązków wynikających z zezwolenia na wprowadzanie środka ochrony roślin do obrotu.",
+     "akt": "DU/2013/455",
+     "jednostka": "art. 14 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek dołączenia odpisu z zagranicznego rejestru obejmuje dosłownie każdego przejmującego zezwolenie",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 46 ust. 2 pkt 2 uzależnia ponowne badanie od wniosku posiadacza, ale ustawa nie określa terminu jego złożenia ani momentu doręczenia wyników przed decyzją. Decyzja z ust. 1 pkt 1 jest natychmiast wykonalna (ust. 5), a jej niewykonanie grozi opłatą 10 000–50 000 zł (art. 75 ust. 1 pkt 5). Art. 10 § 2 KPA pozwala organowi odstąpić od wysłuchania właśnie w sprawach zagrożenia zdrowia — czyli w typowych sprawach o pozostałościach. Posiadacz może więc zostać pozbawiony realnej możliwości zakwestionowania wyniku przed zniszczeniem partii. Luka proceduralna dotyczy istotnego uprawnienia i nie jest zamknięta przez KPA.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nakazuje poddanie żywności lub paszy ponownym badaniom laboratoryjnym na obecność pozostałości środków ochrony roślin w określonym terminie – jeżeli posiadacz tej żywności lub paszy złoży wniosek o ponowne przeprowadzenie tych badań w terminie wskazanym przez tego posiadacza.",
+     "akt": "DU/2013/455",
+     "jednostka": "art. 46 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzje, o których mowa w ust. 1 pkt 1 i ust. 3 pkt 2, podlegają natychmiastowemu wykonaniu.",
+     "akt": "DU/2013/455",
+     "jednostka": "art. 46 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie realizuje obowiązków określonych w decyzji wydanej na podstawie art. 46 ust. 1 pkt 1 lub ust. 3 pkt 2 – podlega opłacie sankcyjnej w wysokości od 10 000 do 50 000 zł;",
+     "akt": "DU/2013/455",
+     "jednostka": "art. 75 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organy administracji publicznej mogą odstąpić od zasady określonej w § 1 tylko w przypadkach, gdy załatwienie sprawy nie cierpi zwłoki ze względu na niebezpieczeństwo dla życia lub zdrowia ludzkiego albo ze względu na grożącą niepowetowaną szkodę materialną.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 10 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Prawo do ponownego badania żywności lub paszy nie ma terminu ani momentu złożenia wniosku",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 58 ust. 8 pkt 2 odsyła do ustawy z 2002 r., której rozdziały 4 i 5 o akredytacji są uchylone; tryb akredytacji reguluje od 2016 r. ustawa z 13 kwietnia 2016 r. (art. 1 ust. 1 pkt 3). Równoległe przepisy art. 56 ust. 4 i art. 62 ust. 6 pkt 2 wskazują już ustawę z 2016 r. Odesłanie jest więc nieaktualne, ale nieszkodliwe w praktyce, bo alternatywa w tym samym przepisie (rozporządzenie nr 765/2008) obejmuje akredytację PCA. Usterka porządkowa do poprawy przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "badania, o których mowa w art. 56 ust. 2, są przeprowadzane w laboratoriach posiadających akredytację w odpowiednim zakresie, udzieloną w trybie przepisów ustawy z dnia 30 sierpnia 2002 r. o systemie oceny zgodności lub przepisów rozporządzenia nr 765/2008 lub w laboratoriach Państwowej Inspekcji Ochrony Roślin i Nasiennictwa, na koszt producenta roślin;",
+     "akt": "DU/2013/455",
+     "jednostka": "art. 58 ust. 8 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "badania, o których mowa w art. 56 ust. 2, są przeprowadzane w laboratoriach posiadających akredytację w odpowiednim zakresie, udzieloną w trybie przepisów ustawy z dnia 13 kwietnia 2016 r. o systemach oceny zgodności i nadzoru rynku lub przepisów rozporządzenia nr 765/2008 lub w laboratoriach Państwowej Inspekcji Ochrony Roślin i Nasiennictwa, na koszt producenta roślin;",
+     "akt": "DU/2013/455",
+     "jednostka": "art. 62 ust. 6 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "warunki i tryb udzielania akredytacji;",
+     "akt": "DU/2016/542",
+     "jednostka": "art. 1 ust. 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do ustawy z 2002 r. jako podstawy akredytacji laboratoriów",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 71 ust. 1 pkt 2 nie określa terminu poinformowania o zaprzestaniu szkoleń, podczas gdy pkt 1 tego ustępu przewiduje 14 dni dla zmiany danych, a bliźniaczy art. 53 ust. 1 pkt 2 (zaprzestanie potwierdzania sprawności sprzętu) także 14 dni. Brak terminu utrudnia stwierdzenie zwłoki, a rejestr (art. 70 ust. 8–9) może długo zawierać nieaktualne wpisy. Nie ma sankcji za naruszenie tego obowiązku (art. 76), a wykreślenie z urzędu (art. 71 ust. 5 pkt 5) zakłada wiedzę organu. Wada porządkowa.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zaprzestaniu wykonywania działalności polegającej na prowadzeniu szkoleń w zakresie środków ochrony roślin.",
+     "akt": "DU/2013/455",
+     "jednostka": "art. 71 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "zmianie danych podlegających wpisowi do tego rejestru, w terminie 14 dni od dnia zajścia zdarzenia, które spowodowało zmianę tych danych;",
+     "akt": "DU/2013/455",
+     "jednostka": "art. 71 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "o zaprzestaniu wykonywania działalności polegającej na potwierdzaniu sprawności technicznej sprzętu przeznaczonego do stosowania środków ochrony roślin, w terminie 14 dni od dnia zaprzestania wykonywania tej działalności.",
+     "akt": "DU/2013/455",
+     "jednostka": "art. 53 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "zaprzestania wykonywania działalności, o której mowa w art. 70 ust. 1 – wojewódzki inspektor wykreśla, w drodze decyzji, podmiot z rejestru.",
+     "akt": "DU/2013/455",
+     "jednostka": "art. 71 ust. 5 pkt 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek poinformowania o zaprzestaniu szkoleń bez terminu, inaczej niż w równoległym art. 53",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 75a ust. 7 wiąże kaucję z „przewidywaną karą pieniężną”, choć ustawa przewiduje wyłącznie opłatę sankcyjną (ust. 1); termin ten pochodzi z ustawy o drogach publicznych (art. 13mg). „Wyznaczony organ” z ust. 5, 8 i 10 nie jest nigdzie w ustawie wyznaczony, a ust. 2 opisuje organ nakładający opłatę inaczej. Niespójność terminologiczna jest jednak łagodzona przez art. 75a ust. 12 pkt 1 (rachunek wskazany w decyzji) i art. 189b KPA (definicja administracyjnej kary pieniężnej). Poprawka redakcyjna bez zmiany zakresu uprawnień.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli naruszającym przepisy dotyczące przywozu środków ochrony roślin jest osoba z państwa trzeciego, pobiera się od tej osoby kaucję w wysokości odpowiadającej przewidywanej karze pieniężnej.",
+     "akt": "DU/2013/455",
+     "jednostka": "art. 75a ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto w przypadku, o którym mowa w art. 33b ust. 1, przywozi z państw trzecich środki ochrony roślin, podlega opłacie sankcyjnej w wysokości od 200 do 5000 zł.",
+     "akt": "DU/2013/455",
+     "jednostka": "art. 75a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kaucja jest przechowywana na nieoprocentowanym, wyodrębnionym rachunku bankowym wyznaczonego organu.",
+     "akt": "DU/2013/455",
+     "jednostka": "art. 75a ust. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Opłatę sankcyjną nakłada, w drodze decyzji, właściwy ze względu na miejsce przeprowadzania kontroli naczelnik urzędu celno-skarbowego albo organ administracji rządowej upoważniony do wykonywania niektórych zadań organów celnych, którego pracownicy lub funkcjonariusze stwierdzili przywóz z państw trzecich środków ochrony roślin, w przypadku, o którym mowa w art. 33b ust. 1.",
+     "akt": "DU/2013/455",
+     "jednostka": "art. 75a ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kaucja przy przywozie z państw trzecich liczona od „kary pieniężnej”, której ustawa nie przewiduje, i wpłacana na rachunek niewskazanego organu",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 4.6,
+ "koszt_usd": null,
+ "proby": 1
+}

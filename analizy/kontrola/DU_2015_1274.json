@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/1274",
+ "tytul": "Ustawa z dnia 25 czerwca 2015 r. Prawo konsularne",
+ "raport": "analizy/DU_2015_1274.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_1274.md": "1876bdec8d5fc965bc9c437dde236a8ca2e49de08133ae59e418f623b63b40af",
+  "dane/ustawy/2015/2015-1274-prawo-konsularne.md": "db813587d3a0acfeab6e2822a843ccf9ba4e6953c5a8b6d8f2fafee0a1d2a07e",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_1274.json": "d2f74c69d0d07670aa246b46c8e4c75c29770269cb2f9dd757de472ae07694ec"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Rozdział 8 działu III Prawa konsularnego recypuje art. 130 § 1 KPA (art. 90) i art. 130 § 4 KPA (art. 83 ust. 2), ale nie zawiera odpowiednika art. 130 § 2 KPA: po upływie terminu odwoławczego decyzja konsula podlega wykonaniu mimo wniesionego w terminie odwołania. KPA nie zamyka luki, bo art. 3 § 2 pkt 4 KPA wyłącza jego stosowanie do spraw konsularnych. Ustawa przyznaje kompetencję wstrzymania wykonania tylko przy postanowieniach (art. 92 ust. 3), a art. 88 ust. 2 jedynie definiuje organ odwoławczy. Przy unieważnieniu Karty Polaka z urzędu (art. 20 ust. 1 ustawy o Karcie Polaka) posiadacz traci uprawnienia i musi niezwłocznie zwrócić kartę (art. 20 ust. 2), zanim Rada rozpozna odwołanie (art. 21 ust. 2).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przed upływem terminu do wniesienia odwołania decyzja konsula nie podlega wykonaniu, chyba że przepis szczególny stanowi inaczej.",
+     "akt": "DU/2015/1274",
+     "jednostka": "art. 90",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 2. Wniesienie odwołania w terminie wstrzymuje wykonanie decyzji.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 130 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) należących do właściwości polskich przedstawicielstw dyplomatycznych i urzędów konsularnych, o ile przepisy szczególne nie stanowią inaczej.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 3 § 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wniesienie zażalenia nie wstrzymuje wykonania postanowienia, jednakże konsul, który wydał postanowienie, może wstrzymać jego wykonanie, jeżeli uzna to za zasadne.",
+     "akt": "DU/2015/1274",
+     "jednostka": "art. 92 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 1, posiadacz Karty Polaka niezwłocznie zwraca Kartę Polaka konsulowi albo wojewodzie, który ją wydał.",
+     "akt": "DU/2007/1280",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wniesienie odwołania od decyzji konsula nie wstrzymuje jej wykonania",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 42 ust. 2 obie granice terminu spłaty (od miesiąca do trzech miesięcy) liczy od dnia zwrotu kosztów innemu państwu UE, a nie od doręczenia wystąpienia obywatelowi, przy czym ustawa nie nakłada na ministra żadnego terminu wystąpienia do obywatela — w przeciwieństwie do art. 41 ust. 4 (3 miesiące w sytuacji odwrotnej) i art. 40 ust. 2 (termin od dnia udzielenia pomocy). Przy opóźnieniu organu wyznaczenie terminu zgodnego z ustawą jest niemożliwe albo pozostawia obywatelowi iluzoryczny czas na zapłatę, co destabilizuje wymagalność roszczenia i bieg 5-letniego przedawnienia (art. 45 ust. 2 w zw. z ust. 3). Żaden przepis dostępny w dane/ luki nie zamyka.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw zagranicznych występuje do obywatela polskiego o zwrot kosztów pomocy konsularnej, o której mowa w ust. 1, wyznaczając termin tej spłaty. Termin zwrotu nie może być krótszy niż miesiąc i dłuższy niż trzy miesiące od dnia zwrotu przez ministra właściwego do spraw zagranicznych państwu członkowskiemu Unii Europejskiej, o którym mowa w ust. 1, kwoty pomocy finansowej.",
+     "akt": "DU/2015/1274",
+     "jednostka": "art. 42 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw zagranicznych, w terminie 3 miesięcy od dnia uzyskania informacji, o której mowa w ust. 3, występuje do państwa członkowskiego Unii Europejskiej, o którym mowa w ust. 2, o zwrot równowartości kwoty udzielonej pomocy finansowej.",
+     "akt": "DU/2015/1274",
+     "jednostka": "art. 41 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zobowiązanie wynikające z decyzji, o której mowa w ust. 1, przedawnia się z upływem 5 lat, licząc od końca roku kalendarzowego, w którym upłynął termin zwrotu kwoty udzielonej pomocy finansowej.",
+     "akt": "DU/2015/1274",
+     "jednostka": "art. 45 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Termin zwrotu nie może być krótszy niż miesiąc i dłuższy niż trzy miesiące od dnia udzielenia pomocy finansowej.",
+     "akt": "DU/2015/1274",
+     "jednostka": "art. 40 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin zwrotu kosztów pomocy udzielonej przez inne państwo UE może być niemożliwy do wyznaczenia",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale o niskiej wadze. Art. 117 ust. 4 przewiduje bezterminowe „wstrzymanie biegu sprawy” bez określenia sposobu zakończenia postępowania, pouczenia o skutku ani wpływu na termin z art. 58 ust. 1; art. 86 pkt 3 pozwala umorzyć postępowanie tylko na wniosek strony albo gdy stało się bezprzedmiotowe, czego sama niedopłata nie stanowi. Odesłanie do „wysokości ustalonej w sposób określony w ust. 2” jest nieprecyzyjne, bo ustalenie wysokości reguluje ust. 3. To jednak wada porządkowa: strona może dopłacić i kontynuować albo wnieść o umorzenie, więc do poprawy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W razie wzrostu wydatków powyżej wysokości ustalonej w sposób określony w ust. 2 konsul wzywa stronę do wpłacenia różnicy, wyznaczając termin, którego niedochowanie powoduje wstrzymanie biegu sprawy. Z należności wniesionej na pokrycie wydatków przysługuje zwrot tylko części niewydatkowanej.",
+     "akt": "DU/2015/1274",
+     "jednostka": "art. 117 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Konsul załatwia sprawę bez zbędnej zwłoki, jednak niepóźniej niż w terminie trzydziestu dni od dnia wszczęcia postępowania.",
+     "akt": "DU/2015/1274",
+     "jednostka": "art. 58 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) umarzając postępowanie, jeżeli stało się ono bezprzedmiotowe lub wnosi o to strona.",
+     "akt": "DU/2015/1274",
+     "jednostka": "art. 86 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wstrzymanie biegu sprawy z powodu niedopłaty wydatków nie ma zakończenia",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.1,
+ "koszt_usd": null,
+ "proby": 1
+}

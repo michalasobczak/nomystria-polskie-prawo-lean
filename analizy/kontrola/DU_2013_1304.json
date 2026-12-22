@@ -1,0 +1,135 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2013/1304",
+ "tytul": "Ustawa z dnia 27 września 2013 r. o pomocy państwa w nabyciu pierwszego mieszkania przez młodych ludzi",
+ "raport": "analizy/DU_2013_1304.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2013_1304.md": "dccaf17e31d23f912ad3f81b1f5f54fb59ddd217b9c68cb36b983389944c140e",
+  "dane/ustawy/2013/2013-1304-o-pomocy-panstwa-w-nabyciu-pierwszego-mieszkania-przez-mlodych-ludzi.md": "bdd7efa31f2bc5a37417fc90e66f45c000c8fb74d749c7bd601b78ec626a8f10",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2013_1304.json": "6c0e19ec2331b0b8686b4a156e505abbee2dd31e00b8345f131c10f51402a15b"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 20 ust. 3 pkt 1 lit. b obejmuje zwrotem przebudowę (przystosowanie) budynku lub pomieszczenia niemieszkalnego, lecz pkt 2 oraz art. 21 ust. 1 i art. 23 ust. 6 pkt 1 wymagają pozwolenia na budowę albo „zgłoszenia budowy”. Prawo budowlane odróżnia budowę (art. 3 pkt 6) od robót budowlanych obejmujących przebudowę (art. 3 pkt 7 i 7a); część przebudów nie wymaga ani pozwolenia, ani zgłoszenia (art. 29 ust. 4 pkt 1 lit. a), a zmianę sposobu użytkowania dokumentuje odrębne zgłoszenie (art. 71 ust. 2). Ustawa nie definiuje „zgłoszenia budowy” ani nie zrównuje go z innymi zgłoszeniami; art. 26 odsyła do Ordynacji podatkowej tylko w sprawach proceduralnych. Krąg faktur kończy się 30.09.2018 r., więc dziś dotyczy to wąskiego kręgu późnych przystąpień do użytkowania i sporów, ale osoba mająca wyłącznie zgłoszenie zmiany sposobu użytkowania realnie traci zwrot bez obejścia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "b) nadbudową lub rozbudową budynku na cele mieszkalne lub przebudową (przystosowaniem) budynku niemieszkalnego, jego części lub pomieszczenia niemieszkalnego na cele mieszkalne, w wyniku których powstał lokal mieszkalny;",
+     "akt": "DU/2013/1304",
+     "jednostka": "art. 20 ust. 3 pkt 1 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) przedsięwzięcie, o którym mowa w pkt 1, było realizowane na podstawie pozwolenia na budowę wydanego po dniu 1 stycznia 2014 r. albo na podstawie zgłoszenia budowy;",
+     "akt": "DU/2013/1304",
+     "jednostka": "art. 20 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) pozwolenia na budowę albo zgłoszenia budowy;",
+     "akt": "DU/2013/1304",
+     "jednostka": "art. 23 ust. 6 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "6) budowie – należy przez to rozumieć wykonywanie obiektu budowlanego w określonym miejscu, a także odbudowę, rozbudowę, nadbudowę obiektu budowlanego;",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 3 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "7) robotach budowlanych – należy przez to rozumieć budowę, a także prace polegające na przebudowie, montażu, remoncie lub rozbiórce obiektu budowlanego;",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 3 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "a) budynków, których budowa wymaga uzyskania decyzji o pozwoleniu na budowę, oraz budynków mieszkalnych jednorodzinnych, z wyłączeniem przebudowy przegród zewnętrznych oraz elementów konstrukcyjnych,",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 29 ust. 4 pkt 1 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zmiana sposobu użytkowania obiektu budowlanego lub jego części wymaga zgłoszenia organowi administracji architektoniczno-budowlanej.",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 71 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wymóg „zgłoszenia budowy” wyklucza przebudowę i przystosowanie, które ustawa sama obejmuje zwrotem wydatków",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 2 pkt 3 zawęża „lokal mieszkalny” do lokalu w budynku z co najmniej dwoma lokalami, co pozostaje w sprzeczności z art. 2 pkt 4, gdzie dom jednorodzinny to budynek, w którym znajduje się „wyłącznie lokal mieszkalny” (przy podstawieniu definicji pkt 3 dom jednorodzinny musiałby mieć co najmniej dwa lokale). Art. 20 ust. 3 pkt 1 lit. b przyznaje zwrot za przystosowanie budynku niemieszkalnego tylko wtedy, gdy „powstał lokal mieszkalny”, więc przystosowanie całego budynku na jedno mieszkanie (dom jednorodzinny) nie mieści się ani w lit. b, ani w lit. a (przebudowa nie jest budową – Prawo budowlane art. 3 pkt 6 i 7a), mimo że art. 20 ust. 3 pkt 3 przewiduje limit powierzchni także dla „domu jednorodzinnego, o którym mowa w pkt 1”. Ustawa o własności lokali (art. 2 ust. 2) nie zna wymogu dwóch lokali, ale zawężenie pochodzi z samej ustawy i nic go nie usuwa. Jak w Z1, faktury mogły być wystawiane tylko do 30.09.2018 r., co dziś zawęża krąg osób realnie dotkniętych luką.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3) lokal mieszkalny – samodzielny lokal mieszkalny w rozumieniu art. 2 ust. 2 zdanie pierwsze ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2021 r. poz. 1048) znajdujący się w budynku, w skład którego wchodzą co najmniej dwa lokale;",
+     "akt": "DU/2013/1304",
+     "jednostka": "art. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) dom jednorodzinny – budynek wolno stojący albo budynek w zabudowie bliźniaczej, szeregowej lub grupowej, służący zaspokajaniu potrzeb mieszkaniowych, stanowiący konstrukcyjnie samodzielną całość, w którym znajduje się wyłącznie lokal mieszkalny;",
+     "akt": "DU/2013/1304",
+     "jednostka": "art. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "b) nadbudową lub rozbudową budynku na cele mieszkalne lub przebudową (przystosowaniem) budynku niemieszkalnego, jego części lub pomieszczenia niemieszkalnego na cele mieszkalne, w wyniku których powstał lokal mieszkalny;",
+     "akt": "DU/2013/1304",
+     "jednostka": "art. 20 ust. 3 pkt 1 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) powierzchnia użytkowa lokalu mieszkalnego albo domu jednorodzinnego, o których mowa w pkt 1, nie przekracza odpowiednio:",
+     "akt": "DU/2013/1304",
+     "jednostka": "art. 20 ust. 3 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Samodzielnym lokalem mieszkalnym, w rozumieniu ustawy, jest wydzielona trwałymi ścianami w obrębie budynku izba lub zespół izb przeznaczonych na stały pobyt ludzi, które wraz z pomieszczeniami pomocniczymi służą zaspokajaniu ich potrzeb mieszkaniowych.",
+     "akt": "DU/1994/388",
+     "jednostka": "art. 2 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "7a) przebudowie – należy przez to rozumieć wykonywanie robót budowlanych, w wyniku których następuje zmiana parametrów użytkowych lub technicznych istniejącego obiektu budowlanego, z wyjątkiem charakterystycznych parametrów, jak: kubatura, powierzchnia zabudowy, wysokość, długość, szerokość bądź liczba kondygnacji;",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 3 pkt 7a",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Definicja „lokalu mieszkalnego” (co najmniej dwa lokale w budynku) wyklucza przystosowanie całego budynku niemieszkalnego na dom jednorodzinny i jest niespójna z definicją domu jednorodzinnego",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 5.6,
+ "koszt_usd": null,
+ "proby": 1
+}

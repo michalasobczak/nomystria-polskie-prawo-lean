@@ -1,0 +1,187 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2011/814",
+ "tytul": "Ustawa z dnia 15 kwietnia 2011 r. o systemie informacji oświatowej",
+ "raport": "analizy/DU_2011_814.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2011_814.md": "a49de4a10c11915a1117617eeb8cd74bccca6887b2d12b6c131f526736d18ecc",
+  "dane/ustawy/2011/2011-0814-o-systemie-informacji-oswiatowej.md": "5a33a9df5443d6ca113823cfece167020298fdb5f2aba55afcb8cb4685429b0b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2011_814.json": "c744ee5692943900ae3ee23e364f63e1f3526f93a92a355cc5896786518f3ba1"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK. Art. 92 ust. 2 nie wskazuje podmiotu ustalającego szkołę ani skutku upływu 2 tygodni, a ust. 3 adresuje obowiązek do szkoły, do której uczeń nie uczęszcza — która po likwidacji nie istnieje. Art. 42 pkt 3 i art. 46 uzależniają przekazanie danych przez nową szkołę od zamknięcia wpisu przez starą, a art. 30 ust. 1, art. 91 ust. 1 i art. 100 ust. 1 działają tylko wobec istniejącej szkoły. KPA (art. 1 pkt 1) i PPSA (art. 3 § 2 pkt 4) nie mają tu zastosowania. Żaden podmiot nie ma ustawowej podstawy, by zamknąć wpis, więc dane o uczęszczaniu (art. 66a, art. 66b, podział kwoty potrzeb oświatowych) pozostają sprzeczne. Waga średnia: jednostkowe przypadki likwidacji, ale realna strata dla ucznia i formalna blokada dla nowej szkoły.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Ustalenie szkoły, do której uczeń uczęszcza, następuje w terminie 2 tygodni od dnia otrzymania komunikatu, o którym mowa w ust. 1.",
+     "akt": "DU/2011/814",
+     "jednostka": "art. 92 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Szkoła, do której uczeń nie uczęszcza, przekazuje tę informację do bazy danych SIO.",
+     "akt": "DU/2011/814",
+     "jednostka": "art. 92 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "dane w związku z nauką ucznia – szkoła albo kolegium pracowników służb społecznych, do którego uczeń uczęszcza",
+     "akt": "DU/2011/814",
+     "jednostka": "art. 42 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "następuje po przekazaniu do bazy danych SIO przez odpowiednio przedszkole, inną formę wychowania przedszkolnego, szkołę lub kolegium pracowników służb społecznych, do których uczeń dotychczas uczęszczał, informacji o dacie zakończenia uczęszczania do przedszkola, oddziału przedszkolnego zorganizowanego w szkole podstawowej lub innej formy wychowania przedszkolnego lub zakończenia nauki w szkole lub kolegium pracowników służb społecznych",
+     "akt": "DU/2011/814",
+     "jednostka": "art. 46",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 92 nie wskazuje, kto ustala szkołę ucznia, i nie ma trybu, gdy dotychczasowa szkoła nie działa lub nie istnieje",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK, ale waga niska. Art. 50 ust. 1 pkt 2 każe sporządzać zestawienia dla szkół i placówek prowadzonych przez ministrów, jednak ust. 2 udostępnia tylko zestawienia z ust. 1 pkt 1 i tylko jednostkom samorządu terytorialnego, a ust. 3 nakłada obowiązek potwierdzenia w terminie 30 dni tylko na JST. Tymczasem ust. 4–7 oraz art. 68 ust. 4 pkt 6 zakładają udział ministra prowadzącego, któremu zestawienia nigdy nie udostępniono — „ponowne” udostępnienie z ust. 7 nie ma pierwszego odpowiednika. To wewnętrzna niespójność tekstu (uzupełnienie procedury albo skreślenie wzmianek o ministrze), bez bezpośredniej straty prawa czy pieniędzy. Brak innego przepisu nakazującego ministrom potwierdzanie. Do poprawienia przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) zestawienia zawierające dane dotyczące liczby uczniów i liczby etatów nauczycieli w szkołach i placówkach oświatowych prowadzonych przez ministrów.",
+     "akt": "DU/2011/814",
+     "jednostka": "art. 50 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zestawienia, o których mowa w ust. 1 pkt 1, są udostępniane w bazie danych SIO jednostkom samorządu terytorialnego.",
+     "akt": "DU/2011/814",
+     "jednostka": "art. 50 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jednostki samorządu terytorialnego, w terminie 30 dni od dnia udostępnienia w bazie danych SIO zestawień, o których mowa w ust. 1 pkt 1, potwierdzają prawdziwość danych zawartych w zestawieniach.",
+     "akt": "DU/2011/814",
+     "jednostka": "art. 50 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 6 pkt 2, zestawienie, o którym mowa w ust. 1, jest ponownie udostępniane w bazie danych SIO w celu potwierdzenia odpowiednio przez jednostkę samorządu terytorialnego albo ministra prowadzącego szkołę lub placówkę oświatową prawdziwości danych.",
+     "akt": "DU/2011/814",
+     "jednostka": "art. 50 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 50 ust. 4–7 zakładają, że ministrowie potwierdzają zestawienia, ale ust. 2–3 nie udostępniają im zestawień i nie nakładają takiego obowiązku",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK, waga niska. Art. 36 ust. 1 pkt 1–4 powierza dyrektorowi aktualizację części danych RSPO (w tym własnego imienia i nazwiska), ale termin 7 dni z ust. 2 i 3 dotyczy tylko organu prowadzącego i podmiotu zobowiązanego do RSPO. Ogólny termin z art. 30 ust. 1 nie obejmuje RSPO, bo art. 4 ust. 1 pkt 1 i 2 wyraźnie odróżnia RSPO od pozostałych zbiorów, a delegacja art. 31 ust. 1 nie sięga danych z art. 7. Bez terminu nie wiadomo, kiedy zaniechanie narusza obowiązek zagrożony karą z art. 100 ust. 1 (w świetle art. 42 ust. 1 Konstytucji), a art. 73 ust. 4 uzależnia blokadę dostępu dotychczasowego dyrektora od przekazania danych do RSPO. Skutek: okresowo nieaktualny jawny rejestr (art. 51 ust. 1) i dane na mLegitymacjach (art. 66d, art. 66e) — luka redakcyjna do poprawy przy okazji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "– przekazuje dyrektor szkoły, placówki oświatowej lub zespołu szkół i placówek oświatowych.",
+     "akt": "DU/2011/814",
+     "jednostka": "art. 36 ust. 1 część końcowa",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) dane dotyczące imienia i nazwiska dyrektora szkoły, placówki oświatowej lub zespołu szkół i placówek oświatowych, o których mowa w art. 7 ust. 1 pkt 26 i ust. 1a pkt 6,",
+     "akt": "DU/2011/814",
+     "jednostka": "art. 36 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku publicznej szkoły lub placówki oświatowej prowadzonej przez jednostkę samorządu terytorialnego oraz ministra, organ prowadzący przekazuje do RSPO aktualne dane w terminie 7 dni od dnia zmiany.",
+     "akt": "DU/2011/814",
+     "jednostka": "art. 36 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) zbiór danych o szkołach i placówkach oświatowych oraz ich zespołach – Rejestr Szkół i Placówek Oświatowych, zwany dalej „RSPO”; 2) zbiory innych niż objęte RSPO danych o szkołach i placówkach oświatowych, zwane dalej „zbiorami danych szkół i placówek oświatowych”;",
+     "akt": "DU/2011/814",
+     "jednostka": "art. 4 ust. 1 pkt 1–2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dyrektor nie ma terminu na aktualizację danych w RSPO, które przekazuje sam",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "NIEROZSTRZYGNIETE",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "NIEROZSTRZYGNIETE. Art. 44a ust. 1 uzależnia przekazanie danych o kształceniu specjalnym od pozytywnej weryfikacji z danymi poradni z art. 8 pkt 2 lit. e, a ust. 2 pkt 2 wymaga podania numeru REGON poradni, która wydała orzeczenie; dane te przekazują tylko poradnie (art. 40 ust. 2). Jeśli kurator oświaty wydałby orzeczenie reformatoryjnie w odwołaniu (art. 127 ust. 12 Prawa oświatowego), weryfikacja byłaby zawsze negatywna, a art. 44a ust. 5 nakazywałby szkole czynność niewykonalną. Czy jednak do tego odwołania stosuje się KPA — w tym art. 138 § 1 pkt 2 (orzekanie co do istoty) — i czy kuratorzy w praktyce orzekają reformatoryjnie, zależy od rozporządzenia do art. 127 ust. 18 Prawa oświatowego oraz od orzecznictwa, których nie ma w korpusie.",
+   "uwaga_do_kontroli": "Uzasadnienie przyjmuje za pewnik stosowanie KPA i reformatoryjność orzeczeń kuratora oświaty, co w dostępnym korpusie nie jest przesądzone — Prawo oświatowe nie zawiera odesłania do KPA w okolicach art. 127, a rozporządzenie o trybie odwoławczym ligger poza korpusem.",
+   "do_sprawdzenia": "Rozporządzenie wykonawcze do art. 127 ust. 18 ustawy – Prawo oświatowe (tryb postępowania odwoławczego od orzeczeń zespołów orzekających): czy stosuje się do niego KPA, w tym art. 138 § 1 pkt 2 (orzekanie reformatoryjne); orzecznictwo sądów administracyjnych co do charakteru prawnego orzeczeń zespołów orzekających i orzeczeń kuratora oświaty; funkcjonalność SIO dla orzeczeń wydanych przez kuratora; dane kuratoriów oświaty o liczbie orzeczeń reformatoryjnych.",
+   "cytaty": [
+    {
+     "tekst": "oraz po pozytywnej weryfikacji danych dziedzinowych, o których mowa w art. 12, z danymi dziedzinowymi, o których mowa w art. 8 pkt 2 lit. e.",
+     "akt": "DU/2011/814",
+     "jednostka": "art. 44a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "numer identyfikacyjny REGON poradni, która wydała opinię lub orzeczenie, o których mowa w pkt 1.",
+     "akt": "DU/2011/814",
+     "jednostka": "art. 44a ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "e) numer i data wydania opinii o potrzebie wczesnego wspomagania rozwoju, orzeczenia o potrzebie zajęć rewalidacyjno-wychowawczych oraz orzeczenia o potrzebie kształcenia specjalnego, wraz z informacją, czy opinia lub orzeczenie zostało wydane dziecku do 3 roku życia, dziecku w wieku, o którym mowa w art. 31 ust. 1 ustawy – Prawo oświatowe, w tym objętemu rocznemu obowiązkowemu przygotowaniu przedszkolnemu, oraz uczniowi, według typu szkoły i klasy, do której uczeń uczęszcza, oraz informacją o rodzaju niepełnosprawności, a w przypadku niepełnosprawności sprzężonych – współwystępujących niepełnosprawności, niedostosowaniu społecznym lub zagrożeniu niedostosowaniem społecznym,",
+     "akt": "DU/2011/814",
+     "jednostka": "art. 8 pkt 2 lit. e",
+     "zgodny": false
+    },
+    {
+     "tekst": "Od orzeczeń, o których mowa w ust. 10, rodzice dziecka mogą złożyć w terminie 14 dni od dnia otrzymania orzeczenia odwołanie do kuratora oświaty.",
+     "akt": "DU/2017/59",
+     "jednostka": "art. 127 ust. 12",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Weryfikacja z art. 44a nie obejmuje orzeczeń wydanych przez kuratora oświaty po rozpatrzeniu odwołania",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 6.6,
+ "koszt_usd": null,
+ "proby": 1
+}

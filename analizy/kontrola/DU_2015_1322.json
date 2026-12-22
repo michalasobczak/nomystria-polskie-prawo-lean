@@ -1,0 +1,99 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/1322",
+ "tytul": "Ustawa z dnia 10 lipca 2015 r. o Agencji Mienia Wojskowego",
+ "raport": "analizy/DU_2015_1322.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_1322.md": "138e9df2f8199f10a401605a609cdd0c0f6dc44069e119d9146c97a929f7eeaa",
+  "dane/ustawy/2015/2015-1322-o-agencji-mienia-wojskowego.md": "d283699bbd55f92602ce2e578f63ef09f69999b9df5ab3a8b2c872467a3f4de3",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_1322.json": "3693ff060de3a0e7558a976c327529bd2764add2a2813695b04899bc4aba5f1e"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 11 ust. 2 ustanawia 3-letnią kadencję Prezesa, lecz art. 11 ust. 3 jako przyczyny wygaśnięcia powołania wymienia wyłącznie śmierć, rezygnację i odwołanie, a art. 11 ust. 4 dopuszcza pełniącego obowiązki tylko „z przyczyn określonych w ust. 3”. Z art. 68 § 1[1] Kodeksu pracy wynika, że stosunek pracy z powołania na czas określony wygasa z upływem tego okresu, więc po 3 latach Agencja zostaje bez organu kierującego (art. 12 ust. 1), wydającego decyzje (art. 17 ust. 3) i będącego organem wyższego stopnia (art. 17 ust. 4). Analogiczna luka w art. 19 ust. 5–6a dotyczy Rady Nadzorczej. Inne ustawy o identycznej konstrukcji zawierają regułę ciągłości (art. 6 ust. 6 ustawy o NAWA, art. 109 ust. 2a prawa atomowego), więc jej brak w ustawie o AMW to luka, nie świadomy wybór. Kurator z art. 42 § 1 KC nie przejmuje kompetencji administracyjnych organu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kadencja Prezesa Agencji trwa 3 lata.",
+     "akt": "DU/2015/1322",
+     "jednostka": "art. 11 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po wygaśnięciu powołania Prezesa Agencji z przyczyn określonych w ust. 3 wskazany przez Ministra Obrony Narodowej zastępca Prezesa Agencji pełni obowiązki Prezesa Agencji do czasu objęcia obowiązków przez nowego Prezesa Agencji.",
+     "akt": "DU/2015/1322",
+     "jednostka": "art. 11 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Stosunek pracy, o którym mowa w § 1, nawiązuje się na czas nieokreślony, a jeżeli na podstawie przepisów szczególnych pracownik został powołany na czas określony, stosunek pracy nawiązuje się na okres objęty powołaniem.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 68 § 1[1]",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po upływie kadencji Dyrektor pełni obowiązki do dnia powołania jego następcy.",
+     "akt": "DU/2017/1530",
+     "jednostka": "art. 6 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak reguły na wypadek upływu kadencji Prezesa Agencji (i Rady Nadzorczej)",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 96 ust. 2 stanowi tylko, że przy niezawarciu umowy darowizny w 2 miesiące nieruchomość „podlega przekazaniu do Ministra Obrony Narodowej”, nie wskazując podmiotu przekazującego, formy, terminu ani tytułu władania — a minister jako organ nie może mieć trwałego zarządu (art. 43 ust. 1 i art. 44 ust. 2 ustawy o gospodarce nieruchomościami). Dla analogicznej sytuacji art. 98 ust. 7 wprost nakazuje wojewodzie przekazanie do zasobu Agencji, co pokazuje, że ustawodawca potrafił uregulować ten sam przypadek. Przez odesłania w art. 97 i art. 100 luka obejmuje też użytkowanie wieczyste na rzecz instytucji służb ruchu lotniczego oraz lądowiska. Wykładnia celowościowa może sugerować zasób Agencji, ale tekst tego nie rozstrzyga, a w okresie przejściowym lotnisko pozostaje bez zarządcy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli strony nie zawarły w tym terminie umowy darowizny, nieruchomość podlega przekazaniu do Ministra Obrony Narodowej. O sposobie zagospodarowania nieruchomości decyduje Minister Obrony Narodowej w porozumieniu z ministrem właściwym do spraw transportu.",
+     "akt": "DU/2015/1322",
+     "jednostka": "art. 96 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nieruchomości, o których mowa w ust. 5 i 6, podlegają przekazaniu przez wojewodę do zasobu nieruchomości Skarbu Państwa, którym gospodaruje Agencja.",
+     "akt": "DU/2015/1322",
+     "jednostka": "art. 98 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z wnioskiem o ustanowienie trwałego zarządu występuje jednostka organizacyjna.",
+     "akt": "DU/1997/741",
+     "jednostka": "art. 44 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niedookreślony skutek niezawarcia umowy darowizny lotniska wojskowego",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.9,
+ "koszt_usd": null,
+ "proby": 1
+}

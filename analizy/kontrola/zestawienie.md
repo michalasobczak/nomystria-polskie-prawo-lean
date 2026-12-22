@@ -2,32 +2,32 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 530. Ocenione problemy: 2047.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1977.
+- Ustawy z wynikiem: 540. Ocenione problemy: 2076.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2003.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1146 | 56% |
-| drobna | 821 | 40% |
-| sprawdzić poza korpusem | 31 | 2% |
+| rozpatrzyć | 1162 | 56% |
+| drobna | 832 | 40% |
+| sprawdzić poza korpusem | 33 | 2% |
 | odrzucić | 49 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 329 | 1363 | 708 (52%) | 606 (44%) | 16 (1%) | 33 (2%) |
+| Claude Opus 5.6 | 331 | 1368 | 710 (52%) | 608 (44%) | 17 (1%) | 33 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 184 | 616 | 395 (64%) | 200 (32%) | 11 (2%) | 10 (2%) |
+| Mistral Large 4 | 192 | 640 | 409 (64%) | 209 (33%) | 12 (2%) | 10 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1145 |
-| mala waga | 683 |
+| realny skutek | 1161 |
+| mala waga | 694 |
 | rozwiazuje wykladnia | 145 |
-| zalezy od innego aktu | 31 |
+| zalezy od innego aktu | 33 |
 | pokryte innym przepisem | 22 |
 | bledne odczytanie | 9 |
 | przepis wygasly | 7 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1004 |
-| powierzchowna | 788 |
-| nietrafna | 255 |
+| trafna | 1028 |
+| powierzchowna | 792 |
+| nietrafna | 256 |
 
-## Problemy do rozpatrzenia (1146)
+## Problemy do rozpatrzenia (1162)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -60,7 +60,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | wysoka | [DU/2016/2073](DU_2016_2073.md) Z1 | Brak terminu i trybu zastępczego dla ślubowania sędziego Trybunału |
 | wysoka | [DU/2016/961](DU_2016_961.md) Z1 | Mechanizm prosumenta wirtualnego z art. 6g nie działa dla elektrowni przyłączonej do sieci przesyłowej |
 | wysoka | [DU/2016/862](DU_2016_862.md) Z1 | Dane nieletnich, wobec których środek wychowawczy ustał z mocy prawa po 18. roku życia, nigdy nie są usuwane z Rejestru |
+| wysoka | [DU/2015/1926](DU_2015_1926.md) Z1 | Pozwolenie na obrót jednocześnie „wygasa” i podlega „zmianie” po decyzji Komisji o niezatwierdzeniu substancji czynnej |
 | wysoka | [DU/2015/1485](DU_2015_1485.md) Z1 | Zarządzenie zastępcze wojewody o zakazie zgromadzenia nie ma trybu publikacji, doręczenia ani odwołania |
+| wysoka | [DU/2015/1322](DU_2015_1322.md) Z1 | Brak reguły na wypadek upływu kadencji Prezesa Agencji (i Rady Nadzorczej) |
+| wysoka | [DU/2015/1274](DU_2015_1274.md) Z1 | Wniesienie odwołania od decyzji konsula nie wstrzymuje jej wykonania |
 | wysoka | [DU/2011/1038](DU_2011_1038.md) Z1 | Brak środka zaskarżenia od orzeczeń Naczelnego Sądu wydanych w pierwszej instancji |
 | wysoka | [DU/2011/696](DU_2011_696.md) Z1 | Umorzenie postępowania kontynuacyjnego zależy od zwłoki organu, a nie wnioskodawcy |
 | wysoka | [DU/2008/1570](DU_2008_1570.md) Z3 | Przymusowa hospitalizacja, izolacja lub kwarantanna na podstawie art. 35 bez decyzji, bez limitu czasu i bez kontroli sądowej |
@@ -427,6 +430,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2016/64](DU_2016_64.md) Z2 | Brak terminu na opinię Rady Interesariuszy w procedurze z terminem dla ministra |
 | średnia | [DU/2016/64](DU_2016_64.md) Z5 | Oświadczenie składane pod rygorem odpowiedzialności karnej dotyczy innego wniosku niż wniosek o wpis na listę |
 | średnia | [DU/2016/64](DU_2016_64.md) Z6 | Kwartalna opłata instytucji certyfikującej bez terminu płatności i bez wskazania organu |
+| średnia | [DU/2015/1926](DU_2015_1926.md) Z3 | Zakaz stosowania produktów fumigacyjnych przez osoby bez szkolenia nie ma sankcji i odsyła do warunku niewykonalnego dla użytkownika |
 | średnia | [DU/2015/1925](DU_2015_1925.md) Z2 | Zwrot „nienależnego wsparcia” obejmuje całą przyznaną kwotę, choć nienależna jest tylko część wypłacona po zdarzeniu |
 | średnia | [DU/2015/1916](DU_2015_1916.md) Z1 | Dodatkowa opłata nie ma ustalonej wysokości, gdy podmiot skoryguje informację po kontroli celno-skarbowej |
 | średnia | [DU/2015/1916](DU_2015_1916.md) Z2 | Ustawa nie określa formy przyznania i odmowy dofinansowania szkolenia specjalizacyjnego ani zasad rozliczenia |
@@ -446,6 +450,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2015/1358](DU_2015_1358.md) Z2 | Nieokreślone odsetki od niezrefundowanej dotacji w art. 21 ust. 6 |
 | średnia | [DU/2015/1348](DU_2015_1348.md) Z1 | Brak zastępstwa Rzecznika w razie wakatu lub niemożności pełnienia funkcji |
 | średnia | [DU/2015/1348](DU_2015_1348.md) Z2 | Fikcja uznania reklamacji (art. 8) zależy od przedłużenia terminu, dla którego ustawa nie określa terminu ani sposobu zachowania |
+| średnia | [DU/2015/1322](DU_2015_1322.md) Z2 | Niedookreślony skutek niezawarcia umowy darowizny lotniska wojskowego |
+| średnia | [DU/2015/1274](DU_2015_1274.md) Z2 | Termin zwrotu kosztów pomocy udzielonej przez inne państwo UE może być niemożliwy do wyznaczenia |
 | średnia | [DU/2015/1272](DU_2015_1272.md) Z1 | Dwie przeciwstawne reguły kolizyjne między reżimem art. 5–12 a reżimem art. 12a–12k |
 | średnia | [DU/2015/1272](DU_2015_1272.md) Z2 | Obowiązek wstrzymania się kończy się, zanim decyzja o sprzeciwie musi zostać doręczona |
 | średnia | [DU/2015/1272](DU_2015_1272.md) Z3 | Naruszenie obowiązku wstrzymania się nie ma określonego skutku |
@@ -460,6 +466,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2015/1223](DU_2015_1223.md) Z2 | Brak konsekwencji niewykonania obowiązku kompensacji przez operatora CORSIA i niezłożenia raportu o anulowaniu jednostek |
 | średnia | [DU/2015/1087](DU_2015_1087.md) Z1 | Zarodki przechodzą do dawstwa z mocy ustawy, ale nie można ich przenieść bez zgody dawców, której nie da się uzyskać |
 | średnia | [DU/2015/1087](DU_2015_1087.md) Z2 | Nie wiadomo, kogo dotyczy administracyjna kara pieniężna z art. 90 ani jakiego obowiązku |
+| średnia | [DU/2015/881](DU_2015_881.md) Z1 | Kary za sprzedaż gazów F i za brak ewidencji nabywców odsyłają do wymogów, których art. 13a nie zawiera |
+| średnia | [DU/2015/881](DU_2015_881.md) Z2 | Brak reguły ciągłości działania Komitetu Odwoławczego po upływie kadencji |
 | średnia | [DU/2015/478](DU_2015_478.md) Z3 | Kara pieniężna za niedokonanie rozliczenia prosumenta (art. 168 pkt 6a) nie ma określonej wysokości |
 | średnia | [DU/2015/397](DU_2015_397.md) Z2 | Brak trybu wezwania znalazcy nieznanego lub nieosiągalnego, przez co nie wiadomo, kiedy powiat staje się właścicielem rzeczy |
 | średnia | [DU/2015/378](DU_2015_378.md) Z1 | Pozostawienie sprzeciwu bez rozpatrzenia nie podlega kontroli sądowej i nie poprzedza go wezwanie do uzupełnienia |
@@ -476,6 +484,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2015/21](DU_2015_21.md) Z2 | Wniosek o ponowne rozpatrzenie sprawy nie ma organu ani terminu i nie obejmuje zmiany środków |
 | średnia | [DU/2015/21](DU_2015_21.md) Z3 | Ochrona wygasa w trakcie rozpatrywania wniosku o jej przedłużenie |
 | średnia | [DU/2015/21](DU_2015_21.md) Z4 | Uchylenie środków wobec pokrzywdzonego lub świadka automatycznie odbiera ochronę osobie najbliższej, niezależnie od zagrożenia |
+| średnia | [DU/2014/1822](DU_2014_1822.md) Z1 | Rodzina zmarłego nie może się odwołać od orzeczenia o braku związku śmierci ze służbą ani od orzeczenia dotyczącego byłego funkcjonariusza, emeryta, rencisty lub osoby pomagającej służbom |
+| średnia | [DU/2014/1822](DU_2014_1822.md) Z2 | Odroczenie orzekania z powodu ciąży kończy się z „urlopem macierzyńskim”, który nie przysługuje części osób badanych |
 | średnia | [DU/2014/1741](DU_2014_1741.md) Z1 | Protokół zgonu żołnierza ma sporządzać organ, którego obecne prawo nie przewiduje |
 | średnia | [DU/2014/1741](DU_2014_1741.md) Z2 | Nie wiadomo, w jakiej formie kierownik USC odmawia ślubu w miejscu lub terminie wskazanym przez nupturientów ani jak tę odmowę zaskarżyć |
 | średnia | [DU/2014/1741](DU_2014_1741.md) Z3 | Mąż matki dostaje zawiadomienie o transkrypcji aktu urodzenia z innym ojcem tylko wtedy, gdy wniosek złożyła matka |
@@ -492,6 +502,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2014/915](DU_2014_915.md) Z1 | Okres recydywy w art. 6 ust. 2 liczony od pierwszego w ogóle stwierdzenia naruszenia i niejasny sposób liczenia naruszeń |
 | średnia | [DU/2014/616](DU_2014_616.md) Z1 | Dwa różne organy właściwe do wydania tej samej decyzji z art. 14 w sprawach Straży Marszałkowskiej |
 | średnia | [DU/2014/616](DU_2014_616.md) Z3 | Wyłączenia z art. 7 ust. 1 adresowane tylko do funkcjonariusza, choć obejmują przypadek jego śmierci |
+| średnia | [DU/2014/498](DU_2014_498.md) Z1 | Odmowa ujawnienia zbiórki zależy od tego, kiedy minister opublikuje sprawozdanie, a na publikację nie ma terminu |
+| średnia | [DU/2014/498](DU_2014_498.md) Z3 | Tryb zmiany zgłoszenia (art. 12) nie określa, od kiedy zmiana jest skuteczna, i nie daje podstawy do odmowy ujawnienia zmiany celu niezgodnej z art. 12 ust. 2 |
 | średnia | [DU/2014/295](DU_2014_295.md) Z1 | Brak uprawnień z art. 9 ust. 1 pkt 5, gdy koordynatora operacji kilku służb wyznacza minister |
 | średnia | [DU/2014/169](DU_2014_169.md) Z2 | Brak koordynacji między obniżeniem podstawy emerytury z art. 6 a wyłączeniem art. 25 ust. 1b FUS dla osób urodzonych w 1953 r. (art. 194i–194j FUS) |
 | średnia | [DU/2014/40](DU_2014_40.md) Z1 | Procedura „wskazania osoby” przy odmowie zatwierdzenia przeniesienia praw do działki nie ma zakończenia |
@@ -503,6 +515,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2013/1635](DU_2013_1635.md) Z1 | Tryb epidemiczny szkolenia operatorów nie określa, kto wydaje certyfikat, od kiedy liczyć utratę jego ważności i co z niej wynika |
 | średnia | [DU/2013/1635](DU_2013_1635.md) Z2 | Numery włączone do systemu na podstawie art. 3 ust. 3 i art. 5 nie mają ustawowej drogi do centrum ani danych o lokalizacji |
 | średnia | [DU/2013/1635](DU_2013_1635.md) Z3 | Zakres kary z art. 21 ust. 1 nie pokrywa się z obowiązkiem, do którego odsyła art. 21 ust. 8 |
+| średnia | [DU/2013/1304](DU_2013_1304.md) Z1 | Wymóg „zgłoszenia budowy” wyklucza przebudowę i przystosowanie, które ustawa sama obejmuje zwrotem wydatków |
+| średnia | [DU/2013/1304](DU_2013_1304.md) Z2 | Definicja „lokalu mieszkalnego” (co najmniej dwa lokale w budynku) wyklucza przystosowanie całego budynku niemieszkalnego na dom jednorodzinny i jest niespójna z definicją domu jednorodzinnego |
 | średnia | [DU/2013/1291](DU_2013_1291.md) Z1 | Limity wydatków skończyły się w 2022 r., a odsyłają do nich przepisy o kolejce wniosków i o mechanizmie korygującym |
 | średnia | [DU/2013/1291](DU_2013_1291.md) Z3 | Dysponent Funduszu nie ma terminu na przyznanie limitu, więc procedura może utknąć bez rozstrzygnięcia |
 | średnia | [DU/2013/1289](DU_2013_1289.md) Z2 | Brak terminu i reguły oprocentowania przy zwrocie należności z art. 2 pkt 4–6, mimo że art. 80 i 81 odsyłają do art. 82 |
@@ -510,6 +524,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2013/888](DU_2013_888.md) Z2 | Załącznik nr 2 ust. 7 przewiduje potrójną stawkę opłaty, której art. 40h ust. 2b i art. 34 ust. 2d nie przewidują |
 | średnia | [DU/2013/628](DU_2013_628.md) Z1 | Straż Marszałkowska ma uzyskać dopuszczenie w trybie ustawy, która jej nie dotyczy |
 | średnia | [DU/2013/628](DU_2013_628.md) Z3 | Notatka dowódcy pododdziału zwartego trafia do niego samego, gdy to on wydał zgodę |
+| średnia | [DU/2013/455](DU_2013_455.md) Z2 | Prawo do ponownego badania żywności lub paszy nie ma terminu ani momentu złożenia wniosku |
 | średnia | [DU/2013/403](DU_2013_403.md) Z1 | Wierzyciel z umowy bez terminu zapłaty nie ma rekompensaty za koszty odzyskiwania należności |
 | średnia | [DU/2013/403](DU_2013_403.md) Z2 | Prawo odstąpienia od umowy z art. 7 ust. 3a może nie przysługiwać MŚP wobec dużego dłużnika |
 | średnia | [DU/2013/21](DU_2013_21.md) Z1 | Po wygaśnięciu, uchyleniu lub stwierdzeniu nieważności zezwolenia obowiązek usunięcia odpadów nie ma terminu ani organu, który by go skonkretyzował |
@@ -553,6 +568,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2011/887](DU_2011_887.md) Z1 | Pełnoletni wychowanek RPOT traci zaliczenie okresu pobytu do pomocy dla osób usamodzielnianych |
 | średnia | [DU/2011/887](DU_2011_887.md) Z4 | Art. 86 ust. 2 waloryzuje „kwoty” z art. 54, 62 i 75, które nie zawierają żadnych kwot |
 | średnia | [DU/2011/887](DU_2011_887.md) Z5 | Odmowa zawarcia umowy z rodziną uprawnioną z art. 54 ust. 1 przy wyczerpanym limicie nie ma formy ani trybu |
+| średnia | [DU/2011/814](DU_2011_814.md) Z1 | Art. 92 nie wskazuje, kto ustala szkołę ucznia, i nie ma trybu, gdy dotychczasowa szkoła nie działa lub nie istnieje |
 | średnia | [DU/2011/789](DU_2011_789.md) Z1 | Zakaz obrotu nieruchomościami publicznymi objętymi wnioskiem nie ma terminu końcowego |
 | średnia | [DU/2011/789](DU_2011_789.md) Z2 | Odszkodowanie za wygaśnięcie najmu i dzierżawy nie ma wskazanego zobowiązanego ani trybu ustalenia |
 | średnia | [DU/2011/714](DU_2011_714.md) Z1 | Wybór uzupełniający członka Rady spośród sędziów odsyła wprost do procedury przewidzianej wyłącznie dla wyboru piętnastu członków |
