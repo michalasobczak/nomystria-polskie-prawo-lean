@@ -1,0 +1,64 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2025/1810",
+ "tytul": "Ustawa z dnia 21 listopada 2025 r. o ustanowieniu \"Programu modernizacji Policji, Straży Granicznej, Państwowej Straży Pożarnej i Służby Ochrony Państwa w latach 2026-2029\"",
+ "raport": "analizy/DU_2025_1810.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2025_1810.md": "e4b905e15592c3e18a059c9f82d50da69b7c1444e64cb88fb9b3df1e658a2b63",
+  "dane/ustawy/2025/2025-1810-o-ustanowieniu-programu-modernizacji-policji-strazy-granicznej-panstwowej-strazy.md": "ba4a4ba6fd5547612b7442044ae66d7458ab3913473c6d828d086d4526bcf366",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2025_1810.json": "6352087268cfe34d215a9e0649911663228b82330811c430832c629d13f5555f"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "Ustawa o finansach publicznych (DU/2009/1240), art. 50 ust. 1a",
+   "uzasadnienie": "Usterka jest prawdziwa, ale tylko redakcyjna. Art. 4 ust. 1 i art. 7 ust. 1 używają słów „na realizację Programu” dla różnych kwot i okresów: 13 mld zł do 2029 r. i 16,684 mld zł do 2035 r. Wykładnia usuwa wątpliwość: art. 7 ust. 1 i 3 mówi o skutku finansowym ustawy, a art. 50 ust. 1a ustawy o finansach publicznych każe określić limit na 10 lat. Kwota na 2030 r. (578 mln zł) jest bliska kosztowi dodatkowych etatów w 2029 r. (560,471 mln zł, załącznik nr 2), co wskazuje na dalsze koszty tych etatów. Zarzut braku kryterium dla ministra jest więc przesadzony. Limit jest pułapem, nie podstawą roszczeń formacji. Nikt nie traci prawa ani pieniędzy. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Ogólna kwota wydatków na realizację Programu wyniesie 13 000 000 tys. zł, z tego w:",
+     "akt": "DU/2025/1810",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Maksymalny limit wydatków z budżetu państwa na realizację Programu, będących skutkiem finansowym ustawy wynosi 16 684 000 tys. zł, z tego w:",
+     "akt": "DU/2025/1810",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "minister wprowadza mechanizm korygujący polegający na zmniejszeniu wydatków budżetu państwa będących skutkiem finansowym ustawy.",
+     "akt": "DU/2025/1810",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "określa się w treści projektu maksymalny limit tych wydatków wyrażony kwotowo, na okres 10 lat budżetowych wykonywania ustawy",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 50 ust. 1a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Limit z art. 7 ust. 1 obejmuje „wydatki na realizację Programu” w latach 2030–2035, choć Program kończy się w 2029 r. i według art. 4 ust. 1 kosztuje 13 mld zł",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.2,
+ "koszt_usd": 0.172,
+ "proby": 1
+}

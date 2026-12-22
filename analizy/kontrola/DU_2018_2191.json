@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2018/2191",
+ "tytul": "Ustawa z dnia 9 listopada 2018 r. o elektronicznym fakturowaniu w zamówieniach publicznych, koncesjach na roboty budowlane lub usługi oraz partnerstwie publiczno-prywatnym",
+ "raport": "analizy/DU_2018_2191.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2018_2191.md": "c173666edd02b9bbaaf22149c0fd3028b4b5fe7c7ae402f97384c22df9a0e77b",
+  "dane/ustawy/2018/2018-2191-o-elektronicznym-fakturowaniu-w-zamowieniach-publicznych-koncesjach-na-roboty-bu.md": "2c3852c2c57c574c5a76ada68ac6137b98eadce3113c1e0399b0b2b13414a8f4",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2018_2191.json": "598fc6aceba067c89f3b2d8e199e90dd84752b49acd82aaadea33b11ee626064"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — niespójność wynika wprost z tekstu. Art. 8 ust. 2 ustawy DU/2018/2191 dopuszcza powierzenie zadań także instytutowi Sieci Łukasiewicz, lecz art. 8 ust. 4 nakazuje współdziałanie wyłącznie z „ministrem nadzorującym instytut badawczy”. Instytut Sieci powstaje przez przekształcenie instytutu badawczego (art. 9 ust. 1 pkt 4 DU/2010/618), a nad nim nadzór sprawuje Prezes Centrum Łukasiewicz (art. 36 ust. 1 DU/2019/534); pojęcie „minister nadzorujący” istnieje tylko dla instytutu badawczego (art. 5 ust. 3 DU/2010/618). Art. 85 pkt 5 DU/2019/2020 zmienił tylko ust. 2. Nikt jednak realnie nie traci prawa: współdziałanie z Prezesem pozostaje możliwe, a nadzór nad wydatkowaniem dotacji istnieje z mocy ustawy o Sieci. Waga niska — poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw gospodarki może, w drodze porozumienia, powierzyć instytutowi badawczemu w rozumieniu ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z 2024 r. poz. 534, z 2025 r. poz. 1017 i 1080 oraz z 2026 r. poz. 160) lub instytutowi działającemu w ramach Sieci Badawczej Łukasiewicz w rozumieniu ustawy z dnia 21 lutego 2019 r. o Sieci Badawczej Łukasiewicz (Dz. U. z 2026 r. poz. 194) realizację niektórych zadań",
+     "akt": "DU/2018/2191",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw gospodarki, w zakresie zadań, o których mowa w ust. 2, współdziała z ministrem nadzorującym instytut badawczy.",
+     "akt": "DU/2018/2191",
+     "jednostka": "art. 8 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes sprawuje nadzór nad działalnością instytutów Sieci pod względem:",
+     "akt": "DU/2019/534",
+     "jednostka": "art. 36 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) przekształcony w instytut działający w ramach Sieci Badawczej Łukasiewicz, zwany dalej „instytutem Sieci Łukasiewicz”.",
+     "akt": "DU/2010/618",
+     "jednostka": "art. 9 ust. 1 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek współdziałania przy zadaniach powierzonych instytutowi Sieci Badawczej Łukasiewicz nie ma adresata",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "CZESCIOWO — luka tekstowa istnieje, ale jej realny skutek jest znikomy. Art. 2 pkt 5 lit. d ustawy DU/2018/2191 obejmuje tylko podwykonawcę „w rozumieniu ustawy – Prawo zamówień publicznych”, a umowa o podwykonawstwo w PZP dotyczy „części zamówienia” (art. 7 pkt 27 DU/2019/2019); ustawa o umowie koncesji dopuszcza z kolei przejęcie przez zamawiającego zobowiązań wobec podwykonawców koncesjonariusza (art. 46 ust. 1 pkt 4 lit. c DU/2016/1920), lecz taki podwykonawca nie mieści się w lit. a–d, więc art. 4 ust. 1 go nie obejmuje. Podwykonawca nie traci jednak roszczenia ani kanału rozliczeń: platforma nie jest kanałem wyłącznym, wysyłanie przez platformę jest dobrowolne (art. 4 ust. 2), a krajowy podwykonawca rozlicza się przez KSeF. Przypadek (niewypłacalność koncesjonariusza plus zagraniczny podwykonawca) jest rzadki. Waga niska.",
+   "uwaga_do_kontroli": "Werdykt słuszny co do istnienia luki tekstowej, ale kontrola oceniła jej istotność jako istotną, pomijając, że brak objęcia art. 4 ust. 1 nie pozbawia podwykonawcy koncesjonariusza roszczenia ani zwykłego kanału fakturowania; zasadnie wytknęła też błąd w propozycji zmiany (art. 2 pkt 3 ustawy o umowie koncesji definiuje koncesjonariusza, nie podwykonawcę).",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "d) podwykonawcę w rozumieniu ustawy – Prawo zamówień publicznych,",
+     "akt": "DU/2018/2191",
+     "jednostka": "art. 2 pkt 5 lit. d",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli zgodnie z ustawą, decyzją właściwego organu, orzeczeniem sądu lub umową jest uprawniony do domagania się zapłaty od zamawiającego;",
+     "akt": "DU/2018/2191",
+     "jednostka": "art. 2 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zamawiający jest obowiązany do odbierania od wykonawcy ustrukturyzowanych faktur elektronicznych przesłanych za pośrednictwem platformy.",
+     "akt": "DU/2018/2191",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "c) w wyniku przejęcia przez zamawiającego zobowiązania koncesjonariusza względem jego podwykonawców;",
+     "akt": "DU/2016/1920",
+     "jednostka": "art. 46 ust. 1 pkt 4 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "na mocy której odpowiednio podwykonawca lub dalszy podwykonawca, zobowiązuje się wykonać część zamówienia;",
+     "akt": "DU/2019/2019",
+     "jednostka": "art. 7 pkt 27",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Podwykonawca koncesjonariusza, wobec którego zobowiązania przejął zamawiający, nie jest „wykonawcą” w rozumieniu ustawy",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.5,
+ "koszt_usd": null,
+ "proby": 1
+}

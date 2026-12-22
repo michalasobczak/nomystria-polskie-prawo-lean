@@ -2,33 +2,33 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 969. Ocenione problemy: 2964.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2856.
+- Ustawy z wynikiem: 979. Ocenione problemy: 2981.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2872.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1472 | 50% |
-| drobna | 1360 | 46% |
-| sprawdzić poza korpusem | 58 | 2% |
-| odrzucić | 74 | 2% |
+| rozpatrzyć | 1473 | 49% |
+| drobna | 1373 | 46% |
+| sprawdzić poza korpusem | 59 | 2% |
+| odrzucić | 76 | 3% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 535 | 1771 | 802 (45%) | 901 (51%) | 29 (2%) | 39 (2%) |
+| Claude Opus 5.6 | 539 | 1776 | 802 (45%) | 904 (51%) | 29 (2%) | 41 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 417 | 1125 | 627 (56%) | 444 (39%) | 25 (2%) | 29 (3%) |
+| Mistral Large 4 | 423 | 1137 | 628 (55%) | 454 (40%) | 26 (2%) | 29 (3%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1471 |
-| mala waga | 1173 |
-| rozwiazuje wykladnia | 190 |
-| zalezy od innego aktu | 58 |
-| pokryte innym przepisem | 39 |
+| realny skutek | 1472 |
+| mala waga | 1186 |
+| rozwiazuje wykladnia | 191 |
+| zalezy od innego aktu | 59 |
+| pokryte innym przepisem | 40 |
 | przepis wygasly | 17 |
 | bledne odczytanie | 10 |
 | celowy wybor ustawodawcy | 5 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1546 |
-| powierzchowna | 1067 |
+| trafna | 1558 |
+| powierzchowna | 1072 |
 | nietrafna | 351 |
 
-## Problemy do rozpatrzenia (1472)
+## Problemy do rozpatrzenia (1473)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -689,6 +689,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2015/21](DU_2015_21.md) Z2 | Wniosek o ponowne rozpatrzenie sprawy nie ma organu ani terminu i nie obejmuje zmiany środków |
 | średnia | [DU/2015/21](DU_2015_21.md) Z3 | Ochrona wygasa w trakcie rozpatrywania wniosku o jej przedłużenie |
 | średnia | [DU/2015/21](DU_2015_21.md) Z4 | Uchylenie środków wobec pokrzywdzonego lub świadka automatycznie odbiera ochronę osobie najbliższej, niezależnie od zagrożenia |
+| średnia | [DU/2014/1863](DU_2014_1863.md) Z2 | Brak okresu przetwarzania i terminu usunięcia danych, gdy postępowanie zakończyło się bez decyzji odmownej |
 | średnia | [DU/2014/1822](DU_2014_1822.md) Z1 | Rodzina zmarłego nie może się odwołać od orzeczenia o braku związku śmierci ze służbą ani od orzeczenia dotyczącego byłego funkcjonariusza, emeryta, rencisty lub osoby pomagającej służbom |
 | średnia | [DU/2014/1822](DU_2014_1822.md) Z2 | Odroczenie orzekania z powodu ciąży kończy się z „urlopem macierzyńskim”, który nie przysługuje części osób badanych |
 | średnia | [DU/2014/1741](DU_2014_1741.md) Z1 | Protokół zgonu żołnierza ma sporządzać organ, którego obecne prawo nie przewiduje |

@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/969",
+ "tytul": "Ustawa z dnia 26 kwietnia 2019 r. o Narodowej Strategii Onkologicznej",
+ "raport": "analizy/DU_2019_969.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_969.md": "f480845b3888e157367b47e6b9cdd721d17dcfd9aa53309941b34ba22537c5bf",
+  "dane/ustawy/2019/2019-0969-o-narodowej-strategii-onkologicznej.md": "3d0c689f74ee7eb3836a407523dd7b60ce17abef622bfb76295e5c9fcbd88921",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_969.json": "218578aa64ead52cd98e4fb6419e25fe3c709e6ea1ca90b309d2448f0d5beb34"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "NIE",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odrzucić. Art. 1 ust. 1 definiuje „Strategię” jako dokument na lata 2020–2030, a obowiązki z art. 5, 7, 8 i 9 dotyczą wyłącznie tej Strategii. Harmonogram służy jej wdrażaniu (art. 5 ust. 1), więc nie sporządza się go na 2031 r. Zniesienie Zespołu z końcem 2030 r. (art. 13) jest z tym spójne. Ostatnie sprawozdanie, za 2030 r., minister złoży do 31 maja 2031 r. sam, bez Zespołu (art. 9). Potem przepisy pozostaną bez przedmiotu i nikt nic nie straci. Zbieg z ustawą z 2005 r. jest pozorny: jej sprawozdanie dotyczy Programu realizowanego w latach 2006–2015. Formalne pozostawanie tamtej ustawy w systemie to kwestia porządkowa dotycząca innego aktu, a nie wada ustawy o Strategii.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła zarzut dotyczący nieuchylonej ustawy z 2005 r. i rzekomego zbiegu dwóch obowiązków sprawozdawczych.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Rada Ministrów przyjmuje Narodową Strategię Onkologiczną, zwaną dalej „Strategią”, na lata 2020–2030.",
+     "akt": "DU/2019/969",
+     "jednostka": "art. 1 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Strategia jest realizowana w oparciu o harmonogram wdrażania Strategii",
+     "akt": "DU/2019/969",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zespół znosi się z dniem 31 grudnia 2030 r.",
+     "akt": "DU/2019/969",
+     "jednostka": "art. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "i jest realizowany w latach 2006-2015.",
+     "akt": "DU/2005/1200",
+     "jednostka": "art. 1 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązki ustawy nie wygasają po zakończeniu okresu Strategii i zniesieniu Zespołu",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka drobna. Art. 10 ust. 3 zdanie drugie wiąże odwołanie członków z pkt 2–20 z wnioskiem podmiotu, a ustawa milczy o rezygnacji, skazaniu i likwidacji podmiotu. Wymóg wniosku może być jednak świadomą ochroną niezależności przedstawicieli. Podmiot wskazujący może w każdej chwili wnieść o zmianę swojego przedstawiciela i ma w tym interes. Pojedynczy nieobecny członek nie blokuje prac: kworum to co najmniej połowa składu (ust. 7), a liczby przedstawicieli ministra ustawa nie ogranicza (ust. 2 pkt 1). Paraliż wymagałby jednoczesnej bierności wielu podmiotów. Zespół tylko opracowuje projekty, nie rozstrzyga o prawach osób i zostanie zniesiony z końcem 2030 r. (art. 13). Przyczyny odwołania, wzorem art. 28 ust. 6 ustawy o Krajowej Sieci Onkologicznej, można dodać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie odczytała art. 10 ust. 3, ale uznała lukę za istotną bez zbadania, czy brak jednego członka może realnie zablokować kworum Zespołu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Członków Zespołu, o których mowa w ust. 2 pkt 2–20, minister właściwy do spraw zdrowia powołuje i odwołuje na wniosek podmiotów, których są przedstawicielami.",
+     "akt": "DU/2019/969",
+     "jednostka": "art. 10 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zespół podejmuje rozstrzygnięcia zwykłą większością głosów w obecności co najmniej połowy jego członków.",
+     "akt": "DU/2019/969",
+     "jednostka": "art. 10 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "przedstawiciele ministra właściwego do spraw zdrowia;",
+     "akt": "DU/2019/969",
+     "jednostka": "art. 10 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw zdrowia odwołuje członka Rady w przypadku:",
+     "akt": "DU/2023/650",
+     "jednostka": "art. 28 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie podaje przyczyn odwołania członków Zespołu z ust. 2 pkt 2–20 bez wniosku podmiotu, który ich wskazał",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.4,
+ "koszt_usd": 0.314,
+ "proby": 1
+}

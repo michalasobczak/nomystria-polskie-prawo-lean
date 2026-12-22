@@ -1,0 +1,93 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/673",
+ "tytul": "Ustawa z dnia 25 czerwca 1997 r. o wykorzystaniu wpływów z prywatyzacji części mienia Skarbu Państwa na cele związane z reformą systemu ubezpieczeń społecznych.",
+ "raport": "analizy/DU_1997_673.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_673.md": "8c7e3896abb848221572e466743534f2204df0a3c2c56aa5b96b1986bd9aa795",
+  "dane/ustawy/1997/1997-0673-o-wykorzystaniu-wplywow-z-prywatyzacji-czesci-mienia-skarbu-panstwa-na-cele-zwia.md": "fd0474d7d424134afbea3707db669da891e7b7fe600712b42aaf3a533185c00c",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_673.json": "91265683bce8de750ca491a684eecea77070b53697fdb597bd429e73cef68b57"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna: art. 16 ustawy DU/1997/673 wyznacza zakres zakazu wyłącznie przez odesłanie do art. 55 ust. 1 pkt 1 ustawy o komercjalizacji, a przepis ten został uchylony z dniem 1 stycznia 2017 r. (art. 14 pkt 27 ustawy DU/2016/2260; w obowiązującym tekście DU/1996/561 widnieje „Art. 55. (uchylony)”). Żaden przepis w korpusie nie przejmuje treści tego odesłania — art. 75 ustawy o komercjalizacji dotyczy tylko odesłań do uchylonej ustawy z 1990 r. Jednak skutek jest wyłącznie porządkowy: to martwe odesłanie, które nikomu nie nakłada obowiązku ani nie odbiera prawa, a dysponowanie akcjami regulują obecnie inne przepisy (m.in. art. 56 ustawy o komercjalizacji, ustawa o zasadach zarządzania mieniem państwowym). Waga niska, do uporządkowania przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Akcje spółek, o których mowa w art. 2, w tym akcje spółek powstałych w wyniku komercjalizacji przedsiębiorstw państwowych, nie mogą służyć celowi określonemu w art. 55 ust. 1 pkt 1 ustawy o komercjalizacji.",
+     "akt": "DU/1997/673",
+     "jednostka": "art. 16",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 55. (uchylony)",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 55",
+     "zgodny": true
+    },
+    {
+     "tekst": "27) uchyla się art. 55;",
+     "akt": "DU/2016/2260",
+     "jednostka": "art. 14 pkt 27",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 16 odsyła do art. 55 ustawy o komercjalizacji, który uchylono z dniem 1 stycznia 2017 r.",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna: art. 6 ustawy DU/1997/673 formułuje regułę kolizyjną wobec „przepisów o zbywaniu akcji za obligacje prywatyzacyjne”, których w obowiązującym korpusie nie ma (rozdział 2 ustawy jest uchylony, a pełne przeszukanie dane/ nie wykazało wystąpień „obligacji prywatyzacyjnych” poza art. 6). Drugi człon kolizji zniknął, a okres wypłat rekompensat wskazany w art. 10 ustawy DU/1997/164 (lata 2000–2004) dawno upłynął. Klauzula „nie naruszają” nie nakłada jednak żadnych obowiązków ani zakazów i nie wpływa na ничzyją sytuację prawną, więc to martwa norma o charakterze wyłącznie redakcyjnym — waga niska, do uchylenia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisy o zbywaniu akcji za obligacje prywatyzacyjne nie naruszają przepisów ustawy z dnia 6 marca 1997 r. o zrekompensowaniu okresowego niepodwyższania płac w sferze budżetowej oraz utraty niektórych wzrostów lub dodatków do emerytur i rent (Dz.U. Nr 30, poz. 164).",
+     "akt": "DU/1997/673",
+     "jednostka": "art. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "## Rozdział 2\n\n(uchylony)",
+     "akt": "DU/1997/673",
+     "jednostka": "rozdział 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wypłata rekompensat nastąpi w latach 2000-2004.",
+     "akt": "DU/1997/164",
+     "jednostka": "art. 10",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 6 dotyczy „przepisów o zbywaniu akcji za obligacje prywatyzacyjne”, których w obowiązujących ustawach nie ma",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 6.8,
+ "koszt_usd": null,
+ "proby": 1
+}

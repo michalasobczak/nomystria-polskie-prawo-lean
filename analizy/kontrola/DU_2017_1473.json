@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2017/1473",
+ "tytul": "Ustawa z dnia 8 czerwca 2017 r. o sposobie ustalania najniższego wynagrodzenia zasadniczego niektórych pracowników zatrudnionych w podmiotach leczniczych",
+ "raport": "analizy/DU_2017_1473.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2017_1473.md": "cb7f11eeb7f57e97a3f6ce550b9315150a00ad82179d6c9557b32bd7f980e592",
+  "dane/ustawy/2017/2017-1473-o-sposobie-ustalania-najnizszego-wynagrodzenia-zasadniczego-niektorych-pracownik.md": "9e0361e64978669701d8d89a0ffdde9950083030b78b4e85d86456d4f7157551",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2017_1473.json": "5cec628d921e2da9436bbaa9b8954b359b1da4fc45c0a3e2edc8e43a670fd1dd"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "NIEROZSTRZYGNIETE",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2017/1473, art. 3a ust. 3 i lp. 4 załącznika do ustawy",
+   "uzasadnienie": "NIEROZSTRZYGNIETE — istota zarzutu zależy od brzmienia art. 15i ust. 4 i art. 16j ust. 5 ustawy o zawodach lekarza i lekarza dentysty, której nie ma w dane/. Z samej ustawy DU/2017/1473 wynika jednak, że art. 3a ust. 3 niezależnie gwarantuje stażyście — jako pracownikowi wykonującemu zawód medyczny (art. 2 pkt 3 lit. a w zw. z art. 2 ust. 1 pkt 2 ustawy o działalności leczniczej) — od 2 lipca wynagrodzenie nie niższe niż iloczyn współczynnika 0,95 (lp. 4 załącznika) i kwoty przeciętnego wynagrodzenia. Roszczenie „od kwietnia” nie ma więc oparcia w ustawie, a wysokość wynagrodzenia jest wyliczalna bez udziału ministra. Czy odesłanie z art. 3a ust. 1b tworzy faktycznie błędne koło i pozbawia ministra podstawy prawnej — wymaga weryfikacji u.z.l. i przepisów przejściowych z 2022 r.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "Tekst jednolity ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2022 r. poz. 1731, z późn. zm.): art. 15i ust. 4 i art. 16j ust. 5; przepisy przejściowe ustawy nowelizującej z 2022 r. wprowadzającej art. 3a (Dz. U. z 2022 r. poz. 2139); komunikaty ministra właściwego do spraw zdrowia w BIP ogłaszające wynagrodzenie stażystów (praktyka 2023–2026).",
+   "cytaty": [
+    {
+     "tekst": "Wynagrodzenia zasadnicze stażystów i rezydentów, o których mowa w ust. 1a, określa minister właściwy do spraw zdrowia na podstawie art. 15i ust. 4 oraz art. 16j ust. 5 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty, zapewniając podwyższenie wynagrodzenia zasadniczego stażysty i rezydenta do poziomu najniższego wynagrodzenia zasadniczego ustalonego w sposób określony w ust. 1.",
+     "akt": "DU/2017/1473",
+     "jednostka": "art. 3a ust. 1b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od dnia 2 lipca danego roku wynagrodzenie zasadnicze pracownika wykonującego zawód medyczny oraz pracownika działalności podstawowej, innego niż pracownik wykonujący zawód medyczny, nie może być niższe niż najniższe wynagrodzenie zasadnicze ustalone w sposób określony w ust. 1 na dzień 1 lipca danego roku.",
+     "akt": "DU/2017/1473",
+     "jednostka": "art. 3a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "| 4 | Stażysta | 0,95 |",
+     "akt": "DU/2017/1473",
+     "jednostka": "lp. 4 załącznika do ustawy",
+     "zgodny": true
+    },
+    {
+     "tekst": "osoba wykonująca zawód medyczny – osobę uprawnioną na podstawie odrębnych przepisów do udzielania świadczeń zdrowotnych oraz osobę legitymującą się nabyciem fachowych kwalifikacji do udzielania świadczeń zdrowotnych w określonym zakresie lub w określonej dziedzinie medycyny;",
+     "akt": "DU/2011/654",
+     "jednostka": "art. 2 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wynagrodzenie stażysty: błędne koło odesłań i nieskoordynowane terminy",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — wszystkie wskazane wady wynikają wprost z tekstu ustawy: skróty „porozumienie” i „zarządzenie” wprowadza wyłącznie wyczerpany art. 3 ust. 1 pkt 1 i 3 (w pkt 1 „zwanego dalej” gramatycznie odnosi się do zakładowego układu zbiorowego pracy), podczas gdy obowiązujący w każdym cyklu art. 5 posługuje się tylko tymi skrótami; art. 2 pkt 1 odsyła do wyczerpanych art. 3 i art. 7; art. 8 błędnie odsyła do art. 3 ust. 1 pkt 3 (zarządzenie), nie pkt 1 (porozumienie). Wykładnia systemowa nie pozostawia jednak wątpliwości co do stosowania: skróty raz zdefiniowane w ustawie działają w dalszych przepisach, a art. 4 wymienia art. 5 obok art. 3a. Wada ma charakter wyłącznie porządkowy, bez skutku dla adresatów — do poprawy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "obliczone w sposób określony w art. 3, art. 3a albo art. 7;",
+     "akt": "DU/2017/1473",
+     "jednostka": "art. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "sposób podwyższania wynagrodzenia zasadniczego ustalają, w drodze porozumienia, strony uprawnione w danym podmiocie leczniczym do zawarcia zakładowego układu zbiorowego pracy, zwanego dalej „porozumieniem”;",
+     "akt": "DU/2017/1473",
+     "jednostka": "art. 3 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W porozumieniu albo zarządzeniu określa się również zasady podwyższania wynagrodzenia osoby zatrudnionej w ramach stosunku pracy w podmiocie leczniczym, niewykonującej zawodu medycznego",
+     "akt": "DU/2017/1473",
+     "jednostka": "art. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W 2017 r. porozumienie, o którym mowa w art. 3 ust. 1 pkt 3, zawiera się w terminie miesiąca od dnia wejścia w życie ustawy.",
+     "akt": "DU/2017/1473",
+     "jednostka": "art. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kontrolę wykonywania przepisów art. 3, art. 3a i art. 5 przeprowadza:",
+     "akt": "DU/2017/1473",
+     "jednostka": "art. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyczerpane przepisy art. 3, art. 7 i art. 8 nadal wpływają na treść obowiązujących norm",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.3,
+ "koszt_usd": null,
+ "proby": 1
+}

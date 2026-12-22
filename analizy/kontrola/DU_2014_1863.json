@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2014/1863",
+ "tytul": "Ustawa z dnia 5 grudnia 2014 r. o Karcie Dużej Rodziny",
+ "raport": "analizy/DU_2014_1863.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2014_1863.md": "0ea9d4646ea00609d60eefa0f4066d4cbd5d5a36568234ebec70f31c4c8f29bf",
+  "dane/ustawy/2014/2014-1863-o-karcie-duzej-rodziny.md": "3577167465baf458f75316cbbae915921202379b98886be6aea9bc3a0145f3dc",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2014_1863.json": "719e8f22af3ebde127d1a2e78b256be9ad978aa6951c5f38eb2417baaaa544a3"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 15 ust. 4 odsyła do uchylonego art. 15 ust. 1 pkt 3, więc przepis nie wskazuje żadnych danych i pozostaje bez treści normatywnej. To jednak wyłącznie wada redakcyjna: nie blokuje żadnego obowiązku ani uprawnienia, a zmiany danych kontaktowych można zgłaszać przez system z art. 10 ust. 9a. Warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3) (uchylony)",
+     "akt": "DU/2014/1863",
+     "jednostka": "art. 15 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "4. Zmiana danych, o których mowa w ust. 1 pkt 3, może być przekazana wójtowi za pomocą usług udostępnianych w ramach karty elektronicznej.",
+     "akt": "DU/2014/1863",
+     "jednostka": "art. 15 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 15 ust. 4 odsyła do uchylonego art. 15 ust. 1 pkt 3",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna i warta rozpatrzenia. Art. 21 ust. 4 i 5 wyznaczają okres przetwarzania i nakazują usunięcie danych tylko przy utracie prawa do korzystania z Karty albo przy ostatecznej decyzji odmawiającej (art. 9 ust. 4). Gdy wniosek zostaje bez rozpoznania (art. 64 § 2 KPA) lub postępowanie zostaje umorzone (art. 105 § 1 KPA), ustawa nie wyznacza terminu usunięcia wrażliwych danych, w tym danych dzieci. Skutek: rozbieżne praktyki retencji w gminach i realna niepewność prawna w częstej sytuacji; żaden przepis z korpusu tej luki nie wypełnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "4. Dane osobowe, o których mowa w ust. 1, są przetwarzane przez okres 1 roku od dnia utraty prawa do korzystania z Karty, z wyjątkiem informacji dotyczących osób, którym Karta nie została przyznana, które przetwarza się przez okres 1 roku od dnia, w którym decyzja odmawiająca prawa do Karty stała się ostateczna.",
+     "akt": "DU/2014/1863",
+     "jednostka": "art. 21 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "5. Dane osobowe, o których mowa w ust. 1, wraz z wnioskiem o przyznanie Karty i dokumentami potwierdzającymi prawo do przyznania Karty, usuwa się niezwłocznie po upływie okresów przetwarzania, o których mowa w ust. 4.",
+     "akt": "DU/2014/1863",
+     "jednostka": "art. 21 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "4. Odmowa przyznania Karty następuje w drodze decyzji administracyjnej.",
+     "akt": "DU/2014/1863",
+     "jednostka": "art. 9 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 2. Jeżeli podanie nie spełnia innych wymagań ustalonych w przepisach prawa, należy wezwać wnoszącego do usunięcia braków w wyznaczonym terminie, nie krótszym niż siedem dni, z pouczeniem, że nieusunięcie tych braków spowoduje pozostawienie podania bez rozpoznania.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 64 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 1. Gdy postępowanie z jakiejkolwiek przyczyny stało się bezprzedmiotowe w całości albo w części, organ administracji publicznej wydaje decyzję o umorzeniu postępowania odpowiednio w całości albo w części.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 105 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak okresu przetwarzania i terminu usunięcia danych, gdy postępowanie zakończyło się bez decyzji odmownej",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 23 ust. 2 jest sformułowany w stronie biernej i nie wskazuje adresata obowiązku przekazania wykazu, a art. 25 ust. 2 nakazuje ministrowi aktualizację wykazu przy każdej zmianie, choć żaden przepis nie nakłada skorelowanego obowiązku informacyjnego. Art. 20 używa reliktowego pojęcia „instytucje zgłoszone przez właściwych ministrów”, znanego tylko z przepisów przejściowych (art. 39–40). Skutek praktyczny ogranicza międzyresortowa praktyka, więc to poprawka porządkowa przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2. W przypadku przyznania członkom rodzin wielodzietnych uprawnień przez instytucje, o których mowa w ust. 1 pkt 1, wykaz tych uprawnień oraz instytucji je przyznających jest niezwłocznie przekazywany ministrowi właściwemu do spraw rodziny.",
+     "akt": "DU/2014/1863",
+     "jednostka": "art. 23 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Wykaz jest aktualizowany każdorazowo w przypadku zmiany uprawnień lub instytucji albo podmiotów, które uprawnienia te przyznały.",
+     "akt": "DU/2014/1863",
+     "jednostka": "art. 25 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wojewoda, o którym mowa w art. 24 ust. 3, oraz organizacja pozarządowa, o której mowa w art. 24 ust. 4, przekazują na bieżąco ministrowi właściwemu do spraw rodziny za pomocą systemu teleinformatycznego, o którym mowa w art. 18 ust. 1 pkt 2, informacje na temat negocjacji przeprowadzonych z podmiotami innymi niż instytucje zgłoszone przez właściwych ministrów oraz umów zawartych z tymi podmiotami.",
+     "akt": "DU/2014/1863",
+     "jednostka": "art. 20",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek przekazania wykazu uprawnień instytucji podległych ministrom nie ma adresata, a art. 20 używa nieznanego ustawie pojęcia „instytucje zgłoszone”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.1,
+ "koszt_usd": null,
+ "proby": 1
+}

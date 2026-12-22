@@ -1,0 +1,87 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2016/927",
+ "tytul": "Ustawa z dnia 13 maja 2016 r. o dokończeniu budowy Zbiornika Wodnego Świnna Poręba",
+ "raport": "analizy/DU_2016_927.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2016_927.md": "4fa8f48021b4940c1e76c067d673878fe212ada0e17c3f3da412f23f0e5ab002",
+  "dane/ustawy/2016/2016-0927-o-dokonczeniu-budowy-zbiornika-wodnego-swinna-poreba.md": "91fe5a1e2d5ba231573ca0252c3a36adc3159b2184be4c7a7880d297522fa5d8",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2016_927.json": "3f2e284a8584b9369ce34e295e0acbc5e8bb7d0076b9cae57dc92fcb65f6c1f6"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 4 ust. 2 odsyła do art. 401c ust. 2 pkt 2 Prawa ochrony środowiska, który w obowiązującym tekście jednolitym (Dz.U. 2026 poz. 1453) brzmi „2) (uchylony)” — odesłanie prowadzi więc do pustej jednostki redakcyjnej. Wada jest realna, ale art. 2 zamyka finansowanie na lata 2016–2017, a wydatkowanie i zwrot środków z rachunku wynikają z art. 6 ust. 3–4 niezależnie od wskazanej puli, więc skutek ogranicza się do niepewności przy ewentualnych rozliczeniach. Poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Tekst jednolity POŚ był dostępny w korpusie i sam wykazuje uchylenie art. 401c ust. 2 pkt 2, więc werdykt NIEPEWNE oparła na błędnym założeniu o braku danych w dostarczonym tekście.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dokończenie budowy Zbiornika jest finansowane ze środków Narodowego Funduszu Ochrony Środowiska i Gospodarki Wodnej, z tym że realizacja zadania, o którym mowa w art. 3 pkt 3, jest finansowana ze środków przeznaczonych na ten cel zgodnie z art. 401c ust. 2 pkt 2 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2016 r. poz. 672, 831 i 903).",
+     "akt": "DU/2016/927",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Środki Narodowego Funduszu w wysokości niemniejszej niż połowa kwoty przychodów, o których mowa w art. 401 ust. 7 pkt 2, po pomniejszeniu o koszty obsługi tych przychodów, przeznacza się na: 1) finansowanie potrzeb geologii na rzecz kraju; 2) (uchylony)",
+     "akt": "DU/2001/627",
+     "jednostka": "art. 401c ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie dotyczące finansowania zadania III prowadzi do uchylonego przepisu Prawa ochrony środowiska",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 7 ust. 2 nakłada na ministra coroczny obowiązek sprawozdawczy bez daty końcowej ani informacji końcowej. Art. 2 zamyka tylko finansowanie (lata 2016–2017), podczas gdy art. 6 ust. 3–4 dopuszcza wydatkowanie i zwrot środków także później. Inne ustawy z 2016 r. (DU/2016/2140 art. 6, DU/2016/2176 art. 7) przewidują wprost informację końcową, więc brak nie jest oczywistym wyborem ustawodawcy. Wykładnia celowościowa (obowiązek wygasa z końcem zadań) łagodzi problem, ale nie daje pewnego punktu końcowego. Waga niska — do poprawienia przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw gospodarki wodnej przedkłada Radzie Ministrów oraz Sejmowi Rzeczypospolitej Polskiej, nie później niż do dnia 31 maja roku kalendarzowego, roczną informację o realizacji zadań określonych w ustawie za rok ubiegły.",
+     "akt": "DU/2016/927",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dokończenie budowy Zbiornika jest finansowane w latach 2016–2017.",
+     "akt": "DU/2016/927",
+     "jednostka": "art. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister przedstawia Sejmowi Rzeczypospolitej Polskiej, w terminie do dnia 30 kwietnia danego roku, informację o realizacji Programu za rok poprzedni, a do dnia 31 maja 2021 r. informację końcową o realizacji Programu.",
+     "akt": "DU/2016/2140",
+     "jednostka": "art. 6",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Obowiązek rocznej informacji ministra nie ma końca ani informacji końcowej",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.5,
+ "koszt_usd": null,
+ "proby": 1
+}

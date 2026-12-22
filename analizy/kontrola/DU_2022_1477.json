@@ -1,0 +1,64 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/1477",
+ "tytul": "Ustawa z dnia 23 czerwca 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców niektórych paliw stałych w związku z sytuacją na rynku tych paliw",
+ "raport": "analizy/DU_2022_1477.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_1477.md": "84a2d44df60edda9ed843729d7834ad59ef1a007f00ce0868dada47a5cc74233",
+  "dane/ustawy/2022/2022-1477-o-szczegolnych-rozwiazaniach-sluzacych-ochronie-odbiorcow-niektorych-paliw-staly.md": "22bca2ad9d2feeca1f7a873493f8330d34796ff09ad1390aa705a8f55814ec59",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_1477.json": "16d69fbe8e6a979683fd4a11be362821b6a18bee5b1e9a571c6fef892cbb8b7d"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2022/1692, art. 25",
+   "uzasadnienie": "Usterka jest prawdziwa, ale wyłącznie porządkowa. Art. 2 i 5 ustawy są uchylone, a załączniki nr 1 i 2 nadal widnieją w tekście bez adnotacji i powołują się na te przepisy. Żaden obowiązujący artykuł do nich nie odsyła. Nikt jednak nic nie traci: bez art. 5 nie ma procedury, w której trzeba by złożyć takie oświadczenie, więc wzory nie tworzą obowiązku. Sprzedaż sprzed zmiany rozlicza się według przepisów dotychczasowych na podstawie art. 25 ustawy o dodatku węglowym. Wystarczy uchylić załączniki przy okazji innej nowelizacji. Treść art. 23 tej ustawy jest w dostępnym tekście pominięta, więc przed zmianą trzeba sprawdzić, czy nie uchylił on także załączników. Nie zmienia to oceny, że sprawa nie wymaga osobnego zajęcia się nią.",
+   "uwaga_do_kontroli": "Wynik i waga są trafne, ale kontrola pominęła, że treść art. 23 ustawy o dodatku węglowym nie jest dostępna w korpusie, i powołała się na zasady techniki prawodawczej, których tam nie ma.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 5. (uchylony)",
+     "akt": "DU/2022/1477",
+     "jednostka": "art. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W związku z art. 5 ust. 1 pkt 1 ustawy z dnia 23 czerwca 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców niektórych paliw stałych",
+     "akt": "DU/2022/1477",
+     "jednostka": "załącznik nr 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W związku z art. 5 ust. 2 pkt 3 ustawy z dnia 23 czerwca 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców niektórych paliw stałych",
+     "akt": "DU/2022/1477",
+     "jednostka": "załącznik nr 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "dokonanych przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy ustawy zmienianej w art. 23",
+     "akt": "DU/2022/1692",
+     "jednostka": "art. 25",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Załączniki nr 1 i 2 pozostały w ustawie, choć przepisy, które do nich odsyłały i do których one odsyłają, uchylono",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.2,
+ "koszt_usd": 0.188,
+ "proby": 1
+}
