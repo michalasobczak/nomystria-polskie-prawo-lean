@@ -1380,7 +1380,7 @@ Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); 
 
 **Przykłady problemów o wadze wysokiej:**
 
-- [Związki zawodowe rolników indywidualnych](analizy/kontrola/DU_1989_106.md): rejestracja związku ogólnokrajowego wymaga założycieli z co najmniej 25 województw, a jest ich 16.
+- [Rejestr sprawców przestępstw na tle seksualnym](analizy/kontrola/DU_2016_862.md): dla części wpisanych nieletnich, wobec których środek wychowawczy ustał z mocy prawa, ustawa nie podaje terminu usunięcia danych, więc zostają w rejestrze do śmierci.
 - [Status sędziów Trybunału Konstytucyjnego](analizy/kontrola/DU_2016_2073.md): ustawa nie mówi, co dalej, gdy ślubowanie sędziego nie zostanie odebrane.
 - [Choroby zakaźne](analizy/kontrola/DU_2008_1570.md): lekarz może zatrzymać osobę w szpitalu lub izolacji bez jej zgody i bez decyzji, a ustawa nie wskazuje sądu, który to zbada.
 - [Trybunał Stanu](analizy/kontrola/DU_1982_84.md): po wyroku TK ustawa nie określa większości, jaką Sejm pociąga do odpowiedzialności Prezesa NBP.
