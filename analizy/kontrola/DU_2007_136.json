@@ -1,0 +1,117 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2007/136",
+ "tytul": "Ustawa z dnia 12 stycznia 2007 r. o drogowych spółkach specjalnego przeznaczenia",
+ "raport": "analizy/DU_2007_136.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2007_136.md": "273b73d14aa79ec883476330ccbf697d1c31c40a9d7496f5a195f45c082fb196",
+  "dane/ustawy/2007/2007-0136-o-drogowych-spolkach-specjalnego-przeznaczenia.md": "1752ae2213bbfee24af4fcafdb539c0decda2bb3dfdd7253d9997d2441e992a7",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2007_136.json": "421e065b915b56af6ca7d01b92fb7d46f92c2f7ecb5a252aa8aad66ee8f19e01"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: usterka zasadna, ale drobna. Art. 9 ust. 1 zawiera zastrzeżenie uchylonego art. 9a, a art. 9 ust. 3 odsyła do zakresu „pkt 7–8a”, choć art. 4 ust. 2 pkt 8a jest uchylony. Inne przepisy tej samej ustawy konsekwentnie wskazują „pkt 7 i 8” (art. 4 ust. 5, art. 8 ust. 5). Odesłania do przepisów uchylonych są martwe — wykładnia je pomija, nie blokują stosowania ustawy i nie powodują żadnej straty materialnej. To wada czysto redakcyjno-porządkowa, do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W celu realizacji przedsięwzięcia drogowego lub jego części spółka może zawrzeć z wykonawcą umowę na eksploatację drogi, z zastrzeżeniem art. 9a.",
+     "akt": "DU/2007/136",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 9a. (uchylony)",
+     "akt": "DU/2007/136",
+     "jednostka": "art. 9a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Spółka może powierzyć wykonawcy, o którym mowa w ust. 1, pobieranie opłat, o których mowa w art. 4 ust. 2 pkt 7–8a.",
+     "akt": "DU/2007/136",
+     "jednostka": "art. 9 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "8a) (uchylony)",
+     "akt": "DU/2007/136",
+     "jednostka": "art. 4 ust. 2 pkt 8a",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku powierzenia spółce pobierania opłat, o których mowa w ust. 2 pkt 7 i 8, w umowie określonej w art. 6 ust. 1, wpływy z tych opłat mogą stanowić przychód spółki, jeżeli umowa tak stanowi.",
+     "akt": "DU/2007/136",
+     "jednostka": "art. 4 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłania w art. 9 prowadzą do przepisów uchylonych",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2003/721 art. 1 ust. 3 oraz art. 11a ust. 1",
+   "uzasadnienie": "Wynik: zarzut nieaktualności katalogu jest zasadny, ale realny skutek ma niską wagę, bo praktyczna możliwość wystąpienia o ZRID wynika z innego aktu. Art. 4 ust. 2 pkt 3 ustawy wymienia decyzje o ustaleniu lokalizacji drogi i autostrady, których nie wydaje się już w obowiązującym stanie prawnym (w DU/2003/721 rozdział 2 jest uchylony, a decyzje lokalizacyjne występują tylko przejściowo w art. 41 ust. 2), i pomija decyzję o zezwoleniu na realizację inwestycji drogowej. Jednak art. 1 ust. 3 DU/2003/721 stosuje odpowiednio do spółki uprawnienia GDDKiA, a art. 11a ust. 1 tej ustawy przewiduje ZRID na wniosek właściwego zarządcy drogi — funkcję, którą spółka pełni (art. 4 ust. 2 pkt 2 DU/2007/136). Pozostaje więc tylko spór o legitymację oparty wyłącznie na katalogu z art. 4 ust. 2 pkt 3–4, bez blokady postępowania. Poprawka redakcyjna przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3) sporządzanie dokumentacji do decyzji: o ustaleniu lokalizacji drogi, o ustaleniu lokalizacji autostrady, o warunkach zabudowy i zagospodarowania terenu albo o ustaleniu lokalizacji inwestycji celu publicznego oraz dokumentacji do decyzji o środowiskowych uwarunkowaniach, o pozwoleniu na budowę, o pozwoleniu na użytkowanie, a także innej dokumentacji niezbędnej do przygotowania lub realizacji przedsięwzięcia drogowego;",
+     "akt": "DU/2007/136",
+     "jednostka": "art. 4 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) występowanie z wnioskami o wydanie decyzji, o których mowa w pkt 3;",
+     "akt": "DU/2007/136",
+     "jednostka": "art. 4 ust. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Uprawnienia, obowiązki i zadania Generalnego Dyrektora Dróg Krajowych i Autostrad lub Generalnej Dyrekcji Dróg Krajowych i Autostrad stosuje się odpowiednio do drogowej spółki specjalnego przeznaczenia, z tym że spółce tej przysługuje prawo nieodpłatnego użytkowania w stosunku do nieruchomości nabytych w trybie ustawy lub przejętych od Generalnej Dyrekcji Dróg Krajowych i Autostrad.",
+     "akt": "DU/2003/721",
+     "jednostka": "art. 1 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Wojewoda w odniesieniu do dróg krajowych i wojewódzkich albo wykonujący zadania zlecone z zakresu administracji rządowej starosta w odniesieniu do dróg powiatowych i gminnych, wydają decyzję o zezwoleniu na realizację inwestycji drogowej na wniosek właściwego zarządcy drogi.",
+     "akt": "DU/2003/721",
+     "jednostka": "art. 11a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Decyzje o ustaleniu lokalizacji autostrady wydane do dnia wejścia w życie ustawy pozostają w mocy.",
+     "akt": "DU/2003/721",
+     "jednostka": "art. 41 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Katalog decyzji w art. 4 ust. 2 pkt 3 jest nieaktualny i pomija decyzję o zezwoleniu na realizację inwestycji drogowej",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": null,
+ "proby": 1
+}

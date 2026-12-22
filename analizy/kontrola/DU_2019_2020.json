@@ -1,0 +1,58 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/2020",
+ "tytul": "Ustawa z dnia 11 września 2019 r. - Przepisy wprowadzające ustawę - Prawo zamówień publicznych",
+ "raport": "analizy/DU_2019_2020.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_2020.md": "7bf9b1d97a2acc31ea0e5cabdd604a3889b9e09f602c9834ca107a5e2985f71a",
+  "dane/ustawy/2019/2019-2020-przepisy-wprowadzajace-ustawe-prawo-zamowien-publicznych.md": "a2622816827298274d46a1797cda77b1c851dbcad503404352a393a1ec2b1bd1",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_2020.json": "c35cee306b8b8c061194b13cf64d2e60f0904ad8d87fb37f7e13731b8ffe12b3"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale tylko redakcyjna. Art. 108 ust. 3 i 7 każą 20 listopada ocenić stan „na koniec czwartego kwartału”, czego dosłownie nie da się zrobić. Cel jest jednak oczywisty: ocena ma wypaść przed końcem roku, żeby dało się jeszcze ograniczyć wydatki. Nie broni się zarzut, że okres do wyliczenia progu 10% może się kończyć 31 grudnia. Ust. 4 i 8 wprost liczą go „do dnia dokonania ostatniej oceny”, czyli do 20 listopada. Prognozę do końca roku obejmuje osobna przesłanka „zagrożenia przekroczeniem” limitu. Art. 50 ust. 4 i 5 ustawy o finansach publicznych nie określa dnia oceny, więc błędu nie usuwa. Obywatele nie tracą żadnych praw, a limity są małe (0,94 i 0,18 mln zł rocznie). Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Ocena niskiej wagi jest trafna, ale kontrola uznała ust. 4 i 8 za źródło dodatkowej niespójności, choć to one wprost wyznaczają koniec okresu na dzień dokonania oceny, a „zagrożenie przekroczeniem” jest osobną przesłanką.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Ocena wykorzystania limitu na koniec czwartego kwartału zostanie dokonana 20 listopada każdego roku.",
+     "akt": "DU/2019/2020",
+     "jednostka": "art. 108 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku przekroczenia lub zagrożenia przekroczeniem przyjętego na dany rok budżetowy limitu wydatków, o których mowa w ust. 2, oraz w przypadku, gdy w okresie od początku roku kalendarzowego do dnia dokonania ostatniej oceny, o której mowa w ust. 3",
+     "akt": "DU/2019/2020",
+     "jednostka": "art. 108 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "w okresie od początku roku kalendarzowego do dnia dokonania ostatniej oceny, o której mowa w ust. 7",
+     "akt": "DU/2019/2020",
+     "jednostka": "art. 108 ust. 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ocena wykorzystania limitu „na koniec czwartego kwartału” wypada przed końcem kwartału",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.3,
+ "koszt_usd": 0.177,
+ "proby": 1
+}

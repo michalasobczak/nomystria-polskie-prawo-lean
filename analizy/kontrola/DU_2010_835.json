@@ -1,0 +1,58 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2010/835",
+ "tytul": "Ustawa z dnia 24 czerwca 2010 r. o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi z 2010 r.",
+ "raport": "analizy/DU_2010_835.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2010_835.md": "4dd06ec13a143d46ef4ceac84e9ad911bb67ab9eae7217d2d99973760e6aaddb",
+  "dane/ustawy/2010/2010-0835-o-szczegolnych-rozwiazaniach-zwiazanych-z-usuwaniem-skutkow-powodzi-z-2010-r.md": "1d0c07cdf984aa655aa6642be8983d1a343496606cb60ee0702972568a1c77ed",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2010_835.json": "4f9ca4ebab017573d2cb7ec949a9ddd2acc8af6f713f8ed3df31be30348b3228"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada redakcyjna istnieje obiektywnie: art. 2 ustawy DU/2010/835 przywołuje ustawę z 11 sierpnia 2001 r. w brzmieniu tytułu z wyrazem „przebudowy” (Dz. U. z 2025 r. poz. 1094), a art. 20 ust. 1, art. 32, art. 34 ust. 1 i 2 oraz art. 44a ust. 1 zachowały dawny tytuł bez tego wyrazu, choć tytuł DU/2001/906 w korpusie zawiera „przebudowy”. Nie ma przy tym sporu co do tożsamości aktu — data uchwalenia (11 sierpnia 2001 r.) identyfikuje go jednoznacznie, a objęte wadą przepisy dotyczą zdarzeń z 2010 r. i terminów już wygasłych. Nikt nie traci prawa ani pieniędzy, więc to usterka czysto redakcyjna do poprawienia przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "określonych w przepisach wydanych po dniu 14 maja 2010 r. na podstawie art. 2 ustawy z dnia 11 sierpnia 2001 r. o szczególnych zasadach odbudowy, remontów, przebudowy i rozbiórek obiektów budowlanych zniszczonych lub uszkodzonych w wyniku działania żywiołu (Dz. U. z 2025 r. poz. 1094)",
+     "akt": "DU/2010/835",
+     "jednostka": "art. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "przedsiębiorcom prowadzącym działalność gospodarczą na obszarze gmin lub miejscowości określonych w przepisach wydanych na podstawie art. 2 ustawy z dnia 11 sierpnia 2001 r. o szczególnych zasadach odbudowy, remontów i rozbiórek obiektów budowlanych zniszczonych lub uszkodzonych w wyniku działania żywiołu",
+     "akt": "DU/2010/835",
+     "jednostka": "art. 32",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa z dnia 11 sierpnia 2001 r. o szczególnych zasadach odbudowy, remontów, przebudowy i rozbiórek obiektów budowlanych zniszczonych lub uszkodzonych w wyniku działania żywiołu",
+     "akt": "DU/2001/906",
+     "jednostka": "tytuł ustawy",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa z 2001 r. jest przywoływana pod dwoma różnymi tytułami po nowelizacji, która zmieniła tylko art. 2",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": null,
+ "proby": 1
+}

@@ -1,0 +1,122 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2011/657",
+ "tytul": "Ustawa z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia",
+ "raport": "analizy/DU_2011_657.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2011_657.md": "46030200fb34e4cd5267790aa4aa6330d9cd854056fa25ae91d4fa2768583dd7",
+  "dane/ustawy/2011/2011-0657-o-systemie-informacji-w-ochronie-zdrowia.md": "1406a2bf6ea3df37cd1b70f80df941e08c930079af58cc4b8329f38cf02641c6",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2011_657.json": "e8fe1636331d8a59618e8c653cf5c2bacc2f8703160183c9fbff5a3c78ba159e"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2011/657 art. 8 ust. 2; DU/2005/565 art. 2 ust. 1a",
+   "uzasadnienie": "Usterka jest prawdziwa, ale prawie bez skutku. Art. 8 ust. 1 odsyła do art. 2 ust. 2 ustawy o informatyzacji, który jest uchylony. Podmioty niepubliczne realizujące zadania publiczne obejmuje dziś art. 2 ust. 1a tej ustawy, ale art. 8 ust. 1 go nie wymienia. Towarzystwo naukowe prowadzące rejestr na zlecenie ministra i tak podlega jednak wymaganiom: art. 8 ust. 2 obejmuje wszystkie rejestry medyczne i ich systemy, bez względu na to, kto je prowadzi, i odsyła także do przepisów wydanych na podstawie art. 18. Ponadto art. 2 ust. 1a rozciąga art. 13 i 14 ustawy o informatyzacji na podmioty niepubliczne wykonujące zlecone zadania publiczne. Nikt nie traci prawa ani pieniędzy, a obowiązek da się ustalić. Wystarczy poprawić odesłanie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Werdykt NIEPEWNE był zbędny, bo treść przypisu 8 i ustawy o informatyzacji jest w korpusie i potwierdza martwe odesłanie, a art. 8 ust. 2 przesądza o jego małym znaczeniu bez względu na przepisy dostosowujące.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "prowadzące rejestr medyczny używają do realizacji zadań związanych z prowadzeniem rejestru medycznego systemów teleinformatycznych spełniających minimalne wymagania",
+     "akt": "DU/2011/657",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do rejestrów medycznych i systemów teleinformatycznych używanych do prowadzenia rejestrów medycznych stosuje się odpowiednio przepisy art. 14 ust. 1 i art. 15–16 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne i przepisy wydane na ich podstawie oraz przepisy wydane na podstawie art. 18 tej ustawy.",
+     "akt": "DU/2011/657",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "stosuje się również do podmiotu innego niż podmiot publiczny, realizującego zadania publiczne na podstawie odrębnych przepisów albo na skutek powierzenia tych zadań lub ich zlecenia przez podmiot publiczny.",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 2 ust. 1a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 8 ust. 1 odsyła do uchylonego art. 2 ust. 2 ustawy o informatyzacji, przez co krąg adresatów jest niejasny",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "To prawdziwa, ale oczywista omyłka słowna. Art. 17c ust. 2 określa identyfikator usługobiorcy, a w części o opiece transgranicznej używa wyrazu „usługodawcy”. Możliwy jest tylko jeden rozsądny odczyt: chodzi o pacjenta. Wskazują na to początek ustępu, osobny katalog identyfikatorów usługodawcy w ust. 3 oraz art. 4 ust. 3 pkt 1 lit. i, który wymienia ten sam unijny identyfikator w innym miejscu ustawy. Dalsza część zdania mówi o osobistym numerze identyfikacyjnym i numerze dokumentu, czyli o danych osoby fizycznej. Apteka realizująca receptę transgraniczną nie ma realnej wątpliwości, czyj to identyfikator, a pacjent nie traci żadnego prawa. Wyraz warto poprawić przy najbliższej nowelizacji, ale nie ma powodu do osobnych prac.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "albo w przypadku transgranicznej opieki zdrowotnej identyfikator usługodawcy stanowi niepowtarzalny identyfikator nadany przez państwo członkowskie Unii Europejskiej dla celów transgranicznej identyfikacji",
+     "akt": "DU/2011/657",
+     "jednostka": "art. 17c ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "i numer paszportu albo innego dokumentu stwierdzającego tożsamość albo niepowtarzalny identyfikator nadany przez państwo członkowskie Unii Europejskiej dla celów transgranicznej identyfikacji",
+     "akt": "DU/2011/657",
+     "jednostka": "art. 4 ust. 3 pkt 1 lit. i",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 17c ust. 2 w definicji identyfikatora usługobiorcy używa wyrazu „usługodawcy”",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność nazwy jest prawdziwa, ale nie ma skutku. Art. 16 ust. 2 pkt 7 i art. 17c ust. 3 pkt 2 mówią o rejestrze „Udzielonych Zgód”, a art. 5 ust. 3b pkt 3 i art. 107 ust. 5 Prawa farmaceutycznego o rejestrze „Udzielonych Zezwoleń”. Pozostała część nazwy jest zbieżna, a w korpusie nie ma innego rejestru, z którym można by go pomylić. Dodatkowo „apteka” w tej ustawie to tylko apteka ogólnodostępna i punkt apteczny (art. 2 pkt 2a). Jej identyfikator pochodzi więc z części rejestru nazwanej poprawnie, a scenariusz z apteką szpitalną jest nietrafny. Nikt nie traci prawa ani pewności co do obowiązku. Nazwę można ujednolicić przy okazji innej zmiany.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dla aptek – unikalny identyfikator apteki nadany w Krajowym Rejestrze Zezwoleń na Prowadzenie Aptek Ogólnodostępnych, Punktów Aptecznych oraz Rejestrze Udzielonych Zgód na Prowadzenie Aptek Szpitalnych i Zakładowych;",
+     "akt": "DU/2011/657",
+     "jednostka": "art. 17c ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "apteka – aptekę ogólnodostępną i punkt apteczny w rozumieniu ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne",
+     "akt": "DU/2011/657",
+     "jednostka": "art. 2 pkt 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "prowadzone są w systemie teleinformatycznym zwanym Krajowym Rejestrem Zezwoleń Na Prowadzenie Aptek Ogólnodostępnych, Punktów Aptecznych oraz Rejestrem Udzielonych Zezwoleń na Prowadzenie Aptek Szpitalnych i Zakładowych.",
+     "akt": "DU/2001/1381",
+     "jednostka": "art. 107 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Rejestr aptek szpitalnych i zakładowych w art. 16 ust. 2 pkt 7 i art. 17c ust. 3 pkt 2 nosi nazwę niezgodną z Prawem farmaceutycznym i z art. 5 ust. 3b pkt 3",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.466,
+ "proby": 1
+}

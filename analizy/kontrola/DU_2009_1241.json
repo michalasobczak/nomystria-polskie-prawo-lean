@@ -1,0 +1,70 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2009/1241",
+ "tytul": "Ustawa z dnia 27 sierpnia 2009 r. Przepisy wprowadzające ustawę o finansach publicznych",
+ "raport": "analizy/DU_2009_1241.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2009_1241.md": "2ae2dd338f4f250cbb497304f53fb653a7bba445f065a6d0764c7135188751b8",
+  "dane/ustawy/2009/2009-1241-przepisy-wprowadzajace-ustawe-o-finansach-publicznych.md": "79478ff3841dd499ee9bf336db5433b3a4b0365e821d74cee31efd14b495f992",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2009_1241.json": "11e6e9a8f0261b1e526341a1ed24c0b2110dc90ad81d4a7a2edad2ff8d040d8f"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale niskiej wagi. Art. 118 ust. 1 każe każde ustawowe użycie „form gospodarki pozabudżetowej” rozumieć jako samorządowy zakład budżetowy. Jedynym pozostałym użyciem tej frazy jest art. 2 pkt 17 ustawy o urzędzie MON, który mówi o jednostkach państwowych „działających w resorcie obrony narodowej”; po zastosowaniu reguły powstaje kategoria niemożliwa, bo samorządowy zakład budżetowy tworzy wyłącznie organ stanowiący JST (art. 16 ust. 1 ufp), a faktycznym następcą państwowych form pozabudżetowych, likwidowanych na mocy art. 87 ust. 1 pkt 1, jest instytucja gospodarki budżetowej (art. 116 ust. 1, art. 23 ust. 2 ufp), której reguła art. 118 ust. 1 nie obejmuje. Wadę łagodzi jednak wykładnia celowościowa i porządkowy charakter art. 2 pkt 17 — kompetencje MON wobec instytucji gospodarki budżetowej wynikają wprost z ustawy o finansach publicznych — więc nikt realnie nie traci prawa, pieniędzy ani terminu. Do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Ilekroć w przepisach ustaw odrębnych jest mowa o formach gospodarki pozabudżetowej, należy przez to rozumieć samorządowy zakład budżetowy.",
+     "akt": "DU/2009/1241",
+     "jednostka": "art. 118 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wykonywanie określonych w ustawach czynności w stosunku do państwowych jednostek budżetowych i form gospodarki pozabudżetowej, działających w resorcie obrony narodowej",
+     "akt": "DU/1996/56",
+     "jednostka": "art. 2 pkt 17",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ stanowiący jednostki samorządu terytorialnego tworzy, łączy, przekształca w inną formę organizacyjno-prawną i likwiduje samorządowy zakład budżetowy.",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) państwowych zakładów budżetowych i gospodarstw pomocniczych państwowych jednostek budżetowych;",
+     "akt": "DU/2009/1241",
+     "jednostka": "art. 87 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Instytucja gospodarki budżetowej, o której mowa w art. 23 ustawy wymienionej w art. 1, może być utworzona poprzez przekształcenie istniejącego gospodarstwa pomocniczego państwowej jednostki budżetowej na zasadach określonych w przepisach wydanych na podstawie ust. 2.",
+     "akt": "DU/2009/1241",
+     "jednostka": "art. 116 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Reguła z art. 118 ust. 1 każe czytać „formy gospodarki pozabudżetowej” jako samorządowy zakład budżetowy, także tam, gdzie chodzi o jednostki państwowe",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.7,
+ "koszt_usd": null,
+ "proby": 1
+}
