@@ -1,0 +1,175 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2026/1098",
+ "tytul": "Ustawa z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych",
+ "raport": "analizy/DU_2026_1098.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2026_1098.md": "fc62f2082c0cdc8a39538d0956f36966bf69d5d97005ba7c94458953ffaca888",
+  "dane/ustawy/2026/2026-1098-o-osobistych-kontach-inwestycyjnych.md": "50589edf5604382a8217bff75f50e5269730179923f596bb9f07c425a990ea53",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2026_1098.json": "aac7ff56f2daf2020dbd4697d837ac56f9521d2ca3d516e6c239bc7708b9c1a0"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest, ale drobna. Art. 2 ust. 1 pkt 27 wymaga innej instytucji tylko w lit. a, a art. 15 ust. 1 i 2 żąda dokumentu „innego podmiotu” także w lit. b i c. Dokument ma jednak tylko potwierdzić, że istnieje rachunek docelowy. Gdy prowadzi go ten sam dom maklerski, zna on ten fakt z własnych ksiąg. Żądanie cudzego zaświadczenia byłoby bezcelowe i przekreślałoby przeniesienie, które definicja dopuszcza. Rozsądny wynik wykładni jest jeden: dokument jest zbędny. Nietrafny jest zarzut o terminie: według art. 15 ust. 3 14 dni biegnie od złożenia dyspozycji, a nie od przekazania dokumentu. W najgorszym razie klient otworzy rachunek w innej instytucji; papierów nie traci. Wystarczy korekta przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola zawyżyła wagę: pominęła czysto dowodowy cel dokumentu i błędnie przyjęła, że jego brak wstrzymuje termin, który art. 15 ust. 3 liczy od złożenia dyspozycji.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "potwierdzającego posiadanie przez inwestującego OKI lub rachunku papierów wartościowych, na który dokonywana jest wypłata transferowa.",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "na rachunek papierów wartościowych inwestującego – w przypadku zawieszenia albo wycofania aktywów OKI z obrotu na rynku regulowanym lub z alternatywnego systemu obrotu,",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 2 ust. 1 pkt 27 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wypłata transferowa jest dokonywana w terminie niedłuższym niż 14 dni od dnia złożenia dyspozycji wypłaty transferowej.",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie da się wykonać wypłaty transferowej na rachunek prowadzony przez ten sam dom maklerski",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest zasadna. Art. 12 dopuszcza na jednym OKI obligacje oszczędnościowe i papiery notowane, a art. 26 ust. 3 przewiduje na jednym OKI aktywa z różnych grup zwolnień. Tymczasem art. 24 ust. 2 pkt 2 wycenia tylko obligacje i gotówkę, a pkt 3 nie podaje metody dla obligacji oszczędnościowych. Oba punkty obejmują tę samą gotówkę. Można je rozsądnie połączyć i policzyć gotówkę raz, ale ustawa tego nie mówi, a chodzi o podstawę podatku. Instytucje mogą więc podać różne kwoty, a podatnik zapłaci za dużo albo za mało. Odrębna rejestracja obligacji w praktyce może ograniczać skalę problemu, lecz ustawa jej nie wymaga. Art. 4 ust. 2a ustawy o obrocie uznaje zapisy tych obligacji w domach maklerskich za rachunki papierów wartościowych.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 26 ust. 3 o różnych grupach aktywów na jednym OKI, art. 4 ust. 2a ustawy o obrocie instrumentami finansowymi oraz możliwość łącznego odczytania pkt 2 i 3.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Na OKI, o którym mowa w art. 2 ust. 1 pkt 12 lit. b, są gromadzone wyłącznie aktywa OKI, o których mowa w art. 2 ust. 1 pkt 1 lit. b, c oraz g–i.",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "suma wartości nominalnej obligacji znajdujących się na rachunku papierów wartościowych, na którym są zapisane te obligacje, powiększonej o:",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 24 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wysokość środków pieniężnych i należności zapisanych na rachunku pieniężnym służącym do obsługi rachunku papierów wartościowych powiększona o sumę wartości papierów wartościowych i instrumentów finansowych niebędących papierami wartościowymi, zgromadzonych na rachunku papierów wartościowych, ustalona:",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 24 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli w roku podatkowym w jednej instytucji finansowej OKI na jednym OKI były gromadzone przez podatnika aktywa OKI należące do więcej niż jednej z następujących grup aktywów OKI:",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 26 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak reguły wyceny OKI maklerskiego, na którym są jednocześnie obligacje oszczędnościowe i papiery notowane",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "NIE",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "bledne_odczytanie",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest niezasadny. W art. 23 ust. 2 zaimek „w którym” stoi w liczbie pojedynczej, więc odnosi się do „roku podatkowego”, a nie do „dni”. Odczytanie II wymagałoby formy „w których”. Dzielnikiem jest zatem liczba wszystkich dni roku. Potwierdza to system: art. 23 ust. 1 sumuje średnie ze wszystkich OKI, a art. 24 ust. 5 zapewnia ciągłość wyceny przy przeniesieniu aktywów bez nakładania się dni. Odczytanie II podwajałoby podstawę przy samej zmianie instytucji, co jest wynikiem absurdalnym. Argument o zbędnych słowach jest słaby, bo zwrot wskazuje, o który rok chodzi. Autor znaleziska sam przyznaje, że wykładnia prawdopodobnie prowadzi do odczytania I.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "podzielona przez liczbę dni roku podatkowego, w którym podatnik posiadał to OKI",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 23 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podstawę obliczenia podatku od wartości aktywów stanowi suma średnich wartości aktywów OKI zgromadzonych na wszystkich OKI posiadanych przez podatnika w roku podatkowym.",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 23 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "począwszy od dnia następującego po dniu ostatniej wyceny wartości aktywów OKI dokonanej przez dotychczasową instytucję finansową OKI, z której nastąpiła wypłata transferowa.",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 24 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dzielnik średniej wartości aktywów jest niejednoznaczny: cały rok czy dni posiadania OKI",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2026/1098 art. 17 ust. 3 i 4; DU/2005/1538 art. 89 ust. 4–4d, 6 i 7",
+   "uzasadnienie": "Zarzut broni się tylko częściowo i ma małą wagę. Art. 17 ust. 2 rzeczywiście każe pouczyć o skutkach upływu 45 dni, choć ustawa nie określa ich dla każdego przypadku. Żaden przepis nie odbiera jednak po tym terminie prawa do wypłaty, a art. 17 ust. 4 odsyła do przepisów sektorowych. Podany scenariusz (bank traci uprawnienia maklerskie) reguluje art. 89 ust. 6 i 7 ustawy o obrocie: bank wykonuje umowy do dnia zaprzestania działalności, a KNF może nakazać przeniesienie aktywów. Wzorzec z art. 14 ust. 4 ustawy o IKE i IKZE też określa skutek tylko dla środków przyznanych w postępowaniach, więc nie jest pełniejszy. Zostaje mylące pouczenie i niedopowiedziany status OKI po przeniesieniu z nakazu KNF, czyli przypadek rzadki.",
+   "uwaga_do_kontroli": "Kontrola zawyżyła wagę: pominęła art. 89 ust. 6 i 7 ustawy o obrocie instrumentami finansowymi, który wprost dotyczy utraty uprawnień przez bank, i nie wskazała żadnego prawa traconego po 45 dniach.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku gdy w przepisach właściwych dla instytucji finansowej przewidziano postępowanie w przypadkach określonych w ust. 1, stosuje się je w zakresie i na zasadach określonych w tych przepisach.",
+     "akt": "DU/2026/1098",
+     "jednostka": "art. 17 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "bank wykonuje zobowiązania wynikające z zawartych umów, niezbędne do zakończenia świadczenia usług na rzecz klientów, z uwzględnieniem ich interesów.",
+     "akt": "DU/2005/1538",
+     "jednostka": "art. 89 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komisja może nakazać przeniesienie instrumentów finansowych, środków pieniężnych, aktywów oraz dokumentów związanych z prowadzeniem rachunków i ewidencji, o których mowa w art. 69 ust. 4 pkt 1, do firmy inwestycyjnej, która uprzednio wyraziła na to zgodę.",
+     "akt": "DU/2005/1538",
+     "jednostka": "art. 89 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "następuje zwrot środków przyznanych w postępowaniu likwidacyjnym, upadłościowym lub postępowaniu określającym sposób przeprowadzania wypłat środków gwarantowanych",
+     "akt": "DU/2004/1205",
+     "jednostka": "art. 14 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin 45 dni z art. 17 ust. 2 nie ma określonego skutku w większości przypadków, do których się odnosi",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.932,
+ "proby": 1
+}

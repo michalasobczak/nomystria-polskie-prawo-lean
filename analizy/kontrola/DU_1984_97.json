@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1984/97",
+ "tytul": "Ustawa z dnia 6 kwietnia 1984 r. o fundacjach.",
+ "raport": "analizy/DU_1984_97.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1984_97.md": "ea6630ecd79ff4b657959e523c525a44acc9eab67f7ab9b628b79d1b11ed2e54",
+  "dane/ustawy/1984/1984-0097-o-fundacjach.md": "4a1008a5112be5437f0489cd4ed49fc914a0e176ef51fa4bf41a0c9ee2c36b09",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1984_97.json": "97bf2724825b18909bcc4be7c30c655a8513e2ec9cf37d5b87aeee5da00bc8fd"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1964/93 art. 42 § 1–3 (tylko brak organu); DU/1997/769 art. 25a–25d (tylko podmioty bez zbywalnego majątku), art. 44 ust. 1 pkt 1 i 2 w zw. z art. 53a (tylko wpis likwidacji i likwidatora do rejestru)",
+   "uzasadnienie": "Zasadna. Art. 15 ust. 2 kieruje do sądu właśnie te sprawy, w których statut milczy albo nie jest wykonywany, ale nie mówi, kto prowadzi likwidację, na jakich zasadach i na czyj koszt. Art. 42 KC działa tylko przy braku organu, a art. 25d ustawy o KRS tylko wobec podmiotu bez zbywalnego majątku. Przepisy o KRS pozwalają wpisać likwidatora fundacji (art. 44 w zw. z art. 53a), lecz nie dają podstawy do jego wyznaczenia. Sąd może sięgnąć po analogię do art. 36–39 Prawa o stowarzyszeniach, dlatego waga nie jest wysoka. Niepewne pozostają jednak umocowanie likwidatora, jego wynagrodzenie i termin zakończenia. Tracą wierzyciele i cele, na które ma trafić majątek. W propozycji ust. 6 trzeba uzgodnić z istniejącymi przepisami o KRS.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 44 i 53a ustawy o KRS, które już regulują ujawnianie likwidacji i likwidatora fundacji w rejestrze.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli statut nie przewiduje likwidacji fundacji lub jego postanowienia w tym przedmiocie nie są wykonywane, w wypadkach wymienionych w ust. 1 organ, o którym mowa w art. 13, zwraca się do sądu o likwidację fundacji.",
+     "akt": "DU/1984/97",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli osoba prawna nie może być reprezentowana lub prowadzić swoich spraw ze względu na brak organu albo brak w składzie organu uprawnionego do jej reprezentowania, sąd ustanawia dla niej kuratora.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 42 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "dane o osobie likwidatora wraz ze sposobem reprezentacji, zarządcy oraz zarządcy komisarycznego;",
+     "akt": "DU/1997/769",
+     "jednostka": "art. 44 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie rozwiązania stowarzyszenia przez sąd, zarządza on jego likwidację, wyznaczając likwidatora.",
+     "akt": "DU/1989/104",
+     "jednostka": "art. 36 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Likwidacja fundacji nie ma likwidatora, przebiegu ani zakończenia",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna w części. Zarzut, że po wygaśnięciu kadencji nikt nie złoży wniosku, jest za szeroki: art. 14 ust. 4 mówi o „zarządzie fundacji”, więc wniosek może złożyć także zarząd powołany na nowo zgodnie ze statutem. Broni się reszta. Gdy nie ma kto powołać zarządu (np. fundator zmarł) albo zarząd jest bierny, ani organ nadzoru, ani zarządca nie mają prawa wnosić o uchylenie, a art. 523 KPC wymaga przepisu szczególnego. Zarządca nie ma też obowiązku doprowadzić do powołania zarządu, a ustawa milczy o jego wynagrodzeniu. W ustawie o własności lokali sąd określa wynagrodzenie zarządcy przymusowego i odwołuje go, gdy ustaną przyczyny powołania. Przypadki są rzadkie, ale skutek jest realny: fundacja trwale bez własnego organu i spór o koszty.",
+   "uwaga_do_kontroli": "Kontrola przyjęła zarzut w całości i pominęła, że wniosek z art. 14 ust. 4 może złożyć także zarząd powołany na nowo zgodnie ze statutem.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Sąd uchyli swe postanowienie o zawieszeniu zarządu fundacji i wyznaczeniu zarządcy przymusowego na wniosek zarządu fundacji, jeżeli z okoliczności wynika, że działania, o których mowa w ust. 1, zostaną zaniechane.",
+     "akt": "DU/1984/97",
+     "jednostka": "art. 14 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawomocne postanowienie orzekające co do istoty sprawy nie może być zmienione ani uchylone, chyba że przepis szczególny stanowi inaczej.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 523",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd odwoła zarządcę, gdy ustaną przyczyny jego powołania.",
+     "akt": "DU/1994/388",
+     "jednostka": "art. 26 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zarządca przymusowy działa bezterminowo, a o uchylenie jego wyznaczenia może wnosić tylko zawieszony zarząd",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna w części, ale mało ważna. Ustawa rzeczywiście nie podaje daty ani definicji okresu sprawozdawczego. Słowo „corocznie” daje jednak rozsądny wynik: jedno sprawozdanie za każdy rok, złożone najpóźniej do końca roku następnego. W scenariuszu z czerwca 2026 r. naruszenia więc jeszcze nie ma, a po 31 grudnia już jest. Organ może wtedy wyznaczyć termin na podstawie art. 14 ust. 1. Ta sama reguła działa wobec OPP, która nie zamieściła sprawozdań. Art. 12 nie wiąże ze spóźnieniem kary ani utraty prawa, więc skutkiem jest głównie późniejsza informacja dla ministra. Datę warto dopisać przy okazji innej zmiany. Propozycja pomija termin 30 listopada dla OPP z innym rokiem obrotowym (art. 23 ust. 6b ustawy o pożytku).",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, choć sama wskazała wykładnię dającą termin końca następnego roku i nie wykazała, kto ponosi realną stratę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Fundacja składa corocznie właściwemu ministrowi sprawozdanie ze swojej działalności obejmujące najważniejsze informacje o działalności fundacji w okresie sprawozdawczym",
+     "akt": "DU/1984/97",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "może wyznaczyć odpowiedni termin do usunięcia tych uchybień w działalności zarządu",
+     "akt": "DU/1984/97",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie do dnia 30 listopada roku następującego po roku obrotowym, za który jest składane sprawozdanie finansowe i sprawozdanie merytoryczne.",
+     "akt": "DU/2003/873",
+     "jednostka": "art. 23 ust. 6b",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek sprawozdawczy nie ma terminu ani określonego okresu sprawozdawczego",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.729,
+ "proby": 1
+}

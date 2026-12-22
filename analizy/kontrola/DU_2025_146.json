@@ -1,0 +1,227 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2025/146",
+ "tytul": "Ustawa z dnia 20 grudnia 2024 r. o podmiotach obsługujących kredyty i nabywcach kredytów",
+ "raport": "analizy/DU_2025_146.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2025_146.md": "f63f6c305708154ff07b823eda164e8afe4bc717b674a2a668644e88bed24a53",
+  "dane/ustawy/2025/2025-0146-o-podmiotach-obslugujacych-kredyty-i-nabywcach-kredytow.md": "f7fce195dd4c965013e7c5b50a0482e73e068df2f8ad932a8e12a82b5acf3861",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2025_146.json": "160b7729011005bc920a23d422bac165b0050fa0bbe6677d30927ee1dde6588d"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna. Art. 31 ust. 4–6 i art. 36 dają Komisji natychmiast wykonalną decyzję o wykreśleniu zagranicznego podmiotu z rejestru, ale żaden przepis nie mówi, że podmiot musi wtedy przerwać działalność. Prawo do działania w Polsce opiera się na zawiadomieniu organu macierzystego (art. 10 ust. 1 pkt 2, art. 16), a nie na wpisie. Art. 31 ust. 7 o terminie i warunkach zaprzestania działalności dotyczy tylko cofnięcia zezwolenia. Można bronić poglądu, że wykreślenie odbiera uprawnienie, bo inaczej środek byłby pusty, ale nie jest to jedyna rozsądna wykładnia. Zostają kary i nakazy z art. 31 ust. 2 oraz wystąpienie do organu macierzystego (art. 40 ust. 3), dlatego waga jest średnia. Niepewni są Komisja, podmiot i nabywcy kredytów. Kształt poprawki trzeba uzgodnić z dyrektywą 2021/2167.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "– Komisja może, w drodze decyzji, wykreślić ten podmiot z rejestru.",
+     "akt": "DU/2025/146",
+     "jednostka": "art. 31 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W decyzji, o której mowa w ust. 3, Komisja może określić termin i warunki zaprzestania prowadzenia działalności w zakresie obsługi kredytów.",
+     "akt": "DU/2025/146",
+     "jednostka": "art. 31 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "podmioty obsługujące kredyty, w odniesieniu do których organ nadzoru w macierzystym państwie członkowskim przekazał Komisji zawiadomienie, o którym mowa w art. 16 ust. 2.",
+     "akt": "DU/2025/146",
+     "jednostka": "art. 10 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wykreślenie zagranicznego podmiotu obsługującego kredyty z rejestru nie ma określonego skutku dla prowadzenia działalności w Polsce",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2025/146 art. 26 ust. 1 i art. 17 ust. 1 pkt 2",
+   "uzasadnienie": "Luka istnieje, ale jej skutki są węższe, niż podano. Nabywca z UE ma obowiązek wyznaczenia tylko przy kredytach konsumentów (art. 20 ust. 1). Art. 21 ust. 5 rozciąga wymogi umowy na dłużników innych niż konsumenci i MŚP. Dobrowolne zlecenie obsługi kredytów MŚP wypada więc poza oba przepisy. Nie wiadomo, czy trzeba zawrzeć pisemną umowę i zawiadomić Komisję, a brak umowy o obsługę kredytów grozi cofnięciem zezwolenia (art. 31 ust. 3 pkt 4). Wnioskowanie, że skoro objęto korporacje, to tym bardziej MŚP, jest rozsądne, ale sporne przy obowiązkach zagrożonych karą. Nieprawdziwa jest teza, że dłużnik MŚP nie ma żadnej ochrony: art. 26 ust. 1 nakazuje uczciwe działanie wobec wszystkich kredytobiorców, a art. 17 wymaga procedur ich ochrony.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała lukę, ale nie zauważyła, że art. 26 ust. 1 i art. 17 chronią także kredytobiorców MŚP niezależnie od umowy z art. 21.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zawartej z podmiotem innym niż konsument, mikroprzedsiębiorca lub mały lub średni przedsiębiorca.",
+     "akt": "DU/2025/146",
+     "jednostka": "art. 21 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "wykonuje działalność w zakresie obsługi kredytów bez zawarcia umowy o obsługę kredytów lub na podstawie umowy, która została zawarta z naruszeniem przepisów art. 21 ust. 2,",
+     "akt": "DU/2025/146",
+     "jednostka": "art. 31 ust. 3 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nabywca kredytu, przedstawiciel, podmiot obsługujący kredyty i dostawca usług obsługi kredytów w stosunkach z kredytobiorcami są obowiązani:",
+     "akt": "DU/2025/146",
+     "jednostka": "art. 26 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dobrowolne wyznaczenie podmiotu obsługującego dla kredytów MŚP przez nabywcę z UE nie podlega reżimowi umowy o obsługę kredytów",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1966/151 art. 3 § 1 i art. 119 § 1 (grzywna w celu przymuszenia); DU/2025/146 art. 31 ust. 12 i 13",
+   "uzasadnienie": "Usterka jest zasadna. Art. 31 ust. 10 karze za niezawiadomienie o wyznaczeniu banku (art. 22 ust. 1), ale pomija zawiadomienie o umowie z podmiotem obsługującym i o jego zmianie (art. 21 ust. 3 i 4) oraz o zmianie banku (art. 22 ust. 2). To obowiązki tego samego rodzaju i tych samych osób, a kary nie wolno wywodzić z analogii. Nakaz zmiany lub rozwiązania umowy (art. 31 ust. 12 i 13) nie służy usunięciu takiego uchybienia. Samo zawiadomienie można próbować wymusić grzywną w egzekucji administracyjnej, lecz nie karze ona za spóźnienie i wymaga, by Komisja już wiedziała o umowie. Skutkiem jest słabsza wiedza Komisji o tym, kto obsługuje portfele. Kredytobiorcę chroni osobno art. 26 ust. 2 i 3, dlatego waga nie jest wysoka.",
+   "uwaga_do_kontroli": "Kontrola trafnie oceniła zamknięty katalog kar, ale pominęła grzywnę w celu przymuszenia z ustawy o postępowaniu egzekucyjnym w administracji.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nie przekazuje Komisji informacji, o których mowa w art. 22 ust. 1, art. 24 ust. 2 i art. 27",
+     "akt": "DU/2025/146",
+     "jednostka": "art. 31 ust. 10 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "narusza przepisy art. 21 ust. 1 i 2,",
+     "akt": "DU/2025/146",
+     "jednostka": "art. 31 ust. 10 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Grzywnę w celu przymuszenia nakłada się, gdy egzekucja dotyczy spełnienia przez zobowiązanego obowiązku znoszenia lub zaniechania albo obowiązku wykonania czynności",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 119 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak sankcji za niezawiadomienie Komisji o umowie o obsługę kredytów i o zmianie banku obsługującego",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "To niespójność redakcyjna, a nie realna luka. Definicja z art. 3 ust. 1 pkt 3 rzeczywiście brzmi inaczej niż art. 2 pkt 4. Obejmuje jednak „prawa kredytodawcy przysługujące nabywcom kredytów”. Nabywca kredytu jest kredytodawcą (art. 3 ust. 1 pkt 10 lit. d), także gdy kupił samą wierzytelność (pkt 12). Nabyta wierzytelność jest więc jego prawem wynikającym z umowy o kredyt. Lit. a wprost obejmuje odzyskiwanie należności kredytodawcy wynikających z tej umowy. Art. 20 każe wyznaczać podmiot obsługujący kredyty także do obsługi wierzytelności, co przy wąskim odczytaniu nie miałoby sensu. Drugi człon nie musi być tautologią: można go czytać jako czynności „w odniesieniu do” samej umowy. Obrona firmy windykacyjnej oparta na tym brzmieniu byłaby słaba. Ujednolicenie wystarczy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola sama wskazała przepisy obejmujące cesję wierzytelności, a mimo to zawyżyła wagę i pominęła, że art. 20 wyklucza wąskie odczytanie definicji.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "która nabywa prawa wynikające z nieobsługiwanej umowy o kredyt lub wierzytelności z tytułu nieobsługiwanej umowy o kredyt, w ramach wykonywanej działalności gospodarczej lub zawodowej;",
+     "akt": "DU/2025/146",
+     "jednostka": "art. 3 ust. 1 pkt 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "odzyskiwanie od kredytobiorcy należności kredytodawcy wynikających z umowy o kredyt lub związanych z tą umową,",
+     "akt": "DU/2025/146",
+     "jednostka": "art. 3 ust. 1 pkt 3 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "wynikających z nieobsługiwanej umowy o kredyt lub nieobsługiwanej umowy o kredyt co najmniej jednej z następujących czynności:",
+     "akt": "DU/2025/146",
+     "jednostka": "art. 3 ust. 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Definicja „działalności w zakresie obsługi kredytów” pomija wierzytelności z tytułu nieobsługiwanej umowy o kredyt",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "To błąd redakcyjny bez praktycznego skutku. W art. 6 ust. 1 pkt 3 lit. d dwa zaprzeczenia połączono słowem „lub”, choć chodzi o łączne spełnienie obu warunków. Przy odczytaniu dosłownym skazany za oszustwo spełniałby wymóg, gdyby nie miał wyroku za wykroczenie przeciwko interesom konsumentów. Wymóg niekaralności za przestępstwa straciłby wtedy sens. Cel przepisu jest oczywisty i żaden sąd rozsądnie nie przyjmie takiego wyniku. Wobec członków organów Komisja ma też osobną przesłankę rękojmi (lit. b). Nie obejmuje ona znacznych akcjonariuszy, bo art. 6 ust. 2 odsyła tylko do lit. c i d, ale wykładnia lit. d jest dla nich taka sama. Zamianę „lub” na „ani” warto zrobić przy okazji innej zmiany.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisała błąd i niską wagę, ale niekonsekwentnie uznała go za istotny, choć sama przyznała, że usunie go wykładnia celowościowa.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przeciwko ochronie informacji lub za przestępstwo skarbowe, lub nie zostały",
+     "akt": "DU/2025/146",
+     "jednostka": "art. 6 ust. 1 pkt 3 lit. d",
+     "zgodny": true
+    },
+    {
+     "tekst": "skazane prawomocnym wyrokiem za wykroczenie przeciwko interesom konsumentów,",
+     "akt": "DU/2025/146",
+     "jednostka": "art. 6 ust. 1 pkt 3 lit. d",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Negatywna przesłanka niekaralności sformułowana alternatywą „lub nie zostały skazane”",
+   "waga_s003": "niska"
+  },
+  "Z6": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2006/1119 art. 16 ust. 6 i 7",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 52 przewiduje areszt i tryb Kodeksu postępowania w sprawach o wykroczenia, więc opisuje wykroczenie, a art. 38 ust. 3 nazywa je przestępstwem. Wyraźne wskazanie art. 52 pokazuje jednak, że ustawodawca chciał objąć te czyny. Odczytanie dosłowne czyniłoby to odesłanie pustym. Nawet gdyby je przyjąć, Komisja może podać informację na podstawie art. 16 ust. 6 ustawy o nadzorze nad rynkiem finansowym, choć bez danych osobowych (ust. 7) i tylko w zakresie uzasadnionym celem nadzoru. Publikacja jest uprawnieniem, a nie obowiązkiem, i nie wpływa na ściganie ani karę. Nikt nie traci istotnego prawa. Wystarczy poprawić nazwę czynu przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola zbyt łatwo odrzuciła art. 16 ust. 6 ustawy o nadzorze: jego subsydiarność właśnie pozwala go użyć, gdy art. 38 ust. 3 nie obejmuje wykroczenia, a brakuje tylko danych osobowych.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Komisja może przekazać do publicznej wiadomości informację o złożeniu zawiadomienia o podejrzeniu popełnienia przestępstwa, o którym mowa w art. 51 i art. 52,",
+     "akt": "DU/2025/146",
+     "jednostka": "art. 38 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "podlega karze aresztu, ograniczenia wolności albo grzywny.",
+     "akt": "DU/2025/146",
+     "jednostka": "art. 52 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie przewidują odrębnego trybu podania określonych informacji do wiadomości publicznej, Komisja może, w drodze uchwały, zdecydować o podaniu do publicznej wiadomości informacji",
+     "akt": "DU/2006/1119",
+     "jednostka": "art. 16 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 38 ust. 3 nazywa wykroczenie z art. 52 „przestępstwem”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": 1.126,
+ "proby": 1
+}

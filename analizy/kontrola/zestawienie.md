@@ -2,32 +2,34 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 143. Ocenione problemy: 679.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 679.
+- Ustawy z wynikiem: 153. Ocenione problemy: 719.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 719.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 399 | 59% |
-| drobna | 260 | 38% |
-| sprawdzić poza korpusem | 7 | 1% |
-| odrzucić | 13 | 2% |
+| rozpatrzyć | 420 | 58% |
+| drobna | 273 | 38% |
+| sprawdzić poza korpusem | 9 | 1% |
+| odrzucić | 17 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 143 | 679 | 399 (59%) | 260 (38%) | 7 (1%) | 13 (2%) |
+| Claude Opus 5.6 | 148 | 701 | 411 (59%) | 269 (38%) | 7 (1%) | 14 (2%) |
+| GPT-6.3 Astra | 4 | 15 | 6 (40%) | 4 (27%) | 2 (13%) | 3 (20%) |
+| Mistral Large 4 | 1 | 3 | 3 (100%) | 0 (0%) | 0 (0%) | 0 (0%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 399 |
-| mala waga | 204 |
-| rozwiazuje wykladnia | 60 |
-| zalezy od innego aktu | 7 |
-| pokryte innym przepisem | 5 |
-| bledne odczytanie | 2 |
+| realny skutek | 420 |
+| mala waga | 215 |
+| rozwiazuje wykladnia | 64 |
+| zalezy od innego aktu | 9 |
+| pokryte innym przepisem | 6 |
+| bledne odczytanie | 3 |
 | przepis wygasly | 1 |
 | celowy wybor ustawodawcy | 1 |
 
@@ -35,11 +37,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 368 |
-| trafna | 214 |
-| nietrafna | 97 |
+| powierzchowna | 388 |
+| trafna | 221 |
+| nietrafna | 110 |
 
-## Problemy do rozpatrzenia (399)
+## Problemy do rozpatrzenia (420)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -59,6 +61,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | wysoka | [DU/1989/106](DU_1989_106.md) Z1 | Warunek rejestracji związku ogólnokrajowego jest niemożliwy do spełnienia: 25 województw przy 16 istniejących |
 | wysoka | [DU/1987/123](DU_1987_123.md) Z1 | Brak reguły ciągłości urzędu po upływie albo wygaśnięciu kadencji Rzecznika |
 | wysoka | [DU/1982/84](DU_1982_84.md) Z1 | Brak większości, jaką Sejm pociąga Prezesa NBP do odpowiedzialności przed Trybunałem Stanu |
+| średnia | [DU/2026/1343](DU_2026_1343.md) Z1 | Organizator ma obowiązek pozyskać informację z KRK, ale ustawa o KRK nie daje mu do tego prawa |
+| średnia | [DU/2026/1343](DU_2026_1343.md) Z2 | Ustawa nie mówi, co zrobić z wolontariuszem z państwa, które nie prowadzi rejestru karnego albo nie wydaje z niego informacji |
+| średnia | [DU/2026/1343](DU_2026_1343.md) Z3 | Nikt nie kontroluje obowiązków z art. 15 i art. 16, a dopuszczenie wolontariusza bez informacji z KRK nie ma sankcji |
+| średnia | [DU/2026/1098](DU_2026_1098.md) Z2 | Brak reguły wyceny OKI maklerskiego, na którym są jednocześnie obligacje oszczędnościowe i papiery notowane |
 | średnia | [DU/2026/1003](DU_2026_1003.md) Z1 | Brak podstawy do ograniczenia stronie wglądu do materiału zawierającego tajemnicę przedsiębiorstwa, choć KPC zakłada istnienie takiego postanowienia Komisji |
 | średnia | [DU/2026/1003](DU_2026_1003.md) Z2 | Termin na wydanie opinii indywidualnej biegnie mimo braków wniosku, a jego upływ daje milczącą opinię zgodną ze stanowiskiem wnioskodawcy |
 | średnia | [DU/2026/1003](DU_2026_1003.md) Z4 | Wyłączenie z piaskownicy regulacyjnej „uchwałą”: niejasna forma, los decyzji o udziale i droga zaskarżenia |
@@ -77,6 +83,12 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2025/779](DU_2025_779.md) Z2 | Warunkowa kwalifikacja do KSK nie ma formy, terminu rozstrzygnięcia ani środka zaskarżenia |
 | średnia | [DU/2025/779](DU_2025_779.md) Z3 | Ośrodki przejmujące pacjentów wskazuje się tylko po wykreśleniu z powodu jakości, a nie po innych wykreśleniach lub obniżeniu poziomu |
 | średnia | [DU/2025/779](DU_2025_779.md) Z4 | Przepisy o konflikcie interesów członków Rady nie obejmują opinii o kwalifikacji konkretnego podmiotu i o wskazaniu ośrodków przejmujących |
+| średnia | [DU/2025/146](DU_2025_146.md) Z1 | Wykreślenie zagranicznego podmiotu obsługującego kredyty z rejestru nie ma określonego skutku dla prowadzenia działalności w Polsce |
+| średnia | [DU/2025/146](DU_2025_146.md) Z2 | Dobrowolne wyznaczenie podmiotu obsługującego dla kredytów MŚP przez nabywcę z UE nie podlega reżimowi umowy o obsługę kredytów |
+| średnia | [DU/2025/146](DU_2025_146.md) Z3 | Brak sankcji za niezawiadomienie Komisji o umowie o obsługę kredytów i o zmianie banku obsługującego |
+| średnia | [DU/2025/39](DU_2025_39.md) Z1 | Brak terminu przekazania Radzie prognoz makroekonomicznych do zaopiniowania |
+| średnia | [DU/2025/39](DU_2025_39.md) Z2 | Zakazy i uprawnienia członka Rady obejmują tylko „okres kadencji”, a nie okres sprawowania funkcji po jej upływie |
+| średnia | [DU/2025/39](DU_2025_39.md) Z4 | Rada nie może zwołać posiedzenia ani podjąć uchwały, gdy nie ma Przewodniczącego i Zastępcy |
 | średnia | [DU/2024/1907](DU_2024_1907.md) Z2 | Brak metody ustalenia dochodu z działalności rolniczej przy świadczeniu dla personelu obrony cywilnej |
 | średnia | [DU/2024/1907](DU_2024_1907.md) Z3 | Żądanie wojewody wobec nadawców i operatorów nie może samodzielnie określić obszaru, odbiorców ani okresu komunikatu |
 | średnia | [DU/2024/1907](DU_2024_1907.md) Z4 | Ustawa nie wskazuje organu, który powołuje do służby osoby z przydziałem mobilizacyjnym, a od tego organu zależy zwolnienie ze służby |
@@ -424,6 +436,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1985/60](DU_1985_60.md) Z1 | Termin w art. 24n ust. 2a działa odwrotnie: czytany dosłownie, wyklucza świeże szkolenie audytora |
 | średnia | [DU/1985/60](DU_1985_60.md) Z3 | W jednym artykule występują dwa terminy: „obszar zabudowany” i niezdefiniowany „teren zabudowy” |
 | średnia | [DU/1985/60](DU_1985_60.md) Z4 | Sprzeciw na usunięcie danych z rejestru opłaty elektronicznej nie ma terminu rozpatrzenia ani formy rozstrzygnięcia |
+| średnia | [DU/1984/97](DU_1984_97.md) Z1 | Likwidacja fundacji nie ma likwidatora, przebiegu ani zakończenia |
+| średnia | [DU/1984/97](DU_1984_97.md) Z2 | Zarządca przymusowy działa bezterminowo, a o uchylenie jego wyznaczenia może wnosić tylko zawieszony zarząd |
 | średnia | [DU/1982/217](DU_1982_217.md) Z1 | Tryb postępowania przed kolegium arbitrażu społecznego ma określać organ, który nie istnieje |
 | średnia | [DU/1982/217](DU_1982_217.md) Z2 | Nie wiadomo, czy orzeczenie kolegium wiąże strony, a art. 9 każe szukać „porozumienia” w trybie, który kończy się orzeczeniem |
 | średnia | [DU/1982/217](DU_1982_217.md) Z3 | Sprzeciw z art. 6 ust. 2 nie ma adresata, gdy podmiot nie ma jednostki wyższego stopnia |
@@ -433,10 +447,19 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1982/124](DU_1982_124.md) Z4 | Niewykonany wyrok TK SK 68/19: tekst art. 66 ust. 1 pkt 5 nadal pomija asystentów radców Prokuratorii Generalnej |
 | średnia | [DU/1982/84](DU_1982_84.md) Z2 | Wstępny wniosek komisji śledczej (oraz wnioski z art. 6 ust. 1 i 4) nie przerywa przedawnienia |
 | średnia | [DU/1982/84](DU_1982_84.md) Z3 | Termin wyboru oskarżyciela przez Sejm nie ma skutku, a zawieszenie w czynnościach trwa bez końca |
+| średnia | [DU/1982/80](DU_1982_80.md) Z1 | Nie wiadomo, od kiedy liczyć terminy biegnące od „zakończenia scalenia” |
+| średnia | [DU/1982/80](DU_1982_80.md) Z2 | Ustawa nie mówi, kto pokrywa dopłaty należne innym uczestnikom, gdy o scalenie wystąpił inwestor |
+| średnia | [DU/1982/80](DU_1982_80.md) Z3 | Ustawa wymaga udziału rady sołeckiej i sołtysa także tam, gdzie te organy nie istnieją |
 | średnia | [DU/1982/19](DU_1982_19.md) Z1 | Zwrot zatrzymanego wynagrodzenia zależy od rozstrzygnięcia, którego procedura nie przewiduje |
 | średnia | [DU/1982/19](DU_1982_19.md) Z2 | Rejestr orzeczeń dyscyplinarnych nie przewiduje aktualizacji po zmianie orzeczenia przez sąd apelacyjny |
 | średnia | [DU/1982/19](DU_1982_19.md) Z3 | Rozwiązanie stosunku pracy z powodu negatywnej oceny liczy się od oceny nieostatecznej |
 | średnia | [DU/1982/19](DU_1982_19.md) Z4 | Brak dalszej drogi po negatywnej opinii z zajęć przeprowadzonych w dodatkowym przygotowaniu do zawodu |
+| średnia | [DU/1974/141](DU_1974_141.md) Z1 | Dwa tryby ustalania reguł antymobbingowych do wyboru pracodawcy pozwalają ominąć udział przedstawicieli pracowników |
+| średnia | [DU/1971/114](DU_1971_114.md) Z2 | Częściowe wykonanie kary ograniczenia wolności zapisano jako samodzielną przesłankę zarządzenia zastępczej kary aresztu |
+| średnia | [DU/1964/276](DU_1964_276.md) Z2 | Zatwierdzanie statutu nie ma kryteriów ani terminu, a delegacja nie zawiera wytycznych |
+| średnia | [DU/1959/62](DU_1959_62.md) Z2 | Art. 11 ust. 6 wymaga adnotacji o zarejestrowaniu zgonu, choć inne przepisy dopuszczają pochówek na podstawie adnotacji o jego zgłoszeniu |
+| średnia | [DU/1959/62](DU_1959_62.md) Z3 | Ustawa nie określa, jakie dokumenty są potrzebne do pochowania zwłok osoby zmarłej za granicą |
+| średnia | [DU/1959/62](DU_1959_62.md) Z5 | Art. 10 ust. 7 nakłada koszty transportu zwłok tylko na uczelnię, choć zwłoki można przekazać także federacji |
 | średnia | [DU/1939/210](DU_1939_210.md) Z2 | Katalog podmiotów uprawnionych do zawodowego obrotu obligacjami premiowymi wymienia nieistniejące instytucje i akt z 1928 r. |
 | średnia | [DU/1936/241](DU_1936_241.md) Z1 | Wybór i działanie organów Związku są przypisane do miejscowości poza terytorium RP |
 | średnia | [DU/1936/241](DU_1936_241.md) Z2 | Zgoda na rozporządzanie nieruchomościami Związku i opinia o wyborze należą do nieistniejącego „wojewody wileńskiego” |
