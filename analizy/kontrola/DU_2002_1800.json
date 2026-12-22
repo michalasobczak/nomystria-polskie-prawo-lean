@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2002/1800",
+ "tytul": "Ustawa z dnia 30 października 2002 r. o pomocy publicznej dla przedsiębiorców o szczególnym znaczeniu dla rynku pracy.",
+ "raport": "analizy/DU_2002_1800.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2002_1800.md": "091c30bb9e1393cddb219f424eaad41b8324879489b6c02f17de98045219d60c",
+  "dane/ustawy/2002/2002-1800-o-pomocy-publicznej-dla-przedsiebiorcow-o-szczegolnym-znaczeniu-dla-rynku-pracy.md": "0984106d14d7cc2ef6810a64c882e606616ec5e18e99b03b7241fe5a6b0cda61",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2002_1800.json": "0f78607fa1d58534b412f3dc1ecd1d63d34aa3e777b2dae7feefffc5d58dd0c8"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 10 ust. 3 nakazuje ogłaszać listy w Dzienniku Urzędowym „Monitor Polski B”, zniesionym z dniem 1 stycznia 2013 r. na mocy art. 23 ust. 1 DU/2011/1378. Art. 23 ust. 2 tej ustawy obejmuje wyłącznie materiały przekazane przed zniesieniem, a art. 8 DU/2000/718 nie wymienia tego dziennika wśród dzienników urzędowych — żaden przepis w korpusie nie wskazuje zastępczego miejsca publikacji, więc obowiązek jest niewykonalny. Waga niska: postępowania restrukturyzacyjne zakończyły się, więc praktyczne znaczenie listy z art. 10 ust. 2 pkt 4 jest dziś marginalne. Poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3. Listy, o których mowa w ust. 2, podlegają ogłoszeniu w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski B”",
+     "akt": "DU/2002/1800",
+     "jednostka": "art. 10 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Z dniem 1 stycznia 2013 r. znosi się Dziennik Urzędowy Rzeczypospolitej Polskiej „Monitor Polski B”.",
+     "akt": "DU/2011/1378",
+     "jednostka": "art. 23 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Listy Prezesa Agencji ma ogłaszać dziennik urzędowy zniesiony w 2013 r.",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 5 ust. 2 i art. 58 pkt 1 zawierają odesłania wewnętrzne do art. 56 ust. 1, jednostki uchylonej, więc ustawowy warunek finansowania pożyczek oraz kwalifikacja przychodów w rozliczeniach na podstawie art. 59 są nieczytelne z obowiązującego tekstu. Wykładnia statyczna (odesłanie do dawnego brzmienia) może nadać odesłaniom sens, ale tekst tego nie przewiduje i ustawa nie zawiera reguły dla odesłań do uchylonych jednostek. Waga niska: pożyczki przysługiwały tylko w toku postępowań restrukturyzacyjnych, które dawno się zakończyły; art. 58 służy jeszcze tylko rozliczeniom z dawnych umów. Drobna poprawka przy okazji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2. Udzielenie pożyczki lub poręczenia następuje po uzyskaniu przez Agencję środków finansowych na ten cel ze źródła, o którym mowa w art. 56 ust. 1.",
+     "akt": "DU/2002/1800",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 56. (uchylony)",
+     "akt": "DU/2002/1800",
+     "jednostka": "art. 56",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) przychody finansowe uzyskane z tytułu pożyczek i poręczeń udzielanych przez Agencję ze środków pochodzących ze źródła, o którym mowa w art. 56 ust. 1;",
+     "akt": "DU/2002/1800",
+     "jednostka": "art. 58 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepisy o pożyczkach i finansowaniu kosztów odsyłają do uchylonego art. 56 ust. 1",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Rozdział 10 (art. 46–52) nie zawiera terminu na złożenie wniosku o przyznanie statusu spółki w restrukturyzacji, podczas gdy art. 12 ust. 1 zamyka czasowo wyłącznie postępowanie restrukturyzacyjne; przyznanie statusu to odrębne rozstrzygnięcie (art. 10 ust. 1 pkt 8). Jednocześnie art. 46 ust. 1 w związku z art. 2 ust. 1 pkt 1 odsyła do definicji „trudnej sytuacji ekonomicznej” z ustawy uchylonej przez art. 71 DU/2004/1291, która nie wprowadziła definicji zastępczej ani reguły odesłania. Skutek art. 51 (wyłączenie art. 7 ust. 3 pkt 4 ustawy o CIT, czyli możliwość rozliczania strat łączonych spółek) jest realny, choć krąg podmiotów zamyka przesłanka zatrudnienia ponad 1000 osób na dzień 30 czerwca 2002 r. Waga średnia: przy połączeniu dawnych przedsiębiorców organ i strony stają wobec nieusuwalnej z tekstu niepewności.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Spółki, które zamierzają dokonać połączenia w rozumieniu art. 492 § 1 Kodeksu spółek handlowych, w przypadku gdy co najmniej jedna z nich spełnia warunki, o których mowa w art. 2, mogą wystąpić o przyznanie spółce przejmującej albo spółce nowo zawiązanej statusu spółki w restrukturyzacji.",
+     "akt": "DU/2002/1800",
+     "jednostka": "art. 46 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) którzy znajdują się w trudnej sytuacji ekonomicznej, w rozumieniu art. 15 ust. 2 ustawy z dnia 27 lipca 2002 r. o warunkach dopuszczalności i nadzorowaniu pomocy publicznej dla przedsiębiorców (Dz. U. poz. 1177 i 1271 oraz z 2003 r. poz. 1537, 1840, 1850 i 2261); oraz",
+     "akt": "DU/2002/1800",
+     "jednostka": "art. 2 ust. 1 pkt 1",
+     "zgodny": false
+    },
+    {
+     "tekst": "Postępowanie restrukturyzacyjne może być wszczęte do dnia 31 grudnia 2003 r. na wniosek przedsiębiorcy złożony w terminie do 30 dni od dnia wejścia w życie ustawy.",
+     "akt": "DU/2002/1800",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do spółki w restrukturyzacji nie stosuje się art. 7 ust. 3 pkt 4 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2025 r. poz. 278, z późn. zm.).",
+     "akt": "DU/2002/1800",
+     "jednostka": "art. 51",
+     "zgodny": false
+    },
+    {
+     "tekst": "Traci moc ustawa z dnia 27 lipca 2002 r. o warunkach dopuszczalności i nadzorowaniu pomocy publicznej dla przedsiębiorców (Dz. U. poz. 1177 oraz z 2003 r. poz. 1537, 1840, 1850 i 2261).",
+     "akt": "DU/2004/1291",
+     "jednostka": "art. 71",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Status spółki w restrukturyzacji nie ma terminu końcowego, a przesłanka wejścia odsyła do definicji z ustawy uchylonej w 2004 r.",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.0,
+ "koszt_usd": null,
+ "proby": 1
+}

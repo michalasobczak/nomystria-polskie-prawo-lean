@@ -1,0 +1,70 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2004/1546",
+ "tytul": "Ustawa z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi",
+ "raport": "analizy/DU_2004_1546.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2004_1546.md": "c4aea67816db34be03b9c509fcad24140908936f4fbc590c83d79bb673b9e22f",
+  "dane/ustawy/2004/2004-1546-o-funduszach-inwestycyjnych-i-zarzadzaniu-alternatywnymi-funduszami-inwestycyjny.md": "e94fb76be384ecd54a6234731c91c6aec7d1a8e96f9170f1989b17a49ead669e",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2004_1546.json": "c521cf2bc95a3b6d3355dd7c37c52653c8a72a093e228bbdb2e65efdd5cf5436"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2004/1546 art. 68 ust. 2–4 w związku z art. 282 ust. 3b i art. 68a ust. 8 (termin, rozwiązanie funduszu i tryb przejęcia); brak pokrycia dla art. 68 ust. 1d",
+   "uzasadnienie": "Zasadny jest tylko zarzut dotyczący art. 68 ust. 1d. Główny zarzut, czyli brak terminu i trybu przejęcia, upada. Art. 68 ust. 2 mówi ogólnie o „cofnięciu zezwolenia”. Art. 282 ust. 3b wprost zakłada przejęcie funduszu „na podstawie art. 68 ust. 2” także po cofnięciu zezwolenia na zarządzanie AFI. Art. 68a ust. 8 wyłącza art. 68 ust. 1–4 dla funduszy PPK, również w tym przypadku, więc poza PPK przepisy te działają. Po 3 miesiącach bez przejęcia fundusz ulega rozwiązaniu (art. 246 ust. 1 pkt 2). Luka zostaje w ust. 1d: depozytariusz wchodzi w umowę o zarządzanie portfelem tylko po utracie zezwolenia na wykonywanie działalności. Przy cofnięciu zezwolenia AFI nie wiadomo, kto jest stroną tej umowy i kto odpowiada za portfel, nawet przez 3 miesiące. Wystarczy uzupełnić ust. 1d.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała lukę w art. 68 ust. 1d, ale pominęła art. 282 ust. 3b i art. 68a ust. 8, które potwierdzają stosowanie art. 68 ust. 2–4 po cofnięciu zezwolenia na zarządzanie AFI.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "depozytariusz wchodzi w prawa i obowiązki wynikające z tej umowy z dniem wydania decyzji o cofnięciu towarzystwu zezwolenia na wykonywanie działalności lub wygaśnięcia tego zezwolenia.",
+     "akt": "DU/2004/1546",
+     "jednostka": "art. 68 ust. 1d",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku cofnięcia zezwolenia na zarządzanie alternatywnymi funduszami inwestycyjnymi przepisy ust. 1–1b stosuje się w odniesieniu do specjalistycznego funduszu inwestycyjnego otwartego oraz funduszu inwestycyjnego zamkniętego, z zastrzeżeniem art. 68a.",
+     "akt": "DU/2004/1546",
+     "jednostka": "art. 68 ust. 1c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Fundusz inwestycyjny ulega rozwiązaniu, jeżeli w terminie 3 miesięcy od dnia wydania decyzji o cofnięciu zezwolenia lub od dnia wygaśnięcia zezwolenia inne towarzystwo nie przejmie zarządzania funduszem inwestycyjnym, z zastrzeżeniem art. 68a.",
+     "akt": "DU/2004/1546",
+     "jednostka": "art. 68 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "lub cofnięcia zezwolenia na zarządzanie alternatywnymi funduszami inwestycyjnymi lub wygaśnięcia takiego zezwolenia, dokumentu lub nośnika informacji lub ich potwierdzonej za zgodność z oryginałem kopii, którego treść dotyczy więcej niż jednego funduszu inwestycyjnego, towarzystwu przejmującemu zarządzanie tym funduszem na podstawie art. 68 ust. 2.",
+     "akt": "DU/2004/1546",
+     "jednostka": "art. 282 ust. 3b",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 3, przepisów art. 68 ust. 1–4 nie stosuje się.",
+     "akt": "DU/2004/1546",
+     "jednostka": "art. 68a ust. 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niejasny los SFIO i FIZ po cofnięciu zezwolenia na zarządzanie AFI: brak wyraźnego terminu przejęcia, skutku jego upływu i wejścia depozytariusza w umowy",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.535,
+ "proby": 1
+}

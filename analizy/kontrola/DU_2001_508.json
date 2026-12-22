@@ -1,0 +1,169 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/508",
+ "tytul": "Ustawa z dnia 30 czerwca 2000 r. Prawo własności przemysłowej.",
+ "raport": "analizy/DU_2001_508.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_508.md": "5da21d2e0a2be1bdd94a7b1ac3ef598439cadbba3d9760ac7f7f2eac3be533d5",
+  "dane/ustawy/2001/2001-0508-prawo-wlasnosci-przemyslowej.md": "8261439e7f5572c1f4d5e80bd090027425225c1c67047f284f63a46f3cef12fc",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_508.json": "9b7cfaefb314ba506002aa29d6d322d19103ae71f127d0d99cade9e8a3e57b94"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka wynika wprost z tekstu. W rozdziale 4¹ jedynym przepisem odwołującym się do art. 136³ jest art. 152¹a ust. 2 (uwagi osób trzecich), natomiast zamknięte katalogi przyczyn w art. 152² ust. 1, art. 152³, art. 152⁶b ust. 1 i art. 152⁶c ust. 1 wymieniają tylko art. 129¹, art. 136¹, art. 138 ust. 3 i 4 oraz art. 141. Art. 152⁶c ust. 1 wręcz nakazuje wydanie decyzji o uznaniu ochrony, gdy nie stwierdzono innych przeszkód. Tymczasem w trybie krajowym art. 145 ust. 1 i art. 146¹ obejmują art. 136³, a to samo naruszenie można później usunąć przez unieważnienie (art. 152¹³ w zw. z art. 164 ust. 1). Skutek: wadliwy międzynarodowy znak gwarancyjny uzyskuje ochronę w Polsce mimo zgłoszonych uwag, a usunięcie wady wymaga odpłatnego postępowania spornego. Odesłania ogólne (art. 4 ust. 1, art. 137¹, art. 252 i KPA) tej luki nie wypełniają.",
+   "uwaga_do_kontroli": "Kontrola nie zweryfikowała kluczowych przepisów rozdziału 4¹, choć to one rozstrzygają sprawę: po ich odczycie katalogi z art. 152², 152³, 152⁶b i 152⁶c faktycznie pomijają art. 136³, co potwierdza lukę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Osoby trzecie mogą zgłaszać uwagi co do istnienia okoliczności, o których mowa w art. 1291, art. 1361 i art. 1363.",
+     "akt": "DU/2001/508",
+     "jednostka": "art. 152¹a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku stwierdzenia braku warunków wymaganych do uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego z przyczyn, o których mowa w art. 1291, art. 1361, art. 138 ust. 3 i 4 oraz art. 141, Urząd Patentowy przekazuje do Biura Międzynarodowego",
+     "akt": "DU/2001/508",
+     "jednostka": "art. 152² ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli Urząd Patentowy nie stwierdził przeszkód do udzielenia prawa ochronnego, o których mowa w art. 1291 i art. 1361, oraz spełnione zostały warunki, o których mowa w art. 138 ust. 3 i 4 oraz art. 141, a także nie wniesiono sprzeciwu, o którym mowa w art. 1526a ust. 1, wydaje, w terminach wskazanych w Porozumieniu lub Protokole, decyzję o uznaniu ochrony",
+     "akt": "DU/2001/508",
+     "jednostka": "art. 152⁶c ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli Urząd Patentowy stwierdzi brak warunków wymaganych do uzyskania prawa ochronnego na znak towarowy z przyczyn, o których mowa w art. 1291, art. 1361 i art. 1363, wydaje decyzję o odmowie udzielenia prawa ochronnego na znak towarowy.",
+     "akt": "DU/2001/508",
+     "jednostka": "art. 145 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Urząd Patentowy nie ma podstawy, by odmówić uznania ochrony międzynarodowego znaku gwarancyjnego z przyczyn z art. 136³",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika z tekstu. Art. 170 ust. 4 odsyła do przesłanki wygaśnięcia „z powodu utraty uprawnienia do używania zawartego w nim oznaczenia”, której nie ma ani w art. 168 ust. 1, ani w zamkniętym katalogu art. 169 ust. 1 pkt 1–7; art. 255 ust. 1 pkt 3 ogranicza postępowanie sporne o wygaśnięcie wyłącznie do przypadków z art. 169, a art. 255 ust. 4 wiąże Urząd podstawą wskazaną przez wnioskodawcę. Odesłanie do art. 129¹ ust. 1 pkt 6 (zła wiara) i pkt 8 (element symboliczny) jest ponadto wewnętrznie błędne, bo te punkty nie dotyczą żadnego uprawnienia do używania. Przepis jest więc martwy i mylący, ale nikt nie może realnie utracić prawa na tej podstawie, więc skutek ogranicza się do sporów interpretacyjnych — waga niska, poprawka przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Nie wydaje się decyzji stwierdzającej wygaśnięcie prawa ochronnego na znak towarowy z powodu utraty uprawnienia do używania zawartego w nim oznaczenia, o którym mowa w art. 1291 ust. 1 pkt 6 i 8–11, jeżeli przed złożeniem wniosku o stwierdzenie wygaśnięcia tego prawa nastąpiło zaniechanie używania oznaczenia w znaku towarowym.",
+     "akt": "DU/2001/508",
+     "jednostka": "art. 170 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawo ochronne na znak towarowy wygasa również na skutek:",
+     "akt": "DU/2001/508",
+     "jednostka": "art. 169 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "stwierdzenie wygaśnięcia prawa ochronnego na znak towarowy, w przypadkach określonych w art. 169;",
+     "akt": "DU/2001/508",
+     "jednostka": "art. 255 ust. 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 170 ust. 4 ogranicza stwierdzenie wygaśnięcia z przyczyny, której ustawa nie przewiduje, i odsyła do przesłanek, które nie dotyczą uprawnienia",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 233¹ faktycznie odsyła przy ogłoszeniu o wyznaczeniu międzynarodowego znaku „w zakresie wskazanym w … art. 1526b ust. 1 i 2”, podczas gdy art. 152⁶b ust. 1 i 2 regulują wyłącznie decyzje o uznaniu albo odmowie uznania ochrony, a nie ogłoszenia; ogłoszenie o wyznaczeniu w Biuletynie nakazuje samodzielnie art. 152¹a ust. 1, a ogłoszenia o udzielonej ochronie kieruje do „Wiadomości Urzędu Patentowego” art. 232 ust. 1. To błędne odesłanie redakcyjne, ale nie blokuje żadnego ogłoszenia i nie zmienia praktyki publikacyjnej, więc realny skutek jest znikomy — waga niska, do poprawy przy okazji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "O zgłoszeniu wynalazku, wzoru użytkowego i znaku towarowego oraz o wyznaczeniu na terytorium Rzeczypospolitej Polskiej międzynarodowego znaku towarowego, w zakresie wskazanym w art. 1461 ust. 1 i 3 oraz art. 1526b ust. 1 i 2, a także o wniesieniu sprzeciwu, o którym mowa w art. 1526a ust. 1 oraz art. 15217 ust. 1, ogłasza się w „Biuletynie Urzędu Patentowego”.",
+     "akt": "DU/2001/508",
+     "jednostka": "art. 233¹",
+     "zgodny": true
+    },
+    {
+     "tekst": "Urząd Patentowy po otrzymaniu z Biura Międzynarodowego informacji o wyznaczeniu na terytorium Rzeczypospolitej Polskiej międzynarodowego znaku towarowego, niezwłocznie dokonuje ogłoszenia o tym wyznaczeniu w „Biuletynie Urzędu Patentowego”.",
+     "akt": "DU/2001/508",
+     "jednostka": "art. 152¹a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po bezskutecznym upływie terminu na wniesienie sprzeciwu, o którym mowa w art. 1526a ust. 1, Urząd Patentowy wydaje decyzję o uznaniu na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego (decyzja o uznaniu ochrony)",
+     "akt": "DU/2001/508",
+     "jednostka": "art. 152⁶b ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 233¹ wyznacza zakres ogłoszeń w „Biuletynie” przez odesłanie do art. 152⁶b, który nie dotyczy ogłoszeń",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Rozbieżność wynika z tekstu. Art. 169 ust. 1 pkt 1 liczy pięcioletni okres nieużywania „po dniu wydania decyzji o udzieleniu prawa ochronnego”, natomiast art. 166 ust. 1 i art. 152¹⁹ ust. 4 uzależniają zarzut nieużywania od upływu pięciu lat „od zarejestrowania” wcześniejszego znaku, a ustawa nigdzie nie definiuje tego zdarzenia — odróżnia przy tym warunkową decyzję o udzieleniu prawa (art. 147 ust. 2) od wpisu do rejestru (art. 153¹). Można bronić wykładni, że art. 169 ust. 1 pkt 1 łączy „zarejestrowany znak” z dniem decyzji, co utożsamia oba momenty, ale między decyzją a wpisem może upłynąć ponad trzy miesiące (art. 224 ust. 1), więc na marginesie pięcioletniego okresu spór o kilka miesięcy jest realny. Waga niska — poprawienie jednym odesłaniem przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nieużywania zarejestrowanego znaku towarowego w sposób rzeczywisty dla towarów objętych prawem ochronnym w ciągu nieprzerwanego okresu pięciu lat, po dniu wydania decyzji o udzieleniu prawa ochronnego, chyba że istnieją ważne powody jego nieużywania;",
+     "akt": "DU/2001/508",
+     "jednostka": "art. 169 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "pod warunkiem że w dacie wniosku o unieważnienie od zarejestrowania wcześniejszego znaku towarowego upłynęło co najmniej pięć lat.",
+     "akt": "DU/2001/508",
+     "jednostka": "art. 166 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "chyba że istnieją ważne powody tego nieużywania lub nie upłynął okres 5 lat od daty zarejestrowania wcześniejszego znaku.",
+     "akt": "DU/2001/508",
+     "jednostka": "art. 152¹⁹ ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Pięcioletni okres „ochronny” przed zarzutem nieużywania znaku liczy się w ustawie od dwóch różnych zdarzeń",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.5,
+ "koszt_usd": null,
+ "proby": 1
+}

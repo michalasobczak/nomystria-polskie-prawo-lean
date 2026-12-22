@@ -1,0 +1,76 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2003/363",
+ "tytul": "Ustawa z dnia 14 lutego 2003 r. o przenoszeniu treści księgi wieczystej do struktury księgi wieczystej prowadzonej w systemie informatycznym",
+ "raport": "analizy/DU_2003_363.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2003_363.md": "28c9a4fadeef4ed32ed5fb5b4c33e2152b8c92a7e69d4468cb129c252c3b9665",
+  "dane/ustawy/2003/2003-0363-o-przenoszeniu-tresci-ksiegi-wieczystej-do-struktury-ksiegi-wieczystej-prowadzon.md": "d852d33516826df75c971de704e56dfe9cde3eb910f864a1212a6d6c548e71a4",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2003_363.json": "23f42a51102f7a829d4c0505081ff9d917a772a3516e333263018c97b63be90d"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "KPC (DU/1964/296) art. 626[2] § 5 i art. 626[8] § 10; ustawa o księgach wieczystych i hipotece (DU/1982/147) art. 28 i art. 36[4] ust. 2",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 12 ust. 3 pozwala zamknąć nieczytelną księgę i nie nakazuje zawiadomić uprawnionych. Art. 626[10] § 1 KPC dotyczy tylko wpisu. Zamknięcie nie jest jednak wykreśleniem i samo nie odbiera własności ani hipoteki. Poprzedzają je dwa etapy ustalania treści, a dokumenty dotyczące nieruchomości są w aktach księgi (art. 28 ustawy o księgach wieczystych i hipotece). Właściciel i wierzyciel mogą złożyć wniosek o wpis (art. 626[2] § 5 KPC), a księgę zakłada pierwszy wpis (art. 626[8] § 10 KPC). Pozostaje ryzyko opóźnienia i sporu o pierwszeństwo hipoteki. Dziś dotyczy to głównie ksiąg odnalezionych po migracji (art. 19), i to całkiem nieczytelnych. Rozporządzenie mogłoby lukę tylko zmniejszyć, więc nie podniesie wagi.",
+   "uwaga_do_kontroli": "Werdykt NIEPEWNE był zbędny, bo treść rozporządzenia nie zmieni niskiej wagi, a art. 58 ustawy o księgach wieczystych i hipotece w obecnym brzmieniu nie obejmuje zasad zamykania ksiąg.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "a w razie ich bezskuteczności księgę zamyka. Zamknięcie księgi wieczystej nie jest orzeczeniem i nie podlega zaskarżeniu.",
+     "akt": "DU/2003/363",
+     "jednostka": "art. 12 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli po zakończeniu migracji ksiąg wieczystych okaże się, że w sądzie rejonowym znajduje się dotychczasowa księga wieczysta",
+     "akt": "DU/2003/363",
+     "jednostka": "art. 19",
+     "zgodny": true
+    },
+    {
+     "tekst": "O dokonanym wpisie sąd zawiadamia uczestników postępowania.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 626[10] § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wniosek o wpis może złożyć właściciel nieruchomości, użytkownik wieczysty, osoba, na rzecz której wpis ma nastąpić, albo wierzyciel, jeżeli przysługuje mu prawo, które może być wpisane w księdze wieczystej.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 626[2] § 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Założenie księgi wieczystej następuje z chwilą dokonania pierwszego wpisu.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 626[8] § 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przy każdej księdze wieczystej prowadzi się akta księgi wieczystej. Do akt tych składa się dokumenty i pisma dotyczące nieruchomości.",
+     "akt": "DU/1982/147",
+     "jednostka": "art. 28",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zamknięcie nieczytelnej księgi wieczystej odbywa się bez zawiadomienia właściciela i osób, na rzecz których wpisano prawa",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.5,
+ "koszt_usd": 0.444,
+ "proby": 1
+}

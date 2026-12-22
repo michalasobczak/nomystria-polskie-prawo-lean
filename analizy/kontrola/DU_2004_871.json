@@ -1,0 +1,64 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2004/871",
+ "tytul": "Ustawa z dnia 2 kwietnia 2004 r. o niektórych zabezpieczeniach finansowych",
+ "raport": "analizy/DU_2004_871.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2004_871.md": "9c904f190d4d5f8dd3abf47e8830f8882b5207a2e25d0cb67a4c02c5097c853a",
+  "dane/ustawy/2004/2004-0871-o-niektorych-zabezpieczeniach-finansowych.md": "2cc24c1ae7c7912945b8ef600fd7890bc2e3abd137ade29e4b6eef783ac0b9a6",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2004_871.json": "4aa20a022e5101a46c2522271337d5296650c019465793c63b516f8bcd6a2e1a"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2004/871 art. 2 ust. 1 (wystarczy jedna strona z katalogu, w tym pkt 7); DU/2003/535 art. 85 ust. 1 i 4",
+   "uzasadnienie": "Usterka istnieje, ale ma małą wagę. Art. 2 ust. 1 pkt 4 odsyła do uchylonej dyrektywy 2006/48/WE (Prawo bankowe, art. 4 ust. 1 pkt 37a). Wykaz ze wskazanej jednostki nadal da się jednak ustalić, więc banki w nim wymienione są objęte ustawą. Wątpliwość dotyczy tylko banków spoza niego. Także wtedy ustawa działa, jeśli druga strona należy do katalogu, np. jest bankiem, firmą inwestycyjną lub zakładem ubezpieczeń, bo art. 2 ust. 1 wymaga jednej takiej strony („ustanawiającym lub przyjmującym”). Problem powstaje więc dopiero przy nowym banku rozwoju i kontrahencie spoza katalogu, a to przypadek rzadki. Rozliczenie terminowych operacji finansowych i odkupu instrumentów w upadłości chroni ponadto art. 85 Prawa upadłościowego, niezależnie od tej ustawy. Odesłanie warto zaktualizować przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła nieaktualne odesłanie, ale zawyżyła wagę, bo pominęła, że według art. 2 ust. 1 wystarczy jedna strona z katalogu, oraz ochronę z art. 85 Prawa upadłościowego.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisy ustawy stosuje się, jeżeli ustanawiającym lub przyjmującym zabezpieczenie finansowe jest:",
+     "akt": "DU/2004/871",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wielostronne banki rozwoju, o których mowa w części 1 sekcji 4 załącznika VI dyrektywy 2006/48/WE Parlamentu Europejskiego i Rady z dnia 14 czerwca 2006 r.",
+     "akt": "DU/2004/871",
+     "jednostka": "art. 2 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "zmieniającą dyrektywę 2002/87/WE i uchylającą dyrektywy 2006/48/WE oraz 2006/49/WE",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 4 ust. 1 pkt 37a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dopuszczalne jest potrącenie wierzytelności wynikającej z rozliczenia stron.",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 85 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakres podmiotowy ustawy wyznacza odesłanie do uchylonej dyrektywy 2006/48/WE",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.3,
+ "koszt_usd": 0.305,
+ "proby": 1
+}

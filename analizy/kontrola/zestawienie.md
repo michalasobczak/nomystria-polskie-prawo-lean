@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 730. Ocenione problemy: 2544.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2456.
+- Ustawy z wynikiem: 740. Ocenione problemy: 2562.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2473.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1363 | 54% |
-| drobna | 1077 | 42% |
+| rozpatrzyć | 1371 | 54% |
+| drobna | 1087 | 42% |
 | sprawdzić poza korpusem | 45 | 2% |
 | odrzucić | 59 | 2% |
 
@@ -16,16 +16,16 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 421 | 1577 | 770 (49%) | 747 (47%) | 24 (2%) | 36 (2%) |
+| Claude Opus 5.6 | 426 | 1582 | 772 (49%) | 750 (47%) | 24 (2%) | 36 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 292 | 899 | 550 (61%) | 315 (35%) | 17 (2%) | 17 (2%) |
+| Mistral Large 4 | 297 | 912 | 556 (61%) | 322 (35%) | 17 (2%) | 17 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1362 |
-| mala waga | 908 |
+| realny skutek | 1370 |
+| mala waga | 918 |
 | rozwiazuje wykladnia | 172 |
 | zalezy od innego aktu | 45 |
 | pokryte innym przepisem | 28 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1314 |
-| powierzchowna | 926 |
-| nietrafna | 304 |
+| trafna | 1326 |
+| powierzchowna | 931 |
+| nietrafna | 305 |
 
-## Problemy do rozpatrzenia (1363)
+## Problemy do rozpatrzenia (1371)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -914,6 +914,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2004/2702](DU_2004_2702.md) Z2 | Ustawa nie określa terminu ani trybu wniesienia odwołania od orzeczenia Komisji Odpowiedzialności Zawodowej |
 | średnia | [DU/2004/2702](DU_2004_2702.md) Z3 | Obowiązki tłumacza wobec kontroli wojewody nie są objęte odpowiedzialnością zawodową |
 | średnia | [DU/2004/2507](DU_2004_2507.md) Z2 | Niejasna granica między nieodpłatną pomocą w sporządzaniu dokumentacji a odpłatnym wypełnianiem wniosków o pomoc |
+| średnia | [DU/2004/1925](DU_2004_1925.md) Z1 | Niezłożenie oświadczenia majątkowego przez posła do PE nie ma skutku, bo sankcja dotyczy uposażenia, którego żaden obecny poseł do PE nie pobiera |
+| średnia | [DU/2004/1546](DU_2004_1546.md) Z1 | Niejasny los SFIO i FIZ po cofnięciu zezwolenia na zarządzanie AFI: brak wyraźnego terminu przejęcia, skutku jego upływu i wejścia depozytariusza w umowy |
 | średnia | [DU/2004/1291](DU_2004_1291.md) Z1 | Nakaz „wydania decyzji o zwrocie pomocy” obejmuje podmioty, które nie wydają decyzji, a pomoc udzieliły umową |
 | średnia | [DU/2004/1291](DU_2004_1291.md) Z2 | Termin zapłaty kary liczony od „ostateczności” decyzji Prezesa Urzędu, od której przysługuje odwołanie do sądu powszechnego |
 | średnia | [DU/2004/1252](DU_2004_1252.md) Z1 | Termin na wniosek biegnie od wydania dokumentu, który art. 7 ust. 3 nazywa inaczej i zastępuje alternatywnymi dowodami |
@@ -945,6 +947,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2003/2255](DU_2003_2255.md) Z1 | Wznowiona wypłata świadczeń jest ograniczona do końca okresu zasiłkowego, także dla świadczeń, których prawo ustala się na inny okres |
 | średnia | [DU/2003/2230](DU_2003_2230.md) Z1 | Dwa różne opisy kręgu uprawnionych w art. 2 ust. 1 i 2 pomijają obecnych obywateli polskich, którzy byli więźniami łagrów |
 | średnia | [DU/2003/2230](DU_2003_2230.md) Z2 | Nie wiadomo, czy Krzyż można nadać pośmiertnie, a kryterium art. 32 ustawy o orderach i odznaczeniach nie pasuje do Krzyża |
+| średnia | [DU/2003/2221](DU_2003_2221.md) Z1 | Przepis karny odsyła do niewłaściwego punktu art. 13 ust. 1, więc nie wiadomo, za co dokładnie grozi kara |
 | średnia | [DU/2003/1936](DU_2003_1936.md) Z1 | Przepis karny łączy dwa różne certyfikaty spójnikiem „i”, więc nie wiadomo, czyj brak jest karalny |
 | średnia | [DU/2003/1936](DU_2003_1936.md) Z2 | Przedłużenie ważności dyplomu nurka i certyfikatu obiektu zanurzalnego bez określonego okresu, a przy kolejnym przedłużeniu dyplomu z warunkiem praktyki liczonym od pierwotnego wydania |
 | średnia | [DU/2003/1612](DU_2003_1612.md) Z1 | Nie wiadomo, od czego liczyć termin 31 marca, a ustawa nie określa skutku jego uchybienia |
@@ -973,9 +976,13 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2003/535](DU_2003_535.md) Z2 | Zakaz egzekucji po wykonaniu planu spłaty obejmuje także wierzytelności, które nie zostały umorzone |
 | średnia | [DU/2003/507](DU_2003_507.md) Z1 | Terminy z art. 48 nie mieszczą się przed terminem zgłaszania kandydatów do komisji obwodowych |
 | średnia | [DU/2003/507](DU_2003_507.md) Z2 | Po ponownym głosowaniu nie wiadomo, od której uchwały SN liczyć termin realizacji wyniku i przedstawienia ustawy o zmianie Konstytucji |
+| średnia | [DU/2002/1800](DU_2002_1800.md) Z3 | Status spółki w restrukturyzacji nie ma terminu końcowego, a przesłanka wejścia odsyła do definicji z ustawy uchylonej w 2004 r. |
+| średnia | [DU/2002/1679](DU_2002_1679.md) Z1 | Nie wiadomo, którą wysokość minimalnego wynagrodzenia przyjąć, gdy w roku są dwa terminy jego zmiany |
+| średnia | [DU/2002/1679](DU_2002_1679.md) Z2 | Ewidencja godzin zleceniobiorcy skierowanego przez agencję pracy tymczasowej nie trafia do agencji, a jej brak nie ma sankcji |
 | średnia | [DU/2002/1674](DU_2002_1674.md) Z1 | Art. 8 ust. 5 dotyczy renty spoza ustawy i nie obejmuje renty rodzinnej przyznanej na jej podstawie |
 | średnia | [DU/2002/1674](DU_2002_1674.md) Z2 | Brak trybu finansowania i rozliczania świadczeń opieki zdrowotnej z art. 3 ust. 1 pkt 3 |
 | średnia | [DU/2002/1673](DU_2002_1673.md) Z1 | Współpracujący z przedsiębiorcą na „uldze na start” płacą składkę wypadkową, ale ustawa nie zna ich wypadku przy pracy |
+| średnia | [DU/2002/1661](DU_2002_1661.md) Z1 | Brak terminu na orzekanie wobec podmiotu zbiorowego w trybie art. 4a |
 | średnia | [DU/2002/1360](DU_2002_1360.md) Z2 | Przesłanki cofnięcia notyfikacji są sformułowane jako łączne, a forma rozstrzygnięcia jest nieokreślona |
 | średnia | [DU/2002/1301](DU_2002_1301.md) Z1 | Brak organu właściwego wobec przedsiębiorców niebędących spółkami ani przedsiębiorstwami państwowymi i martwe odesłanie do uchylonego pkt 4 |
 | średnia | [DU/2002/1301](DU_2002_1301.md) Z2 | Przepis karny nie obejmuje reglamentacji towarów konsumpcyjnych innych niż żywność |
@@ -1036,6 +1043,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2001/627](DU_2001_627.md) Z2 | Rekomendacje metropolitalnego planu adaptacji nie wiążą gmin w planowaniu przestrzennym |
 | średnia | [DU/2001/509](DU_2001_509.md) Z1 | Dwa sprzeczne terminy usunięcia adnotacji o wydaleniu aplikanta z aplikacji |
 | średnia | [DU/2001/509](DU_2001_509.md) Z2 | Termin na wniosek o wpis biegnie od egzaminu, choć pozytywny wynik może zostać stwierdzony dopiero po odwołaniu i skardze |
+| średnia | [DU/2001/508](DU_2001_508.md) Z1 | Urząd Patentowy nie ma podstawy, by odmówić uznania ochrony międzynarodowego znaku gwarancyjnego z przyczyn z art. 136³ |
 | średnia | [DU/2001/471](DU_2001_471.md) Z1 | Definicja „przedsiębiorcy” odsyła do uchylonej ustawy – Prawo działalności gospodarczej |
 | średnia | [DU/2001/470](DU_2001_470.md) Z1 | Brak terminu i trybu uregulowania w obligacjach zobowiązań z orzeczeń wydanych do końca 2001 r., które uprawomocniły się po tej dacie |
 | średnia | [DU/2001/353](DU_2001_353.md) Z1 | Warunek niekaralności nie obejmuje osób kierujących spółką komandytowo-akcyjną (oraz PSA z radą dyrektorów) |
