@@ -5,8 +5,9 @@
 - **Znaleziska w rankingu:** 2951 z 2990 (bez 39 odrzuconych przez Gemini lub obalonych)
 - **Kolejność:** suma punktów za wagę (wysoka 9, średnia 3, niska 1), malejąco.
 
-| Miejsce | Typ | Usterka | Ilość | Wysokie | Średnie | Niskie |
+| | | | | | Waga | |
 | ---: | --- | --- | ---: | ---: | ---: | ---: |
+| **Miejsce** | **Typ** | **Usterka** | **Ilość** | **Wysoka** | **Średnia** | **Niska** |
 | 1 | T14 | Pominięty przypadek lub podmiot | 304 | 1 | 198 | 105 |
 | 2 | T05 | Brak terminu albo skutku milczenia; procedura utyka | 212 | 6 | 190 | 16 |
 | 3 | T15 | Termin liczony od złego lub niepewnego zdarzenia | 212 | 2 | 167 | 43 |

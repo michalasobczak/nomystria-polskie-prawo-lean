@@ -85,8 +85,9 @@ def main():
            "`narzedzia/ranking_usterek.py`.", "",
            "- **Znaleziska w rankingu:** %d z %d (bez %d odrzuconych przez Gemini lub obalonych)" % (ile, len(zn), len(zn) - ile),
            "- **Kolejność:** suma punktów za wagę (wysoka 9, średnia 3, niska 1), malejąco.", "",
-           "| Miejsce | Typ | Usterka | Ilość | Wysokie | Średnie | Niskie |",
-           "| ---: | --- | --- | ---: | ---: | ---: | ---: |"]
+           "| | | | | | Waga | |",
+           "| ---: | --- | --- | ---: | ---: | ---: | ---: |",
+           "| **Miejsce** | **Typ** | **Usterka** | **Ilość** | **Wysoka** | **Średnia** | **Niska** |"]
     for i, t in enumerate(kolejnosc, 1):
         g = grupy[t]
         w = collections.Counter(z["waga"] for _, z in g)
