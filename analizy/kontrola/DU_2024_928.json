@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2024/928",
+ "tytul": "Ustawa z dnia 14 czerwca 2024 r. o ochronie sygnalistów",
+ "raport": "analizy/DU_2024_928.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2024_928.md": "cb6c38921222dd568e371cbfb4c79ea0e9ec2666c5b7b45378ec4c1d1e2bca20",
+  "dane/ustawy/2024/2024-0928-o-ochronie-sygnalistow.md": "e846c2995aab8e3d1f803ad5c90596a26a1cc063e5b5461722793786fcdcaed2",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2024_928.json": "afc5c0fd2d1a2dff76ffb1f33f7997d5976039364509e4ac173123205c7486d5"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista. Okres przechowywania u RPO (art. 8 ust. 7, art. 45 ust. 4) liczy się tylko od przekazania zgłoszenia organowi. Ustawa sama przewiduje jednak zgłoszenia nieprzekazywane: art. 32 ust. 4, art. 40 ust. 1 i art. 31 ust. 1 pkt 3. Dla nich nie ma terminu, więc nie działa nakaz usunięcia danych ani wyłączenie ustawy archiwalnej z art. 8 ust. 9. Ustawa o RPO nie wypełnia luki: art. 17c pozwala przetwarzać dane, ale nie określa czasu. Wykładnia nie wskazuje jednej daty początkowej. Tracą sygnalista i osoba, której dotyczy zgłoszenie, bo nie wiadomo, kiedy ich dane znikną. Odstąpienie od przekazania to zwykły wynik wstępnej weryfikacji, więc problem będzie się powtarzał. Scenariusz przekazania akt do archiwum państwowego jest przesadzony, bo dotyczy tylko materiałów archiwalnych.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "są przechowywane przez Rzecznika Praw Obywatelskich przez okres 12 miesięcy po zakończeniu roku kalendarzowego, w którym przekazano zgłoszenie zewnętrzne do organu publicznego właściwego do podjęcia działań następczych.",
+     "akt": "DU/2024/928",
+     "jednostka": "art. 8 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rzecznik Praw Obywatelskich odstępuje od przekazania zgłoszenia zewnętrznego, jeżeli zgłoszenie nie dotyczy informacji o naruszeniu prawa.",
+     "akt": "DU/2024/928",
+     "jednostka": "art. 32 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rzecznik może przetwarzać wszelkie informacje, w tym dane osobowe, niezbędne do realizacji swoich ustawowych zadań.",
+     "akt": "DU/1987/123",
+     "jednostka": "art. 17c ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak okresu przechowywania i obowiązku usunięcia danych przy zgłoszeniach zewnętrznych, których RPO nie przekazał organowi publicznemu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2024/928 art. 6, art. 48 ust. 2 i art. 51 ust. 2; DU/1987/123 art. 11 ust. 1",
+   "uzasadnienie": "Zarzut broni się co do ujawnienia publicznego. Status RPO da się ustalić: ustawa stale odróżnia go od organu publicznego, a art. 48 ust. 2 pomija przy RPO pkt 4, czyli termin informacji zwrotnej. Brak tej informacji wygląda więc na celowy. Brak zaświadczenia nie odbiera ochrony, bo powstaje ona z mocy art. 6. Pozostaje jednak luka w art. 51 ust. 1: ochrona zależy od bezczynności organu publicznego w terminie z jego procedury. Gdy zgłoszenie z art. 3 ust. 1 pkt 17 rozpatruje sam RPO, takiego organu i terminu nie ma. Sygnalista czekający bez skutku na RPO może powołać się tylko na ocenne przesłanki art. 51 ust. 2. Ryzykuje więc brak ochrony przed odwetem po ujawnieniu. Ustawa o RPO wymaga zawiadomienia, ale bez terminu.",
+   "uwaga_do_kontroli": "Kontrola powołuje art. 48 ust. 2, ale nie zauważa, że pominięcie w nim pkt 4 wskazuje na celowe wyłączenie RPO z obowiązku informacji zwrotnej, więc istotna wada dotyczy głównie art. 51 ust. 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "od razu zgłoszenia zewnętrznego, a organ publiczny w terminie na przekazanie informacji zwrotnej ustalonym w swojej procedurze zewnętrznej nie podejmie żadnych odpowiednich działań następczych ani nie przekaże sygnaliście informacji zwrotnej",
+     "akt": "DU/2024/928",
+     "jednostka": "art. 51 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "informacje, o których mowa w ust. 1 pkt 1–3, 5 i 6 oraz 8–11.",
+     "akt": "DU/2024/928",
+     "jednostka": "art. 48 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "przyjmuje i rozpatruje zgłoszenia zewnętrzne – w przypadku gdy zgłoszenie dotyczy naruszenia prawa w dziedzinie wskazanej w art. 3 ust. 1 pkt 17 i żaden inny organ publiczny nie jest właściwy do podjęcia działań następczych;",
+     "akt": "DU/2024/928",
+     "jednostka": "art. 31 ust. 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niejasny status RPO rozpatrującego zgłoszenie z dziedziny art. 3 ust. 1 pkt 17: brak informacji zwrotnej, zaświadczenia i terminu, od którego zależy ochrona przy ujawnieniu publicznym",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1964/93 art. 415, 416, 417, 422, 430 i 441 § 1; DU/1974/141 art. 120 § 1 i art. 300",
+   "uzasadnienie": "Art. 14 rzeczywiście nie nazywa dłużnika, ale zwykle da się go ustalić. Odpowiada ten, kto dopuścił się odwetu. W stosunku pracy to pracodawca (art. 12 ust. 3), a przy innych umowach art. 12 stosuje się odpowiednio (art. 13 ust. 1). Resztę uzupełnia prawo cywilne: zwierzchnik odpowiada za podwładnego (art. 430 KC), nakłaniający i pomocnik za swój udział (art. 422 KC), a kilku odpowiedzialnych solidarnie (art. 441 § 1 KC). Za szkodę wyrządzoną przez pracownika przy wykonywaniu obowiązków odpowiada pracodawca (art. 120 § 1 KP). To rozwiązuje także scenariusz z zamawiającym. Kwota minimalna określa wysokość świadczenia i nie zmienia osoby dłużnika. Pytanie, czy należy się bez wykazania szkody, można doprecyzować przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola pomija art. 422 i 441 KC i niesłusznie uznaje, że przepisy ogólne nie wskazują dłużnika w układach wielostronnych.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Sygnalista, wobec którego dopuszczono się działań odwetowych, ma prawo do odszkodowania w wysokości nie niższej niż przeciętne miesięczne wynagrodzenie",
+     "akt": "DU/2024/928",
+     "jednostka": "art. 14",
+     "zgodny": true
+    },
+    {
+     "tekst": "Za szkodę odpowiedzialny jest nie tylko ten, kto ją bezpośrednio wyrządził, lecz także ten, kto inną osobę do wyrządzenia szkody nakłonił albo był jej pomocny",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 422",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli kilka osób ponosi odpowiedzialność za szkodę wyrządzoną czynem niedozwolonym, ich odpowiedzialność jest solidarna.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 441 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie wyrządzenia przez pracownika przy wykonywaniu przez niego obowiązków pracowniczych szkody osobie trzeciej, zobowiązany do naprawienia szkody jest wyłącznie pracodawca.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 120 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak wskazania, kto jest zobowiązany do zapłaty odszkodowania lub zadośćuczynienia z art. 14",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się co do art. 40 ust. 1. Pominięcie zgłoszenia w zupełnie innej sprawie wyklucza rozsądna wykładnia. Niejasny jest jednak częstszy przypadek: RPO odstąpił od przekazania zgłoszenia, a sygnalista uzupełnia je o nowe fakty. Pierwsza przesłanka, oddzielona słowem „albo”, nie wymaga braku nowych informacji. Taki warunek ma tylko druga, co sugeruje, że przy pierwszej jest zbędny. Następne zgłoszenie RPO pozostawia już bez rozpoznania i bez powiadomienia. Sygnalista nie wie więc, że sprawa stanęła i że powinien zwrócić się wprost do właściwego organu (art. 30 ust. 2). Istotna informacja o naruszeniu może przepaść. W art. 40 ust. 2 problem jest mniejszy, bo zdanie pierwsze wiąże przepis z tą samą sprawą i brakiem nowych informacji.",
+   "uwaga_do_kontroli": "Kontrola powołuje art. 32 ust. 7 jako wyłączenie kontroli sądowej, choć przepis ten dotyczy tylko przekazania zgłoszenia i odstąpienia od przekazania, a nie pozostawienia bez rozpoznania z art. 40; niesłusznie uznaje też wagę średnią za zawyżoną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Rzecznik Praw Obywatelskich może pozostawić bez rozpoznania zgłoszenie zewnętrzne w przypadku, gdy odstąpił od przekazania wcześniejszego zgłoszenia zewnętrznego organowi publicznemu właściwemu do podjęcia działań następczych, albo w przypadku, gdy w zgłoszeniu zewnętrznym dotyczącym sprawy będącej już przedmiotem wcześniejszego zgłoszenia",
+     "akt": "DU/2024/928",
+     "jednostka": "art. 40 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "a w razie kolejnego zgłoszenia – pozostawia je bez rozpoznania i nie informuje o tym sygnalisty.",
+     "akt": "DU/2024/928",
+     "jednostka": "art. 40 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przesłanki pozostawienia zgłoszenia bez rozpoznania i milczącego pominięcia „kolejnego zgłoszenia” nie są powiązane z tą samą sprawą",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.821,
+ "proby": 1
+}

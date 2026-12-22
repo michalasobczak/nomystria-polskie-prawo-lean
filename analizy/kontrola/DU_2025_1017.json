@@ -1,0 +1,186 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2025/1017",
+ "tytul": "Ustawa z dnia 25 czerwca 2025 r. o krajowym systemie certyfikacji cyberbezpieczeństwa",
+ "raport": "analizy/DU_2025_1017.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2025_1017.md": "bb690bbdaab7afaeefb52f6277c6bc4228ab3bb3b6c35eb79a3ad6b11d643bfd",
+  "dane/ustawy/2025/2025-1017-o-krajowym-systemie-certyfikacji-cyberbezpieczenstwa.md": "67428c39f3f8c732adedd1ee4ffe3449bd6458243c33430c76eec93f2cc77d34",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2025_1017.json": "3c39977c40680a4f380056a89622078f99fdeafe1925f71453ba8926d7d4be0d"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się dla art. 19, 20 i 22. Ustawa odsyła do postępowania uproszczonego bez zastrzeżeń, a art. 163b § 3 KPA włącza wtedy milczące załatwienie, chyba że przepis szczególny stanowi inaczej. Takiego przepisu tu nie ma. Po upływie terminu zgodę na certyfikat „wysoki” można więc uznać za udzieloną, choć art. 22 ust. 2 pkt 2 nakazuje odmowę przy naruszeniach. Inne ustawy wyłączają ten skutek wprost, np. art. 76d ust. 2 ustawy o krajowym systemie cyberbezpieczeństwa. Zarzut jest słaby przy art. 21, bo minister nie jest tam związany wnioskiem. Nie dotyczy też spraw wszczynanych z urzędu. Waga jest średnia, nie wysoka: minister może później cofnąć wadliwy certyfikat (art. 22 ust. 5), a czas oczekiwania na opinię nie wlicza się do terminu (art. 22 ust. 7).",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pomija, że minister może następczo cofnąć wadliwy certyfikat na podstawie art. 22 ust. 5, co ogranicza skutki milczącej zgody.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W sprawie rozpoznawanej w postępowaniu uproszczonym stosuje się przepisy o milczącym załatwieniu sprawy, chyba że przepis szczególny stanowi inaczej.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 163b § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do postępowań w sprawie wydania decyzji, o których mowa w ust. 2 i 5, stosuje się przepisy działu II rozdziału 14 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.",
+     "akt": "DU/2025/1017",
+     "jednostka": "art. 22 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustalając zmiany w metodyce oceny, minister właściwy do spraw informatyzacji nie jest związany wnioskiem, o którym mowa w ust. 1.",
+     "akt": "DU/2025/1017",
+     "jednostka": "art. 21 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zezwolenia i zgody ministra mogą powstać przez jego bezczynność, bo nie wyłączono milczącego załatwienia sprawy",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu. Art. 19 ust. 5 każe zawiesić albo cofnąć zezwolenie przy każdym naruszeniu. Zawieszenie wymaga braku wszystkich trzech cech obciążających (ust. 6 pkt 1), a cofnięcie ich łącznego wystąpienia (ust. 9 pkt 1, spójnik „i”). Naruszenie odwracalne z jedną lub dwiema cechami, np. powtórzone w ciągu 3 lat, nie pasuje do żadnego wariantu. To sytuacja zwyczajna, nie teoretyczna. Ust. 5 daje ogólną kompetencję, ale nie wskazuje, które rozstrzygnięcie wybrać. Można czytać „i” jako „lub” albo rozszerzyć zawieszenie, lecz obie drogi odchodzą od brzmienia i dają przeciwne wyniki. Dla jednostki to różnica między przerwą do 2 lat a utratą zezwolenia. KPA nie określa tych przesłanek.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nie występowało w ciągu ostatnich 3 lat, nie było związane z popełnieniem przestępstwa ani nie podważa zaufania do krajowego systemu certyfikacji cyberbezpieczeństwa;",
+     "akt": "DU/2025/1017",
+     "jednostka": "art. 19 ust. 6 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "występowało w ciągu ostatnich 3 lat, było związane z popełnieniem przestępstwa i podważa zaufanie do krajowego systemu certyfikacji cyberbezpieczeństwa;",
+     "akt": "DU/2025/1017",
+     "jednostka": "art. 19 ust. 9 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przy części naruszeń minister nie może ani zawiesić, ani cofnąć zezwolenia, choć art. 19 ust. 5 nakazuje jedno z dwojga",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Prawo przedsiębiorców (DU/2018/646), art. 45 ust. 1, art. 51 ust. 1 i art. 53",
+   "uzasadnienie": "Zarzut broni się co do uprawnień kontrolerów. Art. 28 ust. 1 obejmuje kontrolą trzy grupy podmiotów, a ust. 2 określa tryb tylko dla dostawców. Prawo wstępu, wglądu do dokumentów i oględzin z art. 55 ustawy o krajowym systemie cyberbezpieczeństwa nie obejmuje więc jednostek oceniających zgodność ani podmiotów z certyfikowanym systemem zarządzania. Grozi im jednak kara za utrudnianie kontroli (art. 33 ust. 3), więc spór o jej podstawę jest realny. Zarzut braku jakiegokolwiek trybu jest za szeroki. Do przedsiębiorców rozdział 5 Prawa przedsiębiorców stosuje się z mocy art. 45 ust. 1: reguluje on m.in. miejsce kontroli i protokół. Uprawnień kontrolera co do zasady jednak nie nadaje. Podmioty niebędące przedsiębiorcami, np. gminy we własnych sprawach, pozostają bez trybu.",
+   "uwaga_do_kontroli": "Kontrola nie zauważa, że rozdział 5 Prawa przedsiębiorców reguluje przebieg i protokół kontroli także wobec jednostek będących przedsiębiorcami, więc luka dotyczy głównie uprawnień kontrolerów i podmiotów niebędących przedsiębiorcami.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do kontroli, o której mowa w ust. 1, przeprowadzonej wobec dostawców:",
+     "akt": "DU/2025/1017",
+     "jednostka": "art. 28 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "którzy uniemożliwiają lub utrudniają ministrowi właściwemu do spraw informatyzacji przeprowadzenie kontroli, o której mowa w art. 28, podlegają karze pieniężnej",
+     "akt": "DU/2025/1017",
+     "jednostka": "art. 33 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kontrola działalności gospodarczej przedsiębiorców jest przeprowadzana na zasadach określonych w niniejszej ustawie",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 45 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustalenia kontroli zamieszcza się w protokole kontroli.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 53",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kontrola jednostek oceniających zgodność i podmiotów z certyfikowanym systemem zarządzania nie ma trybu ani uprawnień kontrolerów",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny. Art. 14 ust. 2 liczy termin usunięcia niezgodności od akceptacji propozycji. Gdy jednostka jej nie zaakceptuje, termin nie rusza, więc nie zachodzi przesłanka cofnięcia z ust. 4. Ustawa nie mówi, czy propozycję można poprawić ani co dalej. Certyfikat wydany nawet na 5 lat (art. 10 ust. 1) może pozostać ważny mimo stwierdzonej niezgodności. Cofnięcie naraża zaś jednostkę na spór z posiadaczem. Można uznać złą propozycję za nieprzedstawioną, ale to rozszerza przesłankę dotkliwego skutku i nie jest oczywiste. KPA nie pomaga, bo ocena odbywa się na podstawie umowy (art. 6 ust. 2 i 3). Umowa lub schemat z art. 15 mogą złagodzić problem, lecz nie usuwają luki w ustawowych przesłankach cofnięcia. Minister może tylko poinformować jednostkę o podejrzeniu (art. 32) albo opublikować wynik badania (art. 31 ust. 1).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku akceptacji propozycji działań zaradczych przez jednostkę oceniającą zgodność posiadacz krajowego certyfikatu usuwa niezgodność zgodnie z zaproponowanymi działaniami zaradczymi w terminie 2 miesięcy od akceptacji tych propozycji przez jednostkę oceniającą zgodność.",
+     "akt": "DU/2025/1017",
+     "jednostka": "art. 14 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy posiadacz krajowego certyfikatu nie przedstawi propozycji działań zaradczych, nie usunie niezgodności, o której mowa w ust. 1, w terminie, o którym mowa w ust. 2, lub uniemożliwia weryfikację, o której mowa w ust. 3, jednostka oceniająca zgodność cofa wydany krajowy certyfikat.",
+     "akt": "DU/2025/1017",
+     "jednostka": "art. 14 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak skutku nieakceptowania przez jednostkę oceniającą zgodność propozycji działań zaradczych",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka istnieje, ale jest drobna. Art. 23 ust. 2 zastrzega „o ile taki numer został nadany” tylko przy numerze rejestrowym, a nie przy NIP. Przy osobie fizycznej wymaga numeru PESEL bez alternatywy. Zagraniczny producent może tych numerów nie mieć. Realna strata jest jednak mało prawdopodobna. Rozsądna wykładnia nie pozwala uznać danych za „niepełne” z powodu numeru, którego nigdy nie nadano, bo nikt nie może przekazać danych nieistniejących. Kara za to byłaby łatwa do podważenia. Minister i tak dostaje nazwę, adres, siedzibę i ewentualny numer rejestrowy, a przy wydaniu certyfikatu także jego kopię (art. 23 ust. 1 pkt 1), więc podmiot da się zidentyfikować. Wystarczy dopisać zastrzeżenie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznaje usterkę za istotną mimo niskiej wagi i nie ocenia, czy kara za brak nienadanego numeru jest realna; myli się też, łącząc certyfikację osób fizycznych z programami europejskimi, bo art. 3 ust. 2 pkt 5 przewiduje ją tylko w schematach krajowych.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "numer we właściwym rejestrze, o ile taki numer został nadany, oraz numer identyfikacji podatkowej (NIP);",
+     "akt": "DU/2025/1017",
+     "jednostka": "art. 23 ust. 2 pkt 1 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "którym wydano albo przedłużono europejski certyfikat albo krajowy certyfikat, wraz z kopią tego certyfikatu;",
+     "akt": "DU/2025/1017",
+     "jednostka": "art. 23 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wymagane dane dostawcy i osoby fizycznej są niemożliwe do podania dla podmiotów zagranicznych, a niepełne dane grożą sztywną karą",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.918,
+ "proby": 1
+}

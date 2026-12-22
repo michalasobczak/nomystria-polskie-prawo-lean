@@ -1,0 +1,186 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2023/1703",
+ "tytul": "Ustawa z dnia 28 lipca 2023 r. o zwalczaniu nadużyć w komunikacji elektronicznej",
+ "raport": "analizy/DU_2023_1703.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2023_1703.md": "07d2d454fe891e8a6ccaa6a0a830689c6c61f7642dab1d1410feac6e26fd17bb",
+  "dane/ustawy/2023/2023-1703-o-zwalczaniu-naduzyc-w-komunikacji-elektronicznej.md": "5a417ff246f85f29da3981eb948c63bd2f22b37911e07d2eaef37d9c9d753a6f",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2023_1703.json": "3b645a3bcf54c68babef3042faabb108beeb5fbe7c09863e0cf0580aa30b0733"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się co do „podstawowego celu”. Art. 20 ust. 3 pozwala wpisać tylko domenę, której podstawowym celem jest oszustwo. Art. 22 ust. 2 pkt 2 każe zaś nie uwzględnić sprzeciwu, gdy domena po prostu „służy” do wyłudzeń. Właściciel legalnego serwisu przejętego przez przestępcę może więc wykazać brak podstawy wpisu, a mimo to przegrać sprzeciw. Traci wtedy ruch na stronie i klientów, bo operatorzy mogą blokować domenę (art. 20 ust. 8). Wykładnia nie daje jednego wyniku: za utrzymaniem wpisu przemawia ochrona użytkowników, za usunięciem brzmienie art. 20 ust. 3. KPA jest wyłączony (art. 22 ust. 6). Słabszy jest zarzut dotyczący spójnika „i”: art. 20 ust. 1 i 3 pokazują, że chodzi o ochronę przed każdą z obu form oszustwa, więc scenariusz (a) jest pozorny.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Na listę ostrzeżeń wpisuje się domeny internetowe, które za podstawowy cel swojego działania mają wprowadzenie w błąd użytkowników internetu",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 20 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie uwzględnia tego sprzeciwu, jeżeli domena internetowa służy do wyłudzeń danych i niekorzystnego rozporządzania mieniem użytkowników internetu.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 22 ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Sprzeciw wobec wpisu na listę ostrzeżeń jest rozpatrywany według innych przesłanek niż sam wpis",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny co do braku terminu i sankcji. Po wykreśleniu nadpisu znika podstawa blokowania, bo art. 13 ust. 1 i 2 dotyczy tylko nadpisów i wariantów z wykazu. Ustawa nie mówi jednak, do kiedy operator ma przestać blokować. Art. 27 ust. 3 pkt 2 karze za niewypełnienie obowiązków z art. 13, a takiego obowiązku tam nie ma. Przy numerach ustawodawca określił termin 3 dni (art. 17 ust. 16) i karę (art. 27 ust. 3 pkt 5). Przedsiębiorca, który wygrał sprawę z art. 11, może więc nadal mieć blokowane SMS-y i pozostaje mu spór cywilny. Sytuacja jest rzadka, ale dotyczy celu całej procedury. Nie przekonują przykłady zmiany nadpisu przez podmiot publiczny i wykreślenia z REGON: zwykle nikt tam nie traci.",
+   "uwaga_do_kontroli": "Kontrola pomija, że po wykreśleniu odpada sama podstawa blokowania oraz że przykłady zmiany nadpisu i wykreślenia z REGON zwykle nie powodują straty.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przedsiębiorca telekomunikacyjny wykonuje obowiązki, o których mowa w ust. 1 i 2, niezwłocznie, nie później niż w terminie 3 dni od dnia wpisania nadpisu lub wariantu nazwy lub skrótu w wykazie nadpisów podmiotów publicznych.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 13 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedsiębiorca telekomunikacyjny zaprzestaje blokowania połączeń przychodzących do jego sieci z wykorzystaniem numeru wpisanego w wykazie, o którym mowa w ust. 1, w terminie 3 dni od dnia wykreślenia numeru z tego wykazu.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 17 ust. 16",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak obowiązku i terminu zaprzestania blokowania SMS po wykreśleniu nadpisu z wykazu nadpisów podmiotów publicznych",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka istnieje, ale wykładnia usuwa ją bez poważnego sporu. Art. 11 ust. 3 pkt 4 nie ma zastrzeżenia „jeżeli dotyczy”, a pkt 9 mówi tylko o wariancie. Ustęp 2 wymienia jednak firmę, skrót firmy i znak towarowy jako odrębne podstawy. Ustęp 5 wymaga świadectwa ochronnego tylko wtedy, gdy żądanie opiera się na znaku. Ustępy 1, 12, 14 i 15 wprost przewidują wykreślenie nazwy lub skrótu. Żądanie znaku towarowego od kogoś, kto powołuje się na firmę, przekreślałoby te przepisy. Wniosek składa się na formularzu Prezesa UKE (ust. 8), a o pozostawieniu bez rozpoznania organ informuje z podaniem przyczyny (ust. 13), więc wniosek można ponowić. Do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola poprzestała na literalnej sprzeczności i zawyżyła wagę, choć art. 11 ust. 2, 5, 12, 14 i 15 prowadzą do jednego rozsądnego odczytania.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wskazanie znaku towarowego, na który udzielono prawa ochronnego;",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 11 ust. 3 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes UKE uwzględnia wniosek, o którym mowa w ust. 1, jeżeli nazwa lub skrót lub wariant nazwy lub skrótu, których wykreślenia żąda przedsiębiorca, są identyczne z firmą lub skrótem firmy przedsiębiorcy lub znakiem towarowym",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 11 ust. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "ze względu na ich identyczność ze znakiem towarowym, na który udzielono prawa ochronnego, do wniosku załącza się świadectwo ochronne.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 11 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wymogi formalne wniosku przedsiębiorcy o wykreślenie (art. 11 ust. 3 pkt 4 i 9) nie pasują do zakresu wniosku",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Tekst jest niedokładny, ale skutek jest mały. Art. 17 ust. 6 rzeczywiście pomija dokument z ust. 5. Prezes UKE może jednak poprosić o dokument, a wnioskodawca może go dosłać lub złożyć wniosek ponownie, bo żaden termin go nie ogranicza. Do czasu uzupełnienia wpisu się nie dokonuje (ust. 7), więc nikt nie traci prawa. Druga część to głównie sprawa wykładni. Ustęp 11 każe przy wycofaniu odpowiednio stosować ust. 4–6 i 9, czyli wymagać danych i dokumentu, wzywać do uzupełnienia i pozostawiać bez rozpoznania wnioski podmiotów bez prawa do numeru. Pięć dni z ust. 12 trzeba więc liczyć od wniosku kompletnego, bo inaczej odesłanie nie miałoby sensu. Wykreślenie numeru banku na niepełny wniosek obcego podmiotu jest mało realne.",
+   "uwaga_do_kontroli": "Kontrola uznała kolizję terminów za bezpośrednią, choć odesłanie z art. 17 ust. 11 pozwala ją usunąć, i nie wskazała, kto realnie coś traci.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do wniosku o wycofanie numeru z wykazu, o którym mowa w ust. 1, przepisy ust. 4–6 i 9 stosuje się odpowiednio.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 17 ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie spełnia wymagań, o których mowa w ust. 4, Prezes UKE wzywa wnioskodawcę do uzupełnienia tego wniosku w terminie 7 dni od dnia otrzymania wezwania",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 17 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "spełniającego wymagania, o których mowa w ust. 4 i 5.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 17 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wykaz numerów z art. 17: brak dokumentu z ust. 5 nie ma skutku, a termin wycofania biegnie od wniosku niekompletnego",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Brak jest rzeczywisty, ale mało dotkliwy. Art. 7 ust. 4, art. 21 ust. 4 i art. 17 ust. 14 nie każą zawiadomić o pozostawieniu pisma bez rozpoznania, choć art. 10 ust. 13, art. 11 ust. 13 i art. 17 ust. 9 taki obowiązek przewidują. KPA nie wypełnia tej luki (art. 8 ust. 6, art. 22 ust. 6). Wnoszący nie traci jednak prawa: ustawa nie ogranicza sprzeciwu terminem, więc można go ponowić, a po 14 dniach bez odpowiedzi zapytać organ. Droga do sądu też nie jest zamknięta z powodu braku ponaglenia, bo art. 52 § 1 PPSA wymaga wyczerpania środków tylko wtedy, gdy one służyły. Skutkiem jest opóźnienie, zwykle kilkunastodniowe. Warto to ujednolicić przy okazji innej zmiany.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdza brak i niską wagę, ale nazywa sprawę istotną i pomija, że sprzeciw można ponowić w każdym czasie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Sprzeciw, o którym mowa w ust. 1, niespełniający wymagań, o których mowa w ust. 2 i 3, pozostawia się bez rozpoznania.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 7 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes UKE niezwłocznie informuje wnioskodawcę o pozostawieniu wniosku bez rozpoznania.",
+     "akt": "DU/2023/1703",
+     "jednostka": "art. 17 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skargę można wnieść po wyczerpaniu środków zaskarżenia, jeżeli służyły one skarżącemu w postępowaniu przed organem właściwym w sprawie",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 52 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Pozostawienie sprzeciwu lub wniosku bez rozpoznania bez informacji dla wnoszącego (art. 7 ust. 4, art. 21 ust. 4, art. 17 ust. 14)",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.802,
+ "proby": 1
+}

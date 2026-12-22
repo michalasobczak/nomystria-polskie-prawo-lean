@@ -1,0 +1,216 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2023/1501",
+ "tytul": "Ustawa z dnia 7 lipca 2023 r. o przygotowaniu i realizacji inwestycji w zakresie Krajowego Centrum Przetwarzania Danych",
+ "raport": "analizy/DU_2023_1501.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2023_1501.md": "58e390bc7223e08060a1239e96a1ccf1a7a974fb1ae33891f535ed95f8c11963",
+  "dane/ustawy/2023/2023-1501-o-przygotowaniu-i-realizacji-inwestycji-w-zakresie-krajowego-centrum-przetwarzan.md": "bccb02856fdda308244cf4366f08394b6c64cc2dfb4f09b22003ff7f025318e8",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2023_1501.json": "e676360738d4e6deb6d94375ddf0ff7b41ec49a8df23733d88320e5e4910503d"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłanie jest martwe, ale praktyczny skutek jest znikomy. Art. 44 ust. 2 wyłącza art. 139 Prawa telekomunikacyjnego, które straciło moc (art. 68 ust. 1 Przepisów wprowadzających PKE). Ogólnej reguły przeliczania odesłań tam nie ma. Wskazany jako następca art. 180 PKE pozwala jednak nałożyć obowiązek tylko na „operatora”, czyli przedsiębiorcę telekomunikacyjnego uprawnionego do dostarczania publicznej sieci lub świadczenia powiązanych usług (art. 2 pkt 40 PKE). Inwestorem KCPD jest minister albo jednostka mu podległa lub przez niego nadzorowana (art. 2 pkt 2), a sieć służy połączeniu ośrodków obliczeniowych. Decyzja wymaga też szczególnej niezbędności, np. ochrony środowiska lub bezpieczeństwa publicznego. Scenariusz przymusowej kolokacji jest więc mało realny. Odesłanie warto poprawić przy okazji, po ustaleniu właściwego odpowiednika art. 139.",
+   "uwaga_do_kontroli": "Kontrola trafnie stwierdziła martwe odesłanie, ale nie sprawdziła, że art. 180 PKE dotyczy tylko operatorów, więc zawyżyła wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do inwestycji w zakresie Krajowego Centrum Przetwarzania Danych nie stosuje się art. 139 ustawy z dnia 16 lipca 2004 r. – Prawo telekomunikacyjne",
+     "akt": "DU/2023/1501",
+     "jednostka": "art. 44 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Traci moc ustawa z dnia 16 lipca 2004 r. – Prawo telekomunikacyjne",
+     "akt": "DU/2024/1222",
+     "jednostka": "art. 68 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes UKE może, w drodze decyzji, nałożyć na operatora obowiązek kolokacji",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 180",
+     "zgodny": true
+    },
+    {
+     "tekst": "dostarczania publicznej sieci telekomunikacyjnej lub świadczenia powiązanych usług, zwany jest dalej „operatorem”",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 2 pkt 40 lit. b",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyłączenie art. 139 uchylonego Prawa telekomunikacyjnego nie ma przedmiotu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa i dotyczy ważności umów. Art. 18 ust. 2 pkt 1 lit. e zwalnia z pierwokupu spółki energetyczne według wykazu z art. 5b ust. 7 pkt 1 ustawy o zarządzaniu kryzysowym, a art. 5b jest uchylony. Art. 19 ust. 2 pkt 5 w bliźniaczej sprawie wskazuje już art. 6r ust. 1. Wykładnia celowościowa przemawia za nowym wykazem. Rozbieżność sąsiednich przepisów daje jednak argument przeciwny, a chodzi o wyjątek od prawa Skarbu Państwa. Bezwarunkowa sprzedaż z naruszeniem pierwokupu jest nieważna (art. 599 § 2 KC). Ostrożne strony zawrą umowę warunkową i poczekają do 2 miesięcy (art. 18 ust. 8) albo wystąpią o zgodę ministra (art. 18 ust. 2 pkt 2). To obejścia, które niweczą zwolnienie. Przypadki będą rzadkie, ale poprawka jest prosta.",
+   "uwaga_do_kontroli": "Kontrola uznała sprawę za niepewną, choć ustawa o zarządzaniu kryzysowym jest w korpusie i wprost pokazuje, że art. 5b uchylono, a wykaz prowadzi się na podstawie art. 6r.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "o którym mowa w art. 5b ust. 7 pkt 1 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym",
+     "akt": "DU/2023/1501",
+     "jednostka": "art. 18 ust. 2 pkt 1 lit. e",
+     "zgodny": true
+    },
+    {
+     "tekst": "których mienie zostało ujawnione w wykazie, o którym mowa w art. 6r ust. 1 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym",
+     "akt": "DU/2023/1501",
+     "jednostka": "art. 19 ust. 2 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 5b. (uchylony)",
+     "akt": "DU/2007/590",
+     "jednostka": "art. 5b",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwolnienie z prawa pierwokupu odsyła do uchylonego art. 5b ust. 7 pkt 1 ustawy o zarządzaniu kryzysowym",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2003/717 art. 13b pkt 4; DU/2023/1501 art. 26 ust. 3",
+   "uzasadnienie": "Luka jest realna. Art. 26 ust. 2 wiąże gminę decyzją lokalizacyjną przy studium i planie miejscowym, ale nie przy planie ogólnym. Plan ogólny jest aktem prawa miejscowego (art. 13a ust. 7 upzp), a plan miejscowy musi być z nim zgodny (art. 20 ust. 1 upzp). Gmina może więc stanąć wobec sprzecznych wymagań. Art. 13b pkt 4 upzp każe jedynie uwzględniać istniejącą i planowaną infrastrukturę techniczną, co nie jest związaniem decyzją. Art. 26 ust. 3 chroni samą inwestycję na etapie decyzji indywidualnych, dlatego waga nie jest wysoka. Wykładnia nie wystarcza, bo chodzi o ograniczenie samodzielności planistycznej gminy. W wielu podobnych ustawach, np. naftowej (art. 11 ust. 3), jest już mowa o planie ogólnym.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wiąże właściwe organy przy sporządzaniu studium uwarunkowań i kierunków zagospodarowania przestrzennego oraz miejscowego planu zagospodarowania przestrzennego",
+     "akt": "DU/2023/1501",
+     "jednostka": "art. 26 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Plan miejscowy uchwala rada gminy po stwierdzeniu zgodności z ustaleniami planu ogólnego",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 20 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "rozmieszczenie istniejących i planowanych obiektów infrastruktury społecznej, transportowej i technicznej wraz z obowiązującymi dla nich ograniczeniami w zagospodarowaniu",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 13b pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "wiąże właściwe organy przy sporządzaniu planu ogólnego gminy oraz miejscowych planów zagospodarowania przestrzennego",
+     "akt": "DU/2019/630",
+     "jednostka": "art. 11 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Decyzja lokalizacyjna wiąże przy nieistniejącym „studium”, a nie wiąże przy planie ogólnym gminy",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut się broni. Art. 49 ust. 3 znosi przy niezgodności z decyzją środowiskową tylko ograniczenia z art. 48, czyli dotyczące sądu. Blokada stwierdzenia nieważności z art. 49 ust. 2 zostaje. Po 30 dniach od ostateczności i rozpoczęciu budowy organ nie usunie więc pozwolenia sprzecznego z decyzją środowiskową, nawet przy rażącym naruszeniu prawa; może tylko stwierdzić wydanie z naruszeniem prawa. KPA tego nie naprawia, bo art. 49 ust. 2 jest przepisem szczególnym. W podobnych ustawach, np. naftowej (art. 37 ust. 2b) i o elektrowniach szczytowo-pompowych (art. 32 ust. 6), wyjątek obejmuje obie blokady. Świadomego zawężenia nie da się wykluczyć, ale umieszczenie wyjątku w artykule o nieważności wskazuje na przeoczenie. Wagę ogranicza dostępna w terminie skarga do sądu.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie rozważyła, czy zawężenie mogło być celowe, i nie porównała przepisu z podobnymi ustawami.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisów art. 48 nie stosuje się w przypadku niezgodności decyzji o pozwoleniu na budowę inwestycji w zakresie Krajowego Centrum Przetwarzania Danych z:",
+     "akt": "DU/2023/1501",
+     "jednostka": "art. 49 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie stwierdza się nieważności ostatecznej decyzji o pozwoleniu na budowę inwestycji w zakresie Krajowego Centrum Przetwarzania Danych, jeżeli wniosek o stwierdzenie nieważności tej decyzji został złożony po upływie 30 dni",
+     "akt": "DU/2023/1501",
+     "jednostka": "art. 49 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisów ust. 1a i 2a nie stosuje się w przypadku niezgodności decyzji o pozwoleniu na budowę strategicznej inwestycji w sektorze naftowym z:",
+     "akt": "DU/2019/630",
+     "jednostka": "art. 37 ust. 2b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisów ust. 2 i 4 nie stosuje się w przypadku niezgodności decyzji o pozwoleniu na budowę elektrowni szczytowo-pompowej z:",
+     "akt": "DU/2023/1113",
+     "jednostka": "art. 32 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyjątek dla niezgodności z decyzją środowiskową nie obejmuje blokady stwierdzenia nieważności pozwolenia na budowę",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2023/1501 art. 11 ust. 1; DU/2006/708 art. 2 ust. 1 pkt 4",
+   "uzasadnienie": "Luka istnieje, ale ma małą wagę. Art. 11 ust. 2 każe przekazać CBA zaproszenie do negocjacji i zaproszenie do składania ofert z art. 6 pkt 2, które dotyczy tylko ścieżki z negocjacjami. Zaproszenie bez negocjacji (art. 4 ust. 6) jest pominięte. Nikt nie traci przez to prawa, pieniędzy ani terminu, a zamówienia można udzielać bez przeszkód. Osłona CBA nadal obejmuje wszystkie zamówienia związane z inwestycją (art. 11 ust. 1). CBA ma też własne zadanie ujawniania naruszeń procedur udzielania zamówień publicznych i może prowadzić kontrole. Brakuje jedynie automatycznej informacji 7 dni wcześniej. Wskazanie art. 4 ust. 4 zamiast ust. 2 jest niedokładnością bez skutku, bo oba ustępy dotyczą tego samego zaproszenia. Poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie odczytała przepisy, ale uznała usterkę za istotną, choć nikt nie traci prawa, a CBA może działać na podstawie własnych uprawnień.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Inwestor przekazuje do Centralnego Biura Antykorupcyjnego zaproszenie, o którym mowa w art. 4 ust. 4, wraz z listą wykonawców oraz zaproszenie do składania ofert, o którym mowa w art. 6 pkt 2",
+     "akt": "DU/2023/1501",
+     "jednostka": "art. 11 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "prewencyjne działania osłonowe dotyczące zamówień związanych z inwestycją w zakresie Krajowego Centrum Przetwarzania Danych",
+     "akt": "DU/2023/1501",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "ujawnianie przypadków nieprzestrzegania określonych przepisami prawa procedur podejmowania i realizacji decyzji w przedmiocie",
+     "akt": "DU/2006/708",
+     "jednostka": "art. 2 ust. 1 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zaproszenie do składania ofert bez negocjacji nie trafia do CBA",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.5,
+ "koszt_usd": 1.428,
+ "proby": 1
+}
