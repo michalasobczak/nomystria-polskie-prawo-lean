@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/640",
+ "tytul": "Ustawa z dnia 25 maja 2001 r. o skutkach wprowadzania w niektórych państwach członkowskich Unii Europejskiej wspólnej waluty euro.",
+ "raport": "analizy/DU_2001_640.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_640.md": "033a96500ffa90b4939c9f3833c7ad4b79e638f0422f6a3a69749a73d15ff66a",
+  "dane/ustawy/2001/2001-0640-o-skutkach-wprowadzania-w-niektorych-panstwach-czlonkowskich-unii-europejskiej-w.md": "87bbfdd3f2fcfcf0e89bcbf51c1d5c8b73f1ba6b6308bdf05041e157cb6d5009",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_640.json": "3c6d08209c1070cf9568ab3dba9eaa32f963e85419734b32fa65fd47c61a757e"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada tekstowa istnieje: art. 2 pkt 3 (także w brzmieniu od 11.01.2027 r.) wymaga „upoważnienia do wykonywania czynności obrotu dewizowego”, instrumentu z uchylonego Prawa dewizowego z 1998 r. (art. 61 Prawa dewizowego z 2002 r.); obecnie bank wykonuje skup i sprzedaż wartości dewizowych jako czynność bankową z art. 5 ust. 2 pkt 7 Prawa bankowego, a art. 57 ust. 2 Prawa dewizowego przekształcił dawne upoważnienia w uprawnienie do czynności bankowej. Jednak wszystkie przepisy materialne odwołujące się do „banku” są czasowo wyczerpane (art. 3 ust. 2 do 28.02.2002 r., art. 4 ust. 2 stan na 1.01.2002 r., art. 7 do 31.12.2002 r.), a w art. 6 ust. 2 wykluczenie statusu banku działałoby na korzyść klienta (objęcie surowszym art. 6 ust. 1). Wykładnia funkcjonalna daje jednoznaczny wynik. To martwa przesłanka definicyjna bez realnego skutku — do poprawki przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "które posiadają upoważnienie do wykonywania czynności obrotu dewizowego.",
+     "akt": "DU/2001/640",
+     "jednostka": "art. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Banki oraz oddziały banków zagranicznych uprawnione, na mocy przepisów dotychczasowych, do kupna i sprzedaży wartości dewizowych stają się bankami uprawnionymi do wykonywania czynności bankowej w tym zakresie, z zastrzeżeniem ust. 3 i 4.",
+     "akt": "DU/2002/1178",
+     "jednostka": "art. 57 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "7) prowadzenie skupu i sprzedaży wartości dewizowych;",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 5 ust. 2 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 61. Traci moc ustawa z dnia 18 grudnia 1998 r. – Prawo dewizowe (Dz. U. poz. 1063, z 1999 r. poz. 931, z 2000 r. poz. 1099 oraz z 2002 r. poz. 676).",
+     "akt": "DU/2002/1178",
+     "jednostka": "art. 61",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Definicja „banku” odsyła do nieistniejącego „upoważnienia do wykonywania czynności obrotu dewizowego”",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność tekstowa jest realna: art. 2 pkt 1 definiuje „walutę narodową” dynamicznie w czasie teraźniejszym, podczas gdy art. 5 ust. 1 i załącznik podają zamkniętą tabelę dwunastu walut z 2002 r., więc waluty te (np. DEM) literalnie przestały być „walutą narodową”, a waluty późniejszych członków strefy euro w okresie podwójnego obiegu mieszczą się w definicji bez kursu. Jednak wykładnia historyczna i celowościowa oparta na art. 1 oraz czasie przeszłym w art. 3 ust. 1 („wyrażona została”) jednoznacznie każe czytać definicję według stanu na dzień wprowadzenia euro, a okresy podwójnego obiegu wszystkich późniejszych przyjęć euro już minęły. Pozostałe zobowiązania w walutach narodowych z terminem po 2001 r. to margines. Konstytucja (art. 91 ust. 3) dopuszcza bezpośrednie stosowanie prawa UE, ale jego treści nie ma w korpusie i nie jest ono potrzebne do rozstrzygnięcia głównego scenariusza. Usterka zasadna, lecz praktycznie nieistotna — do korekty przy okazji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) waluta narodowa - walutę wymienialną będącą prawnym środkiem płatniczym w państwie członkowskim Unii Europejskiej należącym do Unii Gospodarczej i Walutowej,",
+     "akt": "DU/2001/640",
+     "jednostka": "art. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli wartość świadczenia pieniężnego, w tym wartość zabezpieczenia spełnienia świadczenia, podlegającego wykonaniu na terytorium Rzeczypospolitej Polskiej wyrażona została w walucie narodowej, a termin spełnienia tego świadczenia przypada po dniu 31 grudnia 2001 r., świadczenie to, z zastrzeżeniem ust. 2, powinno być spełnione w euro.",
+     "akt": "DU/2001/640",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wykonanie zobowiązania w sposób określony w art. 3 ust. 1 oraz wykonanie obowiązku określonego w art. 4 następuje z zastosowaniem kursów euro w stosunku do walut narodowych, wskazanych w tabeli zawartej w załączniku do ustawy.",
+     "akt": "DU/2001/640",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "marek niemieckich (DEM) 1,95583 Niemcy",
+     "akt": "DU/2001/640",
+     "jednostka": "załącznik",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Jeżeli wynika to z ratyfikowanej przez Rzeczpospolitą Polską umowy konstytuującej organizację międzynarodową, prawo przez nią stanowione jest stosowane bezpośrednio, mając pierwszeństwo w przypadku kolizji z ustawami.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 91 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dynamiczna definicja „waluty narodowej” nie pasuje do zamkniętej tabeli kursów w załączniku",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.0,
+ "koszt_usd": null,
+ "proby": 1
+}

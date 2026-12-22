@@ -1,0 +1,122 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2003/2255",
+ "tytul": "Ustawa z dnia 28 listopada 2003 r. o świadczeniach rodzinnych",
+ "raport": "analizy/DU_2003_2255.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2003_2255.md": "b9a039228baddcb02eeda1388980da9b2993ccbca280340682fb0f022fbdd145",
+  "dane/ustawy/2003/2003-2255-o-swiadczeniach-rodzinnych.md": "868be6e108b06f4c0877576d9069bd808ae359bc12054ccfcfa4c075a037b145",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2003_2255.json": "ececa4fea379a2954b5ee22aee3a8844a262db1bc7fffc5cea5673e834bd3f5f"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 28 ust. 2 dotyczy tylko świadczenia pielęgnacyjnego, którego według art. 24 ust. 1 i 4 nie ustala się na okres zasiłkowy. Mimo to art. 28 ust. 4 każe po wywiadzie wypłacać je „do końca okresu zasiłkowego”, czyli do 31 października. To samo dotyczy zasiłku pielęgnacyjnego i świadczenia rodzicielskiego wstrzymanych na podstawie ust. 3. Można bronić wykładni, że dalszą wypłatę wyznacza decyzja, ale wymaga ona pominięcia wyraźnych słów ustawy. Osłabia ją też art. 28 ust. 7, który z końcem okresu zasiłkowego wiąże wygaśnięcie prawa. KPA nie pomaga, bo ustawa reguluje tę kwestię wprost. Opiekun lub rodzic ryzykuje przerwę w wypłacie i konieczność złożenia nowego wniosku. Waga jest średnia, bo wstrzymania dotyczą części świadczeniobiorców, a nowy wniosek ogranicza stratę. Przy poprawce trzeba uzgodnić także ust. 7.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 28 ust. 7, który wiąże wygaśnięcie prawa z końcem okresu zasiłkowego i osłabia wykładnię korygującą, oraz nie wyjaśniła, jakich zmian wymaga propozycja.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "świadczenia rodzinne wypłaca się od miesiąca, w którym przeprowadzono wywiad lub wpłynęły wyjaśnienia, do końca okresu zasiłkowego, jeżeli osoba spełnia warunki określone w ustawie.",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 28 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawo do zasiłku pielęgnacyjnego lub świadczenia pielęgnacyjnego ustala się na czas nieokreślony, chyba że orzeczenie o niepełnosprawności lub orzeczenie o stopniu niepełnosprawności zostało wydane na czas określony.",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 24 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli wznowienie wypłaty wstrzymanych świadczeń rodzinnych nie nastąpi do końca okresu zasiłkowego, prawo do świadczeń rodzinnych wygasa.",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 28 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wznowiona wypłata świadczeń jest ograniczona do końca okresu zasiłkowego, także dla świadczeń, których prawo ustala się na inny okres",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 23 ust. 6 pkt 1 odsyła do art. 13 ust. 2 pkt 2 lit. a ustawy o informatyzacji, a ta litera jest uchylona od 6 września 2025 r. Potwierdza to przypis 7 i tekst tamtej ustawy. Skutek jest znikomy: sam pkt 1 wymienia struktury dokumentów, formaty danych i protokoły, a wytyczne zawiera końcowa część ust. 6. Minister wie więc, co ma uregulować, i nikt nie traci prawa ani pieniędzy. Poprawka może poczekać na inną nowelizację. Lepszym celem odesłania niż art. 18 wydaje się art. 13 ust. 5 pkt 3 ustawy o informatyzacji, obowiązujący od 23 lutego 2027 r. Do niego ustawodawca skierował analogiczne odesłanie w przepisie o badaniu oprogramowania interfejsowego.",
+   "uwaga_do_kontroli": "Werdykt „NIEPEWNE” jest zbędny, bo uchylenie litery a potwierdzają przypis 7 w tej samej ustawie i tekst ustawy o informatyzacji dostępny w „dane/”.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w tym zestawienie struktur dokumentów elektronicznych, formatów danych oraz protokołów komunikacyjnych i szyfrujących, o których mowa w art. 13 ust. 2 pkt 2 lit. a",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 23 ust. 6 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchylona przez art. 1 pkt 11 lit. b tiret trzecie podwójne tiret drugie ustawy z dnia 25 lipca 2025 r.",
+     "akt": "DU/2003/2255",
+     "jednostka": "przypis 7 do art. 23 ust. 6 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w zakresie struktur dokumentów elektronicznych, formatów danych oraz protokołów komunikacyjnych i szyfrujących, o których mowa w art. 13 ust. 5 pkt 3",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 21 ust. 2 pkt 2 (brzmienie od 23.02.2027)",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Delegacja w art. 23 ust. 6 pkt 1 odsyła do uchylonego art. 13 ust. 2 pkt 2 lit. a ustawy o informatyzacji",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 11a ust. 6 dotyczy wyboru dodatku, którego nie ma już w katalogu z art. 8. Art. 11 jest uchylony, a art. 59b zachował prawo do tego dodatku tylko osobom otrzymującym go do 31 sierpnia 2005 r. i tylko do końca 3-letniego okresu pobierania. Przepis jest więc martwy. Scenariusz błędnej odmowy jest teoretyczny: ust. 6 wymaga wyboru innego dodatku zamiast dodatku z ust. 1, a dziś nie ma czego wybrać. Sama utrata zasiłku dla bezrobotnych nie spełnia tego warunku. Nikt realnie nie traci. Ust. 6 można uchylić przy okazji innej nowelizacji, razem z wygasłymi ust. 5 i 7.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku wyboru dodatku z tytułu samotnego wychowywania dziecka i utraty prawa do zasiłku dla bezrobotnych na skutek upływu ustawowego okresu jego pobierania, dodatek, o którym mowa w ust. 1, nie przysługuje na żadne dziecko w rodzinie.",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 11a ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "zachowuje do niego prawo, do zakończenia 3-letniego okresu jego pobierania, jeżeli spełnia dotychczasowe warunki.",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 59b",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 11a ust. 6 dotyczy „wyboru” dodatku, który ustawa już nie przewiduje",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.535,
+ "proby": 1
+}

@@ -1,0 +1,70 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2003/598",
+ "tytul": "Ustawa z dnia 14 marca 2003 r. o dokonywaniu europejskich zgłoszeń patentowych oraz skutkach patentu europejskiego w Rzeczypospolitej Polskiej",
+ "raport": "analizy/DU_2003_598.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2003_598.md": "c088b6db8934cc1d0808fce9ba57227aa228f7b3a70a9cc2e54533ff0eafa8b5",
+  "dane/ustawy/2003/2003-0598-o-dokonywaniu-europejskich-zgloszen-patentowych-oraz-skutkach-patentu-europejski.md": "50e8b1346447e322ddf071daf60d83a8e1d1a35a53b8e98faea928f3021400cf",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2003_598.json": "3b00c4e4c11697adfe5f531a5e5fdc6d3fe50a4ea1425029b6a15e25f8c10dbc"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 7 ust. 1 wymienia tłumaczenia z art. 6 ust. 2 i 3, a art. 7 ust. 2 i 5 tylko z ust. 2. Skutek jest jednak przeceniony. Art. 6 ust. 3 każe stosować ust. 2 odpowiednio, więc tłumaczenie patentu zmienionego składa się na podstawie ust. 2 w związku z ust. 3. Cel art. 7 ust. 2 i 4, czyli ochrona ufających polskiemu tekstowi, jest w obu przypadkach ten sam. Nie widać powodu, by ustawodawca chciał tę ochronę wyłączyć po sprzeciwie. Spór wymagałby zbiegu rzadkich zdarzeń: zmiany patentu, błędnie zawężonego tłumaczenia i korzystania z wynalazku akurat w tej różnicy. Zarzut co do opłaty jest mocniejszy ze względu na art. 217 Konstytucji, lecz dotyczy jednorazowej opłaty za publikację. Jej brak nie wstrzymuje publikacji ani nie powoduje nieważności patentu (art. 6 ust. 4, art. 7 ust. 1). Wystarczy poprawka odesłań przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wykazała niespójność odesłań, ale bez oceny częstości i realnego skutku uznała ją za istotną, a wykładnię przez „stosuje się odpowiednio” z art. 6 ust. 3 odrzuciła bez rozważenia celu art. 7 ust. 2 i 4.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepis ust. 2 stosuje się odpowiednio, jeżeli w wyniku rozpatrzenia sprzeciwu przez Europejski Urząd Patentowy patent europejski zostanie zmieniony lub, na wniosek uprawnionego, zostanie ograniczony.",
+     "akt": "DU/2003/598",
+     "jednostka": "art. 6 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Tłumaczenie patentu europejskiego, o którym mowa w art. 6 ust. 2 i 3, Urząd Patentowy publikuje niezwłocznie po otrzymaniu tego tłumaczenia",
+     "akt": "DU/2003/598",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy zakres przedmiotowy patentu europejskiego określony w tłumaczeniu, o którym mowa w art. 6 ust. 2, jest węższy od jego zakresu określonego w języku postępowania przed Europejskim Urzędem Patentowym",
+     "akt": "DU/2003/598",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uprawniony z patentu europejskiego jest obowiązany uiścić opłatę za publikację tłumaczenia, o którym mowa w art. 6 ust. 2, w terminie trzech miesięcy od daty doręczenia wezwania",
+     "akt": "DU/2003/598",
+     "jednostka": "art. 7 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niespełnienia wymogów, o których mowa w ust. 2 lub 3, patent europejski jest nieważny na terytorium Rzeczypospolitej Polskiej od daty jego udzielenia.",
+     "akt": "DU/2003/598",
+     "jednostka": "art. 6 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 7 ust. 2, 4 i 5 nie obejmują tłumaczenia patentu zmienionego lub ograniczonego (art. 6 ust. 3)",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.4,
+ "koszt_usd": 0.279,
+ "proby": 1
+}

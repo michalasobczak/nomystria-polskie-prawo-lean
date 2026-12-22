@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2002/1360",
+ "tytul": "Ustawa z dnia 30 sierpnia 2002 r. o systemie oceny zgodności.",
+ "raport": "analizy/DU_2002_1360.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2002_1360.md": "fd4ae7430b4178f2f8ee41a345eaba4f9beb8169ae645facee1541680ce0453f",
+  "dane/ustawy/2002/2002-1360-o-systemie-oceny-zgodnosci.md": "4788445e4e2593c31b675c73b37aba80dfd9f6651e3d4bc56ba1efce008345c3",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2002_1360.json": "084231aca5efb7a53915acb3d64b8e48ccea7ace351570991eb653c400b5c65e"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale porządkowa. Art. 1 ust. 2 dwa razy odsyła do ustawy z 20 maja 2010 r. o wyrobach medycznych, która utraciła moc 26 maja 2022 r. (art. 147 ustawy z 2022 r.). Ustawa z 2022 r. nie zawiera reguły przekierowującej takie odesłania. Ten sam przepis wymienia jednak obok wyroby w rozumieniu rozporządzeń 2017/745 i 2017/746 oraz ich własne reguły o wymaganiach bardziej szczegółowych (art. 1 ust. 12 i art. 1 ust. 6). Organ ma więc działającą podstawę i może pominąć martwe fragmenty. Znalezisko nie wskazuje nikogo, kto traci prawo, pieniądze lub termin. Wystarczy poprawić przepis przy okazji innej nowelizacji, razem z błędnym zwrotem „w rozumieniu w art. 1 ust. 2”.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisy ustawy stosuje się do wyrobów medycznych, o których mowa w art. 2 ust. 1 pkt 38 ustawy z dnia 20 maja 2010 r. o wyrobach medycznych",
+     "akt": "DU/2002/1360",
+     "jednostka": "art. 1 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "art. 1 ust. 12 rozporządzenia 2017/745 oraz art. 1 ust. 6 rozporządzenia 2017/746",
+     "akt": "DU/2002/1360",
+     "jednostka": "art. 1 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Traci moc ustawa z dnia 20 maja 2010 r. o wyrobach medycznych (Dz. U. z 2021 r. poz. 1565).",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 147",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakres ustawy odsyła do uchylonej ustawy z 2010 r. o wyrobach medycznych",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Broni się zarzut dotyczący przesłanek. Art. 21 ust. 2 łączy je słowami „i” oraz „a także”, więc dosłownie wymaga wszystkich naraz. Utratę wymagań minister może zwalczać cofnięciem autoryzacji (art. 20 ust. 2), ale tylko za naruszenie warunków z art. 19 ust. 3. Gdy jednostka narusza same obowiązki, np. z art. 23, pewnej podstawy brakuje, a cofnięcie notyfikacji łatwo podważyć w sądzie. Ustawa z 2016 r. przewiduje sankcję za niewypełnianie obowiązków wprost (art. 27 ust. 5). Słabszy jest zarzut braku formy: przepis mówi o „podjętej decyzji”, a art. 104 § 1 KPA wspiera formę decyzji. Nietrafny jest przykład jednostki rządowej bez personelu: art. 19 ust. 6 zwalnia tylko z akredytacji i ubezpieczenia, nie z kryteriów z ust. 2. Przypadki będą rzadkie, lecz dotyczą nadzoru nad bezpieczeństwem wyrobów.",
+   "uwaga_do_kontroli": "Kontrola potwierdziła całość, choć zarzut braku formy jest słabszy, a przykład jednostki rządowej bez personelu nie zgadza się z art. 19 ust. 2, 3 i 6.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "i nie wywiązują się ze swoich obowiązków, a także została im cofnięta autoryzacja lub zakres autoryzacji został ograniczony, minister lub kierownik urzędu centralnego cofa notyfikację lub ogranicza jej zakres",
+     "akt": "DU/2002/1360",
+     "jednostka": "art. 21 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "ograniczyć zakres autoryzacji lub cofnąć autoryzację w przypadku stwierdzenia naruszenia warunków autoryzacji, o których mowa w art. 19 ust. 3",
+     "akt": "DU/2002/1360",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "lub niewypełniania obowiązków, o których mowa w art. 30, art. 32–34, właściwy minister, w zależności od charakteru i znaczenia naruszenia, w drodze decyzji administracyjnej, zawiesza autoryzację, ogranicza jej zakres lub cofa autoryzację",
+     "akt": "DU/2016/542",
+     "jednostka": "art. 27 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przesłanki cofnięcia notyfikacji są sformułowane jako łączne, a forma rozstrzygnięcia jest nieokreślona",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 46 jest ujęty za szeroko, ale praktyczne ryzyko jest znikome. Przepis karze za oznakowanie wyrobu bez deklaracji zgodności i nie zastrzega, że deklaracja musi być wymagana. Tymczasem art. 8 ust. 1 każe ją wystawić tylko wtedy, gdy przewiduje to procedura, a definicja z art. 5 pkt 10 obejmuje wyłącznie zasadnicze wymagania. Wykładnia systemowa daje jednak jeden rozsądny wynik: nie można karać za oznakowanie, które prawo nakazuje albo dopuszcza bez deklaracji. Dodatkowo art. 1 § 2 KK wyłącza przestępstwo przy znikomej społecznej szkodliwości. Znalezisko nie wskazuje żadnego przypadku ukarania i samo przyznaje, że wykładnia chroni przed skazaniem. Treść rozporządzeń nie zmieni tej oceny. Dopisek o obowiązku wystawienia deklaracji warto dodać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała wadę za istotną, choć sama przyjęła niską wagę i przyznała, że reguły ogólne chronią w praktyce przed skazaniem.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "albo dla którego producent lub jego upoważniony przedstawiciel nie wystawił deklaracji zgodności, podlega grzywnie.",
+     "akt": "DU/2002/1360",
+     "jednostka": "art. 46",
+     "zgodny": true
+    },
+    {
+     "tekst": "wystawia deklarację zgodności, jeżeli zastosowana procedura oceny zgodności to przewiduje, i umieszcza oznakowanie zgodności",
+     "akt": "DU/2002/1360",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie stanowi przestępstwa czyn zabroniony, którego społeczna szkodliwość jest znikoma.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 1 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepis karny obejmuje umieszczenie oznakowania zgodności bez deklaracji także wtedy, gdy deklaracja nie jest wymagana albo nie może być wystawiona",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.877,
+ "proby": 1
+}

@@ -2,32 +2,32 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 720. Ocenione problemy: 2524.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2436.
+- Ustawy z wynikiem: 730. Ocenione problemy: 2544.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2456.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1358 | 54% |
-| drobna | 1064 | 42% |
-| sprawdzić poza korpusem | 43 | 2% |
+| rozpatrzyć | 1363 | 54% |
+| drobna | 1077 | 42% |
+| sprawdzić poza korpusem | 45 | 2% |
 | odrzucić | 59 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 415 | 1565 | 767 (49%) | 739 (47%) | 23 (1%) | 36 (2%) |
+| Claude Opus 5.6 | 421 | 1577 | 770 (49%) | 747 (47%) | 24 (2%) | 36 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 288 | 891 | 548 (62%) | 310 (35%) | 16 (2%) | 17 (2%) |
+| Mistral Large 4 | 292 | 899 | 550 (61%) | 315 (35%) | 17 (2%) | 17 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1357 |
-| mala waga | 896 |
-| rozwiazuje wykladnia | 171 |
-| zalezy od innego aktu | 43 |
+| realny skutek | 1362 |
+| mala waga | 908 |
+| rozwiazuje wykladnia | 172 |
+| zalezy od innego aktu | 45 |
 | pokryte innym przepisem | 28 |
 | przepis wygasly | 13 |
 | bledne odczytanie | 10 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1305 |
-| powierzchowna | 917 |
-| nietrafna | 302 |
+| trafna | 1314 |
+| powierzchowna | 926 |
+| nietrafna | 304 |
 
-## Problemy do rozpatrzenia (1358)
+## Problemy do rozpatrzenia (1363)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -942,6 +942,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2004/95](DU_2004_95.md) Z3 | Wymóg wpisu do CEIDG albo KRS wyklucza z ewidencji część podmiotów, które ustawa dopuszcza do prowadzenia zakładu |
 | średnia | [DU/2004/76](DU_2004_76.md) Z1 | Ustawa przewiduje sprawy o „wykreślenie z ewidencji producentów”, ale nie określa przesłanek, trybu ani inicjatora wykreślenia |
 | średnia | [DU/2004/76](DU_2004_76.md) Z2 | Termin przechowywania z art. 10 jest liczony od rejestracji „wniosku”, choć obejmuje wszystkie dane systemu, także niezwiązane z żadnym wnioskiem |
+| średnia | [DU/2003/2255](DU_2003_2255.md) Z1 | Wznowiona wypłata świadczeń jest ograniczona do końca okresu zasiłkowego, także dla świadczeń, których prawo ustala się na inny okres |
 | średnia | [DU/2003/2230](DU_2003_2230.md) Z1 | Dwa różne opisy kręgu uprawnionych w art. 2 ust. 1 i 2 pomijają obecnych obywateli polskich, którzy byli więźniami łagrów |
 | średnia | [DU/2003/2230](DU_2003_2230.md) Z2 | Nie wiadomo, czy Krzyż można nadać pośmiertnie, a kryterium art. 32 ustawy o orderach i odznaczeniach nie pasuje do Krzyża |
 | średnia | [DU/2003/1936](DU_2003_1936.md) Z1 | Przepis karny łączy dwa różne certyfikaty spójnikiem „i”, więc nie wiadomo, czyj brak jest karalny |
@@ -975,6 +976,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2002/1674](DU_2002_1674.md) Z1 | Art. 8 ust. 5 dotyczy renty spoza ustawy i nie obejmuje renty rodzinnej przyznanej na jej podstawie |
 | średnia | [DU/2002/1674](DU_2002_1674.md) Z2 | Brak trybu finansowania i rozliczania świadczeń opieki zdrowotnej z art. 3 ust. 1 pkt 3 |
 | średnia | [DU/2002/1673](DU_2002_1673.md) Z1 | Współpracujący z przedsiębiorcą na „uldze na start” płacą składkę wypadkową, ale ustawa nie zna ich wypadku przy pracy |
+| średnia | [DU/2002/1360](DU_2002_1360.md) Z2 | Przesłanki cofnięcia notyfikacji są sformułowane jako łączne, a forma rozstrzygnięcia jest nieokreślona |
 | średnia | [DU/2002/1301](DU_2002_1301.md) Z1 | Brak organu właściwego wobec przedsiębiorców niebędących spółkami ani przedsiębiorstwami państwowymi i martwe odesłanie do uchylonego pkt 4 |
 | średnia | [DU/2002/1301](DU_2002_1301.md) Z2 | Przepis karny nie obejmuje reglamentacji towarów konsumpcyjnych innych niż żywność |
 | średnia | [DU/2002/1301](DU_2002_1301.md) Z3 | Ustawa nie określa chwili ani skutków ustania stanu wojennego po uchyleniu rozporządzenia przez Sejm |
@@ -991,6 +993,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2002/556](DU_2002_556.md) Z2 | Ustawa nie określa początku kadencji rady, jej działania po upływie kadencji ani trybu wyłonienia rady następnej kadencji |
 | średnia | [DU/2002/556](DU_2002_556.md) Z3 | Brak trybu uzupełniania składu rady po wygaśnięciu członkostwa w trakcie kadencji |
 | średnia | [DU/2002/556](DU_2002_556.md) Z4 | Bezczynność reprezentatywnej organizacji związkowej blokuje wyłonienie polskich członków zespołu i rady |
+| średnia | [DU/2002/361](DU_2002_361.md) Z1 | Podział dzielnic na okręgi wyborcze dokonywany przez Radę m.st. Warszawy nie ma własnego trybu ogłoszenia, wpisu do Centralnego Rejestru Wyborców ani szybkiej skargi, bo procedura Kodeksu wyborczego dotyczy wyłącznie postanowienia komisarza wyborczego |
 | średnia | [DU/2002/110](DU_2002_110.md) Z1 | Ustawa nakłada obowiązek okresowych badań detektywa, ale nie mówi, komu przedstawia się orzeczenie i co grozi za uchylenie się od badań |
 | średnia | [DU/2002/110](DU_2002_110.md) Z2 | Trzyletni zakaz wpisu dla przedsiębiorcy działającego bez wpisu nie ma daty początkowej |
 | średnia | [DU/2002/110](DU_2002_110.md) Z3 | Organy ścigania nie mają adresata zawiadomienia o postępowaniu przeciwko detektywowi bez miejsca zamieszkania w Polsce i nie zawiadamiają o zakończeniu postępowania |
@@ -1016,6 +1019,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2001/1070](DU_2001_1070.md) Z5 | Wygaśnięcie stosunku służbowego asesora z powodu trwałej niezdolności: ustawa nie wskazuje organu, trybu ani środka zaskarżenia |
 | średnia | [DU/2001/1051](DU_2001_1051.md) Z2 | Art. 7 kieruje roszczenia byłych właścicieli do „odrębnych przepisów”, których nie uchwalono |
 | średnia | [DU/2001/906](DU_2001_906.md) Z2 | Opinia Zespołu Opiniowania Dokumentacji warunkuje pozwolenie na budowę, ale nie ma terminu ani skutku milczenia |
+| średnia | [DU/2001/812](DU_2001_812.md) Z1 | Przesłanki odmowy, zmiany i cofnięcia pozwolenia na działalność z substancjami z Wykazu 1 wynikają tylko z odesłania do uchylonej ustawy |
 | średnia | [DU/2001/811](DU_2001_811.md) Z2 | Szczególna odpowiedzialność cywilna z art. 57 nie obejmuje zamkniętego użycia GMM |
 | średnia | [DU/2001/811](DU_2001_811.md) Z3 | Brak wykreślenia wpisu i nakazu zniszczenia uprawy, gdy zakaz uprawy GMO wejdzie w życie po wpisie |
 | średnia | [DU/2001/761](DU_2001_761.md) Z1 | Przepis karny penalizuje obrót materiałem z rejestrów UE, który art. 28 wprost dopuszcza |
@@ -1033,6 +1037,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2001/509](DU_2001_509.md) Z1 | Dwa sprzeczne terminy usunięcia adnotacji o wydaleniu aplikanta z aplikacji |
 | średnia | [DU/2001/509](DU_2001_509.md) Z2 | Termin na wniosek o wpis biegnie od egzaminu, choć pozytywny wynik może zostać stwierdzony dopiero po odwołaniu i skardze |
 | średnia | [DU/2001/471](DU_2001_471.md) Z1 | Definicja „przedsiębiorcy” odsyła do uchylonej ustawy – Prawo działalności gospodarczej |
+| średnia | [DU/2001/470](DU_2001_470.md) Z1 | Brak terminu i trybu uregulowania w obligacjach zobowiązań z orzeczeń wydanych do końca 2001 r., które uprawomocniły się po tej dacie |
 | średnia | [DU/2001/353](DU_2001_353.md) Z1 | Warunek niekaralności nie obejmuje osób kierujących spółką komandytowo-akcyjną (oraz PSA z radą dyrektorów) |
 | średnia | [DU/2001/353](DU_2001_353.md) Z2 | Trzyletni zakaz wpisu dla działających bez wpisu nie ma zdarzenia początkowego ani podstawy odmowy |
 | średnia | [DU/2001/86](DU_2001_86.md) Z1 | Warunek niekaralności pomija podstawowe przestępstwo znęcania się nad zwierzęciem |

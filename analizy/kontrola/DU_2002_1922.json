@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2002/1922",
+ "tytul": "Ustawa z dnia 5 grudnia 2002 r. o dopłatach do oprocentowania kredytów mieszkaniowych o stałej stopie procentowej.",
+ "raport": "analizy/DU_2002_1922.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2002_1922.md": "0a223cd11364dd4e55267df04cd5b94442fc058f0c86b703ad8baa4049fb246b",
+  "dane/ustawy/2002/2002-1922-o-doplatach-do-oprocentowania-kredytow-mieszkaniowych-o-stalej-stopie-procentowe.md": "d9e8fed49d90d97adfddf3a0fa0e9b23cd90f41cf3a49d985f45d3c4c4c4bc5a",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2002_1922.json": "d0ddd3f3c5e430990031a653cf37a22a8018a46512ff9268cf102b810ac1ef06"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "NIEROZSTRZYGNIETE",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2022/1488 art. 85 ust. 1 i 2; DU/2015/1513 art. 61c",
+   "uzasadnienie": "Luka w tekście jest, ale jej skutek zależy od aktów spoza „dane/”. Art. 2 pkt 4 i 5 opiera stopę referencyjną tylko na WIBOR trzymiesięcznym i nie podaje stopy zastępczej. Od tej stopy zależą dopłaty (art. 8 ust. 1), nadwyżki (art. 8 ust. 3) i prawo wcześniejszej spłaty (art. 10 ust. 1 pkt 1). Kredyty z 2005 r. na 25 lat mogą trwać do około 2030 r. Krajowe prawo przewiduje zamiennik WIBOR wyznaczany rozporządzeniem (art. 85 ust. 2 ustawy z 2022 r., art. 61c ustawy z 2015 r.). Z „dane/” nie wynika, czy zamiennik wyznaczono ani czy obejmie on definicję ustawową i umowy BGK z bankami. Jeśli obejmie, luka znika. Jeśli nie, zabraknie podstawy do rozliczeń. Trzeba też ustalić, czy są jeszcze czynne kredyty.",
+   "uwaga_do_kontroli": "Kontrola trafnie skorygowała wątek terminowości raty, ale przyjęła za pewny zakres art. 23b–23c rozporządzenia 2016/1011, którego nie ma w „dane/”, i nie wskazała, że od niego oraz od rozporządzenia o zamienniku zależy wynik.",
+   "do_sprawdzenia": "Rozporządzenie (UE) 2016/1011, art. 23b i 23c: czy zamiennik zastępuje WIBOR także w umowach BGK z bankami i w definicjach ustawowych. Rozporządzenie ministra właściwego do spraw instytucji finansowych wydane na podstawie art. 85 ust. 2 ustawy DU/2022/1488 albo art. 61c ustawy DU/2015/1513: czy wydano je dla WIBOR 3M i od kiedy działa. Pomocniczo dane BGK o liczbie i terminach spłaty czynnych kredytów.",
+   "cytaty": [
+    {
+     "tekst": "równą przeciętnej stopie WIBOR trzymiesięczny, obliczanej jako średnia arytmetyczna notowań w kwartale poprzedzającym dany kwartał",
+     "akt": "DU/2002/1922",
+     "jednostka": "art. 2 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dopłaty są stosowane, jeżeli stała stopa procentowa jest niższa od stopy referencyjnej.",
+     "akt": "DU/2002/1922",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "minister właściwy do spraw instytucji finansowych, po zasięgnięciu opinii Komisji Nadzoru Finansowego, może określić, w drodze rozporządzenia:",
+     "akt": "DU/2022/1488",
+     "jednostka": "art. 85 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "spowodowanego zaprzestaniem opracowywania kluczowego wskaźnika referencyjnego WIBOR lub jego likwidacją.",
+     "akt": "DU/2022/1488",
+     "jednostka": "art. 85 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak reguły na wypadek zaprzestania opracowywania stopy WIBOR trzymiesięczny, od której zależy istnienie i wysokość dopłat",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność redakcyjna jest prawdziwa, ale skutek jest prawie wyłącznie teoretyczny. Art. 8 ust. 4 i 5 wymienia ust. 3 i 3a, a art. 5 ust. 2 pkt 1, art. 9 ust. 3, art. 10 ust. 1 pkt 1, art. 11 ust. 3 i art. 12 ust. 2 tylko ust. 3. Stopa ujemna jest jednak zawsze niższa od stałej, która wynosi 7%, a po zmianie co najmniej 6% (art. 4). Mieści się więc w hipotezie art. 8 ust. 3, a ust. 3a ogranicza tylko kwotę do faktycznie wpłaconych odsetek. Ponadto art. 8 ust. 5 wprost odejmuje te środki od dopłat zapisanych na rachunku kredytobiorcy, co przemawia przeciw podwójnemu obciążeniu. Problem wymagałby też ujemnej średniej kwartalnej WIBOR powiększonej o marżę. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie oceniła wagę jako niską, ale pominęła, że stopa ujemna mieści się w hipotezie art. 8 ust. 3, a art. 8 ust. 5 przemawia przeciw podwójnemu obciążeniu kredytobiorcy, więc istotność jest zawyżona.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli w danym miesiącu stopa referencyjna jest niższa od stałej stopy procentowej, środki wpłacone przez kredytobiorcę do banku, w kwocie odpowiadającej nadwyżce odsetek",
+     "akt": "DU/2002/1922",
+     "jednostka": "art. 8 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli w danym miesiącu stopa referencyjna jest ujemna, przekazaniu do Funduszu podlegają środki wpłacone przez kredytobiorcę do banku w kwocie odpowiadającej wysokości odsetek naliczonych według stałej stopy procentowej.",
+     "akt": "DU/2002/1922",
+     "jednostka": "art. 8 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Środki wpłacone przez kredytobiorcę, o których mowa w ust. 3 i 3a, pomniejszają kwotę dopłat ewidencjonowanych przez bank na rachunku tego kredytobiorcy.",
+     "akt": "DU/2002/1922",
+     "jednostka": "art. 8 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "uzyskane dopłaty pomniejszone o ewentualne nadwyżki, o których mowa w art. 8 ust. 3",
+     "akt": "DU/2002/1922",
+     "jednostka": "art. 9 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłania do „nadwyżek, o których mowa w art. 8 ust. 3” pomijają środki przekazywane na podstawie art. 8 ust. 3a",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.45,
+ "proby": 1
+}
