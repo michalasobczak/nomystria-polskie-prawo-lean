@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2018/771",
+ "tytul": "Ustawa z dnia 22 marca 2018 r. o komornikach sądowych",
+ "raport": "analizy/DU_2018_771.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2018_771.md": "f5cf448ccb760ac4914065d7aba164e711da92a171fcb063f3613eb9a6c60829",
+  "dane/ustawy/2018/2018-0771-o-komornikach-sadowych.md": "02655d534894e8a2a2e9a2df4b325f18b10f6f9db99f97ff76f0533035944642",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2018_771.json": "bc09c9cb2829ed49209f41affbc11615df4a1a99bbcdab9c0f0ce113dba6f1de"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 148 ust. 2 wymaga nowego egzaminu dopiero po co najmniej 5 latach przerwy. Art. 132 każe jednak odmówić każdemu, kto złożył wniosek po terminie z art. 130 ust. 2, liczonym od doręczenia uchwały o wyniku egzaminu. Wyjątek obejmuje tylko osoby z art. 11 ust. 3. Problem dotyczy nie tylko rezygnacji: asesora odwołuje się też, gdy ustało jego zatrudnienie w kancelarii (art. 144 ust. 1 pkt 2), a powrót wymaga ponownego powołania. Asesor z dłuższym stażem może więc po krótkiej przerwie usłyszeć odmowę i musieć powtórzyć egzamin. Można bronić pierwszeństwa art. 148 jako przepisu szczególnego, ale art. 132 jest kategoryczny, a art. 148 nie wyłącza terminu. KPA tej kolizji materialnej nie rozstrzyga. Skutkiem jest realna niepewność co do dostępu do zawodu.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła odwołanie z powodu ustania zatrudnienia (art. 144 ust. 1 pkt 2), a kolizję rozciągnęła na art. 3 ust. 2 ustawy z 2025 r., który nie odsyła do art. 129 i nie przewiduje ponownego egzaminu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wniosek o powołanie na stanowisko asesora składa się w terminie 5 lat od dnia doręczenia kandydatowi na asesora uchwały o wyniku egzaminu komorniczego. Wymóg ten nie dotyczy osób, o których mowa w art. 11 ust. 3.",
+     "akt": "DU/2018/771",
+     "jednostka": "art. 130 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "lub której wniosek o powołanie na stanowisko asesora został złożony po upływie terminu, o którym mowa w art. 130 ust. 2.",
+     "akt": "DU/2018/771",
+     "jednostka": "art. 132",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli osoba, o której mowa w ust. 1, co najmniej przez 5 lat nie zajmowała stanowiska asesora, może zostać ponownie powołana na to stanowisko po złożeniu egzaminu komorniczego.",
+     "akt": "DU/2018/771",
+     "jednostka": "art. 148 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "ustało jego zatrudnienie w kancelarii;",
+     "akt": "DU/2018/771",
+     "jednostka": "art. 144 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ponowne powołanie byłego asesora jest zablokowane przez 5-letni termin liczony od egzaminu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 21 § 1 pkt 3, art. 50 § 1, art. 77 § 1; DU/2018/771 art. 113 ust. 1, art. 114 ust. 1 i 4, art. 115 ust. 1",
+   "uzasadnienie": "Zasadna częściowo, ale drobna. Art. 108 ust. 1 dopuszcza do egzaminu byłych komorników i asesorów, a art. 113 i 114 nie określają dla nich osobno komisji ani załączników. Kto odbył aplikację, korzysta jednak wprost z art. 113 ust. 1 i art. 114 ust. 1. Luka dotyczy więc tylko osób bez aplikacji, po 10 albo 5 latach przerwy. Odmowa dopuszczenia jest decyzją, więc właściwość można ustalić według miejsca zamieszkania (art. 21 § 1 pkt 3 KPA). Spełnienie wymogów przewodniczący bada z urzędu (art. 77 § 1 KPA) i może wezwać do wyjaśnień (art. 50 § 1 KPA). Opłata wynika z art. 115 ust. 1. Brakuje jedynie katalogu załączników i rygoru za ich brak. Nikt nie traci prawa do egzaminu, a sprawę da się zakończyć.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, choć pominęła, że osoby po aplikacji obejmują art. 113 ust. 1 i art. 114 ust. 1, a pozostałe wymogi organ może zbadać na podstawie art. 50 i 77 KPA.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do egzaminu komorniczego może przystąpić osoba, która odbyła aplikację i otrzymała zaświadczenie o jej odbyciu, oraz osoba, o której mowa w art. 11 ust. 4, art. 24 ust. 2 i art. 148 ust. 2.",
+     "akt": "DU/2018/771",
+     "jednostka": "art. 108 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoba, która odbyła aplikację, składa wniosek o dopuszczenie do egzaminu komorniczego do komisji egzaminacyjnej na obszarze właściwości rady izby komorniczej, w której odbyła aplikację.",
+     "akt": "DU/2018/771",
+     "jednostka": "art. 113 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w innych sprawach – według miejsca zamieszkania (siedziby) w kraju",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 21 § 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ administracji publicznej jest obowiązany w sposób wyczerpujący zebrać i rozpatrzyć cały materiał dowodowy.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 77 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu złożenia wniosku o dopuszczenie do egzaminu komorniczego dla byłych komorników i asesorów",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale wyłącznie porządkowa. Art. 294 wyłącza wobec części asesorów stosowanie art. 144 ust. 1 pkt 5, a ten punkt jest uchylony od 12 sierpnia 2025 r. Skoro nie ma już podstawy odwołania, wyjątek od niej nie ma przedmiotu. Niezakończone postępowania oparte na tym punkcie umorzono z mocy prawa (art. 2 ust. 3 ustawy z 25 czerwca 2025 r.), a powrót odwołanych asesorów uregulowano osobno (art. 3 ust. 3 tej ustawy). Nikt nie traci prawa, pieniędzy ani terminu i nie powstaje spór o stosowanie prawa. Art. 294 można uchylić przy okazji innej nowelizacji, osobna zmiana nie jest potrzebna.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W stosunku do osób zatrudnionych w dniu wejścia w życie niniejszej ustawy na stanowisku asesora przepisu art. 144 ust. 1 pkt 5 nie stosuje się.",
+     "akt": "DU/2018/771",
+     "jednostka": "art. 294",
+     "zgodny": true
+    },
+    {
+     "tekst": "5) (uchylony)",
+     "akt": "DU/2018/771",
+     "jednostka": "art. 144 ust. 1 pkt 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 294 odsyła do uchylonego art. 144 ust. 1 pkt 5",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.575,
+ "proby": 1
+}

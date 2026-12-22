@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/53",
+ "tytul": "Ustawa z dnia 22 listopada 2018 r. o dokumentach publicznych",
+ "raport": "analizy/DU_2019_53.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_53.md": "fc361cf0b9cbb9fc8faac22fe67f2695b430109d4f4db57d703b4f9625d57d1b",
+  "dane/ustawy/2019/2019-0053-o-dokumentach-publicznych.md": "016d32f2d5d65d871499746a585484bfab21058093c1a9c7ebfecdbc944c5073",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_53.json": "4a56ab11d4653270228e5e624b12ab8125ea488b594d1d0050d4f1ff41392718"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2019/53 art. 5 ust. 2 (ogólny wymóg szczególnych środków bezpieczeństwa, bez wymagań szczegółowych i bez kontroli)",
+   "uzasadnienie": "Luka w tekście istnieje, ale jej skutek zależy od rozporządzenia. Prawo wyłączne obejmuje tylko niektóre dokumenty kategorii pierwszej (art. 16a ust. 1, art. 17 ust. 1). Art. 18 i 21 dotyczą wyłącznie kategorii drugiej i trzeciej, a art. 19 i 22 wytwórcy wyłącznego i podmiotów z art. 18. Wytwórca pozostałych dokumentów kategorii pierwszej nie ma więc szczegółowych wymogów ani trybu kontroli. Art. 5 ust. 2 wspomina o „szczególnych środkach bezpieczeństwa”, lecz ich nie określa. Art. 17 ust. 6 tylko pozwala ABW wytwarzać legitymacje służbowe. Jeżeli rozporządzenie z art. 16a ust. 2 obejmuje wszystkie pozostałe dokumenty kategorii pierwszej, wada jest dziś teoretyczna i drobna. Jeżeli pomija choćby część, na przykład legitymacje z art. 5 ust. 2 pkt 32 lit. f lub n, sprawę warto rozpatrzyć.",
+   "uwaga_do_kontroli": "Kontrola trafnie odczytała art. 18, 21 i 22, ale nie zaznaczyła, że praktyczny skutek zależy od rozporządzenia z art. 16a ust. 2, i pominęła ogólny wymóg z art. 5 ust. 2.",
+   "do_sprawdzenia": "Obowiązujące rozporządzenie Rady Ministrów wydane na podstawie art. 16a ust. 2 ustawy o dokumentach publicznych: czy jego wykaz obejmuje wszystkie dokumenty z art. 5 ust. 2 niewymienione w art. 17 ust. 1, w szczególności legitymacje z pkt 32 lit. f, i, j, k, l oraz n.",
+   "cytaty": [
+    {
+     "tekst": "powierza się prawo wyłączne określone w art. 17 w zakresie niektórych dokumentów publicznych wymienionych w art. 5 ust. 2.",
+     "akt": "DU/2019/53",
+     "jednostka": "art. 16a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Blankiety dokumentów publicznych, o których mowa w art. 5 ust. 3 i 4, są wytwarzane przez wytwórcę wyłącznego albo inne podmioty",
+     "akt": "DU/2019/53",
+     "jednostka": "art. 18",
+     "zgodny": true
+    },
+    {
+     "tekst": "podmiotów, o których mowa w art. 18, innych niż wytwórca wyłączny w zakresie, o którym mowa w art. 19",
+     "akt": "DU/2019/53",
+     "jednostka": "art. 22 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "których wytwarzanie odbywa się w sposób uwzględniający szczególne środki bezpieczeństwa",
+     "akt": "DU/2019/53",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dokumenty kategorii pierwszej spoza prawa wyłącznego nie mają reżimu bezpieczeństwa wytwarzania ani kontroli wytwórcy",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłanie jest błędne, ale nie wywołuje realnego skutku. Art. 53 ust. 1 ustawy o obronie Ojczyzny dotyczy rejestracji osób, które ukończyły 18 lat. Książeczki wojskowe przewiduje art. 77 ust. 1, a krąg osób w ewidencji wojskowej określa art. 71 ust. 1. Ustawa o obronie Ojczyzny zna jednak tylko jeden dokument o nazwie „książeczka wojskowa”, z jednym wzorem określanym na podstawie art. 77 ust. 4. Nikt rozsądny nie uzna więc, że część tych książeczek wypada z kategorii pierwszej albo z prawa wyłącznego z art. 17 ust. 1. Zarzut niepewnego zakresu monopolu jest teoretyczny. Nikt nie traci prawa, pieniędzy ani terminu. Odesłanie wystarczy poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "książeczki wojskowe wydawane osobom objętym ewidencją wojskową na podstawie art. 53 ust. 1 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny",
+     "akt": "DU/2019/53",
+     "jednostka": "art. 5 ust. 2 pkt 16",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na potrzeby prowadzenia ewidencji wojskowej oraz prowadzenia kwalifikacji wojskowej prowadzi się rejestrację, której podlegają obywatele polscy, którzy ukończyli 18 lat życia.",
+     "akt": "DU/2022/655",
+     "jednostka": "art. 53 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadkach określonych w ustawie wydaje się książeczki wojskowe.",
+     "akt": "DU/2022/655",
+     "jednostka": "art. 77 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie w art. 5 ust. 2 pkt 16 wskazuje przepis o rejestracji zamiast przepisu o książeczce wojskowej",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2019/53 art. 37 i art. 49 ust. 2",
+   "uzasadnienie": "Niespójność istnieje, ale ocena jakości i tak ma podstawę prawną. Art. 3 ust. 1 pkt 4 obejmuje tylko pkt 1–31, więc pomija dokument rejestracyjny jachtu (pkt 31a) i kartę kwalifikacji kierowcy (pkt 33). Art. 37 każe jednak każdemu emitentowi przekazać Ministrowi wadliwy dokument właśnie w celu oceny jakości, a art. 49 ust. 2 powierza tę ocenę Komisji bez ograniczenia rodzaju dokumentów. Zmiany zabezpieczeń Minister może inicjować dla wszystkich dokumentów (art. 3 ust. 1 pkt 3). Spór kompetencyjny opisany w scenariuszu jest więc mało prawdopodobny, a posiadacz dokumentu nic nie traci. Rozbieżność jest przy tym szersza, niż podano: art. 3 ust. 1 pkt 4 pomija też całą kategorię drugą i trzecią, czego propozycja nie usuwa.",
+   "uwaga_do_kontroli": "Kontrola słusznie uznała wadę za nieistotną, ale nie zauważyła, że art. 3 ust. 1 pkt 4 pomija także dokumenty kategorii drugiej i trzeciej, które obejmują art. 37 i art. 49 ust. 2.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "ocenia jakość wydawanych dokumentów publicznych, o których mowa w art. 5 ust. 2 pkt 1–31;",
+     "akt": "DU/2019/53",
+     "jednostka": "art. 3 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Emitent dokumentu publicznego przekazuje Ministrowi dokument publiczny zwrócony przez posiadacza tego dokumentu wskazującego na jego uszkodzenie w wyniku wady technicznej, celem dokonania oceny jakości tego dokumentu.",
+     "akt": "DU/2019/53",
+     "jednostka": "art. 37",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komisja ocenia jakość wydawanych dokumentów publicznych na podstawie dokumentów publicznych otrzymywanych od emitentów tych dokumentów",
+     "akt": "DU/2019/53",
+     "jednostka": "art. 49 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zadanie Ministra „ocena jakości” pomija dokumenty kategorii pierwszej dodane po uchwaleniu ustawy (pkt 31a i 33)",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.622,
+ "proby": 1
+}

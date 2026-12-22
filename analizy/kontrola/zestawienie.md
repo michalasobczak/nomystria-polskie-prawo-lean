@@ -2,33 +2,33 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 839. Ocenione problemy: 2756.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2660.
+- Ustawy z wynikiem: 849. Ocenione problemy: 2776.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2680.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1426 | 52% |
-| drobna | 1210 | 44% |
-| sprawdzić poza korpusem | 55 | 2% |
-| odrzucić | 65 | 2% |
+| rozpatrzyć | 1432 | 52% |
+| drobna | 1220 | 44% |
+| sprawdzić poza korpusem | 56 | 2% |
+| odrzucić | 68 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 476 | 1673 | 792 (47%) | 817 (49%) | 27 (2%) | 37 (2%) |
+| Claude Opus 5.6 | 480 | 1682 | 794 (47%) | 823 (49%) | 28 (2%) | 37 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 346 | 1015 | 591 (58%) | 378 (37%) | 24 (2%) | 22 (2%) |
+| Mistral Large 4 | 352 | 1026 | 595 (58%) | 382 (37%) | 24 (2%) | 25 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1425 |
-| mala waga | 1030 |
-| rozwiazuje wykladnia | 182 |
-| zalezy od innego aktu | 55 |
-| pokryte innym przepisem | 33 |
+| realny skutek | 1431 |
+| mala waga | 1039 |
+| rozwiazuje wykladnia | 183 |
+| zalezy od innego aktu | 56 |
+| pokryte innym przepisem | 36 |
 | przepis wygasly | 15 |
 | bledne odczytanie | 10 |
 | celowy wybor ustawodawcy | 5 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1426 |
-| powierzchowna | 1000 |
-| nietrafna | 330 |
+| trafna | 1438 |
+| powierzchowna | 1007 |
+| nietrafna | 331 |
 
-## Problemy do rozpatrzenia (1426)
+## Problemy do rozpatrzenia (1432)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -384,6 +384,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2019/1680](DU_2019_1680.md) Z1 | Sprawozdanie o marnowanej żywności trafia do innego funduszu niż opłata |
 | średnia | [DU/2019/1680](DU_2019_1680.md) Z2 | Niejasne, czy limit 20% z art. 4 ust. 3 ogranicza pomniejszenie opłaty o koszty kampanii |
 | średnia | [DU/2019/1680](DU_2019_1680.md) Z3 | Zwolnienie „od wniesienia opłaty za okres do wydania decyzji” nie pasuje do opłaty rocznej należnej podmiotowi trzeciemu |
+| średnia | [DU/2019/1622](DU_2019_1622.md) Z1 | Przy zbiegu świadczeń brak organu właściwego, gdy żaden organ nie wypłaca dodatku pielęgnacyjnego |
 | średnia | [DU/2019/1589](DU_2019_1589.md) Z1 | Zakaz obrotu nieruchomościami publicznymi objętymi wnioskiem nie ma terminu końcowego |
 | średnia | [DU/2019/1589](DU_2019_1589.md) Z3 | Termin na zawarcie porozumienia o zajęciu terenu liczy się od wydania zezwolenia, choć obowiązek negocjacji powstaje dopiero przed planowanym zajęciem |
 | średnia | [DU/2019/1572](DU_2019_1572.md) Z1 | Podstawa umorzenia wierzytelności Skarbu Państwa odsyła do przepisu, który nie dotyczy ewidencji |
@@ -426,6 +427,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2018/2212](DU_2018_2212.md) Z2 | Nie wiadomo, kiedy koło po nieudanej zmianie statutu przechodzi z mocy prawa w stan likwidacji |
 | średnia | [DU/2018/2161](DU_2018_2161.md) Z1 | Wygaśnięcie umowy o dofinansowanie zadania miejskiego lub powodziowego nie pozwala zmienić listy ani przesunąć środków na zadanie rezerwowe |
 | średnia | [DU/2018/2073](DU_2018_2073.md) Z2 | Kolizja art. 13 ust. 5 („spadkobiercy”) ze wskazaniem przez członka osoby uprawnionej do udziałów po jego śmierci |
+| średnia | [DU/2018/2024](DU_2018_2024.md) Z1 | Brak obowiązku i terminu ponowienia konkursu na dyrektora CMKP po nieudanym naborze |
 | średnia | [DU/2018/1735](DU_2018_1735.md) Z1 | Przedstawiciela ministra finansów w Radzie Instytutu nie można odwołać, bo art. 13 ust. 2 pomija art. 12 ust. 2 pkt 1a |
 | średnia | [DU/2018/1735](DU_2018_1735.md) Z2 | Mechanizm powierzenia obowiązków Dyrektora nie działa, gdy stosunek pracy Dyrektora wygasa bez odwołania (np. śmierć) |
 | średnia | [DU/2018/1716](DU_2018_1716.md) Z1 | Decyzja o braku obowiązku wnoszenia opłaty trafia do sądu, ale nie wywołuje wykreślenia roszczenia z urzędu |
@@ -454,6 +456,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2018/1089](DU_2018_1089.md) Z1 | Odszkodowanie z art. 29g liczone według „planu rezerwacji”, którego reżim art. 28–29 nie zna |
 | średnia | [DU/2018/1089](DU_2018_1089.md) Z2 | Niejasny organ odwoławczy od decyzji uchylającej pozwolenie na budowę na obszarze planu rezerwacji |
 | średnia | [DU/2018/1000](DU_2018_1000.md) Z1 | Nikt nie przejmuje obowiązków Prezesa Urzędu, gdy jego kadencja wygaśnie, a zastępcy nie powołano |
+| średnia | [DU/2018/771](DU_2018_771.md) Z1 | Ponowne powołanie byłego asesora jest zablokowane przez 5-letni termin liczony od egzaminu |
 | średnia | [DU/2018/770](DU_2018_770.md) Z1 | Dwa sprzeczne warunki zwrotu ryczałtu za utrwalanie czynności komornika |
 | średnia | [DU/2018/729](DU_2018_729.md) Z1 | Brak terminu zatarcia kary obniżenia stopnia Straży Marszałkowskiej |
 | średnia | [DU/2018/729](DU_2018_729.md) Z2 | Zażalenie na postanowienie rzecznika trafia do obwinionego Komendanta, a zażalenie na postanowienie przełożonego nie ma organu ani terminu |
@@ -536,6 +539,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2016/2072](DU_2016_2072.md) Z1 | Po wyczerpaniu dwóch okresów trzymiesięcznych nikt nie wykonuje obowiązków Prezydenta przy przeszkodzie niezdrowotnej |
 | średnia | [DU/2016/2072](DU_2016_2072.md) Z2 | Zgromadzenie Ogólne nie może podejmować uchwał w czasie wakatu na stanowisku Prezesa ani w sprawach dotyczących Prezesa |
 | średnia | [DU/2016/2072](DU_2016_2072.md) Z3 | Prezes Trybunału rozstrzyga o własnym wyłączeniu, a skład rozpoznający wyłączenie może obejmować sędziego, którego ono dotyczy |
+| średnia | [DU/2016/1948](DU_2016_1948.md) Z1 | Art. 183 ust. 2 dolicza staż pracy do stażu z przepisu, który dla tej grupy nie jest już stosowany, więc nie wiadomo, do czego staż się wlicza |
 | średnia | [DU/2016/1947](DU_2016_1947.md) Z1 | Nie wiadomo, czy kontrola call-off stock kończy się wynikiem kontroli czy protokołem |
 | średnia | [DU/2016/1947](DU_2016_1947.md) Z3 | Nie ma momentu ani terminu powrotu do służby po zakończeniu funkcji samorządowej lub innej służby państwowej |
 | średnia | [DU/2016/1920](DU_2016_1920.md) Z1 | Brak okresu wykluczenia za umyślne przestępstwo przeciwko środowisku |
@@ -608,6 +612,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2015/1513](DU_2015_1513.md) Z4 | Upoważnienie w art. 64 ust. 2 zawiera wytyczne dotyczące innego instrumentu i pokrywa się z art. 63 |
 | średnia | [DU/2015/1485](DU_2015_1485.md) Z2 | Brak trybu zaskarżenia decyzji o rozwiązaniu zgromadzenia spontanicznego |
 | średnia | [DU/2015/1485](DU_2015_1485.md) Z3 | Organ gminy nie otrzymuje zawiadomienia o zgromadzeniu w trybie uproszczonym, a ma wobec niego obowiązki |
+| średnia | [DU/2015/1418](DU_2015_1418.md) Z1 | Brak zastępstwa i trybu powierzenia obowiązków kierownika zespołu, gdy stanowisko jest nieobsadzone albo kierownik jest nieobecny |
 | średnia | [DU/2015/1358](DU_2015_1358.md) Z2 | Nieokreślone odsetki od niezrefundowanej dotacji w art. 21 ust. 6 |
 | średnia | [DU/2015/1348](DU_2015_1348.md) Z1 | Brak zastępstwa Rzecznika w razie wakatu lub niemożności pełnienia funkcji |
 | średnia | [DU/2015/1348](DU_2015_1348.md) Z2 | Fikcja uznania reklamacji (art. 8) zależy od przedłużenia terminu, dla którego ustawa nie określa terminu ani sposobu zachowania |
@@ -1141,6 +1146,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2000/985](DU_2000_985.md) Z3 | Ustawa nie uwzględnia trybu „wotum zaufania”: art. 5 ust. 1c pomija art. 28aa ust. 10 USG, a art. 67 ust. 3 rozwiązuje radę po referendum zainicjowanym z powodu nieudzielenia wotum zaufania |
 | średnia | [DU/2000/983](DU_2000_983.md) Z1 | Utrata warunku z art. 3 ust. 1 pkt 8 / art. 3a pkt 8 po uznaniu grupy nie ma żadnego skutku |
 | średnia | [DU/2000/959](DU_2000_959.md) Z1 | Umowa prostej spółki akcyjnej jest przedmiotem opodatkowania, ale ustawa nie określa dla niej łącznika terytorialnego, podstawy opodatkowania ani zasad dla zmian umowy |
+| średnia | [DU/2000/948](DU_2000_948.md) Z1 | Warunki likwidacji linii kolejowych przez PKP SA wynikają z uchylonego przepisu |
 | średnia | [DU/2000/580](DU_2000_580.md) Z2 | Brakuje podstawy do usunięcia z Rejestru danych o zakazie z art. 43 § 4 KKS i o przepadku z art. 43 § 1 pkt 1 KKS |
 | średnia | [DU/2000/443](DU_2000_443.md) Z1 | Nie wiadomo, kto prostuje błędy w umowie ratyfikowanej za zgodą wyrażoną w ustawie, bo właściwość zależy od wniosku, którego ustawa przy tych umowach nie przewiduje |
 | średnia | [DU/2000/443](DU_2000_443.md) Z2 | Ustawa nie określa, czy przed przedłożeniem umowy Prezydentowi trzeba czekać na opinię Sejmu, którą sama przewiduje w terminie 30 dni |

@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2016/1948",
+ "tytul": "Ustawa z dnia 16 listopada 2016 r. - Przepisy wprowadzające ustawę o Krajowej Administracji Skarbowej",
+ "raport": "analizy/DU_2016_1948.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2016_1948.md": "c71afd44e7ea019041beb76cb70b44c73f69585e1c5333a83977f24724b149ef",
+  "dane/ustawy/2016/2016-1948-przepisy-wprowadzajace-ustawe-o-krajowej-administracji-skarbowej.md": "531ee7b2e690f9b3652afb884d9a11de1bff23e6fcb2342d2191b1f3ed452d1e",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2016_1948.json": "8ba009f858de8541f8be7d14522e2e33daba54941623f951bd546fe0a24390b7"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2016/1948 art. 171 ust. 2 pkt 2 lit. c (dla funkcjonariuszy SCS wlicza pracę w urzędach kontroli skarbowej do okresu służby, od którego zależą uprawnienia)",
+   "uzasadnienie": "Wada wynika z tekstu. Art. 183 ust. 2 nakazuje wliczać staż pracy „do stażu pracy osoby, o której mowa w art. 20 ust. 5 pkt 1 ustawy zmienianej w art. 28, w brzmieniu dotychczasowym”, ale znowelizowany art. 20 ust. 5 nie ma pkt 1 i dotyczy wyłącznie funkcjonariuszy SCS w służbie stałej, a art. 182 ust. 2 utrzymuje dawne brzmienie art. 20 ust. 2 i 4 tylko dla osób mających już ośmioletni staż przed 1 marca 2017 r. Przepis doliczający nie wskazuje więc obowiązującego stażu docelowego. Art. 171 ust. 2 rozstrzyga kwestię tylko częściowo (funkcjonariusze), nie wyjaśnia statusu pracowników cywilnych KAS. Od wykładni zależy zakres egzaminu na doradcę podatkowego, czyli dostęp do zawodu dla zamkniętej grupy osób — realny skutek w przewidywalnej sytuacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2. Do stażu pracy osoby, o której mowa w art. 20 ust. 5 pkt 1 ustawy zmienianej w art. 28, w brzmieniu dotychczasowym, która przed dniem wejścia w życie niniejszej ustawy spełniała warunek określony w art. 39 ust. 1 pkt 5 ustawy uchylanej w art. 159 pkt 1, ale nieposiadającej ośmioletniego stażu pracy w administracji podatkowej lub skarbowej przed dniem wejścia w życie niniejszej ustawy wlicza się dotychczasowy staż pracy w organach administracji podatkowej lub skarbowej.",
+     "akt": "DU/2016/1948",
+     "jednostka": "art. 183 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Do osób spełniających warunek określony w art. 39 ust. 1 pkt 5 ustawy uchylanej w art. 159 pkt 1 i posiadających ośmioletni staż pracy w organach administracji podatkowej lub skarbowej przed dniem wejścia w życie niniejszej ustawy, przepisy art. 20 ust. 2 i 4 ustawy wymienionej w art. 28, stosuje się w brzmieniu dotychczasowym.",
+     "akt": "DU/2016/1948",
+     "jednostka": "art. 182 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "5. Przepisy ust. 2 i 3 stosuje się odpowiednio do funkcjonariuszy Służby Celno-Skarbowej w służbie stałej, posiadających ośmioletni staż służby w Służbie Celno-Skarbowej.",
+     "akt": "DU/1996/475",
+     "jednostka": "art. 20 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Do okresu służby w Służbie Celno-Skarbowej oraz pracy w jednostkach KAS, od którego zależą uprawnienia i świadczenia należne funkcjonariuszowi oraz pracownikowi, wlicza się okres: 1) służby w Służbie Celnej; 2) pracy w: a) jednostkach organizacyjnych Służby Celnej, b) izbach skarbowych i urzędach skarbowych, c) urzędach kontroli skarbowej,",
+     "akt": "DU/2016/1948",
+     "jednostka": "art. 171 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 183 ust. 2 dolicza staż pracy do stażu z przepisu, który dla tej grupy nie jest już stosowany, więc nie wiadomo, do czego staż się wlicza",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "pokryte_innym_przepisem",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2017/1089 art. 274 (zaliczenie egzaminu z prawa podatkowego lub praktyki dla byłych inspektorów kontroli skarbowej)",
+   "uzasadnienie": "Odesłania w art. 182 ust. 1 pkt 1 lit. a i pkt 2 lit. b rzeczywiście wskazują art. 9 ust. 6 i art. 9 ust. 7 pkt 2 ustawy z 2009 r., która utraciła moc na podstawie art. 301 ustawy z 2017 r. (DU/2017/1089), a ponadto art. 9 ust. 7 pkt 2 został uchylony już art. 117 pkt 2 ustawy wprowadzającej. Jednak uprawnienia byłych inspektorów kontroli skarbowej wobec samorządu biegłych rewidentów wynikają w całości z art. 274 ustawy z 2017 r., który przejmuje zarówno zaliczenie egzaminu z prawa podatkowego, jak i zaliczenie praktyki. Przepis nie powoduje utraty uprawnienia, a jedynie utrudnia odnalezienie podstawy; to w pełni pokryty innym przepisem martwy odesłacz, bez realnego skutku dla adresatów.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 182. 1. Do osób, które były zatrudnione na stanowisku inspektora kontroli skarbowej przed dniem wejścia w życie niniejszej ustawy: 1) przepisy: a) art. 9 ust. 6 ustawy wymienionej w art. 117, b) art. 286 ust. 2 pkt 2 ustawy wymienionej w art. 118 – stosuje się odpowiednio; 2) przepisy: a) art. 20 ust. 2 i 4 ustawy wymienionej w art. 28, b) art. 9 ust. 7 pkt 2 ustawy wymienionej w art. 117 – stosuje się w brzmieniu dotychczasowym.",
+     "akt": "DU/2016/1948",
+     "jednostka": "art. 182 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 117. W ustawie z dnia 7 maja 2009 r. o biegłych rewidentach i ich samorządzie, podmiotach uprawnionych do badania sprawozdań finansowych oraz o nadzorze publicznym (Dz. U. z 2016 r. poz. 1000) w art. 9: 1) ust. 6 otrzymuje brzmienie: „6. Komisja zalicza kandydatowi na biegłego rewidenta, posiadającemu tytuł doradcy podatkowego, na jego wniosek, egzamin z prawa podatkowego.”; 2) w ust. 7 uchyla się pkt 2.",
+     "akt": "DU/2016/1948",
+     "jednostka": "art. 117",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 274. Kandydatowi na biegłego rewidenta, który przed dniem 1 marca 2017 r. zajmował stanowisko inspektora kontroli skarbowej, Komisja zalicza, na jego wniosek, egzamin z prawa podatkowego lub praktykę, o której mowa w art. 4 ust. 2 pkt 5 lit. a.",
+     "akt": "DU/2017/1089",
+     "jednostka": "art. 274",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 301. Traci moc ustawa z dnia 7 maja 2009 r. o biegłych rewidentach i ich samorządzie, podmiotach uprawnionych do badania sprawozdań finansowych oraz o nadzorze publicznym (Dz. U. z 2016 r. poz. 1000 i 1948).",
+     "akt": "DU/2017/1089",
+     "jednostka": "art. 301",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 182 ust. 1 odsyła do uchylonej ustawy o biegłych rewidentach z 2009 r., której treść przejęła ustawa z 2017 r.",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 4.5,
+ "koszt_usd": null,
+ "proby": 2
+}

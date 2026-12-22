@@ -1,0 +1,93 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/1901",
+ "tytul": "Ustawa z dnia 31 lipca 2019 r. o wsparciu finansowym armatorów śródlądowych, Funduszu Żeglugi Śródlądowej i Funduszu Rezerwowym",
+ "raport": "analizy/DU_2019_1901.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_1901.md": "0e6842389f217481ab587561691c385265fde784a5842093c11a81775d241171",
+  "dane/ustawy/2019/2019-1901-o-wsparciu-finansowym-armatorow-srodladowych-funduszu-zeglugi-srodladowej-i-fund.md": "c77147abcb917408f3e0d56a1bfcca20c427edc361f77a01b4ecedf90a3870db",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_1901.json": "bfbe70b664dfd09082e0880f8e436d8d636d69887869118b48b3b2b6e9e5b5d8"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada tekstowa istnieje: art. 14 odsyła do „obowiązku, o którym mowa w art. 13 ust. 1 pkt 2”, podczas gdy zakaz zbycia statku wynika z wprowadzenia do wyliczenia w art. 13 ust. 1, a pkt 1–2 są wyjątkami; art. 4 ust. 1 pkt 6 odsyła prawidłowo do całego art. 13 ust. 1. Jednak przy niespłaconym kredycie pkt 2 jest jedyną legalną drogą zbycia, więc każde zbycie sprzeczne z art. 13 ust. 1 narusza warunki pkt 2. Wykładnia celowościowa i systemowa dają jeden rozsądny wynik — art. 14 obejmuje każde niedozwolone zbycie — i żaden poważny interpretator tego nie zakwestionuje. Armator uzyskuje jedynie teoretyczny argument a contrario, który w sporze o zwrot środków publicznych zostanie odparty. To usterka redakcyjna bez realnego skutku; poprawka (skreślenie „pkt 2”) jest zasadna przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku zbycia statku w okresie obowiązywania umowy kredytu preferencyjnego z naruszeniem obowiązku, o którym mowa w art. 13 ust. 1 pkt 2, armator jest obowiązany do:",
+     "akt": "DU/2019/1901",
+     "jednostka": "art. 14",
+     "zgodny": true
+    },
+    {
+     "tekst": "W okresie obowiązywania umowy kredytu preferencyjnego armator nie może zbyć statku, na którego zakup, modernizację lub remont uzyskał kredyt preferencyjny, z wyjątkiem przypadku gdy:",
+     "akt": "DU/2019/1901",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "który nie naruszył obowiązku, o którym mowa w art. 13 ust. 1 – w przypadku wnioskowania o kolejny kredyt preferencyjny.",
+     "akt": "DU/2019/1901",
+     "jednostka": "art. 4 ust. 1 pkt 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie w art. 14 do „obowiązku” z art. 13 ust. 1 pkt 2, który jest wyjątkiem od zakazu, a nie obowiązkiem",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność terminologiczna jest rzeczywista: art. 10 ust. 4, będący przepisem o opinii do wniosku o umorzenie, nazywa go „wnioskiem o udzielenie kredytu preferencyjnego” (omyłka z art. 6 ust. 4), art. 10 ust. 5 pomija słowo „części”, a art. 44 ust. 2 pkt 1 lit. b i c używa nazw odmiennych od art. 9 ust. 2 i art. 13 ust. 1 pkt 2. Cały art. 10 dotyczy jednak wyłącznie umorzenia, a końcówka ust. 4 („przyznanie armatorowi umorzenia części kredytu preferencyjnego”) jednoznacznie wskazuje przedmiot. Wykładnia systemowa i celowościowa bez trudu rozstrzygają wszelkie wątpliwości, więc podstawa negatywnej opinii nie jest w praktyce sporna. Usterka czysto redakcyjna, bez skutku dla adresatów; poprawka zasadna przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Negatywną opinię do wniosku o udzielenie kredytu preferencyjnego wydaje się, w przypadku gdy na podstawie analizy przesłanek, o których mowa w ust. 1, nie jest zasadne przyznanie armatorowi umorzenia części kredytu preferencyjnego.",
+     "akt": "DU/2019/1901",
+     "jednostka": "art. 10 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Opinię do wniosku o umorzenie części kredytu preferencyjnego wydaje się z uwzględnieniem następujących kryteriów:",
+     "akt": "DU/2019/1901",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Negatywną opinię do wniosku o umorzenie kredytu preferencyjnego wydaje się również w przypadku, gdy armator nie spełnia któregokolwiek z warunków, o których mowa w art. 9 ust. 1 pkt 1 i 4.",
+     "akt": "DU/2019/1901",
+     "jednostka": "art. 10 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Opinia do wniosku o umorzenie części kredytu nazwana w art. 10 ust. 4 opinią „do wniosku o udzielenie kredytu preferencyjnego”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": null,
+ "proby": 1
+}

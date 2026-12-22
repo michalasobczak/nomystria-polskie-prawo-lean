@@ -1,0 +1,76 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/29",
+ "tytul": "Ustawa z dnia 23 listopada 2018 r. o świadczeniu rekompensacyjnym z tytułu utraty prawa do bezpłatnego węgla oraz z tytułu zaprzestania pobierania bezpłatnego węgla przez osoby niebędące pracownikami przedsiębiorstwa górniczego",
+ "raport": "analizy/DU_2019_29.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_29.md": "2854f90fe6eff81a0860db23eeaaf0f1da413a6af05e9849c3a23feb7eb89afd",
+  "dane/ustawy/2019/2019-0029-o-swiadczeniu-rekompensacyjnym-z-tytulu-utraty-prawa-do-bezplatnego-wegla-oraz-z.md": "2c6254a79d048ea7b950388743f2a23785ae9333d63fb12f3ffd0285b5bb44bc",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_29.json": "d7b18567bf9099918b0844757087776d1a17288883b534fa6b0fac35fe5e4cf0"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika z tekstu: art. 4 ust. 3 wiąże wygaśnięcie roszczenia wyłącznie z upływem 12 miesięcy od stałej daty (dzień po ostatnim dniu 90-dniowego terminu z art. 5 ust. 1, czyli ok. 23 kwietnia 2020 r.), nie z dochodzeniem roszczenia, a art. 5 ust. 9 nie wstrzymuje biegu tego terminu na czas odwołania do sądu pracy. Nic tego nie usuwa: KC art. 123 § 1 dotyczy tylko przedawnienia, KPA nie ma zastosowania do spółki wypłacającej (KPA art. 1 pkt 1), a KC art. 344 § 2 pokazuje, że ustawodawca potrafi powiązać wygaśnięcie z niedochodzeniem. Jednak termin z art. 4 ust. 3 upłynął definitywnie w kwietniu 2020 r. — na dzień kontroli (2026-12-22) żadne roszczenie nie może już wygasnąć, więc usterka ma dziś wyłącznie charakter teoretyczny i waga niską; do poprawienia przy okazji innej nowelizacji jako wzorzec dla przyszłych ustaw rekompensacyjnych.",
+   "uwaga_do_kontroli": "Werdykt trafny co do samej wady tekstowej, ale uzasadnienie pomija rozstrzygającą okoliczność, że termin z art. 4 ust. 3, liczony od sztywnej daty w 2019 r., upłynął w kwietniu 2020 r., więc kolizja z art. 5 ust. 9 nie może już wywołać realnej straty.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Roszczenie o świadczenie z tytułu wypłaty rekompensaty wygasa po upływie 12 miesięcy od dnia następującego po ostatnim dniu terminu, o którym mowa w art. 5 ust. 1.",
+     "akt": "DU/2019/29",
+     "jednostka": "art. 4 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wniosek o wypłatę rekompensaty osoba uprawniona składa do właściwego przedsiębiorstwa wypłacającego w terminie 90 dni od dnia wejścia w życie ustawy.",
+     "akt": "DU/2019/29",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od odmowy, o której mowa w ust. 7, przysługuje odwołanie do sądu pracy i ubezpieczeń społecznych w terminie 14 dni od dnia otrzymania odmowy lub jej sprostowania.",
+     "akt": "DU/2019/29",
+     "jednostka": "art. 5 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Bieg przedawnienia przerywa się: 1) przez każdą czynność przed sądem lub innym organem powołanym do rozpoznawania spraw lub egzekwowania roszczeń danego rodzaju albo przed sądem polubownym, przedsięwziętą bezpośrednio w celu dochodzenia lub ustalenia albo zaspokojenia lub zabezpieczenia roszczenia;",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 123 § 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Roszczenie wygasa, jeżeli nie będzie dochodzone w ciągu roku od chwili naruszenia.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 344 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) postępowanie przed organami administracji publicznej w należących do właściwości tych organów sprawach indywidualnych rozstrzyganych w drodze decyzji administracyjnych albo załatwianych milcząco;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Roszczenie o rekompensatę wygasa niezależnie od toczącego się odwołania do sądu pracy",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.0,
+ "koszt_usd": null,
+ "proby": 1
+}
