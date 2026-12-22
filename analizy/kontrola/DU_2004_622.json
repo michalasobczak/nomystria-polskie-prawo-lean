@@ -1,0 +1,175 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2004/622",
+ "tytul": "Ustawa z dnia 19 marca 2004 r. Prawo celne",
+ "raport": "analizy/DU_2004_622.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2004_622.md": "c05b22fc681fdddc47951fc785faf3a0ad2708b531230e74724d5755e5182ab5",
+  "dane/ustawy/2004/2004-0622-prawo-celne.md": "b643f067d1a9520b73075106254ec5219d6abae96dcd0a5855dd2df2091dd849",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2004_622.json": "8d5e3eb4d9c60f223f728b156f3550670d94d6eee973de0af262e5baf16d28d6"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 10a ust. 2b Prawa celnego odsyła do przepisów wydanych na podstawie „art. 18 pkt 1” ustawy o informatyzacji, a tekst ujednolicony tej ustawy (w korpusie) przewiduje, że od 23.02.2027 r. art. 18 otrzyma nowe brzmienie jako jeden przepis bez punktów — odesłanie stanie się od tej daty puste. To jednak usterka redakcyjna o przyszłym, pewnym terminie, bez bieżącego skutku, rozwiązywalna jednowyrazową nowelizacją (także w innych ustawach z tym samym odesłaniem). Waga niska, do poprawki przy okazji.",
+   "uwaga_do_kontroli": "Werdykt NIEPEWNE wydano mimo dostępnego w korpusie tekstu ujednoliconego ustawy o informatyzacji, który zawiera przyszłe brzmienie art. 18 z adnotacją o dacie 23.02.2027 r.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Odpis dokumentu jest sporządzany w formatach danych określonych w przepisach wydanych na podstawie art. 18 pkt 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne",
+     "akt": "DU/2004/622",
+     "jednostka": "art. 10a ust. 2b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada Ministrów określi, w drodze rozporządzenia, szczegółowe sposoby realizacji obowiązków, o których mowa w art. 13 ust. 1 pkt 1 i 2 oraz art. 14 ust. 1",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 18 (nowe brzmienie obowiązujące od 23.02.2027 r.)",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Od 23 lutego 2027 r. odesłanie do „art. 18 pkt 1” ustawy o informatyzacji prowadzi do jednostki, której nie będzie",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 101 ust. 6 Prawa celnego każe „odpowiednio” stosować do dochodzenia kary art. 65 ust. 7, który liczy 5-letni termin od dnia „zaksięgowania” należności — czynności, która przy karze pieniężnej za INTRASTAT nie następuje, więc początek biegu terminu dochodzenia pozostaje nieokreślony. Art. 102 nie odsyła do rozdziału 8 działu III Ordynacji podatkowej. Dział IVa KPA mógłby częściowo pomóc (art. 189g § 1), ale jego zastosowanie jest sporne przez art. 3 § 1 pkt 2 KPA (sprawy uregulowane w Ordynacji), a art. 189a § 2 pkt 4 wyłącza art. 189g § 3 ze względu na art. 101 ust. 6. Strona nie ma pewności, czy i od kiedy kara przedawniona — realny skutek w dającej się przewidzieć sytuacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do dochodzenia kary pieniężnej stosuje się odpowiednio art. 65 ust. 7–11.",
+     "akt": "DU/2004/622",
+     "jednostka": "art. 101 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kwot należności można dochodzić w terminie 5 lat, licząc od dnia, w którym zostały zaksięgowane.",
+     "akt": "DU/2004/622",
+     "jednostka": "art. 65 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "stosuje się odpowiednio przepisy art. 12, działu III rozdziału 14 oraz działów IV i VIIIa ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.",
+     "akt": "DU/2004/622",
+     "jednostka": "art. 102",
+     "zgodny": true
+    },
+    {
+     "tekst": "spraw uregulowanych w ustawie z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm.[^2]), z wyjątkiem przepisów działów IV i VIII.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 3 § 1 pkt 2 KPA",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przedawnienie kary pieniężnej za INTRASTAT liczone od „zaksięgowania”, które przy karze nie następuje, i brak terminu na nałożenie kary",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 80 ust. 6 Prawa celnego przewiduje skreślenie agenta tylko przy utracie warunku z ust. 1 lub śmierci — brak podstawy skreślenia na wniosek agenta, którą ustawodawca przewidział wprost dla analogicznej listy gwarantów (art. 52 ust. 10 pkt 3). Art. 79 ust. 2 i art. 70 ust. 2 pkt 3 nie wymieniają skreślenia jako decyzji, więc forma i droga odwoławcza skreślenia z urzędu są niepewne. Wykładnia („prowadzenie listy” obejmuje skreślenie) częściowo łagodzi problem kompetencji, ale nie podstawy materialnej. Wąska grupa osób, wada głównie porządkowa — do poprawki przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Z listy agentów celnych skreśla się osobę w przypadku:",
+     "akt": "DU/2004/622",
+     "jednostka": "art. 80 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) gdy przestała ona spełniać jeden z warunków, o których mowa w ust. 1;",
+     "akt": "DU/2004/622",
+     "jednostka": "art. 80 ust. 6 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) złożył wniosek o skreślenie z wykazu;",
+     "akt": "DU/2004/622",
+     "jednostka": "art. 52 ust. 10 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wpis osoby na listę agentów celnych oraz jego zmiana są decyzjami organu, o którym mowa w art. 70 ust. 2.",
+     "akt": "DU/2004/622",
+     "jednostka": "art. 79 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Skreślenie z listy agentów celnych: brak podstawy skreślenia na wniosek oraz brak skreślenia wśród spraw z określoną formą i właściwością",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 27 ust. 1 Prawa celnego przewiduje wniosek o zmianę powierzchni wolnego obszaru celnego, a rozstrzygnięcie następuje rozporządzeniem (art. 27 ust. 2), od którego nie przysługuje skarga do sądu administracyjnego. Formę zaskarżalnej decyzji ustawa przewiduje tylko dla odmowy utworzenia obszaru (art. 26 ust. 3b), pomijając odmowę zmiany powierzchni — mimo że ustawodawca pokazał w art. 26 ust. 3b, że potrafi taką odmowę uregulować. ani PPSA (skarga tylko na akty indywidualne i bezczynność w sprawach załatwianych decyzją), ani art. 45 ust. 1 i art. 77 ust. 2 Konstytucji nie zapewniają tu rozstrzygnięcia zaskarżalnego. Zarządzający obszarem traci pewność drogi sądowej przy odmowie — realny skutek, choć liczba spraw jest niewielka.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw finansów publicznych, w drodze decyzji, odmawia utworzenia wolnego obszaru celnego w przypadku niespełnienia przesłanek jego utworzenia.",
+     "akt": "DU/2004/622",
+     "jednostka": "art. 26 ust. 3b",
+     "zgodny": true
+    },
+    {
+     "tekst": "wzór wniosku o utworzenie, zmianę powierzchni lub zniesienie wolnego obszaru celnego",
+     "akt": "DU/2004/622",
+     "jednostka": "art. 27 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w drodze rozporządzenia, tworzy i znosi wolne obszary celne, określa ich obszar i wyznacza osobę zarządzającego",
+     "akt": "DU/2004/622",
+     "jednostka": "art. 27 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa nie może nikomu zamykać drogi sądowej dochodzenia naruszonych wolności lub praw.",
+     "akt": "Konstytucja RP",
+     "jednostka": "art. 77 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wniosek o zmianę powierzchni wolnego obszaru celnego nie ma rozstrzygnięcia odmownego, które można zaskarżyć",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 4.0,
+ "koszt_usd": null,
+ "proby": 1
+}

@@ -1,0 +1,164 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2004/593",
+ "tytul": "Ustawa z dnia 12 marca 2004 r. o pomocy społecznej",
+ "raport": "analizy/DU_2004_593.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2004_593.md": "5aa5ad04ddcc969b2cbc4cc252c45be3a6988189dcb015baea861871b4977c1e",
+  "dane/ustawy/2004/2004-0593-o-pomocy-spolecznej.md": "fbd2f324640f0381f480f885de50368be63562a0bc05da8b8a9f88fa3af1b8ad",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2004_593.json": "6d602922eb93614b805ce31e956dc1b9b6d5d6365901d4cab8a9e81075b0e7be"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 109a ust. 1–3 przyznaje prawo żądania od banku zwrotu świadczeń przelanych po śmierci uprawnionego wyłącznie ośrodkowi pomocy społecznej, na wniosek jego kierownika; ust. 3 uznaje ten zwrot za zwrot świadczeń nienależnie pobranych. Tymczasem w powiatach ziemskich świadczenia pieniężne wypłaca starosta przy pomocy powiatowego centrum pomocy rodzinie (art. 90 ust. 1, art. 91 ust. 2, art. 92 ust. 1 pkt 1), a w miastach na prawach powiatu zadania PCPR wykonuje miejski OPS (art. 112 ust. 2) — tam luki nie ma. Kwota nie mieści się w definicji art. 6 pkt 16 (zmarły niczego nie zataił), a art. 96 ust. 2 nie obejmuje tych świadczeń, więc pozostaje jedynie powództwo cywilne z art. 405 KC przeciw spadkobiercom. To luka redakcyjna z realną stratą budżetu powiatu bez szybkiego trybu wobec banku.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Podmiot prowadzący rachunek płatniczy oraz bank i spółdzielcza kasa oszczędnościowo-kredytowa prowadzące rachunek inny niż płatniczy, a także wydawca instrumentu płatniczego są obowiązani zwrócić z tych rachunków ośrodkowi pomocy społecznej, na wniosek kierownika ośrodka pomocy społecznej, kwoty świadczeń pomocy społecznej przekazane po dniu śmierci osoby uprawnionej na ten rachunek albo instrument płatniczy.",
+     "akt": "DU/2004/593",
+     "jednostka": "art. 109a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zwrot kwot świadczeń, o którym mowa w ust. 1, uznaje się za zwrot świadczeń nienależnie pobranych.",
+     "akt": "DU/2004/593",
+     "jednostka": "art. 109a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pomocy pieniężnej na usamodzielnienie i pomocy pieniężnej na kontynuowanie nauki udziela starosta powiatu właściwego ze względu na miejsce zamieszkania dziecka przed skierowaniem do placówki, o której mowa w art. 88 ust. 1.",
+     "akt": "DU/2004/593",
+     "jednostka": "art. 90 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zadania powiatowych centrów pomocy rodzinie w miastach na prawach powiatu realizują miejskie ośrodki pomocy społecznej",
+     "akt": "DU/2004/593",
+     "jednostka": "art. 112 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "świadczenie nienależnie pobrane – świadczenie pieniężne uzyskane na podstawie przedstawionych nieprawdziwych informacji lub niepoinformowania o zmianie sytuacji materialnej lub osobistej",
+     "akt": "DU/2004/593",
+     "jednostka": "art. 6 pkt 16",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto bez podstawy prawnej uzyskał korzyść majątkową kosztem innej osoby, obowiązany jest do wydania korzyści w naturze, a gdyby to nie było możliwe, do zwrotu jej wartości.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 405",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Powiatowe centrum pomocy rodzinie nie może żądać od banku zwrotu świadczeń przelanych po śmierci uprawnionego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 129 ust. 3 przewiduje skargę wojewody na bezczynność „organu jednostki samorządu terytorialnego”, nie wskazując jednak, który organ (stanowiący czy wykonawczy) ma wyznaczyć wykonawcę zastępczego i być stroną postępowania, ani nie określa środków orzeczniczych sądu. Wyznaczenie wykonawcy zastępczego nie jest decyzją, postanowieniem ani aktem z art. 3 § 2 pkt 1–4 PPSA, więc kognicja wynika z art. 3 § 3 PPSA, który każe stosować „środki określone w tych przepisach”; tymczasem art. 149 § 1 i art. 154 PPSA wprost dotyczą tylko spraw z art. 3 § 2 pkt 1–4 i 4a. Art. 133 odsyła jedynie do KPA. W razie rażących zaniechań wyrok sądu miałby niepewną treść i adresata, a zaniechanie wobec osób potrzebujących pomocy mogłoby trwać.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku niewyznaczenia przez jednostkę samorządu terytorialnego wykonawcy zastępczego w terminie, o którym mowa w ust. 2, wojewoda może wystąpić do sądu administracyjnego ze skargą na bezczynność organu jednostki samorządu terytorialnego.",
+     "akt": "DU/2004/593",
+     "jednostka": "art. 129 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sądy administracyjne orzekają także w sprawach, w których przepisy ustaw szczególnych przewidują sądową kontrolę, i stosują środki określone w tych przepisach.",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd, uwzględniając skargę na bezczynność lub przewlekłe prowadzenie postępowania przez organy w sprawach określonych w art. 3 § 2 pkt 1–4 albo na przewlekłe prowadzenie postępowania w sprawach określonych w art. 3 § 2 pkt 4a",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 149 § 1",
+     "zgodny": false
+    },
+    {
+     "tekst": "bezczynność lub przewlekłe prowadzenie postępowania w przypadkach określonych w pkt 1–4 lub przewlekłe prowadzenie postępowania w przypadku określonym w pkt 4a",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nieuregulowanych w niniejszym rozdziale stosuje się Kodeks postępowania administracyjnego.",
+     "akt": "DU/2004/593",
+     "jednostka": "art. 133",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Skarga wojewody z art. 129 ust. 3 nie ma określonych środków orzeczniczych ani wskazanego organu",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 50b ust. 1 odsyła do standardu „określonego w przepisach wydanych na podstawie ust. 5”, podczas gdy ust. 5 nie zawiera upoważnienia ustawowego (reguluje działania naprawcze gminy i zawiera błąd fleksyjny „podczas świadczeniu”); jedyne upoważnienie do wydania standardu mieści się w ust. 6 pkt 1. Dla porównania poprawne odesłania: art. 53 ust. 7 odsyła do ust. 24, a art. 48a ust. 8a do ust. 14 — obie jednostki zawierają upoważnienie. Wykładnia systemowa jednoznacznie wskazuje ust. 6, więc praktyczny skutek znikomy; poprawka jest jednowyrazowa i nadaje się do najbliższej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Usługi opiekuńcze w miejscu zamieszkania świadczy się zgodnie ze standardem świadczenia usług opiekuńczych w miejscu zamieszkania, uwzględniającym czynności wykonywane w obszarach wskazanych w art. 50 ust. 1a, określonym w przepisach wydanych na podstawie ust. 5, w sposób zapewniający uwzględnienie potrzeb osoby, na rzecz której są świadczone usługi.",
+     "akt": "DU/2004/593",
+     "jednostka": "art. 50b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku stwierdzenia nieprawidłowości podczas świadczeniu usług opiekuńczych w miejscu zamieszkania gmina podejmuje w stosunku do podmiotu świadczącego te usługi działania mające na celu wyeliminowanie nieprawidłowości.",
+     "akt": "DU/2004/593",
+     "jednostka": "art. 50b ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) standard świadczenia usług opiekuńczych w miejscu zamieszkania,",
+     "akt": "DU/2004/593",
+     "jednostka": "art. 50b ust. 6 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Mieszkania treningowe i wspomagane powinny spełniać minimalne standardy usług i minimalne standardy pomieszczeń, w tym w zakresie odpowiedniej powierzchni użytkowej, warunków mieszkalnych i sanitarnych oraz wyposażenia, określone w przepisach wydanych na podstawie ust. 24.",
+     "akt": "DU/2004/593",
+     "jednostka": "art. 53 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 50b ust. 1 odsyła do ust. 5 zamiast do ust. 6 z upoważnieniem do określenia standardu",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 4.4,
+ "koszt_usd": null,
+ "proby": 1
+}

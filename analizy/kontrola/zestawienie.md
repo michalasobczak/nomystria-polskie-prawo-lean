@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 460. Ocenione problemy: 1826.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1765.
+- Ustawy z wynikiem: 470. Ocenione problemy: 1860.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1798.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1039 | 57% |
-| drobna | 717 | 39% |
+| rozpatrzyć | 1057 | 57% |
+| drobna | 733 | 39% |
 | sprawdzić poza korpusem | 29 | 2% |
 | odrzucić | 41 | 2% |
 
@@ -16,16 +16,16 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 301 | 1267 | 678 (54%) | 544 (43%) | 15 (1%) | 30 (2%) |
+| Claude Opus 5.6 | 304 | 1279 | 681 (53%) | 553 (43%) | 15 (1%) | 30 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 142 | 491 | 318 (65%) | 158 (32%) | 10 (2%) | 5 (1%) |
+| Mistral Large 4 | 149 | 513 | 333 (65%) | 165 (32%) | 10 (2%) | 5 (1%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1038 |
-| mala waga | 584 |
+| realny skutek | 1056 |
+| mala waga | 600 |
 | rozwiazuje wykladnia | 138 |
 | zalezy od innego aktu | 29 |
 | pokryte innym przepisem | 18 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 860 |
-| powierzchowna | 727 |
-| nietrafna | 239 |
+| trafna | 884 |
+| powierzchowna | 735 |
+| nietrafna | 241 |
 
-## Problemy do rozpatrzenia (1039)
+## Problemy do rozpatrzenia (1057)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -64,6 +64,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | wysoka | [DU/2011/1038](DU_2011_1038.md) Z1 | Brak środka zaskarżenia od orzeczeń Naczelnego Sądu wydanych w pierwszej instancji |
 | wysoka | [DU/2008/1570](DU_2008_1570.md) Z3 | Przymusowa hospitalizacja, izolacja lub kwarantanna na podstawie art. 35 bez decyzji, bez limitu czasu i bez kontroli sądowej |
 | wysoka | [DU/2004/897](DU_2004_897.md) Z1 | Klauzula siły wyższej bez granic czasowych blokuje cofnięcie uznania organizacji, która trwale utraciła warunki uznania |
+| wysoka | [DU/2004/625](DU_2004_625.md) Z1 | Dozór urzędowy nad zwierzętami nie ma pewnego końca ani formy rozstrzygnięcia |
 | wysoka | [DU/2003/1568](DU_2003_1568.md) Z1 | Gminna ewidencja zabytków nie ma procedury chroniącej właściciela, choć wymaga tego wyrok TK P 12/18 |
 | wysoka | [DU/2003/721](DU_2003_721.md) Z3 | Działkowcy ROD nie mają podstawy do odszkodowania przy inwestycji drogowo-obronnej |
 | wysoka | [DU/2003/717](DU_2003_717.md) Z1 | Brak ustawowej podstawy odszkodowania za dostosowanie lub usunięcie legalnie wzniesionych reklam po wyroku TK P 20/19 |
@@ -592,6 +593,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2007/493](DU_2007_493.md) Z1 | Wyłączenie ze szkody w wodach odsyła do uchylonego Prawa wodnego z 2001 r. |
 | średnia | [DU/2007/493](DU_2007_493.md) Z2 | Wezwanie do złożenia wniosku o uzgodnienie działań zapobiegawczych nie ma procedury rozpatrzenia, a odmowa uzgodnienia nie otwiera drogi do decyzji nakazowej |
 | średnia | [DU/2007/493](DU_2007_493.md) Z3 | Niejasny początek biegu i zbieg dwóch reżimów przedawnienia zwrotu kosztów poniesionych przez organ |
+| średnia | [DU/2006/1844](DU_2006_1844.md) Z2 | Wzór na kwotę zwrotu przy zbyciu byłego mieszkania zakładowego nie odpowiada warunkowi, od którego zależy zwrot |
 | średnia | [DU/2006/1700](DU_2006_1700.md) Z3 | Zatwierdzanie dokumentacji wyrobów z prac rozwojowych przypisano tylko Ministrowi Obrony Narodowej, także dla wyrobów resortu spraw wewnętrznych |
 | średnia | [DU/2006/1592](DU_2006_1592.md) Z1 | Brak terminu na przedstawienie przez biuro lustracyjne IPN stanowiska w sprawach wszczętych na wniosek osoby lustrowanej |
 | średnia | [DU/2006/1592](DU_2006_1592.md) Z2 | Osoba lustrowana nadal nie może wnieść kasacji, choć TK uznał to wyłączenie za niekonstytucyjne |
@@ -599,6 +601,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2006/1592](DU_2006_1592.md) Z4 | Publikacja w BIP informacji o kandydacie, który nie objął funkcji, nie ma końca |
 | średnia | [DU/2006/1353](DU_2006_1353.md) Z2 | Nieokreślony moment udzielenia pomocy i początek biegu odsetek przy zwrocie pomocy |
 | średnia | [DU/2006/1353](DU_2006_1353.md) Z3 | Brak skutku utraty statusu przy popadnięciu w trudną sytuację ekonomiczną w trakcie okresu opodatkowania |
+| średnia | [DU/2006/1225](DU_2006_1225.md) Z3 | Pominięcie państwowego granicznego inspektora sanitarnego w przepisach o cofnięciu i zawieszeniu zatwierdzenia zakładu oraz o powiadomieniu inspektora farmaceutycznego |
+| średnia | [DU/2006/1225](DU_2006_1225.md) Z4 | Tymczasowe wstrzymanie obrotu z art. 32 ust. 1 trwa do zakończenia postępowania, którego nikt nie musi wszcząć |
 | średnia | [DU/2006/1200](DU_2006_1200.md) Z2 | Kara z art. 35a pkt 11 nie obejmuje producentów pojazdów i salonów sprzedaży, na których art. 9ca ust. 2 nakłada obowiązki |
 | średnia | [DU/2006/1200](DU_2006_1200.md) Z3 | Wymagania jakościowe dla peletu i brykietu z biomasy (art. 3b–3d) nie mają zakazu, sankcji ani metod badań |
 | średnia | [DU/2006/1199](DU_2006_1199.md) Z1 | Dwa sprzeczne limity rocznej produkcji biowęglowodorów ciekłych przez rolnika |
@@ -623,8 +627,14 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2006/550](DU_2006_550.md) Z3 | Po złożeniu wniosku o wybory nie biegnie żaden termin |
 | średnia | [DU/2006/550](DU_2006_550.md) Z4 | Nie wiadomo, czy przekazanie informacji na piśmie wymaga akceptacji rady i co zrobić, gdy rada jej odmawia |
 | średnia | [DU/2006/379](DU_2006_379.md) Z1 | Brak reguły, w której gminie uwzględnia się limit z tytułu posiadanych zwierząt, gdy grunty leżą w kilku gminach |
+| średnia | [DU/2006/127](DU_2006_127.md) Z1 | Brak wysokości kary za naruszenie art. 3 ust. 2 lub załącznika III rozporządzenia nr 853/2004, które nie stanowi zagrożenia dla zdrowia publicznego |
+| średnia | [DU/2006/127](DU_2006_127.md) Z2 | Termin przekazania informacji o wyładunku może upłynąć, zanim powstanie obowiązek |
+| średnia | [DU/2006/61](DU_2006_61.md) Z2 | Art. 4, art. 10 i art. 11 nie przewidują przekazania Spółce Celowej CPK środków z art. 3 ust. 3k |
+| średnia | [DU/2006/61](DU_2006_61.md) Z3 | Nie wiadomo, czy środki niewykorzystane do końca 2021 r. podlegają zwrotowi (art. 11a ust. 6), czy mogą zostać u województw na zadania z art. 3 ust. 9 (art. 11a ust. 6a) |
 | średnia | [DU/2005/1539](DU_2005_1539.md) Z1 | Art. 58 ust. 1b odsyła do ust. 1 zamiast do ust. 1a, przez co obowiązek z ust. 1a i kara z art. 96 ust. 1m nie mają adresata |
 | średnia | [DU/2005/1539](DU_2005_1539.md) Z2 | Zakaz zbywania akcji przez wzywającego w trakcie wezwania (art. 77g pkt 2) nie ma sankcji administracyjnej, a art. 97 ust. 1 pkt 3b odsyła do art. 77d, który nie zawiera zakazu nabywania ani zbywania |
+| średnia | [DU/2005/1538](DU_2005_1538.md) Z1 | Makler lub doradca pozbawiony praw publicznych pozostaje na liście |
+| średnia | [DU/2005/1538](DU_2005_1538.md) Z2 | Trzymiesięczny termin na złożenie wniosku o wpis nie ma określonego skutku i nie obejmuje absolwentów studiów objętych umową |
 | średnia | [DU/2005/1493](DU_2005_1493.md) Z1 | Dwa rozbieżne przepisy o dostępie osoby stosującej przemoc do dokumentacji oraz nieaktualny termin „grupy robocze” |
 | średnia | [DU/2005/1493](DU_2005_1493.md) Z2 | Brak mechanizmu reakcji na przerwanie programu korekcyjno-edukacyjnego: termin liczony od zdarzenia, które nie następuje |
 | średnia | [DU/2005/1485](DU_2005_1485.md) Z1 | Kontrola podmiotu prowadzącego leczenie substytucyjne nie ma wykonawcy ani trybu, a podstawa cofnięcia zezwolenia odsyła do dokumentu, którego ten tryb nie przewiduje |
@@ -656,6 +666,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2004/2702](DU_2004_2702.md) Z2 | Ustawa nie określa terminu ani trybu wniesienia odwołania od orzeczenia Komisji Odpowiedzialności Zawodowej |
 | średnia | [DU/2004/2702](DU_2004_2702.md) Z3 | Obowiązki tłumacza wobec kontroli wojewody nie są objęte odpowiedzialnością zawodową |
 | średnia | [DU/2004/2507](DU_2004_2507.md) Z2 | Niejasna granica między nieodpłatną pomocą w sporządzaniu dokumentacji a odpłatnym wypełnianiem wniosków o pomoc |
+| średnia | [DU/2004/1291](DU_2004_1291.md) Z1 | Nakaz „wydania decyzji o zwrocie pomocy” obejmuje podmioty, które nie wydają decyzji, a pomoc udzieliły umową |
+| średnia | [DU/2004/1291](DU_2004_1291.md) Z2 | Termin zapłaty kary liczony od „ostateczności” decyzji Prezesa Urzędu, od której przysługuje odwołanie do sądu powszechnego |
 | średnia | [DU/2004/1252](DU_2004_1252.md) Z1 | Termin na wniosek biegnie od wydania dokumentu, który art. 7 ust. 3 nazywa inaczej i zastępuje alternatywnymi dowodami |
 | średnia | [DU/2004/1252](DU_2004_1252.md) Z2 | Wliczenie zatrudnienia do 180 dni koliduje z wymogiem „nadal” posiadanej rejestracji jako bezrobotny |
 | średnia | [DU/2004/1207](DU_2004_1207.md) Z1 | Brak trybu likwidacji programu po śmierci pracodawcy będącego osobą fizyczną, gdy nie ma zarządu sukcesyjnego |
@@ -668,6 +680,12 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2004/880](DU_2004_880.md) Z1 | Park narodowy może zostać bez organu: zastępstwo dyrektora działa tylko po odwołaniu i najwyżej przez 6 miesięcy |
 | średnia | [DU/2004/880](DU_2004_880.md) Z2 | Brak skutku nieprzeprowadzenia oględzin w procedurze zgłoszenia usunięcia drzewa |
 | średnia | [DU/2004/880](DU_2004_880.md) Z3 | Nieoznaczony mechanizm waloryzacji maksymalnej opłaty za wstęp do parku narodowego i rezerwatu |
+| średnia | [DU/2004/625](DU_2004_625.md) Z2 | Spójnik „i” / „oraz” w przepisach karnych zawęża penalizację względem zakazów |
+| średnia | [DU/2004/625](DU_2004_625.md) Z4 | Wyliczenie przyczyn skreślenia z rejestru lekarzy upoważnionych do wydawania paszportów pomija utratę przesłanki wpisu |
+| średnia | [DU/2004/622](DU_2004_622.md) Z2 | Przedawnienie kary pieniężnej za INTRASTAT liczone od „zaksięgowania”, które przy karze nie następuje, i brak terminu na nałożenie kary |
+| średnia | [DU/2004/622](DU_2004_622.md) Z4 | Wniosek o zmianę powierzchni wolnego obszaru celnego nie ma rozstrzygnięcia odmownego, które można zaskarżyć |
+| średnia | [DU/2004/593](DU_2004_593.md) Z1 | Powiatowe centrum pomocy rodzinie nie może żądać od banku zwrotu świadczeń przelanych po śmierci uprawnionego |
+| średnia | [DU/2004/593](DU_2004_593.md) Z2 | Skarga wojewody z art. 129 ust. 3 nie ma określonych środków orzeczniczych ani wskazanego organu |
 | średnia | [DU/2004/287](DU_2004_287.md) Z1 | Zawieszenie kierownika inspektoratu nie ma górnej granicy czasu i nie wymaga wszczęcia postępowania |
 | średnia | [DU/2004/287](DU_2004_287.md) Z4 | Wpis wyrobu do diagnostyki in vitro do wykazu, odmowa wpisu i skreślenie nie mają formy prawnej ani trybu, choć od nich zależy dopuszczenie wyrobu do obrotu |
 | średnia | [DU/2004/287](DU_2004_287.md) Z5 | Obowiązek zgłoszenia „dostarczenia zwierząt, produktów lub czynników chorobotwórczych” nie ma określonego zakresu przedmiotowego ani sankcji |

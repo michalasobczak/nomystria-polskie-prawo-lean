@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2004/1291",
+ "tytul": "Ustawa z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej",
+ "raport": "analizy/DU_2004_1291.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2004_1291.md": "8cc1758d95199c619f7ebfd67b7b0566eba66dca77d83aeaf546a5fe00a4ab2f",
+  "dane/ustawy/2004/2004-1291-o-postepowaniu-w-sprawach-dotyczacych-pomocy-publicznej.md": "f09660c7fc20ce40b134565cdd261a63484761bab40cd331a554537cc2472ef2",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2004_1291.json": "1812e3d31c0df039d6a2f8d1412982089cd4c6fbf89da72aec26e5c44091a2e3"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 23 ust. 2 nakazuje każdemu podmiotowi udzielającemu pomocy wydanie decyzji o zwrocie, nie rozróżniając formy udzielenia pomocy. Tymczasem art. 2 pkt 12 obejmuje także podmioty niebędące organami administracji (w tym przedsiębiorców publicznych), które nie mogą wydać decyzji administracyjnej. Ustawa sama w art. 27 ust. 1 pkt 2 i art. 28 rozróżnia drogę administracyjną i sądową według formy pomocy, ale tylko dla decyzji z art. 16 rozporządzenia Rady (art. 27 ust. 2 rozszerza to na art. 11 i 20, nie na art. 13 ust. 2). KPA art. 1 pkt 2 nie rozwiązuje luki, bo nie wskazuje organu odwoławczego ani trybu dla spółek prawa handlowego. Gdy nakaz tymczasowy dotknie pomocy umownej, przepis jest niewykonalny w przewidzianej formie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Po otrzymaniu kopii decyzji Komisji, o której mowa w art. 13 ust. 2 rozporządzenia Rady, zobowiązującej do zwrotu pomocy, podmiot udzielający pomocy niezwłocznie wydaje decyzję o zwrocie pomocy.",
+     "akt": "DU/2004/1291",
+     "jednostka": "art. 23 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "podmiocie udzielającym pomocy – należy przez to rozumieć organ administracji publicznej lub inny podmiot, który jest uprawniony do udzielania pomocy publicznej, w tym przedsiębiorcę publicznego, o którym mowa w art. 2 ust. 1 pkt 4 ustawy z dnia 22 września 2006 r. o przejrzystości stosunków finansowych pomiędzy organami publicznymi a przedsiębiorcami publicznymi oraz o przejrzystości finansowej niektórych przedsiębiorców (Dz. U. z 2021 r. poz. 2205)",
+     "akt": "DU/2004/1291",
+     "jednostka": "art. 2 pkt 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) umowy – podmiot udzielający pomocy może wystąpić do sądu o rozwiązanie umowy, na podstawie której udzielono pomocy lub o nakazanie zwrotu udzielonej pomocy.",
+     "akt": "DU/2004/1291",
+     "jednostka": "art. 27 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przymusowe ściągnięcie kwoty stanowiącej równowartość udzielonej pomocy wraz z odsetkami następuje odpowiednio w trybie przepisów o postępowaniu egzekucyjnym w administracji albo w trybie przepisów o sądowym postępowaniu egzekucyjnym.",
+     "akt": "DU/2004/1291",
+     "jednostka": "art. 28",
+     "zgodny": true
+    },
+    {
+     "tekst": "postępowanie przed innymi organami państwowymi oraz przed innymi podmiotami, gdy są one powołane z mocy prawa lub na podstawie porozumień do załatwiania spraw określonych w pkt 1",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 1 pkt 2 KPA",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nakaz „wydania decyzji o zwrocie pomocy” obejmuje podmioty, które nie wydają decyzji, a pomoc udzieliły umową",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 45 ust. 1 wiąże wymagalność kary z „ostatecznością” decyzji. Zgodnie z art. 16 § 1 KPA decyzja, od której nie służy odwołanie w administracyjnym toku instancji, jest ostateczna – a od decyzji Prezesa Urzędu przysługuje jedynie odwołanie do sądu powszechnego (art. 46 ust. 1), nie administracyjne. W myśl dosłownej definicji z KPA termin 14 dni biegłby więc od doręczenia, równolegle z terminem odwołania sądowego, co otwiera egzekucję administracyjną mimo kontroli sądowej. Tekst ustawy nie rozstrzyga, czy „ostateczna” w tym kontekście nie powinna oznaczać „prawomocna po kontroli sądowej”. Spór o datę wymagalności, odsetki i podstawę egzekucji jest realny.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Karę pieniężną uiszcza się w terminie 14 dni od dnia, w którym decyzja Prezesa Urzędu albo ministra właściwego do spraw rolnictwa o jej nałożeniu na beneficjenta pomocy stała się ostateczna.",
+     "akt": "DU/2004/1291",
+     "jednostka": "art. 45 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od decyzji Prezesa Urzędu nakładającej karę pieniężną przysługuje odwołanie do sądu ochrony konkurencji i konsumentów w terminie 14 dni od dnia jej doręczenia.",
+     "akt": "DU/2004/1291",
+     "jednostka": "art. 46 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzje, od których nie służy odwołanie w administracyjnym toku instancji lub wniosek o ponowne rozpatrzenie sprawy, są ostateczne.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 16 § 1 KPA",
+     "zgodny": true
+    },
+    {
+     "tekst": "nakładanie lub wymierzanie administracyjnych kar pieniężnych lub udzielanie ulg w ich wykonaniu",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 1 pkt 5 KPA",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin zapłaty kary liczony od „ostateczności” decyzji Prezesa Urzędu, od której przysługuje odwołanie do sądu powszechnego",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 3.8,
+ "koszt_usd": null,
+ "proby": 1
+}

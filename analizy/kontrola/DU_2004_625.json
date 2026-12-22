@@ -1,0 +1,240 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2004/625",
+ "tytul": "Ustawa z dnia 11 marca 2004 r. o wymaganiach weterynaryjnych przy przemieszczaniu w celach niehandlowych zwierząt domowych towarzyszących podróżnym i zwierząt cyrkowych oraz o stosowaniu substancji o działaniu hormonalnym, tyreostatycznym i beta- -agonistycznym",
+ "raport": "analizy/DU_2004_625.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2004_625.md": "25b5b2629417ce68fd77668cb456f0e2f34a08baead1631cc55fe81f85fe070f",
+  "dane/ustawy/2004/2004-0625-o-wymaganiach-weterynaryjnych-przy-przemieszczaniu-w-celach-niehandlowych-zwierz.md": "577e512b320d11b48fc1a4ff888dea7871482f9f2f15574ff7820ab3300fe0b7",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2004_625.json": "bd01167cb2380f054ed4d655fff42575ae01834792d21eec5abd104585c8384a"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu. Art. 72 ust. 2 ustanawia dozór z mocy prawa („obejmuje się”), bez decyzji, strony i terminu, a jego koniec wiąże wyłącznie z „zastosowaniem wobec osób odpowiedzialnych środków” z art. 79 ust. 2 pkt 1, ust. 3, art. 80 i art. 82 — przepisów karnych, w których środkiem jest kara orzekana wyrokiem karnym wobec sprawcy, nie środek wobec zwierząt. Art. 84 przewiduje tylko przepadek substancji lub produktów. Przy umorzeniu, uniewinnieniu lub niewykryciu sprawcy warunek zakończenia dozoru nigdy nie następuje; posiadacz nie może swobodnie rozporządzać zwierzętami, a organ nie ma podstawy do decyzji kończącej dozór (art. 3 ust. 1 odsyła do KPA tylko przy rozstrzygnięciu decyzją). Równoległe „urzędowe zatrzymanie” z art. 18b ustawy o Inspekcji Weterynaryjnej to inna instytucja i nie uchyla art. 72 ust. 2.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli w wyniku kontroli zostanie stwierdzony przypadek, o którym mowa w ust. 1, zwierzęta obejmuje się dozorem urzędowego lekarza weterynarii do czasu zastosowania wobec osób odpowiedzialnych środków określonych w art. 79 ust. 2 pkt 1, ust. 3 oraz w art. 80 i 82.",
+     "akt": "DU/2004/625",
+     "jednostka": "art. 72 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto stosuje niezgodnie z przepisami substancje o działaniu hormonalnym, tyreostatycznym i beta-agonistycznym lub produkty lecznicze weterynaryjne zawierające takie substancje – podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do lat 3.",
+     "akt": "DU/2004/625",
+     "jednostka": "art. 82",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach o przestępstwo, o którym mowa w art. 79 ust. 2 pkt 1, ust. 3, art. 80 ust. 1 i 2, ust. 4 pkt 1 lit. b i pkt 2 oraz art. 82, sąd orzeka środek karny w postaci przepadku substancji lub produktów.",
+     "akt": "DU/2004/625",
+     "jednostka": "art. 84",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do postępowania w sprawach indywidualnych rozstrzyganych w drodze decyzji stosuje się przepisy Kodeksu postępowania administracyjnego, chyba że przepisy ustawy stanowią inaczej.",
+     "akt": "DU/2004/625",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dozór urzędowy nad zwierzętami nie ma pewnego końca ani formy rozstrzygnięcia",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika z tekstu i kontrastu wewnętrznego ustawy. Art. 64 ust. 4 zakazuje „umieszczania na rynku i przetwarzania”, a art. 79 ust. 2 pkt 5 karze tego, kto „umieszcza na rynku i przetwarza” — podczas gdy w sąsiednim art. 79 ust. 2 pkt 3 ustawodawca używa „lub” („umieszcza na rynku lub dokonuje uboju”). W prawie karnym (art. 42 ust. 1 Konstytucji, art. 1 § 1 KK) wątpliwości rozstrzyga się na korzyść sprawcy, więc dosłowne „i” zawęża penalizację: podmiot tylko przetwarzający lub tylko wprowadzający mięso na rynek formalnie nie realizuje znamion. Art. 80 ust. 1 („posiada i przechowuje … oraz zawierające”) ma analogiczną wadę. Ustawa o produktach pochodzenia zwierzęcego (art. 25 ust. 1 pkt 2) karze tylko pozyskiwanie produktów od takich zwierząt, nie przetwarzanie ani obrót mięsem — luka pozostaje.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Zabrania się umieszczania na rynku i przetwarzania mięsa zwierząt, o których mowa w ust. 2.",
+     "akt": "DU/2004/625",
+     "jednostka": "art. 64 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "5) umieszcza na rynku i przetwarza mięso zwierząt, o których mowa w pkt 2 i 3 – podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do lat 3.",
+     "akt": "DU/2004/625",
+     "jednostka": "art. 79 ust. 2 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) umieszcza na rynku lub dokonuje uboju zwierząt gospodarskich lub zwierząt dzikich utrzymywanych przez człowieka jak zwierzęta gospodarskie, w których organizmach znajdują się lub u których wykryto substancje wymienione w art. 64 ust. 1,",
+     "akt": "DU/2004/625",
+     "jednostka": "art. 79 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto, będąc posiadaczem zwierząt gospodarskich, posiada i przechowuje w gospodarstwie produkty lecznicze weterynaryjne zawierające substancje o działaniu beta-agonistycznym, które mogą być stosowane w celu przyspieszenia porodu, oraz zawierające oestradiol 17",
+     "akt": "DU/2004/625",
+     "jednostka": "art. 80 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odpowiedzialności karnej podlega ten tylko, kto dopuścił się czynu zabronionego pod groźbą kary przez ustawę obowiązującą w czasie jego popełnienia.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 42 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) pozyskuje produkty pochodzenia zwierzęcego ze zwierząt lub od zwierząt, którym podawano substancje zakazane lub niedopuszczone określone w art. 16 ust. 1, z wyłączeniem zwierząt, o których mowa w art. 16 ust. 2,",
+     "akt": "DU/2006/127",
+     "jednostka": "art. 25 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Spójnik „i” / „oraz” w przepisach karnych zawęża penalizację względem zakazów",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1997/553, art. 44 § 6 (w zw. z art. 116 KK)",
+   "uzasadnienie": "Niespójność terminologiczna jest realna: katalog środków karnych w art. 39 KK nie zawiera przepadku, który od 2015 r. reguluje odrębnie rozdział Va (art. 44 i nast.), a art. 84 błędnie nazywa przepadek „środkiem karnym”. Nie ma jednak realnego skutku dla adresatów: art. 44 § 6 KK pozwala orzec przepadek obligatoryjnie „w wypadkach przewidzianych w ustawie”, art. 116 KK rozciąga część ogólną KK na tę ustawę, a art. 107 § 6 KK traktuje środek karny i przepadek jednakowo przy zatarciu skazania. Sąd bez trudu stosuje art. 84 jako wypadek z art. 44 § 6 KK. Wada czysto redakcyjno-terminologiczna, do poprawki przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W sprawach o przestępstwo, o którym mowa w art. 79 ust. 2 pkt 1, ust. 3, art. 80 ust. 1 i 2, ust. 4 pkt 1 lit. b i pkt 2 oraz art. 82, sąd orzeka środek karny w postaci przepadku substancji lub produktów.",
+     "akt": "DU/2004/625",
+     "jednostka": "art. 84",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 39. Środkami karnymi są: 1) pozbawienie praw publicznych; 2) zakaz zajmowania określonego stanowiska, wykonywania określonego zawodu lub prowadzenia określonej działalności gospodarczej;",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 39 pkt 1–2",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 6. W razie skazania za przestępstwo polegające na naruszeniu zakazu wytwarzania, posiadania, obrotu, przesyłania, przenoszenia lub przewozu określonych przedmiotów, sąd może orzec, a w wypadkach przewidzianych w ustawie orzeka, ich przepadek.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 44 § 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy części ogólnej tego kodeksu stosuje się do innych ustaw przewidujących odpowiedzialność karną, chyba że ustawy te wyraźnie wyłączają ich zastosowanie.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 116",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 84 nazywa przepadek „środkiem karnym”, a Kodeks karny tak go już nie kwalifikuje",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 24d ust. 4 uzależnia wpis do rejestru od świadczenia usług w zakładzie leczniczym, a ust. 2 wiąże z wpisem upoważnienie do wydawania paszportów (dokumentu urzędowego). Zamknięte wyliczenie w ust. 7 obejmuje tylko skreślenie z rejestru członków izby, skreślenie zakładu z ewidencji i rażące naruszenie — nie obejmuje zaprzestania świadczenia usług w nadal działającym zakładzie ani wniosku samego lekarza. Art. 24e ust. 6 („stosuje się odpowiednio” KPA) nie domyka luki: wpis następuje uchwałą, nie decyzją, a art. 162 § 1 pkt 1 KPA dotyczy wygaśnięcia decyzji; stosowanie „odpowiednio” przy zamkniętym katalogu wymaga sporu. Skutek realny: lekarz, który zmienił pracę, pozostaje formalnie upoważniony do wydawania paszportów, a rada nie ma wyraźnej podstawy do skreślenia nawet na jego wniosek. Inny rejestr (art. 18 ust. 1 pkt 4 ustawy o zawodzie lekarza weterynarii) tego nie obejmuje.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do rejestru wpisuje się wyłącznie lekarzy weterynarii świadczących usługi weterynaryjne w ramach działalności zakładu leczniczego dla zwierząt.",
+     "akt": "DU/2004/625",
+     "jednostka": "art. 24d ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Lekarz weterynarii wpisany do rejestru, o którym mowa w ust. 1, jest upoważniony do wydawania paszportu, przeprowadzania szczepienia przeciwko wściekliźnie zgodnie z ust. 2 lit. a załącznika III do rozporządzenia nr 576/2013 oraz pobierania próbek w celu określenia miana przeciwciał w rozumieniu przepisów rozporządzenia nr 576/2013.",
+     "akt": "DU/2004/625",
+     "jednostka": "art. 24d ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) skreślenia zakładu leczniczego dla zwierząt z ewidencji takich zakładów prowadzonej przez tę radę, lub",
+     "akt": "DU/2004/625",
+     "jednostka": "art. 24d ust. 7 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W zakresie nieuregulowanym ustawą w sprawach wpisu, odmowy wpisu do rejestru i skreślenia z rejestru oraz wydawania paszportów stosuje się odpowiednio przepisy Kodeksu postępowania administracyjnego.",
+     "akt": "DU/2004/625",
+     "jednostka": "art. 24e ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) stała się bezprzedmiotowa, a stwierdzenie wygaśnięcia takiej decyzji nakazuje przepis prawa albo gdy leży to w interesie społecznym lub w interesie strony;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 162 § 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyliczenie przyczyn skreślenia z rejestru lekarzy upoważnionych do wydawania paszportów pomija utratę przesłanki wpisu",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Rozdział 4a konsekwentnie używa zdefiniowanego przez odesłanie pojęcia „osoba upoważniona” (art. 24aa ust. 2, art. 24b ust. 4a i 4e, art. 24bb ust. 8–9, art. 24c ust. 1), a jedynie art. 24b ust. 8 nakłada obowiązek opieki na niezdefiniowaną „osobę odpowiedzialną za zwierzę”. Powoduje to rozbieżność między adresatem obowiązku opieki a podmiotem ponoszącym jej koszty (art. 24c ust. 1), np. gdy zwierzę przewozi osoba bez pisemnego upoważnienia. Wada jest jednak głównie redakcyjna: w typowej sytuacji przy zwierzęciu przebywa właściciel albo osoba upoważniona i obie formuły wskazują tę samą osobę. Ujednolicenie terminu warto dokonać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W czasie przebywania zwierząt domowych towarzyszących podróżnym w pomieszczeniu, o którym mowa w ust. 7, opiekę nad tymi zwierzętami zapewnia właściciel lub osoba odpowiedzialna za zwierzę.",
+     "akt": "DU/2004/625",
+     "jednostka": "art. 24b ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Koszty działań podjętych w wyniku wydania decyzji, o których mowa w art. 24a ust. 2 oraz art. 24b ust. 4a i ust. 5 pkt 2, w tym koszty przetrzymywania zwierząt i opieki nad tymi zwierzętami, ponosi właściciel lub osoba upoważniona.",
+     "akt": "DU/2004/625",
+     "jednostka": "art. 24c ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzji, o której mowa w ust. 4a, nie wydaje się, jeżeli właściciel albo osoba upoważniona odstąpi od przemieszczenia zwierzęcia na terytorium Rzeczypospolitej Polskiej.",
+     "akt": "DU/2004/625",
+     "jednostka": "art. 24b ust. 4e",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Różne określenia osoby działającej za właściciela zwierzęcia w art. 24b–24c",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 4.5,
+ "koszt_usd": null,
+ "proby": 1
+}

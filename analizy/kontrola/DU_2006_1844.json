@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2006/1844",
+ "tytul": "Ustawa z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych",
+ "raport": "analizy/DU_2006_1844.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2006_1844.md": "df02460da17301d0c548ae1f4f6b7c6b2dcf6b4564325f2549f168ef532454cb",
+  "dane/ustawy/2006/2006-1844-o-finansowym-wsparciu-niektorych-przedsiewziec-mieszkaniowych.md": "a29a7b14b7b0b474aaf1d45312d74404d4e8cce26a20729ffbb12edb85a76eb0",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2006_1844.json": "07d09ae84b4f1fa449e64e7677d0a9260fc75832706fbc5cdfcd08759d186671"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2006/1844 art. 5c ust. 1 pkt 5 oraz art. 13 ust. 6 pkt 2 i 5; DU/2021/223 art. 2 ust. 1 pkt 2",
+   "uzasadnienie": "Usterka redakcyjna, bez skutku opisanego w scenariuszu. Inwestycja „lokal za grunt” jest wymieniona w art. 5c ust. 1 pkt 5 bez ograniczenia do zbycia przez gminę, a jej definicja obejmuje nieruchomości z zasobu powiatowego. Mnożnik z art. 13 ust. 6 nie wynosi więc 0. Limity w pkt 2 i 5 wprost powołują ust. 1a, zatem ustawa przewiduje liczenie wsparcia dla powiatu. Słowa „przez gminę” w pkt 5 to przeoczenie: odczytane dosłownie odebrałyby sens odesłaniu do ust. 1a pkt 2, więc chodzi o cenę uzyskaną przez powiat. Art. 18 ust. 1 pkt 1 pomija ust. 1a, ale pojęcie „przedsięwzięcie infrastrukturalne” zdefiniowano w art. 5c ust. 1, a sposób udokumentowania zakończenia określa umowa (art. 12 ust. 1). Warto poprawić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola nie zauważyła, że inwestycje „lokal za grunt” ze zbyciem przez powiat mieszczą się już w art. 5c ust. 1 pkt 5, a odesłania w art. 13 ust. 6 pkt 2 i 5 przesądzają wykładnię na korzyść powiatu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "inwestycja – przedsięwzięcie inwestycyjno-budowlane realizowane z wykorzystaniem nieruchomości zbywanej z gminnego albo powiatowego zasobu nieruchomości",
+     "akt": "DU/2021/223",
+     "jednostka": "art. 2 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku, o którym mowa w art. 5c ust. 1 pkt 5 i ust. 1a pkt 2;",
+     "akt": "DU/2006/1844",
+     "jednostka": "art. 13 ust. 6 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "oraz wskazuje kwartał przewidywanej wypłaty oraz termin i sposób udokumentowania zakończenia realizacji przedsięwzięcia.",
+     "akt": "DU/2006/1844",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wysokość i rozliczenie wsparcia infrastrukturalnego dla powiatu nie są uregulowane, bo odesłania pomijają art. 5c ust. 1a",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista: warunek i wzór w art. 21 ust. 4 mierzą różne wielkości. Obowiązek wpłaty powstaje, gdy bonifikata jest niższa od wsparcia, ale kwotą wpłaty jest różnica między ceną od nabywcy a wsparciem. Przy wsparciu sięgającym 95 % kosztów (art. 13 ust. 1 pkt 4) i bonifikacie 50 % warunek jest zwykle spełniony, a wynik ujemny. Można wtedy bronić braku wpłaty albo zwrotu niewykorzystanej części wsparcia. Bez bonifikaty gmina oddaje tylko nadwyżkę ceny, a zatrzymuje kwotę równą wsparciu. Traci Fundusz Dopłat, a gmina nie ma pewności, ile zwrócić w ciągu 14 dni. Sprzedaż jest dozwolona od razu (art. 21 ust. 3), więc sytuacja jest typowa. Ustawa o gospodarce nieruchomościami reguluje cenę i bonifikatę, a nie rozliczenie z Funduszem.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "będzie niższa od otrzymanego finansowego wsparcia, beneficjent wsparcia wpłaca do Funduszu Dopłat kwotę stanowiącą różnicę między kwotą środków uzyskanych od nabywcy tego mieszkania a kwotą uzyskanego finansowego wsparcia z Funduszu Dopłat w terminie 14 dni od dnia wpłaty środków przez nabywcę.",
+     "akt": "DU/2006/1844",
+     "jednostka": "art. 21 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "95 % kosztów przedsięwzięcia – w przypadkach, o których mowa w art. 3 ust. 1 pkt 5 i 6, jeżeli przedmiotem zakupu jest byłe mieszkanie zakładowe",
+     "akt": "DU/2006/1844",
+     "jednostka": "art. 13 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściwy organ może udzielić bonifikaty od ceny ustalonej zgodnie z art. 67 ust. 3",
+     "akt": "DU/1997/741",
+     "jednostka": "art. 68 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wzór na kwotę zwrotu przy zbyciu byłego mieszkania zakładowego nie odpowiada warunkowi, od którego zależy zwrot",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2004/535 art. 43 ust. 1 pkt 30 lit. b i art. 86 ust. 1",
+   "uzasadnienie": "Luka w definicji istnieje, ale prawie nie ma skutku. Art. 2 pkt 5 nie wymienia pomieszczeń dla studentów i doktorantów, choć obejmuje je art. 1 pkt 1 lit. ca. Zakwaterowanie studentów i doktorantów w domach studenckich prowadzonych przez ich uczelnię jest jednak zwolnione z VAT, a podatek odlicza się tylko w zakresie czynności opodatkowanych. Uczelnia co do zasady nie odliczy więc VAT od takiej budowy i koszty liczy się brutto przy każdej wykładni art. 13 ust. 3. Spór mógłby dotyczyć najwyżej ubocznego udostępniania pomieszczeń, ograniczonego do 20 % roku (art. 4a ust. 4). Wymóg podania „danych inwestora” (art. 8 ust. 1a) uczelnia budująca sama spełnia, podając własne dane. Wystarczy uzupełnić definicję przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, powołując się na „udostępnianie komercyjne” z art. 4a ust. 4, choć przepis ten wyklucza cel obejmujący działalność gospodarczą w pomieszczeniu, i pominęła zwolnienie z VAT.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w domach studenckich świadczone na rzecz studentów i doktorantów uczelni prowadzących te domy studenckie,",
+     "akt": "DU/2004/535",
+     "jednostka": "art. 43 ust. 1 pkt 30 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "W zakresie, w jakim towary i usługi są wykorzystywane do wykonywania czynności opodatkowanych, podatnikowi, o którym mowa w art. 15, przysługuje prawo do obniżenia kwoty podatku należnego o kwotę podatku naliczonego",
+     "akt": "DU/2004/535",
+     "jednostka": "art. 86 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "inwestorze – należy przez to rozumieć podmiot, który w ramach działalności prowadzonej w zakresie budownictwa mieszkaniowego tworzy:",
+     "akt": "DU/2006/1844",
+     "jednostka": "art. 2 pkt 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Definicja „inwestora” nie obejmuje tworzenia pomieszczeń dla studentów i doktorantów",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Przepis jest wadliwie zredagowany, ale skutek jest odległy i niewielki. Art. 21 ust. 1c każe spółce gromadzić własne środki na rachunku gminy, a art. 7c ust. 6 przewiduje rachunek tylko dla gminy albo związku międzygminnego i dla innych środków. Obowiązek dotyczy jednak sprzedaży po upływie 25 lat od rozliczenia przedsięwzięcia (art. 21 ust. 1a). Ustawa weszła w życie w 2007 r., więc takie przypadki pojawią się najwcześniej w latach 30. Spółka jest jednoosobową spółką gminy, więc gmina może otworzyć rachunek i uzgodnić z nią zasady korzystania ze środków. Spółka może też od razu przeznaczyć środki na nowe przedsięwzięcie, bo gromadzenie trwa tylko do tego dnia. Ustawa nie przewiduje osobnej sankcji za naruszenie ust. 1c. Wystarczy poprawka przy okazji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała wadę, ale uznała ją za istotną, pomijając 25-letni okres z art. 21 ust. 1a i możliwość otwarcia rachunku przez gminę będącą jedynym wspólnikiem.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "gmina albo jednoosobowa spółka gminna gromadzi te środki na wydzielonym rachunku bankowym gminy, o którym mowa w art. 7c ust. 6.",
+     "akt": "DU/2006/1844",
+     "jednostka": "art. 21 ust. 1c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po upływie 25 lat od dnia rozliczenia kosztów przedsięwzięcia, o którym mowa w art. 3,",
+     "akt": "DU/2006/1844",
+     "jednostka": "art. 21 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "gmina albo związek międzygminny gromadzi te środki na wydzielonym rachunku bankowym.",
+     "akt": "DU/2006/1844",
+     "jednostka": "art. 7c ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Jednoosobowa spółka gminna ma gromadzić własne środki na rachunku gminy, który może nie istnieć",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.897,
+ "proby": 1
+}

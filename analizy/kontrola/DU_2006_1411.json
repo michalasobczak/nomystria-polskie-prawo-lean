@@ -1,0 +1,145 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2006/1411",
+ "tytul": "Ustawa z dnia 22 września 2006 r. o przejrzystości stosunków finansowych pomiędzy organami publicznymi a przedsiębiorcami publicznymi oraz o przejrzystości finansowej niektórych przedsiębiorców",
+ "raport": "analizy/DU_2006_1411.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2006_1411.md": "3d60fec1ef68581456bb91735ddc6839fc5cbdeb58cca3fe6513efd9be8c83ce",
+  "dane/ustawy/2006/2006-1411-o-przejrzystosci-stosunkow-finansowych-pomiedzy-organami-publicznymi-a-przedsieb.md": "27614c7a1cc68a8fc5af632c7c5a4eaaeea0c631c18ee03a2bb7a0d93554d488",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2006_1411.json": "b1a2b55b64cf9416153fee86de4400cf9991e551fa66c36fb47fe9cf53cccacf"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 17 każe organowi nadzorującemu przekazywać dane Komisji co roku do 31 marca i niezwłocznie po otrzymaniu. Art. 18 ust. 6 obejmuje także materiały z art. 17, lecz Prezes UOKiK przekazuje je „na jej wniosek”. Tych trybów nie da się w pełni pogodzić. Zakres jest jednak skrajnie wąski: przedsiębiorca nadzorowany przez samorząd musi mieć co najmniej 50% przychodów z przetwórstwa przemysłowego (art. 2 ust. 1 pkt 9) i co najmniej 250 mln euro przychodów (art. 17). Typowe spółki komunalne świadczą usługi, więc przypadek jest niemal teoretyczny; znalezisko nie wskazuje żadnej takiej spółki. Nikt nie traci prawa ani pieniędzy, a Komisja może sama zażądać danych (art. 18 ust. 1 i 6). Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi sprzeczność, ale nie ocenia, że próg 250 mln euro i wymóg 50% przychodów z przetwórstwa czynią przypadek samorządowy niemal teoretycznym.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "który w ostatnim roku obrotowym uzyskał przychody ze sprzedaży produktów, towarów i materiałów w wysokości stanowiącej równowartość co najmniej 250 mln euro",
+     "akt": "DU/2006/1411",
+     "jednostka": "art. 17",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezesowi Urzędu Ochrony Konkurencji i Konsumentów, który przekazuje je Komisji Europejskiej na jej wniosek.",
+     "akt": "DU/2006/1411",
+     "jednostka": "art. 18 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dane z art. 17 o przedsiębiorcach nadzorowanych przez samorząd trafiają do Komisji tylko na jej wniosek, a nie corocznie z urzędu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168, art. 22 § 1 pkt 1 (tylko spory o właściwość między organami samorządu w sprawie decyzji z art. 6 ust. 2)",
+   "uzasadnienie": "Luka istnieje, ale ma małą wagę. Art. 2 ust. 2 każe brać pod uwagę wielkość udziału i nie rozstrzyga remisu. Muszą się jednak zbiec trzy rzadkie warunki: dokładnie równe największe udziały, decydujący wpływ organu publicznego (art. 2 ust. 1 pkt 3 i 4) i przychody powyżej progu. Art. 7 pkt 4 wyłącza art. 3–6, gdy przychody w każdym z dwóch poprzednich lat nie przekroczyły 40 mln euro, więc przykładowa spółka wodociągowa trzech gmin zwykle odpadnie. Skutek jest łagodny: spółka może wysłać dokumenty wszystkim wspólnikom publicznym, a ustawa nie przewiduje kary za sam błąd adresata; organ może tylko decyzją zobowiązać do działania (art. 6 ust. 2). Spór gmin o wydanie takiej decyzji rozstrzyga się według art. 22 § 1 pkt 1 KPA.",
+   "uwaga_do_kontroli": "Kontrola pominęła wyłączenie z art. 7 pkt 4 (próg 40 mln euro), które usuwa spod obowiązków większość spółek ze scenariusza, i dlatego zawyżyła wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "organ nadzorujący ustala się, biorąc pod uwagę wielkość udziału w kapitale zakładowym spółki",
+     "akt": "DU/2006/1411",
+     "jednostka": "art. 2 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "przedsiębiorcami publicznymi, których przychody netto ze sprzedaży produktów, towarów i materiałów w każdym z kolejnych dwóch lat obrotowych",
+     "akt": "DU/2006/1411",
+     "jednostka": "art. 7 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "między organami jednostek samorządu terytorialnego, z wyjątkiem przypadków określonych w pkt 2–4 – wspólny dla nich organ wyższego stopnia, a w razie braku takiego organu – sąd administracyjny;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 22 § 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak reguły wyznaczenia organu nadzorującego przy równych udziałach",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna, ale redakcyjna. Art. 2 ust. 1 pkt 9 mówi o przetwórstwie przemysłowym i dodaje w nawiasie „sekcja D”. To oznaczenie jest przestarzałe: nowsze ustawy umieszczają działalność produkcyjną w sekcji C klasyfikacji NACE Rev. 2, na przykład ustawa o krajowym systemie cyberbezpieczeństwa. Wykładnia daje jednak jeden rozsądny wynik. O zakresie decyduje słowna nazwa „przetwórstwa przemysłowego”, powtórzona w definiowanym pojęciu i w art. 17, a litera w nawiasie tylko ją dookreśla według klasyfikacji z czasu uchwalenia. Spółka energetyczna nie stanie się przez to przetwórcą, a producent nie uniknie obowiązków. Literę warto usunąć lub zaktualizować przy innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola przyznaje, że nazwa słowna ogranicza ryzyko błędu, a mimo to uznaje usterkę za istotną, nie wskazując realnego skutku.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "towarów i materiałów z działalności w zakresie przetwórstwa przemysłowego, oznaczonej zgodnie z Polską",
+     "akt": "DU/2006/1411",
+     "jednostka": "art. 2 ust. 1 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedsiębiorca prowadzący którykolwiek z rodzajów działalności gospodarczej, o których mowa w sekcji C dział 27 klasyfikacji NACE Rev. 2",
+     "akt": "DU/2018/1560",
+     "jednostka": "załącznik, sektor „Produkcja”, podsektor „Produkcja urządzeń elektrycznych”",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do „sekcji D” PKD nie wskazuje już przetwórstwa przemysłowego",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna, ale porządkowa. Art. 2 ust. 1 pkt 5 i 12 odsyłają do Traktatu ustanawiającego Wspólnotę Europejską w dawnej numeracji. Bliźniacza definicja w art. 2 pkt 17 ustawy o postępowaniu w sprawach dotyczących pomocy publicznej została już przestawiona na TFUE, więc ustawy są niespójne. To samo porównanie pokazuje jednak, że chodzi o te same reguły konkurencji i że odpowiednik łatwo ustalić. Przepis wskazuje dawny traktat z nazwy, więc nikt nie powinien szukać „art. 86 ust. 2” w TFUE. Zakres ustawy nie budzi przez to poważnych wątpliwości i nikt nie traci prawa ani pieniędzy. Wystarczy aktualizacja przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "usługi, o których mowa w art. 86 ust. 2",
+     "akt": "DU/2006/1411",
+     "jednostka": "art. 2 ust. 1 pkt 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "do której mają zastosowanie reguły konkurencji określone w przepisach części trzeciej tytułu VII rozdziału 1 TFUE;",
+     "akt": "DU/2004/1291",
+     "jednostka": "art. 2 pkt 17",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłania do Traktatu ustanawiającego Wspólnotę Europejską zamiast do TFUE",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.48,
+ "proby": 1
+}

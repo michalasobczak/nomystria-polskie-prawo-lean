@@ -1,0 +1,122 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2006/61",
+ "tytul": "Ustawa z dnia 16 grudnia 2005 r. o Funduszu Kolejowym",
+ "raport": "analizy/DU_2006_61.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2006_61.md": "7ad39784cb56ef9a23d0863d46a5ff73a58726f305d827a01a6cab68e663f4c2",
+  "dane/ustawy/2006/2006-0061-o-funduszu-kolejowym.md": "879f0a904a766a5ed03bdfa37f1691ab033c94298a88ae2069a47c3e21fd6459",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2006_61.json": "83df41b1b6f0c7b0348f2baab06c1c7010167b4d92c7b5d3ccadafc262613678"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 12 pkt 4 nakazuje określenie w umowie ministra z BGK „zasad udzielania finansowania, o którym mowa w art. 7 ust. 6”, podczas gdy art. 7 ust. 6 jest uchylony. Odesłanie jest martwe, a żaden inny przepis ustawy nie nadaje pkt 4 treści. Nie ma to wpływu na wypłaty ani gromadzenie środków, więc wada jest czysto redakcyjna i nie wywołuje realnej szkody. Poprawka jedną jednostką redakcyjną, do rozważenia przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "4) zasady udzielania finansowania, o którym mowa w art. 7 ust. 6.",
+     "akt": "DU/2006/61",
+     "jednostka": "art. 12 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "6. (uchylony)",
+     "akt": "DU/2006/61",
+     "jednostka": "art. 7 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Umowa z BGK ma obowiązkowo określać zasady finansowania z uchylonego przepisu",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 3 ust. 3k pozwala przeznaczyć środki Funduszu na budowę i przebudowę linii kolejowych przez Spółkę Celową CPK, jednak art. 4 ogranicza przekazywanie środków na zadania z art. 3 ust. 1 pkt 1 „tylko” do zarządców zapewniających dostęp do infrastruktury na podstawie rozdziału 6 ustawy o transporcie kolejowym. Spółka Celowa linii nie udostępnia, lecz przekazuje ją po wybudowaniu. Art. 11 zamyka katalog beneficjentów wypłat (zarządcy, województwa, PKP SA), a art. 10 ust. 1 przewiduje umowy tylko z zarządcami infrastruktury. Brak wyraźnej podstawy do wypłaty środków publicznych na rzecz Spółki Celowej to realne ryzyko prawne dla BGK i ministra.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3k. Środki Funduszu mogą być przeznaczone na przygotowanie oraz realizację budowy i przebudowy linii kolejowych przez Spółkę Celową, o której mowa w art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym (Dz. U. z 2024 r. poz. 545 i 834), lub spółkę, o której mowa w art. 15 ust. 1 tej ustawy.",
+     "akt": "DU/2006/61",
+     "jednostka": "art. 3 ust. 3k",
+     "zgodny": true
+    },
+    {
+     "tekst": "Środki przeznaczone na finansowanie zadań, o których mowa w art. 3 ust. 1 pkt 1, mogą być przekazywane tylko na rzecz zarządców infrastruktury kolejowej zapewniających przewoźnikom kolejowym dostęp do tej infrastruktury na podstawie przepisów rozdziału 6 ustawy z dnia 28 marca 2003 r. o transporcie kolejowym",
+     "akt": "DU/2006/61",
+     "jednostka": "art. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) zarządców infrastruktury w wysokości i terminach wynikających z umów, o których mowa w art. 10 ust. 1;\n2) województw, zgodnie z ustaleniami planu finansowego Funduszu, o którym mowa w art. 9a;\n3) PKP SA, zgodnie z ustaleniami planu finansowego Funduszu, o którym mowa w art. 9a.",
+     "akt": "DU/2006/61",
+     "jednostka": "art. 11 pkt 1–3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 4, art. 10 i art. 11 nie przewidują przekazania Spółce Celowej CPK środków z art. 3 ust. 3k",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 11a ust. 6 i ust. 6a posługują się identycznym określeniem przedmiotu („środki niewykorzystane przez województwa w danym roku budżetowym”), ale przewidują sprzeczne skutki: ust. 6 zdanie drugie nakazuje zwrot środków niewykorzystanych do końca 2021 r. na rachunek Funduszu, ust. 6a pozwala wykorzystywać je bezterminowo w latach następnych na zadania z art. 3 ust. 9. Dla środków przyznanych na podstawie art. 3 ust. 4a (lata 2016–2020) i niewydanych do końca 2021 r. powstaje więc nierozstrzygalna w samym tekście kolizja: zwrot albo dalsze wydatkowanie. Dotyczy to rozliczeń środków publicznych między województwami a Funduszem, więc wątpliwość ma realny skutek finansowy i kontrolny (sprawozdania z art. 11a ust. 7).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "6. Środki niewykorzystane przez województwa w danym roku budżetowym mogą być wykorzystane w latach następnych, jednakże nie później niż w 2021 r. Środki niewykorzystane do końca 2021 r. podlegają zwrotowi na rachunek Funduszu.",
+     "akt": "DU/2006/61",
+     "jednostka": "art. 11a ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "6a. Środki niewykorzystane przez województwa w danym roku budżetowym mogą być wykorzystane w latach następnych na realizację zadań, o których mowa w art. 3 ust. 9.",
+     "akt": "DU/2006/61",
+     "jednostka": "art. 11a ust. 6a",
+     "zgodny": true
+    },
+    {
+     "tekst": "4a. Środki Funduszu w latach 2016–2020 przeznacza się na finansowanie lub współfinansowanie przez województwa, zadań w zakresie zakupu, modernizacji oraz napraw pojazdów kolejowych przeznaczonych do przewozów pasażerskich",
+     "akt": "DU/2006/61",
+     "jednostka": "art. 3 ust. 4a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, czy środki niewykorzystane do końca 2021 r. podlegają zwrotowi (art. 11a ust. 6), czy mogą zostać u województw na zadania z art. 3 ust. 9 (art. 11a ust. 6a)",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": null,
+ "proby": 1
+}
