@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2006/1410",
+ "tytul": "Ustawa z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym",
+ "raport": "analizy/DU_2006_1410.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2006_1410.md": "3aad49823a378051a2335857e2c96e3a98bd00fd97a884b01b0132d28c891ecf",
+  "dane/ustawy/2006/2006-1410-o-panstwowym-ratownictwie-medycznym.md": "6207e6ef9019d60987de09f2bc1059f65b2246f7fa90e25359fda9f4f9a24704",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2006_1410.json": "abb4efe8aa889412a5adefdb760f59c3e87d8e1cdcbe95e07664f52d5fe575a9"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Potwierdzam w tekście: art. 8 ust. 3 ustawy o PRM wciąż odsyła do „stopnia nauczyciela kontraktowego”, podczas gdy Karta Nauczyciela w art. 9a ust. 1 pkt 1–2 ma uchylone oba pierwsze stopnie, a katalog zamykają tylko mianowany i dyplomowany (pkt 3–4); art. 9a ust. 2 zna wyłącznie „nauczyciela początkującego”, a art. 30 ust. 3 i ust. 5 pkt 1 budują stawki tylko dla początkującego, mianowanego i dyplomowanego. Odesłanie art. 42 ust. 3 lp. 3 (18 godzin) jest żywe, martwe jest tylko kryterium stopnia. W korpusie nie ma przepisu zrównującego kategorię kontraktową z inną. Skutek jest realny: dyrektor szkoły nie ma ustawowej miary dla gwarancji „nie niższej niż”, co rodzi spory o wynagrodzenie personelu medycznego i ryzyko zarzutu naruszenia dyscypliny finansów publicznych. Wada nie blokuje jednak samych zajęć, stąd waga średnia, nie wysoka.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "z tym że wysokość tej stawki nie może być niższa niż wysokość stawki godzinowej dla nauczyciela posiadającego stopień nauczyciela kontraktowego oraz tytuł zawodowy magistra z przygotowaniem pedagogicznym, realizującego tygodniowy obowiązkowy wymiar godzin, określony w art. 42 ust. 3 lp. 3 ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela",
+     "akt": "DU/2006/1410",
+     "jednostka": "art. 8 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) (uchylony)\n\n2) (uchylony)\n\n3) nauczyciel mianowany;\n\n4) nauczyciel dyplomowany.",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 9a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nauczyciel nieposiadający stopnia awansu zawodowego, zwany dalej „nauczycielem początkującym”",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 9a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) nauczyciela początkującego – 120 %,\n\n2) nauczyciela mianowanego – 144 %,\n\n3) nauczyciela dyplomowanego – 184 %",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 30 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Minimalna stawka za zajęcia z pierwszej pomocy jest liczona według stopnia awansu, którego Karta Nauczyciela już nie przewiduje",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Potwierdzam lukę w art. 21 ust. 9–15 ustawy o PRM: termin 30 dni z ust. 10 wiąże się wyłącznie z fakultatywnym zgłoszeniem zastrzeżeń (pkt 1; pkt 2 uchylony), ustawa nie określa terminu zatwierdzenia projektu bez zastrzeżeń ani skutku milczenia ministra, ust. 12 nie wyznacza ministrowi terminu na zatwierdzenie projektu poprawionego, a ust. 14 urywa procedurę na zmianie projektu przez wojewodę bez ponownego przesłania i zatwierdzenia. Skutek prawny aktualizacji wynika wyłącznie z aktu zatwierdzenia (ust. 15), a zatwierdzony plan jest podstawą umów NFZ (art. 22 ust. 1) — milczenie ministra bezterminowo blokuje więc aktualizację planu i zawieranie umów na medyczne czynności ratunkowe, także przy corocznej aktualizacji do 31 marca (ust. 2a) i po rozwiązaniu umowy z dysponentem (art. 22a ust. 3). Luki nie pokrywa KPA (art. 1 pkt 1 obejmuje tylko sprawy indywidualne załatwiane decyzją lub milcząco — tu nie ma strony), ani PPSA (art. 3 § 2 pkt 9 wymaga postępowania administracyjnego wg KPA; art. 5 pkt 1 wyłącza spory z nadrzędności organizacyjnej). Wykładnia celowościowa nie zastąpi aktu zatwierdzenia wymaganego przez ust. 15.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "10. Minister właściwy do spraw zdrowia, w terminie 30 dni od dnia otrzymania projektu aktualizacji planu:\n\n1) może zgłosić zastrzeżenia do poszczególnych postanowień projektu aktualizacji planu.\n\n2) (uchylony)",
+     "akt": "DU/2006/1410",
+     "jednostka": "art. 21 ust. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "14. W przypadku zalecenia wprowadzenia zmian, o których mowa w ust. 13, wojewoda zmienia projekt aktualizacji planu zgodnie z zaleceniami ministra właściwego do spraw zdrowia.\n\n15. Plan zostaje zaktualizowany z chwilą zatwierdzenia projektu aktualizacji planu.",
+     "akt": "DU/2006/1410",
+     "jednostka": "art. 21 ust. 14–15",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zatwierdzony plan jest podstawą do zawierania przez dyrektorów oddziałów wojewódzkich Narodowego Funduszu Zdrowia umów na wykonywanie medycznych czynności ratunkowych i umów na świadczenia opieki zdrowotnej udzielane przez szpitalne oddziały ratunkowe.",
+     "akt": "DU/2006/1410",
+     "jednostka": "art. 22 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) postępowanie przed organami administracji publicznej w należących do właściwości tych organów sprawach indywidualnych rozstrzyganych w drodze decyzji administracyjnych albo załatwianych milcząco;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "9) bezczynność lub przewlekłe prowadzenie postępowania w sprawach dotyczących innych niż określone w pkt 1–3 aktów lub czynności z zakresu administracji publicznej dotyczących uprawnień lub obowiązków wynikających z przepisów prawa podjętych w ramach postępowania administracyjnego określonego w ustawie z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 9",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu i skutku milczenia przy zatwierdzaniu aktualizacji wojewódzkiego planu działania systemu",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.8,
+ "koszt_usd": null,
+ "proby": 1
+}

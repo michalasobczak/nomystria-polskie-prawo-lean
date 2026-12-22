@@ -1,0 +1,170 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2006/546",
+ "tytul": "Ustawa z dnia 10 marca 2006 r. o administrowaniu obrotem usługowym z zagranicą",
+ "raport": "analizy/DU_2006_546.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2006_546.md": "43c42292f71385c57b0a3ca7685b18e02dd18583d05c64793e69f72966349c84",
+  "dane/ustawy/2006/2006-0546-o-administrowaniu-obrotem-uslugowym-z-zagranica.md": "13b252b5dafe4b7c965d447d3c7b12872be4e98b0c04b3fcd2c3183dbf233289",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2006_546.json": "bbb7e3f8b459ff1480e1ae3d05aa67bf4bfa6f1d094cce523ee73ebb3c5df285"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Ustawa ustanawia zakaz obrotu (art. 4 ust. 1 pkt 1) i wymóg pozwolenia (art. 5 ust. 1), ale nie wskazuje organu kontrolującego ani sankcji za obrót bez pozwolenia lub wbrew zakazowi. Jedyny mechanizm ustawy — odmowa/cofnięcie pozwolenia (art. 7 ust. 2 pkt 2, ust. 5) — działa wyłącznie wobec posiadacza pozwolenia. KKS nie domyka luki: rozdział 7 karze przemyt towaru (art. 86 § 1–2), wyłudzenie pozwolenia (art. 85 § 1), a art. 93 § 1 jest uchylony; art. 94 § 1 karze tylko za nieudostępnienie dokumentów przy kontroli celnej. Zadania KAS obejmują wyłącznie obrót towarowy (art. 2 ust. 1 pkt 18 ustawy o KAS). Art. 42 ust. 1 Konstytucji wyklucza sankcję pozaustawową. Gdy Rada Ministrów wyda rozporządzenie na podstawie art. 4, zakaz pozostaje bez narzędzi egzekwowania.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) zakaz obrotu usługami z zagranicą;",
+     "akt": "DU/2006/546",
+     "jednostka": "art. 4 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku ustanowienia ograniczenia w obrocie usługami z zagranicą jest wymagane uzyskanie pozwolenia na obrót usługami objętymi ograniczeniem.",
+     "akt": "DU/2006/546",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Cofnięcie pozwolenia następuje, jeżeli wnioskodawca naruszył warunki, na jakich zostało ono mu udzielone.",
+     "akt": "DU/2006/546",
+     "jednostka": "art. 7 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto, nie dopełniając ciążącego na nim obowiązku celnego, przywozi z zagranicy lub wywozi za granicę towar bez jego przedstawienia organowi celnemu lub zgłoszenia celnego, przez co naraża należność celną na uszczuplenie,",
+     "akt": "DU/1999/930",
+     "jednostka": "art. 86 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 93. § 1. (uchylony)",
+     "akt": "DU/1999/930",
+     "jednostka": "art. 93 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "18) wykonywanie zadań wynikających z zakazów i ograniczeń w obrocie towarowym z zagranicą ustanowionych w szczególności ze względu na ochronę życia i zdrowia ludzi i zwierząt, roślin, środowiska, zdrowia i bezpieczeństwa publicznego, ochronę konsumentów, bezpieczeństwa międzynarodowego, dziedzictwa narodowego, praw własności intelektualnej i środków polityki handlowej;",
+     "akt": "DU/2016/1947",
+     "jednostka": "art. 2 ust. 1 pkt 18",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odpowiedzialności karnej podlega ten tylko, kto dopuścił się czynu zabronionego pod groźbą kary przez ustawę obowiązującą w czasie jego popełnienia.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 42 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz i wymóg pozwolenia w obrocie usługami nie mają organu kontroli ani sankcji",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Część zarzutu wynika wprost z tekstu: art. 6 ust. 1 pkt 7 przekazuje Radzie Ministrów określenie wysokości opłaty bez wytycznych i bez górnej granicy, podczas gdy art. 10 tej samej ustawy wytyczne zawiera, a opłata jest daniną publiczną (art. 5 ust. 2 pkt 1 ustawy o finansach publicznych), co wiąże się z wymogami art. 92 ust. 1 i art. 217 Konstytucji. Czy jednak brak wytycznych czyni delegację niekonstytucyjną, zależy od linii orzeczniczej Trybunału Konstytucyjnego co do dopuszczalnego stopnia ogólności upoważnień przy ustalaniu wysokości opłat za czynności administracyjne — tego nie rozstrzyga korpus aktów dostępnych w dane/.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "Orzecznictwo Trybunału Konstytucyjnego dotyczące dopuszczalnego stopnia ogólności wytycznych w ustawowym upoważnieniu do wydania rozporządzenia oraz ustawowej określoności danin publicznych (art. 92 ust. 1 i art. 217 Konstytucji RP), w szczególności wyroki w sprawach wysokości opłat za czynności administracyjne; ponadto akty wykonawcze wydane na podstawie art. 4 i art. 6 ustawy DU/2006/546 (ISAP) i ewentualne późniejsze nowelizacje.",
+   "cytaty": [
+    {
+     "tekst": "Za udzielenie pozwolenia pobierana jest opłata.",
+     "akt": "DU/2006/546",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "7) wysokość opłat za udzielenie pozwolenia.",
+     "akt": "DU/2006/546",
+     "jednostka": "art. 6 ust. 1 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Upoważnienie powinno określać organ właściwy do wydania rozporządzenia i zakres spraw przekazanych do uregulowania oraz wytyczne dotyczące treści aktu.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 92 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nakładanie podatków, innych danin publicznych, określanie podmiotów, przedmiotów opodatkowania i stawek podatkowych, a także zasad przyznawania ulg i umorzeń oraz kategorii podmiotów zwolnionych od podatków następuje w drodze ustawy.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 217",
+     "zgodny": true
+    },
+    {
+     "tekst": "daniny publiczne, do których zalicza się: podatki, składki, opłaty, wpłaty z zysku przedsiębiorstw państwowych i jednoosobowych spółek Skarbu Państwa oraz banków państwowych, a także inne świadczenia pieniężne, których obowiązek ponoszenia na rzecz państwa, jednostek samorządu terytorialnego, państwowych funduszy celowych oraz innych jednostek sektora finansów publicznych wynika z odrębnych ustaw;",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 5 ust. 2 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Delegacja do ustalenia opłaty za pozwolenie nie ma wytycznych ani górnej granicy",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "W art. 2 pkt 3 i pkt 6 pozostawiono odniesienia do nieistniejącej od 2009 r. „Wspólnoty Europejskiej”, podczas gdy pkt 1 i pkt 5 posługują się „obszarem celnego Unii”, a art. 1 ust. 1, art. 3 oraz art. 8–11 „prawem wspólnotowym” — niespójność wewnątrz jednej ustawy wynikająca z częściowej nowelizacji. Następczość prawna UE po WE rozwiązuje problem w wykładni, więc wada nie rodzi praktycznych skutków; to usterka redakcyjna do poprawienia przy najbliższej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) obszar celny Unii – obszar celny w rozumieniu art. 4 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 952/2013",
+     "akt": "DU/2006/546",
+     "jednostka": "art. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) kraj trzeci – kraj niebędący członkiem Wspólnoty Europejskiej;",
+     "akt": "DU/2006/546",
+     "jednostka": "art. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "6) importer lub eksporter wspólnotowy usług – osobę, która ma siedzibę lub miejsce zamieszkania na terytorium Wspólnoty Europejskiej;",
+     "akt": "DU/2006/546",
+     "jednostka": "art. 2 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "oraz zasady administrowania obrotem usługami z krajami trzecimi dokonywanego na podstawie przepisów prawa wspólnotowego.",
+     "akt": "DU/2006/546",
+     "jednostka": "art. 1 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Definicje mieszają nazwy „Wspólnota Europejska” i „Unia”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.6,
+ "koszt_usd": null,
+ "proby": 1
+}

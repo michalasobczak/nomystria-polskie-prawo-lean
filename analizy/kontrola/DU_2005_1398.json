@@ -1,0 +1,117 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2005/1398",
+ "tytul": "Ustawa z dnia 28 lipca 2005 r. o kosztach sądowych w sprawach cywilnych",
+ "raport": "analizy/DU_2005_1398.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2005_1398.md": "7103bd1a2e70080d5ca6a2a6a1c007e7898372e5170015d6a06ff7010cfc9ea4",
+  "dane/ustawy/2005/2005-1398-o-kosztach-sadowych-w-sprawach-cywilnych.md": "bd574ddb9354891c7a1e1237bb834fe0dadd5183008614f2647b91fe5b7eb1c8",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2005_1398.json": "fa399b0a9b8e2dcb5dc47838b768ed986a3ff4613617f9f8e16be1aedc0f9247"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 36a każe pobrać 200 zł od odwołania z art. 14b ust. 8 ustawy o PIP, które KPC (art. 476 § 1 pkt 1³, art. 461 § 1²) zalicza do spraw z zakresu prawa pracy rozpoznawanych przez wydział pracy sądu okręgowego (art. 16 § 1 pkt 3 prawa o ustroju sądów powszechnych). Tymczasem art. 96 ust. 1 pkt 4 zwalnia z kosztów każdą stronę wnoszącą odwołanie do sądu pracy — bez zastrzeżenia dla art. 36a, choć dla art. 35 ust. 1 zdanie drugie ustawodawca takie zastrzeżenie zapisał wprost, a art. 100 ust. 1 pozbawia zwolnionego z mocy ustawy obowiązku uiszczania opłat. Art. 35 ust. 1 i art. 36 ust. 2 także nie przewidują opłaty od tego odwołania. Kolizja tekstowa jest realna; lex specialis może przemówić za art. 36a, ale nie rozstrzyga tego w sposób niekwestionowany, bo art. 36a zachowuje sens także dla apelacji i skargi. Skutek: wezwanie do uiszczenia 200 zł pod rygorem odrzucenia odwołania i ryzyko rozbieżnych orzeczeń sądów okręgowych.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Opłatę stałą w kwocie 200 złotych pobiera się od odwołania, o którym mowa w art. 14b ust. 8 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy",
+     "akt": "DU/2005/1398",
+     "jednostka": "art. 36a",
+     "zgodny": true
+    },
+    {
+     "tekst": "pracownik wnoszący powództwo albo składający wniosek o wszczęcie postępowania nieprocesowego, z zastrzeżeniem art. 35 ust. 1 zdanie drugie, lub strona wnosząca odwołanie do sądu pracy i ubezpieczeń społecznych",
+     "akt": "DU/2005/1398",
+     "jednostka": "art. 96 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "w których wniesiono odwołanie od decyzji, o której mowa w art. 14b ust. 8 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 476 § 1 pkt 1³",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach z zakresu prawa pracy od pracodawcy pobiera się opłatę podstawową wyłącznie od apelacji, zażalenia, skargi kasacyjnej i skargi o stwierdzenie niezgodności z prawem prawomocnego orzeczenia",
+     "akt": "DU/2005/1398",
+     "jednostka": "art. 35 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Opłata od odwołania od interpretacji indywidualnej GIP koliduje ze zwolnieniem podmiotowym i z art. 35 ust. 1",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 1 i art. 120 ust. 1 przewidują odroczenie terminu zapłaty należności sądowych, a art. 120 ust. 2 jego cofnięcie, jednak art. 119 określa przesłankę materialną tylko dla rozłożenia na raty i umorzenia, a art. 123 i 124 wskazują organ (prezes sądu), formę (zarządzenie) i ostateczność rozstrzygnięcia tylko dla rat i umorzenia; art. 125 wspomina o odroczeniu przy referendarzu, ale nie przyznaje prezesowi kompetencji. Żaden przepis nie wskazuje, kto i jakim aktem cofa odroczenie. Luki nie zamyka inne prawo: art. 58 ust. 5 ustawy o finansach publicznych wyraźnie wyłącza spod u.f.p. należności regulowane odrębnymi przepisami (a taką jest tytuł V ustawy o kosztach), KPA nie obejmuje zarządzeń prezesa sądu, PPSA ich nie obejmuje, KPC reguluje tylko postępowanie sądowe. Analogia i actus contrarius pozwalają instytucji działać, ale nie rozstrzygają, czy zarządzenie o odroczeniu jest ostateczne, ani kto je cofa. Dłużnik i Skarb Państwa mają realną niepewność w dającej się przewidzieć sytuacji (odroczenie do 2–3 lat).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zasady zwalniania od kosztów sądowych oraz umarzania, rozkładania na raty i odraczania terminu zapłaty należności sądowych",
+     "akt": "DU/2005/1398",
+     "jednostka": "art. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zapłata należności sądowych może być na wniosek dłużnika rozłożona na raty lub odroczona na okres do dwóch lat, a w wyjątkowych wypadkach na okres do trzech lat.",
+     "akt": "DU/2005/1398",
+     "jednostka": "art. 120 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "może być rozłożona na raty albo umorzona, jeżeli natychmiastowe ich ściągnięcie byłoby połączone z niewspółmiernymi trudnościami lub groziłoby dłużnikowi zbyt ciężkimi skutkami",
+     "akt": "DU/2005/1398",
+     "jednostka": "art. 119",
+     "zgodny": true
+    },
+    {
+     "tekst": "O rozłożeniu na raty lub umorzeniu należności sądowych orzeczonych w postępowaniu przed sądami powszechnymi oraz przed Sądem Najwyższym rozstrzyga ostatecznie prezes sądu właściwego do rozpoznania sprawy w pierwszej instancji.",
+     "akt": "DU/2005/1398",
+     "jednostka": "art. 123",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rozłożenie na raty lub odroczenie terminu zapłaty może być cofnięte w razie stwierdzenia, że nie istnieją już okoliczności, które je uzasadniały.",
+     "akt": "DU/2005/1398",
+     "jednostka": "art. 120 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisów ust. 1–4 oraz art. 55–57 nie stosuje się do należności, w przypadku których odrębne przepisy regulują umarzanie, odraczanie terminów spłaty lub rozkładanie na raty spłaty tych należności.",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 58 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odroczenie terminu zapłaty należności sądowych i cofnięcie ulgi nie mają przesłanek, organu ani trybu",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 4.5,
+ "koszt_usd": null,
+ "proby": 1
+}

@@ -2,33 +2,33 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 470. Ocenione problemy: 1860.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1798.
+- Ustawy z wynikiem: 480. Ocenione problemy: 1886.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1824.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1057 | 57% |
-| drobna | 733 | 39% |
-| sprawdzić poza korpusem | 29 | 2% |
-| odrzucić | 41 | 2% |
+| rozpatrzyć | 1072 | 57% |
+| drobna | 741 | 39% |
+| sprawdzić poza korpusem | 30 | 2% |
+| odrzucić | 43 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 304 | 1279 | 681 (53%) | 553 (43%) | 15 (1%) | 30 (2%) |
+| Claude Opus 5.6 | 308 | 1290 | 686 (53%) | 558 (43%) | 15 (1%) | 31 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 149 | 513 | 333 (65%) | 165 (32%) | 10 (2%) | 5 (1%) |
+| Mistral Large 4 | 155 | 528 | 343 (65%) | 168 (32%) | 11 (2%) | 6 (1%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1056 |
-| mala waga | 600 |
-| rozwiazuje wykladnia | 138 |
-| zalezy od innego aktu | 29 |
-| pokryte innym przepisem | 18 |
+| realny skutek | 1071 |
+| mala waga | 608 |
+| rozwiazuje wykladnia | 139 |
+| zalezy od innego aktu | 30 |
+| pokryte innym przepisem | 19 |
 | bledne odczytanie | 8 |
 | przepis wygasly | 6 |
 | celowy wybor ustawodawcy | 4 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 884 |
-| powierzchowna | 735 |
+| trafna | 901 |
+| powierzchowna | 744 |
 | nietrafna | 241 |
 
-## Problemy do rozpatrzenia (1057)
+## Problemy do rozpatrzenia (1072)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -63,6 +63,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | wysoka | [DU/2015/1485](DU_2015_1485.md) Z1 | Zarządzenie zastępcze wojewody o zakazie zgromadzenia nie ma trybu publikacji, doręczenia ani odwołania |
 | wysoka | [DU/2011/1038](DU_2011_1038.md) Z1 | Brak środka zaskarżenia od orzeczeń Naczelnego Sądu wydanych w pierwszej instancji |
 | wysoka | [DU/2008/1570](DU_2008_1570.md) Z3 | Przymusowa hospitalizacja, izolacja lub kwarantanna na podstawie art. 35 bez decyzji, bez limitu czasu i bez kontroli sądowej |
+| wysoka | [DU/2006/1410](DU_2006_1410.md) Z2 | Brak terminu i skutku milczenia przy zatwierdzaniu aktualizacji wojewódzkiego planu działania systemu |
+| wysoka | [DU/2006/546](DU_2006_546.md) Z1 | Zakaz i wymóg pozwolenia w obrocie usługami nie mają organu kontroli ani sankcji |
 | wysoka | [DU/2004/897](DU_2004_897.md) Z1 | Klauzula siły wyższej bez granic czasowych blokuje cofnięcie uznania organizacji, która trwale utraciła warunki uznania |
 | wysoka | [DU/2004/625](DU_2004_625.md) Z1 | Dozór urzędowy nad zwierzętami nie ma pewnego końca ani formy rozstrzygnięcia |
 | wysoka | [DU/2003/1568](DU_2003_1568.md) Z1 | Gminna ewidencja zabytków nie ma procedury chroniącej właściciela, choć wymaga tego wyrok TK P 12/18 |
@@ -558,6 +560,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2009/1708](DU_2009_1708.md) Z3 | Brak trybu na wypadek niezwołania zjazdu przez radę lekarską |
 | średnia | [DU/2009/1708](DU_2009_1708.md) Z5 | Art. 77 (tymczasowe zawieszenie): niespójny adresat środka, nieistniejący „przewodniczący” rady, „sąd” sprzeczny z definicją i brak drogi zaskarżenia postanowienia Naczelnego Sądu Lekarskiego |
 | średnia | [DU/2009/1708](DU_2009_1708.md) Z6 | Wniosek o wznowienie wymaga podpisu adwokata, choć kasację może sporządzić także radca prawny |
+| średnia | [DU/2009/1052](DU_2009_1052.md) Z1 | Niepełnoletni praktykant nie jest chroniony zakazem pracy nocnej, nadliczbowej i prac wzbronionych młodocianym |
+| średnia | [DU/2009/1052](DU_2009_1052.md) Z2 | Niejednoznaczna podstawa obliczania dofinansowania: „pełny miesiąc praktyki”, „120 godzin miesięcznie” i godziny „w poszczególnych miesiącach” |
 | średnia | [DU/2009/800](DU_2009_800.md) Z2 | Wskaźnik korygujący 19,52/12,22 dla członków OFE nakłada się na środki z subkonta wliczane do podstawy z art. 25 FUS |
 | średnia | [DU/2009/799](DU_2009_799.md) Z1 | Zwolnienie sprzedaży rezerw z wpłat odsyła do instytucji, których nie ma w obowiązującym prawie |
 | średnia | [DU/2009/799](DU_2009_799.md) Z2 | Odmowa realizacji uchwały komisji zarządzającej nie ma trybu, terminu ani rozstrzygnięcia sporu |
@@ -577,12 +581,14 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2008/1459](DU_2008_1459.md) Z1 | Wykaz osób uprawnionych w CEEB nie ma trybu wykreślenia i odebrania dostępu, a obowiązek zgłaszania zmian obejmuje tylko część osób |
 | średnia | [DU/2008/1459](DU_2008_1459.md) Z2 | Procedura premii powodziowej i premii MZG nie ma terminu rozpatrzenia ani obowiązku zawiadomienia o przyznaniu lub odmowie, choć od dnia przyznania biegnie termin dla inwestora |
 | średnia | [DU/2008/1459](DU_2008_1459.md) Z3 | Zwolnienie z obowiązku zwrotu przy przeniesieniu na osobę bliską (art. 11f ust. 10) pomija lokal, który art. 11f ust. 1 i 2 wymieniają odrębnie |
+| średnia | [DU/2008/1458](DU_2008_1458.md) Z1 | Odwołanie od oceny okresowej rozpatruje autor oceny albo sam oceniany |
 | średnia | [DU/2008/1227](DU_2008_1227.md) Z1 | Dwa punkty „29)” w art. 72 ust. 1 czynią niejednoznacznymi odesłania w art. 82 i art. 86f oraz zakres pojęcia „zezwolenie na inwestycję” |
 | średnia | [DU/2008/1227](DU_2008_1227.md) Z2 | Postępowanie zawieszone do czasu złożenia raportu po ustaleniu jego zakresu (art. 69 ust. 4) nie ma zakończenia |
 | średnia | [DU/2008/1227](DU_2008_1227.md) Z4 | Brak skutku niedokonania w terminie uzgodnienia zakresu prognozy (art. 53 ust. 1 i 3) |
 | średnia | [DU/2008/865](DU_2008_865.md) Z2 | Decyzja zatwierdzająca program gospodarowania odpadami wydobywczymi przechodzi na nabywcę koncesji tylko przy koncesjach ministra (art. 22 ust. 1 PGG), a nie przy koncesjach marszałka i starosty |
 | średnia | [DU/2007/1280](DU_2007_1280.md) Z1 | Ustawa przewiduje odmowę przedłużenia ważności Karty Polaka, ale nie podaje jej przesłanek |
 | średnia | [DU/2007/1280](DU_2007_1280.md) Z3 | Dziesięcioletni okres przechowywania danych nie ma początku i nie pasuje do bezterminowej Karty |
+| średnia | [DU/2007/1033](DU_2007_1033.md) Z1 | Obowiązek zgłoszenia produktu pofermentacyjnego przeznaczonego na potrzeby własne nie ma sankcji ani organu kontroli |
 | średnia | [DU/2007/859](DU_2007_859.md) Z1 | Przepis karny w art. 31 ust. 2 wskazuje jako sprawcę wykroczenia jednostkę organizacyjną, której nie da się ukarać w trybie, do którego odsyła ust. 3 |
 | średnia | [DU/2007/859](DU_2007_859.md) Z2 | Przy wywozie art. 6 ust. 4 wymaga od zagranicznego odbiorcy polskich dokumentów (polskich zezwoleń, wpisu do KRS lub CEIDG), których nie może on uzyskać |
 | średnia | [DU/2007/859](DU_2007_859.md) Z3 | Kara z art. 32 ust. 1 używa terminu „odbiorca odpadów przemieszczanych nielegalnie”, który różni się od definicji legalnej z domniemaniem w art. 2 ust. 1 pkt 4 |
@@ -593,12 +599,16 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2007/493](DU_2007_493.md) Z1 | Wyłączenie ze szkody w wodach odsyła do uchylonego Prawa wodnego z 2001 r. |
 | średnia | [DU/2007/493](DU_2007_493.md) Z2 | Wezwanie do złożenia wniosku o uzgodnienie działań zapobiegawczych nie ma procedury rozpatrzenia, a odmowa uzgodnienia nie otwiera drogi do decyzji nakazowej |
 | średnia | [DU/2007/493](DU_2007_493.md) Z3 | Niejasny początek biegu i zbieg dwóch reżimów przedawnienia zwrotu kosztów poniesionych przez organ |
+| średnia | [DU/2007/343](DU_2007_343.md) Z1 | Nieokreślona podstawa wymiaru kary dla osoby kierującej przedsiębiorcą (art. 63 ust. 4b) |
 | średnia | [DU/2006/1844](DU_2006_1844.md) Z2 | Wzór na kwotę zwrotu przy zbyciu byłego mieszkania zakładowego nie odpowiada warunkowi, od którego zależy zwrot |
 | średnia | [DU/2006/1700](DU_2006_1700.md) Z3 | Zatwierdzanie dokumentacji wyrobów z prac rozwojowych przypisano tylko Ministrowi Obrony Narodowej, także dla wyrobów resortu spraw wewnętrznych |
 | średnia | [DU/2006/1592](DU_2006_1592.md) Z1 | Brak terminu na przedstawienie przez biuro lustracyjne IPN stanowiska w sprawach wszczętych na wniosek osoby lustrowanej |
 | średnia | [DU/2006/1592](DU_2006_1592.md) Z2 | Osoba lustrowana nadal nie może wnieść kasacji, choć TK uznał to wyłączenie za niekonstytucyjne |
 | średnia | [DU/2006/1592](DU_2006_1592.md) Z3 | Wyłączenie jawności danych wrażliwych pomija dane wskazane przez TK i opiera się na uchylonej ustawie |
 | średnia | [DU/2006/1592](DU_2006_1592.md) Z4 | Publikacja w BIP informacji o kandydacie, który nie objął funkcji, nie ma końca |
+| średnia | [DU/2006/1410](DU_2006_1410.md) Z1 | Minimalna stawka za zajęcia z pierwszej pomocy jest liczona według stopnia awansu, którego Karta Nauczyciela już nie przewiduje |
+| średnia | [DU/2006/1354](DU_2006_1354.md) Z1 | Brak ustawowej podstawy obowiązku zwrotu zastosowanych dopłat przez kredytobiorcę |
+| średnia | [DU/2006/1354](DU_2006_1354.md) Z2 | Termin wpłaty do Funduszu Dopłat zależy od zakończenia egzekucji, która może się nigdy nie odbyć |
 | średnia | [DU/2006/1353](DU_2006_1353.md) Z2 | Nieokreślony moment udzielenia pomocy i początek biegu odsetek przy zwrocie pomocy |
 | średnia | [DU/2006/1353](DU_2006_1353.md) Z3 | Brak skutku utraty statusu przy popadnięciu w trudną sytuację ekonomiczną w trakcie okresu opodatkowania |
 | średnia | [DU/2006/1225](DU_2006_1225.md) Z3 | Pominięcie państwowego granicznego inspektora sanitarnego w przepisach o cofnięciu i zawieszeniu zatwierdzenia zakładu oraz o powiadomieniu inspektora farmaceutycznego |
@@ -617,8 +627,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2006/1077](DU_2006_1077.md) Z1 | Mała SCE założona przez osoby fizyczne nie może spełnić wymogu art. 11 ust. 1 pkt 1 przy zgłoszeniu do rejestru |
 | średnia | [DU/2006/1077](DU_2006_1077.md) Z3 | Tryb wyboru przedstawicieli pracowników do rady nadzorczej albo administrującej SCE odsyła do „zakładów” w rozumieniu definicji i do nieistniejących regulaminów |
 | średnia | [DU/2006/1077](DU_2006_1077.md) Z4 | Środek przeciw nadużyciom (art. 100) nie działa w SCE, w której nie powołano organu przedstawicielskiego |
+| średnia | [DU/2006/1043](DU_2006_1043.md) Z1 | Art. 54 i art. 61 ust. 1 posługują się węższym pojęciem członka rodziny niż art. 48 ust. 2, przez co karta stałego pobytu członka rodziny obywatela polskiego wypada poza obowiązek zwrotu i sankcję |
+| średnia | [DU/2006/1043](DU_2006_1043.md) Z2 | Art. 65p pozwala wydalić osobę, która przebywa legalnie na podstawie art. 15 ust. 1, w tym osobę poszukującą pracy |
 | średnia | [DU/2006/709](DU_2006_709.md) Z1 | Uprawnienia żołnierzy w zespołach zadaniowych SKW i SWW opierają się na odesłaniach do przepisów drugiej służby |
 | średnia | [DU/2006/709](DU_2006_709.md) Z3 | Wyjątek od zakazu ujawniania informacji na potrzeby lustracji przysługuje zniesionemu Rzecznikowi Interesu Publicznego |
+| średnia | [DU/2006/708](DU_2006_708.md) Z2 | Po trzech miesiącach od zwolnienia stanowiska Szefa CBA nikt nie ma podstawy do wykonywania jego niedelegowalnych kompetencji |
 | średnia | [DU/2006/651](DU_2006_651.md) Z1 | Kryteria podziału majątku likwidacyjnego w art. 19 ust. 1 i 2 nachodzą na siebie i są ze sobą sprzeczne |
 | średnia | [DU/2006/651](DU_2006_651.md) Z2 | Przepisy o minimalnej liczbie członków nie obejmują czterech założycieli ani składu mieszanego |
 | średnia | [DU/2006/651](DU_2006_651.md) Z3 | Przekroczenie limitu członków spoza art. 4 ust. 1 ma w ustawie dwa różne skutki z różnymi terminami |
@@ -647,6 +660,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2005/1411](DU_2005_1411.md) Z3 | Brak reguły przekazania przechowywanych tkanek i komórek oraz dokumentacji po wygaśnięciu pozwolenia banku albo po zaprzestaniu działalności |
 | średnia | [DU/2005/1399](DU_2005_1399.md) Z2 | Niezłożenie okresowego operatu uzdrowiskowego nie wywołuje żadnego skutku |
 | średnia | [DU/2005/1399](DU_2005_1399.md) Z4 | Przepis chroniący prawa nabyte odsyła do nieistniejącej jednostki „art. 38 ust. 1 pkt 1 lit. b” |
+| średnia | [DU/2005/1398](DU_2005_1398.md) Z1 | Opłata od odwołania od interpretacji indywidualnej GIP koliduje ze zwolnieniem podmiotowym i z art. 35 ust. 1 |
+| średnia | [DU/2005/1398](DU_2005_1398.md) Z2 | Odroczenie terminu zapłaty należności sądowych i cofnięcie ulgi nie mają przesłanek, organu ani trybu |
 | średnia | [DU/2005/1249](DU_2005_1249.md) Z1 | Opłata za niespełnienie obowiązku ubezpieczenia upraw nie ma określonej podstawy wymiaru ani okresu rozliczeniowego |
 | średnia | [DU/2005/1249](DU_2005_1249.md) Z3 | Zwolnienie z opłaty w art. 10c ust. 8 łączy niespójne przesłanki, a przy jednym zakładzie z umową w sprawie dopłat warunek „co najmniej dwóch zakładów” jest niewykonalny |
 | średnia | [DU/2005/1111](DU_2005_1111.md) Z2 | Odesłanie do „przepisów o finansach publicznych” w sprawie zwrotu dofinansowania po osiągnięciu zysku nie ma treści docelowej |

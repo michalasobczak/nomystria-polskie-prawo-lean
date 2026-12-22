@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2007/343",
+ "tytul": "Ustawa z dnia 16 lutego 2007 r. o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym",
+ "raport": "analizy/DU_2007_343.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2007_343.md": "3c19303e1247ebee164c1ed78d9000270aae4b3e8f1036aadeee727f255b4204",
+  "dane/ustawy/2007/2007-0343-o-zapasach-ropy-naftowej-produktow-naftowych-i-gazu-ziemnego-oraz-zasadach-poste.md": "264750451596bf67845f5b5a18cc45397b88178a8a5024df22c155ba08958b1e",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2007_343.json": "7136630484c19bacadb78d619f095c35685f139a05de7bf5cc8a64e8ba496911"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168 art. 7a § 1 (wątpliwości na korzyść strony) i art. 189d pkt 7 (warunki osobiste)",
+   "uzasadnienie": "Usterka jest zasadna. Art. 63 ust. 4b wyznacza maksimum kary jako 300 % „przeciętnego wynagrodzenia tej osoby”, bez okresu, składników i metody liczenia. Spór o miesiąc albo rok zmienia granicę dwunastokrotnie. Art. 7a § 1 KPA i porównanie z art. 56 ust. 5 Prawa energetycznego przemawiają za wynagrodzeniem miesięcznym, ale § 2 dopuszcza wyjątek ze względu na ważny interes publiczny. Nadal nie wiadomo, z jakiego okresu liczyć średnią. Brakuje też reguły dla osoby bez wynagrodzenia, np. przedsiębiorcy będącego osobą fizyczną: maksimum wynosi wtedy zero albo jest nieustalalne. Art. 189d KPA podaje tylko dyrektywy wymiaru. Art. 56 ust. 5a Prawa energetycznego pokazuje, że ustawodawca zna ten problem i umie go rozwiązać. Krąg osób jest wąski, więc waga jest średnia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 7a KPA, który łagodzi spór o okres (miesiąc albo rok), choć nie rozwiązuje sprawy osób bez wynagrodzenia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "z tym że kara ta może być wymierzona w kwocie niewiększej niż 300 % przeciętnego wynagrodzenia tej osoby.",
+     "akt": "DU/2007/343",
+     "jednostka": "art. 63 ust. 4b",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku gdy nie jest możliwe ustalenie miesięcznego wynagrodzenia.",
+     "akt": "DU/1997/348",
+     "jednostka": "art. 56 ust. 5a",
+     "zgodny": true
+    },
+    {
+     "tekst": "wątpliwości te są rozstrzygane na korzyść strony",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 7a § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nieokreślona podstawa wymiaru kary dla osoby kierującej przedsiębiorcą (art. 63 ust. 4b)",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "NIE",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "pokryte_innym_przepisem",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1990/179 art. 6a ust. 1 i 2",
+   "uzasadnienie": "Usterki nie ma. Art. 6a ust. 1 ustawy o Policji wskazuje organ właściwy w postępowaniu administracyjnym, jeżeli ustawy nie stanowią inaczej: komendanta powiatowego (miejskiego), a w Warszawie komendanta rejonowego. Kary z art. 64 ust. 5 wymierza się decyzją, a karanie jest kompetencją przyznaną Policji, więc przepis ma zastosowanie. Art. 6a ust. 2 wskazuje też organy wyższego stopnia, czyli organ odwoławczy. Zwrot „właściwy organ Policji” odsyła do tej reguły. Art. 43 ust. 2 pkt 2 powierza komendantowi wojewódzkiemu tylko kontrolę, a nie karanie, więc nie jest przepisem odmiennym. Rozdzielenie kontroli i karania między dwa szczeble może być niewygodne, ale nie jest luką. Znalezisko przytacza art. 6 ustawy o Policji, a pomija sąsiedni art. 6a.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W postępowaniu administracyjnym, w sprawach związanych z wykonywaniem zadań i kompetencji Policji, jeżeli ustawy nie stanowią inaczej, organem właściwym jest komendant powiatowy (miejski) Policji, a na obszarze m.st. Warszawy – komendant rejonowy Policji.",
+     "akt": "DU/1990/179",
+     "jednostka": "art. 6a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w stosunku do komendanta powiatowego (miejskiego) Policji – komendant wojewódzki Policji;",
+     "akt": "DU/1990/179",
+     "jednostka": "art. 6a ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściwy organ Policji wymierza kary, o których mowa w art. 63 ust. 1 pkt 10, pkt 12 lit. a oraz pkt 13–15, w drodze decyzji.",
+     "akt": "DU/2007/343",
+     "jednostka": "art. 64 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie wskazuje, który organ Policji wymierza kary (art. 64 ust. 1 pkt 4 i ust. 5)",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Błąd jest rzeczywisty, ale drobny. Art. 21b ust. 7 odsyła do ust. 3, który dotyczy paliw z wyłączeniem LPG, a powinien odsyłać do ust. 6. Treść ust. 7 nie pozostawia jednak wątpliwości: odbiorcą oświadczenia jest producent LPG mieszający gaz, a oświadczenie podaje ilość sprzedanego LPG. Dosłowne odczytanie czyniłoby przepis pustym, więc wykładnia daje jeden rozsądny wynik. Prawo do pomniejszenia podstawy opłaty wynika wprost z ust. 6, który nie uzależnia go od posiadania oświadczenia. Odmowa kontrahenta nie odbiera więc tego prawa, najwyżej utrudnia dowód. Realnej straty nie widać. Wystarczy zamienić „ust. 3” na „ust. 6” przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie potwierdziła błąd, ale uznała go za istotny, choć sama przyznała, że wykładnia go koryguje, i pominęła, że prawo do pomniejszenia wynika wprost z ust. 6.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 3, poprzedni producent lub handlowiec przekazuje producentowi gazu płynnego (LPG), przetwarzającemu go przez procesy mieszania oświadczenie o obliczeniu i zapłacie opłaty zapasowej",
+     "akt": "DU/2007/343",
+     "jednostka": "art. 21b ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "oblicza opłatę zapasową, przyjmując za podstawę jej obliczenia różnicę pomiędzy ilością produktu końcowego i tą ilością gazu płynnego (LPG), która stanowiła podstawę obliczenia i zapłaty opłaty zapasowej przez poprzedniego producenta lub handlowca.",
+     "akt": "DU/2007/343",
+     "jednostka": "art. 21b ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "ilość sprzedanego gazu płynnego (LPG) stanowiącą podstawę obliczenia i zapłaty opłaty zapasowej;",
+     "akt": "DU/2007/343",
+     "jednostka": "art. 21b ust. 7 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Błędne odesłanie: obowiązek wydania oświadczenia przy LPG odsyła do przypadku paliw z wyłączeniem LPG (art. 21b ust. 7)",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.542,
+ "proby": 1
+}
