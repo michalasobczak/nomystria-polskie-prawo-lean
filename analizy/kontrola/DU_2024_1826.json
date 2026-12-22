@@ -1,0 +1,70 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2024/1826",
+ "tytul": "Ustawa z dnia 27 listopada 2024 r. o finansowaniu działań zmierzających do zwiększenia zdolności produkcji amunicji",
+ "raport": "analizy/DU_2024_1826.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2024_1826.md": "6aa1a4f086745499ac0541515cf94c82fbdfdfa8888e6e491baf0b04dd0a22b7",
+  "dane/ustawy/2024/2024-1826-o-finansowaniu-dzialan-zmierzajacych-do-zwiekszenia-zdolnosci-produkcji-amunicji.md": "e6999711fb68f6ceee7e35c35c14ccb3bab1bc84ee6c95a61dc8f25218b6d7ce",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2024_1826.json": "02e0de07471491e67d2f98a0d329f9c56e5c5de7a1cf2781a9930bd1377e8016"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest częściowo zasadna. Art. 5 ust. 5 DU/2024/1826 faktycznie nie określa terminu zwrotu ani terminu wskazania rachunku, a przesłanka „niepodjęcia czynności” z ust. 2 przy wykładni językowej nie obejmuje częściowego zbycia papierów — pozostałe obligacje (wykup 2029 i 2033) zostałyby w Funduszu bez podstawy do rozporządzania po 31 grudnia 2026 r. i bez podstawy do zwrotu. Zarzut braku adresata słabiej się broni: dysponenta Funduszu wskazuje art. 33a ust. 2 ustawy o zasadach zarządzania mieniem państwowym (DU/2016/2259), a fundusz nie ma osobowości prawnej (art. 29 ust. 2 ufp, DU/2009/1240), więc adresatem jest dysponent. Żaden przepis w korpusie nie uzupełnia jednak terminów ani reguły częściowego zbycia — analogiczny przepis ustawy o pomocy obywatelom Ukrainy ma tę samą lukę. Przy papierach o wartości setek milionów zł realny jest spór, czy zostają w Funduszu do 2033 r., czy wracają do budżetu; warto to rozstrzygnąć ustawą.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku niepodjęcia czynności, o których mowa w ust. 2, skarbowe papiery wartościowe, o których mowa w art. 4 ust. 1, podlegają zwrotowi na rachunek wskazany przez ministra właściwego do spraw budżetu.",
+     "akt": "DU/2024/1826",
+     "jednostka": "art. 5 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw aktywów państwowych, za zgodą ministra właściwego do spraw finansów publicznych, może podejmować czynności w zakresie rozporządzania skarbowymi papierami wartościowymi, o których mowa w art. 4 ust. 1, pozostającymi w dyspozycji Funduszu, do dnia 31 grudnia 2026 r.",
+     "akt": "DU/2024/1826",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W latach 2024–2026 źródłem przychodu Funduszu są również skarbowe papiery wartościowe, o których mowa w art. 4 ust. 1, uzyskane od nich odsetki, a także wpływy pochodzące z rozporządzania tymi papierami wartościowymi.",
+     "akt": "DU/2024/1826",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dysponentem Funduszu jest minister właściwy do spraw aktywów państwowych.",
+     "akt": "DU/2016/2259",
+     "jednostka": "art. 33a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Państwowy fundusz celowy nie posiada osobowości prawnej.",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 29 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwrot niewykorzystanych skarbowych papierów wartościowych nie ma adresata, terminu ani reguły dla zbycia częściowego",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.2,
+ "koszt_usd": null,
+ "proby": 1
+}

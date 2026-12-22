@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 899. Ocenione problemy: 2866.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2766.
+- Ustawy z wynikiem: 909. Ocenione problemy: 2878.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2777.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1466 | 51% |
-| drobna | 1272 | 44% |
+| rozpatrzyć | 1467 | 51% |
+| drobna | 1283 | 45% |
 | sprawdzić poza korpusem | 58 | 2% |
 | odrzucić | 70 | 2% |
 
@@ -16,16 +16,16 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 501 | 1723 | 802 (47%) | 854 (50%) | 29 (2%) | 38 (2%) |
+| Claude Opus 5.6 | 505 | 1729 | 802 (46%) | 860 (50%) | 29 (2%) | 38 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 381 | 1075 | 621 (58%) | 403 (37%) | 25 (2%) | 26 (2%) |
+| Mistral Large 4 | 387 | 1081 | 622 (58%) | 408 (38%) | 25 (2%) | 26 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1465 |
-| mala waga | 1087 |
+| realny skutek | 1466 |
+| mala waga | 1098 |
 | rozwiazuje wykladnia | 186 |
 | zalezy od innego aktu | 58 |
 | pokryte innym przepisem | 38 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1488 |
-| powierzchowna | 1036 |
-| nietrafna | 342 |
+| trafna | 1493 |
+| powierzchowna | 1040 |
+| nietrafna | 345 |
 
-## Problemy do rozpatrzenia (1466)
+## Problemy do rozpatrzenia (1467)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -172,6 +172,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2024/1907](DU_2024_1907.md) Z2 | Brak metody ustalenia dochodu z działalności rolniczej przy świadczeniu dla personelu obrony cywilnej |
 | średnia | [DU/2024/1907](DU_2024_1907.md) Z3 | Żądanie wojewody wobec nadawców i operatorów nie może samodzielnie określić obszaru, odbiorców ani okresu komunikatu |
 | średnia | [DU/2024/1907](DU_2024_1907.md) Z4 | Ustawa nie wskazuje organu, który powołuje do służby osoby z przydziałem mobilizacyjnym, a od tego organu zależy zwolnienie ze służby |
+| średnia | [DU/2024/1826](DU_2024_1826.md) Z1 | Zwrot niewykorzystanych skarbowych papierów wartościowych nie ma adresata, terminu ani reguły dla zbycia częściowego |
 | średnia | [DU/2024/1823](DU_2024_1823.md) Z1 | Katalog zadań przejętych przez PARP i objętych 10-letnim limitem wydatków jest określony wyłącznie przez uchyloną ustawę |
 | średnia | [DU/2024/1688](DU_2024_1688.md) Z3 | Organ z zablokowanym dostępem do KSI EES nie może wykonywać ustawowych obowiązków wprowadzania i usuwania danych |
 | średnia | [DU/2024/1685](DU_2024_1685.md) Z1 | Zwolnienie z obowiązku złożenia informacji w Polsce nie obejmuje wprost złożenia jej w innym państwie członkowskim UE |

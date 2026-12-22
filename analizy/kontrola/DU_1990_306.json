@@ -1,0 +1,70 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1990/306",
+ "tytul": "Ustawa z dnia 13 lipca 1990 r. o powołaniu sądów apelacyjnych oraz o zmianie ustawy - Prawo o ustroju sądów powszechnych, Kodeks postępowania cywilnego, Kodeks postępowania karnego, o Sądzie Najwyższym, o Naczelnym Sądzie Administracyjnym i o Krajowej Radzie Sądownictwa.",
+ "raport": "analizy/DU_1990_306.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1990_306.md": "8d056754423cc7965db07ef8e855cd6b11300248f56de2749ba1eb8c07d9bad6",
+  "dane/ustawy/1990/1990-0306-o-powolaniu-sadow-apelacyjnych-oraz-o-zmianie-ustawy-prawo-o-ustroju-sadow-powsz.md": "81206b5b9fe2af8a410f5e91da6e3ef609111959ff13f04eb9e8277c01495ed2",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1990_306.json": "3bd5b5593bc8e265ffe7efe5e64daa987584b3d90b2543d2a77a830fdf829d28"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1964/296 art. 367 § 2; DU/1997/555 art. 26; DU/2001/1148 art. 15 § 1",
+   "uzasadnienie": "Usterka jest prawdziwa, ale tylko redakcyjna. Art. 1 ust. 2 nadal mówi o „sądach wojewódzkich”, choć art. 1 § 1 Prawa o ustroju sądów powszechnych zna tylko sądy rejonowe, okręgowe i apelacyjne. Nikt jednak nic przez to nie traci. Właściwość sądu apelacyjnego jako sądu odwoławczego wynika wprost z art. 367 § 2 KPC, art. 26 KPK i art. 15 § 1 KPSW. Są to przepisy szczególne i mówią już o sądzie okręgowym. Druga część art. 1 ust. 2 („inne sprawy przekazane przez ustawę”) sama odsyła do innych ustaw. Opisany w znalezisku spór o właściwość jest więc teoretyczny. Kodeksy usuwają skutek praktyczny, ale nie usuwają przestarzałej nazwy z obowiązującego tekstu. Wystarczy uchylić ten przepis przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Wynik i niska waga są trafne, ale kontrola przyjmuje za pewną treść ustawy z 18 grudnia 1998 r., której nie ma w dane/, choć do oceny wystarczają obowiązujące przepisy kodeksów.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do sądów apelacyjnych należy rozpoznawanie środków odwoławczych od orzeczeń sądów wojewódzkich, wydanych w pierwszej instancji oraz inne sprawy przekazane przez ustawę.",
+     "akt": "DU/1990/306",
+     "jednostka": "art. 1 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sądami powszechnymi są sądy rejonowe, sądy okręgowe oraz sądy apelacyjne.",
+     "akt": "DU/2001/1070",
+     "jednostka": "art. 1 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Apelację od wyroku sądu rejonowego rozpoznaje sąd okręgowy, a od wyroku sądu okręgowego jako pierwszej instancji – sąd apelacyjny.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 367 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd apelacyjny rozpoznaje środki odwoławcze od orzeczeń i zarządzeń wydanych w pierwszej instancji w sądzie okręgowym oraz inne sprawy przekazane mu przez ustawę.",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 26",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd apelacyjny rozpoznaje środki odwoławcze od orzeczeń i zarządzeń wydawanych w pierwszej instancji przez sąd okręgowy oraz inne sprawy przekazane mu przez ustawę.",
+     "akt": "DU/2001/1148",
+     "jednostka": "art. 15 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązujący przepis określa właściwość sądów apelacyjnych przez odwołanie do nieistniejących „sądów wojewódzkich”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.3,
+ "koszt_usd": 0.22,
+ "proby": 1
+}

@@ -1,0 +1,76 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1938/242",
+ "tytul": "Ustawa z dnia 9 kwietnia 1938 r. o nadaniu Katolickiemu Uniwersytetowi Lubelskiemu pełnych praw państwowych szkół akademickich.",
+ "raport": "analizy/DU_1938_242.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1938_242.md": "854bf3a71c268cf36f0abe9f480aa57572fbb66d93a2ec66169c8e844b901153",
+  "dane/ustawy/1938/1938-0242-o-nadaniu-katolickiemu-uniwersytetowi-lubelskiemu-pelnych-praw-panstwowych-szkol.md": "5dbcb3bee1344236a56dd7f913cd21baf8df13ae58a663d41661b8c884a70850",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1938_242.json": "e7bde5dea7cbeb7154daddafffa74b684653209a0bc5cae97ca0d56504283923"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2018/1668, art. 8 ust. 1 (KUL objęty przepisami PSWN); DU/1991/259, art. 1 (finansowanie); DU/1989/154, art. 9 ust. 1 pkt 1 (osobowość prawna)",
+   "uzasadnienie": "Wada formalna wynika z tekstu: ustawa z 1938 r. (DU/1938/242) w art. 1 nadaje KUL „pełne prawa państwowych szkół akademickich” — kategorię z uchylonego prawa, a w art. 2 powierza wykonanie nieistniejącemu Ministrowi Wyznań Religijnych i Oświecenia Publicznego. Jednak jej treść normatywna jest dziś w pełni zastąpiona: art. 8 ust. 1 PSWN wprost obejmuje KUL przepisami ustawy (w tym art. 14 ust. 1 definiującym uczelnię akademicką przez kategorię naukową), finansowanie reguluje ustawa z 1991 r., osobowość prawną art. 9 ust. 1 pkt 1 ustawy z 1989 r. Ustawa z 1938 r. to akt konstytutywny jednorazowy; ewentualny spór z art. 14 PSWN rozstrzyga lex posterior i przepis szczególny wymieniający KUL z nazwy. Nikt realnie nie traci prawa, pieniędzy ani terminu, więc waga niska — uchylenie aktu obsoledu warto dokonać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "belskiemu nadaje się pełne prawa państwowych",
+     "akt": "DU/1938/242",
+     "jednostka": "art. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "szkół akademickich.",
+     "akt": "DU/1938/242",
+     "jednostka": "art. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ministrowi Wyznań Religijnych i Oświe",
+     "akt": "DU/1938/242",
+     "jednostka": "art. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisów działów II–IV, art. 180, działu VI rozdziału 1 oraz działów VII–IX i XII–XIV nie stosuje się do uczelni i wyższych seminariów duchownych prowadzonych przez kościoły i inne związki wyznaniowe, z wyjątkiem Katolickiego Uniwersytetu Lubelskiego Jana Pawła II, chyba że ustawa lub umowa między Radą Ministrów a władzami kościoła albo innego związku wyznaniowego stanowią inaczej.",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uczelnia jest uczelnią akademicką, jeżeli prowadzi działalność naukową i posiada kategorię naukową A+, A albo B+ w co najmniej 1 dyscyplinie naukowej albo artystycznej.",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Katolicki Uniwersytet Lubelski otrzymuje dotacje i inne środki z budżetu państwa na zasadach określonych dla uczelni publicznych.",
+     "akt": "DU/1991/259",
+     "jednostka": "art. 1",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Ustawa nadaje status w kategorii prawnej, która już nie istnieje, i wskazuje nieistniejącego ministra. Nie da się jej zastosować bez odtwarzania prawa z 1933 r.",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": null,
+ "proby": 1
+}

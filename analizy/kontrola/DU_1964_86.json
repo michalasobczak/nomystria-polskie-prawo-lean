@@ -1,0 +1,76 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1964/86",
+ "tytul": "Ustawa z dnia 22 kwietnia 1964 r. w sprawie wstrzymania biegu przedawnienia w stosunku do sprawców najcięższych zbrodni hitlerowskich popełnionych w okresie drugiej wojny światowej.",
+ "raport": "analizy/DU_1964_86.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1964_86.md": "c4cc7c4df0f65019f0bd8a69de8165e260deae5c09651c685a062d0b5f03f7a5",
+  "dane/ustawy/1964/1964-0086-w-sprawie-wstrzymania-biegu-przedawnienia-w-stosunku-do-sprawcow-najciezszych-zb.md": "57f9cf5e49d9083a168a96ee78a49d163c6505bea0bf09f636c980900c81bc37",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1964_86.json": "563472eb125f28cd04164929f8e6015aa24aaa2f826abb0577b2ca44f95ce64e"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "Konstytucja RP art. 43; ustawa o IPN (DU/1998/1016) art. 4 ust. 1 pkt 1",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 1 ustawy z 1964 r. rzeczywiście zawiera przestarzałe odesłanie „(art. 86 i 87 kk)” do uchylonego kodeksu karnego z 1932 r., a art. 12 § 1 PWKK 1997 literalnie obejmuje tylko odesłania do kodeksu z 1969 r. (art. 2 pkt 1), więc żaden przepis w korpusie nie aktualizuje tego odesłania. Nawias ma jednak charakter wyłącznie informacyjny: norma „przedawnienie nie biegnie” jest samodzielna, a jej efekt materialny w pełni pokrywają art. 43 Konstytucji i art. 4 ust. 1 ustawy o IPN (zbrodnie wojenne i przeciwko ludzkości nie podlegają przedawnieniu). Brak realnego skutku dla adresatów — wada redakcyjna do poprawy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nienie(art. 86 f 87-,~kk) ' nie , bIe;gnie/ jeieU",
+     "akt": "DU/1964/86",
+     "jednostka": "art. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) ustawę z dnia 22 kwietnia 1964 r. w sprawie wstrzymania biegu przedawnienia w stosunku do sprawców najcięższych zbrodni hitlerowskich, popełnionych w okresie drugiej wojny światowej (Dz. U. Nr 15, poz. 86),",
+     "akt": "DU/1997/554",
+     "jednostka": "art. 4 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 12. § 1. Jeżeli obowiązujące przepisy powołują się na uchylone przepisy Kodeksu karnego, o którym mowa w art. 2 pkt 1, lub na uchylone przepisy ustawy szczególnej, stosuje się odpowiednio przepisy Kodeksu karnego.",
+     "akt": "DU/1997/554",
+     "jednostka": "art. 12 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 43. Zbrodnie wojenne i zbrodnie przeciwko ludzkości nie podlegają przedawnieniu.",
+     "akt": "Konstytucja RP",
+     "jednostka": "art. 43",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) stanowiące według prawa międzynarodowego zbrodnie przeciwko pokojowi, ludzkości lub zbrodnie wojenne, o których mowa w art. 1 pkt 1 lit. a, oraz",
+     "akt": "DU/1998/1016",
+     "jednostka": "art. 4 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "– nie ulegają przedawnieniu.",
+     "akt": "DU/1998/1016",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 1 odsyła do przepisów o przedawnieniu z uchylonego Kodeksu karnego z 1932 r.",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.4,
+ "koszt_usd": null,
+ "proby": 1
+}
