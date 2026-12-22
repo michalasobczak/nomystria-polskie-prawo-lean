@@ -1,0 +1,233 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/2280",
+ "tytul": "Ustawa z dnia 15 września 2022 r. o medycynie laboratoryjnej",
+ "raport": "analizy/DU_2022_2280.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_2280.md": "91e9c3ae24f9a771f933473c3867254c37c76e5e188943311d3b2f0176346927",
+  "dane/ustawy/2022/2022-2280-o-medycynie-laboratoryjnej.md": "db017cf99b498bdaafb341e56c202c089551c3b460711fdd516b1702b43b92d5",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_2280.json": "a280230ad44d1ae0e54dd7201763935e921178032c5cddd680140ad090436fb5"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Błąd odesłania jest prawdziwy, ale skutek znikomy. Art. 69 ust. 1 pkt 2 wskazuje art. 11 ust. 1 pkt 1–6, choć ścieżek kwalifikacji jest osiem. O tym, kto może być diagnostą, rozstrzyga jednak art. 11 ust. 1, a pkt 7 i 8 wprost obejmują pominięte osoby. Art. 69 określa tylko dokumenty do wniosku i nie zawiera podstawy do odmowy osobie, która spełnia art. 11. Osoba z pkt 8 składa dyplomy, a kwalifikacje z pkt 7 uznaje sama Krajowa Rada (art. 76 pkt 6). Rozsądny wynik wykładni jest jeden: dokument dotyczy ścieżki, na którą powołuje się wnioskodawca. Błędną odmowę można zaskarżyć (art. 20). Odesłanie warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi błąd odesłania, ale zawyża jego wagę i niesłusznie nazywa wykładnią contra legem przyjęcie dyplomu osoby, którą art. 11 ust. 1 pkt 8 wprost obejmuje.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dokument stwierdzający spełnienie jednego z wymagań, o których mowa w art. 11 ust. 1 pkt 1–6;",
+     "akt": "DU/2022/2280",
+     "jednostka": "art. 69 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "uzyskała w Rzeczypospolitej Polskiej tytuł zawodowy licencjata na kierunku analityka medyczna, a następnie ukończyła studia drugiego stopnia i uzyskała tytuł zawodowy magistra na kierunku analityka medyczna;",
+     "akt": "DU/2022/2280",
+     "jednostka": "art. 11 ust. 1 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "uznawanie kwalifikacji diagnosty laboratoryjnego uzyskanych w innych państwach członkowskich oraz osoby, o której mowa w art. 11 ust. 1 pkt 7",
+     "akt": "DU/2022/2280",
+     "jednostka": "art. 76 pkt 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Lista dokumentów do przyznania prawa wykonywania zawodu pomija dwie ustawowe ścieżki kwalifikacji",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2022/2280 art. 11 ust. 3 (inny dokument potwierdzający znajomość języka) i ust. 4",
+   "uzasadnienie": "Wada jest zasadna, bo odesłanie prowadzi do niewłaściwej grupy studiów. Art. 11 ust. 3 uznaje znajomość polskiego po studiach z art. 5 ust. 1 pkt 3, czyli biologii, mikrobiologii i biotechnologii. Pomija analitykę medyczną i medycynę laboratoryjną, podstawową drogę do zawodu. Cudzoziemiec po polskojęzycznej analityce, bez polskiej matury, musi więc przedstawić „inny dokument”, który ocenia Krajowa Rada (art. 11 ust. 4). Dyplom powinien wystarczyć, ale ustawa tego nie gwarantuje, a ryzykiem jest płatny egzamin (ust. 5). Absolwent biologii tej oceny unika. Grupa jest niewielka, lecz sytuacja przewidywalna. Znalezisko przesadza tylko w jednym: biologia i biotechnologia także mogą prowadzić do zawodu po dodatkowym kształceniu (art. 11 ust. 1 pkt 3 i 4).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "ukończyła studia, o których mowa w art. 5 ust. 1 pkt 3, w języku polskim",
+     "akt": "DU/2022/2280",
+     "jednostka": "art. 11 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "biologii, biologii medycznej, mikrobiologii lub mikrobiologii medycznej i uzyskała tytuł zawodowy magistra lub",
+     "akt": "DU/2022/2280",
+     "jednostka": "art. 5 ust. 1 pkt 3 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Krajowa Rada dokonuje oceny dokumentów potwierdzających znajomość języka polskiego",
+     "akt": "DU/2022/2280",
+     "jednostka": "art. 11 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Domniemanie znajomości języka polskiego odsyła do studiów, które nie dają kwalifikacji diagnosty",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest zasadna. Art. 60 ust. 6 liczy 7 dni od zamieszczenia w SMK „komunikatu o unieważnieniu”. Według ust. 5 komunikat trafia jednak na stronę CEM, a w SMK przekazuje się rozstrzygnięcie tylko diagnoście, którego egzamin unieważniono. Zdający, któremu odmówiono unieważnienia, dostaje pismo (ust. 4), więc opisane zdarzenie u niego nie następuje. Nie wiadomo, czy termin biegnie od pisma, czy wcale. Kodeks postępowania administracyjnego nie pomaga: ust. 8 zostawia sposób obliczania terminów, ale nie przepisy o przywróceniu terminu. Przy tak krótkim terminie zdający może stracić odwołanie w sprawie egzaminu specjalizacyjnego. W propozycji trzeba poprawić końcówkę: liczenie terminu od wcześniejszego z dwóch zdarzeń jest niekorzystne dla odwołującego się.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w terminie 7 dni od dnia zamieszczenia komunikatu o unieważnieniu w SMK może złożyć na piśmie albo za pośrednictwem e-PUAP odwołanie do ministra właściwego do spraw zdrowia.",
+     "akt": "DU/2022/2280",
+     "jednostka": "art. 60 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "dyrektor CEM zawiadamia na piśmie osobę, która złożyła wniosek, o którym mowa w ust. 1.",
+     "akt": "DU/2022/2280",
+     "jednostka": "art. 60 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "dyrektor CEM ogłasza na stronie internetowej CEM, a diagnoście laboratoryjnemu, którego egzamin został unieważniony, przekazuje rozstrzygnięcie w SMK.",
+     "akt": "DU/2022/2280",
+     "jednostka": "art. 60 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na odwołanie od rozstrzygnięcia w sprawie unieważnienia PESDL biegnie od zdarzenia, które dla części uprawnionych nie następuje",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2002/1270 art. 3 § 2 pkt 4 i art. 53 § 2",
+   "uzasadnienie": "Zarzut broni się co do zawieszenia za składki. Art. 88 pkt 12 pozwala Krajowej Radzie zawiesić prawo wykonywania zawodu, ale art. 20 nie obejmuje tej uchwały wnioskiem o ponowne rozpoznanie, stosowaniem KPA ani skargą. Skutek jest dotkliwy: zakaz pracy w zawodzie (art. 137 ust. 1). Diagnosta, który kwestionuje dług lub wezwanie, nie ma określonego trybu. Skargę można opierać na art. 3 § 2 pkt 4 PPSA, więc droga sądowa nie jest zamknięta. Pominięcie w art. 20 rodzi jednak spór o jej dopuszczalność i nie zapewnia uzasadnienia ani ponownego rozpoznania. Słabszy jest zarzut co do art. 19 ust. 5: odmowę uchylenia zawieszenia można uznać za uchwałę „w sprawach” z art. 19 ust. 3 i 4.",
+   "uwaga_do_kontroli": "Kontrola traktuje obie uchwały jednakowo i pomija, że zwrot „w sprawach” w art. 20 ust. 1 pozwala objąć odmowę uchylenia zawieszenia z art. 19 ust. 5.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Od uchwał w sprawach, o których mowa w art. 19 ust. 3 i 4, art. 69 ust. 2 i art. 74 ust. 1, przysługuje osobie, której uchwała dotyczy, wniosek o ponowne rozpoznanie sprawy przez Krajową Radę.",
+     "akt": "DU/2022/2280",
+     "jednostka": "art. 20 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zawieszanie prawa wykonywania zawodu diagnosty laboratoryjnego, do czasu uiszczenia należności z tytułu składek członkowskich",
+     "akt": "DU/2022/2280",
+     "jednostka": "art. 88 pkt 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "akty lub czynności z zakresu administracji publicznej dotyczące uprawnień lub obowiązków wynikających z przepisów prawa",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Część uchwał Krajowej Rady o zawieszeniu prawa wykonywania zawodu nie ma określonego trybu ani środka zaskarżenia",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest częściowo słuszny, ale mało istotny. Art. 82 ust. 2 i art. 81 ust. 4 dotyczą tylko uchwał Krajowej Rady, a minister może skarżyć uchwały każdego organu samorządu. Brakuje więc obowiązku przekazania mu uchwał Krajowego Zjazdu. Nie odbiera mu to jednak skargi: termin liczy się od doręczenia, więc bez doręczenia nie upływa. Zostaje niepewność, jak długo uchwałę można podważyć. Zbieg skargi strony do sądu administracyjnego i skargi ministra do Sądu Najwyższego jest możliwy, ale wymaga równoczesnego zaskarżenia tej samej uchwały indywidualnej przez dwa różne podmioty. To przypadek w dużej mierze teoretyczny. Strona zachowuje własny środek z art. 20 ust. 2. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola poprawnie odczytuje przepisy, ale uznaje sprawę za istotną, nie wskazując, kto realnie traci, i pomija, że bez doręczenia termin ministra nie upływa.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw zdrowia może zaskarżyć do Sądu Najwyższego sprzeczną z prawem uchwałę organu samorządu w terminie 3 miesięcy od dnia doręczenia tej uchwały.",
+     "akt": "DU/2022/2280",
+     "jednostka": "art. 82 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "ma prawo zwrócić się do Krajowej Rady o przekazanie podjętej przez ten organ uchwały.",
+     "akt": "DU/2022/2280",
+     "jednostka": "art. 82 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Krajowa Rada przesyła ministrowi właściwemu do spraw zdrowia uchwały Krajowej Rady w terminie nie dłuższym niż 30 dni od dnia ich podjęcia.",
+     "akt": "DU/2022/2280",
+     "jednostka": "art. 81 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nadzór ministra nad uchwałami samorządu dubluje skargę do WSA i ma termin liczony od doręczenia, którego ustawa nie przewiduje",
+   "waga_s003": "średnia"
+  },
+  "Z6": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale wyłącznie redakcyjna. W art. 105 ust. 5, art. 128 ust. 3, art. 134 ust. 1 pkt 2, art. 137 ust. 3 i art. 141 zostały dawne nazwy: postępowanie, sąd i odpowiedzialność „dyscyplinarna” oraz „lista diagnostów”. Znaczenie wynika jednak z kontekstu. Art. 162 ust. 2 przekształca Sąd Dyscyplinarny w Sąd Diagnostów Laboratoryjnych, a art. 160 ust. 1 listę diagnostów w rejestr. Art. 141 obok kosztów wymienia karę pieniężną z art. 124 ust. 3 pkt 3, więc dotyczy odpowiedzialności zawodowej. Nikt nie traci prawa ani pieniędzy. Nazwy wystarczy ujednolicić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Nieopłacone w terminie koszty postępowania w przedmiocie odpowiedzialności dyscyplinarnej oraz kara pieniężna, o której mowa w art. 124 ust. 3 pkt 3, podlegają egzekucji",
+     "akt": "DU/2022/2280",
+     "jednostka": "art. 141",
+     "zgodny": true
+    },
+    {
+     "tekst": "staje się Sądem Diagnostów Laboratoryjnych, o którym mowa w art. 77 ust. 1 pkt 4",
+     "akt": "DU/2022/2280",
+     "jednostka": "art. 162 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "staje się z dniem wejścia w życie niniejszej ustawy rejestrem diagnostów laboratoryjnych",
+     "akt": "DU/2022/2280",
+     "jednostka": "art. 160 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Terminologia z uchylonej ustawy w rozdziale o odpowiedzialności zawodowej i w art. 137",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 0.989,
+ "proby": 1
+}

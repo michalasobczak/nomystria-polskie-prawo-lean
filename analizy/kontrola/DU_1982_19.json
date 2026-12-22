@@ -1,0 +1,204 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1982/19",
+ "tytul": "Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.",
+ "raport": "analizy/DU_1982_19.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1982_19.md": "b78d97eb99e2e5a813d699ba4cb7bb6294d2bacbb766d5a3a1d53495d515b040",
+  "dane/ustawy/1982/1982-0019-karta-nauczyciela.md": "52749378813112ca705cc71460b50d9f0849f2b6a7281190a54be573e198f2e2",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1982_19.json": "5fc35dcf36aa2a4fa26609a74df331a53b324c47d0ebfe36be74f72005bd27c2"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna co do spraw zakończonych przed wszczęciem postępowania dyscyplinarnego. Zawiesić można jeszcze przed wnioskiem o wszczęcie (art. 85t ust. 1). Gdy zarzut się nie potwierdzi, rzecznik umarza postępowanie wyjaśniające (art. 85 ust. 4 pkt 1) albo komisja odmawia wszczęcia (art. 85b ust. 1 pkt 2 lit. a). Art. 85u ust. 4 mówi tylko o zakończeniu postępowania karnego lub dyscyplinarnego. Nauczyciel oczyszczony najwcześniej ma więc słabszą podstawę zwrotu niż uniewinniony. Kodeks pracy nie pomaga: art. 80 wymaga wyraźnego przepisu dającego wynagrodzenie za czas niewykonywania pracy. Analogia jest rozsądna, ale wymaga sporu. Słabsza jest część zarzutu o postępowaniu karnym i orzeczeniu dyscyplinarnym: uniewinnienie jest objęte wprost, a umorzenie karne z braku dowodów da się podciągnąć wykładnią.",
+   "uwaga_do_kontroli": "Wynik dobry, ale kontrola uznała wadę za pełną, choć uniewinnienie jest objęte wprost, a umorzenie karne da się objąć wykładnią; rzeczywista luka dotyczy etapu przed wszczęciem postępowania dyscyplinarnego.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli postępowanie karne lub postępowanie dyscyplinarne zakończy się umorzeniem z braku dowodów winy albo wydaniem wyroku lub orzeczenia uniewinniającego",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 85u ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach niecierpiących zwłoki nauczyciel i nauczyciel pełniący funkcję dyrektora szkoły mogą być zawieszeni przed złożeniem wniosku o wszczęcie postępowania dyscyplinarnego.",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 85t ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Za czas niewykonywania pracy pracownik zachowuje prawo do wynagrodzenia tylko wówczas, gdy przepisy prawa pracy tak stanowią.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 80",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwrot zatrzymanego wynagrodzenia zależy od rozstrzygnięcia, którego procedura nie przewiduje",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1982/19 art. 85w ust. 1 i 5",
+   "uzasadnienie": "Zasadna co do braku obowiązku zawiadomienia i trybu zmiany wpisu. Sąd apelacyjny stosuje przepisy o apelacji (art. 85m ust. 2), więc z zasady zmienia orzeczenie (art. 386 § 1 KPC). Art. 85z ust. 3 pkt 1 każe zawiadomić rejestr tylko o uchyleniu. Wpis powstaje już po orzeczeniu komisji odwoławczej, bo jest ono prawomocne z chwilą ogłoszenia (art. 85l ust. 4), więc późniejsza zmiana przez sąd to zwykła sytuacja. Częściowo pomaga art. 85w: rejestr obejmuje tylko ukaranych karami z pkt 3 i 4, a ust. 5 dopuszcza zmianę danych. Nie wskazuje jednak, kto ma zawiadomić ministra. Nieaktualny wpis o wydaleniu z zawodu może zablokować zatrudnienie. Spraw będzie niewiele, ale skutek dla nauczyciela jest dotkliwy.",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 85w ust. 1 i 5, które ograniczają treść rejestru i dopuszczają zmianę danych, a powołała RODO, którego nie ma w dane/.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "o uchyleniu prawomocnego orzeczenia odwoławczej komisji dyscyplinarnej przez sąd apelacyjny",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 85z ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do rozpatrzenia odwołania, o którym mowa w ust. 1, stosuje się przepisy Kodeksu postępowania cywilnego o apelacji.",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 85m ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie uwzględnienia apelacji sąd drugiej instancji zmienia zaskarżony wyrok i orzeka co do istoty sprawy.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 386 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wprowadzania danych do rejestru, dokonywania zmian danych w rejestrze oraz usuwania danych z rejestru są uprawnione wyłącznie osoby upoważnione przez ministra właściwego do spraw oświaty i wychowania.",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 85w ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Rejestr orzeczeń dyscyplinarnych nie przewiduje aktualizacji po zmianie orzeczenia przez sąd apelacyjny",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 23 ust. 2 pkt 5 liczy trzy miesiące „od otrzymania” negatywnej oceny i nie mówi, czy musi być ostateczna. Sąsiedni pkt 3 wymaga orzeczenia „ostatecznego”. Za wymogiem ostateczności przemawia ust. 1 pkt 5, który odsyła do całego trybu z art. 6a, ale przeciw niemu świadczy różnica słów. W zwykłej sprawie odwołanie rozpatruje się w 30 dni, czyli przed końcem wypowiedzenia. Problem powstaje, gdy organ się spóźni albo uchyli ocenę i przekaże sprawę do ponownego ustalenia (art. 6a ust. 10a pkt 3 i ust. 10d). Data ustania zatrudnienia jest wtedy sporna, a ochrona przedemerytalna nie działa (art. 28b pkt 2). Sąd pracy naprawia skutek dopiero po fakcie. Określenie rozwiązania jako następującego „z mocy prawa” jest dyskusyjne, ale nie zmienia wyniku.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "z końcem tego miesiąca, w którym upływa trzymiesięczne wypowiedzenie, licząc od otrzymania przez nauczyciela negatywnej oceny pracy;",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 23 ust. 2 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "z końcem miesiąca, w którym dyrektor szkoły otrzymał ostateczne orzeczenie lekarskie o niezdolności nauczyciela do wykonywania dotychczasowej pracy;",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 23 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "oraz przekazuje sprawę do ponownego ustalenia oceny pracy, jeżeli ocena pracy została dokonana z naruszeniem prawa.",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 6a ust. 10a pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Rozwiązanie stosunku pracy z powodu negatywnej oceny liczy się od oceny nieostatecznej",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 9fa ust. 11 i 13 regulują zajęcia pod koniec dodatkowego przygotowania i odsyłają tylko do ust. 6–9. Nie mówią, co dalej po kolejnej negatywnej opinii. Pouczenie z ust. 9 pkt 9 ma wskazać, „czy” służy wniosek z ust. 10, ale ustawa nie daje na to odpowiedzi. Można bronić powtarzania cyklu z ust. 11 albo jego jednorazowości. Limit 6 lat z art. 27 ust. 4 kończy umowę na czas nieokreślony, ale nie zamyka drogi awansu, bo art. 10 ust. 3b pozwala dalej zatrudniać na roczne umowy. Bez pozytywnej opinii nie ma stopnia nauczyciela mianowanego. Dyrektor nie wie więc, czy wyznaczyć kolejne przygotowanie, a nauczyciel, czy może jeszcze awansować. Przypadki będą nieliczne, ale przewidywalne.",
+   "uwaga_do_kontroli": "Kontrola nie rozważyła art. 9fa ust. 9 pkt 9 ani tego, czy limit 6 lat z art. 27 ust. 4 jest celowym zamknięciem ścieżki awansu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W ostatnim roku odbywania dodatkowego przygotowania do zawodu nauczyciela nauczyciel, który w tym okresie uzyskał co najmniej dobrą ocenę pracy, ponownie przeprowadza zajęcia, w wymiarze 1 godziny, w obecności komisji powołanej przez dyrektora szkoły. Przepisy ust. 6–9 i art. 9ca ust. 8, 9 i 11 stosuje się odpowiednio.",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 9fa ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "pouczenie, czy i w jakim trybie nauczycielowi służy wniosek o ponowne przeprowadzenie zajęć, o którym mowa w ust. 10;",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 9fa ust. 9 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "może być zatrudniony na podstawie umowy o pracę na czas określony na jeden rok szkolny. Umowa taka może być zawarta więcej niż jeden raz.",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 10 ust. 3b",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak dalszej drogi po negatywnej opinii z zajęć przeprowadzonych w dodatkowym przygotowaniu do zawodu",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale tylko porządkowa. Art. 91b ust. 2 pkt 3 i 4 odsyła do przepisów wydanych na podstawie art. 70a ust. 9, a ten ustęp jest uchylony. Obecne upoważnienie z art. 70d dotyczy środków z art. 70a ust. 1, którego art. 91b nie wymienia, więc nie zastępuje dawnego odesłania. Nikt nie traci prawa ani pieniędzy: art. 70a ust. 4 i 7 nadal stosuje się na podstawie samego art. 91b. Martwe odesłanie wystarczy usunąć przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "art. 88 i art. 88a oraz przepisy wydane na podstawie art. 70a ust. 9",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 91b ust. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "9. (uchylony)",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 70a ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "które mogą być dofinansowywane ze środków, o których mowa w art. 70a ust. 1,",
+     "akt": "DU/1982/19",
+     "jednostka": "art. 70d pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do przepisów wydanych na podstawie uchylonego art. 70a ust. 9",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.814,
+ "proby": 1
+}

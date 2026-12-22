@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1985/60",
+ "tytul": "Ustawa z dnia 21 marca 1985 r. o drogach publicznych.",
+ "raport": "analizy/DU_1985_60.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1985_60.md": "af5ce7abfb262483f39a003ff9495843858de5c9b0c13ec83ab1e3c8580dac24",
+  "dane/ustawy/1985/1985-0060-o-drogach-publicznych.md": "c4cecad6c712a8936cabcb6aa708ee30b30b9e76858e239ed0c6e67b2c0bb69b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1985_60.json": "9f311ec8e9786f14cb5e8f4bf6b303085f8acc5add5dc205299578fb20ff4f57"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 24n ust. 2a wyznacza najpóźniejszą datę egzaminu, a powinien najwcześniejszą. Dosłownie dopuszcza egzamin sprzed 7 lat, a wyklucza zdany miesiąc przed wnioskiem. Cel jest czytelny: certyfikat wydaje się na 5 lat (ust. 6), a szkolenia okresowe są co najmniej raz na 5 lat (ust. 3). Kandydata ze świeżym egzaminem ochroni więc wykładnia celowościowa. Spór jest realny przy egzaminie starszym niż 5 lat: kandydat ma po swojej stronie literę przepisu, a podstawa odmowy w ust. 8 pkt 1 wymienia tylko wymogi z ust. 2. Odmowa dostępu do uprawnień wbrew brzmieniu ustawy jest łatwa do podważenia. KPA nie zmienia treści tej przesłanki. Poprawka jest prosta: „nie wcześniej niż 5 lat przed dniem złożenia wniosku” i dopisanie ust. 2a w ust. 8 pkt 1.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie wskazała, że realny spór dotyczy głównie kandydata z egzaminem starszym niż 5 lat, bo kandydata ze świeżym egzaminem chroni wykładnia celowościowa.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Ukończenie szkolenia i zdanie egzaminu na audytora bezpieczeństwa ruchu drogowego nie może nastąpić później niż w terminie 5 lat przed dniem złożenia wniosku o wydanie certyfikatu audytora bezpieczeństwa ruchu drogowego.",
+     "akt": "DU/1985/60",
+     "jednostka": "art. 24n ust. 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "wydania certyfikatu audytora bezpieczeństwa ruchu drogowego w przypadku niespełnienia któregokolwiek z wymogów, o których mowa w ust. 2;",
+     "akt": "DU/1985/60",
+     "jednostka": "art. 24n ust. 8 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Audytor bezpieczeństwa ruchu drogowego ma obowiązek stałego podnoszenia kwalifikacji zawodowych na szkoleniach okresowych co najmniej raz na 5 lat.",
+     "akt": "DU/1985/60",
+     "jednostka": "art. 24n ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin w art. 24n ust. 2a działa odwrotnie: czytany dosłownie, wyklucza świeże szkolenie audytora",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna częściowo, ale mało ważna. Art. 20g ust. 3 rzeczywiście nie określa skutku milczenia zarządcy drogi ani trybu rozwiązania sporu, a art. 106 KPA nie działa, bo nie wydaje się tu decyzji. Brak domniemania zgody może być jednak świadomy. Ustawa przewiduje je w art. 38 ust. 3 i art. 41 ust. 12, a przy urządzeniach w pasie drogowym dwukrotnie pomija (art. 13o ust. 2 i art. 20g ust. 3), bo uzgodnienie dotyczy bezpieczeństwa użytkowników drogi. Zarządca ma ustawowy obowiązek zakończyć uzgodnienie w 2 miesiące. Spór toczy się między podmiotami publicznymi, żaden obywatel nie traci prawa ani pieniędzy, a znalezisko nie wskazuje, że blokady rzeczywiście występują. Skutek milczenia można dopisać przy okazji innej nowelizacji, najlepiej jednocześnie w art. 13o ust. 2.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisała lukę, ale zawyżyła jej wagę i pominęła bliźniaczy art. 13o ust. 2, który przemawia za świadomym wyborem ustawodawcy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Uzgodnienie następuje w terminie nie dłuższym niż 2 miesiące, licząc od dnia przekazania przez właściwy podmiot propozycji lokalizacji urządzeń.",
+     "akt": "DU/1985/60",
+     "jednostka": "art. 20g ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uzgodnienie następuje w terminie nie dłuższym niż 30 dni, licząc od dnia przekazania przez Szefa KAS propozycji lokalizacji tych urządzeń.",
+     "akt": "DU/1985/60",
+     "jednostka": "art. 13o ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Niezajęcie stanowiska w tym terminie uznaje się jako wyrażenie zgody.",
+     "akt": "DU/1985/60",
+     "jednostka": "art. 38 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Uzgodnienie lokalizacji urządzeń Straży Granicznej, KAS i ITD nie ma skutku upływu terminu",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna w części dotyczącej braku kryterium „terenu zabudowy”. Samo użycie dwóch pojęć nie jest sprzeczne: „obszar zabudowany” może wyznaczać, które reklamy podlegają art. 43, a „teren zabudowy” wymaganą odległość. Tego drugiego pojęcia nie definiuje jednak ani ta ustawa, ani żadna inna w „dane/”, choć używa go też Prawo energetyczne. Od niego zależy kolumna tabeli: przy drodze powiatowej 8 m albo 20 m, a więc także potrzeba zgody zarządcy z art. 43 ust. 2. Dotyczy to zwykłych inwestycji przy drogach, na przykład na skraju wsi. Wykładnia systemowa wskazuje, że nie chodzi o znaki drogowe, ale nie mówi, jaka zabudowa wystarcza. Definicja z rozporządzenia technicznego nie przesądzałaby znaczenia pojęcia ustawowego. Art. 20aa i 42 mają znaczenie poboczne. Lepszy jest wariant B, bo wariant A zmieniłby wymagane odległości.",
+   "uwaga_do_kontroli": "Kontrola uznała samo współistnienie dwóch pojęć za wadę i nie rozważyła, że rozróżnienie może być celowe, a wadliwy jest tylko brak kryterium „terenu zabudowy”.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Obiekty budowlane przy drogach oraz niebędące obiektami budowlanymi reklamy umieszczone przy drogach poza obszarami zabudowanymi, powinny być usytuowane w odległości od zewnętrznej krawędzi jezdni co najmniej:",
+     "akt": "DU/1985/60",
+     "jednostka": "art. 43 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisu ust. 2 nie stosuje się przy sytuowaniu reklam poza terenem zabudowy.",
+     "akt": "DU/1985/60",
+     "jednostka": "art. 43 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "obszar zabudowany – obszar oznaczony odpowiednimi znakami drogowymi;",
+     "akt": "DU/1997/602",
+     "jednostka": "art. 2 pkt 15",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "W jednym artykule występują dwa terminy: „obszar zabudowany” i niezdefiniowany „teren zabudowy”",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "PPSA (DU/2002/1270) art. 3 § 2 pkt 4 i 8 oraz art. 53 § 2",
+   "uzasadnienie": "Zasadna częściowo. Art. 13ia ust. 14 daje sprzeciw, ale nie określa terminu ani formy jego rozpatrzenia, ani obowiązku zawiadomienia o wyniku. Tymczasem opłatę nalicza się według najwyższej stawki (ust. 12), więc przewoźnik płaci więcej przez nieokreślony czas. Ustawa nie przewiduje tu decyzji, dlatego stosowanie terminów z art. 35 KPA jest co najmniej wątpliwe. Zarzut braku ochrony jest jednak przesadzony. Czynność i bezczynność organu można co do zasady zaskarżyć do sądu, a termin skargi biegnie od dowiedzenia się o czynności (art. 53 § 2 PPSA). Uwzględnienie sprzeciwu wyłącza najwyższą stawkę, a zwrot nadpłaty ma regulować rozporządzenie z art. 40a ust. 5 pkt 2. Upoważnienie to nie obejmuje rozpatrywania sprzeciwu. Wystarczy dodać termin i obowiązek zawiadomienia z uzasadnieniem; forma decyzji to kwestia wyboru.",
+   "uwaga_do_kontroli": "Kontrola słusznie potwierdziła lukę, ale pominęła art. 53 § 2 PPSA i to, że uwzględnienie sprzeciwu wyłącza najwyższą stawkę, co zmniejsza skalę szkody.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 11, opłatę elektroniczną nalicza się według najwyższej stawki określonej w przepisach wydanych na podstawie art. 13ha ust. 6.",
+     "akt": "DU/1985/60",
+     "jednostka": "art. 13ia ust. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku uwzględnienia sprzeciwu przepisu ust. 12 nie stosuje się.",
+     "akt": "DU/1985/60",
+     "jednostka": "art. 13ia ust. 14",
+     "zgodny": true
+    },
+    {
+     "tekst": "skargę na akty lub czynności, o których mowa w art. 3 § 2 pkt 4, wnosi się w terminie trzydziestu dni od dnia, w którym skarżący dowiedział się o wydaniu aktu lub podjęciu innej czynności.",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 53 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Sprzeciw na usunięcie danych z rejestru opłaty elektronicznej nie ma terminu rozpatrzenia ani formy rozstrzygnięcia",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 1.101,
+ "proby": 1
+}

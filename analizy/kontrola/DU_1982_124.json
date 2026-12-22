@@ -1,0 +1,198 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1982/124",
+ "tytul": "Ustawa z dnia 26 maja 1982 r. Prawo o adwokaturze.",
+ "raport": "analizy/DU_1982_124.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1982_124.md": "29c283a2e4056f591334d315f073c453b594f658b0e964b34ca181ffe51b45e4",
+  "dane/ustawy/1982/1982-0124-prawo-o-adwokaturze.md": "31f6829f4daf827cae684543d275772c205413613dfca6a9e2d5f4f6107bb9fa",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1982_124.json": "64c1f5615e89d6e2a57661e52c9bee5758b6f0272a6435abcc5bd13a8c089fa6"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest zasadna. Art. 55 ust. 2 daje mniejszości prawo żądania zjazdu nadzwyczajnego, ale mówi tylko, że zjazd „może być zwołany”. Z art. 55 ust. 1 da się wywieść, że zwołuje go Naczelna Rada Adwokacka. Obowiązku, terminu ani zwołania zastępczego już nie. Przy zgromadzeniu izby ta sama ustawa przewiduje obowiązek i sześć tygodni (art. 41 ust. 2). Art. 14 dotyczy uchwał podjętych, a art. 15 zależy od woli Ministra. KPA nie działa, bo to nie jest sprawa indywidualna. Traci Wyższa Komisja Rewizyjna albo jedna trzecia rad okręgowych, gdy Naczelna Rada, której działania dotyczy spór, zwleka ze zwołaniem. Sytuacja jest rzadka, ale powstaje właśnie w konflikcie, dla którego przepis istnieje. Zjazd zwyczajny odbywa się tylko co cztery lata.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Nadzwyczajny Krajowy Zjazd może być zwołany na żądanie Prezydium Naczelnej Rady Adwokackiej, Wyższej Komisji Rewizyjnej",
+     "akt": "DU/1982/124",
+     "jednostka": "art. 55 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zgromadzenie zwołuje się w ciągu sześciu tygodni od zgłoszenia żądania.",
+     "akt": "DU/1982/124",
+     "jednostka": "art. 41 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Żądanie zwołania Nadzwyczajnego Krajowego Zjazdu Adwokatury nie wiąże nikogo: brak organu zwołującego i terminu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 154 § 1 i art. 162 § 1 pkt 1, o ile uchwałę o zawieszeniu uzna się za decyzję",
+   "uzasadnienie": "Zarzut broni się głównie dla zawieszenia z powodu postępowania o ubezwłasnowolnienie (art. 4c ust. 3 zdanie drugie). Rada nie prowadzi wtedy własnej sprawy, której zakończenie zamykałoby zawieszenie. Ustawa nie mówi, kiedy ono ustaje, a wniosek z art. 4c ust. 9 dotyczy tylko uchwały z ust. 1. Przy postępowaniu o niezdolność rozsądna wykładnia wiąże zawieszenie z jego zakończeniem, więc zarzut jest tam słabszy. Pomóc mogą art. 154 i 162 KPA, ale tylko gdy uchwałę uzna się za decyzję. Art. 154 jest przy tym uznaniowy. Adwokat po oddaleniu wniosku o ubezwłasnowolnienie nadal nie może wykonywać zawodu (art. 4b ust. 1 pkt 5) i traci zarobek. W sprawach dyscyplinarnych uchylenie jest obowiązkowe (art. 95j ust. 4). Przypadki są rzadkie, ale dotkliwe.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie odróżnia zawieszenia w postępowaniu o niezdolność, które wykładnia wiąże z jego końcem, od zawieszenia z powodu ubezwłasnowolnienia, gdzie luka jest rzeczywista.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "To samo uprawnienie przysługuje okręgowej radzie adwokackiej wtedy, gdy przeciwko adwokatowi zostało wszczęte postępowanie o ubezwłasnowolnienie.",
+     "akt": "DU/1982/124",
+     "jednostka": "art. 4c ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W każdym czasie adwokat, wobec którego podjęto uchwałę na podstawie ust. 1",
+     "akt": "DU/1982/124",
+     "jednostka": "art. 4c ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Tymczasowe zawieszenie uchyla się niezwłocznie, jeżeli ustaną przyczyny, wskutek których zostało ono zastosowane",
+     "akt": "DU/1982/124",
+     "jednostka": "art. 95j ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzja ostateczna, na mocy której żadna ze stron nie nabyła prawa, może być w każdym czasie uchylona lub zmieniona przez organ administracji publicznej, który ją wydał",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 154 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Tymczasowe zawieszenie adwokata w postępowaniu o niezdolność nie ma końca ani trybu uchylenia",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPC (DU/1964/296) art. 117[3] § 1 i 2 – wyznaczenie pełnomocnika z urzędu w sprawach cywilnych",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 71c liczy 30 dni od „uchwały o skreśleniu”, a po śmierci lub wydaleniu skreśla dziekan (art. 72 ust. 1c), więc termin nie ma początku. Brakuje jednak tylko terminu, a nie obowiązku. Rada „wyznacza” dodatkową siedzibę zawsze, gdy w okręgu sądu nie ma żadnego adwokata. Ten sam warunek zachodzi po upływie 12 miesięcy, więc wyznaczenie można powtórzyć. Trudno bronić tezy, że po śmierci jedynego adwokata rada nie musi działać. W sprawach cywilnych pełnomocnika z urzędu i tak wyznacza rada adwokacka lub radcowska w ciągu dwóch tygodni (art. 117[3] § 2 KPC). Śmierć lub wydalenie jedynego adwokata w okręgu sądu to przypadek wyjątkowy. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie uznała wagę za zawyżoną, ale mimo to oceniła sprawę jako istotną i pominęła, że obowiązek wyznaczenia istnieje także bez terminu oraz że art. 117[3] KPC zapewnia pełnomocnika z urzędu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w terminie 30 dni od dnia wpłynięcia zawiadomienia o zmianie siedziby lub podjęcia uchwały o skreśleniu z listy adwokatów wyznacza w miejscowości będącej siedzibą danego sądu rejonowego dodatkową siedzibę zawodową",
+     "akt": "DU/1982/124",
+     "jednostka": "art. 71c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skreślenia z listy adwokatów z przyczyn wymienionych w ust. 1 pkt 1 i ust. 1a dokonuje dziekan okręgowej rady adwokackiej.",
+     "akt": "DU/1982/124",
+     "jednostka": "art. 72 ust. 1c",
+     "zgodny": true
+    },
+    {
+     "tekst": "O wyznaczenie adwokata lub radcy prawnego sąd zwraca się do właściwej okręgowej rady adwokackiej lub rady okręgowej izby radców prawnych.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 117[3] § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek wyznaczenia dodatkowej siedziby zawodowej nie powstaje po skreśleniu przez dziekana ani po upływie 12 miesięcy",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Konstytucja art. 190 ust. 1; KPA (DU/1960/168) art. 75 § 1",
+   "uzasadnienie": "Wada jest zasadna. Trybunał uznał pominięcie asystentów radców Prokuratorii Generalnej w art. 66 ust. 1 pkt 5 lit. b za niekonstytucyjne, a tekst przepisu nadal ich nie wymienia. Wyrok wiąże i wniosek takiej osoby można uwzględnić, ale normę trzeba odtwarzać z przypisu. Art. 68 ust. 3 pkt 5 wymaga ponadto zaświadczenia adwokata lub radcy prawnego. Asystent pracuje dla radcy Prokuratorii, który nie musi mieć żadnego z tych tytułów (art. 54 ust. 2 pkt 4 i ust. 3 ustawy o Prokuratorii Generalnej). Otwarty katalog dowodów w KPA pomaga, lecz nie usuwa ustawowego wymogu dokumentu. Doktor prawa z takim stażem ryzykuje spór i zwłokę we wpisie. Grupa jest mała, ale chodzi o dostęp do zawodu i wykonanie wyroku Trybunału.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale stwierdzenie, że radca Prokuratorii nie jest radcą prawnym, jest zbyt ogólne: może mieć uprawnienia radcy prawnego lub adwokata, tylko nie musi (art. 54 ust. 2 pkt 4 ustawy o Prokuratorii Generalnej).",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Utracił moc z dniem 15 czerwca 2022 r. w zakresie, w jakim pomija osoby wykonujące obowiązki asystenta radcy Prokuratorii Generalnej Rzeczypospolitej Polskiej",
+     "akt": "DU/1982/124",
+     "jednostka": "przypis 5 do art. 66 ust. 1 pkt 5 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "zaświadczenie adwokata lub radcy prawnego, z którego wynikać będzie, że osoba ubiegająca się o wpis wykonywała wymagające wiedzy prawniczej czynności",
+     "akt": "DU/1982/124",
+     "jednostka": "art. 68 ust. 3 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Asystent radcy wykonuje zadania związane z przygotowaniem czynności radcy w postępowaniu przed sądami, trybunałami i innymi organami orzekającymi",
+     "akt": "DU/2016/2261",
+     "jednostka": "art. 82 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niewykonany wyrok TK SK 68/19: tekst art. 66 ust. 1 pkt 5 nadal pomija asystentów radców Prokuratorii Generalnej",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterki są w tekście, ale mają małą wagę. Przy odmowie bez odwołania art. 68a ust. 6 liczy 10 lat od uprawomocnienia uchwały, a ust. 8 pkt 1 od jej podjęcia. Różnica to zwykle kilka tygodni po dziesięciu latach. Nakaz zniszczenia akt odmownych wynika z ust. 9, który odsyła do ust. 8. Ust. 7 mówi tylko o osobach wpisanych, co przemawia za stosowaniem ust. 8 do odmów. Odesłanie w ust. 8 do „warunków określonych w art. 68” jest niedokładne, bo warunki podaje art. 65, ale sens jest oczywisty. Odesłanie w art. 68 ust. 4d do ust. 1–7 jest za szerokie, lecz stosowanie „odpowiednio” pozwala pominąć przepisy niepasujące. Nikt nie traci prawa ani pieniędzy. Poprawić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola trafnie odczytała tekst, ale uznała sprawę za istotną mimo niskiej wagi i pominęła, że art. 68a ust. 7 ogranicza zniszczenie do akt osób wpisanych, co łagodzi kolizję.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przechowywana jest w aktach sprawy przez okres 10 lat od dnia uprawomocnienia się uchwały kończącej postępowanie – w przypadku uchwały o odmowie wpisu albo o wpisie na listę adwokatów.",
+     "akt": "DU/1982/124",
+     "jednostka": "art. 68a ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "podjęcia przez okręgową radę adwokacką uchwały o odmowie wpisu na listę adwokatów – w przypadku kandydatów, którzy nie złożyli odwołania do Prezydium Naczelnej Rady Adwokackiej;",
+     "akt": "DU/1982/124",
+     "jednostka": "art. 68a ust. 8 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy ust. 1–7 stosuje się odpowiednio do postępowania odwoławczego prowadzonego przez Prezydium Naczelnej Rady Adwokackiej.",
+     "akt": "DU/1982/124",
+     "jednostka": "art. 68 ust. 4d",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Sprzeczne terminy przechowywania i wadliwe odesłania w przepisach o danych osobowych w postępowaniu o wpis",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 1.004,
+ "proby": 1
+}

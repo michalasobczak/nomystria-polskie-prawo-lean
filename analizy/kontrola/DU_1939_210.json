@@ -1,0 +1,181 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1939/210",
+ "tytul": "Ustawa z dnia 5 kwietnia 1939 r. o pożyczkach premiowych.",
+ "raport": "analizy/DU_1939_210.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1939_210.md": "32e4d217c7158b9064ff1d5b54943f82e5e131b767066df44f6af1722900a1e5",
+  "dane/ustawy/1939/1939-0210-o-pozyczkach-premiowych.md": "45f79712f71334832bacc9c1173a2cb1d8dcbcb71bb8839cbd394bbdfdbb64a4",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1939_210.json": "00012fc0527cacb049520595072e90213e940bcaf00d2ee8017d424ddf66542c"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest prawdziwa, ale ma małe znaczenie. Art. 9 odsyła do art. 196–199 dawnego prawa karnego skarbowego. Obowiązujący Kodeks karny skarbowy kończy się na art. 191 i w art. 53 § 1 zastrzega, że przestępstwa i wykroczenia skarbowe określa tylko on. Odesłanie i zrównanie z art. 4 nie mogą więc być podstawą kary. Wynik jest jednoznaczny: nikt nie zostanie ukarany na podstawie art. 9, więc nie ma niepewności co do kary. Zakazy zachowują skutek cywilny: art. 2 ustawy stanowi o nieważności umów, a art. 58 § 1 KC obejmuje czynności sprzeczne z ustawą. Czy przywrócić karalność, to wybór polityki karnej, a nie naprawa błędu. Martwe odesłanie wystarczy usunąć przy okazji innej zmiany.",
+   "uwaga_do_kontroli": "Kontrola trafnie ustaliła, że odesłanie jest martwe, ale nie wskazała, kto na tym traci, a skoro brak karalności jest oczywisty, waga średnia jest zawyżona.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Odpowiedzialność karną za naruszenie przepisów ustawy niniejszej określa prawo karne skarbowe (art. 196 – 199).",
+     "akt": "DU/1939/210",
+     "jednostka": "art. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Określenie czynu zabronionego jako przestępstwa skarbowego lub wykroczenia skarbowego może nastąpić tylko w niniejszym kodeksie.",
+     "akt": "DU/1999/930",
+     "jednostka": "art. 53 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umowy, dotyczące innych pożyczek premiowych, są nieważne z mocy prawa.",
+     "akt": "DU/1939/210",
+     "jednostka": "art. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Sankcje karne ustawy odsyłają do nieobowiązującego prawa karnego skarbowego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się w głównej części. Art. 5 daje wyłączność zawodowego obrotu zamkniętej grupie podmiotów z 1939 r. i odsyła do rozporządzenia z 1928 r. Katalog nie jest całkiem pusty: banki państwowe nadal istnieją, a jest nim BGK (art. 2 ust. 1 ustawy o BGK). Banki w formie spółek akcyjnych, banki spółdzielcze i domy maklerskie nie mają jednak jasnej podstawy do działania. Wykładnia nie daje pewnego wyniku, bo chodzi o wyjątek od zakazu. Rozporządzenie z art. 97 ust. 1 ustawy o finansach publicznych nie może rozszerzyć ustawowego katalogu. Przy emisji obligacji z losowaniem premii pośrednik ryzykuje nieważność umów (art. 58 § 1 KC) i spór o zezwolenie z art. 6 ust. 1. Skutek zależy od takiej emisji, dlatego waga nie jest wysoka.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Zawodowa sprzedaż lub kupno celem odprzedaży obligacyj pożyczek premiowych dozwolona jest wyłącznie Bankowi Polskiemu, bankom państwowym, pocztowej kasie Oszczędnościowej",
+     "akt": "DU/1939/210",
+     "jednostka": "art. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Banki mogą być tworzone jako banki państwowe, banki spółdzielcze lub banki w formie spółek akcyjnych.",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest bankiem państwowym w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe",
+     "akt": "DU/2003/594",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Czynność prawna sprzeczna z ustawą albo mająca na celu obejście ustawy jest nieważna",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 58 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Katalog podmiotów uprawnionych do zawodowego obrotu obligacjami premiowymi wymienia nieistniejące instytucje i akt z 1928 r.",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1939/210 art. 6 ust. 1; DU/1964/93 art. 359 § 2[1]",
+   "uzasadnienie": "Zarzut jest słuszny, ale skutek jest mały. Zarządzenie ministra wiąże tylko podległe mu jednostki (art. 93 ust. 1 Konstytucji), więc limit z art. 6 ust. 2 nie zwiąże sprzedawcy ani nabywcy. Minister ma jednak inne narzędzia w tym samym artykule. Warunki sprzedaży na raty ustala rozporządzeniem, sprzedaż wymaga jego zezwolenia, a zezwolenie może w każdej chwili cofnąć (art. 6 ust. 1). Upoważnienie z ust. 1 nie ma wytycznych wymaganych przez art. 92 ust. 1 Konstytucji, więc to obejście nie jest wolne od wad. Nabywcę częściowo chronią też odsetki maksymalne (art. 359 § 2[1] KC). Strata wymagałaby emisji obligacji premiowych, ich sprzedaży na raty i nadmiernej marży naraz. Formę aktu warto poprawić przy okazji zmiany art. 5.",
+   "uwaga_do_kontroli": "Kontrola trafnie oceniła formę zarządzenia, ale pominęła, że art. 6 ust. 1 daje ministrowi rozporządzenie i odwoływalne zezwolenie, co obniża wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Minister Skarbu ustalać będzie w drodze zarządzeń granicę największych",
+     "akt": "DU/1939/210",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "tylko na warunkach, które ustali w drodze rozporządzenia Minister Skarbu w porozumieniu z Ministrem Sprawiedliwości",
+     "akt": "DU/1939/210",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zezwolenie to może być w każdej chwili cofnięte.",
+     "akt": "DU/1939/210",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zarządzenia Prezesa Rady Ministrów i ministrów mają charakter wewnętrzny i obowiązują tylko jednostki organizacyjnie podległe organowi wydającemu te akty",
+     "akt": "Konstytucja",
+     "jednostka": "art. 93 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Limit korzyści sprzedawcy przy sprzedaży ratalnej ma być ustalany zarządzeniem, które nie może wiązać stron umowy",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2009/1240 art. 2 pkt 1 i art. 95 ust. 3; DU/1960/168 art. 22 § 1 pkt 9 i art. 65 § 1",
+   "uzasadnienie": "Nazwa urzędu jest przestarzała, ale adresata da się ustalić wykładnią. Minister Skarbu z 1939 r. odpowiadał za finanse państwa, a dziś papiery skarbowe na świadczenia pieniężne emituje wyłącznie Minister Finansów (art. 95 ust. 3 ustawy o finansach publicznych). Ta ustawa rozumie przez niego odpowiednio ministra do spraw budżetu, finansów publicznych i instytucji finansowych (art. 2 pkt 1). Wątpliwość dotyczy więc tylko wyboru działu. Gdyby kierowały nimi różne osoby, organ niewłaściwy przekazuje podanie właściwemu (art. 65 § 1 KPA), a spór z udziałem ministra rozstrzyga Prezes Rady Ministrów (art. 22 § 1 pkt 9 KPA). Wniosek nie utknie więc bez rozstrzygnięcia. Nazwę warto uaktualnić przy innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola błędnie umieściła dług publiczny w art. 8 ustawy o działach (jest w art. 7 pkt 3, w dziale budżet) i pominęła definicję Ministra Finansów oraz tryb rozstrzygania sporów z KPA, przez co zawyżyła wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wykonanie ustawy niniejszej porucza się Ministrowi Skarbu.",
+     "akt": "DU/1939/210",
+     "jednostka": "art. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "rozumie się przez to odpowiednio ministra właściwego do spraw budżetu, ministra właściwego do spraw finansów publicznych oraz ministra właściwego do spraw instytucji finansowych",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skarbowe papiery wartościowe opiewające na świadczenia pieniężne mogą być emitowane lub wystawiane wyłącznie przez Ministra Finansów.",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 95 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "między organami administracji publicznej, gdy jednym z nich jest minister – Prezes Rady Ministrów",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 22 § 1 pkt 9",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "„Minister Skarbu” nie ma jednoznacznego odpowiednika wśród obecnych działów administracji rządowej",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": 0.766,
+ "proby": 1
+}

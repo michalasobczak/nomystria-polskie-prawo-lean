@@ -2,23 +2,23 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 53. Ocenione problemy: 237.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 237.
+- Ustawy z wynikiem: 63. Ocenione problemy: 287.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 287.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 140 | 59% |
-| drobna | 90 | 38% |
+| rozpatrzyć | 173 | 60% |
+| drobna | 107 | 37% |
 | sprawdzić poza korpusem | 1 | 0% |
-| odrzucić | 6 | 3% |
+| odrzucić | 6 | 2% |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 140 |
-| mala waga | 70 |
-| rozwiazuje wykladnia | 21 |
+| realny skutek | 173 |
+| mala waga | 84 |
+| rozwiazuje wykladnia | 24 |
 | pokryte innym przepisem | 3 |
 | zalezy od innego aktu | 1 |
 | przepis wygasly | 1 |
@@ -28,11 +28,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 119 |
-| trafna | 83 |
-| nietrafna | 35 |
+| powierzchowna | 147 |
+| trafna | 99 |
+| nietrafna | 41 |
 
-## Problemy do rozpatrzenia (140)
+## Problemy do rozpatrzenia (173)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -52,6 +52,14 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | wysoka | [DU/1989/106](DU_1989_106.md) Z1 | Warunek rejestracji związku ogólnokrajowego jest niemożliwy do spełnienia: 25 województw przy 16 istniejących |
 | wysoka | [DU/1987/123](DU_1987_123.md) Z1 | Brak reguły ciągłości urzędu po upływie albo wygaśnięciu kadencji Rzecznika |
 | wysoka | [DU/1982/84](DU_1982_84.md) Z1 | Brak większości, jaką Sejm pociąga Prezesa NBP do odpowiedzialności przed Trybunałem Stanu |
+| średnia | [DU/2026/1003](DU_2026_1003.md) Z1 | Brak podstawy do ograniczenia stronie wglądu do materiału zawierającego tajemnicę przedsiębiorstwa, choć KPC zakłada istnienie takiego postanowienia Komisji |
+| średnia | [DU/2026/1003](DU_2026_1003.md) Z2 | Termin na wydanie opinii indywidualnej biegnie mimo braków wniosku, a jego upływ daje milczącą opinię zgodną ze stanowiskiem wnioskodawcy |
+| średnia | [DU/2026/1003](DU_2026_1003.md) Z4 | Wyłączenie z piaskownicy regulacyjnej „uchwałą”: niejasna forma, los decyzji o udziale i droga zaskarżenia |
+| średnia | [DU/2026/1003](DU_2026_1003.md) Z5 | Skład Komisji zależy od członków wskazywanych bez terminu, kadencji i zastępstwa, a pierwszy nabór Zastępców wymaga przedstawiciela nieistniejącej jeszcze Rady |
+| średnia | [DU/2026/187](DU_2026_187.md) Z1 | Luka w prawie do wykonywania zawodu między doręczeniem uchwały o wpisie a dokonaniem wpisu (okres przejściowy) |
+| średnia | [DU/2026/187](DU_2026_187.md) Z2 | Rejestr i zaświadczenie o wpisie nie pokazują tymczasowego zawieszenia ani tymczasowego ograniczenia z art. 87, choć Karta Nauczyciela wymaga ich potwierdzenia zaświadczeniem z rejestru |
+| średnia | [DU/2026/187](DU_2026_187.md) Z3 | Brak trybu zastępczego, gdy rada nie zwołuje zjazdu, przy bezterminowym działaniu organów |
+| średnia | [DU/2026/187](DU_2026_187.md) Z4 | Brak zaliczenia tymczasowego ograniczenia zakresu czynności na poczet kary ograniczenia |
 | średnia | [DU/2025/1540](DU_2025_1540.md) Z2 | Ustawa wymaga dokumentu o zakończeniu działalności, a jednocześnie przyznaje wsparcie tylko temu, kto jest przedsiębiorcą |
 | średnia | [DU/2025/1540](DU_2025_1540.md) Z3 | Niewykonanie zobowiązania do złomowania nie rodzi obowiązku zwrotu wsparcia |
 | średnia | [DU/2025/779](DU_2025_779.md) Z1 | Procedura planu naprawczego nie kończy się, gdy ośrodek nie przekaże planu albo Rada nie wyda opinii |
@@ -59,6 +67,9 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2025/779](DU_2025_779.md) Z3 | Ośrodki przejmujące pacjentów wskazuje się tylko po wykreśleniu z powodu jakości, a nie po innych wykreśleniach lub obniżeniu poziomu |
 | średnia | [DU/2025/779](DU_2025_779.md) Z4 | Przepisy o konflikcie interesów członków Rady nie obejmują opinii o kwalifikacji konkretnego podmiotu i o wskazaniu ośrodków przejmujących |
 | średnia | [DU/2023/1972](DU_2023_1972.md) Z3 | Wykreślenie z rejestru z powodu „niezgodnego ze stanem faktycznym wpisu” następuje bez decyzji, choć odbiera prawo wykonywania zawodu |
+| średnia | [DU/2023/1429](DU_2023_1429.md) Z1 | Ustawa wymaga wniosku wyłącznie elektronicznego, ale nie zobowiązuje ZUS do zapewnienia sprzętu i pomocy w swoich placówkach |
+| średnia | [DU/2023/1429](DU_2023_1429.md) Z2 | Śmierć wnioskodawcy przed rozstrzygnięciem sprawy przekreśla świadczenie należne za okres wsteczny |
+| średnia | [DU/2023/1429](DU_2023_1429.md) Z4 | Termin na skorzystanie z okresu wstecznego biegnie od wydania decyzji, choć wniosek wolno złożyć dopiero, gdy decyzja stanie się ostateczna |
 | średnia | [DU/2023/1030](DU_2023_1030.md) Z1 | Grzywna do 50 000 zł nakładana przez Komisję nie ma pewnej drogi sądowej |
 | średnia | [DU/2023/1030](DU_2023_1030.md) Z2 | Komisja nie może rozstrzygać bez przewodniczącego, a ustawa nie przewiduje zastępstwa |
 | średnia | [DU/2023/1030](DU_2023_1030.md) Z3 | Częściowe uchylenie decyzji (art. 38 ust. 1 pkt 2) zostawia uchyloną część bez rozstrzygnięcia i jest sprzeczne z art. 38 ust. 2 |
@@ -70,6 +81,9 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2023/650](DU_2023_650.md) Z5 | Wniosek o warunkową kwalifikację: brak terminu, brak formy odmowy i niejasna droga protestu |
 | średnia | [DU/2022/2727](DU_2022_2727.md) Z1 | Brak podmiotu wydającego UDDI, gdy zakaz z art. 39 obejmie związek prowadzący księgę koni rasy polski koń zimnokrwisty |
 | średnia | [DU/2022/2727](DU_2022_2727.md) Z2 | Brak sankcji za przekroczenie terminów zgłoszeń z art. 30 i art. 30a |
+| średnia | [DU/2022/2280](DU_2022_2280.md) Z2 | Domniemanie znajomości języka polskiego odsyła do studiów, które nie dają kwalifikacji diagnosty |
+| średnia | [DU/2022/2280](DU_2022_2280.md) Z3 | Termin na odwołanie od rozstrzygnięcia w sprawie unieważnienia PESDL biegnie od zdarzenia, które dla części uprawnionych nie następuje |
+| średnia | [DU/2022/2280](DU_2022_2280.md) Z4 | Część uchwał Krajowej Rady o zawieszeniu prawa wykonywania zawodu nie ma określonego trybu ani środka zaskarżenia |
 | średnia | [DU/2022/583](DU_2022_583.md) Z1 | Dziecko poniżej 6 lat nie może skutecznie złożyć wniosku o kartę pobytu z art. 42c i 42d |
 | średnia | [DU/2022/583](DU_2022_583.md) Z2 | Termin z art. 23b dotyczy uzyskania decyzji, a nie złożenia wniosku, więc wniosek złożony w terminie może nie zostać rozpatrzony |
 | średnia | [DU/2021/2490](DU_2021_2490.md) Z1 | Prawo do odszkodowania i rekompensaty za wypadek na szkoleniu, ćwiczeniach lub zawodach zależy od wpisu do SWD PSP, którego nikt nie musi dokonać |
@@ -84,6 +98,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2021/234](DU_2021_234.md) Z2 | Przejście prawa do pokrycia ujemnego salda na nabywcę bez zabezpieczenia, gdy zbywca wniósł kaucję |
 | średnia | [DU/2021/234](DU_2021_234.md) Z3 | Kara z art. 88 bez trybu wymierzenia, środka zaskarżenia i terminu zapłaty, w niejasnym stosunku do art. 35 ust. 6 Prawa budowlanego |
 | średnia | [DU/2021/234](DU_2021_234.md) Z4 | Prawo opcji zakupu zespołu urządzeń (art. 60) bez trybu na wypadek braku porozumienia |
+| średnia | [DU/2021/36](DU_2021_36.md) Z1 | Dokumentacja rejestru nie trafia nigdzie po zakończeniu jego prowadzenia |
+| średnia | [DU/2021/36](DU_2021_36.md) Z3 | Kontrola KCHZ dla zwierząt z art. 2 pkt 1 lit. b i rejestrów kończy się wnioskiem o cofnięcie zezwolenia, którego minister nie może uwzględnić |
+| średnia | [DU/2021/36](DU_2021_36.md) Z4 | Wykroczenie z art. 39 ust. 1 pkt 3 obejmuje zachowania, których ustawa nie zakazuje |
+| średnia | [DU/2021/36](DU_2021_36.md) Z5 | Wpis do księgi hodowlanej lub rejestru nie ma terminu ani środka na bezczynność |
 | średnia | [DU/2019/2197](DU_2019_2197.md) Z1 | Wykroczenie z art. 62 ust. 1 pkt 3 nie obejmuje obowiązku armatora rozpatrzenia skargi, bo odsyła do przepisu bez procedury |
 | średnia | [DU/2019/2197](DU_2019_2197.md) Z3 | Termin rozpatrzenia przez armatora protestu w sprawie kary porządkowej może nigdy nie zacząć biec |
 | średnia | [DU/2019/2197](DU_2019_2197.md) Z5 | Odesłanie z art. 50 ust. 9 do art. 27 ustawy o bezpieczeństwie morskim obejmuje warunki pracy marynarzy według Konwencji MLC, a nie rybaków |
@@ -170,8 +188,23 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1990/95](DU_1990_95.md) Z3 | Brak trybu na wypadek, gdy przewodniczący nie zwołuje sesji na wniosek wójta albo 1/4 radnych |
 | średnia | [DU/1990/95](DU_1990_95.md) Z5 | Brak organu, który przyjmuje strategię ponadlokalną opracowaną przez związek powiatowo-gminny |
 | średnia | [DU/1989/106](DU_1989_106.md) Z2 | Związek skreślony z rejestru ma się zlikwidować dopiero po skreśleniu, choć majątek przechodzi wtedy na Skarb Państwa |
+| średnia | [DU/1985/60](DU_1985_60.md) Z1 | Termin w art. 24n ust. 2a działa odwrotnie: czytany dosłownie, wyklucza świeże szkolenie audytora |
+| średnia | [DU/1985/60](DU_1985_60.md) Z3 | W jednym artykule występują dwa terminy: „obszar zabudowany” i niezdefiniowany „teren zabudowy” |
+| średnia | [DU/1985/60](DU_1985_60.md) Z4 | Sprzeciw na usunięcie danych z rejestru opłaty elektronicznej nie ma terminu rozpatrzenia ani formy rozstrzygnięcia |
+| średnia | [DU/1982/217](DU_1982_217.md) Z1 | Tryb postępowania przed kolegium arbitrażu społecznego ma określać organ, który nie istnieje |
+| średnia | [DU/1982/217](DU_1982_217.md) Z2 | Nie wiadomo, czy orzeczenie kolegium wiąże strony, a art. 9 każe szukać „porozumienia” w trybie, który kończy się orzeczeniem |
+| średnia | [DU/1982/217](DU_1982_217.md) Z3 | Sprzeciw z art. 6 ust. 2 nie ma adresata, gdy podmiot nie ma jednostki wyższego stopnia |
+| średnia | [DU/1982/217](DU_1982_217.md) Z4 | Nie można utworzyć obowiązkowego kolegium arbitrażu, jeśli jedna ze stron nie wyznaczy członków |
+| średnia | [DU/1982/124](DU_1982_124.md) Z1 | Żądanie zwołania Nadzwyczajnego Krajowego Zjazdu Adwokatury nie wiąże nikogo: brak organu zwołującego i terminu |
+| średnia | [DU/1982/124](DU_1982_124.md) Z2 | Tymczasowe zawieszenie adwokata w postępowaniu o niezdolność nie ma końca ani trybu uchylenia |
+| średnia | [DU/1982/124](DU_1982_124.md) Z4 | Niewykonany wyrok TK SK 68/19: tekst art. 66 ust. 1 pkt 5 nadal pomija asystentów radców Prokuratorii Generalnej |
 | średnia | [DU/1982/84](DU_1982_84.md) Z2 | Wstępny wniosek komisji śledczej (oraz wnioski z art. 6 ust. 1 i 4) nie przerywa przedawnienia |
 | średnia | [DU/1982/84](DU_1982_84.md) Z3 | Termin wyboru oskarżyciela przez Sejm nie ma skutku, a zawieszenie w czynnościach trwa bez końca |
+| średnia | [DU/1982/19](DU_1982_19.md) Z1 | Zwrot zatrzymanego wynagrodzenia zależy od rozstrzygnięcia, którego procedura nie przewiduje |
+| średnia | [DU/1982/19](DU_1982_19.md) Z2 | Rejestr orzeczeń dyscyplinarnych nie przewiduje aktualizacji po zmianie orzeczenia przez sąd apelacyjny |
+| średnia | [DU/1982/19](DU_1982_19.md) Z3 | Rozwiązanie stosunku pracy z powodu negatywnej oceny liczy się od oceny nieostatecznej |
+| średnia | [DU/1982/19](DU_1982_19.md) Z4 | Brak dalszej drogi po negatywnej opinii z zajęć przeprowadzonych w dodatkowym przygotowaniu do zawodu |
+| średnia | [DU/1939/210](DU_1939_210.md) Z2 | Katalog podmiotów uprawnionych do zawodowego obrotu obligacjami premiowymi wymienia nieistniejące instytucje i akt z 1928 r. |
 | średnia | [DU/1936/241](DU_1936_241.md) Z1 | Wybór i działanie organów Związku są przypisane do miejscowości poza terytorium RP |
 | średnia | [DU/1936/241](DU_1936_241.md) Z2 | Zgoda na rozporządzanie nieruchomościami Związku i opinia o wyborze należą do nieistniejącego „wojewody wileńskiego” |
 | średnia | [DU/1936/240](DU_1936_240.md) Z1 | Siedziba w Wilnie i pośrednictwo nieistniejącego Wojewody Wileńskiego blokują literalne wykonanie procedury wyboru Muftiego |
