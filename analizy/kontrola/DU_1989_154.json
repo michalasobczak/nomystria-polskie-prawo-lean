@@ -1,0 +1,169 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1989/154",
+ "tytul": "Ustawa z dnia 17 maja 1989 r. o stosunku Państwa do Kościoła Katolickiego w Rzeczypospolitej Polskiej",
+ "raport": "analizy/DU_1989_154.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1989_154.md": "a30b899646ea25e9a9bacd176f2f1f96172307a9da4e9d0818f1c4f539f11c7f",
+  "dane/ustawy/1989/1989-0154-o-stosunku-panstwa-do-kosciola-katolickiego-w-rzeczypospolitej-polskiej.md": "8757392451c618168bf260e71a3405bf26e48760a6f2cd501b40e0a4f7630231",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1989_154.json": "5707fe6f5a2f9564b7a4735a1cc6a0ff34f62c5e233b5ebfc37c33077c68ce13"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Redakcja art. 59 jest wadliwa, ale wykładnia usuwa prawie całą niepewność. Spójnik „lub” czyta się według rodzaju zniesionej osoby: majątek zakonny przypada konferencji zakonnej, a pozostały Konferencji Episkopatu Polski. Podobny podział jest w art. 58 ust. 5 pkt 2. O wyborze między konferencją męską i żeńską rozstrzyga charakter zakonu (art. 8 ust. 1 pkt 4 i 5), a zbiorczej nazwy używa też art. 8 ust. 2 pkt 4. Większość wskazanych przypadków granicznych odpada: instytuty świeckie i stowarzyszenia życia apostolskiego są „zakonami” (art. 8 ust. 1 pkt 6). Przy organizacjach katolickich i fundacjach pierwszeństwo ma statut. Reguła rezerwowa działa tylko wtedy, gdy nadrzędnej osoby nie ma lub nie działa ona w Polsce, czyli rzadko. Wystarczy doprecyzowanie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola nie rozważyła rozdzielnego czytania „lub” ani definicji „zakonów” z art. 8 ust. 1 pkt 6, przez co zawyżyła wagę usterki.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "majątek ten przechodzi na Konferencję Episkopatu Polski lub Konferencję Wyższych Przełożonych Zakonnych",
+     "akt": "DU/1989/154",
+     "jednostka": "art. 59",
+     "zgodny": true
+    },
+    {
+     "tekst": "te instytuty i stowarzyszenia zwane są dalej „zakonami”",
+     "akt": "DU/1989/154",
+     "jednostka": "art. 8 ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "zadecyduje Konferencja Episkopatu Polski lub wyższy przełożony zakonny",
+     "akt": "DU/1989/154",
+     "jednostka": "art. 58 ust. 5 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak jednoznacznego następcy majątku zniesionej kościelnej osoby prawnej",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2018/1668 art. 13 ust. 1 pkt 2, art. 37–39; DU/2018/1669 art. 193",
+   "uzasadnienie": "Wada jest realna. Art. 23 ust. 3a to wyjątek od tworzenia kościelnych szkół wyższych ustawą, a odsyła do ustawy, która nie obowiązuje od 2005 r. Przepisy wprowadzające z 2018 r. zmieniły w tej ustawie tylko art. 9 (ich art. 11). Ich art. 193 przekształca istniejące uczelnie zawodowe, ale nie przelicza odesłań. Prawo o szkolnictwie wyższym i nauce pozwala osobie prawnej założyć uczelnię niepubliczną. Jednak jego art. 8 ust. 1 wyłącza dział II, w tym przepisy o wpisie do ewidencji, wobec uczelni prowadzonych przez kościoły, chyba że ustawa stanowi inaczej. Taką ustawą powinien być art. 23 ust. 3a, a wskazuje akt nieistniejący. Diecezja zakładająca uczelnię zawodową nie ma więc pewności, czy wystarczy wpis, czy potrzebna jest ustawa. Przypadki są nieczęste, ale stawka jest istotna, a poprawka prosta.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kościelne osoby prawne mają prawo zakładać i prowadzić wyższe szkoły zawodowe na zasadach określonych w ustawie o wyższych szkołach zawodowych",
+     "akt": "DU/1989/154",
+     "jednostka": "art. 23 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie stosuje się do uczelni i wyższych seminariów duchownych prowadzonych przez kościoły i inne związki wyznaniowe, z wyjątkiem Katolickiego Uniwersytetu Lubelskiego Jana Pawła II, chyba że ustawa lub umowa między Radą Ministrów a władzami kościoła albo innego związku wyznaniowego stanowią inaczej",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uczelnie zawodowe i uczelnie akademickie w rozumieniu ustawy uchylanej w art. 169 pkt 3 stają się odpowiednio uczelniami zawodowymi i uczelniami akademickimi w rozumieniu ustawy, o której mowa w art. 1.",
+     "akt": "DU/2018/1669",
+     "jednostka": "art. 193",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie w art. 23 ust. 3a do uchylonej ustawy o wyższych szkołach zawodowych",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Ustawa rzeczywiście nie określa trybu ani terminu uzgodnienia, ale skutek jest jasny: bez uzgodnienia nie ma wniosku o rozwiązanie. To świadoma gwarancja dla organizacji katolickich. Tam, gdzie ustawodawca chciał terminu i skutku jego upływu, zapisał je wprost (art. 58 ust. 3). Komisja rozpatruje także sprawy wykonywania ustawy (art. 4 ust. 1), więc strona rządowa może wnieść do niej sprawę zgłoszoną przez starostę lub prokuratora. Nadzór nie staje: bez uzgodnienia można żądać upomnienia i uchylenia uchwały (art. 29 ust. 1 pkt 1 i 2 Prawa o stowarzyszeniach). Zablokowane może być tylko rozwiązanie i związane z nim zawieszenie zarządu, w sytuacji wyjątkowo rzadkiej. Proponowana fikcja zgody po 3 miesiącach osłabiałaby gwarancję, a nie tylko porządkowała tekst.",
+   "uwaga_do_kontroli": "Kontrola pominęła gwarancyjny cel uzgodnienia, środki nadzoru dostępne bez niego oraz znikomą częstość takich spraw, a treść Konkordatu przywołała bez źródła w korpusie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wystąpienie do sądu z wnioskiem o rozwiązanie stowarzyszenia wymaga uzgodnienia w Komisji Wspólnej",
+     "akt": "DU/1989/154",
+     "jednostka": "art. 35 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "oraz sprawy interpretacji niniejszej ustawy i jej wykonywania",
+     "akt": "DU/1989/154",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po bezskutecznym upływie tego terminu można zastosować środki oznaczone w przepisach o fundacjach.",
+     "akt": "DU/1989/154",
+     "jednostka": "art. 58 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "uchylić niezgodną z prawem lub statutem uchwałę stowarzyszenia",
+     "akt": "DU/1989/104",
+     "jednostka": "art. 29 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu i trybu uzgodnienia w Komisji Wspólnej przed wnioskiem o rozwiązanie organizacji katolickiej",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka istnieje, ale jest tylko porządkowa. Art. 42 ust. 4 wiąże uzgadnianie kolejności inwestycji z narodowym planem społeczno-gospodarczym, a ustawę o takim planowaniu uchylono 17 grudnia 1990 r. (przypis 17). Obowiązek i delegacja z ust. 5 straciły więc przedmiot. Nikt na tym nie traci: ustawa nie przewiduje sankcji za brak uzgodnienia ani nie uzależnia od niego pozwolenia na budowę. Inwestycje sakralne i kościelne podlegają ogólnym przepisom o planowaniu przestrzennym i prawa budowlanego (art. 41 ust. 4). Oba ustępy można uchylić przy okazji innej nowelizacji, razem z poprawką art. 75 ust. 1. Zaproponowana redakcja zmiany art. 75 jest niejasna i wymaga napisania od nowa.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "uzgadniają kolejność realizacji inwestycji sakralnych i kościelnych na okres narodowego planu",
+     "akt": "DU/1989/154",
+     "jednostka": "art. 42 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Inwestycje sakralne i kościelne podlegają ogólnie obowiązującym przepisom o planowaniu przestrzennym i prawa budowlanego",
+     "akt": "DU/1989/154",
+     "jednostka": "art. 41 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "która została uchylona z dniem 17 grudnia 1990 r.",
+     "akt": "DU/1989/154",
+     "jednostka": "przypis 17",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek uzgadniania i delegacja powiązane z nieistniejącym narodowym planem społeczno-gospodarczym",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 1.039,
+ "proby": 1
+}

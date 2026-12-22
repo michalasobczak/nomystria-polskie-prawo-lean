@@ -1,0 +1,245 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1985/49",
+ "tytul": "Ustawa z dnia 14 marca 1985 r. o Państwowej Inspekcji Sanitarnej.",
+ "raport": "analizy/DU_1985_49.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1985_49.md": "3b0c8191bd7c3f6f103d0add5c0a88b51b078e4270f0fc8959549203ace26cef",
+  "dane/ustawy/1985/1985-0049-o-panstwowej-inspekcji-sanitarnej.md": "dc2ce6544a7daae8632da616fffad1462419b7e4f2a41d0882aefd80a8899a06",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1985_49.json": "ede3d8bbfb622d86924ffe486887d85fc2293739a45a46958499f9b1d6442bea"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1985/49 art. 37ac i art. 37ad (tylko korekta i aktualizacja danych)",
+   "uzasadnienie": "Zasadna co do braku wykreślenia. GIS dostaje od PCA informację o cofnięciu akredytacji (art. 37an), ale ustawa nie mówi, co ma z nią zrobić. Art. 37ac i 37ad pozwalają poprawić lub zaktualizować dane, np. o akredytacji, lecz nie dają jasnej podstawy do usunięcia wpisu. Laboratorium bez akredytacji nie może badać wody (art. 37aa ust. 1 pkt 1), więc wpis nie przywraca mu uprawnień. Nadal jednak jest publikowany w BIP (art. 37ab ust. 2) i może wprowadzać w błąd dostawców wody, a art. 37ax ust. 3 odwołuje się do laboratoriów wpisanych do ewidencji. Słabszy jest zarzut blokady ponownego zgłoszenia: skoro wpis trwa, po odzyskaniu akredytacji wystarczy aktualizacja z art. 37ad. Blokada stałaby się realna dopiero po wprowadzeniu wykreślenia.",
+   "uwaga_do_kontroli": "Kontrola przyjęła bez zastrzeżeń zarzut blokady ponownego zgłoszenia, choć przy trwającym wpisie laboratorium może zaktualizować dane na podstawie art. 37ad.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Główny Inspektor Sanitarny prostuje z urzędu oczywiste błędy lub niezgodności ze stanem faktycznym w zakresie danych wpisanych do ewidencji, o której mowa w art. 37aa ust. 2.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37ac",
+     "zgodny": true
+    },
+    {
+     "tekst": "informację o udzielonych akredytacjach, zmianach zakresu tych akredytacji, ich zawieszeniu albo cofnięciu, w terminie 14 dni",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37an",
+     "zgodny": true
+    },
+    {
+     "tekst": "zlecających badania jakości wody do spożycia w laboratoriach wpisanych do ewidencji, o której mowa w art. 37aa ust. 2",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37ax ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak podstawy do wykreślenia laboratorium z ewidencji laboratoriów wykonujących badania wody",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 37ab ust. 2 mówi o zgłoszeniu, „o którym mowa w ust. 1 pkt 4”, a ust. 1 pkt 4 tego samego artykułu wymienia państwowych granicznych inspektorów sanitarnych. Zgłoszenie laboratorium reguluje art. 37aa ust. 1 pkt 4. Pomyłka nie wywołuje sporu: w rozdziale 3a jest tylko jedno zgłoszenie do ewidencji, a to samo zdanie odsyła wcześniej do art. 37aa ust. 2. GIS wie więc, jaką datę ma opublikować, i nikt nie traci prawa ani terminu. Wystarczy poprawić odesłanie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "oraz datę przyjęcia zgłoszenia, o którym mowa w ust. 1 pkt 4, lub adres strony internetowej, na której są dostępne te dane oraz ta data",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37ab ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "państwowi graniczni inspektorzy sanitarni.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37ab ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "zostały zgłoszone do ewidencji laboratoriów wykonujących badania wody w sposób określony w ust. 3.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37aa ust. 1 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Błędne odesłanie wewnętrzne do „ust. 1 pkt 4” w art. 37ab ust. 2",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna tylko jako niespójność redakcyjna. Oba przepisy różnie określają okres badań, ale nie wykluczają się. Zwrot „nie później niż w terminie 2 lat od dnia” zgłoszenia wyznacza jedynie granicę końcową. Badania sprzed zgłoszenia też się w niej mieszczą, więc GIS może wpisać dane, które dostał w zgłoszeniu (ust. 3 pkt 9). Nie musi czekać na przyszłe badania. Późniejsze wyniki mogą trafić do ewidencji przez aktualizację z art. 37ad. Niejasne pozostaje, dlaczego ewidencja ma granicę 2 lat po zgłoszeniu i co z badaniami późniejszymi. Od tej informacji ustawa nie uzależnia jednak przyjęcia zgłoszenia ani utraty wpisu, więc laboratorium nie ponosi uchwytnej straty.",
+   "uwaga_do_kontroli": "Kontrola uznała sprawę za istotną, choć granica „nie później niż” obejmuje także badania sprzed zgłoszenia, a rozbieżność nie wywołuje uchwytnej straty.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zrealizowanych niepóźniej niż w terminie 2 lat od dnia wystąpienia ze zgłoszeniem, o którym mowa w ust. 1 pkt 4",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37aa ust. 2 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "zrealizowanych niewcześniej niż w terminie 2 lat przed dniem wystąpienia z tym zgłoszeniem",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37aa ust. 3 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "informuje Głównego Inspektora Sanitarnego o zmianie danych wpisanych do ewidencji, o której mowa w art. 37aa ust. 2, w terminie 7 dni",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37ad",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Rozbieżność okresu badań biegłości między danymi ewidencji a treścią zgłoszenia",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2002/1270 art. 3 § 2 pkt 8 i art. 149 § 1 (możliwa skarga na bezczynność lub przewlekłość)",
+   "uzasadnienie": "Zasadna co do braku terminu oceny i skutku bierności wnioskodawcy. Bez atestu produktu nie wolno wprowadzić do obrotu ani stosować (art. 37as ust. 2, art. 37at ust. 1). Ustawa nie wyznacza instytutowi terminu na ocenę, a KPA jest wyłączony (art. 37as ust. 25), więc nie działają art. 35 i 37 KPA. Producent może ponosić straty, nie wiedząc, kiedy zapadnie wynik. Skarga do sądu jest możliwa do obrony, ale nie zastępuje terminu. Nie wiadomo też, jak zakończyć sprawę, gdy wnioskodawca nie złoży próbek w 6 miesięcy (ust. 13 pkt 2). Dwa zarzuty są słabsze: przy braku opłaty wniosek po prostu nie podlega rozpatrzeniu (ust. 11), a odesłanie do ust. 5 nie jest puste, bo ten ustęp wspomina wniosek o wydanie atestu.",
+   "uwaga_do_kontroli": "Kontrola uznała odesłanie do ust. 5 za niespójne, choć ten ustęp wymienia wniosek o wydanie atestu, i pominęła, że ust. 11 częściowo reguluje skutek braku opłaty.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do postępowań w sprawie wydania, zmiany albo unieważnienia atestu nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37as ust. 25",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do uzdatniania wody mogą być stosowane wyłącznie chemikalia do uzdatniania wody i materiały filtracyjne do kontaktu z wodą do spożycia posiadające ważny atest.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37at ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "obejmuje analizę dokumentacji składanej do tej oceny wraz z wnioskiem o wydanie atestu",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37as ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "bezczynność lub przewlekłe prowadzenie postępowania w przypadkach określonych w pkt 1–4",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Postępowanie w sprawie atestu NIZP PZH – PIB bez terminu na ocenę i bez skutku niewykonania obowiązków wnioskodawcy",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168 art. 35 § 3, art. 37 § 1 i art. 61 § 1 w zw. z DU/1985/49 art. 37 ust. 1; DU/1985/49 art. 12 ust. 2",
+   "uzasadnienie": "Zasadna co do trybu po sprzeciwie. Sprzeciw od razu wstrzymuje np. uruchomienie zakładu, aż organ wyższego stopnia wyda decyzję (art. 28 ust. 2). Ustawa nie nakazuje jednak przekazać mu sprawy ani zawiadomić przedsiębiorcy i nie określa, co ta decyzja ma rozstrzygać. KPA pomaga tylko częściowo: zainteresowany może żądać wszczęcia, a potem działają terminy i ponaglenie. Nie jest jasne, czy sam sprzeciw wszczyna postępowanie, więc termin może nie biec, a zakład stoi. Niezasadny jest zarzut dotyczący GIS. Art. 10 ust. 7 dotyczy inspektora „bez bliższego rozróżnienia”, a tu mowa o inspektorze „wyższego stopnia”. Art. 12 ust. 2 pkt 2 wskazuje, że wobec inspektora wojewódzkiego jest nim GIS.",
+   "uwaga_do_kontroli": "Kontrola potwierdziła pozorną sprzeczność z art. 10 ust. 7, którą usuwają słowa „bez bliższego rozróżnienia” i art. 12 ust. 2 pkt 2, oraz nie doceniła częściowej ochrony z KPA.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Zgłoszenie sprzeciwu wstrzymuje dalsze działania w sprawach, o których mowa w ust. 1, do czasu wydania decyzji przez państwowego inspektora sanitarnego wyższego stopnia.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 28 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w stosunku do państwowego wojewódzkiego inspektora sanitarnego – Główny Inspektor Sanitarny.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 12 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Postępowanie administracyjne wszczyna się na żądanie strony lub z urzędu.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 61 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie później niż w ciągu dwóch miesięcy od dnia wszczęcia postępowania",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 35 § 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Sprzeciw państwowego inspektora sanitarnego (art. 28) bez trybu przekazania, terminu i treści rozstrzygnięcia organu wyższego stopnia",
+   "waga_s003": "średnia"
+  },
+  "Z6": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1960/168 art. 21 § 1 (właściwość miejscowa); DU/1985/49 art. 31a ust. 2 (przejęcie sprawy przez inspektora wojewódzkiego)",
+   "uzasadnienie": "Zasadna częściowo, ale drobna. Art. 37azb ust. 2 wymienia trzy organy i nie mówi, kiedy karę nakłada inspektor powiatowy lub graniczny, a kiedy wojewódzki. Właściwość miejscową da się ustalić według art. 21 § 1 KPA. Podział między szczeblami można rozsądnie odczytać tak: zwykle działa inspektor powiatowy lub graniczny, który dostaje sprawozdania (art. 37ag ust. 4) i kontroluje laboratorium (art. 37ah ust. 1), a wojewódzki wtedy, gdy przejmie sprawę (art. 31a ust. 2). Nawet przy innym odczytaniu ustawa wprost upoważnia każdy z tych organów do nałożenia kary. Laboratorium w każdym wariancie ma odwołanie do organu z art. 12 ust. 2, a przesłanki i wysokość kary się nie zmieniają. Doprecyzowanie jest pożądane, ale niepilne.",
+   "uwaga_do_kontroli": "Kontrola uznała sprawę za istotną, pomijając art. 21 KPA i art. 31a ust. 2 oraz to, że strona nie traci środka odwoławczego bez względu na to, który organ nałoży karę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Karę pieniężną wymierza, w drodze decyzji, właściwy państwowy powiatowy lub państwowy graniczny, lub państwowy wojewódzki inspektor sanitarny.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 37azb ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Państwowy wojewódzki inspektor sanitarny może podejmować czynności należące do zakresu działania państwowego powiatowego inspektora sanitarnego, jeżeli jest to wskazane ze względu na szczególną wagę lub zawiłość sprawy.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 31a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w sprawach dotyczących prowadzenia zakładu pracy – według miejsca, w którym zakład pracy jest, był lub ma być prowadzony",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 21 § 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niejednoznaczna właściwość do wymierzenia kary pieniężnej laboratorium (art. 37azb ust. 2)",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 1.187,
+ "proby": 1
+}

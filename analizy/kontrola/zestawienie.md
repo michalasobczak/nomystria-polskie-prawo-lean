@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 153. Ocenione problemy: 719.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 719.
+- Ustawy z wynikiem: 163. Ocenione problemy: 761.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 759.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 420 | 58% |
-| drobna | 273 | 38% |
+| rozpatrzyć | 447 | 59% |
+| drobna | 288 | 38% |
 | sprawdzić poza korpusem | 9 | 1% |
 | odrzucić | 17 | 2% |
 
@@ -16,20 +16,21 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 148 | 701 | 411 (59%) | 269 (38%) | 7 (1%) | 14 (2%) |
-| GPT-6.3 Astra | 4 | 15 | 6 (40%) | 4 (27%) | 2 (13%) | 3 (20%) |
-| Mistral Large 4 | 1 | 3 | 3 (100%) | 0 (0%) | 0 (0%) | 0 (0%) |
+| Claude Opus 5.6 | 153 | 723 | 422 (58%) | 280 (39%) | 7 (1%) | 14 (2%) |
+| GPT-6.3 Astra | 5 | 20 | 10 (50%) | 5 (25%) | 2 (10%) | 3 (15%) |
+| Mistral Large 4 | 5 | 18 | 15 (83%) | 3 (17%) | 0 (0%) | 0 (0%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 420 |
-| mala waga | 215 |
-| rozwiazuje wykladnia | 64 |
+| realny skutek | 447 |
+| mala waga | 228 |
+| rozwiazuje wykladnia | 65 |
 | zalezy od innego aktu | 9 |
 | pokryte innym przepisem | 6 |
 | bledne odczytanie | 3 |
+| blad konwersji | 1 |
 | przepis wygasly | 1 |
 | celowy wybor ustawodawcy | 1 |
 
@@ -37,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 388 |
-| trafna | 221 |
-| nietrafna | 110 |
+| powierzchowna | 400 |
+| trafna | 243 |
+| nietrafna | 118 |
 
-## Problemy do rozpatrzenia (420)
+## Problemy do rozpatrzenia (447)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -69,6 +70,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2026/1003](DU_2026_1003.md) Z2 | Termin na wydanie opinii indywidualnej biegnie mimo braków wniosku, a jego upływ daje milczącą opinię zgodną ze stanowiskiem wnioskodawcy |
 | średnia | [DU/2026/1003](DU_2026_1003.md) Z4 | Wyłączenie z piaskownicy regulacyjnej „uchwałą”: niejasna forma, los decyzji o udziale i droga zaskarżenia |
 | średnia | [DU/2026/1003](DU_2026_1003.md) Z5 | Skład Komisji zależy od członków wskazywanych bez terminu, kadencji i zastępstwa, a pierwszy nabór Zastępców wymaga przedstawiciela nieistniejącej jeszcze Rady |
+| średnia | [DU/2026/203](DU_2026_203.md) Z1 | ZUS wzywa w trybie szczególnym osoby wskazane martwym odesłaniem, a od tego wezwania zależą sankcje |
+| średnia | [DU/2026/203](DU_2026_203.md) Z2 | Wygaśnięcie ochrony czasowej z art. 109b ust. 1 pkt 2, 3 i 6 nie wywołuje zmiany statusu UKR w PESEL |
+| średnia | [DU/2026/203](DU_2026_203.md) Z3 | Dla dziecka urodzonego w Polsce termin na wniosek o PESEL ze statusem UKR liczy się od zdarzenia, które nigdy nie następuje |
+| średnia | [DU/2026/203](DU_2026_203.md) Z4 | 14-dniowy termin na wskazanie opiekuna przez władze kraju pochodzenia nie ma zdarzenia, od którego biegnie |
 | średnia | [DU/2026/187](DU_2026_187.md) Z1 | Luka w prawie do wykonywania zawodu między doręczeniem uchwały o wpisie a dokonaniem wpisu (okres przejściowy) |
 | średnia | [DU/2026/187](DU_2026_187.md) Z2 | Rejestr i zaświadczenie o wpisie nie pokazują tymczasowego zawieszenia ani tymczasowego ograniczenia z art. 87, choć Karta Nauczyciela wymaga ich potwierdzenia zaświadczeniem z rejestru |
 | średnia | [DU/2026/187](DU_2026_187.md) Z3 | Brak trybu zastępczego, gdy rada nie zwołuje zjazdu, przy bezterminowym działaniu organów |
@@ -408,6 +413,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1994/535](DU_1994_535.md) Z1 | Dwa sprzeczne katalogi środków przymusu w sytuacji interwencji zespołu ratownictwa medycznego |
 | średnia | [DU/1994/535](DU_1994_535.md) Z2 | Brak początku biegu 14-dniowego terminu rozprawy po zawiadomieniach z art. 22 ust. 2b i ust. 6 |
 | średnia | [DU/1994/535](DU_1994_535.md) Z3 | Ocena zasadności przymusu zleconego przez pielęgniarkę w podmiocie leczniczym, gdy lekarz go nie zatwierdził |
+| średnia | [DU/1993/211](DU_1993_211.md) Z1 | Zakres podmiotowy art. 15 ust. 3 opiera się na definicji z ustawy uchylonej w 2004 r. |
+| średnia | [DU/1993/211](DU_1993_211.md) Z3 | Zakaz z art. 17d nie określa adresata ani podstawy obliczenia progu 20 % |
+| średnia | [DU/1992/428](DU_1992_428.md) Z1 | Brak osoby wykonującej funkcje prezesa izby w razie wakatu przed upływem kadencji |
+| średnia | [DU/1992/428](DU_1992_428.md) Z2 | Nieokreślony skutek rozwiązania kolegium dla członkostwa i stosunku pracy pozostałych członków kolegium |
+| średnia | [DU/1992/428](DU_1992_428.md) Z3 | Niespójny tryb zawiadamiania i odwołania w konkursie na prezesa izby |
 | średnia | [DU/1991/493](DU_1991_493.md) Z2 | Żądanie zaświadczenia o spełnieniu wymagań nie ma terminu ani skutku i jest oderwane od terminu na zakaz imprezy |
 | średnia | [DU/1991/351](DU_1991_351.md) Z3 | Termin na unieważnienie uzgodnienia projektu nie działa dla obiektów oddawanych do użytkowania na podstawie zawiadomienia |
 | średnia | [DU/1991/351](DU_1991_351.md) Z4 | Brak trybu zakończenia zawieszenia prawa do wykonywania zawodu rzeczoznawcy |
@@ -428,6 +438,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1989/163](DU_1989_163.md) Z1 | Nie wiadomo, czy przy czynie będącym przestępstwem obowiązuje 5-letnia granica karalności przewinienia dyscyplinarnego |
 | średnia | [DU/1989/163](DU_1989_163.md) Z2 | Fikcja zaniechania prac biegnie także wtedy, gdy wykonawca kwestionuje negatywny wynik weryfikacji, a ustawa nie określa skutku uwzględnienia jego stanowiska |
 | średnia | [DU/1989/163](DU_1989_163.md) Z3 | Art. 12c ust. 1 pkt 2 odsyła do uchylonego art. 2 ust. 2 ustawy o informatyzacji |
+| średnia | [DU/1989/154](DU_1989_154.md) Z2 | Odesłanie w art. 23 ust. 3a do uchylonej ustawy o wyższych szkołach zawodowych |
 | średnia | [DU/1989/106](DU_1989_106.md) Z2 | Związek skreślony z rejestru ma się zlikwidować dopiero po skreśleniu, choć majątek przechodzi wtedy na Skarb Państwa |
 | średnia | [DU/1985/91](DU_1985_91.md) Z1 | Prawo pierwszeństwa pozwala obejść sądowy zakaz ubiegania się o obwód rybacki |
 | średnia | [DU/1985/91](DU_1985_91.md) Z2 | Zawieszenie uprawnienia do gospodarki rybackiej z mocy prawa nie ma określonego końca |
@@ -436,8 +447,16 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1985/60](DU_1985_60.md) Z1 | Termin w art. 24n ust. 2a działa odwrotnie: czytany dosłownie, wyklucza świeże szkolenie audytora |
 | średnia | [DU/1985/60](DU_1985_60.md) Z3 | W jednym artykule występują dwa terminy: „obszar zabudowany” i niezdefiniowany „teren zabudowy” |
 | średnia | [DU/1985/60](DU_1985_60.md) Z4 | Sprzeciw na usunięcie danych z rejestru opłaty elektronicznej nie ma terminu rozpatrzenia ani formy rozstrzygnięcia |
+| średnia | [DU/1985/49](DU_1985_49.md) Z1 | Brak podstawy do wykreślenia laboratorium z ewidencji laboratoriów wykonujących badania wody |
+| średnia | [DU/1985/49](DU_1985_49.md) Z4 | Postępowanie w sprawie atestu NIZP PZH – PIB bez terminu na ocenę i bez skutku niewykonania obowiązków wnioskodawcy |
+| średnia | [DU/1985/49](DU_1985_49.md) Z5 | Sprzeciw państwowego inspektora sanitarnego (art. 28) bez trybu przekazania, terminu i treści rozstrzygnięcia organu wyższego stopnia |
 | średnia | [DU/1984/97](DU_1984_97.md) Z1 | Likwidacja fundacji nie ma likwidatora, przebiegu ani zakończenia |
 | średnia | [DU/1984/97](DU_1984_97.md) Z2 | Zarządca przymusowy działa bezterminowo, a o uchylenie jego wyznaczenia może wnosić tylko zawieszony zarząd |
+| średnia | [DU/1983/163](DU_1983_163.md) Z1 | Wyrok TK K 6/15 nie został wykonany: brak trybu zgody pracownika na udostępnienie jego danych społecznemu inspektorowi pracy |
+| średnia | [DU/1983/163](DU_1983_163.md) Z2 | Sprzeciw od zalecenia społecznego inspektora pracy: brak terminu na jego rozpatrzenie i skutku dla wykonania zalecenia |
+| średnia | [DU/1982/230](DU_1982_230.md) Z1 | Opłata za pobyt w jednostce Policji nie ma w ustawie wskazanego zobowiązanego |
+| średnia | [DU/1982/230](DU_1982_230.md) Z2 | Brak podstawy zwolnienia z jednostki Policji osoby, która nie zgadza się na badanie zawartości alkoholu |
+| średnia | [DU/1982/230](DU_1982_230.md) Z3 | Niejasna podstawa obliczenia 30% dopłaty przy zaległej racie opłaty za korzystanie z zezwolenia |
 | średnia | [DU/1982/217](DU_1982_217.md) Z1 | Tryb postępowania przed kolegium arbitrażu społecznego ma określać organ, który nie istnieje |
 | średnia | [DU/1982/217](DU_1982_217.md) Z2 | Nie wiadomo, czy orzeczenie kolegium wiąże strony, a art. 9 każe szukać „porozumienia” w trybie, który kończy się orzeczeniem |
 | średnia | [DU/1982/217](DU_1982_217.md) Z3 | Sprzeciw z art. 6 ust. 2 nie ma adresata, gdy podmiot nie ma jednostki wyższego stopnia |
@@ -454,6 +473,15 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1982/19](DU_1982_19.md) Z2 | Rejestr orzeczeń dyscyplinarnych nie przewiduje aktualizacji po zmianie orzeczenia przez sąd apelacyjny |
 | średnia | [DU/1982/19](DU_1982_19.md) Z3 | Rozwiązanie stosunku pracy z powodu negatywnej oceny liczy się od oceny nieostatecznej |
 | średnia | [DU/1982/19](DU_1982_19.md) Z4 | Brak dalszej drogi po negatywnej opinii z zajęć przeprowadzonych w dodatkowym przygotowaniu do zawodu |
+| średnia | [DU/1981/123](DU_1981_123.md) Z1 | Termin na wniesienie sporu do sądu nie ma początku |
+| średnia | [DU/1981/123](DU_1981_123.md) Z2 | W przedsiębiorstwie wielozakładowym nie ma określonego ogólnego zebrania pracowników przedsiębiorstwa, a ustawa przyznaje mu kluczowe kompetencje |
+| średnia | [DU/1981/123](DU_1981_123.md) Z3 | Art. 48 odsyła samorząd w przedsiębiorstwach użyteczności publicznej do „ustaw dotyczących tych przedsiębiorstw”, a te odsyłają z powrotem do niniejszej ustawy |
+| średnia | [DU/1981/122](DU_1981_122.md) Z1 | Po uchyleniu zarządu komisarycznego przedsiębiorstwo zostaje bez organów i bez trybu ich odtworzenia |
+| średnia | [DU/1981/122](DU_1981_122.md) Z2 | Termin na sprzeciw ministra wobec likwidacji nie ma początku, a sprzeciw nie ma określonego skutku |
+| średnia | [DU/1981/122](DU_1981_122.md) Z3 | Terminy wyznaczone organowi założycielskiemu nie mają skutku upływu (zatwierdzenie statutu, zgoda na odwołanie dyrektora) |
+| średnia | [DU/1981/101](DU_1981_101.md) Z1 | Upoważnienie do określenia wynagrodzeń w art. 3 ust. 3 nie zawiera wytycznych dotyczących treści rozporządzenia |
+| średnia | [DU/1981/101](DU_1981_101.md) Z2 | Prawo do lokalu z art. 5b nie ma adresata, a upoważnienie z ust. 4 nie zawiera wytycznych |
+| średnia | [DU/1981/101](DU_1981_101.md) Z3 | Art. 5 ust. 1 nie obejmuje osób, które przestają pełnić funkcję wskutek przyjęcia dymisji albo powołania nowej Rady Ministrów |
 | średnia | [DU/1974/141](DU_1974_141.md) Z1 | Dwa tryby ustalania reguł antymobbingowych do wyboru pracodawcy pozwalają ominąć udział przedstawicieli pracowników |
 | średnia | [DU/1971/114](DU_1971_114.md) Z2 | Częściowe wykonanie kary ograniczenia wolności zapisano jako samodzielną przesłankę zarządzenia zastępczej kary aresztu |
 | średnia | [DU/1964/276](DU_1964_276.md) Z2 | Zatwierdzanie statutu nie ma kryteriów ani terminu, a delegacja nie zawiera wytycznych |

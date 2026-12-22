@@ -1,0 +1,252 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2026/203",
+ "tytul": "Ustawa z dnia 23 stycznia 2026 r. o wygaszeniu rozwiązań wynikających z ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa oraz o zmianie niektórych innych ustaw",
+ "raport": "analizy/DU_2026_203.md",
+ "model": "gpt-6.3-astra",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2026_203.md": "64368239eae6b0b78371a4a2bc40581f362731d68e56c6041345cb0c4f1b2200",
+  "dane/ustawy/2026/2026-0203-o-wygaszeniu-rozwiazan-wynikajacych-z-ustawy-o-pomocy-obywatelom-ukrainy-w-zwiaz.md": "e6acc81803f85a40a926f79aec7e1e3fcb9b179f83da5f54d3cfcabc9ed6ac4d",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2026_203.json": "1977c492ed8a1eaa44365a6c1270260a2f81b8bd9de862625fd0474c72bacee2"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 23 ust. 3b ustawy o pomocy państwa w wychowywaniu dzieci odsyła do nieistniejącej jednostki. Ustępy 3c–3e pozwalają odtworzyć zamierzony krąg adresatów, ale od prawidłowości wezwania zależy pozostawienie wniosku bez rozpatrzenia albo utrata części wypłat. Art. 23 ust. 1a wymaga wątpliwości dotyczących spełnienia warunków świadczenia. Również art. 50 § 1 KPA, stosowany na podstawie art. 28 ust. 1 ustawy, nie ustanawia szczególnego trzydniowego terminu. Przy tak dotkliwych następstwach niestawiennictwa istnieje realne ryzyko sporu o podstawę wezwania. Warto poprawić odesłanie.",
+   "uwaga_do_kontroli": "Kontrola trafnie oceniła ryzyko, lecz pominęła art. 50 § 1 KPA i zbyt kategorycznie stwierdziła naruszenie Konstytucji mimo możliwości odtworzenia adresatów wezwania.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3b. Zakład Ubezpieczeń Społecznych może wzywać osoby, o których mowa w ust. 2 pkt 2 lit. ca, ubiegające się",
+     "akt": "DU/2026/203",
+     "jednostka": "art. 13 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "3c. Zakład Ubezpieczeń Społecznych pozostawia bez rozpatrzenia wniosek o ustalenie prawa do świadczenia wychowawczego, jeżeli osoba, o której mowa w art. 1 ust. 2 pkt 2 lit. ca, która została wezwana do osobistego stawiennictwa, nie stawiła się we wskazanej jednostce organizacyjnej w wyznaczonym terminie.",
+     "akt": "DU/2016/195",
+     "jednostka": "art. 23 ust. 3c",
+     "zgodny": true
+    },
+    {
+     "tekst": "świadczenie wychowawcze wypłaca się od miesiąca następującego po miesiącu, w którym osoba ta stawiła się we wskazanej jednostce organizacyjnej",
+     "akt": "DU/2016/195",
+     "jednostka": "art. 23 ust. 3e",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "ZUS wzywa w trybie szczególnym osoby wskazane martwym odesłaniem, a od tego wezwania zależą sankcje",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP, art. 109a pkt 3, art. 110b ust. 2 pkt 9 i art. 110f ust. 1–2. Ustawa o ewidencji ludności, art. 11 ust. 2–2b i art. 44a ust. 23–25.",
+   "uzasadnienie": "Częściowo zasadna. Ochronę uzyskaną w innym państwie UE obejmuje art. 109a pkt 3, a przez to również art. 110f ust. 1–2. Pozostaje problem wyjazdu ponad 30 dni i zrzeczenia się ochrony. Art. 11 ust. 2–2b ustawy o ewidencji ludności umożliwia usunięcie stwierdzonej niezgodności, lecz nie zapewnia systematycznej aktualizacji statusu po tych zdarzeniach. Art. 44a ust. 23–25 dotyczy tylko oświadczenia o wyjeździe przez granicę wewnętrzną Schengen. Szczególna kompetencja gminy z art. 110f ust. 2 ogranicza się do przypadków z ust. 1. Nieaktualny wpis może prowadzić do błędnej weryfikacji uprawnień zdrowotnych z art. 112c ust. 5.",
+   "uwaga_do_kontroli": "Kontrola prawidłowo wyłączyła pkt 6, lecz pominęła ogólny obowiązek usuwania niezgodności z art. 11 ust. 2–2b ustawy o ewidencji ludności oraz zakres kompetencji gminy z art. 110f ust. 2.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3) uzyskał ochronę czasową na terenie innego niż Rzeczpospolita Polska państwa członkowskiego Unii Europejskiej przyznaną na podstawie decyzji Rady Unii Europejskiej, o której mowa w art. 106 ust. 1;",
+     "akt": "DU/2003/1176",
+     "jednostka": "art. 109a pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "9) informacje o okolicznościach, o których mowa w art. 109a.",
+     "akt": "DU/2003/1176",
+     "jednostka": "art. 110b ust. 2 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. W przypadku stwierdzenia braku zmiany statusu, o której mowa w ust. 1, dowolny organ gminy może dokonać w rejestrze PESEL zmiany statusu UKR na status, o którym mowa w art. 8 pkt 24a lit. c.",
+     "akt": "DU/2003/1176",
+     "jednostka": "art. 110f ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. W przypadku gdy organ, o którym mowa w art. 10 ust. 1, stwierdzi niezgodność danych zawartych w rejestrze PESEL lub w rejestrze mieszkańców z posiadanymi dokumentami lub ze stanem faktycznym, usuwa tę niezgodność",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 11 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wygaśnięcie ochrony czasowej z art. 109b ust. 1 pkt 2, 3 i 6 nie wywołuje zmiany statusu UKR w PESEL",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Ustawa o ewidencji ludności, art. 16 ust. 1 i 3, art. 17 ust. 1 pkt 1 oraz art. 44a ust. 1, 2 i 4.",
+   "uzasadnienie": "Częściowo zasadna. Dla dziecka z art. 106 ust. 2, które nie przekroczyło granicy, termin z art. 110a ust. 2 nie rozpoczął biegu. Nie można wyprowadzić wygaśnięcia ochrony z daty urodzenia ani wjazdu matki. Pozostają jednak rzeczywiste trudności z rejestracją. Art. 44a ust. 6 pkt 13 ustawy o ewidencji ludności wymaga daty wjazdu, choć pkt 20 lit. c przewiduje dziecko urodzone w Polsce. Ponadto art. 17 przewiduje nadanie numeru z urzędu, a art. 44a ust. 2 nie obejmuje numerów nadanych po wejściu w życie decyzji Rady UE. Opóźnienie nadania statusu UKR może kosztować rodzinę świadczenie za wcześniejsze miesiące zgodnie z art. 18 ust. 2e ustawy o pomocy państwa w wychowywaniu dzieci.",
+   "uwaga_do_kontroli": "Kontrola przeceniła niepewność co do wygaśnięcia ochrony, ponieważ bez przekroczenia granicy termin nie biegnie, natomiast zasadnie dostrzegła trudności z uzyskaniem statusu UKR.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2. Wniosek, o którym mowa w ust. 1, składa się w terminie 30 dni od dnia przekroczenia granicy Rzeczypospolitej Polskiej.",
+     "akt": "DU/2003/1176",
+     "jednostka": "art. 110a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku wygaśnięcia ochrony czasowej na podstawie ust. 1 pkt 1 zdarzeniem tym jest upływ ostatniego dnia terminu określonego w art. 110a ust. 2.",
+     "akt": "DU/2003/1176",
+     "jednostka": "art. 109b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "13) datę wjazdu na terytorium Rzeczypospolitej Polskiej;",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 44a ust. 6 pkt 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "c) dzieckiem urodzonym na terytorium Rzeczypospolitej Polskiej przez matkę,",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 44a ust. 6 pkt 20 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "któremu numer PESEL nadano przed dniem wejścia w życie decyzji Rady Unii Europejskiej stwierdzającej istnienie masowego napływu wysiedleńców",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 44a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "niewcześniej niż od miesiąca, w którym osobie tej oraz dziecku, na które ubiega się ona o świadczenie wychowawcze, został nadany numer PESEL ze statusem UKR",
+     "akt": "DU/2016/195",
+     "jednostka": "art. 18 ust. 2e",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dla dziecka urodzonego w Polsce termin na wniosek o PESEL ze statusem UKR liczy się od zdarzenia, które nigdy nie następuje",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "Ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP, art. 113 ust. 5, 11, 15 i 16. Kodeks postępowania cywilnego, art. 569 § 2. Kodeks rodzinny i opiekuńczy, art. 147. Ustawa o ewidencji ludności, art. 44a ust. 4.",
+   "uzasadnienie": "Częściowo zasadna. Art. 113a ust. 2 nie wskazuje początku biegu 14 dni. Definicje z art. 2 pkt 14 i 15 przemawiają za przybyciem dziecka do Polski, lecz art. 113b ust. 5 pkt 1 lit. k rejestruje przybycie do miejsca pobytu, które może nastąpić później. Art. 113 ust. 11 określa odrębny termin dla sądu. Niepewność może opóźniać ustanowienie opiekuna. Zarzut całkowitego braku ochrony jest przesadzony. Art. 569 § 2 KPC i art. 147 KRO pozwalają sądowi interweniować, w tym ustanowić kuratora. Zgodnie z art. 44a ust. 4 ustawy o ewidencji ludności wniosek o PESEL może złożyć także faktyczny opiekun.",
+   "uwaga_do_kontroli": "Pełny tekst art. 113–113f oraz odpowiednie przepisy KPC i KRO są dostępne w korpusie i wystarczają do oceny braku początku terminu oraz krajowych środków ochrony dziecka.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2. W przypadku niewskazania przez władze kraju pochodzenia opiekuna, o którym mowa w ust. 1, w terminie 14 dni, sąd wskazuje opiekuna tymczasowego zgodnie z art. 113.",
+     "akt": "DU/2003/1176",
+     "jednostka": "art. 113a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "k) datę przybycia małoletniego i sprawującego opiekę do miejsca pobytu na terytorium Rzeczypospolitej Polskiej,",
+     "akt": "DU/2003/1176",
+     "jednostka": "art. 113b ust. 5 pkt 1 lit. k",
+     "zgodny": true
+    },
+    {
+     "tekst": "W wypadkach nagłych sąd opiekuńczy wydaje z urzędu wszelkie potrzebne zarządzenia nawet w stosunku do osób, które nie podlegają jego właściwości miejscowej",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 569 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w szczególności sąd opiekuńczy może ustanowić w tym celu kuratora.",
+     "akt": "DU/1964/59",
+     "jednostka": "art. 147",
+     "zgodny": true
+    },
+    {
+     "tekst": "lub osoba sprawująca faktyczną pieczę nad dzieckiem, a w przypadku braku takich osób numer PESEL może zostać nadany z urzędu.",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 44a ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "14-dniowy termin na wskazanie opiekuna przez władze kraju pochodzenia nie ma zdarzenia, od którego biegnie",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna jako usterka redakcyjna. Wszystkie cztery odesłania są wadliwe. W art. 44a ust. 6 pkt 17 ustawy o ewidencji ludności właściwy jest ust. 16, co potwierdza ust. 17. W ust. 7 pkt 3 lit. b definicję profilu zaufanego zawiera art. 3 pkt 14 ustawy o informatyzacji. W art. 110c ust. 3 pkt 2 ustawy o udzielaniu cudzoziemcom ochrony właściwy akt wynika z poprzedniego punktu. W art. 87 ust. 10a pkt 3a ustawy o świadczeniach opieki zdrowotnej chodzi o art. 8 pkt 24a lit. d ustawy o ewidencji ludności. Kontekst jednoznacznie wskazuje właściwe przepisy. Poprawić przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "17) adnotację o wyniku lub przyczynach braku weryfikacji, o której mowa w ust. 20;",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 44a ust. 6 pkt 17",
+     "zgodny": true
+    },
+    {
+     "tekst": "20. Od decyzji administracyjnej, o której mowa w ust. 19, nie służy odwołanie.",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 44a ust. 20",
+     "zgodny": true
+    },
+    {
+     "tekst": "b) potwierdzenie profilu zaufanego, o którym mowa w art. 5 pkt 14 ustawy",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 44a ust. 7 pkt 3 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) może dodatkowo weryfikować tożsamość cudzoziemca na podstawie zgodności danych, o których mowa w art. 44c ust. 5 pkt 5, ze złożonym na wniosku podpisem własnoręcznym.",
+     "akt": "DU/2003/1176",
+     "jednostka": "art. 110c ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3a) informację o statusie, o którym mowa w art. 8 ust. 24a lit. d ustawy z dnia 24 września 2010 r. o ewidencji ludności",
+     "akt": "DU/2026/203",
+     "jednostka": "art. 7 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "24a) status cudzoziemca oznaczony jako:",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 8 pkt 24a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Cztery martwe lub błędne odesłania w przepisach dodanych ustawą (pakiet porządkowy)",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.2,
+ "koszt_usd": null,
+ "proby": 1
+}

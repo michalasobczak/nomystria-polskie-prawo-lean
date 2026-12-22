@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1993/211",
+ "tytul": "Ustawa z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji.",
+ "raport": "analizy/DU_1993_211.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1993_211.md": "6661162f3b4b37deeab58f30aaaebfa8506d655f23fcc2bf977a3cde9c68faa1",
+  "dane/ustawy/1993/1993-0211-o-zwalczaniu-nieuczciwej-konkurencji.md": "965ce44f908023bbedca674d9867a21d61593d74b56a3ef94e75d7fe1877a014",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1993_211.json": "8689f9748edb2187bcefbba8e7069bee6f0ce07f088a4a500a7a1e552ce7a8e2"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 15 ust. 3 określa krąg chronionych przez definicję z ustawy, która według przypisu 3 utraciła moc w 2004 r. UZNK nie wskazuje definicji zastępczej. Możliwe są dwa odczytania: według dawnej definicji albo według art. 7 ust. 1 pkt 2 Prawa przedsiębiorców. Drugie dosłownie pomija mikroprzedsiębiorców, czyli najmniejsze sklepy, które przepis powinien chronić w pierwszej kolejności. Wykładnia celowościowa może ich objąć, ale wbrew wyraźnemu brzmieniu definicji, więc spór o legitymację powoda jest realny. Art. 15 ust. 1 pkt 1 nie zastępuje tej ochrony, bo wymaga sprzedaży poniżej kosztów i celu eliminacji. Przepisów wprowadzających z 2004 i 2018 r. nie ma w dane/. Nawet jeśli przekierowują odesłanie, pozostaje problem mikroprzedsiębiorców. Przed złożeniem projektu trzeba potwierdzić treść definicji z 1999 r.",
+   "uwaga_do_kontroli": "Wynik jest trafny, ale kontrola podaje jako pewną treść definicji z 1999 r., której nie ma w dane/, i nie bada, czy ochronę zapewnia art. 15 ust. 1 pkt 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Czynem nieuczciwej konkurencji jest także utrudnianie małym przedsiębiorcom, w rozumieniu ustawy z dnia 19 listopada 1999 r. – Prawo działalności gospodarczej",
+     "akt": "DU/1993/211",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa utraciła moc z dniem 21 sierpnia 2004 r., z wyjątkiem art. 53–56, które utraciły moc z dniem 31 grudnia 2004 r.",
+     "akt": "DU/1993/211",
+     "jednostka": "przypis 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "i który nie jest mikroprzedsiębiorcą;",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 7 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakres podmiotowy art. 15 ust. 3 opiera się na definicji z ustawy uchylonej w 2004 r.",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna tylko redakcyjnie. Art. 24a rzeczywiście nie odsyła do art. 17c ust. 2. Jednak pojęcie systemu sprzedaży lawinowej wyjaśnia wyłącznie art. 17c, a jego ust. 2 wprost stwierdza, że system spełniający oba warunki nie jest czynem nieuczciwej konkurencji. Przepis karny tej samej ustawy ma wzmacniać ochronę przed takimi czynami, więc nie powinien karać do 8 lat więzienia zachowania, które ustawa dopuszcza nawet w relacjach cywilnych. Wykładnia systemowa i celowościowa prowadzi do jednego rozsądnego wyniku, korzystnego dla przedsiębiorcy, a więc zgodnego z art. 42 ust. 1 Konstytucji. Samo znalezisko przyznaje, że większość sądów pewnie tak by orzekła. Skazanie za system dozwolony jest ryzykiem teoretycznym. Odesłanie warto dodać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola sama przyznaje, że wykładnia pozwala wyłączyć karalność, a mimo to uznaje usterkę za istotną i nie wskazuje realnego ryzyka skazania.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Nie stanowi czynu nieuczciwej konkurencji organizowanie systemu sprzedaży, o którym mowa w ust. 1, jeśli spełnione zostaną następujące warunki:",
+     "akt": "DU/1993/211",
+     "jednostka": "art. 17c ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto organizuje system sprzedaży lawinowej lub takim systemem kieruje, podlega karze pozbawienia wolności od 6 miesięcy do lat 8.",
+     "akt": "DU/1993/211",
+     "jednostka": "art. 24a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa reguluje zapobieganie i zwalczanie nieuczciwej konkurencji w działalności gospodarczej",
+     "akt": "DU/1993/211",
+     "jednostka": "art. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepis karny o sprzedaży lawinowej nie uwzględnia wyłączenia z art. 17c ust. 2",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 17d zakazuje sprzedaży marek własnych ponad próg 20 %, ale nie pozwala tego progu pewnie obliczyć. Zestawia „ilość” towarów z „wartością obrotów”, nie podaje okresu ani tego, czy liczy się sklep, czy cała sieć. Nie definiuje też sieci sklepów dyskontowych. Porównanie wartości z wartością da się wyprowadzić z wykładni, ale okresu, podstawy i kryteriów dyskontu już nie. Pojęcie przedsiębiorcy zależnego z art. 4 pkt 4 ustawy o ochronie konkurencji i konsumentów może być najwyżej wskazówką, bo art. 17d do niego nie odsyła. Skutek jest realny: sieci grożą roszczenia z art. 18, w tym o zaniechanie i odszkodowanie, a konkurent nie wie, co ma udowodnić. Ustawodawca powinien doprecyzować zakaz albo go uchylić.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Czynem nieuczciwej konkurencji jest wprowadzanie do obrotu przez sieci sklepów dyskontowych towarów w ilości przewyższającej 20 % wartości obrotów z markami stanowiącymi własność właściciela sieci lub podmiotów zależnych.",
+     "akt": "DU/1993/211",
+     "jednostka": "art. 17d",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie dokonania czynu nieuczciwej konkurencji, przedsiębiorca, którego interes został zagrożony lub naruszony, może żądać:",
+     "akt": "DU/1993/211",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz z art. 17d nie określa adresata ani podstawy obliczenia progu 20 %",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2007/1206, art. 2 pkt 10, art. 4 ust. 3 i art. 10",
+   "uzasadnienie": "Zasadna częściowo, ale bez większego skutku. Art. 3 ust. 2 pkt 10 UZNK nie ma rozwinięcia w rozdziale 2 ani definicji w tej ustawie. Sam przepis wprost zalicza jednak działalność w systemie konsorcyjnym do czynów nieuczciwej konkurencji. Znaczenie pojęcia można ustalić pomocniczo z art. 2 pkt 10 ustawy o przeciwdziałaniu nieuczciwym praktykom rynkowym. Tamta ustawa zakazuje takiej działalności (art. 10) i ją karze (art. 16). Zachowanie sprzeczne z tym zakazem jest sprzeczne z prawem, więc konkurent może też powołać klauzulę z art. 3 ust. 1 UZNK, jeśli zagrożono jego interesowi. Nikt nie traci więc realnie ochrony. Odesłanie do definicji można dodać przy innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznaje usterkę za istotną mimo niskiej wagi i pomija, że zakaz z ustawy z 2007 r. pozwala konkurentowi oprzeć roszczenie na art. 3 ust. 1 UZNK.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "10) prowadzenie lub organizowanie działalności w systemie konsorcyjnym;",
+     "akt": "DU/1993/211",
+     "jednostka": "art. 3 ust. 2 pkt 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "systemie konsorcyjnym – rozumie się przez to prowadzenie działalności gospodarczej polegającej na zarządzaniu mieniem gromadzonym w ramach grupy z udziałem konsumentów, utworzonej w celu sfinansowania zakupu produktu na rzecz uczestników grupy;",
+     "akt": "DU/2007/1206",
+     "jednostka": "art. 2 pkt 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nieuczciwą praktyką rynkową jest prowadzenie działalności w formie systemu konsorcyjnego.",
+     "akt": "DU/2007/1206",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Czynem nieuczciwej konkurencji jest działanie sprzeczne z prawem lub dobrymi obyczajami, jeżeli zagraża lub narusza interes innego przedsiębiorcy lub klienta.",
+     "akt": "DU/1993/211",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Katalog w art. 3 ust. 2 wymienia system konsorcyjny, którego ustawa nie określa w żadnym przepisie szczegółowym",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.733,
+ "proby": 1
+}

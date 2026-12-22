@@ -1,0 +1,170 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1981/122",
+ "tytul": "Ustawa z dnia 25 września 1981 r. o przedsiębiorstwach państwowych.",
+ "raport": "analizy/DU_1981_122.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1981_122.md": "0c9313f2edc1aa868f82a9aab7712e054ea130f075d657d47e63d1a70cd5358f",
+  "dane/ustawy/1981/1981-0122-o-przedsiebiorstwach-panstwowych.md": "c12839596713df992ea19ea8d93eff706c9e3f840504b71ad4af75891fd88a8b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1981_122.json": "1468c7b6c57bc89cf244d2831549cd30e02067eb960290f3e548f24ac8fb226a"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "KC, art. 42 § 1–3 (kurator sądowy łagodzi skutek, ale nie wskazuje trybu wyborów samorządu)",
+   "uzasadnienie": "Ustanowienie zarządu komisarycznego rozwiązuje wszystkie organy przedsiębiorstwa (art. 66 ust. 2), a po uchyleniu zarządu (art. 69 ust. 1) ani ta ustawa, ani ustawa o samorządzie załogi nie wskazują podmiotu ani terminu zarządzenia wyborów do rady pracowniczej. Art. 33a pkt 5 odsyła do „organu uprawnionego do powołania dyrektora”, którym na zasadach ogólnych jest nieistniejąca rada pracownicza (art. 33 ust. 1). Dla analogicznej sytuacji przy umowie o zarządzanie ustawodawca wyraźnie uregulował odtworzenie organów (art. 45c ust. 2), co wzmacnia wniosek a contrario. KC art. 42 § 3 nakazuje kuratorowi dążyć do powołania organu, ale kurator to środek nadzwyczajny, sądowy, który nie zastępuje ustawowego trybu wyborów samorządu załogi. Przedsiębiorstwo po wyjściu z kryzysu rzeczywiście traci zdolność do samodzielnego działania.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Z chwilą ustanowienia zarządu komisarycznego organy przedsiębiorstwa ulegają rozwiązaniu. Organ założycielski odwołuje dyrektora przedsiębiorstwa.",
+     "akt": "DU/1981/122",
+     "jednostka": "art. 66 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli ustaną przyczyny ustanowienia zarządu komisarycznego określone w art. 65 ust. 1, organ założycielski wyda zarządzenie o uchyleniu tego zarządu.",
+     "akt": "DU/1981/122",
+     "jednostka": "art. 69 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektora przedsiębiorstwa państwowego powołuje rada pracownicza.",
+     "akt": "DU/1981/122",
+     "jednostka": "art. 33 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ uprawniony do powołania dyrektora może wyznaczyć tymczasowego kierownika przedsiębiorstwa również w innych przypadkach niż określone w art. 33 i 41, a w szczególności: … 5) zakończenia lub przerwania postępowania naprawczego;",
+     "akt": "DU/1981/122",
+     "jednostka": "art. 33a pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Niezwłocznie po ustaniu umowy o zarządzanie przedsiębiorstwem rada nadzorcza przedsiębiorstwa zarządza i przeprowadza wybory do organów samorządu załogi przedsiębiorstwa, chyba że zawarto umowę na dalszy okres.",
+     "akt": "DU/1981/122",
+     "jednostka": "art. 45c ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kurator niezwłocznie podejmuje czynności zmierzające do powołania albo uzupełnienia składu organu osoby prawnej uprawnionego do jej reprezentowania, a w razie potrzeby do jej likwidacji.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 42 § 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Po uchyleniu zarządu komisarycznego przedsiębiorstwo zostaje bez organów i bez trybu ich odtworzenia",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 19 ust. 2 przyznaje ministrowi właściwemu do spraw aktywów państwowych dwa tygodnie na sprzeciw wobec likwidacji, ale nie określa zdarzenia początkowego biegu terminu ani obowiązku zawiadomienia ministra przez organ założycielski (art. 22 ust. 1 nakazuje przedstawienie zamiaru tylko organom załogi i związkom zawodowym). Nie wiadomo też, jaki skutek ma decyzja podjęta z pominięciem ministra. Wewnętrzny wzorzec ustawy pokazuje, że ustawodawca potrafi to uregulować: art. 46a ust. 1 wiąże termin z „dniem otrzymania zgłoszenia”, a art. 46b ustanawia sankcję nieważności. Decyzja o likwidacji nie jest decyzją w rozumieniu KPA (art. 1 pkt 1), więc przepisy KPA o terminach i ponagleniu nie mają zastosowania. Niepewność co do ważności likwidacji dotyka czynności likwidatora i wpisów w KRS, przy czym likwidacja rozwiązuje organy samorządu z mocy prawa (art. 21 pkt 2).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Decyzję o likwidacji podejmuje organ założycielski z własnej inicjatywy bądź na wniosek rady pracowniczej przedsiębiorstwa, o ile minister właściwy do spraw aktywów państwowych nie zgłosi sprzeciwu, wraz z uzasadnieniem, w terminie dwóch tygodni.",
+     "akt": "DU/1981/122",
+     "jednostka": "art. 19 ust. 2",
+     "zgodny": false
+    },
+    {
+     "tekst": "Zamiar wraz z założeniami dokonania połączenia, podziału oraz likwidacji przedsiębiorstwa państwowego przedstawia się w formie pisemnej ogólnemu zebraniu pracowników lub radzie pracowniczej przedsiębiorstwa oraz związkom zawodowym działającym w przedsiębiorstwie w celu uzyskania opinii.",
+     "akt": "DU/1981/122",
+     "jednostka": "art. 22 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "organ założycielski może, w terminie miesiąca od dnia otrzymania zgłoszenia, nie wyrazić zgody na dokonanie czynności prawnej objętej zamiarem.",
+     "akt": "DU/1981/122",
+     "jednostka": "art. 46a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Czynności prawne … dokonane pomimo niewyrażenia zgody przez organ założycielski, są nieważne.",
+     "akt": "DU/1981/122",
+     "jednostka": "art. 46b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z chwilą postawienia przedsiębiorstwa państwowego w stan likwidacji: … 2) ulegają rozwiązaniu, z mocy prawa, organy samorządu załogi przedsiębiorstwa;",
+     "akt": "DU/1981/122",
+     "jednostka": "art. 21 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Termin na sprzeciw ministra wobec likwidacji nie ma początku, a sprzeciw nie ma określonego skutku",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 13 ust. 2 wyznacza organowi założycielskiemu 3 miesiące na decyzję o zatwierdzeniu statutu, a art. 37 ust. 1 miesiąc na stanowisko w sprawie odwołania dyrektora, ale żaden z tych przepisów nie określa skutku upływu terminu. Przy art. 37 ust. 2 odwołanie bez zgody jest nieważne, więc milczenie organu blokuje radę pracowniczą. Sprzeciw z art. 63 przysługuje tylko od „decyzji” i biegnie „od daty jej przekazania” (art. 63 ust. 2), więc nie obejmuje bezczynności. Ustawa sama pokazuje w art. 46a ust. 1, że ustawodawca potrafił powiązać upływ terminu z konkretnym skutkiem. KPA nie ma zastosowania, bo akty nadzoru założycielskiego nie są decyzjami administracyjnymi w rozumieniu art. 1 pkt 1 KPA, a droga sądowa z art. 63 ust. 3 prowadzi do sądu powszechnego, nie administracyjnego. Realny skutek: blokada odwołania dyrektora lub funkcjonowanie przedsiębiorstwa użyteczności publicznej bez zatwierdzonego statutu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Podjęcie decyzji w sprawie zatwierdzenia statutu powinno nastąpić w możliwie krótkim terminie, nie dłuższym jednak niż 3 miesiące od przedłożenia statutu organowi założycielskiemu.",
+     "akt": "DU/1981/122",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada pracownicza może odwołać dyrektora przedsiębiorstwa za zgodą organu założycielskiego. Organ założycielski przedstawia stanowisko w terminie jednego miesiąca od dnia wystąpienia rady pracowniczej w tej sprawie. 2. Odwołanie dyrektora bez zgody organu założycielskiego jest nieważne.",
+     "akt": "DU/1981/122",
+     "jednostka": "art. 37 ust. 1–2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sprzeciw wraz z jego uzasadnieniem wnosi się do organu, który decyzję wydał, w terminie siedmiu dni od daty jej przekazania.",
+     "akt": "DU/1981/122",
+     "jednostka": "art. 63 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "organ założycielski może, w terminie miesiąca od dnia otrzymania zgłoszenia, nie wyrazić zgody na dokonanie czynności prawnej objętej zamiarem.",
+     "akt": "DU/1981/122",
+     "jednostka": "art. 46a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "postępowanie przed organami administracji publicznej w należących do właściwości tych organów sprawach indywidualnych rozstrzyganych w drodze decyzji administracyjnych albo załatwianych milcząco;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Terminy wyznaczone organowi założycielskiemu nie mają skutku upływu (zatwierdzenie statutu, zgoda na odwołanie dyrektora)",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.2,
+ "koszt_usd": null,
+ "proby": 1
+}
