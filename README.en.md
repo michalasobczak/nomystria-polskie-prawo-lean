@@ -48,13 +48,6 @@ The findings are then checked twice:
 | rejected | 76 | 3% | not a real defect, or already covered by another provision |
 | to be checked | 59 | 2% | depends on an act or ruling outside the corpus |
 
-Examples of findings rated as highly important (reports in Polish):
-
-- [Register of sex offenders](analizy/kontrola/DU_2016_862.md): for some of the juveniles entered in it, the statute sets no time limit for removing their data, so the data stay there until death.
-- [Constitutional Tribunal judges](analizy/kontrola/DU_2016_2073.md): the statute does not say what happens if a judge's oath is not received.
-- [Infectious diseases](analizy/kontrola/DU_2008_1570.md): a doctor may hold a person in hospital or isolation without consent and without a formal decision, and the statute names no court to review it.
-- [Tribunal of State](analizy/kontrola/DU_1982_84.md): after a Constitutional Tribunal ruling, the statute no longer sets the majority the Sejm needs to bring the President of the National Bank of Poland before it.
-
 Full list: [summary of the final review](analizy/kontrola/zestawienie.md) (in Polish).
 
 ## What comes next
