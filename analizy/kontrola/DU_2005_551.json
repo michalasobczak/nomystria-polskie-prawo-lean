@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2005/551",
+ "tytul": "Ustawa z dnia 4 marca 2005 r. o europejskim zgrupowaniu interesów gospodarczych i spółce europejskiej",
+ "raport": "analizy/DU_2005_551.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2005_551.md": "7c4c58e326509f96bd8b7daaff36970fa31b3449b84b3090f6bb321b2ed295cf",
+  "dane/ustawy/2005/2005-0551-o-europejskim-zgrupowaniu-interesow-gospodarczych-i-spolce-europejskiej.md": "8ae85ab8a652108cde58a648c43f06c6abdccd794dfd9dd16ae06470a1b6d7e7",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2005_551.json": "f5ff88f3f24347f5603a6b2a31f1f36030b5906c3e8cce6f4d77f1fac558fd20"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KSH (DU/2000/1037) art. 328⁴ § 1 i 4, art. 328⁶ § 1 i 2, art. 328⁹ § 1",
+   "uzasadnienie": "Zarzut broni się co do art. 18 ust. 6. Spółka ma w 14 dni wydać nabywcom dokumenty, choć akcje nie mają formy dokumentu (art. 328 § 1 KSH), a świadectwo rejestrowe wystawia podmiot prowadzący rejestr, nie spółka. Art. 18 ust. 7 określa sposób przeniesienia tylko dla akcji w depozycie. Przy akcjach z rejestru nie wiadomo, kto i na jakiej podstawie przenosi je na nabywcę, który już zapłacił. Dowód wykupu jest załącznikiem do wniosku o zaświadczenie (art. 20 ust. 2 pkt 3, art. 52 ust. 2 pkt 3), więc spór może opóźnić połączenie lub przeniesienie siedziby. Zarzut jest przesadzony w dwóch punktach: chwilę nabycia określa art. 328⁹ § 1 KSH, a wymóg z art. 17 ust. 2 rozsądnie spełnia świadectwo z ust. 3. Przypadki będą rzadkie.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie zauważyła, że art. 328⁹ § 1 KSH rozstrzyga chwilę nabycia akcji, a wymóg z art. 17 ust. 2 można spełnić świadectwem z ust. 3.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "spółka wypłaca cenę wykupu akcjonariuszom, o których mowa w art. 17 ust. 2, oraz wydaje nabywcom dokumenty uprawniające do wykonywania praw z akcji, z zastrzeżeniem ust. 7.",
+     "akt": "DU/2005/551",
+     "jednostka": "art. 18 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy przedmiotem wykupu są akcje zarejestrowane w depozycie papierów wartościowych",
+     "akt": "DU/2005/551",
+     "jednostka": "art. 18 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Akcje nie mają formy dokumentu.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 328 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nabycie akcji albo ustanowienie na niej ograniczonego prawa rzeczowego następuje z chwilą dokonania w rejestrze akcjonariuszy wpisu wskazującego nabywcę",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 328⁹ § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wykup akcji przy połączeniu i przeniesieniu siedziby SE opiera się na dokumentach akcji, których od dematerializacji nie ma",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłania są rzeczywiście nieaktualne, ale nikt na tym realnie nie traci. Art. 341, art. 578 i art. 388 § 4 KSH są uchylone, więc odesłania do nich są bezprzedmiotowe. Art. 563 § 1 KSH kończy się na pkt 5, więc odesłanie do pkt 6 jest puste. Treść uchwały o przekształceniu da się jednak ustalić, bo przepisy KSH stosuje się tu „odpowiednio”, a art. 22 ust. 1 pkt 5 lit. d ustawy odsyła też do rozporządzenia 2157/2001. Art. 123 ust. 1 pkt 1 jest martwy, lecz nieprowadzenie rejestru akcjonariuszy obejmuje pkt 1a, z tą samą grzywną. Sąd rejestrowy nie ma więc rzeczywistego dylematu. Zapis „§ 15)” to zapewne „§ 1” z odnośnikiem do przypisu 5. Do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Wada i niska waga są ustalone dobrze, ale ocena „istotne” jest zawyżona, bo pkt 1a w pełni zastępuje martwy pkt 1, a pozostałe puste odesłania nie wywołują skutków.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "art. 560, 561, art. 563 pkt 1–2 i 4–6 oraz art. 567–570",
+     "akt": "DU/2005/551",
+     "jednostka": "art. 21 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie prowadzi się rejestru akcjonariuszy zgodnie z Kodeksem spółek handlowych lub nie rejestruje się akcji w depozycie papierów wartościowych",
+     "akt": "DU/2005/551",
+     "jednostka": "art. 123 ust. 1 pkt 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 341. (uchylony)",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 341",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 578. (uchylony)",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 578",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłania do uchylonych lub nieistniejących jednostek redakcyjnych KSH w art. 21 ust. 1, art. 29 ust. 2 i art. 123 ust. 1 pkt 1",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KSH (DU/2000/1037) art. 328⁹ § 3 (wpis objętych akcji dopiero po rejestracji spółki lub podwyższenia)",
+   "uzasadnienie": "Art. 132 jest przestarzały, ale skutek praktyczny jest znikomy. Przepis mówi o wydaniu dokumentów, choć akcje nie mają już takiej formy, i nie wymienia przedwczesnego wpisu do rejestru akcjonariuszy, który obejmuje art. 592 § 2 KSH. Teza, że czynu nie da się popełnić, idzie za daleko: art. 589² KSH karze za wydanie dokumentów na akcje mimo dematerializacji, więc ustawodawca uważa takie zachowanie za możliwe. Przedwczesnemu wpisowi przeciwdziała też art. 328⁹ § 3 KSH, a wpisu dokonuje podmiot zewnętrzny, nie organ SE. Pytanie, czy art. 592 § 2 KSH obejmuje organy SE, zależy od rozporządzenia 2157/2001, ale nie zmienia wyniku: w obu wariantach chodzi o rzadki przypadek i dostosowanie przepisu przy okazji zmian KSH.",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 589² i art. 328⁹ § 3 KSH, a niestosowanie art. 592 § 2 KSH do organów SE przyjęła za pewne, choć zależy ono od rozporządzenia 2157/2001.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dopuszcza do wydania dokumentów uprawniających do wykonywania praw z akcji:",
+     "akt": "DU/2005/551",
+     "jednostka": "art. 132",
+     "zgodny": true
+    },
+    {
+     "tekst": "dopuszcza do wydania przez spółkę dokumentów na akcje, warranty subskrypcyjne, świadectwa użytkowe, świadectwa założycielskie",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 589²",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku objęcia akcji wpis do rejestru akcjonariuszy może nastąpić po wpisie spółki do rejestru albo wpisie do rejestru podwyższenia kapitału zakładowego.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 328⁹ § 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 132 karze za wydanie dokumentów akcji SE, których po dematerializacji wydać nie można, i pomija rejestrację akcji przed wpisem SE",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.596,
+ "proby": 1
+}

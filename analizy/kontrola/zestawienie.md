@@ -2,34 +2,34 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 740. Ocenione problemy: 2562.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2473.
+- Ustawy z wynikiem: 750. Ocenione problemy: 2581.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2491.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1371 | 54% |
-| drobna | 1087 | 42% |
+| rozpatrzyć | 1375 | 53% |
+| drobna | 1100 | 43% |
 | sprawdzić poza korpusem | 45 | 2% |
-| odrzucić | 59 | 2% |
+| odrzucić | 61 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 426 | 1582 | 772 (49%) | 750 (47%) | 24 (2%) | 36 (2%) |
+| Claude Opus 5.6 | 432 | 1592 | 774 (49%) | 758 (48%) | 24 (2%) | 36 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 297 | 912 | 556 (61%) | 322 (35%) | 17 (2%) | 17 (2%) |
+| Mistral Large 4 | 301 | 921 | 558 (61%) | 327 (36%) | 17 (2%) | 19 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1370 |
-| mala waga | 918 |
-| rozwiazuje wykladnia | 172 |
+| realny skutek | 1374 |
+| mala waga | 930 |
+| rozwiazuje wykladnia | 173 |
 | zalezy od innego aktu | 45 |
-| pokryte innym przepisem | 28 |
-| przepis wygasly | 13 |
+| pokryte innym przepisem | 29 |
+| przepis wygasly | 14 |
 | bledne odczytanie | 10 |
 | celowy wybor ustawodawcy | 5 |
 | blad konwersji | 1 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1326 |
-| powierzchowna | 931 |
-| nietrafna | 305 |
+| trafna | 1335 |
+| powierzchowna | 939 |
+| nietrafna | 307 |
 
-## Problemy do rozpatrzenia (1371)
+## Problemy do rozpatrzenia (1375)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -881,6 +881,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2005/1539](DU_2005_1539.md) Z2 | Zakaz zbywania akcji przez wzywającego w trakcie wezwania (art. 77g pkt 2) nie ma sankcji administracyjnej, a art. 97 ust. 1 pkt 3b odsyła do art. 77d, który nie zawiera zakazu nabywania ani zbywania |
 | średnia | [DU/2005/1538](DU_2005_1538.md) Z1 | Makler lub doradca pozbawiony praw publicznych pozostaje na liście |
 | średnia | [DU/2005/1538](DU_2005_1538.md) Z2 | Trzymiesięczny termin na złożenie wniosku o wpis nie ma określonego skutku i nie obejmuje absolwentów studiów objętych umową |
+| średnia | [DU/2005/1537](DU_2005_1537.md) Z1 | Odesłanie do Prawa przedsiębiorców wprowadza limity sprzeczne z własnymi regułami kontroli KNF |
 | średnia | [DU/2005/1493](DU_2005_1493.md) Z1 | Dwa rozbieżne przepisy o dostępie osoby stosującej przemoc do dokumentacji oraz nieaktualny termin „grupy robocze” |
 | średnia | [DU/2005/1493](DU_2005_1493.md) Z2 | Brak mechanizmu reakcji na przerwanie programu korekcyjno-edukacyjnego: termin liczony od zdarzenia, które nie następuje |
 | średnia | [DU/2005/1485](DU_2005_1485.md) Z1 | Kontrola podmiotu prowadzącego leczenie substytucyjne nie ma wykonawcy ani trybu, a podstawa cofnięcia zezwolenia odsyła do dokumentu, którego ten tryb nie przewiduje |
@@ -904,6 +905,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2005/759](DU_2005_759.md) Z3 | Kryteria z art. 5 ust. 2 nie przystają do organizacji z art. 5 ust. 1 pkt 4 i 5 |
 | średnia | [DU/2005/719](DU_2005_719.md) Z1 | Bezskuteczność głosowania nie obejmuje udziałów objętych nakazem zbycia lub zawieszeniem prawa głosu |
 | średnia | [DU/2005/565](DU_2005_565.md) Z1 | Brak podstawy do cofnięcia dostępu do rejestru danych kontaktowych podmiotowi, który utracił zabezpieczenia danych |
+| średnia | [DU/2005/551](DU_2005_551.md) Z1 | Wykup akcji przy połączeniu i przeniesieniu siedziby SE opiera się na dokumentach akcji, których od dematerializacji nie ma |
 | średnia | [DU/2005/202](DU_2005_202.md) Z2 | Właściciel trójkołowego motoroweru L2e nie może uzyskać zaświadczenia o demontażu, od którego zależy wyrejestrowanie |
 | średnia | [DU/2005/202](DU_2005_202.md) Z3 | Rozwiązanie jednej z kilku umów ze stacjami demontażu powoduje według litery przepisu wygaśnięcie całego zezwolenia punktu zbierania |
 | średnia | [DU/2005/141](DU_2005_141.md) Z1 | Nie wiadomo, co się dzieje z gminą w Urzędowym Rejestrze, gdy nowy spis wykaże mniej niż 20% mniejszości |
@@ -988,6 +990,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2002/1301](DU_2002_1301.md) Z2 | Przepis karny nie obejmuje reglamentacji towarów konsumpcyjnych innych niż żywność |
 | średnia | [DU/2002/1301](DU_2002_1301.md) Z3 | Ustawa nie określa chwili ani skutków ustania stanu wojennego po uchyleniu rozporządzenia przez Sejm |
 | średnia | [DU/2002/1270](DU_2002_1270.md) Z1 | Art. 149 nie określa, co sąd orzeka po uwzględnieniu skargi na bezczynność lub przewlekłość z art. 3 § 2 pkt 9 |
+| średnia | [DU/2002/1269](DU_2002_1269.md) Z1 | Procedura powołania wiceprezesa WSA nie ma rozwiązania na wypadek milczenia zgromadzenia ogólnego i KRS |
 | średnia | [DU/2002/1204](DU_2002_1204.md) Z1 | Art. 3b posługuje się terminem „właściwy organ”, który po nowelizacji oznacza wyłącznie organ nadzorujący akt o usługach cyfrowych |
 | średnia | [DU/2002/1204](DU_2002_1204.md) Z2 | Prezes UOKiK i Przewodniczący KRRiT mają nakładające się kompetencje wobec platform udostępniania wideo, a art. 15a ust. 2 rozstrzyga spory tylko między UOKiK a UKE |
 | średnia | [DU/2002/1178](DU_2002_1178.md) Z2 | Brak dnia, od którego biegnie 3-letnia karencja dla przedsiębiorcy prowadzącego kantor bez wpisu |
@@ -995,6 +998,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2002/1069](DU_2002_1069.md) Z2 | Załącznik nr 1 wymienia tytuły zawodowe ze Zjednoczonego Królestwa jako tytuły „uzyskane w państwach członkowskich Unii Europejskiej” |
 | średnia | [DU/2002/1007](DU_2002_1007.md) Z1 | Termin przedawnienia wszczęcia postępowania o karę pieniężną liczy się od dwóch różnych zdarzeń |
 | średnia | [DU/2002/985](DU_2002_985.md) Z1 | Skarga na odosobnienie może trafić do sądu dopiero po 30 dniach, więc 7-dniowy termin rozprawy nie przyspiesza kontroli |
+| średnia | [DU/2002/676](DU_2002_676.md) Z1 | Przepisy karne odsyłają do nieaktualnej jednostki z definicją „nadawcy” |
 | średnia | [DU/2002/558](DU_2002_558.md) Z2 | Brak organu odwoławczego od decyzji pełnomocników wójta i starosty |
 | średnia | [DU/2002/556](DU_2002_556.md) Z1 | Polscy członkowie zespołów i rad działających według prawa innego państwa nie są wyraźnie objęci ochroną z art. 37 |
 | średnia | [DU/2002/556](DU_2002_556.md) Z2 | Ustawa nie określa początku kadencji rady, jej działania po upływie kadencji ani trybu wyłonienia rady następnej kadencji |

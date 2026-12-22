@@ -1,0 +1,87 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2005/1414",
+ "tytul": "Ustawa z dnia 7 lipca 2005 r. o działalności lobbingowej w procesie stanowienia prawa",
+ "raport": "analizy/DU_2005_1414.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2005_1414.md": "ba0ad7d26ee3609418c7f986ede5f2aaf843d3fab5dc7a48316e08f65005fcd1",
+  "dane/ustawy/2005/2005-1414-o-dzialalnosci-lobbingowej-w-procesie-stanowienia-prawa.md": "c916737b4ec767d81c0e55553a032caa79e66cb7a2502ba83e4bc30b351096a0",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2005_1414.json": "eb0654a8504988a20d73c277c5759328dd1462ab6cbde9dcb6b737296796768a"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka istnieje, ale jej skutek jest znikomy. Ustawa zna tylko wykreślenie na wniosek (art. 11 ust. 9) i po zakazie karnym (art. 13). Nie mówi, co zrobić z wpisem podmiotu, który przestał istnieć. Nikt jednak nie traci przez to prawa, pieniędzy ani terminu i żadne postępowanie nie staje. Podmiot nieistniejący nie wykona działalności z art. 12. Cudzy wpis nie chroni innej osoby: kto działa bez własnego wpisu, podlega karze z art. 19 ust. 1. Wygaśnięcie spółki można sprawdzić w KRS, a rejestr zawiera jej numer (art. 10 ust. 3 pkt 2). Pozostaje nieaktualna informacja w BIP, czyli wada porządkowa. Podstawę wykreślenia z urzędu warto dodać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła brak podstawy wykreślenia, ale uznała sprawę za istotną bez wskazania, kto i co konkretnie traci.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Organ prowadzący rejestr na wniosek podmiotu wpisanego do rejestru wykreśla ten podmiot z rejestru.",
+     "akt": "DU/2005/1414",
+     "jednostka": "art. 11 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot, który wykonuje czynności wchodzące w zakres zawodowej działalności lobbingowej bez wpisu do rejestru, podlega karze pieniężnej w wysokości od 3000 zł do 50 000 zł.",
+     "akt": "DU/2005/1414",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak podstawy do wykreślenia z rejestru z urzędu podmiotu, który przestał istnieć",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność jest rzeczywista, ale to usterka redakcyjna. Art. 7 ust. 5 pkt 2 mówi o każdej osobie prawnej z KRS, a żąda dokumentu z rejestru przedsiębiorców. Fundacja bez działalności gospodarczej jest tylko w rejestrze z art. 1 ust. 2 pkt 2 ustawy o KRS, więc takiego dokumentu nie ma. Rozsądna wykładnia nie wymaga rzeczy niemożliwej: wystarczy dokument z właściwego rejestru albo brak załącznika. Nikt nie musi składać fałszywego oświadczenia. Ustawa nie wiąże z brakiem załącznika odrzucenia zgłoszenia, inaczej niż art. 11 ust. 5 przy wpisie do rejestru. Prawo udziału w wysłuchaniu zależy od samego zgłoszenia zainteresowania w terminie (art. 9 ust. 3), a zgłosić może je każdy (art. 7 ust. 1). Poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała niespójność, ale uznała ją za istotną, pomijając, że ustawa nie przewiduje skutku braku załącznika, a art. 9 ust. 3 wymaga tylko zgłoszenia w terminie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w przypadku gdy podmiot dokonujący zgłoszenia występuje na rzecz osoby prawnej zarejestrowanej w Krajowym Rejestrze Sądowym – wyciąg albo oświadczenie o wpisie do rejestru przedsiębiorców w Krajowym Rejestrze Sądowym dotyczącym tej osoby prawnej.",
+     "akt": "DU/2005/1414",
+     "jednostka": "art. 7 ust. 5 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "ma każdy podmiot, który zgłosił zainteresowanie pracami nad projektem rozporządzenia co najmniej na 3 dni przed dniem wysłuchania publicznego.",
+     "akt": "DU/2005/1414",
+     "jednostka": "art. 9 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "rejestru stowarzyszeń, innych organizacji społecznych i zawodowych, fundacji oraz samodzielnych publicznych zakładów opieki zdrowotnej;",
+     "akt": "DU/1997/769",
+     "jednostka": "art. 1 ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wymóg dokumentu z rejestru przedsiębiorców wobec osób prawnych wpisanych tylko do rejestru stowarzyszeń",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.4,
+ "koszt_usd": 0.368,
+ "proby": 1
+}

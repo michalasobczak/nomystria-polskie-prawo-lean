@@ -1,0 +1,158 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2002/676",
+ "tytul": "Ustawa z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu.",
+ "raport": "analizy/DU_2002_676.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2002_676.md": "dda3dcc4ea15f6781d579b2568f3f682250aa7ed6f5dee416deb5a1fdce164e4",
+  "dane/ustawy/2002/2002-0676-o-agencji-bezpieczenstwa-wewnetrznego-oraz-agencji-wywiadu.md": "0d51a3b2807737031e983ab7940219a835f1535ef3a9da7373af4dd8e489ab88",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2002_676.json": "86a59e3df3184005f1a6d3e6d3bec68438e861350485030607936571b35cf474"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu. Art. 153b ust. 1 odsyła do „art. 4 pkt 1”, a art. 153c i 153d ust. 1 do „art. 4 pkt 12)” ustawy o radiofonii i telewizji, gdzie pkt 1 definiuje usługę medialną, a pkt 12 zespół twórczy; nadawcę definiuje dopiero pkt 5 — co potwierdza poprawne odesłanie w art. 37 ust. 1 pkt 7 tej samej ustawy. Przypis redakcyjny tekstu jednolitego nie jest normą, a w prawie karnym (art. 42 ust. 1 Konstytucji, art. 1 § 1 KK) wątpliwość co do znamienia działa na korzyść sprawcy. Żaden przepis z dane/ nie naprawia błędnego odesłania. Skutek to realny spór o podstawę odpowiedzialności karnej zagrożonej karą do 8 i 12 lat, więc waga średnia i warto rozpatrzyć nowelizację.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Funkcjonariusz Agencji, który tajnie współpracuje z nadawcą w rozumieniu art. 4 pkt 12) ustawy z dnia 29 grudnia 1992 r. o radiofonii i telewizji",
+     "akt": "DU/2002/676",
+     "jednostka": "art. 153d ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nadawców w rozumieniu art. 4 pkt 1[^2] ustawy z dnia 29 grudnia 1992 r. o radiofonii i telewizji",
+     "akt": "DU/2002/676",
+     "jednostka": "art. 153b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "7) nadawców w rozumieniu art. 4 pkt 5 ustawy z dnia 29 grudnia 1992 r. o radiofonii i telewizji",
+     "akt": "DU/2002/676",
+     "jednostka": "art. 37 ust. 1 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "5) nadawcą jest osoba fizyczna, osoba prawna lub osobowa spółka handlowa, która tworzy i zestawia program oraz rozpowszechnia go lub przekazuje innym osobom w celu rozpowszechniania",
+     "akt": "DU/1993/34",
+     "jednostka": "art. 4 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) usługą medialną jest usługa w postaci programu albo audiowizualnej usługi medialnej na żądanie, za którą odpowiedzialność redakcyjną ponosi jej dostawca i której podstawowym celem lub podstawowym celem jej dającej się oddzielić części jest dostarczanie przez sieci telekomunikacyjne ogółowi odbiorców audycji w celach informacyjnych, rozrywkowych lub edukacyjnych; usługą medialną jest także przekaz handlowy",
+     "akt": "DU/1993/34",
+     "jednostka": "art. 4 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odpowiedzialności karnej podlega ten tylko, kto dopuścił się czynu zabronionego pod groźbą kary przez ustawę obowiązującą w czasie jego popełnienia.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 42 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepisy karne odsyłają do nieaktualnej jednostki z definicją „nadawcy”",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka potwierdzona tekstem: art. 77 ust. 1 wymienia Straż Marszałkowską, a ust. 3 wylicza pierwsze stopnie oficerskie wszystkich pozostałych formacji z ust. 1, pomijając tylko podkomisarza Straży Marszałkowskiej. Kryterium ust. 3 — pierwszy stopień oficerski nadawany przez Prezydenta (art. 67 ust. 4) — spełnia także Straż Marszałkowska (art. 35 ust. 3 ustawy o Straży Marszałkowskiej). Przepisy wprowadzające z 2018 r. (art. 21 pkt 4) zmieniły tylko ust. 1, co wskazuje na przeoczenie. Ust. 1 pozwala jednak mianować uznaniowo, a art. 69 przewiduje egzamin oficerski, więc skutek dotyczy pojedynczych osób i sporu o podstawę mianowania — waga niska, do poprawy przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Osobę przyjmowaną do służby w ABW albo AW i posiadającą stopień wojskowy, policyjny, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Straży Granicznej, Straży Marszałkowskiej, Biura Ochrony Rządu, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej lub Służby Więziennej można mianować na odpowiedni stopień we właściwej Agencji.",
+     "akt": "DU/2002/676",
+     "jednostka": "art. 77 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przy przyjmowaniu do służby osoby posiadającej stopień wojskowy podporucznika, stopień podkomisarza Policji, stopień podporucznika Służby Kontrwywiadu Wojskowego, stopień podporucznika Służby Wywiadu Wojskowego, stopień podporucznika Straży Granicznej, stopień podporucznika Biura Ochrony Rządu, stopień podporucznika Służby Ochrony Państwa, stopień młodszego kapitana Państwowej Straży Pożarnej, stopień podkomisarza Służby Celno-Skarbowej lub stopień podporucznika Służby Więziennej, mianuje się na stopień podporucznika właściwej Agencji.",
+     "akt": "DU/2002/676",
+     "jednostka": "art. 77 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na pierwszy stopień w korpusie oficerów oraz na stopień generała brygady mianuje Prezydent Rzeczypospolitej Polskiej na wniosek Prezesa Rady Ministrów.",
+     "akt": "DU/2002/676",
+     "jednostka": "art. 67 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Stopień podkomisarza Straży Marszałkowskiej oraz nadinspektora Straży Marszałkowskiej nadaje Prezydent Rzeczypospolitej Polskiej na wniosek Marszałka Sejmu.",
+     "akt": "DU/2018/729",
+     "jednostka": "art. 35 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obligatoryjna równoważność pierwszego stopnia oficerskiego pomija Straż Marszałkowską",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2002/676, art. 12 ust. 1 pkt 8",
+   "uzasadnienie": "Rozbieżność potwierdzona tekstem: art. 11 obejmuje działania Służby Więziennej w zakresie opiniodawczo-doradczym Kolegium i art. 13 ust. 1 pkt 2 obejmuje SW koordynacją Prezesa Rady Ministrów, ale art. 12 ust. 1 pkt 7 — jedyne zadanie dotyczące koordynacji służb specjalnych z innymi formacjami — wymienia wszystkie podmioty z art. 11 z wyjątkiem Służby Więziennej. Ustawa wprowadzająca z 2018 r. nadała jednocześnie nowe brzmienie art. 11 i pkt 7, utrwalając rozbieżność. Częściowe złagodzenie daje art. 12 ust. 1 pkt 8 (współdziałanie podmiotów z art. 10, w tym SW, ze służbami specjalnymi), ale koordynacji pkt 7 nie obejmuje. Skutek to możliwy spór kompetencyjny w organie doradczym — waga niska, poprawka przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "oraz podejmowanych dla ochrony bezpieczeństwa państwa działań Policji, Straży Granicznej, Straży Marszałkowskiej, Żandarmerii Wojskowej, Służby Więziennej, Służby Ochrony Państwa, Krajowej Administracji Skarbowej, organów informacji finansowej oraz służb rozpoznania Sił Zbrojnych Rzeczypospolitej Polskiej.",
+     "akt": "DU/2002/676",
+     "jednostka": "art. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "7) koordynowania działalności ABW, AW, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego i Centralnego Biura Antykorupcyjnego, a także działalności służb specjalnych z Policją, Strażą Graniczną, Strażą Marszałkowską, Żandarmerią Wojskową, Służbą Ochrony Państwa, Krajową Administracją Skarbową, organami informacji finansowej i służbami rozpoznania Sił Zbrojnych Rzeczypospolitej Polskiej oraz ich współdziałania w dziedzinie ochrony bezpieczeństwa państwa;",
+     "akt": "DU/2002/676",
+     "jednostka": "art. 12 ust. 1 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) Ministra Sprawiedliwości – w odniesieniu do działalności Służby Więziennej;",
+     "akt": "DU/2002/676",
+     "jednostka": "art. 13 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "8) współdziałania podmiotów, o których mowa w art. 10, ze służbami specjalnymi;",
+     "akt": "DU/2002/676",
+     "jednostka": "art. 12 ust. 1 pkt 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zadania Kolegium nie obejmują koordynacji ze Służbą Więzienną, choć art. 11 i art. 13 ją obejmują",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.9,
+ "koszt_usd": null,
+ "proby": 1
+}

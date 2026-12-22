@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2002/1269",
+ "tytul": "Ustawa z dnia 25 lipca 2002 r. Prawo o ustroju sądów administracyjnych.",
+ "raport": "analizy/DU_2002_1269.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2002_1269.md": "2f23de6f3c94d511a694d712dcb3a81bf7487df4f15ee3283ab6604e57f76afd",
+  "dane/ustawy/2002/2002-1269-prawo-o-ustroju-sadow-administracyjnych.md": "ca0b4d94d37f64a5c11fe8b855a1c1a4f1d4731b55d96c3bb82a9a6bc3516a43",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2002_1269.json": "80389336b74a92021bac4c1e570236cfc926c32baf0c4b4e18eb927b41076d33"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 21 § 1 wymaga opinii zgromadzenia ogólnego przy powołaniu zarówno prezesa, jak i wiceprezesa WSA, ale § 2 (powołanie bez opinii po dwóch miesiącach) i § 4 (fikcja pozytywnej opinii KRS po 30 dniach) mówią wyłącznie o prezesie. Przy odwołaniu ustawodawca objął oba stanowiska (art. 21a § 2), co wzmacnia wniosek a contrario. Milczenie zgromadzenia blokuje więc powołanie wiceprezesa mocniej niż negatywna opinia, bo po negatywnej § 3 przewiduje drogę przez KRS. Odesłanie z art. 29 § 1 do p.u.s.p. nie pomaga (art. 23 § 2 p.u.s.p. nie zna opinii zgromadzenia), KPA nie ma zastosowania. Skutek: stanowisko wiceprezesa pozostaje nieobsadzone albo powołanie wydawane z ryzykiem zarzutu naruszenia trybu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Prezesa i wiceprezesa sądu w wojewódzkim sądzie administracyjnym powołuje Prezes Naczelnego Sądu Administracyjnego spośród sędziów wojewódzkiego sądu administracyjnego lub Naczelnego Sądu Administracyjnego, po zasięgnięciu opinii zgromadzenia ogólnego tego sądu.",
+     "akt": "DU/2002/1269",
+     "jednostka": "art. 21 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli opinia nie zostanie wydana w terminie dwóch miesięcy od przedstawienia kandydata właściwemu zgromadzeniu ogólnemu, Prezes Naczelnego Sądu Administracyjnego może powołać prezesa wojewódzkiego sądu administracyjnego bez opinii.",
+     "akt": "DU/2002/1269",
+     "jednostka": "art. 21 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli Krajowa Rada Sądownictwa w terminie trzydziestu dni od dnia przedstawienia przez Prezesa Naczelnego Sądu Administracyjnego zamiaru powołania sędziego na stanowisko prezesa sądu, mimo negatywnej opinii zgromadzenia ogólnego tego sądu, nie wyda opinii, uważa się, że opinia jest pozytywna.",
+     "akt": "DU/2002/1269",
+     "jednostka": "art. 21 § 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niewydania opinii w terminie miesiąca od przedstawienia zamiaru odwołania prezesa albo wiceprezesa sądu, uważa się, że opinia jest pozytywna.",
+     "akt": "DU/2002/1269",
+     "jednostka": "art. 21a § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Procedura powołania wiceprezesa WSA nie ma rozwiązania na wypadek milczenia zgromadzenia ogólnego i KRS",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale niska waga. Art. 8 § 1 nie wskazuje adresata oświadczenia majątkowego Prezesa NSA, choć § 2 tego samego artykułu przy oświadczeniu z art. 88a p.u.s.p. kieruje Prezesa NSA do KRS, a art. 87 § 4 p.u.s.p. kieruje prezesa sądu apelacyjnego do KRS. Odesłanie z art. 49 § 1 prowadzi do ustawy o SN, która w art. 45 § 1 powiela tę samą lukę dla Pierwszego Prezesa SN, więc luka nie jest pokryta. Skutek to mało realna sytuacja składania oświadczenia samemu sobie i rozstrzygania o klauzuli „zastrzeżone” przez składającego (art. 87 § 6 p.u.s.p.). Nie blokuje to pracy sądu — to kwestia przejrzystości jednego adresata rocznie, do poprawy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "a prezes wojewódzkiego sądu administracyjnego i sędziowie Naczelnego Sądu Administracyjnego – Prezesowi Naczelnego Sądu Administracyjnego. Analizy danych zawartych w oświadczeniu o stanie majątkowym dokonuje kolegium właściwego sądu administracyjnego.",
+     "akt": "DU/2002/1269",
+     "jednostka": "art. 8 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zaś Prezes Naczelnego Sądu Administracyjnego – Krajowej Radzie Sądownictwa.",
+     "akt": "DU/2002/1269",
+     "jednostka": "art. 8 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezesi sądów apelacyjnych składają oświadczenie, o którym mowa w § 1, Krajowej Radzie Sądownictwa, która dokonuje analizy zawartych w nim danych w terminie do dnia 30 czerwca każdego roku.",
+     "akt": "DU/2001/1070",
+     "jednostka": "art. 87 § 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Oświadczenie o stanie majątkowym, o którym mowa w art. 87 ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych sędzia Sądu Najwyższego składa Pierwszemu Prezesowi Sądu Najwyższego.",
+     "akt": "DU/2018/5",
+     "jednostka": "art. 45 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wskazano, komu Prezes NSA składa oświadczenie o stanie majątkowym i kto je analizuje",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale niska waga. Art. 5a § 18 odsyła blankietowo do „przepisów o zażaleniu” bez wskazania aktu, a wniosek z art. 5a § 3 może dotyczyć postępowania sądowoadministracyjnego (PPSA) albo dyscyplinarnego (KPK przez art. 49 § 1 i art. 128 p.u.s.p.). Precyzyjny wzorzec dają art. 29 § 24 ustawy o SN i art. 42a § 14 p.u.s.p. Wykładnia systemowa prowadzi jednak do jednego rozsądnego wyniku: stosować przepisy o zażaleniu właściwe dla procedury sprawy głównej, więc luka nie blokuje postępowania. To usterka redakcyjna do poprawy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W sprawach nieuregulowanych w ustawie do postępowania toczącego się na skutek wniosku stosuje się odpowiednio przepisy o zażaleniu.",
+     "akt": "DU/2002/1269",
+     "jednostka": "art. 5a § 18",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uprawnionym do złożenia wniosku jest skarżący oraz uczestnik postępowania na prawach strony w postępowaniu sądowoadministracyjnym w sprawach, o których mowa w § 2, a w postępowaniu dyscyplinarnym – obwiniony.",
+     "akt": "DU/2002/1269",
+     "jednostka": "art. 5a § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nieuregulowanych w ustawie do postępowania toczącego się na skutek wniosku oraz postępowania odwoławczego stosuje się odpowiednio przepisy o zażaleniu obowiązujące w postępowaniu, którego wniosek dotyczy.",
+     "akt": "DU/2018/5",
+     "jednostka": "art. 29 § 24",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nieuregulowanych w niniejszym rozdziale stosuje się odpowiednio przepisy części ogólnej Kodeksu karnego oraz przepisy Kodeksu postępowania karnego, z wyłączeniem art. 344a i art. 396a, z uwzględnieniem odrębności wynikających z charakteru postępowania dyscyplinarnego.",
+     "akt": "DU/2001/1070",
+     "jednostka": "art. 128",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Odesłanie do „przepisów o zażaleniu” w postępowaniu w sprawie testu niezawisłości nie wskazuje, które przepisy stosować",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 4.1,
+ "koszt_usd": null,
+ "proby": 1
+}

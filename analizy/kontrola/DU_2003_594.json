@@ -1,0 +1,64 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2003/594",
+ "tytul": "Ustawa z dnia 14 marca 2003 r. o Banku Gospodarstwa Krajowego",
+ "raport": "analizy/DU_2003_594.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2003_594.md": "5ddeca1b915e3ecd6385b1e2fd3438c0dc6bd491846d0c14725f2c30d638c3a2",
+  "dane/ustawy/2003/2003-0594-o-banku-gospodarstwa-krajowego.md": "2ddb756284205dba04b224467c966f43d250cd74dbc9a7c8afb1784f6716d9a9",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2003_594.json": "d5cf6346b64b036246c8a5511856ad37ae4fba6679e3a8c01c93ad4dd77aae76"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "NIE",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niezasadna. Art. 95 ust. 1 Prawa bankowego nadaje dokumentom bankowym dwie odrębne cechy: „moc prawną dokumentów urzędowych” oraz możność bycia „podstawą do dokonania wpisów w księgach wieczystych”. Ust. 1a odbiera tylko pierwszą z nich w postępowaniu cywilnym (domniemanie dowodowe w sporze); klauzuli o podstawie wpisu nie narusza, co potwierdza też art. 95 ust. 3 PB. Wykreślenie wpisu opiera się na tym drugim członie, a art. 5 ust. 1 pkt 6 ustawy o BGK jest przepisem szczególnym w rozumieniu art. 31 ust. 1 ukwh, wprost przeznaczającym oświadczenia do wykreślenia wpisów w działach III i IV. Sąd wieczystoksięgowy ma więc ustawową podstawę do przyjęcia oświadczenia bez notarialnego poświadczenia; zarzut wynika z błędnego utożsamienia obu cech.",
+   "uwaga_do_kontroli": "Kontrola sama przyznaje, że utrwalona linia orzecznicza rozdziela moc dowodową objętą art. 95 ust. 1a od przymiotu podstawy wpisu, co przesądza o bezzasadności zarzutu, a mimo to potwierdza znalezisko.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "6) wydawanie oświadczeń mających moc dokumentu urzędowego w rozumieniu art. 95 ust. 1 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, umożliwiających wykreślenie wpisów ujawnionych w działach III i IV ksiąg wieczystych lub zbiorach dokumentów, dokonanych na rzecz:",
+     "akt": "DU/2003/594",
+     "jednostka": "art. 5 ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "mają moc prawną dokumentów urzędowych w odniesieniu do praw i obowiązków wynikających z czynności bankowych oraz ustanowionych na rzecz banku zabezpieczeń i mogą stanowić podstawę do dokonania wpisów w księgach wieczystych.",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 95 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Moc prawna dokumentów urzędowych, o której mowa w ust. 1, nie obowiązuje w odniesieniu do dokumentów wymienionych w tym przepisie w postępowaniu cywilnym.",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 95 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wpis może być dokonany na podstawie dokumentu z podpisem notarialnie poświadczonym, jeżeli przepisy szczególne nie przewidują innej formy dokumentu.",
+     "akt": "DU/1982/147",
+     "jednostka": "art. 31 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Oświadczenia BGK umożliwiające wykreślenie dawnych wpisów w księgach wieczystych opierają się na mocy dokumentu urzędowego, którą art. 95 ust. 1a Prawa bankowego wyłącza w postępowaniu cywilnym",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.2,
+ "koszt_usd": null,
+ "proby": 1
+}

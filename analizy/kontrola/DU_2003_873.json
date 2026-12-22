@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2003/873",
+ "tytul": "Ustawa z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie",
+ "raport": "analizy/DU_2003_873.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2003_873.md": "6070c80b3659ec999d9734cb70522c876c318c84f4899c04e2c33b01b398f52b",
+  "dane/ustawy/2003/2003-0873-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie.md": "45b9fd91f1968524833e7388dbeccf3dd44d39b50da7ae6d5678bf91203fc515",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2003_873.json": "75dde9f88fec65d683b0e6732c78252af6b10c1e5ccb5d638543b347b7f3746c"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu: art. 19a ust. 5 zdanie drugie każe dołączyć do umowy ofertę „o której mowa w ust. 2”, a ust. 2 jest uchylony. Jedyną ofertą przewidzianą w art. 19a jest oferta z ust. 1 (oferta, o której mowa w art. 14), więc wykładnia systemowa jednoznacznie wskazuje przedmiot załącznika i w praktyce żaden organ nie staje wobec realnej wątpliwości. To martwe odesłanie redakcyjne bez skutku dla stron — zasadne, ale warte jedynie poprawki przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "5. Po upływie terminu, o którym mowa w ust. 4, oraz po rozpatrzeniu uwag, organ wykonawczy jednostki samorządu terytorialnego niezwłocznie zawiera umowę o wsparcie realizacji zadania publicznego lub o powierzenie realizacji zadania publicznego. Oferta, o której mowa w ust. 2, stanowi załącznik do umowy.",
+     "akt": "DU/2003/873",
+     "jednostka": "art. 19a ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. (uchylony)",
+     "akt": "DU/2003/873",
+     "jednostka": "art. 19a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Na podstawie oferty realizacji zadania publicznego, o której mowa w art. 14, złożonej przez organizacje pozarządowe lub podmioty wymienione w art. 3 ust. 3, organ wykonawczy jednostki samorządu terytorialnego uznając celowość realizacji tego zadania, może zlecić organizacji pozarządowej lub podmiotom wymienionym w art. 3 ust. 3, z pominięciem otwartego konkursu ofert, realizację zadania publicznego o charakterze lokalnym lub regionalnym, dla którego wysokość dofinansowania lub finansowania zadania publicznego nie przekracza kwoty 20 000 zł.",
+     "akt": "DU/2003/873",
+     "jednostka": "art. 19a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do uchylonego art. 19a ust. 2 przy określaniu oferty dołączanej do umowy w trybie pozakonkursowym",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "NIE",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "pokryte_innym_przepisem",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "KPA (DU/1960/168), dział VIII: art. 241, art. 244 § 1 w zw. z art. 237 § 1, art. 244 § 2, art. 246 § 1",
+   "uzasadnienie": "Nie ma dwuznaczności, którą zarzut sugeruje. Art. 19b ust. 2 kwalifikuje wniosek o inicjatywę lokalną jako wniosek w rozumieniu KPA, a jedyną instytucją KPA o tej nazwie jest wniosek z działu VIII (art. 2 KPA normuje postępowanie w sprawach skarg i wniosków; art. 241 określa przedmiot wniosku). Lekturę decyzyjną wyklucza sama konstrukcja rozdziału 2a: uwzględnienie wniosku prowadzi do umowy cywilnoprawnej (art. 19d w zw. z art. 19h), a nie do decyzji rozstrzygającej sprawę indywidualną w rozumieniu art. 1 pkt 1 KPA — takiej podstawy nigdzie nie ma. Dział VIII KPA kompletnie reguluje termin miesięczny (art. 244 § 1 w zw. z art. 237 § 1), zawiadomienie o sposobie załatwienia (art. 244 § 2) oraz skargę na sposób załatwienia i na niezałatwienie (art. 246). Wykładnia systemowa daje jedno rozsądne rozstrzygnięcie; realny spór o środek zaskarżenia nie występuje.",
+   "uwaga_do_kontroli": "W uzasadnieniu błędnie wskazano art. 1 pkt 4 KPA jako normujący postępowanie w sprawach wniosków; prawidłowo dział VIII KPA wprowadza art. 2 KPA, a sam wynik kontroli jest poprawny.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2. Wniosek, o którym mowa w ust. 1, stanowi wniosek w rozumieniu Kodeksu postępowania administracyjnego.",
+     "akt": "DU/2003/873",
+     "jednostka": "art. 19b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 2. Kodeks postępowania administracyjnego normuje ponadto postępowanie w sprawie skarg i wniosków (Dział VIII) przed organami państwowymi, organami jednostek samorządu terytorialnego oraz przed organami organizacji społecznych.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 2 KPA",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 241. Przedmiotem wniosku mogą być w szczególności sprawy ulepszenia organizacji, wzmocnienia praworządności, usprawnienia pracy i zapobiegania nadużyciom, ochrony własności, lepszego zaspokajania potrzeb ludności.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 241 KPA",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 1. W sprawie terminu załatwiania wniosków stosuje się przepis art. 237 § 1.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 244 § 1 KPA",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 1. Wnioskodawcy niezadowolonemu ze sposobu załatwienia wniosku służy prawo wniesienia skargi w trybie określonym w rozdziale 2 niniejszego działu. § 2. Wnioskodawcy służy prawo wniesienia skargi w przypadku niezałatwienia wniosku w terminie określonym w art. 244 albo wskazanym w zawiadomieniu (art. 245).",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 246 KPA",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po uwzględnieniu wniosku, o którym mowa w art. 19b ust. 1, organ wykonawczy jednostki samorządu terytorialnego zawiera na czas określony umowę o wykonanie inicjatywy lokalnej z wnioskodawcą.",
+     "akt": "DU/2003/873",
+     "jednostka": "art. 19d",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 19b ust. 2 nie wskazuje, w jakim trybie KPA rozpatruje się wniosek o inicjatywę lokalną, więc forma rozstrzygnięcia i środek zaskarżenia są niepewne",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.0,
+ "koszt_usd": null,
+ "proby": 1
+}
