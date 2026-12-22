@@ -1,0 +1,116 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/539",
+ "tytul": "Ustawa z dnia 27 czerwca 1997 r. o bibliotekach.",
+ "raport": "analizy/DU_1997_539.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_539.md": "e5472e26739fefc48944158085c5bdf8f7ef842dbdabcc9fc79e66ceac549332",
+  "dane/ustawy/1997/1997-0539-o-bibliotekach.md": "f7a535c3397aa73cd6be15e95af9a8dbfde4863d45e8ef04db68566bc49b6e83",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_539.json": "3937d4601546d192e0fe14793e9114b6791455de1ca5780fefb2f523400de05c"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2003/1568 art. 56 ust. 3 w zw. z art. 6a ust. 4 ustawy o bibliotekach",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 6a ust. 4 pomija art. 51 ust. 2 ustawy o ochronie zabytków, choć art. 58 tej ustawy go przywołuje. Kryteria da się jednak ustalić. Odesłanie obejmuje art. 56 ust. 3, który pozwala cofnąć pozwolenie, gdy wnioskodawca nie daje rękojmi z art. 51 ust. 2. Rękojmia dotyczy braku zniszczenia lub uszkodzenia i powrotu na czas, więc obejmuje też obiekt zbyt słaby na transport. Skoro z tego powodu wolno cofnąć pozwolenie, tym bardziej wolno go odmówić. Art. 53–55 określają ponadto wnioskodawców i cele wywozu, a art. 6 ust. 2 nakazuje szczególną ochronę zasobu. Inny wynik byłby nierozsądny: pozwolenie trzeba by wydać i zaraz cofnąć. Dotyczy to wąskiej grupy materiałów niebędących zabytkami. Odesłanie warto uzupełnić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi brak odesłania, ale nie rozważa, że art. 56 ust. 3 stosowany odpowiednio wprowadza standard rękojmi i pozwala wywieść z niego podstawę odmowy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do pozwoleń, o których mowa w ust. 2, stosuje się odpowiednio przepisy art. 53–57 ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami.",
+     "akt": "DU/1997/539",
+     "jednostka": "art. 6a ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Cofnięcie pozwolenia, o którym mowa w ust. 1 i 2, może nastąpić, jeżeli stan zachowania zabytku uległ pogorszeniu lub wyszły na jaw nowe fakty i okoliczności świadczące, że wnioskodawca nie daje rękojmi, o której mowa w art. 51 ust. 2.",
+     "akt": "DU/2003/1568",
+     "jednostka": "art. 56 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak ustawowych przesłanek wydania pozwolenia na czasowy wywóz materiałów bibliotecznych z narodowego zasobu bibliotecznego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1990/95 art. 89 ust. 1 i 2 oraz art. 98 ust. 1; DU/1998/578 art. 77b; DU/1998/576 art. 80a",
+   "uzasadnienie": "Zarzut broni się głównie co do zgody ministra. Art. 13 ust. 8 nie określa jej formy ani terminu. Można ją uznać za decyzję z KPA (miesiąc lub dwa, ponaglenie) albo za stanowisko z art. 89 ustawy o samorządzie gminnym (14 dni, milczenie oznacza przyjęcie rozstrzygnięcia). Skutki są przeciwne: w pierwszym wariancie gmina czeka i skarży bezczynność, w drugim może działać. Art. 89 mówi o „zatwierdzeniu, uzgodnieniu lub zaopiniowaniu”, a nie o zgodzie, więc spór jest realny. Błędne założenie grozi nieważnością uchwały (art. 91 ust. 1 tej ustawy). Słabszy jest zarzut blokady przez opinie: ustawa wymaga ich zasięgnięcia i nie nadaje im mocy wiążącej. Brakuje jednak terminu dla Rady i biblioteki wojewódzkiej, których raczej nie można uznać za organy. Łączenie bibliotek z ośrodkami kultury to sytuacja przewidywalna.",
+   "uwaga_do_kontroli": "Kontrola odrzuca art. 89 ustawy o samorządzie gminnym z powodu statusu Rady i biblioteki wojewódzkiej, a pomija, że minister jest organem i przepis ten może objąć jego zgodę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Połączenie, o którym mowa w ust. 7, wymaga zasięgnięcia opinii Rady i właściwej wojewódzkiej biblioteki publicznej oraz wydania zgody przez ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego.",
+     "akt": "DU/1997/539",
+     "jednostka": "art. 13 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli organ, o którym mowa w ust. 1 lub 1a, nie zajmie stanowiska w sprawie, rozstrzygnięcie uważa się za przyjęte w brzmieniu przedłożonym przez gminę, z upływem terminu określonego w ust. 1 lub 1a.",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 89 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ administracji publicznej załatwia sprawę przez wydanie decyzji, chyba że przepisy kodeksu stanowią inaczej.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 104 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nieokreślona forma, tryb i terminy zgody ministra oraz opinii przy łączeniu biblioteki publicznej z inną instytucją kultury",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2010/620 art. 49 ust. 1 i art. 50",
+   "uzasadnienie": "Nazwa jest przestarzała, ale skutek jest niewielki. Ustawę o jednostkach badawczo-rozwojowych uchylono w 2010 r. (art. 8 przepisów wprowadzających reformę nauki, DU/2010/620). Art. 49 ust. 1 tej samej ustawy stanowi, że skategoryzowane jednostki stają się instytutami badawczymi. Zachowana jest więc ciągłość podmiotów i art. 21 ust. 2 pkt 4 rozsądnie czyta się jako obejmujący instytuty badawcze. Nie ma jednak ogólnej reguły zastępującej dawną nazwę w innych ustawach. Mniej pewna jest sytuacja instytutów Sieci Łukasiewicz, choć wiele z nich powstało z przekształcenia instytutów badawczych. Biblioteki, które nie mieszczą się w pkt 4, mogą zostać zaliczone do naukowych na podstawie pkt 5 i ust. 4. Znalezisko nie wskazuje konkretnej straty. Nazwę wystarczy poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola nie sprawdziła art. 49 ustawy DU/2010/620, dostępnej w dane/, i przeceniła skutek, określając usterkę jako istotną mimo niskiej wagi.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "biblioteki, których organizatorami są jednostki badawczo-rozwojowe;",
+     "akt": "DU/1997/539",
+     "jednostka": "art. 21 ust. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "stają się instytutami badawczymi w rozumieniu ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych.",
+     "akt": "DU/2010/620",
+     "jednostka": "art. 49 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nieaktualne określenie „jednostki badawczo-rozwojowe” w katalogu bibliotek naukowych",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.784,
+ "proby": 1
+}

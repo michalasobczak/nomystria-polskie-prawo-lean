@@ -1,0 +1,210 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1996/350",
+ "tytul": "Ustawa z dnia 9 maja 1996 r. o wykonywaniu mandatu posła i senatora.",
+ "raport": "analizy/DU_1996_350.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1996_350.md": "8084b0488aaf8d40f13eb7a0685b81ead82ee1d996fd56670161a95def82c6ff",
+  "dane/ustawy/1996/1996-0350-o-wykonywaniu-mandatu-posla-i-senatora.md": "00b362f974c63e8b3b73b1b459974ef0d5697f75dbec145e95eba66d818652f8",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1996_350.json": "2185ea4ba59c5061b0e1dc0ce66f9db796d10e03f89e8972ce81a340827f25c0"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu. Art. 2 ust. 4 wiąże zrzeczenie się mandatu z terminem „od pierwszego posiedzenia Sejmu lub Senatu”, który dla posła obejmującego mandat w trakcie kadencji już upłynął, podczas gdy art. 2 ust. 5 liczy ten termin „od uzyskania mandatu” — rozbieżność tekstowa. Art. 34 ust. 4 nakazuje zbycie udziałów „przed pierwszym posiedzeniem”, więc sankcja zamrożenia praw majątkowych dotyka takiego posła od pierwszego dnia mandatu, bez organu mogącego przywrócić termin. Ustawa sama w innych miejscach liczy terminy od uzyskania mandatu (art. 11 ust. 1–2, art. 9 ust. 2, art. 25 ust. 6 pkt 1), a Konstytucja (art. 104 ust. 3) reguluje tylko odmowę ślubowania, więc luki nie zamyka żaden przepis z korpusu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Uchylanie się od złożenia ślubowania w terminie trzech miesięcy od pierwszego posiedzenia Sejmu lub Senatu jest równoznaczne ze zrzeczeniem się mandatu posła lub senatora.",
+     "akt": "DU/1996/350",
+     "jednostka": "art. 2 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sposób złożenia ślubowania oraz tryb rozpatrywania spraw posłów i senatorów, którzy nie złożyli ślubowania w terminie trzech miesięcy od uzyskania mandatu, określają regulaminy Sejmu i Senatu.",
+     "akt": "DU/1996/350",
+     "jednostka": "art. 2 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Udziały lub akcje przekraczające ten pakiet powinny być zbyte przez posła lub senatora przed pierwszym posiedzeniem Sejmu lub Senatu, a w razie niezbycia ich nie uczestniczą one przez okres sprawowania mandatu i dwu lat po jego wygaśnięciu w wykonywaniu przysługujących im uprawnień (prawa głosu, prawa do dywidendy, prawa do podziału majątku, prawa poboru).",
+     "akt": "DU/1996/350",
+     "jednostka": "art. 34 ust. 4 zdanie drugie",
+     "zgodny": true
+    },
+    {
+     "tekst": "W odniesieniu do posłów uzyskujących mandat w trakcie kadencji Sejmu, przepisy niniejszego rozdziału mają odpowiednie zastosowanie od dnia obsadzenia mandatu",
+     "akt": "DU/1996/350",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Terminy liczone od pierwszego posiedzenia izby nie działają wobec posłów i senatorów, którzy uzyskali mandat w trakcie kadencji",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka tekstowa jest realna: art. 35a ust. 3 i 4 nakładają obowiązek zgłoszenia do Rejestru Korzyści, ale ust. 6 wyznacza termin 30 dni wyłącznie dla zmian danych już objętych Rejestrem, podczas gdy art. 35 ust. 3 wyznacza ustawowe terminy oświadczeń majątkowych. Jednak brak terminu nie oznacza bezkarności — całkowite niezgłoszenie danych pozostaje niewykonaniem obowiązku egzekwowanym na podstawie art. 5 i regulaminów. Niejasny pozostaje jedynie moment, od którego zgłoszenie jest spóźnione. To wada głównie redakcyjno-porządkowa, do uzupełnienia przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "Werdykt trafny co do istnienia luki, ale uzasadnienie pomija, że całkowite niezgłoszenie danych do Rejestru pozostaje niewykonaniem obowiązku z art. 5 także bez ustawowego terminu, co istotnie obniża wagę wady.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wszystkie zmiany danych objętych Rejestrem należy zgłosić niepóźniej niż w ciągu 30 dni od dnia ich zaistnienia.",
+     "akt": "DU/1996/350",
+     "jednostka": "art. 35a ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do Rejestru należy zgłaszać informacje o:",
+     "akt": "DU/1996/350",
+     "jednostka": "art. 35a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Oświadczenie o stanie majątkowym składa się w dwóch egzemplarzach odpowiednio Marszałkowi Sejmu albo Marszałkowi Senatu w następujących terminach:",
+     "akt": "DU/1996/350",
+     "jednostka": "art. 35 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie określa terminu pierwszego zgłoszenia do Rejestru Korzyści",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Oba odesłania są wadliwe tekstowo: art. 8 ust. 1 odsyła do „zawiadomienia, o którym mowa w art. 7c ust. 1”, choć art. 7c ust. 1 określa tylko adresata wniosku, a zawiadomienie posła o treści wniosku znajduje się w art. 7c ust. 1b; art. 47a wymienia jako podstawę aktów „art. 37 ust. 3”, choć cały art. 37 jest uchylony. Wykładnia systemowa bez trudu wskazuje właściwe jednostki, a odesłanie do uchylonego przepisu nie wywołuje skutków prawnych, więc wada ma charakter czysto redakcyjno-porządkowy — do poprawy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W zawiadomieniu, o którym mowa w art. 7c ust. 1, Marszałek Sejmu lub Marszałek Senatu wyznacza termin na złożenie przez posła lub senatora oświadczenia o wyrażeniu zgody na pociągnięcie do odpowiedzialności karnej.",
+     "akt": "DU/1996/350",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Senatu kieruje go do organu właściwego do rozpatrzenia wniosku na podstawie regulaminów Sejmu lub Senatu, zawiadamiając jednocześnie posła lub senatora o treści wniosku.",
+     "akt": "DU/1996/350",
+     "jednostka": "art. 7c ust. 1b",
+     "zgodny": true
+    },
+    {
+     "tekst": "art. 37 ust. 3[^6],",
+     "akt": "DU/1996/350",
+     "jednostka": "art. 47a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 37. (uchylony)",
+     "akt": "DU/1996/350",
+     "jednostka": "art. 37",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłania wewnętrzne nieuwzględniające zmian numeracji i uchylenia jednostek",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2002/1679, art. 25",
+   "uzasadnienie": "Art. 35a ust. 3 pkt 3 opisuje próg darowizny jako wartość corocznie zmienną, ustalaną przez nieistniejącego Ministra Pracy i Polityki Socjalnej. Co do wysokości progu luka jest zamknięta: art. 25 ustawy o minimalnym wynagrodzeniu za pracę zamraża „najniższe wynagrodzenie” na kwocie 760 zł, więc próg wynosi stałe 380 zł. Pozostaje jednak wada mylącego brzmienia ustawy, która sugeruje mechanizm waloryzacji już niedziałający i wprowadza w błąd parlamentarzystę czytającego tylko tekst ustawy o mandacie. Waga niska — poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3) darowiźnie otrzymanej od podmiotów krajowych lub zagranicznych, jeżeli jej wartość przekracza 50 % najniższego wynagrodzenia pracowników za pracę[^5], obowiązującego w grudniu roku poprzedzającego, określonego przez Ministra Pracy i Polityki Socjalnej na podstawie Kodeksu pracy;",
+     "akt": "DU/1996/350",
+     "jednostka": "art. 35a ust. 3 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ilekroć w przepisach prawa jest mowa o „najniższym wynagrodzeniu za pracę pracowników” przez odwołanie się do odrębnych przepisów lub do Kodeksu pracy albo przez wskazanie Ministra Pracy i Polityki Socjalnej, Ministra Pracy i Polityki Społecznej lub ministra właściwego do spraw pracy jako zobowiązanego do ustalania takiego wynagrodzenia na podstawie odrębnych przepisów lub Kodeksu pracy, oznacza to kwotę 760 zł.",
+     "akt": "DU/2002/1679",
+     "jednostka": "art. 25",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Próg darowizn w Rejestrze Korzyści opisany jako wartość zmienna, choć z mocy ustawy jest stałą kwotą",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 22 ust. 6 posługuje się kategorią „rad dzielnic gmin warszawskich”, zniesionych w 2002 r.: ustawa o ustroju m.st. Warszawy czyni Warszawę jedną gminą na prawach powiatu (art. 1 ust. 1) z obowiązkowymi dzielnicami jako jednostkami pomocniczymi mającymi własne rady (art. 5 ust. 1, art. 6), a jej przepis „ilekroć” (art. 31) nie przekształca odesłań do gmin warszawskich. Wykładnia celowościowa może bronić ciągłości uprawnienia parlamentarzysty, ale przepis przyznający prawo udziału w sesjach powinien wprost wskazywać adresata. Wada przestarzałej nazwy bez poważnego skutku — do poprawy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W odniesieniu do Rady miasta stołecznego Warszawy i rad dzielnic gmin warszawskich[^4] przepisy ust. 1–4 stosuje się odpowiednio.",
+     "akt": "DU/1996/350",
+     "jednostka": "art. 22 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Stolica Rzeczypospolitej Polskiej miasto stołeczne Warszawa jest gminą mającą status miasta na prawach powiatu.",
+     "akt": "DU/2002/361",
+     "jednostka": "art. 1 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W m.st. Warszawie utworzenie jednostek pomocniczych – dzielnic m.st. Warszawy, zwanych dalej „dzielnicami”, jest obowiązkowe.",
+     "akt": "DU/2002/361",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ilekroć w odrębnych przepisach jest mowa o m.st. Warszawie – związku komunalnym, m.st. Warszawie – obligatoryjnym związku gmin lub powiecie warszawskim, należy przez to rozumieć m.st. Warszawę.",
+     "akt": "DU/2002/361",
+     "jednostka": "art. 31",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Prawo udziału w sesjach odnosi się do „rad dzielnic gmin warszawskich”, których nie ma od 2002 r.",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.0,
+ "koszt_usd": null,
+ "proby": 1
+}

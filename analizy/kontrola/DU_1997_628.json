@@ -1,0 +1,93 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/628",
+ "tytul": "Ustawa z dnia 19 czerwca 1997 r. o zakazie stosowania wyrobów zawierających azbest.",
+ "raport": "analizy/DU_1997_628.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_628.md": "8497274d63a28bc1a2bfb05fcd8b879713428158ba80bc064f81b20280befb6e",
+  "dane/ustawy/1997/1997-0628-o-zakazie-stosowania-wyrobow-zawierajacych-azbest.md": "324308dc9aaac0374c18209f089f54a156a3757f9ed87795f35441e2c4ce3f7d",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_628.json": "8b687866c1693bc780f873bea4549bf99bf1d6a7314561d260289c0dcd1b27d0"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2011/322 art. 36 ust. 2 (naruszenie ograniczeń z załącznika XVII REACH, kara do 2 lat)",
+   "uzasadnienie": "Zasadna co do art. 7b ust. 1. Przepis karze przywóz tylko „wbrew przepisom ustawy”, a ustawa zakazuje dziś wyłącznie produkcji (art. 1 ust. 1); art. 2 i 3 uchylono. Zakazu przywozu nie wolno wywodzić a contrario z art. 1 ust. 3 na niekorzyść sprawcy (art. 42 ust. 1 Konstytucji). Skutek: oskarżenie o sam przywóz może upaść. Art. 36 ust. 2 ustawy o substancjach chemicznych łagodzi lukę, ale ma niższą karę i nie wymienia przywozu wprost. Art. 160 Prawa ochrony środowiska zakazuje obrotu azbestem, lecz to inna ustawa. Zarzut do art. 7b ust. 2 jest słaby: obrót diafragmami wyraźnie dopuszcza art. 1 ust. 3 tej samej ustawy, więc nie jest bezprawny. Wystarczy poprawić ust. 1, a w ust. 2 dodać zastrzeżenie porządkujące.",
+   "uwaga_do_kontroli": "Trafnie ocenia ust. 1, ale traktuje zarzut do ust. 2 jako równie poważny, choć wyraźne zezwolenie w art. 1 ust. 3 tej samej ustawy wyłącza bezprawność obrotu diafragmami.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kto wbrew przepisom ustawy wprowadza na terytorium Rzeczypospolitej Polskiej azbest lub wyroby zawierające azbest, podlega grzywnie, karze ograniczenia wolności albo karze pozbawienia wolności od 3 miesięcy do lat 5.",
+     "akt": "DU/1997/628",
+     "jednostka": "art. 7b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zakazuje się produkcji wyrobów zawierających azbest.",
+     "akt": "DU/1997/628",
+     "jednostka": "art. 1 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Tej samej karze podlega, kto wbrew przepisom art. 67 rozporządzenia nr 1907/2006 produkuje, wprowadza do obrotu lub stosuje substancję, w jej postaci własnej, jako składnik mieszaniny lub w wyrobie",
+     "akt": "DU/2011/322",
+     "jednostka": "art. 36 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepis karny art. 7b odsyła do nieistniejącego zakazu przywozu i karze obrót dozwolony przez art. 1 ust. 3",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1997/628 art. 7a ust. 1 (pracownicy zakładów z załącznika nr 4 zatrudnieni 28 września 1997 r. lub wcześniej)",
+   "uzasadnienie": "Zasadna, ale o małej wadze. Art. 7a ust. 6 odsyła do produkcji „zgodnie z art. 1 ust. 3”, a ten przepis dopuszcza dziś tylko obrót i stosowanie diafragm oraz stosowanie wałów. Produkcji zakazuje art. 1 ust. 1, więc odesłanie jest martwe. Zasadniczą grupę narażonych chroni jednak art. 7a ust. 1: pracowników 28 zakładów z załącznika nr 4 zatrudnionych 28 września 1997 r. lub wcześniej. Poza nią mogą być najwyżej osoby zatrudnione później albo w zakładach spoza wykazu, przy dawnej dozwolonej produkcji. Znalezisko nie wykazuje, że taka grupa istnieje. Pracownicy zakładów, które tylko stosują diafragmy lub wały, nie są objęci, bo ust. 6 mówi o produkcji. Przepis należy uporządkować przy okazji innej nowelizacji, z ochroną ewentualnych praw nabytych.",
+   "uwaga_do_kontroli": "Trafnie stwierdza martwe odesłanie, ale zawyża jego skutki, bo pomija, że zasadniczą grupę byłych pracowników obejmuje art. 7a ust. 1 z załącznikiem nr 4.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Uprawnienia, o których mowa w ust. 1 pkt 2 i 3, przysługują również pracownikom zatrudnionym w zakładach, które, zgodnie z art. 1 ust. 3, produkują wyroby zawierające azbest.",
+     "akt": "DU/1997/628",
+     "jednostka": "art. 7a ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracownicy zakładów wymienionych w załączniku nr 4 do ustawy, zatrudnieni w tych zakładach w dniu 28 września 1997 r. lub przed tą datą, są uprawnieni do:",
+     "akt": "DU/1997/628",
+     "jednostka": "art. 7a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "dopuszcza się wprowadzanie do obrotu i stosowanie diafragm do istniejących instalacji elektrolitycznych zawierających azbest chryzotylowy",
+     "akt": "DU/1997/628",
+     "jednostka": "art. 1 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 7a ust. 6 przyznaje uprawnienia pracownikom zakładów, które „zgodnie z art. 1 ust. 3” produkują azbest, choć art. 1 ust. 3 nie dotyczy już produkcji",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.431,
+ "proby": 1
+}

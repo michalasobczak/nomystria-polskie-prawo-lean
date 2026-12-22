@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 390. Ocenione problemy: 1611.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1563.
+- Ustawy z wynikiem: 400. Ocenione problemy: 1642.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1590.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 932 | 58% |
-| drobna | 623 | 39% |
+| rozpatrzyć | 949 | 58% |
+| drobna | 637 | 39% |
 | sprawdzić poza korpusem | 20 | 1% |
 | odrzucić | 36 | 2% |
 
@@ -16,17 +16,17 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 272 | 1180 | 642 (54%) | 499 (42%) | 12 (1%) | 27 (2%) |
+| Claude Opus 5.6 | 275 | 1187 | 646 (54%) | 502 (42%) | 12 (1%) | 27 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 101 | 363 | 247 (68%) | 109 (30%) | 4 (1%) | 3 (1%) |
+| Mistral Large 4 | 108 | 387 | 260 (67%) | 120 (31%) | 4 (1%) | 3 (1%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 931 |
-| mala waga | 496 |
-| rozwiazuje wykladnia | 132 |
+| realny skutek | 948 |
+| mala waga | 509 |
+| rozwiazuje wykladnia | 133 |
 | zalezy od innego aktu | 20 |
 | pokryte innym przepisem | 15 |
 | bledne odczytanie | 7 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 720 |
-| powierzchowna | 666 |
+| trafna | 743 |
+| powierzchowna | 674 |
 | nietrafna | 225 |
 
-## Problemy do rozpatrzenia (932)
+## Problemy do rozpatrzenia (949)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -69,6 +69,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | wysoka | [DU/2001/811](DU_2001_811.md) Z1 | Przepis karny art. 61 odsyła do niewłaściwego przepisu i używa terminu niezgodnego z ustawą |
 | wysoka | [DU/1998/1016](DU_1998_1016.md) Z1 | Brak zastępstwa Prezesa IPN przy wygaśnięciu kadencji z przyczyn innych niż śmierć |
 | wysoka | [DU/1998/578](DU_1998_578.md) Z5 | Brak trybu zastępczego, gdy przewodniczący rady nie zwołuje sesji mimo obowiązku |
+| wysoka | [DU/1997/555](DU_1997_555.md) Z1 | Podejrzany o czyn w stanie niepoczytalności nie musi być obecny na rozprawie, choć na posiedzeniu w tej samej sprawie musi |
 | wysoka | [DU/1997/251](DU_1997_251.md) Z1 | Postępowanie regulacyjne nie ma terminu ani wyjścia na wypadek bezczynności Komisji, a zawieszone postępowania sądowe czekają bez końca |
 | wysoka | [DU/1994/414](DU_1994_414.md) Z1 | Brak stawki opłaty legalizacyjnej dla obiektów dodanych do art. 29 ust. 1 po ostatniej przebudowie art. 49d |
 | wysoka | [DU/1993/78](DU_1993_78.md) Z1 | Stwierdzenie przez prokuratora okoliczności z art. 4a ust. 1 pkt 3 nie ma formy, terminu ani środka zaskarżenia, choć biegnie termin 12 tygodni |
@@ -775,14 +776,21 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1997/679](DU_1997_679.md) Z1 | Oświadczenie majątkowe prezesa SKO trafia do nieistniejącego organu, a nazwy stanowisk w SKO są nieaktualne |
 | średnia | [DU/1997/679](DU_1997_679.md) Z2 | Przepis karny art. 15 nie obejmuje osób z art. 2 pkt 6c, choć obejmuje je zakaz z art. 7 |
 | średnia | [DU/1997/679](DU_1997_679.md) Z3 | Pierwsze zgłoszenie do Rejestru Korzyści nie ma terminu ani sankcji za niedokonanie |
+| średnia | [DU/1997/628](DU_1997_628.md) Z1 | Przepis karny art. 7b odsyła do nieistniejącego zakazu przywozu i karze obrót dozwolony przez art. 1 ust. 3 |
 | średnia | [DU/1997/604](DU_1997_604.md) Z1 | Wyliczenie przyczyn likwidacji w art. 45 pkt 2 odsyła do uchylonego przepisu i pomija wykreślenie z art. 38c |
 | średnia | [DU/1997/604](DU_1997_604.md) Z2 | Kara pieniężna z art. 27c nie ma organu, trybu, środka zaskarżenia ani jednoznacznego adresata |
 | średnia | [DU/1997/604](DU_1997_604.md) Z3 | Utrata subwencji po odrzuceniu informacji (art. 34c) nie uwzględnia wyniku skargi do Sądu Najwyższego, inaczej niż art. 38d |
+| średnia | [DU/1997/555](DU_1997_555.md) Z2 | Brak zażalenia na zarządzenie prezesa sądu, że interesy kilku podejrzanych bronionych przez jednego obrońcę nie pozostają w sprzeczności |
+| średnia | [DU/1997/539](DU_1997_539.md) Z2 | Nieokreślona forma, tryb i terminy zgody ministra oraz opinii przy łączeniu biblioteki publicznej z inną instytucją kultury |
 | średnia | [DU/1997/348](DU_1997_348.md) Z1 | Wykreślenie społeczności z wykazu z urzędu odsyła do przesłanek odmowy wpisu zamiast do przesłanek wykreślenia |
 | średnia | [DU/1997/348](DU_1997_348.md) Z3 | Art. 11zi ust. 3 przyznaje uprawnienia decyzyjne podmiotom, które definicja z art. 3 pkt 13f lit. a wyklucza |
+| średnia | [DU/1997/163](DU_1997_163.md) Z1 | Art. 17 wyłącza nieistniejące uprawnienia wojewody i zostawia otwarty zbieg nadzoru Prezesa Rady Ministrów z uprawnieniami ministra i starosty |
+| średnia | [DU/1997/163](DU_1997_163.md) Z2 | Środki nadzoru z art. 15 (zawieszenie Dyrektora, zarządca tymczasowy, powołanie Dyrektora przez Prezesa Rady Ministrów) nie mają formy, trybu zaskarżenia ani określonego końca |
 | średnia | [DU/1997/44](DU_1997_44.md) Z1 | Dwa przepisy wskazują różnych uprawnionych do pierwokupu w porcie bez podmiotu zarządzającego |
 | średnia | [DU/1997/44](DU_1997_44.md) Z2 | Brak terminu na wykonanie pierwokupu i pierwszeństwa w egzekucji sądowej z nieruchomości portowej |
 | średnia | [DU/1997/44](DU_1997_44.md) Z3 | Prawo Skarbu Państwa zależy od „nieskorzystania” przez podmiot zarządzający, ale musi być wykonane w tym samym terminie |
+| średnia | [DU/1997/43](DU_1997_43.md) Z1 | Art. 23 ust. 2 przekształca nieistniejące „prawo zarządu”, a trwały zarząd wygasa przy likwidacji zakładu |
+| średnia | [DU/1997/43](DU_1997_43.md) Z2 | Nie wiadomo, czy zbycie udziałów jednostki samorządu terytorialnego wymaga zgody organu stanowiącego, a zbycie bez niej grozi nieważnością |
 | średnia | [DU/1997/24](DU_1997_24.md) Z1 | Odesłanie do uchylonej ustawy o jednostkach badawczo-rozwojowych przy zatrudnianiu pracowników naukowych muzeów |
 | średnia | [DU/1997/24](DU_1997_24.md) Z3 | Postępowanie w sprawie objęcia ochroną prawną rzeczy wypożyczonej z zagranicy nie ma terminu na rozstrzygnięcie, a KPA jest wyłączony |
 | średnia | [DU/1996/703](DU_1996_703.md) Z1 | Nabywca przedmiotu zastawu w postępowaniu sanacyjnym nie ma dokumentu, na podstawie którego mógłby wykreślić wygasły zastaw |
@@ -798,6 +806,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1996/475](DU_1996_475.md) Z1 | Zakaz z art. 32 nie obejmuje doradców, którzy odchodzą z administracji podatkowej po wpisie na listę |
 | średnia | [DU/1996/475](DU_1996_475.md) Z2 | Brak formy i trybu zgody KRDP na dopuszczenie cudzoziemca do egzaminu |
 | średnia | [DU/1996/475](DU_1996_475.md) Z3 | Nie wiadomo, kto rozpatruje wniosek o zatarcie kary pozbawienia prawa wykonywania zawodu |
+| średnia | [DU/1996/350](DU_1996_350.md) Z1 | Terminy liczone od pierwszego posiedzenia izby nie działają wobec posłów i senatorów, którzy uzyskali mandat w trakcie kadencji |
 | średnia | [DU/1996/32](DU_1996_32.md) Z1 | Termin na uzupełnienie dokumentów liczony od złożenia wniosku zamiast od wezwania |
 | średnia | [DU/1996/3](DU_1996_3.md) Z1 | Minister nadzoruje Krajową Radę Izb Rolniczych, ale nie ma żadnych środków nadzoru |
 | średnia | [DU/1996/3](DU_1996_3.md) Z2 | Po rozwiązaniu walnego zgromadzenia z mocy prawa ustawa nie wyznacza terminu nowych wyborów |
@@ -816,9 +825,13 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1995/433](DU_1995_433.md) Z2 | Tryb wezwania i decyzji o opróżnieniu lokalu obejmuje tylko obowiązek z art. 41 ust. 2, choć ust. 1 i 3 przewidują inne przypadki |
 | średnia | [DU/1995/433](DU_1995_433.md) Z4 | Ochrona przed wzrostem opłat obejmuje wdowy, ale nie wdowców po żołnierzach |
 | średnia | [DU/1995/243](DU_1995_243.md) Z1 | Przepisy o karach pieniężnych za naruszenie obowiązków dotyczących odpadów odsyłają do niewłaściwych ustępów art. 10 |
+| średnia | [DU/1995/78](DU_1995_78.md) Z1 | Termin zapłaty należności upływa, zanim powstanie obowiązek jej zapłaty i zanim da się ustalić jej wysokość |
+| średnia | [DU/1995/78](DU_1995_78.md) Z2 | Nie wiadomo, od kiedy biega 120-dniowy termin, po którym zgodę uważa się za wyrażoną, ani co się dzieje, gdy marszałek nie przekaże wniosku ministrowi |
 | średnia | [DU/1995/60](DU_1995_60.md) Z1 | Sprzeczne granice oprocentowania dla kredytobiorcy wykluczają dopłatę przy niskiej stopie redyskontowej |
 | średnia | [DU/1995/59](DU_1995_59.md) Z1 | Brak zastępstwa Prezesa NIK po wygaśnięciu kadencji przed jej upływem |
 | średnia | [DU/1995/59](DU_1995_59.md) Z2 | Członkowie Kolegium spoza NIK nie są związani tajemnicą kontrolerską poza sprawami zastrzeżeń |
+| średnia | [DU/1994/600](DU_1994_600.md) Z1 | Katalog spraw, które starosta może powierzyć zarządzającemu, obejmuje kompetencje, których starosta nie ma, oraz instytucje nieistniejące w Prawie budowlanym |
+| średnia | [DU/1994/600](DU_1994_600.md) Z2 | Odsetki od zwracanej pomocy liczy się do dnia „decyzji o uchyleniu”, której ustawa nie przewiduje |
 | średnia | [DU/1994/593](DU_1994_593.md) Z1 | Brak zastępstwa prezesa kolegium i trybu obsadzenia stanowiska po jego opróżnieniu z przyczyn innych niż upływ kadencji i odwołanie |
 | średnia | [DU/1994/593](DU_1994_593.md) Z2 | Brak skutku naruszenia zakazu łączenia członkostwa w kolegium z zatrudnieniem w urzędzie jednostki samorządu albo w administracji państwowej |
 | średnia | [DU/1994/593](DU_1994_593.md) Z3 | Postępowanie dyscyplinarne wobec prezesa kolegium można wszcząć tylko na jego własny wniosek |
@@ -834,6 +847,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1994/214](DU_1994_214.md) Z1 | Odesłanie w art. 18h ust. 3 do uchylonego art. 15b pozostawia bez reguły emeryturę osoby, która pełniła służbę w organach bezpieczeństwa państwa i wybrała rozdział 1a |
 | średnia | [DU/1994/214](DU_1994_214.md) Z2 | Art. 42 ust. 3 pomija Straż Marszałkowską, więc emeryt może jednocześnie pobierać emeryturę i uposażenie po zwolnieniu ze służby |
 | średnia | [DU/1994/163](DU_1994_163.md) Z1 | Zwolnienie z art. 6 ust. 2a obejmuje dosłownie także pracodawców obowiązanych do tworzenia Funduszu (art. 3 ust. 1c i 2) |
+| średnia | [DU/1994/36](DU_1994_36.md) Z2 | Przepisy o zawieszeniu i ponownym ustaleniu emerytury pomijają Służbę Celno-Skarbową, choć ustawa policyjna obejmuje ją w lustrzanych przepisach |
+| średnia | [DU/1994/36](DU_1994_36.md) Z3 | „Renta wdowia” wojskowa nie obejmuje osoby, której małżonek zmarł w czasie służby, w odróżnieniu od ustawy policyjnej i ustawy FUS |
 | średnia | [DU/1993/211](DU_1993_211.md) Z1 | Zakres podmiotowy art. 15 ust. 3 opiera się na definicji z ustawy uchylonej w 2004 r. |
 | średnia | [DU/1993/211](DU_1993_211.md) Z3 | Zakaz z art. 17d nie określa adresata ani podstawy obliczenia progu 20 % |
 | średnia | [DU/1993/34](DU_1993_34.md) Z1 | Za niewykonanie decyzji i żądań Przewodniczącego KRRiT nic nie grozi dostawcom platform udostępniania wideo, operatorom ani podmiotom naruszającym integralność usługi |
@@ -853,6 +868,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1991/444](DU_1991_444.md) Z1 | Wyłączenia służbowe i właścicielskie z art. 29 ust. 3 nie obejmują jazdy konnej (ust. 1a) ani postoju pojazdów (ust. 2) |
 | średnia | [DU/1991/444](DU_1991_444.md) Z2 | Drogi do jazdy konnej w lasach niepaństwowych wyznacza wyłącznie nadleśniczy, który nie ma w tych lasach kompetencji ani trybu działania |
 | średnia | [DU/1991/425](DU_1991_425.md) Z1 | Okres przechowywania danych w SIOEO i SIOEZ nie zaczyna biegu dla osób, które nie uzyskały certyfikatu, świadectwa ani zaświadczenia |
+| średnia | [DU/1991/400](DU_1991_400.md) Z1 | Strażak zwolniony za niestawienie się na badania nie ma podstawy do ekwiwalentu za niewykorzystany urlop |
+| średnia | [DU/1991/400](DU_1991_400.md) Z2 | Brak terminu na zgodę wojewody i miesięczny limit pełnienia obowiązków mogą zostawić województwo bez komendanta wojewódzkiego |
 | średnia | [DU/1991/351](DU_1991_351.md) Z3 | Termin na unieważnienie uzgodnienia projektu nie działa dla obiektów oddawanych do użytkowania na podstawie zawiadomienia |
 | średnia | [DU/1991/351](DU_1991_351.md) Z4 | Brak trybu zakończenia zawieszenia prawa do wykonywania zawodu rzeczoznawcy |
 | średnia | [DU/1991/351](DU_1991_351.md) Z5 | Art. 44 nakłada na właściciela budynku wszystkie koszty utrzymania jednostek, sprzecznie z art. 32 ust. 1 i z ustawą o OSP |

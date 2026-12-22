@@ -1,0 +1,211 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1991/400",
+ "tytul": "Ustawa z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej.",
+ "raport": "analizy/DU_1991_400.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1991_400.md": "d437ae67c598387d18d104f9ea6b27e9b7e795b9bc5d7f978878616f7f98427c",
+  "dane/ustawy/1991/1991-0400-o-panstwowej-strazy-pozarnej.md": "6c5496fc144e53bf3202b7be28c85c3542d15eed99c4e3997f848a92cabc08dc",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1991_400.json": "b8b1d2780b417cf5535faeef11467c62288754004f0cd006d0b66f8e63af538c"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1991/400 art. 71e ust. 2 w zw. z DU/1974/141 art. 171 § 1 (Kodeks pracy)",
+   "uzasadnienie": "Potwierdzam lukę: art. 98 ust. 1–3 wylicza zamkniętym katalogiem podstawy zwolnienia z prawem do ekwiwalentu za urlop i obejmuje wszystkie punkty art. 43 ust. 2 i 3 oprócz art. 43 ust. 3 pkt 7, który ustawodawca pamiętał w art. 106 ust. 1c pkt 2. Ekwiwalent przysługuje nawet przy wydaleniu dyscyplinarnym i skazaniu, więc brak pkt 7 nie wynika z żadnej spójnej zasady. Strażak zwolniony z pkt 7 traci realne pieniądze i musi spierać się przed sądem pracy (art. 111a). Odesłanie z art. 71e ust. 2 do art. 171 § 1 KP działa tylko „w zakresie nieuregulowanym”, a jednostka może bronić tezy, że katalog z art. 98 sprawę reguluje — pokrycie jest więc tylko częściowe i sporne.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Strażak zwolniony ze służby na podstawie art. 38 ust. 4 i art. 43 ust. 2 pkt 1, 2 i 5 oraz ust. 3 pkt 4–5 otrzymuje:",
+     "akt": "DU/1991/400",
+     "jednostka": "art. 98 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Strażak zwolniony na podstawie art. 43 ust. 2 pkt 4 i 6 oraz ust. 3 pkt 2 i 6 otrzymuje ekwiwalent pieniężny, o którym mowa w ust. 1 pkt 2.",
+     "akt": "DU/1991/400",
+     "jednostka": "art. 98 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "7) dwukrotnego nieusprawiedliwionego niestawienia się na badania, o których mowa w art. 42 ust. 2b, lub niepoddania się im, albo w przypadku dwukrotnego nieusprawiedliwionego niestawienia się na obserwację w podmiocie leczniczym, w przypadku wyrażenia zgody przez strażaka, chyba że skierowanie do komisji lekarskiej nastąpiło na wniosek strażaka.",
+     "akt": "DU/1991/400",
+     "jednostka": "art. 43 ust. 3 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) zwolnienia ze służby w okresie, o którym mowa w ust. 1b, z przyczyn określonych w art. 43 ust. 2 pkt 2–6 oraz ust. 3 pkt 2, 4a, 5 i 7.",
+     "akt": "DU/1991/400",
+     "jednostka": "art. 106 ust. 1c pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do urlopów, o których mowa w art. 71, art. 71a i art. 71aa, w zakresie nieuregulowanym niniejszą ustawą, stosuje się odpowiednio przepisy ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.",
+     "akt": "DU/1991/400",
+     "jednostka": "art. 71e ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niewykorzystania przysługującego urlopu w całości lub w części z powodu rozwiązania lub wygaśnięcia stosunku pracy pracownikowi przysługuje ekwiwalent pieniężny.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 171 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Strażak zwolniony za niestawienie się na badania nie ma podstawy do ekwiwalentu za niewykorzystany urlop",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Potwierdzam lukę proceduralną. Art. 12 ust. 1 uzależnia wniosek o powołanie komendanta wojewódzkiego od zgody wojewody bez terminu i bez skutku milczenia, choć ten sam ustawodawca uregulował milczenie przy odwołaniu (art. 12 ust. 3 – 14 dni) i przy powołaniu komendanta powiatowego (art. 13 ust. 2). Art. 12 ust. 3a ogranicza pełnienie obowiązków do miesiąca bez regulacji dalszego biegu. KPA art. 106 nie pomaga, bo dotyczy decyzji administracyjnych wobec stron, a powołanie komendanta to akt wewnętrzny; art. 8 ust. 1 ustawy o wojewodzie to tylko narzędzie polityczne. Po miesiącu województwo zostaje bez organu z umocowaniem, a decyzje pełniącego obowiązki (np. odwoławcze z art. 27) są narażone na zarzut nieważności z art. 156 § 1 pkt 1 KPA.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Komendanta wojewódzkiego Państwowej Straży Pożarnej powołuje, spośród oficerów Państwowej Straży Pożarnej, minister właściwy do spraw wewnętrznych na wniosek Komendanta Głównego Państwowej Straży Pożarnej złożony po uzyskaniu zgody wojewody.",
+     "akt": "DU/1991/400",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku braku opinii, o której mowa w ust. 2, minister właściwy do spraw wewnętrznych odwołuje komendanta wojewódzkiego Państwowej Straży Pożarnej po upływie 14 dni od dnia przedstawienia wniosku o odwołanie.",
+     "akt": "DU/1991/400",
+     "jednostka": "art. 12 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie zwolnienia stanowiska komendanta wojewódzkiego Państwowej Straży Pożarnej, Komendant Główny Państwowej Straży Pożarnej, do czasu powołania nowego komendanta, powierza pełnienie obowiązków komendanta wojewódzkiego Państwowej Straży Pożarnej wyznaczonemu oficerowi Państwowej Straży Pożarnej, na okres nie dłuższy niż miesiąc.",
+     "akt": "DU/1991/400",
+     "jednostka": "art. 12 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku braku porozumienia w stosunku do tej kandydatury w terminie 14 dni od dnia jej przedstawienia staroście, na stanowisko komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej komendant wojewódzki Państwowej Straży Pożarnej powołuje wskazanego przez wojewodę oficera Państwowej Straży Pożarnej.",
+     "akt": "DU/1991/400",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) wydana została z naruszeniem przepisów o właściwości;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 156 § 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu na zgodę wojewody i miesięczny limit pełnienia obowiązków mogą zostawić województwo bez komendanta wojewódzkiego",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1991/400 art. 80a ust. 9 w zw. z DU/2001/733 art. 11 ust. 2 pkt 2 i art. 81a ust. 1 pkt 11 DU/1991/400",
+   "uzasadnienie": "Potwierdzam błąd redakcyjny: art. 81a ust. 1 pkt 5 dwukrotnie używa nieistniejącego pojęcia „kwatery mieszkaniowej”, podczas gdy zdanie wprowadzające art. 81a ust. 1, katalog form zakwaterowania w art. 74 ust. 2 pkt 2 i przepis o opłatach w art. 80a ust. 2 konsekwentnie mówią o „kwaterze tymczasowej”. To oczywista omyłka usuwalna wykładnią systemową (zdanie wprowadzające art. 81a ust. 1), a ponadto istnieje obejście dwuetapowe: art. 80a ust. 9 odsyła do ustawy o ochronie praw lokatorów (art. 11 ust. 2 pkt 2 – wypowiedzenie za zaległości), po czym otwiera się przesłanka z art. 81a ust. 1 pkt 11. Przesłanka eksmisyjna powinna być jednak jednoznaczna; poprawka techniczna do załatwienia przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "5) jest w zwłoce z wnoszeniem opłat za używanie lokalu mieszkalnego albo kwatery mieszkaniowej przez okres co najmniej trzech pełnych okresów płatności mimo pisemnego zawiadomienia go o zamiarze wydania decyzji o opróżnieniu lokalu mieszkalnego albo kwatery mieszkaniowej i wyznaczenia dodatkowego, miesięcznego terminu zapłaty zaległych i wymagalnych należności;",
+     "akt": "DU/1991/400",
+     "jednostka": "art. 81a ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) przydział kwatery tymczasowej;",
+     "akt": "DU/1991/400",
+     "jednostka": "art. 74 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od dnia przekazania lokalu mieszkalnego albo kwatery tymczasowej strażak uiszcza opłaty za używanie tego lokalu albo tej kwatery.",
+     "akt": "DU/1991/400",
+     "jednostka": "art. 80a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach wynikających ze wzajemnych praw i obowiązków najemcy i wynajmującego oraz w innych przypadkach nieuregulowanych w niniejszej ustawie do najmu lokali mieszkalnych i kwater tymczasowych mają zastosowanie przepisy ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071 i 1172) oraz ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego (Dz. U. z 2023 r. poz. 725).",
+     "akt": "DU/1991/400",
+     "jednostka": "art. 80a ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) jest w zwłoce z zapłatą czynszu, innych opłat za używanie lokalu lub opłat niezależnych od właściciela pobieranych przez właściciela tylko w przypadkach, gdy lokator nie ma zawartej umowy bezpośrednio z dostawcą mediów lub dostawcą usług, co najmniej za trzy pełne okresy płatności pomimo uprzedzenia go na piśmie o zamiarze wypowiedzenia stosunku prawnego i wyznaczenia dodatkowego, miesięcznego terminu do zapłaty zaległych i bieżących należności, lub",
+     "akt": "DU/2001/733",
+     "jednostka": "art. 11 ust. 2 pkt 2",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Przesłanka opróżnienia przy zaległościach w opłatach odnosi się do nieistniejącej „kwatery mieszkaniowej”",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Potwierdzam niespójność, choć o niskim ciężarze. Art. 121 ust. 3 wymaga uzgodnienia składu z ogólnokrajowymi organizacjami związkowymi tylko przy komisjach pierwszej instancji przy komendantach wojewódzkich (ust. 1 pkt 2 lit. a), podczas gdy odwoławcze komisje dyscyplinarne (ust. 2) powołuje minister bez takiego wymogu — a mimo to ust. 3a w zdaniu drugim reguluje powołanie „członka odwoławczej komisji dyscyplinarnej”, fragment który przy ścisłym odczytaniu ust. 3 nie może znaleźć zastosowania. Tekst nie pozwala ustalić, czy ust. 3 był zamierzony węższy, czy ust. 3a zawiera martwą pozostałość. Skutek jest głównie sporny (żądania związków, ewentualny zarzut w skardze z art. 124j), bez wpływu na bieżące obowiązki organów. Porządkowa nowelizacja przy okazji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "odwoławcze komisje dyscyplinarne są powoływane na okres 4 lat przez ministra właściwego do spraw wewnętrznych i składają się z dziesięciu do trzynastu strażaków.",
+     "akt": "DU/1991/400",
+     "jednostka": "art. 121 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Powołanie komisji dyscyplinarnych, o których mowa w ust. 1 pkt 2 lit. a, następuje po uzgodnieniu ich składu z ogólnokrajowymi organizacjami związkowymi.",
+     "akt": "DU/1991/400",
+     "jednostka": "art. 121 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku nieuzgodnienia tej kandydatury w terminie 14 dni od dnia jej przedstawienia, członka komisji dyscyplinarnej powołuje Komendant Główny Państwowej Straży Pożarnej na wniosek komendanta, przy którym działa komisja dyscyplinarna, a członka odwoławczej komisji dyscyplinarnej minister właściwy do spraw wewnętrznych na wniosek Komendanta Głównego Państwowej Straży Pożarnej.",
+     "akt": "DU/1991/400",
+     "jednostka": "art. 121 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skład komisji dyscyplinarnej może być uzupełniony w każdym czasie. Przepisy ust. 3 i 3a stosuje się odpowiednio.",
+     "akt": "DU/1991/400",
+     "jednostka": "art. 121 ust. 2a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepis o sporze ze związkami zawodowymi przy powołaniu odwoławczej komisji dyscyplinarnej nie ma zastosowania, bo uzgodnienie jej składu nie jest wymagane",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 4.5,
+ "koszt_usd": null,
+ "proby": 1
+}
