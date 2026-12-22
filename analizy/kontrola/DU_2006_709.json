@@ -1,0 +1,216 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2006/709",
+ "tytul": "Ustawa z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego",
+ "raport": "analizy/DU_2006_709.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2006_709.md": "bf120d29aae2ca894d0457cece09a26217ecf0d274a33467c1d62be9b39d0653",
+  "dane/ustawy/2006/2006-0709-o-sluzbie-kontrwywiadu-wojskowego-oraz-sluzbie-wywiadu-wojskowego.md": "375f40d99aba3c49c24022f889160b058786bf724f5b09229a7fa4a17d2e0e0a",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2006_709.json": "459ae2e5dea7592552793b5008f175253f6608cb702d21df47064206e9deef06"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna. Art. 10 ust. 1b daje żołnierzom w zespołach SWW uprawnienia z art. 30, czyli z katalogu SKW, choć SWW ma odrębny art. 30a. Katalogi różnią się w obie strony: tylko art. 30a obejmuje ujęcie osoby (art. 11 pkt 10 ustawy o środkach przymusu), a tylko art. 30 wykorzystanie broni do wezwania pomocy (art. 47 pkt 3). Art. 10 ust. 1d daje żołnierzom w zespołach SKW czynności z art. 26, związane z zadaniami SWW, realizowanymi co do zasady za granicą (art. 6 ust. 2). Art. 24 nie pomaga, bo dotyczy żołnierzy wyznaczonych na stanowiska w służbach. Wykładnia celowościowa wskazuje zamiar, ale przy przymusie i broni nie powinna zastępować wyraźnej podstawy. Ryzyko ponosi żołnierz i osoba, wobec której użyto siły.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wykonują polecenia i rozkazy według procedur obowiązujących w SWW. Żołnierzom tym przysługują uprawnienia, o których mowa w art. 26, art. 28 i art. 30.",
+     "akt": "DU/2006/709",
+     "jednostka": "art. 10 ust. 1b",
+     "zgodny": true
+    },
+    {
+     "tekst": "wykonują polecenia i rozkazy według procedur obowiązujących w SKW. Żołnierzom tym przysługują uprawnienia, o których mowa w art. 26, art. 28 i art. 30.",
+     "akt": "DU/2006/709",
+     "jednostka": "art. 10 ust. 1d",
+     "zgodny": true
+    },
+    {
+     "tekst": "funkcjonariusz SWW może użyć środków przymusu bezpośredniego",
+     "akt": "DU/2006/709",
+     "jednostka": "art. 30a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W granicach zadań, o których mowa w art. 6 ust. 1, funkcjonariusze SWW wykonują czynności:",
+     "akt": "DU/2006/709",
+     "jednostka": "art. 26",
+     "zgodny": true
+    },
+    {
+     "tekst": "ujęcia osoby, udaremnienia jej ucieczki lub pościgu za tą osobą;",
+     "akt": "DU/2013/628",
+     "jednostka": "art. 11 pkt 10",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Uprawnienia żołnierzy w zespołach zadaniowych SKW i SWW opierają się na odesłaniach do przepisów drugiej służby",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłanie jest błędne, ale skutek jest znikomy. Definicja nadawcy jest dziś w art. 4 pkt 5 ustawy o radiofonii i telewizji, a pkt 1 definiuje usługę medialną. Przepisy art. 41 i 53–55 wprost używają jednak słowa „nadawca”, a ustawa o radiofonii ma tylko jedną definicję tego pojęcia. Zły jest numer punktu, nie znamię czynu. Odczytanie „nadawcy” jako „usługi medialnej” nie ma sensu, bo usługa nie jest podmiotem, z którym można współpracować. Dostawca wideo na żądanie, który nie rozpowszechnia programu, nie jest nadawcą, więc scenariusz ze znaleziska nie tworzy rzeczywistej wątpliwości. Numer warto poprawić przy okazji innej nowelizacji, razem z art. 153b i 153d ustawy o ABW oraz AW.",
+   "uwaga_do_kontroli": "Kontrola słusznie potwierdziła błędny numer, ale zawyżyła wagę, bo pominęła, że przepisy same nazywają nadawcę, a jego definicja jest w ustawie o radiofonii tylko jedna.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nadawcą jest osoba fizyczna, osoba prawna lub osobowa spółka handlowa, która tworzy i zestawia program oraz rozpowszechnia go lub przekazuje innym osobom w celu rozpowszechniania;",
+     "akt": "DU/1993/34",
+     "jednostka": "art. 4 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "który tajnie współpracuje z nadawcą w rozumieniu art. 4 pkt 1",
+     "akt": "DU/2006/709",
+     "jednostka": "art. 55 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nadawców w rozumieniu art. 4 pkt 5 ustawy z dnia 29 grudnia 1992 r. o radiofonii i telewizji",
+     "akt": "DU/2002/676",
+     "jednostka": "art. 37 ust. 1 pkt 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz tajnej współpracy z nadawcami i trzy przepisy karne odsyłają do nieistniejącej definicji „nadawcy”",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1998/1016 art. 52f (tylko dokumenty zgromadzone lub wytworzone do 31 lipca 1990 r.)",
+   "uzasadnienie": "Zarzut główny jest zasadny. Wyjątek lustracyjny z art. 43 ust. 4 przysługuje zniesionemu Rzecznikowi, a art. 63a ustawy lustracyjnej przenosi jego uprawnienia tylko w sprawach wszczętych przed jej wejściem w życie. W lustracji stosuje się odpowiednio KPK (art. 19 tej ustawy), a art. 179 KPK wymaga zwolnienia świadka z tajemnicy. Zakaz z art. 43 ust. 3 blokuje takie zwolnienie co do osób pomagających wywiadowi wojskowemu. Art. 52f ustawy o IPN daje dostęp do dokumentów, nie do zeznań. Traci sąd, prokurator IPN i osoba lustrowana. Niezasadny jest zarzut składniowy: bliźniaczy art. 39 ust. 4 ustawy o ABW oraz AW pokazuje, że postępowanie sprawdzające to osobny wyjątek. Przepis ten nie ma wyjątku lustracyjnego, więc ustawodawca powinien świadomie wybrać: zastąpić organ albo skreślić wyjątek.",
+   "uwaga_do_kontroli": "Kontrola przyjęła bezzasadny zarzut składniowy i pominęła art. 39 ust. 4 ustawy o ABW oraz AW, który go obala i zarazem nie zawiera wyjątku lustracyjnego.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w celu przeprowadzenia postępowania lustracyjnego lub realizacji zadań Rzecznika Interesu Publicznego",
+     "akt": "DU/2006/709",
+     "jednostka": "art. 43 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W postępowaniach, o których mowa w ust. 1, uprawnienia i obowiązki Rzecznika Interesu Publicznego przejmuje dyrektor Biura Lustracyjnego Instytutu Pamięci Narodowej",
+     "akt": "DU/2006/1592",
+     "jednostka": "art. 63a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "mogą być przesłuchane co do okoliczności, na które rozciąga się ten obowiązek, tylko po zwolnieniu tych osób od obowiązku zachowania tajemnicy przez uprawniony organ przełożony.",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 179 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "mają pełny dostęp do dokumentacji, ewidencji i pomocy informacyjnych, bez względu na formę ich utrwalenia, zgromadzonych lub wytworzonych do dnia 31 lipca 1990 r.",
+     "akt": "DU/1998/1016",
+     "jednostka": "art. 52f",
+     "zgodny": true
+    },
+    {
+     "tekst": "lub przeprowadzenia postępowania sprawdzającego na podstawie przepisów o ochronie informacji niejawnych.",
+     "akt": "DU/2002/676",
+     "jednostka": "art. 39 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyjątek od zakazu ujawniania informacji na potrzeby lustracji przysługuje zniesionemu Rzecznikowi Interesu Publicznego",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłanie jest nieaktualne, ale sens przepisu da się ustalić. Art. 105 KK nie ma dziś paragrafów, tylko punkty. Art. 43 ust. 6 mówi o postępowaniu karnym „o przestępstwo”, obok zbrodni godzących w życie. Na pierwszym miejscu w art. 105 KK stoją zbrodnie przeciwko pokojowi, ludzkości i przestępstwa wojenne, i to je rozsądnie obejmuje odesłanie. Większość najcięższych spraw i tak mieści się w dalszej części przepisu, bo dotyczy śmierci człowieka. Zostają rzadkie sprawy o przestępstwa wojenne bez skutku śmiertelnego, w których służba odmawia ujawnienia materiałów. Poprawić przy okazji innej nowelizacji, razem z art. 39 ust. 6 ustawy o ABW oraz AW.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła wadę i niską wagę, ale niekonsekwentnie uznała ją za istotną, nie wskazując, jak rzadko błędny numer może mieć znaczenie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "o przestępstwo określone w art. 105 § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny lub o zbrodnię godzącą w życie ludzkie albo o występek przeciwko życiu lub zdrowiu, gdy jego następstwem była śmierć człowieka",
+     "akt": "DU/2006/709",
+     "jednostka": "art. 43 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "zbrodni przeciwko pokojowi, ludzkości i przestępstw wojennych;",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 105 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 43 ust. 6 odsyła do nieistniejącego art. 105 § 1 Kodeksu karnego",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność istnieje, ale jej znaczenie jest małe. Art. 18 nie wymaga, by „inna osoba” pełniąca obowiązki Szefa spełniała warunki z art. 16. Ustawa o CBA z tego samego dnia taki wymóg zawiera (art. 9), a ustawa o ABW oraz AW nie (art. 17). Brak wymogu można więc rozsądnie uznać za wybór ustawodawcy. Są też zabezpieczenia: powierzenie trwa najwyżej 3 miesiące, decyduje Prezes Rady Ministrów, a wobec osoby innej niż zastępca potrzebny jest wniosek Ministra Obrony Narodowej. Nikt nie traci prawa ani pieniędzy, a żadna sprawa nie staje. Powierzenie służby osobie z obcym obywatelstwem to przypadek raczej teoretyczny. Ujednolicenie z ustawą o CBA jest pożądane, ale tylko przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała lukę za istotną, a nie rozważyła, że może to być wybór ustawodawcy, ani tego, że powierzenie jest krótkie i wymaga wniosku Ministra Obrony Narodowej.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Prezes Rady Ministrów może powierzyć pełnienie obowiązków Szefa, na czas niedłuższy niż 3 miesiące, jego zastępcy lub, na wniosek Ministra Obrony Narodowej, innej osobie.",
+     "akt": "DU/2006/709",
+     "jednostka": "art. 18",
+     "zgodny": true
+    },
+    {
+     "tekst": "jego zastępcy lub innej osobie, która spełnia warunki określone w art. 7.",
+     "akt": "DU/2006/708",
+     "jednostka": "art. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Rady Ministrów może powierzyć pełnienie obowiązków Szefa, na czas niedłuższy niż 3 miesiące, jego zastępcy lub innej osobie.",
+     "akt": "DU/2002/676",
+     "jednostka": "art. 17",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Osoba pełniąca obowiązki Szefa SKW albo SWW nie musi spełniać wymagań ustawowych dla Szefa",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": 1.136,
+ "proby": 1
+}

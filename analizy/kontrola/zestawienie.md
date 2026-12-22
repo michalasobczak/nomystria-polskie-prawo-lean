@@ -2,34 +2,34 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 226. Ocenione problemy: 1005.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 998.
+- Ustawy z wynikiem: 236. Ocenione problemy: 1043.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1033.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 584 | 58% |
-| drobna | 384 | 38% |
-| sprawdzić poza korpusem | 13 | 1% |
+| rozpatrzyć | 606 | 58% |
+| drobna | 399 | 38% |
+| sprawdzić poza korpusem | 14 | 1% |
 | odrzucić | 24 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 191 | 869 | 489 (56%) | 353 (41%) | 9 (1%) | 18 (2%) |
+| Claude Opus 5.6 | 198 | 897 | 503 (56%) | 367 (41%) | 9 (1%) | 18 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 18 | 68 | 52 (76%) | 16 (24%) | 0 (0%) | 0 (0%) |
+| Mistral Large 4 | 21 | 78 | 60 (77%) | 17 (22%) | 1 (1%) | 0 (0%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 584 |
-| mala waga | 300 |
-| rozwiazuje wykladnia | 90 |
-| zalezy od innego aktu | 13 |
+| realny skutek | 605 |
+| mala waga | 314 |
+| rozwiazuje wykladnia | 91 |
+| zalezy od innego aktu | 14 |
 | pokryte innym przepisem | 8 |
-| bledne odczytanie | 4 |
+| bledne odczytanie | 5 |
 | celowy wybor ustawodawcy | 3 |
 | przepis wygasly | 2 |
 | blad konwersji | 1 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 488 |
-| trafna | 348 |
-| nietrafna | 169 |
+| powierzchowna | 507 |
+| trafna | 364 |
+| nietrafna | 172 |
 
-## Problemy do rozpatrzenia (584)
+## Problemy do rozpatrzenia (606)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -308,9 +308,21 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2009/417](DU_2009_417.md) Z4 | Komisja Odwoławcza traci skład z upływem kadencji, bez reguły ciągłości |
 | średnia | [DU/2008/1570](DU_2008_1570.md) Z4 | Oświadczenie o postępowaniu cywilnym we wniosku o świadczenie kompensacyjne jest albo puste, albo surowsze niż przesłanka odmowy |
 | średnia | [DU/2008/1570](DU_2008_1570.md) Z5 | Termin zapłaty kary pieniężnej liczony od „wydania” decyzji, choć decyzja wiąże i jest wykonalna od doręczenia |
+| średnia | [DU/2008/1505](DU_2008_1505.md) Z1 | Nikt nie może polecić wszczęcia postępowania wyjaśniającego wobec wojewódzkiego inspektora jakości handlowej i powiatowego lekarza weterynarii |
+| średnia | [DU/2008/1505](DU_2008_1505.md) Z2 | Termin wszczęcia postępowania dyscyplinarnego i wykonanie kary są związane z dyrektorem generalnym także wtedy, gdy obwinionym jest sam dyrektor generalny albo kierownik urzędu |
 | średnia | [DU/2008/1227](DU_2008_1227.md) Z1 | Dwa punkty „29)” w art. 72 ust. 1 czynią niejednoznacznymi odesłania w art. 82 i art. 86f oraz zakres pojęcia „zezwolenie na inwestycję” |
 | średnia | [DU/2008/1227](DU_2008_1227.md) Z2 | Postępowanie zawieszone do czasu złożenia raportu po ustaleniu jego zakresu (art. 69 ust. 4) nie ma zakończenia |
 | średnia | [DU/2008/1227](DU_2008_1227.md) Z4 | Brak skutku niedokonania w terminie uzgodnienia zakresu prognozy (art. 53 ust. 1 i 3) |
+| średnia | [DU/2007/1280](DU_2007_1280.md) Z1 | Ustawa przewiduje odmowę przedłużenia ważności Karty Polaka, ale nie podaje jej przesłanek |
+| średnia | [DU/2007/1280](DU_2007_1280.md) Z3 | Dziesięcioletni okres przechowywania danych nie ma początku i nie pasuje do bezterminowej Karty |
+| średnia | [DU/2007/859](DU_2007_859.md) Z1 | Przepis karny w art. 31 ust. 2 wskazuje jako sprawcę wykroczenia jednostkę organizacyjną, której nie da się ukarać w trybie, do którego odsyła ust. 3 |
+| średnia | [DU/2007/859](DU_2007_859.md) Z2 | Przy wywozie art. 6 ust. 4 wymaga od zagranicznego odbiorcy polskich dokumentów (polskich zezwoleń, wpisu do KRS lub CEIDG), których nie może on uzyskać |
+| średnia | [DU/2007/859](DU_2007_859.md) Z3 | Kara z art. 32 ust. 1 używa terminu „odbiorca odpadów przemieszczanych nielegalnie”, który różni się od definicji legalnej z domniemaniem w art. 2 ust. 1 pkt 4 |
+| średnia | [DU/2007/590](DU_2007_590.md) Z1 | Brak trybu wykreślenia i aktualizacji wpisu w wykazie infrastruktury krytycznej |
+| średnia | [DU/2007/590](DU_2007_590.md) Z2 | Obowiązek dostawcy krytycznego bez terminu, formy i mechanizmu powiadomienia o statusie |
+| średnia | [DU/2007/493](DU_2007_493.md) Z1 | Wyłączenie ze szkody w wodach odsyła do uchylonego Prawa wodnego z 2001 r. |
+| średnia | [DU/2007/493](DU_2007_493.md) Z2 | Wezwanie do złożenia wniosku o uzgodnienie działań zapobiegawczych nie ma procedury rozpatrzenia, a odmowa uzgodnienia nie otwiera drogi do decyzji nakazowej |
+| średnia | [DU/2007/493](DU_2007_493.md) Z3 | Niejasny początek biegu i zbieg dwóch reżimów przedawnienia zwrotu kosztów poniesionych przez organ |
 | średnia | [DU/2006/1700](DU_2006_1700.md) Z3 | Zatwierdzanie dokumentacji wyrobów z prac rozwojowych przypisano tylko Ministrowi Obrony Narodowej, także dla wyrobów resortu spraw wewnętrznych |
 | średnia | [DU/2006/1592](DU_2006_1592.md) Z1 | Brak terminu na przedstawienie przez biuro lustracyjne IPN stanowiska w sprawach wszczętych na wniosek osoby lustrowanej |
 | średnia | [DU/2006/1592](DU_2006_1592.md) Z2 | Osoba lustrowana nadal nie może wnieść kasacji, choć TK uznał to wyłączenie za niekonstytucyjne |
@@ -320,17 +332,27 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2006/1353](DU_2006_1353.md) Z3 | Brak skutku utraty statusu przy popadnięciu w trudną sytuację ekonomiczną w trakcie okresu opodatkowania |
 | średnia | [DU/2006/1200](DU_2006_1200.md) Z2 | Kara z art. 35a pkt 11 nie obejmuje producentów pojazdów i salonów sprzedaży, na których art. 9ca ust. 2 nakłada obowiązki |
 | średnia | [DU/2006/1200](DU_2006_1200.md) Z3 | Wymagania jakościowe dla peletu i brykietu z biomasy (art. 3b–3d) nie mają zakazu, sankcji ani metod badań |
+| średnia | [DU/2006/1199](DU_2006_1199.md) Z1 | Dwa sprzeczne limity rocznej produkcji biowęglowodorów ciekłych przez rolnika |
+| średnia | [DU/2006/1199](DU_2006_1199.md) Z2 | Jednostka certyfikująca „uznana przez właściwy organ” nie może uzyskać wpisu i podlega karze za brak akredytacji |
+| średnia | [DU/2006/1199](DU_2006_1199.md) Z3 | Brak podstawy do wykreślenia rolnika, który po wpisie przestał spełniać warunki z art. 14 ust. 1 |
+| średnia | [DU/2006/1121](DU_2006_1121.md) Z1 | Wypłata świadczeń po zagranicznym orzeczeniu o niewszczęciu postępowania upadłościowego zależy wyłącznie od czynności przedstawiciela niewypłacalnego pracodawcy |
+| średnia | [DU/2006/1121](DU_2006_1121.md) Z2 | Przesłanka niewypłacalności pracodawcy będącego osobą fizyczną odsyła do niewłaściwego rozdziału ustawy o CEIDG, do nieznanego tej ustawie „organu ewidencyjnego” i do uchylonych ustaw |
+| średnia | [DU/2006/1121](DU_2006_1121.md) Z3 | Nie wiadomo, od kiedy liczyć termin, przed którego upływem pracownik nie może złożyć własnego wniosku |
 | średnia | [DU/2006/1119](DU_2006_1119.md) Z1 | Zawieszenie biegu przedawnienia przy układzie nie kończy się po odstąpieniu Komisji od układu, a jego koniec zależy od czynności bez terminu |
 | średnia | [DU/2006/1119](DU_2006_1119.md) Z2 | Podstawa kary dla grup kapitałowych w art. 3s ust. 3 odsyła do przychodów samego ukaranego podmiotu, czyli do tej samej podstawy co ust. 2 |
 | średnia | [DU/2006/1119](DU_2006_1119.md) Z3 | Nie wiadomo, kiedy Komisja musi poinformować o „szczególnie skomplikowanym” przypadku, więc niepewny jest dzień milczącego potwierdzenia stanowiska |
 | średnia | [DU/2006/1077](DU_2006_1077.md) Z1 | Mała SCE założona przez osoby fizyczne nie może spełnić wymogu art. 11 ust. 1 pkt 1 przy zgłoszeniu do rejestru |
 | średnia | [DU/2006/1077](DU_2006_1077.md) Z3 | Tryb wyboru przedstawicieli pracowników do rady nadzorczej albo administrującej SCE odsyła do „zakładów” w rozumieniu definicji i do nieistniejących regulaminów |
 | średnia | [DU/2006/1077](DU_2006_1077.md) Z4 | Środek przeciw nadużyciom (art. 100) nie działa w SCE, w której nie powołano organu przedstawicielskiego |
+| średnia | [DU/2006/709](DU_2006_709.md) Z1 | Uprawnienia żołnierzy w zespołach zadaniowych SKW i SWW opierają się na odesłaniach do przepisów drugiej służby |
+| średnia | [DU/2006/709](DU_2006_709.md) Z3 | Wyjątek od zakazu ujawniania informacji na potrzeby lustracji przysługuje zniesionemu Rzecznikowi Interesu Publicznego |
 | średnia | [DU/2006/550](DU_2006_550.md) Z1 | Liczbę zatrudnionych dla progu 50 pracowników liczy się od dnia, który jeszcze nie nastąpił |
 | średnia | [DU/2006/550](DU_2006_550.md) Z2 | Wybory uzupełniające nie mają organizatora ani terminu |
 | średnia | [DU/2006/550](DU_2006_550.md) Z3 | Po złożeniu wniosku o wybory nie biegnie żaden termin |
 | średnia | [DU/2006/550](DU_2006_550.md) Z4 | Nie wiadomo, czy przekazanie informacji na piśmie wymaga akceptacji rady i co zrobić, gdy rada jej odmawia |
 | średnia | [DU/2006/379](DU_2006_379.md) Z1 | Brak reguły, w której gminie uwzględnia się limit z tytułu posiadanych zwierząt, gdy grunty leżą w kilku gminach |
+| średnia | [DU/2005/1493](DU_2005_1493.md) Z1 | Dwa rozbieżne przepisy o dostępie osoby stosującej przemoc do dokumentacji oraz nieaktualny termin „grupy robocze” |
+| średnia | [DU/2005/1493](DU_2005_1493.md) Z2 | Brak mechanizmu reakcji na przerwanie programu korekcyjno-edukacyjnego: termin liczony od zdarzenia, które nie następuje |
 | średnia | [DU/2005/1485](DU_2005_1485.md) Z1 | Kontrola podmiotu prowadzącego leczenie substytucyjne nie ma wykonawcy ani trybu, a podstawa cofnięcia zezwolenia odsyła do dokumentu, którego ten tryb nie przewiduje |
 | średnia | [DU/2005/1485](DU_2005_1485.md) Z3 | Przepadek środków posiadanych bez uprawnienia orzeka „sąd”, ale ustawa nie wskazuje sądu ani trybu postępowania |
 | średnia | [DU/2005/1485](DU_2005_1485.md) Z4 | Przedsiębiorca, którego substancję wpisano do wykazu nowych substancji psychoaktywnych, ma termin na złożenie wniosku, ale ustawa nie określa statusu jego działalności do czasu wydania zezwolenia |

@@ -1,0 +1,175 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2007/493",
+ "tytul": "Ustawa z dnia 13 kwietnia 2007 r. o zapobieganiu szkodom w środowisku i ich naprawie",
+ "raport": "analizy/DU_2007_493.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2007_493.md": "840937b2cc254c3ee040ae92e28cefa0dc578dac4c0ac9b6c99d51a4858775e6",
+  "dane/ustawy/2007/2007-0493-o-zapobieganiu-szkodom-w-srodowisku-i-ich-naprawie.md": "88e1ee09b8ce1509c5614ff2716fb8552ee1d96063d5eec69985139f4d29d185",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2007_493.json": "6f16a9c4862f8338b41daf4f90b691cb4c7cdf2d25516ee36915784fd1b49638"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista. Art. 6 pkt 11 lit. b opisuje wyjątek od szkody w wodach tylko przez odesłanie do art. 38j Prawa wodnego z 2001 r., a tę ustawę uchylił art. 573 Prawa wodnego z 2017 r. W nowej ustawie nie znalazłem przepisu, który kierowałby stare odesłania do jej jednostek. Wykładnia celowościowa wskazuje na art. 66–68, ale nie daje pewności co do zakresu: osobno uregulowano wody podziemne (art. 67), warunki (art. 68), dalsze ograniczenia (art. 69) i czasowe pogorszenie stanu wód (art. 65). Od wyjątku zależy, czy inwestor wodny działający w ramach dopuszczonego odstępstwa musi finansować działania naprawcze. Ryzyko dotyczy niewielu, ale kosztownych przedsięwzięć. Ten sam akt w art. 3 ust. 1 pkt 4 odsyła już do ustawy z 2017 r., więc pominięto tylko definicję.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "z wyjątkiem przypadków, o których mowa w art. 38j ustawy z dnia",
+     "akt": "DU/2007/493",
+     "jednostka": "art. 6 pkt 11 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Traci moc ustawa z dnia 18 lipca 2001 r. – Prawo wodne (Dz. U. z 2017 r. poz. 1121).",
+     "akt": "DU/2017/1566",
+     "jednostka": "art. 573",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy art. 66 i art. 67 stosuje się, jeżeli są spełnione łącznie następujące warunki:",
+     "akt": "DU/2017/1566",
+     "jednostka": "art. 68",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyłączenie ze szkody w wodach odsyła do uchylonego Prawa wodnego z 2001 r.",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2007/493 art. 16 pkt 2 (tylko zagrożenie zdrowia ludzi lub możliwość nieodwracalnych szkód)",
+   "uzasadnienie": "Luka jest rzeczywista. Art. 15 ust. 1 pkt 1 każe wezwać do złożenia wniosku o uzgodnienie działań zapobiegawczych, ale art. 13 reguluje wniosek i decyzję uzgadniającą tylko dla działań naprawczych. Nakaz z art. 15 ust. 1 pkt 2 zależy od nieprzedłożenia wniosku zgodnie z wezwaniem. Ustawa milczy o wniosku złożonym w terminie, lecz merytorycznie nie do przyjęcia. KPA nie daje materialnej podstawy nakazu, a art. 362 Prawa ochrony środowiska jest wyłączony. Można bronić tezy, że wniosek pozorny nie jest „zgodny z wezwaniem”, ale przy nakładaniu obowiązku to wykładnia sporna. Art. 16 pkt 2 pomaga tylko w sytuacjach najpilniejszych. Skutkiem może być opóźnienie nakazu, gdy zagrożenie trwa, albo spór o legalność decyzji.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pomija art. 24 ust. 5, który przewiduje wszczęcie postępowania w sprawie nakazu po zgłoszeniu, oraz nie ocenia wykładni słów „zgodnie z wezwaniem”.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wzywa do przedłożenia w określonym terminie wniosku o uzgodnienie warunków przeprowadzenia odpowiednio działań zapobiegawczych lub naprawczych;",
+     "akt": "DU/2007/493",
+     "jednostka": "art. 15 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli nie przedłożono wniosku zgodnie z wezwaniem – w drodze decyzji, nakłada obowiązek przeprowadzenia działań.",
+     "akt": "DU/2007/493",
+     "jednostka": "art. 15 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uzgodnienie warunków przeprowadzenia działań naprawczych następuje w drodze decyzji:",
+     "akt": "DU/2007/493",
+     "jednostka": "art. 13 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "z uwagi na zagrożenie dla zdrowia ludzi lub możliwość zaistnienia nieodwracalnych szkód w środowisku, konieczne jest niezwłoczne podjęcie tych działań.",
+     "akt": "DU/2007/493",
+     "jednostka": "art. 16 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wezwanie do złożenia wniosku o uzgodnienie działań zapobiegawczych nie ma procedury rozpatrzenia, a odmowa uzgodnienia nie otwiera drogi do decyzji nakazowej",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Broni się główny zarzut. Art. 23 ust. 3 liczy 5 lat od zakończenia działań „lub” od ustalenia sprawcy i nie mówi, które zdarzenie decyduje. Różne daty są typowe, bo art. 16 pkt 1 każe organowi działać właśnie wtedy, gdy podmiotu nie zidentyfikowano. Wybór daty przesądza, czy koszty odzyska organ, czy obciążą one środki publiczne. Celowościowo lepsza jest data późniejsza, ale tekst jej nie wskazuje. Niejasne jest też, czy przez art. 23 ust. 5 działa 3-letni termin z art. 68 § 1 Ordynacji podatkowej. Słabszy jest zarzut dotyczący art. 70: można go odnieść do poboru należności już ustalonej decyzją. Słowo „sprawca” to usterka redakcyjna.",
+   "uwaga_do_kontroli": "Kontrola stawia art. 68 i art. 70 Ordynacji podatkowej na równi, choć art. 70 da się pogodzić z art. 23 ust. 3 jako termin poboru ustalonej należności.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przedawniają się z upływem 5 lat od dnia zakończenia tych działań lub ustalenia sprawcy bezpośredniego zagrożenia szkodą w środowisku lub szkody w środowisku.",
+     "akt": "DU/2007/493",
+     "jednostka": "art. 23 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "podmiot korzystający ze środowiska nie może zostać zidentyfikowany lub nie można wszcząć wobec niego postępowania egzekucyjnego, lub egzekucja okazała się bezskuteczna;",
+     "akt": "DU/2007/493",
+     "jednostka": "art. 16 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do należności z tytułu obowiązku uiszczenia kosztów działań zapobiegawczych lub naprawczych stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa",
+     "akt": "DU/2007/493",
+     "jednostka": "art. 23 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie powstaje, jeżeli decyzja ustalająca to zobowiązanie została doręczona po upływie 3 lat, licząc od końca roku kalendarzowego, w którym powstał obowiązek podatkowy.",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 68 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niejasny początek biegu i zbieg dwóch reżimów przedawnienia zwrotu kosztów poniesionych przez organ",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest porządkowa. Art. 3 ust. 1 pkt 6 powołuje rozporządzenie nr 259/93, a krajowa ustawa o międzynarodowym przemieszczaniu odpadów wykonuje już rozporządzenie nr 1013/2006. Inaczej niż w Z1 przepis sam nazywa działalność: „międzynarodowy obrót odpadami”. Jego sens da się więc ustalić bez sięgania do starego aktu. Tym samym zwrotem posługuje się nadal art. 3 ust. 3 ustawy z 2007 r. o przemieszczaniu odpadów. Zwykła wykładnia prowadzi do objęcia tej działalności odpowiedzialnością bez winy. Część przypadków obejmuje też art. 3 ust. 1 pkt 3. Realna strata jest mało prawdopodobna, wystarczy poprawka przy innej nowelizacji. Ewentualna reguła przekierowania w prawie UE tylko umocniłaby ten wynik.",
+   "uwaga_do_kontroli": "Kontrola uznaje usterkę za istotną mimo niskiej wagi, pomija samodzielny opis działalności w pkt 6 i podaje losy rozporządzeń UE bez źródła w dane/.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "z zakresu rozporządzenia Rady nr 259/93 z dnia 1 lutego 1993 r. w sprawie nadzoru i kontroli przesyłania odpadów w obrębie, do Wspólnoty Europejskiej oraz poza jej obszar",
+     "akt": "DU/2007/493",
+     "jednostka": "art. 3 ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "międzynarodowy obrót odpadami;",
+     "akt": "DU/2007/493",
+     "jednostka": "art. 3 ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "w zakresie nadzoru nad międzynarodowym obrotem odpadami",
+     "akt": "DU/2007/859",
+     "jednostka": "art. 3 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zaliczenie międzynarodowego obrotu odpadami do działalności ryzykownej odsyła do uchylonego rozporządzenia nr 259/93",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.826,
+ "proby": 1
+}

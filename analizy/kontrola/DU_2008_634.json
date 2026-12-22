@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2008/634",
+ "tytul": "Ustawa z dnia 9 maja 2008 r. o Agencji Restrukturyzacji i Modernizacji Rolnictwa",
+ "raport": "analizy/DU_2008_634.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2008_634.md": "1ad098797dec65f6ce23e8b791e287c1f9bb78c10acfbc8377285b5a8f71570f",
+  "dane/ustawy/2008/2008-0634-o-agencji-restrukturyzacji-i-modernizacji-rolnictwa.md": "ba9263de57aa5605c0c8f113134387aae7cdae8bde44e59c82742eefa6827d7d",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2008_634.json": "e77018581980e0e8d7a553dc21eaa17314adad21ac6c5d292d2e916fc97f4a87"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 39a ust. 6 pkt 1 każe dołączyć dokumenty o emeryturze lub rencie także do wniosku z ust. 2. Ten wniosek przysługuje zaś również osobie bez świadczenia. Wykładnia daje tu jednak jeden rozsądny wynik: dokument potwierdza prawo, więc dołącza go ten, kto to prawo ma. Inne odczytanie pozbawiałoby ust. 2 sensu wobec osób, dla których go napisano. Umorzenie jest obowiązkowe („podlegają umorzeniu”), a art. 39a nie przewiduje zwrotu ani pozostawienia wniosku bez rozpatrzenia z powodu braku załącznika, inaczej niż art. 26 ust. 7. Krąg osób jest zamknięty: dawni dłużnicy funduszu i pomocy budżetowej oraz ich następcy, którym zostały same odsetki. Wystarczy dopisać zawężenie do ust. 1 przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi sprzeczność w tekście, ale zawyża jej znaczenie: pomija, że art. 39a nie wiąże z brakiem dokumentu żadnej sankcji, a wykładnia prowadzi do jednego wyniku.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do wniosków, o których mowa w ust. 1 i 2, dołącza się:",
+     "akt": "DU/2008/634",
+     "jednostka": "art. 39a ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli warunki, o których mowa w ust. 1, nie są spełnione, wierzytelności, o których mowa w art. 39, podlegają umorzeniu na wniosek osoby",
+     "akt": "DU/2008/634",
+     "jednostka": "art. 39a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wniosek o umorzenie wierzytelności Agencji nie podlega rozpatrzeniu i jest zwracany wnioskodawcy",
+     "akt": "DU/2008/634",
+     "jednostka": "art. 26 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wymóg dokumentu o emeryturze lub rencie przy wniosku, który przysługuje osobom bez takiego świadczenia",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2005/565 art. 18 w zw. z art. 13 ust. 1 pkt 1 lit. c i pkt 2 lit. a (brzmienie od 23.02.2027 r.); DU/2008/634 art. 10c ust. 8",
+   "uzasadnienie": "Odesłanie rzeczywiście się zdezaktualizuje, ale skutek będzie redakcyjny. Od 23.02.2027 r. art. 18 ustawy o informatyzacji nie będzie miał punktów. Upoważnienie jednak nie znika: nowy art. 18 obejmie wykonanie art. 13 ust. 1 pkt 1 i 2, czyli także formaty danych i Krajowe Ramy Interoperacyjności, których dotyczy dziś pkt 3. Odesłanie da się więc rozsądnie odczytać jako odesłanie do przepisów wydanych na podstawie art. 18. Utrata pomocy z powodu formatu skanu jest mało prawdopodobna, bo art. 10c ust. 8 pozwala złożyć niedołączone dokumenty bezpośrednio w Agencji, pocztą albo na adres do doręczeń elektronicznych. Przepisy przejściowe nowelizacji z 2025 r. mogłyby ten skutek tylko dodatkowo osłabić. Wystarczy skreślić „pkt 3” przy okazji innej zmiany.",
+   "uwaga_do_kontroli": "Data i nowe brzmienie art. 18 są w pliku ustawy o informatyzacji w dane/, więc sprawę można było rozstrzygnąć; kontrola pominęła też art. 10c ust. 8.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zapisane w formacie określonym w przepisach wydanych na podstawie art. 18 pkt 3 ustawy z dnia 17 lutego 2005 r.",
+     "akt": "DU/2008/634",
+     "jednostka": "art. 10c ust. 7 pkt 2 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada Ministrów określi, w drodze rozporządzenia, szczegółowe sposoby realizacji obowiązków, o których mowa w art. 13 ust. 1 pkt 1 i 2 oraz art. 14 ust. 1",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 18 (brzmienie od 23.02.2027 r.)",
+     "zgodny": true
+    },
+    {
+     "tekst": "zapewniających interoperacyjność zgodnie z Krajowymi Ramami Interoperacyjności obejmującymi zagadnienia dotyczące:",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 13 ust. 1 pkt 2 (brzmienie od 23.02.2027 r.)",
+     "zgodny": true
+    },
+    {
+     "tekst": "dokumenty te można złożyć bezpośrednio w jednostce organizacyjnej Agencji",
+     "akt": "DU/2008/634",
+     "jednostka": "art. 10c ust. 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Od 23.02.2027 r. odesłanie do art. 18 pkt 3 ustawy o informatyzacji wskaże jednostkę, która nie istnieje",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Broni się tylko zarzut martwego odesłania. Art. 40 ust. 1 wyłącza art. 239 ustawy z 2005 r., która utraciła moc, a art. 85 przepisów wprowadzających nie zachował tego artykułu. Nie przekonuje teza, że art. 40 i art. 49 ust. 2 ustawy o finansach publicznych wzajemnie się wykluczają. Art. 40 jest przepisem szczególnym: wskazuje konkretne akcje i udziały, zbywcę (Agencję) i pierwszeństwo producentów rolnych. Przejęcie ich przez ministra odebrałoby temu nakazowi treść. Wyraźne wyłączenie w art. 21a ust. 3 dotyczy innej, nowo tworzonej spółki i nie podważa art. 40. Przepis obejmuje zamknięty zbiór akcji i udziałów objętych na podstawie przepisów sprzed ustawy z 2008 r., a znalezisko nie wykazuje, że Agencja nadal je ma. Odesłanie warto zaktualizować albo uchylić art. 40 przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie obniża wagę, ale nadal uznaje usterkę za istotną i nie rozważa, że art. 40 jest przepisem szczególnym wobec art. 49 ust. 2.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisu art. 239 ustawy z dnia 30 czerwca 2005 r. o finansach publicznych",
+     "akt": "DU/2008/634",
+     "jednostka": "art. 40 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Agencja zbywa w pierwszej kolejności producentom rolnym, grupom producentów rolnych oraz związkom producentów rolnych.",
+     "akt": "DU/2008/634",
+     "jednostka": "art. 40 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Traci moc ustawa z dnia 30 czerwca 2005 r. o finansach publicznych",
+     "akt": "DU/2009/1241",
+     "jednostka": "art. 85",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw aktywów państwowych przejmuje od jednostek sektora finansów publicznych",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 49 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyłączenie art. 239 ustawy o finansach publicznych z 2005 r., która utraciła moc, nie chroni już mechanizmu zbycia akcji z art. 40",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.572,
+ "proby": 1
+}

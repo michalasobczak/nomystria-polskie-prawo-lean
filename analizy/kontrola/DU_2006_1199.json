@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2006/1199",
+ "tytul": "Ustawa z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych",
+ "raport": "analizy/DU_2006_1199.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2006_1199.md": "963d29baefd32ed1f26bd309498ede07f54b6f50927b8945d015f5b0f6a4fd03",
+  "dane/ustawy/2006/2006-1199-o-biokomponentach-i-biopaliwach-cieklych.md": "0a492d4d63e136dd4f9ba4dd78efe9eed576daaf11d3db18ed957ef440547dc1",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2006_1199.json": "b5cb5bab200d9d9f3971b47dd35676bdf73cc354155cac58a8007e40cc06e9bb"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut zasadny. Art. 13 ust. 1 ogranicza rolnikom wytwarzanie do biopaliw z art. 2 ust. 1 pkt 11 lit. c i ust. 2, a lit. c wymienia biowęglowodory ciekłe zawsze jako „samoistne paliwa”. Ten sam produkt objęty jest więc jednocześnie art. 21 ust. 2 (100 l/ha) i art. 21 ust. 3 (objętość równoważna energetycznie 100 l oleju napędowego na ha), które przy różnej wartości energetycznej dają różne limity. Dopowiedzenie „stanowiących samoistne paliwo” nie rozróżnia, bo innych biowęglowodorów w rozdziale 3 nie ma. Sprzeczność rzutuje na wpis do rejestru (art. 14 ust. 3 pkt 3 lit. c) i podstawę kary z art. 33 ust. 1 pkt 9 lit. c i ust. 8. Art. 7a KPA łagodzi jedynie wymiar kary, nie usuwa kolizji. Różnica ilościowa jest niewielka, ale niepewność co do podstawy kary jest realna.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dla estru, czystego oleju roślinnego oraz biowęglowodorów ciekłych stanowiących samoistne paliwo, roczny limit ustala się na 100 litrów na hektar powierzchni użytków rolnych będących w posiadaniu rolnika w dniu 1 stycznia roku, którego dotyczy limit.",
+     "akt": "DU/2006/1199",
+     "jednostka": "art. 21 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dla biopaliw ciekłych: bioetanolu, biometanolu, biobutanolu oraz biowęglowodorów ciekłych, a także biopaliw, o których mowa w art. 2 ust. 2, roczny limit ustala się jako objętość odpowiadającą pod względem wartości energetycznej 100 litrom oleju napędowego, oznaczonego kodem CN 2710 19 44, na hektar powierzchni użytków rolnych będących w posiadaniu rolnika w dniu 1 stycznia roku, którego dotyczy limit.",
+     "akt": "DU/2006/1199",
+     "jednostka": "art. 21 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rolnicy mogą wytwarzać biopaliwa ciekłe, o których mowa w art. 2 ust. 1 pkt 11 lit. c i ust. 2, na własny użytek, po uzyskaniu wpisu do rejestru rolników wytwarzających biopaliwa ciekłe na własny użytek, zwanego dalej „rejestrem rolników”.",
+     "akt": "DU/2006/1199",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dwa sprzeczne limity rocznej produkcji biowęglowodorów ciekłych przez rolnika",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut zasadny. Art. 28r ust. 1 pkt 4 (wchodzący w życie 1.01.2027 r.) przewiduje alternatywę: akredytacja (lit. a) albo uznanie przez właściwy organ (lit. b). Tymczasem wymogi wniosku (ust. 4 pkt 4a) i obligatoryjny załącznik (ust. 5 pkt 4) dotyczą wyłącznie akredytacji, a ich brak skutkuje pozostawieniem wniosku bez rozpoznania (ust. 8). Jednocześnie art. 33 ust. 1 pkt 1ca grozi karą 5000 zł (ust. 2) za wydawanie certyfikatów „bez posiadania akredytacji”, bez wyjątku dla jednostek uznanych. Przepis sankcyjny wymaga wykładni ścisłej, więc szerokie odczytanie „akredytacji” nie wchodzi w grę; art. 7 Konstytucji wyklucza pominięcie wymogu załącznika. Jednostka spełniająca lit. b nie może uzyskać wpisu i podlega karze — ustawa przyznaje drogę, której blokuje. Wejście w życie 1.01.2027 r. daje czas na korektę.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "b) być uznaną przez właściwy organ w zakresie objętym dyrektywą",
+     "akt": "DU/2006/1199",
+     "jednostka": "art. 28r ust. 1 pkt 4 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "informację o uzyskaniu akredytacji oraz zakresie tej akredytacji",
+     "akt": "DU/2006/1199",
+     "jednostka": "art. 28r ust. 4 pkt 4a",
+     "zgodny": true
+    },
+    {
+     "tekst": "kopię dokumentu potwierdzającego uzyskanie akredytacji",
+     "akt": "DU/2006/1199",
+     "jednostka": "art. 28r ust. 5 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "1ca) wydaje certyfikaty bez posiadania akredytacji;",
+     "akt": "DU/2006/1199",
+     "jednostka": "art. 33 ust. 1 pkt 1ca",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Jednostka certyfikująca „uznana przez właściwy organ” nie może uzyskać wpisu i podlega karze za brak akredytacji",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut zasadny. Spełnianie warunków art. 14 ust. 1 jest przesłanką wpisu (art. 18), ale art. 19 ust. 2 zawiera zamknięty katalog dwóch przypadków wykreślenia z urzędu: rozporządzenie biopaliwem i cofnięcie zezwolenia na skład podatkowy. Nie obejmuje ani zaprzestania stosowania przedpłaty akcyzy (druga alternatywa art. 14 ust. 1 pkt 2), ani utraty wymogów technicznych z art. 14 ust. 1 pkt 1. Art. 16 odsyła do art. 7 tylko w zakresie danych rejestrowych i zakończenia wytwarzania; art. 33 ust. 1 pkt 9 nie przewiduje kary za niespełnianie warunków art. 14 ust. 1. Kontrola z art. 29 kończy się protokołem z zaleceniami bez sankcji. Wpis nie jest decyzją, więc nie ma też podstawy do stwierdzenia wygaśnięcia. Dla wytwórców analogiczny problem rozwiązują art. 8 ust. 1 pkt 1 i ust. 3 oraz art. 9 — ich brak w rozdziale 3 jest niespójnością, nie oczywistym wyborem ustawodawcy. Organ zostaje bez instrumentu wykreślenia mimo stwierdzonych naruszeń.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Organ rejestrowy, w drodze decyzji administracyjnej, odmawia wpisu do rejestru rolników, w przypadku gdy rolnik nie spełnia warunków, o których mowa w art. 14 ust. 1.",
+     "akt": "DU/2006/1199",
+     "jednostka": "art. 18",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) cofnięcia przez właściwego dla podatnika naczelnika urzędu skarbowego zezwolenia na prowadzenie składu podatkowego.",
+     "akt": "DU/2006/1199",
+     "jednostka": "art. 19 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "posiadać zezwolenie na prowadzenie składu podatkowego albo wytwarzać biopaliwa ciekłe na własny użytek poza składem podatkowym z zastosowaniem przedpłaty akcyzy, o której mowa w ustawie z dnia 6 grudnia 2008 r. o podatku akcyzowym.",
+     "akt": "DU/2006/1199",
+     "jednostka": "art. 14 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak podstawy do wykreślenia rolnika, który po wpisie przestał spełniać warunki z art. 14 ust. 1",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.4,
+ "koszt_usd": null,
+ "proby": 1
+}
