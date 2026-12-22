@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2016/195",
+ "tytul": "Ustawa z dnia 11 lutego 2016 r. o pomocy państwa w wychowywaniu dzieci",
+ "raport": "analizy/DU_2016_195.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2016_195.md": "c79c7833c2848145410281519729f2ec7c617aa30f3f9381bae4bdcb5c3d0a99",
+  "dane/ustawy/2016/2016-0195-o-pomocy-panstwa-w-wychowywaniu-dzieci.md": "ae67db9fb0bc2af1b30b1dfcdf5efe59e583aa19ad58b46854fa81718c565cb8",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2016_195.json": "ad5abb25bd92cdaf3595cf9a8ab6df8a9ca8df980770639a2fed1a8b5cdb8dff"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 4 ust. 2 pkt 3a–3b przyznaje świadczenie opiekunowi tymczasowemu i opiekunowi wskazanemu przez władze kraju pochodzenia, a art. 13 ust. 3 pkt 1 lit. b wyraźnie zakłada, że obie te osoby składają wniosek (określając jego zawartość), jednak zamknięty katalog wnioskodawców w art. 13 ust. 1 ich nie wymienia. Dla opiekuna wskazanego art. 9b ust. 1 przewiduje działanie wyłącznie starosty, ale opiekun tymczasowy nie ma żadnej podstawy ustawowej do złożenia wniosku. Rejestr centralny (art. 14 ust. 2 pkt 1 lit. ha) również nie zna tych kategorii, a wyłączenia w art. 14 ust. 2a pkt 1 i art. 14a ust. 2 pkt 1 ich nie obejmują. KPA (art. 28 i art. 61 § 1) nie usuwa sprzeczności wewnątrz ustawy; wykładnia systemowa łagodzi tylko skutek, nie eliminuje wady.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3a) opiekunowi tymczasowemu dziecka, albo 3b) opiekunowi dziecka wskazanemu przez władze kraju pochodzenia, albo",
+     "akt": "DU/2016/195",
+     "jednostka": "art. 4 ust. 2 pkt 3a–3b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustalenie prawa do świadczenia wychowawczego oraz jego wypłata następują odpowiednio na wniosek matki, ojca, opiekuna faktycznego dziecka, opiekuna prawnego dziecka, dyrektora domu pomocy społecznej, rodziny zastępczej, osoby prowadzącej rodzinny dom dziecka, dyrektora placówki opiekuńczo-wychowawczej, dyrektora regionalnej placówki opiekuńczo-terapeutycznej albo dyrektora interwencyjnego ośrodka preadopcyjnego.",
+     "akt": "DU/2016/195",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "b) w przypadku opiekuna faktycznego dziecka, opiekuna prawnego dziecka, opiekuna tymczasowego dziecka i opiekuna dziecka wskazanego przez władze kraju pochodzenia – imię, nazwisko, datę urodzenia, adres miejsca zamieszkania, obywatelstwo, numer PESEL",
+     "akt": "DU/2016/195",
+     "jednostka": "art. 13 ust. 3 pkt 1 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "ha) informacje, czy osoba uprawniona jest rodzicem, opiekunem faktycznym dziecka, opiekunem prawnym dziecka, dyrektorem domu pomocy społecznej, rodziną zastępczą, osobą prowadzącą rodzinny dom dziecka, dyrektorem placówki opiekuńczo-wychowawczej, dyrektorem regionalnej placówki opiekuńczo-terapeutycznej albo dyrektorem interwencyjnego ośrodka preadopcyjnego,",
+     "akt": "DU/2016/195",
+     "jednostka": "art. 14 ust. 2 pkt 1 lit. ha",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Opiekun tymczasowy i opiekun wskazany przez władze kraju pochodzenia mają prawo do świadczenia, ale nie ma ich w katalogu wnioskodawców",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 10 ust. 1, art. 13a ust. 4 oraz art. 16 ust. 2 jednoznacznie powierzają prowadzenie postępowania i wydanie decyzji odmawiającej przyznanie świadczenia ZUS, także w sprawach koordynacyjnych, podczas gdy art. 16 ust. 4–7 określa rolę wojewody jako ustalanie zastosowania koordynacji i przekazywanie tych ustaleń ZUS jako podstawy rozstrzygnięcia. Mimo to art. 27 ust. 3 przyznaje wojewodzie prawo zmiany decyzji odmawiającej, choć wojewoda nie wydał tej decyzji, nie jest organem wyższego stopnia wobec ZUS (art. 28 ust. 1) i ustawa nie przewiduje trybu przekazania takiej zmiany do ZUS, który świadczenie wypłaca. Powstaje realna kolizja kompetencyjna z ryzykiem sporu o właściwość i nieważności decyzji na podstawie art. 156 § 1 pkt 1 KPA.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W sprawach o świadczenie wychowawcze realizowane w związku z koordynacją systemów zabezpieczenia społecznego wojewoda może zmienić decyzję odmawiającą przyznania świadczenia wychowawczego w przypadku otrzymania informacji o odmowie przyznania świadczeń na rodzinę w innym państwie członkowskim w związku z zastosowaniem przepisów o koordynacji systemów zabezpieczenia społecznego lub przyznania tych świadczeń w niższej wysokości niż przyjęto przy wydawaniu zmienianej decyzji.",
+     "akt": "DU/2016/195",
+     "jednostka": "art. 27 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach odmowy przyznania świadczenia wychowawczego, uchylenia lub zmiany prawa do świadczenia wychowawczego oraz nienależnie pobranego świadczenia wychowawczego Zakład Ubezpieczeń Społecznych wydaje decyzję.",
+     "akt": "DU/2016/195",
+     "jednostka": "art. 13a ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 1, Zakład Ubezpieczeń Społecznych prowadzi postępowanie w sprawie świadczenia wychowawczego zgodnie z art. 10.",
+     "akt": "DU/2016/195",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "organem wyższego stopnia w stosunku do Zakładu Ubezpieczeń Społecznych jest Prezes Zakładu Ubezpieczeń Społecznych",
+     "akt": "DU/2016/195",
+     "jednostka": "art. 28 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 27 ust. 3 przyznaje wojewodzie zmianę decyzji, którą wydaje ZUS",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 23 ust. 3b odsyła do „ust. 2 pkt 2 lit. ca”, jednostki redakcyjnej nieistniejącej w art. 23 ust. 2 (przepis jednozdaniowy, bez punktów i liter), podczas gdy sąsiednie ust. 3c–3g poprawnie odsyłają wprost do art. 1 ust. 2 pkt 2 lit. ca. To oczywista omyłka redakcyjna: kontekst i pozostałe przepisy jednoznacznie wskazują adresata wezwania, więc wykładnia systemowa bez trudu usuwa wątpliwość, a sam przepis nie traci mocy. Wada ma charakter czysto redakcyjny i nie wywołuje realnego skutku dla adresatów; poprawić przy okazji najbliższej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Zakład Ubezpieczeń Społecznych może wzywać osoby, o których mowa w ust. 2 pkt 2 lit. ca, ubiegające się o świadczenie wychowawcze lub otrzymujące świadczenie wychowawcze do osobistego stawiennictwa we wskazanej w wezwaniu jednostce organizacyjnej w terminie 3 dni roboczych w celu złożenia wyjaśnień niezbędnych do prawidłowego ustalenia i realizacji świadczeń.",
+     "akt": "DU/2016/195",
+     "jednostka": "art. 23 ust. 3b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zakład Ubezpieczeń Społecznych pozostawia bez rozpatrzenia wniosek o ustalenie prawa do świadczenia wychowawczego, jeżeli osoba, o której mowa w art. 1 ust. 2 pkt 2 lit. ca, która została wezwana do osobistego stawiennictwa, nie stawiła się we wskazanej jednostce organizacyjnej w wyznaczonym terminie.",
+     "akt": "DU/2016/195",
+     "jednostka": "art. 23 ust. 3c",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 23 ust. 3b odsyła do nieistniejącego „ust. 2 pkt 2 lit. ca”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.5,
+ "koszt_usd": null,
+ "proby": 1
+}

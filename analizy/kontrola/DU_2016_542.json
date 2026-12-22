@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2016/542",
+ "tytul": "Ustawa z dnia 13 kwietnia 2016 r. o systemach oceny zgodności i nadzoru rynku",
+ "raport": "analizy/DU_2016_542.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2016_542.md": "f5878d06755640c0959ceac26562e8fd37de23bdba687f30189e886976bd42b5",
+  "dane/ustawy/2016/2016-0542-o-systemach-oceny-zgodnosci-i-nadzoru-rynku.md": "851a9ce2acb0e99f4a7575713fed026921941c632798a199ee720a112d7dd71b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2016_542.json": "fe569e0f0d424e5fd329b6e349a3ce96c9ce22ab36473d5089a6694efe09dca2"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2016/542, art. 50 ust. 6 (tylko tryb działania Rady i wyboru przewodniczącego)",
+   "uzasadnienie": "Zasadny jest zarzut braku ciągłości Rady. Kadencja jest wspólna i trwa 5 lat (art. 49 ust. 4 i 7). Członkowie nie działają do czasu powołania następców, choć Dyrektor tak (art. 43 ust. 2). Termin powołania dotyczył tylko pierwszej Rady (art. 123 ust. 1). Gdy Minister się spóźni, brakuje opinii do planu i sprawozdania finansowego (art. 47 ust. 4 i 5, art. 52 ust. 1). Dyrektorowi grozi wtedy obowiązkowe odwołanie bez jego winy (art. 45 ust. 1 pkt 5). Waga jest średnia, bo Minister może powołać Radę z wyprzedzeniem, a problem może wystąpić raz na 5 lat. Słabszy jest zarzut o pierwszym posiedzeniu: tryb działania Rady i wyboru przewodniczącego może określić regulamin (art. 50 ust. 6).",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola odrzuciła regulamin w całości, choć art. 50 ust. 6 pozwala uregulować w nim wybór przewodniczącego, co osłabia zarzut o pierwszym posiedzeniu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kadencja Rady trwa 5 lat.",
+     "akt": "DU/2016/542",
+     "jednostka": "art. 49 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektor i jego zastępcy pełnią obowiązki do dnia powołania następców.",
+     "akt": "DU/2016/542",
+     "jednostka": "art. 43 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "niezatwierdzenia rocznego sprawozdania finansowego Centrum lub jego nieprzedstawienia w terminie określonym w art. 47 ust. 5.",
+     "akt": "DU/2016/542",
+     "jednostka": "art. 45 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Szczegółowy tryb działania Rady, wyboru przewodniczącego oraz powoływania i funkcjonowania komisji lub komitetów technicznych określa regulamin ustanowiony przez Radę.",
+     "akt": "DU/2016/542",
+     "jednostka": "art. 50 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zmiana kadencji Rady do Spraw Akredytacji nie ma reguł ciągłości ani trybu pierwszego posiedzenia",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "NIEROZSTRZYGNIETE",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2002/1270, art. 3 § 2 pkt 8 w zw. z pkt 4 oraz art. 52 § 2 (jeżeli akredytacja jest aktem z zakresu administracji publicznej)",
+   "uzasadnienie": "Wynik zależy od orzecznictwa. Ustawa wyznacza terminy (art. 23 ust. 5, art. 25 ust. 3), a skargę przewiduje wprost tylko na oddalenie odwołania (art. 26 ust. 2). KPA nie obejmuje akredytacji (art. 63 ust. 2). Lukę może jednak zamykać skarga na bezczynność z art. 3 § 2 pkt 8 PPSA, jeżeli akredytacja jest aktem z pkt 4. Przemawia za tym także art. 26 ust. 2, który każe odpowiednio stosować przepisy o zaskarżaniu decyzji. Brak ponaglenia nie musi zamykać drogi: art. 52 § 2 PPSA uznaje środki za wyczerpane, gdy żaden nie przysługuje, choć art. 53 § 2b wspomina o ponagleniu. Jeżeli sądy takich skarg nie dopuszczają, wada jest realna: jednostka czeka bez ochrony, a bez akredytacji nie dostanie autoryzacji (art. 28 ust. 3).",
+   "uwaga_do_kontroli": "Werdykt NIEPEWNE jest słuszny, ale kontrola pominęła końcową część art. 26 ust. 2 o odpowiednim stosowaniu przepisów o zaskarżaniu decyzji oraz art. 52 § 2 PPSA.",
+   "do_sprawdzenia": "Orzecznictwo NSA i WSA: czy akty Polskiego Centrum Akredytacji i Komitetu Odwoławczego są aktami z art. 3 § 2 pkt 4 PPSA i czy dopuszczalna jest skarga na ich bezczynność; pomocniczo art. 5 ust. 5 rozporządzenia (WE) nr 765/2008.",
+   "cytaty": [
+    {
+     "tekst": "w postępowaniu przed sądem stosuje się odpowiednio przepisy o zaskarżaniu do sądu decyzji administracyjnych.",
+     "akt": "DU/2016/542",
+     "jednostka": "art. 26 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "bezczynność lub przewlekłe prowadzenie postępowania w przypadkach określonych w pkt 1–4",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przez wyczerpanie środków zaskarżenia należy rozumieć sytuację, w której stronie nie przysługuje żaden środek zaskarżenia, taki jak zażalenie, odwołanie lub ponaglenie, przewidziany w ustawie.",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 52 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak środka na bezczynność Polskiego Centrum Akredytacji i Komitetu Odwoławczego",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2016/542, art. 59 ust. 3 pkt 2 i 3, art. 62 ust. 1",
+   "uzasadnienie": "Niespójność istnieje, ale jej skutek jest znikomy. Art. 58 ust. 3 pkt 10 wymienia Prezesa ULC, a art. 59 ust. 4 i 5 go pomija. Według art. 1 ust. 7 do systemów bezzałogowych statków powietrznych ustawę stosuje się tylko w zakresie akredytacji, autoryzacji i notyfikacji. Prezes ULC może więc w ogóle nie wydawać decyzji z art. 84 i 85. Gdyby je wydawał, ma obowiązek współpracować z Prezesem UOKiK i informować go na wniosek (art. 59 ust. 3 pkt 2 i 3) oraz wprowadzać dane o wyrobach i środkach do systemu unijnego (art. 62 ust. 1). Prezes UOKiK i tak dokonuje wpisu po decyzji ostatecznej (art. 61 ust. 3). Nikt nie traci prawa ani pieniędzy. Wystarczy korekta przy okazji, najlepiej razem z wyjaśnieniem relacji art. 58 do art. 1 ust. 7.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi niespójność, ale uznaje ją za istotną bez uwzględnienia art. 62 ust. 1 i art. 59 ust. 3 pkt 3 oraz bez oceny, czy przy art. 1 ust. 7 skutek w ogóle wystąpi.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do zadań organów nadzoru rynku, o których mowa w art. 58 ust. 3 pkt 2–9, należy:",
+     "akt": "DU/2016/542",
+     "jednostka": "art. 59 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "w zakresie warunków oraz trybu akredytacji oraz zasad i warunków autoryzacji jednostek oceniających zgodność oraz sposobu notyfikacji autoryzowanych jednostek oceniających zgodność.",
+     "akt": "DU/2016/542",
+     "jednostka": "art. 1 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organy nadzoru rynku wprowadzają do systemu informacyjnego i komunikacyjnego do celów nadzoru rynku prowadzonego przez Komisję Europejską dane identyfikujące wyroby niezgodne z wymaganiami lub stwarzające zagrożenie",
+     "akt": "DU/2016/542",
+     "jednostka": "art. 62 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Prezes ULC, organ prowadzący postępowania, pominięty w obowiązkach informacyjnych wobec Prezesa UOKiK",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2016/542, art. 25 ust. 2 i art. 26 ust. 1",
+   "uzasadnienie": "Rozbieżność jest prawdziwa, ale to usterka redakcyjna. Art. 57 ust. 2 pomija wśród zadań Komitetu odwołania od udzielenia akredytacji, które przewiduje art. 25 ust. 1. Właściwość Komitetu nie budzi jednak wątpliwości. Art. 25 ust. 2 wprost kieruje do niego odwołanie po zawiadomieniu o udzieleniu akredytacji. Art. 26 ust. 1 określa, jak Komitet rozstrzyga każde odwołanie z art. 25 ust. 1, a art. 26 ust. 2 daje skargę na jego oddalenie. Regulamin Komitetu (art. 57 ust. 5) dotyczy tylko organizacji i trybu pracy, więc nie może odebrać prawa do odwołania. Jednostka niczego nie traci. Przepis warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do zadań Komitetu Odwoławczego należy rozpatrywanie odwołań w sprawach odmowy udzielenia, zawieszenia, cofnięcia lub ograniczenia zakresu akredytacji.",
+     "akt": "DU/2016/542",
+     "jednostka": "art. 57 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odwołanie wnosi się do Komitetu Odwoławczego, o którym mowa w art. 57 ust. 1, w terminie 14 dni od dnia otrzymania zawiadomienia o udzieleniu, odmowie udzielenia, cofnięciu, zawieszeniu albo ograniczeniu zakresu akredytacji.",
+     "akt": "DU/2016/542",
+     "jednostka": "art. 25 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakres zadań Komitetu Odwoławczego węższy niż zakres przysługującego odwołania",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.74,
+ "proby": 1
+}

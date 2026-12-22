@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2016/1202",
+ "tytul": "Ustawa z dnia 9 czerwca 2016 r. o zasadach kształtowania wynagrodzeń osób kierujących niektórymi spółkami",
+ "raport": "analizy/DU_2016_1202.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2016_1202.md": "1efcbfc7c8fafe3fca324c8d38ffb674e6b6ffedde21a901753fcf5916b440cc",
+  "dane/ustawy/2016/2016-1202-o-zasadach-ksztaltowania-wynagrodzen-osob-kierujacych-niektorymi-spolkami.md": "efebfa63bec63e3c9e3817ee88b16ac41f0d6ce4bf351df1af381109542d0934",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2016_1202.json": "ed935cdb29ce903d2845acd252381b01d761b1f85384fff5acd614ef5975a1dd"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Ustawa DU/2016/1202 obejmuje spółki komunalne (art. 1 ust. 1 pkt 2 i 4), a art. 4 ust. 7 zdanie drugie nakazuje „w każdym przypadku” wpisać jako cel zarządczy realizację obowiązków z art. 17–20, 22 i 23 ustawy DU/2016/2259. Wszystkie te przepisy adresowane są wyłącznie do podmiotu wykonującego prawa z akcji Skarbu Państwa lub państwowej osoby prawnej. Ustawa o gospodarce komunalnej przenosi na grunt komunalny tylko art. 19 ust. 1–3 i 5 (art. 10a ust. 5) oraz art. 22 (art. 10a ust. 7) – nie art. 17, 18, 20 ani 23. W komunalnej grupie kapitałowej obowiązkowy warunek wypłaty części zmiennej odsyła więc do obowiązków, które tam nie istnieją, co rodzi realny spór przy rozliczaniu wynagrodzenia zarządu spółki dominującej.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) realizację obowiązków, o których mowa w art. 17–20, art. 22 i art. 23 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym.",
+     "akt": "DU/2016/1202",
+     "jednostka": "art. 4 ust. 7 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot uprawniony do wykonywania praw z akcji należących do Skarbu Państwa lub państwowa osoba prawna, w zakresie wykonywania praw z akcji w spółce, z wyłączeniem spółki w upadłości, są obowiązane podejmować działania",
+     "akt": "DU/2016/2259",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot reprezentujący jednostkę samorządu terytorialnego lub komunalna osoba prawna, w zakresie wykonywania praw z udziałów i akcji przysługujących tym podmiotom, jako kandydata na członka organu nadzorczego wskazuje osobę, która spełnia wymogi, o których mowa w art. 19 ust. 1–3 i 5 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym",
+     "akt": "DU/1997/43",
+     "jednostka": "art. 10a ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązkowy cel zarządczy odsyła do obowiązków, które nie dotyczą spółek komunalnych",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wszystkie grupy wielkości z art. 4 ust. 2 pkt 1–5 wymagają spełnienia przesłanek „w co najmniej jednym z dwóch ostatnich lat obrotowych”, więc spółka bez zakończonego roku obrotowego nie mieści się w żadnej z nich. Art. 10 ust. 1 wiąże limit wynagrodzenia rady nadzorczej wyłącznie z tymi grupami i nie przewiduje wyjątku. Wyjątek z art. 4 ust. 3 pkt 5 („funkcjonuje krócej niż rok”) dotyczy tylko części stałej zarządu i tylko przez rok działalności. Art. 3 ust. 1 pkt 9 ustawy o rachunkowości pozwala połączyć pierwszy okres z następnym rokiem obrotowym, więc pierwszy rok obrotowy może trwać dłużej niż 12 miesięcy – wtedy nawet ten wyjątek nie pomoże. Powstaje realna luka: brak ustawowego limitu dla rady nadzorczej i widełek dla zarządu nowej spółki.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) od jednokrotności do trzykrotności podstawy wymiaru – dla spółki, która w co najmniej jednym z dwóch ostatnich lat obrotowych spełniła przynajmniej dwie poniższe przesłanki:",
+     "akt": "DU/2016/1202",
+     "jednostka": "art. 4 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) 0,5 – dla spółki, o której mowa w art. 4 ust. 2 pkt 1;",
+     "akt": "DU/2016/1202",
+     "jednostka": "art. 10 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli jednostka rozpoczęła działalność w drugiej połowie przyjętego roku obrotowego, to można księgi rachunkowe i sprawozdanie finansowe za ten okres połączyć z księgami rachunkowymi i sprawozdaniem finansowym za rok następny.",
+     "akt": "DU/1994/591",
+     "jednostka": "art. 3 ust. 1 pkt 9",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Spółka bez zakończonego roku obrotowego nie należy do żadnej grupy wielkości, więc nie ma limitu wynagrodzenia rady nadzorczej",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Progi zatrudnienia w art. 4 ust. 2 pkt 1 lit. a („do 10 pracowników”) i pkt 2 lit. a („co najmniej 11 pracowników”) pozostawiają lukę dla wartości ułamkowych między 10 a 11, podczas gdy progi finansowe dzielą spółki rozłącznie. Prawo przedsiębiorców (art. 7 ust. 3) i ustawa o rachunkowości potwierdzają, że średnioroczne zatrudnienie liczy się w pełnych etatach i bywa ułamkowe. Spółka z zatrudnieniem np. 10,5 etatu, spełniająca po jednej przesłance finansowej z pkt 1 i pkt 2, nie należy do żadnej grupy. Przypadek jest jednak wąski i wymaga specyficznej konfiguracji, a wykładnia może łagodzić problem (zaokrąglanie), więc waga jest niska – do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "a) zatrudniała średniorocznie do 10 pracowników,",
+     "akt": "DU/2016/1202",
+     "jednostka": "art. 4 ust. 2 pkt 1 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "a) zatrudniała średniorocznie co najmniej 11 pracowników,",
+     "akt": "DU/2016/1202",
+     "jednostka": "art. 4 ust. 2 pkt 2 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Średnioroczne zatrudnienie, o którym mowa w ust. 1 pkt 1–3, określa się w przeliczeniu na pełne etaty",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Spółka zatrudniająca średnio od 10 do 11 pracowników może nie należeć do żadnej grupy wielkości",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2000/1037, art. 280 (Do likwidatorów stosuje się przepisy dotyczące członków zarządu, chyba że przepisy niniejszego rozdziału stanowią inaczej.) oraz DU/2016/1202, art. 1 ust. 3 pkt 2 (definicja członka organu zarządzającego obejmująca likwidatora)",
+   "uzasadnienie": "Art. 9 ust. 2 i 3 używa niezdefiniowanego pojęcia „członek zarządu” zamiast „likwidator” lub „członek organu zarządzającego”, mimo że art. 1 ust. 3 pkt 2 definiuje to drugie szeroko (obejmuje likwidatora, dyrektora PSA, członka rady administrującej SE), a ust. 1 mówi o wynagrodzeniu likwidatora. W spółce bez zarządu (PSA monistyczna, SE monistyczna) ust. 2 i 3 nie mają do czego się odnieść. KSH art. 280 i definicja legalna pozwalają jednak przyjąć wykładnię systemową, że chodzi o likwidatora, co łagodzi problem – pozostaje jednak niezgodność pojęciowa i wątpliwość co do podstawy premii (pełna kwota czy połowa). To usterka redakcyjna o niskiej wadze, do poprawienia przy okazji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3. Część stała wynagrodzenia członka zarządu spółki postawionej w stan likwidacji stanowi 50% wysokości części stałej wynagrodzenia, określonej zgodnie z art. 4 ust. 2.",
+     "akt": "DU/2016/1202",
+     "jednostka": "art. 9 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) członku organu zarządzającego – należy przez to rozumieć członka zarządu spółki kapitałowej, dyrektora w prostej spółce akcyjnej, członka rady administrującej uprawnionego do prowadzenia spraw spółki europejskiej, a także likwidatora;",
+     "akt": "DU/2016/1202",
+     "jednostka": "art. 1 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 280. Do likwidatorów stosuje się przepisy dotyczące członków zarządu, chyba że przepisy niniejszego rozdziału stanowią inaczej.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 280",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 9 mówi o „członku zarządu” spółki w likwidacji zamiast o likwidatorze i nie pasuje do spółek bez zarządu",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.3,
+ "koszt_usd": null,
+ "proby": 1
+}

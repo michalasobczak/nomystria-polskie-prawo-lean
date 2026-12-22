@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/693",
+ "tytul": "Ustawa z dnia 20 marca 2015 r. o działaczach opozycji antykomunistycznej oraz osobach represjonowanych z powodów politycznych",
+ "raport": "analizy/DU_2015_693.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_693.md": "1eea110b341e6036a418f8f81f3b33a0eee063993f6df19f3200458333b3a669",
+  "dane/ustawy/2015/2015-0693-o-dzialaczach-opozycji-antykomunistycznej-oraz-osobach-represjonowanych-z-powodo.md": "99b8c6c95f65ef9b915e96a278b992c2ef317e4945cd8835852112bd332d13e6",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_693.json": "350c361ecaba944ac1a79067c18ef0841f5861b303c852105772710f84bca129"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 7 ust. 2 nakłada wybór między świadczeniem pieniężnym a świadczeniami kombatanckimi tylko osobom, których status oparty był „wyłącznie” na zdarzeniach kombatanckich, ale art. 7 ust. 3 uzależnia przyznanie świadczenia pieniężnego od zaświadczenia o rezygnacji wobec wszystkich osób z ust. 1. Ustawa o kombatantach przyznaje dodatek kombatancki tylko pobierającym emeryturę lub rentę (art. 15 ust. 1), a świadczenie w wysokości dodatku osobom bez takich świadczeń (art. 20¹ ust. 1) — osoba bez uprawnień kombatanckich nie może więc uzyskać zaświadczenia, a osoba o statusie mieszanym musi zrezygnować mimo braku obowiązku wyboru z ust. 2. Sprzeczność siedzi w jednym artykule; żaden przepis ustawy 2015 ani ustawy o kombatantach jej nie usuwa.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku gdy podstawą potwierdzenia statusu działacza opozycji antykomunistycznej lub osoby represjonowanej z powodów politycznych były wyłącznie okoliczności i zdarzenia będące podstawą uprawnień kombatanckich na podstawie ustawy z dnia 24 stycznia 1991 r. o kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego (Dz. U. z 2022 r. poz. 2039 oraz z 2026 r. poz. 26), osobie uprawnionej przysługuje – według jej wyboru – prawo do świadczenia pieniężnego albo prawo do dodatku kombatanckiego, świadczenia w wysokości dodatku kombatanckiego, ryczałtu energetycznego i dodatku kompensacyjnego.",
+     "akt": "DU/2015/693",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Warunkiem przyznania przez Szefa Urzędu do Spraw Kombatantów i Osób Represjonowanych osobom, o których mowa w ust. 1, świadczenia pieniężnego jest przedłożenie przez taką osobę zaświadczenia organu emerytalnego lub rentowego o dokonanej rezygnacji z pobierania dodatku kombatanckiego, świadczenia w wysokości dodatku kombatanckiego, ryczałtu energetycznego i dodatku kompensacyjnego w okresie pobierania świadczenia pieniężnego.",
+     "akt": "DU/2015/693",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kombatantom i innym osobom uprawnionym, pobierającym emeryturę lub rentę albo uposażenie w stanie spoczynku bądź uposażenie rodzinne, przysługuje dodatek, zwany dalej „dodatkiem kombatanckim”",
+     "akt": "DU/1991/75",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie posiadają prawa do żadnych świadczeń rentowych lub emerytalnych ani prawa do uposażenia w stanie spoczynku albo uposażenia rodzinnego,",
+     "akt": "DU/1991/75",
+     "jednostka": "art. 20¹ ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Warunek rezygnacji z dodatku kombatanckiego obejmuje osoby, których nie dotyczy prawo wyboru z art. 7 ust. 2",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 10c ust. 3 ustawy 2015 przyznaje odwołanie do sądu tylko od decyzji o odmowie przyznania świadczenia wyrównawczego, choć ustawa przewiduje też inne decyzje organów właściwych (ponowne obliczenie z urzędu na podstawie art. 10b, zwrot nienależnie pobranego świadczenia przez art. 10f). W dostępnym zbiorze nie ma przepisu otwierającego drogę sądową dla tych pozostałych decyzji organów spoza ZUS. Czy luka jest jednak realna, zależy od art. 476 § 2 KPC, art. 83 ustawy o systemie ubezpieczeń społecznych oraz ustaw ustrojowych KRUS i służb mundurowych, których pełne teksty nie mieszczą się w dostępnych danych — stąd SPRAWDZIC.",
+   "uwaga_do_kontroli": "Kontrola przyjęła treść art. 476 § 2 KPC, art. 83 u.s.u.s. i ustaw ustrojowych KRUS oraz służb mundurowych bez możliwości weryfikacji w dostępnym zbiorze, więc jej wniosek o realnej luce nie został tam potwierdzony.",
+   "do_sprawdzenia": "Art. 476 § 2 pkt 2 i 4 KPC (DU/1964/296); art. 83 ust. 2 i 3 oraz art. 84–85 ustawy o systemie ubezpieczeń społecznych (DU/1998/887); art. 36 ust. 1 i 3 ustawy o ubezpieczeniu społecznym rolników (DU/1991/24); art. 32 ustawy o zaopatrzeniu emerytalnym funkcjonariuszy Policji, ABW, AW, SKW, CBA, SG, SW, SOP, PSP i SWW oraz art. 31 ustawy o zaopatrzeniu emerytalnym żołnierzy zawodowych; art. 124 ustawy o emeryturach i rentach z FUS (DU/1998/1118); orzecznictwo SN, sądów apelacyjnych i NSA dotyczące drogi sądowej w sprawach świadczenia wyrównawczego z art. 10a ustawy DU/2015/693.",
+   "cytaty": [
+    {
+     "tekst": "Od decyzji o odmowie przyznania prawa do świadczenia wyrównawczego, o której mowa w ust. 1, wnioskodawcy przysługuje prawo odwołania do właściwego sądu w terminie i na zasadach określonych w przepisach ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473 i 830).",
+     "akt": "DU/2015/693",
+     "jednostka": "art. 10c ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzje w sprawie świadczenia wyrównawczego wydają i świadczenia te wypłacają organy wypłacające emeryturę lub rentę, zwane dalej „organami właściwymi”.",
+     "akt": "DU/2015/693",
+     "jednostka": "art. 10c ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie przyznania, ustania lub ponownego obliczenia wysokości świadczeń, o których mowa w art. 10a ust. 3, świadczenie wyrównawcze podlega ponownemu obliczeniu z urzędu",
+     "akt": "DU/2015/693",
+     "jednostka": "art. 10b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do świadczenia wyrównawczego stosuje się odpowiednio art. 84 i art. 85 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199, 252, 426, 473, 507 i 734).",
+     "akt": "DU/2015/693",
+     "jednostka": "art. 10f",
+     "zgodny": true
+    },
+    {
+     "tekst": "Każda ze stron ma prawo do zaskarżenia orzeczeń i decyzji wydanych w pierwszej instancji. Wyjątki od tej zasady oraz tryb zaskarżania określa ustawa.",
+     "akt": "Konstytucja RP",
+     "jednostka": "art. 78",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa zapewnia odwołanie do sądu tylko od odmowy przyznania świadczenia wyrównawczego; dla pozostałych decyzji organów spoza ZUS droga zaskarżenia jest niepewna",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 3.0,
+ "koszt_usd": null,
+ "proby": 1
+}

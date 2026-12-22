@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2017/1530",
+ "tytul": "Ustawa z dnia 7 lipca 2017 r. o Narodowej Agencji Wymiany Akademickiej",
+ "raport": "analizy/DU_2017_1530.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2017_1530.md": "2dc4ba39db48915ad9a0091d979f620f98be4d96cdc89dde85e05498ba4ab49c",
+  "dane/ustawy/2017/2017-1530-o-narodowej-agencji-wymiany-akademickiej.md": "3afc123af73abb45a663c7428aef754f4c53a0b3c328e6c4586c71185847e147",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2017_1530.json": "66462d35ba51b7095a20d1bba7a129f621f57ad2eb3b0c852a14b4b4994e511e"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 1 pkt 2, art. 35 § 3, art. 37 § 1, art. 107 § 1 pkt 7, art. 112; PPSA (DU/2002/1270) art. 3 § 2 pkt 1 i 8, art. 52 § 3",
+   "uzasadnienie": "Zasadna w części. Dyrektor wydaje z mocy ustawy decyzje w sprawach indywidualnych, więc KPA stosuje się przez art. 1 pkt 2. Zarzut braku terminów załatwienia sprawy, ponaglenia i drogi sądowej w dużej mierze zatem upada. Zostaje realna wątpliwość co do środka zaskarżenia. Art. 25 ust. 2 daje wniosek do Dyrektora tylko przy „naruszeniach formalnych”, bez terminu i bez odesłania do przepisów o odwołaniach. Art. 127 § 3 KPA dotyczy ministra i SKO, nie Dyrektora. Nie wiadomo więc, czy obok wniosku służy odwołanie do ministra (art. 127 § 1 i 2, art. 17 pkt 3 KPA), zwłaszcza gdy wnioskodawca kwestionuje ocenę merytoryczną. Wybór złej drogi grozi niedopuszczalnością środka lub skargi. Dotyczy to każdej odmowy w naborze. Ustawy o NCN i NCBR regulują to wprost.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie oddzieliła spraw załatwionych przez KPA i PPSA (terminy, ponaglenie, pouczenie, skarga bez wniosku z art. 52 § 3 PPSA) od rzeczywistej luki, czyli relacji wniosku z art. 25 ust. 2 do odwołania.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku wystąpienia naruszeń formalnych przy przyznawaniu środków finansowych wnioskodawca może zwrócić się do Dyrektora z wnioskiem o ponowne rozpatrzenie sprawy.",
+     "akt": "DU/2017/1530",
+     "jednostka": "art. 25 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "postępowanie przed innymi organami państwowymi oraz przed innymi podmiotami, gdy są one powołane z mocy prawa lub na podstawie porozumień do załatwiania spraw określonych w pkt 1",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od decyzji wydanej w pierwszej instancji przez ministra lub samorządowe kolegium odwoławcze nie służy odwołanie",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 127 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku naruszenia procedury konkursowej lub innych naruszeń formalnych wnioskodawcy przysługuje odwołanie do Komisji Odwoławczej Rady w terminie 14 dni od dnia doręczenia decyzji Dyrektora.",
+     "akt": "DU/2010/617",
+     "jednostka": "art. 33 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie określa trybu postępowania w sprawie przyznania środków ani trybu rozpatrzenia wniosku o ponowne rozpatrzenie sprawy",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "ustawa o NAWA (DU/2017/1530) art. 4 ust. 1 i 3, art. 7 ust. 1 pkt 7; Przepisy wprowadzające (DU/2018/1669) art. 163 pkt 18, art. 350",
+   "uzasadnienie": "Zasadna tylko redakcyjnie. Adresata da się ustalić: Dyrektor kieruje Agencją i ją reprezentuje (art. 4 ust. 1), a brak audytu obciąża jego (art. 7 ust. 1 pkt 7). Art. 33 ust. 2 dotyczy wyłącznie badania sprawozdania finansowego, więc nie przenosi wyboru audytora na ministra. Termin też da się policzyć: pierwszy audyt w ciągu 4 lat od wejścia w życie art. 28a, czyli od 1 października 2018 r., a kolejne od poprzedniego. Ust. 3 odsyła do czteroletniego okresu z ust. 2 i każe objąć audytem rok z tego okresu. Brak wskazania, który to rok i komu przekazać wyniki, nie blokuje audytu, a minister ma wgląd we wszystkie dokumenty (art. 28 ust. 2 pkt 4). Spór o odwołanie Dyrektora jest mało prawdopodobny. Warto doprecyzować przy okazji.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, choć sama wskazała wykładnię prowadzącą do Dyrektora, a art. 33 ust. 2 dotyczy innej czynności; pominęła też, że datę początkową wyznacza wejście w życie art. 28a.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dyrektor kieruje Agencją i reprezentuje ją na zewnątrz.",
+     "akt": "DU/2017/1530",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nieprzeprowadzenia audytu zewnętrznego, o którym mowa w art. 28a.",
+     "akt": "DU/2017/1530",
+     "jednostka": "art. 7 ust. 1 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Audyt przeprowadza się nie rzadziej niż co 4 lata.",
+     "akt": "DU/2017/1530",
+     "jednostka": "art. 28a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa wchodzi w życie z dniem 1 października 2018 r., z wyjątkiem:",
+     "akt": "DU/2018/1669",
+     "jednostka": "art. 350",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek audytu zewnętrznego nie ma adresata ani punktu startowego terminu, a jego niewykonanie jest obligatoryjną podstawą odwołania Dyrektora",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "ustawa o NAWA (DU/2017/1530) art. 15 ust. 3, art. 29 ust. 3; ustawa lustracyjna (DU/2006/1592) art. 21e ust. 1 i 3 w zw. z art. 4 pkt 18b",
+   "uzasadnienie": "Zasadna, ale o małej wadze. Ustawa przedłuża pełnienie obowiązków tylko Dyrektorowi (art. 6 ust. 6), a dla Rady milczy. Nie przewiduje też odwołania członka z powodu rezygnacji lub utraty wymagań. Skutki są jednak ograniczone. Rada opiniuje, proponuje i ocenia, ale nie zatwierdza planów ani nie przyznaje środków (art. 9 ust. 1). Gdy brakuje zatwierdzonego planu działania lub planu finansowego, Agencja działa na podstawie ich projektów (art. 15 ust. 3, art. 29 ust. 3). Czterech członków z dziesięciu wskazują sami ministrowie z pkt 2–5 oraz Prezes Rady Ministrów, a jeden nieodpowiedni członek nie zatrzymuje prac. Kłamstwo lustracyjne powoduje utratę funkcji z mocy prawa. Nikt z wnioskodawców nie traci prawa ani pieniędzy. Warto uzupełnić przy innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła lukę i niską wagę, ale oznaczyła ją jako istotną, nie wskazując skutku, którego nie łagodzi działanie Agencji na podstawie projektów planów.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Po upływie kadencji Dyrektor pełni obowiązki do dnia powołania jego następcy.",
+     "akt": "DU/2017/1530",
+     "jednostka": "art. 6 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kadencja Rady trwa 4 lata.",
+     "akt": "DU/2017/1530",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do dnia zatwierdzenia rocznego planu działania Agencja działa na podstawie projektu tego planu.",
+     "akt": "DU/2017/1530",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do dnia zatwierdzenia rocznego planu finansowego Agencja działa na podstawie projektu tego planu.",
+     "akt": "DU/2017/1530",
+     "jednostka": "art. 29 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie zapewnia ciągłości Rady po upływie kadencji i nie określa podstaw wygaśnięcia mandatu członka Rady",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.797,
+ "proby": 1
+}

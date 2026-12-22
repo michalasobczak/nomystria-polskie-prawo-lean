@@ -1,0 +1,204 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2016/177",
+ "tytul": "Ustawa z dnia 28 stycznia 2016 r. Prawo o prokuraturze",
+ "raport": "analizy/DU_2016_177.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2016_177.md": "4a2d3f359ed8685b7ce36f22faa2bf038e61b75dfb30d968ea446d37ecce977b",
+  "dane/ustawy/2016/2016-0177-prawo-o-prokuraturze.md": "6e818a4dd3203cf66220790682ddff680ccee54595d9c1833b8fad02042a78e5",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2016_177.json": "375aae207f414dbc1d9c87cbfa51046daf040528045dd15dbd9f1516fc01f2c0"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu. Art. 170 § 1 nakazuje zawsze orzec karę łączną, lecz katalog zasad w § 2 nie został dostosowany do kar z art. 142 § 1 pkt 2a i 2b: pkt 2 każe przy łączeniu upomnienia lub nagany z inną karą wymierzyć karę z pkt 3, 4 lub 5, choć żadna z nich nie została orzeczona, a dla połączeń typu 2a+2b, 2a+3 czy 3+4 bez wydalenia ze służby nie ma żadnej reguły. Odesłanie z art. 171 pkt 1 do części ogólnej k.k. luki nie wypełnia, bo k.k. łączy tylko kary podlegające łączeniu, a o tym rozstrzyga szczególny art. 170 § 2. Sąd staje więc przed wyborem między orzeczeniem kary nieadekwatnej a brakiem podstawy do kary łącznej, co grozi uchyleniem orzeczenia w odwołaniu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "§ 1. W razie jednoczesnego ukarania za kilka przewinień dyscyplinarnych sąd dyscyplinarny wymierza karę za poszczególne przewinienia dyscyplinarne, a następnie karę łączną.",
+     "akt": "DU/2016/177",
+     "jednostka": "art. 170 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) kary upomnienia i nagany podlegają łączeniu z innymi karami, przy czym jako karę łączną wymierza się wówczas karę surowszą, przewidzianą w art. 142 § 1 pkt 3, 4 lub 5;",
+     "akt": "DU/2016/177",
+     "jednostka": "art. 170 § 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2a) obniżenie wynagrodzenia zasadniczego o 5 % – 50 % na okres od sześciu miesięcy do dwóch lat;",
+     "akt": "DU/2016/177",
+     "jednostka": "art. 142 § 1 pkt 2a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zasady kary łącznej nie obejmują kar z art. 142 § 1 pkt 2a i 2b",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 42 § 1 pkt 3 powierza wybór członka Krajowej Rady Prokuratorów „zebraniu prokuratorów Instytutu Pamięci Narodowej”, ale żaden przepis Prawa o prokuraturze nie tworzy takiego organu — to jedyne wystąpienie tego wyrażenia w ustawie. Ustawa o IPN przewiduje dwa odrębne zgromadzenia (Głównej Komisji i Biura Lustracyjnego), a do każdego stosuje się odpowiednio art. 47 pkt 3, czyli oba mogą wybrać przedstawiciela do Rady. Art. 42 § 2 nie przewiduje dla pkt 3 regulaminu wyborów, a art. 59 § 1 przepisów wprowadzających dotyczy tylko pierwszego wspólnego posiedzenia. Niepewność co do składu Rady może podważać jej uchwały, w tym opinie z art. 43 § 5.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3) przedstawiciela wybranego przez zebranie prokuratorów Instytutu Pamięci Narodowej;",
+     "akt": "DU/2016/177",
+     "jednostka": "art. 42 § 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 2. Wybory prokuratorów wchodzących w skład Krajowej Rady Prokuratorów, o których mowa w § 1 pkt 2 i 4, przeprowadza się na podstawie regulaminu uchwalonego odpowiednio przez zebranie prokuratorów Prokuratury Krajowej i zgromadzenie prokuratorów w prokuraturze regionalnej.",
+     "akt": "DU/2016/177",
+     "jednostka": "art. 42 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) wybiera przedstawiciela do Krajowej Rady Prokuratorów;",
+     "akt": "DU/2016/177",
+     "jednostka": "art. 47 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 51. 1. Do zgromadzenia i kolegium prokuratorów Głównej Komisji stosuje się odpowiednio przepisy ustawy z dnia 28 stycznia 2016 r. – Prawo o prokuraturze o zgromadzeniu i kolegium prokuratury regionalnej.",
+     "akt": "DU/1998/1016",
+     "jednostka": "art. 51 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Z zastrzeżeniem ust. 2 przepisy art. 47 i 51 stosuje się odpowiednio do prokuratorów Biura Lustracyjnego oraz prokuratorów oddziałowych biur lustracyjnych, przy czym uprawnienia Dyrektora Głównej Komisji w stosunku do prokuratorów Biura Lustracyjnego oraz prokuratorów oddziałowych biur lustracyjnych przysługują Dyrektorowi Biura Lustracyjnego.",
+     "akt": "DU/1998/1016",
+     "jednostka": "art. 52g ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przedstawiciela prokuratorów IPN w Krajowej Radzie Prokuratorów wybiera organ, którego żaden przepis nie tworzy",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłanie w art. 127 § 8 jest rzeczywiście błędne: § 6 mówi tylko o wymianie danych przez Prokuratora Generalnego za pośrednictwem punktu kontaktowego ZUS i nie wymienia żadnego organu emerytalnego, który wskazywałby dopiero § 7. W całej ustawie termin „organ emerytalny” występuje wyłącznie w § 7 i § 8, więc wykładnia systemowa jednoznacznie prowadzi do § 7 i praktyka nie powinna mieć trudności. To jednak wada redakcyjna w przepisie o koordynacji systemów zabezpieczenia społecznego, gdzie liczy się jednoznaczność; usuwa ją jedna zmiana redakcyjna przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "§ 8. Organ emerytalny, o którym mowa w § 6, jest instytucją właściwą, instytucją miejsca zamieszkania, instytucją miejsca pobytu, w rozumieniu przepisów rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 883/2004 z dnia 29 kwietnia 2004 r. w sprawie koordynacji systemów zabezpieczenia społecznego",
+     "akt": "DU/2016/177",
+     "jednostka": "art. 127 § 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 6. Prokurator Generalny wymienia dane dotyczące prokuratorów w stanie spoczynku, w zakresie określonym w art. 68a ust. 1 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, w ramach Systemu Elektronicznej Wymiany Informacji dotyczących Zabezpieczenia Społecznego, o którym mowa w rozporządzeniu Parlamentu Europejskiego i Rady (WE) nr 987/2009 z dnia 16 września 2009 r. dotyczącym wykonywania rozporządzenia (WE) nr 883/2004 w sprawie koordynacji systemów zabezpieczenia społecznego (Dz. Urz. UE L 284 z 30.10.2009, str. 1, z późn. zm.), za pośrednictwem punktu kontaktowego prowadzonego przez Zakład Ubezpieczeń Społecznych.",
+     "akt": "DU/2016/177",
+     "jednostka": "art. 127 § 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest organ emerytalny określony przez ministra właściwego do spraw wewnętrznych w przepisach wydanych na podstawie art. 32 ust. 2a ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin (Dz. U. z 2026 r. poz. 505).",
+     "akt": "DU/2016/177",
+     "jednostka": "art. 127 § 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 127 § 8 odsyła do § 6, w którym nie ma organu emerytalnego",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 88 § 6 nakazuje dołączać protokoły okresowych ocen kwalifikacyjnych z art. 42 ustawy z 2005 r. o Prokuratorii Generalnej Skarbu Państwa, która — jak stwierdza przypis [^7] w samej ustawie — utraciła moc 1 stycznia 2017 r. Art. 131 nowej ustawy o Prokuratorii Generalnej RP zmienia tylko nazwę instytucji, a jej art. 42 dotyczy niepołączalności stanowisk, nie ocen radców; oceny reguluje art. 66 nowej ustawy. Art. 88 § 2 nie upoważnia też wizytatora do sięgania z urzędu po oceny kwalifikacyjne. Odesłanie jest więc martwe, co jednak dotyczy wąskiej grupy (kandydaci będący radcami Prokuratorii Generalnej) i nie blokuje postępowania — poprawka redakcyjna przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "§ 6. Do oceny kwalifikacji kandydata zajmującego stanowisko radcy Prokuratorii Generalnej Rzeczypospolitej Polskiej dołącza się protokoły okresowych ocen kwalifikacyjnych, o których mowa w art. 42 ustawy z dnia 8 lipca 2005 r. o Prokuratorii Generalnej Skarbu Państwa (Dz. U. z 2016 r. poz. 1313 i 1579)[^7], oraz odpisy prawomocnych orzeczeń o ukaraniu karą dyscyplinarną, chyba że kara została uznana za niebyłą.",
+     "akt": "DU/2016/177",
+     "jednostka": "art. 88 § 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "[^7]: Ustawa utraciła moc z dniem 1 stycznia 2017 r. na podstawie art. 134 ustawy z dnia 15 grudnia 2016 r. o Prokuratorii Generalnej Rzeczypospolitej Polskiej (Dz. U. poz. 2261), która weszła w życie z dniem 1 stycznia 2017 r.",
+     "akt": "DU/2016/177",
+     "jednostka": "przypis 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 66. 1. Radca podlega corocznej ocenie kwalifikacyjnej. Ocena kwalifikacyjna może być ponadto dokonana w każdym czasie na polecenie Prezesa Prokuratorii Generalnej.",
+     "akt": "DU/2016/2261",
+     "jednostka": "art. 66 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 88 § 6 odsyła do art. 42 uchylonej ustawy o Prokuratorii Generalnej Skarbu Państwa",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 147 § 3 powierza zastępstwo przewodniczącego „najstarszemu służbą sędziemu tego sądu”, podczas gdy członkami Sądu Dyscyplinarnego przy Prokuratorze Generalnym są wyłącznie prokuratorzy (art. 145 § 2) — słowo „sędzia” to błąd przejęty z ustawy o ustroju sądów powszechnych. Spójnik „lub” zaciemnia też kolejność zastępstwa. Każdy rozsądny interpretator odczyta „sędzia” jako członek sądu, więc wykładnia daje oczywisty wynik, ale przepis o obsadzie sądu dyscyplinarnego, od której zależy możliwość zaskarżenia składu (art. 147 § 1), powinien być precyzyjny. Poprawka redakcyjna przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "§ 3. W razie nieobecności przewodniczącego lub zastępcy przewodniczącego Sądu Dyscyplinarnego przy Prokuratorze Generalnym jego obowiązki pełni najstarszy służbą sędzia tego sądu.",
+     "akt": "DU/2016/177",
+     "jednostka": "art. 147 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 2. Przewodniczącego i zastępcę przewodniczącego Sądu Dyscyplinarnego przy Prokuratorze Generalnym powołuje Prokurator Generalny na 4-letnią kadencję spośród prokuratorów wybranych na członków tego sądu.",
+     "akt": "DU/2016/177",
+     "jednostka": "art. 145 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zastępstwo przewodniczącego Sądu Dyscyplinarnego przy Prokuratorze Generalnym powierzono „sędziemu”, którego w tym sądzie nie ma",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.5,
+ "koszt_usd": null,
+ "proby": 1
+}
