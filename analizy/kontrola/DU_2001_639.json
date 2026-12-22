@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/639",
+ "tytul": "Ustawa z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej",
+ "raport": "analizy/DU_2001_639.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_639.md": "c89e9ae0a2797e0bd1d59815e8e162cd0d568f78c249b6591eeef55b05cfcc9c",
+  "dane/ustawy/2001/2001-0639-o-obowiazkach-przedsiebiorcow-w-zakresie-gospodarowania-niektorymi-odpadami-oraz.md": "27d92d2602cce2b41e709849b0803712027eebdde9d40cf91535f5a35b8f51c6",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_639.json": "111a1274195535b71e32726c0745f1a139f8a08bffa371846e30817b267b9cf5"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK. Art. 2 pkt 9b definiuje „przedsiębiorcę” jako podmiot importujący, nabywający wewnątrzwspólnotowo albo wytwarzający i wprowadzający produkty do obrotu, a definicja ta — przez formułę „Ilekroć w ustawie jest mowa o” — obowiązuje w całej ustawie. Tymczasem art. 3b ust. 1–2, art. 8d ust. 9 i 12 oraz art. 9 ust. 1 pkt 1 lit. b–d używają tego samego słowa wobec podmiotów, które takiej działalności nie prowadzą (sklepy, gastronomia, operatorzy portowi). Art. 9 ust. 1 pkt 1 sam rozróżnia „wprowadzających do obrotu produkty” (lit. a) i przedsiębiorców z art. 3b (lit. b), co potwierdza kolizję. Przy karach administracyjnych z art. 40a pkt 1–3 (do 20 000 zł, art. 40b ust. 1 pkt 1) zarzut braku statusu przedsiębiorcy może być realną linią obrony, wsparty zasadą określoności (art. 2 Konstytucji) i art. 7a § 1 KPA. Żaden przepis z dane/ nie usuwa tej kolizji — art. 73 ust. 1 pkt 2b ustawy o odpadach tylko odsyła do art. 3b, nie poszerzając definicji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "9b) przedsiębiorcy – rozumie się przez to przedsiębiorcę w rozumieniu art. 4 ust. 1 i 2 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236), który importuje produkty, dokonuje wewnątrzwspólnotowego nabycia produktów lub wytwarza produkty i wprowadza je do obrotu",
+     "akt": "DU/2001/639",
+     "jednostka": "art. 2 pkt 9b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedsiębiorca prowadzący jednostkę handlu detalicznego, jednostkę handlu hurtowego lub jednostkę gastronomiczną, w których są oferowane produkty jednorazowego użytku z tworzyw sztucznych wymienione w załączniku nr 6 do ustawy będące opakowaniami lub napoje lub żywność pakowane przez tego przedsiębiorcę w te produkty, jest obowiązany do pobrania opłaty od użytkownika końcowego",
+     "akt": "DU/2001/639",
+     "jednostka": "art. 3b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) wbrew przepisowi art. 3b ust. 1 nie pobiera opłaty od użytkownika końcowego nabywającego produkty jednorazowego użytku z tworzyw sztucznych wymienione w załączniku nr 6 do ustawy będące opakowaniami",
+     "akt": "DU/2001/639",
+     "jednostka": "art. 40a pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Definicja „przedsiębiorcy” nie obejmuje adresatów opłaty za kubki i pojemniki ani innych podmiotów, do których ustawa stosuje to słowo",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2013/21, art. 64 ust. 1 pkt 4 (ustawa o odpadach)",
+   "uzasadnienie": "TAK. Art. 8d ust. 9 i 12 nakładają na prowadzącego portowe urządzenia obowiązek sporządzenia i udostępnienia w terminie 7 dni zaświadczenia, które jest wyłączną ustawową podstawą ustalenia masy zebranych narzędzi połowowych (art. 8d ust. 9, art. 12 ust. 2 pkt 3). Rozdział 7 ustawy przewiduje sankcję karną za analogiczne dokumenty z art. 11 (art. 37a — kara grzywny), ale nie zawiera żadnej sankcji za niewystawienie, zwłokę ani nierzetelność zaświadczenia z art. 8d; katalog kar administracyjnych art. 40a (pkt 12–13 dotyczą tylko art. 8d ust. 1 i 5) również go nie obejmuje. Częściową reakcję daje art. 64 ust. 1 pkt 4 ustawy o odpadach (wykreślenie z rejestru przy rażących nieprawidłowościach), ale pojedyncze zaniechanie trudno zakwalifikować jako rażące, a środek ten nie wymusza wydania dokumentu w terminie rozliczenia opłaty produktowej (art. 16 ust. 2). Producent może zostać obciążony opłatą produktową przez cudze zaniechanie bez realnej ochrony publicznoprawnej.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Masę zebranych narzędzi połowowych stanowiących odpady zawierających tworzywa sztuczne ustala się na podstawie zaświadczenia, do którego sporządzenia jest obowiązany przedsiębiorca prowadzący portowe urządzenia do odbioru odpadów lub przedsiębiorca prowadzący inne równoważne systemy zbierania.",
+     "akt": "DU/2001/639",
+     "jednostka": "art. 8d ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto, wbrew przepisom art. 11, prowadząc odzysk lub recykling nie udostępnia dokumentu potwierdzającego recykling lub dokumentu potwierdzającego inne niż recykling procesy odzysku: 1) przedsiębiorcy lub organizacji odzysku albo nie udostępnia im dokumentu w terminie lub udostępnia im dokument zawierający informacje nierzetelne, lub 2) marszałkowi województwa albo nie udostępnia mu dokumentu w terminie, podlega karze grzywny.",
+     "akt": "DU/2001/639",
+     "jednostka": "art. 37a",
+     "zgodny": true
+    },
+    {
+     "tekst": "stwierdzenia rażących nieprawidłowości w wykonywaniu obowiązków określonych w przepisach ustawy z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektorymi odpadami oraz o opłacie produktowej",
+     "akt": "DU/2013/21",
+     "jednostka": "art. 64 ust. 1 pkt 4",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Prowadzący portowe urządzenia nie ponosi konsekwencji za niewystawienie zaświadczenia o zebranych narzędziach połowowych",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK. Poziom zbierania rozlicza się indywidualnie dla każdego wprowadzającego (art. 8d ust. 3–4) na podstawie zaświadczenia wystawianego na jego wniosek (art. 8d ust. 9), ale treść zaświadczenia określona w art. 8d ust. 13 pkt 3 to ogólna „masa zebranych w danym roku kalendarzowym narzędzi połowowych” — bez powiązania z finansowaniem z art. 8d ust. 1–2 i bez zakazu wykazania tej samej masy w wielu zaświadczeniach. W przeciwieństwie do art. 11, gdzie dokumenty wiąże z konkretnym wnioskodawcą karta przekazania odpadów (art. 11 ust. 4 i ust. 6a pkt 3). Art. 79 ust. 5 pkt 4 ustawy o odpadach przewiduje jedynie gromadzenie zaświadczeń w BDO, nie ustanawiając reguły alokacji. Brak sankcji za nierzetelność zaświadczenia (por. Z2) dodatkowo osłabia wykładnię opartą na celu przepisu. Wykonalność luki zależy od praktyki BDO, ale sama norma ustawowa jej nie zamyka.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3) informacje o masie zebranych w danym roku kalendarzowym narzędzi połowowych stanowiących odpady zawierających tworzywa sztuczne, zgodnie z formatem zgłaszania danych określonym w decyzji wykonawczej Komisji (UE) 2021/958",
+     "akt": "DU/2001/639",
+     "jednostka": "art. 8d ust. 13 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) informacje o masie odpadów przyjętych do odzysku lub recyklingu z podziałem na poszczególne ich rodzaje, o numerze karty przekazania odpadów potwierdzającej ich przyjęcie, a także o sposobie ich odzysku lub recyklingu.",
+     "akt": "DU/2001/639",
+     "jednostka": "art. 11 ust. 6a pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) dokumentach, o których mowa w art. 11 ust. 2 ustawy z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektorymi odpadami oraz o opłacie produktowej, oraz zaświadczeniach, o których mowa w art. 8d ust. 9 tej ustawy;",
+     "akt": "DU/2013/21",
+     "jednostka": "art. 79 ust. 5 pkt 4",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Brak reguły przypisania zebranej masy narzędzi połowowych konkretnemu wprowadzającemu pozwala wykazać tę samą masę kilka razy",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.2,
+ "koszt_usd": null,
+ "proby": 1
+}

@@ -1,0 +1,157 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/747",
+ "tytul": "Ustawa z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków.",
+ "raport": "analizy/DU_2001_747.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_747.md": "a72c8d52d9891ebf14a5104caa0c852fac96e03228ab31831c114bcdfcc28c3a",
+  "dane/ustawy/2001/2001-0747-o-zbiorowym-zaopatrzeniu-w-wode-i-zbiorowym-odprowadzaniu-sciekow.md": "db8dbbf3ab7c8b2d06cbd4cce8d5d8519fa70c0942d94a27b89fb80556beece8",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_747.json": "50a1c1b9086285e1e59426b9d7c7d71dcbba5f9f92980670c3984c9102ecf101"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: znalezisko zasadne. Art. 4i ust. 6 uzależnia wydłużony okres przechowywania oceny ryzyka od „przypadku, o którym mowa w ust. 6”, czyli od samego siebie — ustęp 6 żadnego przypadku nie opisuje. Z kontekstu wynika, że chodzi o sytuację z ust. 2 (przegląd bez aktualizacji), ale przepis sankcjonowany (art. 29 ust. 3c pkt 3, kara 100–10 000 zł) nie może opierać przesłanek odpowiedzialności wyłącznie na korekcie wykładni. Żaden inny przepis ustawy ani KPA (przechowywanie to czynność faktyczna, nie postępowanie administracyjne) tego nie naprawia. Poprawka doprecyzowująca odesłanie usuwa realną niepewność przy nakładaniu kar.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Właściciel lub zarządca obiektu priorytetowego, o którym mowa w art. 4j ust. 1, przechowuje ocenę ryzyka, o której mowa w ust. 1, i jej aktualizację, o której mowa w ust. 2, przez co najmniej 12 lat od dnia ich dokonania, a w przypadku, o którym mowa w ust. 6, przez okres dłuższy – do dnia dokonania aktualizacji oceny ryzyka.",
+     "akt": "DU/2001/747",
+     "jednostka": "art. 4i ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) ust. 6 – nie przechowuje oceny ryzyka, o której mowa w pkt 1, lub jej aktualizacji.",
+     "akt": "DU/2001/747",
+     "jednostka": "art. 29 ust. 3c pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "6) ust. 3c i 3d – wynosi od 100 zł do 10 000 zł.",
+     "akt": "DU/2001/747",
+     "jednostka": "art. 29 ust. 6 pkt 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek przechowywania oceny ryzyka objęty karą zawiera odesłanie do samego siebie",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: znalezisko zasadne. Art. 4g ust. 14 pkt 2 pozwala nałożyć dodatkowy monitoring substancji „dla których nie ustalono wartości parametrycznej w przepisach wydanych na podstawie art. 13”, a jednocześnie wymaga, by „minister właściwy do spraw zdrowia określił” dla nich wartości parametryczne. Zgodnie z art. 2 pkt 16a wartości określane przez ministra występują wyłącznie w przepisach wydanych na podstawie art. 13, więc obie przesłanki wykluczają się wewnętrznie (a zdanie kończy się wiszącym „lub”). Skutek: organ nie może zgodnie z tekstem nałożyć monitoringu substancji nienormowanych, choć to cel przepisu, a dostawca może kwestionować obowiązek w odwołaniu. Żaden inny przepis ustawy nie zamyka sprzeczności.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) gdy niezbędne jest przeprowadzenie dodatkowego monitorowania na zasadzie jednostkowych przypadków w odniesieniu do substancji i mikroorganizmów, dla których nie ustalono wartości parametrycznej w przepisach wydanych na podstawie art. 13, jeżeli istnieje powód do podejrzeń, że mogą one być obecne w ilościach lub liczbie stwarzających potencjalne niebezpieczeństwo dla zdrowia ludzi, dla których minister właściwy do spraw zdrowia określił wartości parametryczne lub",
+     "akt": "DU/2001/747",
+     "jednostka": "art. 4g ust. 14 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "16a) wartość parametryczna – wartość parametru jakości wody przeznaczonej do spożycia przez ludzi, z wyłączeniem wartości parametrycznej substancji promieniotwórczej, określona w przepisach wydanych na podstawie art. 13 lub ustalona na podstawie oceny ryzyka w systemie zaopatrzenia w wodę;",
+     "akt": "DU/2001/747",
+     "jednostka": "art. 2 pkt 16a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Uprawnienie do nałożenia dodatkowego monitoringu substancji nienormowanych zależy od warunku sprzecznego wewnętrznie",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: znalezisko zasadne. Dla tego samego obiektu priorytetowego art. 4n ust. 2 kieruje ocenę ryzyka do wojskowego inspektora sanitarnego, gdy właściciel jest podmiotem z art. 22a ust. 1 ustawy o PIS lub nieruchomość ma wojskowe przeznaczenie, podczas gdy art. 4k ust. 6 kieruje sprawozdania z badań do WIS tylko gdy „dostawcami wody” są podmioty wojskowe albo chodzi o miejsce zakwaterowania jednostki. Szpital wojskowy zasilany przez cywilne przedsiębiorstwo wodociągowe miałby więc dzielony nadzór: ocena ryzyka do WIS, sprawozdania do cywilnego PIS — co rodzi spory o właściwość przy karze z art. 29 ust. 3d pkt 2. Art. 4k ust. 3 pomija przy tym WIS całkowicie. Art. 22a ust. 1 ustawy o PIS wiąże właściwość WIS z jednostką, nie z dostawcą wody, i nie usuwa rozbieżności; KPA nie ma tu zastosowania.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku gdy dostawcami wody są jednostka, podmiot, urząd, służba lub inny podmiot określony w art. 22a ust. 1 ustawy z dnia 14 marca 1985 r. o Państwowej Inspekcji Sanitarnej lub gdy dotyczy to miejsca zakwaterowania jednostki wojskowej, właściciel lub zarządca budynku monitorujący parametry istotne dla oceny ryzyka w wewnętrznym systemie wodociągowym przekazują wojskowemu inspektorowi sanitarnemu właściwego terytorialnie wojskowego ośrodka medycyny prewencyjnej sprawozdania z badań, o których mowa w art. 4j ust. 2, w terminach określonych w przepisach wydanych na podstawie art. 13.",
+     "akt": "DU/2001/747",
+     "jednostka": "art. 4k ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściciel lub zarządca obiektów, o których mowa w ust. 1, będący podmiotem, o którym mowa w art. 22a ust. 1 ustawy z dnia 14 marca 1985 r. o Państwowej Inspekcji Sanitarnej, albo którego nieruchomość jest użytkowana lub zajęta na potrzeby Sił Zbrojnych Rzeczypospolitej Polskiej lub wojsk obcych przebywających na terytorium Rzeczypospolitej Polskiej lub przemieszczających się przez to terytorium, przekazuje wojskowemu inspektorowi sanitarnemu właściwego terytorialnie wojskowego ośrodka medycyny prewencyjnej",
+     "akt": "DU/2001/747",
+     "jednostka": "art. 4n ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W jednostkach organizacyjnych podległych Ministrowi Obrony Narodowej lub przez niego nadzorowanych oraz w podmiotach, w tym spółkach, utworzonych przez te jednostki, urzędzie obsługującym Ministra Obrony Narodowej, podmiotach leczniczych utworzonych i nadzorowanych przez Ministra Obrony Narodowej, Służbie Kontrwywiadu Wojskowego, Służbie Wywiadu Wojskowego i rejonach zakwaterowania przejściowego jednostek wojskowych oraz w stosunku do wojsk obcych przebywających na terytorium Rzeczypospolitej Polskiej lub przemieszczających się przez to terytorium zadania Państwowej Inspekcji Sanitarnej wykonuje Wojskowa Inspekcja Sanitarna finansowana z budżetu państwa.",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 22a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Właściwość wojskowego inspektora sanitarnego dla budynków zależy od statusu dostawcy wody, a nie właściciela budynku",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: znalezisko zasadne, ale drobne. Art. 4p ust. 1 pkt 18 nakazuje dostawcy prowadzić działania naprawcze zgodnie z „informacją, o której mowa w art. 13e ust. 8 pkt 1”, lecz ten przepis to czynność Głównego Inspektora Sanitarnego Wojska Polskiego wobec Komisji Europejskiej w trybie wojskowym, a nie informacja o działaniach naprawczych; tę zawiera art. 13e ust. 3 pkt 4. Odesłanie prowadzi więc do przepisu o innej treści i obejmuje tylko tryb wojskowy. Skutek praktyczny jest jednak niewielki: art. 13e ust. 10 stosuje do drugiej zgody art. 13c ust. 6 (harmonogram w decyzji), a sankcja z art. 29 ust. 3b pkt 9 dotyczy właśnie harmonogramu. Wada redakcyjna do poprawy przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "18) prowadzi działania naprawcze zgodnie z harmonogramem, o którym mowa w art. 13c ust. 6 pkt 8, oraz informacją, o której mowa w art. 13e ust. 8 pkt 1.",
+     "akt": "DU/2001/747",
+     "jednostka": "art. 4p ust. 1 pkt 18",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) przekazuje Komisji Europejskiej informacje o zamiarze udzielenia drugiej zgody na odstępstwo wraz z danymi i informacjami zawartymi we wniosku o udzielenie drugiej zgody na odstępstwo;",
+     "akt": "DU/2001/747",
+     "jednostka": "art. 13e ust. 8 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) informację o planowanych działaniach naprawczych do podjęcia w okresie, o którym mowa w pkt 1, zatwierdzoną przez właściwego wójta (burmistrza, prezydenta miasta) oraz właściwego wojewodę.",
+     "akt": "DU/2001/747",
+     "jednostka": "art. 13e ust. 3 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek prowadzenia działań naprawczych odsyła do przepisu o przekazaniu informacji Komisji Europejskiej",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.5,
+ "koszt_usd": null,
+ "proby": 1
+}

@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2003/535",
+ "tytul": "Ustawa z dnia 28 lutego 2003 r. Prawo upadłościowe",
+ "raport": "analizy/DU_2003_535.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2003_535.md": "607247809e6ae2fef249581a27109ece62d5bf313286d00b1f3fb95040782f30",
+  "dane/ustawy/2003/2003-0535-prawo-upadlosciowe.md": "504d3b79cc947d74938d5bb2f0bcd84f3203ea2754edc69fcc7de622961c8eb3",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2003_535.json": "4638518ea5d91640e790e89c2e62605f3cce78e552cf538be54e0f90838a0910"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna głównie co do okresu po pięciu latach, gdy wniosek czeka na rozpoznanie. Art. 491[16] ust. 2b i art. 369 ust. 2a pozwalają wtedy uchylić warunkowe umorzenie, ale zakaz wszczynania egzekucji (ust. 2f, odpowiednio 2e) działa tylko przez pięć lat. Ustawa nie mówi, czy dług w tym czasie istnieje i czy wolno go egzekwować. Upadły ryzykuje egzekucję długu, który może okazać się umorzony. Skutek wniosku oddalonego da się ustalić wykładnią: ust. 2i odsyła do wniosku z ust. 2a, czyli takiego, „na skutek którego” sąd uchyli postanowienie. Literalne „nie złoży wniosku” zostawia jednak pole do sporu o wydanie postanowienia stwierdzającego i o datę umorzenia. Odesłanie z art. 491[16] ust. 3 nie rozstrzyga sprawy jasno, a w art. 369 takiego odesłania nie ma.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "ustalić plan spłaty wierzycieli również po upływie pięciu lat od dnia uprawomocnienia się postanowienia o warunkowym umorzeniu zobowiązań upadłego bez ustalenia planu spłaty wierzycieli",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 491[16] ust. 2b",
+     "zgodny": true
+    },
+    {
+     "tekst": "W okresie, o którym mowa w ust. 2c, przepis art. 491[15] ust. 6 stosuje się odpowiednio.",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 491[16] ust. 2f",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli upadły ani żaden z wierzycieli nie złoży wniosku, o którym mowa w ust. 2a, zobowiązania upadłego ulegają umorzeniu z upływem pięciu lat",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 491[16] ust. 2i",
+     "zgodny": true
+    },
+    {
+     "tekst": "W okresie, o którym mowa w ust. 2b, przepis art. 370c ust. 1 stosuje się odpowiednio.",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 369 ust. 2e",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak rozstrzygnięcia skutku wniosku, który nie doprowadził do uchylenia warunkowego umorzenia zobowiązań",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna w głównej części. Art. 491[21] ust. 1 umarza długi sprzed ogłoszenia upadłości, a ust. 3 trwale zakazuje egzekucji długów sprzed ustalenia planu. Wierzyciel z okresu pośredniego ma więc dług nieumorzony, ale niewykonalny. Kłóci się to z art. 231 ust. 2, stosowanym przez art. 491[2] ust. 1: niezaspokojone zobowiązania masy ponosi po postępowaniu upadły. Ochrona konsumenta może być zamierzona, ale tekst nie wyjaśnia, czemu długu nie umorzono. Stratę zmniejsza art. 491[15] ust. 2: inne zobowiązania masy uwzględnia się w planie w pełnej wysokości, chyba że możliwości upadłego na to nie pozwalają. Scenariusz z czynszem pomija tę zasadę. Zarzut co do art. 491[16] ust. 3 jest słaby: odpowiednie stosowanie pozwala dostosować datę graniczną do umorzenia bez planu.",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 231 ust. 2, który obciąża upadłego niezaspokojonymi zobowiązaniami masy i najmocniej pokazuje sprzeczność, oraz nie zauważyła, że odpowiednie stosowanie osłabia zarzut co do art. 491[16] ust. 3.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "umorzeniu zobowiązań upadłego powstałych przed dniem ogłoszenia upadłości i niewykonanych w wyniku wykonania planu spłaty wierzycieli",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 491[21] ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "niedopuszczalne jest wszczęcie postępowania egzekucyjnego dotyczącego wierzytelności powstałej przed dniem ustalenia planu spłaty wierzycieli",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 491[21] ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Niezaspokojone z masy upadłości zobowiązania, o których mowa w art. 230, po zakończeniu postępowania upadłościowego ponosi upadły.",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 231 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "inne zobowiązania masy upadłości niezaspokojone w toku postępowania uwzględnia się w planie spłaty wierzycieli w pełnej wysokości",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 491[15] ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz egzekucji po wykonaniu planu spłaty obejmuje także wierzytelności, które nie zostały umorzone",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka istnieje, ale jest drobna. Art. 168 ust. 5 nie wskazuje, od kiedy biegnie 30 dni. Wykładnia daje jednak jeden rozsądny wynik: od złożenia sprawozdania. Od tego dnia liczy się dwumiesięczny termin sędziego-komisarza z ust. 5b, w którym mieści się rozpoznanie zarzutów. Bliźniaczy art. 32 ust. 3 Prawa restrukturyzacyjnego, z tą samą sankcją, mówi wprost o dniu złożenia sprawozdania. Liczenie od zapoznania się z aktami dawałoby każdemu wierzycielowi inny termin. Uczestnicy mają dostęp do akt w systemie (art. 219 ust. 1b), a sędzia-komisarz może zakwestionować wydatek także z urzędu. Przy okazji innej nowelizacji warto dopisać „od dnia złożenia sprawozdania”, zgodnie z wariantem alternatywnym z propozycji.",
+   "uwaga_do_kontroli": "Kontrola słusznie stwierdziła brak w tekście, ale pominęła bliźniaczy art. 32 ust. 3 Prawa restrukturyzacyjnego, który potwierdza liczenie terminu od złożenia sprawozdania, i przez to zawyżyła istotność.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W terminie 30 dni upadły i wierzyciele mogą wnosić zarzuty dotyczące wydatków poniesionych przez syndyka lub zastępcę syndyka",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 168 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sędzia-komisarz w wyniku rozpoznania zarzutów lub z urzędu w terminie dwóch miesięcy od dnia złożenia sprawozdania odmawia uznania w całości lub części określonego wydatku",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 168 ust. 5b",
+     "zgodny": true
+    },
+    {
+     "tekst": "W terminie trzydziestu dni od dnia złożenia sprawozdania dłużnik i wierzyciele mogą wnosić zarzuty dotyczące wydatków poniesionych przez zarządcę",
+     "akt": "DU/2015/978",
+     "jednostka": "art. 32 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na zarzuty do sprawozdań syndyka nie ma określonego początku biegu",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.807,
+ "proby": 1
+}

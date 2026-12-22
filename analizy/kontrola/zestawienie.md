@@ -2,33 +2,33 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 206. Ocenione problemy: 928.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 925.
+- Ustawy z wynikiem: 216. Ocenione problemy: 963.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 956.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 542 | 58% |
-| drobna | 352 | 38% |
-| sprawdzić poza korpusem | 11 | 1% |
-| odrzucić | 23 | 2% |
+| rozpatrzyć | 565 | 59% |
+| drobna | 362 | 38% |
+| sprawdzić poza korpusem | 12 | 1% |
+| odrzucić | 24 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 178 | 821 | 468 (57%) | 329 (40%) | 7 (1%) | 17 (2%) |
+| Claude Opus 5.6 | 184 | 842 | 479 (57%) | 337 (40%) | 8 (1%) | 18 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 11 | 39 | 31 (79%) | 8 (21%) | 0 (0%) | 0 (0%) |
+| Mistral Large 4 | 15 | 53 | 43 (81%) | 10 (19%) | 0 (0%) | 0 (0%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 542 |
-| mala waga | 275 |
-| rozwiazuje wykladnia | 83 |
-| zalezy od innego aktu | 11 |
-| pokryte innym przepisem | 7 |
+| realny skutek | 565 |
+| mala waga | 282 |
+| rozwiazuje wykladnia | 86 |
+| zalezy od innego aktu | 12 |
+| pokryte innym przepisem | 8 |
 | bledne odczytanie | 4 |
 | celowy wybor ustawodawcy | 3 |
 | przepis wygasly | 2 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 468 |
-| trafna | 307 |
-| nietrafna | 153 |
+| powierzchowna | 480 |
+| trafna | 325 |
+| nietrafna | 158 |
 
-## Problemy do rozpatrzenia (542)
+## Problemy do rozpatrzenia (565)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -328,6 +328,12 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2005/1485](DU_2005_1485.md) Z4 | Przedsiębiorca, którego substancję wpisano do wykazu nowych substancji psychoaktywnych, ma termin na złożenie wniosku, ale ustawa nie określa statusu jego działalności do czasu wydania zezwolenia |
 | średnia | [DU/2005/1399](DU_2005_1399.md) Z2 | Niezłożenie okresowego operatu uzdrowiskowego nie wywołuje żadnego skutku |
 | średnia | [DU/2005/1399](DU_2005_1399.md) Z4 | Przepis chroniący prawa nabyte odsyła do nieistniejącej jednostki „art. 38 ust. 1 pkt 1 lit. b” |
+| średnia | [DU/2005/1249](DU_2005_1249.md) Z1 | Opłata za niespełnienie obowiązku ubezpieczenia upraw nie ma określonej podstawy wymiaru ani okresu rozliczeniowego |
+| średnia | [DU/2005/1249](DU_2005_1249.md) Z3 | Zwolnienie z opłaty w art. 10c ust. 8 łączy niespójne przesłanki, a przy jednym zakładzie z umową w sprawie dopłat warunek „co najmniej dwóch zakładów” jest niewykonalny |
+| średnia | [DU/2004/1205](DU_2004_1205.md) Z2 | Połączenie funduszy, w którym fundusz przejmujący nie prowadzi IKE/IKZE: powiadomienie zapowiada termin i skutki, których ustawa dla tego przypadku nie określa |
+| średnia | [DU/2004/881](DU_2004_881.md) Z1 | Najsurowsze kary pieniężne (art. 36a i 36b) nie mają terminu na wszczęcie postępowania |
+| średnia | [DU/2004/881](DU_2004_881.md) Z2 | Przy próbkach pobranych na budowie nie wiadomo, kto przechowuje próbkę kontrolną i kto płaci za badania |
+| średnia | [DU/2004/881](DU_2004_881.md) Z3 | Uchylenie krajowej oceny technicznej nie ma trybu, formy ani podmiotu zastępczego, gdy jednostka utraci upoważnienie |
 | średnia | [DU/2004/880](DU_2004_880.md) Z1 | Park narodowy może zostać bez organu: zastępstwo dyrektora działa tylko po odwołaniu i najwyżej przez 6 miesięcy |
 | średnia | [DU/2004/880](DU_2004_880.md) Z2 | Brak skutku nieprzeprowadzenia oględzin w procedurze zgłoszenia usunięcia drzewa |
 | średnia | [DU/2004/880](DU_2004_880.md) Z3 | Nieoznaczony mechanizm waloryzacji maksymalnej opłaty za wstęp do parku narodowego i rezerwatu |
@@ -344,6 +350,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2003/1568](DU_2003_1568.md) Z4 | Organ odwoławczy dla nowego pozwolenia dyrektora urzędu morskiego na poszukiwania (art. 36 ust. 1b) nie jest wskazany w art. 93 ust. 2 |
 | średnia | [DU/2003/1300](DU_2003_1300.md) Z1 | Obowiązkowe cofnięcie licencji przymusowej także wtedy, gdy licencjobiorca nie dostał materiału siewnego od hodowcy |
 | średnia | [DU/2003/1300](DU_2003_1300.md) Z3 | Brak trybu unieważnienia prawa przyznanego wbrew art. 4 albo osobie nieuprawnionej, adekwatnego do 25–30 lat ochrony |
+| średnia | [DU/2003/1176](DU_2003_1176.md) Z2 | Obowiązek opuszczenia ośrodka odsyła do nieistniejącej decyzji „o pozbawieniu pomocy socjalnej” |
+| średnia | [DU/2003/1176](DU_2003_1176.md) Z3 | Po upływie kadencji Rada do Spraw Uchodźców może zostać bez członków i bez możliwości orzekania |
 | średnia | [DU/2003/1143](DU_2003_1143.md) Z1 | Niepomyślny okres próbny nie ma skutku prawnego, formy rozstrzygnięcia ani środka zaskarżenia |
 | średnia | [DU/2003/1143](DU_2003_1143.md) Z2 | Status Centrum może wygasnąć w toku postępowania o jego przedłużenie |
 | średnia | [DU/2003/1143](DU_2003_1143.md) Z4 | Wzór dotacji gminnej obejmuje dotacje wszystkich jednostek samorządu, ale odsyła tylko do uchwały rady gminy |
@@ -354,11 +362,14 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2003/592](DU_2003_592.md) Z1 | Wzajemnie wykluczające się przesłanki domniemania braku możliwości sprzedaży rolnikowi |
 | średnia | [DU/2003/592](DU_2003_592.md) Z2 | Odmowa zgody z powodu spóźnionego wniosku (ust. 4h) uruchamia obowiązek wykupu przez Krajowy Ośrodek |
 | średnia | [DU/2003/592](DU_2003_592.md) Z3 | Nieważność czynności uzależniona od braku powiadomienia, które z założenia następuje po czynności |
+| średnia | [DU/2003/535](DU_2003_535.md) Z1 | Brak rozstrzygnięcia skutku wniosku, który nie doprowadził do uchylenia warunkowego umorzenia zobowiązań |
+| średnia | [DU/2003/535](DU_2003_535.md) Z2 | Zakaz egzekucji po wykonaniu planu spłaty obejmuje także wierzytelności, które nie zostały umorzone |
 | średnia | [DU/2002/1673](DU_2002_1673.md) Z1 | Współpracujący z przedsiębiorcą na „uldze na start” płacą składkę wypadkową, ale ustawa nie zna ich wypadku przy pracy |
 | średnia | [DU/2002/1301](DU_2002_1301.md) Z1 | Brak organu właściwego wobec przedsiębiorców niebędących spółkami ani przedsiębiorstwami państwowymi i martwe odesłanie do uchylonego pkt 4 |
 | średnia | [DU/2002/1301](DU_2002_1301.md) Z2 | Przepis karny nie obejmuje reglamentacji towarów konsumpcyjnych innych niż żywność |
 | średnia | [DU/2002/1301](DU_2002_1301.md) Z3 | Ustawa nie określa chwili ani skutków ustania stanu wojennego po uchyleniu rozporządzenia przez Sejm |
 | średnia | [DU/2002/1178](DU_2002_1178.md) Z2 | Brak dnia, od którego biegnie 3-letnia karencja dla przedsiębiorcy prowadzącego kantor bez wpisu |
+| średnia | [DU/2002/985](DU_2002_985.md) Z1 | Skarga na odosobnienie może trafić do sądu dopiero po 30 dniach, więc 7-dniowy termin rozprawy nie przyspiesza kontroli |
 | średnia | [DU/2002/558](DU_2002_558.md) Z2 | Brak organu odwoławczego od decyzji pełnomocników wójta i starosty |
 | średnia | [DU/2002/556](DU_2002_556.md) Z1 | Polscy członkowie zespołów i rad działających według prawa innego państwa nie są wyraźnie objęci ochroną z art. 37 |
 | średnia | [DU/2002/556](DU_2002_556.md) Z2 | Ustawa nie określa początku kadencji rady, jej działania po upływie kadencji ani trybu wyłonienia rady następnej kadencji |
@@ -382,11 +393,20 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2001/1070](DU_2001_1070.md) Z5 | Wygaśnięcie stosunku służbowego asesora z powodu trwałej niezdolności: ustawa nie wskazuje organu, trybu ani środka zaskarżenia |
 | średnia | [DU/2001/761](DU_2001_761.md) Z1 | Przepis karny penalizuje obrót materiałem z rejestrów UE, który art. 28 wprost dopuszcza |
 | średnia | [DU/2001/761](DU_2001_761.md) Z2 | Materiał przywieziony z państw trzecich na podstawie pozwolenia nie może być przedmiotem obrotu, a art. 36 odsyła do nieistniejącego „dokumentu” z art. 44 ust. 2 |
+| średnia | [DU/2001/747](DU_2001_747.md) Z1 | Obowiązek przechowywania oceny ryzyka objęty karą zawiera odesłanie do samego siebie |
+| średnia | [DU/2001/747](DU_2001_747.md) Z2 | Uprawnienie do nałożenia dodatkowego monitoringu substancji nienormowanych zależy od warunku sprzecznego wewnętrznie |
+| średnia | [DU/2001/747](DU_2001_747.md) Z3 | Właściwość wojskowego inspektora sanitarnego dla budynków zależy od statusu dostawcy wody, a nie właściciela budynku |
+| średnia | [DU/2001/639](DU_2001_639.md) Z1 | Definicja „przedsiębiorcy” nie obejmuje adresatów opłaty za kubki i pojemniki ani innych podmiotów, do których ustawa stosuje to słowo |
+| średnia | [DU/2001/639](DU_2001_639.md) Z2 | Prowadzący portowe urządzenia nie ponosi konsekwencji za niewystawienie zaświadczenia o zebranych narzędziach połowowych |
+| średnia | [DU/2001/639](DU_2001_639.md) Z3 | Brak reguły przypisania zebranej masy narzędzi połowowych konkretnemu wprowadzającemu pozwala wykazać tę samą masę kilka razy |
 | średnia | [DU/2001/627](DU_2001_627.md) Z2 | Rekomendacje metropolitalnego planu adaptacji nie wiążą gmin w planowaniu przestrzennym |
 | średnia | [DU/2001/86](DU_2001_86.md) Z1 | Warunek niekaralności pomija podstawowe przestępstwo znęcania się nad zwierzęciem |
 | średnia | [DU/2001/86](DU_2001_86.md) Z2 | Art. 19 przewiduje odwołanie od decyzji o zakazie działalności, której nic nie przewiduje; organizatora nie da się wykreślić z rejestru |
 | średnia | [DU/2001/86](DU_2001_86.md) Z4 | Opłata 2% od zakładów wzajemnych bez mechanizmu ustalenia podstawy i wysokości |
 | średnia | [DU/2001/86](DU_2001_86.md) Z6 | Kara zawieszenia pozwolenia na kierowanie stajnią bez górnej granicy i bez przeszkody do uzyskania nowego pozwolenia |
+| średnia | [DU/2001/44](DU_2001_44.md) Z1 | Odesłanie do nieistniejącej „lit. a” w art. 35 ust. 2 pkt 3 podważa podstawę opłaty za szkolenie i zakres delegacji |
+| średnia | [DU/2001/44](DU_2001_44.md) Z2 | Obowiązek rzeczoznawcy liczony od daty kontroli, której rzeczoznawca nie zna, a za niewykonanie grozi grzywna |
+| średnia | [DU/2001/44](DU_2001_44.md) Z3 | Ustawa nie przewiduje częściowej utraty uprawnień rzeczoznawcy, choć zakłada ją rejestr |
 | średnia | [DU/2001/43](DU_2001_43.md) Z1 | Warunek uzyskania uprawnień pilota i członkostwa w komisji inspekcyjnej odsyła do dokumentu, którego nie ma już w katalogu art. 35 ust. 2 |
 | średnia | [DU/2001/43](DU_2001_43.md) Z2 | Statek należący do polskiej spółki osobowej nie jest „statkiem polskim”, więc nie może zostać wpisany do rejestru |
 | średnia | [DU/2001/43](DU_2001_43.md) Z3 | Skutek niedotrzymania terminu na zatwierdzenie wpisów w żeglarskiej książeczce pracy dotyczy „wpisów dokonanych po terminie”, a nie wpisów spóźnionych |
@@ -396,6 +416,9 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2001/42](DU_2001_42.md) Z4 | Brak przesłanek i trybu ustania zawieszenia w prawach członka, gdy zawieszenie nie jest karą |
 | średnia | [DU/2001/27](DU_2001_27.md) Z3 | Termin zaskarżenia uchwały z art. 43 biegnie od doręczenia, którego ustawa nie przewiduje |
 | średnia | [DU/2001/27](DU_2001_27.md) Z4 | Uzupełnienie porządku obrad walnego zgromadzenia na żądanie członków nie ma trybu ogłoszenia, a art. 8[3] ust. 7 dopuszcza uchwały tylko w sprawach z porządku ogłoszonego „w terminach i w sposób określony w ustawie” |
+| średnia | [DU/2001/18](DU_2001_18.md) Z1 | Wezwanie do uzupełnienia powiadomienia nie wstrzymuje 30-dniowego terminu na sprzeciw |
+| średnia | [DU/2001/18](DU_2001_18.md) Z2 | Brak skutku niewydania w terminie opinii konsultanta, od której zależy zgoda na działalność medyczną |
+| średnia | [DU/2001/18](DU_2001_18.md) Z3 | Brak środków wobec działalności prowadzonej na podstawie przyjętego zgłoszenia, która przestała spełniać wymagania |
 | średnia | [DU/2000/1118](DU_2000_1118.md) Z1 | Wnioskodawca z art. 16 ust. 2a musi dołączyć dokumenty, których nie może uzyskać |
 | średnia | [DU/2000/1118](DU_2000_1118.md) Z3 | Obowiązek zwrotu pomocy mieszkaniowej bez organu, trybu i terminu |
 | średnia | [DU/2000/1099](DU_2000_1099.md) Z1 | Przepis karny odsyła do listy załączników zamiast do obowiązku przekazania dokumentów Komisji |

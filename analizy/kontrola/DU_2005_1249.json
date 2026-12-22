@@ -1,0 +1,122 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2005/1249",
+ "tytul": "Ustawa z dnia 7 lipca 2005 r. o ubezpieczeniach upraw rolnych i zwierząt gospodarskich",
+ "raport": "analizy/DU_2005_1249.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2005_1249.md": "7743687a90fd9fb38b62415832d431992c5d1b831c10273842325eb178411d0b",
+  "dane/ustawy/2005/2005-1249-o-ubezpieczeniach-upraw-rolnych-i-zwierzat-gospodarskich.md": "b1f87a2f37e69a4f8a3c2e82ebbea8650b0537b3554e7339691843d12eb12f65",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2005_1249.json": "be39a80639eef25ea2f8217b533f6422ee917cb61cddc6b9b1e8b966118d3822"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut braku podstawy wymiaru jest zasadny. Art. 10c ust. 7 podaje stawkę „od 1 ha”, ale nie mówi, czy liczy się całe gospodarstwo, wszystkie uprawy z art. 3 ust. 1 pkt 1, uprawy nieubezpieczone, czy tylko brakujące do progu 50 % z ust. 2. Ustawa z 2003 r. tego nie uzupełnia, bo dla budynków rolniczych przewiduje ryczałt (art. 88 ust. 2 pkt 3). Wykładnia nie daje jednego wyniku, a różnice są kilkukrotne i mogą wystąpić przy każdym wymiarze opłaty. Słabszy jest zarzut podwójnej opłaty: ust. 2 wiąże jeden 12-miesięczny okres z płatnościami za jeden rok, więc jedno naruszenie powinno dawać jedną opłatę. Waga jest średnia, nie wysoka, bo stawka jest niska, a sprawę można oddać pod sąd (art. 10 ust. 2 i art. 90 ust. 4 ustawy z 2003 r., stosowane odpowiednio).",
+   "uwaga_do_kontroli": "Trafnie potwierdza brak podstawy wymiaru, ale bez zastrzeżeń przyjmuje słabszy zarzut co do okresu i zawyża wagę mimo niskiej stawki opłaty.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "stanowi równowartość w złotych 2 euro od 1 ha, ustalaną przy zastosowaniu kursu średniego ogłaszanego przez Narodowy Bank Polski",
+     "akt": "DU/2005/1249",
+     "jednostka": "art. 10c ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "ochroną ubezpieczeniową objęte jest co najmniej 50 % powierzchni upraw, o których mowa w art. 3 ust. 1 pkt 1",
+     "akt": "DU/2005/1249",
+     "jednostka": "art. 10c ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w ubezpieczeniu budynków rolniczych – równowartość jednej czwartej minimalnego wynagrodzenia za pracę",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 88 ust. 2 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Opłata za niespełnienie obowiązku ubezpieczenia upraw nie ma określonej podstawy wymiaru ani okresu rozliczeniowego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2005/1249 art. 10c ust. 9 i 11; DU/2003/1152 art. 84 ust. 4 pkt 1; DU/1966/151 art. 5 § 1 pkt 2",
+   "uzasadnienie": "Usterka istnieje, ale ma małe znaczenie. Art. 10c ust. 9 wprost wskazuje gminę uprawnioną do opłaty, a ust. 11 każe stosować ustawę z 2003 r. tylko „odpowiednio”. Kryterium położenia gospodarstwa z art. 90 ust. 2 tej ustawy można więc dostosować do gminy zamieszkania, tym bardziej że art. 84 ust. 4 pkt 1 pozwala kontrolować także wójtowi tej gminy. W egzekucji wierzycielem może być podmiot bezpośrednio zainteresowany wykonaniem obowiązku (art. 5 § 1 pkt 2 ustawy egzekucyjnej). Rzeczywista luka dotyczy rolnika bez miejsca zamieszkania i siedziby w Polsce. To przypadek wąski, a jego skutkiem jest najwyżej niepobranie niewielkiej opłaty; rolnik nie traci żadnego prawa. Wystarczy poprawka ust. 9 i 11 przy okazji innej nowelizacji art. 10c.",
+   "uwaga_do_kontroli": "Uznaje usterkę za istotną, choć kolizję właściwości w dużej mierze usuwa odpowiednie stosowanie przepisów, a luka dotycząca rolników z zagranicy jest wąska i ma znikomy skutek finansowy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "jest wnoszona na rzecz gminy właściwej ze względu na miejsce zamieszkania albo siedzibę rolnika",
+     "akt": "DU/2005/1249",
+     "jednostka": "art. 10c ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest obowiązany wójt (burmistrz, prezydent miasta) właściwy ze względu na miejsce położenia gospodarstwa rolnego lub miejsca zamieszkania rolnika",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 84 ust. 4 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "organ lub instytucja bezpośrednio zainteresowana w wykonaniu przez zobowiązanego obowiązku",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 5 § 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Opłata przypada innej gminie niż ta, której wójt kontroluje i wzywa do zapłaty, a rolnik bez miejsca zamieszkania w Polsce nie ma „gminy właściwej”",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny co do niejasnych przesłanek zwolnienia. Art. 10c ust. 8 nie rozstrzyga, czy wystarczy pisemna odmowa jednego zakładu, czy potrzeba dwóch, ani czy droga oferta sama jest „pisemną odmową”. Od tego zależy, czy rolnik zapłaci opłatę. Spór jest przewidywalny, bo zakłady zawierają umowy z dopłatami tylko do wyczerpania limitu (art. 4 ust. 2), więc odmowy mogą się zdarzać. Ustawa z 2003 r. nie określa tych przesłanek. Słabszy jest zarzut dotyczący jednego zakładu z umową w sprawie dopłat: droga oferta to tylko przykład („w szczególności”), więc wyraźna pisemna odmowa tego zakładu może dać zwolnienie. Problem zostaje, gdy jedyny zakład złoży drogą ofertę i nie wyda odmowy. Przepis warto przeredagować razem z ust. 7.",
+   "uwaga_do_kontroli": "Trafnie wskazuje niejasność przesłanek, ale przyjmuje niewykonalność warunku przy jednym zakładzie bez uwzględnienia, że zwrot „w szczególności” pozostawia miejsce na zwolnienie po wyraźnej odmowie tego zakładu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "gdy rolnik nie zawarł umowy ubezpieczenia obowiązkowego z powodu pisemnej odmowy zawarcia takiej umowy, w szczególności z powodu zaoferowania ubezpieczenia w stawkach taryfowych ubezpieczenia wyższych niż określone w art. 5 ust. 2 co najmniej w dwóch zakładach ubezpieczeń",
+     "akt": "DU/2005/1249",
+     "jednostka": "art. 10c ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zakłady ubezpieczeń zawierają umowy ubezpieczenia z producentami rolnymi do wyczerpania w danym roku limitu dopłat",
+     "akt": "DU/2005/1249",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwolnienie z opłaty w art. 10c ust. 8 łączy niespójne przesłanki, a przy jednym zakładzie z umową w sprawie dopłat warunek „co najmniej dwóch zakładów” jest niewykonalny",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.55,
+ "proby": 1
+}

@@ -1,0 +1,181 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2004/1205",
+ "tytul": "Ustawa z dnia 20 kwietnia 2004 r. o indywidualnych kontach emerytalnych oraz indywidualnych kontach zabezpieczenia emerytalnego",
+ "raport": "analizy/DU_2004_1205.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2004_1205.md": "f596f6587af48a3f716a6ec07560fe00f3d1cf8ff069ac026099cdfb765cdb09",
+  "dane/ustawy/2004/2004-1205-o-indywidualnych-kontach-emerytalnych-oraz-indywidualnych-kontach-zabezpieczenia.md": "f4f9bc7b269579a16680265e38dad0349ab4b8ad37b3b98c19c3abd5ad16743a",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2004_1205.json": "891f42b874c7544a949bd94110333fbe8462aba5d96b0ecd3622a93f3bd5aa2c"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2004/1205, art. 37 ust. 7 i 10",
+   "uzasadnienie": "Usterka jest prawdziwa, ale skutek mały. Art. 37 ust. 3 liczy 7 dni tylko od wypowiedzenia złożonego przez oszczędzającego. Sam obowiązek przekazania 30% składek nie budzi jednak poważnych wątpliwości: ust. 7 każe pouczać o tym potrąceniu przy wypowiedzeniu „przez którąkolwiek ze stron”. Jest też granica czasowa: kwotę przekazuje się przed zwrotem (ust. 3), a zwrot powinien nastąpić przed upływem terminu wypowiedzenia (ust. 10). Scenariusz z bankiem wypowiadającym umowę jest więc w zasadzie rozwiązany. Bez wyraźnego terminu pozostają rzadsze zwroty bez wypowiedzenia (art. 14 ust. 4, art. 28 ust. 6, art. 37 ust. 2). Tam także obowiązuje kolejność: najpierw ZUS, potem zwrot. Ustawa nie wiąże z 7-dniowym terminem osobnej sankcji. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 37 ust. 10, który razem z ust. 3 i 7 wyznacza granicę czasową przy wypowiedzeniu przez instytucję, i przez to zawyżyła wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "instytucja finansowa przed dokonaniem zwrotu, w ciągu 7 dni, licząc od dnia złożenia przez oszczędzającego wypowiedzenia, przekazuje na rachunek bankowy wskazany przez Zakład Ubezpieczeń Społecznych",
+     "akt": "DU/2004/1205",
+     "jednostka": "art. 37 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku wypowiedzenia umowy o prowadzenie IKE przez którąkolwiek ze stron, jest obowiązana pouczyć oszczędzającego",
+     "akt": "DU/2004/1205",
+     "jednostka": "art. 37 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zwrot środków zgromadzonych na IKE lub IKZE powinien nastąpić przed upływem terminu wypowiedzenia umowy.",
+     "akt": "DU/2004/1205",
+     "jednostka": "art. 37 ust. 10",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin przekazania 30% składek podstawowych do ZUS biegnie tylko od wypowiedzenia złożonego przez oszczędzającego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2004/1205, art. 35 ust. 4; DU/2004/1546, art. 208e ust. 1 pkt 1",
+   "uzasadnienie": "Główny zarzut się broni. Art. 25 ust. 2 każe poinformować oszczędzającego o terminie i skutkach jego przekroczenia, ale żaden przepis ich dla połączenia funduszy nie ustanawia. Art. 14 ust. 3 liczy 45 dni od powiadomienia z art. 14 ust. 1, a ust. 4 dotyczy środków przyznanych w likwidacji, upadłości lub gwarantowanych. Art. 26 odsyła do całego art. 14, a art. 25 tylko do treści informacji. Sukcesja z art. 208e ustawy o funduszach nie mówi, co zrobić z IKE w funduszu, który IKE nie prowadzi. Oszczędzający nie wie, czy po 45 dniach straci konto i zapłaci podatek. Niezasadny jest zarzut braku terminu transferu: art. 35 ust. 4 daje 14 dni od dyspozycji. Przypadek jest rzadki, ale ustawa sama go przewiduje.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Powiadomienie, o którym mowa w ust. 1, zawiera informacje określone w art. 14 ust. 2 wyłącznie w przypadku, gdy fundusz inwestycyjny przejmujący IKE lub IKZE oszczędzającego nie prowadzi IKE lub IKZE.",
+     "akt": "DU/2004/1205",
+     "jednostka": "art. 25 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie 45 dni od dnia otrzymania powiadomienia, o którym mowa w ust. 1, jest obowiązany do zawarcia umowy o prowadzenie IKE albo IKZE z inną instytucją finansową",
+     "akt": "DU/2004/1205",
+     "jednostka": "art. 14 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "następuje zwrot środków przyznanych w postępowaniu likwidacyjnym, upadłościowym",
+     "akt": "DU/2004/1205",
+     "jednostka": "art. 14 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "wypłata transferowa powinna być dokonana w terminie niedłuższym niż 14 dni od dnia:",
+     "akt": "DU/2004/1205",
+     "jednostka": "art. 35 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "fundusz przejmujący wstępuje w prawa i obowiązki funduszu przejmowanego, z zastrzeżeniem art. 205 ust. 2;",
+     "akt": "DU/2004/1546",
+     "jednostka": "art. 208e ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Połączenie funduszy, w którym fundusz przejmujący nie prowadzi IKE/IKZE: powiadomienie zapowiada termin i skutki, których ustawa dla tego przypadku nie określa",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2004/1205, art. 22 ust. 1",
+   "uzasadnienie": "Różnica między IKE i IKZE jest prawdziwa, ale skutek ograniczony. Art. 7 ust. 2 wymaga oświadczenia o braku wcześniejszej wypłaty z IKE, a art. 7a nie ma takiego wymogu dla IKZE. Sam zakaz z art. 34a ust. 7 jest jednak jasny i działa bez oświadczenia. Nie jest też prawdą, że brakuje jakiejkolwiek kontroli: o wypłacie z IKZE instytucja zawiadamia naczelnika urzędu skarbowego (art. 22 ust. 1), a korzyść z nowych wpłat polega na odliczeniu od dochodu, które urząd może sprawdzić. Instytucja może również zapytać klienta o wcześniejszą wypłatę, tyle że bez rygoru karnego. Problem dotyczy wąskiej grupy osób po 65. roku życia, które naruszają wyraźny zakaz. Oświadczenie warto dodać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisała brak oświadczenia, ale zawyżyła wagę: nie doceniła, że urząd skarbowy dostaje informację o wypłacie i może zakwestionować późniejsze odliczenia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Oszczędzający, który dokonał wypłaty jednorazowej albo wypłaty pierwszej raty, nie może ponownie rozpocząć gromadzenia oszczędności na IKZE.",
+     "akt": "DU/2004/1205",
+     "jednostka": "art. 34a ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "w oświadczeniu potwierdza również, że nie dokonała w przeszłości wypłaty środków zgromadzonych na IKE.",
+     "akt": "DU/2004/1205",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "są obowiązani do sporządzenia i przekazania informacji o dokonaniu wypłaty jednorazowej albo o dokonaniu wypłaty pierwszej raty do naczelnika urzędu skarbowego",
+     "akt": "DU/2004/1205",
+     "jednostka": "art. 22 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wpłat na indywidualne konto zabezpieczenia emerytalnego dokonanych przez podatnika w roku podatkowym",
+     "akt": "DU/1991/350",
+     "jednostka": "art. 26 ust. 1 pkt 2b",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz ponownego oszczędzania na IKZE po wypłacie nie ma mechanizmu weryfikacji, inaczej niż analogiczny zakaz dla IKE",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2004/1546, art. 82",
+   "uzasadnienie": "Usterka jest prawdziwa, ale tylko redakcyjna. Art. 34a ust. 6 mówi o zawieszeniu „odkupywania”, a termin liczy od wznowienia „umarzania”. Bliźniaczy art. 34 ust. 3 używa w obu miejscach słowa „odkupywanie”. Wynik wykładni jest jednak jeden: według art. 82 ustawy o funduszach inwestycyjnych jednostki są umarzane z mocy prawa z chwilą odkupienia, więc wznowienie odkupywania oznacza zarazem wznowienie umarzania. Przepis mówi o wznowieniu umarzania przez fundusz, a nie o umorzeniu jednostek konkretnego uczestnika, dlatego scenariusz sporu jest mało przekonujący. Nikt realnie nie traci pieniędzy ani terminu. Słowo warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola wskazała zły przepis: umorzenie z mocy prawa z chwilą odkupienia wynika z art. 82, a nie z art. 89 ust. 2 ustawy o funduszach inwestycyjnych.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wypłata następuje w terminie do 14 dni od dnia wznowienia umarzania przez fundusz jednostek uczestnictwa.",
+     "akt": "DU/2004/1205",
+     "jednostka": "art. 34a ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "wypłata następuje w terminie 14 dni od dnia wznowienia odkupywania jednostek uczestnictwa.",
+     "akt": "DU/2004/1205",
+     "jednostka": "art. 34 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z chwilą odkupienia jednostki uczestnictwa są umarzane z mocy prawa.",
+     "akt": "DU/2004/1546",
+     "jednostka": "art. 82",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 34a ust. 6 liczy termin od „wznowienia umarzania”, choć zawieszeniu i wznowieniu podlega „odkupywanie”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.871,
+ "proby": 1
+}

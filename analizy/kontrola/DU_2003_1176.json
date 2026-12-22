@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2003/1176",
+ "tytul": "Ustawa z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej",
+ "raport": "analizy/DU_2003_1176.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2003_1176.md": "a1853cd647e50b3503a1101bfca060e49b3f1ed00df9c1089c469f3e6aee5a35",
+  "dane/ustawy/2003/2003-1176-o-udzielaniu-cudzoziemcom-ochrony-na-terytorium-rzeczypospolitej-polskiej.md": "69562fee9479a76f209cf260a705ec9b28b00a1ec654c2cdbeb4a33e794e5795",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2003_1176.json": "7eff426647a8b16893b52d3377b48f9b86bba06551dd0e281fa049eab12508f3"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2003/1176: art. 19 ust. 2 i art. 20 ust. 2 (odmowa osobie wyłączonej), art. 13 ust. 1 (członek rodziny z własną obawą)",
+   "uzasadnienie": "Luka jest, ale węższa, niż twierdzi znalezisko. Wariant (a) odpada: art. 48 ust. 1 i art. 50 ust. 1 zwalniają tylko z wymogu obawy lub ryzyka krzywdy, a art. 19 ust. 2 i art. 20 ust. 2 wprost nakazują odmowę. Dziecko z własną obawą dostanie status z art. 13 ust. 1. Spójnik „i” to drobiazg redakcyjny. Zostaje rodzina bez własnej obawy: przy bezpośrednim sprawcy dostaje ochronę z art. 49 ust. 2 lub art. 51 ust. 2, przy podżegaczu lub pomocniku nie ma takiej podstawy. To strata istotnego prawa, choć rzadka. Sens nowelizacji zależy jednak od rozporządzenia (UE) 2024/1347: jeśli reguluje już przesłanki wyłączenia i sytuację rodziny, poprawianie art. 48–51 może być bezprzedmiotowe.",
+   "uwaga_do_kontroli": "Nie zauważyła, że dziecko z własną obawą jest chronione przez art. 13 ust. 1, a luka dotyczy tylko rodziny bez własnej obawy, i pominęła wpływ rozporządzenia (UE) 2024/1347.",
+   "do_sprawdzenia": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2024/1347: data rozpoczęcia stosowania, przepisy o wyłączeniu podżegaczy i pomocników oraz o członkach rodziny, a także to, czy dopuszcza krajową ochronę pochodną z art. 48–51 ustawy.",
+   "cytaty": [
+    {
+     "tekst": "Nadania statusu uchodźcy odmawia się także cudzoziemcowi, wobec którego istnieją poważne podstawy, aby sądzić, że podżegał albo w inny sposób brał udział w popełnieniu zbrodni lub czynów, o których mowa w ust. 1 pkt 3.",
+     "akt": "DU/2003/1176",
+     "jednostka": "art. 19 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "chociażby wobec nich nie istniała uzasadniona obawa przed prześladowaniem w kraju pochodzenia.",
+     "akt": "DU/2003/1176",
+     "jednostka": "art. 48 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W decyzji o odmowie nadania wnioskodawcy statusu uchodźcy ze względu na okoliczności, o których mowa w art. 19 ust. 1 pkt 2–4, orzeka się o nadaniu statusu uchodźcy osobie, w imieniu której wnioskodawca występuje, w przypadku gdy okoliczności te wobec niej nie zachodzą.",
+     "akt": "DU/2003/1176",
+     "jednostka": "art. 49 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepisy o decyzji łącznej pomijają wyłączenie podżegaczy i pomocników (art. 19 ust. 2, art. 20 ust. 2)",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna. Art. 83 ust. 1 pkt 2 wiąże obowiązek opuszczenia ośrodka z decyzją „o pozbawieniu pomocy socjalnej”, której ustawa nie przewiduje. Decyzja z art. 72 ust. 4 zmienia tylko postać pomocy, bo świadczenie pieniężne też jest pomocą socjalną (art. 71 ust. 1 pkt 2). Gdy agresywny mieszkaniec nie wyjdzie, świadczenie wygasa (art. 72 ust. 6 pkt 3), a uprawnionemu przywraca się pomoc w ośrodku (ust. 7). Ustawa egzekucyjna wymaga obowiązku z decyzji albo z przepisu (art. 3 § 1), więc go nie tworzy. Wykładnia celowościowa jest możliwa, ale sporna, bo chodzi o przymusowe usunięcie człowieka z miejsca pobytu. Tracą inni mieszkańcy i personel. Wygaśnięcie pomocy z art. 77 ust. 3 też nie jest objęte, ale ma mniejsze znaczenie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "po doręczeniu decyzji o pozbawieniu pomocy socjalnej.",
+     "akt": "DU/2003/1176",
+     "jednostka": "art. 83 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "pomoc socjalna może być udzielona jedynie w postaci świadczenia pieniężnego.",
+     "akt": "DU/2003/1176",
+     "jednostka": "art. 72 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "cudzoziemiec mimo otrzymywania świadczenia pieniężnego nadal przebywa w ośrodku;",
+     "akt": "DU/2003/1176",
+     "jednostka": "art. 72 ust. 6 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Egzekucję administracyjną stosuje się do obowiązków określonych w art. 2, gdy wynikają one z decyzji lub postanowień właściwych organów",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 3 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek opuszczenia ośrodka odsyła do nieistniejącej decyzji „o pozbawieniu pomocy socjalnej”",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2003/1176: art. 89u ust. 2, art. 89z ust. 4, art. 39 ust. 2 pkt 4",
+   "uzasadnienie": "Zarzut broni się w części. Kadencja wszystkich członków Rady jest wspólna, a ustawa nie wyznacza terminu powołania następców ani nie przedłuża mandatu dotychczasowych członków. Przedłuża tylko obowiązki przewodniczącego (art. 89u ust. 2). Pełny paraliż nie jest pewny: sprawy przyspieszone rozpoznaje jedna osoba (art. 39 ust. 2 pkt 4), a przewodniczący może zarządzić skład jednoosobowy (art. 89z ust. 4). Sporne jest jednak, czy po kadencji sam może orzekać, i nie zastąpi on całej Rady. Przy opóźnieniu powołań odwołania stoją, a ponaglenie nie da organowi składu. Zdarzyć się to może najwyżej raz na pięć lat i zależy od zwłoki Prezesa Rady Ministrów. Ustawodawca zna proste rozwiązanie: art. 118 ust. 2 ustawy o służbie cywilnej.",
+   "uwaga_do_kontroli": "Pominęła, że w trybie przyspieszonym Rada orzeka jednoosobowo (art. 39 ust. 2 pkt 4), więc brak trzyosobowych składów nie blokuje sam przez się wszystkich odwołań.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Po upływie kadencji Rady dotychczasowy przewodniczący pełni swoje obowiązki do czasu powołania nowego przewodniczącego.",
+     "akt": "DU/2003/1176",
+     "jednostka": "art. 89u ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przewodniczący Rady może zarządzić rozpoznanie sprawy w składzie jednoosobowym.",
+     "akt": "DU/2003/1176",
+     "jednostka": "art. 89z ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "w postępowaniu odwoławczym organ orzeka w składzie jednoosobowym.",
+     "akt": "DU/2003/1176",
+     "jednostka": "art. 39 ust. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członkowie Wyższej Komisji Dyscyplinarnej pełnią swoje funkcje do czasu powołania ich następców.",
+     "akt": "DU/2008/1505",
+     "jednostka": "art. 118 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Po upływie kadencji Rada do Spraw Uchodźców może zostać bez członków i bez możliwości orzekania",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 0.807,
+ "proby": 1
+}
