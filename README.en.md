@@ -30,24 +30,59 @@ Lean, as used here, is not a formalisation of the law. It holds the structure of
 
 The second is an analysis of content. Statute by statute, Claude reads the text as a legislative drafter would and looks for places where the statute does not work as it assumes: a procedure with no end, a duty with no one responsible for it, two provisions that exclude each other, a deadline after which nothing is said to happen. Before reporting a defect it has to quote the provisions word for word, check the general rules that may already solve the problem, and try to argue the defect away. Every defect that survives comes with the proposed wording of an amendment and its justification.
 
+The findings are then checked twice:
+
+- **Cross-check (Gemini 4 Neon).** A second model judges each finding blind, using the text of the statute ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md)).
+- **Final review (Claude Opus 5.6, Mistral Large 4 and GPT-6.3 Astra).** One model per statute searches the whole corpus and decides whether the finding is valid, whether another statute already closes the gap, and whether it is worth the legislator's time. It also sees the Gemini verdict and assesses it ([S018](specs/S018-kontrola-koncowa.md)).
+
+## Results so far
+
+**Structure:** 515 references to repealed or non-existent provisions, in 204 statutes, confirmed independently by Claude and GPT ([S007](specs/S007-niezalezna-weryfikacja-S006.md)).
+
+**Content:** all 1176 statutes have been analysed. The analysis reported 2990 findings in 986 statutes, and Gemini confirmed 2876 of them (96%). The final review, completed on 2026-12-22, was much more selective:
+
+| Decision | Findings | Share | Meaning |
+| --- | ---: | ---: | --- |
+| **worth considering** | **1474** | 49% | valid, of high (50) or medium (1424) importance; in 772 statutes |
+| minor | 1381 | 46% | valid, but of low importance |
+| rejected | 76 | 3% | not a real defect, or already covered by another provision |
+| to be checked | 59 | 2% | depends on an act or ruling outside the corpus |
+
+Examples of findings rated as highly important (reports in Polish):
+
+- [Register of sex offenders](analizy/kontrola/DU_2016_862.md): for some of the juveniles entered in it, the statute sets no time limit for removing their data, so the data stay there until death.
+- [Constitutional Tribunal judges](analizy/kontrola/DU_2016_2073.md): the statute does not say what happens if a judge's oath is not received.
+- [Infectious diseases](analizy/kontrola/DU_2008_1570.md): a doctor may hold a person in hospital or isolation without consent and without a formal decision, and the statute names no court to review it.
+- [Tribunal of State](analizy/kontrola/DU_1982_84.md): after a Constitutional Tribunal ruling, the statute no longer sets the majority the Sejm needs to bring the President of the National Bank of Poland before it.
+
+Full list: [summary of the final review](analizy/kontrola/zestawienie.md) (in Polish).
+
 ## What comes next
 
 Work on the substance of the provisions proceeds in four steps, in this order:
 
-1. **Identifying phrases (in progress).** A catalogue of the recurring phrases by which statutes signal what a provision is (a duty, a definition, a sanction) and what it is made of (a condition, a deadline, a reference).
+1. **Identifying phrases (done).** A catalogue of the recurring phrases by which statutes signal what a provision is (a duty, a definition, a sanction) and what it is made of (a condition, a deadline, a reference).
 2. **Classification.** Assigning a type to every provision, based on the phrases it contains and its place in the statute.
 3. **Trees.** Building a tree of each statute in which every provision carries its type and its relations to other provisions.
 4. **Norms.** Only then, an attempt to express the norms themselves: who must or may do what, under which conditions and with what consequences.
 
 Each step depends on the previous one, so norms are the last step and not the starting point.
 
+Separately, a review of case law is planned ([S019](specs/S019-orzecznictwo-SN-NSA-TK.md)): whether the Supreme Court, the Supreme Administrative Court or the Constitutional Tribunal has already resolved the findings worth considering.
+
 ## Status of the results
 
 None of the results has been reviewed by a lawyer. They are material for further review, not ready legislative proposals. The method, the prompts and every result are public, so each finding can be checked against its sources and the whole process can be repeated.
 
+The final review has known limits:
+
+- It did not cover case law or regulations, so courts may already have settled some of the findings.
+- The models are not equally strict. On the same statutes, GPT and Mistral chose "worth considering" more often than Claude, so the list may be too long.
+- How consistent the decisions are when repeated has not been measured.
+
 ## Repository
 
-The repository contains the statute texts and their metadata in [`dane/`](dane/), the Lean project and its results in [`lean/`](lean/), one analysis report per statute in [`analizy/`](analizy/), the analysis prompt in [`prompty/`](prompty/), the scripts in [`narzedzia/`](narzedzia/), and a specification of every change in [`specs/`](specs/), with delivered changes listed in the [CHANGELOG](CHANGELOG.md). All files, code identifiers and reports are in Polish; results, examples and the current table of analyses are in the [Polish README](README.md).
+The repository contains the statute texts and their metadata in [`dane/`](dane/), the Lean project and its results in [`lean/`](lean/), one analysis report per statute in [`analizy/`](analizy/), the cross-check verdicts in [`analizy/weryfikacja/`](analizy/weryfikacja/), the final review in [`analizy/kontrola/`](analizy/kontrola/), the catalogue of phrases in [`katalog-pojec/`](katalog-pojec/), the analysis prompt in [`prompty/`](prompty/), the scripts in [`narzedzia/`](narzedzia/), and a specification of every change in [`specs/`](specs/), with delivered changes listed in the [CHANGELOG](CHANGELOG.md). All files, code identifiers and reports are in Polish; the detailed results and the table of all analyses are in the [Polish README](README.md).
 
 ## License
 
