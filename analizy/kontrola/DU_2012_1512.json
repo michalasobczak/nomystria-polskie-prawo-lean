@@ -1,0 +1,251 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2012/1512",
+ "tytul": "Ustawa z dnia 9 listopada 2012 r. o nasiennictwie",
+ "raport": "analizy/DU_2012_1512.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2012_1512.md": "efdb927c6ac74f4a3e5cc191f5b7bd84b3438a404d0d8bc724da0bdb914402a0",
+  "dane/ustawy/2012/2012-1512-o-nasiennictwie.md": "9861efb63009e8e21f02fabc8e6aff3fbb81ece44e69bce27422e0bdcbc37596",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2012_1512.json": "07c3a558d660822042775163c5a16cdb89426aa2327f3a69f0511cc62755e359"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2012/1512 art. 72a pkt 1, art. 3 ust. 1 pkt 16",
+   "uzasadnienie": "Drobna usterka redakcyjna. Odesłanie w art. 68 i 69 jest błędne: art. 72 pkt 2 dotyczy tylko materiału szkółkarskiego, a wymagania dla roślin ozdobnych i winorośli określa się na podstawie art. 72a pkt 1. Skutek jest jednak znikomy. Wymagania ma określić rozporządzenie z art. 72a pkt 1 i to ono wiąże dostawcę. Art. 3 ust. 1 pkt 16 definiuje sadzonki winorośli bez wskazania upoważnienia. Art. 121 ust. 4 mówi ogólnie o wymaganiach jakości i wytwarzania i nie odwołuje się do art. 69. Art. 67 potwierdza, które upoważnienie jest właściwe. Wykładnia daje więc jeden rozsądny wynik, a zarzut „pustego wzorca” jest mało przekonujący. Warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała błędne odesłanie, ale zawyżyła wagę, bo pominęła art. 3 ust. 1 pkt 16 i to, że art. 121 ust. 4 nie odwołuje się do art. 69.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Za sadzonki winorośli uznaje się materiał siewny spełniający wymagania w zakresie wytwarzania i jakości określone w przepisach wydanych na podstawie art. 72 pkt 2.",
+     "akt": "DU/2012/1512",
+     "jednostka": "art. 69",
+     "zgodny": true
+    },
+    {
+     "tekst": "wymagania w zakresie wytwarzania i jakości materiału rozmnożeniowego i materiału nasadzeniowego roślin warzywnych i roślin ozdobnych oraz sadzonek winorośli,",
+     "akt": "DU/2012/1512",
+     "jednostka": "art. 72a pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "sadzonki przeznaczone do rozmnożeń i nasadzeń winorośli, spełniające wymagania w zakresie wytwarzania i jakości określone dla tego materiału siewnego;",
+     "akt": "DU/2012/1512",
+     "jednostka": "art. 3 ust. 1 pkt 16",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Definicje materiału roślin ozdobnych i sadzonek winorośli odsyłają do niewłaściwego upoważnienia",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2002/1270 art. 3 § 2 pkt 4 i 8",
+   "uzasadnienie": "Do rozpatrzenia: brakuje terminu ponownej oceny polowej. Wnioskodawca ma 3 dni na wniosek i nie może zmieniać stanu plantacji (art. 49 ust. 3 i 5), a organu nie wiąże żaden termin. Art. 73 ust. 2 każe działać niezwłocznie dopiero po uzyskaniu wyników. KPA nie pomaga, bo art. 74 wyłącza go przy świadectwach i informacjach. Skarga na bezczynność (PPSA) jest możliwa, ale przed żniwami zwykle spóźniona. Zarzut jest częściowo przesadzony: z celu przepisu wynika, że zakaz kończy się z ponowną oceną, a art. 126 nie przewiduje za jego złamanie kary. Plantator może więc zebrać plon, lecz traci wtedy realną szansę na podważenie dyskwalifikacji. Czekając, ryzykuje utratę plonu. Wystarczy dodać termin dla organu.",
+   "uwaga_do_kontroli": "Kontrola pominęła skargę na bezczynność z PPSA oraz to, że zakaz z natury kończy się z ponowną oceną i nie jest zagrożony karą.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku złożenia wniosku o ponowne dokonanie oceny polowej, na plantacji nasiennej od dnia dokonania oceny polowej nie dokonuje się żadnych zmian mogących wpłynąć na stan tej plantacji.",
+     "akt": "DU/2012/1512",
+     "jednostka": "art. 49 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wydaje się niezwłocznie po uzyskaniu wyników oceny materiału siewnego, w miejscu dokonania tej oceny.",
+     "akt": "DU/2012/1512",
+     "jednostka": "art. 73 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wydawania świadectw i informacji, o których mowa w art. 73 ust. 1, i świadectw ISTA, o których mowa w art. 73 ust. 3, nie stosuje się przepisów Kodeksu postępowania administracyjnego.",
+     "akt": "DU/2012/1512",
+     "jednostka": "art. 74",
+     "zgodny": true
+    },
+    {
+     "tekst": "bezczynność lub przewlekłe prowadzenie postępowania w przypadkach określonych w pkt 1–4",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Po złożeniu wniosku o ponowną ocenę polową obowiązuje zakaz zmian na plantacji, ale nie ma terminu ponownej oceny",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Do rozpatrzenia: przepisy dają sprzeczne wskazówki co do obowiązku zagrożonego karą. Art. 87 ust. 3 pkt 1 zwalnia każdy podmiot sprzedający wyłącznie nieprofesjonalnym odbiorcom, bez granic terytorialnych. Producent też jest takim podmiotem. Pkt 2 zwalnia go jednak tylko w obrębie powiatu, a art. 126 ust. 1 pkt 12 karze sprzedaż poza powiatem bez wpisu. Zakaz wykładni czyniącej pkt 2 zbędnym przemawia za wersją zawężającą. W sprawie o opłatę 2270 zł art. 7a KPA każe jednak rozstrzygać wątpliwości co do normy na korzyść strony, co prowadzi do wyniku odwrotnego. Spór jest realny, np. przy wysyłkowej sprzedaży sadzonek przez małą szkółkę. Ustawodawca powinien wybrać zakres zwolnienia i zapisać go wprost.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "podmiotu prowadzącego sprzedaż materiału rozmnożeniowego lub materiału nasadzeniowego roślin warzywnych i ozdobnych, sadzonek winorośli oraz materiału szkółkarskiego, jeżeli ten materiał siewny jest przeznaczony wyłącznie dla nieprofesjonalnych odbiorców;",
+     "akt": "DU/2012/1512",
+     "jednostka": "art. 87 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "który wytwarza i sprzedaje ten materiał siewny na terenie tego samego powiatu, jeżeli ten materiał siewny jest przeznaczony wyłącznie dla nieprofesjonalnych odbiorców.",
+     "akt": "DU/2012/1512",
+     "jednostka": "art. 87 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie będąc wpisanym do ewidencji dostawców, sprzedaje materiał siewny przeznaczony dla nieprofesjonalnego odbiorcy poza obszarem powiatu, w którym go wytworzył,",
+     "akt": "DU/2012/1512",
+     "jednostka": "art. 126 ust. 1 pkt 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "a w sprawie pozostają wątpliwości co do treści normy prawnej, wątpliwości te są rozstrzygane na korzyść strony",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 7a § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwolnienie z obowiązku zgłoszenia w art. 87 ust. 3 pkt 1 nie zgadza się z art. 87 ust. 3 pkt 2 i z art. 126 ust. 1 pkt 12",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2012/1512 art. 6 ust. 1a, art. 25a",
+   "uzasadnienie": "Do rozpatrzenia, głównie z powodu skreślenia z rejestru. Przy wpisie wykładnia raczej wystarcza: art. 6 ust. 1a jest przepisem szczególnym i pomija wartość gospodarczą, a art. 25a nie wymienia art. 8, który ją definiuje. Odmowa z braku tej wartości byłaby więc trudna do obrony, choć art. 16 ust. 2 pkt 1 odsyła tylko do art. 6 ust. 1. Gorzej jest później. Art. 25a wprost każe stosować art. 25, którego ust. 3 pkt 2 pozwala skreślić odmianę bez zadowalającej wartości gospodarczej, oraz art. 20 ust. 2 pkt 3, który przy przedłużeniu wpisu odmian rolniczych wymaga znaczenia gospodarczego. Zachowujący może zatem stracić wpis z powodu, który przy rejestracji nie miał znaczenia. Zmiana powinna objąć także art. 20.",
+   "uwaga_do_kontroli": "Kontrola nie zauważyła, że art. 25a pomija art. 8, co osłabia zarzut przy wpisie, ani że podobny problem tworzy art. 20 ust. 2 pkt 3 przy przedłużeniu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do odmian tradycyjnych stosuje się przepisy art. 7 i art. 9–25.",
+     "akt": "DU/2012/1512",
+     "jednostka": "art. 25a",
+     "zgodny": true
+    },
+    {
+     "tekst": "spełnia warunki, o których mowa w ust. 1 pkt 2 i 3.",
+     "akt": "DU/2012/1512",
+     "jednostka": "art. 6 ust. 1a pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "odmiana nie spełnia warunków, o których mowa w art. 6 ust. 1, lub",
+     "akt": "DU/2012/1512",
+     "jednostka": "art. 16 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "odmiana przestała mieć zadowalającą wartość gospodarczą.",
+     "akt": "DU/2012/1512",
+     "jednostka": "art. 25 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest uprawiana oraz ma znaczenie gospodarcze – w przypadku roślin rolniczych.",
+     "akt": "DU/2012/1512",
+     "jednostka": "art. 20 ust. 2 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 16 ust. 2 pkt 1, stosowany do odmian tradycyjnych przez art. 25a, każe badać warunek, którego art. 6 ust. 1a nie przewiduje",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2012/1512 art. 32 ust. 6",
+   "uzasadnienie": "Drobna usterka: przepisy są sprzeczne, ale wynik jest oczywisty. Art. 32 ust. 6 wprost zakazuje pobierania opłat za czynności z art. 24 ust. 1 i 2 przy odmianach regionalnych i amatorskich. Skoro opłata nie powstaje, nie ma czego dokumentować, więc wymóg dowodu z art. 30 ust. 3 pkt 4 jest bezprzedmiotowy. Tak samo martwe są podstawy odmowy z art. 32 ust. 2 pkt 2 i ust. 3 pkt 2. Wezwanie do usunięcia takiego braku byłoby oczywistym błędem organu, który sam nie może tej opłaty pobrać. Ryzyko pozostawienia wniosku bez rozpoznania jest teoretyczne. Martwe przepisy warto usunąć przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła sprzeczność i niską wagę, ale niekonsekwentnie uznała usterkę za istotną, choć art. 32 ust. 6 jednoznacznie ją rozstrzyga.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku odmian regionalnych i odmian amatorskich nie pobiera się opłat za czynności, o których mowa w art. 24 ust. 1 i 2.",
+     "akt": "DU/2012/1512",
+     "jednostka": "art. 32 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "kopię dowodu uiszczenia opłaty za złożenie wniosku o wpis odmiany do krajowego rejestru, o której mowa w art. 24 ust. 1.",
+     "akt": "DU/2012/1512",
+     "jednostka": "art. 30 ust. 3 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "zachowujący odmianę nie uiścił opłaty za badania OWT; do opłaty za badania OWT stosuje się art. 24 ust. 1.",
+     "akt": "DU/2012/1512",
+     "jednostka": "art. 32 ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wnioskodawca przy odmianie regionalnej lub amatorskiej musi dołączyć dowód uiszczenia opłaty, której się nie pobiera",
+   "waga_s003": "niska"
+  },
+  "Z6": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2012/1512 art. 108 ust. 11",
+   "uzasadnienie": "Drobna omyłka w odesłaniu. Art. 108 ust. 13 pkt 1 mówi o zgodzie z ust. 1, czyli dla roślin rolniczych, a wniosek o przedłużenie dotyczy zgody z ust. 3. Ten sam przepis dodaje jednak „w przypadku określonym w ust. 11”, a ust. 11 pkt 2 wprost przewiduje przedłużenie dla roślin warzywnych. Inne odczytanie pozbawiłoby ten punkt znaczenia. Kompetencja dyrektora Centralnego Ośrodka nie budzi więc poważnych wątpliwości, a odmowa oparta na samym odesłaniu nie wytrzymałaby odwołania ani skargi. Poprawka jest zasadna, ale może poczekać na inną nowelizację.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przedłuża okres, na który została wydana zgoda, o której mowa w ust. 1, w przypadku określonym w ust. 11;",
+     "akt": "DU/2012/1512",
+     "jednostka": "art. 108 ust. 13 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku roślin warzywnych – maksymalnie dwukrotnie, na okresy nie dłuższe niż rok.",
+     "akt": "DU/2012/1512",
+     "jednostka": "art. 108 ust. 11 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 108 ust. 13 pkt 1 każe przedłużać zgodę „o której mowa w ust. 1”, a wniosek dotyczy zgody z ust. 3",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 1.67,
+ "proby": 1
+}

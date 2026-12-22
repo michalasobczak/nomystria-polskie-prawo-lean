@@ -1,0 +1,221 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2012/1068",
+ "tytul": "Ustawa z dnia 31 sierpnia 2012 r. o Państwowej Komisji Badania Wypadków Morskich",
+ "raport": "analizy/DU_2012_1068.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2012_1068.md": "e757bdc404818394ae97a0ec8ef2041abf5f438b8995ff56a8f3f39880f8732c",
+  "dane/ustawy/2012/2012-1068-o-panstwowej-komisji-badania-wypadkow-morskich.md": "a42fa82515393fa9e25b37f3949a9b2ade0113cebb8df0ec9ff733479a4b7090",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2012_1068.json": "362cf6982654c829b2e2b54c836f034d2e7ab5f23900d70327a86b97fba1f76a"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna, ale węższa, niż twierdzi znalezisko. Art. 44 liczy 6 miesięcy od doręczenia raportu końcowego. Gdy zalecenia są w takim raporcie, Komisja może go po prostu doręczyć adresatowi i termin ruszy, choć ustawa wprost tego nie nakazuje. Samo ogłoszenie na stronie (art. 36 ust. 3) doręczeniem nie jest. Zalecenia z art. 43 ust. 2 powstają jednak z danych zbiorczych lub ogólnych wyników badań, bez własnego raportu końcowego. Dla nich termin nie ma początku, mimo że art. 44 obejmuje zalecenia bez rozróżnienia. Kara z art. 51 ust. 1 pkt 5 zależy od upływu tego terminu, a początku terminu karnego nie można domniemywać. Skutek: odpowiedzi na te zalecenia nie da się wyegzekwować, a adresat nie wie, do kiedy ma odpowiedzieć. KPA nie wskazuje początku tego terminu.",
+   "uwaga_do_kontroli": "Kontrola nie zauważyła, że przy zaleceniach zawartych w raporcie końcowym Komisja może uruchomić termin, faktycznie doręczając raport, więc pełna luka dotyczy głównie zaleceń z art. 43 ust. 2.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "mają obowiązek powiadomić przewodniczącego Komisji w terminie do 6 miesięcy od dnia doręczenia raportu końcowego",
+     "akt": "DU/2012/1068",
+     "jednostka": "art. 44",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komisja może sporządzić zalecenia na podstawie analizy danych zbiorczych albo na podstawie ogólnych wyników przeprowadzonych badań wypadków lub incydentów morskich.",
+     "akt": "DU/2012/1068",
+     "jednostka": "art. 43 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na odpowiedź na zalecenia biegnie od zdarzenia, którego ustawa nie przewiduje",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2011/1368 art. 127 ust. 2 pkt 1 i art. 128 ust. 2 pkt 1; DU/2012/1068 art. 51 ust. 1 pkt 1, 2 i 4",
+   "uzasadnienie": "Zarzut broni się w części. Brak sankcji sam w sobie nie jest wadą, a część sytuacji jest pokryta. Kapitan bywa świadkiem z art. 51 ust. 1 pkt 1. Ustawa o bezpieczeństwie morskim karze go za niezgłoszenie zdarzenia na polskich obszarach (art. 128 ust. 2 pkt 1), a armatora z art. 88 ust. 4 za brak kontaktu ze Służbą VTS (art. 127 ust. 2 pkt 1). Nic jednak wprost nie karze armatora, zarządzającego portem ani użytkownika infrastruktury za niepowiadomienie Komisji i niezabezpieczenie dowodów (art. 47 ust. 3 i 4). Art. 51 ust. 1 pkt 4 wymaga wcześniejszego żądania Komisji, a szerokie czytanie pkt 2 byłoby sporne. Skutek: dowody, np. zapis VDR, mogą przepaść, zanim Komisja dowie się o zdarzeniu, a kara jest niepewna.",
+   "uwaga_do_kontroli": "Kontrola pominęła karę dla armatora z art. 127 ust. 2 pkt 1 ustawy o bezpieczeństwie morskim oraz to, że kapitan może odpowiadać jako świadek.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "obowiązani są niezwłocznie powiadomić o wypadku lub incydencie morskim Komisję",
+     "akt": "DU/2012/1068",
+     "jednostka": "art. 47 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie udostępnia Komisji, na jej żądanie, środków, materiałów lub informacji, o których mowa w art. 49 i art. 50",
+     "akt": "DU/2012/1068",
+     "jednostka": "art. 51 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie skontaktuje się niezwłocznie z właściwą Służbą VTS",
+     "akt": "DU/2011/1368",
+     "jednostka": "art. 127 ust. 2 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek zawiadomienia Komisji i zabezpieczenia dowodów przez armatora, kapitana i zarządzającego portem jest bez sankcji, a świadek ponosi karę",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1997/555 art. 180 § 1",
+   "uzasadnienie": "Wada jest zasadna. Art. 32 ust. 2 oddaje ujawnienie materiałów z badania jednemu sądowi, a art. 11 pkt 2 przy tej samej przesłance mówi tylko o „właściwym organie”. W sprawie karnej organ wskazuje art. 180 § 1 KPK: sąd lub prokurator. Prokurator może więc zwolnić członka Komisji z tajemnicy i uzyskać w zeznaniach to, czego sąd nie pozwolił udostępnić w dokumentach. Zażalenie na postanowienie łagodzi ryzyko, ale go nie usuwa. Można bronić poglądu, że art. 32 ust. 2 jest tu przepisem szczególnym, lecz dotyczy on udostępniania dowodów i dokumentów, nie zeznań, więc wynik jest sporny. KPC daje świadkowi tylko prawo odmowy odpowiedzi (art. 261 § 2) i nie wskazuje organu zwalniającego. Tracą osoby wysłuchane, którym ustawa obiecuje poufność.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "może być zwolniony od obowiązku zachowania tajemnicy przez właściwy organ wyłącznie gdy nadrzędny interes publiczny uzasadnia odstąpienie od zasady poufności",
+     "akt": "DU/2012/1068",
+     "jednostka": "art. 11 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściwy do rozpoznania sprawy jest Sąd Okręgowy w Gdańsku.",
+     "akt": "DU/2012/1068",
+     "jednostka": "art. 32 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "mogą odmówić zeznań co do okoliczności, na które rozciąga się ten obowiązek, chyba że sąd lub prokurator dla dobra wymiaru",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 180 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, kto zwalnia członka Komisji i eksperta z tajemnicy, przez co da się obejść ochronę z art. 32",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest zasadna. Art. 29 ust. 1 pkt 7 pozwala żądać od załogi m.in. pobrania krwi, ale ustawa nie mówi, kto je wykonuje, w jakich warunkach i co dzieje się z próbką. Sposób korzystania z uprawnień ma określić regulamin (art. 29 ust. 2), czyli zarządzenie ministra (art. 13). Taki akt wiąże tylko jednostki podległe i nie może być podstawą decyzji wobec obywateli (art. 93 Konstytucji). Tymczasem uniemożliwianie korzystania z uprawnień z art. 29 ust. 1 grozi karą nakładaną decyzją (art. 51 ust. 1 pkt 2, art. 52). Marynarz nie wie więc, czy może bezkarnie odmówić. KPK określa takie warunki nawet wobec oskarżonego (art. 74 § 2 pkt 2), ale nie stosuje się do badań Komisji. Wykładnia nie zastąpi ustawowych gwarancji nietykalności.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w szczególności pobrania odcisków daktyloskopijnych, włosów, moczu, krwi, śliny, zapachu, wymazu ze śluzówki policzków",
+     "akt": "DU/2012/1068",
+     "jednostka": "art. 29 ust. 1 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "uniemożliwia członkom Komisji korzystanie z przysługujących im uprawnień, o których mowa w art. 29 ust. 1",
+     "akt": "DU/2012/1068",
+     "jednostka": "art. 51 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie mogą one stanowić podstawy decyzji wobec obywateli, osób prawnych oraz innych podmiotów.",
+     "akt": "Konstytucja",
+     "jednostka": "art. 93 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Pobieranie krwi i innych próbek od załogi bez ustawowych warunków, a „sposób” korzystania z uprawnień w akcie wewnętrznym",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale redakcyjna. Art. 2 ust. 2 odsyła po znaczenie „promu pasażerskiego typu ro-ro” do ustawy o bezpieczeństwie morskim, a ta definiuje „statek pasażerski typu ro-ro” (art. 5 pkt 5). Sens odesłania jest czytelny: chodzi o statek pasażerski przystosowany do wtaczania i wytaczania pojazdów. Druga ustawa nie zna innego pojęcia ro-ro, z którym można by je pomylić, a odczytanie odesłania jako pustego byłoby sprzeczne z zasadą racjonalnego ustawodawcy. Spór o właściwość Komisji z art. 15 ust. 1 pkt 1 lit. c jest więc mało prawdopodobny. Wystarczy ujednolicić nazwę przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Ilekroć w ustawie jest mowa o statku, statku rybackim, promie pasażerskim typu ro-ro, jachcie rekreacyjnym",
+     "akt": "DU/2012/1068",
+     "jednostka": "art. 2 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "statku pasażerskim typu ro-ro – należy przez to rozumieć statek pasażerski przystosowany do wtaczania na statek i wytaczania ze statku pojazdów drogowych lub szynowych",
+     "akt": "DU/2011/1368",
+     "jednostka": "art. 5 pkt 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie definicyjne do pojęcia „prom pasażerski typu ro-ro”, którego ustawa o bezpieczeństwie morskim nie definiuje",
+   "waga_s003": "niska"
+  },
+  "Z6": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny tylko w części i ma małą wagę. Terminy z art. 19 ust. 2, art. 36 ust. 3 i art. 38 ust. 3 biegną od dnia wypadku, więc w ponownym badaniu często nie da się ich dochować. Nieprawdą jest jednak, że ustawa nie mówi, czym kończy się takie badanie. Art. 36 ust. 1 każe sporządzić raport końcowy po zakończeniu badania i nie wyłącza badania ponownego. Terminy wiążą samą Komisję, a ustawa nie łączy z ich przekroczeniem żadnego skutku. Raport nie rozstrzyga o winie i nie może być dowodem w postępowaniu o jej ustalenie (art. 40 ust. 2), więc współistnienie dwóch raportów nikomu nie odbiera prawa. Przy nowych zaleceniach termin z art. 44 liczy się od doręczenia nowego raportu. Wystarczy doprecyzowanie przy okazji.",
+   "uwaga_do_kontroli": "Kontrola uznała sprawę za istotną, choć nie wskazała, kto coś traci, i pominęła art. 36 ust. 1, który obejmuje także ponowne badanie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Po zakończeniu badania wypadku lub incydentu morskiego Komisja sporządza raport końcowy.",
+     "akt": "DU/2012/1068",
+     "jednostka": "art. 36 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komisja ogłasza raport końcowy, w terminie do 12 miesięcy od dnia wypadku lub incydentu morskiego, na swojej stronie internetowej.",
+     "akt": "DU/2012/1068",
+     "jednostka": "art. 36 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Raport sporządzony przez Komisję nie może stanowić dowodu w postępowaniu karnym albo innym postępowaniu mającym na celu ustalenie winy lub odpowiedzialności",
+     "akt": "DU/2012/1068",
+     "jednostka": "art. 40 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ponowne badanie bez reguł zakończenia, bo terminy raportów biegną od dnia wypadku",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 1.006,
+ "proby": 1
+}

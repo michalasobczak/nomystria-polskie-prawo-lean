@@ -1,0 +1,175 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/1688",
+ "tytul": "Ustawa z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym",
+ "raport": "analizy/DU_2015_1688.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_1688.md": "e482a36d86f80947a72f61e105bcfeedb0427ee0fdff4e7c576eb899c84af798",
+  "dane/ustawy/2015/2015-1688-o-zuzytym-sprzecie-elektrycznym-i-elektronicznym.md": "d18223242f669abb47715383cbf273283f1d5293e0658ea8edfe2ef019d9a293",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_1688.json": "c72349c8dd70d3040414bb696d3af22a5d98fb885a1f840d594fc5eb38dff61a"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłanie jest błędne, ale nie wywołuje realnego sporu. Art. 33 ust. 6 mówi o „umowie, o której mowa w art. 11 ust. 2”, a ten przepis żadnej umowy nie reguluje: stanowi tylko o odpowiedzialności wprowadzającego. W art. 11 występuje jedna umowa, z organizacją odzysku (ust. 3), i do niej odsyłają art. 27 ust. 1 pkt 2 i 3 oraz art. 28 ust. 3. Zwrot zabezpieczenia po zawarciu umowy ma sens tylko przy tej umowie. Odczytanie dosłowne uczyniłoby art. 33 ust. 6 przepisem pustym, więc wykładnia daje jeden wynik, korzystny dla przedsiębiorcy. Scenariusz odmowy zwrotu jest mało prawdopodobny. Cyfrę warto poprawić przy okazji innej nowelizacji art. 33.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zawarł umowę, o której mowa w art. 11 ust. 2, po wniesieniu zabezpieczenia finansowego, marszałek województwa orzeka, w drodze decyzji, o zwrocie",
+     "akt": "DU/2015/1688",
+     "jednostka": "art. 33 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organizacja odzysku sprzętu elektrycznego i elektronicznego wykonuje obowiązki wprowadzającego sprzęt na podstawie zawartej z nim umowy w formie pisemnej pod rygorem nieważności",
+     "akt": "DU/2015/1688",
+     "jednostka": "art. 11 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku wygaśnięcia albo rozwiązania umowy, o której mowa w art. 11 ust. 3,",
+     "akt": "DU/2015/1688",
+     "jednostka": "art. 27 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie w art. 33 ust. 6 wskazuje przepis, który nie dotyczy umowy z organizacją odzysku",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut braku terminu jest trafny, zarzut braku reguły kwotowej słabszy. Art. 33 ust. 7 daje 14 dni na zwrot depozytu tylko przy decyzjach z ust. 3 i 6. Pomija decyzję o zwrocie nadwyżki z ust. 4, choć ust. 8 wymienia ją razem z pozostałymi. Art. 78 dotyczy opłat produktowych, a nie depozytu, a art. 35 KPA załatwienia sprawy, a nie przelewu. Przedsiębiorca z ostateczną decyzją nie wie więc, od kiedy urząd jest w opóźnieniu, choć chodzi o jego pieniądze. Obowiązek zwrotu istnieje, dlatego waga nie jest wysoka. Kwotę wyznacza sam ust. 4 jako różnicę między zabezpieczeniem a opłatą. Niejasne pozostaje najwyżej oprocentowanie. Wystarczy dopisać ust. 4 do wyliczenia w ust. 7.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła brak terminu, ale nie zauważyła, że kwotę zwrotu wyznacza już sam art. 33 ust. 4.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w terminie 14 dni od dnia, w którym decyzje, o których mowa w ust. 3 i 6, stały się ostateczne",
+     "akt": "DU/2015/1688",
+     "jednostka": "art. 33 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "o zwrocie wniesionego przez niego zabezpieczenia finansowego w wysokości wynikającej z różnicy między środkami należnymi z zabezpieczenia finansowego a należną opłatą produktową",
+     "akt": "DU/2015/1688",
+     "jednostka": "art. 33 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Marszałek województwa prowadzi ewidencję rozliczeń zabezpieczeń finansowych dokonanych na podstawie decyzji, o których mowa w ust. 2–4 i 6",
+     "akt": "DU/2015/1688",
+     "jednostka": "art. 33 ust. 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu i reguły kwotowej zwrotu nadwyżki zabezpieczenia (art. 33 ust. 4 i 7)",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Brak terminu wpłaty jest rzeczywisty i ma skutki pieniężne. Art. 15 ust. 3 pkt 2 każe wnieść środki, ale nie mówi, do kiedy. Ust. 5 wyznacza tylko termin rozliczenia (31 stycznia). Art. 62 ust. 4 i 6 oddziela rozliczenie od wpłaty (15 lutego), a ustawa o bateriach w art. 37 ust. 4 pkt 2 wprost podaje termin wniesienia opłaty na kampanie. Art. 15 ust. 15 odsyła do działu III Ordynacji podatkowej, gdzie od terminu płatności zależą zaległość, odsetki i przedawnienie (art. 51 § 1, art. 53 § 1, art. 70 § 1). Przyjęcie 31 grudnia zamiast 31 stycznia przesuwa koniec przedawnienia o cały rok. Oba odczytania są rozsądne. Różnica w odsetkach jest niewielka, więc waga jest średnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Rozliczenie wykonania obowiązku, o którym mowa w ust. 1, następuje w terminie do dnia 31 stycznia roku następującego po roku, w którym wprowadzający sprzęt był obowiązany do przeprowadzenia publicznych kampanii edukacyjnych.",
+     "akt": "DU/2015/1688",
+     "jednostka": "art. 15 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest ona obowiązana do wpłaty bez wezwania w terminie do dnia 15 lutego roku następującego po roku",
+     "akt": "DU/2015/1688",
+     "jednostka": "art. 62 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zobowiązanie podatkowe przedawnia się z upływem 5 lat, licząc od końca roku kalendarzowego, w którym upłynął termin płatności podatku.",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 70 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wnosi na odrębny rachunek bankowy urzędu marszałkowskiego opłatę na publiczne kampanie edukacyjne, w terminie do dnia 15 marca roku następującego po roku, którego dotyczy opłata",
+     "akt": "DU/2009/666",
+     "jednostka": "art. 37 ust. 4 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu wpłaty środków na kampanie edukacyjne przez wprowadzającego sprzęt (art. 15 ust. 3 pkt 2)",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2013/21 art. 73 ust. 3",
+   "uzasadnienie": "Broni się zarzut niejasnego roku, a nie zarzut błędnego koła. Obowiązki włączane co drugi rok to wynik absurdalny. Art. 73 ust. 3 ustawy o odpadach zwalnia podmioty z art. 2 ust. 3 ze sprawozdawania poziomów, ale nie wyłącza informacji o należnej opłacie. Ustawodawca zakłada więc, że opłatę nadal się oblicza, a „skorzystanie” polega na spełnieniu co roku warunków z art. 76 ust. 2. Nie wiadomo jednak, czy dokumenty złożone do 15 marca 2026 r. zwalniają z obowiązków z art. 18 i 23 za rok 2025, czy za 2026. Mały przedsiębiorca nie ma więc w trakcie roku pewności, czy musi zawrzeć umowę z zakładem przetwarzania. Za jej brak grozi co najmniej 15 000 zł (art. 91 pkt 17, art. 92 pkt 2).",
+   "uwaga_do_kontroli": "Kontrola przyjęła błędne koło bez zastrzeżeń i pominęła art. 73 ust. 3 ustawy o odpadach, który pokazuje zamierzony model zwolnienia i osłabia tę część zarzutu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "– który skorzystał ze zwolnienia, o którym mowa w art. 76 ust. 1.",
+     "akt": "DU/2015/1688",
+     "jednostka": "art. 2 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wprowadzający sprzęt złoży marszałkowi województwa, w terminie do dnia 15 marca każdego roku:",
+     "akt": "DU/2015/1688",
+     "jednostka": "art. 76 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie zawiera informacji, o których mowa w ust. 2 pkt 5 lit. a tiret drugie, trzecie i czwarte, oraz wykazu zakładów przetwarzania, o którym mowa w ust. 2 pkt 5 lit. b",
+     "akt": "DU/2013/21",
+     "jednostka": "art. 73 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wbrew przepisom art. 23 nie zawiera umowy z prowadzącym zakład przetwarzania;",
+     "akt": "DU/2015/1688",
+     "jednostka": "art. 91 pkt 17",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwolnienie z art. 2 ust. 3 zależy od skorzystania ze zwolnienia z opłaty, która przy tym zwolnieniu nie powstaje",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.983,
+ "proby": 1
+}

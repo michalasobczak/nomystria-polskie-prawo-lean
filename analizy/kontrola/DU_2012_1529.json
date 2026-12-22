@@ -1,0 +1,233 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2012/1529",
+ "tytul": "Ustawa z dnia 23 listopada 2012 r. Prawo pocztowe",
+ "raport": "analizy/DU_2012_1529.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2012_1529.md": "5a7e9f9d511d4dad3dddfa2cc277637667c90418b93a699482dd6f45e689b697",
+  "dane/ustawy/2012/2012-1529-prawo-pocztowe.md": "d15dfb69f0a6c9581a6717d9d473dcddbbe1c8f7d8e913d24005e22f3c4156e3",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2012_1529.json": "b2ac37a8a2defc1583922fce5a281408674f07a6482b2702e92ec824da3cc6f9"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka istnieje, ale jest redakcyjna. Art. 37 ust. 4b odsyła do art. 3 pkt 19 lit. e, a wyliczenie kończy się na lit. d. Przepis sam nazywa jednak zawieszany obowiązek: „uzyskania pokwitowania odbioru przesyłki kurierskiej”. Taki obowiązek jest w ustawie jeden. Wynika z art. 3 pkt 23, bo przesyłka kurierska jest zawsze przesyłką rejestrowaną (art. 3 pkt 14 i 19). Odczytanie, że przepis niczego nie zawiesza, odbierałoby mu wszelki sens. Zakres też jest czytelny: zawieszono pokwitowanie, a nie rejestrację dnia i godziny doręczenia z lit. d. Przepis działa tylko w stanach nadzwyczajnych i epidemicznych. Odesłanie warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie potwierdziła puste odesłanie, ale zawyżyła wagę, bo pominęła, że art. 37 ust. 4b sam nazywa zawieszany obowiązek słowami.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zawiesza się wykonywanie przez operatora pocztowego obowiązku uzyskania pokwitowania odbioru przesyłki kurierskiej wynikającego z art. 3 pkt 19 lit. e.",
+     "akt": "DU/2012/1529",
+     "jednostka": "art. 37 ust. 4b",
+     "zgodny": true
+    },
+    {
+     "tekst": "przesyłka rejestrowana – przesyłkę pocztową przyjętą za pokwitowaniem przyjęcia i doręczaną za pokwitowaniem odbioru;",
+     "akt": "DU/2012/1529",
+     "jednostka": "art. 3 pkt 23",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zawieszenie obowiązku pokwitowania odbioru przesyłki kurierskiej odsyła do nieistniejącej litery",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2012/1529 art. 77 ust. 1–2 (tylko wykreślenie z rejestru, zakaz działalności i upadłość)",
+   "uzasadnienie": "Luka jest rzeczywista. Gdy operator wyznaczony nie może dalej świadczyć usług, Prezes UKE musi uchylić decyzję o jego wyborze (art. 79 ust. 2). Ten sam operator ma jednak świadczyć usługi do przejęcia ich przez następcę (art. 79 ust. 3). Operatora tymczasowego można wskazać tylko w przypadkach z art. 77 ust. 1, a uchylenia decyzji tam nie ma. Gdy konkurs się nie powiedzie, obowiązki wracają do dotychczasowego operatora (art. 73 ust. 3). Art. 84 ust. 1 dotyczy tylko sytuacji szczególnego zagrożenia i nie reguluje zastępstwa. Wykreślenie z rejestru na wniosek operatora (art. 11 pkt 1) otwiera art. 77, ale zależy od jego woli i wymaga decyzji jeszcze nieuchylonej. Zdarzenie jest rzadkie, lecz dotyczy usług powszechnych w całym kraju, stąd waga średnia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie zbadała obejścia przez wykreślenie z rejestru na wniosek operatora (art. 11 pkt 1 w związku z art. 77 ust. 1 pkt 1).",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 1, Prezes UKE uchyla decyzję o wyborze operatora wyznaczonego.",
+     "akt": "DU/2012/1529",
+     "jednostka": "art. 79 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "do czasu przejęcia ich świadczenia przez nowego operatora wyznaczonego.",
+     "akt": "DU/2012/1529",
+     "jednostka": "art. 79 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 1, Prezes UKE, w drodze decyzji, wskazuje operatora pocztowego, który pełni obowiązki operatora wyznaczonego do czasu rozpoczęcia realizacji zadań przez operatora wyznaczonego wybranego w drodze konkursu.",
+     "akt": "DU/2012/1529",
+     "jednostka": "art. 77 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy konkurs nie zostanie rozstrzygnięty obowiązki operatora wyznaczonego wykonuje dotychczasowy operator wyznaczony.",
+     "akt": "DU/2012/1529",
+     "jednostka": "art. 73 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu wskazania operatora tymczasowego, gdy operator wyznaczony nie może dalej świadczyć usług z przyczyn od siebie niezależnych",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "NIE",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest niezasadny, bo kolizja ma jedno oczywiste rozwiązanie. Art. 129 ust. 2 wprost ustala 14 dni dla jednego rodzaju decyzji: o karze pieniężnej. Art. 479[58] § 1 KPC ustala miesiąc dla wszystkich decyzji Prezesa UKE. Przepis szczególny wyprzedza ogólny, także późniejszy, co przyznaje samo znalezisko. Różne terminy dla różnych decyzji tego samego organu mogą być wyborem ustawodawcy i nie są sprzecznością. Adresat kary znajduje termin w tym samym artykule, który reguluje jej wymierzenie. Stronę, która zastosuje się do błędnego pouczenia w decyzji, chroni dodatkowo art. 112 KPA. Ujednolicenie terminów to postulat co do polityki prawa, a nie naprawa wady.",
+   "uwaga_do_kontroli": "Kontrola sama przyznała, że reguła lex specialis przemawia za 14 dniami, a mimo to uznała rozstrzygalną różnicę terminów za istotną wadę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Od decyzji Prezesa UKE o wymierzeniu kary pieniężnej przysługuje odwołanie do Sądu Okręgowego w Warszawie – sądu ochrony konkurencji i konsumentów, w terminie 14 dni od dnia doręczenia decyzji.",
+     "akt": "DU/2012/1529",
+     "jednostka": "art. 129 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odwołanie od decyzji Prezesa Urzędu wnosi się za jego pośrednictwem do sądu ochrony konkurencji i konsumentów w terminie miesiąca od dnia doręczenia decyzji.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 479[58] § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie może szkodzić stronie, która zastosowała się do tego pouczenia.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 112",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin odwołania od decyzji o karze pieniężnej (14 dni) różni się od ogólnego terminu z KPC (miesiąc) dla decyzji Prezesa UKE",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika z tekstu. Karę płaci się w ciągu 14 dni od prawomocności decyzji (art. 128 ust. 3), a pięcioletnie przedawnienie obowiązku zapłaty biegnie od jej ostateczności (art. 129 ust. 3). Od decyzji o karze służy tylko odwołanie do sądu, więc według art. 16 § 1 KPA jest ona ostateczna już po doręczeniu. Przedawnienie biegnie zatem w czasie procesu, zanim kara stanie się wymagalna. Art. 189g § 3 KPA liczy termin od wymagalności, ale wyłącza go art. 189a § 2 pkt 4 KPA. Zawieszenie z art. 189h § 4 KPA dotyczy tylko nałożenia kary. Można czytać „ostateczna” jako „prawomocna”, lecz sąsiednie przepisy używają dwóch różnych pojęć. Przy długim procesie państwo może stracić karę utrzymaną przez sąd.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Karę pieniężną uiszcza się w terminie 14 dni od dnia, w którym decyzja o wymierzeniu kary stała się prawomocna.",
+     "akt": "DU/2012/1529",
+     "jednostka": "art. 128 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obowiązek zapłaty kary pieniężnej ulega przedawnieniu po upływie 5 lat od dnia, w którym decyzja o wymierzeniu kary pieniężnej stała się ostateczna.",
+     "akt": "DU/2012/1529",
+     "jednostka": "art. 129 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzje, od których nie służy odwołanie w administracyjnym toku instancji lub wniosek o ponowne rozpatrzenie sprawy, są ostateczne.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 16 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "terminów przedawnienia egzekucji administracyjnej kary pieniężnej,",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 189a § 2 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przedawnienie obowiązku zapłaty kary biegnie od ostateczności decyzji, a termin zapłaty od jej prawomocności",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale nie ma praktycznego skutku. Art. 126 ust. 1 pkt 8 karze za przekroczenie maksymalnych rocznych poziomów opłat i cen z cennika objętego zgodą Prezesa UKE. Ustawa nie przewiduje już ani takich poziomów, ani takiej zgody: art. 55, 56 i 58 są uchylone, a cennik kontroluje się przez sprzeciw (art. 57 ust. 2 i 3). Przepisu nie da się więc zastosować i nikomu nie grozi z niego kara. Nie ma też luki w nadzorze. Stosowanie opłat objętych sprzeciwem narusza przepisy, więc Prezes UKE może wydać decyzję z art. 125 ust. 1, a za jej niewykonanie ukarać na podstawie art. 126 ust. 1 pkt 15. Martwy punkt wystarczy uchylić przy innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "stosuje opłaty za usługi powszechne przekraczające maksymalne roczne poziomy tych opłat",
+     "akt": "DU/2012/1529",
+     "jednostka": "art. 126 ust. 1 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Cennik usług powszechnych albo jego zmiany w zakresie objętym sprzeciwem Prezesa UKE nie wchodzą w życie.",
+     "akt": "DU/2012/1529",
+     "jednostka": "art. 57 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie usunął nieprawidłowości w terminie określonym w decyzji, o której mowa w art. 125 ust. 1.",
+     "akt": "DU/2012/1529",
+     "jednostka": "art. 126 ust. 1 pkt 15",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kara za przekroczenie „maksymalnych rocznych poziomów opłat” odsyła do instytucji, której ustawa już nie przewiduje",
+   "waga_s003": "niska"
+  },
+  "Z6": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się tylko co do słownictwa. Art. 33 ust. 10 mówi o „decyzji” i „ostateczności”, choć reklamację rozpatruje operator, a nie organ administracji. Sens jest jednak zrozumiały: zawartości nie wolno zniszczyć, dopóki trwa postępowanie reklamacyjne. „Decyzja o rozstrzygnięciu reklamacji” to stanowisko operatora, a „ostateczna” oznacza, że w trybie reklamacyjnym nie można go już podważyć. Odczytanie, że zakaz nigdy się nie kończy, jest nierozsądne. Koniec drogi reklamacyjnej przy odmowie albo braku zapłaty opisuje art. 93 ust. 1. Ostrożny operator może poczekać do tego momentu, a koszt przechowania pojedynczych przesyłek jest niewielki. Przypadek jest rzadki, bo dotyczy tylko przesyłek niedoręczalnych objętych reklamacją. Wystarczy poprawka terminologii przy okazji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała błędną terminologię, ale uznała sprawę za istotną, choć zwykła wykładnia wiąże zakaz z końcem postępowania reklamacyjnego.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zawartość przesyłki i jej opakowanie nie mogą zostać zniszczone zanim decyzja o rozstrzygnięciu reklamacji stanie się ostateczna.",
+     "akt": "DU/2012/1529",
+     "jednostka": "art. 33 ust. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Drogę postępowania reklamacyjnego w odniesieniu do usług pocztowych uważa się za wyczerpaną w przypadku odmowy uznania reklamacji przez operatora pocztowego albo niezapłacenia dochodzonej należności w terminie 30 dni od dnia uznania reklamacji.",
+     "akt": "DU/2012/1529",
+     "jednostka": "art. 93 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz zniszczenia zawartości przesyłki niedoręczalnej trwa do „ostateczności decyzji” w sprawie reklamacji, choć reklamacji nie rozstrzyga się decyzją",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 1.046,
+ "proby": 1
+}

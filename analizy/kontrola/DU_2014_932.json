@@ -1,0 +1,175 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2014/932",
+ "tytul": "Ustawa z dnia 26 czerwca 2014 r. o niektórych umowach zawieranych w związku z realizacją zamówień o podstawowym znaczeniu dla bezpieczeństwa państwa",
+ "raport": "analizy/DU_2014_932.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2014_932.md": "60b140d322f0cc6d712c8cba869feebbe81c9fa09b457d1fa15419ffb9fd38c1",
+  "dane/ustawy/2014/2014-0932-o-niektorych-umowach-zawieranych-w-zwiazku-z-realizacja-zamowien-o-podstawowym-z.md": "61228d77aeb8e8ad17ecad9f5f6e05fdc8086e5639a5327b4e8c82ae3a6aa68a",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2014_932.json": "34e1c088871fe1825fd849d61544943eb5125c94451e561b0e1edaccae3a4449"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się tylko dla rozliczenia mieszanego. Teza, że pierwsza zapłacona kara kończy całą umowę, jest słaba: art. 23 ust. 1 mówi o „zobowiązaniach” w liczbie mnogiej, art. 23 ust. 2 i 3 liczy karę dla każdego zobowiązania osobno, a art. 3 ust. 2 zakazuje odstąpienia. Datę wygaśnięcia można też rozsądnie wiązać z ostatnim rozliczeniem. Wykładnia nie wyjaśnia jednak, czy umowę częściowo wykonaną, a częściowo rozliczoną karą, Rada Ministrów może zatwierdzić jako wykonaną (art. 29). Od tego zatwierdzenia zależy zwolnienie w CIT. Polski offsetobiorca, który rzeczywiście otrzymał technologię, może więc stracić zwolnienie przez niewykonanie innego zobowiązania przez dostawcę. Takich umów jest mało, ale kwoty mogą być duże. Proponowana zmiana art. 23 nie usuwa tej wątpliwości; trzeba uregulować także art. 29 lub przepis podatkowy.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazuje niejasność art. 29, ale pomija jej główny skutek, czyli niepewność zwolnienia podatkowego offsetobiorcy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "albo w dniu zapłaty na rzecz Skarbu Państwa kary umownej lub odszkodowania z tytułu niewykonania lub nienależytego wykonania zobowiązań offsetowych",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 23 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wejście w życie umowy offsetowej oraz stwierdzenie jej wykonania wymaga zatwierdzenia przez Radę Ministrów.",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 29",
+     "zgodny": true
+    },
+    {
+     "tekst": "których wejście w życie oraz stwierdzenie wykonania zostało zatwierdzone przez Radę Ministrów",
+     "akt": "DU/1992/86",
+     "jednostka": "art. 17 ust. 1 pkt 42a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wygaśnięcie umowy offsetowej przy częściowym wykonaniu i częściowej zapłacie kar jest nieokreślone",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1964/93 art. 70[1] § 4 (związanie warunkami przetargu, tylko gdy zamówienie jest prowadzone jako przetarg)",
+   "uzasadnienie": "Zarzut jest zasadny co do braku kryterium podmiotowego. Definicja z art. 2 pkt 3 nie mówi, co czyni dostawcę „zagranicznym”, a art. 11 ust. 1 uzależnia od podziału na oferty podlegające i niepodlegające offsetowi sposób oceny wszystkich ofert. Jedna oferta uznana za niepodlegającą wyłącza kryterium offsetowe dla wszystkich. Spór jest przewidywalny na przykład przy polskiej spółce z grupy zagranicznego producenta albo przy konsorcjum mieszanym; art. 3 ust. 4 pomaga tylko częściowo, bo sam odwołuje się do „zagranicznego dostawcy”. Słabszy jest zarzut, że wystarczy nie złożyć oferty offsetowej, by uniknąć obowiązku. Założenia offsetowe są elementem warunków postępowania (art. 8 ust. 4), a koło w definicji usuwa wykładnia celowościowa. Zmiana powinna więc przede wszystkim określić kryterium podlegania offsetowi.",
+   "uwaga_do_kontroli": "Kontrola twierdzi, że dostawca musi już być stroną umowy dostawy, choć definicja mówi też o ubiegających się o zamówienie, i pomija art. 3 ust. 4.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "które ubiegają się o udzielenie zamówienia mającego na celu ochronę podstawowych interesów bezpieczeństwa państwa, i złożyła ofertę offsetową",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy co najmniej jedna oferta na dostawę nie podlega obowiązkowi zawarcia umowy offsetowej, zamawiający dokonuje oceny wszystkich ofert bez uwzględniania kryterium offsetowego.",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Założenia do oferty offsetowej i projekt umowy offsetowej stanowią element warunków postępowania",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 8 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "są obowiązani postępować zgodnie z postanowieniami ogłoszenia, a także warunków aukcji albo przetargu",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 70[1] § 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Definicja „zagranicznego dostawcy” jest kolista i nie wskazuje, kto ma obowiązek złożyć ofertę offsetową",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1964/93 art. 70[3] § 1 i 2 (zamknięcie przetargu bez wyboru oferty, tylko gdy zamówienie jest prowadzone jako przetarg)",
+   "uzasadnienie": "Luka istnieje, choć nie blokuje zamówienia trwale. Art. 8 ust. 13 pozwala przejść do kolejnej oferty tylko w przypadku z ust. 12, czyli gdy przyczyna braku porozumienia leży po stronie dostawcy. Ustawa milczy o impasie z innych przyczyn i o odmowie zatwierdzenia umowy przez Radę Ministrów (art. 29), a bez wejścia w życie umowy offsetowej nie wolno zawrzeć umowy dostawy (art. 8 ust. 11). Przetarg można zamknąć bez wyboru oferty (art. 70[3] KC), ale oznacza to rozpoczęcie zakupu od nowa. Można próbować stosować art. 11 ust. 2, lecz dotyczy on negocjacji oferty na dostawę, więc kolejny krok byłby sporny. Tracą zamawiający (czas przy zakupie ważnym dla obronności) i pozostali oferenci (szansę na zamówienie).",
+   "uwaga_do_kontroli": "Kontrola z KC rozważa tylko art. 72 § 2, a pomija możliwość zamknięcia przetargu bez wyboru oferty (art. 70[3] KC), która osłabia tezę o braku wyjścia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 12, dalsze postępowanie prowadzi się z zastosowaniem procedury, o której mowa w ust. 8–12",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 8 ust. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umowa dostawy nie może być zawarta przed datą wejścia w życie umowy offsetowej.",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 8 ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli negocjacje oferty na dostawę nie doprowadzą do zawarcia umowy, dalsze postępowanie jest prowadzone z udziałem dostawcy, który przedstawił kolejną najkorzystniejszą ofertę",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 11 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "gdy przetarg został zamknięty bez wybrania którejkolwiek z ofert",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 70[3] § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu na wypadek, gdy umowa offsetowa nie dochodzi do skutku z przyczyn nieleżących po stronie dostawcy",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2014/932 art. 6 ust. 1 pkt 6 (klauzula ocenna, tylko trwające stosunki)",
+   "uzasadnienie": "Usterka jest zasadna. Art. 6 ust. 1 obejmuje czynności związane z wykonaniem umowy, które mogą trwać do 10 lat (art. 14 ust. 1), ale trzyletni okres w pkt 3, 4 i 8 liczy się tylko wstecz od złożenia oferty. Osoba, która po tej dacie pracowała u offsetobiorcy i niedawno odeszła, może więc go kontrolować (art. 17), a od wyniku kontroli zależy zaliczenie zobowiązania (art. 19 ust. 1). Pkt 6 dotyczy stosunków, które trwają („pozostają”), i wymaga oceny, więc nie daje pewnej podstawy wyłączenia. KPA nie działa, bo nie jest to sprawa rozstrzygana decyzją. Ustawa o kontroli w administracji rządowej dotyczy zasadniczo jednostek administracji, a nie prywatnych offsetobiorców. Traci Skarb Państwa: rozliczenie dużych zobowiązań może prowadzić osoba nieobiektywna.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w ciągu 3 lat przed dniem złożenia oferty offsetowej pozostawały z offsetodawcą lub offsetobiorcą w stosunku pracy",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 6 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "pozostają z offsetodawcą lub offsetobiorcą w takim stosunku prawnym lub faktycznym, że może to budzić uzasadnione wątpliwości co do bezstronności tych osób",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 6 ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister Obrony Narodowej określa okres wykonania umowy offsetowej; okres ten nie może przekraczać 10 lat.",
+     "akt": "DU/2014/932",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Okres karencji w podstawach wyłączenia liczony od dnia złożenia oferty nie obejmuje fazy wykonania umowy",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 0.754,
+ "proby": 1
+}

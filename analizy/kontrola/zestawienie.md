@@ -2,24 +2,24 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 103. Ocenione problemy: 483.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 483.
+- Ustawy z wynikiem: 113. Ocenione problemy: 532.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 532.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 284 | 59% |
-| drobna | 185 | 38% |
-| sprawdzić poza korpusem | 4 | 1% |
-| odrzucić | 10 | 2% |
+| rozpatrzyć | 314 | 59% |
+| drobna | 202 | 38% |
+| sprawdzić poza korpusem | 5 | 1% |
+| odrzucić | 11 | 2% |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 284 |
-| mala waga | 148 |
-| rozwiazuje wykladnia | 39 |
-| zalezy od innego aktu | 4 |
+| realny skutek | 314 |
+| mala waga | 160 |
+| rozwiazuje wykladnia | 45 |
+| zalezy od innego aktu | 5 |
 | pokryte innym przepisem | 4 |
 | bledne odczytanie | 2 |
 | przepis wygasly | 1 |
@@ -29,11 +29,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 257 |
-| trafna | 155 |
-| nietrafna | 71 |
+| powierzchowna | 281 |
+| trafna | 175 |
+| nietrafna | 76 |
 
-## Problemy do rozpatrzenia (284)
+## Problemy do rozpatrzenia (314)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -132,9 +132,39 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2016/831](DU_2016_831.md) Z4 | Górna granica kar z art. 39 ust. 1 pkt 1–5 nie obejmuje części adresatów tych kar |
 | średnia | [DU/2016/831](DU_2016_831.md) Z5 | Oświadczenie z art. 16 ust. 5 nie odpowiada przesłankom opłaty zastępczej z art. 11 ust. 3 |
 | średnia | [DU/2016/831](DU_2016_831.md) Z6 | Kontrola oświadczenia o pomocy publicznej przeprowadzona po wydaniu świadectwa nie ma skutku |
+| średnia | [DU/2015/1688](DU_2015_1688.md) Z2 | Brak terminu i reguły kwotowej zwrotu nadwyżki zabezpieczenia (art. 33 ust. 4 i 7) |
+| średnia | [DU/2015/1688](DU_2015_1688.md) Z3 | Brak terminu wpłaty środków na kampanie edukacyjne przez wprowadzającego sprzęt (art. 15 ust. 3 pkt 2) |
+| średnia | [DU/2015/1688](DU_2015_1688.md) Z4 | Zwolnienie z art. 2 ust. 3 zależy od skorzystania ze zwolnienia z opłaty, która przy tym zwolnieniu nie powstaje |
+| średnia | [DU/2015/1513](DU_2015_1513.md) Z3 | Reguły dotyczące dnia zastosowania zagranicznego wskaźnika bufora antycyklicznego obejmują tylko wskaźniki powyżej 2,5 % |
+| średnia | [DU/2015/1513](DU_2015_1513.md) Z4 | Upoważnienie w art. 64 ust. 2 zawiera wytyczne dotyczące innego instrumentu i pokrywa się z art. 63 |
+| średnia | [DU/2015/1272](DU_2015_1272.md) Z1 | Dwie przeciwstawne reguły kolizyjne między reżimem art. 5–12 a reżimem art. 12a–12k |
+| średnia | [DU/2015/1272](DU_2015_1272.md) Z2 | Obowiązek wstrzymania się kończy się, zanim decyzja o sprzeciwie musi zostać doręczona |
+| średnia | [DU/2015/1272](DU_2015_1272.md) Z3 | Naruszenie obowiązku wstrzymania się nie ma określonego skutku |
+| średnia | [DU/2015/1272](DU_2015_1272.md) Z4 | Brak określonego skutku upływu terminu na zgłoszenie sprzeciwu i brak rozstrzygnięcia „braku sprzeciwu” po pełnym postępowaniu |
+| średnia | [DU/2015/1272](DU_2015_1272.md) Z5 | Znamię „danych udostępnianych na podstawie ustawy” w przepisach karnych nie ma odpowiednika w ustawie |
 | średnia | [DU/2015/266](DU_2015_266.md) Z1 | Po upływie kadencji Komisja i lokalne komisje mogą zostać bez składu |
 | średnia | [DU/2015/266](DU_2015_266.md) Z2 | Organizacja ochrony zwierząt traci prawa pokrzywdzonego, gdy czyn skutkuje śmiercią zwierzęcia |
 | średnia | [DU/2014/1533](DU_2014_1533.md) Z1 | Brak pełniącego obowiązki Prezesa Agencji po upływie kadencji bez powołanego następcy i brak podstawy do ponownego naboru |
+| średnia | [DU/2014/1200](DU_2014_1200.md) Z1 | Brak karencji na ponowny wpis po pierwszym wykreśleniu za sporządzenie dokumentu poza systemem |
+| średnia | [DU/2014/1200](DU_2014_1200.md) Z3 | Obowiązek przekazania świadectwa przy akcie notarialnym (art. 11) jest szerszy niż obowiązek jego sporządzenia (art. 3) |
+| średnia | [DU/2014/932](DU_2014_932.md) Z1 | Wygaśnięcie umowy offsetowej przy częściowym wykonaniu i częściowej zapłacie kar jest nieokreślone |
+| średnia | [DU/2014/932](DU_2014_932.md) Z2 | Definicja „zagranicznego dostawcy” jest kolista i nie wskazuje, kto ma obowiązek złożyć ofertę offsetową |
+| średnia | [DU/2014/932](DU_2014_932.md) Z3 | Brak trybu na wypadek, gdy umowa offsetowa nie dochodzi do skutku z przyczyn nieleżących po stronie dostawcy |
+| średnia | [DU/2014/932](DU_2014_932.md) Z4 | Okres karencji w podstawach wyłączenia liczony od dnia złożenia oferty nie obejmuje fazy wykonania umowy |
+| średnia | [DU/2014/616](DU_2014_616.md) Z1 | Dwa różne organy właściwe do wydania tej samej decyzji z art. 14 w sprawach Straży Marszałkowskiej |
+| średnia | [DU/2014/616](DU_2014_616.md) Z3 | Wyłączenia z art. 7 ust. 1 adresowane tylko do funkcjonariusza, choć obejmują przypadek jego śmierci |
+| średnia | [DU/2014/40](DU_2014_40.md) Z1 | Procedura „wskazania osoby” przy odmowie zatwierdzenia przeniesienia praw do działki nie ma zakończenia |
+| średnia | [DU/2014/40](DU_2014_40.md) Z2 | Wynagrodzenie za nasadzenia i obiekty po wygaśnięciu prawa do działki nie ma dłużnika ani trybu ustalenia w większości przypadków wygaśnięcia |
+| średnia | [DU/2014/40](DU_2014_40.md) Z4 | Obowiązek zwołania zebrania w sprawie wyodrębnienia ROD (art. 74 ust. 3) nie ma środka na wypadek bezczynności zarządu ROD |
+| średnia | [DU/2012/1529](DU_2012_1529.md) Z2 | Brak trybu wskazania operatora tymczasowego, gdy operator wyznaczony nie może dalej świadczyć usług z przyczyn od siebie niezależnych |
+| średnia | [DU/2012/1529](DU_2012_1529.md) Z4 | Przedawnienie obowiązku zapłaty kary biegnie od ostateczności decyzji, a termin zapłaty od jej prawomocności |
+| średnia | [DU/2012/1512](DU_2012_1512.md) Z2 | Po złożeniu wniosku o ponowną ocenę polową obowiązuje zakaz zmian na plantacji, ale nie ma terminu ponownej oceny |
+| średnia | [DU/2012/1512](DU_2012_1512.md) Z3 | Zwolnienie z obowiązku zgłoszenia w art. 87 ust. 3 pkt 1 nie zgadza się z art. 87 ust. 3 pkt 2 i z art. 126 ust. 1 pkt 12 |
+| średnia | [DU/2012/1512](DU_2012_1512.md) Z4 | Art. 16 ust. 2 pkt 1, stosowany do odmian tradycyjnych przez art. 25a, każe badać warunek, którego art. 6 ust. 1a nie przewiduje |
+| średnia | [DU/2012/1068](DU_2012_1068.md) Z1 | Termin na odpowiedź na zalecenia biegnie od zdarzenia, którego ustawa nie przewiduje |
+| średnia | [DU/2012/1068](DU_2012_1068.md) Z2 | Obowiązek zawiadomienia Komisji i zabezpieczenia dowodów przez armatora, kapitana i zarządzającego portem jest bez sankcji, a świadek ponosi karę |
+| średnia | [DU/2012/1068](DU_2012_1068.md) Z3 | Nie wiadomo, kto zwalnia członka Komisji i eksperta z tajemnicy, przez co da się obejść ochronę z art. 32 |
+| średnia | [DU/2012/1068](DU_2012_1068.md) Z4 | Pobieranie krwi i innych próbek od załogi bez ustawowych warunków, a „sposób” korzystania z uprawnień w akcie wewnętrznym |
 | średnia | [DU/2011/1038](DU_2011_1038.md) Z2 | Postępowanie wyjaśniające prowadzone przez Naczelnego Rzecznika nie ma terminu ani kontroli przewlekłości |
 | średnia | [DU/2011/1038](DU_2011_1038.md) Z4 | Zatarcie ukarania blokowane bezterminowo przez samo wszczęcie postępowania i brak reguły przy ponownym ukaraniu |
 | średnia | [DU/2011/1038](DU_2011_1038.md) Z6 | Brak trybu na wypadek niezwołania zjazdu przez radę |

@@ -1,0 +1,193 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2014/1200",
+ "tytul": "Ustawa z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków",
+ "raport": "analizy/DU_2014_1200.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2014_1200.md": "d3337681ceb01a7219c8e7165cf423b75168b1066642703afb8bde96ac457519",
+  "dane/ustawy/2014/2014-1200-o-charakterystyce-energetycznej-budynkow.md": "386e519052e9b13a24b9700a01dea8c337e0dd65f41ccbbf591b51ff5a4d07ef",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2014_1200.json": "58ffe237e156f17490d967429a728423399747b8c58ed4ec2c97859f7ec570a1"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista. Art. 22 i art. 27 wyliczają, kiedy po wykreśleniu można ubiegać się o ponowny wpis, ale pomijają przyczyny z art. 21 pkt 3 i art. 26 pkt 5. Art. 22a i art. 27a zakazują ponownego wpisu dopiero po ponownej decyzji, więc zakładają, że po pierwszej można wrócić. Nie wiadomo jednak, kiedy. Najbliższe tekstowi jest odczytanie, że od razu, bo minister wpisuje osobę spełniającą wymagania (art. 18 ust. 1, art. 24 ust. 2), a grzywna z art. 41 nie jest skazaniem za przestępstwo. Pierwsze wykreślenie za dokument spoza rejestru traci wtedy praktyczny skutek, choć ustawa w razie powtórzenia traktuje ten czyn tak jak rażące błędy. Przeciwne odczytanie zamyka drogę do zawodu bez wyraźnej podstawy. KPA nie ustala takiego terminu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) po upływie 24 miesięcy od dnia, w którym decyzja w sprawie wykreślenia z wykazu, z przyczyn, o których mowa w art. 21 pkt 1 lit. b i pkt 2, stała się ostateczna;",
+     "akt": "DU/2014/1200",
+     "jednostka": "art. 22 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) od dnia ustania przyczyn wykreślenia z wykazu, o których mowa w art. 21 pkt 1 lit. a, c i d.",
+     "akt": "DU/2014/1200",
+     "jednostka": "art. 22 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "z przyczyny, o której mowa w art. 21 pkt 2 lub 3, nie można ubiegać się o ponowny wpis do tego wykazu.",
+     "akt": "DU/2014/1200",
+     "jednostka": "art. 22a",
+     "zgodny": true
+    },
+    {
+     "tekst": "z przyczyny, o której mowa w art. 26 pkt 1 lub 5, nie można ubiegać się o ponowny wpis do wykazu",
+     "akt": "DU/2014/1200",
+     "jednostka": "art. 27a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak karencji na ponowny wpis po pierwszym wykreśleniu za sporządzenie dokumentu poza systemem",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest redakcyjna, a wykładnia daje jeden rozsądny wynik. Art. 26 pkt 2 i 3 nie mówią, kogo dotyczą, choć w art. 21 pkt 1 lit. d takie zastrzeżenie jest. Art. 24 ust. 1 wymaga jednak tylko jednego z dwóch tytułów („lub”), a art. 26 pkt 4 przy posiadaniu obu wymaga utraty obu. Wynika z tego, że pkt 2 dotyczy osób mających tylko uprawnienia budowlane, a pkt 3 osób mających tylko kwalifikacje dozorowe. Odczytanie dosłowne nakazywałoby wykreślić osobę, którą minister ma obowiązek wpisać (art. 24 ust. 2), i czyniłoby pkt 4 zbędnym. Pozostałe wątpliwości przy odbieraniu uprawnienia organ co do zasady rozstrzyga na korzyść strony (art. 7a § 1 KPA). Znalezisko samo przyznaje, że sąd najpewniej przyjąłby takie odczytanie. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) uprawnienia budowlane w specjalności instalacyjnej lub",
+     "akt": "DU/2014/1200",
+     "jednostka": "art. 24 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) nieposiadania kwalifikacji wymaganych przy wykonywaniu dozoru nad eksploatacją urządzeń",
+     "akt": "DU/2014/1200",
+     "jednostka": "art. 26 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) spełnienia łącznie warunków, o których mowa w pkt 2 i 3, w przypadku osoby, która posiada zarówno uprawnienia budowlane w specjalności instalacyjnej, jak i kwalifikacje",
+     "akt": "DU/2014/1200",
+     "jednostka": "art. 26 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "w sprawie pozostają wątpliwości co do treści normy prawnej, wątpliwości te są rozstrzygane na korzyść strony",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 7a § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 26 pkt 3 każe wykreślić kontrolerów wpisanych na podstawie uprawnień budowlanych, a pkt 2 koliduje z pkt 4",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Rozbieżność wynika wprost z tekstu. Art. 3 ust. 1 nakazuje sporządzić świadectwo przy sprzedaży i najmie, a art. 3 ust. 4 zwalnia m.in. zabytki, ale tylko z obowiązków z ust. 1 i 2. Art. 11 ust. 1 pkt 1 każe przekazać świadectwo przy każdej umowie zbycia, czyli także przy darowiźnie lub zamianie, i nie odsyła do art. 3. Za niewykonanie grozi grzywna (art. 41 ust. 1 pkt 3), a notariusz ma o niej pouczyć (art. 11 ust. 6). Można bronić poglądu, że art. 11 tylko wykonuje art. 3, ale słowo „zbycia” i brak zastrzeżenia, jakie jest w art. 12 i 13, wspierają odczytanie przeciwne. Darowizny mieszkań są powszechne, więc strony płacą za zbędny dokument albo ryzykują grzywnę. Nie broni się tylko obawa przed odmową aktu, bo ustawa przewiduje samo pouczenie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) zbywanego na podstawie umowy sprzedaży;",
+     "akt": "DU/2014/1200",
+     "jednostka": "art. 3 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "4. Obowiązki, o których mowa w ust. 1 i 2, nie dotyczą budynku:",
+     "akt": "DU/2014/1200",
+     "jednostka": "art. 3 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) świadectwo charakterystyki energetycznej – przy sporządzeniu aktu notarialnego umowy zbycia prawa własności albo spółdzielczego własnościowego prawa do lokalu;",
+     "akt": "DU/2014/1200",
+     "jednostka": "art. 11 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "notariusz poucza podmiot obowiązany do jego przekazania zgodnie z ust. 1 pkt 1 o karze grzywny za niewykonanie tego obowiązku.",
+     "akt": "DU/2014/1200",
+     "jednostka": "art. 11 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) nie wykonuje obowiązku, o którym mowa w art. 11 ust. 1,",
+     "akt": "DU/2014/1200",
+     "jednostka": "art. 41 ust. 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek przekazania świadectwa przy akcie notarialnym (art. 11) jest szerszy niż obowiązek jego sporządzenia (art. 3)",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka istnieje, ale jej znaczenie praktyczne jest małe. Osoba wpisana na podstawie art. 34 ma zgłaszać zmiany dotyczące wymagań (art. 34 ust. 4 w związku z art. 33), a art. 21 nie przewiduje wykreślenia po utracie uprawnień za granicą. Art. 26 też nie mówi o tym wprost. Ustawa o uznawaniu kwalifikacji pozwala zapytać organ państwa pochodzenia (art. 36 ust. 1), lecz nie daje podstawy do wykreślenia. Problem dotyczy jednak wąskiej grupy usługodawców transgranicznych, i to tylko tych, którzy stracili uprawnienia u siebie, a nadal działają w Polsce. Znalezisko nie wskazuje żadnego takiego przypadku. Najgroźniejszy skutek, czyli nierzetelne dokumenty, minister może zwalczać weryfikacją z art. 36 i wykreśleniem za rażące błędy (art. 21 pkt 2, art. 26 pkt 1). Przesłankę warto dopisać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie stwierdza lukę, ale utrzymuje wagę średnią bez oceny, jak rzadki jest ten przypadek, i pomija wykreślenie za rażące błędy po weryfikacji z art. 36.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do wykazów osób uprawnionych wpisuje się także osoby świadczące na terytorium Rzeczypospolitej Polskiej usługi transgraniczne",
+     "akt": "DU/2014/1200",
+     "jednostka": "art. 34 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "4. Przepisy art. 33 stosuje się odpowiednio.",
+     "akt": "DU/2014/1200",
+     "jednostka": "art. 34 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) gdy na podstawie weryfikacji, o której mowa w art. 36, stwierdzi rażące i oczywiste błędy w sporządzonym przez osobę uprawnioną świadectwie;",
+     "akt": "DU/2014/1200",
+     "jednostka": "art. 21 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "właściwy organ może wystąpić do właściwych organów państwa usługodawcy o potwierdzenie, że usługodawca wykonuje zawód regulowany albo działalność regulowaną zgodnie z prawem",
+     "akt": "DU/2016/65",
+     "jednostka": "art. 36 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak przesłanki wykreślenia osoby wpisanej na podstawie art. 34, która utraciła uprawnienia w państwie pochodzenia",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.75,
+ "proby": 1
+}

@@ -1,0 +1,204 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/1513",
+ "tytul": "Ustawa z dnia 5 sierpnia 2015 r. o nadzorze makroostrożnościowym nad systemem finansowym i zarządzaniu kryzysowym w systemie finansowym",
+ "raport": "analizy/DU_2015_1513.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_1513.md": "f875de84681057057f44476990a56ab7e906003c5899611575d0259fd1804298",
+  "dane/ustawy/2015/2015-1513-o-nadzorze-makroostroznosciowym-nad-systemem-finansowym-i-zarzadzaniu-kryzysowym.md": "da985f97cb0dc519c8b4b8bfb420cf6fdd3b7488b9d97591c1443551fb09368d",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_1513.json": "12fb0a6b931cffb78a0015ca5b6d96d5379fd44fc91f3a4eb02f1ad9feb9decf"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1997/939 art. 22a ust. 1; DU/1960/168 art. 154 § 1",
+   "uzasadnienie": "Niespójność jest prawdziwa, ale ma znikome znaczenie. Art. 62 ust. 1 pkt 1 mówi o „właściwym organie”, a pkt 2 lit. a o radzie nadzorczej. W bankach, czyli w typowych instytucjach, zarząd zawsze odwołuje rada nadzorcza (art. 22a ust. 1 Prawa bankowego), więc problem nie powstaje. Zostają domy maklerskie z art. 4 pkt 3 lit. b. Decyzja z art. 110ac ustawy o obrocie wymaga między innymi aktywów o wartości co najmniej 5 mld euro. Musiałyby one ponadto mieć inny organ odwołujący niż rada i naruszyć wymogi buforowe. Zawieszenie jest powiązane z wnioskiem z pkt 1, więc rozsądna wykładnia kończy je uchwałą organu, do którego wniosek trafił. Przy zwłoce organu decyzję można uchylić na podstawie art. 154 § 1 KPA, choć zależy to od uznania KNF. Wystarczy poprawka przy okazji.",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 22a ust. 1 Prawa bankowego i próg 5 mld euro z art. 110ac ustawy o obrocie, przez co zawyżyła wagę przypadku niemal teoretycznego.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "czasu podjęcia uchwały w sprawie wniosku o ich odwołanie przez radę nadzorczą na najbliższym posiedzeniu",
+     "akt": "DU/2015/1513",
+     "jednostka": "art. 62 ust. 1 pkt 2 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zarząd banku składa się co najmniej z trzech osób fizycznych powoływanych i odwoływanych przez radę nadzorczą",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 22a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "całkowita wartość skonsolidowanych aktywów domu maklerskiego obliczona jako średnia z ostatnich 12 miesięcy jest równa równowartości w złotych kwoty 5 000 000 000 euro lub przekracza tę wartość",
+     "akt": "DU/2005/1538",
+     "jednostka": "art. 110ac ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzja ostateczna, na mocy której żadna ze stron nie nabyła prawa, może być w każdym czasie uchylona lub zmieniona przez organ administracji publicznej, który ją wydał",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 154 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zawieszenie członka zarządu nie ma końca, gdy o odwołaniu nie decyduje rada nadzorcza",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Ust. 4a jest źle zredagowany, ale spór da się rozstrzygnąć zwykłą wykładnią. Dosłownie obejmuje każde powiadomienie, więc przy wskaźniku do 3 % pochłaniałby miesięczny termin z ust. 2. Nie wolno jednak czytać ustawy tak, by jej przepis był zbędny. Ust. 2 i 6 regulują terminy dla progu najniższego i najwyższego, a ust. 6a potwierdza podział na trzy progi. Ust. 4a, umieszczony zaraz po ust. 4, uzupełnia więc brakujący termin dla progu środkowego. Skutek praktyczny jest mały: termin wiąże wyłącznie ministra, który może uniknąć wątpliwości, wysyłając powiadomienie trzy miesiące wcześniej. Żadna instytucja nie traci przez to prawa ani pieniędzy, a podważenie rozporządzenia z tego powodu jest mało prawdopodobne. Przepis warto doprecyzować przy innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola poprzestała na brzmieniu ust. 4a, pominęła zakaz wykładni czyniącej ust. 2 zbędnym i nie zauważyła, że minister może sam uniknąć problemu wcześniejszym powiadomieniem.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nie przekracza 3 %, powiadomienie, o którym mowa w ust. 1 pkt 1, minister właściwy do spraw instytucji finansowych przekazuje nie później niż miesiąc przed dniem określenia tego wskaźnika.",
+     "akt": "DU/2015/1513",
+     "jednostka": "art. 51 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Powiadomienie, o którym mowa w ust. 1 pkt 1, wysyła się nie później niż 3 miesiące przed dniem określenia wskaźnika bufora ryzyka systemowego.",
+     "akt": "DU/2015/1513",
+     "jednostka": "art. 51 ust. 4a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do progów w wysokości 3 %, powyżej 3 % do 5 % i powyżej 5 %, o których mowa odpowiednio w ust. 2, 4 i 6",
+     "akt": "DU/2015/1513",
+     "jednostka": "art. 51 ust. 6a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin powiadomienia o buforze ryzyka systemowego: art. 51 ust. 4a pozbawia znaczenia ust. 2",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka jest realna. Art. 32 ust. 1 ustala dzień zastosowania zagranicznego wskaźnika tylko w przypadkach z art. 27 ust. 1 i 2, czyli gdy organ obcy ustalił ponad 2,5 %. Art. 26, dotyczący wskaźników do 2,5 %, mówi o poziomie, a nie o dniu. Przy podwyżce w państwie trzecim z 1 % do 2 % nie wiadomo więc, czy bank ma 12 miesięcy z pkt 2, czy stosuje krótszy termin obcego organu. Wynik jest paradoksalny: ochrona obejmuje wskaźniki wysokie, a pomija zwykłe. Możliwe są dwie rozsądne wykładnie: analogia i wnioskowanie z przeciwieństwa. O szerszym zamiarze świadczy zastrzeżenie dotyczące art. 29 ust. 2, który nie mieści się w art. 27. Od daty zależy wymóg połączonego bufora (art. 55 ust. 4) i dopuszczalność wypłat (art. 55 ust. 2).",
+   "uwaga_do_kontroli": "Kontrola błędnie uznała, że art. 30 ust. 2 nie mieści się w art. 27 ust. 1 i 2, choć art. 27 ust. 2 pkt 2 wprost go przywołuje; o niespójności świadczy tylko art. 29 ust. 2.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do obliczania średniej ważonej wskaźników bufora antycyklicznego w przypadkach, o których mowa w art. 27 ust. 1 i 2, przyjmuje się, że:",
+     "akt": "DU/2015/1513",
+     "jednostka": "art. 32 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "znajduje on zastosowanie po upływie 12 miesięcy od dnia ogłoszenia w sposób przewidziany w prawie właściwym dla państwa trzeciego, bez względu na wyznaczenie przez ten organ krótszego terminu",
+     "akt": "DU/2015/1513",
+     "jednostka": "art. 32 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli ten wskaźnik został ustalony na poziomie do 2,5 % łącznej kwoty ekspozycji na ryzyko",
+     "akt": "DU/2015/1513",
+     "jednostka": "art. 26",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przepisach wydanych na podstawie art. 27 ust. 3, art. 29 ust. 2 lub art. 30 ust. 2",
+     "akt": "DU/2015/1513",
+     "jednostka": "art. 32 ust. 1 część wspólna",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Reguły dotyczące dnia zastosowania zagranicznego wskaźnika bufora antycyklicznego obejmują tylko wskaźniki powyżej 2,5 %",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadny jest zarzut dotyczący wytycznych. Art. 64 ust. 2 upoważnia do określenia środków z art. 458 rozporządzenia 575/2013, ale każe brać pod uwagę wyłącznie rekomendację i zalecenie w sprawie wskaźnika bufora ryzyka systemowego. To odrębny instrument, uznawany na podstawie art. 53, z którego ust. 3 wytyczne niemal dosłownie powtórzono. Upoważnienie nie ma więc wytycznych odnoszących się do treści aktu, czego wymaga art. 92 ust. 1 Konstytucji. Wykładnia nie może zastąpić wytycznych, które wskazują inny przedmiot. Rozporządzenie nakładające obowiązki na oddziały banków za granicą można przez to podważyć, choć takich oddziałów jest niewiele. Słabszy jest zarzut dwóch podstaw: art. 64 dotyczy szczególnego przypadku oddziałów w innym państwie, więc można go uznać za przepis szczególny wobec art. 63. Poprawić trzeba przede wszystkim art. 64 ust. 2.",
+   "uwaga_do_kontroli": "Kontrola trafnie oceniła wytyczne, ale bez zastrzeżeń przyjęła kolizję art. 63 i 64, nie rozważając, że art. 64 jest przepisem szczególnym dla oddziałów.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "środki, o których mowa w art. 458 rozporządzenia 575/2013, ustalone w innym państwie członkowskim, wobec oddziałów instytucji zlokalizowanych w tym państwie, biorąc pod uwagę rekomendację Komitetu dotyczącą uznania wysokości wskaźnika bufora ryzyka systemowego",
+     "akt": "DU/2015/1513",
+     "jednostka": "art. 64 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "rekomendację Komitetu dotyczącą uznania wysokości wskaźnika bufora ryzyka systemowego, ustalonego w państwie członkowskim innym niż Rzeczpospolita Polska dla tego państwa;",
+     "akt": "DU/2015/1513",
+     "jednostka": "art. 53 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Upoważnienie powinno określać organ właściwy do wydania rozporządzenia i zakres spraw przekazanych do uregulowania oraz wytyczne dotyczące treści aktu.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 92 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Upoważnienie w art. 64 ust. 2 zawiera wytyczne dotyczące innego instrumentu i pokrywa się z art. 63",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada istnieje, ale nie zmienia żadnego wyniku. Art. 58 ust. 5 definiuje kwartyl jako parametr o trzech wartościach dzielący zbiór danych. Tymczasem ust. 1–4 używają tego słowa na oznaczenie jednego z czterech przedziałów, w tym „czwartego kwartyla”. Definicja nie pasuje więc do przepisu, który ma objaśniać. Wzory z ust. 3 i 4 samodzielnie i jednoznacznie wyznaczają jednak dolny i górny kres każdego przedziału, a ust. 1 i 2 przypisują im konkretne współczynniki. Instytucja i KNF otrzymają tę samą kwotę MDA albo L-MDA bez sięgania do ust. 5. Definicji nie da się zastosować do pojedynczej wartości wymogu, więc nie prowadzi ona do konkurencyjnego wyniku. To usterka redakcyjna do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przez kwartyl, o którym mowa w ust. 1–4, rozumie się parametr statystyczny, którego trzy wartości dzielą uporządkowany zbiór danych na cztery zbiory równe pod względem liczebności.",
+     "akt": "DU/2015/1513",
+     "jednostka": "art. 58 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dolne i górne kresy przedziału dla poszczególnych kwartyli, o których mowa w ust. 1, oblicza się jako:",
+     "akt": "DU/2015/1513",
+     "jednostka": "art. 58 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Definicja „kwartyla” w art. 58 ust. 5 przeczy użyciu tego pojęcia w ust. 1–4",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": 0.845,
+ "proby": 1
+}

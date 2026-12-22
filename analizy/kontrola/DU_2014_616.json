@@ -1,0 +1,169 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2014/616",
+ "tytul": "Ustawa z dnia 4 kwietnia 2014 r. o świadczeniach odszkodowawczych przysługujących w razie wypadku lub choroby pozostających w związku ze służbą",
+ "raport": "analizy/DU_2014_616.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2014_616.md": "b3ecf42f766db8589be1896fae96f4beec197f8931e99766388ad511c09f4ed1",
+  "dane/ustawy/2014/2014-0616-o-swiadczeniach-odszkodowawczych-przyslugujacych-w-razie-wypadku-lub-choroby-poz.md": "3f5be6895eebc7b90c465a2d9fa9232e3e7d7dbe97295e555b2ed7810184bd97",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2014_616.json": "fffb81c01087f19bcf566eb00eb000e376cdd44fc5f512d7aa6b21255e0a676b"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 14 ust. 1 daje prawo do podwyższenia odszkodowania Szefowi Kancelarii Sejmu, a art. 37 ust. 2 i 3 każe tę samą decyzję wydać Marszałkowi Sejmu. Oba brzmienia nadała jedna ustawa (art. 34 pkt 2 i 9 ustawy z 2018 r., poz. 730), więc późniejszy przepis nie przeważa. Wykładnia nie daje pewnego wyniku. Za Szefem przemawia art. 14, a za Marszałkiem to, że Szef jako organ z art. 34 ust. 2 pkt 2b składałby wniosek sam do siebie. KPA (art. 156 § 1 pkt 1) przewiduje nieważność decyzji organu niewłaściwego. Spraw będzie mało, ale chodzi o pieniądze po ciężkim wypadku lub śmierci. Przy poprawce trzeba świadomie wybrać organ. Przy wyborze Szefa trzeba też zmienić tryb wniosku, bo sama zamiana nazwy nie wystarczy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W szczególnie uzasadnionych przypadkach odpowiednio Prezes Rady Ministrów, minister właściwy do spraw finansów publicznych, minister właściwy do spraw wewnętrznych albo Szef Kancelarii Sejmu może:",
+     "akt": "DU/2014/616",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzje w sprawach, o których mowa w ust. 2, Marszałek Sejmu, Prezes Rady Ministrów, minister właściwy do spraw finansów publicznych albo minister właściwy do spraw wewnętrznych wydaje w terminie 30 dni od dnia otrzymania wniosku organu.",
+     "akt": "DU/2014/616",
+     "jednostka": "art. 37 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wydana została z naruszeniem przepisów o właściwości;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 156 § 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dwa różne organy właściwe do wydania tej samej decyzji z art. 14 w sprawach Straży Marszałkowskiej",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "NIEROZSTRZYGNIETE",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168 art. 22 § 1 (tylko rozstrzyganie sporu o właściwość)",
+   "uzasadnienie": "Wynik zależy od rozporządzenia, którego nie ma w dane/. Art. 34 ust. 2 pkt 18–20 wymienia Inspektorat, delegatury i wojskowe straże pożarne, a szkoły nie. Ustawa o PSP w art. 74b ust. 1 traktuje szkołę osobno (pkt 11), obok Inspektoratu (pkt 9). To mocna wskazówka, że luka istnieje. Ustrój Wojskowej Ochrony Przeciwpożarowej określa jednak rozporządzenie MON (art. 3 ust. 1 ustawy o PSP). Jeśli szkoła jest częścią Inspektoratu, właściwy jest Szef WOP i luki nie ma. Jeśli jest odrębną jednostką, strażak nie ma wskazanego organu, a KPA pozwala tylko rozstrzygnąć spór o właściwość. Dotyczy to wąskiej grupy osób.",
+   "uwaga_do_kontroli": "Słusznie wskazano rozporządzenie MON, ale ustawę o PSP uznano za niedostępną, choć jest w dane/ i jej art. 74b ust. 1 wyraźnie oddziela szkołę od Inspektoratu.",
+   "do_sprawdzenia": "Rozporządzenie Ministra Obrony Narodowej w sprawie Wojskowej Ochrony Przeciwpożarowej wydane na podstawie art. 3 ust. 1 ustawy o PSP: czy Szkoła Pożarnicza WOP jest odrębną jednostką, czy częścią Inspektoratu, i komu podlega. Dodatkowo ustawa, która dodała art. 74b ust. 1 pkt 11 ustawy o PSP: czy zmieniła też art. 34 ust. 2 ustawy z 2014 r.",
+   "cytaty": [
+    {
+     "tekst": "Szef Wojskowej Ochrony Przeciwpożarowej w stosunku do funkcjonariuszy pełniących służbę w Inspektoracie Wojskowej Ochrony Przeciwpożarowej oraz członków ich rodzin;",
+     "akt": "DU/2014/616",
+     "jednostka": "art. 34 ust. 2 pkt 18",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komendant Szkoły Pożarniczej Wojskowej Ochrony Przeciwpożarowej – w stosunku do strażaków pełniących służbę w Szkole Pożarniczej Wojskowej Ochrony Przeciwpożarowej.",
+     "akt": "DU/1991/400",
+     "jednostka": "art. 74b ust. 1 pkt 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "wykonuje Wojskowa Ochrona Przeciwpożarowa w trybie i na zasadach określonych, w drodze rozporządzenia, przez Ministra Obrony Narodowej w porozumieniu z ministrem właściwym do spraw wewnętrznych.",
+     "akt": "DU/1991/400",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Katalog organów w art. 34 ust. 2 pomija strażaków PSP pełniących służbę w Szkole Pożarniczej Wojskowej Ochrony Przeciwpożarowej",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 7 ust. 1 odbiera świadczenia tylko „funkcjonariuszowi”, a rodzina ma własne prawo z art. 2 pkt 2 i art. 8. Jednocześnie pkt 3 mówi o śmierci, po której świadczenia może dostać tylko rodzina. Art. 22 ust. 1 i art. 37 ust. 4 zakładają, że wynik postępowania karnego lub dyscyplinarnego może wpłynąć na prawa rodziny. Obie wykładnie da się poważnie bronić: systemowa obejmuje rodzinę, a ścisłe czytanie wyjątku ją pomija. Stawka jest duża, bo małżonek lub dziecko dostaje 18-krotność przeciętnego wynagrodzenia (art. 12 ust. 1 pkt 1). Śmierć w wypadku po alkoholu to sytuacja, którą można przewidzieć. Przepisu rozstrzygającego nie znalazłem. Ustawa wypadkowa (art. 21) też mówi tylko o ubezpieczonym. Czy wyłączenie ma objąć rodzinę, powinien zdecydować ustawodawca.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Świadczenia odszkodowawcze nie przysługują funkcjonariuszowi:",
+     "akt": "DU/2014/616",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli uszczerbek na zdrowiu lub śmierć zostały spowodowane przez niego z winy umyślnej.",
+     "akt": "DU/2014/616",
+     "jednostka": "art. 7 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie śmierci funkcjonariusza wskutek wypadku lub choroby świadczenia odszkodowawcze przysługują członkom jego rodziny:",
+     "akt": "DU/2014/616",
+     "jednostka": "art. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "a wynik tego postępowania może mieć wpływ na uprawnienia funkcjonariusza lub członków jego rodziny do jednorazowego odszkodowania",
+     "akt": "DU/2014/616",
+     "jednostka": "art. 37 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyłączenia z art. 7 ust. 1 adresowane tylko do funkcjonariusza, choć obejmują przypadek jego śmierci",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna tylko jako błąd odesłania. Art. 37 ust. 2 i 4 wskazuje organ z art. 34 ust. 2, a pomija kierownika jednostki z ust. 3. Wykładnia daje tu jednak jeden rozsądny wynik. Art. 14 ust. 1 pkt 2 lit. b wprost przewiduje odszkodowanie dla rodziny zaginionego, a art. 39 jego wypłatę. Odmowa kierownikowi prawa do wniosku podważałaby ten przepis właśnie w sprawach, dla których powstał. Art. 34 ust. 3 tylko przesuwa właściwość, więc kierownik wchodzi w rolę organu z ust. 2. Często będzie to zresztą ten sam organ, np. komendant wojewódzki wobec policjanta swojej komendy. Nikt nie ma oczywistego interesu, by kwestionować taki wniosek, a zaginięcia w służbie są rzadkie. Odesłanie warto uzupełnić przy zmianie art. 37 z Z1.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, choć sama wskazała wykładnię celowościową, która usuwa skutek i której trudno rozsądnie zaprzeczyć.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "uprawnionemu członkowi rodziny funkcjonariusza zaginionego w czasie pełnienia służby – w wysokości określonej w art. 12,",
+     "akt": "DU/2014/616",
+     "jednostka": "art. 14 ust. 1 pkt 2 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "oraz funkcjonariusza zaginionego decyzję, o której mowa w ust. 1, wydaje kierownik jednostki organizacyjnej, w której funkcjonariusz ostatnio pełnił służbę.",
+     "akt": "DU/2014/616",
+     "jednostka": "art. 34 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli organ, o którym mowa w art. 34 ust. 2, uzna, że zachodzi szczególnie uzasadniony przypadek, może przedstawić również",
+     "akt": "DU/2014/616",
+     "jednostka": "art. 37 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 37 ust. 2 i 4 pomijają organ z art. 34 ust. 3, który wydaje decyzje w sprawach funkcjonariuszy zaginionych i zwolnionych",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.733,
+ "proby": 1
+}
