@@ -1,0 +1,176 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2000/1037",
+ "tytul": "Ustawa z dnia 15 września 2000 r. Kodeks spółek handlowych.",
+ "raport": "analizy/DU_2000_1037.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2000_1037.md": "d1faf690df1dcf034f840c774504c18c39ef39eef3981b31705e63f6d169c89d",
+  "dane/ustawy/2000/2000-1037-kodeks-spolek-handlowych.md": "159e6e62c5af13b531c1a32e26738bc220268d9a638e7f48b102dd0e56640b1a",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2000_1037.json": "e524e34712b63d780e62aa6b9243136b0a12bd72e94e2f48a060c0aa5c6a7143"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 299 § 2 i art. 300¹³² § 2 KSH zawierają zamknięty katalog przesłanek uwolnienia od odpowiedzialności za zobowiązania spółki po bezskutecznej egzekucji. Przypis 4 do art. 299 odnotowuje wyrok TK P 5/19 uznający ten przepis za niekonstytucyjny w zakresie braku możliwości wykazania nieistnienia wierzytelności, lecz ustawodawca nie zmienił tekstu mimo mocy wyroków TK (art. 190 ust. 1 Konstytucji). Art. 300¹³² § 2 dla PSA powtarza tę konstrukcję bez żadnej podstawy ustawowej; przenoszenie wyroku na inny przepis przez analogię nie daje pewności. Były członek zarządu PSA (i likwidator przez art. 300¹³³) traci realną obronę merytoryczną przed solidarną odpowiedzialnością majątkową. Warto, by ustawodawca wykonał wyrok i zrównał obie regulacje.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "§ 2.[^4] Członek zarządu może się uwolnić od odpowiedzialności, o której mowa w § 1, jeżeli wykaże, że we właściwym czasie zgłoszono wniosek o ogłoszenie upadłości lub w tym samym czasie wydano postanowienie o otwarciu postępowania restrukturyzacyjnego albo o zatwierdzeniu układu w postępowaniu w przedmiocie zatwierdzenia układu, albo że niezgłoszenie wniosku o ogłoszenie upadłości nastąpiło nie z jego winy, albo że pomimo niezgłoszenia wniosku o ogłoszenie upadłości oraz niewydania postanowienia o otwarciu postępowania restrukturyzacyjnego albo niezatwierdzenia układu w postępowaniu w przedmiocie zatwierdzenia układu wierzyciel nie poniósł szkody.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 299 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uznany za niezgodny z Konstytucją z dniem 19 kwietnia 2023 r. w zakresie, w jakim nie przewiduje możliwości, aby pozwany były członek zarządu spółki z ograniczoną odpowiedzialnością uwolnił się od odpowiedzialności poprzez wykazanie, że wierzytelność, stwierdzona orzeczeniem, na podstawie którego wszczęto przeciwko spółce bezskuteczną egzekucję, nie istnieje, w sytuacji, w której orzeczenie zapadło w postępowaniu wszczętym po dacie utraty przez pozwanego statusu członka zarządu spółki, na podstawie wyroku Trybunału Konstytucyjnego z dnia 12 kwietnia 2023 r. sygn. akt P 5/19 (Dz. U. poz. 739).",
+     "akt": "DU/2000/1037",
+     "jednostka": "przypis 4 do art. 299 § 1 i § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 300132. § 1. Jeżeli egzekucja przeciwko spółce okaże się bezskuteczna, członkowie zarządu odpowiadają solidarnie za jej zobowiązania.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 300¹³² § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 2991. Do likwidatorów spółki z ograniczoną odpowiedzialnością, z wyjątkiem likwidatorów ustanowionych przez sąd, przepis art. 299 stosuje się odpowiednio.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 299¹",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 190. 1. Orzeczenia Trybunału Konstytucyjnego mają moc powszechnie obowiązującą i są ostateczne.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 190 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niewykonany wyrok TK P 5/19: art. 299 § 2 i art. 300¹³² § 2 nie pozwalają byłemu członkowi zarządu bronić się zarzutem nieistnienia wierzytelności",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "art. 86 ustawy o Krajowym Rejestrze Sądowym (DU/1997/769) dla odesłań do rejestru handlowego; art. 43² § 1 i art. 109¹ § 1 Kodeksu cywilnego (DU/1964/93) dla firmy i prokury",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 630 KSH każe stosować art. 632, który jest uchylony — reguła konwersji wskazuje pustą jednostkę. Jednak odesłania do rejestru handlowego rozwiązuje art. 86 ustawy o KRS, a firmę i prokury reguluje dziś Kodeks cywilny (art. 43² i nast., art. 109¹ i nast.), więc wykładnia systemowa daje jednoznaczny wynik i nikt realnie nie ponosi szkody. To martwe odesłanie redakcyjne — do poprawienia przy najbliższej nowelizacji, ewentualnie przez uchylenie art. 630.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 630. Jeżeli obowiązujące przepisy powołują się na dotyczące rejestru handlowego, firmy lub prokury przepisy rozporządzenia Prezydenta Rzeczypospolitej, uchylonego przepisem art. 631 pkt 1, albo odsyłają ogólnie do przepisów o rejestrze handlowym, firmie lub prokurze, stosuje się w tym zakresie przepis art. 632.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 630",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 632. (uchylony)",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 632",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 86. Ilekroć w przepisach ustaw innych niż wymienione w niniejszym rozdziale jest mowa o rejestrach: handlowym, przedsiębiorstw państwowych, stowarzyszeń, fundacji, rozumie się przez to Krajowy Rejestr Sądowy.",
+     "akt": "DU/1997/769",
+     "jednostka": "art. 86",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Do wniosku o wpis przedsiębiorstwa mieszanego do rejestru handlowego dołącza się, oprócz danych przewidzianych w przepisach Kodeksu handlowego, także odpisy dokumentów, o których mowa w art. 7-10.",
+     "akt": "DU/1985/142",
+     "jednostka": "art. 11 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 43[2]. § 1. Przedsiębiorca działa pod firmą.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 43² § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 630 odsyła do uchylonego art. 632",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "art. 270 § 1 Kodeksu karnego (DU/1997/553) w zakresie karalności fałszerstwa dokumentów używanych przy głosowaniu",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 328 § 1 i art. 30029¹² § 1 KSH stanowią, że akcje nie mają formy dokumentu, a art. 589² penalizuje wydanie dokumentów na akcje, tymczasem art. 590 pkt 1–2 i art. 591 pkt 1–3 opisują czyny przez „dokument akcji” i „zaświadczenie o złożeniu dokumentu akcji” — instytucję zniesioną dematerializacją. Znamiona te są martwe: czyny sprzed dematerializacji co do zasady przedawniły się (art. 101 § 1 pkt 4 KK, z zastrzeżeniem art. 102 § 1 KK), a współczesne fałszerstwa wyciągów z rejestru akcjonariuszy obejmuje art. 270 § 1 KK. Usterka redakcyjna; ustawodawca sam porządkuje analogiczną pozostałość w art. 592 § 1 (uchylenie od 18.02.2027 r.), więc art. 590 i 591 warto poprawić przy okazji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 328. § 1. Akcje nie mają formy dokumentu.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 328 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 30029. § 1. Akcje nie mają formy dokumentu.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 30029¹² § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) wystawia fałszywe zaświadczenie o złożeniu dokumentu akcji uprawniającej do głosowania lub fałszywe świadectwo rejestrowe,",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 590 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) cudzym dokumentem akcji bez zgody właściciela,",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 591 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 5891. Kto, będąc członkiem zarządu albo likwidatorem prostej spółki akcyjnej, dopuszcza do wydania przez spółkę dokumentów na akcje, warranty subskrypcyjne lub na inne tytuły uczestnictwa w dochodach lub podziale majątku spółki",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 589²",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 270. § 1. Kto, w celu użycia za autentyczny, podrabia lub przerabia dokument lub takiego dokumentu jako autentycznego używa,",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 270 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) 5 – gdy chodzi o pozostałe występki.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 101 § 1 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 590 i 591 penalizują posługiwanie się „dokumentem akcji”, choć akcje nie mają formy dokumentu",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.6,
+ "koszt_usd": null,
+ "proby": 1
+}

@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/907",
+ "tytul": "Ustawa z dnia 11 sierpnia 2001 r. o szczególnych rozwiązaniach prawnych związanych z usuwaniem skutków powodzi z lipca i sierpnia 2001 r. oraz o zmianie niektórych ustaw.",
+ "raport": "analizy/DU_2001_907.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_907.md": "4c45c7e9883b08dcbc4d8739dfc5d9d69a8368ff111ad1b1ea48fa8e86edef7b",
+  "dane/ustawy/2001/2001-0907-o-szczegolnych-rozwiazaniach-prawnych-zwiazanych-z-usuwaniem-skutkow-powodzi-z-l.md": "a1f8d695ecc0cd31fa485d185af3e3d4d942856abb86ff2593f64ace306e15f3",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_907.json": "80120d245081fc0ee7866ef9f9323286407a04bb5d48884a7bdcd98ff36764a4"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2002/1673 art. 57 (odesłanie do uchylonej ustawy wypadkowej z 1975 r.)",
+   "uzasadnienie": "Wada jest redakcyjna. Art. 36 rzeczywiście nie podaje dat, a art. 33 pkt 1 je podaje. Wykładnia prowadzi jednak do jednego rozsądnego wyniku: ustawa jest epizodyczna. Tytuł i art. 1 pkt 1 wiążą ją z latem 2001 r., art. 2 każe uwzględnić art. 36 w wykazie gmin, a większość ulg wygasła w latach 2001–2004. Stosowanie „odpowiednie” nie tworzy stałego reżimu dla każdego huraganu. Scenariusz z 2026 r. jest więc teoretyczny. Zarzut, że wysokości świadczenia z art. 25 ust. 1 nie da się ustalić, jest przesadzony: art. 57 ustawy wypadkowej z 2002 r. kieruje takie odesłania do nowych przepisów. Nieaktualne odesłania z art. 23 i 24 do Kodeksu pracy nie mają dziś praktycznego znaczenia. Wystarczy poprawka przy okazji albo uchylenie wygasłej ustawy.",
+   "uwaga_do_kontroli": "Kontrola słusznie uznała wagę za zawyżoną, ale mimo to oceniła wadę jako istotną i pominęła art. 57 ustawy wypadkowej z 2002 r., który rozwiązuje problem odesłania do ustawy z 1975 r.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisy niniejszej ustawy stosuje się odpowiednio do osób poszkodowanych",
+     "akt": "DU/2001/907",
+     "jednostka": "art. 36",
+     "zgodny": true
+    },
+    {
+     "tekst": "jakie miało miejsce w lipcu i sierpniu 2001 r.",
+     "akt": "DU/2001/907",
+     "jednostka": "art. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wykaz gmin lub miejscowości dotkniętych powodzią, z uwzględnieniem art. 36",
+     "akt": "DU/2001/907",
+     "jednostka": "art. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ilekroć przepisy odsyłają do przepisów o świadczeniach z tytułu wypadków przy pracy i chorób zawodowych, należy przez to rozumieć przepisy niniejszej ustawy.",
+     "akt": "DU/2002/1673",
+     "jednostka": "art. 57",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 36 rozciąga ustawę na osuwiska i huragany bez żadnej granicy czasowej",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2002/1270 art. 13 § 1, art. 149 § 2 i art. 154 § 6",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 15 ust. 3 nadal daje prawo do grzywny NSA, choć skargę na bezczynność rozpoznaje WSA (art. 13 § 1 PPSA). Nowelizacja z 2002 r. (DU/2002/1271, art. 80) poprawiła ust. 2 i 4, a w ust. 3 tylko zdanie trzecie. Strona nie traci ochrony, bo WSA może wymierzyć grzywnę na podstawie art. 149 § 2 PPSA. Otwarte pozostaje pytanie o górną granicę: jedno wynagrodzenie według art. 15 ust. 3 czy dziesięć według art. 154 § 6 PPSA. Dotyczy ono jednak tylko spraw związanych z usuwaniem skutków zdarzeń z 2001 r., a po 25 latach nowe takie sprawy są mało prawdopodobne. Wystarczy uchylić ust. 3 przy okazji innej zmiany.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła wadę i niską wagę, ale oznaczyła ją jako istotną, choć ustawa dotyczy zdarzeń z 2001 r., a grzywnę zapewnia art. 149 § 2 PPSA.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku stwierdzenia bezczynności organu Naczelny Sąd Administracyjny może wymierzyć temu organowi grzywnę.",
+     "akt": "DU/2001/907",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wojewódzkie sądy administracyjne rozpoznają wszystkie sprawy sądowoadministracyjne z wyjątkiem spraw, dla których zastrzeżona jest właściwość Naczelnego Sądu Administracyjnego.",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 13 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "może ponadto orzec z urzędu albo na wniosek strony o wymierzeniu organowi grzywny w wysokości określonej w art. 154 § 6",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 149 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w ust. 3 zdanie trzecie otrzymuje brzmienie:",
+     "akt": "DU/2002/1271",
+     "jednostka": "art. 80 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 15 ust. 3 przyznaje prawo wymierzenia grzywny NSA, choć skargę na bezczynność rozpoznaje WSA",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.5,
+ "koszt_usd": 0.494,
+ "proby": 1
+}

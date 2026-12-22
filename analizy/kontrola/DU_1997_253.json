@@ -1,0 +1,117 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/253",
+ "tytul": "Ustawa z dnia 20 lutego 1997 r. o stosunku Państwa do Kościoła Starokatolickiego Mariawitów w Rzeczypospolitej Polskiej.",
+ "raport": "analizy/DU_1997_253.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_253.md": "762c075c8eb232af38d9de9847548f4212c120e842081f5197dc22374383b5b0",
+  "dane/ustawy/1997/1997-0253-o-stosunku-panstwa-do-kosciola-starokatolickiego-mariawitow-w-rzeczypospolitej-p.md": "2874a3b40ab755026487c15025d55a0079e08c5a5388f808ab35f77c240a9d63",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_253.json": "a49d8f1c6f6aade16114220826894a6850e25227ac0bc1c4d2c60cccd745da84"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — art. 14 ust. 1 i 3 ustawy mariawickiej kolidują z późniejszą ustawą o obronie Ojczyzny: dopuszczają przy mobilizacji przeznaczenie alumnów do służby w obronie cywilnej, podczas gdy art. 538 ust. 2 DU/2022/655 zezwala na powołanie słuchaczy seminariów wyłącznie do służby sanitarnej; przewidują też odroczenie z mocy ustawy wobec wnioskowego trybu art. 158 ust. 1 pkt 6 oraz „rezerwę” zamiast „pasywnej rezerwy” (art. 168 ust. 1). Art. 823 ustawy o obronie Ojczyzny nie uchyla ustaw wyznaniowych, a art. 1 ust. 2 ustawy mariawickiej nie rozstrzyga kolizji dwóch przepisów szczególnych. W razie mobilizacji organ wojskowy staje przed realnym sporem wykładniowym, a tekst ustawy wprowadza alumnów w błąd co do ich obowiązków.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Studenci teologii otrzymują na czas studiów odroczenie odbywania zasadniczej służby wojskowej, w razie zaś ogłoszenia mobilizacji i w czasie wojny mogą być przeznaczeni, stosownie do potrzeb sił zbrojnych, do służby sanitarnej lub służby w obronie cywilnej.",
+     "akt": "DU/1997/253",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Duchowni po otrzymaniu święceń są przenoszeni do rezerwy i nie odbywają ćwiczeń wojskowych w czasie pokoju.",
+     "akt": "DU/1997/253",
+     "jednostka": "art. 14 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie ogłoszenia mobilizacji i w czasie wojny słuchacze seminariów i szkół duchownych oraz członkowie zakonów mogą być powołani do służby wojskowej wyłącznie do służby sanitarnej.",
+     "akt": "DU/2022/655",
+     "jednostka": "art. 538 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "6) pobierania nauki w wyższych seminariach duchownych lub innych szkołach duchownych kościołów i związków wyznaniowych mających osobowość prawną oraz zakonach – na czas pobierania tej nauki;",
+     "akt": "DU/2022/655",
+     "jednostka": "art. 158 ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoby podlegające obowiązkowi odbycia zasadniczej służby wojskowej, które zostały duchownymi lub członkami zakonów (po profesji wieczystej), przenosi się do pasywnej rezerwy.",
+     "akt": "DU/2022/655",
+     "jednostka": "art. 168 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 14 nie jest zgodny z ustawą o obronie Ojczyzny co do przeznaczenia alumnów przy mobilizacji, trybu odroczenia i rodzaju rezerwy",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "pokryte_innym_przepisem",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "art. 4 ust. 1 pkt 2–3 ustawy o gwarancjach wolności sumienia i wyznania (DU/1989/155); art. 106 § 1–3 Kodeksu karnego wykonawczego (DU/1997/557); art. 114 ustawy o wspieraniu i resocjalizacji nieletnich (DU/2022/1700)",
+   "uzasadnienie": "TAK co do samej wady redakcyjnej, ale znalezisko jest w pełni pokryte innym prawem, więc ODRZUCIC. Art. 257 § 2 pkt 2 lit. b KKW faktycznie pozbawił mocy część art. 16 ust. 1 ustawy mariawickiej (zakłady karne, osoby tymczasowo aresztowane) — informuje o tym przypis 3 — a rzeczywiste uprawnienia wiernych w tych miejscach zapewniają art. 4 ust. 1 pkt 2–3 ustawy o gwarancjach (DU/1989/155), art. 106 § 1–2 KKW oraz przepisy ustawy o nieletnich; dostęp duchownych do zakładów karnych reguluje art. 106 § 2–3 KKW z zastrzeżeniem porządku zakładu. Nazwa „zakłady wychowawczo-opiekuńcze” jest przestarzała (obecnie „placówki opiekuńczo-wychowawcze”, art. 2 pkt 3 DU/2011/887), lecz daje się odczytać wykładniowo. Brak realnego skutku prawnego dla wiernych — wada ma charakter wyłącznie porządkowo-redakcyjny.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wiernym przebywającym w podmiotach leczniczych wykonujących działalność leczniczą w rodzaju stacjonarne i całodobowe świadczenia zdrowotne w rozumieniu przepisów o działalności leczniczej, w zakładach wychowawczo-opiekuńczych, okręgowych ośrodkach wychowawczych, zakładach poprawczych, schroniskach dla nieletnich i zakładach karnych oraz osobom tymczasowo aresztowanym zapewnia się prawo do wykonywania praktyk religijnych oraz korzystania z posług religijnych.",
+     "akt": "DU/1997/253",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "b) o stosunku Państwa do Kościołów, dotyczące wykonywania praktyk religijnych osób skazanych i tymczasowo aresztowanych.",
+     "akt": "DU/1997/557",
+     "jednostka": "art. 257 § 2 pkt 2 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skazany ma prawo do wykonywania praktyk religijnych i korzystania z posług religijnych oraz bezpośredniego uczestniczenia w nabożeństwach odprawianych w zakładzie karnym w dni świąteczne i słuchania nabożeństw transmitowanych przez środki masowego przekazu, a także do posiadania niezbędnych w tym celu książek, pism i przedmiotów.",
+     "akt": "DU/1997/557",
+     "jednostka": "art. 106 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skazany ma prawo do uczestniczenia w prowadzonym w zakładzie karnym nauczaniu religii, brania udziału w działalności charytatywnej i społecznej kościoła lub innego związku wyznaniowego, a także do spotkań indywidualnych z duchownym kościoła lub innego związku wyznaniowego, do którego należy; duchowni ci mogą odwiedzać skazanych w pomieszczeniach, w których przebywają.",
+     "akt": "DU/1997/557",
+     "jednostka": "art. 106 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) przebywającym w zakładach karnych, zakładach poprawczych, okręgowych ośrodkach wychowawczych, młodzieżowych ośrodkach wychowawczych, aresztach śledczych oraz schroniskach dla nieletnich.",
+     "akt": "DU/1989/155",
+     "jednostka": "art. 4 ust. 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Katalog placówek w art. 16 obejmuje przepisy uchylone przez Kodeks karny wykonawczy i nazwę placówki, której nie zna obowiązujące prawo",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 6.0,
+ "koszt_usd": null,
+ "proby": 2
+}

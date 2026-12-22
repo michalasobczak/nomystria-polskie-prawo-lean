@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2000/1098",
+ "tytul": "Ustawa z dnia 26 października 2000 r. o Polskim Rejestrze Statków.",
+ "raport": "analizy/DU_2000_1098.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2000_1098.md": "d1fa1af86b8f7bb7eb26fdfb3a7fd5b6cded993c83488f370731c025982695ca",
+  "dane/ustawy/2000/2000-1098-o-polskim-rejestrze-statkow.md": "c71168167916d67150a7e8bcc1de1016c7a34ff9fcc2bf2fc9731b8d310ddd6b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2000_1098.json": "7b54084fbea065ce349878b91a49859549c46d24ce2d05ff2c80c2eed8c0cd53"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 16 ust. 4 ustawy nakłada ustawowy wymóg „zgody PRS SA” na każde zbycie akcji, nie określając organu, formy, terminu ani skutku odmowy czy milczenia. Odesłanie z art. 14 do KSH („chyba że ustawa stanowi inaczej”) nie domyka luki: art. 337 § 3–4 KSH reguluje wyłącznie zgodę zastrzeżoną w statucie („W przypadku gdy statut uzależnia przeniesienie akcji od zgody spółki”), a jego skutek „zbyta bez ograniczenia” koliduje z ustawową ceną z art. 16 ust. 4–5. KPA nie ma zastosowania (art. 1 pkt 1 KPA – zgoda spółki to nie decyzja administracyjna). Akcjonariusz realnie zostaje bez procedury wyjścia, a spór o analogię z art. 337 § 4 KSH i o egzekucję (art. 337 § 5) pozostaje otwarty.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "4. Zbycie akcji PRS SA następuje po cenie ich nabycia i wymaga zgody PRS SA.",
+     "akt": "DU/2000/1098",
+     "jednostka": "art. 16 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "PRS SA działa na podstawie przepisów Kodeksu spółek handlowych, chyba że ustawa stanowi inaczej.",
+     "akt": "DU/2000/1098",
+     "jednostka": "art. 14",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 3. W przypadku gdy statut uzależnia przeniesienie akcji od zgody spółki, zgody udziela zarząd w formie pisemnej pod rygorem nieważności, jeżeli statut nie stanowi inaczej.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 337 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku braku tych postanowień akcja może być zbyta bez ograniczenia.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 337 § 4",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Zgoda PRS SA na zbycie akcji nie ma trybu, terminu ani skutku odmowy",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "PRS SA jest spółką akcyjną (art. 2 ust. 1, art. 14 ustawy), a w KSH spółka akcyjna ma „kapitał zakładowy” (art. 308 § 1, art. 442 § 1 KSH); „kapitał akcyjny” to termin prostej spółki akcyjnej (art. 300³ § 1 KSH). Art. 16 ust. 6 używa więc terminu z innego typu spółki. Sens przepisu jest jednak jednoznaczny z kontekstu i wykładni systemowej (por. art. 442 § 1 KSH dopuszczający podwyższenie także „z kapitału zapasowego”), więc wada ma charakter wyłącznie porządkowy i nie rodzi realnego sporu w stosowaniu prawa.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "6. Podwyższenie kapitału akcyjnego PRS SA może nastąpić także ze środków zakumulowanych w kapitale zapasowym.",
+     "akt": "DU/2000/1098",
+     "jednostka": "art. 16 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 308. § 1. Kapitał zakładowy spółki powinien wynosić co najmniej 100 000 złotych.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 308 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W spółce tworzy się wyrażony w złotych kapitał akcyjny, na który przeznacza się wniesione wkłady pieniężne oraz niepieniężne, z uwzględnieniem art. 14 § 1.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 300³ § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin „kapitał akcyjny” w art. 16 ust. 6 jest niezgodny z terminologią KSH dla spółki akcyjnej",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 15 używa zwrotu „przepisy prawa miejscowego” w znaczeniu prawa właściwego dla miejsca założenia spółki, podczas gdy zgodnie z art. 87 ust. 2 i art. 94 Konstytucji akty prawa miejscowego to akty organów samorządu terytorialnego i terenowej administracji rządowej, które nie regulują zakładania spółek. Z kontekstu („w kraju i za granicą”) oraz art. 14 ustawy (KSH jako reżim ogólny dla spółek krajowych) właściwy sens przepisu daje się ustalić bez trudu w drodze wykładni systemowej, więc usterka jest realną niespójnością terminologiczną, ale bez praktycznych skutków dla adresatów.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "PRS SA może realizować swoje zadania poprzez oddziały, filie i przedstawicielstwa w kraju i za granicą i zakładać spółki zgodnie z przepisami prawa miejscowego.",
+     "akt": "DU/2000/1098",
+     "jednostka": "art. 15",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Źródłami powszechnie obowiązującego prawa Rzeczypospolitej Polskiej są na obszarze działania organów, które je ustanowiły, akty prawa miejscowego.",
+     "akt": "Konstytucja RP",
+     "jednostka": "art. 87 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organy samorządu terytorialnego oraz terenowe organy administracji rządowej, na podstawie i w granicach upoważnień zawartych w ustawie, ustanawiają akty prawa miejscowego obowiązujące na obszarze działania tych organów.",
+     "akt": "Konstytucja RP",
+     "jednostka": "art. 94",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do „prawa miejscowego” w art. 15 jest niezgodne z konstytucyjnym znaczeniem tego pojęcia",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.7,
+ "koszt_usd": null,
+ "proby": 1
+}

@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/636",
+ "tytul": "Ustawa z dnia 11 maja 2001 r. Prawo o miarach.",
+ "raport": "analizy/DU_2001_636.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_636.md": "3c1d17f2761f7f9bbc3660d02c56eb55878e93fea40263a44161246c010f5848",
+  "dane/ustawy/2001/2001-0636-prawo-o-miarach.md": "bc900665b600a4c16a54810b36f9edd6693e5474e197cc903633f160062dc5e0",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_636.json": "e4f7805b3bf5e40205f2d224a26cd34698538c4934d65208c0cb3e7e829099b9"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale czysto porządkowa. Art. 16 ust. 1 pkt 6 lit. b odsyła do jednostek z lit. c, która jest uchylona. Mówi też o udzielonych im „zezwoleniach”, a ustawa nie przewiduje dziś ich udzielania jednostkom. Zezwolenie z art. 26c dotyczy dalszego użytkowania przyrządu, nie działalności jednostki. Druga część odesłania, do pkt 5 lit. d, działa i obejmuje podmioty upoważnione do legalizacji. Ich kontrolę zapewnia dodatkowo art. 16g, a cofnięcie upoważnienia art. 16a ust. 6. Nikt nie traci prawa, a Prezes nie traci nadzoru nad żadnym istniejącym podmiotem. Wystarczy poprawić przepis przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "b) sprawowanie nadzoru nad jednostkami, o których mowa w lit. c oraz w pkt",
+     "akt": "DU/2001/636",
+     "jednostka": "art. 16 ust. 1 pkt 6 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "c) (uchylona)",
+     "akt": "DU/2001/636",
+     "jednostka": "art. 16 ust. 1 pkt 6 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organy administracji miar są uprawnione do przeprowadzania kontroli podmiotów, o których mowa w art. 16a, w zakresie spełniania warunków niezbędnych do wykonywania udzielonych upoważnień oraz przestrzegania przepisów ustawy.",
+     "akt": "DU/2001/636",
+     "jednostka": "art. 16g",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepis o nadzorze Prezesa odsyła do uchylonej litery i do nieistniejących „zezwoleń”",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2001/636 art. 8 ust. 2a, art. 8k ust. 2 pkt 2 i art. 26 ust. 1 pkt 2",
+   "uzasadnienie": "Tekst jest niespójny, ale wykładnia daje jeden wynik. Art. 8a ust. 1 pomija przyrządy wprowadzone po ocenie zgodności. Jednak art. 8 ust. 2a zakłada ich użytkowanie, a art. 8k ust. 2 pkt 2 wymaga zgłoszenia do legalizacji ponownej dopiero przed upływem terminu liczonego od oceny zgodności. Dosłowne czytanie art. 8a ust. 1 odebrałoby temu terminowi sens. Art. 26 ust. 1 pkt 2 karze tylko za brak „wymaganych” dowodów kontroli, a przed upływem terminu dowód legalizacji nie jest wymagany. Z tego samego powodu brak dowodu z art. 22j ust. 1 pkt 3 trzeba odnosić do dowodu wymaganego; samo zabezpieczenie jest zresztą fakultatywne. Ryzyko ukarania lub zabezpieczenia jest teoretyczne. Doprecyzowanie można dołączyć do innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola sama przyznaje, że wykładnia systemowa jest oczywista, a mimo to uznaje sprawę za istotną, nie wskazując realnej szkody.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "mogą być wprowadzane do obrotu i użytkowania oraz użytkowane tylko wówczas, jeżeli posiadają odpowiednio ważną decyzję zatwierdzenia typu lub ważną legalizację.",
+     "akt": "DU/2001/636",
+     "jednostka": "art. 8a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "przed upływem, określonego w przepisach wydanych na podstawie art. 9 pkt 4, terminu od dokonania oceny zgodności;",
+     "akt": "DU/2001/636",
+     "jednostka": "art. 8k ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "bez wymaganych dowodów tej kontroli lub niespełniające wymagań,",
+     "akt": "DU/2001/636",
+     "jednostka": "art. 26 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 8a ust. 1 nie przewiduje użytkowania przyrządów wprowadzonych po ocenie zgodności",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2001/636 art. 21 ust. 1 pkt 1–3 i art. 26 ust. 1 pkt 2; DU/1966/151 art. 3 § 1, art. 15 § 1 i art. 150 § 3",
+   "uzasadnienie": "Luka jest realna. Art. 21 ust. 1 pkt 4a pozwala czasowo wycofać przyrząd tylko po utracie ważności legalizacji „zgodnie z art. 8n ust. 4”. Ten zamknięty katalog nie obejmuje upływu okresu z art. 8n ust. 2. Kompetencji do wydania natychmiast wykonalnej decyzji nie można domniemywać. Bez decyzji z pkt 4a nie ma też wycofania z pkt 5 lit. b, a lit. a wymaga wykazania niespełniania wymagań. Przyrząd z zerwaną cechą można więc wyłączyć od razu, a przeterminowanego nie. Pozostają zalecenia, grzywna i egzekucja, zasadniczo po upomnieniu i 7 dniach. Przymus natychmiastowy z art. 150 § 3 ustawy egzekucyjnej ma szczególne przesłanki. Skutek ponoszą klienci rozliczani według niesprawdzonego przyrządu. Kara i egzekucja łagodzą lukę, dlatego waga jest średnia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie zbadała przymusu bezpośredniego bez upomnienia (art. 150 § 3 ustawy egzekucyjnej) ani tego, czy pominięcie upływu ważności mogło być zamierzone.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "4a) czasowe wycofanie z użytkowania, w drodze decyzji, przyrządów pomiarowych, których legalizacja utraciła ważność zgodnie z art. 8n ust. 4;",
+     "akt": "DU/2001/636",
+     "jednostka": "art. 21 ust. 1 pkt 4a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Legalizacja jest ważna przez czas określony.",
+     "akt": "DU/2001/636",
+     "jednostka": "art. 8n ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Postępowanie egzekucyjne może być wszczęte dopiero po upływie 7 dni od dnia doręczenia tego upomnienia.",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 15 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Czasowego wycofania i zabezpieczenia nie można zastosować, gdy upłynął okres ważności legalizacji",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.666,
+ "proby": 1
+}

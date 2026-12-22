@@ -1,0 +1,70 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/471",
+ "tytul": "Ustawa z dnia 30 marca 2001 r. o rolniczych badaniach rynkowych.",
+ "raport": "analizy/DU_2001_471.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_471.md": "55d8ea627612117ca4ed7b245e3a9a1aa075220d0089153032724f65496d9b63",
+  "dane/ustawy/2001/2001-0471-o-rolniczych-badaniach-rynkowych.md": "1b36fca33d0ea51a2f7200c53dd01c0789abf4ca976e8cf35871cb2b08e2ee29",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_471.json": "05c0ed9137a75497d595034aed8936794108f50a5aac637644dc29e424d0c885"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna i wynika wprost z tekstu: art. 2 pkt 3 DU/2001/471 definiuje „przedsiębiorcę” przez odesłanie do ustawy z 1999 r. – Prawo działalności gospodarczej, aktu uchylonego, a urzędowy przypis [^2] wskazuje jako „obecną” ustawę o swobodzie działalności gospodarczej z 2004 r., również nieobowiązującą. W korpusie nie ma żadnego przepisu przekierowującego to odesłanie; jedyna aktualna definicja to art. 4 ust. 1 DU/2018/646, którego ustawa nie wskazuje. Pojęcie to wyznacza adresata obowiązku z art. 4 ust. 1, kontroli z art. 8 ust. 1 i administracyjnej kary pieniężnej z art. 11a ust. 1, więc martwe odesłanie dotyka określoności podstawy sankcji. Nowelizacja z 2026 r. (poz. 1154) zaktualizowała publikatory w art. 11a, a art. 2 pkt 3 pozostawiła bez zmian. Wykładnia praktyczna łagodzi skutek (zakres podmiotowy pokrywa się dzięki art. 6 ust. 1 pkt 1 DU/2018/646 i klauzuli in fine art. 2 pkt 3), ale wady tekstu nie usuwa.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przedsiębiorca – przedsiębiorcę w rozumieniu ustawy z dnia 19 listopada 1999 r. – Prawo działalności gospodarczej (Dz. U. Nr 101, poz. 1178,",
+     "akt": "DU/2001/471",
+     "jednostka": "art. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obecnie ustawa z dnia 2 lipca 2004 r. o swobodzie działalności gospodarczej (Dz. U. z 2015 r. poz. 584, 699, 875 i 978), na podstawie art. 86 ustawy z dnia 2 lipca 2004 r. – Przepisy wprowadzające ustawę o swobodzie działalności gospodarczej",
+     "akt": "DU/2001/471",
+     "jednostka": "przypis 2 do art. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto wbrew obowiązkowi określonemu w art. 4 ust. 1 nie przekazuje danych rynkowych",
+     "akt": "DU/2001/471",
+     "jednostka": "art. 11a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedsiębiorcą jest osoba fizyczna, osoba prawna lub jednostka organizacyjna niebędąca osobą prawną, której odrębna ustawa przyznaje zdolność prawną, wykonująca działalność gospodarczą.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "działalności wytwórczej w rolnictwie w zakresie upraw rolnych oraz chowu i hodowli zwierząt, ogrodnictwa, warzywnictwa, leśnictwa i rybactwa śródlądowego;",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 6 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Definicja „przedsiębiorcy” odsyła do uchylonej ustawy – Prawo działalności gospodarczej",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": null,
+ "proby": 1
+}

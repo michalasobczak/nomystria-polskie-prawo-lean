@@ -1,0 +1,64 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2002/1068",
+ "tytul": "Ustawa z dnia 5 lipca 2002 r. o ochronie niektórych usług świadczonych drogą elektroniczną opartych lub polegających na dostępie warunkowym.",
+ "raport": "analizy/DU_2002_1068.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2002_1068.md": "a010ec18b5be32609a73082c0c7156b84ab0822ec633ac2b083900dff13f94de",
+  "dane/ustawy/2002/2002-1068-o-ochronie-niektorych-uslug-swiadczonych-droga-elektroniczna-opartych-lub-polega.md": "ec3cfb2b8df3373b5ae2e473c5726b8b09b0ace7f157d908f86c50e1185822aa",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2002_1068.json": "c4e4bd11b944239fa88745210307ffdef3360bbf5f5adb9fd37a992198ed9df2"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1997/553, art. 58 § 1 (także art. 53 § 1 i art. 66 § 1)",
+   "uzasadnienie": "Usterka jest prawdziwa, ale ma małe znaczenie. Art. 7 ust. 1 obejmuje posiadanie i używanie, a łagodniejszy ust. 2 tylko używanie. Samo posiadanie na własne potrzeby jest więc według litery ustawy zagrożone surowiej niż używanie. Korzyść dla siebie jest korzyścią majątkową (art. 115 § 4 k.k.), więc ust. 1 może tu działać. Skutek praktyczny jest jednak niewielki. Ust. 1 też pozwala wymierzyć grzywnę, a art. 58 § 1 k.k. dopuszcza więzienie tylko wtedy, gdy inna kara nie wystarczy. Możliwe jest też warunkowe umorzenie (art. 66 § 1 k.k.). Problem dotyczy wąskiego przypadku: udowodniono cel korzyści, nie udowodniono używania, a uprawniony podmiot złożył wniosek o ściganie (art. 9). Wystarczy dopisać „posiada lub” w ust. 2 przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie odczytała art. 7, ale uznała sprawę za istotną bez uwzględnienia art. 58 § 1 k.k., który ogranicza karę więzienia, i bez oceny, jak rzadko udowodni się samo posiadanie w celu korzyści bez używania.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kto, w celu osiągnięcia korzyści majątkowej, posiada lub używa urządzenie niedozwolone, podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do roku.",
+     "akt": "DU/2002/1068",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli sprawca używa urządzenia niedozwolonego wyłącznie na własne potrzeby, podlega grzywnie.",
+     "akt": "DU/2002/1068",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Korzyścią majątkową lub osobistą jest korzyść zarówno dla siebie, jak i dla kogo innego.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 115 § 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli ustawa przewiduje możliwość wyboru rodzaju kary, a przestępstwo jest zagrożone karą pozbawienia wolności nieprzekraczającą 5 lat, sąd orzeka karę pozbawienia wolności tylko wtedy, gdy inna kara lub środek karny nie może spełnić celów kary.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 58 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Posiadanie urządzenia niedozwolonego na własne potrzeby jest zagrożone surowszą karą niż jego używanie",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.4,
+ "koszt_usd": 0.206,
+ "proby": 1
+}

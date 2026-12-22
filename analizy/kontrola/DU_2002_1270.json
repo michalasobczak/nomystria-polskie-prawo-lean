@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2002/1270",
+ "tytul": "Ustawa z dnia 30 sierpnia 2002 r. Prawo o postępowaniu przed sądami administracyjnymi.",
+ "raport": "analizy/DU_2002_1270.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2002_1270.md": "7a12cced6fba03a84e148ee54b9bae9f9fb27518441d01f9f7d8abab2310a4bd",
+  "dane/ustawy/2002/2002-1270-prawo-o-postepowaniu-przed-sadami-administracyjnymi.md": "aa7b2bdc4bb9965293a88668e9e92278fa48ff758a047faaf0c5b9c98cf6a534",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2002_1270.json": "9d2840ddceaa7f1d1178d319e225804ca527adc0ff29f3973c5e8a1a85b72cbf"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny. Art. 3 § 2 pkt 9 PPSA daje skargę na bezczynność i przewlekłość w sprawach wyłączonych z pkt 4, m.in. w kontroli podatkowej. Art. 149 § 1 określa wyrok tylko dla spraw z pkt 1–4 i 4a, a § 1a, § 1b i § 2 są z nim powiązane. Art. 150 dotyczy aktów i czynności, a nie zwłoki. Sąd zapewne zastosuje art. 149 przez analogię, by zobowiązać organ do działania, bo inaczej skarga byłaby pusta. Analogia jest jednak wątpliwa przy grzywnie i sumie pieniężnej, bo według art. 3 § 1 sądy stosują środki określone w ustawie. Skarżący, np. podatnik przy przeciągającej się kontroli (art. 284b i art. 292 w związku z art. 141 Ordynacji podatkowej), nie ma więc pewności, czy dostanie pełną ochronę. Poprawka jest prosta: dopisać pkt 9.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "bezczynność lub przewlekłe prowadzenie postępowania w sprawach dotyczących innych niż określone w pkt 1–3 aktów lub czynności z zakresu administracji publicznej",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "albo na przewlekłe prowadzenie postępowania w sprawach określonych w art. 3 § 2 pkt 4a:",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 149 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd, w przypadku, o którym mowa w § 1, może ponadto orzec z urzędu albo na wniosek strony o wymierzeniu organowi grzywny",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 149 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sądy administracyjne sprawują kontrolę działalności administracji publicznej i stosują środki określone w ustawie.",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kontrola powinna zostać zakończona bez zbędnej zwłoki",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 284b § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 149 nie określa, co sąd orzeka po uwzględnieniu skargi na bezczynność lub przewlekłość z art. 3 § 2 pkt 9",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest częściowo zasadny, ale błahy. Art. 229 § 1 PPSA wyklucza ulgi dla grzywny za nieprzekazanie skargi (art. 55 § 1), a nie wyklucza ich dla niemal identycznej grzywny za nieprzekazanie sprzeciwu (art. 64c § 6). Podobnie pominięto art. 145a § 3. To niespójność bez widocznego powodu. Przy art. 112, art. 145a § 2 i art. 155 § 3 różnica może być zamierzona. Skutek jest znikomy: ulga jest fakultatywna i wymaga niewspółmiernych trudności w ściągnięciu albo zbyt ciężkich skutków dla dłużnika, co przy organie władzy publicznej będzie rzadkie. Skarżący niczego nie traci, bo grzywna jest dochodem budżetu państwa (art. 228), a sprzeciw sąd i tak może rozpoznać na podstawie odpisu (art. 64c § 7). Wystarczy poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi niespójność, ale uznaje ją za istotną, choć nie bada przesłanek ulgi z art. 229 § 1 ani tego, że skarżący nic nie traci.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "z wyjątkiem grzywien, o których mowa w art. 55 § 1, art. 149 § 2 oraz art. 154 § 1, mogą być umorzone lub zapłata tej należności może być odroczona albo rozłożona na raty, jeżeli jej ściągnięcie byłoby połączone z niewspółmiernymi trudnościami lub groziłoby dłużnikowi zbyt ciężkimi skutkami",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 229 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie niezastosowania się do obowiązków, o których mowa w § 4, sąd na wniosek skarżącego może orzec o wymierzeniu organowi grzywny w wysokości określonej w art. 154 § 6.",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 64c § 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli organ nie przekazał sądowi sprzeciwu od decyzji, mimo wymierzenia grzywny, sąd rozpoznaje sprawę na podstawie nadesłanego przez skarżącego odpisu sprzeciwu od decyzji.",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 64c § 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Grzywny orzeczone w postępowaniu przed sądem administracyjnym są także, oprócz kosztów sądowych, dochodami budżetu państwa.",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 228",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 229 § 1 wyłącza umorzenie tylko części grzywien wymierzanych organom, choć inne grzywny służą temu samemu celowi",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.5,
+ "koszt_usd": 0.367,
+ "proby": 1
+}
