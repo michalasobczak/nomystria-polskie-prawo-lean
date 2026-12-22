@@ -1,0 +1,262 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2009/1708",
+ "tytul": "Ustawa z dnia 2 grudnia 2009 r. o izbach lekarskich",
+ "raport": "analizy/DU_2009_1708.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2009_1708.md": "ecde09f4f93a1e620f76a2fd3febe2cebf73bca009f181d2aa241be9db091e0f",
+  "dane/ustawy/2009/2009-1708-o-izbach-lekarskich.md": "0eda28a6d485bac977f09505f6939d8cebc9d883f95a91ef025d31ceebeabea1",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2009_1708.json": "b031ed00ca749d47fffc37a5f15e67c832400c9f8884a86d335033b41e2cbd28"
+ },
+ "znaleziska": 7,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 17 ust. 3 kieruje do okręgowego sądu lekarskiego protesty od wszystkich wyborów poza wyborami do organów Naczelnej Izby Lekarskiej. Art. 30 ust. 2 pkt 2 i art. 44 ust. 2 pkt 3 dają temu sądowi tylko wybory delegatów na okręgowy zjazd, a resztę Naczelnemu Sądowi Lekarskiemu. Dla protestu przeciw wyborowi np. okręgowej rady wynik jest sprzeczny i żadna reguła kolizyjna go nie rozstrzyga. Art. 112 nie obejmuje spraw wyborczych. Skutkiem jest spór o ważność orzeczenia i mandatu, a czasem orzekanie sądu o wyborze własnego składu. Scenariusz utraty terminu jest przesadzony, bo protest zawsze składa się za pośrednictwem komisji wyborczej. Protesty przeciw głosowaniom nad odwołaniem przypisano obu sądom bez rozgraniczenia, a art. 17 nie określa dla nich trybu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Protest wnosi się na piśmie do okręgowego sądu lekarskiego właściwego dla miejsca przeprowadzenia wyborów, a w przypadku wyborów do organów Naczelnej Izby Lekarskiej – do Naczelnego Sądu Lekarskiego, za pośrednictwem komisji wyborczej",
+     "akt": "DU/2009/1708",
+     "jednostka": "art. 17 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "rozpatruje protesty przeciwko ważności wyborów do organów i w organach izb lekarskich, z zastrzeżeniem art. 30 ust. 2 pkt 2, oraz protesty przeciwko ważności głosowania wniosków o odwołanie;",
+     "akt": "DU/2009/1708",
+     "jednostka": "art. 44 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "rozpatruje protesty przeciwko ważności wyborów delegatów na okręgowy zjazd lekarzy oraz protesty przeciwko ważności głosowania wniosków o odwołanie;",
+     "akt": "DU/2009/1708",
+     "jednostka": "art. 30 ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Sprzeczne przepisy o tym, który sąd lekarski rozpatruje protest wyborczy",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka redakcyjna, nie luka. Art. 12 ust. 5 można czytać tak, że zgromadzenie wyborcze stanowią albo członkowie izby z rejonu, albo organ izby. Wtedy art. 15 ust. 1 pkt 3 i art. 17 ust. 2 obejmują także zjazd i radę. Za tym odczytaniem przemawia cała ustawa: art. 15 ust. 1 dotyczy członków organów, których w większości wybiera zjazd, a art. 13 ust. 1 daje prawo odwołania wyłącznie organowi. Przy wąskim odczytaniu art. 15 ust. 1 pkt 3 byłby pusty. Odwołanie i tak kończy mandat z samej istoty, a art. 44 ust. 2 pkt 3 zakłada protesty od wyborów w organach. Szyk art. 12 ust. 5 i odmienne słowo „organ” w art. 15 ust. 6 pkt 2 warto ujednolicić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola uznała rozróżnienie w art. 12 ust. 5 za wyraźne i pominęła odczytanie, w którym organ izby także stanowi zgromadzenie wyborcze, co usuwa zarzucaną lukę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wyborów dokonuje zgromadzenie wyborcze, które stanowią członkowie izby lekarskiej wchodzący w skład rejonu wyborczego, albo organ izby lekarskiej.",
+     "akt": "DU/2009/1708",
+     "jednostka": "art. 12 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "odwołania przez zgromadzenie wyborcze, które dokonało wyboru;",
+     "akt": "DU/2009/1708",
+     "jednostka": "art. 15 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "może być odwołany przez organ, który dokonał wyboru.",
+     "akt": "DU/2009/1708",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "„Zgromadzenie wyborcze” użyte tam, gdzie wyboru dokonuje organ: luka przy wygaśnięciu mandatu i legitymacji do protestu",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 23 i art. 37 nakazują radzie zwołać zjazd w określonym czasie, ale nie mówią, co dalej, gdy tego nie zrobi. Komisja rewizyjna, 1/3 członków izby albo 1/3 rad okręgowych ma prawo żądania bez środka wykonania. Art. 14 ust. 1 pozwala dotychczasowym organom działać do pierwszego posiedzenia nowych, więc rada może przedłużyć własną kadencję. Art. 39 ust. 1 pkt 7 mówi o nadzorze, ale art. 39 ust. 3 i 4 dają tylko uchylenie uchwały i wezwanie do jej podjęcia. Zdarzenie jest rzadkie, a pełna swoboda samorządu mogła być zamierzona. Zastępcze zwołanie zna jednak ustawa o zawodzie fizjoterapeuty (art. 76 ust. 3). Wybór organu zwołującego wymaga ostrożności ze względu na niezależność samorządu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Nadzwyczajny okręgowy zjazd lekarzy powinien być zwołany w ciągu 2 miesięcy od dnia wpływu wniosku w sprawie jego zwołania.",
+     "akt": "DU/2009/1708",
+     "jednostka": "art. 23 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organy te działają do czasu pierwszego posiedzenia nowo wybranych organów.",
+     "akt": "DU/2009/1708",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niezwołania Nadzwyczajnego Krajowego Zjazdu Fizjoterapeutów przez Krajową Radę Fizjoterapeutów w terminie, o którym mowa w ust. 2, Nadzwyczajny Krajowy Zjazd Fizjoterapeutów zwołuje minister właściwy do spraw zdrowia.",
+     "akt": "DU/2015/1994",
+     "jednostka": "art. 76 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu na wypadek niezwołania zjazdu przez radę lekarską",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2009/1708 art. 110 ust. 3 pkt 4 i ust. 6; DU/1997/553 art. 106 i art. 107 § 6",
+   "uzasadnienie": "Brak końcowej daty w art. 14 ust. 4 jest niezręczny, ale wykładnia daje jeden rozsądny wynik. Kara zawieszenia zaciera się z urzędu po pięciu latach od wykonania (art. 110 ust. 3 pkt 4), a wzmianka znika z rejestru (ust. 6). Zatarcie, po którym lekarz nadal byłby „ukarany”, nie miałoby sensu. Skoro po zatarciu może on kandydować (art. 14 ust. 5), to tym bardziej może głosować. Przy środkach karnych z pkt 2 działa wprost art. 106 KK: po zatarciu skazanie uważa się za niebyłe, a art. 107 § 6 KK wiąże zatarcie z wykonaniem środka. Trwała utrata prawa głosu jest więc mało realna. Warto dopisać granicę czasową przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie wskazała art. 106 KK dla pkt 2, ale przy pkt 1 uznała lukę za realną, pomijając sens zatarcia i wniosek z prawa kandydowania na prawo głosowania.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "po upływie pięciu lat od dnia wykonania orzeczenia o ukaraniu karą wymienioną w art. 83 ust. 1 pkt 6.",
+     "akt": "DU/2009/1708",
+     "jednostka": "art. 110 ust. 3 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zatarcie kary następuje przez usunięcie z Rejestru Ukaranych Lekarzy wzmianki o ukaraniu.",
+     "akt": "DU/2009/1708",
+     "jednostka": "art. 110 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z chwilą zatarcia skazania uważa się je za niebyłe; wpis o skazaniu usuwa się z rejestru skazanych.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 106",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Bezterminowe pozbawienie czynnego prawa wyborczego przy terminowym wyłączeniu biernego",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2009/1708 art. 78 ust. 4 pkt 2; DU/1997/555 art. 459 § 3 w zw. z art. 112 pkt 1 ustawy",
+   "uzasadnienie": "Zasadna w dwóch punktach. Po pierwsze, art. 77 ust. 1 wymienia także lekarza, który nie jest jeszcze obwinionym, ale prawo obecności i zażalenie (ust. 3 i 6) dostaje tylko obwiniony. Po drugie, ust. 6 opisuje jedynie zażalenie na postanowienie okręgowego sądu lekarskiego, choć zawiesić lub przedłużyć zawieszenie może też Naczelny Sąd Lekarski w drugiej instancji. Art. 78 ust. 4 pkt 2 ogólnie powierza mu zażalenia, a art. 459 § 3 KPK daje je osobie, której postanowienie dotyczy. Nie wskazują jednak innego składu, a sięgnięcie do art. 426 § 2 KPK jest sporne. Stawką jest natychmiastowy zakaz pracy w zawodzie. „Przewodniczący” zamiast prezesa i samo słowo „sąd” to drobiazgi oczywiste z kontekstu.",
+   "uwaga_do_kontroli": "Kontrola potwierdziła wszystkie cztery wady bez oddzielenia usterek słownych od istotnych i pominęła art. 78 ust. 4 pkt 2 ustawy oraz art. 459 § 3 KPK, które częściowo łagodzą problem.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Na postanowienie obwinionemu przysługuje zażalenie w terminie 14 dni od dnia jego doręczenia. Zażalenie wnosi się do Naczelnego Sądu Lekarskiego za pośrednictwem okręgowego sądu lekarskiego, który wydał postanowienie.",
+     "akt": "DU/2009/1708",
+     "jednostka": "art. 77 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "rozpoznaje zażalenia na postanowienie, o którym mowa w art. 77 ust. 1;",
+     "akt": "DU/2009/1708",
+     "jednostka": "art. 78 ust. 4 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zażalenie przysługuje stronom, a także osobie, której postanowienie bezpośrednio dotyczy, chyba że ustawa stanowi inaczej.",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 459 § 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 77 (tymczasowe zawieszenie): niespójny adresat środka, nieistniejący „przewodniczący” rady, „sąd” sprzeczny z definicją i brak drogi zaskarżenia postanowienia Naczelnego Sądu Lekarskiego",
+   "waga_s003": "średnia"
+  },
+  "Z6": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 104 wymaga, by wniosek o wznowienie sporządził i podpisał adwokat. Tymczasem radca prawny może w tym samym postępowaniu bronić obwinionego (art. 58 ust. 2), reprezentować pokrzywdzonego (art. 57 ust. 2) i sporządzić kasację do Sądu Najwyższego (art. 98 ust. 2). Art. 545 § 2 KPK dopuszcza radcę, ale nie pomoże, bo art. 112 odsyła do KPK tylko w sprawach nieuregulowanych, a art. 104 tę kwestię reguluje. Tekst jest jednoznaczny, więc wykładnia go nie naprawi. Strona reprezentowana przez radcę musi ponieść koszt dodatkowego adwokata albo ryzykuje, że wniosek zostanie bez rozpoznania. Nie widać racjonalnego powodu tej różnicy, a poprawka jest prosta.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wniosek o wznowienie postępowania powinien być sporządzony i podpisany przez adwokata.",
+     "akt": "DU/2009/1708",
+     "jednostka": "art. 104",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kasacja wnoszona przez stronę powinna być sporządzona i podpisana przez obrońcę będącego adwokatem albo radcą prawnym albo pełnomocnika będącego adwokatem albo radcą prawnym.",
+     "akt": "DU/2009/1708",
+     "jednostka": "art. 98 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "powinien być sporządzony i podpisany przez adwokata, radcę prawnego albo radcę Prokuratorii Generalnej Rzeczypospolitej Polskiej.",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 545 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wniosek o wznowienie wymaga podpisu adwokata, choć kasację może sporządzić także radca prawny",
+   "waga_s003": "średnia"
+  },
+  "Z7": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale bez skutku praktycznego. Art. 25 pkt 5 odsyła do „art. 9 pkt 3”, choć art. 9 ma ustępy i chodzi o ust. 1 pkt 3. Art. 82 ust. 1 dwa razy powołuje „art. 63 ust. 1”, choć art. 63 nie dzieli się na ustępy. Art. 39 ust. 6 i 7 używają skróconej nazwy rejestru, a art. 37 ust. 5 pomija słowo „Krajowy”. W każdym miejscu wiadomo, o jaki przepis, rejestr lub zjazd chodzi. Nikt nie traci prawa ani terminu. Do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "udziela pomocy w realizacji praw członków okręgowej izby lekarskiej, o których mowa w art. 9 pkt 3;",
+     "akt": "DU/2009/1708",
+     "jednostka": "art. 25 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie stwierdzenia po rozpoczęciu przewodu sądowego okoliczności wymienionych w art. 63 ust. 1 pkt 3–5 sąd lekarski umarza postępowanie.",
+     "akt": "DU/2009/1708",
+     "jednostka": "art. 82 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nieaktualne odesłania wewnętrzne i niejednolite nazwy",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": 1.021,
+ "proby": 1
+}

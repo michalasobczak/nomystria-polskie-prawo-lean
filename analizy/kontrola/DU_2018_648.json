@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2018/648",
+ "tytul": "Ustawa z dnia 6 marca 2018 r. o Rzeczniku Małych i Średnich Przedsiębiorców",
+ "raport": "analizy/DU_2018_648.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2018_648.md": "4f16854185a35efa3e632a14f7246a8d3603a0ac14e6f029d6474d20e05f84c9",
+  "dane/ustawy/2018/2018-0648-o-rzeczniku-malych-i-srednich-przedsiebiorcow.md": "c3aaaa978be0b17302b96c52d43c8252441967fb348bfd38359a30dc0f67eaf5",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2018_648.json": "589abaa41b205969c866ab43b814984d782b9a4e6bf8323b3b7fd14cc3fdd549"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna. Kadencja trwa 6 lat i nie można jej powtórzyć (art. 4 ust. 1 i 2), a ustawa nie mówi, kto działa po jej upływie, po śmierci lub odwołaniu Rzecznika. Zastępca jest fakultatywny i tylko pomaga (art. 7 ust. 1 i 2), a statut określa organizację Biura (art. 15 ust. 3), więc nie przenosi ustawowych kompetencji organu. Wakat jest przewidywalny co najmniej raz na 6 lat, bo powołanie wymaga wniosku i opinii, bez żadnego terminu (art. 3). Przedsiębiorca traci wtedy wsparcie Rzecznika, a podpisane w tym czasie skargi można podważać. Waga jest średnia, nie wysoka: uprawnienia Rzecznika są fakultatywne (art. 9 ust. 1), przedsiębiorca zachowuje własne środki prawne, a skargę nadzwyczajną mogą wnieść także Prokurator Generalny i Rzecznik Praw Obywatelskich (art. 89 § 2 ustawy o Sądzie Najwyższym).",
+   "uwaga_do_kontroli": "Lukę potwierdzono trafnie, ale wagę wysoką przyjęto bez uwzględnienia, że uprawnienia Rzecznika są fakultatywne, a przedsiębiorca zachowuje własne środki prawne.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kadencja Rzecznika trwa 6 lat i rozpoczyna się z dniem jego powołania.",
+     "akt": "DU/2018/648",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ta sama osoba może być Rzecznikiem tylko jedną kadencję.",
+     "akt": "DU/2018/648",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kadencja Rzecznika wygasa w przypadku jego śmierci lub odwołania.",
+     "akt": "DU/2018/648",
+     "jednostka": "art. 4 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rzecznik może wykonywać swoje zadania przy pomocy jednego zastępcy.",
+     "akt": "DU/2018/648",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skargę nadzwyczajną może wnieść Prokurator Generalny, Rzecznik Praw Obywatelskich oraz, w zakresie swojej właściwości",
+     "akt": "DU/2018/5",
+     "jednostka": "art. 89 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak osoby wykonującej kompetencje Rzecznika w okresie wakatu",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłanie jest przestarzałe, ale skutek jest niewielki. Art. 13 ust. 1 rzeczywiście odsyła do ustawy, która utraciła moc (przypis 4). Nie jest jednak prawdą, że równie dobrze można go czytać jako puste odesłanie. Przepis upoważnia do przetwarzania „wszelkich informacji niezbędnych” do zadań, a dane osobowe wymienia po słowach „w tym”. Szczegółowo wylicza też kategorie wyłączone. Wyliczenie to nie miałoby sensu, gdyby Rzecznik nie mógł przetwarzać żadnych danych szczególnie chronionych. Rozsądny odczyt jest więc jeden: dane wrażliwe niezbędne do zadań są dozwolone, poza wyłączonymi. Dane o zdrowiu nie są wyłączone. Znalezisko nie wskazuje rzeczywistej odmowy ani sporu, a jedynie możliwe ryzyko. Odesłanie warto zaktualizować przy okazji innej nowelizacji, na wzór art. 17c ustawy o Rzeczniku Praw Obywatelskich.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, opierając się na treści uchylonego art. 27 i RODO, których nie ma w dane/, i pominęła, że sam katalog wyłączeń w art. 13 ust. 1 wyklucza odczytanie odesłania jako pustego.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Rzecznik może przetwarzać wszelkie informacje niezbędne do realizacji swoich ustawowych zadań, w tym dane osobowe, o których mowa w art. 27 ust. 1 ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych",
+     "akt": "DU/2018/648",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "z wyłączeniem danych osobowych ujawniających pochodzenie rasowe lub etniczne, poglądy polityczne, przekonania religijne lub filozoficzne, przynależność wyznaniową, danych genetycznych, danych biometrycznych oraz danych dotyczących seksualności lub orientacji seksualnej",
+     "akt": "DU/2018/648",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rzecznik może przetwarzać wszelkie informacje, w tym dane osobowe, niezbędne do realizacji swoich ustawowych zadań.",
+     "akt": "DU/1987/123",
+     "jednostka": "art. 17c ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Martwe odesłanie wyznaczające zakres danych szczególnie chronionych przetwarzanych przez Rzecznika",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.379,
+ "proby": 1
+}

@@ -1,0 +1,268 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/86",
+ "tytul": "Ustawa z dnia 18 stycznia 2001 r. o wyścigach konnych.",
+ "raport": "analizy/DU_2001_86.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_86.md": "350e7e04ba9e83c38c2bd7a604ba924d8910f3a8b7cde2da40d194f2e10795a2",
+  "dane/ustawy/2001/2001-0086-o-wyscigach-konnych.md": "13cccdac14964b73f117189ac9b6d581a4d635c115fe704ea8950b23c0490efa",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_86.json": "e5253e1d329e1799f1d2dceea5ffe0aa3763940627c64934841566642ebe8255"
+ },
+ "znaleziska": 7,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista. Art. 21b ust. 1 pkt 1, art. 21c ust. 1 pkt 2 lit. c, art. 21d ust. 1 pkt 3 i art. 21e ust. 2 pkt 5 wymieniają tylko art. 35 ust. 1 i 2 ustawy o ochronie zwierząt. Zwykłe znęcanie się jest w osobnym ust. 1a. Skazany za znęcanie się nad koniem może więc dostać licencję, a ukarany za samo wykroczenie z art. 37 ust. 1 już nie. Trudno uznać to za świadomy wybór. Wykładnia nie pomoże, bo przeszkody do uzyskania licencji nie wolno rozszerzać na niekorzyść wnioskodawcy. Zakaz z art. 35 ust. 4 ustawy o ochronie zwierząt zależy od uznania sądu. Zwrot „może być udzielona” nie daje Prezesowi pewnej podstawy odmowy. Skazań wśród licencjonowanych osób będzie niewiele, ale przepis zawodzi w swoim głównym celu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nie została skazana prawomocnym wyrokiem za przestępstwo określone w art. 35 ust. 1 i 2, wykroczenie określone w art. 37 ust. 1 i 2 lub art. 37b ustawy z dnia 21 sierpnia 1997 r. o ochronie zwierząt",
+     "akt": "DU/2001/86",
+     "jednostka": "art. 21d ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "1a. Tej samej karze podlega ten, kto znęca się nad zwierzęciem.",
+     "akt": "DU/1997/724",
+     "jednostka": "art. 35 ust. 1a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Warunek niekaralności pomija podstawowe przestępstwo znęcania się nad zwierzęciem",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2018/646 art. 43 ust. 2 i 3 (wpis i odmowa wpisu przedsiębiorcy; bez zakazu działalności i wykreślenia)",
+   "uzasadnienie": "Wada jest rzeczywista. Art. 19 daje odwołanie od decyzji o zakazie działalności, ale art. 17 i 18 są uchylone i nic nie określa, kiedy taką decyzję wydać. Prawo przedsiębiorców reguluje wpis i odmowę wpisu (art. 43 ust. 2 i 3), więc zarzut braku odmowy jest wobec przedsiębiorców za szeroki. Tryb wykreślenia art. 43 ust. 8 zostawia jednak przepisom odrębnym, a tych brak. Kompetencji do zakazu nie wolno domniemywać z przepisu o odwołaniu. Prezes, który w kontroli stwierdzi, że tor nie spełnia warunków, nie ma więc pewnej podstawy, by zakazać działalności lub wykreślić organizatora. Wagę obniża to, że Prezes co roku zatwierdza plan gonitw (art. 20 ust. 1), a organizatorów jest niewielu.",
+   "uwaga_do_kontroli": "Kontrola zarzuca brak podstawy odmowy wpisu, choć wobec przedsiębiorców daje ją art. 43 ust. 3 Prawa przedsiębiorców, i pomija wpływ Prezesa na plan gonitw z art. 20.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Od decyzji Prezesa w sprawie zakazu wykonywania działalności objętej wpisem podmiotowi przysługuje odwołanie do ministra właściwego do spraw rolnictwa.",
+     "akt": "DU/2001/86",
+     "jednostka": "art. 19",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odrębne przepisy określają w szczególności warunki wymagane prawem do wykonywania działalności regulowanej oraz tryb uzyskiwania wpisu do rejestru działalności regulowanej i wykreślenia z tego rejestru.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 43 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ prowadzący rejestr działalności regulowanej, w drodze decyzji, odmawia wpisu przedsiębiorcy do rejestru:",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 43 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Gonitwy przeprowadzane są według planu rocznego, zatwierdzanego przez Prezesa na podstawie wniosków organizatorów wyścigów konnych.",
+     "akt": "DU/2001/86",
+     "jednostka": "art. 20 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 19 przewiduje odwołanie od decyzji o zakazie działalności, której nic nie przewiduje; organizatora nie da się wykreślić z rejestru",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka istnieje, ale jej skutki są niewielkie. Ustawa rzeczywiście nie przedłuża działania Rady po kadencji i nie wyznacza terminu na opinię. Ten sam minister powołuje jednak Radę, zwołuje jej pierwsze posiedzenie (art. 8 ust. 1 i 3) i powołuje Prezesa (art. 9 ust. 1), więc przerwę może usunąć sam. Radę, która nie działa, może odblokować, bo odwołuje członków z własnej inicjatywy (art. 8 ust. 6 pkt 4) i uzupełnia skład (art. 8 ust. 11). Paraliż wymaga zbiegu kilku zdarzeń: końca kadencji, braku nowej Rady i wakatu Prezesa. Spóźnienie sprawozdania nie ma w ustawie sankcji i nie odbiera nikomu prawa. Przepis o ciągłości Rady warto dodać przy innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała lukę za istotną, a pominęła, że minister sam może powołać Radę, zwołać ją i wymienić jej członków.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kadencja Rady trwa 4 lata i rozpoczyna się z dniem zebrania się Rady na pierwsze posiedzenie, które zwołuje minister właściwy do spraw rolnictwa.",
+     "akt": "DU/2001/86",
+     "jednostka": "art. 8 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw rolnictwa może odwołać członka Rady przed upływem kadencji Rady:",
+     "akt": "DU/2001/86",
+     "jednostka": "art. 8 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezesa powołuje i odwołuje minister właściwy do spraw rolnictwa po zasięgnięciu opinii Rady.",
+     "akt": "DU/2001/86",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak ciągłości Rady po upływie kadencji i brak terminu na jej opinie blokują powołanie Prezesa, jego zastępstwo i sprawozdanie",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista. Art. 14 nakłada opłatę 2% i kieruje ją do egzekucji administracyjnej, ale nie daje Klubowi danych o sumie stawek ani prawa do określenia zaległości. Art. 2 § 2 Ordynacji podatkowej stosuje dział III do opłat, które inny organ ma prawo ustalać lub określać, a Klub takiego prawa nie dostał. Odsetki i przedawnienie są więc niejasne. Egzekucja wprost z ustawy działa „w zakresie administracji rządowej” i samorządu (art. 3 § 1 ustawy egzekucyjnej), a Klub jest państwową osobą prawną. Dane o obrotach trafiają do organów finansowych. Droga sądowa z art. 2 § 3 tej ustawy jest możliwa, ale niepewna. Gdy płatnik zaniży wpłatę, Klub może stracić część ustawowego dochodu. Płatników jest zapewne niewielu, stąd waga średnia.",
+   "uwaga_do_kontroli": "Kontrola odrzuciła art. 2 Ordynacji podatkowej, bo Klub nie jest budżetem państwa, a dla § 2 liczy się to, że nie ma on kompetencji do ustalenia lub określenia opłaty.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Opłata, o której mowa w ust. 1, podlega egzekucji w trybie przepisów o postępowaniu egzekucyjnym w administracji.",
+     "akt": "DU/2001/86",
+     "jednostka": "art. 14 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli odrębne przepisy nie stanowią inaczej, przepisy działu III stosuje się również do opłat, do których ustalenia lub określenia uprawnione są inne niż wymienione w § 1 pkt 1 organy.",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 2 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "gdy wynikają one z decyzji lub postanowień właściwych organów, albo – w zakresie administracji rządowej i jednostek samorządu terytorialnego – bezpośrednio z przepisu prawa",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 3 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Opłata 2% od zakładów wzajemnych bez mechanizmu ustalenia podstawy i wysokości",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Broni się tylko zarzut redakcyjny: ustawa definiuje „gonitwę” i „wyścigi konne”, a art. 24 pkt 3 mówi o „wyścigu”. Sens jest jednak czytelny, bo wyścigi to gonitwy (art. 2 pkt 1), więc chodzi o gonitwę, w której naruszono regulamin. Kara nie staje się nieograniczona. Przepis karzący czyta się ściśle, więc bez takiej gonitwy kary pieniężnej nie można wymierzyć. Za inne przewinienia zostają upomnienie i nagana, a wobec osób z pozwoleniem lub licencją także zawieszenie. Które kary grożą za które czyny, określa regulamin (art. 10 ust. 2 pkt 18), więc karę pieniężną można w nim przypisać tylko do przewinień w gonitwie. Gonitwa bez nagród to przypadek brzegowy. Wystarczy poprawić słowo przy okazji.",
+   "uwaga_do_kontroli": "Kontrola przyjęła, że każda kara musi pasować do każdego przewinienia, i pominęła, że art. 10 ust. 2 pkt 18 każe regulaminowi dobrać kary do czynów.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "kara pieniężna w wysokości od 50 zł do równowartości sumy nagród w wyścigu, w którym naruszono przepisy regulaminu wyścigów konnych;",
+     "akt": "DU/2001/86",
+     "jednostka": "art. 24 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wyścigi konne – gonitwy przeprowadzane zgodnie z planem rocznym",
+     "akt": "DU/2001/86",
+     "jednostka": "art. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "kar, które mogą być wymierzane za poszczególne przewinienia;",
+     "akt": "DU/2001/86",
+     "jednostka": "art. 10 ust. 2 pkt 18",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Górna granica kary pieniężnej powiązana z niezdefiniowanym „wyścigiem”: kary nie da się wymierzyć za przewinienia niezwiązane z gonitwą",
+   "waga_s003": "średnia"
+  },
+  "Z6": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Broni się zarzut, że kara traci skutek z końcem roku. Pozwolenie na kierowanie stajnią dotyczy jednego roku kalendarzowego, a art. 21b nie każe czekać z nowym na wykonanie kary. Taki wymóg jest przy wszystkich licencjach (art. 21c ust. 3, art. 21d ust. 2, art. 21e ust. 4). Kierownik zawieszony jesienią może więc w styczniu dostać nowe pozwolenie. Nie obejmuje go też kara pozbawienia prawa z art. 24 pkt 6, więc za najcięższe przewinienia nie ma wobec niego trwałej sankcji. Zwrot „może być udzielone” nie daje Prezesowi pewnej podstawy odmowy. Słabszy jest zarzut braku górnej granicy: zawieszenie dotyczy pozwolenia rocznego, więc nie trwa dłużej niż ono. Limit warto dopisać razem z przeszkodą.",
+   "uwaga_do_kontroli": "Kontrola przyjęła oba zarzuty naraz, choć roczny charakter pozwolenia osłabia zarzut kary bez limitu, i nie zauważyła, że art. 24 pkt 6 nie obejmuje kierowników stajen.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Pozwolenie na kierowanie stajnią wyścigową w danym roku kalendarzowym może być udzielone osobie, która:",
+     "akt": "DU/2001/86",
+     "jednostka": "art. 21b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "licencji na trenowanie koni można udzielić dopiero po wykonaniu tej kary.",
+     "akt": "DU/2001/86",
+     "jednostka": "art. 21c ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "pozbawienie prawa trenowania koni, dosiadania (powożenia) koni lub pełnienia funkcji sędziego wyścigowego.",
+     "akt": "DU/2001/86",
+     "jednostka": "art. 24 pkt 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kara zawieszenia pozwolenia na kierowanie stajnią bez górnej granicy i bez przeszkody do uzyskania nowego pozwolenia",
+   "waga_s003": "średnia"
+  },
+  "Z7": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 21e ust. 2 pkt 5 odsyła do art. 296b Kodeksu karnego, który jest uchylony, a korupcję w sporcie opisują dziś art. 46–48 ustawy o sporcie. Skazanie z tych przepisów nie zamyka więc drogi do licencji sędziego. Art. 46 dotyczy jednak zawodów organizowanych przez polski związek sportowy lub z jego upoważnienia, a wyścigi organizuje podmiot wpisany do rejestru Prezesa Klubu. Luka obejmuje zatem głównie osoby skazane za korupcję w innych sportach, które chcą sędziować wyścigi, czyli przypadki rzadkie. Pozostałe przestępstwa korupcyjne z katalogu (art. 228–230a, art. 250 i art. 296a) nadal są przeszkodą. Odesłanie warto poprawić razem ze zmianą opisaną w Z1, bo chodzi o ten sam przepis.",
+   "uwaga_do_kontroli": "Kontrola oznaczyła usterkę jako istotną mimo niskiej wagi i pominęła, że art. 46 ustawy o sporcie dotyczy zawodów polskich związków sportowych, a nie wyścigów z rejestru Klubu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "art. 250, art. 296a lub art. 296b tego kodeksu;",
+     "akt": "DU/2001/86",
+     "jednostka": "art. 21e ust. 2 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 296b. (uchylony)",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 296b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto, w związku z zawodami sportowymi organizowanymi przez polski związek sportowy lub podmiot działający na podstawie umowy zawartej z tym związkiem, lub podmiot działający z jego upoważnienia",
+     "akt": "DU/2010/857",
+     "jednostka": "art. 46 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Warunek niekaralności sędziego wyścigowego odsyła do uchylonego art. 296b Kodeksu karnego",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.5,
+ "koszt_usd": 1.121,
+ "proby": 1
+}

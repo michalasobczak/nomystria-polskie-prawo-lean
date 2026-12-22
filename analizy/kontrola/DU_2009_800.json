@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2009/800",
+ "tytul": "Ustawa z dnia 22 maja 2009 r. o nauczycielskich świadczeniach kompensacyjnych",
+ "raport": "analizy/DU_2009_800.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2009_800.md": "e9f9bbcb60e85c274158b10c6960d188221d89ce51a32f846c37a2cb02244d55",
+  "dane/ustawy/2009/2009-0800-o-nauczycielskich-swiadczeniach-kompensacyjnych.md": "8dfb47df249adeb0ecddddfff61651a3f41e2f9aedb618ca0a25c5bb764aeb54",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2009_800.json": "d10cc6219c11e13edb70496b41da59c779f823750acc368643aed99d52f58dc6"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka istnieje, ale nikt nie traci przez nią prawa. Art. 17 ust. 3 pkt 1 wymaga wieku 60/65 lat, a według art. 8 świadczenie ustaje najpóźniej dzień wcześniej. Łączna wypłata z art. 17 ust. 2 jest więc pusta. Wynik wykładni jest jednak jeden: przed wiekiem emerytalnym wypłaca się jedno świadczenie (art. 17 ust. 1). Ten sam warunek wieku art. 95a ust. 2 pkt 1 ustawy o emeryturach i rentach z FUS stawia przy wszystkich wymienionych tam świadczeniach, co wskazuje na świadomy wybór ustawodawcy. Wdowa z przykładu po ukończeniu 60 lat i uzyskaniu emerytury może łączyć ją z rentą rodzinną na podstawie art. 95a, bo rentę nabyła w ostatnich 5 latach przed tym wiekiem. Wariant A dawałby nowe uprawnienie, a nie usuwał lukę. Wystarczy uporządkować przepis przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wykazała pustą normę, ale bez podstaw przyjęła wagę wysoką: warunek wieku jest wyraźny i jednolity, a po 60/65 latach emeryturę można łączyć z rentą rodzinną na podstawie art. 95a.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) osiągnięcia wieku emerytalnego określonego w art. 24 ust. 1 ustawy o emeryturach i rentach z FUS;",
+     "akt": "DU/2009/800",
+     "jednostka": "art. 17 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) poprzedzającym dzień osiągnięcia przez uprawnionego wieku:",
+     "akt": "DU/2009/800",
+     "jednostka": "art. 8 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) osiągnięcia wieku emerytalnego określonego w art. 24 ust. 1;",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 95a ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) nabycia prawa do renty rodzinnej po zmarłym małżonku nie wcześniej niż 5 lat przed osiągnięciem wieku emerytalnego określonego w art. 24 ust. 1.",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 95a ust. 2 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Renta wdowia przy świadczeniu kompensacyjnym jest niewykonalna, bo jej warunek wiekowy wyklucza istnienie świadczenia",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1998/887 art. 40 ust. 1 (składki z subkonta są wyłączone ze składek ewidencjonowanych na koncie, więc wskaźnik ich nie mnoży)",
+   "uzasadnienie": "Zarzut podwójnego liczenia jest zasadny. Art. 5 ust. 2 podwyższa składki z konta do pełnych 19,52%, a art. 5 ust. 1 przez art. 25 ust. 1 ustawy o emeryturach i rentach z FUS dolicza jeszcze subkonto. Przy tym samym wskaźniku w art. 184 ust. 3 ustawodawca wyłączył subkonto wprost (art. 25 ust. 1d), a tu tego nie zrobił. Problem jest aktualny: środki z OFE przechodzą na subkonto stopniowo przez 10 lat przed wiekiem emerytalnym, a członkostwo ustaje dopiero po przekazaniu całości. Uprawnieni zwykle są więc nadal członkami OFE. Wykładnia celowościowa może pominąć subkonto, ale tekst jej nie przesądza. Chodzi o wysokość świadczenia i wydatki budżetu. Nie broni się tylko wątpliwość, czy wskaźnik mnoży subkonto: art. 40 ust. 1 ustawy systemowej oddziela te składki.",
+   "uwaga_do_kontroli": "Kontrola powtórzyła wątpliwość, czy wskaźnik mnoży subkonto, choć usuwa ją art. 40 ust. 1 ustawy o systemie ubezpieczeń społecznych, i nie sprawdziła, czy uprawniony po rozpoczęciu przekazywania środków z OFE nadal jest jego członkiem.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zwiększa się przez pomnożenie wskaźnikiem korygującym 19,52/12,22, stanowiącym stosunek pełnej wysokości składki na ubezpieczenie emerytalne do wysokości zewidencjonowanej na koncie ubezpieczonego w Zakładzie.",
+     "akt": "DU/2009/800",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "oraz kwot środków zewidencjonowanych na subkoncie, o którym mowa w art. 40a ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, z zastrzeżeniem ust. 1a i 1b oraz art. 185.",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 25 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie uwzględnia się przy ustalaniu wysokości emerytury, o której mowa w art. 184, oraz przy ustalaniu wysokości emerytury zgodnie z art. 183.",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 25 ust. 1d",
+     "zgodny": true
+    },
+    {
+     "tekst": "z wyłączeniem składek podlegających odprowadzeniu do otwartego funduszu emerytalnego i zewidencjonowaniu na subkoncie, o którym mowa w art. 40a:",
+     "akt": "DU/1998/887",
+     "jednostka": "art. 40 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w związku z przekazaniem całości środków zgromadzonych na rachunku członka otwartego funduszu na fundusz emerytalny FUS.",
+     "akt": "DU/1997/934",
+     "jednostka": "art. 81 ust. 10",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wskaźnik korygujący 19,52/12,22 dla członków OFE nakłada się na środki z subkonta wliczane do podstawy z art. 25 FUS",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.83,
+ "proby": 1
+}

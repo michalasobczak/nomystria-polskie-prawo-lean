@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 33. Ocenione problemy: 142.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 142.
+- Ustawy z wynikiem: 43. Ocenione problemy: 179.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 179.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 88 | 62% |
-| drobna | 50 | 35% |
+| rozpatrzyć | 106 | 59% |
+| drobna | 69 | 39% |
 | sprawdzić poza korpusem | 1 | 1% |
 | odrzucić | 3 | 2% |
 
@@ -16,9 +16,9 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 88 |
-| mala waga | 42 |
-| rozwiazuje wykladnia | 7 |
+| realny skutek | 106 |
+| mala waga | 56 |
+| rozwiazuje wykladnia | 12 |
 | pokryte innym przepisem | 2 |
 | zalezy od innego aktu | 1 |
 | przepis wygasly | 1 |
@@ -28,14 +28,15 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 72 |
-| trafna | 52 |
-| nietrafna | 18 |
+| powierzchowna | 92 |
+| trafna | 61 |
+| nietrafna | 26 |
 
-## Problemy do rozpatrzenia (88)
+## Problemy do rozpatrzenia (106)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
+| wysoka | [DU/2018/5](DU_2018_5.md) Z1 | Brak terminu i trybu zastępczego przy wyznaczaniu sędziów Izby Odpowiedzialności Zawodowej, co zostawia okres bez sądu |
 | wysoka | [DU/2016/2073](DU_2016_2073.md) Z1 | Brak terminu i trybu zastępczego dla ślubowania sędziego Trybunału |
 | wysoka | [DU/2016/961](DU_2016_961.md) Z1 | Mechanizm prosumenta wirtualnego z art. 6g nie działa dla elektrowni przyłączonej do sieci przesyłowej |
 | wysoka | [DU/2016/862](DU_2016_862.md) Z1 | Dane nieletnich, wobec których środek wychowawczy ustał z mocy prawa po 18. roku życia, nigdy nie są usuwane z Rejestru |
@@ -67,6 +68,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2023/650](DU_2023_650.md) Z3 | Przepisy o wyłączeniu członka Rady z powodu konfliktu interesów pomijają opinię o planie naprawczym i przedłużenie terminu planu |
 | średnia | [DU/2023/650](DU_2023_650.md) Z4 | Wykaz sieci przestaje obowiązywać, zanim zgodnie z ustawą może zostać ogłoszony nowy |
 | średnia | [DU/2023/650](DU_2023_650.md) Z5 | Wniosek o warunkową kwalifikację: brak terminu, brak formy odmowy i niejasna droga protestu |
+| średnia | [DU/2022/2727](DU_2022_2727.md) Z1 | Brak podmiotu wydającego UDDI, gdy zakaz z art. 39 obejmie związek prowadzący księgę koni rasy polski koń zimnokrwisty |
+| średnia | [DU/2022/2727](DU_2022_2727.md) Z2 | Brak sankcji za przekroczenie terminów zgłoszeń z art. 30 i art. 30a |
+| średnia | [DU/2022/583](DU_2022_583.md) Z1 | Dziecko poniżej 6 lat nie może skutecznie złożyć wniosku o kartę pobytu z art. 42c i 42d |
+| średnia | [DU/2022/583](DU_2022_583.md) Z2 | Termin z art. 23b dotyczy uzyskania decyzji, a nie złożenia wniosku, więc wniosek złożony w terminie może nie zostać rozpatrzony |
 | średnia | [DU/2021/2490](DU_2021_2490.md) Z1 | Prawo do odszkodowania i rekompensaty za wypadek na szkoleniu, ćwiczeniach lub zawodach zależy od wpisu do SWD PSP, którego nikt nie musi dokonać |
 | średnia | [DU/2021/2490](DU_2021_2490.md) Z2 | Wniosek o świadczenie ratownicze bez potwierdzenia wójta pozostaje bez rozpoznania, bez wezwania do uzupełnienia |
 | średnia | [DU/2021/2490](DU_2021_2490.md) Z4 | Zgoda wójta na imprezę OSP nie ma terminu, formy ani trybu odwoławczego, a wniosek składa się tylko 14 dni przed imprezą |
@@ -78,6 +83,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2019/1820](DU_2019_1820.md) Z1 | Wpisu dokonanego na podstawie postanowienia Komisji nie da się usunąć z Rejestru, gdy upadła jego podstawa |
 | średnia | [DU/2019/1820](DU_2019_1820.md) Z2 | Wakat na funkcji przewodniczącego Komisji blokuje wydawanie postanowień i uchwał |
 | średnia | [DU/2019/1820](DU_2019_1820.md) Z3 | Brak terminów zapewniających ukonstytuowanie Komisji kolejnej kadencji |
+| średnia | [DU/2018/723](DU_2018_723.md) Z1 | Brak organu wykonującego zadania Generalnego Inspektora po upływie 3-miesięcznego zastępstwa |
+| średnia | [DU/2018/648](DU_2018_648.md) Z1 | Brak osoby wykonującej kompetencje Rzecznika w okresie wakatu |
 | średnia | [DU/2016/2261](DU_2016_2261.md) Z1 | Umorzenie co do kary uruchamiane upływem terminu na wszczęcie postępowania zamiast upływem okresu karalności |
 | średnia | [DU/2016/2261](DU_2016_2261.md) Z3 | Wniosek o ponowną ocenę kwalifikacyjną może sam spełnić przesłankę rozwiązania stosunku pracy z mocy prawa |
 | średnia | [DU/2016/2073](DU_2016_2073.md) Z3 | Prezes Trybunału jako kontroler własnych obowiązków (dodatkowe zajęcia, oświadczenie o działalności małżonka) |
@@ -94,9 +101,15 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2016/862](DU_2016_862.md) Z4 | Kontrola z art. 22x nie obejmuje wyraźnie obowiązków z art. 22c, w tym obowiązku hoteli i podmiotów turystycznych |
 | średnia | [DU/2015/266](DU_2015_266.md) Z1 | Po upływie kadencji Komisja i lokalne komisje mogą zostać bez składu |
 | średnia | [DU/2015/266](DU_2015_266.md) Z2 | Organizacja ochrony zwierząt traci prawa pokrzywdzonego, gdy czyn skutkuje śmiercią zwierzęcia |
+| średnia | [DU/2014/1533](DU_2014_1533.md) Z1 | Brak pełniącego obowiązki Prezesa Agencji po upływie kadencji bez powołanego następcy i brak podstawy do ponownego naboru |
 | średnia | [DU/2011/1038](DU_2011_1038.md) Z2 | Postępowanie wyjaśniające prowadzone przez Naczelnego Rzecznika nie ma terminu ani kontroli przewlekłości |
 | średnia | [DU/2011/1038](DU_2011_1038.md) Z4 | Zatarcie ukarania blokowane bezterminowo przez samo wszczęcie postępowania i brak reguły przy ponownym ukaraniu |
 | średnia | [DU/2011/1038](DU_2011_1038.md) Z6 | Brak trybu na wypadek niezwołania zjazdu przez radę |
+| średnia | [DU/2009/1708](DU_2009_1708.md) Z1 | Sprzeczne przepisy o tym, który sąd lekarski rozpatruje protest wyborczy |
+| średnia | [DU/2009/1708](DU_2009_1708.md) Z3 | Brak trybu na wypadek niezwołania zjazdu przez radę lekarską |
+| średnia | [DU/2009/1708](DU_2009_1708.md) Z5 | Art. 77 (tymczasowe zawieszenie): niespójny adresat środka, nieistniejący „przewodniczący” rady, „sąd” sprzeczny z definicją i brak drogi zaskarżenia postanowienia Naczelnego Sądu Lekarskiego |
+| średnia | [DU/2009/1708](DU_2009_1708.md) Z6 | Wniosek o wznowienie wymaga podpisu adwokata, choć kasację może sporządzić także radca prawny |
+| średnia | [DU/2009/800](DU_2009_800.md) Z2 | Wskaźnik korygujący 19,52/12,22 dla członków OFE nakłada się na środki z subkonta wliczane do podstawy z art. 25 FUS |
 | średnia | [DU/2008/1570](DU_2008_1570.md) Z4 | Oświadczenie o postępowaniu cywilnym we wniosku o świadczenie kompensacyjne jest albo puste, albo surowsze niż przesłanka odmowy |
 | średnia | [DU/2008/1570](DU_2008_1570.md) Z5 | Termin zapłaty kary pieniężnej liczony od „wydania” decyzji, choć decyzja wiąże i jest wykonalna od doręczenia |
 | średnia | [DU/2004/880](DU_2004_880.md) Z1 | Park narodowy może zostać bez organu: zastępstwo dyrektora działa tylko po odwołaniu i najwyżej przez 6 miesięcy |
@@ -107,6 +120,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2003/1568](DU_2003_1568.md) Z4 | Organ odwoławczy dla nowego pozwolenia dyrektora urzędu morskiego na poszukiwania (art. 36 ust. 1b) nie jest wskazany w art. 93 ust. 2 |
 | średnia | [DU/2003/717](DU_2003_717.md) Z2 | Zarządzenie zastępcze wojewody z art. 13k ust. 2 nie ma trybu i stoi w kolizji z wymogiem zgodności z planem ogólnym |
 | średnia | [DU/2002/1673](DU_2002_1673.md) Z1 | Współpracujący z przedsiębiorcą na „uldze na start” płacą składkę wypadkową, ale ustawa nie zna ich wypadku przy pracy |
+| średnia | [DU/2001/86](DU_2001_86.md) Z1 | Warunek niekaralności pomija podstawowe przestępstwo znęcania się nad zwierzęciem |
+| średnia | [DU/2001/86](DU_2001_86.md) Z2 | Art. 19 przewiduje odwołanie od decyzji o zakazie działalności, której nic nie przewiduje; organizatora nie da się wykreślić z rejestru |
+| średnia | [DU/2001/86](DU_2001_86.md) Z4 | Opłata 2% od zakładów wzajemnych bez mechanizmu ustalenia podstawy i wysokości |
+| średnia | [DU/2001/86](DU_2001_86.md) Z6 | Kara zawieszenia pozwolenia na kierowanie stajnią bez górnej granicy i bez przeszkody do uzyskania nowego pozwolenia |
 | średnia | [DU/1998/1016](DU_1998_1016.md) Z2 | Brak ciągłości Kolegium IPN po upływie kadencji i brak terminu powołania nowego składu |
 | średnia | [DU/1998/1016](DU_1998_1016.md) Z3 | Martwe odesłanie do uchylonej ustawy o jednostkach badawczo-rozwojowych |
 | średnia | [DU/1998/578](DU_1998_578.md) Z1 | Radny, który uzyskał mandat w trakcie kadencji, nie może dotrzymać terminu na wniosek o urlop bezpłatny, a jego niedotrzymanie oznacza zrzeczenie się mandatu |
@@ -114,6 +131,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1998/578](DU_1998_578.md) Z3 | Obowiązek odwołania osoby, która nie złożyła oświadczenia majątkowego, nie ma środka nadzorczego wymuszającego jego wykonanie |
 | średnia | [DU/1997/938](DU_1997_938.md) Z1 | Zakaz łączenia funkcji przez członków RPP i Zarządu NBP nie ma sankcji |
 | średnia | [DU/1997/938](DU_1997_938.md) Z2 | RPP nie może podjąć żadnej uchwały pod nieobecność lub w razie braku Prezesa NBP |
+| średnia | [DU/1996/492](DU_1996_492.md) Z1 | Brak zastępstwa Prezesa Rady Ministrów, jeżeli nie wyznaczył zastępcy i nie może tego zrobić |
 | średnia | [DU/1995/60](DU_1995_60.md) Z1 | Sprzeczne granice oprocentowania dla kredytobiorcy wykluczają dopłatę przy niskiej stopie redyskontowej |
 | średnia | [DU/1995/59](DU_1995_59.md) Z1 | Brak zastępstwa Prezesa NIK po wygaśnięciu kadencji przed jej upływem |
 | średnia | [DU/1995/59](DU_1995_59.md) Z2 | Członkowie Kolegium spoza NIK nie są związani tajemnicą kontrolerską poza sprawami zastrzeżeń |

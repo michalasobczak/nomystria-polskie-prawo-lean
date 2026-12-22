@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2018/5",
+ "tytul": "Ustawa z dnia 8 grudnia 2017 r. o Sądzie Najwyższym",
+ "raport": "analizy/DU_2018_5.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2018_5.md": "1f9999db265a2be96f1cf06132b21671d56be7c9914e2dd829c54f8868e73291",
+  "dane/ustawy/2018/2018-0005-o-sadzie-najwyzszym.md": "fe0b923fcbc2287ab316c20622bf0b3840db3bfabd02932aa8cb99b334d42179",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2018_5.json": "cb65cd7fc530d5c02a4662c8c80390ae8de9366414018c3ee44525eba5ac8c62"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2018/5 art. 22b § 2 i art. 22d",
+   "uzasadnienie": "Zasadna co do istoty, zbyt szeroko opisana. Ustawa daje termin na losowanie (art. 22a § 2), ale nie na wyznaczenie sędziów przez Prezydenta. Nieprawdą jest, że sądu nie ma aż do wyznaczenia ostatniego sędziego: każdy wyznaczony orzeka od następnego dnia po wyznaczeniu albo po upływie starej kadencji (art. 22b § 2). Luka powstaje, gdy do końca kadencji nie wyznaczono nikogo albo wyznaczono za mało osób do składów (art. 73 § 1, art. 79). Dawni sędziowie kończą tylko swoje sprawy (art. 22d), a sędziego z innej izby nie można wyznaczyć (art. 35 § 4). Nowe sprawy dyscyplinarne i immunitetowe wtedy stoją, a terminu 24 godzin z art. 55 § 2 nie da się dotrzymać. Obejścia nie ma, a ryzyko wraca przy każdej zmianie kadencji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Sędzia wyznaczony do orzekania w Izbie Odpowiedzialności Zawodowej po upływie kadencji dotychczasowych sędziów orzekających w Izbie Odpowiedzialności Zawodowej, orzeka w tej izbie od dnia następującego po dniu wyznaczenia.",
+     "akt": "DU/2018/5",
+     "jednostka": "art. 22b § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "sędzia Sądu Najwyższego podejmuje czynności w sprawach w Izbie Odpowiedzialności Zawodowej do ich zakończenia",
+     "akt": "DU/2018/5",
+     "jednostka": "art. 22d",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisów § 2 i 3 nie stosuje się do Izby Odpowiedzialności Zawodowej.",
+     "akt": "DU/2018/5",
+     "jednostka": "art. 35 § 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "sąd dyscyplinarny podejmuje uchwałę w przedmiocie wniosku niezwłocznie, nie później niż przed upływem 24 godzin od jego wpływu do sądu dyscyplinarnego",
+     "akt": "DU/2018/5",
+     "jednostka": "art. 55 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu i trybu zastępczego przy wyznaczaniu sędziów Izby Odpowiedzialności Zawodowej, co zostawia okres bez sądu",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2006/1592 art. 21e ust. 2 w zw. z art. 21f ust. 1; DU/2018/5 art. 36 § 3 pkt 2 i § 6",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 36 § 2 i § 4 pomijają pkt 8, więc brakuje wyraźnego nakazu przekazania informacji Prezydentowi. Cel przepisów jest jednak jasny: Pierwszy Prezes SN pyta IPN, żeby ustalić przesłankę wygaśnięcia (§ 6), a datę wygaśnięcia stwierdza Prezydent po uzyskaniu informacji także o pkt 8 (§ 3 pkt 2). Rozsądny wynik jest jeden: informację trzeba przekazać. Przepis nie ogranicza też źródła, z którego Prezydent może ją uzyskać. O Pierwszego Prezesa SN Prezydent pyta IPN sam (§ 6 zdanie drugie). Orzeczenie lustracyjne prezes sądu przesyła podmiotowi właściwemu. Przypadek jest rzadki: dotyczy osób urodzonych przed 1 sierpnia 1972 r., powołanych po wejściu ustawy w życie i sprawdzanych już przy kandydowaniu (art. 31 § 3b). Szkoda wymagałaby świadomego zatajenia informacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi brak w tekście, ale zawyża wagę: pomija wykładnię celowościową § 3 i § 6 oraz bardzo wąski krąg osób z § 5 i art. 118.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "uzyskania informacji o zaistnieniu okoliczności, o której mowa w § 1 pkt 2–8.",
+     "akt": "DU/2018/5",
+     "jednostka": "art. 36 § 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "O przedstawienie informacji w odniesieniu do Pierwszego Prezesa Sądu Najwyższego, zwraca się Prezydent Rzeczypospolitej Polskiej.",
+     "akt": "DU/2018/5",
+     "jednostka": "art. 36 § 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepis § 1 pkt 8 stosuje się do osób urodzonych przed dniem 1 sierpnia 1972 r.",
+     "akt": "DU/2018/5",
+     "jednostka": "art. 36 § 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "prezes sądu przesyła podmiotowi właściwemu w sprawie pozbawienia osoby lustrowanej pełnienia funkcji publicznej",
+     "akt": "DU/2006/1592",
+     "jednostka": "art. 21e ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Informacja IPN o okoliczności z art. 36 § 1 pkt 8 nie musi trafić do Prezydenta RP, od którego zależy stwierdzenie wygaśnięcia",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale czysto redakcyjna. Ustawa nazywa jeden dodatek na trzy sposoby: „za długoletnią służbę” (art. 49), „za wysługę lat” (art. 56) i „za długoletnią pracę” (art. 75 § 1 pkt 3a). Sporu to nie rodzi. Sędzia SN ma tylko jeden dodatek stażowy, ten z art. 49, a do Prawa o ustroju sądów powszechnych sięga się tylko w zakresie nieuregulowanym (art. 10 § 1). Przepisy o uposażeniu i karze pieniężnej odnoszą się do składników, które sędzia faktycznie pobiera lub które mu przysługują, więc kwota jest pewna. Nikt nie traci pieniędzy ani prawa. Nazwy warto ujednolicić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Sędziemu Sądu Najwyższego przysługuje dodatek za długoletnią służbę wynoszący 1 % wynagrodzenia zasadniczego",
+     "akt": "DU/2018/5",
+     "jednostka": "art. 49",
+     "zgodny": true
+    },
+    {
+     "tekst": "75 % wynagrodzenia zasadniczego i dodatku za wysługę lat, pobieranych na ostatnio zajmowanym stanowisku",
+     "akt": "DU/2018/5",
+     "jednostka": "art. 56",
+     "zgodny": true
+    },
+    {
+     "tekst": "powiększonego o przysługujący sędziemu dodatek za długoletnią pracę i dodatek funkcyjny",
+     "akt": "DU/2018/5",
+     "jednostka": "art. 75 § 1 pkt 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "W zakresie nieuregulowanym w ustawie stosuje się odpowiednio przepisy ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych",
+     "akt": "DU/2018/5",
+     "jednostka": "art. 10 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ten sam dodatek stażowy ma w ustawie trzy różne nazwy",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.621,
+ "proby": 1
+}

@@ -1,0 +1,122 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/583",
+ "tytul": "Ustawa z dnia 12 marca 2022 r. o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa",
+ "raport": "analizy/DU_2022_583.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_583.md": "e716bdcc5950f5612993b80a185f6f80dd97a0a7a219060e8a00ace162af7ef0",
+  "dane/ustawy/2022/2022-0583-o-pomocy-obywatelom-ukrainy-w-zwiazku-z-konfliktem-zbrojnym-na-terytorium-tego-p.md": "6e9429f177db60d2028899a213ac34d04cdbdc6e875453fd545b05864c785f4a",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_583.json": "e676a0f72a4a2f2318b9230a985149e169b353d8c67bea28ed369af25645a094"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa. Art. 42g ust. 2 pkt 2 lit. a wymaga odcisków palców albo informacji z art. 44a ust. 11 pkt 2 lub 3 ustawy o ewidencji ludności. Pomija pkt 1, czyli dzieci poniżej 6 lat, od których odcisków się nie pobiera. To samo pominięcie powtarza art. 42g ust. 3. Wniosek dosłownie nie jest więc „złożony” i nie działa ochrona z art. 42x. Dotyczy to praktycznie wszystkich dzieci z art. 42d. Wykładnia celowościowa (art. 42h, cel art. 42d) przemawia za dziećmi, ale wymaga dopisania wyjątku do zamkniętego wyliczenia. Waga jest średnia, nie wysoka: istnieje rozsądna wykładnia ratująca, a pobyt dziecka pozostaje legalny z art. 106 ust. 2 ustawy o ochronie, dopóki trwa ochrona czasowa rodzica. Art. 160 pkt 2 ustawy o cudzoziemcach nie obejmuje dzieci urodzonych w czasie ochrony czasowej.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola przyjęła wysoką wagę bez rozważenia wykładni celowościowej i dalszej legalności pobytu dziecka z art. 106 ust. 2 ustawy o ochronie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "a) odciski palców lub informacja o fizycznej niemożności pobrania odcisków",
+     "akt": "DU/2022/583",
+     "jednostka": "art. 42g ust. 2 pkt 2 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "oraz udostępnia te dane lub informacje o niemożności pobrania odcisków palców, o których mowa w art. 44a ust. 11 pkt 2 i 3 ustawy z dnia 24 września 2010 r. o ewidencji ludności.",
+     "akt": "DU/2022/583",
+     "jednostka": "art. 42g ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) która nie ukończyła 6. roku życia;",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 44a ust. 11 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dziecko poniżej 6 lat nie może skutecznie złożyć wniosku o kartę pobytu z art. 42c i 42d",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna. Art. 23b ust. 1 pozwala „uzyskać decyzję” do 4 marca 2027 r., a organ ma na nią trzy miesiące od kompletu dokumentów, z możliwością przedłużenia o miesiąc (art. 25 ust. 1 ustawy o uznawaniu kwalifikacji). Kto złoży wniosek w grudniu 2026 r., może stracić uprawnienie przez sam czas pracy organu. Ustawa z 23 stycznia 2026 r. jest w zbiorze (DU/2026/203). Jej art. 17 pkt 11 nadał obecne brzmienie art. 23b ust. 1, a przepisy przejściowe (art. 20–51) nie regulują tych spraw, choć art. 48 reguluje inne sprawy w toku. KPA nie rozstrzyga, czy po tej dacie wolno wydać decyzję. Sama data końcowa może być celowa, ale los spraw w toku pozostaje sporny. Grupa jest wąska, więc waga jest średnia.",
+   "uwaga_do_kontroli": "Kontrola wstrzymała się z powodu braku treści ustawy z 23 stycznia 2026 r., a jest ona w zbiorze (DU/2026/203) i nie zawiera przepisu przejściowego dla spraw z art. 23b.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "mogą uzyskać decyzję w sprawie uznania tych kwalifikacji na terytorium Rzeczypospolitej Polskiej do dnia 4 marca 2027 r.",
+     "akt": "DU/2022/583",
+     "jednostka": "art. 23b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściwy organ wydaje decyzję w sprawie uznania kwalifikacji w terminie trzech miesięcy od dnia przedłożenia przez wnioskodawcę wszystkich wymaganych dokumentów.",
+     "akt": "DU/2016/65",
+     "jednostka": "art. 25 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wszczętych i niezakończonych do dnia 31 sierpnia 2026 r., stosuje się przepisy art. 51 ustawy zmienianej w art. 17 w brzmieniu dotychczasowym.",
+     "akt": "DU/2026/203",
+     "jednostka": "art. 48",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin z art. 23b dotyczy uzyskania decyzji, a nie złożenia wniosku, więc wniosek złożony w terminie może nie zostać rozpatrzony",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale błaha. Art. 20 pkt 3 wyłącza stosowanie art. 177 ust. 8 ustawy o finansach publicznych, a ten ustęp został uchylony z dniem 14 kwietnia 2026 r. Wyłączenie nieistniejącego przepisu niczego dziś nie zmienia: nikt nie traci prawa, pieniędzy ani terminu, a przypis w tekście jednolitym informuje o uchyleniu. Ryzyko, że ustawodawca kiedyś doda nowy ust. 8 o innej treści i zostanie on przypadkiem wyłączony, jest czysto teoretyczne. Punkt można uchylić przy okazji innej nowelizacji, na przykład zmiany art. 42g lub art. 23b.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przepisu art. 177 ust. 8[^1] ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych nie stosuje się.",
+     "akt": "DU/2022/583",
+     "jednostka": "art. 20 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "8. (uchylony)[^94]",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 177 ust. 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 20 pkt 3 wyłącza stosowanie uchylonego art. 177 ust. 8 ustawy o finansach publicznych",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 1.098,
+ "proby": 1
+}

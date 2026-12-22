@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2018/723",
+ "tytul": "Ustawa z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu",
+ "raport": "analizy/DU_2018_723.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2018_723.md": "3e884d72b341d8c73d1d9046711ba1ff064a5483922860a8ab49dbebb56c1ce5",
+  "dane/ustawy/2018/2018-0723-o-przeciwdzialaniu-praniu-pieniedzy-oraz-finansowaniu-terroryzmu.md": "fd3269cbcb5bcfc3d1f7154ca4021b1246faa19015e98407fe1869b51ee7673f",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2018_723.json": "96458a65bc1e8354fc186160ad7f9078a3af6eb44bc6d66e814d25f28731aabe"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista. Art. 11c ust. 1 i 2 ogranicza oba rodzaje zastępstwa do 3 miesięcy, a ustawa nie mówi, kto działa później. Nie wyznacza też terminu na powołanie następcy (art. 10 ust. 2). Minister przejmuje zadania tylko przy wyłączeniu (art. 15 ust. 3 pkt 1), a kompetencji organu nie można domniemywać (art. 7 Konstytucji). Po upływie limitu brakuje osoby umocowanej do żądania blokady (art. 86 ust. 5, art. 87 ust. 1) oraz do wydawania decyzji o listach sankcyjnych i karach (art. 12 ust. 1 pkt 8 i 10). Waga jest średnia, nie wysoka: wakat musi przekroczyć 3 miesiące, rząd może go w każdej chwili zakończyć powołaniem, a prokurator może zablokować rachunek bez zawiadomienia (art. 86 ust. 10). Limit mógł być celowy, ale skutku jego upływu nie uregulowano.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola przyjęła wagę wysoką, pomijając, że wakat w każdej chwili kończy powołanie następcy, a prokurator może blokować rachunki także bez zawiadomienia (art. 86 ust. 10).",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Po upływie kadencji Generalny Inspektor wykonuje swoje zadania do czasu powołania nowego Generalnego Inspektora, nie dłużej jednak niż przez 3 miesiące po upływie kadencji.",
+     "akt": "DU/2018/723",
+     "jednostka": "art. 11c ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zadania Generalnego Inspektora do czasu powołania nowego Generalnego Inspektora wykonuje osoba kierująca komórką organizacyjną, o której mowa w art. 12 ust. 2, nie dłużej jednak niż przez 3 miesiące.",
+     "akt": "DU/2018/723",
+     "jednostka": "art. 11c ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Generalnego Inspektora – jego zadania wykonuje minister właściwy do spraw finansów publicznych;",
+     "akt": "DU/2018/723",
+     "jednostka": "art. 15 ust. 3 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak organu wykonującego zadania Generalnego Inspektora po upływie 3-miesięcznego zastępstwa",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Prawo bankowe (DU/1997/939), art. 106a ust. 3a",
+   "uzasadnienie": "Usterka jest, ale o małym skutku. Art. 86 ust. 9 i art. 89 ust. 4 liczą 6 miesięcy od otrzymania zawiadomienia, a art. 86 ust. 10 i art. 89 ust. 5 pozwalają działać bez niego. Limit 6 miesięcy nadal jednak obowiązuje, a blokada nie może zacząć się przed postanowieniem, więc rozsądnie liczy się go od jego wydania. Liczenie od powzięcia wiadomości przez prokuratora nie ma oparcia w tekście. Posiadacz rachunku zna datę końcową, bo termin musi być w postanowieniu, i może złożyć zażalenie (art. 86 ust. 11, art. 89 ust. 6). Przedłużenie i upadek blokady zależą od czasu jej stosowania, a nie od daty zawiadomienia. Dla rachunków bankowych art. 106a ust. 3a Prawa bankowego daje limit niezależny od zawiadomienia. Doprecyzowanie jest wskazane przy okazji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi brak dnia początkowego, ale zawyża jego znaczenie: pomija wynik zwykłej wykładni i art. 106a ust. 3a Prawa bankowego.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Postanowienie w przedmiocie wstrzymania transakcji lub blokady rachunku, o którym mowa w ust. 9, może zostać wydane również pomimo braku zawiadomienia określonego w ust. 8.",
+     "akt": "DU/2018/723",
+     "jednostka": "art. 86 ust. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "W postanowieniu, o którym mowa w ust. 9, określa się zakres, sposób i termin wstrzymania transakcji lub blokady rachunku. Na postanowienie przysługuje zażalenie do sądu właściwego do rozpoznania sprawy.",
+     "akt": "DU/2018/723",
+     "jednostka": "art. 86 ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "dokonać blokady środków na rachunku bankowym na czas oznaczony, nie dłuższy niż 6 miesięcy, również pomimo braku zawiadomienia, o którym mowa w ust. 1.",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 106a ust. 3a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak początku biegu maksymalnego okresu blokady orzeczonej bez zawiadomienia",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka jest prawdziwa, ale drobna. Art. 142 ust. 1 wiąże 30 dni na wystąpienie pokontrolne z doręczeniem protokołu albo stanowiska, a pomija aneks z art. 141 ust. 8. Termin ten wiąże jednak tylko kontrolera i ustawa nie łączy z jego przekroczeniem żadnego skutku. Instytucja nie traci prawa ani pieniędzy: czas na odpowiedź biegnie jej dopiero od otrzymania wystąpienia (art. 142 ust. 4), a termin usunięcia nieprawidłowości wskazują zalecenia (art. 142 ust. 3 pkt 3). Twierdzenie znaleziska, że nie wie, od kiedy biegną jej obowiązki, jest więc błędne. Zostaje niepewność, kiedy kontrola się formalnie zakończy. Rozsądne jest odpowiednie liczenie 30 dni od doręczenia aneksu. Wystarczy dopisać aneks przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola potwierdziła lukę jako istotną, choć nie wskazała żadnej straty instytucji i nie zauważyła, że jej obowiązki biegną dopiero od otrzymania wystąpienia (art. 142 ust. 4).",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "stanowiska, o którym mowa w art. 141 ust. 8.",
+     "akt": "DU/2018/723",
+     "jednostka": "art. 142 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku uwzględnienia zastrzeżeń dokonuje zmiany protokołu kontroli w niezbędnym zakresie w drodze aneksu sporządzonego na piśmie",
+     "akt": "DU/2018/723",
+     "jednostka": "art. 141 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "W terminie 30 dni od dnia otrzymania wystąpienia pokontrolnego kontrolowana instytucja obowiązana przesyła Generalnemu Inspektorowi informacje o sposobie realizacji zaleceń pokontrolnych",
+     "akt": "DU/2018/723",
+     "jednostka": "art. 142 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu na wystąpienie pokontrolne po uwzględnieniu zastrzeżeń w całości",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2018/723, art. 81 ust. 1 i 2",
+   "uzasadnienie": "Zarzut broni się tylko co do zawieszenia i podjęcia postępowania. Art. 107 ust. 1 liczy 30 dni od otrzymania zawiadomienia, więc pkt 3 rzadko znajdzie zastosowanie. O najważniejszych zdarzeniach, czyli blokadzie, wszczęciu, zarzucie i akcie oskarżenia, prokurator informuje w sprawach o pranie pieniędzy i finansowanie terroryzmu w ciągu 7 dni od czynności, bez względu na etap sprawy (art. 81 ust. 1 i 2). Brak późniejszej wiadomości o zawieszeniu nie odbiera nikomu prawa ani nie zatrzymuje postępowania. Nie psuje też sprawozdania, bo art. 14 ust. 2 pkt 11 nie wymienia zawieszenia ani podjęcia wśród czynności prokuratora. Art. 107 można też czytać jako jednorazową informację o stanie sprawy. To niezręczność do poprawienia przy okazji.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, choć art. 81 obejmuje najważniejsze zdarzenia, a brak informacji o zawieszeniu lub podjęciu postępowania nie powoduje wykazanej szkody.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "prokurator, w terminie 30 dni od dnia otrzymania tego zawiadomienia, przekazuje Generalnemu Inspektorowi informacje o:",
+     "akt": "DU/2018/723",
+     "jednostka": "art. 107 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prokurator informuje Generalnego Inspektora o wydaniu postanowienia o blokadzie rachunku lub wstrzymaniu transakcji, wszczęciu postępowania, przedstawieniu zarzutu i wniesieniu aktu oskarżenia, w sprawach o przestępstwo prania pieniędzy lub finansowania terroryzmu.",
+     "akt": "DU/2018/723",
+     "jednostka": "art. 81 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przekazanie informacji, o których mowa w ust. 1, następuje niezwłocznie, nie później niż w terminie 7 dni od dnia dokonania czynności.",
+     "akt": "DU/2018/723",
+     "jednostka": "art. 81 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek prokuratora przekazania w 30 dni informacji o zdarzeniach, które zwykle następują później",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.745,
+ "proby": 1
+}

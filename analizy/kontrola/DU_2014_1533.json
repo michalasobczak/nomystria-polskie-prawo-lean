@@ -1,0 +1,169 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2014/1533",
+ "tytul": "Ustawa z dnia 26 września 2014 r. o Polskiej Agencji Kosmicznej",
+ "raport": "analizy/DU_2014_1533.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2014_1533.md": "fd14a2fca70b5198f40545d545ece3b08dcb87388b434a3e7ea8432ecde5ce24",
+  "dane/ustawy/2014/2014-1533-o-polskiej-agencji-kosmicznej.md": "516d11eb541dfa2be9de1f3188ab7602cf05656b0a319f8b413285e9d3f7a98e",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2014_1533.json": "f46d2aeaa75e0f674c68fab676042b1fa357cf3b42041c895a3e7542c6491bec"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1964/93 art. 42 § 1 i 2; DU/1960/168 art. 268a; DU/2014/1533 art. 7 ust. 3",
+   "uzasadnienie": "Zasadna. Art. 8 ust. 4 i 5 pozwala powierzyć obowiązki Prezesa tylko po odwołaniu albo śmierci. Upływu kadencji nie obejmuje i nie każe Prezesowi działać do powołania następcy, choć takie przepisy mają inne ustawy, np. o NAWA (art. 6 ust. 6). Maksymalne terminy z art. 9 ust. 3 i 7 oraz art. 8 ust. 1 przekraczają 4 miesiące z art. 9 ust. 2a, więc przerwa może powstać bez naruszenia prawa. Agencja traci wtedy organ wydający zezwolenia. Waga średnia, nie wysoka: minister może ogłosić nabór wcześniej i szybciej powołać Prezesa, a skutki częściowo łagodzą pełnomocnictwa, upoważnienia i kurator. Słabszy jest zarzut o ponownym naborze: obowiązek obsady z art. 8 ust. 1 trwa, brakuje tylko terminu.",
+   "uwaga_do_kontroli": "Wynik dobry, ale kontrola pominęła, że terminy naboru są maksymalne, a ogłoszenie może nastąpić wcześniej, co obniża wagę do średniej.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku odwołania Prezesa Agencji albo jego śmierci, minister właściwy do spraw gospodarki powierza wiceprezesowi albo innej osobie",
+     "akt": "DU/2014/1533",
+     "jednostka": "art. 8 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ogłoszenie informacji o naborze następuje co najmniej na 4 miesiące przed upływem kadencji Prezesa Agencji",
+     "akt": "DU/2014/1533",
+     "jednostka": "art. 9 ust. 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Powołanie następuje w terminie 3 miesięcy od dnia przedstawienia ministrowi właściwemu do spraw gospodarki kandydatów",
+     "akt": "DU/2014/1533",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po upływie kadencji Dyrektor pełni obowiązki do dnia powołania jego następcy.",
+     "akt": "DU/2017/1530",
+     "jednostka": "art. 6 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak pełniącego obowiązki Prezesa Agencji po upływie kadencji bez powołanego następcy i brak podstawy do ponownego naboru",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2014/1533 art. 13 ust. 3b, art. 16 ust. 2",
+   "uzasadnienie": "Częściowo zasadna, ale drobna. Ustawa nie określa skutku milczenia Rady, a przy planach także terminu na opinię. Nie prowadzi to jednak do przymusowego odwołania Prezesa. Art. 8 ust. 2 pkt 6 mówi o nieprzedstawieniu lub niezatwierdzeniu sprawozdań, a nie o braku opinii. Prezes może więc złożyć sprawozdania w terminie i wykazać, że Rada nie zajęła stanowiska w ciągu miesiąca (art. 19 ust. 10). Może też wcześniej zażądać zwołania posiedzenia, które przewodniczący zwołuje w ciągu 3 tygodni (art. 13 ust. 3b). O zatwierdzeniu i odwołaniu decyduje ten sam minister, który powołuje i odwołuje członków Rady. Przy planach ciągłość działania zapewnia art. 16 ust. 2. Pozostaje niejasność do usunięcia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola przyjęła, że brak opinii prowadzi do obligatoryjnego odwołania, choć art. 8 ust. 2 pkt 6 dotyczy samych sprawozdań, a nie dołączanej do nich opinii.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "niezatwierdzenia lub nieprzedstawienia w terminie określonym w art. 19 ust. 11 któregokolwiek ze sprawozdań",
+     "akt": "DU/2014/1533",
+     "jednostka": "art. 8 ust. 2 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada Agencji opiniuje sprawozdania, o których mowa w ust. 11, w terminie miesiąca od dnia ich otrzymania.",
+     "akt": "DU/2014/1533",
+     "jednostka": "art. 19 ust. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przewodniczący Rady Agencji zwołuje posiedzenia Rady z własnej inicjatywy, na wniosek Prezesa Agencji lub co najmniej 4 członków Rady, w terminie 3 tygodni od dnia otrzymania wniosku.",
+     "akt": "DU/2014/1533",
+     "jednostka": "art. 13 ust. 3b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do czasu zatwierdzenia rocznego planu działalności i planu finansowego Agencja działa na podstawie projektów tych planów.",
+     "akt": "DU/2014/1533",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak skutku niewydania opinii przez Radę Agencji o sprawozdaniach i planach, choć od ich złożenia zależy obligatoryjne odwołanie Prezesa",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 14 ust. 5 wiąże miesięczny termin z wygaśnięciem kadencji, a art. 14 ust. 8 wymienia także śmierć, odwołanie i rezygnację jako przyczyny wygaśnięcia członkostwa. Brak terminu nie odbiera jednak ministrowi prawa do uzupełnienia składu: może to zrobić od razu na podstawie art. 14 ust. 2 i 4. Ustawa nie przewiduje też sankcji za przekroczenie terminu, więc jego dopisanie niewiele zmieni. Scenariusz utraty kworum jest mało prawdopodobny. Rada jest liczna, a art. 13 ust. 3c wymaga obecności połowy „członków Rady”, co można odnosić do osób faktycznie powołanych, a nie do pełnego składu. Wystarczy poprawka redakcyjna przy innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała niską wagę, ale uznała sprawę za istotną i nie sprawdziła, czy wakaty rzeczywiście grożą utratą kworum.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Powołanie członka Rady Agencji następuje w terminie miesiąca od dnia wygaśnięcia kadencji dotychczasowego członka Rady albo w przypadku konieczności zapewnienia składu Rady zgodnego z ust. 2a.",
+     "akt": "DU/2014/1533",
+     "jednostka": "art. 14 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada Agencji podejmuje uchwały bezwzględną większością głosów w obecności co najmniej połowy członków Rady.",
+     "akt": "DU/2014/1533",
+     "jednostka": "art. 13 ust. 3c",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu uzupełnienia składu Rady Agencji po śmierci, odwołaniu lub rezygnacji członka",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 10 ust. 7 mówi o „konkursie”, choć art. 10 ust. 2 i 3 przewiduje nabór. Koniec zastępstwa wiąże z wyłonieniem kandydata, a nie z powołaniem, inaczej niż art. 8 ust. 6 przy Prezesie. Pomija też śmierć wiceprezesa. Skutek jest jednak znikomy. Wiceprezes nie jest organem Agencji (art. 5), a ustawa dopuszcza „nie więcej niż dwóch” wiceprezesów, więc nie wymaga stałej obsady tego stanowiska. Agencją kieruje Prezes, który może sam działać i ustanawiać pełnomocników (art. 7 ust. 3). Krótka przerwa w zastępstwie nie blokuje żadnej sprawy ani nie odbiera nikomu prawa. „Konkurs” w oczywisty sposób oznacza tu nabór. Do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, choć sama przyznała jej niską wagę i pominęła, że ustawa nie wymaga stałej obsady stanowiska wiceprezesa.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "powierza innej osobie pełnienie obowiązków wiceprezesa do czasu wyłonienia kandydata w drodze konkursu",
+     "akt": "DU/2014/1533",
+     "jednostka": "art. 10 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Agencji kieruje Agencją przy pomocy nie więcej niż dwóch wiceprezesów.",
+     "akt": "DU/2014/1533",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoba pełniąca obowiązki Prezesa Agencji przestaje pełnić swoją funkcję z dniem powołania Prezesa Agencji.",
+     "akt": "DU/2014/1533",
+     "jednostka": "art. 8 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Pełnienie obowiązków wiceprezesa kończy się z „wyłonieniem kandydata w drodze konkursu”, choć ustawa przewiduje nabór i powołanie",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.64,
+ "proby": 1
+}
