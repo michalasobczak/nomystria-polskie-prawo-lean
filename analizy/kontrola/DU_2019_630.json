@@ -1,0 +1,117 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/630",
+ "tytul": "Ustawa z dnia 22 lutego 2019 r. o przygotowaniu i realizacji strategicznych inwestycji w sektorze naftowym",
+ "raport": "analizy/DU_2019_630.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_630.md": "0768596c95347405b092161599c9f17c9570551e41296d0ac4cd3b5060c1b406",
+  "dane/ustawy/2019/2019-0630-o-przygotowaniu-i-realizacji-strategicznych-inwestycji-w-sektorze-naftowym.md": "d5a454e8714221a51f3889039639cae554d66923aca4dc4bf87ab09da4ecc7dc",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_630.json": "5d452910a5a2a16b4c72cfe77d8d366044a1cc398e40fccc1e499b3885fa7912"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Z1 jest zasadne. Art. 6 ust. 3 pkt 1–4 wiąże koniec wszystkich skutków wyłącznie z dniem, w którym ostateczna stała się decyzja o ustaleniu lokalizacji. Gdy postępowanie kończy się odmową, umorzeniem (możliwym na podstawie art. 105 § 2 KPA) albo pozostawieniem wniosku bez rozpoznania, taka decyzja nigdy nie zapada — dosłownie czytany przepis nie zna innego końca blokady. Art. 6 ust. 4 pozwala podjąć tylko postępowanie z pkt 2 i tylko za zgodą inwestora; art. 97 § 2 KPA dotyczy wyłącznie zawieszeń z art. 97 § 1 pkt 1–4 KPA, nie zawieszenia z mocy ustawy szczególnej. Skutek jest realny i bez obejścia: nieokreślony w czasie zakaz obrotu nieruchomościami SP i JST pod sankcją nieważności (art. 6 ust. 7) oraz zawieszenie cudzych postępowań (warunki zabudowy, pozwolenia morskie) bez trybu podjęcia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nieruchomości stanowiące własność Skarbu Państwa lub jednostki samorządu terytorialnego, objęte wnioskiem o wydanie decyzji o ustaleniu lokalizacji strategicznej inwestycji w sektorze naftowym, nie mogą być przedmiotem obrotu w rozumieniu przepisów o gospodarce nieruchomościami do dnia, w którym decyzja ta stała się ostateczna;",
+     "akt": "DU/2019/630",
+     "jednostka": "art. 6 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "do dnia, w którym ta decyzja stała się ostateczna, zawiesza się postępowania o wydanie decyzji o warunkach zabudowy i zagospodarowania terenu w rozumieniu ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym;",
+     "akt": "DU/2019/630",
+     "jednostka": "art. 6 ust. 3 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 3 pkt 2, na wniosek strony postępowania, po uzyskaniu zgody inwestora, organ prowadzący postępowanie w sprawie wydania decyzji o pozwoleniu na budowę, w odniesieniu do nieruchomości objętych wnioskiem o wydanie decyzji o ustaleniu lokalizacji strategicznej inwestycji w sektorze naftowym podejmie zawieszone postępowanie.",
+     "akt": "DU/2019/630",
+     "jednostka": "art. 6 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Czynność prawna dokonana z naruszeniem ust. 3 pkt 1 jest nieważna.",
+     "akt": "DU/2019/630",
+     "jednostka": "art. 6 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Gdy ustąpią przyczyny uzasadniające zawieszenie postępowania, o których mowa w § 1 pkt 1–4, organ administracji publicznej podejmie postępowanie z urzędu lub na żądanie strony.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 97 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ administracji publicznej może umorzyć postępowanie, jeżeli wystąpi o to strona, na której żądanie postępowanie zostało wszczęte, a nie sprzeciwiają się temu inne strony oraz gdy nie jest to sprzeczne z interesem społecznym.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 105 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz obrotu i zawieszenie postępowań z art. 6 ust. 3 nie kończą się, gdy postępowanie lokalizacyjne zakończy się odmową lub umorzeniem",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Z2 jest zasadne jako wada redakcyjno-terminologiczna: art. 24a ust. 1 jako jedyny przepis ustawy używa zwrotu „inwestycji w sektorze naftowym” zamiast zdefiniowanego w art. 1 ust. 2 pkt 4 pojęcia „strategiczna inwestycja w sektorze naftowym”, choć art. 24a ust. 2 rozciąga na te postępowania ograniczenia gwarancji procesowych (art. 6, 7, 9, 10). Wykładnia systemowa — art. 1 ust. 1, art. 20a ust. 1, art. 35 ust. 10–11 (odniesienie do wykazu w załączniku) — jednoznacznie wskazuje jednak inwestycje strategiczne, więc spór w praktyce daje się rozstrzygnąć. Poprawka jest jednowyrazowa i nie zmienia zakresu zamierzonego; warto ją wprowadzić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "4) strategiczna inwestycja w sektorze naftowym – inwestycja zawarta w wykazie określonym w załączniku do ustawy;",
+     "akt": "DU/2019/630",
+     "jednostka": "art. 1 ust. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzja o zatwierdzeniu projektu robót geologicznych, o której mowa w art. 80 ust. 1 ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze, dla inwestycji w sektorze naftowym jest wydawana na zasadach i w trybie określonych w ustawie z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze, z uwzględnieniem przepisów niniejszej ustawy.",
+     "akt": "DU/2019/630",
+     "jednostka": "art. 24a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do decyzji, o której mowa w ust. 1, przepisy art. 6 ust. 1–2, 5 i 6, art. 7, art. 9 oraz art. 10 stosuje się odpowiednio.",
+     "akt": "DU/2019/630",
+     "jednostka": "art. 24a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku strategicznej inwestycji w sektorze naftowym postępowania w sprawie udzielenia koncesji na wydobywanie soli kamiennej metodą otworową lub koncesji na podziemne bezzbiornikowe magazynowanie substancji, o których mowa odpowiednio w art. 21 ust. 1 pkt 2 i 3 ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze, są prowadzone na zasadach i w trybie określonych w ustawie z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze, z uwzględnieniem przepisów niniejszej ustawy.",
+     "akt": "DU/2019/630",
+     "jednostka": "art. 20a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 24a posługuje się niezdefiniowanym pojęciem „inwestycji w sektorze naftowym” zamiast „strategicznej inwestycji w sektorze naftowym”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.8,
+ "koszt_usd": null,
+ "proby": 1
+}

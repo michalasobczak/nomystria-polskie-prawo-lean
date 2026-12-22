@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 859. Ocenione problemy: 2798.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2702.
+- Ustawy z wynikiem: 869. Ocenione problemy: 2816.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2719.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1441 | 52% |
-| drobna | 1233 | 44% |
+| rozpatrzyć | 1448 | 51% |
+| drobna | 1244 | 44% |
 | sprawdzić poza korpusem | 56 | 2% |
 | odrzucić | 68 | 2% |
 
@@ -16,20 +16,20 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 485 | 1695 | 798 (47%) | 832 (49%) | 28 (2%) | 37 (2%) |
+| Claude Opus 5.6 | 489 | 1702 | 799 (47%) | 838 (49%) | 28 (2%) | 37 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 357 | 1035 | 600 (58%) | 386 (37%) | 24 (2%) | 25 (2%) |
+| Mistral Large 4 | 363 | 1046 | 606 (58%) | 391 (37%) | 24 (2%) | 25 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1440 |
-| mala waga | 1051 |
+| realny skutek | 1447 |
+| mala waga | 1061 |
 | rozwiazuje wykladnia | 184 |
 | zalezy od innego aktu | 56 |
 | pokryte innym przepisem | 36 |
-| przepis wygasly | 15 |
+| przepis wygasly | 16 |
 | bledne odczytanie | 10 |
 | celowy wybor ustawodawcy | 5 |
 | blad konwersji | 1 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1449 |
-| powierzchowna | 1017 |
-| nietrafna | 332 |
+| trafna | 1460 |
+| powierzchowna | 1021 |
+| nietrafna | 335 |
 
-## Problemy do rozpatrzenia (1441)
+## Problemy do rozpatrzenia (1448)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -60,6 +60,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | wysoka | [DU/2022/2705](DU_2022_2705.md) Z2 | Brak drugiej instancji w sprawach rozpoznawanych w pierwszej instancji przez Wyższy Sąd Dyscyplinarny |
 | wysoka | [DU/2022/1250](DU_2022_1250.md) Z1 | Kary za niepoinformowanie o odpadach i za ich niezdanie odsyłają do niewłaściwych ustępów art. 10 ustawy o zapobieganiu zanieczyszczaniu morza przez statki |
 | wysoka | [DU/2022/655](DU_2022_655.md) Z1 | Brak trybu stwierdzenia zaginięcia żołnierza i przywrócenia do służby żołnierza, który się odnalazł |
+| wysoka | [DU/2019/630](DU_2019_630.md) Z1 | Zakaz obrotu i zawieszenie postępowań z art. 6 ust. 3 nie kończą się, gdy postępowanie lokalizacyjne zakończy się odmową lub umorzeniem |
 | wysoka | [DU/2018/2073](DU_2018_2073.md) Z1 | Klauzula nieumyślności w art. 18 ust. 4 nie wskazuje typu czynu i odwraca relację kar |
 | wysoka | [DU/2018/5](DU_2018_5.md) Z1 | Brak terminu i trybu zastępczego przy wyznaczaniu sędziów Izby Odpowiedzialności Zawodowej, co zostawia okres bez sądu |
 | wysoka | [DU/2016/2073](DU_2016_2073.md) Z1 | Brak terminu i trybu zastępczego dla ślubowania sędziego Trybunału |
@@ -320,6 +321,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2021/2490](DU_2021_2490.md) Z1 | Prawo do odszkodowania i rekompensaty za wypadek na szkoleniu, ćwiczeniach lub zawodach zależy od wpisu do SWD PSP, którego nikt nie musi dokonać |
 | średnia | [DU/2021/2490](DU_2021_2490.md) Z2 | Wniosek o świadczenie ratownicze bez potwierdzenia wójta pozostaje bez rozpoznania, bez wezwania do uzupełnienia |
 | średnia | [DU/2021/2490](DU_2021_2490.md) Z4 | Zgoda wójta na imprezę OSP nie ma terminu, formy ani trybu odwoławczego, a wniosek składa się tylko 14 dni przed imprezą |
+| średnia | [DU/2021/2290](DU_2021_2290.md) Z1 | Nie wiadomo, czy wymóg wytworzenia w gospodarstwie rolnym dotyczy wszystkich towarów i czy chodzi o gospodarstwo sprzedawcy. Od tego zależy zakres zwolnienia z opłaty targowej |
 | średnia | [DU/2021/2262](DU_2021_2262.md) Z1 | Obowiązek nabywcy z art. 8 ust. 5 (pisemny szacunek opłat i kosztów) nie ma sankcji ani trybu egzekwowania |
 | średnia | [DU/2021/2133](DU_2021_2133.md) Z3 | Najem, użyczenie albo zmiana sposobu użytkowania lokalu ze spółdzielczym prawem nie powodują zwrotu spłaty rodzinnej |
 | średnia | [DU/2021/2133](DU_2021_2133.md) Z4 | Niejednolite wyłączenie zbycia na rzecz drugiego z kredytobiorców w art. 8 ust. 7 pkt 2 |
@@ -347,6 +349,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2021/234](DU_2021_234.md) Z2 | Przejście prawa do pokrycia ujemnego salda na nabywcę bez zabezpieczenia, gdy zbywca wniósł kaucję |
 | średnia | [DU/2021/234](DU_2021_234.md) Z3 | Kara z art. 88 bez trybu wymierzenia, środka zaskarżenia i terminu zapłaty, w niejasnym stosunku do art. 35 ust. 6 Prawa budowlanego |
 | średnia | [DU/2021/234](DU_2021_234.md) Z4 | Prawo opcji zakupu zespołu urządzeń (art. 60) bez trybu na wypadek braku porozumienia |
+| średnia | [DU/2021/223](DU_2021_223.md) Z1 | Cena lokali może przekroczyć cenę gruntu, a ustawa nie mówi, kto płaci różnicę |
 | średnia | [DU/2021/97](DU_2021_97.md) Z1 | Brak początku terminu na odwołanie od odmowy unieważnienia FEW i PESF |
 | średnia | [DU/2021/97](DU_2021_97.md) Z2 | Zawieszenie po orzeczeniu komisji trwa do zakończenia postępowania, które już się zakończyło |
 | średnia | [DU/2021/97](DU_2021_97.md) Z3 | Trzy różne kryteria właściwości NRA i okręgowej rady aptekarskiej w jednej procedurze przyznania prawa |
@@ -359,6 +362,9 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2020/1875](DU_2020_1875.md) Z4 | Konkurs z art. 29: nie wiadomo, od kiedy biegnie termin ogłoszenia listy ani czy „decyzja” ministra jest decyzją administracyjną |
 | średnia | [DU/2020/1339](DU_2020_1339.md) Z2 | Usunięcie wpisu z rejestru zależy wyłącznie od wniosku organu, a przedsiębiorca nie ma sposobu, żeby je uruchomić |
 | średnia | [DU/2020/1298](DU_2020_1298.md) Z1 | Okres karencji dla nabywcy aktywów liczony od „jednego z” zdarzeń zamiast od najpóźniejszego |
+| średnia | [DU/2020/1262](DU_2020_1262.md) Z1 | Termin przechowywania danych (art. 31 ust. 2) kończy się przed upływem terminów na odzyskanie nienależnych świadczeń (art. 22 ust. 5 i 6) |
+| średnia | [DU/2020/695](DU_2020_695.md) Z1 | Definicja „stanu zagrożenia epidemicznego albo stanu epidemii” nie ogranicza tych stanów do SARS-CoV-2, więc przepisy bez dopisku „COVID-19” mogą działać przy dowolnej epidemii |
+| średnia | [DU/2020/694](DU_2020_694.md) Z1 | Obowiązek zwrotu środków odzyskanych po uznaniu wydatku za kwalifikowalny nie ma terminu, trybu ustalenia ani egzekucji |
 | średnia | [DU/2020/425](DU_2020_425.md) Z1 | Obowiązek poinformowania o wykonaniu zaleceń pokontrolnych jest zagrożony grzywną, ale nie ma terminu |
 | średnia | [DU/2020/425](DU_2020_425.md) Z2 | Termin na zastrzeżenia do protokołu kontroli może upłynąć, zanim podmiot kontrolowany otrzyma protokół |
 | średnia | [DU/2020/425](DU_2020_425.md) Z3 | Brak drogi złożenia wniosku o pokrycie kosztów zwalczania agrofaga, gdy wojewódzki inspektor nie wydał decyzji |
@@ -479,6 +485,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2018/538](DU_2018_538.md) Z1 | Ustawa nie wskazuje organu, który powołuje członków Rady Instytutu kolejnych kadencji, ani początku jej kadencji |
 | średnia | [DU/2018/538](DU_2018_538.md) Z2 | Przepisy o pełnieniu obowiązków Dyrektora nie obejmują upływu kadencji ani braku zastępcy i obowiązują najdłużej 6 miesięcy |
 | średnia | [DU/2018/538](DU_2018_538.md) Z3 | Nikt nie może zwołać posiedzenia Rady Instytutu, gdy w trakcie kadencji zabraknie przewodniczącego albo gdy przewodniczący nie zwołuje posiedzenia |
+| średnia | [DU/2018/416](DU_2018_416.md) Z1 | Mechanizm korygujący limit wydatków na pieczę zastępczą nie ma organu wykonującego ani skutku w procedurze |
 | średnia | [DU/2018/317](DU_2018_317.md) Z1 | Procedura zgody na punkt ładowania w budynku wielorodzinnym nie ma skutku bezczynności zarządu, gdy wymagana jest ekspertyza |
 | średnia | [DU/2018/317](DU_2018_317.md) Z2 | Obowiązkowa strefa czystego transportu nie ma terminu podjęcia uchwały ani trybu na wypadek bezczynności rady gminy |
 | średnia | [DU/2018/305](DU_2018_305.md) Z1 | Limit dwóch niedziel przed Wigilią nie ma adresata ani sankcji |

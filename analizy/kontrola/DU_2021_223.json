@@ -1,0 +1,70 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2021/223",
+ "tytul": "Ustawa z dnia 16 grudnia 2020 r. o zbywaniu nieruchomości z rozliczeniem \"lokal za grunt\"",
+ "raport": "analizy/DU_2021_223.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2021_223.md": "22252a91409c6aa3fcae10830ed894d656e2aea226e9b22cb11d619156a84701",
+  "dane/ustawy/2021/2021-0223-o-zbywaniu-nieruchomosci-z-rozliczeniem-lokal-za-grunt.md": "ded4d218cd789212eab40c7194dfd99364c3a05ba0002909129bf399e3786e9b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2021_223.json": "573ed2c12932c87b632619427f323409a3ef584fbf3f835473796cb5b8f19cbd"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Znalezisko zasadne. Art. 4 ust. 11 pozwala na łączną cenę lokali do 100% wartości nieruchomości, podczas gdy art. 6 ust. 4 dopuszcza cenę wywoławczą już od 90% tej wartości na obszarach zabytkowych lub rewitalizacji (także w kolejnych przetargach na mocy art. 8 ust. 3). Wyrównanie progów do 90% w art. 4 ust. 12 następuje tylko przy fakultatywnym podwyższeniu ceny 1 m2 z art. 4 ust. 9 pkt 2, które dotyczy wyłącznie lokali pochodzących z inwestycji — przy lokalach wyłącznie z przedsięwzięcia innego niż inwestycja (art. 4 ust. 4 pkt 3) limit 100% pozostaje. Wtedy cena lokali w umowie (art. 9 pkt 5) może przewyższyć cenę gruntu uzyskaną w przetargu, a art. 10 mówi tylko, że „różnica … podlega zapłacie pieniężnej”, nie wskazując dłużnika ujemnej różnicy. Art. 40 ust. 4 u.g.n. pozwala co najwyżej uznać przetarg za negatywny, gdy oferta nie spełnia warunków przetargu, ale nie rozwiązuje skutków już zawartej umowy. Wykładnia art. 3 („w cenie tej nieruchomości”) dopuszcza spór, a a contrario z art. 4 ust. 12 sugeruje, że ustawodawca świadomie ograniczył limit 90% do jednego przypadku. Realny skutek: gmina może stanąć przed obowiązkiem zapłaty inwestorowi do 10% wartości nieruchomości bez podstawy w uchwale budżetowej.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Różnica między ceną nieruchomości uzyskaną w wyniku przetargu a ceną lokali lub budynków, które inwestor zobowiązał się w umowie przekazać na własność gminie albo powiatowi w ramach rozliczenia „lokal za grunt”, podlega zapłacie pieniężnej.",
+     "akt": "DU/2021/223",
+     "jednostka": "art. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "– cenę wywoławczą tej nieruchomości ustala się w wysokości nie niższej niż 90% wartości nieruchomości określonej w operacie szacunkowym dołączonym do projektu uchwały o zbyciu nieruchomości.",
+     "akt": "DU/2021/223",
+     "jednostka": "art. 6 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Łączna cena lokali lub budynków przeznaczonych do przekazania przez inwestora na własność gminie albo powiatowi w ramach rozliczenia „lokal za grunt”, ustalona jako iloczyn wskazanych w uchwale o zbyciu nieruchomości maksymalnej powierzchni użytkowej tych lokali lub budynków oraz ceny 1 m2 powierzchni użytkowej lokalu lub budynku, nie może być wyższa niż wartość nieruchomości, której dotyczy ta uchwała, określona w operacie szacunkowym dołączonym do projektu tej uchwały.",
+     "akt": "DU/2021/223",
+     "jednostka": "art. 4 ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku podwyższenia ceny 1 m2 powierzchni użytkowej lokalu lub budynku na zasadach, o których mowa w ust. 9 pkt 2, łączna cena lokali lub budynków przeznaczonych do przekazania przez inwestora na własność gminie albo powiatowi w ramach rozliczenia „lokal za grunt” ustalona w sposób, o którym mowa w ust. 11, nie może być wyższa niż 90% wartości nieruchomości, której dotyczy uchwała o zbyciu nieruchomości, określonej w operacie szacunkowym dołączonym do projektu tej uchwały.",
+     "akt": "DU/2021/223",
+     "jednostka": "art. 4 ust. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przetarg uważa się za zakończony wynikiem negatywnym, jeżeli nikt nie przystąpił do przetargu ustnego lub żaden z uczestników nie zaoferował postąpienia ponad cenę wywoławczą albo jeżeli w przetargu pisemnym nie wpłynęła ani jedna oferta lub żaden z uczestników nie zaoferował ceny wyższej od wywoławczej, a także jeżeli komisja przetargowa stwierdziła, że żadna oferta nie spełnia warunków przetargu.",
+     "akt": "DU/1997/741",
+     "jednostka": "art. 40 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Cena lokali może przekroczyć cenę gruntu, a ustawa nie mówi, kto płaci różnicę",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": null,
+ "proby": 1
+}

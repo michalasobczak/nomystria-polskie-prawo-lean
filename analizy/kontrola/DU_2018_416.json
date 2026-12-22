@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2018/416",
+ "tytul": "Ustawa z dnia 26 stycznia 2018 r. o wykonywaniu niektórych czynności organu centralnego w sprawach rodzinnych z zakresu obrotu prawnego na podstawie prawa Unii Europejskiej i umów międzynarodowych",
+ "raport": "analizy/DU_2018_416.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2018_416.md": "6d2f71d2d9ad39b6c054403cce69bb747019ab7722095813bdc21e8d597fcfde",
+  "dane/ustawy/2018/2018-0416-o-wykonywaniu-niektorych-czynnosci-organu-centralnego-w-sprawach-rodzinnych-z-za.md": "32e29325f8c303f1a6e8995215bb79e6f5cb009d477e6d2b130fee29982466b1",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2018_416.json": "9504091c37cdb1e3c9342f0cb72c88b92a555cf20b8357935f8b4271e42d86a2"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika z tekstu. Art. 32 ust. 4 używa formuły bezosobowej „następuje zablokowanie procedur przeniesienia” i nie wskazuje organu stwierdzającego osiągnięcie limitu ani wykonującego blokadę, ani jej skutku procesowego; ust. 3 daje ministrowi tylko kompetencję monitoringu. Tymczasem art. 33 ust. 3 tej samej ustawy pokazuje, że ustawodawca potrafi wskazać adresata i treść mechanizmu („Minister Sprawiedliwości wdraża mechanizm korygujący”). Postępowanie o zgodę na umieszczenie dziecka z zagranicy toczy się przed sądem opiekuńczym według zamkniętych przesłanek z art. 35a ust. 1 ustawy o wspieraniu rodziny i art. 579⁴ KPC (termin miesiąca), bez odniesienia do limitu. Art. 50 ust. 4–5 ustawy o finansach publicznych adresowany jest do projektodawcy, nie do organu stosującego prawo. Limit realnie albo blokuje umieszczenia dzieci bez podstawy, albo pozostaje martwy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "4. W przypadku osiągnięcia limitu wydatków w wysokości przyjętej na dany rok budżetowy następuje zablokowanie procedur przeniesienia kolejnych dzieci, o których mowa w art. 5 ust. 1 pkt 1 lit. b i pkt 2a ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej, na teren Rzeczypospolitej Polskiej.",
+     "akt": "DU/2018/416",
+     "jednostka": "art. 32 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. W przypadku zagrożenia przekroczeniem zaplanowanego na dany rok budżetowy limitu wydatków, o którym mowa w ust. 1, lub w przypadku przekroczenia tego limitu w trakcie roku budżetowego Minister Sprawiedliwości wdraża mechanizm korygujący polegający na zwiększeniu limitu w ramach wydatków na wynagrodzenia sędziów zaplanowanych w części budżetowej odpowiadającej sądom powszechnym.",
+     "akt": "DU/2018/416",
+     "jednostka": "art. 33 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Minister właściwy do spraw rodziny monitoruje wykorzystanie zaplanowanych na dany rok limitów wydatków, o których mowa w ust. 2, i dokonuje co najmniej dwa razy w roku, według stanu na koniec każdego półrocza, analizy stopnia wykorzystania wydatków zaplanowanych na dany rok.",
+     "akt": "DU/2018/416",
+     "jednostka": "art. 32 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 4. Sąd opiekuńczy orzeka na posiedzeniu niejawnym. Rozpoznanie wniosku następuje w terminie miesiąca od dnia jego wpływu do sądu.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 579[4] § 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "zgody na umieszczenie, o której mowa w tych przepisach, udziela sąd opiekuńczy po ustaleniu, że takie umieszczenie odpowiada dobru dziecka oraz że dziecko posiada istotne związki z Rzecząpospolitą Polską albo jest obywatelem Rzeczypospolitej Polskiej.",
+     "akt": "DU/2011/887",
+     "jednostka": "art. 35a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Mechanizm korygujący limit wydatków na pieczę zastępczą nie ma organu wykonującego ani skutku w procedurze",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut w części się broni. Umieszczenie obowiązku w art. 21, którego ust. 1 dotyczy wyłącznie wniosków z art. 20 (rozporządzenie (UE) 2019/1111, konwencja haska z 1996 r.), jest strukturalnie osobliwe wobec kategorii osób z art. 20 ust. 2ad ustawy o Policji (konwencja haska z 1980 r., odebranie osoby na podstawie art. 569¹ KPC), a „inny uprawniony podmiot” nie jest zdefiniowany. Jednak ust. 4 jest przepisem samodzielnym (nie odsyła do art. 20), więc wykładnia funkcjonalna pozwala uznać za adresatów sądy prowadzące takie sprawy oraz Ministra Sprawiedliwości działającego na podstawie art. 19. Pozostaje realna, lecz niewielka niejasność adresata obowiązku aktualizacji danych Policji w świetle art. 51 ust. 5 Konstytucji; ryzyko częściowo łagodzi samodzielny obowiązek Policji weryfikacji danych po zakończeniu sprawy (art. 21nb ust. 1b ustawy o Policji).",
+   "uwaga_do_kontroli": "Kontrola nie dostrzega, że ust. 4 jest przepisem samodzielnym, niezwiązanym odesłaniem z art. 20, więc wykładnia funkcjonalna w znacznej mierze rozstrzyga adresata obowiązku i obniża wagę wady.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "4. Sąd lub inny uprawniony podmiot przekazuje Policji informacje o osobach, o których mowa w art. 20 ust. 2ad ustawy z dnia 6 avril 1990 r. o Policji",
+     "akt": "DU/2018/416",
+     "jednostka": "art. 21 ust. 4",
+     "zgodny": false
+    },
+    {
+     "tekst": "1. Sąd, wykonując wniosek, o którym mowa w art. 20, podejmuje w szczególności następujące czynności:",
+     "akt": "DU/2018/416",
+     "jednostka": "art. 21 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) zobowiązanych postanowieniem sądu o odebraniu osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką do jego wykonania, w przypadkach gdy sąd lub inny uprawniony organ zwrócił się do Policji o ustalenie miejsca pobytu osoby podlegającej odebraniu na podstawie tego postanowienia;",
+     "akt": "DU/1990/179",
+     "jednostka": "art. 20 ust. 2ad pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "5. Zasady i tryb gromadzenia oraz udostępniania informacji określa ustawa.",
+     "akt": "Konstytucja RP",
+     "jednostka": "art. 51 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Obowiązek przekazywania i aktualizowania danych Policji ma nieokreślonego adresata i znalazł się w niewłaściwym przepisie",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.2,
+ "koszt_usd": null,
+ "proby": 1
+}
