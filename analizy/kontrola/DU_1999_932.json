@@ -1,0 +1,175 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1999/932",
+ "tytul": "Ustawa z dnia 7 października 1999 r. o wspieraniu restrukturyzacji przemysłowego potencjału obronnego i modernizacji technicznej Sił Zbrojnych Rzeczypospolitej Polskiej.",
+ "raport": "analizy/DU_1999_932.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1999_932.md": "fd081c5088add96cd913b9c873dd950b551a8e3972d3b416850e787cf46f77c2",
+  "dane/ustawy/1999/1999-0932-o-wspieraniu-restrukturyzacji-przemyslowego-potencjalu-obronnego-i-modernizacji.md": "23289097fe2404e1fc3631ecef9dc3fb8354e4dd9e9d27e47003d5371b439a0f",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1999_932.json": "a6e47d2576a3d07f8f5cc61adb30efdef1b2b8b2c014b34711e4b6d0a273d04d"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 2 ust. 1 pkt 3 i ust. 2 pkt 1 ustawy DU/1999/932 posługują się kategorią „jednostek badawczo-rozwojowych”, która z dniem 1 października 2010 r. przestała istnieć (art. 8 przepisów wprowadzających DU/2010/620 uchylił ustawę z 1985 r.). Przepisy przejściowe (art. 49 ust. 1, art. 50) przekształcają dawne JBR w instytuty badawcze, ale nie zawierają klauzuli nakazującej czytać odniesienia w innych ustawach jako odniesienia do instytutów badawczych, a ustawa o Sieci Łukasiewicz (art. 98 ust. 2) uczyniła z części z nich odrębną kategorię „instytutów Sieci”. Wykładnia celowościowa obejmuje co najwyżej dawne JBR; instytuty utworzone po 2010 r. i instytuty Sieci prowadzące działalność na potrzeby obronności nie mieszczą się w dosłownym brzmieniu art. 2 ust. 1 pkt 3, co realnie ogranicza im dostęp do wsparcia z art. 5b i podważa precyzję upoważnienia do wykazu z art. 2 ust. 2 pkt 1 (art. 92 ust. 1 Konstytucji).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3) jednostek badawczo-rozwojowych prowadzących działalność na potrzeby bezpieczeństwa i obronności państwa;",
+     "akt": "DU/1999/932",
+     "jednostka": "art. 2 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) wykaz spółek oraz przedsiębiorstw państwowych i jednostek badawczo- -rozwojowych, o których mowa w ust. 1.",
+     "akt": "DU/1999/932",
+     "jednostka": "art. 2 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 8. Z dniem wejścia w życie ustawy wymienionej w art. 4 traci moc ustawa z dnia 25 lipca 1985 r. o jednostkach badawczo-rozwojowych (Dz. U. z 2008 r. Nr 159, poz. 993 oraz z 2009 r. Nr 168, poz. 1323).",
+     "akt": "DU/2010/620",
+     "jednostka": "art. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "‒ z dniem wejścia w życie ustawy stają się instytutami Sieci.",
+     "akt": "DU/2019/534",
+     "jednostka": "art. 98 ust. 2 in fine",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa obejmuje podmioty o nieistniejącej formie prawnej („jednostki badawczo-rozwojowe”)",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1960/168, art. 65 § 1–2 KPA",
+   "uzasadnienie": "Zastrzeżenia „z zastrzeżeniem ust. 10” w art. 5b ust. 2, 4 i 5 rzeczywiście odsyłają do przepisu o wstrzymaniu rat, a nie do ust. 13, który samodzielnie i wyraźnie wymienia ust. 2, 4 i 5 oraz przekazuje kompetencje Ministrowi Obrony Narodowej — to obiektywny błąd odesłania wewnętrznego. Nie ma jednak realnego skutku: ust. 13 obowiązuje niezależnie od zastrzeżeń, a art. 65 § 1–2 KPA nakazuje niezwłoczne przekazanie wniosku organowi właściwemu z zachowaniem terminu, więc przedsiębiorstwo państwowe nadzorowane przez MON nie traci prawa ani terminu. To usterka redakcyjna do poprawki przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wsparcie jest udzielane na wniosek podmiotów, o których mowa w art. 2 ust. 1, złożony ministrowi właściwemu do spraw gospodarki, z zastrzeżeniem ust. 10.",
+     "akt": "DU/1999/932",
+     "jednostka": "art. 5b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W odniesieniu do przedsiębiorstw państwowych oraz spółek powstałych w wyniku ich komercjalizacji, o których mowa w art. 2 ust. 1 pkt 2, uprawnienia ministra właściwego do spraw gospodarki, o których mowa w ust. 2, 4 i 5, wykonuje Minister Obrony Narodowej.",
+     "akt": "DU/1999/932",
+     "jednostka": "art. 5b ust. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli organ administracji publicznej, do którego podanie wniesiono, jest niewłaściwy w sprawie, niezwłocznie przekazuje je do organu właściwego, zawiadamiając jednocześnie o tym wnoszącego podanie.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 65 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zastrzeżenie w art. 5b ust. 2, 4 i 5 odsyła do niezwiązanego ust. 10 zamiast do ust. 13",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1999/932, art. 5b ust. 14 (delegacja dla rozporządzenia dla lit. a–c i e–g)",
+   "uzasadnienie": "Część zarzutu się nie broni: art. 5b ust. 8 da się przeczytać jako „na podstawie wniosku i programu, jeżeli program jest wymagany”, bo ust. 3 wymaga programu tylko dla lit. a oraz e–g. Natomiast ust. 12 wiąże termin rozliczenia wyłącznie z zakończeniem programu restrukturyzacyjnego, więc wsparcie bez programu (art. 5 pkt 1 lit. b i c oraz art. 5a) nie ma ustawowego terminu rozliczenia, a delegacja z ust. 14 nie obejmuje art. 5a. To jednak kwestia rozliczalności środków, którą dla lit. b–c może uregulować rozporządzenie, a dla art. 5a umowa lub decyzja; mechanizmy zwrotu (ust. 10–11) nadal działają. Wada realna, ale o niskiej wadze — do doprecyzowania przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku gdy wsparcie dotyczy czynności określonych w art. 5 pkt 1 lit. a oraz lit. e–g, do wniosku dołącza się program restrukturyzacyjny, którego realizacja ma zapewnić trwałą poprawę wyniku finansowego netto podmiotu, o którym mowa w art. 2 ust. 1.",
+     "akt": "DU/1999/932",
+     "jednostka": "art. 5b ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wysokość środków finansowych przeznaczonych na wsparcie działań, o których mowa w art. 5 pkt 1 lit. a–c oraz lit. e–g, ustala się na podstawie wniosku i programu restrukturyzacyjnego.",
+     "akt": "DU/1999/932",
+     "jednostka": "art. 5b ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rozliczenie przyznanych środków następuje w terminie do 30 dni od dnia zakończenia realizacji programu restrukturyzacyjnego.",
+     "akt": "DU/1999/932",
+     "jednostka": "art. 5b ust. 12",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wysokość i rozliczenie wsparcia powiązane z programem restrukturyzacyjnym, którego ustawa w części przypadków nie wymaga",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "przepis_wygasly",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Przepisy art. 10–15, art. 5 pkt 2–3 i art. 5a pkt 1 miały charakter epizodyczny i wszystkie ich terminy dawno minęły (wniosek o postępowanie oddłużeniowe do 6 miesięcy od wejścia w życie ustawy w 1999 r., spłata VAT najpóźniej do 5 lat od 1 stycznia 2002 r., dotacja do 31 grudnia 2005 r., wykup akcji do 30 czerwca 2003 r.). Pozostają jednak w tekście jednolitym z martwymi odesłaniami do uchylonych aktów (ustawa z 1994 r. – przypis 4, Prawo upadłościowe z 1934 r. – przypis 6, ustawa z 1967 r.) oraz z niezdefiniowanym momentem zakończenia postępowania oddłużeniowego w art. 15 ust. 3. To wada porządkowo-deregulacyjna bez realnego dzisiejszego skutku — do uporządkowania przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Postępowanie oddłużeniowe wszczyna się na wniosek spółki przemysłowego potencjału obronnego lub spółki zależnej, złożony wierzycielowi nie później niż w terminie sześciu miesięcy od dnia wejścia w życie ustawy.",
+     "akt": "DU/1999/932",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "a postępowania egzekucyjne zawiesza się do dnia zakończenia postępowania oddłużeniowego.",
+     "akt": "DU/1999/932",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W okresie prowadzenia postępowania oddłużeniowego nie stosuje się przepisów art. 5 rozporządzenia Prezydenta Rzeczypospolitej z dnia 24 października 1934 r. – Prawo upadłościowe (Dz. U. z 1991 r. poz. 512, z późn. zm.[^5])[^6].",
+     "akt": "DU/1999/932",
+     "jednostka": "art. 15 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rozporządzenie utraciło moc z dniem 1 października 2003 r. na podstawie art. 545 pkt 1 ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe i naprawcze (Dz. U. poz. 535), która weszła w życie z dniem 1 października 2003 r.",
+     "akt": "DU/1999/932",
+     "jednostka": "przypis 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyczerpane przepisy epizodyczne zawierają martwe odesłania do uchylonych aktów",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.5,
+ "koszt_usd": null,
+ "proby": 1
+}

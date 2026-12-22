@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 700. Ocenione problemy: 2480.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2394.
+- Ustawy z wynikiem: 710. Ocenione problemy: 2501.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2414.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1342 | 54% |
-| drobna | 1037 | 42% |
+| rozpatrzyć | 1350 | 54% |
+| drobna | 1050 | 42% |
 | sprawdzić poza korpusem | 43 | 2% |
 | odrzucić | 58 | 2% |
 
@@ -16,20 +16,20 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 405 | 1542 | 760 (49%) | 723 (47%) | 23 (1%) | 36 (2%) |
+| Claude Opus 5.6 | 410 | 1553 | 764 (49%) | 730 (47%) | 23 (1%) | 36 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 278 | 870 | 539 (62%) | 299 (34%) | 16 (2%) | 16 (2%) |
+| Mistral Large 4 | 283 | 880 | 543 (62%) | 305 (35%) | 16 (2%) | 16 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1341 |
-| mala waga | 872 |
+| realny skutek | 1349 |
+| mala waga | 884 |
 | rozwiazuje wykladnia | 169 |
 | zalezy od innego aktu | 43 |
 | pokryte innym przepisem | 27 |
-| przepis wygasly | 12 |
+| przepis wygasly | 13 |
 | bledne odczytanie | 10 |
 | celowy wybor ustawodawcy | 5 |
 | blad konwersji | 1 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1279 |
-| powierzchowna | 902 |
-| nietrafna | 299 |
+| trafna | 1292 |
+| powierzchowna | 908 |
+| nietrafna | 301 |
 
-## Problemy do rozpatrzenia (1342)
+## Problemy do rozpatrzenia (1350)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -992,6 +992,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2002/110](DU_2002_110.md) Z1 | Ustawa nakłada obowiązek okresowych badań detektywa, ale nie mówi, komu przedstawia się orzeczenie i co grozi za uchylenie się od badań |
 | średnia | [DU/2002/110](DU_2002_110.md) Z2 | Trzyletni zakaz wpisu dla przedsiębiorcy działającego bez wpisu nie ma daty początkowej |
 | średnia | [DU/2002/110](DU_2002_110.md) Z3 | Organy ścigania nie mają adresata zawiadomienia o postępowaniu przeciwko detektywowi bez miejsca zamieszkania w Polsce i nie zawiadamiają o zakończeniu postępowania |
+| średnia | [DU/2001/1545](DU_2001_1545.md) Z1 | Statek z UE wpisany do rejestru stałego nie ma podstawy polskiej przynależności |
 | średnia | [DU/2001/1402](DU_2001_1402.md) Z2 | Martwe odesłanie do uchylonej ustawy – Prawo działalności gospodarczej w przepisie o zakresie podmiotowym ochrony |
 | średnia | [DU/2001/1371](DU_2001_1371.md) Z1 | Właściwość organów do wydawania zezwoleń na przewozy regularne wynika z odesłania do uchylonego przepisu |
 | średnia | [DU/2001/1371](DU_2001_1371.md) Z2 | Sprawy wypisów z licencji wspólnotowej są rozdzielone między GITD a organ wydający zezwolenie |
@@ -1011,6 +1012,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2001/1070](DU_2001_1070.md) Z2 | Reguły wymierzania kary łącznej pomijają karę pieniężną i część zbiegów kar różnego rodzaju |
 | średnia | [DU/2001/1070](DU_2001_1070.md) Z4 | Zastrzeżenie od uwagi prezesa sądu przełożonego lub Ministra Sprawiedliwości może utknąć: brak terminu, formy rozstrzygnięcia i skutku po przekazaniu sprawy |
 | średnia | [DU/2001/1070](DU_2001_1070.md) Z5 | Wygaśnięcie stosunku służbowego asesora z powodu trwałej niezdolności: ustawa nie wskazuje organu, trybu ani środka zaskarżenia |
+| średnia | [DU/2001/1051](DU_2001_1051.md) Z2 | Art. 7 kieruje roszczenia byłych właścicieli do „odrębnych przepisów”, których nie uchwalono |
 | średnia | [DU/2001/906](DU_2001_906.md) Z2 | Opinia Zespołu Opiniowania Dokumentacji warunkuje pozwolenie na budowę, ale nie ma terminu ani skutku milczenia |
 | średnia | [DU/2001/811](DU_2001_811.md) Z2 | Szczególna odpowiedzialność cywilna z art. 57 nie obejmuje zamkniętego użycia GMM |
 | średnia | [DU/2001/811](DU_2001_811.md) Z3 | Brak wykreślenia wpisu i nakazu zniszczenia uprawy, gdy zakaz uprawy GMO wejdzie w życie po wpisie |
@@ -1051,6 +1053,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2001/18](DU_2001_18.md) Z3 | Brak środków wobec działalności prowadzonej na podstawie przyjętego zgłoszenia, która przestała spełniać wymagania |
 | średnia | [DU/2000/1321](DU_2000_1321.md) Z1 | Znamiona przestępstw z art. 63 nie odpowiadają pojęciom i decyzjom, których dotyczą obowiązki z art. 14–17 |
 | średnia | [DU/2000/1321](DU_2000_1321.md) Z2 | Brak zastępstwa w razie nieobsadzenia stanowiska Dyrektora TDT i Szefa WDT, będących organami w rozumieniu KPA |
+| średnia | [DU/2000/1310](DU_2000_1310.md) Z1 | Nie wiadomo, skąd zapłacić bankowi wynagrodzenie za windykację, gdy koszty przekraczają wyegzekwowaną kwotę albo nic nie odzyskano |
+| średnia | [DU/2000/1252](DU_2000_1252.md) Z1 | Zgoda KNF na działalność poza zrzeszeniem nie ma podstawy ani związku ze skutecznością wypowiedzenia |
 | średnia | [DU/2000/1250](DU_2000_1250.md) Z1 | Nie wiadomo, kto stwierdza przesłankę zwolnienia z 14-dniowego terminu uprzedzenia przy krajowym zezwoleniu generalnym |
 | średnia | [DU/2000/1158](DU_2000_1158.md) Z1 | Wpis, blokada i wykreślenie z rejestru usług rozwojowych nie mają trybu, terminów ani środka zaskarżenia |
 | średnia | [DU/2000/1158](DU_2000_1158.md) Z2 | Ustawa nie wskazuje, kto pełni obowiązki Prezesa Agencji po jego śmierci lub innym ustaniu stosunku pracy bez odwołania |
@@ -1061,6 +1065,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2000/985](DU_2000_985.md) Z1 | Odesłanie w sprawie protestów referendalnych prowadzi do przepisów o pełnomocnictwie do głosowania i do jednostek uchylonych |
 | średnia | [DU/2000/985](DU_2000_985.md) Z2 | Komisarz ma zarządzić referendum po oddaleniu skargi na unieważnienie uchwały, a nie po jej uwzględnieniu |
 | średnia | [DU/2000/985](DU_2000_985.md) Z3 | Ustawa nie uwzględnia trybu „wotum zaufania”: art. 5 ust. 1c pomija art. 28aa ust. 10 USG, a art. 67 ust. 3 rozwiązuje radę po referendum zainicjowanym z powodu nieudzielenia wotum zaufania |
+| średnia | [DU/2000/983](DU_2000_983.md) Z1 | Utrata warunku z art. 3 ust. 1 pkt 8 / art. 3a pkt 8 po uznaniu grupy nie ma żadnego skutku |
 | średnia | [DU/2000/959](DU_2000_959.md) Z1 | Umowa prostej spółki akcyjnej jest przedmiotem opodatkowania, ale ustawa nie określa dla niej łącznika terytorialnego, podstawy opodatkowania ani zasad dla zmian umowy |
 | średnia | [DU/2000/443](DU_2000_443.md) Z1 | Nie wiadomo, kto prostuje błędy w umowie ratyfikowanej za zgodą wyrażoną w ustawie, bo właściwość zależy od wniosku, którego ustawa przy tych umowach nie przewiduje |
 | średnia | [DU/2000/443](DU_2000_443.md) Z2 | Ustawa nie określa, czy przed przedłożeniem umowy Prezydentowi trzeba czekać na opinię Sejmu, którą sama przewiduje w terminie 30 dni |
@@ -1072,8 +1077,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1999/1063](DU_1999_1063.md) Z1 | Droga do sądu przeciwko Skarbowi Państwa otwiera się tylko przy sporze o kwotę, a nie przy odmowie lub bezczynności |
 | średnia | [DU/1999/999](DU_1999_999.md) Z2 | Ponowne sprawdzenie pracy egzaminacyjnej nie ma terminu, skutku ani trybu usuwania braków wniosku |
 | średnia | [DU/1999/999](DU_1999_999.md) Z3 | Unieważnienie egzaminu przez przewodniczącego komisji egzaminacyjnej nie podlega żadnej kontroli |
+| średnia | [DU/1999/932](DU_1999_932.md) Z1 | Ustawa obejmuje podmioty o nieistniejącej formie prawnej („jednostki badawczo-rozwojowe”) |
 | średnia | [DU/1999/930](DU_1999_930.md) Z1 | CBA nie ma określonego organu nadrzędnego i nie musi zawiadamiać finansowego organu postępowania przygotowawczego |
 | średnia | [DU/1999/930](DU_1999_930.md) Z2 | Przekazanie sprawy w celu uniknięcia przedawnienia odsyła tylko do podstawowych terminów, a nie do terminów biegnących po wszczęciu postępowania |
+| średnia | [DU/1999/804](DU_1999_804.md) Z1 | Wniosek o mianowanie może utknąć u Szefa Urzędu do Spraw Kombatantów i Osób Represjonowanych bez rozstrzygnięcia i bez terminu |
 | średnia | [DU/1999/689](DU_1999_689.md) Z1 | Brak reguły ciągłości i uzupełniania składu Rady POT, od której zależą czynności niezbędne do działania POT |
 | średnia | [DU/1999/689](DU_1999_689.md) Z2 | Brak terminów i trybu zastępczego dla czynności Rady POT warunkujących plan finansowy, badanie sprawozdania i powołanie Prezesa |
 | średnia | [DU/1999/688](DU_1999_688.md) Z2 | Zakaz finansowania z art. 16 nie ma żadnej konsekwencji naruszenia |
@@ -1376,6 +1383,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1951/28](DU_1951_28.md) Z1 | Niejasny status dnia wolnego z art. 1a wobec przepisów Kodeksu pracy o świętach |
 | średnia | [DU/1950/336](DU_1950_336.md) Z1 | Felczera zawiadamia o komisji organ, który jej nie powołuje |
 | średnia | [DU/1950/336](DU_1950_336.md) Z2 | Utrata prawa wykonywania zawodu po 5 latach niewykonywania go nie ma organu ani trybu stwierdzenia |
+| średnia | [DU/1947/266](DU_1947_266.md) Z2 | Upoważnienie do określenia granic Pomnika Męczeństwa (art. 2) wskazuje nieistniejące organy i nie zawiera wytycznych |
 | średnia | [DU/1947/265](DU_1947_265.md) Z1 | Opinia nieistniejącej Rady Ochrony Pomników Męczeństwa blokuje zmianę granic Pomnika i wskazuje fikcyjny organ doradczy Muzeum |
 | średnia | [DU/1939/210](DU_1939_210.md) Z2 | Katalog podmiotów uprawnionych do zawodowego obrotu obligacjami premiowymi wymienia nieistniejące instytucje i akt z 1928 r. |
 | średnia | [DU/1936/283](DU_1936_283.md) Z1 | Definicja „bankiera”, od której zależy ważność czeku, nie przystaje do obecnych kategorii podmiotów rynku finansowego |

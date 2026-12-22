@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2000/1252",
+ "tytul": "Ustawa z dnia 7 grudnia 2000 r. o funkcjonowaniu banków spółdzielczych, ich zrzeszaniu się i bankach zrzeszających.",
+ "raport": "analizy/DU_2000_1252.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2000_1252.md": "34bb0e7c13498e029d10e8fd10a066ca62028873d0e5c85b34eaa77c4fa36525",
+  "dane/ustawy/2000/2000-1252-o-funkcjonowaniu-bankow-spoldzielczych-ich-zrzeszaniu-sie-i-bankach-zrzeszajacyc.md": "06d852318a04d918c2e82bebf0b42b97db8fb2c20494788936c8c7366f5610ef",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2000_1252.json": "6f239c23cc371e8d7766a2beb978f5b8d178f2b9acd5d7295710450f3b24c165"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2000/1252 art. 16 ust. 4a, 4ab i 4b; DU/1997/939 art. 146b ust. 3 pkt 1",
+   "uzasadnienie": "Zasadna co do skutku odmowy. Sam wymóg zgody da się wywieść z art. 16 ust. 4ab: nakaz odmowy zgody nie miałby sensu, gdyby zgoda była zbędna. Ustawa nie mówi jednak, czy odmowa wstrzymuje rozwiązanie umowy wypowiedzianej na podstawie ust. 4. Bank z kapitałem co najmniej 5 mln euro, nieobjęty systemem ochrony, po upływie 6 miesięcy nie jest już zrzeszony. Art. 1 ust. 2 wyłącza wtedy wobec niego art. 4 i 16. Nie wiadomo więc, czy KNF może oprzeć przejęcie na art. 146b ust. 3 pkt 1 Prawa bankowego. Ust. 4b dotyczy tylko niewykonanych zaleceń. Przypadki będą rzadkie, ale stawką jest byt banku i pewność deponentów. Mniejszego banku spór prawie nie dotyczy, bo nadal wiąże go art. 4.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie odnotowała, że wymóg zgody da się wywieść z ust. 4ab, ani że art. 1 ust. 2 nadal obejmuje ustawą uczestników systemu ochrony.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Komisja Nadzoru Finansowego odmawia wyrażenia zgody na prowadzenie przez ten bank działalności poza zrzeszeniem",
+     "akt": "DU/2000/1252",
+     "jednostka": "art. 16 ust. 4ab",
+     "zgodny": true
+    },
+    {
+     "tekst": "Bank spółdzielczy może wypowiedzieć umowę zrzeszenia z zachowaniem 6-miesięcznego okresu wypowiedzenia.",
+     "akt": "DU/2000/1252",
+     "jednostka": "art. 16 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "chyba że banki te są zrzeszone na zasadach określonych w art. 16 lub są uczestnikami systemu ochrony, o którym mowa w art. 22b ust. 1",
+     "akt": "DU/2000/1252",
+     "jednostka": "art. 1 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "bank spółdzielczy nie spełnia obowiązku zrzeszania się zgodnie z art. 16 ustawy o funkcjonowaniu banków spółdzielczych, ich zrzeszaniu się i bankach zrzeszających",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 146b ust. 3 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zgoda KNF na działalność poza zrzeszeniem nie ma podstawy ani związku ze skutecznością wypowiedzenia",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale błaha. Art. 22i ust. 4 odsyła do art. 9d ust. 2 Prawa bankowego, a art. 9d jest uchylony, co potwierdza też przypis 4. Przepis działa mimo to: druga część odesłania, art. 9c ust. 2 pkt 3 Prawa bankowego, obowiązuje i wskazuje audyt wewnętrzny jako przedmiot powierzenia. Szczegóły strony ustalają w umowie systemu ochrony, której projekt zatwierdza KNF (art. 22b ust. 3). Nikt nie traci prawa ani pieniędzy. Wystarczy skreślić martwe odesłanie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "czynności kontroli wewnętrznej, o której mowa w art. 9c ust. 2 pkt 3 i art. 9d ust. 2",
+     "akt": "DU/2000/1252",
+     "jednostka": "art. 22i ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 9d. (uchylony)",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 9d",
+     "zgodny": true
+    },
+    {
+     "tekst": "niezależną komórkę audytu wewnętrznego mającą za zadanie badanie i ocenę, w sposób niezależny i obiektywny, adekwatności i skuteczności systemu zarządzania ryzykiem i systemu kontroli wewnętrznej",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 9c ust. 2 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do uchylonego art. 9d ust. 2 Prawa bankowego",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale bez praktycznego skutku. Rozdział 3b jest uchylony, więc art. 22s nie istnieje, a „zrzeszenie zintegrowane” nie ma już regulacji. Mimo to posługują się nimi art. 35 ust. 3 pkt 4 i ust. 4 oraz art. 35a ust. 1–4 i 7. Fundusz restrukturyzacji, z którego płynęły te środki, miał być zlikwidowany najpóźniej 31 grudnia 2021 r. (art. 35a ust. 8). Późniejsze spłaty pożyczek zasilają Bankowy Fundusz Gwarancyjny (art. 35a ust. 10), a nie fundusze pomocowe. Dla systemów ochrony działa odesłanie do art. 22g ust. 1. Umorzenie z art. 35 ust. 5–6 nie zależy od pojęcia zrzeszenia zintegrowanego. To porządkowanie tekstu przy okazji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przekazane środki przeznacza się w całości na tworzenie funduszy pomocowych, o których mowa w art. 22g ust. 1 i art. 22s ust. 1.",
+     "akt": "DU/2000/1252",
+     "jednostka": "art. 35a ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Fundusz restrukturyzacji banków spółdzielczych zostaje zlikwidowany z dniem przekazania całości zgromadzonych na nim środków",
+     "akt": "DU/2000/1252",
+     "jednostka": "art. 35a ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "środki pochodzące ze spłat rat kapitałowych pożyczek dokonywanych po dniu 31 grudnia 2021 r. stanowią źródło finansowania Bankowego Funduszu Gwarancyjnego",
+     "akt": "DU/2000/1252",
+     "jednostka": "art. 35a ust. 10",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do nieistniejącego art. 22s ust. 1 i do niezdefiniowanego „zrzeszenia zintegrowanego”",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale błaha. Art. 19 ust. 2 pkt 3 każe bankowi zrzeszającemu prowadzić rachunek na aktywa pokrywające fundusz ochrony środków gwarantowanych. Obowiązek tworzenia i utrzymywania tego funduszu trwał do 31 grudnia 2024 r. (art. 369 ust. 1 ustawy o BFG), a stawki ustalono tylko do roku 2024 (ust. 2 pkt 8). Po tej dacie nie ma obowiązku gromadzenia aktywów, które miałyby trafiać na rachunek. Obowiązek jest więc pusty i nie rodzi rozsądnego sporu ani istotnych kosztów. Ewentualne rozliczenie dawnych aktywów nie zmienia tej oceny, a wpływa najwyżej na sposób uchylenia przepisu. Wystarczy usunąć go przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Werdykt „niepewne” jest zbędny, bo pełny art. 369 ustawy o BFG jest w dane/ i wprost kończy obowiązek utrzymywania funduszu 31 grudnia 2024 r.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "prowadzi wyodrębniony rachunek, na którym deponowane są aktywa banków spółdzielczych, stanowiące pokrycie funduszu ochrony środków gwarantowanych",
+     "akt": "DU/2000/1252",
+     "jednostka": "art. 19 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "są obowiązane tworzyć i utrzymywać fundusze ochrony środków gwarantowanych na zaspokojenie roszczeń deponentów w przypadku spełnienia warunku gwarancji wobec któregokolwiek z nich, do dnia 31 grudnia 2024 r.",
+     "akt": "DU/2016/996",
+     "jednostka": "art. 369 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek prowadzenia rachunku na aktywa funduszu ochrony środków gwarantowanych po wygaśnięciu tego funduszu",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.761,
+ "proby": 1
+}

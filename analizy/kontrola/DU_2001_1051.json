@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/1051",
+ "tytul": "Ustawa z dnia 6 lipca 2001 r. o zachowaniu narodowego charakteru strategicznych zasobów naturalnych kraju.",
+ "raport": "analizy/DU_2001_1051.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_1051.md": "bbd4e97588043728c63223a4e6c747c61678f3b4017d2232a33b226641bd7f35",
+  "dane/ustawy/2001/2001-1051-o-zachowaniu-narodowego-charakteru-strategicznych-zasobow-naturalnych-kraju.md": "54ce7e3c3e21855f2981c60035bbe877255e040bf9f5c2e0e68c1e732971caf8",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_1051.json": "d78b38813cb388ac7b03ef55ab62531378fca707c58a12f7338a03381bab3566"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2017/1566 (Prawo wodne), art. 211 ust. 2 i 4, art. 226 ust. 1, art. 231",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 1 pkt 1 odsyła do Prawa wodnego, a wymienia „zbiorniki wodne o ciągłym dopływie”, podczas gdy art. 22 pkt 2 Prawa wodnego mówi o dopływie ciągłym albo okresowym lub odpływie. Zbiornik z dopływem okresowym formalnie wypada więc z katalogu. Nikt jednak przez to nic nie traci. Taka woda i tak należy do Skarbu Państwa i nie podlega obrotowi (art. 211 ust. 2 i 4 Prawa wodnego). Obowiązki jej utrzymania i ochrony wynikają z art. 226 i 231 Prawa wodnego. Art. 4 ustawy jest ogólny i nie ma przypisanej sankcji. Zarzut dotyczący jezior jest słaby, bo przepis wymienia je osobno, przed zbiornikami. Wystarczy dostosować słownictwo przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała rozbieżność pojęć, ale uznała ją za istotną, choć nie wykazała żadnej straty i pominęła obowiązki właściciela wód z art. 226 i 231 Prawa wodnego.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w jeziorach i w zbiornikach wodnych o ciągłym dopływie w rozumieniu przepisów ustawy z dnia 20 lipca 2017 r. – Prawo wodne",
+     "akt": "DU/2001/1051",
+     "jednostka": "art. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeziorach oraz innych naturalnych zbiornikach wodnych o ciągłym albo okresowym naturalnym dopływie lub odpływie wód powierzchniowych;",
+     "akt": "DU/2017/1566",
+     "jednostka": "art. 22 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Śródlądowe wody płynące będące wodami publicznymi nie podlegają obrotowi cywilnoprawnemu, z wyjątkiem przypadków określonych w ustawie.",
+     "akt": "DU/2017/1566",
+     "jednostka": "art. 211 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściciel wód utrzymuje wody z uwzględnieniem konieczności osiągnięcia celów środowiskowych",
+     "akt": "DU/2017/1566",
+     "jednostka": "art. 226 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Katalog wód strategicznych odsyła do Prawa wodnego, ale nie odpowiada jego podziałowi wód",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1996/561, art. 56 ust. 1 pkt 1; DU/1964/93 (KC), art. 417[1] § 2",
+   "uzasadnienie": "Zarzut broni się w głównej części. Art. 7 stanowczo zapowiada rekompensaty z budżetu „na podstawie odrębnych przepisów”, a w `dane/` nie ma ustawy, która określałaby uprawnionych, organ, tryb i wysokość. Były właściciel lasu przejętego zgodnie z ówczesnym prawem ma więc obietnicę, której nie może zrealizować. Słabsza jest teza, że art. 2 i 7 zamykają drogę ogólną. Art. 2 dotyczy tylko zasobów będących własnością Skarbu Państwa, a art. 417[1] § 2 KC pozwala żądać odszkodowania za bezprawną decyzję. Fundusz Reprywatyzacji wypłaca odszkodowania z wyroków i decyzji związanych z nacjonalizacją (art. 56 ust. 1 pkt 1 ustawy z 1996 r.), ale sam nie tworzy prawa do rekompensaty. Ustawodawca powinien wykonać zapowiedź, zmienić ją albo uchylić.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła Fundusz Reprywatyzacji z art. 56 ustawy z 1996 r. i drogę z art. 417[1] § 2 KC, a na orzecznictwo powołała się bez wskazania źródła.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zaspokojone zostaną w formie rekompensat wypłaconych ze środków budżetu państwa na podstawie odrębnych przepisów.",
+     "akt": "DU/2001/1051",
+     "jednostka": "art. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zasoby naturalne wymienione w art. 1 stanowiące własność Skarbu Państwa nie podlegają przekształceniom własnościowym",
+     "akt": "DU/2001/1051",
+     "jednostka": "art. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wypłatę odszkodowań wynikających z prawomocnych wyroków i ugód sądowych oraz ostatecznych decyzji administracyjnych wydanych w związku z nacjonalizacją mienia;",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 56 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli szkoda została wyrządzona przez wydanie prawomocnego orzeczenia lub ostatecznej decyzji, jej naprawienia można żądać po stwierdzeniu we właściwym postępowaniu ich niezgodności z prawem",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 417[1] § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 7 kieruje roszczenia byłych właścicieli do „odrębnych przepisów”, których nie uchwalono",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.532,
+ "proby": 1
+}

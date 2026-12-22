@@ -1,0 +1,99 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1947/266",
+ "tytul": "Ustawa z dnia 2 lipca 1947 r. o upamiętnieniu męczeństwa Narodu Polskiego i innych Narodów na Majdanku.",
+ "raport": "analizy/DU_1947_266.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1947_266.md": "96ccc5600cea6c9c401067c5d4796de534e307874dba0d5305fa7b33edc84653",
+  "dane/ustawy/1947/1947-0266-o-upamietnieniu-meczenstwa-narodu-polskiego-i-innych-narodow-na-majdanku.md": "47fb4087373c99fc4a913ae16214614fec4f5e234719478a2211401d92c97e2a",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1947_266.json": "461dd4ced1eae976d9962318dad62699fb57e179b4df0658a6dd3d0c34fd7f63"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1997/24, art. 11 ust. 1 oraz art. 7 ust. 1 (ustawa o muzeach)",
+   "uzasadnienie": "Znalezisko zasadne, ale niskiej wagi. Art. 4 ustawy z 1947 r. (DU/1947/266) wskazuje Radę Ochrony Pomników Męczeństwa, której żaden akt w korpusie nie tworzy ani nie wskazuje jej następcy — to martwe odesłanie. Funkcję organu doradczego przy muzeum państwowym pełni dziś rada muzeum (art. 11 ust. 1 ustawy o muzeach, DU/1997/24) oraz Rada do Spraw Muzeów (art. 7 ust. 1 tej ustawy), więc nikt nie traci realnego uprawnienia i Muzeum nie staje. Wada ma charakter wyłącznie porządkowy: uchylenie art. 4 można załatwić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Organem opiniodawczym i doradczym w zakresie działalności Muzeum jest Rada Ochrony Pomników Męczeństwa.",
+     "akt": "DU/1947/266",
+     "jednostka": "art. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przy muzeum państwowym i samorządowym działa rada muzeum, której członków powołuje właściwy podmiot, o którym mowa w art. 5 ust. 2 lub 3.",
+     "akt": "DU/1997/24",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przy ministrze właściwym do spraw kultury i ochrony dziedzictwa narodowego działa Rada do Spraw Muzeów jako organ opiniodawczo-doradczy w sprawach zarządzania, finansowania oraz polityki kulturalnej w zakresie muzealnictwa oraz spraw związanych z miejscami pamięci narodowej, w tym pomnikami zagłady.",
+     "akt": "DU/1997/24",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Organ doradczy Muzeum wskazany w art. 4 nie istnieje w obowiązującym prawie",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Znalezisko zasadne. Art. 2 ustawy z 1947 r. (DU/1947/266) to jedyna podstawa prawna zmiany granic Pomnika Męczeństwa, a wskazuje urzędy dziś nieistniejące (m.in. Minister Kultury i Sztuki, którego urząd zniesiono art. 96 ust. 1 pkt 2 ustawy o działach, DU/1997/943) i nie zawiera wytycznych wymaganych przez art. 92 ust. 1 Konstytucji. Ustawa o działach nie ma ogólnej klauzuli sukcesji dawnych ministrów (art. 90 dotyczy tylko „ministerstwa”), a ustawa z 1999 r. (DU/1999/412) w art. 4 ust. 3 pkt 2 tylko odsyła do granic z 1947 r. Przy konieczności rozszerzenia Pomnika (np. odkrycie szczątków ofiar poza granicami) podstawa do nowego rozporządzenia byłaby wadliwa, a od tych granic zależy cały reżim ochronny ustawy z 1999 r. — zgromadzenia, działalność gospodarcza, wywłaszczenia. Usterka realna, ujawniająca się jednak w konkretnej, przewidywalnej sytuacji, stąd waga średnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Pomnik Męczeństwa na Majdanku obejmuje część terenu dawnego obozu koncentracyjnego w granicach, które szczegółowo określi rozporządzenie Ministra Kultury i Sztuki, wydane w porozumieniu z Ministrami: Administracji Publicznej, Rolnictwa i Reform Rolnych oraz Odbudowy.",
+     "akt": "DU/1947/266",
+     "jednostka": "art. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Upoważnienie powinno określać organ właściwy do wydania rozporządzenia i zakres spraw przekazanych do uregulowania oraz wytyczne dotyczące treści aktu.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 92 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) granice Pomnika Zagłady, na obszarze którego jest położony Pomnik Męczeństwa na Majdanku, zgodnie z jego granicami i obszarem wyznaczonymi na podstawie przepisów ustawy z dnia 2 lipca 1947 r. o upamiętnieniu męczeństwa Narodu Polskiego i innych Narodów na Majdanku (Dz. U. Nr 52, poz. 266), oraz obszar i granice jego strefy ochronnej;",
+     "akt": "DU/1999/412",
+     "jednostka": "art. 4 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) z dnia 4 maja 1982 r. o urzędzie Ministra Kultury i Sztuki (Dz. U. poz. 112);",
+     "akt": "DU/1997/943",
+     "jednostka": "art. 96 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Upoważnienie do określenia granic Pomnika Męczeństwa (art. 2) wskazuje nieistniejące organy i nie zawiera wytycznych",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 12.1,
+ "koszt_usd": null,
+ "proby": 2
+}

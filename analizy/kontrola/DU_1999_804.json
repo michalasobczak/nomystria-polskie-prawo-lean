@@ -1,0 +1,93 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1999/804",
+ "tytul": "Ustawa z dnia 24 lipca 1999 r. o szczególnych zasadach, warunkach i trybie mianowania na wyższe stopnie wojskowe żołnierzy uczestniczących w walkach o wolność i niepodległość Polski podczas II wojny światowej i w okresie powojennym.",
+ "raport": "analizy/DU_1999_804.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1999_804.md": "da7f7cb1b6dc6467f28aab875cd6be666ffa0d25e2cd8a9e85f59b7977843b77",
+  "dane/ustawy/1999/1999-0804-o-szczegolnych-zasadach-warunkach-i-trybie-mianowania-na-wyzsze-stopnie-wojskowe.md": "3163e968a9987345cdfe3bded1e5aaed3457b21bccd58797f48010af3cb1aee6",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1999_804.json": "5e0c483caa063a3b56b7efd5b52130e1c88fce8c6eff0652437fded6539f810e"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — wada wynika wprost z tekstu. Art. 3 ust. 2 reguluje wyłącznie wynik pozytywny („przedstawia je Ministrowi Obrony Narodowej”); ustawa nie określa ani formy odmowy, ani zawiadomienia wnioskodawcy, ani żadnego terminu dla Szefa Urzędu czy Ministra. Art. 3 ust. 3 nie wskazuje organu wzywającego („wzywa się”) i przewiduje dwa alternatywne rygory bez kryterium wyboru. Odesłanie z art. 4 do ustawy o obronie Ojczyzny nie domyka luki: art. 122 ust. 2 pkt 1 tej ustawy wyłącza sprawy mianowania spod trybu odwoławczego, a KPA (art. 1 pkt 1) nie ma tu bezpośredniego zastosowania, bo ustawa nie przewiduje decyzji. Skarga z art. 3 § 2 pkt 4 i 8 PPSA byłaby drogą sporną i nie daje terminu. Przy wieku uprawnionych (ponad 95 lat) brak terminów ma realny, trudny do obejścia skutek.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wnioski o mianowanie żołnierza składa się do Szefa Urzędu do Spraw Kombatantów i Osób Represjonowanych, który po sprawdzeniu, czy odpowiadają one warunkom określonym w ustawie, przedstawia je Ministrowi Obrony Narodowej.",
+     "akt": "DU/1999/804",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli wniosek nie zawiera niezbędnych danych, które mogą mieć wpływ na mianowanie na odpowiedni stopień wojskowy, wzywa się wnioskodawcę do uzupełnienia wniosku w terminie 3 miesięcy pod rygorem zwrotu wniosku lub rozpatrzenia go z uwzględnieniem wyłącznie danych w nim zawartych.",
+     "akt": "DU/1999/804",
+     "jednostka": "art. 3 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) mianowania na stopień wojskowy;",
+     "akt": "DU/2022/655",
+     "jednostka": "art. 122 ust. 2 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wniosek o mianowanie może utknąć u Szefa Urzędu do Spraw Kombatantów i Osób Represjonowanych bez rozstrzygnięcia i bez terminu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2022/655, art. 777 ust. 3 i art. 782",
+   "uzasadnienie": "TAK, ale waga niska. Załącznik będący częścią ustawy (art. 3 ust. 4) w pkt 4 nadal każe wskazać „WSzW i WKU”, podczas gdy art. 3 ust. 1 pkt 2 tej samej ustawy posługuje się już nazwą „wojskowe centra rekrutacji” — wewnętrzna niespójność jest bezsporna. Art. 777 ust. 3 i art. 782 ustawy o obronie Ojczyzny przekształcają jednak dawne organy i przenoszą ich zadania na wojskowe centra rekrutacji, więc wypełniający może ustalić właściwy organ w drodze wykładni; uchybienie ma charakter wyłącznie porządkowy i nie wpływa na rozpoznanie wniosku. Do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) szefów wojskowych centrów rekrutacji właściwych ze względu na miejsce stałego pobytu żołnierza lub jego czasowego pobytu trwającego ponad trzy miesiące – w odniesieniu do żołnierzy nienależących do żadnej organizacji kombatanckiej;",
+     "akt": "DU/1999/804",
+     "jednostka": "art. 3 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "4. Adres zamieszkania i WSzW i WKU właściwe dla miejsca zamieszkania",
+     "akt": "DU/1999/804",
+     "jednostka": "załącznik, pkt 4 wzoru wniosku",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wojewódzkie sztaby wojskowe przekształca się w Centralne Wojskowe Centrum Rekrutacji, a wojskowe komendy uzupełnień przekształca się w wojskowe centra rekrutacji.",
+     "akt": "DU/2022/655",
+     "jednostka": "art. 777 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wzór wniosku odsyła do zniesionych organów (WSzW i WKU), choć art. 3 posługuje się już nazwą „wojskowe centra rekrutacji”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.9,
+ "koszt_usd": null,
+ "proby": 1
+}

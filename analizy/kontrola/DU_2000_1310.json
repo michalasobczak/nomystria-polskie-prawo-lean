@@ -1,0 +1,64 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2000/1310",
+ "tytul": "Ustawa z dnia 29 listopada 2000 r. o objęciu poręczeniami Skarbu Państwa spłaty kredytów mieszkaniowych.",
+ "raport": "analizy/DU_2000_1310.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2000_1310.md": "6b32d76db17208a77dc8620bc8943508bab67c3faddc883025cebb532df4f2d8",
+  "dane/ustawy/2000/2000-1310-o-objeciu-poreczeniami-skarbu-panstwa-splaty-kredytow-mieszkaniowych.md": "9998a4747b30e919a9ee436864587d8bcf0ace8122c3ac9ad3f1152ac06713e1",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2000_1310.json": "474427c3e836f439b4f83c9d2782302b8082570a332f8618eac31725976947ee"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: luka w art. 5 ust. 3 jest realna. Przepis wyznacza wynagrodzeniu dwa przeciwstawne progi — „do 3% wyegzekwowanej kwoty” oraz „nie może ono być jednak niższe od rzeczywistych kosztów” — a jedynym wskazanym sposobem zapłaty jest potrącenie z wyegzekwowanej kwoty. Gdy koszty przekraczają wyegzekwowaną kwotę albo nic nie wyegzekwowano (sytuację tę przewiduje sama ustawa w art. 5 ust. 1b), potrącenie nie pokrywa wynagrodzenia, a żaden przepis ustawy nie wskazuje innego źródła zapłaty. Art. 5 ust. 4 odsyła do umów tylko „sposób ustalenia” wynagrodzenia, art. 6 ust. 2 pkt 4–5 dotyczą rozliczania odzyskanych kwot kredytów i środków na realizację poręczeń, a art. 29 ustawy z 1997 r. (stosowany na mocy art. 7) obejmuje wyłącznie zobowiązania z tytułu poręczeń. Spójnik „jednak” pozwala wykładniowo rozstrzygnąć konflikt progów na rzecz dolnej granicy, ale braku źródła zapłaty nadwyżki ustawa nie usuwa.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wynagrodzenie, o którym mowa w ust. 2, przysługuje w wysokości do 3% wyegzekwowanej kwoty, nie może ono być jednak niższe od rzeczywistych kosztów uzasadnionych działań windykacyjnych. Wynagrodzenie potrącane jest z wyegzekwowanej kwoty.",
+     "akt": "DU/2000/1310",
+     "jednostka": "art. 5 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sposób ustalenia wynagrodzenia, o którym mowa w ust. 3, określą umowy.",
+     "akt": "DU/2000/1310",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw finansów publicznych wykonuje, ze środków budżetu państwa, zobowiązania z tytułu udzielonych przez Skarb Państwa poręczeń lub gwarancji, z zastrzeżeniem ust. 2.",
+     "akt": "DU/1997/484",
+     "jednostka": "art. 29 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadkach gdy zachodzi uzasadnione przypuszenie, że w postępowaniu egzekucyjnym nie uzyska się kwoty wyższej od kosztów dochodzenia i egzekucji tej należności lub postępowanie egzekucyjne okazało się nieskuteczne, może umorzyć całość lub część zadłużenia wobec Skarbu Państwa z tytułu wykonania umowy poręczenia.",
+     "akt": "DU/2000/1310",
+     "jednostka": "art. 5 ust. 1b",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Nie wiadomo, skąd zapłacić bankowi wynagrodzenie za windykację, gdy koszty przekraczają wyegzekwowaną kwotę albo nic nie odzyskano",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.7,
+ "koszt_usd": null,
+ "proby": 1
+}
