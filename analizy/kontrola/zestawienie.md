@@ -2,25 +2,25 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 113. Ocenione problemy: 532.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 532.
+- Ustawy z wynikiem: 123. Ocenione problemy: 581.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 581.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 314 | 59% |
-| drobna | 202 | 38% |
-| sprawdzić poza korpusem | 5 | 1% |
-| odrzucić | 11 | 2% |
+| rozpatrzyć | 342 | 59% |
+| drobna | 220 | 38% |
+| sprawdzić poza korpusem | 6 | 1% |
+| odrzucić | 13 | 2% |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 314 |
-| mala waga | 160 |
-| rozwiazuje wykladnia | 45 |
-| zalezy od innego aktu | 5 |
-| pokryte innym przepisem | 4 |
+| realny skutek | 342 |
+| mala waga | 173 |
+| rozwiazuje wykladnia | 51 |
+| zalezy od innego aktu | 6 |
+| pokryte innym przepisem | 5 |
 | bledne odczytanie | 2 |
 | przepis wygasly | 1 |
 | celowy wybor ustawodawcy | 1 |
@@ -29,11 +29,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 281 |
-| trafna | 175 |
-| nietrafna | 76 |
+| powierzchowna | 316 |
+| trafna | 182 |
+| nietrafna | 83 |
 
-## Problemy do rozpatrzenia (314)
+## Problemy do rozpatrzenia (342)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -109,8 +109,19 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2019/1820](DU_2019_1820.md) Z1 | Wpisu dokonanego na podstawie postanowienia Komisji nie da się usunąć z Rejestru, gdy upadła jego podstawa |
 | średnia | [DU/2019/1820](DU_2019_1820.md) Z2 | Wakat na funkcji przewodniczącego Komisji blokuje wydawanie postanowień i uchwał |
 | średnia | [DU/2019/1820](DU_2019_1820.md) Z3 | Brak terminów zapewniających ukonstytuowanie Komisji kolejnej kadencji |
+| średnia | [DU/2018/1540](DU_2018_1540.md) Z1 | Obniżona dopłata nie wraca do pełnej wysokości, gdy dochód gospodarstwa spadnie poniżej limitu |
+| średnia | [DU/2018/1540](DU_2018_1540.md) Z2 | Brak zasad wznowienia wypłaty dopłat wstrzymanej za niezłożenie oświadczeń |
+| średnia | [DU/2018/1540](DU_2018_1540.md) Z3 | Decyzja w sprawie dopłat wygasa przy „rozwiązaniu” umowy, ale nie przy jej „wygaśnięciu”, a nikt nie ma obowiązku zawiadomić organu o końcu najmu |
+| średnia | [DU/2018/1540](DU_2018_1540.md) Z4 | Przepis o dopłatach po śmierci najemcy nie obejmuje osób, które wstępują w stosunek najmu z mocy art. 691 KC |
+| średnia | [DU/2018/1293](DU_2018_1293.md) Z1 | Brak trybu zastąpienia pojedynczego członka zespołu orzekającego, który nie może brać udziału w sprawie |
+| średnia | [DU/2018/1293](DU_2018_1293.md) Z3 | Brak początku kadencji Komisji i ciągłości jej działania po upływie kadencji |
+| średnia | [DU/2018/1293](DU_2018_1293.md) Z4 | Brak trybu przekazania i publikacji rocznego sprawozdania, którego walne zebranie nie zatwierdziło |
 | średnia | [DU/2018/723](DU_2018_723.md) Z1 | Brak organu wykonującego zadania Generalnego Inspektora po upływie 3-miesięcznego zastępstwa |
 | średnia | [DU/2018/648](DU_2018_648.md) Z1 | Brak osoby wykonującej kompetencje Rzecznika w okresie wakatu |
+| średnia | [DU/2017/730](DU_2017_730.md) Z1 | Brak wyboru nowego zarządu prowadzi do rozwiązania zgromadzenia, którego nie da się wybrać ponownie |
+| średnia | [DU/2017/730](DU_2017_730.md) Z3 | Art. 13 po nowelizacji obejmuje „związek jednostek samorządu terytorialnego”, ale skutki przeniesienia opisuje tylko dla „związku międzygminnego” |
+| średnia | [DU/2017/718](DU_2017_718.md) Z1 | Stwierdzenie nieważności decyzji reprywatyzacyjnej nie uruchamia przywrócenia posiadania lokatorom ani przejęcia zarządu przez gminę |
+| średnia | [DU/2017/718](DU_2017_718.md) Z3 | Zatrzymanie i przymusowe doprowadzenie na wniosek Komisji bez wskazania organu wykonującego i trybu zażalenia |
 | średnia | [DU/2016/2261](DU_2016_2261.md) Z1 | Umorzenie co do kary uruchamiane upływem terminu na wszczęcie postępowania zamiast upływem okresu karalności |
 | średnia | [DU/2016/2261](DU_2016_2261.md) Z3 | Wniosek o ponowną ocenę kwalifikacyjną może sam spełnić przesłankę rozwiązania stosunku pracy z mocy prawa |
 | średnia | [DU/2016/2073](DU_2016_2073.md) Z3 | Prezes Trybunału jako kontroler własnych obowiązków (dodatkowe zajęcia, oświadczenie o działalności małżonka) |
@@ -121,10 +132,15 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2016/1823](DU_2016_1823.md) Z1 | Odesłanie wyłączające spory o usługi zdrowotne prowadzi do uchylonego przepisu |
 | średnia | [DU/2016/1823](DU_2016_1823.md) Z4 | Wezwanie do uzupełnienia wniosku nie ma skutku, a przerwany bieg przedawnienia może trwać bez końca |
 | średnia | [DU/2016/1823](DU_2016_1823.md) Z5 | Naruszenia obowiązków proceduralnych nie są podstawą wykreślenia, choć ustawa posługuje się szerszym pojęciem „warunków określonych w ustawie” |
+| średnia | [DU/2016/996](DU_2016_996.md) Z1 | Brak zakończenia przymusowej restrukturyzacji kasy, domu maklerskiego i podmiotów z art. 102 po umorzeniu lub konwersji zobowiązań |
+| średnia | [DU/2016/996](DU_2016_996.md) Z2 | Kara „korzyściowa” z art. 338 ust. 1a ma niewłaściwego adresata |
+| średnia | [DU/2016/996](DU_2016_996.md) Z4 | Decyzje o zwrotnym przeniesieniu praw z podmiotu zarządzającego aktywami pominięte w art. 103 ust. 6 i art. 107 |
 | średnia | [DU/2016/961](DU_2016_961.md) Z2 | Widełki kary pieniężnej w art. 8q ust. 3 są puste, gdy 5% przychodu jest mniejsze niż 10 000 zł |
 | średnia | [DU/2016/961](DU_2016_961.md) Z3 | Brak sankcji za powierzenie serwisu podmiotowi spoza rejestru (art. 8b ust. 2) |
 | średnia | [DU/2016/961](DU_2016_961.md) Z4 | Wymogi niekaralności i wyposażenia serwisu nie są podstawą odmowy wpisu ani wykreślenia |
 | średnia | [DU/2016/961](DU_2016_961.md) Z5 | Obowiązki inwestora z art. 6g nie mają organu kontroli ani sankcji |
+| średnia | [DU/2016/904](DU_2016_904.md) Z1 | Decyzja starosty nie ustanawia służebności, tylko zobowiązuje do jej ustanowienia, a ustawa nie mówi, jak tę decyzję wykonać |
+| średnia | [DU/2016/904](DU_2016_904.md) Z3 | Ustawa nie wskazuje, który „organ odpowiedzialny za bezpieczeństwo i porządek publiczny” może nałożyć obowiązek na operatora ani w jakiej formie |
 | średnia | [DU/2016/862](DU_2016_862.md) Z2 | Zakaz wzywania na wysłuchanie „osób, o których mowa w art. 180 KPK” wyklucza praktycznie wszystkich profesjonalistów, których działania analiza ma ocenić |
 | średnia | [DU/2016/862](DU_2016_862.md) Z3 | Nie wiadomo, czy osoby wpisane do Rejestru przez Państwową Komisję mają karnie sankcjonowany obowiązek zgłaszania adresu pobytu |
 | średnia | [DU/2016/862](DU_2016_862.md) Z4 | Kontrola z art. 22x nie obejmuje wyraźnie obowiązków z art. 22c, w tym obowiązku hoteli i podmiotów turystycznych |
@@ -142,8 +158,20 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2015/1272](DU_2015_1272.md) Z3 | Naruszenie obowiązku wstrzymania się nie ma określonego skutku |
 | średnia | [DU/2015/1272](DU_2015_1272.md) Z4 | Brak określonego skutku upływu terminu na zgłoszenie sprzeciwu i brak rozstrzygnięcia „braku sprzeciwu” po pełnym postępowaniu |
 | średnia | [DU/2015/1272](DU_2015_1272.md) Z5 | Znamię „danych udostępnianych na podstawie ustawy” w przepisach karnych nie ma odpowiednika w ustawie |
+| średnia | [DU/2015/378](DU_2015_378.md) Z1 | Pozostawienie sprzeciwu bez rozpatrzenia nie podlega kontroli sądowej i nie poprzedza go wezwanie do uzupełnienia |
+| średnia | [DU/2015/378](DU_2015_378.md) Z2 | Wstrzymanie zawierania umów (art. 22l ust. 2) nie ma zdarzenia końcowego w większości możliwych wyników protestu |
+| średnia | [DU/2015/378](DU_2015_378.md) Z3 | Brak trybu na wypadek, gdy LGD nie zweryfikuje protestu ani nie przekaże go zarządowi województwa |
 | średnia | [DU/2015/266](DU_2015_266.md) Z1 | Po upływie kadencji Komisja i lokalne komisje mogą zostać bez składu |
 | średnia | [DU/2015/266](DU_2015_266.md) Z2 | Organizacja ochrony zwierząt traci prawa pokrzywdzonego, gdy czyn skutkuje śmiercią zwierzęcia |
+| średnia | [DU/2015/238](DU_2015_238.md) Z1 | Ochrona rachunku obligacji przychodowych przed egzekucją działa także przeciwko obligatariuszom, dla których rachunek utworzono |
+| średnia | [DU/2015/238](DU_2015_238.md) Z2 | Zwolnienie z wymogu zezwolenia KNF na wykup, oparte na rozporządzeniu o firmach inwestycyjnych, odsyła do przepisu dotyczącego zakładów ubezpieczeń |
+| średnia | [DU/2015/222](DU_2015_222.md) Z1 | Termin bezczynności z art. 19 ust. 1 pkt 2 lit. a pomija statki raportujące miesięcznie, statki bez wyładunku i statki ponownie wprowadzone |
+| średnia | [DU/2015/222](DU_2015_222.md) Z2 | Los indywidualnych kwot po wycofaniu statku zależy od tego, kto złożył wniosek i jaką drogą wygasło zezwolenie |
+| średnia | [DU/2015/222](DU_2015_222.md) Z4 | Obowiązki rybołówstwa rekreacyjnego ze statku z art. 96a ust. 1 i 3 nie mają sankcji w art. 127 |
+| średnia | [DU/2015/21](DU_2015_21.md) Z1 | Organ pośredniczący nie ma terminu na przekazanie wniosku o środki ochrony |
+| średnia | [DU/2015/21](DU_2015_21.md) Z2 | Wniosek o ponowne rozpatrzenie sprawy nie ma organu ani terminu i nie obejmuje zmiany środków |
+| średnia | [DU/2015/21](DU_2015_21.md) Z3 | Ochrona wygasa w trakcie rozpatrywania wniosku o jej przedłużenie |
+| średnia | [DU/2015/21](DU_2015_21.md) Z4 | Uchylenie środków wobec pokrzywdzonego lub świadka automatycznie odbiera ochronę osobie najbliższej, niezależnie od zagrożenia |
 | średnia | [DU/2014/1533](DU_2014_1533.md) Z1 | Brak pełniącego obowiązki Prezesa Agencji po upływie kadencji bez powołanego następcy i brak podstawy do ponownego naboru |
 | średnia | [DU/2014/1200](DU_2014_1200.md) Z1 | Brak karencji na ponowny wpis po pierwszym wykreśleniu za sporządzenie dokumentu poza systemem |
 | średnia | [DU/2014/1200](DU_2014_1200.md) Z3 | Obowiązek przekazania świadectwa przy akcie notarialnym (art. 11) jest szerszy niż obowiązek jego sporządzenia (art. 3) |

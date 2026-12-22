@@ -1,0 +1,210 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2018/1540",
+ "tytul": "Ustawa z dnia 20 lipca 2018 r. o pomocy państwa w ponoszeniu wydatków mieszkaniowych w pierwszych latach najmu mieszkania",
+ "raport": "analizy/DU_2018_1540-2026-12-08.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2018_1540-2026-12-08.md": "19672b23b0f519ce4ca7b653b711e18360ae59c95121e3800a21a90e45628796",
+  "dane/ustawy/2018/2018-1540-o-pomocy-panstwa-w-ponoszeniu-wydatkow-mieszkaniowych-w-pierwszych-latach-najmu.md": "66b9e2fe09fe4410d53f70a933898eeb181cea4b9a9c6a6ea198239c1a6f2729",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2018_1540.json": "62bb0dd1e8a419d65ffd54054f6de83e40d3977264ba95a15d37d7c925e068a1"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 155",
+   "uzasadnienie": "Wada jest realna. Art. 16 ust. 9 pkt 2 lit. a pozwala zmienić dopłatę gospodarstwu spełniającemu kryterium dochodowe tylko wtedy, gdy zmieniła się liczba osób. Gospodarstwo z dopłatą obniżoną na podstawie lit. b, które w kolejnym roku mieści się w limicie przy tym samym składzie, trafia do pkt 3 i zachowuje obniżoną kwotę. Traci część dopłaty co miesiąc, być może przez lata. Gospodarstwo z większą nadwyżką traci prawo do dopłat, ale może złożyć nowy wniosek (art. 9 ust. 3 pkt 1) i dostać pełną kwotę. Takiego skutku nie da się uznać za zamierzony. Art. 155 KPA daje tylko drogę uznaniową, a pkt 3 można uznać za sprzeciwiający się jej przepis szczególny. Wahania dochodu wokół limitu są zwyczajne.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "informuje najemcę o stosowaniu dopłat w stosunku do tego najemcy w miesięcznej wysokości wynikającej z dotychczasowej decyzji w sprawie dopłat, w przypadkach innych niż określone w pkt 1 i 2 oraz ust. 9a.",
+     "akt": "DU/2018/1540",
+     "jednostka": "art. 16 ust. 9 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "spełnia warunek, o którym mowa w art. 5 ust. 1, jeżeli nastąpiła zmiana",
+     "akt": "DU/2018/1540",
+     "jednostka": "art. 16 ust. 9 pkt 2 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "wydania decyzji w sprawie pozbawienia prawa do dopłat, o której mowa w art. 16 ust. 9 pkt 1,",
+     "akt": "DU/2018/1540",
+     "jednostka": "art. 9 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli przepisy szczególne nie sprzeciwiają się uchyleniu lub zmianie takiej decyzji i przemawia za tym interes społeczny lub słuszny interes strony",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 155",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obniżona dopłata nie wraca do pełnej wysokości, gdy dochód gospodarstwa spadnie poniżej limitu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się w części dotyczącej miesiąca wznowienia i wyrównania. Samo wznowienie nie budzi wątpliwości: decyzja nadal obowiązuje, a po spóźnionych oświadczeniach organ przeprowadza weryfikację (art. 16 ust. 6) i informuje o dalszym stosowaniu dopłat (ust. 9 pkt 3). Ustawa nie mówi jednak, od którego miesiąca wraca wypłata ani czy należą się kwoty za okres wstrzymania. Art. 4 ust. 6 i art. 15 ust. 9 rozstrzygają to wprost, a art. 16 ust. 5 odsyła tylko do art. 4 ust. 5 i 7. Wliczenie wstrzymania do 15 lat przemawia przeciw wyrównaniu, lecz tego nie przesądza. Spóźnienie z corocznym oświadczeniem jest łatwe do przewidzenia, bo termin z wezwania wynosi najwyżej 7 dni. Stawką są dopłaty za jeden lub kilka miesięcy.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie zauważa, że samo wznowienie wypłaty wynika z trwającej decyzji i art. 16 ust. 9 pkt 3, więc luka dotyczy tylko miesiąca wznowienia, wyrównania i zawiadomienia inwestora.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Po bezskutecznym upływie terminu, o którym mowa w ust. 4, wypłata dopłat podlega wstrzymaniu. Przepisy art. 4 ust. 5 i 7 stosuje się odpowiednio.",
+     "akt": "DU/2018/1540",
+     "jednostka": "art. 16 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 4, dopłaty wypłaca się od miesiąca następującego po miesiącu, w którym najemca poinformował organ właściwy o dokonaniu czynności, o których mowa w ust. 3 pkt 1 lub 2.",
+     "akt": "DU/2018/1540",
+     "jednostka": "art. 4 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Okres, w którym wypłata dopłat była wstrzymana, wlicza się do okresu stosowania dopłat, o którym mowa w art. 9 ust. 2.",
+     "akt": "DU/2018/1540",
+     "jednostka": "art. 4 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak zasad wznowienia wypłaty dopłat wstrzymanej za niezłożenie oświadczeń",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 162 § 1 pkt 1; KC (DU/1964/93) art. 405",
+   "uzasadnienie": "Zasadny jest zarzut braku obowiązku zawiadomienia o końcu najmu. Art. 17 ust. 1 obejmuje tylko naruszenie art. 4 ust. 1 pkt 2 i ust. 8. Gmina może więc przekazywać dopłaty za byłego najemcę aż do rocznej weryfikacji. Zasady zwrotu z art. 15 ust. 6 i art. 17 ust. 3 tego przypadku nie obejmują, więc zostaje droga cywilna. Różnica między „rozwiązaniem” a „wygaśnięciem” ma sama małe znaczenie: dopłaty i tak przysługują tylko stronie umowy (art. 3), a bezprzedmiotową decyzję można wygasić na podstawie art. 162 KPA. Organ musi jednak wiedzieć o końcu najmu. Kopia umowy ujawnia najwyżej pierwotny termin, a nie wypowiedzenie lub śmierć najemcy. Koniec najmu w ciągu 15 lat dopłat jest zdarzeniem typowym, a stratę ponosi Fundusz Dopłat.",
+   "uwaga_do_kontroli": "Kontrola pomija art. 3, według którego prawo do dopłat ma tylko strona umowy najmu, przez co przecenia różnicę pojęć, a istotny jest brak obowiązku zawiadomienia i podstawy zwrotu w ustawie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku rozwiązania umowy najmu mieszkania albo podnajmu mieszkania decyzja w sprawie dopłat, na podstawie której najemca nabył prawo do uzyskiwania dopłat, ulega wygaśnięciu.",
+     "akt": "DU/2018/1540",
+     "jednostka": "art. 15 ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Najemca uzyskujący dopłaty informuje, w formie pisemnej, organ właściwy o dokonaniu czynności prawnej skutkującej niespełnianiem przez niego lub inną osobę wchodzącą w skład gospodarstwa domowego warunku, o którym mowa w art. 4 ust. 1 pkt 2 lub ust. 8",
+     "akt": "DU/2018/1540",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "przysługują najemcy będącemu stroną umowy najmu mieszkania albo podnajmu mieszkania.",
+     "akt": "DU/2018/1540",
+     "jednostka": "art. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "stała się bezprzedmiotowa, a stwierdzenie wygaśnięcia takiej decyzji nakazuje przepis prawa albo gdy leży to w interesie społecznym lub w interesie strony;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 162 § 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Decyzja w sprawie dopłat wygasa przy „rozwiązaniu” umowy, ale nie przy jej „wygaśnięciu”, a nikt nie ma obowiązku zawiadomić organu o końcu najmu",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest zasadna. Art. 18 ust. 1 dotyczy „wygaśnięcia stosunku najmu” z powodu śmierci najemcy. Według art. 691 § 3 KC najem wygasa dopiero wtedy, gdy brak osób z § 1. Mieszkające z najemcą dziecko lub partner wstępują w trwający najem, więc przepis dosłownie ich nie obejmuje. Odmowa dopłat jest mniej prawdopodobna, bo stają się najemcami i mogą powołać się na art. 3. Sporny jest okres: według art. 18 ust. 2 dostaliby resztę z 15 lat, a na zasadach ogólnych nowe 15 lat w granicach art. 9 ust. 1. Art. 9 ust. 4 tego nie usuwa, bo mówi o najemcy „innego mieszkania”. Wykładnia celowościowa jest możliwa, ale przeczy pojęciu z KC. Różnica może wynosić kilka lat dopłat.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pomija śmierć małżonka będącego współnajemcą (art. 680[1] i art. 691 § 5 KC), w której najem też nie wygasa, a art. 18 również nie daje odpowiedzi.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku wygaśnięcia stosunku najmu mieszkania albo podnajmu mieszkania z powodu śmierci najemcy o dopłaty może ubiegać się osoba, która wchodziła w skład gospodarstwa domowego najemcy do chwili jego śmierci, będąca następnym najemcą tego mieszkania.",
+     "akt": "DU/2018/1540",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie braku osób wymienionych w § 1 stosunek najmu lokalu mieszkalnego wygasa.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 691 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy w skład gospodarstwa domowego najemcy wchodzi osoba, która w przeszłości była najemcą innego mieszkania, w związku z najmem którego były stosowane dopłaty",
+     "akt": "DU/2018/1540",
+     "jednostka": "art. 9 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepis o dopłatach po śmierci najemcy nie obejmuje osób, które wstępują w stosunek najmu z mocy art. 691 KC",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 24 ust. 1 i 2 rozszerza pojęcie inwestora tylko w wymienionych przepisach i pomija art. 15a. Nabywca mieszkania, SAN i wynajmujący „lokal za grunt” nie mają więc wyraźnego obowiązku zawiadomić gminy o zmianie stawki czynszu. Nikt jednak nie traci przez to prawa ani pieniędzy. Dopłata nie rośnie automatycznie po zawiadomieniu, lecz na wniosek najemcy (art. 16 ust. 9a), a organ ma na decyzję 14 dni (ust. 9b). Podwyżkę można ustalić w tym postępowaniu. Ustawa nie przewiduje też sankcji za niewykonanie art. 15a. Gmina traci głównie wcześniejszą informację do planowania. Wystarczy dopisać art. 15a do art. 24 przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola poprawnie odczytuje art. 24, ale uznaje sprawę za istotną, choć podwyższenie dopłaty zależy od wniosku najemcy, a nie od zawiadomienia z art. 15a.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku zmiany stawki czynszu za 1 m2 powierzchni użytkowej lokalu objętego umową w sprawie stosowania dopłat inwestor informuje o tej zmianie gminę właściwą ze względu na miejsce położenia mieszkań.",
+     "akt": "DU/2018/1540",
+     "jednostka": "art. 15a",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadkach, o których mowa w art. 4 ust. 5 i 6, art. 15 ust. 4 i 8–10, art. 16 ust. 5 i 11, art. 17 ust. 2 oraz art. 19 ust. 5, przez inwestora rozumie się również:",
+     "akt": "DU/2018/1540",
+     "jednostka": "art. 24 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "organ właściwy, na wniosek najemcy, zmienia decyzję w sprawie dopłat, podwyższając jej wysokość proporcjonalnie do wyrażonego w procentach wzrostu tej stawki",
+     "akt": "DU/2018/1540",
+     "jednostka": "art. 16 ust. 9a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek informowania o zmianie stawki czynszu nie obejmuje nabywcy od inwestora, wynajmującego „lokal za grunt” ani SAN",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.72,
+ "proby": 1
+}

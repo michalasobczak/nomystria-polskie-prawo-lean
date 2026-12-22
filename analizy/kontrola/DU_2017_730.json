@@ -1,0 +1,210 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2017/730",
+ "tytul": "Ustawa z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim",
+ "raport": "analizy/DU_2017_730.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2017_730.md": "8684af952735676a4aadacd21e66267de73cd8efb3d62e042ef82e779bf41d76",
+  "dane/ustawy/2017/2017-0730-o-zwiazku-metropolitalnym-w-wojewodztwie-slaskim.md": "04fdc19588c04a06db3d98b835e921c63f8820e2f656d57337d6ea1274cce241",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2017_730.json": "8472a6fdc5cac498b24984ebd2d6879f791baa731ad786ebbd31352763d11bfd"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1998/576 art. 39 ust. 3 (dotychczasowy zarząd działa do wyboru nowego)",
+   "uzasadnienie": "Zasadna w głównej części. Art. 32 przez art. 39 ust. 1 u.s.w. prowadzi do art. 33 u.s.w.: rozwiązania z mocy prawa, wyborów i osoby pełniącej funkcję wszystkich organów. Zgromadzenie tworzą wójtowie i starostowie (art. 21 ust. 2), więc wyborów do niego nie ma. „Odpowiednie” stosowanie pozwala pominąć rozwiązanie, ale nie przesądza, czy zgromadzenie działa obok osoby wyznaczonej i czy może wtedy wybrać zarząd. Pat jest możliwy, bo wybór wymaga podwójnej większości (art. 25). Spór dotyczyłby ważności uchwał związku. Przesadzone są dwie tezy: o trwałej utracie zgromadzenia oraz o osobnej luce po odwołaniu za brak absolutorium, bo tam art. 39 u.s.w. wchodzi przez art. 39 ustawy. Skutki łagodzi art. 39 ust. 3 u.s.w., który utrzymuje dotychczasowy zarząd, chyba że jego członkowie zostaną zwolnieni z obowiązków.",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 39 ust. 3 u.s.w., który utrzymuje dotychczasowy zarząd, i bez zastrzeżeń przyjęła osobną lukę po nieudzieleniu absolutorium, choć obejmuje ją odesłanie z art. 39 ustawy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do odwołania zarządu z przyczyny innej niż określona w art. 31 i rezygnacji zarządu lub poszczególnych jego członków stosuje się odpowiednio przepisy art. 37–40 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa",
+     "akt": "DU/2017/730",
+     "jednostka": "art. 32",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niedokonania wyboru nowego zarządu w terminie 3 miesięcy od dnia odwołania albo od dnia przyjęcia rezygnacji, przepisy art. 33 stosuje się odpowiednio.",
+     "akt": "DU/1998/576",
+     "jednostka": "art. 39 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do czasu wyboru zarządu przez nowy sejmik Prezes Rady Ministrów, na wniosek ministra właściwego do spraw administracji publicznej, wyznacza osobę, która w tym okresie pełni funkcję organów samorządu województwa.",
+     "akt": "DU/1998/576",
+     "jednostka": "art. 33 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odwołany zarząd województwa lub jego poszczególni członkowie pełnią dotychczasowe obowiązki do czasu wyboru nowego zarządu lub poszczególnych jego członków.",
+     "akt": "DU/1998/576",
+     "jednostka": "art. 39 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak wyboru nowego zarządu prowadzi do rozwiązania zgromadzenia, którego nie da się wybrać ponownie",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "NIE",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "pokryte_innym_przepisem",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1998/576 art. 80a ust. 1 i 3 oraz art. 86 ust. 1, w związku z DU/2017/730 art. 17 ust. 2",
+   "uzasadnienie": "Niezasadna: termin i skutek milczenia istnieją. Art. 17 ust. 2 każe odpowiednio stosować do związku cały rozdział 7 u.s.w., a w nim jest art. 80a. Gdy prawo wymaga uzgodnienia rozstrzygnięcia przez inny organ, organ ten ma 14 dni od doręczenia rozstrzygnięcia lub jego projektu (ust. 1). Po bezskutecznym upływie terminu rozstrzygnięcie uważa się za przyjęte w brzmieniu przedłożonym (ust. 3). Stanowisko zajęte w tym trybie można zaskarżyć do sądu administracyjnego (art. 86 ust. 1), więc jest też droga rozstrzygnięcia sporu. Znalezisko błędnie twierdzi, że rozdział 7 dotyczy tylko uchwał już podjętych. Termin z art. 3 ust. 2a jest przepisem szczególnym dla opinii zarządu województwa i nie wyłącza reguły ogólnej dla Prezesa Rady Ministrów. Proponowane 60 dni wydłużyłoby obecny termin.",
+   "uwaga_do_kontroli": "Kontrola uznała, że art. 17 ust. 2 dotyczy tylko nadzoru nad podjętymi uchwałami, i przeoczyła art. 80a u.s.w. z 14-dniowym terminem i skutkiem milczenia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do nadzoru nad działalnością związku metropolitalnego stosuje się odpowiednio przepisy rozdziału 7 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa.",
+     "akt": "DU/2017/730",
+     "jednostka": "art. 17 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli prawo uzależnia ważność rozstrzygnięcia organu samorządu województwa od jego zatwierdzenia, uzgodnienia lub zaopiniowania przez inny organ, zajęcie stanowiska przez ten organ powinno nastąpić",
+     "akt": "DU/1998/576",
+     "jednostka": "art. 80a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie zajmie stanowiska w sprawie, rozstrzygnięcie uważa się za przyjęte w brzmieniu przedłożonym przez województwo, z upływem terminu określonego w ust. 1 lub 2.",
+     "akt": "DU/1998/576",
+     "jednostka": "art. 80a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "a także stanowisko zajęte w trybie art. 80a, podlegają zaskarżeniu do sądu administracyjnego z powodu niezgodności z prawem w terminie 30 dni od dnia ich doręczenia.",
+     "akt": "DU/1998/576",
+     "jednostka": "art. 86 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Uzgodnienie statutu z Prezesem Rady Ministrów nie ma terminu ani skutku jego upływu",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna w części. Art. 13 ust. 1 pkt 3 obejmuje każdy związek jednostek samorządu terytorialnego, a ust. 2, 5, 6 i 7 nadal mówią o związku międzygminnym. Co do ust. 2 i 6 zarzut jest słabszy: odsyłają one do ust. 1, a sam pkt 3 mówi o przeniesieniu „wszelkich praw i obowiązków”, więc wykładnia prowadzi do pełnego następstwa. Najmocniej zarzut broni się przy ust. 7. Trzymiesięczna ciągłość zadań służy tylko gminom, członkom związku międzygminnego. Powiat spoza metropolii, należący do związku powiatowo-gminnego, może stracić obsługę od dnia przejęcia, jeśli wcześniej nie zawrze porozumienia. Ust. 5 pomija też jednostki i zakłady budżetowe innych związków. Przypadki będą rzadkie, ale skutek dotyka usług dla mieszkańców, a poprawka jest prosta.",
+   "uwaga_do_kontroli": "Kontrola potraktowała wszystkie ustępy jednakowo, choć w ust. 2 i 6 wynik daje wykładnia, a rzeczywista luka dotyczy głównie ust. 7 i ust. 5.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "związek jednostek samorządu terytorialnego, za zgodą związku metropolitalnego wyrażoną w drodze uchwały zgromadzenia, może postanowić",
+     "akt": "DU/2017/730",
+     "jednostka": "art. 13 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Związek metropolitalny wykonuje zadania publiczne na rzecz gmin – członków związku międzygminnego, o którym mowa w ust. 1 pkt 3, niewchodzących w skład związku metropolitalnego, w okresie 3 miesięcy",
+     "akt": "DU/2017/730",
+     "jednostka": "art. 13 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "powiaty mogą tworzyć związki z gminami, tworząc związek powiatowo-gminny.",
+     "akt": "DU/1998/578",
+     "jednostka": "art. 72a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 13 po nowelizacji obejmuje „związek jednostek samorządu terytorialnego”, ale skutki przeniesienia opisuje tylko dla „związku międzygminnego”",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2017/730 art. 7 ust. 5 pkt 1 (wymóg pozytywnej opinii zgromadzenia)",
+   "uzasadnienie": "Zasadna redakcyjnie, ale błaha. Art. 6 ust. 1 wskazuje zgromadzenie jako wnioskodawcę tylko przy włączeniu lub wyłączeniu jednostki, a o wniosku w sprawie nazwy i siedziby milczy. Art. 5 ust. 2 i 3 dotyczą jednak wniosku rady miasta Katowice o utworzenie związku, czyli czasu, gdy zgromadzenia jeszcze nie ma. Przy odpowiednim stosowaniu do istniejącego związku rozsądnym wnioskodawcą jest zgromadzenie. Bez jego pozytywnej opinii rozporządzenia i tak nie można wydać (art. 7 ust. 5 pkt 1), więc nikt nie narzuci związkowi zmiany. Zmiana nazwy lub siedziby zdarza się wyjątkowo, a jej opóźnienie nie odbiera nikomu praw ani pieniędzy i nie zatrzymuje pracy związku. Wystarczy doprecyzowanie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola sama wskazała rzadkość procedury, wymóg opinii zgromadzenia i możliwą wykładnię, a mimo to uznała usterkę za istotną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "z tym że wniosek o włączenie do związku metropolitalnego gminy lub powiatu lub wyłączenie ich z niego do ministra właściwego do spraw administracji publicznej składa zgromadzenie.",
+     "akt": "DU/2017/730",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada miasta Katowice składa wniosek o utworzenie związku metropolitalnego do ministra właściwego do spraw administracji publicznej, za pośrednictwem wojewody śląskiego.",
+     "akt": "DU/2017/730",
+     "jednostka": "art. 5 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wydanie rozporządzenia, o którym mowa w art. 4 ust. 1 pkt 2, wymaga pozytywnej opinii:",
+     "akt": "DU/2017/730",
+     "jednostka": "art. 7 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepis nie wskazuje, kto składa wniosek o zmianę nazwy lub siedziby władz związku",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2017/730 art. 7 ust. 5 pkt 2 (wymóg pozytywnej opinii organu stanowiącego jednostki)",
+   "uzasadnienie": "Zasadna, ale to usterka redakcyjna. Art. 6 ust. 3 pkt 2 każe dołączyć uchwałę organu stanowiącego jednostki z opinią „o której mowa w art. 7 ust. 2”, a pkt 1 tego ustępu uchylono i pozostałe punkty takiej opinii nie wymieniają. Wynik jest jednak jasny. Art. 7 ust. 5 pkt 2 wymaga pozytywnej opinii organu stanowiącego jednostki włączanej lub wyłączanej. Fikcja z art. 7 ust. 3 obejmuje tylko opinie z ust. 1 i 2 i oznacza jedynie spełnienie wymogu zasięgnięcia opinii, a nie opinię pozytywną. Milczenie rady nie zastąpi więc jej zgody. Nikt nie traci prawa ani terminu, a potrzebna uchwała jest znana. Odesłanie wystarczy poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisała wadliwe odesłanie, ale uznała je za istotne, choć art. 7 ust. 3 i ust. 5 pkt 2 dają jednoznaczny wynik.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "uchwałę organu stanowiącego jednostki samorządu terytorialnego oraz uchwałę zgromadzenia zawierające opinie, o których mowa w art. 7 ust. 2.",
+     "akt": "DU/2017/730",
+     "jednostka": "art. 6 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "organów stanowiących jednostek samorządu terytorialnego, które mają wejść w skład związku metropolitalnego albo zostać z niego wyłączone.",
+     "akt": "DU/2017/730",
+     "jednostka": "art. 7 ust. 5 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niewyrażenia opinii, o których mowa w ust. 1 i 2, w terminie 2 miesięcy od dnia otrzymania wystąpienia o opinię, wymóg zasięgnięcia opinii uznaje się za spełniony.",
+     "akt": "DU/2017/730",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 6 ust. 3 pkt 2 odsyła do opinii organu stanowiącego jednostki z art. 7 ust. 2, a ten przepis takiej opinii już nie przewiduje",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 0.955,
+ "proby": 1
+}

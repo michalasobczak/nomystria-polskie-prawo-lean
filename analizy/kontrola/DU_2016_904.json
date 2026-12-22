@@ -1,0 +1,187 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2016/904",
+ "tytul": "Ustawa z dnia 10 czerwca 2016 r. o działaniach antyterrorystycznych",
+ "raport": "analizy/DU_2016_904.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2016_904.md": "a8c13dfc38cc317967f63ff0cd581622f91e56e5ed2b9ccd0b9672a416b2bec2",
+  "dane/ustawy/2016/2016-0904-o-dzialaniach-antyterrorystycznych.md": "c3a5c0be57c190bfdf58352c188f091068a5a8d44f616c7d4697dc5d234311b2",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2016_904.json": "3905b6950559dbfeb1f1f8c34e724e781d25f1d3a6043ab4bd5edcb4735ddfc9"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "ustawa o postępowaniu egzekucyjnym w administracji, art. 2 § 1 pkt 10, art. 119 § 1 i art. 148 § 2",
+   "uzasadnienie": "Wada jest realna. Operator wnosi o „ustanowienie służebności” (art. 13 ust. 6), a starosta tylko „zobowiązuje do ustanowienia” (ust. 7). Ustawa nie mówi, że decyzja zastępuje umowę, choć inne ustawy piszą to wprost, np. Prawo pocztowe. Art. 64 KC wiąże skutek zastąpienia oświadczenia z orzeczeniem sądu. Można bronić wykładni celowościowej, że decyzja sama tworzy służebność (ust. 8 i 9), ale kłóci się ona z brzmieniem ust. 7 i dotyczy ograniczenia własności. Obowiązek da się egzekwować administracyjnie, jednak przymuszenie nie zastępuje oświadczenia właściciela. Przy instalacji zwykle na najwyżej 30 dni spór może pozbawić operatora dostępu na czas wydarzenia. Waga jest średnia, bo odmowa właściciela będzie rzadka, a operator może szukać innej lokalizacji.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola uznała grzywnę za jedyny środek przymusu, pomijając przymus bezpośredni z art. 148 § 2 ustawy egzekucyjnej, i nie rozważyła wykładni, że decyzja sama ustanawia służebność.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Starosta, w drodze decyzji administracyjnej, zobowiązuje do ustanowienia służebności na okres, o którym mowa w ust. 1.",
+     "akt": "DU/2016/904",
+     "jednostka": "art. 13 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "operator telekomunikacyjny składa wniosek do właściwego miejscowo starosty o ustanowienie służebności.",
+     "akt": "DU/2016/904",
+     "jednostka": "art. 13 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawomocne orzeczenie sądu stwierdzające obowiązek danej osoby do złożenia oznaczonego oświadczenia woli, zastępuje to oświadczenie.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 64",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzja w sprawie dostępu zastępuje umowę o dostęp w zakresie objętym decyzją.",
+     "akt": "DU/2012/1529",
+     "jednostka": "ust. 2 przepisu o decyzji w sprawie dostępu",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Decyzja starosty nie ustanawia służebności, tylko zobowiązuje do jej ustanowienia, a ustawa nie mówi, jak tę decyzję wykonać",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "KPA art. 17 pkt 1, art. 84 § 1 i art. 104 § 1",
+   "uzasadnienie": "Usterka jest, ale drobna. Postępowanie da się przeprowadzić i zakończyć. Sprawę załatwia się decyzją (art. 104 § 1 KPA), wycenę może dać biegły (art. 84 § 1 KPA), a odwołanie rozpoznaje samorządowe kolegium odwoławcze (art. 17 pkt 1 KPA). Art. 13 ust. 11 wskazuje, za co należy się odszkodowanie: za samą służebność i za szkody z zajęcia nieruchomości. Z przepisu wynika też, że płaci operator, bo to z nim uzgadnia się kwotę. Dwa różne organy odwoławcze to niespójność, ale nikt nie traci przez nią prawa do odwołania. Brakuje terminu zapłaty i dokładniejszego miernika. Służebność trwa jednak krótko i dotyczy tymczasowej instalacji, więc kwoty i liczba sporów będą zwykle małe. Warto to uzupełnić przy okazji zmiany art. 13 ust. 7.",
+   "uwaga_do_kontroli": "Kontrola zawyżyła wagę: pominęła art. 84 § 1 KPA i to, że art. 13 ust. 11 sam wskazuje tytuły odszkodowania oraz operatora jako stronę zobowiązaną, a dwa tory odwoławcze nie odbierają nikomu prawa.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Z tytułu służebności oraz za szkody powstałe w wyniku zajęcia nieruchomości przysługuje odszkodowanie w wysokości uzgodnionej między właścicielem, użytkownikiem wieczystym lub osobą, której przysługują inne prawa rzeczowe do nieruchomości, a operatorem telekomunikacyjnym, któremu udostępniono nieruchomość.",
+     "akt": "DU/2016/904",
+     "jednostka": "art. 13 ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organem wyższego stopnia w sprawie decyzji, o której mowa w ust. 7, jest wojewoda.",
+     "akt": "DU/2016/904",
+     "jednostka": "art. 13 ust. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "w stosunku do organów jednostek samorządu terytorialnego – samorządowe kolegia odwoławcze, chyba że ustawy szczególne stanowią inaczej;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 17 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Gdy w sprawie wymagane są wiadomości specjalne, organ administracji publicznej może zwrócić się do biegłego lub biegłych o wydanie opinii.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 84 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, jak ustalić odszkodowanie z art. 13 ust. 11, a od decyzji odszkodowawczej przysługuje odwołanie do innego organu niż od decyzji o służebności",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna. Art. 13 ust. 1 pozwala nałożyć na operatora kosztowny obowiązek na żądanie „organu odpowiedzialnego za bezpieczeństwo i porządek publiczny”, ale nie mówi, który to organ. Zadania z tego zakresu mają m.in. gmina, powiat i Policja. Szeroki krąg organów mógł być zamierzony, lecz ustawa nie rozstrzyga wtedy, czyje żądanie ma pierwszeństwo ani kto jest właściwy miejscowo. Nie podaje też formy żądania, a od niej zależy sposób zaskarżenia i egzekucji. W podobnej materii art. 40 Prawa komunikacji elektronicznej wskazuje jeden organ, formę decyzji i imienną listę wnioskodawców. Operator ryzykuje koszty na żądanie niewłaściwego organu, a organ odmowę tuż przed wydarzeniem. Waga jest średnia, bo właściwy minister jest wskazany wprost i może sam wystąpić z żądaniem.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "operator telekomunikacyjny jest uprawniony, a na żądanie ministra właściwego do spraw informatyzacji lub organu odpowiedzialnego za bezpieczeństwo i porządek publiczny obowiązany, do:",
+     "akt": "DU/2016/904",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "porządku publicznego i bezpieczeństwa obywateli oraz ochrony przeciwpożarowej i przeciwpowodziowej",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 7 ust. 1 pkt 14",
+     "zgodny": true
+    },
+    {
+     "tekst": "porządku publicznego i bezpieczeństwa obywateli;",
+     "akt": "DU/1998/578",
+     "jednostka": "art. 4 ust. 1 pkt 15",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes UKE w sytuacji szczególnego zagrożenia może, w drodze decyzji, nałożyć na przedsiębiorcę telekomunikacyjnego obowiązki dotyczące:",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 40 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie wskazuje, który „organ odpowiedzialny za bezpieczeństwo i porządek publiczny” może nałożyć obowiązek na operatora ani w jakiej formie",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "KC art. 421",
+   "uzasadnienie": "Brzmienie jest nieprecyzyjne, ale wykładnia daje rozsądny wynik. Art. 20 ust. 3 mówi o szkodach wyrządzonych „wykorzystaniem uprawnień”, a nie naruszeniem prawa. Gdyby wymagał bezprawności, tylko powtarzałby art. 417 KC i byłby zbędny. Przytoczony w znalezisku art. 32b ust. 3 ustawy o ABW oraz AW przemawia przeciw zarzutowi, bo mówi o szkodach wyrządzonych „naruszeniem przepisu”. Ustawodawca użył więc innych słów dla innej sytuacji. Podobnie art. 30 ust. 3 ustawy o ochronie zabytków daje odszkodowanie na zasadach KC za szkody z legalnych badań. Art. 421 KC wyłącza art. 417, gdy odpowiedzialność reguluje przepis szczególny. Odesłanie do KC dotyczy zatem głównie związku przyczynowego i rozmiaru szkody. Dopisek „także zgodnym z prawem” można dodać przy okazji.",
+   "uwaga_do_kontroli": "Kontrola przywołała art. 421 KC, ale nie wyciągnęła z niego wniosku i pominęła różnicę między „wykorzystaniem uprawnień” a „naruszeniem przepisu” w ustawie o ABW oraz AW.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Skarb Państwa ponosi odpowiedzialność cywilną za szkody wyrządzone wykorzystaniem uprawnień określonych w ust. 1 pkt 7 i 8",
+     "akt": "DU/2016/904",
+     "jednostka": "art. 20 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisów art. 417, art. 417[1] i art. 417[2] nie stosuje się, jeżeli odpowiedzialność za szkodę wyrządzoną przy wykonywaniu władzy publicznej jest uregulowana w przepisach szczególnych.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 421",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skarb Państwa ponosi odpowiedzialność za szkody wyrządzone naruszeniem przepisu ust. 2 na zasadach określonych w Kodeksie cywilnym.",
+     "akt": "DU/2002/676",
+     "jednostka": "art. 32b ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Za szkody wyrządzone w związku z badaniami, o których mowa w ust. 1 lub 2, przysługuje odszkodowanie na zasadach określonych w Kodeksie cywilnym.",
+     "akt": "DU/2003/1568",
+     "jednostka": "art. 30 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 20 ust. 3 nie przesądza, czy Skarb Państwa odpowiada także za szkody z zgodnego z prawem użycia rzeczy i poleceń z art. 20 ust. 1 pkt 7 i 8",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.4,
+ "koszt_usd": 1.154,
+ "proby": 1
+}

@@ -1,0 +1,175 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2017/718",
+ "tytul": "Ustawa z dnia 9 marca 2017 r. o szczególnych zasadach usuwania skutków prawnych decyzji reprywatyzacyjnych dotyczących nieruchomości warszawskich, wydanych z naruszeniem prawa",
+ "raport": "analizy/DU_2017_718.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2017_718.md": "3a9316773bcc3e5a526c65c4d512c965e46d57bd6843a6cfa3dedfe1eb789168",
+  "dane/ustawy/2017/2017-0718-o-szczegolnych-zasadach-usuwania-skutkow-prawnych-decyzji-reprywatyzacyjnych-dot.md": "5d52c7c09757e78c892f83ab3c1c59925f8eacfbc7a9b4d1f280dcbe5f0e2aca",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2017_718.json": "897fa32ab63e78379c62d52a204bc4212f7d4e1961757e714e263bccb3fdf105"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2017/718 art. 40b ust. 2 w zw. z art. 40 ust. 1; DU/2017/718 art. 40c ust. 1 i 2; KC art. 222 § 1",
+   "uzasadnienie": "Zasadna w głównej części. Zakres „pkt 2–3” w art. 40b ust. 1 i art. 40e ust. 1–2 nie obejmuje pkt 3a, choć art. 35, 39 i 40 wymieniają go osobno. Po stwierdzeniu nieważności beneficjent nie ma więc obowiązku wydania budynku egzekwowanego administracyjnie, a gmina nie ma obowiązku przejęcia zarządu. Obowiązku egzekwowanego przymusem nie należy opierać na samej wykładni celowościowej. Zarzut jest jednak przesadzony co do lokatorów. Art. 40b ust. 2 nakazuje gminie przywrócić posiadanie od chwili wpisu z art. 40, a ten obejmuje pkt 3a. Najem chroni też art. 40c. Brakuje natomiast rygoru natychmiastowej wykonalności (art. 40b ust. 3) i szybkiego narzędzia wobec beneficjenta. Zostaje proces o wydanie. Racji dla łagodniejszych skutków przy cięższej wadzie nie widać.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Decyzja Komisji, o której mowa w art. 29 ust. 1 pkt 2–3, stanowi podstawę niezwłocznego przywrócenia posiadania nieruchomości warszawskiej",
+     "akt": "DU/2017/718",
+     "jednostka": "art. 40b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Gmina albo Skarb Państwa ma obowiązek niezwłocznego przywrócenia posiadania najemcy lub innej osobie zajmującej nieruchomość warszawską lub jej część przed dniem wydania decyzji reprywatyzacyjnej od chwili wpisu, o którym mowa w art. 40.",
+     "akt": "DU/2017/718",
+     "jednostka": "art. 40b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzja, o której mowa w art. 29 ust. 1 pkt 2, 3 lub 3a oraz ust. 3, stanowi podstawę wykreślenia w księdze wieczystej wpisu",
+     "akt": "DU/2017/718",
+     "jednostka": "art. 40 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "są obowiązani niezwłocznie wydać nieruchomość lub jej odpowiednią część gminie albo Skarbowi Państwa",
+     "akt": "DU/2017/718",
+     "jednostka": "art. 40e ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Stwierdzenie nieważności decyzji reprywatyzacyjnej nie uruchamia przywrócenia posiadania lokatorom ani przejęcia zarządu przez gminę",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2017/718 art. 17 ust. 3 (pozostałe przesłanki) i art. 17b ust. 5",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 17 ust. 3 odsyła do art. 27 ust. 1 ustawy, która utraciła moc, co potwierdza przypis do tekstu jednolitego. Skutek praktyczny jest jednak ograniczony. Wyłączenie jawności jest fakultatywne („może”), a przepis zachowuje inne podstawy: moralność, porządek publiczny, szczegóły życia rodzinnego i tajemnicę chronioną odrębnymi przepisami. Gdy obecność mediów krępuje świadka, przewodniczący może zarządzić opuszczenie przez nie sali na czas przesłuchania (art. 17b ust. 5). Cel odesłania, czyli ochrona danych wrażliwych, pozostaje czytelny. Te przesłanki nie obejmują wprost każdej informacji o zdrowiu lub skazaniu, więc odesłanie trzeba zaktualizować. Nikt nie traci jednak przez nie roszczenia ani terminu, a postępowanie nie staje. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Słusznie uznano wagę za zawyżoną, ale usterkę oceniono jako istotną, pomijając fakultatywność wyłączenia jawności i art. 17b ust. 5.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "lub rozpatrywane informacje stanowiące tajemnicę podlegającą ochronie na podstawie odrębnych przepisów lub informacje stanowiące dane, o których mowa w art. 27 ust. 1 ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych",
+     "akt": "DU/2017/718",
+     "jednostka": "art. 17 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie gdyby obecność przedstawicieli środków masowego przekazu mogła oddziaływać krępująco na zeznania świadka, przewodniczący Komisji może zarządzić opuszczenie sali",
+     "akt": "DU/2017/718",
+     "jednostka": "art. 17b ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Podstawa wyłączenia jawności rozprawy odsyła do uchylonej ustawy o ochronie danych osobowych z 1997 r.",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Ustawa o Policji art. 14 ust. 2 i art. 15 ust. 1 pkt 2; Konstytucja art. 41 ust. 2 i 3",
+   "uzasadnienie": "Zasadna w części dotyczącej trybu i granic zatrzymania. Art. 20a nie określa, jak długo wolno trzymać osobę wezwaną, jakie ma ona prawa ani według jakiej procedury i jak szybko sąd rozpoznaje zażalenie. Nie odsyła też do KPK, choć art. 13 ust. 2 robi to przy przeszukaniu. Art. 41 ust. 1 Konstytucji wymaga zasad i trybu określonych w ustawie. Zarzut braku wykonawcy jest słabszy: Policja może zatrzymywać osoby w przypadkach określonych także w „innych ustawach” (art. 15 ust. 1 pkt 2 ustawy o Policji), a art. 20a taki przypadek przewiduje. Przesłanka również istnieje: ponowne niezastosowanie się do wezwania. Konstytucja daje prawo do sądu i ogólną granicę 48 godzin, ale nie zastępuje procedury. Środek jest wyjątkowy, więc waga jest średnia.",
+   "uwaga_do_kontroli": "Pominięto art. 15 ust. 1 pkt 2 ustawy o Policji i błędnie podano, że brak przesłanek zarządzenia, choć art. 20a ust. 1 wskazuje ponowne niezastosowanie się do wezwania.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w razie ponownego niezastosowania się do wezwania Komisja może ponadto wystąpić do właściwego prokuratora okręgowego z wnioskiem o zarządzenie zatrzymania i przymusowego doprowadzenia osoby wezwanej",
+     "akt": "DU/2017/718",
+     "jednostka": "art. 20a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na zarządzenie prokuratora osobie, o której mowa w ust. 1, przysługuje zażalenie do sądu rejonowego, w którego okręgu prowadzi się postępowanie.",
+     "akt": "DU/2017/718",
+     "jednostka": "art. 20a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "zatrzymywania osób w trybie i przypadkach określonych w przepisach Kodeksu postępowania karnego i innych ustaw",
+     "akt": "DU/1990/179",
+     "jednostka": "art. 15 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pozbawienie lub ograniczenie wolności może nastąpić tylko na zasadach i w trybie określonych w ustawie.",
+     "akt": "Konstytucja",
+     "jednostka": "art. 41 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zatrzymanie i przymusowe doprowadzenie na wniosek Komisji bez wskazania organu wykonującego i trybu zażalenia",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2017/718 art. 9 ust. 1 i art. 38 ust. 1 w zw. z KPA art. 123 § 1 (forma aktu); PPSA art. 3 § 2 pkt 2 (skarga, spornie)",
+   "uzasadnienie": "Wynik zależy od orzecznictwa. Zarzut braku formy jest słaby: Komisja wydaje decyzje i postanowienia (art. 9 ust. 1), a kwestie powstające w toku postępowania rozstrzyga się postanowieniem (art. 123 § 1 KPA). Poważny jest zarzut dotyczący sądu. Art. 20 ust. 1 wyłącza art. 88 § 1 i 2 KPA, a więc i zażalenie. Art. 3 § 2 pkt 2 PPSA dopuszcza skargę na postanowienia zaskarżalne zażaleniem, kończące postępowanie albo rozstrzygające sprawę co do istoty. Grzywna nie mieści się tam w sposób oczywisty. Za skargą przemawiają art. 77 ust. 2 Konstytucji i art. 37d, który wyłącza ją tylko dla innych aktów. Jeśli sądy skargi przyjmują, usterka jest drobna. Jeśli je odrzucają, grzywna do 30 000 zł pozostaje bez kontroli sądu administracyjnego.",
+   "uwaga_do_kontroli": "Trafnie opisano spór o art. 3 § 2 PPSA, ale potwierdzono wadę bez zastrzeżenia, że jej waga zależy od niesprawdzonego orzecznictwa o skargach na grzywny Komisji.",
+   "do_sprawdzenia": "Orzecznictwo WSA w Warszawie i NSA: czy skargi na postanowienia Komisji do spraw reprywatyzacji nieruchomości warszawskich o ukaraniu grzywną (art. 18 ust. 2 i 3, art. 19 ust. 3) oraz o odmowie zwolnienia od grzywny (art. 20 ust. 1) są rozpoznawane merytorycznie, czy odrzucane jako niedopuszczalne na podstawie art. 3 § 2 pkt 2 i art. 58 § 1 PPSA. Jednolite dopuszczanie skarg oznacza decyzję DROBNA, a odrzucanie lub rozbieżność oznacza ROZPATRZYC.",
+   "cytaty": [
+    {
+     "tekst": "Przepisu art. 88 § 1 i 2 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego nie stosuje się.",
+     "akt": "DU/2017/718",
+     "jednostka": "art. 20 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komisja wydaje decyzje i postanowienia oraz podejmuje uchwały, o których mowa w art. 37c ust. 1.",
+     "akt": "DU/2017/718",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "postanowienia wydane w postępowaniu administracyjnym, na które służy zażalenie albo kończące postępowanie, a także na postanowienia rozstrzygające sprawę co do istoty",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W toku postępowania organ administracji publicznej wydaje postanowienia.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 123 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Grzywna do 30 000 zł nakładana przez Komisję bez określonej formy i bez pewnej drogi sądowej",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.908,
+ "proby": 1
+}

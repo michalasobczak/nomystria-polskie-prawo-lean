@@ -1,0 +1,221 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/238",
+ "tytul": "Ustawa z dnia 15 stycznia 2015 r. o obligacjach",
+ "raport": "analizy/DU_2015_238.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_238.md": "e645146721183a62ff1b2e1ec1a15b94c434938ddb2a1ffc827dfea609472bf2",
+  "dane/ustawy/2015/2015-0238-o-obligacjach.md": "d1f3284afbe1bef6f3ec4de3e12a6f852e0865c32394d7c742a057f0fab60694",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_238.json": "1d2c4b0ee31df57b58c210d5a090f61f8d4330eea8b3f675e563508ff842a225"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna. Art. 26 ust. 4 wyłącza rachunek przychodów z egzekucji i nie robi wyjątku dla obligatariuszy. Ust. 6 daje im wyjątek tylko od ust. 5, więc argument a contrario jest silny. Cel przepisów przemawia za obligatariuszami: mają pierwszeństwo do przychodów (art. 24 ust. 1), a rachunek służy ich zaspokojeniu (art. 26 ust. 2). Sąd mógłby więc dopuścić ich egzekucję, ale komornik i bank mają przed sobą jednoznaczny zakaz. Art. 831 KPC tego nie rozstrzyga. Spór jest dotkliwy, gdy emitent ograniczył odpowiedzialność do przychodów (art. 24 ust. 2): wierzyciel może nie sięgnąć po pieniądze zebrane właśnie dla niego. Waga jest średnia, bo wykładnia celowościowa daje szansę obrony, a sytuacja wymaga niewypłacenia świadczeń przez emitenta.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła wykładnię celowościową opartą na art. 24 ust. 1 i art. 26 ust. 2, która osłabia zarzut.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Środki zgromadzone na rachunku, o którym mowa w art. 25 ust. 4, nie podlegają egzekucji prowadzonej z rachunku emitenta obligacji przychodowych do wysokości kwoty zobowiązania emitenta wobec obligatariuszy uprawnionych z obligacji przychodowych.",
+     "akt": "DU/2015/238",
+     "jednostka": "art. 26 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku egzekucji wszczętej celem zaspokojenia roszczeń z obligacji przychodowych przepisu ust. 5 nie stosuje się.",
+     "akt": "DU/2015/238",
+     "jednostka": "art. 26 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ochrona rachunku obligacji przychodowych przed egzekucją działa także przeciwko obligatariuszom, dla których rachunek utworzono",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłanie jest błędne i zmienia krąg uprawnionych. Art. 74a ust. 4 zwalnia z zezwolenia „o którym mowa w ust. 2 pkt 2”, czyli dotyczącego zakładów ubezpieczeń i reasekuracji. Powołuje jednak rozporządzenie o firmach inwestycyjnych, a domy maklerskie są w ust. 2 pkt 1. Pomyłkę potwierdza art. 110ed ust. 3 ustawy o obrocie instrumentami finansowymi: przy pożyczkach podporządkowanych domów maklerskich to samo zwolnienie odsyła prawidłowo do wymogu zezwolenia. Ten przepis nie obejmuje obligacji, więc nie usuwa wady. Dosłownie dom maklerski nadal potrzebuje zezwolenia KNF, od którego ust. 1 uzależnia wykup. Odczytanie zgodne z celem wymaga poprawienia tekstu wbrew jego brzmieniu. Przypadków będzie mało, ale chodzi o dopuszczalność wykupu instrumentów o nominale co najmniej 400 000 zł.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wymogu uzyskania zezwolenia na wykup obligacji kapitałowych, o którym mowa w ust. 2 pkt 2, nie stosuje się w przypadku określonym w art. 9 ust. 3 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/2033",
+     "akt": "DU/2015/238",
+     "jednostka": "art. 74a ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku emitenta obligacji kapitałowych, o którym mowa w art. 27b pkt 3 i 4:",
+     "akt": "DU/2015/238",
+     "jednostka": "art. 74a ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wymogu uzyskania zezwolenia na spłatę pożyczki podporządkowanej, o którym mowa w ust. 1 pkt 2, nie stosuje się w przypadku określonym w art. 9 ust. 3 rozporządzenia 2019/2033.",
+     "akt": "DU/2005/1538",
+     "jednostka": "art. 110ed ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwolnienie z wymogu zezwolenia KNF na wykup, oparte na rozporządzeniu o firmach inwestycyjnych, odsyła do przepisu dotyczącego zakładów ubezpieczeń",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zwrot „nie wcześniej jednak niż przed zawarciem” jest niezręczny i wart poprawienia, ale sprzeczność jest pozorna. Art. 80 ust. 4 daje się rozsądnie odczytać tak: emitent ma w 2 miesiące znaleźć nowy bank, zawrzeć z nim umowę i dopiero wtedy rozwiązać starą. Oba polecenia można wykonać łącznie. Jeśli emitent nie znajdzie banku, uchybia terminowi, a dotychczasowy bank działa dalej. Dokładnie taki sam skutek daje art. 80 ust. 5, wskazywany jako wzór: tam też jest 2-miesięczny termin bez skutku jego upływu, a stara umowa trwa do zawarcia nowej. Proponowana zmiana nie usuwa więc głównego problemu ze scenariusza, czyli braku chętnego banku. Ustawa nie przewiduje kary dla emitenta za to uchybienie.",
+   "uwaga_do_kontroli": "Kontrola uznała kolizję za istotną, choć oba nakazy da się wykonać łącznie, a wzorcowy art. 80 ust. 5 tak samo nie określa skutku upływu terminu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "emitent powinien rozwiązać umowę o reprezentację w terminie nie dłuższym niż kolejne 2 miesiące, nie wcześniej jednak niż przed zawarciem umowy o reprezentację z nowym bankiem krajowym lub instytucją kredytową.",
+     "akt": "DU/2015/238",
+     "jednostka": "art. 80 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z chwilą zawarcia nowej umowy, umowa z dotychczasowym bankiem krajowym lub instytucją kredytową ulega rozwiązaniu.",
+     "akt": "DU/2015/238",
+     "jednostka": "art. 80 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin rozwiązania umowy z bankiem-reprezentantem, który utracił niezależność, jest nie do pogodzenia z zakazem rozwiązania umowy przed zawarciem nowej",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1964/93 art. 353[1]; DU/2015/238 art. 29 w zw. z art. 80 ust. 4 i 5",
+   "uzasadnienie": "Niespójność istnieje, ale jej skutki można łatwo wyłączyć umową. Art. 6 ust. 2 pkt 6 i art. 7 ust. 2 pomijają administratora zabezpieczeń, a art. 29 nie ma reguły ciągłości z art. 31 ust. 4. Administrator ten jest jednak fakultatywny, a administrator hipoteki obowiązkowy, co częściowo tłumaczy różnicę. Skoro ustawa nie każe wskazywać go w warunkach emisji, zmiana osoby nie musi oznaczać zmiany warunków. Problem powstaje głównie wtedy, gdy emitent sam wpisze nazwę bez zasad zastąpienia. Okres wypowiedzenia i działanie do czasu powołania następcy można uregulować w umowie (art. 353[1] KC). Konflikt interesów, zawieszenie działalności i likwidację obejmuje odesłanie do art. 80 ust. 2–5. Zostaje luka przy zwykłym wypowiedzeniu i źle napisanej umowie. Warto ją usunąć przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola zawyżyła wagę, bo pominęła fakultatywność tej funkcji i możliwość uregulowania ciągłości oraz zmiany administratora w umowie i warunkach emisji.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "emitent może, przed rozpoczęciem emisji obligacji, zawrzeć w formie pisemnej pod rygorem nieważności umowę z administratorem zabezpieczeń",
+     "akt": "DU/2015/238",
+     "jednostka": "art. 29",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do administratora zabezpieczeń przepisy art. 80 ust. 2–5 stosuje się odpowiednio.",
+     "akt": "DU/2015/238",
+     "jednostka": "art. 29",
+     "zgodny": true
+    },
+    {
+     "tekst": "Strony zawierające umowę mogą ułożyć stosunek prawny według swego uznania, byleby jego treść lub cel nie sprzeciwiały się właściwości (naturze) stosunku, ustawie ani zasadom współżycia społecznego.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 353[1]",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Administrator zabezpieczeń (art. 29) nie został ujęty w przepisach o warunkach emisji, ich jednostronnej zmianie i ciągłości funkcji",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "To usterka redakcyjna, którą usuwa zwykła wykładnia. Art. 45 ust. 1 i 2 są spójne przy ofercie publicznej bez prospektu i memorandum: emitent udostępnia wtedy propozycję nabycia (art. 34 ust. 2), a zapisy mają termin (art. 43 ust. 1). Teza, że każdy ustęp zakłada inny tryb, jest więc przesadzona. Przy ofercie niepublicznej ust. 1 pozwala określić próg „wymagany dla dojścia emisji do skutku”. Już z tego wynika, że bez jego osiągnięcia emisja do skutku nie dochodzi, a ust. 3 nakazuje zwrot wpłat wszystkim subskrybentom. Próg w prospekcie wyraźnie zakłada ust. 4. Inny wynik byłby sprzeczny z sensem progu, więc poważny spór jest mało prawdopodobny. Brzmienie warto ujednolicić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola nie zauważyła, że w ofercie publicznej bez prospektu i memorandum występują jednocześnie propozycja nabycia i zapisy, oraz uznała za istotną usterkę usuwalną wykładnią.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Emitent może określić w propozycji nabycia minimalną liczbę obligacji, których subskrybowanie jest wymagane dla dojścia emisji do skutku",
+     "akt": "DU/2015/238",
+     "jednostka": "art. 45 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Emitent udostępnia propozycję nabycia również w przypadku emisji obligacji zgodnie z art. 33 pkt 1",
+     "akt": "DU/2015/238",
+     "jednostka": "art. 34 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Termin do zapisywania się na obligacje nie może być dłuższy niż 3 miesiące od dnia rozpoczęcia emisji zgodnie z art. 33 pkt 1.",
+     "akt": "DU/2015/238",
+     "jednostka": "art. 43 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Próg emisji: definicja, skutek i zawiadomienie odnoszą się do różnych trybów emisji",
+   "waga_s003": "niska"
+  },
+  "Z6": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2015/238 art. 91 ust. 1",
+   "uzasadnienie": "Rozbieżność jest prawdziwa, ale mało dotkliwa. Art. 16 ust. 1 każe przekazywać wydruki dokumentów, informacji i komunikatów, a art. 88 ust. 1 pkt 1 karze tylko za brak wydruków informacji i komunikatów. Przepisu karnego nie należy rozszerzać na niekorzyść sprawcy, więc karalność przy dokumentach jest wątpliwa. Sam obowiązek przekazania wydruków jednak istnieje i wiąże emitenta. Najważniejsze zachowanie, czyli nieudostępnienie sprawozdań finansowych, jest karalne z art. 91 ust. 1. Bez wyraźnej sankcji pozostaje samo nieprzekazanie wydruku dokumentu, który opublikowano na stronie. Obligatariusz nie traci przez to roszczenia, a najwyżej wygodny dowód. Wystarczy dopisać brakujące słowo przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Rozbieżność odczytano dobrze, ale uznano ją za istotną bez oceny skutku, choć nieudostępnienie sprawozdań jest karalne z art. 91, a luka dotyczy tylko wydruków.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dokumenty, informacje i komunikaty publikowane na stronie internetowej emitenta w wykonaniu przepisów ustawy emitent jest obowiązany przekazywać, w postaci drukowanej",
+     "akt": "DU/2015/238",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie przekazuje wydruków informacji i komunikatów publikowanych na stronie internetowej emitenta, zgodnie z art. 16 ust. 1",
+     "akt": "DU/2015/238",
+     "jednostka": "art. 88 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto nie udostępnia sprawozdań, o których mowa w art. 25 ust. 4, lub sprawozdań finansowych, o których mowa w art. 35 ust. 3 oraz art. 37–39, podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do roku.",
+     "akt": "DU/2015/238",
+     "jednostka": "art. 91 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Sankcja karna z art. 88 nie obejmuje dokumentów, które art. 16 każe przekazywać w postaci drukowanej",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": 1.077,
+ "proby": 1
+}

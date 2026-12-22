@@ -1,0 +1,204 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2018/1293",
+ "tytul": "Ustawa z dnia 15 czerwca 2018 r. o zbiorowym zarządzaniu prawami autorskimi i prawami pokrewnymi",
+ "raport": "analizy/DU_2018_1293.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2018_1293.md": "b5a285a7ab73aa824290f9589377dc249dd0ffd2e2d9b786da5a77fcd3a3cae0",
+  "dane/ustawy/2018/2018-1293-o-zbiorowym-zarzadzaniu-prawami-autorskimi-i-prawami-pokrewnymi.md": "b6c6c7d2c36cdcb7f2b3215471366a106c9f1d11ef25a6c22ac603cfc3f29839",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2018_1293.json": "81cdfdc8b34454d8c509ec1c57d7225b4c87e8b53368ba627c6f024390e1f434"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2018/1293 art. 69 ust. 4, art. 79 i art. 71 ust. 8; DU/1960/168 art. 27 § 1",
+   "uzasadnienie": "Wada jest realna. Decyzja kończąca sprawę o tabelę wymaga całego trzyosobowego składu (art. 72 ust. 4). Ustawa pozwala zastąpić jednego członka tylko po śmierci lub odwołaniu arbitra (art. 69 ust. 1 i 4), a przy chorobie dopiero po 6 miesiącach. Art. 79 wymaga uwzględnionego ponaglenia i wymienia cały zespół. Art. 27 KPA nakazuje wyłączyć członka, ale nie wskazuje, kto go zastępuje. Można bronić zastąpienia ogólną kompetencją przewodniczącego Komisji do organizacji pracy, bo art. 71 ust. 8 używa słów „w tym”. Pkt 2 wiąże jednak wyznaczanie członków z określonymi przepisami, więc skład byłby sporny. Arbiter może też zrzec się funkcji, ale traci wtedy cały mandat. Wnioskodawca ryzykuje kilkumiesięczny przestój albo spór o ważność decyzji.",
+   "uwaga_do_kontroli": "Kontrola uznała kompetencje przewodniczącego Komisji za zamknięty katalog, choć art. 71 ust. 8 mówi o organizacji pracy „w tym”, i pominęła możliwość zrzeczenia się funkcji przez arbitra.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Orzeczenia kończące postępowanie zapadają w obecności całego składu zespołu orzekającego.",
+     "akt": "DU/2018/1293",
+     "jednostka": "art. 72 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "wyznaczanie lub odwoływanie członków zespołów orzekających na zasadach określonych w art. 75 ust. 2, 4 i 5 oraz art. 79;",
+     "akt": "DU/2018/1293",
+     "jednostka": "art. 71 ust. 8 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przed upływem kadencji Komisji mandat arbitra wygasa w przypadku jego śmierci albo odwołania.",
+     "akt": "DU/2018/1293",
+     "jednostka": "art. 69 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członek organu kolegialnego podlega wyłączeniu w przypadkach określonych w art. 24 § 1.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 27 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu zastąpienia pojedynczego członka zespołu orzekającego, który nie może brać udziału w sprawie",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest redakcyjna. Art. 75 ust. 2 mówi o arbitrze „przedstawionym przez podmioty”, a osób z art. 67 ust. 3 nikt nie przedstawił. Cel przepisu jest jednak czytelny: minister powołuje inne osoby, gdy kandydatów brakuje do obsadzenia miejsc „zgodnie z ust. 1”, czyli po dziesięć w każdej grupie. Taka osoba zajmuje więc miejsce w grupie, w której zabrakło kandydata. Odczytanie dosłowne odebrałoby sens art. 67 ust. 3, bo powołani w ten sposób arbitrzy nie mogliby być wyznaczani do zespołów na podstawie art. 75 ust. 2. Przy brakach w obu grupach minister może wskazać grupę w akcie powołania. Blokada opisana w znalezisku jest mało prawdopodobna. Warto dopisać jedno zdanie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola sama wskazała rozsądną wykładnię celowościową, a mimo to uznała usterkę za istotną, nie uwzględniając, że odczytanie dosłowne odbiera sens art. 67 ust. 3.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "jest niewystarczająca do powołania arbitrów zgodnie z ust. 1, minister powołuje do Komisji inne osoby spełniające te wymagania.",
+     "akt": "DU/2018/1293",
+     "jednostka": "art. 67 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "przewodniczący Komisji wyznacza spośród arbitrów do zespołu orzekającego arbitra przedstawionego przez podmioty, o których mowa w art. 66 ust. 2 pkt 1 i 2, oraz arbitra przedstawionego przez podmioty, o których mowa w art. 66 ust. 2 pkt 3 i 4.",
+     "akt": "DU/2018/1293",
+     "jednostka": "art. 75 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Arbitrzy powołani w trybie uzupełniającym nie należą do żadnej z grup, z których składa się zespół orzekający",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2018/1293 art. 66 ust. 1, art. 71 ust. 1 i art. 75 ust. 6",
+   "uzasadnienie": "Zasadny jest zarzut braku ciągłości. Art. 66 ust. 1 wyznacza ministrowi termin ogłoszenia procedury, ale nie termin powołania arbitrów. Nie ma też reguły, że dotychczasowi arbitrzy działają do powołania następców. Przy opóźnieniu nie ma przewodniczącego, który wyznaczy zespół (art. 75 ust. 2), a wniosek wymaga wysokiej opłaty (art. 74). Art. 75 ust. 6 przenosi sprawy w toku na nową kadencję i liczy termin od powołania nowego przewodniczącego, więc dopuszcza przerwę, ale nie ogranicza jej długości. Organizacja czeka wtedy na zatwierdzenie tabeli bez wpływu na termin. Słabszy jest zarzut o początku kadencji: wykładnia może oprzeć się na dniu powołania Komisji (art. 71 ust. 1). Przesadzona jest też teza, że toczące się mediacje tracą mediatora, bo art. 85 ust. 3 wymaga listy arbitrów przy jego wyborze.",
+   "uwaga_do_kontroli": "Kontrola potwierdziła całość bez rozróżnienia: pominęła art. 71 ust. 1 przy początku kadencji i art. 75 ust. 6 przy sprawach w toku.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kadencja Komisji trwa 5 lat.",
+     "akt": "DU/2018/1293",
+     "jednostka": "art. 65 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie później niż na 60 dni przed upływem kadencji Komisji, informację o rozpoczęciu procedury powoływania arbitrów",
+     "akt": "DU/2018/1293",
+     "jednostka": "art. 66 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Bieg terminu, o którym mowa w ust. 2, rozpoczyna się od dnia powołania przewodniczącego Komisji nowej kadencji.",
+     "akt": "DU/2018/1293",
+     "jednostka": "art. 75 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pierwsze posiedzenie Komisji odbywa się w terminie 14 dni od dnia jej powołania.",
+     "akt": "DU/2018/1293",
+     "jednostka": "art. 71 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak początku kadencji Komisji i ciągłości jej działania po upływie kadencji",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1994/591 art. 69 ust. 2 i 6; DU/2018/1293 art. 98 ust. 1 pkt 1",
+   "uzasadnienie": "Luka jest realna, choć węższa, niż podano. Art. 91 ust. 6 każe przekazać i opublikować sprawozdanie „zatwierdzone”, a walne zebranie może odmówić zatwierdzenia (art. 20 ust. 2 pkt 1). Nie wiadomo, czy organizacja ma wtedy ujawnić wersję niezatwierdzoną. Ustawa o rachunkowości ma regułę na taki wypadek (art. 69 ust. 2 i 6), ale nie obejmuje ona sprawozdania podstawowego ani sprawozdania z wykorzystania potrąceń. Minister może zażądać dokumentów (art. 98 ust. 1 pkt 1), lecz nie daje to dostępu uprawnionym. Nic nie zakazuje dobrowolnej publikacji z adnotacją o braku zatwierdzenia, ale organizacja może się od niej uchylić. Uprawnieni tracą wtedy dostęp do danych o potrąceniach, gdy są one sporne, a organizacja nie wie, czy narusza ustawę (art. 103).",
+   "uwaga_do_kontroli": "Kontrola przyjęła, że publikacja niezatwierdzonego sprawozdania wymaga podstawy prawnej, choć żaden wskazany przepis jej nie zakazuje; brakuje obowiązku, a nie możliwości.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Organizacja zbiorowego zarządzania przekazuje ministrowi zatwierdzone roczne sprawozdanie z działalności, wraz ze sprawozdaniem z badania, o którym mowa w ust. 5",
+     "akt": "DU/2018/1293",
+     "jednostka": "art. 91 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "rozpatrzenie i zatwierdzenie sprawozdania z działalności organizacji zbiorowego zarządzania za ubiegły rok obrotowy;",
+     "akt": "DU/2018/1293",
+     "jednostka": "art. 20 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli sprawozdanie finansowe nie zostało zatwierdzone w terminie określonym w art. 53 ust. 1, sprawozdanie z działalności jest zamieszczane na stronie internetowej jednostki w terminie 15 dni po tym terminie, a także 15 dni po jego zatwierdzeniu.",
+     "akt": "DU/1994/591",
+     "jednostka": "art. 69 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu przekazania i publikacji rocznego sprawozdania, którego walne zebranie nie zatwierdziło",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność wynika z tekstu, ale ma małe znaczenie. Kandydat oświadcza pod rygorem karnym także o okolicznościach, które dopiero mogą prowadzić do konfliktu (art. 23 ust. 1 pkt 4 i ust. 4). Osoba kierująca organizacją składa podobne oświadczenie bez tego rygoru, bo ust. 4 obejmuje tylko ust. 3 pkt 1–4. Nikt nie traci prawa, a zakres karalności jest jasny: pkt 5 jest poza rygorem. Rygor nadal obejmuje interesy łączące z organizacją (pkt 1) i konflikty istniejące (pkt 4), więc poza nim zostają tylko okoliczności potencjalne, trudne do oceny. Nie wiadomo, czy to omyłka, czy wybór ustawodawcy. Zakres rygoru można ujednolicić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisała niespójność, ale uznała ją za istotną, pomijając, że rygor obejmuje już interesy i istniejące konflikty z art. 23 ust. 3 pkt 1 i 4.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Oświadczenia, o których mowa w ust. 1 i 2 oraz ust. 3 pkt 1–4, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń.",
+     "akt": "DU/2018/1293",
+     "jednostka": "art. 23 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "okoliczności, które po wyborze będą mogły prowadzić do konfliktów, o których mowa w pkt 3.",
+     "akt": "DU/2018/1293",
+     "jednostka": "art. 23 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "okoliczności, które mogą prowadzić do konfliktów, o których mowa w pkt 4.",
+     "akt": "DU/2018/1293",
+     "jednostka": "art. 23 ust. 3 pkt 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niespójny zakres rygoru odpowiedzialności karnej dla oświadczeń o konfliktach interesów",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.644,
+ "proby": 1
+}

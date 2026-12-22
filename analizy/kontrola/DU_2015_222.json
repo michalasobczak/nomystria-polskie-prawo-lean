@@ -1,0 +1,233 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/222",
+ "tytul": "Ustawa z dnia 19 grudnia 2014 r. o rybołówstwie morskim",
+ "raport": "analizy/DU_2015_222.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_222.md": "a48ee8190526342beefa5479a7d2383ce7fa3d8c9150fcef2a58d80cd19cf7ca",
+  "dane/ustawy/2015/2015-0222-o-rybolowstwie-morskim.md": "bae783d982122508eee03ed46dca7dab05676c4bc6cc8244fdebdeb0b38170ff",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_222.json": "b79ba17d96aee792c5a2916b60f410368dd078c104440f4db40c8cb4a08139f4"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Warto poprawić. Art. 19 ust. 1 pkt 2 lit. a liczy 3 lata od ostatniego wyładunku i nie zna innego początku terminu. Statek wycofany na wniosek może wrócić do rybołówstwa po ponad 3 latach, bo zdolność połowową wolno wykorzystać przez 5 lat (art. 31 i 32). Dosłownie od razu spełnia wtedy przesłankę ponownego wycofania. Skutkiem jest cofnięcie zdolności połowowej i natychmiastowa wykonalność (art. 19 ust. 2 i 3). Wykładnia celowościowa chroni przed skrajnym wynikiem, ale nie wskazuje pewnej daty początkowej. Dla statku, który nigdy nie dokonał wyładunku, termin w ogóle nie rusza. Słabszy jest zarzut dotyczący statków poniżej 10 m: ich obowiązek składania deklaracji zależy od rozporządzenia nr 1224/2009, a pominięcie mogło być zamierzone.",
+   "uwaga_do_kontroli": "Kontrola przyjęła za pewne pominięcie statków poniżej 10 m, choć zależy to od rozporządzenia nr 1224/2009, i nie rozważyła wykładni celowościowej.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "upłynęły 3 lata od dnia dokonania ostatniego wyładunku albo przeładunku",
+     "akt": "DU/2015/222",
+     "jednostka": "art. 19 ust. 1 pkt 2 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "cofa się prawo do dysponowania indywidualną zdolnością połowową statku rybackiego uznanego za wycofany z wykonywania rybołówstwa komercyjnego",
+     "akt": "DU/2015/222",
+     "jednostka": "art. 19 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie 5 lat od dnia, kiedy decyzja w sprawie dokonania odpowiedniej zmiany wpisu w rejestrze, potwierdzającej to zdarzenie, stała się ostateczna",
+     "akt": "DU/2015/222",
+     "jednostka": "art. 31",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin bezczynności z art. 19 ust. 1 pkt 2 lit. a pomija statki raportujące miesięcznie, statki bez wyładunku i statki ponownie wprowadzone",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Warto poprawić. Art. 43 ust. 4 zostawia kwoty armatorowi, gdy statek wycofano „na wniosek armatora”, ale taki wniosek składa wyłącznie właściciel (art. 19 ust. 1 pkt 1). Gdy to dwie różne osoby, los kwot jest niejasny. Art. 55 ust. 1 nie zalicza ich też do puli dodatkowej. Druga wada: ta sama decyzja o wycofaniu nakazuje cofnąć licencję (art. 37 ust. 1 pkt 4) i zezwolenie (art. 43 ust. 2 pkt 2). Cofnięcie licencji wygasza zezwolenie z mocy prawa (art. 37 ust. 2). Jeśli nastąpi pierwsze, może zabraknąć decyzji, od której zależy zachowanie kwot. Wykładnia celowościowa pomaga, gdy armator jest właścicielem, ale przy cudzym statku nie daje jednego wyniku. Chodzi o uprawnienia o wartości majątkowej.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "pozostają w dyspozycji armatora, jeżeli wycofanie statku rybackiego z wykonywania rybołówstwa komercyjnego nastąpiło na wniosek armatora statku rybackiego",
+     "akt": "DU/2015/222",
+     "jednostka": "art. 43 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "na wniosek właściciela statku albo",
+     "akt": "DU/2015/222",
+     "jednostka": "art. 19 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Cofnięcie licencji powoduje wygaśnięcie z mocy prawa specjalnego zezwolenia połowowego.",
+     "akt": "DU/2015/222",
+     "jednostka": "art. 37 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Los indywidualnych kwot po wycofaniu statku zależy od tego, kto złożył wniosek i jaką drogą wygasło zezwolenie",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1960/168 art. 155",
+   "uzasadnienie": "Usterka jest prawdziwa, ale redakcyjna. „Ta organizacja” w art. 54 ust. 5 nie ma do czego się odnosić, bo ust. 3 uchylono, a wniosek składa dziś armator (ust. 2 pkt 2). Sens przepisu pozostaje jednak jasny: wymianę uwzględnia się przez zmianę zezwolenia. Art. 51 ust. 3 pkt 4a i art. 54 ust. 6 wprost zakładają, że armator odławia kwotę otrzymaną w wymianie, i nie wymagają zrzeszenia. Minister, który dokonał wymiany na wniosek armatora, nie ma rozsądnego powodu odmówić zmiany zezwolenia. W razie wątpliwości może ją oprzeć na art. 155 KPA, bo armator się na nią zgadza. Brak imienia i nazwiska w ust. 4 pkt 1 nie zamyka drogi osobie fizycznej. Poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola zawyżyła wagę: pominęła art. 51 ust. 3 pkt 4a i art. 54 ust. 6, które pokazują, że każdy armator może odłowić kwotę z wymiany.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "uwzględnia się w specjalnych zezwoleniach połowowych armatorów zrzeszonych w tej organizacji, dokonując zmiany specjalnych zezwoleń połowowych",
+     "akt": "DU/2015/222",
+     "jednostka": "art. 54 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "odłowienia kwoty połowowej otrzymanej w ramach wymiany międzynarodowej, o której mowa w art. 54",
+     "akt": "DU/2015/222",
+     "jednostka": "art. 51 ust. 3 pkt 4a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzja ostateczna, na mocy której strona nabyła prawo, może być w każdym czasie za zgodą strony uchylona lub zmieniona przez organ administracji publicznej, który ją wydał",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 155",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 54 ust. 5 odsyła do „tej organizacji”, której nie ma w przepisie po uchyleniu ust. 3",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2015/222 art. 127 ust. 1 pkt 1 w zw. z art. 94 ust. 1",
+   "uzasadnienie": "Warto poprawić, choć luka jest węższa, niż opisano. Art. 127 ust. 1 nie wymienia art. 96a, więc brak zgłoszenia połowu na dwie godziny przed rozpoczęciem nie ma wyraźnej sankcji. Art. 125 dotyczy tylko rybołówstwa komercyjnego. Przy raporcie pokrycie jest częściowe: art. 127 ust. 1 pkt 1 karze za naruszenie warunków z art. 94, a art. 94 ust. 1 wprost obejmuje raport z art. 96a ust. 2. Dotyczy to jednak treści raportu. Termin doręczenia z art. 96a ust. 3 jest poza art. 94, a kara za całkowity brak raportu byłaby sporna. Kary nie wolno domniemywać. Skutek: powszechny obowiązek wędkarzy na morzu trudno wyegzekwować, a wędkarz nie wie, czy grozi mu kara.",
+   "uwaga_do_kontroli": "Kontrola nie rozważyła, że art. 127 ust. 1 pkt 3 sam ustanawia karę za naruszenie rozporządzenia, i nie oddzieliła raportu, objętego częściowo przez art. 94, od zgłoszenia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "osoba ta przekazuje, na co najmniej dwie godziny przed rozpoczęciem wykonywania rybołówstwa rekreacyjnego",
+     "akt": "DU/2015/222",
+     "jednostka": "art. 96a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "lub wbrew warunkom w nim określonym lub wbrew warunkom określonym w art. 94",
+     "akt": "DU/2015/222",
+     "jednostka": "art. 127 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Raport z połowów rekreacyjnych, o którym mowa w art. 91 ust. 3 oraz w art. 96a ust. 2, zawiera:",
+     "akt": "DU/2015/222",
+     "jednostka": "art. 94 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązki rybołówstwa rekreacyjnego ze statku z art. 96a ust. 1 i 3 nie mają sankcji w art. 127",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2015/222 art. 1 ust. 2 pkt 2",
+   "uzasadnienie": "Sprzeczność istnieje, ale skutek jest znikomy. Skrót z art. 8 ust. 1 oznacza statek wpisany do rejestru, więc art. 121 i art. 119 pkt 2 czytane dosłownie nie miałyby żadnego zastosowania. Taki wynik wykładnia odrzuca. Sama ustawa używa też „statku rybackiego” szerzej: art. 1 ust. 2 pkt 2 mówi o statkach rybackich o obcej przynależności, a art. 75 o wejściu takich statków do portu. Art. 121 wprost opisuje karany czyn, czyli połów statkiem spoza rejestru, a kwota kary jest stała. Adresat wie więc, co jest zakazane i ile za to grozi. Poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, choć art. 1 ust. 2 pkt 2 pokazuje, że ustawa używa tego pojęcia także szerzej, a ryzyko uchylania decyzji jest tylko hipotetyczne.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przy użyciu statku wpisanego do rejestru statków rybackich, zwanego dalej „statkiem rybackim”",
+     "akt": "DU/2015/222",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto wykonuje rybołówstwo komercyjne statkiem rybackim, który nie jest wpisany do rejestru, podlega karze pieniężnej w wysokości 5000 zł.",
+     "akt": "DU/2015/222",
+     "jednostka": "art. 121",
+     "zgodny": true
+    },
+    {
+     "tekst": "armatorów oraz kapitanów statków rybackich o obcej przynależności, wykonujących rybołówstwo komercyjne w wyłącznej strefie ekonomicznej",
+     "akt": "DU/2015/222",
+     "jednostka": "art. 1 ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 121 i art. 119 pkt 2 używają „statku rybackiego” sprzecznie z definicją z art. 8 ust. 1",
+   "waga_s003": "niska"
+  },
+  "Z6": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2011/1368 art. 11 ust. 1 i art. 126 pkt 2",
+   "uzasadnienie": "Niespójność jest prawdziwa, ale mało szkodliwa. Art. 42a daje podstawę odmowy tylko ministrowi, choć zezwolenia na obszary z art. 9 ust. 1 pkt 2 wydaje Główny Inspektor Rybołówstwa Morskiego (art. 41 ust. 1 pkt 2). Zezwolenie połowowe nie zwalnia jednak z wymagań bezpieczeństwa żeglugi. Statek musi je spełniać na podstawie art. 11 ust. 1 ustawy o bezpieczeństwie morskim, a armatorowi, który nie poddaje statku inspekcjom, grozi kara z art. 126 pkt 2 tej ustawy. Dokumenty bezpieczeństwa bada się też przy wpisie do rejestru (art. 14 ust. 5 pkt 1). Nikt nie traci prawa ani pieniędzy, a sprawa nie staje w miejscu. Ograniczenie do ministra mogło być zamierzone. Ujednolicić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, ale nie zauważyła, że ustawa o bezpieczeństwie morskim niezależnie od zezwolenia połowowego wymaga sprawnego statku i karze za brak inspekcji.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw rybołówstwa odmawia, w drodze decyzji, wydania specjalnego zezwolenia połowowego",
+     "akt": "DU/2015/222",
+     "jednostka": "art. 42a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Statek może być używany w żegludze morskiej, jeżeli odpowiada wymaganiom bezpieczeństwa",
+     "akt": "DU/2011/1368",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wymogu poddania statku inspekcjom przeprowadzanym przez organy inspekcyjne",
+     "akt": "DU/2011/1368",
+     "jednostka": "art. 126 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Podstawę odmowy wydania zezwolenia z braku dokumentów bezpieczeństwa (art. 42a) ma tylko minister, choć część zezwoleń wydaje GIRM",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": 1.181,
+ "proby": 1
+}

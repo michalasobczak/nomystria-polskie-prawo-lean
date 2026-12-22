@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/21",
+ "tytul": "Ustawa z dnia 28 listopada 2014 r. o ochronie i pomocy dla pokrzywdzonego i świadka",
+ "raport": "analizy/DU_2015_21.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_21.md": "ccc55abfe6a8dc1097b86853335a3de2aee5a26469c98e446a56b75d20802401",
+  "dane/ustawy/2015/2015-0021-o-ochronie-i-pomocy-dla-pokrzywdzonego-i-swiadka.md": "583f8248af21bcf49e9a08f21d4f09de0cefdce2524ebe686fefe3459bba11b1",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_21.json": "e9a881ec43614dd6d8d4671e434d4ccee8a2ab48150f2cecb8d69bafb55cb026"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2015/21 art. 11 ust. 3 pkt 1 (powiadomienie koordynatora o zagrożeniu, bez terminu)",
+   "uzasadnienie": "Wada istnieje. Pokrzywdzony lub świadek składa wniosek za pośrednictwem organu albo sądu (art. 12 ust. 1 pkt 1), a 14 dni dla komendanta biegnie dopiero od otrzymania wniosku (art. 12 ust. 3). Etap pośredni nie ma żadnego terminu, choć chodzi o zagrożenie życia lub zdrowia. Problem łagodzi art. 11 ust. 3 pkt 1: organ lub sąd powiadamia koordynatora w komendzie wojewódzkiej o ujawnionym zagrożeniu. Ten obowiązek też nie ma jednak terminu i nie uruchamia terminu na rozpatrzenie wniosku. Art. 118 § 3 KPK każe przekazać pismo organowi właściwemu, ale dotyczy pism źle skierowanych i również milczy o terminie. Z celu ustawy wynika potrzeba szybkiego działania, lecz bez miary, na którą zagrożony mógłby się powołać. Waga jest średnia, bo organ może sam złożyć wniosek (art. 12 ust. 1 pkt 2).",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 11 ust. 3 pkt 1 o powiadamianiu koordynatora, który częściowo łagodzi problem.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "złożony za pośrednictwem organu prowadzącego czynności operacyjno-rozpoznawcze albo postępowanie sprawdzające lub postępowanie przygotowawcze albo sądu, który może przedstawić pisemną opinię w przedmiocie wniosku",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 12 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie niedłuższym niż 14 dni od dnia otrzymania wniosku",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 12 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "ujawnionych zagrożeniach, o których mowa w art. 1 ust. 1",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 11 ust. 3 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Organ pośredniczący nie ma terminu na przekazanie wniosku o środki ochrony",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się w dwóch punktach. Po pierwsze, art. 12 ust. 5 nie podaje terminu rozpatrzenia ponownego wniosku, a stosowanie KPA do tych zarządzeń jest niepewne, bo ustawa do niego nie odsyła. Po drugie, środek ten przysługuje przy odmowie (art. 12 ust. 5) i uchyleniu (art. 17 ust. 5), a nie przy zmianie z art. 14 ust. 1. Komendant może więc mocno ograniczyć ochronę lub obniżyć pomoc finansową bez ponownej oceny i bez zawiadomienia sądu lub prokuratora. Wysłuchanie przed zmianą tego nie zastępuje. Nie broni się zarzut o braku organu: ponowne rozpatrzenie zwykle oznacza ten sam organ. Zawiadomienie o wyniku da się wywieść z art. 12 ust. 4, który obejmuje każde udzielenie i każdą odmowę.",
+   "uwaga_do_kontroli": "Kontrola przyjęła brak trybu powiadomienia o wyniku, choć art. 12 ust. 4 obejmuje każde udzielenie i każdą odmowę udzielenia środków.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "może w terminie 7 dni od dnia powiadomienia o odmowie złożyć wniosek o ponowne rozpatrzenie sprawy",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 12 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściwy komendant Policji, po wysłuchaniu osoby chronionej, może zmieniać zastosowane środki ochrony i pomocy, w tym wysokość pomocy finansowej, odpowiednio do okoliczności.",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do zarządzenia w przedmiocie uchylenia środków ochrony i pomocy stosuje się odpowiednio art. 12 ust. 4 i 5.",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 17 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wniosek o ponowne rozpatrzenie sprawy nie ma organu ani terminu i nie obejmuje zmiany środków",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada istnieje. Środki trwają tylko przez czas oznaczony (art. 16 ust. 1), a na wniosek o przedłużenie komendant ma do 14 dni. Art. 16 ust. 2 odsyła do art. 12 ust. 2–6, więc pomija ust. 7 o ochronie do czasu rozpatrzenia wniosku. Osoba nadal zagrożona może zatem przejściowo stracić ochronę, lokal i pieniądze, choć nowy wnioskodawca może dostać ochronę tymczasową. Nowy wniosek nie jest pewnym obejściem: bez nowych okoliczności może nie podlegać rozpatrzeniu (art. 12 ust. 6), a ust. 7 wyłącza pomoc finansową. Art. 14 ust. 1 mówi o zmianie środków, nie o przedłużeniu czasu. Waga jest tylko średnia: przerwie można zapobiec wcześniejszym wnioskiem lub szybszym zarządzeniem. Ustawa nie uprzedza jednak o potrzebie wcześniejszego złożenia wniosku.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie rozważyła, że przerwie można zapobiec wcześniejszym wnioskiem, ani że nowy wniosek może zablokować art. 12 ust. 6.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Środki ochrony i pomocy stosuje się na czas oznaczony wskazany w zarządzeniu w przedmiocie środków ochrony i pomocy.",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy art. 12 ust. 2–6 stosuje się odpowiednio.",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W szczególnie uzasadnionych przypadkach po złożeniu wniosku, o którym mowa w ust. 1, można stosować środki ochrony i pomocy do czasu jego rozpatrzenia. Przepisów art. 7 nie stosuje się.",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 12 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ochrona wygasa w trakcie rozpatrywania wniosku o jej przedłużenie",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się co do uchylenia z przyczyn leżących po stronie świadka. Gdy świadek zrezygnuje (art. 17 ust. 1 pkt 4) albo złamie zalecenia (ust. 2 pkt 3), bliscy tracą ochronę automatycznie, bez oceny ich zagrożenia. Nowego wniosku nie mogą złożyć sami, a wniosek organu wymaga zgody pokrzywdzonego lub świadka (art. 12 ust. 1). Pochodny charakter ochrony bliskich jest zapewne zamierzony, ale nie tłumaczy utraty ochrony mimo trwającego zagrożenia, które ustawa obejmuje także po zakończeniu postępowania (art. 1 ust. 1). Słabszy jest wątek śmierci: art. 17 ust. 3 wiąże skutek z uchyleniem środków, a śmierci nie wymienia. Po śmierci świadka pozostaje jednak problem braku osoby uprawnionej do nowego wniosku lub zgody. Przypadki będą rzadkie, lecz skutek poważny.",
+   "uwaga_do_kontroli": "Kontrola nie zauważyła, że art. 17 nie wymienia śmierci świadka jako przyczyny ustania środków, i nie rozważyła, czy pochodność ochrony bliskich jest celowa.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku uchylenia środków ochrony i pomocy udzielonych pokrzywdzonemu lub świadkowi ustają również środki ochrony i pomocy udzielone osobie najbliższej.",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 17 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "osoba chroniona złożyła wniosek o ich uchylenie",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 17 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "złożony za zgodą pokrzywdzonego lub świadka",
+     "akt": "DU/2015/21",
+     "jednostka": "art. 12 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Uchylenie środków wobec pokrzywdzonego lub świadka automatycznie odbiera ochronę osobie najbliższej, niezależnie od zagrożenia",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.651,
+ "proby": 1
+}
