@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/2731",
+ "tytul": "Ustawa z dnia 15 grudnia 2022 r. o Państwowym Instytucie Medycznym Ministerstwa Spraw Wewnętrznych i Administracji",
+ "raport": "analizy/DU_2022_2731.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_2731.md": "ade6130704f3288e5218b76b436849e56932be1573b0393416ea6bd60228d662",
+  "dane/ustawy/2022/2022-2731-o-panstwowym-instytucie-medycznym-ministerstwa-spraw-wewnetrznych-i-administracj.md": "bbdd4f258e568ca84d2ad5ce1b2729ea68f539481eb074f79f7861a47df06b1c",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_2731.json": "acf2a4f4578cfc45270bd39cf43e4c6dcac3ab5dfad0effec944acf5e567885e"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK. Art. 5 ust. 1 uprawnia do nakładania zadań ministra właściwego do spraw wewnętrznych i – za jego zgodą – wojewodę, tymczasem ust. 2 jako finansujących wymienia wyłącznie ministra nadzorującego, właściwego ministra kierującego działem administracji rządowej i Szefa KPRM, bez powiązania z organem nakładającym. Wojewoda nie został wymieniony, a art. 19 pkt 6 przewiduje dotacje celowe tylko na zadania zlecone przez ministra. Materia jest uregulowana w art. 5, więc art. 2 ust. 6 nie odsyła do art. 37 ustawy o instytutach badawczych, który zresztą wojewody także nie zna. Powstaje realny spór o część budżetową finansującą zadanie wojewody, przy czym Instytut koszty bieżącej działalności pokrywa z własnych przychodów (art. 18 ust. 2).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw wewnętrznych lub, za zgodą ministra właściwego do spraw wewnętrznych, wojewoda właściwy ze względu na siedzibę Instytutu może nałożyć na Instytut obowiązek wprowadzenia do jego planu działalności zadania lub wyznaczyć zadanie poza planem, zgodnie z zakresem działania Instytutu, jeżeli jest to niezbędne ze względu na potrzeby obronności i bezpieczeństwa publicznego.",
+     "akt": "DU/2022/2731",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadkach, o których mowa w ust. 1, minister nadzorujący, właściwy minister kierujący działem administracji rządowej lub Szef Kancelarii Prezesa Rady Ministrów zapewniają Instytutowi środki do wykonania zadania, chyba że wykonanie zadania następuje odpłatnie na podstawie umowy ze stroną finansującą wykonanie zadania.",
+     "akt": "DU/2022/2731",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "dotacje celowe na zadania zlecone przez ministra właściwego do spraw wewnętrznych w zakresie działu administracji rządowej – sprawy wewnętrzne;",
+     "akt": "DU/2022/2731",
+     "jednostka": "art. 19 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Instytut pokrywa koszty bieżącej działalności z uzyskiwanych przychodów.",
+     "akt": "DU/2022/2731",
+     "jednostka": "art. 18 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, kto finansuje zadanie nałożone na Instytut przez wojewodę",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK, ale waga niska. Art. 12 ust. 2 rozciąga wymagania z ust. 1 pkt 1 i 4–6 na zastępców dyrektora, jednak art. 13 ust. 6 ustanawia obowiązkowe przesłanki odwołania wyłącznie wobec Dyrektora, a art. 21e ust. 1 ustawy lustracyjnej (obejmujący tylko kategorie z art. 4 pkt 2–54, 56, 57 i 61) nie sięga kategorii z art. 4 pkt 70. Luka jest realna w tekście, ale minister zachowuje uznaniowe prawo odwołania osoby powołanej (art. 13 ust. 3), więc nie dochodzi do bezwładu organu — stąd waga niska i decyzja DROBNA, do poprawy przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wymagania, o których mowa w ust. 1 pkt 1 i 4–6, stosuje się do zastępców dyrektora.",
+     "akt": "DU/2022/2731",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw wewnętrznych odwołuje Dyrektora w przypadku:",
+     "akt": "DU/2022/2731",
+     "jednostka": "art. 13 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektor Państwowego Instytutu Medycznego Ministerstwa Spraw Wewnętrznych i Administracji i jego zastępcy;",
+     "akt": "DU/2006/1592",
+     "jednostka": "art. 4 pkt 70",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawomocne orzeczenie sądu, stwierdzające fakt złożenia przez osobę lustrowaną niezgodnego z prawdą oświadczenia lustracyjnego, traktuje się jako obligatoryjną przesłankę pozbawienia tej osoby pełnionej przez nią funkcji publicznej, o której mowa w art. 4 pkt 2–54, 56, 57 i 61, z zastrzeżeniem art. 21f.",
+     "akt": "DU/2006/1592",
+     "jednostka": "art. 21e ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak obowiązku odwołania zastępcy dyrektora, który przestał spełniać wymagania ustawowe albo złożył nieprawdziwe oświadczenie lustracyjne",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.2,
+ "koszt_usd": null,
+ "proby": 1
+}

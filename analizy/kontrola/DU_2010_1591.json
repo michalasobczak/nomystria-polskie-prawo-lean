@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2010/1591",
+ "tytul": "Ustawa z dnia 25 listopada 2010 r. o Centralnym Ośrodku Badania Odmian Roślin Uprawnych",
+ "raport": "analizy/DU_2010_1591.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2010_1591.md": "80910ab06c27064fb22da31ee8b98f4bc9c997dccd1aded5e8a8f8c5b03fbf90",
+  "dane/ustawy/2010/2010-1591-o-centralnym-osrodku-badania-odmian-roslin-uprawnych.md": "e34a985a1c0e5d2f1f540f01f51a19ef17e8a35a4e307f1ea4f9e2ca85ecb34d",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2010_1591.json": "09491a092621f56ca506f53d109dbd5d9f576469794b2a770f9ea6e265b62fbb"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "KC (DU/1964/93), art. 42 § 1 – kurator sądowy tylko do reprezentacji cywilnoprawnej, bez władztwa administracyjnego",
+   "uzasadnienie": "Wynik: luka jest realna. Art. 9 ust. 1 ustanawia jednoosobowy organ – dyrektora, któremu art. 9 ust. 2 pkt 3 oraz ustawy materialne (art. 16 ust. 1 ustawy o nasiennictwie, art. 4 ust. 3 ustawy o ochronie prawnej odmian roślin) powierzają wyłącznie wydawanie decyzji administracyjnych. Art. 20 reguluje tylko okres przejściowy przy tworzeniu Ośrodka. W korpusie nie ma przepisu ogólnego o zastępstwie organu agencji wykonawczej; KC art. 42 § 1 daje kuratora wyłącznie do reprezentacji cywilnoprawnej. Wzorzec kilkudziesięciu innych ustaw (np. Policji, ABW, PARP, instytutów badawczych), które wyraźnie regulują powierzenie pełnienia obowiązków kierownika, pokazuje, że brak takiej regulacji w tej ustawie to przeoczenie, nie celowy wybór ustawodawcy. W razie nagłego wakatu hodowcy tracą możliwość uzyskania wpisu do rejestru i wyłącznego prawa do czasu zakończenia kilkutygodniowego naboru.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Organem Centralnego Ośrodka jest dyrektor powoływany przez ministra właściwego do spraw rolnictwa spośród osób wyłonionych w drodze otwartego i konkurencyjnego naboru.",
+     "akt": "DU/2010/1591",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wydaje decyzje administracyjne w zakresie określonym w ustawie z dnia 9 listopada 2012 r. o nasiennictwie oraz w ustawie z dnia 26 czerwca 2003 r. o ochronie prawnej odmian roślin.",
+     "akt": "DU/2010/1591",
+     "jednostka": "art. 9 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektor Centralnego Ośrodka wydaje decyzję w sprawie wpisu odmiany do krajowego rejestru po przeprowadzeniu badań OWT lub WGO.",
+     "akt": "DU/2012/1512",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wyłączne prawo przyznaje dyrektor Centralnego Ośrodka Badania Odmian Roślin Uprawnych.",
+     "akt": "DU/2003/1300",
+     "jednostka": "art. 4 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektor Centralnego Ośrodka Badania Odmian Roślin Uprawnych – państwowej jednostki budżetowej do czasu powołania dyrektora Centralnego Ośrodka wykonuje jego zadania w trybie i na zasadach określonych w przepisach niniejszej ustawy.",
+     "akt": "DU/2010/1591",
+     "jednostka": "art. 20",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli osoba prawna nie może być reprezentowana lub prowadzić swoich spraw ze względu na brak organu albo brak w składzie organu uprawnionego do jej reprezentowania, sąd ustanawia dla niej kuratora.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 42 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak zastępstwa jedynego organu Centralnego Ośrodka, gdy stanowisko dyrektora jest nieobsadzone",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "NIE",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "pokryte_innym_przepisem",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "ustawa o nasiennictwie (DU/2012/1512), art. 27 ust. 5, stosowana na podstawie art. 4 ustawy o COBORU",
+   "uzasadnienie": "Wynik: zarzut nie wytrzymuje wykładni. Art. 4 ustawy o COBORU wprost poddaje realizację zadań „na zasadach określonych w ustawie z dnia 9 listopada 2012 r. o nasiennictwie”, a art. 27 ust. 5 tej ustawy – późniejszej i szczegółowej (lex posterior specialis) – jednoznacznie określa, że listę odmian zalecanych do uprawy ustala Centralny Ośrodek w porozumieniu z samorządem województwa i izbą rolniczą. Art. 11 ust. 2 ustawy ustrojowej należy czytać jako wewnętrzny podział zadań: dyrektor oddziału „tworzy”, czyli przygotowuje, listę, którą Ośrodek ustala w trybie art. 27 ust. 5 ustawy o nasiennictwie. Przypisanie oddziałów do województw mieści się w „organizacji oddziałów terenowych” określanej w statucie (art. 12 pkt 2). Lista ma charakter doradczy, a sporny scenariusz nie znajduje oparcia w obu tekstach jednocześnie.",
+   "uwaga_do_kontroli": "Werdykt błędny: kontrola nie dostrzega, że art. 4 ustawy o COBORU wraz z art. 27 ust. 5 późniejszej ustawy o nasiennictwie jednoznacznie rozstrzygają, kto i w jakim trybie ustala listę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dyrektor oddziału terenowego koordynuje realizację porejestrowego doświadczalnictwa odmianowego i tworzy listę odmian zalecanych do uprawy na obszarze województwa.",
+     "akt": "DU/2010/1591",
+     "jednostka": "art. 11 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "– na zasadach określonych w ustawie z dnia 9 listopada 2012 r. o nasiennictwie (Dz. U. z 2017 r. poz. 633) oraz w ustawie z dnia 26 czerwca 2003 r. o ochronie prawnej odmian roślin.",
+     "akt": "DU/2010/1591",
+     "jednostka": "art. 4",
+     "zgodny": false
+    },
+    {
+     "tekst": "Na podstawie wyników porejestrowego doświadczalnictwa odmianowego Centralny Ośrodek w porozumieniu z samorządem województwa i izbą rolniczą ustala listę odmian zalecanych do uprawy na obszarze województwa.",
+     "akt": "DU/2012/1512",
+     "jednostka": "art. 27 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Ustawa o COBORU i ustawa o nasiennictwie różnie określają, kto i jak ustala listę odmian zalecanych do uprawy w województwie",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: niejednoznaczność redakcyjna istnieje, ale ma niską wagę. Art. 10 ust. 11 odsyła „odpowiednio” do ust. 1–10; samo objęcie ust. 1 zakresem odesłania wskazuje, że wymagania wobec kandydatów stosuje się także do zastępców dyrektora i dyrektorów oddziałów, a klauzula odpowiedniego stosowania pozwala podstawić dyrektora za ministra, skoro to dyrektor powołuje te osoby (art. 9 ust. 3). Wykładnia daje rozsądny wynik, choć tekst mógłby być jaśniejszy. Spór dotyczyłby ważności naborów na stanowiska wewnętrzne, bez bezpośredniej straty dla stron zewnętrznych i bez wpływu na decyzje administracyjne. Warto doprecyzować przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do sposobu przeprowadzania naboru na stanowiska, o których mowa w art. 9 ust. 3, stosuje się odpowiednio przepisy ust. 1–10.",
+     "akt": "DU/2010/1591",
+     "jednostka": "art. 10 ust. 11",
+     "zgodny": false
+    },
+    {
+     "tekst": "Zastępców dyrektora Centralnego Ośrodka i dyrektorów oddziałów terenowych powołuje i odwołuje dyrektor Centralnego Ośrodka.",
+     "akt": "DU/2010/1591",
+     "jednostka": "art. 9 ust. 3",
+     "zgodny": false
+    },
+    {
+     "tekst": "Stanowisko dyrektora Centralnego Ośrodka może zajmować osoba, która:",
+     "akt": "DU/2010/1591",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Odesłanie w art. 10 ust. 11 nie przesądza, czy wymagania z art. 10 ust. 1 dotyczą zastępców dyrektora i dyrektorów oddziałów, ani kto przeprowadza dla nich nabór",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 15.1,
+ "koszt_usd": null,
+ "proby": 1
+}

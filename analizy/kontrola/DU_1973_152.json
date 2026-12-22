@@ -1,0 +1,99 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1973/152",
+ "tytul": "Ustawa z dnia 23 czerwca 1973 r. o opłatach w sprawach karnych.",
+ "raport": "analizy/DU_1973_152.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1973_152.md": "97d9c348d74637dd4464adbd7abf00468307900503310ab6351ce96cf62c8b43",
+  "dane/ustawy/1973/1973-0152-o-oplatach-w-sprawach-karnych.md": "bb642b2a88f568f68dae0fa325a12f3b61720e95f556c13ca3197c76970f8227",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1973_152.json": "59b0f4d24e9072ad3d38a5dad2ceeff7fa08352a9507732a72d285ec13657dd2"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 15 ust. 1 pkt 6 ustawy przewiduje 100 zł opłaty od wniosku o warunkowe zawieszenie wykonania odroczonej kary. Art. 152 KKW jest uchylony, a przepisy o odroczeniu (art. 150, 151 i 156 KKW) takiego zawieszenia nie przewidują. Art. 336 KK dotyczy żołnierzy i pozwala zwolnić od kary albo zarządzić jej wykonanie, nie zawiesić ją. Przepis taryfowy sam nie tworzy prawa do wniosku, więc jest martwy. Nikt nie traci prawa ani terminu. Ryzyko, że ktoś zasugeruje się taryfą i zapłaci za niedopuszczalny wniosek, jest małe, a kwota niewielka. Wystarczy uchylić pkt 6 przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie uznała przepis za martwy, ale oceniła usterkę jako istotną bez wskazania realnej straty i podała datę uchylenia art. 152 KKW, której nie potwierdza sam odczytany przepis.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "od wniosku o warunkowe zawieszenie wykonania odroczonej kary pozbawienia wolności – 100 zł;",
+     "akt": "DU/1973/152",
+     "jednostka": "art. 15 ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 152. (uchylony)",
+     "akt": "DU/1997/557",
+     "jednostka": "art. 152",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd po zapoznaniu się z opinią dowódcy jednostki może zwolnić od kary pozbawienia wolności nie przekraczającej 6 miesięcy",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 336 § 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Opłata od wniosku dotyczącego instytucji uchylonej z Kodeksu karnego wykonawczego",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się tylko jako uwaga redakcyjna. Art. 15 ust. 1 pkt 4 ustawy mówi o zwolnieniu z odbywania reszty środka karnego, a art. 84 § 1 i 2a KK o uznaniu go za wykonany. Sens jest jednak jasny: chodzi o wcześniejsze zakończenie środka karnego. Art. 83 KK wprost łączy oba pojęcia, bo sąd zwalnia od reszty kary, „uznając ją za wykonaną”. Znalezisko pomija też art. 84 § 3 KK, który pozwala zwolnić skazanego z obowiązku związanego ze środkiem karnym. Twierdzenie, że KK posługuje się tu tylko „uznaniem za wykonany”, jest więc za szerokie, a proponowane brzmienie mogłoby pominąć ten przypadek. Stawka to 45 zł, a wykładnia daje rozsądny wynik. Nazwę można poprawić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola słusznie uznała wadę za redakcyjną, ale pominęła art. 84 § 3 KK, który mówi o zwolnieniu z obowiązku, i dlatego bez zastrzeżeń przyjęła niepełną propozycję zmiany.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "od wniosku o zwolnienie z odbywania reszty kary ograniczenia wolności albo środka karnego – 45 zł;",
+     "akt": "DU/1973/152",
+     "jednostka": "art. 15 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "sąd może zwolnić od reszty kary, uznając ją za wykonaną.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 83",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd może po upływie połowy okresu, na który orzeczono środki karne wymienione w art. 39 pkt 1–3, uznać je za wykonane",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 84 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd może zwolnić skazanego z obowiązku orzeczonego na podstawie art. 41b § 5 lub 7 po upływie połowy okresu, na który go orzeczono",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 84 § 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nazwa wniosku w art. 15 ust. 1 pkt 4 nie odpowiada instytucji z art. 84 Kodeksu karnego",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.3,
+ "koszt_usd": 0.283,
+ "proby": 1
+}

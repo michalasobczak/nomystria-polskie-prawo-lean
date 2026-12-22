@@ -2,33 +2,33 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 889. Ocenione problemy: 2852.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2754.
+- Ustawy z wynikiem: 899. Ocenione problemy: 2866.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2766.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1461 | 51% |
-| drobna | 1265 | 44% |
+| rozpatrzyć | 1466 | 51% |
+| drobna | 1272 | 44% |
 | sprawdzić poza korpusem | 58 | 2% |
-| odrzucić | 68 | 2% |
+| odrzucić | 70 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 496 | 1717 | 801 (47%) | 850 (50%) | 29 (2%) | 37 (2%) |
+| Claude Opus 5.6 | 501 | 1723 | 802 (47%) | 854 (50%) | 29 (2%) | 38 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 376 | 1067 | 617 (58%) | 400 (37%) | 25 (2%) | 25 (2%) |
+| Mistral Large 4 | 381 | 1075 | 621 (58%) | 403 (37%) | 25 (2%) | 26 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1460 |
-| mala waga | 1080 |
+| realny skutek | 1465 |
+| mala waga | 1087 |
 | rozwiazuje wykladnia | 186 |
 | zalezy od innego aktu | 58 |
-| pokryte innym przepisem | 36 |
+| pokryte innym przepisem | 38 |
 | przepis wygasly | 16 |
 | bledne odczytanie | 10 |
 | celowy wybor ustawodawcy | 5 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1480 |
-| powierzchowna | 1032 |
-| nietrafna | 340 |
+| trafna | 1488 |
+| powierzchowna | 1036 |
+| nietrafna | 342 |
 
-## Problemy do rozpatrzenia (1461)
+## Problemy do rozpatrzenia (1466)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -111,6 +111,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2026/971](DU_2026_971.md) Z3 | Zwrot opłaty dla absolwentów szkoły doktorskiej (art. 3 ust. 4) zależy od „utraty uprawnienia”, której podmiot z kategorią B formalnie nie doznaje aż do trzeciej ewaluacji |
 | średnia | [DU/2026/912](DU_2026_912.md) Z2 | Kadencja zarządu kończy się po 5 latach, ale ustawa nie mówi, kto działa po jej upływie ani w jakim terminie wybrać nowy zarząd |
 | średnia | [DU/2026/912](DU_2026_912.md) Z3 | Przepis przejściowy o części stałej składki na lata 2027–2029 nie mówi, od jakiej kwoty liczyć proporcję |
+| średnia | [DU/2026/830](DU_2026_830.md) Z1 | Niezłożenie dodatkowej kaucji pozwala powodowi zniweczyć korzystny dla pozwanego wyrok i ponowić powództwo |
 | średnia | [DU/2026/760](DU_2026_760.md) Z1 | Obowiązek rejestrowania operacji porównań na potrzeby ochrony porządku publicznego pomija ABW i SKW, choć obie służby mają prawo do takich porównań |
 | średnia | [DU/2026/760](DU_2026_760.md) Z3 | Obowiązek usunięcia danych po nabyciu obywatelstwa polskiego bez mechanizmu informowania Szefa Urzędu do Spraw Cudzoziemców |
 | średnia | [DU/2026/755](DU_2026_755.md) Z2 | Niespójny zakres obowiązku znakowania wolno żyjących kotów, w tym kotów z gospodarstw rolnych |
@@ -171,9 +172,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2024/1907](DU_2024_1907.md) Z2 | Brak metody ustalenia dochodu z działalności rolniczej przy świadczeniu dla personelu obrony cywilnej |
 | średnia | [DU/2024/1907](DU_2024_1907.md) Z3 | Żądanie wojewody wobec nadawców i operatorów nie może samodzielnie określić obszaru, odbiorców ani okresu komunikatu |
 | średnia | [DU/2024/1907](DU_2024_1907.md) Z4 | Ustawa nie wskazuje organu, który powołuje do służby osoby z przydziałem mobilizacyjnym, a od tego organu zależy zwolnienie ze służby |
+| średnia | [DU/2024/1823](DU_2024_1823.md) Z1 | Katalog zadań przejętych przez PARP i objętych 10-letnim limitem wydatków jest określony wyłącznie przez uchyloną ustawę |
 | średnia | [DU/2024/1688](DU_2024_1688.md) Z3 | Organ z zablokowanym dostępem do KSI EES nie może wykonywać ustawowych obowiązków wprowadzania i usuwania danych |
 | średnia | [DU/2024/1685](DU_2024_1685.md) Z1 | Zwolnienie z obowiązku złożenia informacji w Polsce nie obejmuje wprost złożenia jej w innym państwie członkowskim UE |
 | średnia | [DU/2024/1685](DU_2024_1685.md) Z2 | Brak organu właściwego do ustalenia wzoru informacji o opodatkowaniu wyrównawczym |
+| średnia | [DU/2024/1674](DU_2024_1674.md) Z1 | Osoba, która nabywa świadczenie bazowe po ukończeniu 100 lat, nie mieści się ani w art. 2, ani w art. 3 |
 | średnia | [DU/2024/1572](DU_2024_1572.md) Z1 | Brak gminy uprawnionej do wpływów z podatku od spadków i darowizn, gdy żadna ze stron nie mieszka w Polsce |
 | średnia | [DU/2024/1572](DU_2024_1572.md) Z2 | Brak stałej reguły zastępczej, gdy dane GUS o determinantach są objęte tajemnicą statystyczną |
 | średnia | [DU/2024/1572](DU_2024_1572.md) Z3 | Nieokreślony skutek ujemnego wyniku obliczenia subwencji ogólnej (art. 31 ust. 1 pkt 2) |
@@ -270,6 +273,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2022/2754](DU_2022_2754.md) Z1 | Dostęp do Systemu powiązany z weryfikacją w CEIDG lub KRS wyklucza strony, które ustawa sama przewiduje |
 | średnia | [DU/2022/2754](DU_2022_2754.md) Z2 | Ograniczenie z art. 5 ust. 2h wyłącza rodzica z przepisów, które w ust. 2b i 2g są do niego skierowane |
 | średnia | [DU/2022/2754](DU_2022_2754.md) Z3 | Dwa reżimy chwili złożenia jednostronnego oświadczenia o rozwiązaniu umowy w Systemie |
+| średnia | [DU/2022/2731](DU_2022_2731.md) Z1 | Nie wiadomo, kto finansuje zadanie nałożone na Instytut przez wojewodę |
 | średnia | [DU/2022/2727](DU_2022_2727.md) Z1 | Brak podmiotu wydającego UDDI, gdy zakaz z art. 39 obejmie związek prowadzący księgę koni rasy polski koń zimnokrwisty |
 | średnia | [DU/2022/2727](DU_2022_2727.md) Z2 | Brak sankcji za przekroczenie terminów zgłoszeń z art. 30 i art. 30a |
 | średnia | [DU/2022/2705](DU_2022_2705.md) Z1 | Brak katalogu dokumentów dla osób z kwalifikacjami uzyskanymi w Zjednoczonym Królestwie |
@@ -804,6 +808,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2011/112](DU_2011_112.md) Z2 | Niejasny moment pomniejszenia dotacji i subwencji przy zaskarżeniu odrzucenia sprawozdania („odrzucenie skargi” zamiast jej nieuwzględnienia) |
 | średnia | [DU/2011/112](DU_2011_112.md) Z3 | Sprzeczność między art. 151 § 3 a art. 148 co do dotacji po wyborach do Parlamentu Europejskiego przy odrzuconym sprawozdaniu |
 | średnia | [DU/2011/13](DU_2011_13.md) Z1 | Kara pieniężna z art. 63 odwołuje się do nieistniejącego „potwierdzenia zgłoszenia przewozu” i pomija decyzję o otwartym dostępie |
+| średnia | [DU/2010/1591](DU_2010_1591.md) Z1 | Brak zastępstwa jedynego organu Centralnego Ośrodka, gdy stanowisko dyrektora jest nieobsadzone |
 | średnia | [DU/2010/1427](DU_2010_1427.md) Z1 | Spójnik „lub” w art. 40 ust. 3 obejmuje obowiązkiem osobistego stawiennictwa grupy, które przepis miał z niego wyłączyć |
 | średnia | [DU/2010/1427](DU_2010_1427.md) Z5 | Art. 53 nie rozstrzyga, czy kwalifikowani dostawcy usług zaufania (art. 46 ust. 2 pkt 5) płacą za udostępnienie danych |
 | średnia | [DU/2010/1395](DU_2010_1395.md) Z2 | Brak skutku bezczynności Prezydenta w terminie na zgodę na desygnowanie kandydatów na stanowiska w UE |
