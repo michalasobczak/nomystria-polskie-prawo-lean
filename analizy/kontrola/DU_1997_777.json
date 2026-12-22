@@ -1,0 +1,122 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/777",
+ "tytul": "Ustawa z dnia 28 sierpnia 1997 r. o zatrudnianiu osób pozbawionych wolności.",
+ "raport": "analizy/DU_1997_777.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_777.md": "43e749e52f2f2d68f635069a4b672e12841a79cf93c7fcb52f1e75b69aa53cfc",
+  "dane/ustawy/1997/1997-0777-o-zatrudnianiu-osob-pozbawionych-wolnosci.md": "0dae23ff5ab7e8ed78a596534bed92d10c0d92d491566afd5bb48b43703741b0",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_777.json": "d9899c36d1618120b961c06e48b6709b5db64f6513ea7fcefb53539c1fe63252"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1992/86, art. 40 ust. 1 i 2",
+   "uzasadnienie": "Odesłanie jest puste, ale wynik jest jasny: zwolnienia z CIT nie ma. Art. 6 ust. 1 pkt 1 nie tworzy samodzielnej ulgi, bo oddaje jej zakres i zasady przepisom o tym podatku. Ustawa o CIT nie wymienia przywięziennych zakładów pracy w art. 6 ani w art. 17. Jej art. 40 ust. 1 pokazuje też zasadę, że ulgi z ustaw szczególnych nie obowiązują poza listą z ust. 2, na której tej ustawy brak. Drugie odczytanie pomija więc słowa „w zakresie”. Wpłata na Fundusz (art. 6a ust. 3 pkt 1) liczona jest od środków faktycznie uzyskanych ze zwolnień, więc z CIT wynosi zero, a pozostałe zwolnienia działają. Martwy punkt warto uchylić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola sama przyznaje, że wykładnia prowadzi do braku zwolnienia, a mimo to uznaje martwe odesłanie za istotne i pomija art. 40 ustawy o CIT.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "podatku dochodowego od osób prawnych, w zakresie i na zasadach określonych w przepisach o tym podatku,",
+     "akt": "DU/1997/777",
+     "jednostka": "art. 6 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchyla się, z zastrzeżeniem ust. 2, przepisy ustaw szczególnych przyznające ulgi i zwolnienia od podatku dochodowego od osób prawnych oraz znosi się przyznane na podstawie tych przepisów ulgi i zwolnienia.",
+     "akt": "DU/1992/86",
+     "jednostka": "art. 40 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwolnienie z CIT odsyła do ustawy o CIT, która takiego zwolnienia nie zawiera",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się co do nieokreślonego zakresu zwolnienia. Art. 6 ust. 1 pkt 2 nie definiuje „niepodatkowych należności budżetowych” i nie zawiera wyłączeń. Art. 60 ustawy o finansach publicznych ujmuje je otwarcie, łącznie ze zwrotem dotacji i przychodami funduszy celowych. Art. 3 pkt 8 Ordynacji podatkowej ujmuje je węziej, ale nadal mieści należności publicznoprawne inne niż podatki i opłaty, więc dosłownie także kary pieniężne. Żaden przepis nie wskazuje, które ujęcie stosować. Skutek jest pieniężny: spór o zwrot dotacji lub karę oraz o podstawę wpłaty 25% na Fundusz (art. 6a ust. 3 pkt 1). Nie broni się zarzut błędnego koła: art. 6a ust. 3 pkt 1 i art. 7 wprost nakładają wpłatę na podmioty zwolnione, więc zwolnienie jej nie obejmuje.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "niepodatkowych należności budżetowych,",
+     "akt": "DU/1997/777",
+     "jednostka": "art. 6 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Środkami publicznymi stanowiącymi niepodatkowe należności budżetowe o charakterze publicznoprawnym są w szczególności następujące dochody budżetu państwa, dochody budżetu jednostki samorządu terytorialnego albo przychody państwowych funduszy celowych:",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 60",
+     "zgodny": true
+    },
+    {
+     "tekst": "rozumie się przez to niebędące podatkami i opłatami należności stanowiące dochód budżetu państwa lub budżetu jednostki samorządu terytorialnego, wynikające ze stosunków publicznoprawnych;",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 3 pkt 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nieokreślony zakres zwolnienia z „niepodatkowych należności budżetowych” obejmuje także wpłaty na Fundusz Aktywizacji",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1997/776, art. 49 ust. 1 i 4; DU/1997/777, art. 6 ust. 1–3; DU/2009/1240, art. 23 ust. 5",
+   "uzasadnienie": "Usterka jest drobna: brak odrębnego aktu o statusie nie blokuje stosowania zwolnień. Status wynika z ustawy (art. 3 ust. 1 i 2), a przesłanki ocenia organ rozstrzygający o danej należności. Przy wpłatach na PFRON robi to Prezes Zarządu Funduszu według Ordynacji podatkowej, z odwołaniem do ministra (art. 49 ust. 1 i 4 ustawy o rehabilitacji). O zwolnieniach decydują progi z art. 6 ust. 1–3, które podają okres i sposób liczenia, a spadek poniżej 20% odbiera zwolnienia. „Zarejestrowanie” da się odczytać jako wpis do KRS, któremu podlegają i spółki, i instytucje gospodarki budżetowej. Zostaje nieostre „przy zakładach karnych” dla spółek i brak metody liczenia w art. 3 ust. 3. Spór dotyczyłby wąskiej grupy spółek z większością państwową, więc wystarczy doprecyzowanie przy okazji.",
+   "uwaga_do_kontroli": "Kontrola zawyżyła wagę, bo pominęła, że organ właściwy dla danej należności sam ocenia przesłanki zwolnienia, a przy wpłatach na PFRON działa tryb decyzji i odwołania z art. 49 ustawy o rehabilitacji.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli w poprzednim roku podatkowym zatrudnienie osób pozbawionych wolności w przeliczeniu na pełne etaty wynosiło mniej niż 20% ogółem zatrudnionych, zwolnienia, o których mowa w ust. 1 pkt 2–4, nie przysługują.",
+     "akt": "DU/1997/777",
+     "jednostka": "art. 6 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od decyzji Prezesa Zarządu Funduszu dotyczących wpłat, o których mowa w ust. 1, pracodawcy przysługuje odwołanie do ministra właściwego do spraw zabezpieczenia społecznego.",
+     "akt": "DU/1997/776",
+     "jednostka": "art. 49 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Instytucja gospodarki budżetowej uzyskuje osobowość prawną z chwilą wpisania do Krajowego Rejestru Sądowego.",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 23 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Status przywięziennego zakładu pracy, od którego zależą zwolnienia, nie ma trybu stwierdzania ani utraty",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.787,
+ "proby": 1
+}

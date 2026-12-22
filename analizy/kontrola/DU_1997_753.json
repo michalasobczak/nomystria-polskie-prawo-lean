@@ -1,0 +1,239 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/753",
+ "tytul": "Ustawa z dnia 21 sierpnia 1997 r. - Prawo o ustroju sądów wojskowych.",
+ "raport": "analizy/DU_1997_753.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_753.md": "17b88358a6a32e4a99925c46c44076a7f07c001f674e1831ecd0ea11a946a867",
+  "dane/ustawy/1997/1997-0753-prawo-o-ustroju-sadow-wojskowych.md": "4dbba0418e27aeb0801d7689c3ab0cc502439cc492af76478c8be3f72c6be2cb",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_753.json": "d04d1228c2b3eb3bc3063480e50043b6be91296e4663c3a69d8ae5c622a78a10"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1997/753 art. 70 § 1 w zw. z DU/2001/1070 art. 91 § 6 i 7",
+   "uzasadnienie": "Zarzut broni się co do niejasnej podstawy kary. Art. 39 § 1 pkt 2b liczy karę od „wynagrodzenia zasadniczego” i trzech dodatków, a sędzia wojskowy dostaje uposażenie żołnierskie (art. 70 § 3) i ewentualnie dodatek wyrównawczy (art. 439 ust. 2 ustawy o obronie Ojczyzny). Tego dodatku ani dodatku służbowego pkt 2b nie wymienia. Podstawą może więc być samo uposażenie z wymienionymi dodatkami, uposażenie z wyrównaniem albo wynagrodzenie sędziego powszechnego. Wyniki mogą się różnić, a kara powinna być określona ściśle. Przesadzona jest teza, że wymienione składniki są sędziemu wojskowemu całkiem obce: art. 70 § 1 każe odpowiednio stosować art. 91 § 6 i 7 u.s.p., a dodatek specjalny istnieje także w wojsku. To odesłanie nie rozstrzyga jednak, co wliczać. Sprawy będą rzadkie, ale spór o kwotę jest przewidywalny.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie zaznaczyła, że przez art. 70 § 1 dodatki z art. 91 § 6 i 7 u.s.p. nie są sędziom wojskowym całkiem obce, więc zarzut broni się tylko częściowo.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "kara pieniężna w wysokości podlegającego wypłacie za miesiąc poprzedzający wydanie prawomocnego wyroku skazującego jednomiesięcznego wynagrodzenia zasadniczego powiększonego o przysługujący sędziemu dodatek za długoletnią pracę, dodatek funkcyjny i dodatek specjalny;",
+     "akt": "DU/1997/753",
+     "jednostka": "art. 39 § 1 pkt 2b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uposażenie sędziów sądów wojskowych określają przepisy o uposażeniu żołnierzy",
+     "akt": "DU/1997/753",
+     "jednostka": "art. 70 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "żołnierzowi przysługuje dodatek wyrównawczy w wysokości różnicy między tym wynagrodzeniem a uposażeniem należnym na zajmowanym stanowisku",
+     "akt": "DU/2022/655",
+     "jednostka": "art. 439 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W związku z pełnioną funkcją sędziemu przysługuje dodatek funkcyjny.",
+     "akt": "DU/2001/1070",
+     "jednostka": "art. 91 § 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kara pieniężna liczona od składników wynagrodzenia, których sędzia sądu wojskowego nie otrzymuje",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1997/753 art. 10 § 3 pkt 3, art. 10 § 6 i 7, art. 12 § 1 i 3",
+   "uzasadnienie": "Brak reguły ciągłości jest rzeczywisty, ale skutek jest mało prawdopodobny i łatwy do uniknięcia. Zgromadzenie ma ogólną kompetencję do wyboru członków kolegium (art. 10 § 3 pkt 3), więc może także uzupełnić skład. Kadencja dotyczy kolegium jako całości (art. 12 § 3), zatem mandat osoby dobranej kończy się razem z nią. Kto przestał być sędzią orzekającym na danym obszarze, nie spełnia warunku z art. 12 § 1. Posiedzenie można zwołać w każdej chwili, także na wniosek ministra, a sędziowie muszą w nim uczestniczyć (art. 10 § 6 i 7). Po ubytku dwóch osób kolegium nadal może podejmować uchwały. Zostaje ryzyko krótkiej przerwy, gdy wybory się opóźnią. Dopisanie reguły wzorowanej na art. 40 § 5 wystarczy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola zawyżyła wagę, bo pominęła ogólną kompetencję wyborczą Zgromadzenia, możliwość zwołania go w każdej chwili i obowiązek udziału sędziów.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wybór członków kolegiów wojskowych sądów okręgowych;",
+     "akt": "DU/1997/753",
+     "jednostka": "art. 10 § 3 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sędziowie sądów wojskowych są obowiązani brać udział w posiedzeniach Zgromadzenia.",
+     "akt": "DU/1997/753",
+     "jednostka": "art. 10 § 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Posiedzenie Zgromadzenia zwołuje jego przewodniczący z własnej inicjatywy, na wniosek Ministra Sprawiedliwości, Ministra Obrony Narodowej, albo na wniosek jednej piątej liczby członków Zgromadzenia.",
+     "akt": "DU/1997/753",
+     "jednostka": "art. 10 § 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kadencja kolegium trwa 2 lata.",
+     "akt": "DU/1997/753",
+     "jednostka": "art. 12 § 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak reguły ciągłości i wyborów uzupełniających do kolegium wojskowego sądu okręgowego",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest prawdziwa i nie usuwa jej inny przepis. Po zastrzeżeniu organ musi uchylić uwagę albo przekazać sprawę sądowi dyscyplinarnemu (art. 15 § 3a), lecz nie ma terminu ani obowiązku zawiadomienia sędziego. Do sądu sprawę kieruje tylko organ, który sam zwrócił uwagę, więc jego milczenie zamyka drogę do kontroli. KPA nie działa, bo to nadzór służbowy, a nie sprawa załatwiana decyzją. Dla sądów powszechnych art. 37 § 5 u.s.p. daje 14 dni, ale art. 70 § 1 odsyła z art. 37 tylko do § 8. Uwaga może mieć skutki: art. 91a § 6 u.s.p., stosowany odpowiednio, wiąże z trzykrotnym jej zwróceniem późniejszy awans płacowy. Spraw będzie mało, lecz sędzia nie ma obejścia, a gotowy wzorzec istnieje.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie wskazała konkretnej szkody sędziego, w tym możliwego skutku płacowego z art. 91a § 6 u.s.p.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W razie złożenia zastrzeżenia organ, o którym mowa w § 3, uchyla uwagę albo przekazuje sprawę do rozpoznania sądowi dyscyplinarnemu.",
+     "akt": "DU/1997/753",
+     "jednostka": "art. 15 § 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku złożenia zastrzeżenia prezes sądu w terminie czternastu dni od dnia złożenia zastrzeżenia uchyla uwagę albo przekazuje sprawę do rozpoznania sądowi dyscyplinarnemu",
+     "akt": "DU/2001/1070",
+     "jednostka": "art. 37 § 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "trzykrotnego zwrócenia uwagi w trybie określonym w art. 37 § 4",
+     "akt": "DU/2001/1070",
+     "jednostka": "art. 91a § 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu na rozpatrzenie zastrzeżenia sędziego do uwagi z art. 15 § 3",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność nazw jest faktem, ale nie zmienia niczyich praw. Art. 30 § 1 i 6 oraz art. 41b § 1a mówią o „uchwale”, a art. 30 § 4 i art. 41a § 2 o „postanowieniu”. Chodzi jednak o jedno i to samo rozstrzygnięcie: art. 41a § 2 wprost wskazuje zezwolenie, o którym mowa w art. 30 § 1. Dlatego zażalenie z art. 30 § 6 i zawieszenie z art. 41b § 1a obejmują je bez względu na nazwę. Inny wynik oznaczałby, że sędzia traci środek zaskarżenia tylko dlatego, że sąd działał z urzędu, czego nie da się rozsądnie bronić. Także „wszczęcie postępowania karnego” w art. 30 § 4 oznacza tu pociągnięcie do odpowiedzialności karnej. Nazwy warto ujednolicić przy okazji, wzorem art. 80 § 2c i art. 119 u.s.p.",
+   "uwaga_do_kontroli": "Kontrola trafnie stwierdziła niespójność, ale uznała ją za istotną, choć sama przyznała, że wykładnia pozwala stosować art. 30 § 6 i art. 41b § 1a.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wydaje postanowienie w przedmiocie zezwolenia, o którym mowa w art. 30 § 1, co nie wstrzymuje biegu postępowania dyscyplinarnego",
+     "akt": "DU/1997/753",
+     "jednostka": "art. 41a § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W tym samym terminie sędziemu przysługuje zażalenie na uchwałę zezwalającą na pociągnięcie go do odpowiedzialności karnej.",
+     "akt": "DU/1997/753",
+     "jednostka": "art. 30 § 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Postanowienie zezwalające na wszczęcie przeciwko sędziemu postępowania karnego można wydać",
+     "akt": "DU/1997/753",
+     "jednostka": "art. 30 § 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Rozstrzygnięcie o zezwoleniu na pociągnięcie sędziego do odpowiedzialności karnej raz jako „uchwała”, raz jako „postanowienie”",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Nazwa jest błędna, ale sens zakazu pozostaje jasny. Ustawa zna tylko „zastępcę prezesa” (art. 11 § 3, art. 11a), a „wiceprezesa sądu” przejęto najpewniej z art. 109 § 3 u.s.p. Art. 39 § 3 dotyczy sędziów wojskowych, więc „wiceprezes” może oznaczać w nim tylko zastępcę prezesa; inaczej słowo to byłoby puste. To ustalenie znaczenia błędnej nazwy, a nie rozszerzanie zakazu na nową funkcję. Scenariusz jest też mało realny: powołanie zależy od uznania Ministra Sprawiedliwości działającego w porozumieniu z Ministrem Obrony Narodowej, nikt nie ma do niego roszczenia, a opinię o kandydacie wyraża kolegium (art. 13 § 1 pkt 2). Nieprawdziwa jest więc obawa, że organ nie ma podstawy, by odmówić powołania. Nazwę wystarczy poprawić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola słusznie obniżyła wagę i wskazała wykładnię usuwającą problem, ale mimo to oznaczyła usterkę jako istotną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "ani objąć w sądzie funkcji prezesa sądu, wiceprezesa sądu lub kierownika wydziału zamiejscowego sądu",
+     "akt": "DU/1997/753",
+     "jednostka": "art. 39 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezesa sądu wojskowego i jego zastępcę powołuje, spośród sędziów sądów wojskowych, Minister Sprawiedliwości w porozumieniu z Ministrem Obrony Narodowej.",
+     "akt": "DU/1997/753",
+     "jednostka": "art. 11 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wyrażanie opinii w sprawach wyznaczania na stanowiska służbowe prezesów sądów wojskowych i ich zastępców;",
+     "akt": "DU/1997/753",
+     "jednostka": "art. 13 § 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz pełnienia funkcji po ukaraniu wymienia funkcję „wiceprezesa”, której w sądach wojskowych nie ma",
+   "waga_s003": "średnia"
+  },
+  "Z6": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "To zwykła pomyłka w nazwie, bez skutku dla kogokolwiek. Art. 33 § 3 mówi o „Zgromadzeniu Sądów Wojskowych”, a ustawa zna tylko „Zgromadzenie Sędziów Sądów Wojskowych” (art. 9 i art. 10 § 1). Innego zgromadzenia w ustawie nie ma, więc Krajowa Rada Sądownictwa wie, czyjej opinii zasięgnąć, a były sędzia nie traci drogi powrotu na urząd. Poprawkę warto dołączyć do innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "po uzyskaniu opinii Zgromadzenia Sądów Wojskowych",
+     "akt": "DU/1997/753",
+     "jednostka": "art. 33 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organem samorządu sędziowskiego jest Zgromadzenie Sędziów Sądów Wojskowych.",
+     "akt": "DU/1997/753",
+     "jednostka": "art. 9",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Błędna nazwa organu samorządu sędziowskiego w art. 33 § 3",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": 1.125,
+ "proby": 1
+}

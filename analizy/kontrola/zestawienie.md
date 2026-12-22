@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 183. Ocenione problemy: 838.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 836.
+- Ustawy z wynikiem: 187. Ocenione problemy: 855.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 853.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 494 | 59% |
-| drobna | 313 | 37% |
+| rozpatrzyć | 503 | 59% |
+| drobna | 321 | 38% |
 | sprawdzić poza korpusem | 11 | 1% |
 | odrzucić | 20 | 2% |
 
@@ -16,17 +16,17 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 162 | 757 | 439 (58%) | 296 (39%) | 7 (1%) | 15 (2%) |
-| GPT-6.3 Astra | 14 | 57 | 35 (61%) | 13 (23%) | 4 (7%) | 5 (9%) |
-| Mistral Large 4 | 7 | 24 | 20 (83%) | 4 (17%) | 0 (0%) | 0 (0%) |
+| Claude Opus 5.6 | 164 | 766 | 442 (58%) | 302 (39%) | 7 (1%) | 15 (2%) |
+| GPT-6.3 Astra | 15 | 61 | 38 (62%) | 14 (23%) | 4 (7%) | 5 (8%) |
+| Mistral Large 4 | 8 | 28 | 23 (82%) | 5 (18%) | 0 (0%) | 0 (0%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 494 |
-| mala waga | 246 |
-| rozwiazuje wykladnia | 73 |
+| realny skutek | 503 |
+| mala waga | 252 |
+| rozwiazuje wykladnia | 75 |
 | zalezy od innego aktu | 11 |
 | pokryte innym przepisem | 6 |
 | bledne odczytanie | 3 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 432 |
-| trafna | 270 |
-| nietrafna | 136 |
+| powierzchowna | 437 |
+| trafna | 279 |
+| nietrafna | 139 |
 
-## Problemy do rozpatrzenia (494)
+## Problemy do rozpatrzenia (503)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -58,6 +58,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | wysoka | [DU/1998/1016](DU_1998_1016.md) Z1 | Brak zastępstwa Prezesa IPN przy wygaśnięciu kadencji z przyczyn innych niż śmierć |
 | wysoka | [DU/1998/578](DU_1998_578.md) Z5 | Brak trybu zastępczego, gdy przewodniczący rady nie zwołuje sesji mimo obowiązku |
 | wysoka | [DU/1997/251](DU_1997_251.md) Z1 | Postępowanie regulacyjne nie ma terminu ani wyjścia na wypadek bezczynności Komisji, a zawieszone postępowania sądowe czekają bez końca |
+| wysoka | [DU/1994/414](DU_1994_414.md) Z1 | Brak stawki opłaty legalizacyjnej dla obiektów dodanych do art. 29 ust. 1 po ostatniej przebudowie art. 49d |
 | wysoka | [DU/1993/78](DU_1993_78.md) Z1 | Stwierdzenie przez prokuratora okoliczności z art. 4a ust. 1 pkt 3 nie ma formy, terminu ani środka zaskarżenia, choć biegnie termin 12 tygodni |
 | wysoka | [DU/1989/106](DU_1989_106.md) Z1 | Warunek rejestracji związku ogólnokrajowego jest niemożliwy do spełnienia: 25 województw przy 16 istniejących |
 | wysoka | [DU/1987/123](DU_1987_123.md) Z1 | Brak reguły ciągłości urzędu po upływie albo wygaśnięciu kadencji Rzecznika |
@@ -394,10 +395,16 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1998/578](DU_1998_578.md) Z3 | Obowiązek odwołania osoby, która nie złożyła oświadczenia majątkowego, nie ma środka nadzorczego wymuszającego jego wykonanie |
 | średnia | [DU/1997/938](DU_1997_938.md) Z1 | Zakaz łączenia funkcji przez członków RPP i Zarządu NBP nie ma sankcji |
 | średnia | [DU/1997/938](DU_1997_938.md) Z2 | RPP nie może podjąć żadnej uchwały pod nieobecność lub w razie braku Prezesa NBP |
+| średnia | [DU/1997/777](DU_1997_777.md) Z2 | Nieokreślony zakres zwolnienia z „niepodatkowych należności budżetowych” obejmuje także wpłaty na Fundusz Aktywizacji |
+| średnia | [DU/1997/753](DU_1997_753.md) Z1 | Kara pieniężna liczona od składników wynagrodzenia, których sędzia sądu wojskowego nie otrzymuje |
+| średnia | [DU/1997/753](DU_1997_753.md) Z3 | Brak terminu na rozpatrzenie zastrzeżenia sędziego do uwagi z art. 15 § 3 |
 | średnia | [DU/1997/738](DU_1997_738.md) Z2 | Art. 21 ust. 3 odsyła do postanowienia, którego art. 21 ust. 1 nie przewiduje; brak organu ustalającego kwotę i wierzyciela zwrotu pomocy |
 | średnia | [DU/1997/724](DU_1997_724.md) Z1 | Zakaz z art. 12 ust. 4d odsyła do uchylonego przepisu ustawy, której tytuł zmieniono |
 | średnia | [DU/1997/724](DU_1997_724.md) Z2 | Dwie nowelizacje z 2026 r. obsadzają ten sam art. 4 pkt 26, przez co od 28.07.2027 r. zniknie definicja „domu tymczasowego” |
 | średnia | [DU/1997/724](DU_1997_724.md) Z3 | Brak zdarzenia kończącego czasowe odebranie zwierzęcia przy odmowie wszczęcia postępowania, przy wykroczeniu i przy warunkowym umorzeniu |
+| średnia | [DU/1997/679](DU_1997_679.md) Z1 | Oświadczenie majątkowe prezesa SKO trafia do nieistniejącego organu, a nazwy stanowisk w SKO są nieaktualne |
+| średnia | [DU/1997/679](DU_1997_679.md) Z2 | Przepis karny art. 15 nie obejmuje osób z art. 2 pkt 6c, choć obejmuje je zakaz z art. 7 |
+| średnia | [DU/1997/679](DU_1997_679.md) Z3 | Pierwsze zgłoszenie do Rejestru Korzyści nie ma terminu ani sankcji za niedokonanie |
 | średnia | [DU/1997/604](DU_1997_604.md) Z1 | Wyliczenie przyczyn likwidacji w art. 45 pkt 2 odsyła do uchylonego przepisu i pomija wykreślenie z art. 38c |
 | średnia | [DU/1997/604](DU_1997_604.md) Z2 | Kara pieniężna z art. 27c nie ma organu, trybu, środka zaskarżenia ani jednoznacznego adresata |
 | średnia | [DU/1997/604](DU_1997_604.md) Z3 | Utrata subwencji po odrzuceniu informacji (art. 34c) nie uwzględnia wyniku skargi do Sądu Najwyższego, inaczej niż art. 38d |
@@ -441,6 +448,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1994/535](DU_1994_535.md) Z1 | Dwa sprzeczne katalogi środków przymusu w sytuacji interwencji zespołu ratownictwa medycznego |
 | średnia | [DU/1994/535](DU_1994_535.md) Z2 | Brak początku biegu 14-dniowego terminu rozprawy po zawiadomieniach z art. 22 ust. 2b i ust. 6 |
 | średnia | [DU/1994/535](DU_1994_535.md) Z3 | Ocena zasadności przymusu zleconego przez pielęgniarkę w podmiocie leczniczym, gdy lekarz go nie zatwierdził |
+| średnia | [DU/1994/414](DU_1994_414.md) Z2 | Przebudowa niektórych obiektów budowanych na zgłoszenie wymaga pozwolenia na budowę, choć przebudowa większych obiektów nie wymaga żadnej zgody |
+| średnia | [DU/1994/414](DU_1994_414.md) Z3 | Niezdefiniowane pojęcie „inwestycji KZN” wyznacza właściwość wojewody jako organu pierwszej instancji |
 | średnia | [DU/1994/398](DU_1994_398.md) Z3 | Brak trybu wykonania art. 10 ust. 6 po upadłości Korporacji i brak ochrony wpływów po dniu ogłoszenia upadłości |
 | średnia | [DU/1994/388](DU_1994_388.md) Z1 | Formuła „zarządca, któremu zarząd powierzono w sposób określony w art. 18 ust. 1” pomija zarządcę powołanego uchwałą notarialną z art. 18 ust. 2a |
 | średnia | [DU/1994/388](DU_1994_388.md) Z3 | Zarząd nie ma terminu na zwołanie zebrania na wniosek właścicieli mających 1/10 udziałów, a bezczynność zarządu nie ma skutku |
