@@ -2,34 +2,34 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 630. Ocenione problemy: 2343.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2260.
+- Ustawy z wynikiem: 640. Ocenione problemy: 2366.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2283.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1298 | 55% |
-| drobna | 950 | 41% |
-| sprawdzić poza korpusem | 40 | 2% |
+| rozpatrzyć | 1308 | 55% |
+| drobna | 962 | 41% |
+| sprawdzić poza korpusem | 41 | 2% |
 | odrzucić | 55 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 371 | 1478 | 752 (51%) | 670 (45%) | 21 (1%) | 35 (2%) |
+| Claude Opus 5.6 | 374 | 1486 | 753 (51%) | 676 (45%) | 22 (1%) | 35 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 242 | 797 | 503 (63%) | 265 (33%) | 15 (2%) | 14 (2%) |
+| Mistral Large 4 | 249 | 812 | 512 (63%) | 271 (33%) | 15 (2%) | 14 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1297 |
-| mala waga | 791 |
-| rozwiazuje wykladnia | 164 |
-| zalezy od innego aktu | 40 |
+| realny skutek | 1307 |
+| mala waga | 800 |
+| rozwiazuje wykladnia | 166 |
+| zalezy od innego aktu | 41 |
 | pokryte innym przepisem | 25 |
-| przepis wygasly | 10 |
+| przepis wygasly | 11 |
 | bledne odczytanie | 10 |
 | celowy wybor ustawodawcy | 5 |
 | blad konwersji | 1 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1197 |
-| powierzchowna | 863 |
-| nietrafna | 283 |
+| trafna | 1213 |
+| powierzchowna | 868 |
+| nietrafna | 285 |
 
-## Problemy do rozpatrzenia (1298)
+## Problemy do rozpatrzenia (1308)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -99,6 +99,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2026/1003](DU_2026_1003.md) Z2 | Termin na wydanie opinii indywidualnej biegnie mimo braków wniosku, a jego upływ daje milczącą opinię zgodną ze stanowiskiem wnioskodawcy |
 | średnia | [DU/2026/1003](DU_2026_1003.md) Z4 | Wyłączenie z piaskownicy regulacyjnej „uchwałą”: niejasna forma, los decyzji o udziale i droga zaskarżenia |
 | średnia | [DU/2026/1003](DU_2026_1003.md) Z5 | Skład Komisji zależy od członków wskazywanych bez terminu, kadencji i zastępstwa, a pierwszy nabór Zastępców wymaga przedstawiciela nieistniejącej jeszcze Rady |
+| średnia | [DU/2026/986](DU_2026_986.md) Z1 | Bon senioralny nie ma ustawowej formy rozstrzygnięcia, trybu zaskarżenia ani trybu na wypadek ustania warunków |
+| średnia | [DU/2026/986](DU_2026_986.md) Z2 | Brak ścieżki przekazania informacji o osobie bez wybranego świadczeniodawcy POZ |
 | średnia | [DU/2026/971](DU_2026_971.md) Z1 | Szczególny reżim nie ma końca, gdy podmiot nie zostanie objęty trzecią ewaluacją w danej dyscyplinie |
 | średnia | [DU/2026/971](DU_2026_971.md) Z3 | Zwrot opłaty dla absolwentów szkoły doktorskiej (art. 3 ust. 4) zależy od „utraty uprawnienia”, której podmiot z kategorią B formalnie nie doznaje aż do trzeciej ewaluacji |
 | średnia | [DU/2026/912](DU_2026_912.md) Z2 | Kadencja zarządu kończy się po 5 latach, ale ustawa nie mówi, kto działa po jej upływie ani w jakim terminie wybrać nowy zarząd |
@@ -162,6 +164,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2024/1907](DU_2024_1907.md) Z3 | Żądanie wojewody wobec nadawców i operatorów nie może samodzielnie określić obszaru, odbiorców ani okresu komunikatu |
 | średnia | [DU/2024/1907](DU_2024_1907.md) Z4 | Ustawa nie wskazuje organu, który powołuje do służby osoby z przydziałem mobilizacyjnym, a od tego organu zależy zwolnienie ze służby |
 | średnia | [DU/2024/1688](DU_2024_1688.md) Z3 | Organ z zablokowanym dostępem do KSI EES nie może wykonywać ustawowych obowiązków wprowadzania i usuwania danych |
+| średnia | [DU/2024/1685](DU_2024_1685.md) Z1 | Zwolnienie z obowiązku złożenia informacji w Polsce nie obejmuje wprost złożenia jej w innym państwie członkowskim UE |
+| średnia | [DU/2024/1685](DU_2024_1685.md) Z2 | Brak organu właściwego do ustalenia wzoru informacji o opodatkowaniu wyrównawczym |
 | średnia | [DU/2024/1572](DU_2024_1572.md) Z1 | Brak gminy uprawnionej do wpływów z podatku od spadków i darowizn, gdy żadna ze stron nie mieszka w Polsce |
 | średnia | [DU/2024/1572](DU_2024_1572.md) Z2 | Brak stałej reguły zastępczej, gdy dane GUS o determinantach są objęte tajemnicą statystyczną |
 | średnia | [DU/2024/1572](DU_2024_1572.md) Z3 | Nieokreślony skutek ujemnego wyniku obliczenia subwencji ogólnej (art. 31 ust. 1 pkt 2) |
@@ -175,6 +179,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2024/858](DU_2024_858.md) Z1 | Ustalić, czyje pozbawienie władzy rodzicielskiej wyłącza prawo do świadczenia „aktywnie w domu” |
 | średnia | [DU/2024/858](DU_2024_858.md) Z2 | Rozszerzyć wypłatę w formie rzeczowej przy marnotrawieniu świadczenia „aktywni rodzice w pracy” na wszystkich uprawnionych |
 | średnia | [DU/2024/858](DU_2024_858.md) Z3 | Określić termin, tryb i skutki wstrzymania wypłaty z powodu „wątpliwości” ZUS |
+| średnia | [DU/2024/731](DU_2024_731.md) Z1 | Procedura weryfikacji oceny z art. 21 jest ograniczona do produktów, choć odsyła do postępowania w sprawie usług |
+| średnia | [DU/2024/731](DU_2024_731.md) Z2 | Ustawa nie wskazuje trybu zaskarżenia decyzji Prezesa Zarządu PFRON i organów nadzoru rynku |
 | średnia | [DU/2023/1972](DU_2023_1972.md) Z3 | Wykreślenie z rejestru z powodu „niezgodnego ze stanem faktycznym wpisu” następuje bez decyzji, choć odbiera prawo wykonywania zawodu |
 | średnia | [DU/2023/1963](DU_2023_1963.md) Z1 | Niejasne skutki natychmiastowej wykonalności decyzji o pozwoleniu na realizację inwestycji dla Odry, bo ustawa z 2010 r. wiąże je z nadaniem rygoru |
 | średnia | [DU/2023/1963](DU_2023_1963.md) Z2 | Wyłączenie art. 16 ustawy o zapobieganiu szkodom w środowisku nie ma granic czasowych, a Program, od którego zależy, ma 3-letni okres bez ustalonego początku |
@@ -1278,6 +1284,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1984/268](DU_1984_268.md) Z2 | Ustawa nie określa, do kiedy trzeba zapłacić podatek, żeby organ przekazał 1,5% do 31 grudnia |
 | średnia | [DU/1984/97](DU_1984_97.md) Z1 | Likwidacja fundacji nie ma likwidatora, przebiegu ani zakończenia |
 | średnia | [DU/1984/97](DU_1984_97.md) Z2 | Zarządca przymusowy działa bezterminowo, a o uchylenie jego wyznaczenia może wnosić tylko zawieszony zarząd |
+| średnia | [DU/1984/24](DU_1984_24.md) Z1 | Periodyk niebędący „ogólnoinformacyjnym” i wydawany częściej niż raz w tygodniu nie jest ani dziennikiem, ani czasopismem |
 | średnia | [DU/1983/207](DU_1983_207.md) Z1 | Uchylenie decyzji po spełnieniu się warunku rozwiązującego nie ma trybu i pomija podatek pobrany przez płatnika |
 | średnia | [DU/1983/207](DU_1983_207.md) Z2 | Solidarna odpowiedzialność za „wypłatę z naruszeniem przepisów” odsyła do przepisów, które wypłaty nie warunkują |
 | średnia | [DU/1983/163](DU_1983_163.md) Z1 | Wyrok TK K 6/15 nie został wykonany: brak trybu zgody pracownika na udostępnienie jego danych społecznemu inspektorowi pracy |
@@ -1322,10 +1329,12 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1971/114](DU_1971_114.md) Z2 | Częściowe wykonanie kary ograniczenia wolności zapisano jako samodzielną przesłankę zarządzenia zastępczej kary aresztu |
 | średnia | [DU/1966/151](DU_1966_151.md) Z1 | W katalogu praw zajmowanych przez Urząd Patentowy jest dawny „wzór zdobniczy” zamiast obecnego wzoru przemysłowego |
 | średnia | [DU/1966/151](DU_1966_151.md) Z2 | Skargi na bezczynność wierzyciela i na przewlekłość postępowania egzekucyjnego nie mają określonego skutku uwzględnienia |
+| średnia | [DU/1964/296](DU_1964_296.md) Z1 | Zakres wyłączenia spod egzekucji świadczeń ubezpieczeniowych zależy od rozporządzenia, do którego upoważnienie nie spełnia wymogów art. 92 Konstytucji i wskazuje nieistniejące organy |
 | średnia | [DU/1964/276](DU_1964_276.md) Z2 | Zatwierdzanie statutu nie ma kryteriów ani terminu, a delegacja nie zawiera wytycznych |
 | średnia | [DU/1964/59](DU_1964_59.md) Z1 | Wynagrodzenie kuratora osoby bez środków obciąża ją samą albo nikogo |
 | średnia | [DU/1963/169](DU_1963_169.md) Z1 | Statut zatwierdza starosta, a spółkę przymusową tworzy wójt, gdy statutu nie przedstawiono wójtowi |
 | średnia | [DU/1963/169](DU_1963_169.md) Z2 | Brak zakończenia drugiego etapu ustalania uprawnionych (art. 6a), gdy w wyznaczonym terminie nie wpłynie żaden wniosek |
+| średnia | [DU/1961/320](DU_1961_320.md) Z1 | Brak podstawy zwrotu dokumentu i zawiadomienia organu, gdy postępowanie po zawieszeniu uprawnień kończy się bez pozbawienia uprawnień |
 | średnia | [DU/1960/168](DU_1960_168.md) Z1 | Brak organu, który przejmuje sprawę po wyłączeniu ministra na podstawie art. 25 § 1 pkt 1 |
 | średnia | [DU/1960/168](DU_1960_168.md) Z2 | Sprostowanie pouczenia w decyzji nie ma określonej formy i nie otwiera na nowo terminu do zaskarżenia |
 | średnia | [DU/1959/62](DU_1959_62.md) Z2 | Art. 11 ust. 6 wymaga adnotacji o zarejestrowaniu zgonu, choć inne przepisy dopuszczają pochówek na podstawie adnotacji o jego zgłoszeniu |
@@ -1334,6 +1343,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1951/28](DU_1951_28.md) Z1 | Niejasny status dnia wolnego z art. 1a wobec przepisów Kodeksu pracy o świętach |
 | średnia | [DU/1950/336](DU_1950_336.md) Z1 | Felczera zawiadamia o komisji organ, który jej nie powołuje |
 | średnia | [DU/1950/336](DU_1950_336.md) Z2 | Utrata prawa wykonywania zawodu po 5 latach niewykonywania go nie ma organu ani trybu stwierdzenia |
+| średnia | [DU/1947/265](DU_1947_265.md) Z1 | Opinia nieistniejącej Rady Ochrony Pomników Męczeństwa blokuje zmianę granic Pomnika i wskazuje fikcyjny organ doradczy Muzeum |
 | średnia | [DU/1939/210](DU_1939_210.md) Z2 | Katalog podmiotów uprawnionych do zawodowego obrotu obligacjami premiowymi wymienia nieistniejące instytucje i akt z 1928 r. |
 | średnia | [DU/1936/283](DU_1936_283.md) Z1 | Definicja „bankiera”, od której zależy ważność czeku, nie przystaje do obecnych kategorii podmiotów rynku finansowego |
 | średnia | [DU/1936/283](DU_1936_283.md) Z2 | Delegacja dla nieistniejącego Ministra Skarbu, bez wytycznych, decyduje o skutkach prawnych z art. 31, 38 i 40 |

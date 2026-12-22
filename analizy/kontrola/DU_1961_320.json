@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1961/320",
+ "tytul": "Ustawa z dnia 1 grudnia 1961 r. o izbach morskich.",
+ "raport": "analizy/DU_1961_320.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1961_320.md": "f0435c877ed265b5b572ec17732d870ffed3cbeeb74825e9cec4faf27f27f263",
+  "dane/ustawy/1961/1961-0320-o-izbach-morskich.md": "d580a32a128ce6827e7d0354c0a59349b134571fb4e24c992f6324b908caf391",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1961_320.json": "361f1db84d85b6a8dd8508020af595480e068ea869d21ee867a19f3293391650"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — luka wynika z tekstu. Zawieszenie z art. 35 ust. 3 wygasa z mocy prawa z chwilą ostatecznego zakończenia postępowania bez środka z art. 35 ust. 1, ale katalog zwrotu dokumentu w art. 46d ust. 2 obejmuje tylko koniec okresu pozbawienia (pkt 1) i uchylenie zawieszenia (pkt 2). Art. 46c ust. 1 i art. 39 nie nakazują zawiadomić organu wykonującego (dyrektora urzędu morskiego, art. 71 ust. 1 ustawy o bezpieczeństwie morskim) o zakończeniu sprawy bez środka. Art. 46d ust. 1 przewiduje zatrzymanie dokumentu bez wydania zastępczego tylko przy uprawnieniach najniższych. KPA nie pomaga (art. 1 pkt 1 — zwrot dokumentu nie jest decyzją), a art. 72 ust. 4a ustawy o bezpieczeństwie morskim dotyczy tylko zawieszenia na podstawie prawomocnego orzeczenia. Marynarz bez środka zostaje bez dokumentu; obejście tylko przez sporną analogię.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Organ, o którym mowa w ust. 1, zwróci zainteresowanemu złożony przez niego dokument niezwłocznie: 1) z upływem okresu pozbawienia prawa wykonywania uprawnień w żegludze morskiej i po stwierdzeniu spełnienia warunków, od których przywrócenie prawa wykonywania uprawnień było uzależnione; 2) jeżeli postanowienie o zawieszeniu prawa wykonywania uprawnień w żegludze morskiej zostało uchylone.",
+     "akt": "DU/1961/320",
+     "jednostka": "art. 46d ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "postanowić o zawieszeniu prawa wykonywania tych uprawnień przez zainteresowanego do czasu ostatecznego zakończenia postępowania, jeżeli uzasadniają to względy bezpieczeństwa żeglugi",
+     "akt": "DU/1961/320",
+     "jednostka": "art. 35 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Orzeczenie lub postanowienie podlegające wykonaniu doręcza właściwemu organowi izba morska, która zastosowała środek, o którym mowa w art. 35 ust. 1 lub 2.",
+     "akt": "DU/1961/320",
+     "jednostka": "art. 46c ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wyda zainteresowanemu w miejsce złożonego dokumentu inny dokument określający uprawnienia w żegludze morskiej stosownie do treści orzeczenia lub postanowienia albo zatrzyma złożony dokument, jeżeli uprawnienia były najniższe.",
+     "akt": "DU/1961/320",
+     "jednostka": "art. 46d ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak podstawy zwrotu dokumentu i zawiadomienia organu, gdy postępowanie po zawieszeniu uprawnień kończy się bez pozbawienia uprawnień",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK, ale waga niska. Art. 22 pozwala organowi administracji morskiej wnieść o wszczęcie postępowania, jednak art. 23 ust. 3 nakazuje doręczyć postanowienie o odmowie wszczęcia lub umorzeniu tylko delegatowi oraz zainteresowanemu, który wniósł o rozpoznanie sprawy, a art. 41 przyznaje środki odwoławcze tylko delegatowi i zainteresowanym (oraz PIP). Organ wnioskujący nie dowiaduje się o zamknięciu sprawy i nie może zaskarżyć postanowienia. Art. 305 § 4 i art. 306 KPK mogłyby to uregulować, ale art. 20 stosuje KPK tylko o ile ustawa nie stanowi inaczej, a art. 23 ust. 3 i art. 41 mają charakter zamknięty. Spór dotyczy jednak wyłącznie organów państwa — delegat reprezentuje interes publiczny (art. 15 ust. 2) — więc strata jednostki żadna; poprawka do rozważenia przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Izba morska wszczyna postępowanie na wniosek zainteresowanego lub organu administracji morskiej.",
+     "akt": "DU/1961/320",
+     "jednostka": "art. 22",
+     "zgodny": true
+    },
+    {
+     "tekst": "Postanowienie o odmowie wszczęcia lub o umorzeniu postępowania doręcza się delegatowi oraz zainteresowanemu, który wniósł o rozpoznanie sprawy.",
+     "akt": "DU/1961/320",
+     "jednostka": "art. 23 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Środki odwoławcze służą delegatowi i zainteresowanym, a w sprawach określonych w art. 15 ust. 4 również państwowemu inspektorowi pracy.",
+     "akt": "DU/1961/320",
+     "jednostka": "art. 41",
+     "zgodny": true
+    },
+    {
+     "tekst": "O ile przepisy ustawy niniejszej nie stanowią inaczej, do postępowania przed izbami morskimi w sprawach wypadków morskich stosuje się odpowiednio przepisy kodeksu postępowania karnego.",
+     "akt": "DU/1961/320",
+     "jednostka": "art. 20",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Organ administracji morskiej może wnieść o wszczęcie postępowania, ale nie dostaje postanowienia o odmowie lub umorzeniu i nie może go zaskarżyć",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.8,
+ "koszt_usd": null,
+ "proby": 1
+}

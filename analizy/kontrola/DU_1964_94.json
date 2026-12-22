@@ -1,0 +1,99 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1964/94",
+ "tytul": "Ustawa z dnia 23 kwietnia 1964 r. - Przepisy wprowadzające kodeks cywilny.",
+ "raport": "analizy/DU_1964_94.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1964_94.md": "0bfc42e81476946c2d84ba0bd2421a73d52c178de5c4c333ad15f089141ad3d4",
+  "dane/ustawy/1964/1964-0094-przepisy-wprowadzajace-kodeks-cywilny.md": "2f1ca5b2e7c734d0b674b94d4d7f599c853f82178b391c7874e73531444d8c27",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1964_94.json": "4a2d2b14ffcaf725e9b4a5cc4515b07213ee7ed95dda658e39a27c9b88f31dc6"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1964/94 art. LIII; DU/1964/93 (KC) art. 1035, art. 1070, art. 212 i art. 216",
+   "uzasadnienie": "Wada istnieje, ale jej skutek jest dziś znikomy. Art. LVII, LIX, LX § 1, LXI § 2 i LXII posługują się skutkiem art. LVI albo sprzecznością z nim. Gdy art. LVI się nie stosuje, nikt nie „nie zachował” prawa dziedziczenia, więc nie ma komu odebrać spłat. Art. LXIII tylko odsyła do rozdziału, a art. LX § 2 jedynie ułatwia dział. Do działu dawnych spadków art. LIII każe stosować KC, a art. 216 § 2 KC pozwala obniżyć spłaty, co zastępuje martwe odesłanie do art. 1075 KC. Samodzielny pozostaje art. LXI § 1: można się spierać, czy nadal gwarantuje pełne spłaty tylko wymienionym osobom. Nie pozbawia on jednak pozostałych spłat. Dotyczy wyłącznie niepodzielonych gospodarstw ze spadków otwartych przed 5 lipca 1963 r., czyli spraw rzadkich i wygasających.",
+   "uwaga_do_kontroli": "Kontrola zawyżyła wagę: uznała art. LXII za niezależny od art. LVI, choć używa on pojęcia „nie zachowali prawa dziedziczenia”, i pominęła, że art. LIII w związku z art. 1070 i 216 KC daje podstawę do działu i obniżenia spłat.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisy kodeksu cywilnego o dziale spadku stosuje się także do działu spadków otwartych przed dniem wejścia kodeksu w życie",
+     "akt": "DU/1964/94",
+     "jednostka": "art. LIII",
+     "zgodny": true
+    },
+    {
+     "tekst": "rolnym należącym do spadku otwartego przed dniem 5 lipca 1963 r. otrzymują spadkobiercy, którzy bezpośrednio przed dniem 5 lipca 1963 r. pracowali w tym gospodarstwie nieprzerwanie co najmniej od roku",
+     "akt": "DU/1964/94",
+     "jednostka": "art. LXI § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie podziału gospodarstwa rolnego, które należy do spadku, stosuje się odpowiednio przepisy o podziale gospodarstw rolnych przy zniesieniu współwłasności.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 1070",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie braku takiego porozumienia spłaty przysługujące współwłaścicielom mogą być obniżone.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 216 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepisy zależne od art. LV i LVI pozostały bez dostosowania do wyroku TK",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1964/296 (KPC) art. 2 § 1 i art. 1161 § 1",
+   "uzasadnienie": "Usterka jest prawdziwa, ale wyłącznie porządkowa. Art. XLVI § 2 nadal wymienia państwową komisję arbitrażową, a w dostępnych ustawach nie ma podstawy działania takiego organu. Z ustawy o księgach wieczystych i hipotece podobne wzmianki usunięto w 1991 r. Nikt jednak nic nie traci, bo ten sam przepis wskazuje sąd, a sprawy cywilne i tak rozpoznają sądy powszechne (art. 2 § 1 KPC). Opisany spór o właściwość jest pozorny: sąd polubowny wymaga umowy stron (art. 1161 § 1 KPC), a państwowa komisja nie jest sądem polubownym. Przepis dotyczy tylko ciężarów realnych sprzed 1947 r., więc stosuje się go wyjątkowo. Zbędne wyrazy można skreślić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli cena wykupu nie była z góry ustalona, ustala ją w razie sporu sąd lub państwowa",
+     "akt": "DU/1964/94",
+     "jednostka": "art. XLVI § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do rozpoznawania spraw cywilnych powołane są sądy powszechne, o ile sprawy te nie należą do właściwości sądów szczególnych, oraz Sąd Najwyższy.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 2 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Poddanie sporu pod rozstrzygnięcie sądu polubownego wymaga umowy stron",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 1161 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa wskazuje nieistniejący organ do ustalenia ceny wykupu ciężaru realnego",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.451,
+ "proby": 1
+}

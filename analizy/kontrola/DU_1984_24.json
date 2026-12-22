@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1984/24",
+ "tytul": "Ustawa z dnia 26 stycznia 1984 r. Prawo prasowe.",
+ "raport": "analizy/DU_1984_24.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1984_24.md": "b430c6bb31552766f8c10a666f3c20b71dd60f4e85413b89a6fc674e4b0480df",
+  "dane/ustawy/1984/1984-0024-prawo-prasowe.md": "a248a5c9e86699c6adf43f86ffe523336c07d9c8c2a9720ebb800914f08dd892",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1984_24.json": "b9055a1f2104091d887faf549f634da3b71f9949107d6df62fcb4cc3986b6890"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — luka w art. 7 ust. 2 pkt 2–3 jest rzeczywista: druk periodyczny ukazujący się częściej niż raz w tygodniu, ale nieogólnoinformacyjny, jest prasą (pkt 1), lecz nie jest ani dziennikiem, ani czasopismem. Przepisy o rejestracji (art. 20 ust. 1), karze (art. 45), sprostowaniu (art. 31a ust. 1 w zw. z art. 39), terminach autoryzacji (art. 14a ust. 4) i wymogach dla redaktora naczelnego (art. 25 ust. 2–3) dotyczą wyłącznie „dziennika lub czasopisma”. Art. 54b obejmuje tylko środki inne niż prasa, a art. 7 ust. 2 pkt 3 zd. 2 tylko przekaz dźwiękowy i audiowizualny. W sferze wykroczeń analogia na niekorzyść sprawcy jest wykluczona (art. 1 § 1 kodeksu wykroczeń, art. 42 ust. 1 Konstytucji), więc wydawca takiego tytułu nie podlega obowiązkowi rejestracji ani karze z art. 45, a osoba pokrzywdzona publikacją traci ustawową, uproszczoną drogę sprostowania. Wykładnia celowościowa działa tylko w sferze cywilnej i wymaga sporu. Waga średnia — warto rozpatrzyć nowelizację domykającą podział prasy drukowanej.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dziennikiem jest ogólnoinformacyjny druk periodyczny lub przekaz za pomocą dźwięku oraz dźwięku i obrazu, ukazujący się częściej niż raz w tygodniu",
+     "akt": "DU/1984/24",
+     "jednostka": "art. 7 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "czasopismem jest druk periodyczny ukazujący się nie częściej niż raz w tygodniu, a nie rzadziej niż raz w roku",
+     "akt": "DU/1984/24",
+     "jednostka": "art. 7 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wydawanie dziennika lub czasopisma wymaga rejestracji w sądzie okręgowym właściwym miejscowo dla siedziby wydawcy",
+     "akt": "DU/1984/24",
+     "jednostka": "art. 20 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto wydaje dziennik lub czasopismo bez rejestracji albo zawieszone – podlega karze grzywny.",
+     "akt": "DU/1984/24",
+     "jednostka": "art. 45",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odpowiedzialności za wykroczenie podlega ten tylko, kto popełnia czyn społecznie szkodliwy, zabroniony przez ustawę obowiązującą w czasie jego popełnienia pod groźbą kary aresztu, ograniczenia wolności, grzywny do 5000 złotych lub nagany.",
+     "akt": "DU/1971/114",
+     "jednostka": "art. 1 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Periodyk niebędący „ogólnoinformacyjnym” i wydawany częściej niż raz w tygodniu nie jest ani dziennikiem, ani czasopismem",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "CZESCIOWO — art. 14a ust. 1 faktycznie zawiera niejednoznaczną konstrukcję „nie była ona uprzednio publikowana lub była wygłoszona publicznie”, którą można odczytać jako przyznającą prawo autoryzacji także wypowiedziom publicznym, wbrew celowi przepisu. Jednak zwykła wykładnia językowa polskiego („nie była A lub B” w zdaniu przeczącym oznacza „ani A, ani B”) daje sens zgodny z celem, a art. 49b ust. 2 wyłącza karalność przy publikacji wypowiedzi identycznej z udzieloną. Wada ma charakter redakcyjny, bez realnego skutku karnego ani cywilnego — poprawka jednowyrazowa („ani wygłoszona publicznie”) do wprowadzenia przy okazji innej nowelizacji. Waga niska.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dziennikarz nie może odmówić osobie udzielającej informacji autoryzacji dosłownie cytowanej wypowiedzi, o ile nie była ona uprzednio publikowana lub była wygłoszona publicznie.",
+     "akt": "DU/1984/24",
+     "jednostka": "art. 14a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Karze, o której mowa w ust. 1, nie podlega, kto publikuje wypowiedź identyczną z udzieloną przez osobę udzielającą informacji.",
+     "akt": "DU/1984/24",
+     "jednostka": "art. 49b ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Warunek prawa do autoryzacji w art. 14a ust. 1 da się czytać odwrotnie do jego celu",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — art. 54 odsyła do „właściwego sądu dziennikarskiego”, którego żadna ustawa w korpusie nie ustanawia: rozdział 3 Prawa prasowego jest uchylony, a przeszukanie korpusu nie wykazało ustawy tworzącej samorząd zawodowy dziennikarzy ani ustawowy sąd dziennikarski (istnieją tylko prywatne sądy koleżeńskie stowarzyszeń). Przepis ma jednak charakter wyłącznie fakultatywny („może”), więc nikomu nie blokuje działania — to martwe odesłanie bez określonego adresata, z niejasnym słowem „jedynie”. Wada rzeczywista, lecz bez realnego skutku prawnego; uchylenie art. 54 przy okazji innej nowelizacji. Waga niska.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W razie odmowy wszczęcia postępowania karnego przeciwko dziennikarzowi o przestępstwo określone w ustawie oraz o przestępstwo popełnione w prasie lub inny czyn związany z wykonywaniem zawodu dziennikarskiego albo umorzenia takiego postępowania, sąd lub prokurator może przekazać sprawę do rozpoznania jedynie właściwemu sądowi dziennikarskiemu.",
+     "akt": "DU/1984/24",
+     "jednostka": "art. 54",
+     "zgodny": true
+    },
+    {
+     "tekst": "## Rozdział 3\n\n(uchylony)",
+     "akt": "DU/1984/24",
+     "jednostka": "rozdział 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organy władzy publicznej działają na podstawie i w granicach prawa.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 54 odsyła do „właściwego sądu dziennikarskiego”, którego ustawa ani inne ustawy w korpusie nie ustanawiają",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 47.2,
+ "koszt_usd": null,
+ "proby": 2
+}

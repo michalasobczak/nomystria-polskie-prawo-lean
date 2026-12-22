@@ -1,0 +1,122 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1964/93",
+ "tytul": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny.",
+ "raport": "analizy/DU_1964_93.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1964_93.md": "dd142ae5b133393c41339a99c2dcf48fb32d042f2aff9f3e74ba1fe63b9f2fe6",
+  "dane/ustawy/1964/1964-0093-kodeks-cywilny.md": "d29e411c202a0b02374858d50b7278d654618b15a96a72b88682ce06e7ac1333",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1964_93.json": "1857385be215176dbd9fb8959129442a1c312b40f0dc4abc90119a29a2266190"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2011/696 (ustawa refundacyjna) art. 8; DU/2001/1371 (ustawa o transporcie drogowym) art. 11c",
+   "uzasadnienie": "Usterka jest prawdziwa, ale tylko terminologiczna. Słowo „zarządzenie” w art. 313, 537–539 i 629 KC pochodzi z 1964 r., sprzed Konstytucji, i nie oznacza aktu wewnętrznego z jej art. 93. Przepisy te mówią o akcie, który wyznacza cenę wiążącą strony, a takim aktem jest dziś ustawa lub rozporządzenie. Odczytanie ich inaczej pozbawiłoby je treści. Ustawodawca nadal używa tych kategorii: art. 8 ustawy refundacyjnej nadaje cenom urzędowym charakter „sztywnych”, a art. 11c ustawy o transporcie drogowym mówi o cenach „maksymalnych”. Art. 540 KC w ogóle nie używa słowa „zarządzenie”. Przy cenie maksymalnej z rozporządzenia art. 538 KC jest przepisem przewidującym „inny skutek” w rozumieniu art. 58 § 1 KC. Spór o nieważność całej umowy jest więc mało realny. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała niską wagę, ale uznała wadę za istotną, choć obowiązujące ustawy nadal posługują się pojęciami cen sztywnych i maksymalnych, a wykładnia daje jeden rozsądny wynik.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli w miejscu i czasie zawarcia umowy sprzedaży obowiązuje zarządzenie, według którego za rzeczy danego rodzaju lub gatunku nie może być zapłacona cena wyższa od ceny określonej (cena maksymalna), kupujący nie jest obowiązany do zapłaty ceny wyższej",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 538",
+     "zgodny": true
+    },
+    {
+     "tekst": "Urzędowe ceny zbytu, a także urzędowe marże hurtowe i detaliczne, mają charakter cen i marż sztywnych.",
+     "akt": "DU/2011/696",
+     "jednostka": "art. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "chyba że właściwy przepis przewiduje inny skutek",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 58 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ceny regulowane (sztywne, maksymalne, minimalne, wynikowe) są w kodeksie powiązane z „zarządzeniem”, które według Konstytucji nie może wiązać stron umowy",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się tylko co do dziesięcioletniej granicy z art. 442[1] § 1 KC, a wynik zależy od orzecznictwa. Dla terminów szczególnych w ogóle, w tym z art. 125 § 1, sprawa jest jasna: art. 118 zdanie pierwsze zna tylko terminy sześcio- i trzyletnie, więc wyłączenie terminów krótszych niż dwa lata ma sens tylko wobec terminów szczególnych. Przy granicy dziesięciu lat możliwe są dwa odczytania. Zwrot „nie może być dłuższy” można uznać za przepis szczególny. Można też przyjąć, że art. 118 przesuwa tylko koniec terminu, a nie zmienia jego długości. Od tego zależy, czy poszkodowany zachowa roszczenie nawet przez kilka dodatkowych miesięcy. Scenariusz dotyczy zdarzenia z 2017 r., więc zależy też od przepisów przejściowych nowelizacji. Jeżeli orzecznictwo jest jednolite, usterka jest drobna.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała kolizję z art. 442[1] § 1, ale potwierdziła całość bez zastrzeżenia, że wynik zależy od orzecznictwa i przepisów przejściowych nowelizacji spoza danych.",
+   "do_sprawdzenia": "Orzecznictwo Sądu Najwyższego i sądów apelacyjnych: czy art. 118 zdanie drugie KC stosuje się do dziesięcioletniego terminu z art. 442[1] § 1 zdanie drugie KC; ponadto ustawa z 2018 r. nowelizująca art. 118 KC: jej przepisy przejściowe i uzasadnienie projektu.",
+   "cytaty": [
+    {
+     "tekst": "Jednakże koniec terminu przedawnienia przypada na ostatni dzień roku kalendarzowego, chyba że termin przedawnienia jest krótszy niż dwa lata.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 118",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jednakże termin ten nie może być dłuższy niż dziesięć lat od dnia, w którym nastąpiło zdarzenie wywołujące szkodę.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 442[1] § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, czy przesunięcie końca przedawnienia na koniec roku obejmuje terminy szczególne, w tym dziesięcioletni termin z art. 442[1] § 1",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "Konstytucja art. 190 ust. 1",
+   "uzasadnienie": "Usterka jest prawdziwa, ale wyłącznie porządkowa. Art. 1059, 1060, 1062, 1064 i 1087 KC nadal stoją w tekście, choć według przypisów 5–9 nie dotyczą spadków otwartych od 14 lutego 2001 r. Stan prawny jest jednak pewny, bo wyrok TK ma moc powszechnie obowiązującą (art. 190 ust. 1 Konstytucji), a tekst ujednolicony podaje dokładną datę graniczną. Art. 1063 nie odbiera nikomu prawa: gdy nikt nie spełnia dawnych warunków, odsyła do zasad ogólnych, czyli do tego samego wyniku, który dla nowszych spadków i tak obowiązuje. Spadkobierca bez przygotowania rolniczego nic więc nie traci, a opisany scenariusz zakłada pominięcie przypisu przy art. 1059. Przepisy można uporządkować przy innej nowelizacji, z zachowaniem ich dla dawnych spadków.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Utracił moc z dniem 14 lutego 2001 r. w zakresie, w którym odnosi się do spadków otwartych od dnia 14 lutego 2001 r.",
+     "akt": "DU/1964/93",
+     "jednostka": "przypis 5 do art. 1059",
+     "zgodny": true
+    },
+    {
+     "tekst": "gospodarstwo dziedziczą spadkobiercy na zasadach ogólnych",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 1063",
+     "zgodny": true
+    },
+    {
+     "tekst": "Orzeczenia Trybunału Konstytucyjnego mają moc powszechnie obowiązującą i są ostateczne.",
+     "akt": "Konstytucja",
+     "jednostka": "art. 190 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Tytuł X księgi czwartej zawiera przepisy, które po wyroku TK P 4/99 nie mają zastosowania do spadków otwartych od 14 lutego 2001 r., a art. 1063 nie ma nawet adnotacji o tym",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.514,
+ "proby": 1
+}
