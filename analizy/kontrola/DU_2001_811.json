@@ -1,0 +1,245 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/811",
+ "tytul": "Ustawa z dnia 22 czerwca 2001 r. o mikroorganizmach i organizmach genetycznie zmodyfikowanych",
+ "raport": "analizy/DU_2001_811.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_811.md": "1286bb0119816318aa764bca0a6e048afaed068fd98b1617e033134405f176ed",
+  "dane/ustawy/2001/2001-0811-o-mikroorganizmach-i-organizmach-genetycznie-zmodyfikowanych.md": "aab8193bbc6cf45e36726db122bf9088a45f0c43b3b0c096a6ded5ec6e2726b1",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_811.json": "fb114d02b782809f28957a6e40d190ff6a21a5d150618138a170fe713d4a31a4"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu. Hipoteza art. 61 niemal dosłownie powtarza hipotezę art. 38 ust. 1 (zamierzone uwolnienie, trzy obowiązki: środki ochronne, weryfikacja, poinformowanie ministra), lecz art. 61 odsyła do art. 32, który dotyczy zamkniętego użycia GMO i nakłada tylko obowiązek informacyjny. Art. 61 używa też błędnego terminu „zezwolenie na uwolnienie”, podczas gdy art. 36 ust. 1 przewiduje „zgodę” (ten sam błąd w art. 36 ust. 5). Odesłanie „odpowiednie” z art. 36 ust. 1 pozwala bronić zawężającego odczytania, ale w przepisie karnym nie wolno uzupełniać znamion wykładnią (art. 42 ust. 1 Konstytucji): bezskutkowe zaniechanie środków ochronnych z art. 38 ust. 1 pkt 1 pozostaje bezkarne, bo art. 59 wymaga sprowadzenia niebezpieczeństwa, a art. 64 innych obowiązków nie obejmuje. Przepis karny wymaga korekty.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 61. Kto, wbrew obowiązkowi, w przypadku gdy po uzyskaniu zezwolenia na uwolnienie GMO do środowiska nastąpi jakakolwiek zmiana w przygotowaniu lub w procesie uwalniania GMO do środowiska, mogąca spowodować zagrożenia dla zdrowia ludzi lub dla środowiska albo w razie powzięcia nowych informacji o takich zagrożeniach, nie podejmuje działań, o których mowa w art. 32,",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 61",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 38. 1. W przypadku gdy po uzyskaniu zgody nastąpi zmiana w przygotowaniu lub w procesie uwalniania GMO do środowiska mogąca spowodować zagrożenia dla zdrowia ludzi lub środowiska albo gdy wnioskodawca uzyska nowe informacje o takich zagrożeniach, ma on obowiązek: 1) podjąć niezwłocznie środki konieczne do ochrony zdrowia ludzi lub środowiska;",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 38 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 32. Dokonujący zamkniętego użycia GMO jest obowiązany do niezwłocznego poinformowania ministra właściwego do spraw środowiska o:",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 32",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 42. 1. Odpowiedzialności karnej podlega ten tylko, kto dopuścił się czynu zabronionego pod groźbą kary przez ustawę obowiązującą w czasie jego popełnienia.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 42 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepis karny art. 61 odsyła do niewłaściwego przepisu i używa terminu niezgodnego z ustawą",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1964/93, art. 435 § 1; DU/2001/627, art. 324 (ochrona tylko szkody na osobie lub mieniu przy ruchu zakładu; bez szkody w środowisku jako dobra wspólnego i bez legitymacji z art. 57 ust. 2)",
+   "uzasadnienie": "Luka wynika z tekstu. Ustawa konsekwentnie rozdziela zamknięte użycie GMM (art. 1 pkt 1, art. 3 pkt 21, rozdział 2a, kategorie I–IV) od zamkniętego użycia GMO (art. 1 pkt 2, art. 3 pkt 22, rozdział 3, kategorie I–II), a art. 57 ust. 1 obejmuje szczególną odpowiedzialnością i legitymacją z ust. 2 wyłącznie zamknięte użycie GMO — czyli działanie o najwyżej „niewielkich zagrożeniach”. Tymczasem art. 15r ust. 6 pkt 2 w rozdziale o GMM zakłada istnienie roszczeń odszkodowawczych z zamkniętego użycia GMM kat. III–IV. Przepisy ogólne nie domykają luki: art. 435 § 1 KC dotyczy szkody „na osobie lub mieniu” przez ruch zakładu, POŚ art. 324 rozszerza go tylko na zakłady o zwiększonym/dużym ryzyku, a art. 323 ust. 2 POŚ daje SP, JST i organizacji ekologicznej jedynie roszczenie o przywrócenie stanu, nie odszkodowawcze. Poszkodowany przy awarii GMM musi wykazywać winę na zasadach ogólnych.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 57. 1. Użytkownik ponosi przewidzianą prawem cywilnym odpowiedzialność za szkodę na osobie, w mieniu lub środowisku, wyrządzoną na skutek przeprowadzenia działania zamkniętego użycia GMO, działań polegających na zamierzonym uwolnieniu GMO do środowiska, w tym wprowadzeniu produktów GMO do obrotu, chyba że szkoda nastąpiła na skutek siły wyższej albo wyłącznie z winy poszkodowanego lub osoby trzeciej, za którą użytkownik nie ponosi odpowiedzialności.",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 57 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) na wniosek podmiotów, którym przysługują roszczenia z tytułu wyrządzonej szkody, stwierdzone prawomocnym wyrokiem sądu albo wynikające z ugody zawartej przez strony",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 15r ust. 6 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 435. § 1. Prowadzący na własny rachunek przedsiębiorstwo lub zakład wprawiany w ruch za pomocą sił przyrody (pary, gazu, elektryczności, paliw płynnych itp.) ponosi odpowiedzialność za szkodę na osobie lub mieniu, wyrządzoną komukolwiek przez ruch przedsiębiorstwa lub zakładu",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 435 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 324. W razie wyrządzenia szkody przez zakład o zwiększonym ryzyku lub o dużym ryzyku art. 435 § 1 Kodeksu cywilnego stosuje się niezależnie od tego, czy zakład ten jest wprawiany w ruch za pomocą sił przyrody.",
+     "akt": "DU/2001/627",
+     "jednostka": "art. 324",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Szczególna odpowiedzialność cywilna z art. 57 nie obejmuje zamkniętego użycia GMM",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1960/168, art. 162 § 1 pkt 1 (stwierdzenie wygaśnięcia decyzji jako bezprzedmiotowej — tryb uznaniowy, bez natychmiastowej wykonalności, nieautomatyczny)",
+   "uzasadnienie": "Luka wynika z tekstu. Brak zakazu uprawy jest warunkiem wpisu tylko w chwili jego dokonania (art. 49e ust. 3), a wpis trwa do 5 lat (art. 49e ust. 15). Zamknięty katalog przesłanek wykreślenia w art. 49h obejmuje tylko zawieszenie/cofnięcie zezwolenia na wprowadzenie do obrotu (pkt 1) i niezgodność z warunkami wpisu (pkt 2) — nie obejmuje wejścia w życie zakazu z art. 49b ust. 2 ani rozporządzenia z art. 49c, ani wygaśnięcia zezwolenia. Art. 49k ust. 1 pozwala WIORiN nakazać zniszczenie tylko przy uprawie „bez wpisu” lub „niezgodnie z warunkami”, więc przy trwającym wpisie organ nie ma podstawy działania. Art. 162 § 1 pkt 1 KPA daje tylko uznaniową drogę stwierdzenia wygaśnięcia bez ustawowej natychmiastowej wykonalności (por. art. 49i ust. 3), więc luka nie jest w pełni domknięta. Cel ustawodawcy („Rzeczpospolita Polska jest wolna od upraw GMO”, art. 49a ust. 1) przemawia za uzupełnieniem art. 49h.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 49h. Minister właściwy do spraw środowiska wykreśla wpis uprawy GMO z Rejestru Upraw GMO, jeżeli: 1) uprawa dotyczy rośliny GMO wprowadzonej do obrotu z przeznaczeniem do uprawy, w przypadku gdy zezwolenie na wprowadzenie do obrotu z przeznaczeniem do uprawy zostało zawieszone albo cofnięte; 2) kontrola, o której mowa w art. 49j ust. 5 pkt 1, wykaże, że uprawa GMO jest prowadzona niezgodnie z warunkami i sposobem prowadzenia tej uprawy określonymi we wpisie uprawy GMO w Rejestrze Upraw GMO.",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 49h",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Do Rejestru Upraw GMO może być wpisana wyłącznie uprawa rośliny GMO, która została wprowadzona do obrotu z przeznaczeniem do uprawy oraz wobec której nie obowiązują zakazy, o których mowa w art. 49b ust. 2 i art. 49c ust. 1.",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 49e ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "15. Wpisu uprawy GMO do Rejestru Upraw GMO dokonuje się na czas określony, nie dłuższy niż 5 lat.",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 49e ust. 15",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 162. § 1. Organ administracji publicznej, który wydał decyzję w pierwszej instancji, stwierdza jej wygaśnięcie, jeżeli decyzja: 1) stała się bezprzedmiotowa, a stwierdzenie wygaśnięcia takiej decyzji nakazuje przepis prawa albo gdy leży to w interesie społecznym lub w interesie strony;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 162 § 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak wykreślenia wpisu i nakazu zniszczenia uprawy, gdy zakaz uprawy GMO wejdzie w życie po wpisie",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka potwierdzona: art. 15b ust. 2 wymaga oświadczenia o wpisaniu zakładu do „wykazu jednostek hodowlanych”, podczas gdy obowiązująca ustawa z 2015 r. (DU/2015/266) przewiduje „rejestr hodowców, dostawców i użytkowników” (art. 26), do którego wpisuje się podmiot, nie zakład. To przestarzała terminologia po uchylonej ustawie z 2005 r. Wykładnia dynamiczna pozwala odnieść odesłanie do obecnego rejestru, więc postępowanie nie staje i nikt nie traci istotnego prawa — stąd waga niska. Poprawka redakcyjna do załatwienia przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dołącza się oświadczenie o wpisaniu tego zakładu do wykazu jednostek hodowlanych, prowadzonego przez ministra właściwego do spraw szkolnictwa wyższego i nauki na podstawie przepisów o doświadczeniach na zwierzętach.",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 15b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 26. Prowadzenie działalności polegającej na hodowli, dostarczaniu zwierząt lub wykonywaniu procedur wymaga uzyskania wpisu do rejestru hodowców, dostawców i użytkowników, zwanego dalej „rejestrem”.",
+     "akt": "DU/2015/266",
+     "jednostka": "art. 26",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 15b ust. 2 odsyła do „wykazu jednostek hodowlanych”, którego obecne przepisy nie przewidują",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Oba błędy potwierdzone w tekście. Art. 41 nie dzieli się na ustępy, więc powołanie „art. 41 ust. 1” w art. 44a ust. 2 wskazuje nieistniejącą jednostkę. Art. 14a ust. 5 odsyła do terminu „wskazanego” w ust. 4, ale ust. 4 żadnego terminu nie zawiera — termin 7 dni określa wyłącznie ust. 3. Wykładnia celowościowa bez trudu wskazuje właściwe jednostki (art. 41; art. 14a ust. 3), więc fikcja milczenia z ust. 5 pozostaje czytelna i nie ma realnego skutku spornego. To bezsporny błąd techniki prawodawczej do poprawy przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "użytkownik powiadamia ministra właściwego do spraw środowiska w terminie 9 miesięcy przed wygaśnięciem pierwotnego zezwolenia, udzielonego na podstawie art. 41 ust. 1.",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 44a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 41. Wprowadzenie do obrotu wymaga uzyskania zezwolenia ministra właściwego do spraw środowiska, wydawanego na wniosek zainteresowanego.",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 41",
+     "zgodny": true
+    },
+    {
+     "tekst": "5. W przypadku niewyrażenia opinii, o której mowa w ust. 4, w terminie tam wskazanym, wymóg zasięgnięcia opinii uznaje się za spełniony.",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 14a ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zgłaszający lub wnioskodawca przedstawia swoją opinię w terminie 7 dni od dnia otrzymania wystąpienia ministra właściwego do spraw środowiska.",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 14a ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłania do nieistniejących jednostek: „art. 41 ust. 1” i „ust. 4” w art. 14a ust. 5",
+   "waga_s003": "niska"
+  },
+  "Z6": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Rozbieżność potwierdzona: art. 49e ust. 2 pkt 2 każe radzie gminy, radzie powiatu i sejmikowi województwa badać zgodność z dokumentami strategicznymi „odpowiednio gminy, powiatu lub województwa”, podczas gdy art. 49e ust. 11 — przepis określający kryterium akceptacji lub odmowy — wymienia tylko dokumenty „gminy”. Odmowa akceptacji przez którykolwiek organ obliguje do odmowy wpisu (art. 49e ust. 17 pkt 2), więc rozbieżność dotyczy przepisu o skutku rozstrzygającym, ale wykładnia systemowa bez trudu każe czytać ust. 11 łącznie z ust. 2 pkt 2. Spór jest rozstrzygalny, skutek praktyczny niewielki — stąd waga niska. Poprawka redakcyjna do załatwienia przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) rady gminy, rady powiatu oraz sejmiku województwa w zakresie zgodności dokonania wpisu uprawy GMO do Rejestru Upraw GMO z polityką przestrzenną, strategią rozwoju i innymi dokumentami strategicznymi odpowiednio gminy, powiatu lub województwa oraz",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 49e ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "kierując się zgodnością dokonania wpisu uprawy GMO do Rejestru Upraw GMO z polityką przestrzenną, strategią rozwoju i innymi dokumentami strategicznymi gminy, oraz ogłasza informacje",
+     "akt": "DU/2001/811",
+     "jednostka": "art. 49e ust. 11",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kryterium opinii rady powiatu i sejmiku województwa odwołuje się do dokumentów gminy",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.3,
+ "koszt_usd": null,
+ "proby": 1
+}

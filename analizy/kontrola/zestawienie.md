@@ -2,32 +2,32 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 216. Ocenione problemy: 963.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 956.
+- Ustawy z wynikiem: 226. Ocenione problemy: 1005.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 998.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 565 | 59% |
-| drobna | 362 | 38% |
-| sprawdzić poza korpusem | 12 | 1% |
+| rozpatrzyć | 584 | 58% |
+| drobna | 384 | 38% |
+| sprawdzić poza korpusem | 13 | 1% |
 | odrzucić | 24 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 184 | 842 | 479 (57%) | 337 (40%) | 8 (1%) | 18 (2%) |
+| Claude Opus 5.6 | 191 | 869 | 489 (56%) | 353 (41%) | 9 (1%) | 18 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 15 | 53 | 43 (81%) | 10 (19%) | 0 (0%) | 0 (0%) |
+| Mistral Large 4 | 18 | 68 | 52 (76%) | 16 (24%) | 0 (0%) | 0 (0%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 565 |
-| mala waga | 282 |
-| rozwiazuje wykladnia | 86 |
-| zalezy od innego aktu | 12 |
+| realny skutek | 584 |
+| mala waga | 300 |
+| rozwiazuje wykladnia | 90 |
+| zalezy od innego aktu | 13 |
 | pokryte innym przepisem | 8 |
 | bledne odczytanie | 4 |
 | celowy wybor ustawodawcy | 3 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 480 |
-| trafna | 325 |
-| nietrafna | 158 |
+| powierzchowna | 488 |
+| trafna | 348 |
+| nietrafna | 169 |
 
-## Problemy do rozpatrzenia (565)
+## Problemy do rozpatrzenia (584)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -55,6 +55,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | wysoka | [DU/2003/1568](DU_2003_1568.md) Z1 | Gminna ewidencja zabytków nie ma procedury chroniącej właściciela, choć wymaga tego wyrok TK P 12/18 |
 | wysoka | [DU/2003/721](DU_2003_721.md) Z3 | Działkowcy ROD nie mają podstawy do odszkodowania przy inwestycji drogowo-obronnej |
 | wysoka | [DU/2003/717](DU_2003_717.md) Z1 | Brak ustawowej podstawy odszkodowania za dostosowanie lub usunięcie legalnie wzniesionych reklam po wyroku TK P 20/19 |
+| wysoka | [DU/2001/811](DU_2001_811.md) Z1 | Przepis karny art. 61 odsyła do niewłaściwego przepisu i używa terminu niezgodnego z ustawą |
 | wysoka | [DU/1998/1016](DU_1998_1016.md) Z1 | Brak zastępstwa Prezesa IPN przy wygaśnięciu kadencji z przyczyn innych niż śmierć |
 | wysoka | [DU/1998/578](DU_1998_578.md) Z5 | Brak trybu zastępczego, gdy przewodniczący rady nie zwołuje sesji mimo obowiązku |
 | wysoka | [DU/1997/251](DU_1997_251.md) Z1 | Postępowanie regulacyjne nie ma terminu ani wyjścia na wypadek bezczynności Komisji, a zawieszone postępowania sądowe czekają bez końca |
@@ -310,12 +311,18 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2008/1227](DU_2008_1227.md) Z1 | Dwa punkty „29)” w art. 72 ust. 1 czynią niejednoznacznymi odesłania w art. 82 i art. 86f oraz zakres pojęcia „zezwolenie na inwestycję” |
 | średnia | [DU/2008/1227](DU_2008_1227.md) Z2 | Postępowanie zawieszone do czasu złożenia raportu po ustaleniu jego zakresu (art. 69 ust. 4) nie ma zakończenia |
 | średnia | [DU/2008/1227](DU_2008_1227.md) Z4 | Brak skutku niedokonania w terminie uzgodnienia zakresu prognozy (art. 53 ust. 1 i 3) |
+| średnia | [DU/2006/1700](DU_2006_1700.md) Z3 | Zatwierdzanie dokumentacji wyrobów z prac rozwojowych przypisano tylko Ministrowi Obrony Narodowej, także dla wyrobów resortu spraw wewnętrznych |
 | średnia | [DU/2006/1592](DU_2006_1592.md) Z1 | Brak terminu na przedstawienie przez biuro lustracyjne IPN stanowiska w sprawach wszczętych na wniosek osoby lustrowanej |
 | średnia | [DU/2006/1592](DU_2006_1592.md) Z2 | Osoba lustrowana nadal nie może wnieść kasacji, choć TK uznał to wyłączenie za niekonstytucyjne |
 | średnia | [DU/2006/1592](DU_2006_1592.md) Z3 | Wyłączenie jawności danych wrażliwych pomija dane wskazane przez TK i opiera się na uchylonej ustawie |
 | średnia | [DU/2006/1592](DU_2006_1592.md) Z4 | Publikacja w BIP informacji o kandydacie, który nie objął funkcji, nie ma końca |
+| średnia | [DU/2006/1353](DU_2006_1353.md) Z2 | Nieokreślony moment udzielenia pomocy i początek biegu odsetek przy zwrocie pomocy |
+| średnia | [DU/2006/1353](DU_2006_1353.md) Z3 | Brak skutku utraty statusu przy popadnięciu w trudną sytuację ekonomiczną w trakcie okresu opodatkowania |
 | średnia | [DU/2006/1200](DU_2006_1200.md) Z2 | Kara z art. 35a pkt 11 nie obejmuje producentów pojazdów i salonów sprzedaży, na których art. 9ca ust. 2 nakłada obowiązki |
 | średnia | [DU/2006/1200](DU_2006_1200.md) Z3 | Wymagania jakościowe dla peletu i brykietu z biomasy (art. 3b–3d) nie mają zakazu, sankcji ani metod badań |
+| średnia | [DU/2006/1119](DU_2006_1119.md) Z1 | Zawieszenie biegu przedawnienia przy układzie nie kończy się po odstąpieniu Komisji od układu, a jego koniec zależy od czynności bez terminu |
+| średnia | [DU/2006/1119](DU_2006_1119.md) Z2 | Podstawa kary dla grup kapitałowych w art. 3s ust. 3 odsyła do przychodów samego ukaranego podmiotu, czyli do tej samej podstawy co ust. 2 |
+| średnia | [DU/2006/1119](DU_2006_1119.md) Z3 | Nie wiadomo, kiedy Komisja musi poinformować o „szczególnie skomplikowanym” przypadku, więc niepewny jest dzień milczącego potwierdzenia stanowiska |
 | średnia | [DU/2006/1077](DU_2006_1077.md) Z1 | Mała SCE założona przez osoby fizyczne nie może spełnić wymogu art. 11 ust. 1 pkt 1 przy zgłoszeniu do rejestru |
 | średnia | [DU/2006/1077](DU_2006_1077.md) Z3 | Tryb wyboru przedstawicieli pracowników do rady nadzorczej albo administrującej SCE odsyła do „zakładów” w rozumieniu definicji i do nieistniejących regulaminów |
 | średnia | [DU/2006/1077](DU_2006_1077.md) Z4 | Środek przeciw nadużyciom (art. 100) nie działa w SCE, w której nie powołano organu przedstawicielskiego |
@@ -323,6 +330,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2006/550](DU_2006_550.md) Z2 | Wybory uzupełniające nie mają organizatora ani terminu |
 | średnia | [DU/2006/550](DU_2006_550.md) Z3 | Po złożeniu wniosku o wybory nie biegnie żaden termin |
 | średnia | [DU/2006/550](DU_2006_550.md) Z4 | Nie wiadomo, czy przekazanie informacji na piśmie wymaga akceptacji rady i co zrobić, gdy rada jej odmawia |
+| średnia | [DU/2006/379](DU_2006_379.md) Z1 | Brak reguły, w której gminie uwzględnia się limit z tytułu posiadanych zwierząt, gdy grunty leżą w kilku gminach |
 | średnia | [DU/2005/1485](DU_2005_1485.md) Z1 | Kontrola podmiotu prowadzącego leczenie substytucyjne nie ma wykonawcy ani trybu, a podstawa cofnięcia zezwolenia odsyła do dokumentu, którego ten tryb nie przewiduje |
 | średnia | [DU/2005/1485](DU_2005_1485.md) Z3 | Przepadek środków posiadanych bez uprawnienia orzeka „sąd”, ale ustawa nie wskazuje sądu ani trybu postępowania |
 | średnia | [DU/2005/1485](DU_2005_1485.md) Z4 | Przedsiębiorca, którego substancję wpisano do wykazu nowych substancji psychoaktywnych, ma termin na złożenie wniosku, ale ustawa nie określa statusu jego działalności do czasu wydania zezwolenia |
@@ -330,6 +338,12 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2005/1399](DU_2005_1399.md) Z4 | Przepis chroniący prawa nabyte odsyła do nieistniejącej jednostki „art. 38 ust. 1 pkt 1 lit. b” |
 | średnia | [DU/2005/1249](DU_2005_1249.md) Z1 | Opłata za niespełnienie obowiązku ubezpieczenia upraw nie ma określonej podstawy wymiaru ani okresu rozliczeniowego |
 | średnia | [DU/2005/1249](DU_2005_1249.md) Z3 | Zwolnienie z opłaty w art. 10c ust. 8 łączy niespójne przesłanki, a przy jednym zakładzie z umową w sprawie dopłat warunek „co najmniej dwóch zakładów” jest niewykonalny |
+| średnia | [DU/2005/759](DU_2005_759.md) Z1 | Brak trybu na wypadek niezwołania posiedzenia Komisji Wspólnej przez współprzewodniczącego rządowego |
+| średnia | [DU/2005/759](DU_2005_759.md) Z2 | Brak trybu wyznaczania kandydatów do Komitetu Regionów: adresata, terminu, kontroli wymogów i trybu zastępczego |
+| średnia | [DU/2005/759](DU_2005_759.md) Z3 | Kryteria z art. 5 ust. 2 nie przystają do organizacji z art. 5 ust. 1 pkt 4 i 5 |
+| średnia | [DU/2005/719](DU_2005_719.md) Z1 | Bezskuteczność głosowania nie obejmuje udziałów objętych nakazem zbycia lub zawieszeniem prawa głosu |
+| średnia | [DU/2005/202](DU_2005_202.md) Z2 | Właściciel trójkołowego motoroweru L2e nie może uzyskać zaświadczenia o demontażu, od którego zależy wyrejestrowanie |
+| średnia | [DU/2005/202](DU_2005_202.md) Z3 | Rozwiązanie jednej z kilku umów ze stacjami demontażu powoduje według litery przepisu wygaśnięcie całego zezwolenia punktu zbierania |
 | średnia | [DU/2004/1205](DU_2004_1205.md) Z2 | Połączenie funduszy, w którym fundusz przejmujący nie prowadzi IKE/IKZE: powiadomienie zapowiada termin i skutki, których ustawa dla tego przypadku nie określa |
 | średnia | [DU/2004/881](DU_2004_881.md) Z1 | Najsurowsze kary pieniężne (art. 36a i 36b) nie mają terminu na wszczęcie postępowania |
 | średnia | [DU/2004/881](DU_2004_881.md) Z2 | Przy próbkach pobranych na budowie nie wiadomo, kto przechowuje próbkę kontrolną i kto płaci za badania |
@@ -378,6 +392,9 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2002/110](DU_2002_110.md) Z1 | Ustawa nakłada obowiązek okresowych badań detektywa, ale nie mówi, komu przedstawia się orzeczenie i co grozi za uchylenie się od badań |
 | średnia | [DU/2002/110](DU_2002_110.md) Z2 | Trzyletni zakaz wpisu dla przedsiębiorcy działającego bez wpisu nie ma daty początkowej |
 | średnia | [DU/2002/110](DU_2002_110.md) Z3 | Organy ścigania nie mają adresata zawiadomienia o postępowaniu przeciwko detektywowi bez miejsca zamieszkania w Polsce i nie zawiadamiają o zakończeniu postępowania |
+| średnia | [DU/2001/1371](DU_2001_1371.md) Z1 | Właściwość organów do wydawania zezwoleń na przewozy regularne wynika z odesłania do uchylonego przepisu |
+| średnia | [DU/2001/1371](DU_2001_1371.md) Z2 | Sprawy wypisów z licencji wspólnotowej są rozdzielone między GITD a organ wydający zezwolenie |
+| średnia | [DU/2001/1371](DU_2001_1371.md) Z3 | Licencja na przewóz taksówką wygasa ze śmiercią posiadacza, choć art. 16 ust. 5 i 6 przewidują dalsze wykonywanie licencji po śmierci |
 | średnia | [DU/2001/1198](DU_2001_1198.md) Z1 | Brak skutku nieuiszczenia opłaty i trybu zakwestionowania jej wysokości |
 | średnia | [DU/2001/1189](DU_2001_1189.md) Z1 | Katalog celów zapytania w art. 33 ust. 1 jest węższy niż cele przekazania dopuszczone w art. 2 ust. 3 |
 | średnia | [DU/2001/1189](DU_2001_1189.md) Z3 | Prawo Służby Więziennej do otrzymywania informacji kryminalnych nie ma odpowiednika w ustawie o przetwarzaniu informacji kryminalnych |
@@ -391,6 +408,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2001/1070](DU_2001_1070.md) Z2 | Reguły wymierzania kary łącznej pomijają karę pieniężną i część zbiegów kar różnego rodzaju |
 | średnia | [DU/2001/1070](DU_2001_1070.md) Z4 | Zastrzeżenie od uwagi prezesa sądu przełożonego lub Ministra Sprawiedliwości może utknąć: brak terminu, formy rozstrzygnięcia i skutku po przekazaniu sprawy |
 | średnia | [DU/2001/1070](DU_2001_1070.md) Z5 | Wygaśnięcie stosunku służbowego asesora z powodu trwałej niezdolności: ustawa nie wskazuje organu, trybu ani środka zaskarżenia |
+| średnia | [DU/2001/811](DU_2001_811.md) Z2 | Szczególna odpowiedzialność cywilna z art. 57 nie obejmuje zamkniętego użycia GMM |
+| średnia | [DU/2001/811](DU_2001_811.md) Z3 | Brak wykreślenia wpisu i nakazu zniszczenia uprawy, gdy zakaz uprawy GMO wejdzie w życie po wpisie |
 | średnia | [DU/2001/761](DU_2001_761.md) Z1 | Przepis karny penalizuje obrót materiałem z rejestrów UE, który art. 28 wprost dopuszcza |
 | średnia | [DU/2001/761](DU_2001_761.md) Z2 | Materiał przywieziony z państw trzecich na podstawie pozwolenia nie może być przedmiotem obrotu, a art. 36 odsyła do nieistniejącego „dokumentu” z art. 44 ust. 2 |
 | średnia | [DU/2001/747](DU_2001_747.md) Z1 | Obowiązek przechowywania oceny ryzyka objęty karą zawiera odesłanie do samego siebie |

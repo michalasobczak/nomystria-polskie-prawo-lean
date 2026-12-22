@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2005/202",
+ "tytul": "Ustawa z dnia 20 stycznia 2005 r. o recyklingu pojazdów wycofanych z eksploatacji",
+ "raport": "analizy/DU_2005_202.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2005_202.md": "a49313313d494f2e5e804837e5973aca55f7e1e50b6b28b10c84bb1c420e0c13",
+  "dane/ustawy/2005/2005-0202-o-recyklingu-pojazdow-wycofanych-z-eksploatacji.md": "7d7660ed9435c4bf4fa691cfbb99ca8b488e55ed4bfb3a02073f2eed5ccd3bd1",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2005_202.json": "86ca81912eb8a5e0d7d979db61c90807e0209d5a09dcb93529cb58424b76c91d"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale jej skutek jest mały. Art. 28 ust. 2a odsyła do przepisów wydanych na podstawie art. 70zm Prawa o ruchu drogowym. Rozdziały 1a–1c działu III uchylił art. 72 pkt 6 ustawy homologacyjnej, a art. 82 zachował tylko akty wydane na podstawie art. 80b ust. 2. Definicja pojazdu specjalnego (art. 2 pkt 36 Prawa o ruchu drogowym) nie wskazuje, które „niektóre” pojazdy są zwolnione. Stawka opłaty wynosi jednak 0,05 albo 0,1 zł za kilogram brakującej masy (art. 28a ust. 3), a przy powtórzeniu jest podwajana. Przy pojeździe o masie 3 t i braku 10% masy to około 30 zł. Obowiązek liczy się od łącznej masy rocznej, w której takie pojazdy to zwykle margines. Odesłanie wystarczy poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie stwierdziła puste odesłanie, ale uznała je za istotne bez sprawdzenia stawek z art. 28a ust. 3, przy których skutek finansowy jest znikomy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "o których mowa w przepisach wydanych na podstawie art. 70zm ust. 1 pkt 1 ustawy",
+     "akt": "DU/2005/202",
+     "jednostka": "art. 28 ust. 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "6) w dziale III uchyla się rozdziały 1a–1c;",
+     "akt": "DU/2023/919",
+     "jednostka": "art. 72 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) 0,1 zł za każdy kilogram brakującej masy odpadów niezbędnej do osiągnięcia",
+     "akt": "DU/2005/202",
+     "jednostka": "art. 28a ust. 3 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwolnienie pojazdów specjalnych z poziomów odzysku i recyklingu odsyła do uchylonego przepisu Prawa o ruchu drogowym",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka jest rzeczywista i dotyka zwykłych właścicieli. Art. 2 ust. 1a stosuje do motorowerów L2e tylko wymienione przepisy: jest tam obowiązek oddania pojazdu (art. 18), a nie ma art. 24 ani art. 33 o zaświadczeniu. Art. 79 ust. 2 Prawa o ruchu drogowym obejmuje tylko pojazdy inne niż określone w art. 3 pkt 4, a ten wymienia L2e. Żaden przepis nie nakazuje więc stacji wydać zaświadczenia, którego wymaga art. 79 ust. 1 pkt 1. Pozostałe podstawy wyrejestrowania nie pasują. Bez zaświadczenia nie rozwiąże się też umowa OC (art. 33 pkt 2 i 9 ustawy o ubezpieczeniach obowiązkowych). Stacja może wydać dokument dobrowolnie, dlatego waga jest średnia, ale właściciel nie ma podstawy, by go żądać.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "art. 19, art. 21, art. 22, art. 23 ust. 1 oraz art. 39–41.",
+     "akt": "DU/2005/202",
+     "jednostka": "art. 2 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "trójkołowe zaliczone do kategorii L2e, określonych w przepisach o ruchu",
+     "akt": "DU/2005/202",
+     "jednostka": "art. 3 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "pojazdu innego niż określony w art. 3 pkt 4 ustawy z dnia 20 stycznia 2005 r. o recyklingu pojazdów wycofanych z eksploatacji, w celu jego wyrejestrowania, przedsiębiorca wydaje zaświadczenie o demontażu tego pojazdu",
+     "akt": "DU/1997/602",
+     "jednostka": "art. 79 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "9) z dniem wydania zaświadczenia, o którym mowa w art. 79 ust. 1 pkt 1 lub 6 ustawy – Prawo o ruchu drogowym",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 33 pkt 9",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Właściciel trójkołowego motoroweru L2e nie może uzyskać zaświadczenia o demontażu, od którego zależy wyrejestrowanie",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 155 – zmiana listy stacji w zezwoleniu za zgodą strony; nie usuwa wygaśnięcia z mocy prawa",
+   "uzasadnienie": "Wada jest realna, bo od wykładni zależy, czy zezwolenie w ogóle istnieje. Art. 39 ust. 2 dopuszcza kilka stacji, a art. 36 ust. 3 wiąże wygaśnięcie z rozwiązaniem „umowy”, bez słowa „ostatniej”. Wykładnia celowościowa przemawia za ostatnią umową. Przeciw niej stoi art. 36 ust. 1, który tym samym zwrotem nakazuje zawiadomić o ustaniu umowy, co rozsądnie obejmuje każdą z umów. Wynik nie jest więc oczywisty. Przy odczytaniu dosłownym punktowi grozi kara do 1 000 000 zł (art. 194 ust. 4 ustawy o odpadach) oraz zakończenie działalności i usunięcie odpadów (art. 47 ust. 8 tej ustawy). Samą listę stacji można zmienić na podstawie art. 155 KPA, ale tylko wtedy, gdy zezwolenie nadal obowiązuje.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie rozważyła wykładni celowościowej (wygaśnięcie dopiero po ostatniej umowie) ani tego, że art. 36 ust. 1 używa tego samego zwrotu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "punkt zbierania pojazdów wygasa z dniem zakończenia działalności lub rozwiązania",
+     "akt": "DU/2005/202",
+     "jednostka": "art. 36 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "ochrony środowiska określa przedsiębiorcę lub przedsiębiorców prowadzących stację",
+     "akt": "DU/2005/202",
+     "jednostka": "art. 39 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wygaśnięciu umowy z przedsiębiorcą prowadzącym stację demontażu.",
+     "akt": "DU/2005/202",
+     "jednostka": "art. 36 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "8. W przypadku stwierdzenia nieważności, uchylenia lub wygaśnięcia zezwolenia na zbieranie odpadów lub zezwolenia na przetwarzanie odpadów przepisy ust. 3 i 5 stosuje się odpowiednio.",
+     "akt": "DU/2013/21",
+     "jednostka": "art. 47 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzja ostateczna, na mocy której strona nabyła prawo, może być w każdym czasie za zgodą strony uchylona lub zmieniona przez organ administracji publicznej, który ją wydał",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 155",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Rozwiązanie jednej z kilku umów ze stacjami demontażu powoduje według litery przepisu wygaśnięcie całego zezwolenia punktu zbierania",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 1.06,
+ "proby": 1
+}

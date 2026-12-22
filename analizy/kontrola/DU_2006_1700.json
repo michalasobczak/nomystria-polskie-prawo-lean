@@ -1,0 +1,169 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2006/1700",
+ "tytul": "Ustawa z dnia 17 listopada 2006 r. o systemie oceny zgodności wyrobów przeznaczonych na potrzeby obronności i bezpieczeństwa państwa",
+ "raport": "analizy/DU_2006_1700.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2006_1700.md": "7ddead47834a8041b9963466afa33eb950870a2451bf386f68901e48fc080eef",
+  "dane/ustawy/2006/2006-1700-o-systemie-oceny-zgodnosci-wyrobow-przeznaczonych-na-potrzeby-obronnosci-i-bezpi.md": "eb4998c742b4f22f627346b6189e2a744dfb35363860b82661b5c93786eebb47",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2006_1700.json": "a854f563a6a87bc503eeb908eb4291df56a8e79733f5daa67ba731878fd8767d"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Przepis jest źle zredagowany, ale limit da się z niego odczytać. Art. 26 ust. 4a mówi o maksymalnej wysokości opłat i podaje jedną liczbę: 120% kosztów obliczonych według ust. 3 i 4. Nawet jeśli słowo „które” odnosi się do kosztów, to w opłacie wolno uwzględnić koszty tylko do tego pułapu. Odczytanie, że opłata może go przekroczyć, odbierałoby przepisowi sens. Brak organu ustalającego stawki maksymalne nie jest luką: pułap wynika z ustawy, a minister określa sposób ustalania opłat (ust. 5). Zasadny pozostaje zarzut niezręcznej składni i słowa „powinny”. Warto to poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola poprzestała na analizie składni i nie zauważyła, że jedyny sensowny odczyt art. 26 ust. 4a to limit opłaty na poziomie 120% kosztów, więc usterka nie jest istotna.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Maksymalne wysokości opłat za czynności związane z badaniami na potrzeby oceny zgodności wyrobów lub certyfikacją, powinny uwzględniać uzasadnione koszty, które nie mogą przekroczyć 120% wysokości kosztów obliczonych z uwzględnieniem ust. 3 i 4.",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 26 ust. 4a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister Obrony Narodowej określi, w drodze rozporządzenia, sposób ustalania opłat pobieranych przez jednostkę badawczą lub certyfikującą",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 26 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Limit opłat za badania i certyfikację nie wskazuje, czego dotyczy ani kto go ustala",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność jest prawdziwa, ale nie ma istotnych skutków. Art. 11 ust. 1 pkt 8 i ust. 5 zaliczają adnotację organu do wymagań deklaracji, choć według art. 20 ust. 1 organ nanosi ją na deklarację już wystawioną. Wykładnia usuwa kłopot: art. 3 pkt 4 definiuje deklarację jako oświadczenie dostawcy, a art. 20 ust. 2 nazywa deklaracją także dokument, na którym adnotacji nie ma. Nieważność z art. 11 ust. 2 dotyczy tylko braku czynności z art. 7, 8 albo 9, a nie braku adnotacji. Wyrobu bez adnotacji i tak nie wolno wprowadzić do użytku (art. 20 ust. 3), więc spór o nazwę dokumentu nie zmienia sytuacji dostawcy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Deklaracją zgodności OiB jest każdy dokument spełniający wymagania określone w ust. 1.",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 11 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "organ sprawujący nadzór nad czynnościami związanymi z wyrobem nie dokonuje adnotacji na deklaracji zgodności OiB.",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wyrób nie może zostać wprowadzony do użytku bez adnotacji, o której mowa w ust. 1.",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 20 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Deklaracja zgodności OiB ma zawierać adnotację organu, która powstaje dopiero po jej wystawieniu",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest zasadna. Ustawa obejmuje dostawy dla jednostek ministra właściwego do spraw wewnętrznych (art. 3 pkt 6), a w art. 10 ust. 1 i art. 21 dzieli zadania między obu ministrów. Art. 8 ust. 9 i art. 9 ust. 8 dotyczą wyrobów z prac rozwojowych bez wyjątku, lecz dokumentację zatwierdza tylko MON lub organ przez niego wskazany. Dostawca nowego wyrobu dla policji nie wie więc, czy badania wymagają zgody MON, czy przepis go nie dotyczy. Bez wymaganych badań wyrobu nie wolno wprowadzić do użytku (art. 11 ust. 3). Art. 8 ust. 10 odsyła do odrębnych przepisów tylko co do wykonywania prac. Waga jest średnia, bo MON może wskazać inny organ, a takie przypadki są raczej rzadkie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dla wyrobów wykonywanych w cyklu pracy rozwojowej i wdrożeniowej badania, o których mowa w ust. 1, podejmuje się po zatwierdzeniu dokumentacji technicznej do produkcji seryjnej przez Ministra Obrony Narodowej lub organ wskazany przez Ministra Obrony Narodowej.",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 8 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "lub na rzecz organów, komórek lub jednostek podległych ministrowi właściwemu do spraw wewnętrznych lub przez niego nadzorowanych",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 3 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister Obrony Narodowej i minister właściwy do spraw wewnętrznych, każdy w zakresie swojej właściwości, określą, w drodze rozporządzeń:",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wyrób nie może zostać wprowadzony do użytku bez przeprowadzenia działań wymienionych w art. 7, 8 albo 9",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 11 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zatwierdzanie dokumentacji wyrobów z prac rozwojowych przypisano tylko Ministrowi Obrony Narodowej, także dla wyrobów resortu spraw wewnętrznych",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2006/1700 art. 15 ust. 5 w zw. z art. 14 ust. 1 oraz art. 24 ust. 3",
+   "uzasadnienie": "Luka istnieje, ale jest wąska. Samo naruszenie art. 25 ust. 1 nie jest podstawą środków z art. 15 ust. 5. Poważne nieprawidłowości zwykle jednak oznaczają utratę warunku z art. 14 ust. 1: kompetentnego personelu, niezależności od dostawców, wyposażenia albo systemu jakości. Wtedy minister może działać, a kontrolę po istotnych zmianach przeprowadza się niezwłocznie (art. 24 ust. 3). Zarzut dotyczący końca zawieszenia jest słaby: jeśli jednostka nadal nie spełnia wymogów, art. 15 ust. 5 wciąż pozwala cofnąć akredytację, także przed upływem roku. „Certyfikat” z art. 25 ust. 1 pkt 2 to certyfikat akredytacji, co potwierdza art. 22 pkt 2 lit. b. Zostaje głównie brak sankcji za samo niezgłoszenie zmian lub niewłaściwe użycie certyfikatu.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała brak samodzielnej podstawy, ale pominęła, że poważne naruszenia zwykle mieszczą się w art. 14 ust. 1, a po zawieszeniu minister nadal może cofnąć akredytację, i dlatego zawyżyła wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przestała spełniać którykolwiek z wymogów dotyczących udzielenia akredytacji OiB, o których mowa w art. 14 ust. 1, Minister Obrony Narodowej może ograniczyć zakres akredytacji, zawiesić albo cofnąć akredytację.",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 15 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "posiada system zarządzania jakością zgodny z wymaganiami określonymi w Polskich Normach;",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 14 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "czynności wskazane w art. 22 pkt 1 i 2 wykonuje się w stosunku do tych jednostek niezwłocznie.",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 24 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "sposobu posługiwania się przez nie certyfikatem akredytacji OiB,",
+     "akt": "DU/2006/1700",
+     "jednostka": "art. 22 pkt 2 lit. b",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Naruszenie obowiązków jednostek z art. 25 ust. 1 nie jest podstawą do zawieszenia akredytacji, a upływ okresu zawieszenia nie ma określonego skutku",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.424,
+ "proby": 1
+}

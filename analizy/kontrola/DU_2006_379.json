@@ -1,0 +1,157 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2006/379",
+ "tytul": "Ustawa z dnia 10 marca 2006 r. o zwrocie podatku akcyzowego zawartego w cenie oleju napędowego wykorzystywanego do produkcji rolnej",
+ "raport": "analizy/DU_2006_379.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2006_379.md": "7333a8fd01c4f382742ab6fab7da4b79823253c524c1160f273777174f059c81",
+  "dane/ustawy/2006/2006-0379-o-zwrocie-podatku-akcyzowego-zawartego-w-cenie-oleju-napedowego-wykorzystywanego.md": "1b14704e2c06d91e29d1b9787e74dfb9b3bec100e0d4e8107bc9648e3d903c07",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2006_379.json": "51b027c649e5f234a69ade187562cd4a98c9e797b67690e35d6bbd4a859ed235"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna. Organ jest właściwy według położenia gruntów (art. 5 ust. 1), a wniosek obejmuje tylko użytki w danej gminie (art. 6 ust. 2 pkt 4). Producent z gruntami w kilku gminach składa więc kilka wniosków. Oświadczenia o zwierzętach (pkt 4a–4e) dotyczą jednak całego pogłowia. „Roczny limit” z art. 4 ust. 1 przemawia za jednorazowym uwzględnieniem zwierząt, ale nie wskazuje gminy. Skutkiem może być podwójne użycie limitu przy różnych fakturach, odmowa w jednej z gmin albo spór o zwrot z odsetkami (art. 9 ust. 1). Art. 21 § 1 pkt 1 KPA dotyczy właściwości, a nie podziału limitu. Grunty w kilku gminach to sytuacja przewidywalna. Wzór wniosku z art. 6 ust. 6 może ograniczać problem, ale nie zastąpi reguły ustawowej.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "oświadczenie o powierzchni użytków rolnych, o których mowa w art. 4 ust. 2, położonych na obszarze gminy, do której wójta, burmistrza (prezydenta miasta) jest składany wniosek o zwrot podatku;",
+     "akt": "DU/2006/379",
+     "jednostka": "art. 6 ust. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "oświadczenie o średniej rocznej liczbie dużych jednostek przeliczeniowych bydła będącego w posiadaniu producenta rolnego;",
+     "akt": "DU/2006/379",
+     "jednostka": "art. 6 ust. 2 pkt 4a",
+     "zgodny": true
+    },
+    {
+     "tekst": "w ramach rocznego limitu ustalonego w sposób określony w ust. 2.",
+     "akt": "DU/2006/379",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak reguły, w której gminie uwzględnia się limit z tytułu posiadanych zwierząt, gdy grunty leżą w kilku gminach",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1960/168 art. 130 § 1, 2 i 4",
+   "uzasadnienie": "Luka redakcyjna istnieje, ale skutek jest mały. Art. 7 ust. 2 nie wymienia decyzji utrzymanej w mocy ani wydanej z opóźnieniem. Taka decyzja nadal jest jednak decyzją z art. 5 ust. 1, więc podlega art. 7 ust. 1, a termin wypłaty zależy tam od daty wniosku. Gdy okno minęło, rozsądny wynik jest jeden: gmina płaci bez dalszej zwłoki, gdy decyzja staje się wykonalna. Moment wykonalności wynika z art. 130 KPA, a decyzję w pełni zgodną z wnioskiem można wykonać od razu (§ 4). Brak terminu nie odbiera prawa do pieniędzy ani nie pozwala odmówić wypłaty. Producent ponosi najwyżej niepewność co do dnia zapłaty. Uzupełnienie art. 7 ust. 2 warto dodać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała lukę za istotną, choć decyzja nadal podlega art. 7 ust. 1, a po upływie okna i uzyskaniu wykonalności prawo do wypłaty nie jest zagrożone.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wypłata zwrotu podatku przyznanego na podstawie decyzji, o której mowa w art. 5 ust. 1, następuje w terminach:",
+     "akt": "DU/2006/379",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku zmiany, uchylenia albo stwierdzenia nieważności decyzji, o której mowa w art. 5 ust. 1, wypłata zwrotu podatku następuje w terminie 2 miesięcy",
+     "akt": "DU/2006/379",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzja podlega wykonaniu przed upływem terminu do wniesienia odwołania, jeżeli jest zgodna z żądaniem wszystkich stron",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 130 § 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu wypłaty, gdy decyzja przyznająca zwrot staje się ostateczna po upływie okna wypłat z art. 7 ust. 1, a nie została zmieniona ani uchylona",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2006/379 art. 3a ust. 1 pkt 3",
+   "uzasadnienie": "Luka w tekście jest, ale jej znaczenie zależy od prawa UE. Art. 3a ust. 1 pkt 1 wymienia tylko spółkę z o.o., a pkt 2 spółki, w których niektórzy członkowie odpowiadają bez ograniczeń. Akcjonariusze spółki akcyjnej i prostej spółki akcyjnej nie odpowiadają za jej zobowiązania (art. 301 § 5 i art. 300¹ § 4 KSH), więc te spółki obejmuje tylko pkt 3, czyli podstawy upadłości. Wykładnia nie może rozszerzyć wyłączenia prawa wbrew jasnemu brzmieniu. Spółek akcyjnych prowadzących gospodarstwa jest zapewne niewiele. Jeśli prawo UE każe wykluczyć także je, grozi wypłata niedozwolonej pomocy i sprawę trzeba rozpatrzyć. Jeśli nie, może to być wybór ustawodawcy albo drobna nierówność. Aktów UE nie ma w „dane/”.",
+   "uwaga_do_kontroli": "Kontrola trafnie odczytała lukę, ale nie zaznaczyła, że jej waga i zamiar ustawodawcy zależą od niesprawdzonej unijnej definicji przedsiębiorstwa w trudnej sytuacji.",
+   "do_sprawdzenia": "Definicja „przedsiębiorstwa znajdującego się w trudnej sytuacji” w rozporządzeniu Komisji (UE) 2022/2472 i w poprzednim rozporządzeniu nr 702/2014: czy kryterium utraty kapitału obejmuje spółkę akcyjną i prostą spółkę akcyjną. Ponadto ustawa, która dodała art. 3a, wraz z uzasadnieniem projektu oraz podstawa zgodności tej pomocy z prawem UE.",
+   "cytaty": [
+    {
+     "tekst": "będącemu spółką z ograniczoną odpowiedzialnością, jeżeli ponad połowa kapitału zakładowego spółki ujawnionego w rejestrze przedsiębiorców Krajowego Rejestru Sądowego została utracona",
+     "akt": "DU/2006/379",
+     "jednostka": "art. 3a ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "bez względu na formę spółki, jeżeli istnieją podstawy do ogłoszenia upadłości.",
+     "akt": "DU/2006/379",
+     "jednostka": "art. 3a ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Akcjonariusze nie odpowiadają za zobowiązania spółki.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 301 § 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyłączenie z art. 3a ust. 1 pkt 1 i 2 nie obejmuje spółki akcyjnej ani prostej spółki akcyjnej",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "To usterka redakcyjna o znikomym skutku. Gmina otrzymuje dotację (art. 8 ust. 2), a producentom wypłaca zwrot podatku (art. 7 ust. 1). Art. 8 ust. 5 mówi tymczasem o „dotacji wypłaconych w danej gminie”. Zwykła wykładnia prowadzi do kwoty zwrotów wypłaconych producentom, bo przepis dotyczy kosztów „ustalania i wypłacania zwrotu podatku”. Nawet przy drugim odczytaniu różnica wynosi około 408 zł na milion złotych zwrotów. Dotyczy tylko rozliczeń gminy z budżetem państwa i nie wpływa na prawa producentów. Wystarczy poprawić to słowo przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie potwierdziła niespójność, ale uznała ją za istotną mimo znikomej różnicy kwot i jasnego wyniku wykładni celowościowej.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "uwzględnia się koszty ustalania i wypłacania zwrotu podatku producentom rolnym, ponoszone przez gminę, w wysokości 2 % łącznej kwoty dotacji wypłaconych w danej gminie.",
+     "akt": "DU/2006/379",
+     "jednostka": "art. 8 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na realizację zadania, o którym mowa w ust. 1, gmina otrzymuje dotację celową z budżetu państwa.",
+     "akt": "DU/2006/379",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Koszty gminy liczone od „dotacji wypłaconych w danej gminie”: odniesienie wewnętrznie zapętlone",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.541,
+ "proby": 1
+}

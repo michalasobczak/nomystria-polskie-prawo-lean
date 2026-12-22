@@ -1,0 +1,175 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2005/719",
+ "tytul": "Ustawa z dnia 15 kwietnia 2005 r. nadzorze uzupełniającym nad instytucjami kredytowymi, zakładami ubezpieczeń, zakładami reasekuracji i firmami inwestycyjnymi wchodzącymi w skład konglomeratu finansowego",
+ "raport": "analizy/DU_2005_719.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2005_719.md": "54a87eb362abcac759b5e0b2081c6b49d492a621c7f2403e580cb76119ad06eb",
+  "dane/ustawy/2005/2005-0719-nadzorze-uzupelniajacym-nad-instytucjami-kredytowymi-zakladami-ubezpieczen-zakla.md": "24424491214f38e67bb49ab186ad4711a08d332f0c674232fb308ee21444fba1",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2005_719.json": "5ad3563b2eaf3ca7730eedfe5c19fce1817547903eede4424c5659f8d7cadc52"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2005/1538 art. 108 ust. 1 pkt 2, ust. 3 i 4 w związku z art. 108a pkt 1 (tylko udziały samego domu maklerskiego i na odrębnych przesłankach)",
+   "uzasadnienie": "Zasadna. Art. 62 ust. 2 pkt 1 obejmuje akcje i udziały, a pkt 2 głos w każdym organie stanowiącym. Bezskuteczność z ust. 3 dotyczy tylko akcji. Najsłabiej wypada nakaz zbycia: po terminie głos z niezbytych udziałów nie jest objęty żadnym zakazem. Przy zawieszeniu można bronić tezy, że sama decyzja odbiera głos, ale ust. 3 daje argument a contrario. Częściowo pomaga ustawa o obrocie: art. 108 w związku z art. 108a pozwala zakazać głosowania z udziałów domu maklerskiego i czyni głos bezskutecznym. Wymaga to jednak osobnej decyzji i innych przesłanek. Nie obejmuje głosów w pośredniej spółce z o.o. dominującej nad bankiem lub ubezpieczycielem. Kara z art. 62 ust. 2 pkt 3 nie usuwa skutków uchwały. Przypadki będą rzadkie, lecz spór dotyczyłby kontroli nad instytucją finansową.",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 108 i 108a ustawy o obrocie instrumentami finansowymi, które częściowo rozwiązują problem w podanym przez nią przykładzie domu maklerskiego w formie spółki z o.o.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nakazać zbycie w określonym terminie akcji lub udziałów posiadanych w podmiocie regulowanym lub akcji lub udziałów w podmiocie dominującym wobec podmiotu regulowanego lub",
+     "akt": "DU/2005/719",
+     "jednostka": "art. 62 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wykonywanie prawa głosu z akcji, które nie zostały zbyte, zgodnie z ust. 2, oraz z których prawa głosu zostały zawieszone, jest bezskuteczne.",
+     "akt": "DU/2005/719",
+     "jednostka": "art. 62 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku wydania decyzji, o których mowa w ust. 1, wykonywanie przez akcjonariusza prawa głosu ze wszystkich posiadanych akcji domu maklerskiego jest bezskuteczne.",
+     "akt": "DU/2005/1538",
+     "jednostka": "art. 108 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "udziałów domu maklerskiego w formie spółki z ograniczoną odpowiedzialnością oraz udziałów z tytułu wkładu w domu maklerskim w spółce, o której mowa w art. 95 ust. 1 pkt 4–6;",
+     "akt": "DU/2005/1538",
+     "jednostka": "art. 108a pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Bezskuteczność głosowania nie obejmuje udziałów objętych nakazem zbycia lub zawieszeniem prawa głosu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna co do martwego odesłania, ale skutek jest mały. Art. 98a ustawy o obrocie instrumentami finansowymi jest uchylony, a ustawa ta nie zna już pojęcia istotnego oddziału domu maklerskiego. Nie znaczy to jednak, że zakres obowiązku z art. 42 ust. 2 jest nieokreślony. Podmiot wiodący i tak przekazuje szczegółowe informacje o strukturze prawnej, zarządzania i organizacyjnej podmiotów regulowanych, a dom maklerski jest takim podmiotem (art. 3 pkt 3 lit. a i pkt 4). Oddziały wymieniono po słowach „w tym”, czyli jako część szerszej informacji. W razie wątpliwości koordynator może zażądać danych na podstawie art. 20. Art. 57 ust. 1 wylicza zakres współpracy tylko „w szczególności”, więc uchylenie art. 98a jej nie blokuje. Nikt nie traci istotnego prawa. Odesłanie warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie uznała odesłanie za martwe, ale zawyżyła wagę, bo pominęła ogólny obowiązek opisania struktury organizacyjnej z art. 42 ust. 2 oraz art. 20.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "szczegółowe informacje o strukturze prawnej, strukturze zarządzania i strukturze organizacyjnej podmiotów regulowanych wchodzących w skład konglomeratu finansowego, w tym o podmiotach zależnych",
+     "akt": "DU/2005/719",
+     "jednostka": "art. 42 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 98a. (uchylony)",
+     "akt": "DU/2005/1538",
+     "jednostka": "art. 98a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmioty wchodzące w skład konglomeratu finansowego są obowiązane udzielać koordynatorowi informacji niezbędnych dla wykonywania nadzoru uzupełniającego nad tym konglomeratem finansowym.",
+     "akt": "DU/2005/719",
+     "jednostka": "art. 20",
+     "zgodny": true
+    },
+    {
+     "tekst": "Współpraca, o której mowa w art. 56, polega w szczególności na gromadzeniu i przekazywaniu informacji w zakresie:",
+     "akt": "DU/2005/719",
+     "jednostka": "art. 57 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Martwe odesłanie do uchylonego art. 98a ust. 12a ustawy o obrocie instrumentami finansowymi",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna tylko jako usterka redakcyjna. Art. 10 ust. 1 pkt 1 mówi, że wskaźniki „wynoszą” 35% i 8%, a powinien mówić o wartości minimalnej. Wykładnia daje jednak jeden rozsądny wynik. Przepis dotyczy grup, które spadły poniżej progów z art. 6 ust. 1 i 2 (40% i 10%), więc 35% i 8% to dolna granica dalszego nadzoru. Równoległy pkt 2 używa słowa „przekracza”. Decyzja może działać do 3 lat, a ust. 1a i 3 mówią o przejściowym niespełnianiu i o spełnianiu kryteriów w tym czasie. Miałoby to mało sensu, gdyby wskaźnik musiał stale wynosić dokładnie 35% i 8%. Odczytanie dosłowne czyniłoby pkt 1 praktycznie martwym. Otwarte jest najwyżej to, czy sama wartość graniczna wystarcza, a to kwestia teoretyczna.",
+   "uwaga_do_kontroli": "Kontrola sama przyznała, że wykładnia najpewniej koryguje błąd, a mimo to uznała usterkę za istotną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wysokość wskaźników, o których mowa w art. 6 ust. 1 i 2, wynosi odpowiednio 35% i 8% lub",
+     "akt": "DU/2005/719",
+     "jednostka": "art. 10 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wysokość sumy bilansowej, o której mowa w art. 6 ust. 3, przekracza równowartość 5 mld euro.",
+     "akt": "DU/2005/719",
+     "jednostka": "art. 10 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "przejściowe niespełnienie kryteriów określonych w tym przepisie nie wywołuje skutków dla utrzymania nadzoru uzupełniającego.",
+     "akt": "DU/2005/719",
+     "jednostka": "art. 10 ust. 1a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Próg utrzymania nadzoru określony jako równość („wynosi”), a nie wartość minimalna",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale bez praktycznego znaczenia. Koordynator to z definicji krajowy organ nadzoru, czyli Komisja Nadzoru Finansowego (art. 3 pkt 17 i 19). Art. 27 ust. 2 każe mu więc zasięgnąć opinii samego siebie. Organ nie może uchybić temu obowiązkowi w sposób szkodzący stronie, bo jego stanowisko wyraża sama decyzja. Obowiązek zasięgnięcia opinii zagranicznych organów nadzoru działa niezależnie i jest wykonalny. Art. 25 mówi poprawnie o „innych zainteresowanych organach nadzoru”, co potwierdza, że chodzi o organy inne niż koordynator. Zarzut braku opinii własnej nie miałby realnych szans w sądzie. Zbędne słowa można usunąć przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku określonym w art. 26 pkt 3 koordynator zasięga opinii krajowego organu nadzoru i zagranicznych organów nadzoru, z wyjątkiem przypadków niecierpiących zwłoki.",
+     "akt": "DU/2005/719",
+     "jednostka": "art. 27 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "krajowy organ nadzoru – Komisja Nadzoru Finansowego;",
+     "akt": "DU/2005/719",
+     "jednostka": "art. 3 pkt 17",
+     "zgodny": true
+    },
+    {
+     "tekst": "koordynator – krajowy organ nadzoru sprawujący nadzór uzupełniający;",
+     "akt": "DU/2005/719",
+     "jednostka": "art. 3 pkt 19",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Koordynator obowiązany zasięgnąć opinii samego siebie",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.747,
+ "proby": 1
+}

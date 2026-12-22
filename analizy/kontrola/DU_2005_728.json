@@ -1,0 +1,151 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2005/728",
+ "tytul": "Ustawa z dnia 21 kwietnia 2005 r. o opłatach abonamentowych",
+ "raport": "analizy/DU_2005_728.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2005_728.md": "9774333ef83f293bfab4e702ac7581e3850952efea6e4466299e160cde9e0069",
+  "dane/ustawy/2005/2005-0728-o-oplatach-abonamentowych.md": "d35cfe0f0eae0f2c34b114e5d5e8e75da712c38e6f7f1295dd6c27008810f63a",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2005_728.json": "0317ce0a7d41af0ad3cc531f2d6283bd84ac9eb0005b47f8c20de0721be1c07b"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest redakcyjna, a wynik daje zwykła wykładnia. Art. 3 ust. 1a nakazuje waloryzować kwoty z ust. 1 „w każdym roku”. Coroczna waloryzacja ma sens tylko narastająco, bo liczona zawsze od kwoty wyjściowej wskaźnikiem jednego roku nie nadążałaby za cenami. Rok wskaźnika też da się ustalić: stawki ogłasza się do 31 maja, a wtedy z reguły jest tylko ustawa budżetowa na rok bieżący. Odesłania z ust. 2 i 5 do ust. 1 obejmują kwoty zwaloryzowane, bo ust. 1a zmienia właśnie te kwoty. Płacący zna stawkę, bo KRRiT ogłasza ją w Monitorze Polskim przed początkiem roku. Zasadne pozostaje to, że tekst nie wskazuje roku wyjściowego, podstawy przed zaokrągleniem ani ust. 1a w odesłaniach. Warto to dopisać przy okazji innej zmiany.",
+   "uwaga_do_kontroli": "Kontrola wyliczyła niejasności, ale nie sprawdziła, że wykładnia ust. 1a i termin 31 maja prowadzą do jednego rozsądnego wyniku, więc zawyżyła wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kwoty, o których mowa w ust. 1, są waloryzowane w każdym roku średniorocznym wskaźnikiem cen towarów i usług konsumpcyjnych ogółem, ustalonym w ustawie budżetowej.",
+     "akt": "DU/2005/728",
+     "jednostka": "art. 3 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "stawki kwotowe opłat abonamentowych na następny rok kalendarzowy obliczone zgodnie z ust. 1, z zastrzeżeniem ust. 5.",
+     "akt": "DU/2005/728",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kwoty „w danym roku” w art. 3 ust. 1 kolidują z coroczną waloryzacją, a jej podstawa i rok wskaźnika są nieokreślone",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka jest rzeczywista, ale mała. Art. 4 ust. 3b dotyczy tego samego oświadczenia i tych samych dokumentów co ust. 3, zmienia tylko drogę ich przekazania. Rozsądny wynik jest jeden: zwolnienie biegnie od miesiąca następującego po miesiącu przekazania e-maila. Odczytanie, że e-mail nie daje zwolnienia, pozbawiałoby ust. 3b sensu. Przepis działa tylko wyjątkowo: w stanie epidemii lub zagrożenia epidemicznego albo gdy placówki przestaną działać. Spór o datę wysłania lub wpływu na przełomie miesięcy dotyczy zwykle jednej miesięcznej opłaty. Zgłoszenia zmian z ust. 4 nie objęto drogą elektroniczną, lecz ustawa nie wiąże z uchybieniem temu terminowi odrębnej sankcji. Odesłanie do ust. 3 i obowiązek ogłoszenia adresu można dopisać przy innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała lukę i niską wagę, ale uznała ją za istotną, pomijając wyjątkowy zakres ust. 3b i oczywisty wynik wykładni celowościowej.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W okresie obowiązywania stanu zagrożenia epidemicznego albo stanu epidemii lub w przypadku zaprzestania działania placówek operatora pocztowego świadczącego usługi powszechne oświadczenie o spełnianiu warunków do korzystania ze zwolnień od opłat abonamentowych",
+     "akt": "DU/2005/728",
+     "jednostka": "art. 4 ust. 3b",
+     "zgodny": true
+    },
+    {
+     "tekst": "może zostać przekazane operatorowi wyznaczonemu na dedykowany adres poczty elektronicznej.",
+     "akt": "DU/2005/728",
+     "jednostka": "art. 4 ust. 3b",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak początku zwolnienia przy oświadczeniu złożonym e-mailem (art. 4 ust. 3b)",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Sprzeczność jest w większości pozorna. Art. 2 ust. 3 dotyczy odbiornika zarejestrowanego, a art. 5 ust. 4 jest przepisem szczególnym dla odbiornika niezarejestrowanego, wykrytego w kontroli. Wprost mówi o obowiązku bieżącej opłaty „za okres od dnia stwierdzenia”, więc brak późniejszej rejestracji go nie znosi. Przeciwne odczytanie odbierałoby przepisowi treść i nagradzało osobę, która nie wykonuje nakazu z art. 7 ust. 6. Ogólną podstawą opłaty jest samo używanie odbiornika (art. 2 ust. 1). Zasadne pozostaje to, że ustawa nie mówi, jak liczyć niepełny pierwszy miesiąc. Chodzi jednak o część jednej miesięcznej opłaty, znikomą wobec trzydziestokrotności z art. 5 ust. 3. Wystarczy doprecyzowanie przy okazji.",
+   "uwaga_do_kontroli": "Kontrola uznała przepisy za sprzeczne, choć art. 5 ust. 4 jest regułą szczególną, a realnie niejasny jest tylko sposób liczenia niepełnego miesiąca.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Uiszczenie opłaty, o której mowa w ust. 3, nie zwalnia od obowiązku uiszczania bieżącej opłaty abonamentowej za okres od dnia stwierdzenia używania niezarejestrowanego odbiornika.",
+     "akt": "DU/2005/728",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Za używanie odbiorników radiofonicznych oraz telewizyjnych pobiera się opłaty abonamentowe.",
+     "akt": "DU/2005/728",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Rozbieżne chwile powstania obowiązku opłaty przy niezarejestrowanym odbiorniku",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1960/168 art. 1 pkt 2, art. 35, art. 37 § 3 pkt 2, art. 104 § 1, art. 112; DU/2002/1270 art. 3 § 2 pkt 1, art. 52 § 3",
+   "uzasadnienie": "Główny zarzut w dużej mierze usuwa KPA. KRRiT jest organem państwowym, a umorzenie długu publicznego na wniosek to jednostronne rozstrzygnięcie sprawy indywidualnej. Stosuje się więc KPA (art. 1 pkt 2), a sprawę załatwia decyzja (art. 104 § 1). Działają też terminy (art. 35), ponaglenie (art. 37) i skarga do sądu (art. 3 § 2 pkt 1 PPSA). Niejasne jest, czy KRRiT mieści się w pojęciu „ministra” z art. 127 § 3 KPA. Jeśli tak, wniosek o ponowne rozpatrzenie nie jest warunkiem skargi (art. 52 § 3 PPSA), a błędne pouczenie nie szkodzi stronie (art. 112 KPA). Zostają drobne braki: kto podpisuje decyzję oraz obowiązek z art. 10 ust. 3 bez skutku uchybienia i bez zawiadomienia operatora przez KRRiT.",
+   "uwaga_do_kontroli": "Kontrola sama wskazała przepisy KPA i PPSA, które łagodzą braki, ale nie wyciągnęła z tego wniosku i pominęła art. 1 pkt 2 KPA oraz art. 52 § 3 PPSA.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "postępowanie przed innymi organami państwowymi oraz przed innymi podmiotami, gdy są one powołane z mocy prawa lub na podstawie porozumień do załatwiania spraw określonych w pkt 1;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ administracji publicznej załatwia sprawę przez wydanie decyzji, chyba że przepisy kodeksu stanowią inaczej.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 104 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "strona może wnieść skargę na tę decyzję lub to postanowienie bez skorzystania z tego prawa.",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 52 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "dokument stwierdzający umorzenie lub rozłożenie na raty należności wymienionych w ust. 1, w terminie 14 dni od dnia jego otrzymania.",
+     "akt": "DU/2005/728",
+     "jednostka": "art. 10 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak formy, terminu i środka zaskarżenia przy umorzeniu lub rozłożeniu na raty przez KRRiT (art. 10)",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.66,
+ "proby": 1
+}
