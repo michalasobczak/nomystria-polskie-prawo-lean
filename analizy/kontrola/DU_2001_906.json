@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/906",
+ "tytul": "Ustawa z dnia 11 sierpnia 2001 r. o szczególnych zasadach odbudowy, remontów, przebudowy i rozbiórek obiektów budowlanych zniszczonych lub uszkodzonych w wyniku działania żywiołu",
+ "raport": "analizy/DU_2001_906.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_906.md": "0e5059cc15c8e2c72bf9b51ac527a52612304680c81510154d4b1a1140012b75",
+  "dane/ustawy/2001/2001-0906-o-szczegolnych-zasadach-odbudowy-remontow-przebudowy-i-rozbiorek-obiektow-budowl.md": "7548e5018c52573fc01dc71f295583cd13310107706dc238193ac91b8e7c8405",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_906.json": "f713b6fbafdfd21bc727516151428b2e85ef02760f7f94ced78f921dc5f2b449"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "NIEROZSTRZYGNIETE",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Sam art. 13ia pkt 2 faktycznie odsyła do obiektu „o którym mowa w art. 29 ust. 1 pkt 1a” Prawa budowlanego i dopisuje limit „do 140 m2”, co rodzi pytanie, czy limit 140 m2 zawęża, czy zastępuje definicję z pkt 1a. Rozstrzygnięcie zależy od treści art. 29 ust. 1 pkt 1a Prawa budowlanego oraz art. 64 ust. 1 pkt 1 lit. a, pkt 2 i 3 i art. 64a u.p.z.p., których pełnych tekstów nie ma w korpusie (dane/ zawiera Prawo budowlane tylko do art. 20, a u.p.z.p. bez rozdziału 4 i 5b). Bez tego nie wiadomo, czy przepis jest wewnętrznie sprzeczny, czy dopisek 140 m2 jest zwykłym zawężeniem.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "Pełny tekst art. 29 ust. 1 pkt 1a ustawy – Prawo budowlane (tekst jednolity) oraz art. 51 ust. 2, art. 64 ust. 1 pkt 1 lit. a, pkt 2 i 3 i art. 64a u.p.z.p.; ponadto orzecznictwo sądów administracyjnych dotyczące art. 13ia pkt 2 ustawy DU/2001/906.",
+   "cytaty": [
+    {
+     "tekst": "2) przepisy art. 64 ust. 1 pkt 1 lit. a, pkt 2 i 3 oraz art. 64a tej ustawy stosuje się do decyzji o warunkach zabudowy dotyczącej obiektu budowlanego, o którym mowa w art. 29 ust. 1 pkt 1a ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, o powierzchni zabudowy do 140 m2.",
+     "akt": "DU/2001/906",
+     "jednostka": "art. 13ia pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do budynku „do 70 m2” z limitem „do 140 m2”: nie wiadomo, kogo obejmuje uproszczony tryb warunków zabudowy",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 11 ust. 1 pkt 4 uzależnia pozwolenie na odbudowę od posiadania opinii Zespołu, a art. 13 ust. 2 każe wydać decyzję w 14 dni, lecz art. 10 nie wyznacza Zespołowi żadnego terminu i nie przewiduje skutku milczenia. Ta sama ustawa zna taki mechanizm w art. 8 ust. 1e („Niewydanie opinii w tym terminie traktuje się jako brak zastrzeżeń”) i w art. 13d ust. 8, więc brak go przy opinii warunkującej podstawową decyzję wygląda na lukę, nie wybór. KPA (art. 35 § 5, art. 37 § 1 pkt 1) jedynie wydłuża termin lub pozwala zwalczać bezczynność po fakcie, nie dając podstawy do wydania decyzji bez opinii; art. 11 ust. 2 wyłącza też art. 35 Prawa budowlanego. Skutek realny: blokada decyzji o odbudowie, gdy którykolwiek członek Zespołu milczy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "4) posiadanie opinii Zespołu Opiniowania Dokumentacji.",
+     "akt": "DU/2001/906",
+     "jednostka": "art. 11 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Decyzję, o której mowa w ust. 1, wydaje się w terminie 14 dni od dnia złożenia wniosku.",
+     "akt": "DU/2001/906",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Zespół, o którym mowa w ust. 1, opiniuje projekty architektoniczno- -budowlane i zgłoszenia, w zakresie określonym w odrębnych przepisach.",
+     "akt": "DU/2001/906",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Niewydanie opinii w tym terminie traktuje się jako brak zastrzeżeń do odbudowy obiektu budowlanego.",
+     "akt": "DU/2001/906",
+     "jednostka": "art. 8 ust. 1e",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nieprzedstawienie opinii w terminie oznacza brak uwag i zastrzeżeń do projektu.",
+     "akt": "DU/2001/906",
+     "jednostka": "art. 13d ust. 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Opinia Zespołu Opiniowania Dokumentacji warunkuje pozwolenie na budowę, ale nie ma terminu ani skutku milczenia",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "NIEROZSTRZYGNIETE",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 13fa faktycznie odsyła do rozdziałów 1a, 5 i 5a u.p.z.p., pomijając rozdział 5b, a art. 8h ust. 1 pkt 5 u.p.z.p. (w korpusie) każe ogłaszać konsultacje „przez udostępnienie w Rejestrze”. Art. 2 pkt 22 u.p.z.p. potwierdza, że miejscowy plan odbudowy nie jest „aktem planowania przestrzennego”. Czy jednak brak odesłania do rozdziału 5b faktycznie pozbawia podstawy do udostępniania planu w Rejestrze, zależy od treści art. 67h i 67i u.p.z.p. oraz rozporządzenia wydanego na podstawie art. 67j — wszystkie te przepisy są poza korpusem (dane/ zawiera u.p.z.p. tylko do art. 13k).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "Pełny tekst rozdziału 5b u.p.z.p. (art. 67a, 67g–67j, w szczególności art. 67h i 67i), rozporządzenie wydane na podstawie art. 67j u.p.z.p. oraz ewentualne porozumienia, o których mowa w art. 67h ust. 7 u.p.z.p.",
+   "cytaty": [
+    {
+     "tekst": "Do miejscowego planu odbudowy w zakresie nieuregulowanym w ustawie stosuje się odpowiednio przepisy rozdziałów 1a, 5 oraz 5a ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym dotyczące aktów planowania przestrzennego.",
+     "akt": "DU/2001/906",
+     "jednostka": "art. 13fa",
+     "zgodny": true
+    },
+    {
+     "tekst": "5) przez udostępnienie w Rejestrze.",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 8h ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "22) „akcie planowania przestrzennego” – należy przez to rozumieć plan ogólny gminy, miejscowy plan zagospodarowania przestrzennego, uchwałę ustalającą zasady i warunki sytuowania obiektów małej architektury, tablic reklamowych i urządzeń reklamowych oraz ogrodzeń, ich gabaryty, standardy jakościowe oraz rodzaje materiałów budowlanych, z jakich mogą być wykonane, audyt krajobrazowy oraz plan zagospodarowania przestrzennego województwa;",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 2 pkt 22",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 13fa stosuje do planu odbudowy przepisy, które działają przez Rejestr Urbanistyczny, ale pomija rozdział 5b, który go reguluje",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 10 ust. 1 pkt 6 wymienia „Służbę Ochrony Zabytków”, a pkt 2 „Inspekcję Sanitarną” z samym przypisem redakcyjnym (przypis 1) wskazującym na aktualną nazwę Państwowej Inspekcji Sanitarnej. Nieaktualne nazwy instytucji w przepisie merytorycznym to usterka redakcyjna; wykładnia systemowa bez trudu ustala właściwy organ, więc nikt realnie nie traci prawa ani nie staje postępowanie. Warto poprawić przy okazji nowelizacji (np. razem ze zmianą z Z2), ale nie ma podstaw do osobnej interwencji ustawodawcy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "6) Służby Ochrony Zabytków;",
+     "akt": "DU/2001/906",
+     "jednostka": "art. 10 ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) Inspekcji Sanitarnej1);",
+     "akt": "DU/2001/906",
+     "jednostka": "art. 10 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obecnie Państwowej Inspekcji Sanitarnej na podstawie art. 1 pkt 1 ustawy z dnia 1 marca 2002 r. o zmianie ustawy o Inspekcji Sanitarnej oraz zmianie innych ustaw (Dz. U. poz. 329), która weszła w życie z dniem 27 kwietnia 2002 r.",
+     "akt": "DU/2001/906",
+     "jednostka": "przypis 1 do art. 10 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Skład Zespołu Opiniowania Dokumentacji wymienia „Służbę Ochrony Zabytków”, która nie istnieje od 2003 r.",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.2,
+ "koszt_usd": null,
+ "proby": 1
+}

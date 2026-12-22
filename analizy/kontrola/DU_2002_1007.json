@@ -1,0 +1,180 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2002/1007",
+ "tytul": "Ustawa z dnia 21 czerwca 2002 r. o materiałach wybuchowych przeznaczonych do użytku cywilnego.",
+ "raport": "analizy/DU_2002_1007.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2002_1007.md": "d53a00015cc8c173e729861955900c20ef1c6310dadcc9b92d07ae3c0eceab0f",
+  "dane/ustawy/2002/2002-1007-o-materialach-wybuchowych-przeznaczonych-do-uzytku-cywilnego.md": "af450728c8dbf078aa6aa821504bf73056a742c7a7c15f084e79bd5bb960f3a2",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2002_1007.json": "688be06a55c096c2b185165b7b0aab83797340fee9318b2c4416202a7c043ef8"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 65i ust. 3 wynikowo podaje dwa wykluczające się momenty początkowe biegu 3-letniego terminu: „od dnia stwierdzenia popełnienia czynu” oraz „od końca roku, w którym czyn został popełniony”. Żadna wykładnia nie zharmonizuje zdania bez pominięcia jednego z jego członów, co w przepisie sankcyjnym jest niedopuszczalne. W każdej granicznej sprawie o karę pieniężną (do 100 000 zł na podstawie art. 65b ust. 1) wynik zależy od sporu o wykładnię. Art. 65j ust. 2 odsyła do Ordynacji podatkowej tylko w zakresie nieuregulowanym, a termin jest tu uregulowany — wadliwie, ale uregulowany, więc luki nie wypełnia. Poprawka jednowyrazowa usuwa spór.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Nie wszczyna się postępowania w sprawie nałożenia kary pieniężnej, jeżeli od dnia stwierdzenia popełnienia czynu, o którym mowa w art. 65a–65g, upłynęły 3 lata, licząc od końca roku, w którym czyn został popełniony.",
+     "akt": "DU/2002/1007",
+     "jednostka": "art. 65i ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do kar pieniężnych, w zakresie nieuregulowanym w ustawie, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa",
+     "akt": "DU/2002/1007",
+     "jednostka": "art. 65j ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin przedawnienia wszczęcia postępowania o karę pieniężną liczy się od dwóch różnych zdarzeń",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Materiał wytwarzany metodą in situ z definicji (art. 3 pkt 39) nie jest udostępniany, więc nie zostaje wprowadzony do obrotu (art. 3 pkt 32), a art. 62zc ust. 1 i 4 ograniczają kontrolę i postępowania wyłącznie do materiałów „wprowadzonych do obrotu”. Tymczasem art. 62vd nakłada na producenta in situ obowiązki, a art. 65b ust. 3, 65c ust. 2, 65d ust. 2, 65f i 65g przewidują za ich naruszenie kary pieniężne, nakładane na podstawie art. 65h ust. 1 wyłącznie przez organ prowadzący postępowanie z art. 62zc ust. 4 — żaden organ takiego postępowania wobec materiałów in situ nie może prowadzić. Ust. 5 art. 62zc pomija też art. 62vd w katalogu niezgodności formalnych. To luka kompetencyjna: postępowanie o karę administracyjną staje, a wykładnia rozszerzająca normę kompetencyjną w sprawie sankcyjnej jest wątpliwa. Rozdział 7 ustawy o systemach oceny zgodności (przez art. 2b ust. 2) reguluje tylko tryb, nie właściwość rzeczową.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wytwarzaniu materiałów wybuchowych metodą in situ – należy przez to rozumieć wytwarzanie materiałów wybuchowych przeznaczonych do użytku cywilnego przez przedsiębiorców na potrzeby własne dokonywane w miejscu użycia tych materiałów z przeznaczeniem do użycia bezpośrednio po wytworzeniu;",
+     "akt": "DU/2002/1007",
+     "jednostka": "art. 3 pkt 39",
+     "zgodny": true
+    },
+    {
+     "tekst": "Materiały wybuchowe przeznaczone do użytku cywilnego wprowadzone do obrotu podlegają kontroli organów nadzoru rynku w zakresie spełniania przez te materiały wymagań, o których mowa w ustawie, oraz kontroli w zakresie niezgodności formalnych w odniesieniu do tych materiałów.",
+     "akt": "DU/2002/1007",
+     "jednostka": "art. 62zc ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Postępowania w sprawach wprowadzonych do obrotu materiałów wybuchowych przeznaczonych do użytku cywilnego niezgodnych z wymaganiami ustawy oraz niezgodności formalnych prowadzą:",
+     "akt": "DU/2002/1007",
+     "jednostka": "art. 62zc ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kary pieniężne, o których mowa w art. 65a–65g, nakłada, w drodze decyzji, organ nadzoru rynku, o którym mowa w art. 62zc ust. 4 oraz art. 62zl ust. 4, prowadzący postępowanie w sprawie materiałów wybuchowych przeznaczonych do użytku cywilnego lub wyrobów pirotechnicznych.",
+     "akt": "DU/2002/1007",
+     "jednostka": "art. 65h ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Żaden organ nie jest właściwy do kontroli i nakładania kar w sprawie materiałów wytwarzanych metodą in situ",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 18 ust. 1a odsyła do „przepisów, o których mowa w ust. 1 pkt 4”, ale pkt 4 nie wskazuje żadnych przepisów wykonawczych — jedynie ogólnie wymaga dysponowania obiektami dostosowanymi do charakteru prac. Przepisy określające wymagania przechowywania wymienia dopiero pkt 5. To martwe odesłanie redakcyjne, które wykładnia systemowa łatwo naprawia (chodi o wymagania z pkt 5), więc praktyczny spór jest mało prawdopodobny; od tego oświadczenia zależy jednak zakres pozwolenia (ust. 1b). Poprawka przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przedsiębiorca nieposiadający obiektów do przechowywania materiałów wybuchowych przeznaczonych do użytku cywilnego spełniających wymagania określone w przepisach, o których mowa w ust. 1 pkt 4, dołącza oświadczenie o nieposiadaniu tych obiektów, z wyłączeniem przedsiębiorców, o których mowa w art. 9 ust. 3.",
+     "akt": "DU/2002/1007",
+     "jednostka": "art. 18 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "dysponować obiektami lub urządzeniami dostosowanymi do charakteru prac prowadzonych z użyciem materiałów wybuchowych przeznaczonych do użytku cywilnego lub terenami przeznaczonymi do wzniesienia tych obiektów lub urządzeń, z zastrzeżeniem ust. 1a;",
+     "akt": "DU/2002/1007",
+     "jednostka": "art. 18 ust. 1 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do „przepisów, o których mowa w ust. 1 pkt 4”, wskazuje punkt, który nie wymienia żadnych przepisów",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 62ca ust. 1 formułuje bezpodmiotowy zakaz udostępniania na rynku wyrobów pirotechnicznych klasy P1 do pojazdów (poza montażem w pojeździe i częściami zamiennymi), a art. 65a przewiduje karę pieniężną tylko dla producenta albo importera — w przeciwieństwie do art. 65b, 65c, 65ca i 65cb, które konsekwentnie obejmują także dystrybutora. Dystrybutor naruszający ten konkretny zakaz (wyrób zgodny, z CE, sprzedany luzem) nie podlega żadnej karze pieniężnej z rozdziału 6a, bo pozostałe przepisy sankcyjne wymagają dodatkowych okoliczności (niezgodność z wymaganiami bezpieczeństwa, brak oznakowania). Luka realna, ale wąska i mało szkodliwa społecznie — wyroby P1 do pojazdów są niskiego ryzyka i zwolnione z pozwolenia. Poprawka przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wyroby pirotechniczne klasy P1 do pojazdów nie mogą być udostępniane na rynku, chyba że zostały zamontowane w pojeździe lub stanowią części zamienne do pojazdu.",
+     "akt": "DU/2002/1007",
+     "jednostka": "art. 62ca ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Producent albo importer, który udostępnia na rynku wyroby pirotechniczne klasy P1 do pojazdów, z wyjątkiem takich wyrobów zamontowanych w pojeździe lub stanowiących części zamienne do pojazdu, podlega karze pieniężnej w wysokości do 20 000 zł.",
+     "akt": "DU/2002/1007",
+     "jednostka": "art. 65a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz udostępniania wyrobów pirotechnicznych klasy P1 do pojazdów nie ma sankcji wobec dystrybutora",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 62vc ust. 1 pkt 2 nakazuje ujmować w rejestrze osobę fizyczną, osobę prawną lub jednostkę organizacyjną nieposiadającą osobowości prawnej sprawującą nadzór nad materiałem, ale ust. 2 określa katalog danych tylko dla osoby fizycznej (pkt 1) i osoby prawnej (pkt 2) — trzecia kategoria wypada z zamkniętego wyliczenia. Ustawa konsekwentnie dopuszcza takie jednostki jako dystrybutora, importera i producenta (art. 3 pkt 4, 6 i 23), a delegacja z art. 62ve pkt 1 dotyczy tylko oznaczenia materiału. Wykładnia przez analogię do pkt 2 daje rozsądny wynik, więc to usterka redakcyjna bez poważnego skutku — do poprawienia przy okazji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "osobie fizycznej lub prawnej lub jednostce organizacyjnej nieposiadającej osobowości prawnej, która sprawuje nadzór nad materiałem wybuchowym przeznaczonym do użytku cywilnego;",
+     "akt": "DU/2002/1007",
+     "jednostka": "art. 62vc ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) osoby prawnej – rejestr jednoznacznych oznaczeń zawiera:",
+     "akt": "DU/2002/1007",
+     "jednostka": "art. 62vc ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Rejestr jednoznacznych oznaczeń nie określa danych jednostki organizacyjnej nieposiadającej osobowości prawnej",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.3,
+ "koszt_usd": null,
+ "proby": 1
+}

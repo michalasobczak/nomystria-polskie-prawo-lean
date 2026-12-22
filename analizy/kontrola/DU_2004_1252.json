@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2004/1252",
+ "tytul": "Ustawa z dnia 30 kwietnia 2004 r. o świadczeniach przedemerytalnych",
+ "raport": "analizy/DU_2004_1252.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2004_1252.md": "eb73382de3d4486cf2ae382bf9333124c3cf7e4bbb94a8fda3cd879c434f7734",
+  "dane/ustawy/2004/2004-1252-o-swiadczeniach-przedemerytalnych.md": "4e2bff34328e2dac3b683cadea75cf1a38e51be290a23beda954bf4c26c754fb",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2004_1252.json": "27cf4b85528e5df6b0a948366527e393cccdef8d5199629b72a4442447cb0e9c"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2004/1252 art. 2 ust. 4 (uznaniowe przywrócenie terminu)",
+   "uzasadnienie": "Zarzut broni się co do początku terminu. Sama różnica nazw jest drobna: art. 7 ust. 3 wymienia dowody, nie reguluje terminu. Art. 2 ust. 3 pkt 2 nie mówi jednak, który dokument otwiera 30 dni, gdy urząd wyda ich kilka, a termin biegnie od wydania, nie od doręczenia. To realne: osoby po 50. roku życia z 20-letnim stażem mają zasiłek przez 365 dni (art. 225 ust. 1 pkt 2 lit. c ustawy o rynku pracy), więc informacja o 180 dniach i decyzja o utracie zasiłku mogą powstać w odstępie miesięcy. Spóźnienie grozi utratą świadczenia. Art. 2 ust. 4 łagodzi skutek, lecz tylko w szczególnie uzasadnionych przypadkach. Nietrafna jest teza o rozjechaniu się przepisów w 2025 r.: art. 393 tamtej ustawy zmienił numerację (dawny pkt 3 to dziś pkt 2), co wskazuje, że warunek terminu istniał wcześniej.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie oddzieliła drobnej różnicy nazw od rzeczywistego problemu z początkiem terminu i nie zakwestionowała tezy, że rozbieżność powstała przez nowelizację z 2025 r.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w terminie nieprzekraczającym 30 dni od dnia wydania przez powiatowy urząd pracy dokumentu poświadczającego 180-dniowy okres pobierania zasiłku dla bezrobotnych",
+     "akt": "DU/2004/1252",
+     "jednostka": "art. 2 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w tym decyzję o utracie prawa do zasiłku dla bezrobotnych lub informację o upływie 180 dni pobierania zasiłku dla bezrobotnych",
+     "akt": "DU/2004/1252",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W szczególnie uzasadnionych przypadkach Zakład Ubezpieczeń Społecznych, na wniosek osoby zainteresowanej, może przywrócić termin złożenia wniosku",
+     "akt": "DU/2004/1252",
+     "jednostka": "art. 2 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "c) powyżej 50. roku życia oraz posiadających jednocześnie co najmniej",
+     "akt": "DU/2025/620",
+     "jednostka": "art. 225 ust. 1 pkt 2 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "w ust. 4 wyrazy „ust. 3 pkt 3” zastępuje się wyrazami „ust. 3 pkt 2”",
+     "akt": "DU/2025/620",
+     "jednostka": "art. 393 pkt 1 lit. c",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na wniosek biegnie od wydania dokumentu, który art. 7 ust. 3 nazywa inaczej i zastępuje alternatywnymi dowodami",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista. Art. 2 ust. 3 wymaga łącznie, by osoba „nadal” była zarejestrowana jako bezrobotny. Art. 2 ust. 5 pkt 2 daje prawo osobie, która po 180 dniach jeszcze pracowała, jeżeli złoży wniosek w 30 dni od ustania pracy. Pracujący traci status bezrobotnego (art. 65 ust. 1 pkt 1 ustawy o rynku pracy). Ustawa nie mówi, czy ust. 5 pkt 2 zastępuje warunek rejestracji, czy tylko zmienia termin. Obie wykładnie są rozsądne: pierwszą wspiera zwrot „prawo przysługuje, jeżeli”, drugą słowo „łącznie”. Można się ponownie zarejestrować i złożyć wniosek w ciągu 30 dni, ale przepis o tym nie uprzedza. Kto tego nie zrobi, ryzykuje odmowę świadczenia, a przywrócenie terminu (art. 2 ust. 5a) nie usuwa braku rejestracji. Orzecznictwo może pokazać praktykę, lecz nie usuwa niejasności tekstu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "jeżeli osoba ta spełnia łącznie następujące warunki:",
+     "akt": "DU/2004/1252",
+     "jednostka": "art. 2 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "nadal jest zarejestrowana jako bezrobotny;",
+     "akt": "DU/2004/1252",
+     "jednostka": "art. 2 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "prawo do świadczenia przedemerytalnego przysługuje, jeżeli wniosek o przyznanie tego świadczenia zostanie złożony w terminie nieprzekraczającym 30 dni od dnia ustania zatrudnienia lub innej pracy zarobkowej",
+     "akt": "DU/2004/1252",
+     "jednostka": "art. 2 ust. 5 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "pozbawienie statusu bezrobotnego następuje z dniem, w którym bezrobotny przestał spełniać warunki, o których mowa w art. 2 pkt 1",
+     "akt": "DU/2025/620",
+     "jednostka": "art. 65 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wliczenie zatrudnienia do 180 dni koliduje z wymogiem „nadal” posiadanej rejestracji jako bezrobotny",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.678,
+ "proby": 1
+}

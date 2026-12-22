@@ -1,0 +1,152 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2005/114",
+ "tytul": "Ustawa z dnia 17 grudnia 2004 r. o odpowiedzialności za naruszenie dyscypliny finansów publicznych",
+ "raport": "analizy/DU_2005_114.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2005_114.md": "79919f8be4f6444694834a40456d234e249f23056a3cda69c41704cd44c9b79d",
+  "dane/ustawy/2005/2005-0114-o-odpowiedzialnosci-za-naruszenie-dyscypliny-finansow-publicznych.md": "f9f22074df3cc666b468f4537233ed00983de144cbad28ba16522363ef3ea80d",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2005_114.json": "01cc218317d04b2e024f5c74709c69e553c57b4054cfd0e12f2bd594fa4e1f73"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna. Zakaz można orzec za jedno rażące naruszenie (art. 34 ust. 1), a art. 156 ust. 2 każe odwołać wójta w trybie art. 96 ust. 2 u.s.g., który zakłada naruszenia powtarzające się i bezskuteczne wezwanie do ich zaprzestania. Odczytanie „trybu” jako samej procedury jest możliwe, ale sporne. Kodeks wyborczy nie daje innej drogi (art. 492 § 1 pkt 9). Kara wobec urzędującego wójta zaczyna się dopiero z dniem odwołania (art. 154 ust. 2), a dwa lata z art. 39 ust. 1 biegną od uprawomocnienia orzeczenia. Zwłoka wojewody lub Prezesa Rady Ministrów może więc zniweczyć karę. Scenariusz jest częściowo przesadzony: po odwołaniu wykonywanie kary już się rozpoczęło, więc przedawnienie grozi głównie przed odwołaniem albo po jego uchyleniu przez sąd. Przypadki będą rzadkie, ale skutek jest poważny.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie zauważyła, że według art. 154 ust. 2 wykonywanie kary zaczyna się już w dniu odwołania, więc sam późniejszy spór sądowy nie musi prowadzić do przedawnienia przed rozpoczęciem wykonania.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dołącza wezwanie do wystąpienia z wnioskiem o odwołanie w trybie określonym w art. 96 ust. 2 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym",
+     "akt": "DU/2005/114",
+     "jednostka": "art. 156 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Karę określoną w art. 31 ust. 1 pkt 4 wymierza się w przypadku rażącego naruszenia dyscypliny finansów publicznych.",
+     "akt": "DU/2005/114",
+     "jednostka": "art. 34 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dniem rozpoczęcia wykonywania kary zakazu pełnienia funkcji związanych z dysponowaniem środkami publicznymi jest dzień odwołania ukaranego z funkcji objętej zakazem",
+     "akt": "DU/2005/114",
+     "jednostka": "art. 154 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie można wykonać kary za naruszenie dyscypliny finansów publicznych, jeżeli od dnia uprawomocnienia się orzeczenia upłynęły 2 lata.",
+     "akt": "DU/2005/114",
+     "jednostka": "art. 39 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli powtarzającego się naruszenia Konstytucji lub ustaw dopuszcza się wójt, wojewoda wzywa wójta do zaprzestania naruszeń, a jeżeli wezwanie to nie odnosi skutku – występuje z wnioskiem do Prezesa Rady Ministrów o odwołanie wójta.",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 96 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odwołanie wójta ukaranego zakazem pełnienia funkcji opiera się na trybie, którego przesłanki nie pasują, a kara może się przedawnić przed rozpoczęciem wykonania",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2005/114 art. 142 i art. 169 ust. 1 (skarga do sądu administracyjnego dla stron)",
+   "uzasadnienie": "Kolizja jest rzeczywista. Art. 139a daje zażalenie na odmowę przyjęcia środka zaskarżenia wydaną przez każdy organ, któremu go przekazano, a więc także przez Główną Komisję Orzekającą. Art. 138 ust. 1 nie wskazuje, kto rozpoznaje zażalenie na jej postanowienie, a art. 142 uznaje postanowienie kończące postępowanie za prawomocne od razu. Stronie zostaje skarga z art. 169 ust. 1, ale art. 52 § 1 PPSA wymaga wcześniejszego wyczerpania służących środków zaskarżenia. Skarżący ryzykuje więc odrzucenie skargi jako przedwczesnej albo utratę terminu, gdy najpierw złoży zażalenie. Ryzyko zmniejszają pouczenie (art. 85 ust. 2 pkt 6) i wstępna selekcja na podstawie art. 139 ust. 1 pkt 1, ale go nie usuwają. Osoba niebędąca stroną nie ma nawet skargi z art. 169 ust. 1.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 52 PPSA, który uzależnia skargę od wyczerpania środków zaskarżenia i dopiero przez to czyni kolizję groźną dla skarżącego.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Na postanowienie zażalenie służy osobie, która złożyła środek zaskarżenia będący przedmiotem tego postanowienia.",
+     "akt": "DU/2005/114",
+     "jednostka": "art. 139a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zażalenie na postanowienie komisji orzekającej, na postanowienie Głównego Rzecznika oraz na postanowienie Przewodniczącego Głównej Komisji Orzekającej wnosi się do Głównej Komisji Orzekającej.",
+     "akt": "DU/2005/114",
+     "jednostka": "art. 138 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Postanowienia i orzeczenia Głównej Komisji Orzekającej kończące postępowanie są prawomocne w dniu ich wydania.",
+     "akt": "DU/2005/114",
+     "jednostka": "art. 142",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na prawomocne orzeczenia i postanowienia Głównej Komisji Orzekającej kończące postępowania stronom przysługuje skarga do sądu administracyjnego.",
+     "akt": "DU/2005/114",
+     "jednostka": "art. 169 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skargę można wnieść po wyczerpaniu środków zaskarżenia, jeżeli służyły one skarżącemu w postępowaniu przed organem właściwym w sprawie",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 52 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa daje zażalenie na postanowienie Głównej Komisji Orzekającej o odmowie przyjęcia środka zaskarżenia, ale nie wskazuje organu, który je rozpoznaje",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "To usterka redakcyjna bez realnego skutku. Rozbieżność słów istnieje: art. 70 ust. 1 mówi o obsłudze „administracyjno-technicznej”, a ust. 2 o „organizacyjno-technicznej”. Wykładnia daje jednak jeden rozsądny wynik. Art. 3a ust. 1 obejmuje podmioty obsługujące ogólnie „organy właściwe”, bez wyłączania Głównej Komisji Orzekającej i Głównego Rzecznika, a siedzibę i obsługę zapewnia im właśnie minister (art. 70 ust. 2). Art. 65 ust. 6 odsyła do całego art. 70, a jego ust. 1, do którego należy wyłączenie, wymienia wprost także członków Głównej Komisji Orzekającej i Głównego Rzecznika. Nie widać powodu, dla którego szczebel centralny miałby nie mieć administratora danych albo mieć inne zasady ryczałtu. Wyraz warto ujednolicić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, choć art. 3a ust. 1 obejmuje wszystkie właściwe organy, a art. 65 ust. 6 odsyła do całego art. 70, więc wynik wykładni jest jasny.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw finansów publicznych zapewnia siedzibę, obsługę prawną i organizacyjno-techniczną Głównej Komisji Orzekającej, Głównego Rzecznika i jego zastępców",
+     "akt": "DU/2005/114",
+     "jednostka": "art. 70 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmioty zapewniające organom właściwym w sprawach o naruszenie dyscypliny finansów publicznych siedzibę, obsługę prawną i administracyjno-techniczną są administratorami danych przetwarzanych przez te organy.",
+     "akt": "DU/2005/114",
+     "jednostka": "art. 3a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie przysługuje osobom powołanym spośród osób zatrudnionych w komórce organizacyjnej zapewniającej obsługę prawną i administracyjno-techniczną, o której mowa w art. 70.",
+     "akt": "DU/2005/114",
+     "jednostka": "art. 65 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "„Obsługa administracyjno-techniczna” w art. 3a ust. 1 i art. 65 ust. 6 nie odpowiada „obsłudze organizacyjno-technicznej” w art. 70 ust. 2, co podważa wskazanie administratora danych i wyłączenie z ryczałtu na szczeblu centralnym",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.746,
+ "proby": 1
+}
