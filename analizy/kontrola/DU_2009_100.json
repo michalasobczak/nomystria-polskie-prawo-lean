@@ -1,0 +1,99 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2009/100",
+ "tytul": "Ustawa z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym",
+ "raport": "analizy/DU_2009_100.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2009_100.md": "54c08f87ac2909555e6fda62603830c71b439dd032312f2c47258f8721414ab7",
+  "dane/ustawy/2009/2009-0100-o-partnerstwie-publiczno-prywatnym.md": "10d9c80cc3f204a2c76004dc12cad4d828e60c33be4505f7b3fd2d3ba2b4ec54",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2009_100.json": "728e475c47f361ea11f66b2783f8e3d266bd3dbd4a01036ff96c1cc0787c6d32"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna i wynika z tekstu: w art. 9 ust. 3 zdanie czwarte podmiotem „dowiedział się o wytoczeniu przeciwko niemu powództwa” oraz „może on żądać” jest gramatycznie „podmiot publiczny”, choć prawo do zwrotu nakładów przysługuje partnerowi prywatnemu (zdania drugie i trzecie). Błąd powstał przy przejęciu wzorca z art. 226 § 1 KC bez korekty podmiotu i rzutuje na rozliczenie z art. 11 ust. 1a. Żaden przepis nie usuwa tej wady — art. 9 ust. 3 nie odsyła do KC. Jednak wykładnia celowościowa i systemowa (wzorzec art. 226 § 1 KC, art. 65 § 2 KC) daje jeden rozsądny sens normy, a art. 61 § 1 KC rozstrzyga sporną chwilę złożenia pisemnego żądania (dojście, nie wysłanie), więc w praktyce nikt nie traci istotnego prawa bez obejścia. To usterka redakcyjna o niskiej wadze — do poprawy przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jednakże gdy nakłady zostały dokonane po chwili, w której podmiot publiczny na piśmie zażądał przekazania lub dowiedział się o wytoczeniu przeciwko niemu powództwa o przekazanie, może on żądać zwrotu jedynie nakładów koniecznych.",
+     "akt": "DU/2009/100",
+     "jednostka": "art. 9 ust. 3 zdanie czwarte",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy art. 9 ust. 3 stosuje się odpowiednio.",
+     "akt": "DU/2009/100",
+     "jednostka": "art. 11 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jednakże gdy nakłady zostały dokonane po chwili, w której samoistny posiadacz w dobrej wierze dowiedział się o wytoczeniu przeciwko niemu powództwa o wydanie rzeczy, może on żądać zwrotu jedynie nakładów koniecznych.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 226 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Oświadczenie woli, które ma być złożone innej osobie, jest złożone z chwilą, gdy doszło do niej w taki sposób, że mogła zapoznać się z jego treścią.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 61 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 9 ust. 3 zdanie czwarte wiąże granicę zwrotu nakładów z wiedzą podmiotu publicznego o powództwie przeciwko niemu samemu",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Potwierdzam: art. 18a ust. 1 jako jedyny przepis ustawy używa niezdefiniowanego terminu „partnera publicznego” zamiast zdefiniowanego w art. 2 pkt 1 „podmiotu publicznego” oraz zwrotu „po zakończeniu trwania umowy” zamiast konsekwentnie stosowanego „zakończenia czasu trwania umowy” (art. 11 ust. 3, art. 12 ust. 2, art. 14b ust. 1). Przeszukanie całego korpusu wykazało, że „partner publiczny” występuje wyłącznie w art. 18a ust. 1 i w ustawie nowelizującej z 2012 r. (DU/2012/1342); żaden akt w korpusie go nie definiuje, także ustawa o finansach publicznych. W umowie o PPP występuje jednak tylko jedna strona publiczna, więc z kontekstu sens przepisu nie budzi poważnych wątpliwości. To czysto redakcyjna niejednolitość terminologiczna bez realnego skutku dla adresatów — do ujednolicenia przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "z uwzględnieniem wpływu na wymienione ryzyka czynników takich jak gwarancje i finansowanie przez partnera publicznego oraz alokacja aktywów po zakończeniu trwania umowy.",
+     "akt": "DU/2009/100",
+     "jednostka": "art. 18a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) podmiot publiczny:",
+     "akt": "DU/2009/100",
+     "jednostka": "art. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Roszczenie podmiotu publicznego przeciwko partnerowi prywatnemu lub spółce, o której mowa w art. 14 ust. 1 albo 1a, o przekazanie składnika majątkowego przedawnia się z upływem lat dziesięciu od dnia zakończenia czasu trwania umowy o partnerstwie publiczno-prywatnym.",
+     "akt": "DU/2009/100",
+     "jednostka": "art. 11 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 18a ust. 1 używa niezdefiniowanego terminu „partner publiczny” zamiast „podmiot publiczny”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 30.5,
+ "koszt_usd": null,
+ "proby": 1
+}

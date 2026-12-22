@@ -1,0 +1,64 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/621",
+ "tytul": "Ustawa z dnia 15 marca 2019 r. o uregulowaniu niektórych spraw związanych z uznawaniem kwalifikacji zawodowych w związku z wystąpieniem Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii Północnej z Unii Europejskiej i Europejskiej Wspólnoty Energii Atomowej bez zawarcia umowy, o której mowa w art. 50 ust. 2 Traktatu o Unii Europejskiej",
+ "raport": "analizy/DU_2019_621.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_621.md": "a367329089c3bb13048b11bfe034b96be2cf6d083f2068a4cf75746ddb26c235",
+  "dane/ustawy/2019/2019-0621-o-uregulowaniu-niektorych-spraw-zwiazanych-z-uznawaniem-kwalifikacji-zawodowych.md": "398a1ed739966b1dc5f07e524070f36a84616ae6a8bc2707ce98a8ec8c7093ed",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_621.json": "f21b8b0889c189c59878732f39b7825a3a823c77ed15c0b6291e60309e3bfbc7"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna w tekście: art. 10 uzależnia wejście ustawy w życie od wystąpienia Zjednoczonego Królestwa z UE bez umowy z art. 50 ust. 2 zdanie drugie TUE, a wystąpienie nastąpiło na podstawie Umowy o wystąpieniu — ustawa DU/2019/1516 weszła w życie 2020-02-01, a art. 1 pkt 3a ustawy o wjeździe odsyła do Dz. Urz. UE L 29 z 31.01.2020. Warunek z art. 10 nie może się już spełnić, więc żaden przepis ustawy DU/2019/621 nigdy nie wywołał skutków. Nikt jednak realnie nie traci prawa ani pieniędzy: ustawa nie weszła w życie, a ryzyko błędnego zastosowania art. 4 i 6 wynika z mylących metadanych (status „obowiązujący”, data wejścia w życie 2020-02-01), nie z treści aktu. Konstytucja (art. 88 ust. 1) nie usuwa takiego aktu automatycznie, a w korpusie nie ma przepisu uchylającego. To kwestia porządkowa — formalne uchylenie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 10. Ustawa wchodzi w życie z dniem wystąpienia Zjednoczonego Królestwa z Unii Europejskiej bez zawarcia umowy, o której mowa w art. 50 ust. 2 zdanie drugie Traktatu o Unii Europejskiej.",
+     "akt": "DU/2019/621",
+     "jednostka": "art. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 4. Ustawa wchodzi w życie z dniem wejścia w życie Umowy o wystąpieniu Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii Północnej z Unii Europejskiej i Europejskiej Wspólnoty Energii Atomowej, z wyjątkiem art. 3, który wchodzi w życie z dniem następującym po dniu ogłoszenia.",
+     "akt": "DU/2019/1516",
+     "jednostka": "art. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "3a) obywateli Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii Północnej, o których mowa w art. 10 ust. 1 lit. b i d Umowy o Wystąpieniu Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii Północnej z Unii Europejskiej i Europejskiej Wspólnoty Energii Atomowej (Dz. Urz. UE L 29 z 31.01.2020, str. 7), zwanej dalej „Umową Wystąpienia”, zwanych dalej „obywatelami Zjednoczonego Królestwa”,",
+     "akt": "DU/2006/1043",
+     "jednostka": "art. 1 pkt 3a",
+     "zgodny": false
+    },
+    {
+     "tekst": "Art. 88. 1. Warunkiem wejścia w życie ustaw, rozporządzeń oraz aktów prawa miejscowego jest ich ogłoszenie.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 88 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Ustawa jest uzależniona od zdarzenia, które już nie może nastąpić, i powinna zostać formalnie uchylona",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 23.6,
+ "koszt_usd": null,
+ "proby": 1
+}

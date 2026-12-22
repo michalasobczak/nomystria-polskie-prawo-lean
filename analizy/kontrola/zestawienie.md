@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 979. Ocenione problemy: 2981.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2872.
+- Ustawy z wynikiem: 985. Ocenione problemy: 2988.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2878.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
 | rozpatrzyć | 1473 | 49% |
-| drobna | 1373 | 46% |
+| drobna | 1380 | 46% |
 | sprawdzić poza korpusem | 59 | 2% |
 | odrzucić | 76 | 3% |
 
@@ -18,14 +18,14 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Claude Opus 5.6 | 539 | 1776 | 802 (45%) | 904 (51%) | 29 (2%) | 41 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 423 | 1137 | 628 (55%) | 454 (40%) | 26 (2%) | 29 (3%) |
+| Mistral Large 4 | 429 | 1144 | 628 (55%) | 461 (40%) | 26 (2%) | 29 (3%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
 | realny skutek | 1472 |
-| mala waga | 1186 |
+| mala waga | 1193 |
 | rozwiazuje wykladnia | 191 |
 | zalezy od innego aktu | 59 |
 | pokryte innym przepisem | 40 |
@@ -38,8 +38,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1558 |
-| powierzchowna | 1072 |
+| trafna | 1564 |
+| powierzchowna | 1073 |
 | nietrafna | 351 |
 
 ## Problemy do rozpatrzenia (1473)
