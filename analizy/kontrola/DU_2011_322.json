@@ -1,0 +1,117 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2011/322",
+ "tytul": "Ustawa z dnia 25 lutego 2011 r. o substancjach chemicznych i ich mieszaninach",
+ "raport": "analizy/DU_2011_322.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2011_322.md": "178e7be34a9dee6c53e56df2eb1fbfd20ef5152d470ae854d87749a559aa3c90",
+  "dane/ustawy/2011/2011-0322-o-substancjach-chemicznych-i-ich-mieszaninach.md": "11521082aa1ad6fe73b903c0a98c1b1e32c0089057151a89f154faa073a69613",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2011_322.json": "f35e226c7e0c3cb84541cdfff20b65e1b4d6f7096b4edc1a6442e5e73f7e0659"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1966/151 art. 119 § 1 i art. 121 § 3 (grzywna w celu przymuszenia); DU/1997/553 art. 165 § 1 pkt 2 (tylko przy niebezpieczeństwie dla wielu osób albo mienia w wielkich rozmiarach)",
+   "uzasadnienie": "Zasadna w głównej części. Decyzja z art. 27 ust. 1 dotyczy substancji także w postaci własnej i w wyrobie oraz może wstrzymać produkcję i stosowanie albo nakazać wycofanie z obrotu. Art. 31 karze tylko za wprowadzanie do obrotu, a przy zagrożeniu zdrowia lub środowiska mówi jedynie o mieszaninie. Przy art. 27a pomija stosowanie, typowe dla dalszego użytkownika. Wykładnia nie może rozszerzyć przepisu karnego. To nie wygląda na świadomy wybór, bo art. 36 ust. 1 karze za produkcję, obrót i stosowanie. Egzekucja administracyjna przymusza do wykonania decyzji, ale nie karze za dokonane naruszenie, a art. 165 KK wymaga niebezpieczeństwa powszechnego. Słabszy jest zarzut co do art. 28 ust. 2: przedłuża on ten sam zakaz z ust. 1. Waga średnia, bo decyzję można wyegzekwować.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 165 § 1 pkt 2 KK i bez zastrzeżeń przyjęła słabszy zarzut co do art. 28 ust. 2, który przedłuża ten sam zakaz z ust. 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wstrzymuje, w drodze decyzji, jej produkcję, wprowadzanie do obrotu lub stosowanie lub nakazuje wycofanie z obrotu na czas niezbędny do dokonania oceny przez Komisję Europejską",
+     "akt": "DU/2011/322",
+     "jednostka": "art. 27 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wprowadza do obrotu mieszaninę stwarzającą niedopuszczalne zagrożenie dla zdrowia człowieka lub zagrożenie dla środowiska lub substancję bez wymaganego raportu bezpieczeństwa chemicznego",
+     "akt": "DU/2011/322",
+     "jednostka": "art. 31",
+     "zgodny": true
+    },
+    {
+     "tekst": "produkuje, wprowadza do obrotu lub stosuje substancję stwarzającą zagrożenie, mieszaninę stwarzającą zagrożenie lub wyrób zawierający taką substancję lub mieszaninę",
+     "akt": "DU/2011/322",
+     "jednostka": "art. 36 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Grzywnę w celu przymuszenia nakłada się, gdy egzekucja dotyczy spełnienia przez zobowiązanego obowiązku znoszenia lub zaniechania albo obowiązku wykonania czynności",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 119 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wyrabiając lub wprowadzając do obrotu szkodliwe dla zdrowia substancje",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 165 § 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Sankcja karna z art. 31 nie obejmuje większości zakazów i nakazów z decyzji, które ma chronić",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1974/141 art. 207 § 2 pkt 2 i art. 283 § 1 (gdy miejsce jest zakładem pracy)",
+   "uzasadnienie": "Usterka redakcyjna o małej wadze. Art. 21 ust. 1 rzeczywiście nie nazywa adresata obowiązku. Cel przepisu go jednak przybliża: rozporządzenie z art. 21 ust. 3 ma uwzględniać bezpieczeństwo i zdrowie w miejscu pracy, a art. 45 karze tego, kto „nie zapewnia” oznakowania. Rozsądnie chodzi więc o podmiot, który prowadzi miejsce przechowywania lub pracy albo eksploatuje rurociąg. W zakładzie pracy pracodawca i tak musi zapewnić przestrzeganie przepisów bhp (art. 207 § 2 pkt 2 KP), a naruszenie zagrożone jest grzywną z art. 283 § 1 KP. W magazynie z podanego przykładu odpowiada zwykle operator, który nim faktycznie zarządza. Wątpliwość zostaje przy kilku podmiotach poza stosunkiem pracy, ale to przypadki rzadkie i zagrożone tylko grzywną za wykroczenie. Adresata warto dopisać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie widzi brak adresata, ale zawyża istotność: pomija wytyczną z art. 21 ust. 3 o bezpieczeństwie w miejscu pracy i nie rozważa wykładni wskazującej podmiot faktycznie prowadzący miejsce.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "powinny być należycie oznakowane, w tym opatrzone znakami ostrzegawczymi",
+     "akt": "DU/2011/322",
+     "jednostka": "art. 21 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "uwzględniając potrzebę zapewnienia bezpieczeństwa i zdrowia w miejscu pracy",
+     "akt": "DU/2011/322",
+     "jednostka": "art. 21 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto wbrew przepisowi art. 21 nie zapewnia należytego oznakowania pojemników i zbiorników",
+     "akt": "DU/2011/322",
+     "jednostka": "art. 45",
+     "zgodny": true
+    },
+    {
+     "tekst": "zapewniać przestrzeganie w zakładzie pracy przepisów oraz zasad bezpieczeństwa i higieny pracy",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 207 § 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto, będąc odpowiedzialnym za stan bezpieczeństwa i higieny pracy albo kierując pracownikami lub innymi osobami fizycznymi, nie przestrzega przepisów lub zasad bezpieczeństwa i higieny pracy",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 283 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek oznakowania pojemników, rurociągów i miejsc składowania (art. 21) nie ma adresata, a mimo to jest sankcjonowany (art. 45)",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.653,
+ "proby": 1
+}

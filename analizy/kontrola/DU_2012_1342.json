@@ -1,0 +1,76 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2012/1342",
+ "tytul": "Ustawa z dnia 16 listopada 2012 r. o redukcji niektórych obciążeń administracyjnych w gospodarce",
+ "raport": "analizy/DU_2012_1342.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2012_1342.md": "27bcb6519154c8665db92c44befb052d5abd64446b08fa7436b505a6f89d9945",
+  "dane/ustawy/2012/2012-1342-o-redukcji-niektorych-obciazen-administracyjnych-w-gospodarce.md": "5b6a736343413dc60aa177b84aaea3ddd7aa1a05aecb4aa3a183332f119d47bb",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2012_1342.json": "880a69a960b170111c5b7d7baf56c8bfbaeb5bdfc6be9303bd62396f241692a7"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2004/535 art. 2 pkt 31 i art. 106e ust. 1; DU/2023/1130 art. 3 ust. 3",
+   "uzasadnienie": "Usterka jest prawdziwa, ale porządkowa. Art. 21 odsyła do przepisów wydanych na podstawie art. 106 ust. 8 ustawy o VAT, a cały art. 106 jest uchylony. Skutku dla obywatela jednak nie widać. Wykładnia celowościowa prowadzi do jednego wyniku: „faktura VAT” to faktura wystawiona według obecnej ustawy o VAT (art. 2 pkt 31, art. 106e). Przy zwrocie akcyzy liczy się ilość zakupionego oleju (art. 4 ust. 1), a faktura musi ją podawać (art. 106e ust. 1 pkt 8). Ustawa o Funduszu Ochrony Rolnictwa sama wiąże faktury z deklaracjach VAT (art. 3 ust. 3). Znalezisko nie wskazuje żadnej danej, której brak w dzisiejszej fakturze odbierałby prawo. Ewentualna późniejsza reguła interpretacyjna zmieni tylko sposób poprawki (zmiana albo uchylenie art. 21), nie wagę.",
+   "uwaga_do_kontroli": "Kontrola uznała sprawę za niepewną i istotną, choć martwe odesłanie wynika wprost z tekstu, a brak realnego skutku da się ocenić bez aktów spoza korpusu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "należy przez to rozumieć fakturę zawierającą dane wymagane przepisami wydanymi na podstawie art. 106 ust. 8 ustawy zmienianej w art. 11, w brzmieniu dotychczasowym.",
+     "akt": "DU/2012/1342",
+     "jednostka": "art. 21",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 106. (uchylony)",
+     "akt": "DU/2004/535",
+     "jednostka": "art. 106",
+     "zgodny": true
+    },
+    {
+     "tekst": "dokument w postaci papierowej lub w postaci elektronicznej zawierający dane wymagane ustawą i przepisami wydanymi na jej podstawie;",
+     "akt": "DU/2004/535",
+     "jednostka": "art. 2 pkt 31",
+     "zgodny": true
+    },
+    {
+     "tekst": "miarę i ilość (liczbę) dostarczonych towarów lub zakres wykonanych usług;",
+     "akt": "DU/2004/535",
+     "jednostka": "art. 106e ust. 1 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kwotę zwrotu podatku ustala się jako iloczyn ilości oleju napędowego zakupionego przez producenta rolnego, wynikającej z faktur VAT",
+     "akt": "DU/2006/379",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest ustalana na podstawie faktur VAT i faktur VAT RR uwzględnianych w deklaracjach podatkowych, o których mowa w art. 99 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług.",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 3 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 21 określa znaczenie pojęcia „faktura VAT” przez odesłanie do aktów wydanych na podstawie uchylonego art. 106 ustawy o VAT",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.4,
+ "koszt_usd": 0.33,
+ "proby": 1
+}

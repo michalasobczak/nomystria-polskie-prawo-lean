@@ -1,0 +1,70 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2012/769",
+ "tytul": "Ustawa z dnia 15 czerwca 2012 r. o skutkach powierzania wykonywania pracy cudzoziemcom przebywającym wbrew przepisom na terytorium Rzeczypospolitej Polskiej",
+ "raport": "analizy/DU_2012_769.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2012_769.md": "5a793a4f5a1b07d9485036f2fa59ef6b84339d3f3b91647352ff533acdbfa150",
+  "dane/ustawy/2012/2012-0769-o-skutkach-powierzania-wykonywania-pracy-cudzoziemcom-przebywajacym-wbrew-przepi.md": "2ebc6497fb7483d64b90aa193dca423dd2a4965cf5317ec75bca30523ea1d094",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2012_769.json": "a0f01bcf796194470c6ecd20ec499adf8ad9e7417c0caac805f5b23308cc0c03"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2013/1650 art. 288 i art. 302 ust. 3; DU/2025/621 art. 3 ust. 3 pkt 6",
+   "uzasadnienie": "Usterka jest redakcyjna: brakuje definicji i słów „jeżeli są wymagane”, ale oba scenariusze rozwiązuje wykładnia. Ruch bezwizowy: tytuł ustawy i art. 1 ust. 1 pkt 3 ograniczają ją do pobytu wbrew przepisom. Art. 288 ustawy o cudzoziemcach wymaga dokumentów pobytowych tylko, „jeżeli są wymagane”, a art. 3 ust. 3 pkt 6 ustawy z 2025 r. wprost pozwala na pracę w ruchu bezwizowym. Karanie za nią byłoby sprzeczne z systemem. Wykorzystana wiza: art. 302 ust. 3 ustawy o cudzoziemcach wyłącza ust. 1 pkt 3, gdy cudzoziemiec ma „ważny dokument uprawniający go do pobytu”. Wiza z wyczerpanym okresem pobytu nie jest więc takim dokumentem, bo pkt 3 traciłby sens przy wizach nadal ważnych. To zwykłe odczytanie tekstu, nie rozszerzanie karalności. Domniemanie z art. 4 ust. 4 można obalić. Doprecyzować przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 302 ust. 3 i art. 288 ustawy o cudzoziemcach oraz art. 3 ust. 3 pkt 6 ustawy z 2025 r., które usuwają oba scenariusze, więc zawyżyła wagę usterki redakcyjnej.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zadania właściwych ministrów w zakresie monitorowania zjawiska powierzania wykonywania pracy cudzoziemcom przebywającym wbrew przepisom na terytorium Rzeczypospolitej Polskiej.",
+     "akt": "DU/2012/769",
+     "jednostka": "art. 1 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto powierza, w tym samym czasie, wykonywanie pracy wielu cudzoziemcom przebywającym bez ważnego dokumentu uprawniającego do pobytu na terytorium Rzeczypospolitej Polskiej, podlega grzywnie albo karze ograniczenia wolności.",
+     "akt": "DU/2012/769",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Cudzoziemiec w okresie pobytu na terytorium Rzeczypospolitej Polskiej jest obowiązany posiadać ważny dokument podróży oraz dokumenty uprawniające go do pobytu na terytorium Rzeczypospolitej Polskiej, jeżeli są wymagane.",
+     "akt": "DU/2013/1650",
+     "jednostka": "art. 288",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisów ust. 1 pkt 2 i 3 nie stosuje się, jeżeli cudzoziemiec posiada ważny dokument uprawniający go do pobytu na terytorium Rzeczypospolitej Polskiej lub z niniejszej ustawy lub z innych ustaw wynika, że jego pobyt na tym terytorium uważa się za legalny.",
+     "akt": "DU/2013/1650",
+     "jednostka": "art. 302 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "w ramach ruchu bezwizowego, chyba że jest obywatelem państwa znajdującego się w wykazie, o którym mowa w ust. 4.",
+     "akt": "DU/2025/621",
+     "jednostka": "art. 3 ust. 3 pkt 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kluczowe znamię „przebywający bez ważnego dokumentu uprawniającego do pobytu” jest niezdefiniowane i nie pokrywa się z zakresem „pobytu wbrew przepisom”",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.5,
+ "koszt_usd": 0.538,
+ "proby": 1
+}

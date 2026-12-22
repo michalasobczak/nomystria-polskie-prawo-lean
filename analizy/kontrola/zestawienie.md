@@ -2,33 +2,33 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 790. Ocenione problemy: 2663.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2571.
+- Ustawy z wynikiem: 800. Ocenione problemy: 2681.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2588.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1397 | 52% |
-| drobna | 1157 | 43% |
-| sprawdzić poza korpusem | 46 | 2% |
-| odrzucić | 63 | 2% |
+| rozpatrzyć | 1401 | 52% |
+| drobna | 1169 | 44% |
+| sprawdzić poza korpusem | 47 | 2% |
+| odrzucić | 64 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 450 | 1629 | 780 (48%) | 789 (48%) | 24 (1%) | 36 (2%) |
+| Claude Opus 5.6 | 456 | 1639 | 782 (48%) | 796 (49%) | 25 (2%) | 36 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 323 | 966 | 574 (59%) | 353 (37%) | 18 (2%) | 21 (2%) |
+| Mistral Large 4 | 327 | 974 | 576 (59%) | 358 (37%) | 18 (2%) | 22 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1396 |
-| mala waga | 985 |
-| rozwiazuje wykladnia | 175 |
-| zalezy od innego aktu | 46 |
-| pokryte innym przepisem | 31 |
+| realny skutek | 1400 |
+| mala waga | 996 |
+| rozwiazuje wykladnia | 176 |
+| zalezy od innego aktu | 47 |
+| pokryte innym przepisem | 32 |
 | przepis wygasly | 14 |
 | bledne odczytanie | 10 |
 | celowy wybor ustawodawcy | 5 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1379 |
-| powierzchowna | 968 |
-| nietrafna | 316 |
+| trafna | 1384 |
+| powierzchowna | 977 |
+| nietrafna | 320 |
 
-## Problemy do rozpatrzenia (1397)
+## Problemy do rozpatrzenia (1401)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -700,9 +700,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2011/1371](DU_2011_1371.md) Z2 | Bezwzględne terminy z art. 15 nie uwzględniają oczekiwania na zgodę organu prowadzącego postępowanie karne |
 | średnia | [DU/2011/1368](DU_2011_1368.md) Z1 | Przepis karny nie odpowiada obowiązkowi, który ma chronić: zgłoszenie przed zawinięciem do portu |
 | średnia | [DU/2011/1367](DU_2011_1367.md) Z2 | Przekazanie kompetencji jednostkom nadzorowanym w drodze zarządzenia, czego art. 93 Konstytucji nie pozwala |
+| średnia | [DU/2011/1336](DU_2011_1336.md) Z1 | Zwrot dotacji po uchwale o zmianie przeznaczenia Kapitału Wieczystego nie ma terminu, trybu ani określonego zakresu |
 | średnia | [DU/2011/1243](DU_2011_1243.md) Z1 | Brak trybu i zasad odpłatności świadczenia dla osób uprawnionych bez orzeczenia o niepełnosprawności |
 | średnia | [DU/2011/1241](DU_2011_1241.md) Z1 | Cofnięcie zgody zależy od „wymaganego terminu” usunięcia nieprawidłowości, którego ustawa nie przewiduje |
 | średnia | [DU/2011/1241](DU_2011_1241.md) Z2 | Zgoda ministra wygasa z mocy prawa niezależnie od tego, czy opóźnienie wpisu do rejestru PRM wynika z zachowania podmiotu |
+| średnia | [DU/2011/1203](DU_2011_1203.md) Z1 | Termin na oświadczenie o przyjęciu rekompensaty po zaskarżeniu rozstrzygnięcia nie ma określonego początku ani skutku |
 | średnia | [DU/2011/1175](DU_2011_1175.md) Z1 | Termin na dostosowanie działalności po odmowie zezwolenia odsyła do terminu rocznego powiadomienia |
 | średnia | [DU/2011/1175](DU_2011_1175.md) Z2 | Podstawa odmowy otwarcia rachunku podstawowego odsyła do terminu dostawcy zamiast do terminu wyznaczonego konsumentowi |
 | średnia | [DU/2011/1175](DU_2011_1175.md) Z3 | Zawieszenie osoby zarządzającej w razie postawienia zarzutów nie ma określonego czasu trwania ani zakresu |
@@ -729,8 +731,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2011/654](DU_2011_654.md) Z4 | Kara za samowolne zaprzestanie działalności nie działa, gdy kierownikiem jest organ wieloosobowy albo osoba bez wynagrodzenia |
 | średnia | [DU/2011/529](DU_2011_529.md) Z2 | Postanowienie o zabezpieczeniu wyrobów (art. 37 ust. 1 pkt 2) nie ma środka zaskarżenia ani aktu kończącego zabezpieczenie |
 | średnia | [DU/2011/529](DU_2011_529.md) Z3 | Ustawa nie wskazuje, kto ponosi opłatę za ekspertyzę wyrobów zabezpieczonych w toku kontroli |
+| średnia | [DU/2011/451](DU_2011_451.md) Z1 | Zakaz konfliktu interesów dla produktów biobójczych odsyła do decyzji, których już nie ma, i pomija decyzje wydawane dziś |
 | średnia | [DU/2011/408](DU_2011_408.md) Z1 | Brak zastępstwa Dyrektora Centrum po upływie kadencji, przy braku zastępcy i po sześciu miesiącach |
 | średnia | [DU/2011/408](DU_2011_408.md) Z2 | Niejasne zasady zwrotu dofinansowania, gdy przedsięwzięcie przyniosło zysk |
+| średnia | [DU/2011/322](DU_2011_322.md) Z1 | Sankcja karna z art. 31 nie obejmuje większości zakazów i nakazów z decyzji, które ma chronić |
 | średnia | [DU/2011/235](DU_2011_235.md) Z1 | Obowiązek weryfikacji w KRK obejmuje osoby, których danych identyfikacyjnych nie ma w rejestrze |
 | średnia | [DU/2011/235](DU_2011_235.md) Z2 | Milcząca zgoda na rozpoczęcie działalności nie jest skoordynowana z procedurą wpisu punktu opieki dziennej |
 | średnia | [DU/2011/173](DU_2011_173.md) Z2 | Art. 6 pomija rozstrzygnięcia stwierdzające wydanie decyzji z rażącym naruszeniem prawa, gdy nieważności nie stwierdza się z powodu upływu czasu lub nieodwracalnych skutków |

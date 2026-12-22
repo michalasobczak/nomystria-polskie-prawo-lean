@@ -1,0 +1,117 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2011/1386",
+ "tytul": "Ustawa z dnia 16 września 2011 r. o współpracy rozwojowej",
+ "raport": "analizy/DU_2011_1386.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2011_1386.md": "55184daaae92ef025089c3b4c3c8dc68cfd5ab3a5f3048058c810076368e19ec",
+  "dane/ustawy/2011/2011-1386-o-wspolpracy-rozwojowej.md": "6ab24852e10519afb1bd04a3a86077b91bdf167ba41056c3a854da5d8229fc9d",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2011_1386.json": "692bfc16d4a53cc7cc618bb9a0a382722d229fbbdf9bad7565be983843c7a3b4"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut częściowo zasadny. Tekst art. 6 ust. 3 i art. 7 faktycznie nie wiąże procedury z Radą, a ustawa nie wyznacza terminu opinii ani skutku jego upływu. Jednak art. 9 i art. 10 ust. 4a pokazują, że ustawodawca potrafi uzależnić czynność od opinii („po zasięgnięciu opinii”); tam gdzie tego nie uczyniono, wykładnia a contrario nie czyni opinii Rady warunkiem procedury, więc scenariusz „procedura stoi bez ograniczenia w czasie” nie ma oparcia w tekście. Pozostaje realna, lecz drobna luka: brak obowiązku przedstawienia projektu Radzie i brak terminu dla organu wyłącznie opiniodawczo-doradczego (art. 15 ust. 1). KPA nie ma tu zastosowania (art. 1 pkt 1), a uchwała RM ma charakter wewnętrzny (Konstytucja art. 93 ust. 1), więc wątpliwości nie rozstrzygnie sąd.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) opiniowanie projektów Programu i Planu;",
+     "akt": "DU/2011/1386",
+     "jednostka": "art. 16 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Minister właściwy do spraw zagranicznych przedstawia projekt Programu Radzie Ministrów.",
+     "akt": "DU/2011/1386",
+     "jednostka": "art. 6 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "4a. Minister właściwy do spraw zagranicznych powołuje i odwołuje Prezesa Zarządu fundacji, o której mowa w ust. 3, po zasięgnięciu opinii jej Rady.",
+     "akt": "DU/2011/1386",
+     "jednostka": "art. 10 ust. 4a",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) postępowanie przed organami administracji publicznej w należących do właściwości tych organów sprawach indywidualnych rozstrzyganych w drodze decyzji administracyjnych albo załatwianych milcząco;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchwały Rady Ministrów oraz zarządzenia Prezesa Rady Ministrów i ministrów mają charakter wewnętrzny i obowiązują tylko jednostki organizacyjnie podległe organowi wydającemu te akty.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 93 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Opiniowanie przez Radę Programową nie ma terminu ani skutku jego upływu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut zasadny. Art. 15 ust. 2 określa tylko długość kadencji, a art. 23 reguluje wyłącznie początek pierwszej kadencji; ustawa nie mówi, kiedy zaczyna się kolejna kadencja, nie przewiduje pełnienia funkcji do czasu powołania następców ani okresu, na jaki powołuje się członka w miejsce odwołanego. Przy trzech niezależnych organach powołujących (art. 17 ust. 3) luka może spowodować przerwę w składzie lub spór o granice kadencji. Wykładnia wspólnej kadencji rozwiązuje tylko część problemu (członek uzupełniający zasiada do końca kadencji). Waga niska: Rada jest organem opiniodawczo-doradczym (art. 15 ust. 1), a po uregulowaniu Z1 przerwa w jej składzie nie zablokuje przyjęcia Programu. Do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2. Kadencja Rady trwa 4 lata.",
+     "akt": "DU/2011/1386",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 23. Pierwszy skład Rady zostanie powołany w terminie miesiąca od dnia wejścia w życie ustawy. Pierwsza kadencja Rady rozpoczyna się z dniem powołania ostatniego jej członka.",
+     "akt": "DU/2011/1386",
+     "jednostka": "art. 23",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Rada składa się z 25 członków.",
+     "akt": "DU/2011/1386",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) pkt 12 – powołuje i odwołuje Marszałek Sejmu;",
+     "akt": "DU/2011/1386",
+     "jednostka": "art. 17 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) pkt 13 – powołuje i odwołuje Marszałek Senatu;",
+     "akt": "DU/2011/1386",
+     "jednostka": "art. 17 ust. 3 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie przesądza, kiedy zaczynają się kolejne kadencje Rady, kto zasiada w niej po upływie kadencji ani na jaki okres powołuje się członka w miejsce odwołanego",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.4,
+ "koszt_usd": null,
+ "proby": 1
+}

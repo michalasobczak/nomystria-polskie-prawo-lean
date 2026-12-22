@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2009/308",
+ "tytul": "Ustawa z dnia 12 lutego 2009 r. o udzielaniu przez Skarb Państwa wsparcia instytucjom finansowym",
+ "raport": "analizy/DU_2009_308.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2009_308.md": "20b2f3483b408ba6fed14b27ee105f3db8bb709133df1cc67e9fdc3185220fb6",
+  "dane/ustawy/2009/2009-0308-o-udzielaniu-przez-skarb-panstwa-wsparcia-instytucjom-finansowym.md": "b6b08424f464112ea05bad13ec4b6e45270201cbc7fd3b40f673729b884d6cc1",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2009_308.json": "528a709ab91a716770b3692afca0682672b082b9751fe24ebd398cf34fa9d56d"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna i potwierdzona w korpusie: art. 15a ust. 5 zdanie trzecie ustawy o wsparciu (tekst jednolity z 2023 r., zmian po nim: 0) odsyła nadal do „art. 124 ust. 1 pkt 5” ustawy o finansach publicznych, podczas gdy aktualny tekst jednolity u.f.p. (Dz. U. z 2026 r. poz. 1447, uwzględniający nowelizację z 27 lutego 2026 r., Dz. U. poz. 426) w art. 124 ust. 1 pkt 5 określa „transfery majątkowe”, a wydatki na obsługę długu Skarbu Państwa znajdują się obecnie w art. 124 ust. 5 pkt 5. Odesłanie wskazuje więc dziś jednostkę o innej treści; sens wynika tylko z nazwy grupy towarzyszącej numerowi. To usterka redakcyjna bez bezpośredniego skutku prawnego — do poprawienia przy najbliższej nowelizacji dostosowującej.",
+   "uwaga_do_kontroli": "Werdykt NIEPEWNE pominął, że dane/ zawiera aktualny tekst jednolity u.f.p. (Dz. U. z 2026 r. poz. 1447) potwierdzający nowe brzmienie art. 124 oraz nagłówek ustawy o wsparciu wykazujący zero zmian po tekstie jednolitym z 2023 r., co pozwalało rozstrzygnąć wadę wyłącznie na podstawie korpusu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wydatki, o których mowa w zdaniu pierwszym, nie są zaliczane do wydatków na obsługę długu Skarbu Państwa, o których mowa w art. 124 ust. 1 pkt 5 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.",
+     "akt": "DU/2009/308",
+     "jednostka": "art. 15a ust. 5 zdanie trzecie",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 124. 1. Wydatki budżetu państwa dzielą się na następujące grupy: 1) transfery bieżące; 2) świadczenia na rzecz osób fizycznych; 3) wydatki bieżące; 4) wydatki majątkowe; 5) transfery majątkowe.",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 124 ust. 1 pkt 5 (t.j. Dz. U. z 2026 r. poz. 1447)",
+     "zgodny": false
+    },
+    {
+     "tekst": "5. Wydatki bieżące, o których mowa w ust. 1 pkt 3, obejmują: 1) daniny publiczne; 2) uposażenia i wynagrodzenia oraz składki od nich naliczane; 3) zakupy towarów i usług; 4) inne wydatki związane z funkcjonowaniem jednostek i realizacją ich statutowych zadań; 5) wydatki na obsługę długu Skarbu Państwa, w szczególności:",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 124 ust. 5 pkt 5 (t.j. Dz. U. z 2026 r. poz. 1447)",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Art. 15a ust. 5 odsyła do jednostki ustawy o finansach publicznych, która po nowelizacji z 2026 r. dotyczy innej grupy wydatków",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "NIE",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "pokryte_innym_przepisem",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1966/151: art. 3 § 1a, art. 5 § 1 pkt 3, art. 28a, art. 2 § 3 i art. 27",
+   "uzasadnienie": "Rzekoma luka nie istnieje — tryb egzekucji tytułu z art. 16 ustawy o wsparciu jest wprost określony w ustawie o postępowaniu egzekucyjnym w administracji. Art. 3 § 1a u.p.e.a. stanowi, że egzekucję administracyjną stosuje się do należności z tytułów wykonawczych wystawionych przez ministra na podstawie art. 16 ustawy o wsparciu (obok art. 44 ustawy o poręczeniach); art. 5 § 1 pkt 3 u.p.e.a. wskazuje, że wierzycielem jest minister właściwy do spraw finansów publicznych. Kwestia następcy prawnego z art. 17 ustawy o wsparciu jest rozstrzygnięta przez art. 28a u.p.e.a.: postępowanie jest kontynuowane, a dalsze środki egzekucyjne następują po wystawieniu przez wierzyciela nowego tytułu wykonawczego wraz z urzędowym dokumentem przejścia obowiązku. Wymóg „poddania się egzekucji” z art. 44a ustawy o poręczeniach rzeczywiście nie ma zastosowania (art. 9 ustawy o wsparciu wyłącza tę ustawę), ale u.p.e.a. go dla tytułów z art. 16 nie wymaga. Dostęp dłużnika do sądu zachowuje art. 2 § 3 u.p.e.a. — spór o istnienie lub wysokość roszczenia z umowy cywilnoprawnej może toczyć się przed sądem powszechnym.",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 3 § 1a i art. 5 § 1 pkt 3 u.p.e.a., które wprost obejmują tytuły wykonawcze wystawione na podstawie art. 16 ustawy o wsparciu, oraz art. 28a u.p.e.a. rozstrzygający kwestię następcy prawnego i wymaganego dokumentu, przez co błędnie uznała tryb egzekucji za nierozstrzygnięty.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "§ 1a. Egzekucję administracyjną stosuje się również do należności pieniężnych, o których mowa w art. 2 § 1 pkt 5, wynikających z tytułów wykonawczych wystawionych przez ministra właściwego do spraw finansów publicznych na podstawie art. 44 ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680), zwanej dalej „ustawą o poręczeniach i gwarancjach udzielanych przez Skarb Państwa”, oraz na podstawie art. 16 ustawy z dnia 12 lutego 2009 r. o udzielaniu przez Skarb Państwa wsparcia instytucjom finansowym (Dz. U. z 2023 r. poz. 776), zwanej dalej „ustawą o udzielaniu przez Skarb Państwa wsparcia instytucjom finansowym”.",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 3 § 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) dla obowiązków wynikających z tytułów wykonawczych wystawionych przez ministra właściwego do spraw finansów publicznych na podstawie art. 44 ustawy o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz art. 16 ustawy o udzielaniu przez Skarb Państwa wsparcia instytucjom finansowym – minister właściwy do spraw finansów publicznych;",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 5 § 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 28a. W przypadku przejścia obowiązku objętego tytułem wykonawczym na następcę prawnego zobowiązanego, postępowanie egzekucyjne jest kontynuowane, a dokonane czynności egzekucyjne pozostają w mocy. Zastosowanie dalszych środków egzekucyjnych może jednak nastąpić po wystawieniu przez wierzyciela nowego tytułu wykonawczego i skierowaniu go do organu egzekucyjnego wraz z urzędowym dokumentem wykazującym przejście dochodzonego obowiązku na następcę prawnego.",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 28a",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 3. Poddanie obowiązku egzekucji administracyjnej nie przesądza o wyłączeniu sporu co do jego istnienia lub wysokości przed sądem powszechnym, jeżeli z charakteru obowiązku wynika, że do rozpoznania takiego sporu właściwy jest ten sąd.",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 2 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na podstawie dokumentów związanych z wierzytelnością Skarbu Państwa z tytułu udzielonego wsparcia minister właściwy do spraw finansów publicznych może wystawić tytuł wykonawczy.",
+     "akt": "DU/2009/308",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie określa, w jakim trybie egzekwuje się tytuł wykonawczy ministra, czy dłużnik musi się poddać egzekucji i kto wystawia tytuł przeciwko następcy prawnemu",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.8,
+ "koszt_usd": null,
+ "proby": 1
+}

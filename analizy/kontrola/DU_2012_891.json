@@ -1,0 +1,93 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2012/891",
+ "tytul": "Ustawa z dnia 28 czerwca 2012 r. o spłacie niektórych niezaspokojonych należności przedsiębiorców, wynikających z realizacji udzielonych zamówień publicznych",
+ "raport": "analizy/DU_2012_891.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2012_891.md": "ba654d1d8b0706070b4ec5faaf6d7a77e7a065e693b93665befa3ad38955a3d4",
+  "dane/ustawy/2012/2012-0891-o-splacie-niektorych-niezaspokojonych-naleznosci-przedsiebiorcow-wynikajacych-z.md": "991421e443289f93724fa7d60869842569429ee0701fb84448e6ee255778d76f",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2012_891.json": "646c50143b4fd9a3d7e583e8236a5561737ec0b5265079b71d05f5d26fe52447"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1964/93 (Kodeks cywilny) art. 455",
+   "uzasadnienie": "Luka istnieje, ale dziś ma znikome znaczenie. Art. 5 ust. 3 nie określa terminu weryfikacji, chwili sporządzenia listy bez ogłoszenia ani obowiązku zawiadomienia o odmowie wpisu. To, że listę sporządza się także bez ogłoszenia, wynika jednak z celu ustawy: ogłoszenie jest wtedy fakultatywne, a spłata obowiązkowa (art. 2). Wypłata i tak wymaga orzeczenia, ugody albo listy lub spisu z postępowania upadłościowego lub restrukturyzacyjnego (art. 6 i 7), a art. 455 KC pomaga ustalić termin zapłaty. Przede wszystkim ustawa dotyczy tylko zamówień wszczętych lub udzielonych przed 3 sierpnia 2012 r., których zabezpieczenia nie zwrócono (art. 3). Po ponad 14 latach nowe zgłoszenia mogą być najwyżej wyjątkowe. Zbiór zamówień jest zamknięty, więc osobna nowelizacja nie jest uzasadniona.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała lukę, ale zawyżyła jej wagę, bo pominęła, że ustawa obejmuje zamknięty zbiór zamówień sprzed 3 sierpnia 2012 r. i dziś prawie nie ma zastosowania.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Po upływie tego terminu Generalny Dyrektor sporządza listę przedsiębiorców spełniających warunki, o których mowa w ust. 2 i art. 8, i zawiadamia przedsiębiorców o umieszczeniu ich na liście.",
+     "akt": "DU/2012/891",
+     "jednostka": "art. 5 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "co do których Generalny Dyrektor wszczął postępowanie o udzielenie zamówienia lub udzielił zamówienia przed dniem wejścia w życie ustawy",
+     "akt": "DU/2012/891",
+     "jednostka": "art. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli termin spełnienia świadczenia nie jest oznaczony ani nie wynika z właściwości zobowiązania, świadczenie powinno być spełnione niezwłocznie po wezwaniu dłużnika do wykonania.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 455",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Lista przedsiębiorców nie ma terminu ani zdarzenia, od którego się ją sporządza, gdy nie ogłoszono naboru zgłoszeń",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest redakcyjna i nie wywołuje realnego skutku. Ustawa obejmuje tylko zamówienia sprzed 3 sierpnia 2012 r., a do umów zawartych przed 2021 r. stosuje się przepisy dotychczasowe (art. 91 ust. 1 przepisów wprowadzających PZP). Odesłania do art. 449 i 453 nowego PZP są więc niedokładne. Wykładnia daje jednak jeden rozsądny wynik: chodzi o zabezpieczenie należytego wykonania umowy, które nie zostało zwrócone. Art. 65 przepisów wprowadzających nadał art. 3 brzmienie z nowymi odesłaniami, a zarazem zachował ograniczenie do dawnych zamówień. Odczytanie dosłowne pozbawiłoby warunek z art. 3 sensu, a limit z art. 2 treści. Spór o zabezpieczenie już zwrócone jest teoretyczny. Odesłania można poprawić przy okazji innej zmiany.",
+   "uwaga_do_kontroli": "Niska waga jest trafna, ale kontrola nie zauważyła, że art. 65 przepisów wprowadzających PZP nadał nowe brzmienie całemu art. 3, zachowując ograniczenie do dawnych zamówień, co przesądza o wykładni.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "o ile zabezpieczenie, o którym mowa w art. 449 ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych, nie zostało zwrócone wykonawcy zgodnie z art. 453 tej ustawy.",
+     "akt": "DU/2012/891",
+     "jednostka": "art. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ilekroć w niniejszym rozdziale mowa jest o zabezpieczeniu, należy przez to rozumieć zabezpieczenie należytego wykonania umowy.",
+     "akt": "DU/2019/2019",
+     "jednostka": "art. 449 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do umów w sprawie zamówienia publicznego oraz umów ramowych, o których mowa w ustawie uchylanej w art. 89, zawartych:",
+     "akt": "DU/2019/2020",
+     "jednostka": "art. 91 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłania do art. 449 i art. 453 nowego Prawa zamówień publicznych nie obejmują zabezpieczeń z umów zawartych przed 2012 r.",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.5,
+ "koszt_usd": 0.391,
+ "proby": 1
+}
