@@ -1,0 +1,93 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2011/903",
+ "tytul": "Ustawa z dnia 30 czerwca 2011 r. o wdrożeniu naziemnej telewizji cyfrowej",
+ "raport": "analizy/DU_2011_903.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2011_903.md": "19a36941da7e0ed077ed5cb3bff0555e960d96aadd2c202bf57e894f6439a387",
+  "dane/ustawy/2011/2011-0903-o-wdrozeniu-naziemnej-telewizji-cyfrowej.md": "30f7614d26d403c23dda967981a2c1bbb99a85308fe6740cdbe6d44f1a6791fd",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2011_903.json": "9f2386f7a6bd0ec7cc722416462529188027460a9918b079afb0681168be5c95"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2024/1221 art. 85 ust. 1 i 2 oraz art. 271; DU/1960/168 art. 189b",
+   "uzasadnienie": "Usterka drobna. Ustawa rzeczywiście nie mówi wprost, jak dzielić odpowiedzialność między członków operatora (art. 7 ust. 1, art. 8, art. 17 pkt 2). Nie ma jednak sprzeczności z PKE: art. 85 ust. 1 dopuszcza rezerwację dla kilku użytkowników, a art. 271 przewiduje, że operatorem multipleksu są „nadawcy”, i wyłącza wtedy przepisy o umowie o dostępie. Karze podlega „podmiot, który nie wykonuje obowiązku”, a jej wysokość liczy się od przychodu tego podmiotu. Wskazuje to na karę indywidualną dla konkretnej spółki, a nie dla zbioru. Udział w naruszeniu organ może ocenić przez „zakres i stopień szkodliwości naruszenia” (art. 18 ust. 2). Spór jest możliwy przy wspólnym zaniechaniu, ale dotyczy wąskiej grupy nadawców, a scenariusz kodowania programu wskazuje sprawcę.",
+   "uwaga_do_kontroli": "Kontrola błędnie przyjęła, że PKE zakłada wyłącznie jednoosobowego operatora multipleksu; pominęła art. 85 ust. 1 i art. 271 PKE i przez to zawyżyła wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wysokość kary pieniężnej wynosi do 3 % przychodu podmiotu, o którym mowa w art. 17, osiągniętego w poprzednim roku kalendarzowym, a przy jej nałożeniu organy, o których mowa w ust. 1, uwzględniają zakres i stopień szkodliwości naruszenia",
+     "akt": "DU/2011/903",
+     "jednostka": "art. 18 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dopuszcza się dokonywanie rezerwacji częstotliwości na rzecz kilku użytkowników.",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 85 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy niniejszego działu nie mają zastosowania, jeżeli operatorem multipleksu są nadawcy, którzy uzyskali rezerwację częstotliwości na podstawie art. 85 ust. 1.",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 271",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, kto odpowiada za naruszenie obowiązków operatora multipleksu, gdy operatorem jest kilka podmiotów",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168 art. 189f § 1 pkt 1 oraz § 2 i 3",
+   "uzasadnienie": "Usterka drobna. Art. 10 ust. 2 rzeczywiście nie ma granicy czasowej, nie wyłącza nadawcy z własną siecią i wiąże karę z umową zależną także od kontrahenta. Brak wskazania drugiej strony nie szkodzi: usługę transmisji świadczy operator sieci nadawczej (art. 2 pkt 5 ustawy, art. 2 pkt 33 PKE). Skutek jest mało prawdopodobny, bo przepis dotyczy tylko nowych rezerwacji w jednym multipleksie. Kara wynosi „do 3 %”, bez dolnego progu, i zależy od szkodliwości naruszenia (art. 18 ust. 2). Ustawa nie reguluje odstąpienia od kary, więc działa art. 189f KPA: przy znikomej wadze i zaprzestaniu naruszenia organ musi odstąpić, a w innych przypadkach może wyznaczyć termin na wykazanie usunięcia naruszenia. Nie chroni to w pełni przy trwałej odmowie kontrahenta, dlatego przepis warto poprawić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola trafnie odczytała brzmienie przepisu, ale pominęła art. 189f § 2 i 3 KPA, brak dolnego progu kary i znikomą liczbę możliwych adresatów, przez co zawyżyła wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "powinni zawrzeć umowę o świadczenie usługi transmisji sygnału tych programów telewizyjnych w terminie 30 dni od daty wydania decyzji rezerwacyjnej przez Prezesa UKE.",
+     "akt": "DU/2011/903",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "operator sieci nadawczej – przedsiębiorcę telekomunikacyjnego świadczącego usługi transmisji sygnałów radiodyfuzyjnych drogą rozsiewczą naziemną;",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 2 pkt 33",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadkach innych niż wymienione w § 1, jeżeli pozwoli to na spełnienie celów, dla których miałaby być nałożona administracyjna kara pieniężna, organ administracji publicznej, w drodze postanowienia, może wyznaczyć stronie termin do przedstawienia dowodów potwierdzających:",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 189f § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 10 ust. 2 karze za niezawarcie umowy, której zawarcie nie zależy od zobowiązanego i która może być zbędna",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.607,
+ "proby": 1
+}

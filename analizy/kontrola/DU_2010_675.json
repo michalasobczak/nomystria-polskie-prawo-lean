@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2010/675",
+ "tytul": "Ustawa z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych",
+ "raport": "analizy/DU_2010_675.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2010_675.md": "3afd2a5b2c992079362142c74de6070e4c47f29737cc47f9267e716e21527e03",
+  "dane/ustawy/2010/2010-0675-o-wspieraniu-rozwoju-uslug-i-sieci-telekomunikacyjnych.md": "e9170532a45ebaaa7422caeee2add9a0b35e339389d3eda899ad18bc54e891fe",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2010_675.json": "02fac123145625f2373ac21659fa5d3f94d5cbd672e068fcad5b7098e6f23a06"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 18 ust. 3 uzależnia decyzję o warunkach dostępu od uprzedniego przedstawienia informacji przez operatora sieci, podczas gdy art. 18 ust. 2 nie wyznacza terminu ani nie przewiduje skutku braku odpowiedzi. W tej samej ustawie art. 35a ust. 3 dla analogicznej decyzji wprost dopuszcza jej wydanie także „lub upływie terminu” — silny argument a contrario z tekstu ustawy. Luka obejmuje też zmianę decyzji (art. 18 ust. 10) i sieci finansowane ze środków publicznych (art. 27 ust. 4). KPA (art. 61 § 1, art. 77 § 1) oraz kary z art. 444 PKE dyscyplinują operatora, ale nie zastępują ustawowej przesłanki wydania decyzji; przedsiębiorcy zostają indywidualne spory z art. 22. Wykładnia celowościowa może osłabiać ryzyko, lecz nie daje jednoznacznego wyniku, który nikt poważny nie zakwestionuje.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Prezes UKE może wezwać operatora sieci do przedstawienia informacji w sprawie warunków zapewnienia dostępu do infrastruktury technicznej.",
+     "akt": "DU/2010/675",
+     "jednostka": "art. 18 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po przedstawieniu przez operatora sieci informacji w sprawie warunków zapewnienia dostępu telekomunikacyjnego do infrastruktury technicznej Prezes UKE może, w drodze decyzji, określić obiektywne, przejrzyste, proporcjonalne i niedyskryminacyjne warunki, na jakich powinien być zapewniany dostęp do infrastruktury technicznej.",
+     "akt": "DU/2010/675",
+     "jednostka": "art. 18 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po przedstawieniu informacji, o której mowa w ust. 1, lub upływie terminu, o którym mowa w ust. 2, Prezes UKE, kierując się potrzebą zapewnienia skutecznej konkurencji oraz zapewnienia telekomunikacji, może, w drodze decyzji, określić obiektywne, przejrzyste, proporcjonalne i niedyskryminacyjne warunki zapewnienia dostępu, o którym mowa w art. 30 ust. 1 i 3 lub w art. 33 ust. 1.",
+     "akt": "DU/2010/675",
+     "jednostka": "art. 35a ust. 3",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Operator sieci może zablokować decyzję o warunkach dostępu do infrastruktury technicznej, nie odpowiadając na wezwanie Prezesa UKE",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna w części. Zdanie drugie art. 61 ust. 1 bezwarunkowo wyłącza rozdział 4 ustawy o ochronie przyrody (w tym art. 83) dla inwestycji w zakresie lokalizacji RSS, podczas gdy zezwolenie wojewody przysługuje wyłącznie w pozwoleniu na budowę i tylko na nieruchomościach objętych decyzją lokalizacyjną. Przy realizacji odcinka na podstawie zgłoszenia przyjętego przez wojewodę (art. 60 ust. 1a i 2) nie ma organu właściwego do wydania zezwolenia na wycinkę, a art. 88 ust. 1 pkt 1 ustawy o ochronie przyrody (kara za usunięcie bez zezwolenia) pozostaje w mocy — inwestorowi grozi albo kara, albo blokada robót. Część zarzutu dotycząca robót bez decyzji lokalizacyjnej (art. 50 ust. 6, art. 49a) jest słabsza, bo zdanie drugie można czytać wąsko. Waga średnia: realna niepewność prawna, choć można jej uniknąć, wnioskując o pozwolenie na budowę zamiast zgłoszenia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W pozwoleniu na budowę regionalnej sieci szerokopasmowej wojewoda zezwala, w zakresie niezbędnym do realizacji inwestycji, na usunięcie drzew lub krzewów znajdujących się na nieruchomościach objętych decyzją o ustaleniu lokalizacji inwestycji regionalnej sieci szerokopasmowej. Do inwestycji w zakresie lokalizacji regionalnej sieci szerokopasmowej nie stosuje się przepisów rozdziału 4 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2026 r. poz. 13 i 426), z wyjątkiem art. 83f ust. 1 oraz art. 84–89 tej ustawy.",
+     "akt": "DU/2010/675",
+     "jednostka": "art. 61 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku budowy regionalnej sieci szerokopasmowej polegającej na wykonaniu robót zwolnionych z obowiązku uzyskania pozwolenia na budowę, wymaganego przepisami ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, dla których wymagane jest zgłoszenie, organem właściwym do przyjęcia zgłoszenia robót jest wojewoda.",
+     "akt": "DU/2010/675",
+     "jednostka": "art. 60 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) usunięcie drzewa lub krzewu bez wymaganego zezwolenia;",
+     "akt": "DU/2004/880",
+     "jednostka": "art. 88 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak podstawy do usuwania drzew przy budowie regionalnej sieci szerokopasmowej bez pozwolenia na budowę albo poza zasięgiem decyzji lokalizacyjnej",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 29b ust. 1 pkt 5 odsyła w sprawie stron internetowych z warunkami dostępu do art. 39b ust. 3 ustawy o lasach, który reguluje projekty umów dołączane przez nadleśniczego, a nie publikację warunków. Publikację nakazuje art. 39b ust. 9, a przekazanie adresu Prezesowi UKE art. 39b ust. 10. Odesłanie wskazuje więc niewłaściwą jednostkę, lecz sens pozostaje czytelny, a właściwy obowiązek wynika wprost z ust. 9–10, więc skutek jest wyłącznie porządkowy. Poprawka odesłania na art. 39b ust. 9 przy najbliższej nowelizacji.",
+   "uwaga_do_kontroli": "Tekst ustawy o lasach był dostępny w dane/ — art. 39b ust. 3 dotyczy projektów umów, a publikację regulują ust. 9 i 10, więc werdykt NIEPEWNE z powodu rzekomego braku tekstu ustawy o lasach był nieuzasadniony.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "5) o stronach internetowych, na których zostały zamieszczone warunki dostępu, o których mowa w art. 18 ust. 7 i art. 35a ust. 7 niniejszej ustawy oraz art. 39b ust. 3 ustawy z dnia 28 września 1991 r. o lasach (Dz. U. z 2025 r. poz. 567 i 1795);",
+     "akt": "DU/2010/675",
+     "jednostka": "art. 29b ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Do warunków dostępu nadleśniczy załącza projekt umowy o dostęp, o którym mowa w art. 30 ust. 1 i 3 ustawy z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych, oraz projekt umowy o umieszczenie na nieruchomości obiektów i urządzeń, o którym mowa w art. 33 ust. 1 tej ustawy, uwzględniające co najmniej:",
+     "akt": "DU/1991/444",
+     "jednostka": "art. 39b ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "9. Dyrektor regionalnej dyrekcji Lasów Państwowych zamieszcza na swojej stronie internetowej aktualne warunki dostępu oraz projekty umów w terminie 7 dni od dnia przekazania przez nadleśniczego.",
+     "akt": "DU/1991/444",
+     "jednostka": "art. 39b ust. 9",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do art. 39b ust. 3 ustawy o lasach wskazuje przepis o projektach umów zamiast przepisu o publikacji warunków dostępu na stronie internetowej",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.9,
+ "koszt_usd": null,
+ "proby": 1
+}

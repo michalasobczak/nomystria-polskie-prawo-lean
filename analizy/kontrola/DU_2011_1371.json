@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2011/1371",
+ "tytul": "Ustawa z dnia 16 września 2011 r. o wymianie informacji z organami ścigania państw członkowskich Unii Europejskiej, państw trzecich, agencjami Unii Europejskiej oraz organizacjami międzynarodowymi",
+ "raport": "analizy/DU_2011_1371.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2011_1371.md": "eb14be4bdfa727237c876e32199f5ad2cb49103287d229f757216cdb7403174b",
+  "dane/ustawy/2011/2011-1371-o-wymianie-informacji-z-organami-scigania-panstw-czlonkowskich-unii-europejskiej.md": "5d6d532430af4256b477ae3921d39cb6683d4c827f325d65150b3efd90fde189",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2011_1371.json": "7e9c13c16930b4456a7fa1100b5aa369f2be77ef45fed4f4d4ba73be5c2a2071"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika z tekstu. Art. 18a ust. 1 wylicza pięć warunków bez spójnika i bez wskazania łączności, choć pkt 4 (decyzja Komisji o odpowiednim stopniu ochrony) i pkt 5 („w razie braku decyzji Komisji”) wykluczają się wzajemnie — sam ustawodawca potwierdza to w pkt 5 lit. a („w przypadku gdy nie zostały spełnione warunki, o których mowa w pkt 4”). Pkt 3 zakłada państwo członkowskie, które przekazało dane, czego nie ma przy danych z polskich zbiorów (por. „innego państwa członkowskiego” w ust. 2). W tym samym rozdziale art. 18e ust. 1 pokazuje, że ustawodawca potrafi napisać „łącznie”. To podstawa legalności przekazania danych osobowych poza UE, gdzie art. 51 ust. 5 Konstytucji wymaga ustawowej precyzji, a inne ustawy odsyłają do „art. 18a–18d”. Wykładnia systemowa daje jeden sens, ale tekst wymaga korekty, stąd waga średnia, nie wysoka.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "5) w razie braku decyzji Komisji, o której mowa w art. 18b ust. 1: a) zostały zapewnione lub istnieją odpowiednie zabezpieczenia zgodnie z art. 18c – w przypadku gdy nie zostały spełnione warunki, o których mowa w pkt 4,",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 18a ust. 1 pkt 5 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) Komisja Europejska w przypadku, o którym mowa w art. 18b ust. 1, uznała, że państwo trzecie, terytorium lub przynajmniej jeden sektor w tym państwie trzecim, lub dana organizacja międzynarodowa zapewniają odpowiedni stopień ochrony danych osobowych;",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 18a ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "dane osobowe w indywidualnych i konkretnych przypadkach mogą zostać przekazane bezpośrednio odbiorcom mającym siedzibę w państwach trzecich jedynie wówczas, gdy spełnione zostały łącznie następujące warunki:",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 18e ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zasady i tryb gromadzenia oraz udostępniania informacji określa ustawa.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 51 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyliczenie warunków w art. 18a ust. 1 nie rozróżnia warunków łącznych i zamiennych, przez co dosłownie czytane blokuje przekazania na podstawie art. 18c i 18d",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika z tekstu. Art. 15 ust. 1–2 ustanawia bezwzględne terminy (7 dni, 8 godzin, 3 dni) z jedynym wyjątkiem dłuższego terminu we wniosku (ust. 3); zawieszenie biegu przewidziano tylko przy uzupełnianiu wniosku (art. 13 ust. 5). Tymczasem art. 14 ust. 1a pkt 2 każe przekazać informacje dopiero „po uzyskaniu zgody”, a art. 23b pkt 4 wprost zakłada, że terminy bywają z tego powodu przekraczane — bez podstawy do ich zawieszenia. Art. 13 ust. 1 pkt 3 w zw. z ust. 4 nakazuje odmowę, gdy organ „nie wyraził zgody”, co literalnie obejmuje też zgodę jeszcze nierozstrzygniętą. Przy pilnym wniosku (8 godzin) funkcjonariusz staje przed wyborem: przedwczesna odmowa albo formalne naruszenie terminu. KPA nie ma tu zastosowania (art. 1 pkt 1 KPA), a ustawa z 2018 r. (art. 26) nie reguluje terminów wymiany.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "punkt kontaktowy lub upoważniony podmiot uprawniony udzielają odpowiedzi na ten wniosek w terminie 8 godzin od chwili jego otrzymania;",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 15 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) organ prowadzący postępowanie karne nie wyraził zgody na przekazanie informacji, jeżeli uzyskanie zgody jest wymagane zgodnie z przepisami prawa krajowego;",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 13 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) przypadków, w których nastąpiło przekroczenie terminów określonych w art. 15 ust. 1 i 2, ponieważ konieczne było uzyskanie zgody organu prowadzącego postępowanie karne zgodnie z art. 14 ust. 1, w podziale na wnioskujące państwa członkowskie Unii Europejskiej.",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 23b pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) postępowanie przed organami administracji publicznej w należących do właściwości tych organów sprawach indywidualnych rozstrzyganych w drodze decyzji administracyjnych albo załatwianych milcząco;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Bezwzględne terminy z art. 15 nie uwzględniają oczekiwania na zgodę organu prowadzącego postępowanie karne",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika z zestawienia dwóch przepisów. Art. 11 ust. 12 wstrzymuje kopie tylko „w tym samym czasie”, co zakłada ich późniejsze przekazanie, ale ustawa nie wskazuje kiedy. Art. 11a ust. 7 odsyła do „przypadków” z art. 11 ust. 12 bez zastrzeżenia czasowego, więc dosłownie wyłącza kopię na stałe — te same przesłanki dają więc dwa różne skutki. Skutek jest jednak ograniczony: chodzi o kompletność danych w systemie zarządzania sprawami (art. 23a) i sprawozdawczości (art. 23b), nie o utratę prawa czy pieniędzy. Rozsądna wykładnia (obowiązek trwa, ust. 12 tylko odracza) jest możliwa, więc waga niska — poprawka redakcyjna do innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kopii wniosków oraz kopii informacji, o których mowa w ust. 10 i 11, nie przekazuje się punktowi kontaktowemu lub punktowi kontaktowemu państwa członkowskiego Unii Europejskiej w tym samym czasie, w którym są one przedkładane lub udzielane, jeżeli ich przekazanie:",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 11 ust. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kopii informacji, o których mowa w ust. 1 lub 2, nie przekazuje się punktowi kontaktowemu lub punktowi kontaktowemu państwa członkowskiego Unii Europejskiej w przypadkach, o których mowa w art. 11 ust. 12.",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 11a ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, czy wstrzymane kopie wniosków i informacji przekazuje się później, a art. 11a ust. 7 różni się w tym zakresie od art. 11 ust. 12",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika z tekstu. W art. 18a ust. 4 zdanie pierwsze daje kompetencję „podmiotowi uprawnionemu”, a zdanie drugie, opisujące przesłanki, mówi o „organie uprawnionym” — pojęciu niezdefiniowanym (art. 3 pkt 6 definiuje tylko „podmioty uprawnione”) i nigdzie indziej w ustawie nieużywanym. To jednak czysta omyłka terminologiczna: z początku tego samego zdania jednoznacznie wynika, że chodzi o podmiot uprawniony, więc przepis daje się stosować bez wątpliwości co do adresata. Brak realnego skutku, poprawka jednego wyrazu — do poprawienia przy okazji nowelizacji art. 18a.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "organ uprawniony lub punkt kontaktowy może zezwolić na to dalsze przekazanie po należytym uwzględnieniu całokształtu sprawy",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 18a ust. 4 zdanie drugie",
+     "zgodny": true
+    },
+    {
+     "tekst": "6) podmiotach uprawnionych – rozumie się przez to podmioty, o których mowa w art. 1 ust. 2 oraz art. 2 ust. 2;",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 3 pkt 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 18a ust. 4 zd. 2 używa pojęcia „organ uprawniony”, którego ustawa nie definiuje, zamiast „podmiot uprawniony”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.3,
+ "koszt_usd": null,
+ "proby": 1
+}

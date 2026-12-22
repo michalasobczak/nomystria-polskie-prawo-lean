@@ -2,33 +2,33 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 500. Ocenione problemy: 1949.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1884.
+- Ustawy z wynikiem: 510. Ocenione problemy: 1986.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1919.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1100 | 56% |
-| drobna | 773 | 40% |
+| rozpatrzyć | 1115 | 56% |
+| drobna | 793 | 40% |
 | sprawdzić poza korpusem | 31 | 2% |
-| odrzucić | 45 | 2% |
+| odrzucić | 47 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 315 | 1317 | 691 (52%) | 579 (44%) | 16 (1%) | 31 (2%) |
+| Claude Opus 5.6 | 319 | 1332 | 695 (52%) | 589 (44%) | 16 (1%) | 32 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 168 | 564 | 366 (65%) | 179 (32%) | 11 (2%) | 8 (1%) |
+| Mistral Large 4 | 174 | 586 | 377 (64%) | 189 (32%) | 11 (2%) | 9 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1099 |
-| mala waga | 638 |
-| rozwiazuje wykladnia | 142 |
+| realny skutek | 1114 |
+| mala waga | 656 |
+| rozwiazuje wykladnia | 145 |
 | zalezy od innego aktu | 31 |
-| pokryte innym przepisem | 20 |
+| pokryte innym przepisem | 21 |
 | bledne odczytanie | 8 |
 | przepis wygasly | 6 |
 | celowy wybor ustawodawcy | 4 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 942 |
-| powierzchowna | 762 |
-| nietrafna | 245 |
+| trafna | 967 |
+| powierzchowna | 773 |
+| nietrafna | 246 |
 
-## Problemy do rozpatrzenia (1100)
+## Problemy do rozpatrzenia (1115)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -487,6 +487,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2013/1635](DU_2013_1635.md) Z3 | Zakres kary z art. 21 ust. 1 nie pokrywa się z obowiązkiem, do którego odsyła art. 21 ust. 8 |
 | średnia | [DU/2013/1291](DU_2013_1291.md) Z1 | Limity wydatków skończyły się w 2022 r., a odsyłają do nich przepisy o kolejce wniosków i o mechanizmie korygującym |
 | średnia | [DU/2013/1291](DU_2013_1291.md) Z3 | Dysponent Funduszu nie ma terminu na przyznanie limitu, więc procedura może utknąć bez rozstrzygnięcia |
+| średnia | [DU/2013/1289](DU_2013_1289.md) Z2 | Brak terminu i reguły oprocentowania przy zwrocie należności z art. 2 pkt 4–6, mimo że art. 80 i 81 odsyłają do art. 82 |
 | średnia | [DU/2013/888](DU_2013_888.md) Z1 | Brak kary za niewystawienie lub nierzetelne wystawienie DPR/EDPR dla odpadów z systemu kaucyjnego i za niezłożenie wniosku w imieniu podmiotu reprezentującego |
 | średnia | [DU/2013/888](DU_2013_888.md) Z2 | Załącznik nr 2 ust. 7 przewiduje potrójną stawkę opłaty, której art. 40h ust. 2b i art. 34 ust. 2d nie przewidują |
 | średnia | [DU/2013/21](DU_2013_21.md) Z1 | Po wygaśnięciu, uchyleniu lub stwierdzeniu nieważności zezwolenia obowiązek usunięcia odpadów nie ma terminu ani organu, który by go skonkretyzował |
@@ -509,6 +510,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2011/1385](DU_2011_1385.md) Z1 | Właściwość gminy, oświadczenie o szkodzie i zwrot zasiłku losowego wskazują różne osoby, a nie poszkodowane dziecko |
 | średnia | [DU/2011/1385](DU_2011_1385.md) Z2 | Po odmowie rekultywacji właściciel gruntu czeka bez terminu na scalenie albo wykup |
 | średnia | [DU/2011/1385](DU_2011_1385.md) Z3 | Spółdzielcy bez reguł rozliczenia różnicy powierzchni przy zamianie lokalu z gminą |
+| średnia | [DU/2011/1371](DU_2011_1371.md) Z1 | Wyliczenie warunków w art. 18a ust. 1 nie rozróżnia warunków łącznych i zamiennych, przez co dosłownie czytane blokuje przekazania na podstawie art. 18c i 18d |
+| średnia | [DU/2011/1371](DU_2011_1371.md) Z2 | Bezwzględne terminy z art. 15 nie uwzględniają oczekiwania na zgodę organu prowadzącego postępowanie karne |
 | średnia | [DU/2011/1367](DU_2011_1367.md) Z2 | Przekazanie kompetencji jednostkom nadzorowanym w drodze zarządzenia, czego art. 93 Konstytucji nie pozwala |
 | średnia | [DU/2011/1241](DU_2011_1241.md) Z1 | Cofnięcie zgody zależy od „wymaganego terminu” usunięcia nieprawidłowości, którego ustawa nie przewiduje |
 | średnia | [DU/2011/1241](DU_2011_1241.md) Z2 | Zgoda ministra wygasa z mocy prawa niezależnie od tego, czy opóźnienie wpisu do rejestru PRM wynika z zachowania podmiotu |
@@ -525,6 +528,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2011/887](DU_2011_887.md) Z1 | Pełnoletni wychowanek RPOT traci zaliczenie okresu pobytu do pomocy dla osób usamodzielnianych |
 | średnia | [DU/2011/887](DU_2011_887.md) Z4 | Art. 86 ust. 2 waloryzuje „kwoty” z art. 54, 62 i 75, które nie zawierają żadnych kwot |
 | średnia | [DU/2011/887](DU_2011_887.md) Z5 | Odmowa zawarcia umowy z rodziną uprawnioną z art. 54 ust. 1 przy wyczerpanym limicie nie ma formy ani trybu |
+| średnia | [DU/2011/789](DU_2011_789.md) Z1 | Zakaz obrotu nieruchomościami publicznymi objętymi wnioskiem nie ma terminu końcowego |
+| średnia | [DU/2011/789](DU_2011_789.md) Z2 | Odszkodowanie za wygaśnięcie najmu i dzierżawy nie ma wskazanego zobowiązanego ani trybu ustalenia |
 | średnia | [DU/2011/714](DU_2011_714.md) Z1 | Wybór uzupełniający członka Rady spośród sędziów odsyła wprost do procedury przewidzianej wyłącznie dla wyboru piętnastu członków |
 | średnia | [DU/2011/714](DU_2011_714.md) Z4 | Obowiązek zwołania posiedzenia Rady na wniosek nie ma terminu ani trybu zastępczego |
 | średnia | [DU/2011/654](DU_2011_654.md) Z1 | Organ nie może odmówić wpisu fizjoterapeucie ani diagnoście laboratoryjnemu, który nie spełnia warunków ustawy |
@@ -535,9 +540,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2011/529](DU_2011_529.md) Z3 | Ustawa nie wskazuje, kto ponosi opłatę za ekspertyzę wyrobów zabezpieczonych w toku kontroli |
 | średnia | [DU/2011/235](DU_2011_235.md) Z1 | Obowiązek weryfikacji w KRK obejmuje osoby, których danych identyfikacyjnych nie ma w rejestrze |
 | średnia | [DU/2011/235](DU_2011_235.md) Z2 | Milcząca zgoda na rozpoczęcie działalności nie jest skoordynowana z procedurą wpisu punktu opieki dziennej |
+| średnia | [DU/2011/151](DU_2011_151.md) Z1 | Brzmienie art. 12 ust. 2 i art. 18 ust. 2 pkt 2 nie uwzględnia częściowej utraty mocy orzeczonej przez Trybunał Konstytucyjny |
 | średnia | [DU/2011/112](DU_2011_112.md) Z1 | Brak organu i trybu stwierdzenia wygaśnięcia mandatu wójta z powodu braku prawa wybieralności z przyczyn innych niż orzeczenie sądu |
 | średnia | [DU/2011/112](DU_2011_112.md) Z2 | Niejasny moment pomniejszenia dotacji i subwencji przy zaskarżeniu odrzucenia sprawozdania („odrzucenie skargi” zamiast jej nieuwzględnienia) |
 | średnia | [DU/2011/112](DU_2011_112.md) Z3 | Sprzeczność między art. 151 § 3 a art. 148 co do dotacji po wyborach do Parlamentu Europejskiego przy odrzuconym sprawozdaniu |
+| średnia | [DU/2011/13](DU_2011_13.md) Z1 | Kara pieniężna z art. 63 odwołuje się do nieistniejącego „potwierdzenia zgłoszenia przewozu” i pomija decyzję o otwartym dostępie |
 | średnia | [DU/2010/1427](DU_2010_1427.md) Z1 | Spójnik „lub” w art. 40 ust. 3 obejmuje obowiązkiem osobistego stawiennictwa grupy, które przepis miał z niego wyłączyć |
 | średnia | [DU/2010/1427](DU_2010_1427.md) Z5 | Art. 53 nie rozstrzyga, czy kwalifikowani dostawcy usług zaufania (art. 46 ust. 2 pkt 5) płacą za udostępnienie danych |
 | średnia | [DU/2010/1395](DU_2010_1395.md) Z2 | Brak skutku bezczynności Prezydenta w terminie na zgodę na desygnowanie kandydatów na stanowiska w UE |
@@ -549,6 +556,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2010/963](DU_2010_963.md) Z3 | Obowiązki wobec działkowców i stowarzyszenia ogrodowego nie mają organu, który ustala ich zakres, wartość i termin |
 | średnia | [DU/2010/857](DU_2010_857.md) Z2 | Obowiązek ubezpieczenia NNW nie ma adresata, gdy zawodnik nie należy do klubu będącego członkiem polskiego związku sportowego |
 | średnia | [DU/2010/857](DU_2010_857.md) Z3 | Brak skutku utraty warunków członka zarządu polskiego związku sportowego w trakcie kadencji |
+| średnia | [DU/2010/675](DU_2010_675.md) Z1 | Operator sieci może zablokować decyzję o warunkach dostępu do infrastruktury technicznej, nie odpowiadając na wezwanie Prezesa UKE |
+| średnia | [DU/2010/675](DU_2010_675.md) Z2 | Brak podstawy do usuwania drzew przy budowie regionalnej sieci szerokopasmowej bez pozwolenia na budowę albo poza zasięgiem decyzji lokalizacyjnej |
 | średnia | [DU/2010/619](DU_2010_619.md) Z1 | Zgoda na oddanie aktywów trwałych Akademii do korzystania jest uregulowana dla „uczelni publicznej” zamiast dla Akademii |
 | średnia | [DU/2010/619](DU_2010_619.md) Z2 | Brak wyrównania wynagrodzenia pracownika zawieszonego w toku postępowania wyjaśniającego, gdy postępowanie nie zakończyło się wnioskiem dyscyplinarnym |
 | średnia | [DU/2010/619](DU_2010_619.md) Z4 | Kompetencje „rady naukowej” w sprawach pracowniczych bez odpowiednika dla pomocniczych jednostek naukowych |
@@ -556,6 +565,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2010/617](DU_2010_617.md) Z1 | Podmiot dopuszczony do konkursu (Prezes GUM) jest pominięty w przepisach o umowie, kontroli i rozliczeniu projektu |
 | średnia | [DU/2010/617](DU_2010_617.md) Z3 | Brak osoby pełniącej obowiązki Dyrektora po jego odwołaniu albo śmierci |
 | średnia | [DU/2010/616](DU_2010_616.md) Z1 | Brak osoby uprawnionej do pełnienia obowiązków Dyrektora po upływie 6 miesięcy oraz po odwołaniu lub śmierci Dyrektora pełniącego obowiązki po upływie kadencji |
+| średnia | [DU/2010/530](DU_2010_530.md) Z1 | Art. 16 ust. 4 odsyła do niewłaściwych ustępów: pomija warunki przekazania i każe odrzucać informacje pełniejsze niż minimum |
+| średnia | [DU/2010/530](DU_2010_530.md) Z2 | Definicja „dłużnika będącego konsumentem” pomija zobowiązanych do nawiązki i świadczenia na rzecz Funduszu Pomocy Pokrzywdzonym, choć sąd musi przekazywać te zaległości do biur |
 | średnia | [DU/2010/523](DU_2010_523.md) Z1 | Dwa różne kręgi członków rodziny uprawnionych do odszkodowania po śmierci funkcjonariusza i brak kwoty przy śmierci wskutek choroby |
 | średnia | [DU/2010/523](DU_2010_523.md) Z2 | Członek rodziny może żądać wznowienia postępowania dyscyplinarnego po śmierci ukaranego, ale nie może zaskarżyć orzeczenia wydanego po wznowieniu |
 | średnia | [DU/2010/523](DU_2010_523.md) Z4 | Brak przełożonego właściwego do egzekwowania kosztów studiów i brak możliwości zwolnienia z ich zwrotu |
@@ -582,6 +593,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2009/799](DU_2009_799.md) Z3 | Powołanie uzupełniające jest możliwe tylko z kandydatów organizacji, która może nie istnieć albo nie zgłosić kandydata |
 | średnia | [DU/2009/740](DU_2009_740.md) Z1 | Zmiany danych importera butelek miarowych trafiają do organu właściwego dla siedziby producenta |
 | średnia | [DU/2009/740](DU_2009_740.md) Z2 | Rejestr znaków identyfikacyjnych wymaga numeru KRS, którego producent będący osobą fizyczną nie posiada |
+| średnia | [DU/2009/504](DU_2009_504.md) Z1 | Milczące zezwolenie (art. 29a) pomija kwalifikację imprezy jako imprezy podwyższonego ryzyka i z mocy prawa uwzględnia wniosek o zmniejszenie liczebności służb |
+| średnia | [DU/2009/504](DU_2009_504.md) Z2 | W trybie skróconym termin na opinie może upłynąć w dniu, w którym upływa termin na decyzję organu, albo po nim |
 | średnia | [DU/2009/419](DU_2009_419.md) Z1 | Termin na oświadczenie kandydata biegnie od zdarzenia, które przy większości powołań nie następuje |
 | średnia | [DU/2009/419](DU_2009_419.md) Z3 | Obieg oświadczeń o konfliktach interesów: obowiązek publikacji bez adresata, brak obowiązku przekazania oświadczeń i brak informacji zwrotnej z weryfikacji CBA |
 | średnia | [DU/2009/417](DU_2009_417.md) Z1 | Pouczenie o sankcji, której ustawa nie przewiduje (informacje nieprawdziwe w postępowaniu w sprawie praktyk naruszających zbiorowe prawa pacjentów) |
@@ -621,6 +634,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2007/849](DU_2007_849.md) Z2 | Brak trybu zastępczego, gdy na danym obszarze nie ma dostępnego lekarza sądowego albo uczestnik przebywa za granicą |
 | średnia | [DU/2007/590](DU_2007_590.md) Z1 | Brak trybu wykreślenia i aktualizacji wpisu w wykazie infrastruktury krytycznej |
 | średnia | [DU/2007/590](DU_2007_590.md) Z2 | Obowiązek dostawcy krytycznego bez terminu, formy i mechanizmu powiadomienia o statusie |
+| średnia | [DU/2007/589](DU_2007_589.md) Z1 | Brak zastępstwa Głównego Inspektora Pracy na wypadek jego śmierci lub trwałej niezdolności do pełnienia obowiązków |
+| średnia | [DU/2007/589](DU_2007_589.md) Z2 | Brak komisji dyscyplinarnej pierwszej instancji właściwej dla pracowników mianowanych zatrudnionych w Głównym Inspektoracie Pracy i w Ośrodku |
 | średnia | [DU/2007/493](DU_2007_493.md) Z1 | Wyłączenie ze szkody w wodach odsyła do uchylonego Prawa wodnego z 2001 r. |
 | średnia | [DU/2007/493](DU_2007_493.md) Z2 | Wezwanie do złożenia wniosku o uzgodnienie działań zapobiegawczych nie ma procedury rozpatrzenia, a odmowa uzgodnienia nie otwiera drogi do decyzji nakazowej |
 | średnia | [DU/2007/493](DU_2007_493.md) Z3 | Niejasny początek biegu i zbieg dwóch reżimów przedawnienia zwrotu kosztów poniesionych przez organ |

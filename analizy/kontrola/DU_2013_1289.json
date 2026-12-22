@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2013/1289",
+ "tytul": "Ustawa z dnia 11 października 2013 r. o wzajemnej pomocy przy dochodzeniu podatków, należności celnych i innych należności pieniężnych",
+ "raport": "analizy/DU_2013_1289.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2013_1289.md": "7b0d8f4153479c3d5f9d17ea2bf809cd21f06fc74812a38617a66122656438db",
+  "dane/ustawy/2013/2013-1289-o-wzajemnej-pomocy-przy-dochodzeniu-podatkow-naleznosci-celnych-i-innych-nalezno.md": "ddbe3322ddcf98b05eaad60148e970121163658d28bc5986ae4af89e952883ba",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2013_1289.json": "0a69474d17ccde00f94a7887ac0c8498ab6237a5008c83416d9616a182ed0630"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "NIE",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odrzucić. Art. 83 dotyczy tylko odszkodowania zasądzonego od centralnego biura łącznikowego, ale scenariusz znaleziska się nie broni. Organ egzekucyjny musi egzekwować na podstawie wniosku (art. 73 ust. 1), a tytuł zagraniczny nie podlega zatwierdzeniu (art. 74). O zasadności należności orzeka państwo członkowskie (art. 78). Samo późniejsze uchylenie należności nie czyni więc działania organu bezprawnym, a tego wymaga art. 417 § 1 KC. Po wycofaniu wniosku podmiot odzyskuje pieniądze z odsetkami, a organ występuje o ich zwrot do państwa członkowskiego (art. 81 ust. 2 i 3). Własne błędy polskiego organu rozsądnie obciążają budżet krajowy. Stronę wierzycielską reprezentuje biuro (art. 168b § 2 u.p.e.a.) i dla niej działa art. 83. Poszkodowany niczego nie traci; pozostaje rzadki, czysto budżetowy problem rozliczenia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła zwrot należności i rozliczenie z państwem członkowskim z art. 80 i 81, a celowość ograniczenia oparła na dyrektywie, której nie ma w dane/.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jednolity tytuł wykonawczy otrzymany od państwa członkowskiego nie podlega zatwierdzeniu, uzupełnieniu ani zastąpieniu.",
+     "akt": "DU/2013/1289",
+     "jednostka": "art. 74",
+     "zgodny": true
+    },
+    {
+     "tekst": "zostały przekazane do państwa członkowskiego – organ egzekucyjny występuje do tego państwa o przekazanie na rachunek organu egzekucyjnego należności pieniężnych wypłaconych podmiotowi.",
+     "akt": "DU/2013/1289",
+     "jednostka": "art. 81 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Za szkodę wyrządzoną przez niezgodne z prawem działanie lub zaniechanie przy wykonywaniu władzy publicznej ponosi odpowiedzialność Skarb Państwa",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 417 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku należności pieniężnych określonych w art. 2 § 1 pkt 8 i 9 przez wierzyciela, o którym mowa w ust. 1, rozumie się centralne biuro łącznikowe.",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 168b § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Mechanizm zwrotu odszkodowania przez państwo członkowskie działa tylko wtedy, gdy podmiot pozwał centralne biuro łącznikowe, a nie organ egzekucyjny",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Rozpatrzyć. Art. 80 ust. 2 i art. 81 ust. 2 każą zwrócić każdą wyegzekwowaną należność z odsetkami „zgodnie z art. 82”. Art. 82 ust. 1 i 2 ustala jednak oprocentowanie i termin 30 dni tylko dla należności z art. 2 pkt 1–3, a ust. 3 dotyczy kosztów egzekucyjnych. Dla kar, opłat za zaświadczenia oraz zagranicznych odsetek i kosztów (pkt 4–6) brak stawki, początku naliczania i terminu. Ordynacja nie działa tu sama, bo zagraniczne kary nie są należnościami polskiego budżetu (art. 2 § 1 pkt 1). KPA nie określa oprocentowania. Wykładnia nie daje jednego wyniku: można stosować art. 82 przez analogię albo odmówić odsetek. Samo prawo do zwrotu jest pewne, dlatego waga jest średnia. Kary i odsetki często towarzyszą podatkowi, więc spór jest przewidywalny.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku wycofania wniosku organ egzekucyjny zwraca podmiotowi wyegzekwowane należności pieniężne wraz z odsetkami z tytułu ich zwrotu naliczonymi zgodnie z art. 82.",
+     "akt": "DU/2013/1289",
+     "jednostka": "art. 81 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadkach określonych w art. 80 i art. 81 zwracane należności pieniężne, o których mowa w art. 2 pkt 1–3, traktowane są jako nadpłata",
+     "akt": "DU/2013/1289",
+     "jednostka": "art. 82 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Należności pieniężne określone w ust. 1 podlegają zwrotowi w terminie 30 dni od dnia otrzymania wniosku państwa członkowskiego",
+     "akt": "DU/2013/1289",
+     "jednostka": "art. 82 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "podatków, opłat oraz niepodatkowych należności budżetu państwa oraz budżetów jednostek samorządu terytorialnego, do których ustalania lub określania uprawnione są organy podatkowe",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 2 § 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu i reguły oprocentowania przy zwrocie należności z art. 2 pkt 4–6, mimo że art. 80 i 81 odsyłają do art. 82",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka drobna, do poprawienia przy okazji innej nowelizacji. Art. 16 odsyła do art. 19 § 1, 2 lub 5 u.p.e.a., a § 5 jest uchylony, więc w tej części odesłanie jest puste. Nie ma to skutku praktycznego: adresatem informacji pozostaje naczelnik urzędu skarbowego jako ogólny organ egzekucyjny dla należności pieniężnych (art. 19 § 1 u.p.e.a.) albo właściwy organ gminy (§ 2). Przepis dotyczy tylko przekazania informacji między organami. Nikt nie traci prawa, pieniędzy ani terminu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "rym mowa w art. 19 § 1, 2 lub 5 ustawy o postępowaniu egzekucyjnym w administracji.",
+     "akt": "DU/2013/1289",
+     "jednostka": "art. 16",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 5. (uchylony)",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 19 § 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Naczelnik urzędu skarbowego jest organem egzekucyjnym uprawnionym do stosowania wszystkich środków egzekucyjnych w egzekucji administracyjnej należności pieniężnych",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 19 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do uchylonego art. 19 § 5 ustawy o postępowaniu egzekucyjnym w administracji",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.806,
+ "proby": 1
+}

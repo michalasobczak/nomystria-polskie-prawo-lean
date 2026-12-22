@@ -1,0 +1,151 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2010/530",
+ "tytul": "Ustawa z dnia 9 kwietnia 2010 r. o udostępnianiu informacji gospodarczych i wymianie danych gospodarczych",
+ "raport": "analizy/DU_2010_530.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2010_530.md": "817bff970e0965bf52bf61818f5f1cfe630ca0e3567e2ee3bfd9b382ce4c9767",
+  "dane/ustawy/2010/2010-0530-o-udostepnianiu-informacji-gospodarczych-i-wymianie-danych-gospodarczych.md": "fd7d1e692e0df45b1da8fe7ebdb3b000b80c93a514afa159ac8290d9cb8d60bc",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2010_530.json": "d688fa6a069c4c4846feccbc540577565d32e31e1276e86d82b53693d6a37bed"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: wada rzeczywista. Art. 14 ust. 4, art. 15 ust. 4 i art. 17 ust. 5 odsyłają w ustępie o odmowie przyjęcia do ust. 1 (warunki) i ust. 2 (zakres); tylko art. 16 ust. 4 odsyła do ust. 2 i ust. 3, przez co pkt 1 dubluje pkt 2, a warunki z ust. 1 (tytuł wykonawczy, ostrzeżenie, termin 6 lat) znikają jako podstawa odmowy, natomiast pkt 2 każe odrzucać informacje „przekraczające” minimum z ust. 3, co koliduje z ust. 2. Żaden przepis ustawy tego nie naprawia; sporna literalnie norma rzutuje na odpowiedzialność biura (art. 44a ust. 2, art. 44b ust. 2) i nadzór (art. 32 ust. 1, art. 43). Wykładnia systemowa daje sens, ale nie usuwa ryzyka sporu, więc waga średnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "4. Biuro nie przyjmuje informacji gospodarczej o zobowiązaniu dłużnika:\n\n1) przekazanej niezgodnie z ust. 2 lub\n\n2) przekraczającej zakres określony w ust. 3.",
+     "akt": "DU/2010/530",
+     "jednostka": "art. 16 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "4. Biuro nie przyjmuje informacji gospodarczej o zobowiązaniu dłużnika będącego konsumentem:\n\n1) przekazanej niezgodnie z ust. 1 lub\n\n2) przekraczającej zakres określony w ust. 2.",
+     "akt": "DU/2010/530",
+     "jednostka": "art. 14 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 16 ust. 4 odsyła do niewłaściwych ustępów: pomija warunki przekazania i każe odrzucać informacje pełniejsze niż minimum",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: luka rzeczywista. Art. 16 ust. 7 i art. 12a § 1 pkt 1 KKW nakładają na sąd obowiązek przekazania do biur zaległości z tytułu nawiązki lub świadczenia pieniężnego na rzecz Funduszu Pomocy Pokrzywdzonym oraz Pomocy Postpenitencjarnej, tymczasem art. 2 ust. 2 pkt 3 tej kategorii nie wymienia. Osoba fizyczna nieprowadząca działalności mieści się tylko w ogólnej definicji „dłużnika” (pkt 1), nie zaś w pkt 2 ani pkt 3, więc nie ma dla niej katalogu danych z art. 16 ust. 2 pkt 2–3 i nie obejmują jej gwarancje konsumenckie: art. 22 ust. 3, art. 24 ust. 1, art. 26 ust. 2, art. 31 ust. 1 pkt 9, art. 22b ust. 3, art. 15b pkt 2. KC art. 22¹ i KKW tego nie zamykają. Skutek realny dla dłużnika i dla pewności działania biura, waga średnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "a także zobowiązanego do uiszczenia grzywny, również orzeczonej jako kara zastępcza, nawiązki na rzecz Skarbu Państwa, kwoty pieniężnej stanowiącej przedmiot przepadku, kosztów sądowych lub pieniężnej kary porządkowej na podstawie prawomocnego orzeczenia sądowego wydanego w sprawie o przestępstwo lub wykroczenie;",
+     "akt": "DU/2010/530",
+     "jednostka": "art. 2 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "nawiązki lub świadczenia pieniężnego orzeczonych na rzecz Funduszu Pomocy Pokrzywdzonym oraz Pomocy Postpenitencjarnej, kosztów sądowych lub pieniężnej kary porządkowej na podstawie prawomocnego orzeczenia sądowego wydanego w sprawie o przestępstwo lub wykroczenie",
+     "akt": "DU/2010/530",
+     "jednostka": "art. 16 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "nawiązki lub świadczenia pieniężnego orzeczonych na rzecz Funduszu Pomocy Pokrzywdzonym oraz Pomocy Postpenitencjarnej lub kosztów sądowych",
+     "akt": "DU/1997/557",
+     "jednostka": "art. 12a § 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Definicja „dłużnika będącego konsumentem” pomija zobowiązanych do nawiązki i świadczenia na rzecz Funduszu Pomocy Pokrzywdzonym, choć sąd musi przekazywać te zaległości do biur",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: martwe odesłanie potwierdzone. Art. 14 ust. 1 pkt 1 odsyła do „art. 1871” KPC, a w Kodeksie jednostka „Art. 187[1]. (uchylony)” nie ma treści. Wada jest jednak redakcyjna: wyliczenie poprzedza „w szczególności”, a norma obejmuje każde zobowiązanie „w związku z określonym stosunkiem prawnym”, więc niczego nie blokuje; także art. 24 ust. 2 zachowuje treść przez klauzulę ogólną i umowę o kredyt konsumencki. Poprawić przy najbliższej nowelizacji.",
+   "uwaga_do_kontroli": "Werdykt dobry, ale twierdzenie o „zaniżonej” wadze przez rzekomą utratę katalogu umów w art. 24 ust. 2 jest błędne — norma zachowała treść przez klauzulę ogólną i kredyt konsumencki.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) zobowiązanie powstało w związku z określonym stosunkiem prawnym, w szczególności z tytułu umowy o kredyt konsumencki oraz umów, o których mowa w art. 1871 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568 i 1841);",
+     "akt": "DU/2010/530",
+     "jednostka": "art. 14 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 187[1]. (uchylony)",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 187[1]",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 14 ust. 1 pkt 1 odsyła do uchylonego art. 187¹ Kodeksu postępowania cywilnego",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: niespójność potwierdzona. Art. 29 ust. 2 nakazuje przy nieistnieniu zobowiązania żądanie usunięcia w terminie 14 dni od powzięcia informacji, a art. 47 pkt 2 grozi karą tylko za niezażądanie „aktualizacji” i to bez wskazania początku biegu terminu. W prawie karnym (art. 42 ust. 1 Konstytucji) ta luka działa na korzyść sprawcy, więc czyn z pkt 2 może pozostać bez sankcji karnej. Skutek ograniczony: dłużnik zachowuje ochronę cywilną (art. 44a–44b), sprzeciw (art. 21a) i obowiązek biura usunięcia (art. 31 ust. 1 pkt 6–7), więc waga niska — poprawić przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2. W przypadku stwierdzenia faktu nieistnienia zobowiązania wierzyciel jest obowiązany niezwłocznie, nie później niż w terminie 14 dni od dnia powzięcia tej informacji, wystąpić do biura, któremu przekazał dane o zobowiązaniu, z żądaniem usunięcia informacji gospodarczych dotyczących tego zobowiązania.",
+     "akt": "DU/2010/530",
+     "jednostka": "art. 29 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "– niezwłocznie, nie później niż w terminie 14 dni, nie zażądał aktualizacji informacji od biura, któremu przekazał dane o zobowiązaniu lub o posłużeniu się cudzym dokumentem, podlega grzywnie do 30 000 złotych.",
+     "akt": "DU/2010/530",
+     "jednostka": "art. 47 część wspólna",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 42. 1. Odpowiedzialności karnej podlega ten tylko, kto dopuścił się czynu zabronionego pod groźbą kary przez ustawę obowiązującą w czasie jego popełnienia.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 42 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 47 karze tylko za niezażądanie „aktualizacji” bez wskazania początku terminu, choć art. 29 ust. 2 wymaga żądania „usunięcia”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.1,
+ "koszt_usd": null,
+ "proby": 1
+}
