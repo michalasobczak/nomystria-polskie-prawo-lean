@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2007/1378",
+ "tytul": "Ustawa z dnia 7 września 2007 r. o pomocy osobom uprawnionym do alimentów",
+ "raport": "analizy/DU_2007_1378.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2007_1378.md": "73e238942a9ca9cdfc6bed4a15f7cd54aee5bba89c75952bcd533ed30f56133e",
+  "dane/ustawy/2007/2007-1378-o-pomocy-osobom-uprawnionym-do-alimentow.md": "87f803d7c54bef60615e2a603c6812b1497ec5d6e35a15fa0ef72dc1b463d313",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2007_1378.json": "448ec5257003d3a4116a96ac41a17ae38a625dd50f44435097819f9cace23e73"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2007/1378 art. 21 ust. 2 i 4 (ust. 4 zakłada wznowienie przy każdej przyczynie wstrzymania, ust. 2 można stosować tylko przez analogię); art. 3 ust. 6 i art. 26 (tylko przepływ informacji od organu egzekucyjnego)",
+   "uzasadnienie": "Zasadna w części dotyczącej daty wznowienia i wyrównania. Art. 21 ust. 2 dotyczy wyjaśnień, które wpłynęły do organu (pkt 1), a ust. 3 zgłoszenia się po trzech miesiącach (pkt 3). Dla odmowy informacji organowi egzekucyjnemu (pkt 2) reguły nie ma. Przesadzona jest teza, że organ może w ogóle nie mieć podstawy do wznowienia: ust. 4 zakłada wznowienie wypłaty wstrzymanych świadczeń bez różnicowania przyczyn, a decyzja przyznająca nadal obowiązuje. Otwarte pozostaje, od kiedy płacić: od miesiąca przekazania informacji komornikowi, od ich wpływu do gminy czy za cały okres wstrzymania. Wykładnia nie daje jednego wyniku, bo ust. 2 i 3 prowadzą do przeciwnych skutków. KPA (art. 25) tego nie reguluje. Stawką są świadczenia do 1000 zł miesięcznie (art. 10 ust. 1), a po końcu okresu prawo wygasa. Przypadki są zapewne rzadkie.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie zauważyła, że art. 21 ust. 4 zakłada wznowienie przy każdej przyczynie wstrzymania, więc luka dotyczy daty i wyrównania, a nie samej możliwości wznowienia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) odmówili udzielenia organowi prowadzącemu postępowanie egzekucyjne informacji mających wpływ na skuteczność egzekucji lub udzielili informacji nieprawdziwych;",
+     "akt": "DU/2007/1378",
+     "jednostka": "art. 21 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku udzielenia wyjaśnień świadczenia z funduszu alimentacyjnego wypłaca się od miesiąca, w którym wpłynęły wyjaśnienia, do końca okresu świadczeniowego",
+     "akt": "DU/2007/1378",
+     "jednostka": "art. 21 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku zgłoszenia się osoby uprawnionej po upływie trzech miesięcy świadczenia z funduszu alimentacyjnego wypłaca się jej za cały okres wstrzymania",
+     "akt": "DU/2007/1378",
+     "jednostka": "art. 21 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli wznowienie wypłaty wstrzymanych świadczeń z funduszu alimentacyjnego nie nastąpi do końca okresu świadczeniowego, prawo do świadczeń wygasa.",
+     "akt": "DU/2007/1378",
+     "jednostka": "art. 21 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak reguły wznowienia wypłaty świadczeń wstrzymanych z powodu odmowy informacji wobec komornika",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 15 ust. 10 pkt 1 odsyła do art. 13 ust. 2 pkt 2 lit. a ustawy o informatyzacji, a ta litera jest uchylona od 6 września 2025 r. Delegacja pozostaje wykonalna, bo sama nazywa słownie elementy zestawienia: struktury dokumentów elektronicznych, formaty danych oraz protokoły komunikacyjne i szyfrujące. Scenariusz, w którym minister nie może ustalić zakresu rozporządzenia, jest więc przesadzony. Nikt nie traci prawa, pieniędzy ani terminu. Odesłanie warto poprawić przy okazji innej nowelizacji, najlepiej zbiorczo. Odpowiednikiem będzie art. 13 ust. 5 pkt 3 ustawy o informatyzacji, który wchodzi w życie 23 lutego 2027 r.; do niego odsyła już nowe brzmienie art. 21 ust. 2 pkt 2 tej ustawy.",
+   "uwaga_do_kontroli": "Werdykt NIEPEWNE jest zbędny, bo uchylenie lit. a, jego datę i przyszły odpowiednik widać wprost w tekście ustawy o informatyzacji w dane/.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w tym zestawienie struktur dokumentów elektronicznych, formatów danych oraz protokołów komunikacyjnych i szyfrujących, o których mowa w art. 13 ust. 2 pkt 2 lit. a ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne",
+     "akt": "DU/2007/1378",
+     "jednostka": "art. 15 ust. 10 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "a) (uchylona)",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 13 ust. 2 pkt 2 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "która weszła w życie z dniem 6 września 2025 r.",
+     "akt": "DU/2005/565",
+     "jednostka": "przypis 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "po modyfikacji oprogramowania interfejsowego w zakresie struktur dokumentów elektronicznych, formatów danych oraz protokołów komunikacyjnych i szyfrujących, o których mowa w art. 13 ust. 5 pkt 3",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 21 ust. 2 pkt 2 (brzmienie od 23.02.2027 r.)",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie w delegacji do uchylonej jednostki ustawy o informatyzacji",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.5,
+ "koszt_usd": 0.624,
+ "proby": 1
+}

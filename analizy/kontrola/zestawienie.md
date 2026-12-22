@@ -2,33 +2,33 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 760. Ocenione problemy: 2605.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2515.
+- Ustawy z wynikiem: 770. Ocenione problemy: 2626.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2536.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1381 | 53% |
-| drobna | 1118 | 43% |
-| sprawdzić poza korpusem | 45 | 2% |
-| odrzucić | 61 | 2% |
+| rozpatrzyć | 1386 | 53% |
+| drobna | 1132 | 43% |
+| sprawdzić poza korpusem | 46 | 2% |
+| odrzucić | 62 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 435 | 1599 | 774 (48%) | 765 (48%) | 24 (2%) | 36 (2%) |
+| Claude Opus 5.6 | 440 | 1608 | 777 (48%) | 771 (48%) | 24 (1%) | 36 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 308 | 938 | 564 (60%) | 338 (36%) | 17 (2%) | 19 (2%) |
+| Mistral Large 4 | 313 | 950 | 566 (60%) | 346 (36%) | 18 (2%) | 20 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1380 |
-| mala waga | 947 |
+| realny skutek | 1385 |
+| mala waga | 961 |
 | rozwiazuje wykladnia | 174 |
-| zalezy od innego aktu | 45 |
-| pokryte innym przepisem | 29 |
+| zalezy od innego aktu | 46 |
+| pokryte innym przepisem | 30 |
 | przepis wygasly | 14 |
 | bledne odczytanie | 10 |
 | celowy wybor ustawodawcy | 5 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1353 |
-| powierzchowna | 944 |
-| nietrafna | 308 |
+| trafna | 1364 |
+| powierzchowna | 951 |
+| nietrafna | 311 |
 
-## Problemy do rozpatrzenia (1381)
+## Problemy do rozpatrzenia (1386)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -813,7 +813,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2008/1227](DU_2008_1227.md) Z1 | Dwa punkty „29)” w art. 72 ust. 1 czynią niejednoznacznymi odesłania w art. 82 i art. 86f oraz zakres pojęcia „zezwolenie na inwestycję” |
 | średnia | [DU/2008/1227](DU_2008_1227.md) Z2 | Postępowanie zawieszone do czasu złożenia raportu po ustaleniu jego zakresu (art. 69 ust. 4) nie ma zakończenia |
 | średnia | [DU/2008/1227](DU_2008_1227.md) Z4 | Brak skutku niedokonania w terminie uzgodnienia zakresu prognozy (art. 53 ust. 1 i 3) |
+| średnia | [DU/2008/1109](DU_2008_1109.md) Z1 | Oświadczenia Spółki z działalności finansowej mają w sporze cywilnym moc dokumentu urzędowego, którą ustawodawca odebrał dokumentom banków |
+| średnia | [DU/2008/1055](DU_2008_1055.md) Z1 | Coroczne potwierdzenie i cofnięcie potwierdzenia zgodności obiektu portowego nie mają organu, przesłanek ani formy |
 | średnia | [DU/2008/865](DU_2008_865.md) Z2 | Decyzja zatwierdzająca program gospodarowania odpadami wydobywczymi przechodzi na nabywcę koncesji tylko przy koncesjach ministra (art. 22 ust. 1 PGG), a nie przy koncesjach marszałka i starosty |
+| średnia | [DU/2007/1378](DU_2007_1378.md) Z1 | Brak reguły wznowienia wypłaty świadczeń wstrzymanych z powodu odmowy informacji wobec komornika |
+| średnia | [DU/2007/1367](DU_2007_1367.md) Z1 | Definicja „prawa do ekwiwalentu” odsyła do przepisu, który nie reguluje ekwiwalentu |
 | średnia | [DU/2007/1280](DU_2007_1280.md) Z1 | Ustawa przewiduje odmowę przedłużenia ważności Karty Polaka, ale nie podaje jej przesłanek |
 | średnia | [DU/2007/1280](DU_2007_1280.md) Z3 | Dziesięcioletni okres przechowywania danych nie ma początku i nie pasuje do bezterminowej Karty |
 | średnia | [DU/2007/1033](DU_2007_1033.md) Z1 | Obowiązek zgłoszenia produktu pofermentacyjnego przeznaczonego na potrzeby własne nie ma sankcji ani organu kontroli |
@@ -834,6 +838,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2007/343](DU_2007_343.md) Z1 | Nieokreślona podstawa wymiaru kary dla osoby kierującej przedsiębiorcą (art. 63 ust. 4b) |
 | średnia | [DU/2006/1844](DU_2006_1844.md) Z2 | Wzór na kwotę zwrotu przy zbyciu byłego mieszkania zakładowego nie odpowiada warunkowi, od którego zależy zwrot |
 | średnia | [DU/2006/1700](DU_2006_1700.md) Z3 | Zatwierdzanie dokumentacji wyrobów z prac rozwojowych przypisano tylko Ministrowi Obrony Narodowej, także dla wyrobów resortu spraw wewnętrznych |
+| średnia | [DU/2006/1658](DU_2006_1658.md) Z1 | Zmiana programu funduszy wspierających sprawy wewnętrzne: przepisy nie wskazują, kto ją przyjmuje ani jak trafia do Komisji Europejskiej |
 | średnia | [DU/2006/1592](DU_2006_1592.md) Z1 | Brak terminu na przedstawienie przez biuro lustracyjne IPN stanowiska w sprawach wszczętych na wniosek osoby lustrowanej |
 | średnia | [DU/2006/1592](DU_2006_1592.md) Z2 | Osoba lustrowana nadal nie może wnieść kasacji, choć TK uznał to wyłączenie za niekonstytucyjne |
 | średnia | [DU/2006/1592](DU_2006_1592.md) Z3 | Wyłączenie jawności danych wrażliwych pomija dane wskazane przez TK i opiera się na uchylonej ustawie |

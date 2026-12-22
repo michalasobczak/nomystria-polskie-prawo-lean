@@ -1,0 +1,123 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2006/1824",
+ "tytul": "Ustawa z dnia 16 listopada 2006 r. o świadczeniu pieniężnym i uprawnieniach przysługującym cywilnym niewidomym ofiarom działań wojennych",
+ "raport": "analizy/DU_2006_1824.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2006_1824.md": "79c8f9d6f68095a96cbad20719e5af82724ce4235bfd819c88a6eae72f4fc63a",
+  "dane/ustawy/2006/2006-1824-o-swiadczeniu-pienieznym-i-uprawnieniach-przyslugujacym-cywilnym-niewidomym-ofia.md": "f3fa16ec4a1c0b60c5b5dda6848683e914e9bc08944ec1c4cbfbfa6662baab7c",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2006_1824.json": "f4884eb88ed255896342ad91c4f18b029fdcb8719167882d0902ebfc31ea006f"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2006/1824 art. 13 w zw. z art. 7 ust. 3 zdanie drugie oraz DU/1998/1118 art. 3 pkt 6",
+   "uzasadnienie": "Zarzut częściowo się broni: art. 6 ust. 2 włącza świadczenie rentowe z instytucji zagranicznej do pojęcia „emerytura lub renta”, podczas gdy art. 7 ust. 2 każe wypłacać świadczenie „wraz z emeryturą lub rentą” — co przy rencie zagranicznej jest fizycznie niewykonalne — a art. 7 ust. 3 literalnie obejmuje tylko osobę renty niepobierającej. Jednak wykładnia celowościowa art. 7 ust. 2 (renta wypłacana przez polski organ) w połączeniu z art. 13 i art. 7 ust. 3 zdanie drugie jednoznacznie prowadzą do wypłaty przez organ rentowy na zasadach ustawy o emeryturach i rentach z FUS, więc nikt realnie nie traci świadczenia ani terminu. Grupa adresatów (starsze cywilne niewidome ofiary wojny pobierające wyłącznie rentę zagraniczną) jest skrajnie wąska. Pozostaje jedynie redakcyjna niespójność — ustawodawca w ustawie siostrzanej (DU/1994/537 art. 3 ust. 4 pkt 2) uregulował ten przypadek wprost. Waga niska, poprawić przy okazji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli osoba uprawniona pobiera emeryturę lub rentę, w tym świadczenie o charakterze rentowym z instytucji zagranicznej, wypłacaną kwotę świadczenia, o którym mowa w art. 5, zmniejsza się o 50% miesięcznie",
+     "akt": "DU/2006/1824",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli osoba uprawniona pobiera emeryturę bądź rentę, świadczenie wypłacane jest wraz z emeryturą lub rentą.",
+     "akt": "DU/2006/1824",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli osoba uprawniona nie pobiera emerytury lub renty, świadczenie wypłaca organ rentowy, który wydał decyzję o jego przyznaniu. Przepisy dotyczące wypłaty emerytur i rent z Funduszu Ubezpieczeń Społecznych stosuje się odpowiednio.",
+     "akt": "DU/2006/1824",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nieuregulowanych w ustawie stosuje się odpowiednio przepisy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych.",
+     "akt": "DU/2006/1824",
+     "jednostka": "art. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) pobierającym świadczenie o charakterze rentowym z instytucji zagranicznych – mając na względzie sprawną wypłatę świadczeń.",
+     "akt": "DU/1994/537",
+     "jednostka": "art. 3 ust. 4 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak reguły wypłaty świadczenia osobie pobierającej wyłącznie emeryturę lub rentę z instytucji zagranicznej",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2004/2135 art. 46 ust. 1 pkt 7, art. 47 ust. 1, art. 57 ust. 2 pkt 10a, art. 33 ust. 1",
+   "uzasadnienie": "Wada realna i wynika wprost z tekstu. Art. 10 ust. 2 pkt 1 błędnie odsyła po bezpłatne leki do art. 39 ustawy o refundacji, który dotyczy leków sprowadzanych z zagranicy (import docelowy), podczas gdy właściwą podstawą są art. 46 ust. 1 pkt 7 i art. 47 ust. 1 ustawy o świadczeniach opieki zdrowotnej. Ponadto pkt 1 wymienia dwie ustawy, więc odesłania „ustawy, o której mowa w pkt 1” w pkt 2 i 3 są niejednoznaczne — art. 33 istnieje w obu aktach, a art. 57 tylko w ustawie o świadczeniach. Uprawnienia materialne nie przepadają, bo wynikają bezpośrednio z ustawy o świadczeniach, więc jest to czysta usterka redakcyjna o charakterze porządkowym; warto ją poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) prawo do bezpłatnych leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych, na podstawie art. 39 ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych",
+     "akt": "DU/2006/1824",
+     "jednostka": "art. 10 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) prawo do ambulatoryjnych świadczeń specjalistycznych finansowanych ze środków publicznych bez wymaganego skierowania lekarza ubezpieczenia zdrowotnego, na podstawie art. 57 ust. 2 pkt 10a ustawy, o której mowa w pkt 1;",
+     "akt": "DU/2006/1824",
+     "jednostka": "art. 10 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) prawo do skierowania na pobyt w sanatorium co najmniej raz na trzy lata, na zasadach o których mowa w art. 33 ustawy, o której mowa w pkt 1;",
+     "akt": "DU/2006/1824",
+     "jednostka": "art. 10 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 39. 1. Lek nieposiadający pozwolenia na dopuszczenie do obrotu lub niedostępny w obrocie na terytorium Rzeczypospolitej Polskiej i sprowadzany z zagranicy",
+     "akt": "DU/2011/696",
+     "jednostka": "art. 39 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "7) cywilnymi niewidomymi ofiarami działań wojennych,",
+     "akt": "DU/2004/2135",
+     "jednostka": "art. 46 ust. 1 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "10a) dla cywilnych niewidomych ofiar działań wojennych;",
+     "akt": "DU/2004/2135",
+     "jednostka": "art. 57 ust. 2 pkt 10a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłania w art. 10 ust. 2 pkt 1–3 wskazują przepis niezwiązany z uprawnieniem i ustawę niejednoznacznie",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.8,
+ "koszt_usd": null,
+ "proby": 1
+}

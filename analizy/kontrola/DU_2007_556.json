@@ -1,0 +1,58 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2007/556",
+ "tytul": "Ustawa z dnia 13 kwietnia 2007 r. o kompatybilności elektromagnetycznej",
+ "raport": "analizy/DU_2007_556.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2007_556.md": "9a6465ee8ab5e5f0aef6a980515e4acdc3f120a1d7aed8ed04f271d286dcb5bb",
+  "dane/ustawy/2007/2007-0556-o-kompatybilnosci-elektromagnetycznej.md": "7e6d1730f6ac8c3e57062c089dc60a75a1592f4d261fc9748fc19f2c5c142452",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2007_556.json": "3ac4c023e22de34944b39709342c60ecdf5fa27a57f6ece5f54d28adb53a5c4f"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2007/556 art. 8 i art. 17 ust. 2; pomocniczo DU/2016/542 art. 7 ust. 1",
+   "uzasadnienie": "Wada jest rzeczywista, ale drobna. Art. 17 ust. 1 wiąże ocenę zgodności instalacji z wprowadzeniem do obrotu aparatury, czyli innego przedmiotu, i zwykle robi to inny podmiot. Właściwy moment wynika jednak z art. 8: instalacja stacjonarna podlega ocenie przed wprowadzeniem do obrotu lub oddaniem do użytku. Potwierdza to art. 17 ust. 2, który wiąże rolę wykonawcy z czasem przed oddaniem instalacji do użytku. Dosłowne odczytanie żądałoby oceny instalacji, która jeszcze nie istnieje, więc rozsądny wynik wykładni jest jeden. Znalezisko samo to przyznaje. Nie wskazuje też przepisu, który karałby wykonawcę za samo uchybienie temu terminowi. Art. 24 ust. 2–3 dotyczy braku dokumentacji u właściciela lub użytkownika, a nie chwili oceny. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła błąd w brzmieniu, ale uznała go za istotny, choć art. 8 i art. 17 ust. 2 prowadzą do jednego oczywistego wyniku, a konkretnej straty wykonawcy nie wskazała.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wykonawca instalacji stacjonarnej dokonuje oceny zgodności tej instalacji przed wprowadzeniem aparatury do obrotu",
+     "akt": "DU/2007/556",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Aparatura oraz instalacja stacjonarna przed wprowadzeniem do obrotu lub oddaniem do użytku podlegają obowiązkowej ocenie zgodności z zasadniczymi wymaganiami.",
+     "akt": "DU/2007/556",
+     "jednostka": "art. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wykonawcą jest ten, kto dokonał połączenia instalacji stacjonarnej w sposób zapewniający spełnianie jej funkcji zgodne z przeznaczeniem przed oddaniem jej do użytku.",
+     "akt": "DU/2007/556",
+     "jednostka": "art. 17 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin oceny zgodności instalacji stacjonarnej liczony od zdarzenia, które jej nie dotyczy",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.3,
+ "koszt_usd": 0.38,
+ "proby": 1
+}

@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2006/1045",
+ "tytul": "Ustawa z dnia 22 lipca 2006 r. o paszach",
+ "raport": "analizy/DU_2006_1045.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2006_1045.md": "8302777b519dd55e0a3b97468773e73927e60343b45c512fc932a19cbdace28b",
+  "dane/ustawy/2006/2006-1045-o-paszach.md": "58cd88a50df7e44469cd1a90655cf0d8189ecd17578094903218a577ef48284c",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2006_1045.json": "1681c9b1239a38a01c9cd7eaee62fb7f4b86f3ca569d1a6a4ce08b5873c99c5b"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "W ustawie o paszach rzeczywiście brak przepisu nakładającego obowiązek informowania powiatowego lekarza weterynarii o paszach przywiezionych z innego państwa członkowskiego UE: art. 46 ust. 2 dotyczy granicznego lekarza weterynarii i obszaru celnego UE, art. 47 ust. 3 dokumentu kontroli przesyłki, art. 50–51 pasz stwarzających zagrożenie. Czy pkt 24 jest jednak wykroczeniem „martwym”, zależy od tego, czy obowiązek taki nakłada rozporządzenie wykonawcze wydane na podstawie art. 5 ust. 2 albo bezpośrednio stosowane prawo UE — pkt 24 byłby wtedy normą blankietową (por. pkt 31 odsyłający wprost do rozporządzenia 2017/625), a nie naruszałby art. 42 ust. 1 Konstytucji. Tych aktów nie ma w korpusie.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała brak obowiązku w ustawie, ale nie sprawdziła, czy obowiązek informowania nie wynika z bezpośrednio stosowanego prawa UE lub rozporządzenia wykonawczego, co przy blankietowym charakterze pkt 24 mogłoby podważyć tezę o naruszeniu art. 42 ust. 1 Konstytucji.",
+   "do_sprawdzenia": "Rozporządzenia wykonawcze do ustawy o paszach wydane na podstawie art. 5 ust. 2 i art. 7 ust. 4 (czy nakładają obowiązek informowania powiatowego lekarza weterynarii o paszach przywiezionych z innego państwa członkowskiego UE); bezpośrednio stosowane rozporządzenia UE (2017/625, w tym art. 56, 767/2009, 183/2005); w ISAP teksty nowelizacji wprowadzających art. 53 ust. 1 pkt 24 — czy równocześnie uchylono przepis materialny nakładający ten obowiązek; orzecznictwo sądów powszechnych w sprawach z pkt 24.",
+   "cytaty": [
+    {
+     "tekst": "24) nie informuje powiatowego lekarza weterynarii o rodzaju i ilości pasz lub pasz leczniczych przywiezionych z innego państwa członkowskiego Unii Europejskiej,",
+     "akt": "DU/2006/1045",
+     "jednostka": "art. 53 ust. 1 pkt 24",
+     "zgodny": true
+    },
+    {
+     "tekst": "– podlega karze grzywny.",
+     "akt": "DU/2006/1045",
+     "jednostka": "art. 53 ust. 1 in fine",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoba odpowiedzialna za przesyłkę przekazuje granicznemu lekarzowi weterynarii, pisemnie lub w wersji elektronicznej, informacje o przewidywanym terminie przywozu oraz o rodzaju i ilości przesyłki, nie później niż na dzień roboczy przed dniem przywozu.",
+     "akt": "DU/2006/1045",
+     "jednostka": "art. 46 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odpowiedzialności karnej podlega ten tylko, kto dopuścił się czynu zabronionego pod groźbą kary przez ustawę obowiązującą w czasie jego popełnienia.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 42 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odpowiedzialności za wykroczenie podlega ten tylko, kto popełnia czyn społecznie szkodliwy, zabroniony przez ustawę obowiązującą w czasie jego popełnienia pod groźbą kary aresztu, ograniczenia wolności, grzywny do 5000 złotych lub nagany.",
+     "akt": "DU/1971/114",
+     "jednostka": "art. 1 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wykroczenie z art. 53 ust. 1 pkt 24 nie ma w ustawie odpowiadającego mu obowiązku",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłanie w art. 51 ust. 2 do „danych określonych w art. 47 ust. 1” jest nieprecyzyjne: art. 47 ust. 1 reguluje wystawianie dokumentu kontroli przesyłki i wpisywanie do niego zakresu oraz wyników kontroli, nie wylicza danych identyfikujących paszę — te wylicza art. 50 ust. 2. Dla pasz krajowych nieobjętych kontrolą graniczną odesłanie nie ma treści, ale wykładnia systemowa jednoznacznie wskazuje art. 50 ust. 2, a przepis dotyczy wyłącznie obiegu informacji między organami, więc skutek praktyczny jest znikomy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W informacji, o której mowa w ust. 1 pkt 1, powiatowy lekarz weterynarii podaje dane określone w art. 47 ust. 1 oraz dane pozwalające zidentyfikować zwierzęta, które były karmione tą paszą lub paszą leczniczą.",
+     "akt": "DU/2006/1045",
+     "jednostka": "art. 51 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Graniczny lekarz weterynarii albo powiatowy lekarz weterynarii po przeprowadzeniu kontroli urzędowej pasz innych niż wymienione w art. 47 ust. 1 rozporządzenia 2017/625:",
+     "akt": "DU/2006/1045",
+     "jednostka": "art. 47 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "umożliwiające identyfikację paszy lub paszy leczniczej i ustalenie miejsca, w którym aktualnie się one znajdują;",
+     "akt": "DU/2006/1045",
+     "jednostka": "art. 50 ust. 2 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 51 ust. 2 odsyła po „dane” do art. 47 ust. 1, który żadnych danych nie określa",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 15 ust. 1 pkt 2 jest jednostką ciągłą i nie dzieli się na litery, więc odesłanie w ust. 3 do „ust. 1 pkt 2 lit. a” wskazuje nieistniejącą jednostkę redakcyjną. Z kontekstu i definicji substancji niepożądanych jednoznacznie wynika, że chodzi o zagrożenie opisane w pkt 2, więc wada jest obiektywna, ale czysto redakcyjna i pozbawiona realnego skutku.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "inne działania mające na celu przeciwdziałanie potencjalnemu zagrożeniu, o którym mowa w ust. 1 pkt 2 lit. a.",
+     "akt": "DU/2006/1045",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "pasz zawierających substancję lub produkt, z wyłączeniem czynników patogennych obecnych w paszy lub na jej powierzchni, które stanowią potencjalne zagrożenie dla zdrowia ludzi lub zwierząt, lub dla środowiska oraz mogą niekorzystnie wpływać na produkcję zwierzęcą, zwanych dalej „substancjami niepożądanymi”, w ilości przekraczającej ich dopuszczalną zawartość;",
+     "akt": "DU/2006/1045",
+     "jednostka": "art. 15 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 15 ust. 3 odsyła do nieistniejącej „lit. a” w art. 15 ust. 1 pkt 2",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 37 ust. 3 jest uchylony, więc odesłanie w ust. 4 pkt 2 do wymagań „określonych w ust. 2 lub 3” zawiera martwą alternatywę. Nie zmienia to jednak podstawy odmowy wpisu — ust. 2 pozostaje w pełni skuteczny, a KPA (stosowany na mocy art. 3 ustawy) reguluje jedynie braki formalne — więc to wyłącznie usterka redakcyjna bez wpływu na sytuację prawną wnioskodawców.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "odmawia, w drodze decyzji administracyjnej, wpisu do ewidencji, jeżeli wniosek o wpis do ewidencji nie spełnia wymagań określonych w ust. 2 lub 3.",
+     "akt": "DU/2006/1045",
+     "jednostka": "art. 37 ust. 4 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. (uchylony)",
+     "akt": "DU/2006/1045",
+     "jednostka": "art. 37 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Podstawa odmowy wpisu do ewidencji odsyła do uchylonego art. 37 ust. 3",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.0,
+ "koszt_usd": null,
+ "proby": 1
+}
