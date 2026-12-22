@@ -3,33 +3,33 @@
 > Na podstawie analizy AI (S003), niesprawdzonej przez prawnika. Metoda: [S017](../../specs/S017-ranking-typowych-usterek.md). Plik generuje `narzedzia/ranking_usterek.py`.
 
 - **Znaleziska w rankingu:** 2951 z 2990 (bez 39 odrzuconych przez Gemini lub obalonych)
-- **Impakt:** suma punktów: waga wysoka 9, średnia 3, niska 1. Średni impakt pokazuje, jak poważna jest przeciętna usterka danego typu.
+- **Kolejność:** suma punktów za wagę (wysoka 9, średnia 3, niska 1), malejąco.
 
-| Miejsce | Typ | Usterka | Liczba | Ustawy | Wysoka / średnia / niska | Impakt | Udział | Średni impakt |
-| ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | T14 | Pominięty przypadek lub podmiot | 304 | 259 | 1 / 198 / 105 | 708 | 9,8% | 2,33 |
-| 2 | T05 | Brak terminu albo skutku milczenia; procedura utyka | 212 | 187 | 6 / 190 / 16 | 640 | 8,9% | 3,02 |
-| 3 | T15 | Termin liczony od złego lub niepewnego zdarzenia | 212 | 187 | 2 / 167 / 43 | 562 | 7,8% | 2,65 |
-| 4 | T16 | Warunek niemożliwy lub przepis niewykonalny | 176 | 161 | 6 / 126 / 44 | 476 | 6,6% | 2,70 |
-| 5 | T01 | Odesłanie do przepisu lub aktu uchylonego albo nieistniejącego | 280 | 241 | 0 / 89 / 191 | 458 | 6,4% | 1,64 |
-| 6 | T08 | Procedura bez określonej formy lub trybu | 163 | 150 | 2 / 132 / 29 | 443 | 6,1% | 2,72 |
-| 7 | T12 | Nie wiadomo kto: brak adresata lub organu właściwego | 171 | 154 | 2 / 124 / 45 | 435 | 6,0% | 2,54 |
-| 8 | T02 | Odesłanie do niewłaściwego przepisu | 197 | 178 | 0 / 87 / 110 | 371 | 5,1% | 1,88 |
-| 9 | T17 | Sprzeczne przepisy | 151 | 136 | 1 / 104 / 46 | 367 | 5,1% | 2,43 |
-| 10 | T20 | Pieniądze: brak reguły obliczenia, zwrotu lub odszkodowania | 132 | 115 | 1 / 111 / 20 | 362 | 5,0% | 2,74 |
-| 11 | T13 | Brak wyjścia: nie da się cofnąć, wykreślić, zakończyć | 123 | 115 | 2 / 103 / 18 | 345 | 4,8% | 2,80 |
-| 12 | T07 | Wakat, koniec kadencji, brak zastępstwa | 84 | 68 | 11 / 66 / 7 | 304 | 4,2% | 3,62 |
-| 13 | T19 | Niejasne brzmienie dające kilka odczytań | 106 | 101 | 0 / 82 / 24 | 270 | 3,7% | 2,55 |
-| 14 | T10 | Obowiązek lub zakaz bez kontroli i sankcji | 80 | 77 | 0 / 66 / 14 | 212 | 2,9% | 2,65 |
-| 15 | T04 | Przepis przestarzały lub bezprzedmiotowy | 119 | 112 | 0 / 46 / 73 | 211 | 2,9% | 1,77 |
-| 16 | T22 | Zakres zbyt szeroki lub skutek wbrew celowi | 66 | 66 | 0 / 56 / 10 | 178 | 2,5% | 2,70 |
-| 17 | T18 | Niespójne pojęcia i definicje | 113 | 106 | 0 / 30 / 83 | 173 | 2,4% | 1,53 |
-| 18 | T09 | Brak lub niepewność środka zaskarżenia | 47 | 47 | 3 / 43 / 1 | 157 | 2,2% | 3,34 |
-| 19 | T03 | Nieistniejący organ lub instytucja | 76 | 66 | 1 / 30 / 45 | 144 | 2,0% | 1,89 |
-| 20 | T23 | Śmierć, następstwo, przekształcenie, likwidacja bez reguły | 43 | 42 | 1 / 39 / 3 | 129 | 1,8% | 3,00 |
-| 21 | T11 | Kara niedopasowana do obowiązku | 40 | 39 | 0 / 33 / 7 | 106 | 1,5% | 2,65 |
-| 22 | T24 | Luka po nowelizacji lub wyroku TK | 29 | 28 | 2 / 22 / 5 | 89 | 1,2% | 3,07 |
-| 23 | T21 | Wadliwe upoważnienie do aktu wykonawczego | 27 | 27 | 0 / 20 / 7 | 67 | 0,9% | 2,48 |
+| Miejsce | Typ | Usterka | Ilość | Wysokie | Średnie | Niskie |
+| ---: | --- | --- | ---: | ---: | ---: | ---: |
+| 1 | T14 | Pominięty przypadek lub podmiot | 304 | 1 | 198 | 105 |
+| 2 | T05 | Brak terminu albo skutku milczenia; procedura utyka | 212 | 6 | 190 | 16 |
+| 3 | T15 | Termin liczony od złego lub niepewnego zdarzenia | 212 | 2 | 167 | 43 |
+| 4 | T16 | Warunek niemożliwy lub przepis niewykonalny | 176 | 6 | 126 | 44 |
+| 5 | T01 | Odesłanie do przepisu lub aktu uchylonego albo nieistniejącego | 280 | 0 | 89 | 191 |
+| 6 | T08 | Procedura bez określonej formy lub trybu | 163 | 2 | 132 | 29 |
+| 7 | T12 | Nie wiadomo kto: brak adresata lub organu właściwego | 171 | 2 | 124 | 45 |
+| 8 | T02 | Odesłanie do niewłaściwego przepisu | 197 | 0 | 87 | 110 |
+| 9 | T17 | Sprzeczne przepisy | 151 | 1 | 104 | 46 |
+| 10 | T20 | Pieniądze: brak reguły obliczenia, zwrotu lub odszkodowania | 132 | 1 | 111 | 20 |
+| 11 | T13 | Brak wyjścia: nie da się cofnąć, wykreślić, zakończyć | 123 | 2 | 103 | 18 |
+| 12 | T07 | Wakat, koniec kadencji, brak zastępstwa | 84 | 11 | 66 | 7 |
+| 13 | T19 | Niejasne brzmienie dające kilka odczytań | 106 | 0 | 82 | 24 |
+| 14 | T10 | Obowiązek lub zakaz bez kontroli i sankcji | 80 | 0 | 66 | 14 |
+| 15 | T04 | Przepis przestarzały lub bezprzedmiotowy | 119 | 0 | 46 | 73 |
+| 16 | T22 | Zakres zbyt szeroki lub skutek wbrew celowi | 66 | 0 | 56 | 10 |
+| 17 | T18 | Niespójne pojęcia i definicje | 113 | 0 | 30 | 83 |
+| 18 | T09 | Brak lub niepewność środka zaskarżenia | 47 | 3 | 43 | 1 |
+| 19 | T03 | Nieistniejący organ lub instytucja | 76 | 1 | 30 | 45 |
+| 20 | T23 | Śmierć, następstwo, przekształcenie, likwidacja bez reguły | 43 | 1 | 39 | 3 |
+| 21 | T11 | Kara niedopasowana do obowiązku | 40 | 0 | 33 | 7 |
+| 22 | T24 | Luka po nowelizacji lub wyroku TK | 29 | 2 | 22 | 5 |
+| 23 | T21 | Wadliwe upoważnienie do aktu wykonawczego | 27 | 0 | 20 | 7 |
 
 ## Przykłady
 

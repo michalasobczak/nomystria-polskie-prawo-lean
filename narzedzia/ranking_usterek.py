@@ -77,7 +77,6 @@ def main():
             grupy[typ[klucz]].append((klucz, z))
     ile = sum(map(len, grupy.values()))
     impakt = {t: sum(PUNKTY[z["waga"]] for _, z in g) for t, g in grupy.items()}
-    razem = sum(impakt.values())
     kolejnosc = sorted(grupy, key=lambda t: (-impakt[t], -len(grupy[t]), t))
 
     out = ["# Ranking typowych usterek ustaw", "",
@@ -85,18 +84,14 @@ def main():
            "[S017](../../specs/S017-ranking-typowych-usterek.md). Plik generuje "
            "`narzedzia/ranking_usterek.py`.", "",
            "- **Znaleziska w rankingu:** %d z %d (bez %d odrzuconych przez Gemini lub obalonych)" % (ile, len(zn), len(zn) - ile),
-           "- **Impakt:** suma punktów: waga wysoka 9, średnia 3, niska 1. Średni impakt pokazuje, "
-           "jak poważna jest przeciętna usterka danego typu.", "",
-           "| Miejsce | Typ | Usterka | Liczba | Ustawy | Wysoka / średnia / niska | Impakt | Udział | Średni impakt |",
-           "| ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |"]
+           "- **Kolejność:** suma punktów za wagę (wysoka 9, średnia 3, niska 1), malejąco.", "",
+           "| Miejsce | Typ | Usterka | Ilość | Wysokie | Średnie | Niskie |",
+           "| ---: | --- | --- | ---: | ---: | ---: | ---: |"]
     for i, t in enumerate(kolejnosc, 1):
         g = grupy[t]
         w = collections.Counter(z["waga"] for _, z in g)
-        out.append("| %d | %s | %s | %d | %d | %d / %d / %d | %d | %s%% | %s |" % (
-            i, t, typy[t]["nazwa"], len(g), len({k[0] for k, _ in g}),
-            w["wysoka"], w["średnia"], w["niska"], impakt[t],
-            ("%.1f" % (100 * impakt[t] / razem)).replace(".", ","),
-            ("%.2f" % (impakt[t] / len(g))).replace(".", ",")))
+        out.append("| %d | %s | %s | %d | %d | %d | %d |" % (
+            i, t, typy[t]["nazwa"], len(g), w["wysoka"], w["średnia"], w["niska"]))
     out += ["", "## Przykłady", "",
             "Do trzech na typ: najpierw waga, potem potwierdzenie Gemini, pewność i nowsza ustawa."]
     ranga = {"wysoka": 0, "średnia": 1, "niska": 2}

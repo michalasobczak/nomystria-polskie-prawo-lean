@@ -45,7 +45,7 @@ Historia decyzji: 2026-12-22 użytkownik zlecił przegląd wszystkich uwag i ran
 - **Liczenie:** skrypt nie używa sieci ani modelu. Ten sam `przypisania.csv` daje zawsze ten sam `ranking.md`.
 - **Impakt znaleziska:** waga wysoka 9, średnia 3, niska 1. Wzór ustalono przed przypisaniem typów.
 - **Znaleziska odrzucone przez Gemini** (`ODRZUCAM`) są w przypisaniach, ale nie liczą się do rankingu, tak samo jak pozycje z `wykluczone.csv`. `NIEPEWNE` się liczą.
-- **Kolejność:** suma impaktu malejąco, przy remisie liczebność. Suma łączy oba kryteria użytkownika. Obok jest średni impakt, żeby było widać typy rzadkie, ale poważne.
+- **Kolejność:** suma impaktu malejąco, przy remisie liczebność. Suma łączy oba kryteria użytkownika. Tabela pokazuje tylko ilość i podział na wagi (decyzja użytkownika, 2026-12-22).
 
 ## 6. Critical Path
 
@@ -70,7 +70,7 @@ Warunek ukończenia: bramki zaliczone, lista przekazana użytkownikowi.
 ## 8. Expected Outcome
 
 - **Efekt bezpośredni:** `analizy/usterki/ranking.md`.
-- **Efekt mierzalny:** udział każdego typu w znaleziskach i w łącznym impakcie.
+- **Efekt mierzalny:** liczba znalezisk każdego typu z podziałem na wagi.
 - **Skutki uboczne:** brak; raporty i tabela w README się nie zmieniają.
 - **Wycofanie:** usunięcie `analizy/usterki/` i skryptu.
 
