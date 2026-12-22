@@ -1,0 +1,198 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1998/578",
+ "tytul": "Ustawa z dnia 5 czerwca 1998 r. o samorządzie powiatowym.",
+ "raport": "analizy/DU_1998_578.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1998_578.md": "3ff2cfde94e67e1458757199b77c83c6fc32f59a15ecd72c2aaa17d0200c7251",
+  "dane/ustawy/1998/1998-0578-o-samorzadzie-powiatowym.md": "5e882fc46e50445086a65ea20cf079cfa534f97476136e2baaa8aac3da041d92",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1998_578.json": "54226b22a6a69770fa0164570b30a8ae28969cbb831fdb3dcb5071b8c6d76aee"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna co do braku terminu dla radnego wstępującego w trakcie kadencji. Art. 24 ust. 1 liczy 7 dni od ogłoszenia wyników wyborów, a art. 24 ust. 5 wiąże z brakiem wniosku zrzeczenie się mandatu. Następca z art. 387 § 1 Kodeksu wyborczego uzyskuje mandat zwykle długo po tej dacie. Teza, że traci go od razu, jest przesadzona: nie można wymagać wniosku od osoby, która nie była radnym. Wykładnia nie wskazuje jednak, czy termin biegnie od postanowienia komisarza, jego ogłoszenia czy doręczenia, a pomyłka może kosztować mandat. Ustawa gminna ma przepis o obsadzeniu mandatu w trakcie kadencji (art. 24b ust. 6), powiatowa nie. Podobny kłopot dotyczy zbycia udziałów „przed pierwszą sesją rady powiatu” (art. 25b ust. 5).",
+   "uwaga_do_kontroli": "Kontrola słusznie potwierdziła lukę, ale nie oceniła, że wykładnia celowościowa usuwa skutek natychmiastowej utraty mandatu, a sporny pozostaje początek biegu terminu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "obowiązany jest złożyć wniosek o urlop bezpłatny w terminie 7 dni od dnia ogłoszenia wyników wyborów przez właściwy organ wyborczy, przed złożeniem ślubowania",
+     "akt": "DU/1998/578",
+     "jednostka": "art. 24 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Niezłożenie przez radnego wniosku, o którym mowa w ust. 1, jest równoznaczne ze zrzeczeniem się mandatu.",
+     "akt": "DU/1998/578",
+     "jednostka": "art. 24 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "komisarz wyborczy postanawia o wstąpieniu na jego miejsce kandydata z tej samej listy",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 387 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Radny, który uzyskał mandat w trakcie kadencji, nie może dotrzymać terminu na wniosek o urlop bezpłatny, a jego niedotrzymanie oznacza zrzeczenie się mandatu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 25f ust. 1 wiąże utratę wynagrodzenia z upływem dodatkowego terminu z art. 25c ust. 5a. Art. 25f ust. 2 i 3 nakazują odwołanie, gdy oświadczenia nie złożono „w terminie”, najpóźniej po 30 dniach od upływu terminu. Wezwanie można wysłać do 14 dni od stwierdzenia uchybienia, a kolejne 14 dni biegnie dopiero od doręczenia. Termin na odwołanie może więc minąć przed końcem terminu dodatkowego. Wykładnia systemowa przemawia za terminem dodatkowym, ale brzmienie ust. 2 i 3, inne niż ust. 1, wspiera odczytanie przeciwne. Stawką jest skutek równy zwolnieniu dyscyplinarnemu (art. 25f ust. 4), więc grozi realny spór pracowniczy. Obowiązek składania oświadczeń wraca co roku, dlatego sytuacja jest przewidywalna.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Niezłożenie oświadczenia majątkowego mimo upływu dodatkowego terminu, o którym mowa w art. 25c ust. 5a przez:",
+     "akt": "DU/1998/578",
+     "jednostka": "art. 25f ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "rada powiatu odwołuje ich, w drodze uchwały, najpóźniej po upływie 30 dni od dnia, w którym upłynął termin do złożenia oświadczenia.",
+     "akt": "DU/1998/578",
+     "jednostka": "art. 25f ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Termin ten liczy się od dnia skutecznego dostarczenia wezwania.",
+     "akt": "DU/1998/578",
+     "jednostka": "art. 25c ust. 5a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na odwołanie osoby, która nie złożyła oświadczenia majątkowego, może upłynąć, zanim minie ustawowy termin dodatkowy na jego złożenie",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 25f ust. 2 i 3 nakazują odwołać osobę, która nie złożyła oświadczenia, ale art. 85a ust. 1 i 1a nie wymieniają tych obowiązków. Wojewoda nie może działać bez podstawy ustawowej (art. 76 ust. 2), a art. 79 dotyczy uchwał już podjętych. Skarga z art. 88 wymaga naruszenia interesu prawnego skarżącego, a rozwiązanie rady przez Sejm (art. 83 ust. 1) wymaga powtarzających się naruszeń. Widać niespójność: niezłożenie oświadczenia przez radnego jest objęte zarządzeniem zastępczym, bo art. 85a odsyła do art. 383 § 2 Kodeksu wyborczego. Wobec członka zarządu lub skarbnika takiego środka nie ma. Większość rady może więc chronić własny zarząd. Skutek łagodzi utrata wynagrodzenia (art. 25f ust. 1 pkt 2), dlatego waga jest średnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli członek zarządu powiatu lub skarbnik powiatu nie złożą w terminie oświadczenia majątkowego, rada powiatu odwołuje ich, w drodze uchwały",
+     "akt": "DU/1998/578",
+     "jednostka": "art. 25f ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli właściwy organ powiatu, wbrew obowiązkowi wynikającemu z przepisów art. 383 § 2 i 6 ustawy, o której mowa w art. 29 ust. 6, oraz art. 5 ust. 2, 3 i 5 ustawy z dnia 21 sierpnia 1997 r.",
+     "akt": "DU/1998/578",
+     "jednostka": "art. 85a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organy nadzoru mogą wkraczać w działalność powiatu tylko w przypadkach określonych ustawami.",
+     "akt": "DU/1998/578",
+     "jednostka": "art. 76 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "niezłożenia w terminach określonych w odrębnych przepisach oświadczenia o swoim stanie majątkowym.",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 383 § 1 pkt 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek odwołania osoby, która nie złożyła oświadczenia majątkowego, nie ma środka nadzorczego wymuszającego jego wykonanie",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna częściowo, ale mało istotna. Art. 42 ust. 3 nie podaje daty utraty mocy, gdy zarząd nie przedłoży przepisów, a rada nie podejmie uchwały. Sama utrata mocy jest jednak przesądzona wprost w zdaniu drugim, a zdanie trzecie dotyczy tylko jej terminu. Rozsądna wykładnia prowadzi do wniosku, że bez zatwierdzenia przepisy nie mogą obowiązywać bezterminowo i karać grzywną. Problem wymaga zbiegu rzadkich zdarzeń: pilnych przepisów zarządu, zaniechania zarządu, milczenia rady i późniejszego ukarania. Znalezisko błędnie przedstawia ustawę gminną jako wzór bez udziału rady: jej art. 41 ust. 4 także każe radzie określić termin utraty mocy. Warto doprecyzować datę przy okazji innej nowelizacji, najlepiej w obu ustawach.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała art. 41 ust. 4 ustawy gminnej, ale uznała usterkę za istotną, pomijając, że zdanie drugie przesądza utratę mocy, a opisany przypadek jest rzadki.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Tracą one moc w razie nieprzedłożenia ich do zatwierdzenia lub odmowy zatwierdzenia. Termin utraty mocy obowiązującej określa rada powiatu.",
+     "akt": "DU/1998/578",
+     "jednostka": "art. 42 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie nieprzedstawienia do zatwierdzenia lub odmowy zatwierdzenia zarządzenia rada gminy określa termin utraty jego mocy obowiązującej.",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 41 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Utrata mocy przepisów porządkowych zarządu, których nie przedłożono radzie, zależy od uchwały rady, która nie musi zapaść",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Poza szczególnymi przypadkami sesje zwołuje przewodniczący (art. 15 ust. 1). Musi to zrobić na wniosek zarządu lub 1/4 składu rady (art. 15 ust. 7), ale ustawa nie mówi, co dalej, gdy odmówi. Wiceprzewodniczący działa z wyznaczenia albo przy nieobecności przewodniczącego (art. 14 ust. 3), a odmowa nie jest nieobecnością. Wojewoda zwołuje sesję dopiero po odwołaniu lub rezygnacji (art. 14 ust. 7). Odwołanie przewodniczącego też wymaga sesji, więc powstaje błędne koło. Art. 88 zawodzi, bo dotyczy organu powiatu, a przewodniczący nim nie jest (art. 8 ust. 2). Zarząd komisaryczny (art. 84) to środek ostateczny, który zawiesza organy, zamiast umożliwić obrady. Zdarza się to rzadko, ale może zatrzymać pracę rady.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Rada powiatu obraduje na sesjach zwoływanych przez przewodniczącego rady powiatu w miarę potrzeby, nie rzadziej jednak niż raz na kwartał.",
+     "akt": "DU/1998/578",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "przewodniczący obowiązany jest zwołać sesję na dzień przypadający w ciągu 7 dni od dnia złożenia wniosku.",
+     "akt": "DU/1998/578",
+     "jednostka": "art. 15 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku nieobecności przewodniczącego i niewyznaczenia wiceprzewodniczącego, zadania przewodniczącego wykonuje wiceprzewodniczący najstarszy wiekiem.",
+     "akt": "DU/1998/578",
+     "jednostka": "art. 14 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu zastępczego, gdy przewodniczący rady nie zwołuje sesji mimo obowiązku",
+   "waga_s003": "wysoka"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.955,
+ "proby": 1
+}

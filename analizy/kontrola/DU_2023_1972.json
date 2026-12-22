@@ -1,0 +1,151 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2023/1972",
+ "tytul": "Ustawa z dnia 17 sierpnia 2023 r. o niektórych zawodach medycznych",
+ "raport": "analizy/DU_2023_1972.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2023_1972.md": "412bba74deb8b0bb2916991f18c528808ee7c12cb0e0160795488ae1251ff280",
+  "dane/ustawy/2023/2023-1972-o-niektorych-zawodach-medycznych.md": "185fed887f0d18e5643d27a05408ba7d96b0ed84e1b20168d5d405aa721899d9",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2023_1972.json": "4f73fd83acafe7c633b1350aa3018beecc3cc182b870ceb13144e2b03d947ddf"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "NIE",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "celowy_wybor_ustawodawcy",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odrzucić. Różnica dat w lp. 12 załącznika jest prawdziwa: ścieżka dawna kończy się przed 1 września 2018 r., a nowa zaczyna po 31 sierpnia 2019 r. Nie jest to jednak pomyłka. Według ustalenia dołączonego do sprawy rozporządzenie MEN (Dz.U. 2017 poz. 622, § 2) wyłączyło rekrutację w zawodzie technik farmaceutyczny od roku szkolnego 2018/2019. Rocznika, który miałby stracić prawo do wpisu, więc co do zasady nie ma. Data w załączniku odpowiada przerwie w naborze, dlatego tylko ten zawód ma inną granicę niż pozostałe zawody policealne. Scenariusz absolwentki, która zaczęła szkołę we wrześniu 2018 r., opiera się na naborze, którego nie prowadzono. Proponowana zmiana daty nie rozwiązałaby żadnego rzeczywistego problemu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "rozpoczęcie przed dniem 1 września 2018 r. szkoły policealnej publicznej lub niepublicznej o uprawnieniach szkoły publicznej i uzyskanie tytułu zawodowego technik farmaceutyczny",
+     "akt": "DU/2023/1972",
+     "jednostka": "załącznik, lp. 12 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "rozpoczęcie po dniu 31 sierpnia 2019 r. szkoły policealnej publicznej lub niepublicznej i uzyskanie dyplomu zawodowego w zawodzie technik farmaceutyczny",
+     "akt": "DU/2023/1972",
+     "jednostka": "załącznik, lp. 12 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Technicy farmaceutyczni, którzy zaczęli szkołę w roku szkolnym 2018/2019, nie mają drogi do wpisu do rejestru",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka prawdziwa, ale drobna. Ustawa nie mówi, kiedy kara pozbawienia uprawnienia jest „wykonana”, więc początek 5 lat z art. 77 ust. 1 pkt 2 jest niejasny. Główny skutek opisany w znalezisku jednak nie zachodzi. Art. 76 sam wyznacza zakaz ponownego wpisu: 10 lat od uprawomocnienia orzeczenia. Jest przepisem szczególnym, a zatarcie skracające zakaz do około 5 lat pozbawiłoby go treści. Rozsądna wykładnia utrzymuje więc zakaz przez cały okres. Pozostaje niepewność, od kiedy ukarany jest „niekarany”. Ma to znaczenie głównie przy powołaniu do Komisji lub na rzecznika (art. 80 i 82), bo warunki wykonywania zawodu z art. 2 ust. 1 nie wymagają niekaralności zawodowej. Termin zatarcia warto doprecyzować przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola zawyżyła istotność, bo pominęła, że art. 76 jako przepis szczególny samodzielnie utrzymuje 10-letni zakaz, a niekaralność zawodowa nie jest warunkiem wpisu z art. 2 ust. 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "bez prawa ubiegania się o ponowny wpis do rejestru przez okres 10 lat od dnia uprawomocnienia się orzeczenia o karze pozbawienia uprawnienia do wykonywania zawodu medycznego",
+     "akt": "DU/2023/1972",
+     "jednostka": "art. 76",
+     "zgodny": true
+    },
+    {
+     "tekst": "5 lat od dnia wykonania orzeczenia o ukaraniu karą wymienioną w art. 68 pkt 4 albo 5.",
+     "akt": "DU/2023/1972",
+     "jednostka": "art. 77 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kara pozbawienia uprawnienia może ulec zatarciu przed upływem 10-letniego zakazu ponownego wpisu",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "Prawo o postępowaniu przed sądami administracyjnymi, art. 3 § 2 pkt 4 (skarga na inne akty lub czynności)",
+   "uzasadnienie": "Warto rozpatrzyć. Art. 10 ust. 2 pozwala wykreślić osobę z powodu wpisu niezgodnego ze stanem faktycznym, a art. 11 wymaga decyzji tylko przy wykreśleniu z przyczyn z art. 10 ust. 1. Bez wpisu nie wolno wykonywać zawodu (art. 2 ust. 3). Osoba, której wojewoda po czasie zakwestionuje dyplom, może więc stracić prawo do pracy bez decyzji, uzasadnienia i odwołania. Przy odmowie wpisu z tego samego powodu te gwarancje ma. Art. 104 KPA przemawia za decyzją, ale wyraźne wyliczenie w art. 11 daje mocny argument przeciwny, więc spór jest realny. Skarga do sądu administracyjnego chroni tylko częściowo i dopiero po fakcie. Ustawa nie oddziela też jasno wykreślenia od sprostowania z art. 3 ust. 7 pkt 3. Dwuznaczność słów o zmianie danych jest drobna.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "albo dokonania niezgodnego ze stanem faktycznym wpisu do rejestru organ właściwy dokonuje wykreślenia tej osoby z rejestru.",
+     "akt": "DU/2023/1972",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wykreślenie z rejestru w przypadkach, o których mowa w art. 10 ust. 1, następuje w drodze decyzji.",
+     "akt": "DU/2023/1972",
+     "jednostka": "art. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zawód medyczny można wykonywać od dnia uzyskania tego wpisu.",
+     "akt": "DU/2023/1972",
+     "jednostka": "art. 2 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wykreślenie z rejestru z powodu „niezgodnego ze stanem faktycznym wpisu” następuje bez decyzji, choć odbiera prawo wykonywania zawodu",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "NIE",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "pokryte_innym_przepisem",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "Kodeks postępowania karnego, art. 467 § 1 i 2, w związku z art. 79 pkt 1 ustawy o niektórych zawodach medycznych",
+   "uzasadnienie": "Odrzucić. Ustawa nie opisuje rozstrzygnięć po zażaleniu na przewlekłość, ale art. 79 pkt 1 każe w sprawach nieuregulowanych stosować odpowiednio KPK. Art. 467 KPK dotyczy właśnie zażaleń na czynności lub zaniechanie czynności. Organ, który uzna zażalenie za zasadne, stwierdza brak czynności i „zarządza, co należy”. Komisja może więc nakazać rzecznikowi konkretne działania i wyznaczyć mu termin. Wyłączenie przepisów o postępowaniu przygotowawczym nie przeszkadza, bo art. 467 należy do przepisów o zażaleniach w postępowaniu odwoławczym. Skład Komisji wynika z art. 64 ust. 2. Brak osobnego terminu na rozpoznanie zażalenia i wyraźnej możliwości zmiany rzecznika nie czyni środka pustym. Katalog wzorowany na ustawie o izbach lekarskich byłby wygodny, ale nie jest konieczny.",
+   "uwaga_do_kontroli": "Kontrola uznała, że KPK nie zamyka luki, i pominęła art. 467 KPK, który reguluje rozstrzygnięcie po zażaleniu na zaniechanie czynności i nie jest objęty wyłączeniem z art. 79 pkt 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Uznając zasadność zażalenia, organ odwoławczy stwierdza niezgodność czynności z prawem lub brak czynności i zarządza, co należy, zwłaszcza w celu naprawienia skutków uchybienia oraz zapobieżenia podobnym uchybieniom w przyszłości",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 467 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy rozdziału niniejszego stosuje się odpowiednio do przewidzianych w ustawie zażaleń na czynności lub zaniechanie czynności.",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 467 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nieuregulowanych w ustawie do postępowania w przedmiocie odpowiedzialności zawodowej stosuje się odpowiednio przepisy:",
+     "akt": "DU/2023/1972",
+     "jednostka": "art. 79",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zażalenie na przewlekłość postępowania wyjaśniającego nie ma określonej treści rozstrzygnięcia",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 1.059,
+ "proby": 1
+}

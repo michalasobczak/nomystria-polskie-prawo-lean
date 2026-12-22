@@ -172,11 +172,11 @@ def tresc_promptu(plik, dzis):
     )
 
 
-def uruchom_agenta(prompt):
+def uruchom_agenta(prompt, model=MODEL, wysilek=WYSILEK, limit_s=LIMIT_S):
     claude = shutil.which("claude") or os.path.expanduser("~/.local/bin/claude")
     polecenie = [
         claude, "-p",
-        "--model", MODEL, "--effort", WYSILEK,
+        "--model", model, "--effort", wysilek,
         "--output-format", "json",
         "--tools", NARZEDZIA,
         "--allowedTools", NARZEDZIA,
@@ -186,7 +186,7 @@ def uruchom_agenta(prompt):
         "--settings", USTAWIENIA_AGENTA,
         "--disable-slash-commands",
     ]
-    wynik = subprocess.run(polecenie, input=prompt, capture_output=True, text=True, timeout=LIMIT_S, cwd=REPO)
+    wynik = subprocess.run(polecenie, input=prompt, capture_output=True, text=True, timeout=limit_s, cwd=REPO)
     return wynik
 
 
@@ -343,6 +343,33 @@ def komorka_weryfikacji(meta):
     return weryfikacja_krzyzowa(meta["eli"])[0] or "czeka"
 
 
+def kontrola_koncowa(eli):
+    """Kolumna „Kontrola” (S018): liczniki decyzji {decyzja: liczba}, pusty bez wyniku."""
+    sciezka = os.path.join(ANALIZY, "kontrola", eli.replace("/", "_") + ".json")
+    if not os.path.exists(sciezka):
+        return {}
+    try:
+        with open(sciezka, encoding="utf-8") as f:
+            wynik = json.load(f)
+        liczniki = {}
+        for o in (wynik["oceny"].values() if wynik.get("status") == "ok" else ()):
+            liczniki[o["decyzja"]] = liczniki.get(o["decyzja"], 0) + 1
+        return liczniki
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as e:
+        log("kontrola %s: pominięta, uszkodzony plik (%s: %s)" % (eli, type(e).__name__, e))
+        return {}
+
+
+def komorka_kontroli(meta):
+    """Komórka „Kontrola”: problemy warte rozpatrzenia / wszystkie, „–” (brak problemów) albo „czeka”."""
+    if not meta["znaleziska"]:
+        return "–"
+    k = kontrola_koncowa(meta["eli"])
+    if not k:
+        return "czeka"
+    return "[%d/%d](analizy/kontrola/%s.md)" % (k.get("ROZPATRZYC", 0), sum(k.values()), meta["eli"].replace("/", "_"))
+
+
 def przebuduj_tabele():
     akty = indeks()
     po_eli = {a["eli"]: a for a in akty}
@@ -377,6 +404,14 @@ def przebuduj_tabele():
                    "([zestawienie](analizy/weryfikacja/zestawienie.md))"
                    % (sum(p for _, p, _ in zweryfikowane), sum(n for _, _, n in zweryfikowane),
                       sum(1 for _, _, n in zweryfikowane if n), ze_znaleziskami))
+    kontrole = [k for k in (kontrola_koncowa(m["eli"]) for m, _ in wiersze) if k]
+    if kontrole:
+        razem = {d: sum(k.get(d, 0) for k in kontrole) for d in ("ROZPATRZYC", "DROBNA", "SPRAWDZIC", "ODRZUCIC")}
+        out.append("- **Kontrola końcowa** ([S018](specs/S018-kontrola-koncowa.md), Claude Opus 5.6): %d z %d ocenionych problemów "
+                   "wartych rozpatrzenia, %d drobnych, %d do sprawdzenia poza korpusem, %d odrzuconych; skontrolowano %d z %d ustaw "
+                   "z problemami ([zestawienie](analizy/kontrola/zestawienie.md))"
+                   % (razem["ROZPATRZYC"], sum(razem.values()), razem["DROBNA"], razem["SPRAWDZIC"], razem["ODRZUCIC"],
+                      len(kontrole), sum(1 for m, _ in wiersze if m["znaleziska"] > 0)))
     if nast:
         out.append("- **Następna:** %s (%s)" % (krotki_tytul(nast["tytul"]), nast["eli"]))
     out.append("")
@@ -384,10 +419,11 @@ def przebuduj_tabele():
                "Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. "
                "Pełny podział problemów według wagi jest w każdym raporcie. "
                "„Weryfikacja”: problemy potwierdzone przez drugi model w ślepej ocenie, z odsyłaczem do werdyktów; "
-               "„–” gdy nie ma czego weryfikować (0 problemów), „czeka” gdy weryfikacja jeszcze nie objęła raportu.")
+               "„–” gdy nie ma czego weryfikować (0 problemów), „czeka” gdy weryfikacja jeszcze nie objęła raportu. "
+               "„Kontrola”: ile problemów po kontroli końcowej jest zasadnych i wartych rozpatrzenia, z odsyłaczem do uzasadnień.")
     out.append("")
-    out.append("| Lp | Data | Nr ustawy | Problemy | Weryfikacja | Analiza |")
-    out.append("| ---: | --- | --- | ---: | ---: | --- |")
+    out.append("| Lp | Data | Nr ustawy | Problemy | Weryfikacja | Kontrola | Analiza |")
+    out.append("| ---: | --- | --- | ---: | ---: | ---: | --- |")
     koniec = {}
     for w in dziennik:
         koniec[w["eli"]] = (w.get("koniec") or "").replace("T", " ")[:16]
@@ -398,12 +434,12 @@ def przebuduj_tabele():
         if m["waga_wysoka"] > 0:
             problemy = ("![wysoka: %d](https://img.shields.io/badge/wysoka-%d-e05d44?style=flat-square) %s"
                         % (m["waga_wysoka"], m["waga_wysoka"], problemy))
-        pozycje.append((kiedy, m["eli"], "| %s | [%s](analizy/%s) | %s | %s | %s |" % (
-            m["data_aktu"], m["eli"], p, problemy, komorka_weryfikacji(m), kiedy)))
+        pozycje.append((kiedy, m["eli"], "| %s | [%s](analizy/%s) | %s | %s | %s | %s |" % (
+            m["data_aktu"], m["eli"], p, problemy, komorka_weryfikacji(m), komorka_kontroli(m), kiedy)))
     for w in bledy:
         a = po_eli.get(w["eli"], {"data_aktu": "", "tytul": w["eli"]})
         kiedy = koniec.get(w["eli"], "")
-        pozycje.append((kiedy, w["eli"], "| %s | %s | błąd | | %s |" % (a["data_aktu"], w["eli"], kiedy)))
+        pozycje.append((kiedy, w["eli"], "| %s | %s | błąd | | | %s |" % (a["data_aktu"], w["eli"], kiedy)))
     pozycje.sort(key=lambda x: x[0], reverse=True)
     # Lp. w kolejności analiz: najstarsza ma 1, więc numer wiersza nie zmienia się po dopisaniu nowej
     out += ["| %d %s" % (len(pozycje) - i, x[2]) for i, x in enumerate(pozycje)]

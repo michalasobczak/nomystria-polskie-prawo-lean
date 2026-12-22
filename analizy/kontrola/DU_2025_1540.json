@@ -1,0 +1,216 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2025/1540",
+ "tytul": "Ustawa z dnia 26 września 2025 r. o pomocy państwa skierowanej do armatorów jednostek pływających w związku z wprowadzeniem zakazu połowu dorsza na Morzu Bałtyckim",
+ "raport": "analizy/DU_2025_1540.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2025_1540.md": "e448562aa55a57339eebf1bf1a139199c68d584250663bc700d824892f7145d6",
+  "dane/ustawy/2025/2025-1540-o-pomocy-panstwa-skierowanej-do-armatorow-jednostek-plywajacych-w-zwiazku-z-wpro.md": "da0d3a8541adac2b9755c83b85d7218ea0793b23393f06d68dc3f14080843bb8",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2025_1540.json": "aa74a2729bf8950fa9c0d90337677bac9b2d88bdab386b2fa4c69878df6ec0bf"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 8 ust. 2 pkt 3 kończy się przed 50 V, a pkt 4 zaczyna się powyżej 50 V, więc wartość równa 50 V nie ma stawki. Art. 7a KPA nie pomaga, bo dotyczy nakładania obowiązków i odbierania uprawnień, a nie przyznawania świadczeń. Wada dotyczy jednak jednego punktu skali. Objętość to iloczyn trzech wymiarów i współczynnika 0,25, więc wynik równy dokładnie 50 będzie rzadki. Wykładnia też podpowiada wynik: pkt 3 wprost wyłącza 50 V, a poprzednie progi zaliczają dolną granicę do wyższego przedziału, co przemawia za kwotą z pkt 4. Ponadto wsparcie jest udzielane tylko do 31 grudnia 2026 r. (art. 19). Poprawka ma sens przy okazji ewentualnego przedłużenia programu.",
+   "uwaga_do_kontroli": "Kontrola słusznie widzi lukę i zawyżoną wagę, ale uznaje sprawę za istotną mimo punktowego charakteru wady i bliskiego końca programu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "od 25 V do mniejszej niż 50 V – wynosi 18 285 zł za 1 V;",
+     "akt": "DU/2025/1540",
+     "jednostka": "art. 8 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "powyżej 50 V – wynosi 1 200 000 zł.",
+     "akt": "DU/2025/1540",
+     "jednostka": "art. 8 ust. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wsparcie finansowe jest udzielane do dnia 31 grudnia 2026 r.",
+     "akt": "DU/2025/1540",
+     "jednostka": "art. 19",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kwota wsparcia dla jednostki o objętości równej 50 V jest nieokreślona",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Sprzeczność jest rzeczywista. Art. 3 ust. 1 daje wsparcie armatorowi „będącemu” przedsiębiorcą, a przedsiębiorcą jest podmiot wykonujący działalność (art. 4 ust. 1 Prawa przedsiębiorców). Art. 4 ust. 2 pkt 2 przewiduje zaś wniosek armatora, który działalność zakończył i został wykreślony. Wykładnia celowościowa może objąć byłych przedsiębiorców, bo inaczej pkt 2 byłby pusty. Ustawa nie wskazuje jednak daty oceny statusu, a organ może odmówić na podstawie art. 12. Osoba fizyczna, która zamknęła firmę po zakazie połowu, ryzykuje utratę całego wsparcia. Część dotycząca KRS jest wadliwa także dlatego, że spółka z o.o. po wykreśleniu nie istnieje (art. 272 KSH). Waga jest średnia, bo wykładnia korzystna dla armatora jest możliwa. Zmiana musiałaby objąć też art. 19, gdyż udzielanie wsparcia kończy się 31 grudnia 2026 r.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pomija wykładnię celowościową opartą na art. 4 ust. 2 pkt 2, która obniża wagę do średniej, oraz datę końcową z art. 19.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Armatorowi jednostki pływającej będącemu mikroprzedsiębiorcą, małym przedsiębiorcą lub średnim przedsiębiorcą",
+     "akt": "DU/2025/1540",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku zakończenia przez armatora jednostki pływającej prowadzenia działalności gospodarczej",
+     "akt": "DU/2025/1540",
+     "jednostka": "art. 4 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedsiębiorcą jest osoba fizyczna, osoba prawna lub jednostka organizacyjna niebędąca osobą prawną, której odrębna ustawa przyznaje zdolność prawną, wykonująca działalność gospodarczą.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rozwiązanie spółki następuje po przeprowadzeniu likwidacji, z chwilą wykreślenia spółki z rejestru.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 272",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa wymaga dokumentu o zakończeniu działalności, a jednocześnie przyznaje wsparcie tylko temu, kto jest przedsiębiorcą",
+   "waga_s003": "wysoka"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPA, art. 162 § 1 pkt 2 i § 2",
+   "uzasadnienie": "Luka jest rzeczywista. W wariancie z art. 3 ust. 1 pkt 2 wystarczy samo zobowiązanie, a pieniądze trafiają do armatora przed złomowaniem. Katalog z art. 16 ust. 2 nie wymienia niewykonania zobowiązania. Pkt 1 wymaga świadomego wprowadzenia w błąd, a pkt 3 mówi o wypłacie mimo braku prawa. Art. 16 ust. 8 wspomina o wykorzystaniu niezgodnym z przeznaczeniem, lecz odsyła do przepisów o zwrocie po decyzji Komisji (art. 25 ustawy o pomocy publicznej). Art. 162 § 1 pkt 2 i § 2 KPA pomoże tylko wtedy, gdy decyzja zawiera zastrzeżenie, a art. 10 ust. 1 go nie przewiduje. Państwo może stracić do 1,2 mln zł na jednostce. Problem przetrwa datę z art. 19, bo 120 dni i dwa lata na złomowanie biegną później.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pomija art. 162 § 2 KPA, który przy decyzji z zastrzeżeniem czynności daje częściowe obejście i przemawia przeciw wadze wysokiej.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zobowiązał się do przekazania jednostki pływającej do złomowania w terminie 120 dni od dnia otrzymania wsparcia finansowego, albo",
+     "akt": "DU/2025/1540",
+     "jednostka": "art. 3 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wypłacone mimo braku prawa do tego wsparcia.",
+     "akt": "DU/2025/1540",
+     "jednostka": "art. 16 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Beneficjent pomocy jest zobowiązany do zwrotu kwoty stanowiącej równowartość udzielonej pomocy publicznej, co do której Komisja wydała decyzję o obowiązku zwrotu pomocy",
+     "akt": "DU/2004/1291",
+     "jednostka": "art. 25 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "uchyli decyzję, jeżeli została ona wydana z zastrzeżeniem dopełnienia określonych czynności, a strona nie dopełniła tych czynności w wyznaczonym terminie.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 162 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niewykonanie zobowiązania do złomowania nie rodzi obowiązku zwrotu wsparcia",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "KPA, art. 50 § 1, art. 54 § 1 pkt 5 i 6, art. 79a i art. 80 w związku z art. 13 ustawy",
+   "uzasadnienie": "Zarzut broni się tylko częściowo. Art. 7 ust. 4 rzeczywiście nie podaje terminu na wyjaśnienia ani skutku milczenia. Art. 13 odsyła jednak w tym zakresie do KPA. Wezwanie do wyjaśnień musi wskazywać termin i skutki prawne niezastosowania się (art. 54 § 1 pkt 5 i 6 KPA). Potem organ wskazuje stronie niewykazane przesłanki (art. 79a KPA), ocenia zebrany materiał (art. 80 KPA) i może odmówić wsparcia (art. 12 ustawy). Wstrzymanie służy wyjaśnieniu sprawy, więc nie można go rozsądnie czytać jako bezterminowej blokady, którą bierny wnioskodawca narzuca wszystkim pozostałym. Scenariusz zatrzymania całego naboru wymaga zatem bezczynności samego organu. Dopisanie 14-dniowego terminu byłoby pożytecznym doprecyzowaniem przy okazji innej zmiany.",
+   "uwaga_do_kontroli": "Kontrola pomija art. 54 § 1 pkt 5 i 6 oraz art. 79a KPA, które pozwalają wyznaczyć termin wyjaśnień i zakończyć sprawę mimo milczenia armatora.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "rozpatrywanie tego wniosku wstrzymuje się do czasu uzyskania wyjaśnień",
+     "akt": "DU/2025/1540",
+     "jednostka": "art. 7 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W zakresie nieuregulowanym niniejszą ustawą do rozpatrywania wniosku stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego",
+     "akt": "DU/2025/1540",
+     "jednostka": "art. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "termin, do którego żądanie powinno być spełnione, albo dzień, godzinę i miejsce stawienia się wezwanego lub jego pełnomocnika;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 54 § 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "skutki prawne niezastosowania się do wezwania.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 54 § 1 pkt 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wstrzymanie rozpatrywania wniosku nie ma terminu ani skutku braku wyjaśnień i blokuje podział środków między wszystkich wnioskodawców",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2025/1540, art. 2 pkt 3 w związku z art. 9 ust. 2",
+   "uzasadnienie": "Zarzut broni się tylko częściowo. Wydanie 70 mln zł nie wchodzi w grę: wsparcie finansowe obejmuje pomoc de minimis i pomoc publiczną (art. 2 pkt 3), a limit na całe wsparcie wynosi 50 mln zł (art. 9 ust. 2). Kwoty z pierwszego naboru trzeba więc odliczyć w drugim, a pomniejszenie z art. 9 ust. 3 odnieść do reszty. Zostaje brak wyraźnej reguły odliczania i podziału puli, przez co późniejsi wnioskodawcy mogą dostać mniej. To jednak zwykły skutek kolejności naborów przy wspólnym limicie, a szkoda powstaje tylko przy dwóch osobnych naborach i wyczerpaniu puli. Udzielanie wsparcia kończy się 31 grudnia 2026 r. (art. 19), więc podział puli na nabory miałby sens dopiero przy przedłużeniu programu.",
+   "uwaga_do_kontroli": "Kontrola nie zauważa, że definicja z art. 2 pkt 3 razem z art. 9 ust. 2 przesądza o jednym łącznym limicie dla obu form pomocy, co usuwa główną część zarzutu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Limit środków finansowych przeznaczonych na wsparcie finansowe wynosi 50 mln zł.",
+     "akt": "DU/2025/1540",
+     "jednostka": "art. 9 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wsparcie finansowe – pomoc de minimis, do której mają zastosowanie przepisy rozporządzenia Komisji (UE) 2023/2831",
+     "akt": "DU/2025/1540",
+     "jednostka": "art. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wsparcie finansowe jest udzielane do dnia 31 grudnia 2026 r.",
+     "akt": "DU/2025/1540",
+     "jednostka": "art. 19",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wspólny limit 50 mln zł nie jest rozdzielony między nabór na pomoc de minimis i nabór na pomoc publiczną ogłaszane w różnych terminach",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.634,
+ "proby": 1
+}
