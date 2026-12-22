@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2020/1339",
+ "tytul": "Ustawa z dnia 15 lipca 2020 r. o systemach homologacji typu UE i nadzoru rynku silników spalinowych przeznaczonych do maszyn mobilnych nieporuszających się po drogach",
+ "raport": "analizy/DU_2020_1339.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2020_1339.md": "d6d8b64b9d4460097ee39ee6522ee127db5cde5cae404a3ab28dd4c94ac8d254",
+  "dane/ustawy/2020/2020-1339-o-systemach-homologacji-typu-ue-i-nadzoru-rynku-silnikow-spalinowych-przeznaczon.md": "a4fee384e18833a566f1836d6eb8f26f92d24691331836af45ac97bdc328f4d1",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2020_1339.json": "5d353db364c2e2778da6f927909740c1a4e649e49c75025b6c4dc525efee3b81"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2016/542 art. 75 ust. 1 (przez art. 35 ust. 1 ustawy); DU/1991/335 art. 12 ust. 4 pkt 1",
+   "uzasadnienie": "Luka w tekście jest, ale jej skutek zależy od prawa UE. Art. 35 ust. 1 pomija art. 85 ustawy z 2016 r., a każe stosować art. 75 ust. 4 pkt 2, który do niego odsyła. Organ nie jest jednak bezradny: może zakazać udostępniania silnika na 3 miesiące (art. 75 ust. 1), a inspektor ochrony środowiska może wstrzymać działalność stwarzającą zagrożenie (art. 12 ust. 4 pkt 1 ustawy o Inspekcji). Brakuje trwałego rozstrzygnięcia. Pominięcie wygląda na zamierzone: także art. 36 ust. 3 wymienia tylko art. 76 ust. 1 i 1a, choć wzorcowy art. 60 ust. 2 ustawy z 2016 r. dodaje art. 85 ust. 1. Trzeba ustalić, czy środki wobec silników zgodnych, lecz groźnych, wynikają wprost z rozporządzeń UE.",
+   "uwaga_do_kontroli": "Kontrola pominęła czasowy zakaz z art. 75 ust. 1, uprawnienie z art. 12 ust. 4 ustawy o Inspekcji Ochrony Środowiska, ślad celowego wyboru w art. 36 ust. 3 oraz zależność wyniku od prawa UE.",
+   "do_sprawdzenia": "1) Rozporządzenie (UE) 2016/1628, zwłaszcza art. 39 i 40: czy przewiduje środki wobec silników zgodnych z typem, ale stwarzających zagrożenie, i który organ je stosuje. 2) Rozporządzenie (UE) 2019/1020: czy obejmuje te silniki i czy daje organom nadzoru rynku bezpośrednią podstawę do nakazów. 3) Rozporządzenie (UE) 2023/988, art. 2: czy obejmuje te silniki, bo od tego zależy stosowanie ustawy z 7 listopada 2025 r. o nadzorze nad ogólnym bezpieczeństwem produktów (DU/2025/1826). 4) Uzasadnienie rządowego projektu ustawy z 15 lipca 2020 r.: powód pominięcia art. 85.",
+   "cytaty": [
+    {
+     "tekst": "stosuje się przepisy art. 63, art. 64 ust. 3 i 4, art. 66–84, art. 86 i art. 87 ust. 1, 4 i 7–10 ustawy z dnia 13 kwietnia 2016 r. o systemach oceny zgodności i nadzoru rynku",
+     "akt": "DU/2020/1339",
+     "jednostka": "art. 35 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "stwierdzono, że wyrób spełnia wymagania, a mimo to stwarza zagrożenie – akta sprawy przekazuje się w celu wszczęcia postępowania, o którym mowa w art. 85 ust. 1.",
+     "akt": "DU/2016/542",
+     "jednostka": "art. 75 ust. 4 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "stwierdzi, że wyrób nie spełnia wymagań lub stwarza zagrożenie, może, w drodze decyzji, zakazać udostępniania wyrobu na okres nie dłuższy niż 3 miesiące.",
+     "akt": "DU/2016/542",
+     "jednostka": "art. 75 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w zakresie niezbędnym do prowadzenia przez organy nadzoru rynku kontroli oraz postępowań, o których mowa w art. 76 ust. 1 i 1a ustawy z dnia 13 kwietnia 2016 r. o systemach oceny zgodności i nadzoru rynku.",
+     "akt": "DU/2020/1339",
+     "jednostka": "art. 36 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "działalności w zakresie stwarzającym zagrożenie zdrowia lub życia ludzi albo zagrożenie zniszczenia środowiska;",
+     "akt": "DU/1991/335",
+     "jednostka": "art. 12 ust. 4 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Silnik zgodny z wymogami, ale stwarzający zagrożenie, trafia do postępowania, którego ustawa nie pozwala prowadzić",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2016/542 art. 84 ust. 6 (przez art. 35 ust. 1 ustawy) i art. 61 ust. 4; DU/2020/1339 art. 34 ust. 3 pkt 2",
+   "uzasadnienie": "Zarzut broni się co do inicjatywy. Art. 34 ust. 5 pozwala usunąć wpis tylko na wniosek organu nadzoru rynku, a nie nakazuje organowi złożenia wniosku ani nie daje mu terminu. Przedsiębiorca, który wykonał decyzję, może więc bezterminowo pozostać w publicznym rejestrze. Ogólny wzorzec (art. 61 ust. 4 ustawy z 2016 r.) dopuszcza działanie z urzędu, lecz art. 34 ust. 5 jako przepis szczególny je pomija, więc jego zastosowanie jest sporne. Nie broni się zarzut, że nie wiadomo, komu wykazać wykonanie decyzji: termin i sposób poinformowania określa sama decyzja (art. 84 ust. 6). Prezes UOKiK może też wystąpić do organu (art. 34 ust. 3 pkt 2), ale go nie zmusi. Zwrot „w terminie 3 miesięcy” to drobiazg. Spraw będzie niewiele. Wystarczy dodać działanie z urzędu i wniosek przedsiębiorcy.",
+   "uwaga_do_kontroli": "Kontrola nie zauważyła, że art. 84 ust. 6 ustawy z 2016 r. reguluje informowanie o wykonaniu decyzji, a brak działania z urzędu uznała za pewny, choć chodzi o ten sam rejestr z art. 61 i relacja przepisów jest sporna.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Prezes Urzędu Ochrony Konkurencji i Konsumentów na wniosek właściwego organu nadzoru rynku usuwa wpis z rejestru, w przypadku gdy podmiot gospodarczy:",
+     "akt": "DU/2020/1339",
+     "jednostka": "art. 34 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes UOKiK, na wniosek organu nadzoru rynku lub z urzędu, usuwa wpis z rejestru, w przypadku gdy:",
+     "akt": "DU/2016/542",
+     "jednostka": "art. 61 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Informacje zawarte w rejestrze są publicznie dostępne.",
+     "akt": "DU/2016/542",
+     "jednostka": "art. 61 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "organ nadzoru rynku prowadzący postępowanie określa termin i sposób poinformowania przez stronę postępowania o wykonaniu decyzji.",
+     "akt": "DU/2016/542",
+     "jednostka": "art. 84 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "występować do organów nadzoru rynku z wnioskami dotyczącymi realizacji ich zadań w ramach systemu nadzoru rynku;",
+     "akt": "DU/2020/1339",
+     "jednostka": "art. 34 ust. 3 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Usunięcie wpisu z rejestru zależy wyłącznie od wniosku organu, a przedsiębiorca nie ma sposobu, żeby je uruchomić",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale tylko redakcyjna. Art. 22 odsyła do „art. 14 pkt 1 i 2”, a w art. 14 punkty występują wyłącznie w ust. 1. Ust. 2 punktów nie ma, więc odesłanie da się odczytać tylko w jeden sposób: chodzi o decyzje o wydaniu i zmianie świadectwa homologacji typu UE z art. 14 ust. 1 pkt 1 i 2. Nikt nie traci prawa, pieniędzy ani terminu, a opisany spór producenta jest czysto teoretyczny. Inne przepisy, na przykład art. 21 ust. 1 i art. 23 ust. 1, odsyłają poprawnie do art. 14 ust. 1. Wystarczy dopisać „ust. 1” przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "ustala Dyrektor TDT w decyzji, o której mowa w art. 14 pkt 1 i 2.",
+     "akt": "DU/2020/1339",
+     "jednostka": "art. 22",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektor TDT, za opłatą, wydaje duplikaty dokumentów, o których mowa w ust. 1.",
+     "akt": "DU/2020/1339",
+     "jednostka": "art. 14 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do nieistniejącej jednostki „art. 14 pkt 1 i 2”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 1.158,
+ "proby": 1
+}

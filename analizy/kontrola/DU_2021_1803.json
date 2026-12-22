@@ -1,0 +1,93 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2021/1803",
+ "tytul": "Ustawa z dnia 29 września 2021 r. o rekompensacie w związku z wprowadzeniem stanu wyjątkowego na obszarze części województwa podlaskiego oraz części województwa lubelskiego w 2021 r.",
+ "raport": "analizy/DU_2021_1803.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2021_1803.md": "c31855838e4f4025620f65fd99117b57a485a1d8afe4bb7730209179fdea380e",
+  "dane/ustawy/2021/2021-1803-o-rekompensacie-w-zwiazku-z-wprowadzeniem-stanu-wyjatkowego-na-obszarze-czesci-w.md": "b6b26df03e44554a3d953330029b085fcc338cbef23a2df4e6f7a996772d222c",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2021_1803.json": "5a942e173d1586533ad631834056b5fb210e4be8fd488a53b8456ecca82dc6db"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 2a ust. 2 liczy rekompensatę od przychodu z 3 z 6 miesięcy przed „wprowadzeniem tego zakazu” i nie wyłącza miesięcy wcześniejszego zakazu. Art. 12a ust. 2 ustawy o ochronie granicy pozwala wprowadzać zakaz kolejnymi rozporządzeniami i nie reguluje przedłużenia. Przy ciągłym zakazie da się bronić liczenia od pierwszego wprowadzenia. Przy ponowieniu po krótkiej przerwie tekst każe jednak liczyć od nowego zakazu, więc hotel lub restauracja bez turystów dostaje kwotę liczoną od przychodu już obniżonego. Wybór 3 z 6 miesięcy pomaga tylko przy krótkim wcześniejszym zakazie. Art. 2a ust. 3 i art. 3 ust. 8 luki nie usuwają. Wskazany wzorzec jest słabszy, niż twierdzi autor: art. 16b ust. 4 dotyczy progu spadku przychodu, a art. 16b ust. 6 pkt 1 o wysokości świadczenia też nie zawiera wyłączenia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie zauważyła, że art. 16b ust. 6 pkt 1 ustawy o ochronie granicy państwowej ma taki sam okres bazowy bez wyłączenia, co podważa argument a contrario ze znaleziska.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w okresie obejmującym 3 wybrane miesiące z 6 miesięcy poprzedzających wprowadzenie tego zakazu.",
+     "akt": "DU/2021/1803",
+     "jednostka": "art. 2a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "może wprowadzić, w drodze rozporządzenia, na określonym obszarze gmin lub ich części zakaz, o którym mowa w ust. 1",
+     "akt": "DU/1990/461",
+     "jednostka": "art. 12a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w okresie wybranych 3 z 6 miesięcy kalendarzowych bezpośrednio poprzedzających zawieszenie tego ruchu",
+     "akt": "DU/1990/461",
+     "jednostka": "art. 16b ust. 6 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Okres bazowy rekompensaty za czasowy zakaz przebywania może przypaść na okres samego zakazu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2021/1803 art. 3 ust. 8",
+   "uzasadnienie": "Zasadna. Art. 1 opisuje uprawnionych rodzajem działalności, obszarem z 2021 r. i prowadzeniem działalności w czasie tamtego stanu wyjątkowego. Art. 2a ust. 1 odsyła do tych podmiotów bez zastrzeżenia, że chodzi tylko o rodzaj działalności. Własny warunek obszaru w art. 2a ust. 1 przemawia za wykładnią szeroką, ale dosłowna też jest spójna: przepis obejmuje wtedy podmioty z 2021 r. dotknięte późniejszym zakazem. Wykładnia nie daje więc jednego pewnego wyniku. Hotel otwarty w 2023 r. albo leżący poza obrębami z 2021 r. może dostać odmowę. Art. 3 ust. 8 pomaga tylko częściowo: wymaga zgody ministra, szczególnego przypadku i względów słuszności, a decyzja jest uznaniowa. Spór dotyczy samego prawa do świadczenia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola błędnie twierdzi, że art. 2a ust. 1 nie wymaga działalności w czasie zakazu, choć wynika to ze słów „prowadzącym działalność na obszarze objętym czasowym zakazem przebywania”.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Rekompensata przysługuje także podmiotom, o których mowa w art. 1, prowadzącym działalność na obszarze objętym czasowym zakazem przebywania",
+     "akt": "DU/2021/1803",
+     "jednostka": "art. 2a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "którzy prowadzą działalność w czasie stanu wyjątkowego wprowadzonego tym rozporządzeniem",
+     "akt": "DU/2021/1803",
+     "jednostka": "art. 1 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "za zgodą ministra właściwego do spraw administracji publicznej, w szczególnie uzasadnionych przypadkach, może przyznać rekompensatę również podmiotom innym niż wskazane w art. 1",
+     "akt": "DU/2021/1803",
+     "jednostka": "art. 3 ust. 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie „podmiotom, o których mowa w art. 1” w art. 2a ust. 1 przenosi warunki obszaru i czasu stanu wyjątkowego z 2021 r.",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.5,
+ "koszt_usd": 0.428,
+ "proby": 1
+}

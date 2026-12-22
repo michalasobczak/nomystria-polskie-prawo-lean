@@ -1,0 +1,99 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2021/1623",
+ "tytul": "Ustawa z dnia 23 lipca 2021 r. o szczególnych rozwiązaniach związanych ze specjalnym przeznaczeniem gruntów leśnych",
+ "raport": "analizy/DU_2021_1623.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2021_1623.md": "a89b3339347c82dfe9f8f9402fb66935976c350db0c20c2e0a23878d807eecf1",
+  "dane/ustawy/2021/2021-1623-o-szczegolnych-rozwiazaniach-zwiazanych-ze-specjalnym-przeznaczeniem-gruntow-les.md": "dc67eb47d9646a8f42f593d1f5daa34dd4ac0c1f324530a711fcf361ddc07924",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2021_1623.json": "97c2ffca33d02276259b1af46a3a4d540d3b3ed9d903fb79798db4f3cf02fb98"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPC (DU/1964/296) art. 316 § 1 i art. 755 § 1 pkt 5",
+   "uzasadnienie": "Zasadna. Zwrotu można żądać dopiero po 10 latach od zamiany (art. 5 ust. 1), a wpis roszczenia można wykreślić po 10 latach od dnia wpisu (art. 5 ust. 3). Wniosek o wpis składa się już w umowie zamiany, więc oba terminy kończą się niemal razem. Skarb Państwa może stracić skuteczność wobec nabywców z art. 17 ustawy o księgach wieczystych, zanim ustali, że celu nie zrealizowano. Znalezisko przesadza co do pozwu „w dniu powstania roszczenia”: pozew można wnieść nieco wcześniej, bo wystarczy wymagalność przed zamknięciem rozprawy (art. 316 § 1 KPC), a sąd może nakazać wpis ostrzeżenia. To jednak wymaga działania z wyprzedzeniem i nie usuwa wady. Roszczenie wobec każdoczesnego właściciela nie gaśnie, dlatego waga jest średnia.",
+   "uwaga_do_kontroli": "Wynik dobry, ale art. 19 ust. 2 ustawy o księgach wieczystych nie wiąże terminu z wymagalnością (robi to ust. 3 dla wybranych roszczeń przyszłych), a kontrola pominęła też art. 316 § 1 KPC.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli w terminie 10 lat od dnia dokonania zamiany cel określony w umowie zamiany nie został zrealizowany",
+     "akt": "DU/2021/1623",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "może być wykreślone na jednostronny wniosek właściciela nieruchomości po upływie 10 lat od dnia wpisu w księdze wieczystej",
+     "akt": "DU/2021/1623",
+     "jednostka": "art. 5 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przez ujawnienie w księdze wieczystej prawo osobiste lub roszczenie uzyskuje skuteczność względem praw nabytych przez czynność prawną po jego ujawnieniu",
+     "akt": "DU/1982/147",
+     "jednostka": "art. 17",
+     "zgodny": true
+    },
+    {
+     "tekst": "zasądzeniu roszczenia nie stoi na przeszkodzie okoliczność, że stało się ono wymagalne w toku sprawy",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 316 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin wykreślenia roszczenia o zwrot upływa w chwili, w której roszczenie dopiero powstaje",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna tylko jako usterka redakcyjna. (a) Art. 6 każe stosować art. 2 ust. 4 „odpowiednio”. Przy dalszym zbyciu organ z art. 2 ust. 1 lub 2 nie jest już zbywcą, więc żądanie składa w jego miejsce obecny zbywca. Inny wynik czyniłby art. 6 niewykonalnym dla każdego nabywcy, a art. 6 nie zakazuje zbycia, lecz poddaje je kontroli. Milczenie komisji przez miesiąc oznacza zgodę (art. 2 ust. 5). (b) Zwrot Skarbowi Państwa mieści się w słowach „każdorazowe przeniesienie”, ale o opinię może wystąpić sam organ żądający zwrotu, a brak odpowiedzi działa na jego korzyść. Sprzeciw komisji wobec odzyskania państwowego gruntu to przypadek teoretyczny. Doprecyzowanie, kto składa żądanie, i wyłączenie zwrotów można dodać przy okazji zmiany art. 5.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, choć odpowiednie stosowanie art. 2 ust. 4 rozsądnie wskazuje zbywcę, a milcząca zgoda z art. 2 ust. 5 usuwa większość ryzyka także przy zwrocie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisy art. 2 ust. 4, 5 i 8 stosuje się odpowiednio.",
+     "akt": "DU/2021/1623",
+     "jednostka": "art. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie niewydania opinii w terminie uważa się, że opinia jest pozytywna.",
+     "akt": "DU/2021/1623",
+     "jednostka": "art. 2 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "wydaje opinię na żądanie organu, o którym mowa w ust. 1 lub 2, w terminie miesiąca od doręczenia jej tego żądania",
+     "akt": "DU/2021/1623",
+     "jednostka": "art. 2 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Tryb opinii komisji z art. 6 nie wskazuje, kto żąda opinii przy dalszym zbyciu, i obejmuje także zwrot nieruchomości Skarbowi Państwa",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.442,
+ "proby": 1
+}

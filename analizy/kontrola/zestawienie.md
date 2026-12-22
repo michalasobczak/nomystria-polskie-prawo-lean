@@ -2,32 +2,32 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 580. Ocenione problemy: 2202.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2126.
+- Ustawy z wynikiem: 590. Ocenione problemy: 2232.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2155.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1225 | 56% |
-| drobna | 890 | 40% |
-| sprawdzić poza korpusem | 36 | 2% |
+| rozpatrzyć | 1243 | 56% |
+| drobna | 901 | 40% |
+| sprawdzić poza korpusem | 37 | 2% |
 | odrzucić | 51 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 347 | 1416 | 727 (51%) | 636 (45%) | 19 (1%) | 34 (2%) |
+| Claude Opus 5.6 | 352 | 1431 | 735 (51%) | 642 (45%) | 20 (1%) | 34 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 216 | 718 | 455 (63%) | 239 (33%) | 13 (2%) | 11 (2%) |
+| Mistral Large 4 | 221 | 733 | 465 (63%) | 244 (33%) | 13 (2%) | 11 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1224 |
-| mala waga | 741 |
-| rozwiazuje wykladnia | 154 |
-| zalezy od innego aktu | 36 |
+| realny skutek | 1242 |
+| mala waga | 751 |
+| rozwiazuje wykladnia | 155 |
+| zalezy od innego aktu | 37 |
 | pokryte innym przepisem | 22 |
 | bledne odczytanie | 10 |
 | przepis wygasly | 9 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1112 |
-| powierzchowna | 819 |
-| nietrafna | 271 |
+| trafna | 1131 |
+| powierzchowna | 829 |
+| nietrafna | 272 |
 
-## Problemy do rozpatrzenia (1225)
+## Problemy do rozpatrzenia (1243)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -269,11 +269,18 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2021/2490](DU_2021_2490.md) Z4 | Zgoda wójta na imprezę OSP nie ma terminu, formy ani trybu odwoławczego, a wniosek składa się tylko 14 dni przed imprezą |
 | średnia | [DU/2021/2133](DU_2021_2133.md) Z3 | Najem, użyczenie albo zmiana sposobu użytkowania lokalu ze spółdzielczym prawem nie powodują zwrotu spłaty rodzinnej |
 | średnia | [DU/2021/2133](DU_2021_2133.md) Z4 | Niejednolite wyłączenie zbycia na rzecz drugiego z kredytobiorców w art. 8 ust. 7 pkt 2 |
+| średnia | [DU/2021/1803](DU_2021_1803.md) Z1 | Okres bazowy rekompensaty za czasowy zakaz przebywania może przypaść na okres samego zakazu |
+| średnia | [DU/2021/1803](DU_2021_1803.md) Z2 | Odesłanie „podmiotom, o których mowa w art. 1” w art. 2a ust. 1 przenosi warunki obszaru i czasu stanu wyjątkowego z 2021 r. |
+| średnia | [DU/2021/1718](DU_2021_1718.md) Z1 | Po odmowie zwolnienia z działań zaradczych podmiot władający nie ma terminu, a gmina nie może przeprowadzić działań na jego koszt |
+| średnia | [DU/2021/1718](DU_2021_1718.md) Z2 | Terminy oznakowania i przekazania dokumentu o mikroczipie biegną od zdarzenia sprzed powstania obowiązku |
 | średnia | [DU/2021/1666](DU_2021_1666.md) Z1 | Zarząd może zablokować zwołanie walnego zebrania, także tego, które ma go odwołać |
 | średnia | [DU/2021/1666](DU_2021_1666.md) Z2 | Likwidacja KZP nie ma określonego zakończenia, a termin z art. 48 działa tylko przy likwidacji pracodawcy |
 | średnia | [DU/2021/1666](DU_2021_1666.md) Z3 | Nie wiadomo, od kiedy KZP jest w stanie likwidacji, a art. 20 ust. 7 odracza skuteczność uchwały o likwidacji |
 | średnia | [DU/2021/1666](DU_2021_1666.md) Z4 | Art. 20 ust. 6 daje jedno powództwo bez podstaw, a ust. 8 zakłada trzy rodzaje orzeczeń |
 | średnia | [DU/2021/1666](DU_2021_1666.md) Z5 | Ustawa nie reguluje losu KZP przy przejściu zakładu pracy i połączeniu pracodawców, choć art. 7 ust. 3 dopuszcza tylko jedną KZP u pracodawcy |
+| średnia | [DU/2021/1623](DU_2021_1623.md) Z1 | Termin wykreślenia roszczenia o zwrot upływa w chwili, w której roszczenie dopiero powstaje |
+| średnia | [DU/2021/1494](DU_2021_1494.md) Z1 | Termin „do zakończenia drugiej, po utworzeniu Akademii, ewaluacji” nie ma wyznaczalnego dnia końcowego |
+| średnia | [DU/2021/1494](DU_2021_1494.md) Z2 | Utrata nazwy następuje z mocy prawa, a nowej nazwy minister nie musi nadać w żadnym terminie ani według wytycznych |
 | średnia | [DU/2021/1177](DU_2021_1177.md) Z2 | Bank nie musi wstrzymać wypłaty mimo braku pozwolenia na użytkowanie albo oświadczenia dewelopera ujawniającego zaległości |
 | średnia | [DU/2021/1177](DU_2021_1177.md) Z3 | Odstąpienie od umowy nie obejmuje wprost sytuacji, w której deweloper w ogóle nie otworzył nowego rachunku po upadku banku |
 | średnia | [DU/2021/464](DU_2021_464.md) Z1 | Brak skutku niewydania opinii Szefa ABW w procedurze zgody z art. 5a |
@@ -292,10 +299,13 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2020/1875](DU_2020_1875.md) Z2 | Od 2030 r. limit dotacji z art. 31 ust. 4 odsyła do limitu, którego ustawa już nie określa |
 | średnia | [DU/2020/1875](DU_2020_1875.md) Z3 | Ustawa wyłącza „ponowną ocenę” w konkursach inwestycyjnych, ale nigdzie jej nie ustanawia |
 | średnia | [DU/2020/1875](DU_2020_1875.md) Z4 | Konkurs z art. 29: nie wiadomo, od kiedy biegnie termin ogłoszenia listy ani czy „decyzja” ministra jest decyzją administracyjną |
+| średnia | [DU/2020/1339](DU_2020_1339.md) Z2 | Usunięcie wpisu z rejestru zależy wyłącznie od wniosku organu, a przedsiębiorca nie ma sposobu, żeby je uruchomić |
 | średnia | [DU/2020/1298](DU_2020_1298.md) Z1 | Okres karencji dla nabywcy aktywów liczony od „jednego z” zdarzeń zamiast od najpóźniejszego |
 | średnia | [DU/2020/425](DU_2020_425.md) Z1 | Obowiązek poinformowania o wykonaniu zaleceń pokontrolnych jest zagrożony grzywną, ale nie ma terminu |
 | średnia | [DU/2020/425](DU_2020_425.md) Z2 | Termin na zastrzeżenia do protokołu kontroli może upłynąć, zanim podmiot kontrolowany otrzyma protokół |
 | średnia | [DU/2020/425](DU_2020_425.md) Z3 | Brak drogi złożenia wniosku o pokrycie kosztów zwalczania agrofaga, gdy wojewódzki inspektor nie wydał decyzji |
+| średnia | [DU/2020/424](DU_2020_424.md) Z1 | Wpis do rejestru zaufanych eksporterów nie ma terminu ani formy odmowy |
+| średnia | [DU/2020/424](DU_2020_424.md) Z2 | Wyznaczenie obszaru w art. 20 ust. 2 pkt 1 nie ma formy, ogłoszenia ani zakończenia, a wyłącza status nadany aktem prawa miejscowego |
 | średnia | [DU/2019/2200](DU_2019_2200.md) Z1 | Nowa komisja doradcza po uwzględnieniu skargi na brak niezależności eksperta nie ma podmiotu ustanawiającego, terminu ani trybu zastępczego |
 | średnia | [DU/2019/2200](DU_2019_2200.md) Z3 | Art. 77 odsyła z procedury korekty zysku do przepisów tej samej procedury, więc nie wiadomo, do czego stosuje się przepisy o Konwencji Arbitrażowej |
 | średnia | [DU/2019/2197](DU_2019_2197.md) Z1 | Wykroczenie z art. 62 ust. 1 pkt 3 nie obejmuje obowiązku armatora rozpatrzenia skargi, bo odsyła do przepisu bez procedury |
@@ -312,6 +322,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2019/1680](DU_2019_1680.md) Z1 | Sprawozdanie o marnowanej żywności trafia do innego funduszu niż opłata |
 | średnia | [DU/2019/1680](DU_2019_1680.md) Z2 | Niejasne, czy limit 20% z art. 4 ust. 3 ogranicza pomniejszenie opłaty o koszty kampanii |
 | średnia | [DU/2019/1680](DU_2019_1680.md) Z3 | Zwolnienie „od wniesienia opłaty za okres do wydania decyzji” nie pasuje do opłaty rocznej należnej podmiotowi trzeciemu |
+| średnia | [DU/2019/1589](DU_2019_1589.md) Z1 | Zakaz obrotu nieruchomościami publicznymi objętymi wnioskiem nie ma terminu końcowego |
+| średnia | [DU/2019/1589](DU_2019_1589.md) Z3 | Termin na zawarcie porozumienia o zajęciu terenu liczy się od wydania zezwolenia, choć obowiązek negocjacji powstaje dopiero przed planowanym zajęciem |
 | średnia | [DU/2019/1572](DU_2019_1572.md) Z1 | Podstawa umorzenia wierzytelności Skarbu Państwa odsyła do przepisu, który nie dotyczy ewidencji |
 | średnia | [DU/2019/1572](DU_2019_1572.md) Z3 | Procedura przyjęcia Strategii nie ma zakończenia przy braku opinii ministra ani po nieudanym drugim głosowaniu |
 | średnia | [DU/2019/1532](DU_2019_1532.md) Z1 | Nie da się wymierzyć kary wnioskodawcy, który odmawia wglądu do ksiąg albo przedstawienia dokumentów |
@@ -323,8 +335,12 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2019/1123](DU_2019_1123.md) Z2 | Art. 14 ust. 3 liczy deficyt linii inaczej niż definicja legalna |
 | średnia | [DU/2019/1123](DU_2019_1123.md) Z3 | Mechanizm korygujący z art. 53 ust. 3 nie zapewnia dotrzymania limitu |
 | średnia | [DU/2019/1078](DU_2019_1078.md) Z2 | Obowiązek poinformowania o prawie do sprzeciwu nie ma adresata i pomija uczniów przyjętych lub pełnoletnich w trakcie roku szkolnego |
+| średnia | [DU/2019/848](DU_2019_848.md) Z1 | Żądanie zapewnienia dostępności cyfrowej nie ma trybu na bezczynność podmiotu ani obowiązku powiadomienia o odmowie z art. 18 ust. 5 |
+| średnia | [DU/2019/848](DU_2019_848.md) Z2 | Przesłanki „uporczywości” z art. 19 ust. 2 są nieokreślone i zależą od losowego doboru stron do monitorowania |
 | średnia | [DU/2019/447](DU_2019_447.md) Z2 | Ustawa nie zapewnia ciągłości kierowania Agencją po upływie kadencji, odwołaniu lub śmierci Prezesa albo po nieudanym naborze |
 | średnia | [DU/2019/447](DU_2019_447.md) Z3 | Tryb protestu nie kończy się obowiązkowym rozstrzygnięciem doręczonym wnioskodawcy |
+| średnia | [DU/2019/303](DU_2019_303.md) Z1 | Nie wiadomo, jaki skutek ma tymczasowe aresztowanie lub kara pozbawienia wolności: ustanie prawa czy wstrzymanie wypłaty |
+| średnia | [DU/2019/303](DU_2019_303.md) Z2 | Art. 7 ust. 8 odsyła do „okresu wskazanego w decyzji”, którego decyzja o przyznaniu świadczenia nie zawiera |
 | średnia | [DU/2019/125](DU_2019_125.md) Z2 | Art. 21 ust. 5 wyłącza ust. 3 dokładnie w tych przypadkach, które ust. 4 wskazuje jako przesłanki ograniczenia przetwarzania z ust. 3 |
 | średnia | [DU/2019/55](DU_2019_55.md) Z2 | Dane alimentacyjne zamieszczane przez organ, gdy komornik nie prowadzi egzekucji, wychodzą poza zakres przedmiotowy Rejestru |
 | średnia | [DU/2019/50](DU_2019_50.md) Z1 | Obowiązek przyznania co najmniej 10% wsparcia na animację koliduje z zasadą rozpatrywania wniosków według kolejności i nie ma reguły na brak wniosków |
@@ -332,6 +348,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2019/50](DU_2019_50.md) Z5 | Odmowa przyznania wsparcia i odmowa wydania certyfikatu nie mają określonej formy, uzasadnienia ani trybu weryfikacji |
 | średnia | [DU/2019/33](DU_2019_33.md) Z1 | Zawieszenie egzekucji z art. 7 ust. 6a nie ma mechanizmu zawiadomienia ani określonego końca |
 | średnia | [DU/2019/33](DU_2019_33.md) Z2 | Art. 7 ust. 11 dwa razy określa tę samą kwotę i za każdym razem odlicza co innego |
+| średnia | [DU/2018/2529](DU_2018_2529.md) Z1 | Nie ma organu właściwego do potwierdzenia przy wpisie grobu położonego za granicą |
+| średnia | [DU/2018/2529](DU_2018_2529.md) Z2 | Procedura wpisu do ewidencji nie ma terminów, skutku milczenia wojewody ani czynności zamykającej |
 | średnia | [DU/2018/2270](DU_2018_2270.md) Z1 | Opinia Rady Instytutu jest warunkiem działania Instytutu, ale nie ma terminu ani skutku jej niewydania |
 | średnia | [DU/2018/2270](DU_2018_2270.md) Z2 | Nie wiadomo, czy kadencja jest kadencją członka czy Rady, a po jej upływie Rada może pozostać nieobsadzona |
 | średnia | [DU/2018/2270](DU_2018_2270.md) Z3 | Ustawa nie przewiduje pełniącego obowiązki Dyrektora po jego śmierci |

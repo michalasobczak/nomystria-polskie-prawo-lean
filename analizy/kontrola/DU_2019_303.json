@@ -1,0 +1,169 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/303",
+ "tytul": "Ustawa z dnia 31 stycznia 2019 r. o rodzicielskim świadczeniu uzupełniającym",
+ "raport": "analizy/DU_2019_303.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_303.md": "8eb917b7c171b17eb82271fef8fd864a62055b1f75c97c3fdfc19b2bc44029bc",
+  "dane/ustawy/2019/2019-0303-o-rodzicielskim-swiadczeniu-uzupelniajacym.md": "28be3254fdf0df0551c69788bf06c94deb6db007b265106bf283bc41d0636c51",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_303.json": "91c89cc263d83300572704a5326836ab0745e39c153e5c65aaabef742b473f9c"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "art. 7 ust. 4 ustawy DU/2019/303 w zw. z art. 134 ust. 1 pkt 1 i art. 135 ust. 1 ustawy DU/1998/1118 (wstrzymanie i wznowienie wypłaty), bez rozstrzygnięcia, czy areszt wygasza prawo na podstawie art. 7 ust. 7 DU/2019/303",
+   "uzasadnienie": "Luka jest rzeczywista: art. 3 ust. 6 RŚU używa czasu teraźniejszego („jest tymczasowo aresztowana lub odbywa karę”), co wskazuje na przeszkodę przejściową, ale ustawa nie mówi, czy jej zajście „ustaniem okoliczności będących podstawą przyznania” w rozumieniu art. 7 ust. 7 (prawo ustaje trwale, nowy wniosek i uznaniowa decyzja z art. 4 ust. 1 i art. 5 ust. 1, prawo dopiero od miesiąca nowej decyzji – art. 7 ust. 3), czy tylko podstawą wstrzymania wypłaty (art. 7 ust. 4 w zw. z art. 134–135 ustawy emerytalnej, gdzie wznawia się ją po ustaniu przyczyny). Oba odczytania są bronione, a skutki dla osoby aresztowanej (np. przy umorzeniu postępowania) są diametralnie różne. Odesłanie do przepisów emerytalnych nie zamyka luki, bo art. 134 ust. 1 pkt 1 FUS obejmuje zarówno zawieszenie, jak i ustanie prawa, a ustawa o pomocy społecznej pokazuje, że ustawodawca potrafi rozstrzygnąć to wprost (zawieszenie). Warto rozpatrzyć nowelizację.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Świadczenie nie przysługuje osobie, która jest tymczasowo aresztowana lub odbywa karę pozbawienia wolności.",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 3 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli ustaną okoliczności będące podstawą przyznania świadczenia, prawo do świadczenia ustaje. Organ rentowy stwierdza decyzją ustanie prawa do świadczenia i wstrzymuje jego wypłatę.",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 7 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) powstaną okoliczności uzasadniające zawieszenie prawa do świadczeń lub ustanie tego prawa;",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 134 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osobie tymczasowo aresztowanej zawiesza się prawo do świadczeń z pomocy społecznej. Za okres tymczasowego aresztowania nie udziela się świadczeń.",
+     "akt": "DU/2004/593",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, jaki skutek ma tymczasowe aresztowanie lub kara pozbawienia wolności: ustanie prawa czy wstrzymanie wypłaty",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 7 ust. 8 nakazuje podjęcie wypłaty „na okres nie dłuższy niż wskazany w decyzji organu, o którym mowa w art. 5 ust. 1 i 2”, jednak ustawa nigdzie nie przewiduje przyznawania świadczenia na czas określony: art. 7 ust. 3 wyznacza tylko początek prawa, a art. 7 ust. 5 nie wymienia okresu wśród elementów zawiadomienia o podjęciu wypłaty. Przepis odsyła więc do elementu, którego decyzja nie zawiera, i nie rozstrzyga kolizji między podjętą wypłatą a późniejszym uprawomocnieniem się decyzji o ustaniu prawa z art. 7 ust. 7. W sytuacji odwołania, w której warunki powrócą przed uprawomocnieniem, organ nie wie, na jaki okres podejmuje wypłatę. To realna niepewność w dającej się przewidzieć sytuacji; warto doprecyzować przepis.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli ustaną przesłanki wstrzymania wypłaty świadczenia przed uprawomocnieniem decyzji, o której mowa w ust. 7, organ rentowy podejmuje wypłatę na okres nie dłuższy niż wskazany w decyzji organu, o którym mowa w art. 5 ust. 1 i 2.",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 7 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zawiadomienie o podjęciu wypłaty świadczenia powinno określać w szczególności: organ rentowy, osobę uprawnioną do przyznanego świadczenia (z podaniem jej imienia i nazwiska), nazwę świadczenia, numer i symbol świadczenia, termin i tryb płatności świadczenia, datę, od której podejmuje się wypłatę, oraz wysokość świadczenia.",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 7 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 7 ust. 8 odsyła do „okresu wskazanego w decyzji”, którego decyzja o przyznaniu świadczenia nie zawiera",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność redakcyjna wynika z tekstu: art. 8 ust. 3 celowo ogranicza naliczanie odsetek do kwot z ust. 2 pkt 1, 2 i 4, pomijając pkt 3 (nieważność lub uchylenie decyzji po wznowieniu), podczas gdy art. 8 ust. 7 bez zastrzeżenia nakazuje zwrot „łącznie z odsetkami”. Wykładnia systemowa (ust. 3 jako przepis szczególny określający zakres odsetek, ust. 7 jako tryb zwrotu) daje jednak jednoznaczny wynik, a bliźniacza ustawa DU/2019/1622 w art. 8 ust. 7 zawiera dopisek „z uwzględnieniem ust. 3”, co potwierdza, że warto to dopisać. Skutek praktyczny marginalny, stąd waga niska – poprawka jednowyrazowa przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Od kwot nienależnie pobranego świadczenia, o którym mowa w ust. 2 pkt 1, 2 i 4, są naliczane odsetki ustawowe za opóźnienie w wysokości i na zasadach określonych przepisami prawa cywilnego.",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 8 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kwoty nienależnie pobranego świadczenia podlegają zwrotowi łącznie z odsetkami ustawowymi za opóźnienie na rachunek bankowy wskazany przez organ rentowy. Odsetki są naliczane od pierwszego dnia miesiąca następującego po dniu wypłaty świadczenia do dnia spłaty.",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 8 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kwoty nienależnie pobranego świadczenia uzupełniającego podlegają zwrotowi łącznie z odsetkami ustawowymi za opóźnienie, z uwzględnieniem ust. 3, na rachunek bankowy wskazany przez organ właściwy.",
+     "akt": "DU/2019/1622",
+     "jednostka": "art. 8 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 8 ust. 7 każe zwracać z odsetkami każde nienależnie pobrane świadczenie, choć ust. 3 wyłącza odsetki w przypadku z ust. 2 pkt 3",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wewnętrzna niespójność art. 4 wynika z tekstu: ust. 4 pkt 1 ma warunek „jeżeli”, a pkt 2 (orzeczenie o pieczy zastępczej) już nie, choć dotyczy tylko dzieci przyjętych do rodziny zastępczej (art. 2 pkt 1); ust. 5 pkt 1 każe „potwierdzić” urodzenie czworga dzieci, czego nie może zrobić ojciec ani matka, która dzieci tylko wychowała (art. 3 ust. 1 pkt 1), a pkt 4 pomija trzecią przesłankę dla ojca z art. 3 ust. 1 pkt 2 (długotrwałe zaprzestanie wychowywania przez matkę), choć sąsiednie punkty mają postać wariantową. Art. 6 ust. 1 grozi odmową za braki, a art. 6 ust. 4 i zasada impossibilium nulla obligatio est łagodzą skutek w praktyce, więc waga niska – korekta redakcyjna przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) orzeczenie sądu o powierzeniu sprawowania pieczy zastępczej nad dzieckiem;",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 4 ust. 4 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) urodzenie co najmniej czworga dzieci;",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 4 ust. 5 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) datę śmierci matki dzieci lub datę ich porzucenia przez matkę;",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 4 ust. 5 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) ojcu, który wychował co najmniej czworo dzieci, w przypadku śmierci matki dzieci albo porzucenia dzieci przez matkę lub w przypadku długotrwałego zaprzestania wychowywania dzieci przez matkę.",
+     "akt": "DU/2019/303",
+     "jednostka": "art. 3 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wymogi wniosku i oświadczenia (art. 4 ust. 4 pkt 2, ust. 5 pkt 1 i 4) są sformułowane bezwarunkowo, choć dotyczą tylko części wnioskodawców",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.2,
+ "koszt_usd": null,
+ "proby": 1
+}

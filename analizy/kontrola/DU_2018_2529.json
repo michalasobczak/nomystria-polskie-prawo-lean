@@ -1,0 +1,176 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2018/2529",
+ "tytul": "Ustawa z dnia 22 listopada 2018 r. o grobach weteranów walk o wolność i niepodległość Polski",
+ "raport": "analizy/DU_2018_2529.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2018_2529.md": "0d44baaef4c22a34b92fabad55244ec8f56167889401c2ec9997c94c641a99d2",
+  "dane/ustawy/2018/2018-2529-o-grobach-weteranow-walk-o-wolnosc-i-niepodleglosc-polski.md": "75b848defc74081a871f83c46f82444edb5dce6a2a96069a32ed858e6fa6d763",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2018_2529.json": "5e86c8c3411c58358e3658e77c881d1a93301a71dd4f63b747f4699b5a73290e"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 3 ust. 2 i 4 obejmują ewidencją groby poza granicami RP i przewidują dla nich wpis na wniosek konsula lub z urzędu, lecz art. 3 ust. 6 każdy wpis uzależnia od potwierdzenia „właściwego wojewody”, a art. 3 ust. 7 każe kierować zapytanie do tego organu. Wojewoda działa tylko w województwie (art. 3 ust. 1 pkt 5 ustawy o wojewodzie i administracji rządowej w województwie), ustawa z 1933 r. o grobach wojennych obowiązuje na terenie RP (jej art. 12), a art. 11 ust. 1 ustawy wyłącza KPA, więc właściwości zastępczej z art. 21 § 2 KPA nie można zastosować. Dla grobu za granicą właściwy wojewoda nie istnieje — przesłanka wpisu jest niewykonalna, co blokuje opiekunom grobów dostęp do dotacji (art. 8 ust. 1) i świadczeń (art. 9 ust. 1), mimo że art. 8 ust. 7 pkt 6 wprost przewiduje zadania realizowane poza granicami. Redukcja teleologiczna art. 3 ust. 6 pomijałaby przesłankę z pkt 2 (weryfikację statusu grobu wojennego), która ma sens także za granicą.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Ewidencja obejmuje groby weteranów walk o wolność i niepodległość Polski znajdujące się na terytorium Rzeczypospolitej Polskiej oraz poza jej granicami.",
+     "akt": "DU/2018/2529",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wpis do ewidencji grobu znajdującego się poza granicami Rzeczypospolitej Polskiej następuje na wniosek konsula Rzeczypospolitej Polskiej lub z urzędu.",
+     "akt": "DU/2018/2529",
+     "jednostka": "art. 3 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wpisu do ewidencji dokonuje się po potwierdzeniu przez właściwego wojewodę, że grób, którego dotyczy wniosek:",
+     "akt": "DU/2018/2529",
+     "jednostka": "art. 3 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "W celu uzyskania potwierdzenia, o którym mowa w ust. 6, Prezes Instytutu kieruje zapytanie do właściwego wojewody.",
+     "akt": "DU/2018/2529",
+     "jednostka": "art. 3 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do rozpatrywania wniosków, o których mowa w art. 3 ust. 3 i 4, art. 8 ust. 3 oraz art. 9 ust. 1, nie mają zastosowania przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2018 r. poz. 2096).",
+     "akt": "DU/2018/2529",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa niniejsza wchodzi w życie z dniem ogłoszenia i obowiązuje na całym terenie Rzeczypospolitej",
+     "akt": "DU/1933/311",
+     "jednostka": "art. 12",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Nie ma organu właściwego do potwierdzenia przy wpisie grobu położonego za granicą",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Ustawa wyznacza termin tylko wojewodzie (art. 3 ust. 7 — 14 dni) i nie określa żadnego skutku jego milczenia, mimo że wpis wymaga pozytywnego potwierdzenia (art. 3 ust. 6). Nie ma terminu rozpatrzenia wniosku przez Prezesa Instytutu („niezwłocznie” w art. 3 ust. 11 dotyczy tylko poinformowania o już podjętym rozstrzygnięciu), terminu wniesienia i rozpatrzenia odwołania (art. 3 ust. 12–13) ani reguły, kto i kiedy dokonuje wpisu po uchwale Kolegium uznającej grób (art. 3 ust. 13 pkt 3). Art. 11 ust. 1 wyłącza KPA, więc art. 35 i 37 KPA nie uzupełniają tych luk, a skarga na bezczynność z PPSA byłaby niepewna co do dopuszczalności i pozbawiona ustawowej miary. Ten sam ustawodawca wyznaczył 3-miesięczne terminy w art. 8 ust. 5 i art. 9 ust. 3 mimo wyłączenia KPA, więc luka nie jest koniecznym wyborem. Wniosek o wpis może pozostać nierozpatrzony bez końca, blokując dostęp do dotacji i świadczenia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wojewoda udziela odpowiedzi w terminie 14 dni od dnia wpływu zapytania.",
+     "akt": "DU/2018/2529",
+     "jednostka": "art. 3 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Instytutu niezwłocznie informuje wnioskodawcę o wpisie danego grobu do ewidencji albo o odmowie uznania go za grób weterana walk o wolność i niepodległość Polski.",
+     "akt": "DU/2018/2529",
+     "jednostka": "art. 3 ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku odmowy uznania przez Prezesa Instytutu danego grobu za grób weterana walk o wolność i niepodległość Polski wnioskodawcy przysługuje odwołanie do Kolegium Instytutu.",
+     "akt": "DU/2018/2529",
+     "jednostka": "art. 3 ust. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "uznać dany grób za grób weterana walk o wolność i niepodległość Polski.",
+     "akt": "DU/2018/2529",
+     "jednostka": "art. 3 ust. 13 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do rozpatrywania wniosków, o których mowa w art. 3 ust. 3 i 4, art. 8 ust. 3 oraz art. 9 ust. 1, nie mają zastosowania przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2018 r. poz. 2096).",
+     "akt": "DU/2018/2529",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wniosek o udzielenie dotacji rozpatruje się w terminie 3 miesięcy od dnia jego otrzymania.",
+     "akt": "DU/2018/2529",
+     "jednostka": "art. 8 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Procedura wpisu do ewidencji nie ma terminów, skutku milczenia wojewody ani czynności zamykającej",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1966/151 art. 2 § 3 (spór o istnienie lub wysokość obowiązku przed sądem powszechnym); częściowo także DU/2009/1240 art. 60 i art. 61 ust. 1 pkt 1 (kompetencja dysponenta części budżetowej do decyzji w sprawie należności publicznoprawnych)",
+   "uzasadnienie": "Zasadna, ale o niskiej wadze. Art. 11 ust. 2 kieruje zwrot świadczenia do egzekucji administracyjnej, choć świadczenie przyznaje się wyłącznie umową (art. 9 ust. 4 i ust. 5 pkt 6), a ustawa nie przewiduje decyzji określającej kwotę zwrotu ani termin. Zgodnie z art. 3 § 1 ustawy o postępowaniu egzekucyjnym w administracji egzekucja wymaga obowiązku wynikającego z decyzji albo — tylko w zakresie administracji rządowej i jednostek samorządu terytorialnego — bezpośrednio z przepisu prawa; Instytut do tych kategorii nie należy, a roszczenie ma charakter umowny. Dla dotacji lukę zamyka art. 169 ust. 6 ustawy o finansach publicznych; dla świadczenia analogicznego przepisu brak, a art. 11 ust. 2 używa innego sformułowania („niezgodnie z przeznaczeniem”) niż art. 9 ust. 5 pkt 6 („niezgodnie z umową”). Nie blokuje to jednak odzyskania środków: art. 2 § 3 ustawy egzekucyjnej dopuszcza rozstrzygnięcie sporu przed sądem powszechnym, a art. 60–61 ustawy o finansach publicznych dają dysponentowi części budżetowej podstawę do wydania decyzji. Usterka porządkowa, do poprawy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dochodzenie przez Instytut należności wraz z odsetkami w wysokości określonej jak dla zaległości podatkowych z tytułu niewykorzystania lub wykorzystania niezgodnie z przeznaczeniem udzielonej dotacji lub przyznanego świadczenia następuje w trybie przepisów o postępowaniu egzekucyjnym w administracji.",
+     "akt": "DU/2018/2529",
+     "jednostka": "art. 11 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Świadczenie przyznaje się na podstawie umowy zawartej przez Instytut z osobą, o której mowa w ust. 1.",
+     "akt": "DU/2018/2529",
+     "jednostka": "art. 9 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Egzekucję administracyjną stosuje się do obowiązków określonych w art. 2, gdy wynikają one z decyzji lub postanowień właściwych organów, albo – w zakresie administracji rządowej i jednostek samorządu terytorialnego – bezpośrednio z przepisu prawa, chyba że przepis szczególny zastrzega dla tych obowiązków tryb egzekucji sądowej.",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 3 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Poddanie obowiązku egzekucji administracyjnej nie przesądza o wyłączeniu sporu co do jego istnienia lub wysokości przed sądem powszechnym, jeżeli z charakteru obowiązku wynika, że do rozpoznania takiego sporu właściwy jest ten sąd.",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 2 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niedokonania zwrotu dotacji w terminie, o którym mowa w ust. 1 oraz w art. 150 pkt 5, art. 151 ust. 2 pkt 6, art. 168 ust. 1 i 2, organ lub inny dysponent części budżetowej, który udzielił dotacji, wydaje decyzję określającą kwotę przypadającą do zwrotu i termin, od którego nalicza się odsetki.",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 169 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Egzekucja administracyjna zwrotu świadczenia nie ma aktu ustalającego należność",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 4.9,
+ "koszt_usd": null,
+ "proby": 1
+}
