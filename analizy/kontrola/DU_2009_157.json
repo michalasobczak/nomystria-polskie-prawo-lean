@@ -1,0 +1,263 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2009/157",
+ "tytul": "Ustawa z dnia 23 stycznia 2009 r. o Krajowej Szkole Sądownictwa i Prokuratury",
+ "raport": "analizy/DU_2009_157.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2009_157.md": "da4c47b60c449a638de4b282cbc8a5c73968b44f66ef9f41be4763c033806076",
+  "dane/ustawy/2009/2009-0157-o-krajowej-szkole-sadownictwa-i-prokuratury.md": "f74af46a37f9ed76b0398bf90505a9e08efcd4aff128231eec3be956199c3b70",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2009_157.json": "4bbb17d174db983a1c4b6dfa240c8e963445ae4f6015d21ab2f5a3ac6e54f5e0"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2001/1070 art. 132; DU/2016/177 art. 151 § 1; DU/1998/1125 art. 12b ust. 2",
+   "uzasadnienie": "Wątpliwość redakcyjna jest realna: art. 14 ustawy o KSSiP sam nie określa końca zawieszenia ani aktu uchylającego. Jednak ust. 1 odsyła „na zasadach określonych odpowiednio” do USP i Prawa o prokuraturze, a tam zawieszenie sędziego ustaje z chwilą prawomocnego zakończenia postępowania dyscyplinarnego (art. 132 USP), prokuratora zaś trwa „do czasu prawomocnego zakończenia postępowania” (art. 151 § 1 PP). Ust. 2 odsyła do art. 12b ustawy o pracownikach sądów, którego ust. 2 wprost wiąże okres zawieszenia z prawomocnym zakończeniem postępowania. Scenariusz zawieszenia do końca kadencji po uniewinnieniu nie ma oparcia w wykładni; pozostaje jedynie doprecyzowanie formy (uchylenie z mocy prawa) — wada redakcyjna do poprawy przy okazji.",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 132 USP, art. 151 § 1 Prawa o prokuraturze i art. 12b ust. 2 ustawy o pracownikach sądów, które przez odesłania z art. 14 ust. 1–2 wyznaczają koniec zawieszenia, błędnie uznając lukę tam, gdzie czas trwania zawieszenia jest uregulowany.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Minister Sprawiedliwości zawiesza w czynnościach służbowych Dyrektora Krajowej Szkoły będącego sędzią lub prokuratorem, przeciwko któremu wszczęto postępowanie dyscyplinarne na zasadach określonych odpowiednio w ustawie z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych lub w ustawie z dnia 28 stycznia 2016 r. – Prawo o prokuraturze.",
+     "akt": "DU/2009/157",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zawieszenie w czynnościach służbowych ustaje z chwilą prawomocnego zakończenia postępowania dyscyplinarnego, chyba że sąd dyscyplinarny uchylił je wcześniej.",
+     "akt": "DU/2001/1070",
+     "jednostka": "art. 132",
+     "zgodny": true
+    },
+    {
+     "tekst": "Okres zawieszenia, o którym mowa w ust. 1, trwa do prawomocnego zakończenia postępowania.",
+     "akt": "DU/1998/1125",
+     "jednostka": "art. 12b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektora Krajowej Szkoły niebędącego sędzią lub prokuratorem Minister Sprawiedliwości zawiesza w czynnościach służbowych w przypadkach określonych w art. 12b ustawy z dnia 18 grudnia 1998 r. o pracownikach sądów i prokuratury (Dz. U. z 2018 r. poz. 577).",
+     "akt": "DU/2009/157",
+     "jednostka": "art. 14 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zawieszenie Dyrektora Krajowej Szkoły nie ma określonego końca",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Potwierdzam lukę: art. 12 ust. 2 przewiduje 30-dniowy termin i fikcję pozytywnej opinii wyłącznie dla opinii „o której mowa w ust. 1”, czyli przy powołaniu. Przy odwołaniu z art. 12 ust. 5a — obligatoryjnym także przy zrzeczeniu się funkcji (pkt 3) — ustawa wymaga tych samych opinii KRS i KRP, ale nie przewiduje terminu ani skutku milczenia. Argument a contrario z ust. 2 w ramach tego samego artykułu jest silny, a Prawo o prokuraturze (art. 43 § 2 pkt 5) wymienia tylko „kandydatów” na Dyrektora. KPA nie zamyka luki, bo odwołanie nie jest decyzją administracyjną (art. 1 pkt 1 KPA). Skutek jest realny: procedura obligatoryjnego odwołania może utknąć, gdy organ opiniujący milczy, a art. 12 ust. 5c działa dopiero po odwołaniu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli Krajowa Rada Sądownictwa lub Krajowa Rada Prokuratorów przy Prokuratorze Generalnym, w terminie 30 dni od dnia przedstawienia zamiaru powołania Dyrektora Krajowej Szkoły, nie wyrazi opinii, o której mowa w ust. 1, uznaje się, że opinia jest pozytywna.",
+     "akt": "DU/2009/157",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister Sprawiedliwości po zasięgnięciu opinii Krajowej Rady Sądownictwa i Krajowej Rady Prokuratorów przy Prokuratorze Generalnym odwołuje Dyrektora Krajowej Szkoły, jeżeli Dyrektor Krajowej Szkoły:",
+     "akt": "DU/2009/157",
+     "jednostka": "art. 12 ust. 5a",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) zrzekł się pełnionej funkcji;",
+     "akt": "DU/2009/157",
+     "jednostka": "art. 12 ust. 5a pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "5) kandydatów na Dyrektora Krajowej Szkoły Sądownictwa i Prokuratury.",
+     "akt": "DU/2016/177",
+     "jednostka": "art. 43 § 2 pkt 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Opinia KRS i Krajowej Rady Prokuratorów przy odwołaniu Dyrektora nie ma terminu",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Potwierdzam lukę proceduralną w art. 47: zawiadomienie aplikanta (ust. 2) nie ma terminu reakcji Dyrektora ani skutku milczenia, sprzeciw (ust. 3) nie jest nazwany decyzją, a odwołanie do Ministra (ust. 4) nie ma terminu rozpoznania ani wyraźnej drogi do WSA. Kontrast w tej samej ustawie jest wyraźny: art. 25, 33a, 40, 41 i 41c przewidują decyzję, termin rozpoznania odwołania i skargę do WSA, a art. 53b ust. 3 wprowadza fikcję braku sprzeciwu. KPA nie ma tu zastosowania (art. 1 pkt 1 — brak decyzji; zawiadomienie nie wszczyna postępowania), a PPSA art. 5 pkt 2 wyłącza sprawy z podległości służbowej. Aplikant pozostaje w niepewności pod rygorem skreślenia z art. 41 ust. 2 pkt 5 — realny skutek.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dyrektor Krajowej Szkoły może wyrazić sprzeciw wobec zamiaru podjęcia przez aplikanta zatrudnienia lub zajęcia, jeżeli uzna, że będzie to przeszkadzało w wykonywaniu obowiązków aplikanta.",
+     "akt": "DU/2009/157",
+     "jednostka": "art. 47 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od sprzeciwu, o którym mowa w ust. 3, aplikantowi przysługuje odwołanie do Ministra Sprawiedliwości w terminie 14 dni od dnia doręczenia sprzeciwu.",
+     "akt": "DU/2009/157",
+     "jednostka": "art. 47 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Niezajęcie stanowiska w terminie, o którym mowa w ust. 1 lub 2, oznacza brak sprzeciwu.",
+     "akt": "DU/2009/157",
+     "jednostka": "art. 53b ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od decyzji Ministra Sprawiedliwości, o której mowa w ust. 4, przysługuje skarga do wojewódzkiego sądu administracyjnego, w terminie 14 dni od dnia doręczenia tej decyzji.",
+     "akt": "DU/2009/157",
+     "jednostka": "art. 41 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "wynikających z podległości służbowej między przełożonymi i podwładnymi;",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 5 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Sprzeciw wobec dodatkowego zatrudnienia aplikanta nie ma terminu, formy ani pełnego trybu odwoławczego",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność potwierdzona: art. 6 ust. 1 ustawy o KSSiP nie przewiduje żadnego członka Rady „wskazywanego przez Prokuratora Generalnego” — dwóch prokuratorów wskazuje Prokurator Krajowy (pkt 3), jednego członka wskazuje sama KRP (pkt 4), a Minister wskazuje tylko sędziów (pkt 2). Art. 43 § 4 Prawa o prokuraturze przyznaje KRP kompetencję do opiniowania kategorii, której ustawa o KSSiP nie zna, mimo że art. 6 ust. 6 też nie przewiduje takiej opinii. Unia personalna z art. 1 § 2 PP (urząd Prokuratora Generalnego sprawuje Minister) nie usuwa kolizji, bo Minister wskazuje tylko sędziów. To jednak wada kompetencyjno-redakcyjna bez bezpośredniej straty prawnej — ewentualny spór o prawidłowość składu Rady; do poprawy przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3) 2 członków wskazanych przez Prokuratora Krajowego spośród prokuratorów;",
+     "akt": "DU/2009/157",
+     "jednostka": "art. 6 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) członek wskazany przez Krajową Radę Prokuratorów przy Prokuratorze Generalnym;",
+     "akt": "DU/2009/157",
+     "jednostka": "art. 6 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 4. Krajowa Rada Prokuratorów opiniuje kandydatury członków Rady Programowej Krajowej Szkoły Sądownictwa i Prokuratury wskazywanych przez Prokuratora Generalnego.",
+     "akt": "DU/2016/177",
+     "jednostka": "art. 43 § 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 2. Prokurator Generalny jest naczelnym organem prokuratury. Urząd Prokuratora Generalnego sprawuje Minister Sprawiedliwości.",
+     "akt": "DU/2016/177",
+     "jednostka": "art. 1 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Prawo o prokuraturze przewiduje opinię KRP o członkach Rady Programowej „wskazywanych przez Prokuratora Generalnego”, których ustawa o Krajowej Szkole nie zna",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Potwierdzam niespójność: art. 6 ust. 4 przewiduje następcę zarówno po odwołaniu, jak i po śmierci członka Rady (art. 8 ust. 2), tymczasem art. 9 nakłada na Ministra obowiązek niezwłocznego uzupełnienia składu wyłącznie „w przypadku odwołania jej członka”. Dla śmierci brakuje więc ustawowego obowiązku i dyrektywy niezwłoczności. Wada ma jednak charakter porządkowy: art. 6 ust. 4 przesądza dopuszczalność powołania następcy, a art. 6 ust. 1 („nie więcej niż 12 członków”) pozwala Radzie działać w niepełnym składzie, więc instytucja nie staje. Do zrównania obu przypadków przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Minister Sprawiedliwości niezwłocznie uzupełnia skład Rady, w przypadku odwołania jej członka, w trybie i na zasadach określonych w art. 6.",
+     "akt": "DU/2009/157",
+     "jednostka": "art. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie odwołania członka Rady z przyczyn, o których mowa w art. 8 albo jego śmierci, jego następca pełni obowiązki do końca kadencji zastępowanego członka Rady.",
+     "akt": "DU/2009/157",
+     "jednostka": "art. 6 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członkostwo w Radzie ustaje z chwilą śmierci członka Rady.",
+     "akt": "DU/2009/157",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek niezwłocznego uzupełnienia składu Rady nie obejmuje śmierci członka",
+   "waga_s003": "niska"
+  },
+  "Z6": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Potwierdzam wadę składniową art. 12 ust. 4: zwrot „na wniosek Prokuratora Krajowego” literalnie odnosi się do całego orzeczenia „deleguje odpowiednio sędziego lub prokuratora”, co przez art. 12 ust. 9 obejmuje też zastępców, w tym obligatoryjnego zastępcę-sędziego (art. 12 ust. 7). Tymczasem akty wskazane w odesłaniu nie znają takiego wniosku wobec sędziego: art. 77 § 2a USP pozwala Ministrowi delegować sędziego do KSSiP za samą zgodą sędziego, a art. 106 § 1a Prawa o prokuraturze — delegować prokuratora za zgodą Prokuratora Generalnego. Wykładnia systemowa („odpowiednio”) pozwala odnieść wniosek Prokuratora Krajowego tylko do prokuratorów, więc praktyce nic nie grozi; przepis warto jednak przeredagować przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku powołania sędziego lub prokuratora do pełnienia funkcji Dyrektora Krajowej Szkoły, Minister Sprawiedliwości – Prokurator Generalny na wniosek Prokuratora Krajowego deleguje odpowiednio sędziego lub prokuratora do Krajowej Szkoły na czas trwania kadencji na zasadach określonych odpowiednio w ustawie z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych (Dz. U. z 2020 r. poz. 2072 oraz z 2021 r. poz. 1080 i 1236) lub w ustawie z dnia 28 stycznia 2016 r. – Prawo o prokuraturze (Dz. U. z 2021 r. poz. 66, 1236 i 2052).",
+     "akt": "DU/2009/157",
+     "jednostka": "art. 12 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 2a. Minister Sprawiedliwości może delegować sędziego, za jego zgodą, do pełnienia czynności lub prowadzenia zajęć szkoleniowych w Krajowej Szkole Sądownictwa i Prokuratury.",
+     "akt": "DU/2001/1070",
+     "jednostka": "art. 77 § 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 1a. Prokurator Generalny może delegować prokuratora, za jego zgodą, do pełnienia czynności lub prowadzenia zajęć szkoleniowych w Krajowej Szkole Sądownictwa i Prokuratury.",
+     "akt": "DU/2016/177",
+     "jednostka": "art. 106 § 1a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Delegowanie sędziego na stanowisko Dyrektora literalnie wymaga wniosku Prokuratora Krajowego",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 4.0,
+ "koszt_usd": null,
+ "proby": 1
+}

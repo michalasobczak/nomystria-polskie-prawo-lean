@@ -2,47 +2,47 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 256. Ocenione problemy: 1121.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1108.
+- Ustawy z wynikiem: 266. Ocenione problemy: 1166.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1151.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 649 | 58% |
-| drobna | 433 | 39% |
+| rozpatrzyć | 670 | 57% |
+| drobna | 456 | 39% |
 | sprawdzić poza korpusem | 14 | 1% |
-| odrzucić | 25 | 2% |
+| odrzucić | 26 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 214 | 961 | 534 (56%) | 399 (42%) | 9 (1%) | 19 (2%) |
+| Claude Opus 5.6 | 221 | 989 | 547 (55%) | 413 (42%) | 9 (1%) | 20 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 25 | 92 | 72 (78%) | 19 (21%) | 1 (1%) | 0 (0%) |
+| Mistral Large 4 | 28 | 109 | 80 (73%) | 28 (26%) | 1 (1%) | 0 (0%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 648 |
-| mala waga | 342 |
-| rozwiazuje wykladnia | 97 |
+| realny skutek | 669 |
+| mala waga | 361 |
+| rozwiazuje wykladnia | 100 |
 | zalezy od innego aktu | 14 |
-| pokryte innym przepisem | 8 |
+| pokryte innym przepisem | 9 |
 | bledne odczytanie | 5 |
 | celowy wybor ustawodawcy | 4 |
-| przepis wygasly | 2 |
+| przepis wygasly | 3 |
 | blad konwersji | 1 |
 
 ## Kontrola pierwszej kontroli (Gemini)
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 540 |
-| trafna | 400 |
-| nietrafna | 181 |
+| powierzchowna | 552 |
+| trafna | 426 |
+| nietrafna | 188 |
 
-## Problemy do rozpatrzenia (649)
+## Problemy do rozpatrzenia (670)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -230,16 +230,20 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2016/831](DU_2016_831.md) Z4 | Górna granica kar z art. 39 ust. 1 pkt 1–5 nie obejmuje części adresatów tych kar |
 | średnia | [DU/2016/831](DU_2016_831.md) Z5 | Oświadczenie z art. 16 ust. 5 nie odpowiada przesłankom opłaty zastępczej z art. 11 ust. 3 |
 | średnia | [DU/2016/831](DU_2016_831.md) Z6 | Kontrola oświadczenia o pomocy publicznej przeprowadzona po wydaniu świadectwa nie ma skutku |
+| średnia | [DU/2015/1925](DU_2015_1925.md) Z2 | Zwrot „nienależnego wsparcia” obejmuje całą przyznaną kwotę, choć nienależna jest tylko część wypłacona po zdarzeniu |
 | średnia | [DU/2015/1688](DU_2015_1688.md) Z2 | Brak terminu i reguły kwotowej zwrotu nadwyżki zabezpieczenia (art. 33 ust. 4 i 7) |
 | średnia | [DU/2015/1688](DU_2015_1688.md) Z3 | Brak terminu wpłaty środków na kampanie edukacyjne przez wprowadzającego sprzęt (art. 15 ust. 3 pkt 2) |
 | średnia | [DU/2015/1688](DU_2015_1688.md) Z4 | Zwolnienie z art. 2 ust. 3 zależy od skorzystania ze zwolnienia z opłaty, która przy tym zwolnieniu nie powstaje |
 | średnia | [DU/2015/1513](DU_2015_1513.md) Z3 | Reguły dotyczące dnia zastosowania zagranicznego wskaźnika bufora antycyklicznego obejmują tylko wskaźniki powyżej 2,5 % |
 | średnia | [DU/2015/1513](DU_2015_1513.md) Z4 | Upoważnienie w art. 64 ust. 2 zawiera wytyczne dotyczące innego instrumentu i pokrywa się z art. 63 |
+| średnia | [DU/2015/1348](DU_2015_1348.md) Z1 | Brak zastępstwa Rzecznika w razie wakatu lub niemożności pełnienia funkcji |
+| średnia | [DU/2015/1348](DU_2015_1348.md) Z2 | Fikcja uznania reklamacji (art. 8) zależy od przedłużenia terminu, dla którego ustawa nie określa terminu ani sposobu zachowania |
 | średnia | [DU/2015/1272](DU_2015_1272.md) Z1 | Dwie przeciwstawne reguły kolizyjne między reżimem art. 5–12 a reżimem art. 12a–12k |
 | średnia | [DU/2015/1272](DU_2015_1272.md) Z2 | Obowiązek wstrzymania się kończy się, zanim decyzja o sprzeciwie musi zostać doręczona |
 | średnia | [DU/2015/1272](DU_2015_1272.md) Z3 | Naruszenie obowiązku wstrzymania się nie ma określonego skutku |
 | średnia | [DU/2015/1272](DU_2015_1272.md) Z4 | Brak określonego skutku upływu terminu na zgłoszenie sprzeciwu i brak rozstrzygnięcia „braku sprzeciwu” po pełnym postępowaniu |
 | średnia | [DU/2015/1272](DU_2015_1272.md) Z5 | Znamię „danych udostępnianych na podstawie ustawy” w przepisach karnych nie ma odpowiednika w ustawie |
+| średnia | [DU/2015/1240](DU_2015_1240.md) Z2 | Utrata reprezentatywności przez organizację nie wywołuje skutku dla członkostwa jej przedstawicieli w Radzie i w WRDS |
 | średnia | [DU/2015/378](DU_2015_378.md) Z1 | Pozostawienie sprzeciwu bez rozpatrzenia nie podlega kontroli sądowej i nie poprzedza go wezwanie do uzupełnienia |
 | średnia | [DU/2015/378](DU_2015_378.md) Z2 | Wstrzymanie zawierania umów (art. 22l ust. 2) nie ma zdarzenia końcowego w większości możliwych wyników protestu |
 | średnia | [DU/2015/378](DU_2015_378.md) Z3 | Brak trybu na wypadek, gdy LGD nie zweryfikuje protestu ani nie przekaże go zarządowi województwa |
@@ -254,6 +258,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2015/21](DU_2015_21.md) Z2 | Wniosek o ponowne rozpatrzenie sprawy nie ma organu ani terminu i nie obejmuje zmiany środków |
 | średnia | [DU/2015/21](DU_2015_21.md) Z3 | Ochrona wygasa w trakcie rozpatrywania wniosku o jej przedłużenie |
 | średnia | [DU/2015/21](DU_2015_21.md) Z4 | Uchylenie środków wobec pokrzywdzonego lub świadka automatycznie odbiera ochronę osobie najbliższej, niezależnie od zagrożenia |
+| średnia | [DU/2014/1585](DU_2014_1585.md) Z1 | Brak reguł rozliczenia z żyjącym kredytobiorcą po wypowiedzeniu umowy |
 | średnia | [DU/2014/1533](DU_2014_1533.md) Z1 | Brak pełniącego obowiązki Prezesa Agencji po upływie kadencji bez powołanego następcy i brak podstawy do ponownego naboru |
 | średnia | [DU/2014/1200](DU_2014_1200.md) Z1 | Brak karencji na ponowny wpis po pierwszym wykreśleniu za sporządzenie dokumentu poza systemem |
 | średnia | [DU/2014/1200](DU_2014_1200.md) Z3 | Obowiązek przekazania świadectwa przy akcie notarialnym (art. 11) jest szerszy niż obowiązek jego sporządzenia (art. 3) |
@@ -266,6 +271,14 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2014/40](DU_2014_40.md) Z1 | Procedura „wskazania osoby” przy odmowie zatwierdzenia przeniesienia praw do działki nie ma zakończenia |
 | średnia | [DU/2014/40](DU_2014_40.md) Z2 | Wynagrodzenie za nasadzenia i obiekty po wygaśnięciu prawa do działki nie ma dłużnika ani trybu ustalenia w większości przypadków wygaśnięcia |
 | średnia | [DU/2014/40](DU_2014_40.md) Z4 | Obowiązek zwołania zebrania w sprawie wyodrębnienia ROD (art. 74 ust. 3) nie ma środka na wypadek bezczynności zarządu ROD |
+| średnia | [DU/2014/24](DU_2014_24.md) Z1 | Okresowa kontrola pobytu w Ośrodku nie została dostosowana do wyroku TK K 6/14 |
+| średnia | [DU/2014/24](DU_2014_24.md) Z2 | Przeniesienie z nadzoru prewencyjnego do Ośrodka bez gwarancji wymaganych przy pierwotnym umieszczeniu |
+| średnia | [DU/2014/24](DU_2014_24.md) Z3 | Brak właściwego komendanta Policji, gdy osoba nie ma miejsca stałego pobytu albo je zmienia |
+| średnia | [DU/2013/888](DU_2013_888.md) Z1 | Brak kary za niewystawienie lub nierzetelne wystawienie DPR/EDPR dla odpadów z systemu kaucyjnego i za niezłożenie wniosku w imieniu podmiotu reprezentującego |
+| średnia | [DU/2013/888](DU_2013_888.md) Z2 | Załącznik nr 2 ust. 7 przewiduje potrójną stawkę opłaty, której art. 40h ust. 2b i art. 34 ust. 2d nie przewidują |
+| średnia | [DU/2013/21](DU_2013_21.md) Z1 | Po wygaśnięciu, uchyleniu lub stwierdzeniu nieważności zezwolenia obowiązek usunięcia odpadów nie ma terminu ani organu, który by go skonkretyzował |
+| średnia | [DU/2013/21](DU_2013_21.md) Z2 | Fikcja niezłożenia sprawozdania obejmuje tylko „posiadacza odpadów”, a większość sprawozdań składają podmioty, które nie są posiadaczami |
+| średnia | [DU/2013/21](DU_2013_21.md) Z5 | Cofnięcie zezwolenia z art. 48a ust. 14 pominięte w katalogu zadań zleconych, choć cofnięcie z ust. 15 jest w nim ujęte |
 | średnia | [DU/2012/1529](DU_2012_1529.md) Z2 | Brak trybu wskazania operatora tymczasowego, gdy operator wyznaczony nie może dalej świadczyć usług z przyczyn od siebie niezależnych |
 | średnia | [DU/2012/1529](DU_2012_1529.md) Z4 | Przedawnienie obowiązku zapłaty kary biegnie od ostateczności decyzji, a termin zapłaty od jej prawomocności |
 | średnia | [DU/2012/1512](DU_2012_1512.md) Z2 | Po złożeniu wniosku o ponowną ocenę polową obowiązuje zakaz zmian na plantacji, ale nie ma terminu ponownej oceny |
@@ -283,6 +296,9 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2011/1385](DU_2011_1385.md) Z1 | Właściwość gminy, oświadczenie o szkodzie i zwrot zasiłku losowego wskazują różne osoby, a nie poszkodowane dziecko |
 | średnia | [DU/2011/1385](DU_2011_1385.md) Z2 | Po odmowie rekultywacji właściciel gruntu czeka bez terminu na scalenie albo wykup |
 | średnia | [DU/2011/1385](DU_2011_1385.md) Z3 | Spółdzielcy bez reguł rozliczenia różnicy powierzchni przy zamianie lokalu z gminą |
+| średnia | [DU/2011/1175](DU_2011_1175.md) Z1 | Termin na dostosowanie działalności po odmowie zezwolenia odsyła do terminu rocznego powiadomienia |
+| średnia | [DU/2011/1175](DU_2011_1175.md) Z2 | Podstawa odmowy otwarcia rachunku podstawowego odsyła do terminu dostawcy zamiast do terminu wyznaczonego konsumentowi |
+| średnia | [DU/2011/1175](DU_2011_1175.md) Z3 | Zawieszenie osoby zarządzającej w razie postawienia zarzutów nie ma określonego czasu trwania ani zakresu |
 | średnia | [DU/2011/1038](DU_2011_1038.md) Z2 | Postępowanie wyjaśniające prowadzone przez Naczelnego Rzecznika nie ma terminu ani kontroli przewlekłości |
 | średnia | [DU/2011/1038](DU_2011_1038.md) Z4 | Zatarcie ukarania blokowane bezterminowo przez samo wszczęcie postępowania i brak reguły przy ponownym ukaraniu |
 | średnia | [DU/2011/1038](DU_2011_1038.md) Z6 | Brak trybu na wypadek niezwołania zjazdu przez radę |
@@ -333,12 +349,17 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2009/1708](DU_2009_1708.md) Z5 | Art. 77 (tymczasowe zawieszenie): niespójny adresat środka, nieistniejący „przewodniczący” rady, „sąd” sprzeczny z definicją i brak drogi zaskarżenia postanowienia Naczelnego Sądu Lekarskiego |
 | średnia | [DU/2009/1708](DU_2009_1708.md) Z6 | Wniosek o wznowienie wymaga podpisu adwokata, choć kasację może sporządzić także radca prawny |
 | średnia | [DU/2009/800](DU_2009_800.md) Z2 | Wskaźnik korygujący 19,52/12,22 dla członków OFE nakłada się na środki z subkonta wliczane do podstawy z art. 25 FUS |
+| średnia | [DU/2009/799](DU_2009_799.md) Z1 | Zwolnienie sprzedaży rezerw z wpłat odsyła do instytucji, których nie ma w obowiązującym prawie |
+| średnia | [DU/2009/799](DU_2009_799.md) Z2 | Odmowa realizacji uchwały komisji zarządzającej nie ma trybu, terminu ani rozstrzygnięcia sporu |
+| średnia | [DU/2009/799](DU_2009_799.md) Z3 | Powołanie uzupełniające jest możliwe tylko z kandydatów organizacji, która może nie istnieć albo nie zgłosić kandydata |
 | średnia | [DU/2009/419](DU_2009_419.md) Z1 | Termin na oświadczenie kandydata biegnie od zdarzenia, które przy większości powołań nie następuje |
 | średnia | [DU/2009/419](DU_2009_419.md) Z3 | Obieg oświadczeń o konfliktach interesów: obowiązek publikacji bez adresata, brak obowiązku przekazania oświadczeń i brak informacji zwrotnej z weryfikacji CBA |
 | średnia | [DU/2009/417](DU_2009_417.md) Z1 | Pouczenie o sankcji, której ustawa nie przewiduje (informacje nieprawdziwe w postępowaniu w sprawie praktyk naruszających zbiorowe prawa pacjentów) |
 | średnia | [DU/2009/417](DU_2009_417.md) Z2 | Skład Komisji Lekarskiej niemożliwy do ustalenia, gdy opinię wydał lekarz bez specjalizacji lub z kilkoma specjalizacjami |
 | średnia | [DU/2009/417](DU_2009_417.md) Z3 | Brak określenia treści i skutku orzeczenia Komisji Lekarskiej |
 | średnia | [DU/2009/417](DU_2009_417.md) Z4 | Komisja Odwoławcza traci skład z upływem kadencji, bez reguły ciągłości |
+| średnia | [DU/2009/157](DU_2009_157.md) Z2 | Opinia KRS i Krajowej Rady Prokuratorów przy odwołaniu Dyrektora nie ma terminu |
+| średnia | [DU/2009/157](DU_2009_157.md) Z3 | Sprzeciw wobec dodatkowego zatrudnienia aplikanta nie ma terminu, formy ani pełnego trybu odwoławczego |
 | średnia | [DU/2008/1570](DU_2008_1570.md) Z4 | Oświadczenie o postępowaniu cywilnym we wniosku o świadczenie kompensacyjne jest albo puste, albo surowsze niż przesłanka odmowy |
 | średnia | [DU/2008/1570](DU_2008_1570.md) Z5 | Termin zapłaty kary pieniężnej liczony od „wydania” decyzji, choć decyzja wiąże i jest wykonalna od doręczenia |
 | średnia | [DU/2008/1505](DU_2008_1505.md) Z1 | Nikt nie może polecić wszczęcia postępowania wyjaśniającego wobec wojewódzkiego inspektora jakości handlowej i powiatowego lekarza weterynarii |

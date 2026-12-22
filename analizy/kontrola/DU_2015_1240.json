@@ -1,0 +1,192 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/1240",
+ "tytul": "Ustawa z dnia 24 lipca 2015 r. o Radzie Dialogu Społecznego i innych instytucjach dialogu społecznego",
+ "raport": "analizy/DU_2015_1240.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_1240.md": "4a0483c39a86916cea3344b846e730acea4ffc4ed729314d4df491b83fa8f60c",
+  "dane/ustawy/2015/2015-1240-o-radzie-dialogu-spolecznego-i-innych-instytucjach-dialogu-spolecznego.md": "b04dda760847858b3b76d3a2de73c50df71acaf00f5d0645b1b85968b706dc0a",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_1240.json": "3322ea1ce43fe3fcb4764413fb0ed5bb6dfcfa48a64dc0c072a99bf797b51fc5"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2015/1240 art. 16 ust. 2 i 3, art. 19 ust. 2; DU/2002/1679 art. 2 ust. 2 i 3",
+   "uzasadnienie": "Usterka istnieje, ale skutek jest mały. Opinia Rady Fiskalnej może powstać po 20 maja: ma ona 14 dni od przekazania dokumentów (art. 4 ust. 3 ustawy o Radzie Fiskalnej). Słowa „przekazaną niezwłocznie po jej wydaniu” oznaczają jednak, że strony korzystają z opinii, gdy już jest, a jej brak nie blokuje propozycji. Po 20 maja każda strona ma jeszcze 5 dni roboczych na własną propozycję, a potem kolejne 5 dni ma każda organizacja (art. 16 ust. 2 i 3). Żaden przepis nie wiąże rządu tą propozycją. Właściwe negocjacje o płacy minimalnej zaczynają się dopiero od propozycji rządu, składanej do 15 czerwca, i trwają 30 dni. Strony mogą wtedy użyć opinii. Tracą więc najwyżej jeden argument na wstępnym etapie.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi brak synchronizacji, ale pomija dodatkowe terminy z art. 16 ust. 2 i 3 oraz późniejsze negocjacje, przez co zawyża wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przekazaną niezwłocznie po jej wydaniu opinię Rady Fiskalnej dotyczącą rządowej prognozy makroekonomicznej",
+     "akt": "DU/2015/1240",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "każda z tych stron może, w terminie 5 dni roboczych, przedstawić swoją propozycję w każdej ze spraw, o których mowa w ust. 1.",
+     "akt": "DU/2015/1240",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada Ministrów, w terminie do dnia 15 czerwca każdego roku, przedstawia Radzie Dialogu Społecznego:",
+     "akt": "DU/2002/1679",
+     "jednostka": "art. 2 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na wspólną propozycję płacową nie jest zsynchronizowany z terminem wydania opinii Rady Fiskalnej, na której propozycja ma się opierać",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna. Organizacja traci status z mocy prawa (art. 25 ust. 3), ale jej przedstawiciele są członkami Rady z powołania Prezydenta, który odwołuje ich na wniosek organizacji (art. 27 ust. 1). Ustawa nie mówi, że członkostwo wygasa, ani kto i kiedy to stwierdza. W WRDS jest podobnie (art. 47 ust. 4). Kworum z art. 28 ust. 2 da się obronić wykładnią, bo liczy się tam organizacje reprezentatywne. Sporne pozostaje jednak, czy tych członków wlicza się do 2/3 z art. 28 ust. 3 i czy należy im się ryczałt z art. 27 ust. 4. Od tego zależy ważność uchwał i podstawa wypłat z budżetu. Ryzyko wraca przy każdej czteroletniej weryfikacji. Regulamin z art. 36 nie obejmuje utraty członkostwa.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "organizacja związkowa i organizacja pracodawców traci uprawnienia organizacji reprezentatywnej w rozumieniu art. 23 i art. 24",
+     "akt": "DU/2015/1240",
+     "jednostka": "art. 25 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "przedstawicielami strony pracowników i strony pracodawców, na wniosek każdej z organizacji, o których mowa w art. 23 ust. 1 i art. 24 ust. 1,",
+     "akt": "DU/2015/1240",
+     "jednostka": "art. 27 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wymagane jest uczestniczenie w głosowaniu co najmniej 2/3 członków Rady reprezentujących daną stronę",
+     "akt": "DU/2015/1240",
+     "jednostka": "art. 28 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Utrata reprezentatywności przez organizację nie wywołuje skutku dla członkostwa jej przedstawicieli w Radzie i w WRDS",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność jest prawdziwa, ale drobna. Art. 25 ust. 3 wiąże utratę statusu z orzeczeniem „w sprawie wniosku o ponowne stwierdzenie reprezentatywności”, więc dosłownie pomija organizację, która ma dopiero pierwsze orzeczenie. Art. 25 ust. 2 każe jednak wszystkim organizacjom występować z wnioskiem co 4 lata i liczy ten okres od uprzednio wydanego orzeczenia, bez wyjątku dla pierwszego. Celem obu ustępów jest okresowa weryfikacja. Bezterminowy status po pierwszym orzeczeniu byłby z nim sprzeczny, a powodu takiego przywileju nie widać. Wykładnia daje więc jeden rozsądny wynik. Przepis o utracie uprawnień warto doprecyzować przy okazji innej nowelizacji, na przykład razem ze zmianą dotyczącą skutków utraty reprezentatywności.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Okres 4 lat liczy się od dnia uprawomocnienia się uprzednio wydanego orzeczenia.",
+     "akt": "DU/2015/1240",
+     "jednostka": "art. 25 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z upływem 4 lat od uprawomocnienia się orzeczenia sądu w sprawie wniosku o ponowne stwierdzenie reprezentatywności",
+     "akt": "DU/2015/1240",
+     "jednostka": "art. 25 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 25 ust. 3 liczy czteroletni okres utraty statusu od innego zdarzenia niż art. 25 ust. 2 i pomija organizacje, których reprezentatywność stwierdzono po raz pierwszy",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2015/1240 art. 4 ust. 2; DU/2009/1240 art. 4a ust. 2",
+   "uzasadnienie": "Zarzut broni się częściowo, a skutek jest mały. Art. 16a ust. 2 mówi tylko „niezwłocznie”, nie podaje terminu i nie wyjaśnia relacji do 30 dni z art. 5 ust. 4. Art. 16a jest jednak przepisem szczególnym dla tego jednego dokumentu, więc jego „niezwłocznie” rozsądnie zastępuje termin ogólny. Brak wspólnej opinii nie blokuje rządu: Rada Ministrów przyjmuje plan na podstawie art. 4a ust. 2 ustawy o finansach publicznych, który nie uzależnia tego od opinii Rady Dialogu Społecznego. Odrębne stanowisko każda strona może zająć na podstawie art. 4 ust. 2. Nikt nie traci więc istotnego prawa, a procedura nie staje. Termin i tryb odrębnych opinii warto dopisać przy okazji.",
+   "uwaga_do_kontroli": "Kontrola pomija art. 4a ustawy o finansach publicznych i nie wskazuje, kto realnie traci na braku terminu, dlatego zawyża wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Strony pracowników i strony pracodawców Rady niezwłocznie przedstawiają wspólną opinię o dokumentach, o których mowa w ust. 1.",
+     "akt": "DU/2015/1240",
+     "jednostka": "art. 16a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Każda ze stron Rady, również wspólnie z inną stroną Rady, może zająć stanowisko w każdej sprawie dotyczącej polityki społecznej lub gospodarczej.",
+     "akt": "DU/2015/1240",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada Ministrów przyjmuje średniookresowy plan budżetowo-strukturalny",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 4a ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Opiniowanie planu budżetowo-strukturalnego (art. 16a) nie ma terminu, trybu zastępczego ani skutku przekroczenia terminu, a jego relacja do art. 5 jest niejasna",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka istnieje, ale prawie nie ma skutków. Art. 22 ust. 2 pkt 1 wymienia przedstawiciela Przewodniczącego Rady Fiskalnej, a art. 27 ust. 2 pomija go wśród osób powoływanych przez Prezydenta. Prawo udziału wynika jednak wprost z art. 22 ust. 2 pkt 1, więc przedstawiciela może wskazać sam Przewodniczący, który reprezentuje Radę Fiskalną na zewnątrz (art. 18 ust. 1 ustawy o Radzie Fiskalnej). Przedstawiciel ma tylko głos doradczy: nie wlicza się do kworum, nie głosuje i nie dostaje ryczałtu. Niejasne pozostaje jedynie, czy musi uczestniczyć osobiście (art. 27 ust. 3), co nie wpływa na ważność uchwał. Wystarczy dopisać brakujący punkt przy okazji innej zmiany.",
+   "uwaga_do_kontroli": "Kontrola słusznie potwierdza lukę, ale uznaje ją za istotną, choć chodzi o uczestnika bez prawa głosu, a przeoczenie ustawodawcy przyjmuje bez dowodu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "biorą udział, z głosem doradczym, przedstawiciele Prezydenta Rzeczypospolitej Polskiej, Prezesa Narodowego Banku Polskiego, Prezesa Głównego Urzędu Statystycznego, Przewodniczącego Rady Fiskalnej i Głównego Inspektora Pracy;",
+     "akt": "DU/2015/1240",
+     "jednostka": "art. 22 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezydent Rzeczypospolitej Polskiej powołuje do udziału i odwołuje z udziału w pracach Rady swojego przedstawiciela oraz przedstawicieli:",
+     "akt": "DU/2015/1240",
+     "jednostka": "art. 27 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przewodniczący Rady kieruje jej pracami, reprezentuje Radę na zewnątrz",
+     "akt": "DU/2025/39",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przedstawiciel Przewodniczącego Rady Fiskalnej ma udział w pracach Rady, ale ustawa nie określa trybu jego powołania",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.876,
+ "proby": 1
+}

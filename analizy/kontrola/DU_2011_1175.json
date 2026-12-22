@@ -1,0 +1,274 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2011/1175",
+ "tytul": "Ustawa z dnia 19 sierpnia 2011 r. o usługach płatniczych",
+ "raport": "analizy/DU_2011_1175.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2011_1175.md": "1749179f72a853739b8cd6a94ff1aad7f7b15e385233aad83df059253b24bf9c",
+  "dane/ustawy/2011/2011-1175-o-uslugach-platniczych.md": "23754b10b07e10a879d1b92b98234ce919f97a57a3d971d02ad802df359591da",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2011_1175.json": "a53aaef44675bd7ef57b20b64698942d7cd8ce340104e853d28028f6becd0f36"
+ },
+ "znaleziska": 7,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Potwierdzam wadę. Art. 6d ust. 7 odsyła do „terminu, o którym mowa w ust. 1”, czyli stałej daty rocznego powiadomienia (31 marca), która nie może „biec od dnia” ostateczności decyzji. Bliźniaczy art. 6c ust. 7 w identycznej konstrukcji odsyła do trzymiesięcznego terminu z ust. 5, co dowodzi omyłki. Brak też ogólnej reguły KPA przywracającej termin dostosowawczy. Przedsiębiorca z art. 6 pkt 12 po odmowie wpisu nie wie, czy prowadzi działalność legalnie, a art. 150 ust. 1 grozi mu odpowiedzialnością karną. Spójnik „oraz” zamiast „albo” to drugorzędna usterka w tym samym przepisie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku odmowy wydania zezwolenia, o którym mowa w art. 60 ust. 1, oraz odmowy dokonania wpisu do rejestru, o którym mowa w art. 117g ust. 1, albo umorzenia postępowania, termin, o którym mowa w ust. 1, biegnie od dnia, w którym decyzja stała się ostateczna.",
+     "akt": "DU/2011/1175",
+     "jednostka": "art. 6d ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku odmowy wydania zezwolenia, o którym mowa w art. 60 ust. 1, oraz odmowy dokonania wpisu do rejestru, o którym mowa w art. 117g ust. 1, albo umorzenia postępowania termin, o którym mowa w ust. 5, biegnie od dnia, w którym decyzja stała się ostateczna.",
+     "akt": "DU/2011/1175",
+     "jednostka": "art. 6c ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot prowadzący działalność określoną w art. 6 pkt 12 przekazuje KNF, w terminie do dnia 31 marca roku następującego po zakończeniu roku obrotowego, powiadomienie zawierające opis oferowanych usług oraz dotyczącą tego roku obrotowego opinię z audytu finansowego poświadczającą, że działalność jest zgodna z limitami określonymi w art. 6 pkt 12.",
+     "akt": "DU/2011/1175",
+     "jednostka": "art. 6d ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto, nie będąc uprawnionym, prowadzi działalność w zakresie świadczenia usług płatniczych lub w zakresie wydawania pieniądza elektronicznego, podlega grzywnie do 5 000 000 zł albo karze pozbawienia wolności do lat 2, albo obu tym karom łącznie.",
+     "akt": "DU/2011/1175",
+     "jednostka": "art. 150 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na dostosowanie działalności po odmowie zezwolenia odsyła do terminu rocznego powiadomienia",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Potwierdzam wadę. Art. 59ic ust. 7 pkt 5 jako podstawę odmowy odsyła do „terminu, o którym mowa w ust. 3 zdanie pierwsze” (10 dni roboczych od otrzymania wniosku), podczas gdy ust. 3 zdanie drugie pozwala dostawcy wyznaczyć konsumentowi termin dłuższy na podpisanie umowy w placówce. Według brzmienia dostawca może odmówić wcześniej, niż upłynie wyznaczony konsumentowi termin. Stosunek jest cywilnoprawny, KPA nie ma zastosowania, a art. 8 ust. 2 nie naprawia wady samej ustawy. Konsument może stracić ustawowe prawo do rachunku podstawowego w trakcie biegu terminu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "niezwłocznie, niepóźniej jednak niż w terminie 10 dni roboczych od dnia otrzymania kompletnego wniosku o zawarcie umowy podstawowego rachunku płatniczego, zawiera z konsumentem taką umowę albo informuje o odmowie jej zawarcia. W przypadku kompletnego wniosku złożonego za pomocą środków komunikacji elektronicznej, jeżeli dostawca dopuszcza taką możliwość, wyznacza on konsumentowi termin, niekrótszy niż 10 dni roboczych, na podpisanie umowy w placówce dostawcy albo zawiera z konsumentem umowę za pomocą środków porozumiewania się na odległość.",
+     "akt": "DU/2011/1175",
+     "jednostka": "art. 59ic ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "konsument nie podpisał umowy w placówce dostawcy w terminie, o którym mowa w ust. 3 zdanie pierwsze, albo w tym terminie nie zawarł umowy za pomocą środków porozumiewania się na odległość;",
+     "akt": "DU/2011/1175",
+     "jednostka": "art. 59ic ust. 7 pkt 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Podstawa odmowy otwarcia rachunku podstawowego odsyła do terminu dostawcy zamiast do terminu wyznaczonego konsumentowi",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Potwierdzam lukę. Zawieszenie z art. 105 ust. 6 (i bliźniaczego art. 132za ust. 6) nie ma ustawowej definicji zakresu („polega na…”), momentu ustania ani rygoru natychmiastowej wykonalności — art. 105 ust. 4 obejmuje tylko środki z ust. 1 pkt 2–6, a natychmiastową wykonalność przewiduje tylko dla ust. 1 pkt 2, 3 i 6. KPA (stosowany do postępowania przed KNF) daje tylko formę decyzji, nie treść ani czas trwania zawieszenia. Postępowanie karne może trwać latami; zawieszony i instytucja nie wiedzą, kiedy środek wygasa. Granice ingerencji w prawa osoby zarządzającej powinny wynikać z ustawy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zawiesić w czynnościach osobę zarządzającą, o której mowa w pkt 1, do czasu podjęcia uchwały w sprawie wniosku o jej odwołanie przez organy krajowej instytucji płatniczej na najbliższym posiedzeniu; zawieszenie w czynnościach polega na wyłączeniu z podejmowania decyzji za krajową instytucję płatniczą w zakresie jej praw i obowiązków majątkowych;",
+     "akt": "DU/2011/1175",
+     "jednostka": "art. 105 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zastosowanie środków, o których mowa w ust. 1 pkt 2–6, następuje w drodze decyzji. Decyzje w sprawach, o których mowa w ust. 1 pkt 2, 3 i 6, są natychmiast wykonalne.",
+     "akt": "DU/2011/1175",
+     "jednostka": "art. 105 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "przedstawienia tej osobie zarzutów w postępowaniu karnym lub w postępowaniu w sprawie o przestępstwo skarbowe;",
+     "akt": "DU/2011/1175",
+     "jednostka": "art. 105 ust. 6 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "KNF może także zawiesić w czynnościach osobę zarządzającą w przypadku: 1) przedstawienia tej osobie zarzutów w postępowaniu karnym lub w postępowaniu w sprawie o przestępstwo skarbowe;",
+     "akt": "DU/2011/1175",
+     "jednostka": "art. 132za ust. 6 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zawieszenie osoby zarządzającej w razie postawienia zarzutów nie ma określonego czasu trwania ani zakresu",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Potwierdzam usterkę redakcyjną: art. 4 ust. 1 jest jednozdaniowy i nie dzieli się na punkty, a kasy oszczędnościowo-kredytowe wymienia art. 4 ust. 2 pkt 9. Odesłanie w art. 59im ust. 2 prowadzi więc do nieistniejącej jednostki. Wykładnia systemowa (ten sam przepis wzmiankuje Krajową Spółdzielczą Kasę Oszczędnościowo-Kredytową, a analogiczny art. 59ic ust. 4 odsyła wprost do art. 4 ust. 2 pkt 9) jednoznacznie koryguje błąd, więc nie ma realnego skutku dla adresatów — wada do poprawy przy najbliższej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli dostawca przyjmujący jest podmiotem, o którym mowa w art. 4 ust. 1 pkt 9, z wyłączeniem Krajowej Spółdzielczej Kasy Oszczędnościowo-Kredytowej, i dokonuje weryfikacji członkostwa konsumenta, termin określony w ust. 1 jest liczony od dnia dokonania pozytywnej weryfikacji członkostwa.",
+     "akt": "DU/2011/1175",
+     "jednostka": "art. 59im ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Działalność w zakresie świadczenia usług płatniczych może być wykonywana wyłącznie przez dostawców usług płatniczych, zwanych dalej „dostawcami”.",
+     "akt": "DU/2011/1175",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "spółdzielcza kasa oszczędnościowo-kredytowa lub Krajowa Spółdzielcza Kasa Oszczędnościowo-Kredytowa w rozumieniu ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych",
+     "akt": "DU/2011/1175",
+     "jednostka": "art. 4 ust. 2 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku dostawcy, o którym mowa w art. 4 ust. 2 pkt 9, z wyłączeniem Krajowej Spółdzielczej Kasy Oszczędnościowo-Kredytowej, termin wskazany w ust. 3 jest liczony od dnia potwierdzenia, że wnioskodawca może uzyskać status członka tego dostawcy.",
+     "akt": "DU/2011/1175",
+     "jednostka": "art. 59ic ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do nieistniejącego „art. 4 ust. 1 pkt 9” przy przenoszeniu rachunku do SKOK",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "przepis_wygasly",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Potwierdzam martwe odesłanie. Art. 132b ust. 2 nakazuje odpowiednie stosowanie „przepisów wykonawczych wydanych na podstawie art. 64a ust. 5”, tymczasem art. 64a ust. 5 ma brzmienie „5. (uchylony)”, co potwierdza przypis 12 (uchylony przez art. 23 pkt 17 lit. b ustawy z 16 sierpnia 2023 r., Dz. U. poz. 1723). Odesłanie nie nakłada realnych obowiązków — wymogi materialne wynikają z art. 64a ust. 1–4 — ale wprowadza w błąd adresatów i należy je skreślić przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisy art. 64 ust. 1 pkt 2–10 i art. 64a ust. 1–4 oraz przepisy wykonawcze wydane na podstawie art. 64a ust. 5 stosuje się odpowiednio, z tym że system zarządzania ryzykiem i kontroli wewnętrznej, o którym mowa w art. 64 ust. 1 pkt 3, zawiera ponadto opis zasad postępowania ze środkami pieniężnymi otrzymywanymi w zamian za wydany pieniądz elektroniczny zgodnie z art. 132n i opis procedur rozpatrywania skarg posiadaczy pieniądza elektronicznego.",
+     "akt": "DU/2011/1175",
+     "jednostka": "art. 132b ust. 2",
+     "zgodny": false
+    },
+    {
+     "tekst": "5. (uchylony)",
+     "akt": "DU/2011/1175",
+     "jednostka": "art. 64a ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchylony przez art. 23 pkt 17 lit. b ustawy z dnia 16 sierpnia 2023 r. o zmianie niektórych ustaw w związku z zapewnieniem rozwoju rynku finansowego oraz ochrony inwestorów na tym rynku (Dz. U. poz. 1723 oraz z 2024 r. poz. 1863), która weszła w życie z dniem 29 września 2023 r.",
+     "akt": "DU/2011/1175",
+     "jednostka": "przypis 12 do art. 132b ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Odesłanie do przepisów wykonawczych wydanych na podstawie uchylonego art. 64a ust. 5",
+   "waga_s003": "niska"
+  },
+  "Z6": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Potwierdzam niespójność terminologiczną. Cały rozdział 7 posługuje się pojęciem „podstawowego rachunku płatniczego” (art. 59ic ust. 1), a tylko art. 59ic ust. 5 mówi o „umowie podstawowego rachunku bankowego”. Rachunki w kasach oszczędnościowo-kredytowych nie są rachunkami bankowymi, więc według brzmienia ust. 5 mógłby nie mieć zastosowania do SKOK — mimo że odsyła on wprost do ust. 4 dotyczącego właśnie kas. Wykładnia systemowa i celowościowa jednoznacznie obejmuje kasy, więc to wada czysto redakcyjna do poprawy przy okazji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisy ust. 3 i 4 stosuje się odpowiednio, jeżeli zawarcie umowy podstawowego rachunku bankowego następuje na podstawie ustnego żądania, o którym mowa w ust. 1.",
+     "akt": "DU/2011/1175",
+     "jednostka": "art. 59ic ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "otwiera i prowadzi podstawowy rachunek płatniczy konsumenta na podstawie zawartej z konsumentem umowy podstawowego rachunku płatniczego.",
+     "akt": "DU/2011/1175",
+     "jednostka": "art. 59ic ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "„Podstawowy rachunek bankowy” zamiast „podstawowego rachunku płatniczego”",
+   "waga_s003": "niska"
+  },
+  "Z7": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Potwierdzam wadę, ale o niskiej wadze. Art. 150 ust. 2 penalizuje używanie określenia „oddział zagranicznej instytucji płatniczej”, które występuje w ustawie tylko w tym jednym miejscu — ustawa zna jedynie „zagraniczną instytucję pieniądza elektronicznego” (art. 2 pkt 35b) i „oddziały zagranicznych instytucji pieniądza elektronicznego” (art. 4 ust. 7), a art. 4 ust. 5–7 nie przewiduje nikogo uprawnionego do tego określenia. W przepisie karnym takie znamię bez oparcia w normie uprawniającej jest wadą, jednak praktyczny skutek jest znikomy, bo każde takie użycie mieści się też w chronionym określeniu „instytucja płatnicza”. Korekta (zamiana na „oddział zagranicznej instytucji pieniądza elektronicznego” albo skreślenie) do poprawy przy okazji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Tej samej karze podlega, kto, nie będąc uprawnionym, używa w nazwie (firmie) lub do określenia wykonywanej działalności gospodarczej albo w reklamie określeń „usługi płatnicze”, „wydawanie pieniądza elektronicznego”, „instytucja płatnicza”, „mała instytucja płatnicza”, „biuro usług płatniczych”, „instytucja pieniądza elektronicznego” albo „oddział zagranicznej instytucji płatniczej”.",
+     "akt": "DU/2011/1175",
+     "jednostka": "art. 150 ust. 2",
+     "zgodny": false
+    },
+    {
+     "tekst": "Wyłącznie uprawnionymi do używania w nazwie (firmie) określenia „instytucja pieniądza elektronicznego” są instytucje pieniądza elektronicznego i oddziały zagranicznych instytucji pieniądza elektronicznego.",
+     "akt": "DU/2011/1175",
+     "jednostka": "art. 4 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "zagraniczna instytucja pieniądza elektronicznego – podmiot z siedzibą w państwie niebędącym państwem członkowskim, inny niż bank zagraniczny, uprawniony zgodnie z prawem państwa siedziby do wydawania pieniądza elektronicznego;",
+     "akt": "DU/2011/1175",
+     "jednostka": "art. 2 pkt 35b",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Sankcja karna za używanie określenia „oddział zagranicznej instytucji płatniczej”, nieznanego ustawie",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.7,
+ "koszt_usd": null,
+ "proby": 1
+}

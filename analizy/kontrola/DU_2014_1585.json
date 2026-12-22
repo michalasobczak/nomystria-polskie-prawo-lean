@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2014/1585",
+ "tytul": "Ustawa z dnia 23 października 2014 r. o odwróconym kredycie hipotecznym",
+ "raport": "analizy/DU_2014_1585.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2014_1585.md": "24ab019e2a73ae4f0b5185438549468fbef3c105f25e36f432f11b32d71e3e3e",
+  "dane/ustawy/2014/2014-1585-o-odwroconym-kredycie-hipotecznym.md": "12b21c1edc939c1f1c3331364c41196677abfd178f1cf20911114a1e7aac8d3c",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2014_1585.json": "21775046e0bddad01afe92b2edefb922104f612d07893e9d195b92a8d65b755a"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "art. 405 Kodeksu cywilnego (DU/1964/93); art. 10 ust. 2 pkt 14 i art. 24 ust. 1 ustawy (DU/2014/1585)",
+   "uzasadnienie": "Luka jest rzeczywista. Po wypowiedzeniu umowy wymagalna staje się cała kwota (art. 20 ust. 1 pkt 1) i roszczenie o przeniesienie własności (art. 22), także za życia kredytobiorcy. Art. 27 nie wymienia go jednak wśród stron umowy przeniesienia, a art. 28 ust. 2 wśród uprawnionych do nadwyżki. To, że umowę zawiera właściciel, da się ustalić wykładnią. Trudniej wyprowadzić z niej wspólny wybór rzeczoznawcy i zwrot nadwyżki w 30 dni. Art. 24 ust. 1 ogranicza odpowiedzialność, ale nie daje trybu zwrotu. Art. 10 ust. 2 pkt 14 odsyła do umowy, a art. 405 KC wymaga sporu o podstawę prawną. Kredytobiorca może spłacić dług (art. 13 ust. 1), ale często nie będzie miał z czego. Waga średnia: stawką jest nadwyżka wartości mieszkania, lecz pozostaje droga sądowa, a podstawy wypowiedzenia przez bank są wąskie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) okresu wypowiedzenia umowy odwróconego kredytu hipotecznego;",
+     "akt": "DU/2014/1585",
+     "jednostka": "art. 20 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z dniem wymagalności całkowitej kwoty do zapłaty wymagalne staje się roszczenie o przeniesienie własności nieruchomości lub prawa",
+     "akt": "DU/2014/1585",
+     "jednostka": "art. 22",
+     "zgodny": true
+    },
+    {
+     "tekst": "bank zwraca osobie, o której mowa w art. 27 pkt 1, 2 albo 5, albo do depozytu sądowego, kwotę pieniężną stanowiącą różnicę pomiędzy wartością rynkową",
+     "akt": "DU/2014/1585",
+     "jednostka": "art. 28 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto bez podstawy prawnej uzyskał korzyść majątkową kosztem innej osoby, obowiązany jest do wydania korzyści w naturze",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 405",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak reguł rozliczenia z żyjącym kredytobiorcą po wypowiedzeniu umowy",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "art. 19 ust. 6 ustawy o podatku od spadków i darowizn (DU/1983/207): uprzednia pisemna zgoda naczelnika urzędu skarbowego",
+   "uzasadnienie": "Niespójność jest prawdziwa, ale nie blokuje rozliczenia. Art. 26 ust. 5 zwalnia z wymogów podatkowych tylko kuratora z art. 26, a kurator spadku (art. 27 pkt 3, art. 668[1] KPC) przenosi tę samą rzecz na ten sam bank. Zarzut zatrzymania sprawy jest jednak przesadzony. Art. 19 ust. 6 dopuszcza zamiast zaświadczenia samą zgodę naczelnika i nie wymaga zapłaty podatku. Przed stwierdzeniem nabycia spadku obowiązek podatkowy z dziedziczenia zasadniczo jeszcze nie powstaje (art. 6 ust. 1 pkt 1), więc zgoda jest właściwą drogą także przy nieznanych spadkobiercach. Skutkiem jest dodatkowa formalność, możliwa zwłoka i pewien przyrost odsetek, a nie utrata prawa. Ujednolicenie jest celowe, ale wystarczy je wprowadzić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi niespójność, ale nie zauważa, że przed stwierdzeniem nabycia spadku obowiązek podatkowy zasadniczo nie powstał, a zgoda naczelnika jest dostępną drogą, przez co zawyża wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do przeniesienia przez kuratora własności nieruchomości lub prawa, o którym mowa w art. 4 ust. 2, stanowiących zabezpieczenie odwróconego kredytu hipotecznego, na rzecz banku nie stosuje się art. 19 ust. 6",
+     "akt": "DU/2014/1585",
+     "jednostka": "art. 26 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "notariusz może dokonać tych czynności tylko za uprzednią pisemną zgodą naczelnika urzędu skarbowego albo po przedstawieniu zaświadczenia",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 19 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) przy nabyciu w drodze dziedziczenia – z chwilą uprawomocnienia się orzeczenia sądu stwierdzającego nabycie spadku, zarejestrowania aktu poświadczenia dziedziczenia lub wydania europejskiego poświadczenia spadkowego;",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 6 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwolnienie z kontroli podatkowej przy przeniesieniu własności obejmuje kuratora z art. 26, ale nie kuratora spadku",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "art. 20 ust. 1 pkt 2 i ust. 2 ustawy (DU/2014/1585)",
+   "uzasadnienie": "Redakcja jest niespójna, ale wykładnia daje jeden rozsądny wynik. Art. 20 ust. 2 nie tworzy innego rodzaju wymagalności. Doprecyzowuje regułę roku od śmierci z ust. 1 pkt 2, wskazując, o czyją śmierć chodzi. Rok po śmierci ostatniego kredytobiorcy minął też rok od śmierci każdego z nich, więc odesłanie z art. 26 ust. 1 jest spełnione nawet dosłownie. Odmowa kuratora tylko z powodu liczby kredytobiorców nie miałaby żadnego celu. Tak samo należy czytać art. 668[1] KPC, a przed śmiercią ostatniego kredytobiorcy roszczenie z tytułu śmierci nie jest wymagalne (art. 22). Broni się zarzut do art. 25 ust. 1: ogłoszenie po pierwszej śmierci może być mylące. Bank może jednak podać w nim termin zgodny z art. 20 ust. 2, a nikt nie traci przez to prawa.",
+   "uwaga_do_kontroli": "Kontrola uznała lukę za istotną, choć po śmierci ostatniego kredytobiorcy przesłanka z art. 20 ust. 1 pkt 2 jest spełniona, a ogłoszenie z art. 25 da się wykonać, podając termin z art. 20 ust. 2.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku, o którym mowa w art. 7 ust. 2, całkowita kwota do zapłaty staje się wymagalna z upływem roku od dnia śmierci ostatniego z kredytobiorców.",
+     "akt": "DU/2014/1585",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w art. 20 ust. 1 pkt 2, oraz pod warunkiem że nie zachodzą przesłanki ustanowienia kuratora spadku, bank może wystąpić do sądu o ustanowienie kuratora.",
+     "akt": "DU/2014/1585",
+     "jednostka": "art. 26 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Bank niezwłocznie po uzyskaniu informacji o śmierci kredytobiorcy zamieszcza na swojej stronie internetowej ogłoszenie zawierające:",
+     "akt": "DU/2014/1585",
+     "jednostka": "art. 25 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepisy o ogłoszeniu i kuratorze nie uwzględniają umowy z kilkoma kredytobiorcami",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.567,
+ "proby": 1
+}

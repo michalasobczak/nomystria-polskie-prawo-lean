@@ -1,0 +1,151 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/1925",
+ "tytul": "Ustawa z dnia 9 października 2015 r. o wsparciu kredytobiorców, którzy zaciągnęli kredyt mieszkaniowy i znajdują się w trudnej sytuacji finansowej",
+ "raport": "analizy/DU_2015_1925.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_1925.md": "e97ccb9189d06fc38012170c0751289516d13b54df29cbbeb5c6aed98f16a8b4",
+  "dane/ustawy/2015/2015-1925-o-wsparciu-kredytobiorcow-ktorzy-zaciagneli-kredyt-mieszkaniowy-i-znajduja-sie-w.md": "ca85b0ae4252779bfaa256ea3bc59698ef74465c61fe2768c67aeba5bf6fc651",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_1925.json": "80ad2fc1f3fa70bdd4ff55fe010da0459a69505ab53aaf4df60edf4e3d9dc0ea"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2015/1925 art. 3 ust. 3 zdanie drugie i art. 5 ust. 1",
+   "uzasadnienie": "Usterka jest drobna, bo przepisy da się spójnie pogodzić. Art. 12 ust. 2 chroni wypłaty tylko „do czasu rozpatrzenia wniosku”. Z chwilą rozpatrzenia dotychczasowe wsparcie przestaje być udzielane, więc nowe przyznaje się już w warunkach wyjątku z art. 3 ust. 3. Działa wtedy także limit łączny 40 miesięcy ze zdania drugiego. Odczytanie „zawsze odrzucić” czyniłoby art. 12 ust. 2 pustym, a odczytanie „od nowa 40 miesięcy” pomija cel art. 3 ust. 3. Okres i wysokość rat określa umowa (art. 8 ust. 5 pkt 2). Zostaje niedopowiedzenie: ustawa nie mówi wprost, co dzieje się z dotychczasową umową i od której ostatniej raty liczyć dwa lata z art. 19 ust. 1. Warto to doprecyzować przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała sprzeczność za nieusuwalną, choć wypłaty trwają tylko do rozpatrzenia wniosku, co pozwala zastosować wyjątek i limit z art. 3 ust. 3.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do czasu rozpatrzenia wniosku wypłaty wsparcia przyznanego na dotychczasowej podstawie nie wstrzymuje się.",
+     "akt": "DU/2015/1925",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W takim przypadku łączny okres wsparcia przyznanego kredytobiorcom na spłatę kredytu mieszkaniowego nie może przekroczyć 40 miesięcy.",
+     "akt": "DU/2015/1925",
+     "jednostka": "art. 3 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wysokość rat oraz okres udzielonego wsparcia lub wysokość pożyczki na spłatę zadłużenia;",
+     "akt": "DU/2015/1925",
+     "jednostka": "art. 8 ust. 5 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nowy wniosek z art. 12 ust. 2 jest albo z góry skazany na odrzucenie, albo pozwala obejść limit 40 miesięcy",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2015/1925 art. 23 ust. 1 i 2",
+   "uzasadnienie": "Zarzut jest zasadny w głównej części. Art. 22 ust. 2 pkt 1 za nienależne uznaje raty wypłacone mimo podstawy wstrzymania, ale ust. 1 każe zwrócić kwotę „przyznanego wsparcia” z odsetkami od przekazania środków. Jedna spóźniona wypłata, także bez winy kredytobiorcy, może więc postawić w stan wymagalności także raty należne. Kredytobiorca traci wtedy co do nich 200 nieoprocentowanych rat i umorzenie z art. 19. Art. 12 ust. 1 pkt 6 i 7 nie podają też dnia wstrzymania. Art. 23 pozwala rozłożyć lub umorzyć dług, lecz tylko uznaniowo. Art. 405 i 410 KC ustępują przepisowi szczególnemu. Słabsze są dwa wątki: zwrot kwot nigdy niewypłaconych, bo „zwrot” zakłada otrzymanie, oraz art. 21 ust. 2, który dotyczy zaległości w spłacie.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola przyjęła bez zastrzeżeń także słabsze wątki: zwrot całej kwoty umownej ponad wypłaconą i analogię do art. 21 ust. 2.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dokonuje zwrotu środków równych kwocie przyznanego wsparcia lub przyznanej pożyczki na spłatę zadłużenia wraz z odsetkami ustawowymi naliczonymi począwszy od dnia przekazania przez Bank Gospodarstwa Krajowego środków",
+     "akt": "DU/2015/1925",
+     "jednostka": "art. 22 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "pomimo zaistnienia okoliczności stanowiących podstawę wstrzymania wypłaty wsparcia, o których mowa w art. 12 ust. 1;",
+     "akt": "DU/2015/1925",
+     "jednostka": "art. 22 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada Funduszu, na uzasadniony wniosek kredytobiorcy lub kredytodawcy, może umorzyć w całości albo części należności, o których mowa w art. 19 ust. 1, art. 20 i art. 22 ust. 1.",
+     "akt": "DU/2015/1925",
+     "jednostka": "art. 23 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwrot „nienależnego wsparcia” obejmuje całą przyznaną kwotę, choć nienależna jest tylko część wypłacona po zdarzeniu",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1964/93 art. 455",
+   "uzasadnienie": "Usterka jest prawdziwa, ale tylko redakcyjna. Art. 22 ust. 3 na początku zdania wprost obejmuje zwrot nienależnej pożyczki i wyznacza dla niego 30 dni. Końcówka mówi jednak tylko o informacji „o uzyskaniu nienależnego wsparcia”. Rozsądny wynik jest jeden: dla pożyczki termin biegnie od doręczenia informacji o nienależnej pożyczce, bo inaczej jej wymienienie w tym zdaniu nie miałoby sensu. Nawet przy odczytaniu dosłownym dług nie byłby bezterminowy, bo według art. 455 KC świadczenie trzeba spełnić niezwłocznie po wezwaniu. Nikt nie traci więc prawa ani pieniędzy. Wystarczy uzupełnić brakujące wyrazy przy innej nowelizacji, najlepiej razem ze zmianą art. 22 ust. 1.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Zwrot nienależnego wsparcia lub nienależnej pożyczki na spłatę zadłużenia następuje na rachunek wskazany przez kredytodawcę w terminie 30 dni od dnia doręczenia kredytobiorcy przez kredytodawcę pisemnej informacji o uzyskaniu nienależnego wsparcia.",
+     "akt": "DU/2015/1925",
+     "jednostka": "art. 22 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli termin spełnienia świadczenia nie jest oznaczony ani nie wynika z właściwości zobowiązania, świadczenie powinno być spełnione niezwłocznie po wezwaniu dłużnika do wykonania.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 455",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin zwrotu nienależnej pożyczki biegnie od informacji, która dotyczy tylko „nienależnego wsparcia”",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka istnieje, ale ma małą wagę. Art. 18 ust. 2 nie mówi, kto i kiedy ogłasza koniec zawieszenia, a art. 17a ust. 5 reguluje tylko wznowienie wpłat. Zakaz rozpatrywania wniosków nie jest jednak wieczny. Zawieszenie z natury jest czasowe i zależy od dwóch przesłanek: rozporządzenia zawieszającego wpłaty oraz wyczerpania środków. Gdy obie odpadną, nie ma podstawy, by dalej odmawiać, a wniosek można złożyć ponownie. Niejasny pozostaje sam dzień wznowienia. Problem powstaje dopiero po zbiegu rzadkich zdarzeń: minister zawiesza wpłaty dla ochrony stabilności sektora finansowego, Fundusz się wyczerpuje, a potem zostaje zasilony. Przepis o ogłoszeniu wznowienia warto dodać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała brak trybu wznowienia, ale zawyżyła wagę, bo pominęła wyjątkowość zdarzenia i to, że zawieszenie traci podstawę po odpadnięciu jego przesłanek.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku wydania rozporządzenia, o którym mowa w ust. 1, Rada Funduszu zawiesza udzielanie wsparcia lub pożyczki na spłatę zadłużenia z dniem wyczerpania środków Funduszu, informując o tym kredytodawców.",
+     "akt": "DU/2015/1925",
+     "jednostka": "art. 18 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "może zawiesić, w drodze rozporządzenia, wpłaty na Fundusz, kierując się koniecznością zapewnienia stabilności sektora finansowego.",
+     "akt": "DU/2015/1925",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zawieszenie udzielania wsparcia z art. 18 ust. 2 nie ma trybu zakończenia",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.484,
+ "proby": 1
+}
