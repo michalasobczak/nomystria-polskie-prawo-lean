@@ -1,0 +1,82 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2008/1414",
+ "tytul": "Ustawa z dnia 17 października 2008 r. o zmianie imienia i nazwiska",
+ "raport": "analizy/DU_2008_1414.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2008_1414.md": "d49eff8094765cfb293b61013679e50460211f5242836844954f222946b5b19c",
+  "dane/ustawy/2008/2008-1414-o-zmianie-imienia-i-nazwiska.md": "ea9f1a99d300db6cfa82f7ce5ac1b80dd91f0a5716ec4449471d91c251208dc8",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2008_1414.json": "ec0b469ac9b71548d1672e1cf41ef9094419d14a9ff6f1f306ba58069872757e"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu. Art. 3 pkt 1 ustawy uznaje za zmianę imienia także samą zmianę pisowni lub kolejności imion, bez zmiany ich liczby, a art. 6 ust. 2 stanowi bezwzględnie: „Po zmianie imienia można mieć najwyżej dwa imiona”. Tymczasem system prawny sam dopuszcza istnienie w rejestrze aktów z więcej niż dwoma imionami: transkrypcja przenosi treść zagranicznego aktu „wiernie i literalnie” (art. 104 ust. 2 p.a.s.c.), a odmowa transkrypcji z powodu liczby imion nie jest przewidziana (art. 107 p.a.s.c.); limit dwóch imion z art. 59 ust. 1 p.a.s.c. dotyczy tylko aktu sporządzanego przy zgłoszeniu urodzenia w Polsce. Osoba z trzema imionami, chcąca jedynie poprawić pisownię, przy dosłownym brzmieniu art. 6 ust. 2 otrzyma odmowę, bo po zmianie nadal miałaby trzy imiona. Asymetria z art. 6 ust. 1 (który dla nazwiska zawiera zastrzeżenie art. 4 ust. 1 pkt 4 obejmującego „imię lub nazwisko” drugiego państwa) wskazuje na niedopatrzenie ustawodawcy. Nie ma przepisu pokrywającego lukę: dostosowanie pisowni możliwe jest tylko przy transkrypcji (art. 104 ust. 7 p.a.s.c.), art. 70 dotyczy dzieci do 6 miesięcy, sprostowanie (art. 35–36 p.a.s.c.) służy zgodności aktu z dokumentem zagranicznym, a KPA reguluje tylko tryb. Wykładnia celowościowa (zakaz tylko zwiększania liczby ponad dwa) jest możliwa, ale stoi w napięciu z jednoznacznym brzmieniem, więc realny jest spór z organem i sądem. Wąska grupa osób dotkniętych (głównie transkrybowane akty zagraniczne, podwójne obywatelstwo) uzasadnia wagę średnią, nie wysoką.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2. Po zmianie imienia można mieć najwyżej dwa imiona.",
+     "akt": "DU/2008/1414",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) zmiana imienia oznacza zastąpienie wybranego imienia innym imieniem, zastąpienie dwóch imion jednym imieniem lub odwrotnie, dodanie drugiego imienia, zmianę pisowni imienia lub imion lub zmianę kolejności imion;",
+     "akt": "DU/2008/1414",
+     "jednostka": "art. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Po zmianie nazwiska, z zastrzeżeniem art. 4 ust. 1 pkt 4, nazwisko nie może składać się z więcej niż dwóch członów.",
+     "akt": "DU/2008/1414",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) na imię lub nazwisko noszone zgodnie z przepisami prawa państwa, którego obywatelstwo również się posiada.",
+     "akt": "DU/2008/1414",
+     "jednostka": "art. 4 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Transkrypcja polega na wiernym i literalnym przeniesieniu treści zagranicznego dokumentu stanu cywilnego zarówno językowo, jak i formalnie, bez żadnej ingerencji w pisownię imion i nazwisk osób wskazanych w zagranicznym dokumencie stanu cywilnego.",
+     "akt": "DU/2014/1741",
+     "jednostka": "art. 104 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "7. Dokonując transkrypcji zagranicznego dokumentu stanu cywilnego, który dotyczy obywateli polskich posługujących się również aktami stanu cywilnego sporządzonymi w Rzeczypospolitej Polskiej, kierownik urzędu stanu cywilnego dostosowuje, na wniosek osoby, której akt dotyczy, w formie czynności materialno-technicznej, pisownię danych zawartych w zagranicznym dokumencie do reguł pisowni polskiej, jeżeli wniosek taki został złożony z wnioskiem o dokonanie transkrypcji.",
+     "akt": "DU/2014/1741",
+     "jednostka": "art. 104 ust. 7",
+     "zgodny": false
+    },
+    {
+     "tekst": "1. Osoba zgłaszająca urodzenie składa oświadczenie o wyborze niewięcej niż dwóch imion dla dziecka.",
+     "akt": "DU/2014/1741",
+     "jednostka": "art. 59 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Limit dwóch imion uniemożliwia zmianę pisowni lub kolejności imion osobom, które mają więcej niż dwa imiona",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": null,
+ "proby": 1
+}

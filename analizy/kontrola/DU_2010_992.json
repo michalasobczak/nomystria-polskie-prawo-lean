@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2010/992",
+ "tytul": "Ustawa z dnia 12 sierpnia 2010 r. o wspieraniu przedsiębiorców dotkniętych skutkami powodzi z 2010 r.",
+ "raport": "analizy/DU_2010_992.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2010_992.md": "cfaedcf1afdd1dcec00300fe03592f367669c825398f092fb425d38de3b3b2bb",
+  "dane/ustawy/2010/2010-0992-o-wspieraniu-przedsiebiorcow-dotknietych-skutkami-powodzi-z-2010-r.md": "5353eca66c25d87aba5ac29ac10ec3ebbbea08f018e6ebbeeafe7e57efd1296a",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2010_992.json": "38ecd31b544b8ead1d390fe0074b41a6ecb8f4e445aca60332f23b28d4a0529f"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1997/926 art. 70 § 7 pkt 2 i 5, stosowany odpowiednio przez art. 14a ust. 1 ustawy (pkt 5 przez analogię)",
+   "uzasadnienie": "Usterka istnieje, ale jest drobna. Art. 14b ust. 2 nie wskazuje końca zawieszenia. Dla skargi do sądu lukę wypełnia art. 70 § 7 pkt 2 Ordynacji, stosowany przez art. 14a ust. 1. Dla egzekucji brak wyraźnego odpowiednika, lecz teza o zawieszeniu na zawsze jest przesadzona: zawieszenie trwa tyle, co jego przyczyna, czyli do zakończenia egzekucji. Tak stanowi art. 41b ust. 5 ustawy o ubezpieczeniu społecznym rolników, a podobnie, dla postępowania zabezpieczającego, art. 70 § 7 pkt 5 Ordynacji. Niepewny pozostaje głównie dokładny dzień wznowienia biegu. Skutek jest wąski: pożyczki do 50 000 zł za powódź z 2010 r., spłacane najwyżej 3 lata. Po nieskutecznej egzekucji należność można też umorzyć (art. 13a ust. 1 pkt 3), choć uznaniowo.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała lukę, ale zawyżyła jej wagę: pominęła wykładnię wiążącą koniec zawieszenia z końcem egzekucji oraz wąski, wygasający krąg pożyczek z powodzi z 2010 r.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wszczęcia administracyjnego postępowania egzekucyjnego, mającego na celu egzekucję należności funduszu pożyczkowego.",
+     "akt": "DU/2010/992",
+     "jednostka": "art. 14b ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w zakresie nieuregulowanym w niniejszej ustawie, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa",
+     "akt": "DU/2010/992",
+     "jednostka": "art. 14a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zakończenia postępowania zabezpieczającego w trybie przepisów o postępowaniu egzekucyjnym w administracji;",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 70 § 7 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Bieg terminu przedawnienia zostaje zawieszony od dnia podjęcia pierwszej czynności zmierzającej do wyegzekwowania należności z tytułu składek, o której dłużnik został zawiadomiony, do dnia zakończenia postępowania egzekucyjnego.",
+     "akt": "DU/1991/24",
+     "jednostka": "art. 41b ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Okres spłaty pożyczki przez przedsiębiorcę nie może przekroczyć 3 lat od dnia zawarcia umowy pożyczki.",
+     "akt": "DU/2010/992",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zawieszenie biegu przedawnienia przez wszczęcie egzekucji nie ma końca",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłanie jest zbędne, ale nieszkodliwe. Umorzenie z art. 13a ust. 1 pkt 5 jest zwykłą pomocą de minimis (art. 13a ust. 4), a art. 37 ust. 2 pkt 1 ustawy o pomocy publicznej dotyczy podmiotu ubiegającego się o pomoc de minimis w rolnictwie. Oba przepisy, ust. 1 pkt 1 i ust. 2 pkt 1, wymagają jednak tych samych dokumentów: zaświadczeń o pomocy de minimis i de minimis w rolnictwie lub rybołówstwie z 3 lat albo oświadczenia. Przedsiębiorca składa więc jeden komplet i niczego nie traci. Spór o kompletność dokumentów jest czysto teoretyczny. Wystarczy skreślić wyrazy „i ust. 2 pkt 1” przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "fundusz pożyczkowy jest obowiązany wystąpić do przedsiębiorcy o przedłożenie dokumentacji, o której mowa w art. 37 ust. 1 i ust. 2 pkt 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej",
+     "akt": "DU/2010/992",
+     "jednostka": "art. 13b",
+     "zgodny": true
+    },
+    {
+     "tekst": "wszystkich zaświadczeń o pomocy de minimis oraz pomocy de minimis w rolnictwie lub rybołówstwie, jakie otrzymał w okresie 3 lat poprzedzających dzień złożenia wniosku o udzielenie pomocy",
+     "akt": "DU/2004/1291",
+     "jednostka": "art. 37 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wszystkich zaświadczeń o pomocy de minimis w rolnictwie lub rybołówstwie oraz pomocy de minimis, jakie otrzymał w okresie 3 lat poprzedzających dzień złożenia wniosku o udzielenie pomocy",
+     "akt": "DU/2004/1291",
+     "jednostka": "art. 37 ust. 2 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 13b odsyła do dokumentacji przewidzianej dla pomocy de minimis w rolnictwie",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.5,
+ "koszt_usd": 0.519,
+ "proby": 1
+}

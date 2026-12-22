@@ -1,0 +1,93 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2008/274",
+ "tytul": "Ustawa z dnia 23 stycznia 2008 r. o przenoszeniu praw emerytalnych urzędników Wspólnot Europejskich",
+ "raport": "analizy/DU_2008_274.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2008_274.md": "faf756d54929455775cae4f276dec2cafda5e36b32933427525a16051a1d216c",
+  "dane/ustawy/2008/2008-0274-o-przenoszeniu-praw-emerytalnych-urzednikow-wspolnot-europejskich.md": "fdc969c552ca3e85d6c91709da6e12251d14ca02391f063b269649b4b4ff96f7",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2008_274.json": "c496e3385f652f9d4b947ca63420634b529b89af92228f607d9fd00dd0746122"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK. Art. 9 ust. 1 pkt 3 zalicza zwaloryzowane składki z subkonta do ekwiwalentu przenoszonego do Wspólnot, ale art. 12 ust. 4 i 5 konstruują warunki przeniesienia i ich wycenę wyłącznie z pkt 1 i 2, a art. 14 ust. 3 nakazuje członkowi OFE przelew tylko środków z OFE oraz kwoty z art. 9 ust. 1 pkt 1. Tymczasem art. 22 wiąże przeniesienie z utratą prawa do emerytury z FUS w całości, a subkonto jest częścią konta w FUS. Członek OFE traci więc realną część praw emerytalnych bez przekazania jej wartości i bez świadomej akceptacji tej kwoty (art. 13 ust. 1). Art. 24 ust. 1 pkt 3 odsyła tylko „w zakresie dotyczącym składek”, a ustawa o s.u.s. i ustawa o emeryturach z FUS nie regulują przeniesień do Wspólnot, więc luki nie pokrywa inne prawo; wykładnia systemowa wymaga sporu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3) zwaloryzowane kwoty składek zewidencjonowanych na subkoncie na dzień przeniesienia ekwiwalentu praw.",
+     "akt": "DU/2008/274",
+     "jednostka": "art. 9 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "5. Kwoty, o których mowa w ust. 4 pkt 1 i 2, określa się na dzień wpływu do instytucji Wspólnot wniosku o przedstawienie warunków przeniesienia.",
+     "akt": "DU/2008/274",
+     "jednostka": "art. 12 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wartość środków, o których mowa w ust. 1, wraz z kwotą środków na koncie ubezpieczonego urzędnika Wspólnot stanowiącą podstawę obliczenia emerytury dla urzędnika Wspólnot, o której mowa w art. 9 ust. 1 pkt 1, Zakład przekazuje niezwłocznie na rachunek bankowy wskazany przez instytucję Wspólnot.",
+     "akt": "DU/2008/274",
+     "jednostka": "art. 14 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przeniesienie do Wspólnot ekwiwalentu praw jest równoznaczne z utratą przez urzędnika Wspólnot prawa do emerytury z funduszu emerytalnego FUS i wypłaty z otwartego funduszu emerytalnego oraz prawa do emerytury z ubezpieczenia społecznego rolników, z wyjątkiem praw nabytych po tym przeniesieniu.",
+     "akt": "DU/2008/274",
+     "jednostka": "art. 22",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Część ekwiwalentu z subkonta nie trafia do warunków przeniesienia ani do przelewu dla członka OFE",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK, ale waga niska. Termin „zatrudniony” z art. 2 pkt 11 nie występuje w żadnym przepisie merytorycznym ustawy (art. 3–26); wyraz „zatrudnienia” pojawia się tylko w tytule rozporządzenia nr 259/68. Zakres podmiotowy ustawy wyznacza art. 2 pkt 8 („urzędnik Wspólnot”). Definicja jest martwa i odsyła do rozporządzenia nr 1408/71, co może wprowadzać w błąd przy wykładni, ale nie zmienia niczyjej sytuacji prawnej. Czysto redakcyjna poprawka do wprowadzenia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "11) zatrudniony – pracownika, jak również osobę pracującą na własny rachunek lub osobę, która kiedykolwiek była pracownikiem lub osobą pracującą na własny rachunek w Rzeczypospolitej Polskiej, w rozumieniu przepisu art. 1 lit. a rozporządzenia Rady (EWG) Nr 1408/71/EWG z dnia 14 czerwca 1971 r.",
+     "akt": "DU/2008/274",
+     "jednostka": "art. 2 pkt 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "8) urzędnik Wspólnot – urzędnika lub innego pracownika Wspólnot Europejskich uprawnionego do przeniesienia ekwiwalentu praw w rozumieniu przepisów rozporządzenia Rady (EWG, EURATOM, EWWiS) Nr 259/68",
+     "akt": "DU/2008/274",
+     "jednostka": "art. 2 pkt 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Martwa definicja „zatrudnionego” odsyłająca do rozporządzenia nr 1408/71",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": null,
+ "proby": 1
+}

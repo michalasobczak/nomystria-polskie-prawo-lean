@@ -1,0 +1,70 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2007/427",
+ "tytul": "Ustawa z dnia 7 marca 2007 r. o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2007-2013",
+ "raport": "analizy/DU_2007_427.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2007_427.md": "11569cd05ad78c7ff02ab75a58e8926a32e4f4da1b040782328cf498cf75edd7",
+  "dane/ustawy/2007/2007-0427-o-wspieraniu-rozwoju-obszarow-wiejskich-z-udzialem-srodkow-europejskiego-fundusz.md": "d86eab86925e4c1ef7027c351c7210ec91aa55c72479784233297a0c9a230660",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2007_427.json": "d249ea9e207c18a50b304b85bf0bdab605e6207bc7e6b80dbe9ad7471389d4c2"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu. Art. 18a i art. 31a pkt 1–2 ustawy z 2007 r. (DU/2007/427) definiują wymogi wzajemnej zgodności, organy kontroli i zasady oceny wagi niezgodności wyłącznie przez odesłanie do „przepisów o płatnościach w ramach systemów wsparcia bezpośredniego”, a ustawa z 5 lutego 2015 r. o tym tytule utraciła moc 15 marca 2023 r. na mocy art. 168 ustawy o Planie Strategicznym (DU/2023/412) i w korpusie nie ma aktu, który by ją zastąpił. Art. 167 tej ustawy obejmuje tylko płatności bezpośrednie, art. 158 tylko zwrot pomocy przez ustawę o ARiMR, więc luki nie wypełniają. Art. 31a pkt 3 wymienia ponadto płatność cukrową i płatność do pomidorów, nieznane obowiązującemu porządkowi. W toczących się postępowaniach (np. zalesianie, art. 19a i art. 21 ust. 3b ustawy z 2007 r.) organ musi wykładnią ustalać podstawę zmniejszeń pomocy, co rodzi realny spór z beneficjentem. Wzorzec naprawy ustawodawca sam zna: zamrożone odesłanie w art. 21, 49 i 72 ustawy PROW 2014–2020.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przez te wymogi i normy rozumie się wymogi i normy określone w przepisach o płatnościach w ramach systemów wsparcia bezpośredniego.",
+     "akt": "DU/2007/427",
+     "jednostka": "art. 18a",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) kontrole w zakresie spełniania wymogów lub norm przeprowadza Agencja oraz powiatowy lekarz weterynarii w zakresie, w trybie i na zasadach określonych w przepisach o płatnościach w ramach systemów wsparcia bezpośredniego, z uwzględnieniem przepisów, o których mowa w art. 1 pkt 1; 2) oceny wagi stwierdzonej niezgodności dokonuje się zgodnie z przepisami o płatnościach w ramach systemów wsparcia bezpośredniego; 3) ocena wagi stwierdzonej niezgodności ujęta w raporcie z czynności kontrolnych jest uwzględniana w postępowaniach w sprawach dotyczących płatności obszarowych, płatności cukrowej lub płatności do pomidorów, określonych w przepisach o płatnościach w ramach systemów wsparcia bezpośredniego.",
+     "akt": "DU/2007/427",
+     "jednostka": "art. 31a pkt 1–3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 168. Traci moc ustawa z dnia 5 lutego 2015 r. o płatnościach w ramach systemów wsparcia bezpośredniego (Dz. U. z 2022 r. poz. 1775 i 2727).",
+     "akt": "DU/2023/412",
+     "jednostka": "art. 168",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 167. Do płatności w ramach systemów wsparcia bezpośredniego określonych w ustawie uchylanej w art. 168, a także do postępowań w sprawach dotyczących tych płatności: 1) wszczętych i niezakończonych ostateczną decyzją przed dniem wejścia w życie niniejszej ustawy, 2) zakończonych ostateczną decyzją wydaną na podstawie dotychczasowych przepisów, które zostały wznowione od dnia wejścia w życie niniejszej ustawy – stosuje się przepisy dotychczasowe.",
+     "akt": "DU/2023/412",
+     "jednostka": "art. 167",
+     "zgodny": true
+    },
+    {
+     "tekst": "przez te wymogi i normy rozumie się wymogi i normy określone w ustawie z dnia 5 lutego 2015 r. o płatnościach w ramach systemów wsparcia bezpośredniego (w brzmieniu z dnia 24 sierpnia 2022 r., Dz. U. poz. 1775) oraz w przepisach wydanych na podstawie tej ustawy.",
+     "akt": "DU/2015/349",
+     "jednostka": "art. 21",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłania do uchylonej ustawy o płatnościach bezpośrednich i do nieistniejących rodzajów płatności (art. 18a, art. 31a)",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.5,
+ "koszt_usd": null,
+ "proby": 1
+}

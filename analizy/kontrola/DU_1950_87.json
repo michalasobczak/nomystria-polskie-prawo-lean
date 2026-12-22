@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1950/87",
+ "tytul": "Ustawa z dnia 20 marca 1950 r. o przejęciu przez Państwo dóbr martwej ręki, poręczeniu proboszczom posiadania gospodarstw rolnych i utworzeniu Funduszu Kościelnego.",
+ "raport": "analizy/DU_1950_87.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1950_87.md": "3575b4215d482a39d2590ca9e0ac924a82641092ef18ddadabd1e95473edbcac",
+  "dane/ustawy/1950/1950-0087-o-przejeciu-przez-panstwo-dobr-martwej-reki-poreczeniu-proboszczom-posiadania-go.md": "51058f2a0245d971becd4fd170f6a96d1cd1979b854ad788efd85232a4f15b5b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1950_87.json": "9a11033a9d61b0ab5548864e80d5ee9c098ae0248a85891c63e2b4dd85421c70"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada tekstu jest rzeczywista: ustawa w art. 10 ust. 1, art. 13 i innych jednostkach wskazuje Ministra Administracji Publicznej oraz Ministra Rolnictwa i Reform Rolnych, których urzędy już nie istnieją. W korpusie nie ma jednak żadnej reguły przeliczeniowej dla dawnych nazw ministrów — art. 90 ustawy o działach dotyczy wyłącznie „ministerstwa” jako urzędu. Mimo to zwykła wykładnia funkcjonalna (art. 4 ust. 2–3 i art. 30 ustawy o działach) jednoznacznie wskazuje następcę funkcjonalnego: ministra właściwego do spraw wyznań religijnych, co potwierdza praktyka (Fundusz Kościelny figuruje w części budżetu tego działu). Nikt poważny nie kwestionuje właściwości; spór kompetencyjny w postępowaniach nadzwyczajnych z lat 50. to przypadek czysto teoretyczny. Przestarzała nazwa organu bez realnego skutku — do poprawy przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1. Funduszu Kościelny podlega nadzorowi Ministra Administracji Publicznej.",
+     "akt": "DU/1950/87",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wykonanie ustawy porucza się Ministrom: Administracji Publicznej, Rolnictwa i Reform Rolnych, Sprawiedliwości i Finansów.",
+     "akt": "DU/1950/87",
+     "jednostka": "art. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ilekroć w przepisach obowiązujących jest mowa o ministerstwie, należy przez to rozumieć urząd obsługujący ministra właściwego do danych spraw w rozumieniu ustawy.",
+     "akt": "DU/1997/943",
+     "jednostka": "art. 90",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ministra kierującego określonym działem określa się jako ministra właściwego do spraw oznaczonych nazwą danego działu, określoną w art. 5.",
+     "akt": "DU/1997/943",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepisy wskazują nieistniejących ministrów, także jako organ nadzoru nad Funduszem Kościelnym",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłanie w art. 1 ust. 5 ustawy z 1950 r. rzeczywiście wskazuje „normy Państwowego Funduszu Ziemi”, których dziś nie ma: mienie PFZ przejął Zasób Własności Rolnej Skarbu Państwa (art. 2 ust. 1 pkt 4 i art. 12 ustawy z 1991 r.), a żaden przepis w korpusie nie zastępuje owych norm innym miernikiem szacunku. To jednak martwe odesłanie bez skutku: szacunek z art. 1 ust. 5 był aktem jednorazowym z lat 50., a Fundusz Kościelny jest dziś finansowany dotacją z budżetu państwa (art. 86 ust. 5 ustawy o świadczeniach opieki zdrowotnej). Nikt realnie nie traci ani pieniędzy, ani terminu — wada redakcyjna do poprawy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Minister Rolnictwa i Reform Rolnych ustali szacunek dochodów, o których mowa w ust. 4, według norm Państwowego Funduszu Ziemi.",
+     "akt": "DU/1950/87",
+     "jednostka": "art. 1 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) w Państwowym Funduszu Ziemi.",
+     "akt": "DU/1991/464",
+     "jednostka": "art. 2 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Mienie Skarbu Państwa, o którym mowa w art. 1 i 2, przejęte w trybie niniejszej ustawy tworzy Zasób Własności Rolnej Skarbu Państwa, zwany dalej „Zasobem”.",
+     "akt": "DU/1991/464",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na opłacenie składek, o których mowa w ust. 4, Fundusz Kościelny otrzymuje dotacje z budżetu państwa.",
+     "akt": "DU/2004/2135",
+     "jednostka": "art. 86 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Szacunek dochodów Funduszu Kościelnego odsyła do norm Państwowego Funduszu Ziemi, który już nie funkcjonuje",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 21.3,
+ "koszt_usd": null,
+ "proby": 1
+}

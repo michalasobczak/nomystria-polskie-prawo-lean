@@ -2,33 +2,33 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 770. Ocenione problemy: 2626.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2536.
+- Ustawy z wynikiem: 780. Ocenione problemy: 2644.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2553.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1386 | 53% |
-| drobna | 1132 | 43% |
+| rozpatrzyć | 1389 | 53% |
+| drobna | 1146 | 43% |
 | sprawdzić poza korpusem | 46 | 2% |
-| odrzucić | 62 | 2% |
+| odrzucić | 63 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 440 | 1608 | 777 (48%) | 771 (48%) | 24 (1%) | 36 (2%) |
+| Claude Opus 5.6 | 445 | 1619 | 777 (48%) | 782 (48%) | 24 (1%) | 36 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 313 | 950 | 566 (60%) | 346 (36%) | 18 (2%) | 20 (2%) |
+| Mistral Large 4 | 318 | 957 | 569 (59%) | 349 (36%) | 18 (2%) | 21 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1385 |
-| mala waga | 961 |
+| realny skutek | 1388 |
+| mala waga | 975 |
 | rozwiazuje wykladnia | 174 |
 | zalezy od innego aktu | 46 |
-| pokryte innym przepisem | 30 |
+| pokryte innym przepisem | 31 |
 | przepis wygasly | 14 |
 | bledne odczytanie | 10 |
 | celowy wybor ustawodawcy | 5 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1364 |
-| powierzchowna | 951 |
-| nietrafna | 311 |
+| trafna | 1371 |
+| powierzchowna | 958 |
+| nietrafna | 315 |
 
-## Problemy do rozpatrzenia (1386)
+## Problemy do rozpatrzenia (1389)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -808,6 +808,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2008/1459](DU_2008_1459.md) Z2 | Procedura premii powodziowej i premii MZG nie ma terminu rozpatrzenia ani obowiązku zawiadomienia o przyznaniu lub odmowie, choć od dnia przyznania biegnie termin dla inwestora |
 | średnia | [DU/2008/1459](DU_2008_1459.md) Z3 | Zwolnienie z obowiązku zwrotu przy przeniesieniu na osobę bliską (art. 11f ust. 10) pomija lokal, który art. 11f ust. 1 i 2 wymieniają odrębnie |
 | średnia | [DU/2008/1458](DU_2008_1458.md) Z1 | Odwołanie od oceny okresowej rozpatruje autor oceny albo sam oceniany |
+| średnia | [DU/2008/1414](DU_2008_1414.md) Z1 | Limit dwóch imion uniemożliwia zmianę pisowni lub kolejności imion osobom, które mają więcej niż dwa imiona |
 | średnia | [DU/2008/1390](DU_2008_1390.md) Z1 | Wykreślenie z rejestru na początku likwidacji pozostawia nieokreślony status ugrupowania w likwidacji i nie przewiduje końcowego wykreślenia |
 | średnia | [DU/2008/1390](DU_2008_1390.md) Z2 | Definicja „przedsiębiorstwa publicznego” odsyła do kategorii podmiotów, na które podmioty publiczne nie wywierają dominującego wpływu |
 | średnia | [DU/2008/1227](DU_2008_1227.md) Z1 | Dwa punkty „29)” w art. 72 ust. 1 czynią niejednoznacznymi odesłania w art. 82 i art. 86f oraz zakres pojęcia „zezwolenie na inwestycję” |
@@ -816,6 +817,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2008/1109](DU_2008_1109.md) Z1 | Oświadczenia Spółki z działalności finansowej mają w sporze cywilnym moc dokumentu urzędowego, którą ustawodawca odebrał dokumentom banków |
 | średnia | [DU/2008/1055](DU_2008_1055.md) Z1 | Coroczne potwierdzenie i cofnięcie potwierdzenia zgodności obiektu portowego nie mają organu, przesłanek ani formy |
 | średnia | [DU/2008/865](DU_2008_865.md) Z2 | Decyzja zatwierdzająca program gospodarowania odpadami wydobywczymi przechodzi na nabywcę koncesji tylko przy koncesjach ministra (art. 22 ust. 1 PGG), a nie przy koncesjach marszałka i starosty |
+| średnia | [DU/2008/274](DU_2008_274.md) Z1 | Część ekwiwalentu z subkonta nie trafia do warunków przeniesienia ani do przelewu dla członka OFE |
 | średnia | [DU/2007/1378](DU_2007_1378.md) Z1 | Brak reguły wznowienia wypłaty świadczeń wstrzymanych z powodu odmowy informacji wobec komornika |
 | średnia | [DU/2007/1367](DU_2007_1367.md) Z1 | Definicja „prawa do ekwiwalentu” odsyła do przepisu, który nie reguluje ekwiwalentu |
 | średnia | [DU/2007/1280](DU_2007_1280.md) Z1 | Ustawa przewiduje odmowę przedłużenia ważności Karty Polaka, ale nie podaje jej przesłanek |
@@ -835,6 +837,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2007/493](DU_2007_493.md) Z1 | Wyłączenie ze szkody w wodach odsyła do uchylonego Prawa wodnego z 2001 r. |
 | średnia | [DU/2007/493](DU_2007_493.md) Z2 | Wezwanie do złożenia wniosku o uzgodnienie działań zapobiegawczych nie ma procedury rozpatrzenia, a odmowa uzgodnienia nie otwiera drogi do decyzji nakazowej |
 | średnia | [DU/2007/493](DU_2007_493.md) Z3 | Niejasny początek biegu i zbieg dwóch reżimów przedawnienia zwrotu kosztów poniesionych przez organ |
+| średnia | [DU/2007/427](DU_2007_427.md) Z1 | Odesłania do uchylonej ustawy o płatnościach bezpośrednich i do nieistniejących rodzajów płatności (art. 18a, art. 31a) |
 | średnia | [DU/2007/343](DU_2007_343.md) Z1 | Nieokreślona podstawa wymiaru kary dla osoby kierującej przedsiębiorcą (art. 63 ust. 4b) |
 | średnia | [DU/2006/1844](DU_2006_1844.md) Z2 | Wzór na kwotę zwrotu przy zbyciu byłego mieszkania zakładowego nie odpowiada warunkowi, od którego zależy zwrot |
 | średnia | [DU/2006/1700](DU_2006_1700.md) Z3 | Zatwierdzanie dokumentacji wyrobów z prac rozwojowych przypisano tylko Ministrowi Obrony Narodowej, także dla wyrobów resortu spraw wewnętrznych |
