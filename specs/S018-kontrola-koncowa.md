@@ -1,6 +1,6 @@
 # S018 — Kontrola końcowa: czy usterka jest zasadna i czy warto się nią zająć
 
-- **Status:** w realizacji
+- **Status:** dostarczona (bez G6)
 - **Data:** 2026-12-22
 - **Powiązane:** S003 (analizy), S013 (weryfikacja Gemini), S017 (ranking usterek)
 
@@ -93,5 +93,5 @@ Warunek ukończenia: każda ustawa z problemami ma wynik.
 - **Pilot i kalibracja (2026-12-22):** G1: 12 z 12 odrzuconych, każde z przepisem, który pominięto. Pilot na DU/1998/578, DU/2023/1972 i DU/2025/1540: 14 znalezisk, 7 rozpatrzyć, 5 drobnych, 2 odrzucone, wszystkie cytaty zgodne, około minuty na ustawę.
 - **Dopuszczenie GPT i Mistrala (2026-12-22):** kalibracja 12 z 12 u obu. Zgodność z Claude w podziale „rozpatrzyć” albo nie: GPT 56 z 70 (80%, 15 ustaw), Mistral 28 z 34 (82%, 8 ustaw). Problemy ze wszystkimi cytatami zgodnymi: GPT 70 z 70, Mistral 32 z 34. Próg jak w G6: 80%; GPT spełnia go na styk.
 - **Środki konta GPT (2026-12-22, 13:08):** konto „Codex 2” wyczerpało środki po kilkunastu ustawach. Skrypt ponawia je co 15 minut, a resztę kolejki oceniają Claude i Mistral.
-- **Koniec przebiegu (2026-12-22, 15:46):** G3 zaliczona: 986 ustaw i 2990 znalezisk z decyzją. G4 zaliczona: 2880 z 2990 (96%). G5 zaliczona: `git diff` nie pokazuje zmian w raportach S003 i werdyktach S013. G6 jeszcze niewykonana, dlatego status to nadal „w realizacji”.
+- **Koniec przebiegu (2026-12-22, 15:46):** G3 zaliczona: 986 ustaw i 2990 znalezisk z decyzją. G4 zaliczona: 2880 z 2990 (96%). G5 zaliczona: `git diff` nie pokazuje zmian w raportach S003 i werdyktach S013. G6 (powtórna ocena 30 ustaw) niewykonana: użytkownik zamknął specyfikację bez niej, więc powtarzalność decyzji pozostaje niezmierzona.
 - **Waga zawyżona (2026-12-22):** ponowne sprawdzenie DU/1989/106 Z1 (25 województw przy 16 istniejących) pokazało, że usterka jest zasadna, ale jej waga powinna być średnia. Kontrola pominęła odczytanie, w którym próg dotyczy obszarów 25 dawnych województw, a problem obejmuje tylko nowe związki ogólnokrajowe. Zapisana decyzja pozostaje bez zmian; przykład usunięto z README.
