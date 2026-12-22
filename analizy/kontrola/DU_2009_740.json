@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2009/740",
+ "tytul": "Ustawa z dnia 7 maja 2009 r. o towarach paczkowanych",
+ "raport": "analizy/DU_2009_740.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2009_740.md": "1be3a1dae404e51fa429eac429a6fafba1286a76709ebb99c608de3660495bb9",
+  "dane/ustawy/2009/2009-0740-o-towarach-paczkowanych.md": "9d2f95bd65ad9281551452cc946d7c29d71a26ad01a0c72216231c3e5a8ed9d5",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2009_740.json": "a90c0025131962ad385d0fbbb5cb56d7e580c30c7fe612da7fdef802fb18a86b"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu. Art. 29 ust. 1 kieruje pierwotne zgłoszenie importera do dyrektora OUM właściwego dla siedziby albo miejsca zamieszkania importera, podczas gdy art. 29 ust. 3 — powtarzając bezrefleksyjnie brzmienie art. 28 ust. 3 — nakazuje zawiadomienie o zmianie tych samych danych kierować do dyrektora OUM właściwego dla siedziby albo miejsca zamieszkania producenta. Przy producencie spoza Polski żaden dyrektor OUM nie jest właściwy według tego łącznika, więc obowiązek sankcjonowany w art. 35 ust. 2 jest niewykonalny, a wykładnia korygująca na niekorzyść obwinionego byłaby sprzeczna z art. 42 ust. 1 Konstytucji. Prawo o miarach (art. 20 ust. 1b) nie zawiera ogólnej reguły właściwości, a KPA nie zamyka luki, bo zawiadomienie o zmianie danych nie jest sprawą rozstrzyganą decyzją. Zmiana jednego wyrazu przywraca spójność z art. 28 ust. 1 i 3.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Importer butelek miarowych, co najmniej 14 dni przed dniem wprowadzenia butelek miarowych po raz pierwszy do obrotu na terytorium Rzeczypospolitej Polskiej, jest obowiązany zgłosić ten fakt dyrektorowi okręgowego urzędu miar właściwego ze względu na siedzibę albo miejsce zamieszkania importera.",
+     "akt": "DU/2009/740",
+     "jednostka": "art. 29 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "O zmianach danych, o których mowa w ust. 2, importer jest obowiązany poinformować dyrektora okręgowego urzędu miar właściwego ze względu na siedzibę albo miejsce zamieszkania producenta, w terminie 14 dni od dnia ich powstania.",
+     "akt": "DU/2009/740",
+     "jednostka": "art. 29 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto produkuje lub wprowadza do obrotu butelki miarowe, naruszając przepisy art. 23, art. 24, art. 28 ust. 1 i 3, art. 29 ust. 1 i 3 oraz art. 30 ust. 1, 3 i 5, podlega karze grzywny do 3000 złotych.",
+     "akt": "DU/2009/740",
+     "jednostka": "art. 35 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odpowiedzialności karnej podlega ten tylko, kto dopuścił się czynu zabronionego pod groźbą kary przez ustawę obowiązującą w czasie jego popełnienia.",
+     "akt": "Konstytucja RP",
+     "jednostka": "art. 42 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zmiany danych importera butelek miarowych trafiają do organu właściwego dla siedziby producenta",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada potwierdzona tekstem i prawem powszechnym. Art. 26 ust. 1 wymaga, by zgłoszenie znaku zawierało wszystkie dane z art. 25 ust. 2, w tym numer w rejestrze przedsiębiorców KRS (art. 25 ust. 2 pkt 3). Ustawa sama dopuszcza producenta będącego osobą fizyczną (art. 25 ust. 2 pkt 2, art. 28 ust. 1: „siedzibę albo miejsce zamieszkania”), a taka osoba nie podlega wpisowi do rejestru przedsiębiorców KRS — art. 36 ustawy o KRS wymienia wyłącznie spółki, spółdzielnie, przedsiębiorstwa państwowe i podobne podmioty, bez osób fizycznych. Brak numeru KRS jest więc brakiem formalnym nieusuwalnym, który prowadzi do pozostawienia sprawy bez rozpoznania (art. 26 ust. 3 i 4), co przy art. 23 ust. 1 pkt 1 lit. b i sankcji z art. 35 ust. 2 blokuje legalną produkcję. KPA (art. 122c § 2) tylko potwierdza kwalifikację braku formalnego; żaden przepis nie zwalnia z wymogu niemożliwego do spełnienia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "numer, pod którym producent został wpisany do rejestru przedsiębiorców w Krajowym Rejestrze Sądowym;",
+     "akt": "DU/2009/740",
+     "jednostka": "art. 25 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zgłoszenie powinno zawierać dane, o których mowa w art. 25 ust. 2, i 5 egzemplarzy wzoru znaku o wymiarach niewiększych niż 5 cm x 5 cm.",
+     "akt": "DU/2009/740",
+     "jednostka": "art. 26 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli w wyznaczonym terminie producent nie usunie braków formalnych, Prezes Głównego Urzędu Miar pozostawia sprawę bez rozpoznania i informuje o powyższym producenta.",
+     "akt": "DU/2009/740",
+     "jednostka": "art. 26 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy niniejszego rozdziału stosuje się do następujących podmiotów: 1) (uchylony) 2) spółek jawnych; 2a) europejskich zgrupowań interesów gospodarczych; 3) spółek partnerskich; 4) spółek komandytowych; 5) spółek komandytowo-akcyjnych; 6) spółek z ograniczoną odpowiedzialnością; 6a) prostych spółek akcyjnych; 7) spółek akcyjnych; 7a) spółek europejskich; 8) spółdzielni;",
+     "akt": "DU/1997/769",
+     "jednostka": "art. 36",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Rejestr znaków identyfikacyjnych wymaga numeru KRS, którego producent będący osobą fizyczną nie posiada",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada redakcyjna potwierdzona. Art. 26 ust. 7 wprowadza milczące załatwienie sprawy wpisu znaku, przy którym decyzji się nie wydaje, a art. 27 liczy 30-dniowy termin na notyfikację KE i organów państw członkowskich od „dnia wydania decyzji o wpisie” — zdarzenia, którego w tym trybie nie ma. KPA nie usuwa wątpliwości: art. 122b definiuje dzień wydania decyzji tylko dla decyzji faktycznie nadanej lub doręczonej, art. 122c § 1 ustala dzień milczącego załatwienia, a art. 122g fikcję ostateczności, lecz żaden z nich nie przesądza jednoznacznie, od którego dnia liczyć termin z art. 27. Skutek dotyczy tylko relacji organ–UE, nie praw obywatela, dlatego waga niska i poprawka przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Prezes Głównego Urzędu Miar informuje właściwe organy państw członkowskich Unii Europejskiej oraz Komisję Europejską o znakach identyfikacyjnych producenta wpisanych do rejestru w terminie 30 dni od dnia wydania decyzji o wpisie.",
+     "akt": "DU/2009/740",
+     "jednostka": "art. 27",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sprawę wpisu znaku identyfikacyjnego producenta do rejestru uznaje się za załatwioną milcząco w sposób w całości uwzględniający żądanie strony, jeżeli w terminie 14 dni od dnia otrzymania zgłoszenia Prezes Głównego Urzędu Miar: 1) nie dokona zawiadomienia, o którym mowa w ust. 3, albo 2) nie wyda decyzji, o której mowa w art. 122a § 2 pkt 1 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).",
+     "akt": "DU/2009/740",
+     "jednostka": "art. 26 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Za dzień wydania decyzji lub postanowienia kończącego postępowanie w sprawie, o której mowa w art. 122a § 2 pkt 1, albo wniesienia sprzeciwu, o którym mowa w art. 122a § 2 pkt 2, uznaje się dzień: 1) nadania sprzeciwu, decyzji lub postanowienia kończącego postępowanie w sprawie za pokwitowaniem przez operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe albo",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 122b",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin poinformowania Komisji Europejskiej biegnie od decyzji, której przy milczącym załatwieniu sprawy nie ma",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.6,
+ "koszt_usd": null,
+ "proby": 1
+}

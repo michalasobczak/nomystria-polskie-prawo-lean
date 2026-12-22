@@ -174,7 +174,7 @@ Lean sprawdza zgodność odesłań wyciągniętych z tekstu z indeksem jednostek
 - **Problemy:** 2990 (waga wysoka: 42, średnia: 1986, niska: 962)
 - **Ustawy z problemem o wadze wysokiej:** [o pomocy państwa skierowanej do armatorów jednostek pływających w zwią…](analizy/DU_2025_1540.md) (1), [o Krajowej Sieci Kardiologicznej](analizy/DU_2025_779.md) (1), [o niektórych zawodach medycznych](analizy/DU_2023_1972.md) (1), [o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeń…](analizy/DU_2023_1030.md) (1), [o Krajowej Sieci Onkologicznej](analizy/DU_2023_650.md) (1), [o systemie identyfikacji i rejestracji zwierząt](analizy/DU_2022_2727.md) (1), [o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytor…](analizy/DU_2022_583.md) (1), [o ochotniczych strażach pożarnych](analizy/DU_2021_2490.md) (1), [o kasach zapomogowo-pożyczkowych](analizy/DU_2021_1666.md) (1), [o Państwowej Komisji do spraw przeciwdziałania wykorzystaniu seksualne…](analizy/DU_2019_1820.md) (1), [o Rzeczniku Małych i Średnich Przedsiębiorców](analizy/DU_2018_648.md) (1), [o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu](analizy/DU_2018_723.md) (1), [o Sądzie Najwyższym](analizy/DU_2018_5.md) (1), [o Prokuratorii Generalnej Rzeczypospolitej Polskiej](analizy/DU_2016_2261.md) (1), [o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym](analizy/DU_2016_2072.md) (1), [o statusie sędziów Trybunału Konstytucyjnego](analizy/DU_2016_2073.md) (1), [o inwestycjach w zakresie elektrowni wiatrowych](analizy/DU_2016_961.md) (1), [o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i och…](analizy/DU_2016_862.md) (1), [o ochronie zwierząt wykorzystywanych do celów naukowych lub edukacyjny…](analizy/DU_2015_266.md) (1), [o Polskiej Agencji Kosmicznej](analizy/DU_2014_1533.md) (1), [o samorządzie pielęgniarek i położnych](analizy/DU_2011_1038.md) (1), [o nauczycielskich świadczeniach kompensacyjnych](analizy/DU_2009_800.md) (1), [o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi](analizy/DU_2008_1570.md) (1), [o ochronie przyrody](analizy/DU_2004_880.md) (1), [o ochronie zabytków i opiece nad zabytkami](analizy/DU_2003_1568.md) (1), [o szczególnych zasadach przygotowania i realizacji inwestycji w zakres…](analizy/DU_2003_721.md) (1), [o planowaniu i zagospodarowaniu przestrzennym](analizy/DU_2003_717.md) (1), [o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawod…](analizy/DU_2002_1673.md) (1), [o Instytucie Pamięci Narodowej - Komisji Ścigania Zbrodni przeciwko Na…](analizy/DU_1998_1016.md) (1), [o samorządzie powiatowym](analizy/DU_1998_578.md) (1), [o Narodowym Banku Polskim](analizy/DU_1997_938.md) (1), [o stosunku Państwa do gmin wyznaniowych żydowskich w Rzeczypospolitej…](analizy/DU_1997_251.md) (1), [o Radzie Ministrów](analizy/DU_1996_492.md) (1), [o dopłatach do oprocentowania niektórych kredytów bankowych](analizy/DU_1995_60.md) (1), [o Najwyższej Izbie Kontroli](analizy/DU_1995_59.md) (1), [o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczaln…](analizy/DU_1993_78.md) (1), [Prawo o notariacie](analizy/DU_1991_91.md) (1), [o związkach zawodowych rolników indywidualnych](analizy/DU_1989_106.md) (1), [o Rzeczniku Praw Obywatelskich](analizy/DU_1987_123.md) (1), [o Trybunale Stanu](analizy/DU_1982_84.md) (1), [o stosunku Państwa do Karaimskiego Związku Religijnego w Rzeczypospoli…](analizy/DU_1936_241.md) (2)
 - **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md), Gemini 4 Neon): 2876 z 2990 ocenionych problemów potwierdzonych; zweryfikowano 986 z 986 ustaw z problemami ([zestawienie](analizy/weryfikacja/zestawienie.md))
-- **Kontrola końcowa** ([S018](specs/S018-kontrola-koncowa.md), Claude Opus 5.6, GPT-6.3 Astra i Mistral Large 4): 1083 z 1913 ocenionych problemów wartych rozpatrzenia, 755 drobnych, 30 do sprawdzenia poza korpusem, 45 odrzuconych; skontrolowano 490 z 986 ustaw z problemami ([zestawienie](analizy/kontrola/zestawienie.md))
+- **Kontrola końcowa** ([S018](specs/S018-kontrola-koncowa.md), Claude Opus 5.6, GPT-6.3 Astra i Mistral Large 4): 1100 z 1949 ocenionych problemów wartych rozpatrzenia, 773 drobnych, 31 do sprawdzenia poza korpusem, 45 odrzuconych; skontrolowano 500 z 986 ustaw z problemami ([zestawienie](analizy/kontrola/zestawienie.md))
 
 Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); „Data”: data uchwalenia ustawy; „Analiza”: kiedy skończyła się analiza. Czerwona etykieta „wysoka” oznacza liczbę problemów o wadze wysokiej. Pełny podział problemów według wagi jest w każdym raporcie. „Weryfikacja”: problemy potwierdzone przez drugi model w ślepej ocenie, z odsyłaczem do werdyktów; „–” gdy nie ma czego weryfikować (0 problemów), „czeka” gdy weryfikacja jeszcze nie objęła raportu. „Kontrola”: ile problemów po kontroli końcowej jest zasadnych i wartych rozpatrzenia, z odsyłaczem do uzasadnień.
 
@@ -810,7 +810,7 @@ Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); 
 | 549 | 2008-10-23 | [DU/2008/1421](analizy/DU_2008_1421.md) | 0 | – | – | 2026-12-14 16:11 |
 | 548 | 2008-11-06 | [DU/2009/417](analizy/DU_2009_417.md) | 5 | [5/5 (100%)](analizy/weryfikacja/DU_2009_417.json) | [4/5](analizy/kontrola/DU_2009_417.md) | 2026-12-14 16:10 |
 | 547 | 2008-11-06 | [DU/2009/419](analizy/DU_2009_419.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2009_419.json) | [2/4](analizy/kontrola/DU_2009_419.md) | 2026-12-14 16:02 |
-| 546 | 2008-11-07 | [DU/2008/1390](analizy/DU_2008_1390.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2008_1390.json) | czeka | 2026-12-14 15:55 |
+| 546 | 2008-11-07 | [DU/2008/1390](analizy/DU_2008_1390.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2008_1390.json) | [2/3](analizy/kontrola/DU_2008_1390.md) | 2026-12-14 15:55 |
 | 545 | 2008-11-21 | [DU/2008/1458](analizy/DU_2008_1458.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2008_1458.json) | [1/2](analizy/kontrola/DU_2008_1458.md) | 2026-12-14 15:50 |
 | 544 | 2008-11-21 | [DU/2008/1459](analizy/DU_2008_1459.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2008_1459.json) | [3/4](analizy/kontrola/DU_2008_1459.md) | 2026-12-14 15:43 |
 | 543 | 2008-11-21 | [DU/2008/1505](analizy/DU_2008_1505.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2008_1505.json) | [2/4](analizy/kontrola/DU_2008_1505.md) | 2026-12-14 15:36 |
@@ -822,9 +822,9 @@ Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); 
 | 537 | 2008-12-19 | [DU/2008/1656](analizy/DU_2008_1656.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2008_1656.json) | czeka | 2026-12-14 15:06 |
 | 536 | 2008-12-19 | [DU/2009/100](analizy/DU_2009_100.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2009_100.json) | czeka | 2026-12-14 15:00 |
 | 535 | 2009-01-23 | [DU/2009/157](analizy/DU_2009_157.md) | 6 | [6/6 (100%)](analizy/weryfikacja/DU_2009_157.json) | [2/6](analizy/kontrola/DU_2009_157.md) | 2026-12-14 14:56 |
-| 534 | 2009-01-23 | [DU/2009/206](analizy/DU_2009_206.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2009_206.json) | czeka | 2026-12-14 09:07 |
+| 534 | 2009-01-23 | [DU/2009/206](analizy/DU_2009_206.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2009_206.json) | [2/2](analizy/kontrola/DU_2009_206.md) | 2026-12-14 09:07 |
 | 533 | 2009-02-12 | [DU/2009/308](analizy/DU_2009_308.md) | 2 | [1/2 (50%)](analizy/weryfikacja/DU_2009_308.json) | czeka | 2026-12-14 09:00 |
-| 532 | 2009-02-12 | [DU/2009/340](analizy/DU_2009_340.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2009_340.json) | czeka | 2026-12-14 08:52 |
+| 532 | 2009-02-12 | [DU/2009/340](analizy/DU_2009_340.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2009_340.json) | [2/4](analizy/kontrola/DU_2009_340.md) | 2026-12-14 08:52 |
 | 531 | 2009-03-19 | [DU/2009/556](analizy/DU_2009_556.md) | 0 | – | – | 2026-12-14 08:43 |
 | 530 | 2009-03-20 | [DU/2009/504](analizy/DU_2009_504.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2009_504.json) | czeka | 2026-12-14 08:41 |
 | 529 | 2009-04-02 | [DU/2012/161](analizy/DU_2012_161.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2012_161.json) | [3/3](analizy/kontrola/DU_2012_161.md) | 2026-12-14 08:33 |
@@ -832,7 +832,7 @@ Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); 
 | 527 | 2009-04-24 | [DU/2009/641](analizy/DU_2009_641.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2009_641.json) | czeka | 2026-12-14 08:20 |
 | 526 | 2009-04-24 | [DU/2009/666](analizy/DU_2009_666.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2009_666.json) | [0/4](analizy/kontrola/DU_2009_666.md) | 2026-12-14 08:16 |
 | 525 | 2009-04-24 | [DU/2009/700](analizy/DU_2009_700.md) | 3 | [2/3 (67%)](analizy/weryfikacja/DU_2009_700.json) | czeka | 2026-12-14 08:07 |
-| 524 | 2009-05-07 | [DU/2009/740](analizy/DU_2009_740.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2009_740.json) | czeka | 2026-12-14 07:56 |
+| 524 | 2009-05-07 | [DU/2009/740](analizy/DU_2009_740.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2009_740.json) | [2/3](analizy/kontrola/DU_2009_740.md) | 2026-12-14 07:56 |
 | 523 | 2009-05-07 | [DU/2009/741](analizy/DU_2009_741.md) | 0 | – | – | 2026-12-14 07:50 |
 | 522 | 2009-05-22 | [DU/2009/799](analizy/DU_2009_799.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2009_799.json) | [3/4](analizy/kontrola/DU_2009_799.md) | 2026-12-14 07:46 |
 | 521 | 2009-05-22 | [DU/2009/800](analizy/DU_2009_800.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 2 | [2/2 (100%)](analizy/weryfikacja/DU_2009_800.json) | [1/2](analizy/kontrola/DU_2009_800.md) | 2026-12-14 07:39 |
@@ -870,8 +870,8 @@ Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); 
 | 489 | 2010-07-08 | [DU/2010/963](analizy/DU_2010_963.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2010_963.json) | [2/4](analizy/kontrola/DU_2010_963.md) | 2026-12-14 04:17 |
 | 488 | 2010-07-23 | [DU/2010/1040](analizy/DU_2010_1040.md) | 0 | – | – | 2026-12-14 04:07 |
 | 487 | 2010-08-05 | [DU/2010/1117](analizy/DU_2010_1117.md) | 0 | – | – | 2026-12-14 04:05 |
-| 486 | 2010-08-05 | [DU/2010/1228](analizy/DU_2010_1228.md) | 4 | [3/4 (75%)](analizy/weryfikacja/DU_2010_1228.json) | czeka | 2026-12-14 04:03 |
-| 485 | 2010-08-06 | [DU/2010/1131](analizy/DU_2010_1131.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2010_1131.json) | czeka | 2026-12-14 03:54 |
+| 486 | 2010-08-05 | [DU/2010/1228](analizy/DU_2010_1228.md) | 4 | [3/4 (75%)](analizy/weryfikacja/DU_2010_1228.json) | [2/4](analizy/kontrola/DU_2010_1228.md) | 2026-12-14 04:03 |
+| 485 | 2010-08-06 | [DU/2010/1131](analizy/DU_2010_1131.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2010_1131.json) | [2/4](analizy/kontrola/DU_2010_1131.md) | 2026-12-14 03:54 |
 | 484 | 2010-08-12 | [DU/2010/992](analizy/DU_2010_992.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2010_992.json) | czeka | 2026-12-14 03:44 |
 | 483 | 2010-09-24 | [DU/2010/1427](analizy/DU_2010_1427.md) | 5 | [5/5 (100%)](analizy/weryfikacja/DU_2010_1427.json) | [2/5](analizy/kontrola/DU_2010_1427.md) | 2026-12-14 03:38 |
 | 482 | 2010-09-24 | [DU/2010/1442](analizy/DU_2010_1442.md) | 0 | – | – | 2026-12-14 03:29 |
@@ -902,20 +902,20 @@ Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); 
 | 457 | 2011-06-29 | [DU/2011/789](analizy/DU_2011_789.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2011_789.json) | czeka | 2026-12-14 00:01 |
 | 456 | 2011-06-30 | [DU/2011/903](analizy/DU_2011_903.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2011_903.json) | czeka | 2026-12-13 23:52 |
 | 455 | 2011-07-01 | [DU/2011/1038](analizy/DU_2011_1038.md) | ![wysoka: 1](https://img.shields.io/badge/wysoka-1-e05d44?style=flat-square) 6 | [6/6 (100%)](analizy/weryfikacja/DU_2011_1038.json) | [4/6](analizy/kontrola/DU_2011_1038.md) | 2026-12-13 23:46 |
-| 454 | 2011-07-15 | [DU/2011/1029](analizy/DU_2011_1029.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2011_1029.json) | czeka | 2026-12-13 23:36 |
-| 453 | 2011-07-15 | [DU/2011/1039](analizy/DU_2011_1039.md) | 6 | [6/6 (100%)](analizy/weryfikacja/DU_2011_1039.json) | czeka | 2026-12-13 23:28 |
+| 454 | 2011-07-15 | [DU/2011/1029](analizy/DU_2011_1029.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2011_1029.json) | [1/2](analizy/kontrola/DU_2011_1029.md) | 2026-12-13 23:36 |
+| 453 | 2011-07-15 | [DU/2011/1039](analizy/DU_2011_1039.md) | 6 | [6/6 (100%)](analizy/weryfikacja/DU_2011_1039.json) | [1/6](analizy/kontrola/DU_2011_1039.md) | 2026-12-13 23:28 |
 | 452 | 2011-07-15 | [DU/2011/1060](analizy/DU_2011_1060.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2011_1060.json) | czeka | 2026-12-13 23:18 |
 | 451 | 2011-07-15 | [DU/2011/1092](analizy/DU_2011_1092.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2011_1092.json) | czeka | 2026-12-13 23:10 |
 | 450 | 2011-07-28 | [DU/2011/1133](analizy/DU_2011_1133.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2011_1133.json) | czeka | 2026-12-13 23:04 |
 | 449 | 2011-07-29 | [DU/2011/1096](analizy/DU_2011_1096.md) | 0 | – | – | 2026-12-13 23:00 |
 | 448 | 2011-08-18 | [DU/2011/1240](analizy/DU_2011_1240.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2011_1240.json) | czeka | 2026-12-13 22:59 |
-| 447 | 2011-08-18 | [DU/2011/1241](analizy/DU_2011_1241.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2011_1241.json) | czeka | 2026-12-13 22:50 |
+| 447 | 2011-08-18 | [DU/2011/1241](analizy/DU_2011_1241.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2011_1241.json) | [2/2](analizy/kontrola/DU_2011_1241.md) | 2026-12-13 22:50 |
 | 446 | 2011-08-18 | [DU/2011/1336](analizy/DU_2011_1336.md) | 1 | [1/1 (100%)](analizy/weryfikacja/DU_2011_1336.json) | czeka | 2026-12-13 22:42 |
 | 445 | 2011-08-18 | [DU/2011/1368](analizy/DU_2011_1368.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2011_1368.json) | czeka | 2026-12-13 22:38 |
 | 444 | 2011-08-19 | [DU/2011/1175](analizy/DU_2011_1175.md) | 7 | [7/7 (100%)](analizy/weryfikacja/DU_2011_1175.json) | [3/7](analizy/kontrola/DU_2011_1175.md) | 2026-12-13 22:28 |
 | 443 | 2011-08-19 | [DU/2011/1203](analizy/DU_2011_1203.md) | 3 | [3/3 (100%)](analizy/weryfikacja/DU_2011_1203.json) | czeka | 2026-12-13 22:20 |
 | 442 | 2011-08-19 | [DU/2011/1243](analizy/DU_2011_1243.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2011_1243.json) | czeka | 2026-12-13 22:10 |
-| 441 | 2011-08-19 | [DU/2011/1367](analizy/DU_2011_1367.md) | 6 | [6/6 (100%)](analizy/weryfikacja/DU_2011_1367.json) | czeka | 2026-12-13 22:03 |
+| 441 | 2011-08-19 | [DU/2011/1367](analizy/DU_2011_1367.md) | 6 | [6/6 (100%)](analizy/weryfikacja/DU_2011_1367.json) | [1/6](analizy/kontrola/DU_2011_1367.md) | 2026-12-13 22:03 |
 | 440 | 2011-09-16 | [DU/2011/1370](analizy/DU_2011_1370.md) | 2 | [2/2 (100%)](analizy/weryfikacja/DU_2011_1370.json) | czeka | 2026-12-13 21:53 |
 | 439 | 2011-09-16 | [DU/2011/1371](analizy/DU_2011_1371.md) | 4 | [4/4 (100%)](analizy/weryfikacja/DU_2011_1371.json) | czeka | 2026-12-13 21:48 |
 | 438 | 2011-09-16 | [DU/2011/1378](analizy/DU_2011_1378.md) | 0 | – | – | 2026-12-13 21:42 |

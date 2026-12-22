@@ -2,32 +2,32 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 490. Ocenione problemy: 1913.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1851.
+- Ustawy z wynikiem: 500. Ocenione problemy: 1949.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1884.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1083 | 57% |
-| drobna | 755 | 39% |
-| sprawdzić poza korpusem | 30 | 2% |
+| rozpatrzyć | 1100 | 56% |
+| drobna | 773 | 40% |
+| sprawdzić poza korpusem | 31 | 2% |
 | odrzucić | 45 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 312 | 1303 | 688 (53%) | 569 (44%) | 15 (1%) | 31 (2%) |
+| Claude Opus 5.6 | 315 | 1317 | 691 (52%) | 579 (44%) | 16 (1%) | 31 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 161 | 542 | 352 (65%) | 171 (32%) | 11 (2%) | 8 (1%) |
+| Mistral Large 4 | 168 | 564 | 366 (65%) | 179 (32%) | 11 (2%) | 8 (1%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1082 |
-| mala waga | 621 |
-| rozwiazuje wykladnia | 141 |
-| zalezy od innego aktu | 30 |
+| realny skutek | 1099 |
+| mala waga | 638 |
+| rozwiazuje wykladnia | 142 |
+| zalezy od innego aktu | 31 |
 | pokryte innym przepisem | 20 |
 | bledne odczytanie | 8 |
 | przepis wygasly | 6 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 919 |
-| powierzchowna | 750 |
-| nietrafna | 244 |
+| trafna | 942 |
+| powierzchowna | 762 |
+| nietrafna | 245 |
 
-## Problemy do rozpatrzenia (1083)
+## Problemy do rozpatrzenia (1100)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -509,12 +509,17 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2011/1385](DU_2011_1385.md) Z1 | Właściwość gminy, oświadczenie o szkodzie i zwrot zasiłku losowego wskazują różne osoby, a nie poszkodowane dziecko |
 | średnia | [DU/2011/1385](DU_2011_1385.md) Z2 | Po odmowie rekultywacji właściciel gruntu czeka bez terminu na scalenie albo wykup |
 | średnia | [DU/2011/1385](DU_2011_1385.md) Z3 | Spółdzielcy bez reguł rozliczenia różnicy powierzchni przy zamianie lokalu z gminą |
+| średnia | [DU/2011/1367](DU_2011_1367.md) Z2 | Przekazanie kompetencji jednostkom nadzorowanym w drodze zarządzenia, czego art. 93 Konstytucji nie pozwala |
+| średnia | [DU/2011/1241](DU_2011_1241.md) Z1 | Cofnięcie zgody zależy od „wymaganego terminu” usunięcia nieprawidłowości, którego ustawa nie przewiduje |
+| średnia | [DU/2011/1241](DU_2011_1241.md) Z2 | Zgoda ministra wygasa z mocy prawa niezależnie od tego, czy opóźnienie wpisu do rejestru PRM wynika z zachowania podmiotu |
 | średnia | [DU/2011/1175](DU_2011_1175.md) Z1 | Termin na dostosowanie działalności po odmowie zezwolenia odsyła do terminu rocznego powiadomienia |
 | średnia | [DU/2011/1175](DU_2011_1175.md) Z2 | Podstawa odmowy otwarcia rachunku podstawowego odsyła do terminu dostawcy zamiast do terminu wyznaczonego konsumentowi |
 | średnia | [DU/2011/1175](DU_2011_1175.md) Z3 | Zawieszenie osoby zarządzającej w razie postawienia zarzutów nie ma określonego czasu trwania ani zakresu |
+| średnia | [DU/2011/1039](DU_2011_1039.md) Z1 | Zawieszenie prawa wykonywania zawodu ze względu na stan zdrowia nie ma określonego trybu ani terminu końcowego |
 | średnia | [DU/2011/1038](DU_2011_1038.md) Z2 | Postępowanie wyjaśniające prowadzone przez Naczelnego Rzecznika nie ma terminu ani kontroli przewlekłości |
 | średnia | [DU/2011/1038](DU_2011_1038.md) Z4 | Zatarcie ukarania blokowane bezterminowo przez samo wszczęcie postępowania i brak reguły przy ponownym ukaraniu |
 | średnia | [DU/2011/1038](DU_2011_1038.md) Z6 | Brak trybu na wypadek niezwołania zjazdu przez radę |
+| średnia | [DU/2011/1029](DU_2011_1029.md) Z1 | Brak trybu obsadzenia stanowiska Dyrektora, gdy Rada Ośrodka nie przedstawi kandydata, i brak zastępstwa na czas wakatu |
 | średnia | [DU/2011/981](DU_2011_981.md) Z2 | Brak terminu na uwzględnienie w planach miejscowych złoża uznanego za strategiczne w trybie art. 94b, a przez to brak zarządzenia zastępczego |
 | średnia | [DU/2011/981](DU_2011_981.md) Z4 | Brak podstawy do uchylenia zwolnienia z obowiązku posiadania służb ratownictwa górniczego przy wzroście zagrożeń; art. 122 ust. 18 odsyła do decyzji nakazowej (ust. 16), a nie do zwolnienia (ust. 17) |
 | średnia | [DU/2011/887](DU_2011_887.md) Z1 | Pełnoletni wychowanek RPOT traci zaliczenie okresu pobytu do pomocy dla osób usamodzielnianych |
@@ -536,6 +541,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2010/1427](DU_2010_1427.md) Z1 | Spójnik „lub” w art. 40 ust. 3 obejmuje obowiązkiem osobistego stawiennictwa grupy, które przepis miał z niego wyłączyć |
 | średnia | [DU/2010/1427](DU_2010_1427.md) Z5 | Art. 53 nie rozstrzyga, czy kwalifikowani dostawcy usług zaufania (art. 46 ust. 2 pkt 5) płacą za udostępnienie danych |
 | średnia | [DU/2010/1395](DU_2010_1395.md) Z2 | Brak skutku bezczynności Prezydenta w terminie na zgodę na desygnowanie kandydatów na stanowiska w UE |
+| średnia | [DU/2010/1228](DU_2010_1228.md) Z1 | Nie wykonano wyroku TK w sprawie doręczania skarżącemu uzasadnienia wyroku sądu administracyjnego |
+| średnia | [DU/2010/1228](DU_2010_1228.md) Z2 | Podstawa do cofnięcia świadectwa z art. 66 ust. 3 pkt 1 jest ograniczona do ustaleń „w toku postępowania bezpieczeństwa przemysłowego”, choć cofnięcie następuje po jego zakończeniu |
+| średnia | [DU/2010/1131](DU_2010_1131.md) Z1 | Sprzeczne skutki masowego unieważnienia certyfikatów dla ważności dowodu osobistego i brak daty jego unieważnienia |
+| średnia | [DU/2010/1131](DU_2010_1131.md) Z2 | Dowód osobisty, którego nieważność stwierdzono, nie trafia do wykazu i nie podlega zwrotowi ani zatrzymaniu |
 | średnia | [DU/2010/963](DU_2010_963.md) Z1 | Termin na żądanie wykupu upływa, zanim powstanie ograniczenie, od którego zależy prawo do wykupu |
 | średnia | [DU/2010/963](DU_2010_963.md) Z3 | Obowiązki wobec działkowców i stowarzyszenia ogrodowego nie mają organu, który ustala ich zakres, wartość i termin |
 | średnia | [DU/2010/857](DU_2010_857.md) Z2 | Obowiązek ubezpieczenia NNW nie ma adresata, gdy zawodnik nie należy do klubu będącego członkiem polskiego związku sportowego |
@@ -571,12 +580,18 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2009/799](DU_2009_799.md) Z1 | Zwolnienie sprzedaży rezerw z wpłat odsyła do instytucji, których nie ma w obowiązującym prawie |
 | średnia | [DU/2009/799](DU_2009_799.md) Z2 | Odmowa realizacji uchwały komisji zarządzającej nie ma trybu, terminu ani rozstrzygnięcia sporu |
 | średnia | [DU/2009/799](DU_2009_799.md) Z3 | Powołanie uzupełniające jest możliwe tylko z kandydatów organizacji, która może nie istnieć albo nie zgłosić kandydata |
+| średnia | [DU/2009/740](DU_2009_740.md) Z1 | Zmiany danych importera butelek miarowych trafiają do organu właściwego dla siedziby producenta |
+| średnia | [DU/2009/740](DU_2009_740.md) Z2 | Rejestr znaków identyfikacyjnych wymaga numeru KRS, którego producent będący osobą fizyczną nie posiada |
 | średnia | [DU/2009/419](DU_2009_419.md) Z1 | Termin na oświadczenie kandydata biegnie od zdarzenia, które przy większości powołań nie następuje |
 | średnia | [DU/2009/419](DU_2009_419.md) Z3 | Obieg oświadczeń o konfliktach interesów: obowiązek publikacji bez adresata, brak obowiązku przekazania oświadczeń i brak informacji zwrotnej z weryfikacji CBA |
 | średnia | [DU/2009/417](DU_2009_417.md) Z1 | Pouczenie o sankcji, której ustawa nie przewiduje (informacje nieprawdziwe w postępowaniu w sprawie praktyk naruszających zbiorowe prawa pacjentów) |
 | średnia | [DU/2009/417](DU_2009_417.md) Z2 | Skład Komisji Lekarskiej niemożliwy do ustalenia, gdy opinię wydał lekarz bez specjalizacji lub z kilkoma specjalizacjami |
 | średnia | [DU/2009/417](DU_2009_417.md) Z3 | Brak określenia treści i skutku orzeczenia Komisji Lekarskiej |
 | średnia | [DU/2009/417](DU_2009_417.md) Z4 | Komisja Odwoławcza traci skład z upływem kadencji, bez reguły ciągłości |
+| średnia | [DU/2009/340](DU_2009_340.md) Z1 | Umowa „nabycia” nieruchomości, która z mocy prawa jest już własnością publiczną, bez organu właściwego dla inwestycji samorządowych |
+| średnia | [DU/2009/340](DU_2009_340.md) Z4 | Ograniczenie kasacji sądowej liczone od „budowy lotniska”, choć ustawa obejmuje też przebudowę i urządzenia PAŻP |
+| średnia | [DU/2009/206](DU_2009_206.md) Z1 | Uzgodnienie projektu aktu prawa miejscowego z wojewodą nie ma terminu, skutku milczenia ani trybu rozstrzygnięcia odmowy |
+| średnia | [DU/2009/206](DU_2009_206.md) Z2 | Zastępstwo wojewody nie obejmuje sytuacji, w której obowiązków nie pełni również I wicewojewoda |
 | średnia | [DU/2009/157](DU_2009_157.md) Z2 | Opinia KRS i Krajowej Rady Prokuratorów przy odwołaniu Dyrektora nie ma terminu |
 | średnia | [DU/2009/157](DU_2009_157.md) Z3 | Sprzeciw wobec dodatkowego zatrudnienia aplikanta nie ma terminu, formy ani pełnego trybu odwoławczego |
 | średnia | [DU/2008/1570](DU_2008_1570.md) Z4 | Oświadczenie o postępowaniu cywilnym we wniosku o świadczenie kompensacyjne jest albo puste, albo surowsze niż przesłanka odmowy |
@@ -588,6 +603,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2008/1459](DU_2008_1459.md) Z2 | Procedura premii powodziowej i premii MZG nie ma terminu rozpatrzenia ani obowiązku zawiadomienia o przyznaniu lub odmowie, choć od dnia przyznania biegnie termin dla inwestora |
 | średnia | [DU/2008/1459](DU_2008_1459.md) Z3 | Zwolnienie z obowiązku zwrotu przy przeniesieniu na osobę bliską (art. 11f ust. 10) pomija lokal, który art. 11f ust. 1 i 2 wymieniają odrębnie |
 | średnia | [DU/2008/1458](DU_2008_1458.md) Z1 | Odwołanie od oceny okresowej rozpatruje autor oceny albo sam oceniany |
+| średnia | [DU/2008/1390](DU_2008_1390.md) Z1 | Wykreślenie z rejestru na początku likwidacji pozostawia nieokreślony status ugrupowania w likwidacji i nie przewiduje końcowego wykreślenia |
+| średnia | [DU/2008/1390](DU_2008_1390.md) Z2 | Definicja „przedsiębiorstwa publicznego” odsyła do kategorii podmiotów, na które podmioty publiczne nie wywierają dominującego wpływu |
 | średnia | [DU/2008/1227](DU_2008_1227.md) Z1 | Dwa punkty „29)” w art. 72 ust. 1 czynią niejednoznacznymi odesłania w art. 82 i art. 86f oraz zakres pojęcia „zezwolenie na inwestycję” |
 | średnia | [DU/2008/1227](DU_2008_1227.md) Z2 | Postępowanie zawieszone do czasu złożenia raportu po ustaleniu jego zakresu (art. 69 ust. 4) nie ma zakończenia |
 | średnia | [DU/2008/1227](DU_2008_1227.md) Z4 | Brak skutku niedokonania w terminie uzgodnienia zakresu prognozy (art. 53 ust. 1 i 3) |

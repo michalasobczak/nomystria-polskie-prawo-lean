@@ -1,0 +1,233 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2011/1367",
+ "tytul": "Ustawa z dnia 19 sierpnia 2011 r. o przewozie towarów niebezpiecznych",
+ "raport": "analizy/DU_2011_1367.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2011_1367.md": "1af4e5b99e686e69441f2a5273976d2d312aaf61478054a3d051c859b5c4b57d",
+  "dane/ustawy/2011/2011-1367-o-przewozie-towarow-niebezpiecznych.md": "38a8a41d22191dc9883b85a868dde503548feb207416289a13df48866b5a590c",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2011_1367.json": "4cc8698a3c24ee52eca47a428a98f4996f4764c15d71a7c351003481b9e7941b"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Rozbieżność w tekście jest prawdziwa, ale wykładnia daje jeden rozsądny wynik. Art. 67 ust. 2 to zasada ogólna z oddziału I. Oddział III szczegółowo dzieli autoryzację, notyfikację i cofnięcie autoryzacji między dwóch ministrów (art. 81–84, 87–89). Gdyby pierwszeństwo miał art. 67 ust. 2, wszystkie wzmianki o ministrze właściwym do spraw żeglugi śródlądowej w tym oddziale byłyby puste. Wnioskodawca wie z art. 83 ust. 1, do kogo złożyć wniosek. Niejasność zostaje głównie przy nadzorze i kontroli z art. 35 i 36 ustawy o systemach oceny zgodności, ale art. 81 pkt 2 i art. 97 ust. 1 pkt 2 wskazują ten sam podział. Spór wymagałby jednostki działającej dla żeglugi śródlądowej i rozdzielenia działów między ministrów, czyli sytuacji rzadkiej. Wystarczy poprawka przy okazji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi rozbieżność, ale pomija, że literalny prymat art. 67 ust. 2 opróżniłby z treści podział z oddziału III, oraz nie uwzględnia art. 97 ust. 1 pkt 2, przez co zawyża wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wykonuje minister właściwy do spraw transportu.",
+     "akt": "DU/2011/1367",
+     "jednostka": "art. 67 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "ministrowi właściwemu do spraw żeglugi śródlądowej – w przypadku działalności związanej z przewozem żeglugą śródlądową towarów niebezpiecznych.",
+     "akt": "DU/2011/1367",
+     "jednostka": "art. 83 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Autoryzacji i zmiany jej zakresu dokonuje odpowiednio minister właściwy do spraw transportu albo minister właściwy do spraw żeglugi śródlądowej, w drodze decyzji administracyjnej, w której określa zakres autoryzacji jednostki.",
+     "akt": "DU/2011/1367",
+     "jednostka": "art. 83 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dwa przepisy różnie wskazują ministra właściwego do autoryzacji i notyfikacji jednostek dla żeglugi śródlądowej",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna. Art. 9 ust. 2 pozwala zarządzeniem powierzyć jednostkom także tylko nadzorowanym czynności administracyjne wobec uczestników przewozu. Zarządzenie wiąże wyłącznie jednostki podległe i nie może być podstawą decyzji wobec osób prawnych (art. 93 Konstytucji). Art. 268a KPA dotyczy tylko pracowników organu, więc luki nie zamyka. Problem nie jest teoretyczny: art. 127 ustawy o Sieci Badawczej Łukasiewicz potwierdza, że na podstawie art. 9 ust. 2 upoważniono cztery instytuty do spraw opakowań, badań i klasyfikacji. Dla instytutów Sieci ustawodawca wprowadził rozporządzenie (art. 9 ust. 2a), ale dla pozostałych jednostek i spraw z pkt 6–8 zostawił zarządzenie. Przedsiębiorca może podważać odmowę, a posiadacz zatwierdzenia nie ma pewności co do jego ważności.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Właściwi ministrowie mogą upoważnić, w drodze zarządzenia, na określonych warunkach, podległe lub nadzorowane jednostki do wykonywania czynności w sprawach, o których mowa w ust. 1 pkt 6–8",
+     "akt": "DU/2011/1367",
+     "jednostka": "art. 9 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie mogą one stanowić podstawy decyzji wobec obywateli, osób prawnych oraz innych podmiotów.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 93 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wykonują w oparciu o dotychczasowe upoważnienia dla COBRO – Instytutu Badawczego Opakowań w Warszawie",
+     "akt": "DU/2019/534",
+     "jednostka": "art. 127 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przekazanie kompetencji jednostkom nadzorowanym w drodze zarządzenia, czego art. 93 Konstytucji nie pozwala",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2011/1367 art. 104 ust. 2 pkt 2 i ust. 4 oraz art. 97 ust. 4; DU/1997/943 art. 10a ust. 2",
+   "uzasadnienie": "Niespójność istnieje, ale skutek jest niewielki. Art. 17 ust. 2 i art. 56 ust. 4 wskazują jako adresata tylko ministra właściwego do spraw transportu, a art. 97 ust. 3 pkt 3 pomija art. 104 ust. 4. Tytuł znaleziska jest jednak przesadzony: roczne dane o karach, kontrolach i naruszeniach w żegludze trafiają do właściwego ministra na podstawie art. 104 ust. 2 pkt 2 i ust. 4. Raport o awarii na statku dostaje dyrektor urzędu żeglugi śródlądowej, a te urzędy podlegają ministrowi właściwemu do spraw żeglugi śródlądowej (art. 10a ust. 2 ustawy o działach). Minister może więc zażądać informacji w ramach podległości. Brakuje mu tylko rocznych danych liczbowych od marszałków. Nikt nie traci prawa ani terminu, to przepływ informacji wewnątrz administracji.",
+   "uwaga_do_kontroli": "Kontrola pomija, że urzędy żeglugi śródlądowej podlegają ministrowi właściwemu do spraw żeglugi śródlądowej, więc informacje o awariach są dla niego dostępne, a oznaczenie „istotne” jest zawyżone.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Informacja o poważnym wypadku lub awarii w przewozie towarów niebezpiecznych jest przekazywana ministrowi właściwemu do spraw transportu przez organy, o których mowa w ust. 1",
+     "akt": "DU/2011/1367",
+     "jednostka": "art. 17 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektorzy urzędów żeglugi śródlądowej, w terminie do dnia 31 marca każdego roku kalendarzowego, przekazują ministrowi właściwemu do spraw żeglugi śródlądowej informacje",
+     "akt": "DU/2011/1367",
+     "jednostka": "art. 104 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ministrowi właściwemu do spraw żeglugi śródlądowej podlegają urzędy żeglugi śródlądowej.",
+     "akt": "DU/1997/943",
+     "jednostka": "art. 10a ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Minister właściwy do spraw żeglugi śródlądowej ma gromadzić informacje, których nikt nie ma obowiązku mu przekazać",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2011/1367 art. 83 ust. 3",
+   "uzasadnienie": "Błąd w tekście jest rzeczywisty, ale nie wywołuje szkody. Art. 87 ust. 3 mówi o zakresie akredytacji, choć minister rozstrzyga o autoryzacji, a akredytacji udziela Polskie Centrum Akredytacji. Lukę wypełnia art. 83 ust. 3: także przy zmianie zakresu autoryzacji minister określa w decyzji zakres autoryzacji. Art. 87 ust. 2 wskazuje ponadto, w jakiej części następuje ograniczenie. Decyzja ograniczająca autoryzację i tak musi więc powiedzieć, co jednostce wolno. Scenariusz, w którym decyzja podaje wyłącznie niezmieniony zakres akredytacji, zakłada pominięcie tych przepisów. Autoryzacja jest zresztą udzielana w zakresie odpowiadającym akredytacji (art. 28 ust. 3 ustawy o systemach oceny zgodności), więc oba zakresy zwykle się pokrywają. Zamiana jednego słowa wystarczy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola nie zauważa, że art. 83 ust. 3 obejmuje też zmianę zakresu autoryzacji i nakazuje określić ten zakres w decyzji, więc usterka nie jest istotna.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "określa aktualny zakres akredytacji jednostki.",
+     "akt": "DU/2011/1367",
+     "jednostka": "art. 87 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "w drodze decyzji administracyjnej, w której określa zakres autoryzacji jednostki.",
+     "akt": "DU/2011/1367",
+     "jednostka": "art. 83 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Autoryzacja jest udzielana pod warunkiem posiadania akredytacji i w zakresie odpowiadającym posiadanej akredytacji.",
+     "akt": "DU/2016/542",
+     "jednostka": "art. 28 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Minister ograniczający autoryzację ma według przepisu „określić zakres akredytacji”, choć akredytację udziela PCA",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Brakuje wyraźnego przepisu, ale wynik da się ustalić z ustawy. Kurs doskonalący służy tylko przedłużeniu zaświadczenia (art. 20 ust. 2 pkt 3 lit. b), a przedłużenie wymaga ukończenia kursu i zdania egzaminu w 12 miesiącach przed upływem ważności (art. 24 ust. 6). Po tym terminie przedłużenie jest wykluczone, więc zostaje nowe zaświadczenie po kursie początkowym. Tak samo ustawa rozwiązuje to wprost dla ekspertów ADN (art. 34 ust. 5) i doradców (art. 44 ust. 3), co wspiera ten wynik, a nie wniosek przeciwny. Kierowca nie traci drogi do uprawnień, musi tylko przejść pełny kurs. Niezręczne są słowa „po raz pierwszy”, które literalnie nie pasują do osoby z wygasłym dokumentem. Warto je doprecyzować przy okazji.",
+   "uwaga_do_kontroli": "Kontrola poprzestaje na literalnym braku i nie sprawdza, że wykluczenie przedłużenia po terminie prowadzi do jednego wyniku, czyli kursu początkowego.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "początkowy, jeżeli ubiega się o wydanie zaświadczenia ADR po raz pierwszy,",
+     "akt": "DU/2011/1367",
+     "jednostka": "art. 20 ust. 2 pkt 3 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "W celu przedłużenia ważności zaświadczenia ADR kierowca jest obowiązany w okresie 12 miesięcy poprzedzających dzień upływu ważności zaświadczenia ADR ukończyć kurs ADR doskonalący",
+     "akt": "DU/2011/1367",
+     "jednostka": "art. 24 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "może otrzymać świadectwo eksperta ADN po spełnieniu warunków dla osoby ubiegającej się o wydanie świadectwa eksperta ADN po raz pierwszy.",
+     "akt": "DU/2011/1367",
+     "jednostka": "art. 34 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu odzyskania zaświadczenia ADR po upływie jego ważności, choć ustawa ma taki tryb dla ekspertów ADN i doradców",
+   "waga_s003": "niska"
+  },
+  "Z6": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2018/646 art. 43 ust. 4",
+   "uzasadnienie": "Luka istnieje, ale jest porządkowa. Art. 52 ust. 4 każe przekazywać Dyrektorowi TDT informację o wpisie albo wykreśleniu, a zmiany i sprostowania wpisu z art. 52a pomija. Rozsądna wykładnia łagodzi problem: Dyrektor TDT ma prowadzić ewidencję z aktualnymi danymi z art. 52 ust. 6, a wpis zmienionych danych można uznać za dokonanie wpisu. Nic też nie zabrania marszałkowi przekazania zmiany. O prawie do prowadzenia kursów decyduje rejestr marszałka, który jest jawny (art. 43 ust. 4 Prawa przedsiębiorców), a nie ewidencja TDT. Nieaktualny adres lub zakres w ewidencji może wprowadzić kandydata w błąd, ale nie zmienia niczyich uprawnień. Dopisanie zmiany i sprostowania wystarczy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisuje lukę, ale nie ocenia skutku: o uprawnieniach decyduje jawny rejestr marszałka, a nie ewidencja TDT, więc usterka nie jest istotna.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "niezwłocznie przekazują do Dyrektora TDT informację o dokonaniu wpisu albo wykreśleniu z rejestru podmiotu prowadzącego kursy.",
+     "akt": "DU/2011/1367",
+     "jednostka": "art. 52 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "podmiot prowadzący kursy jest obowiązany złożyć wniosek o zmianę wpisu w rejestrze w terminie 14 dni",
+     "akt": "DU/2011/1367",
+     "jednostka": "art. 52a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rejestry działalności regulowanej są jawne.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 43 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zmiany wpisu w rejestrze podmiotów prowadzących kursy nie trafiają do publicznej ewidencji Dyrektora TDT",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": 1.264,
+ "proby": 1
+}
