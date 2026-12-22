@@ -1,0 +1,175 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2013/1635",
+ "tytul": "Ustawa z dnia 22 listopada 2013 r. o systemie powiadamiania ratunkowego",
+ "raport": "analizy/DU_2013_1635.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2013_1635.md": "5bd537b69499252db9d2411c1515ad0c89db1bcf6a2ca871b53733b34d246ddd",
+  "dane/ustawy/2013/2013-1635-o-systemie-powiadamiania-ratunkowego.md": "fe6a769c3d5ddb3b93ca788832ffc4c9ff8a6647c0bb370e68c20a6c85ea83b2",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2013_1635.json": "21de2512f11984d210dacb64a34baf6710c7631beaf9b21b58d57b18b14c5224"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 28b ust. 2 wyłącza art. 16a ust. 15 — jedyny przepis wskazujący wydawcę certyfikatu (KCMSPR) — mimo że ust. 3 zakłada uzyskanie certyfikatu w tym trybie; ustawa nie mówi, kto go wydaje. Ust. 3 wiąże utratę ważności wyłącznie z odwołaniem stanu, więc w trzeciej przesłance z ust. 1 (niebezpieczeństwo bez ogłoszonego stanu) certyfikat nigdy nie wygasa, a przy zastąpieniu jednego stanu drugim wygasa w trakcie trwającej epidemii. Skutek utraty ważności pozostaje nieokreślony: art. 16 ust. 1 pkt 3 wymaga zdania egzaminu, nie posiadania ważnego certyfikatu. KPA (art. 1 pkt 1) nie ma tu zastosowania, a ustawa o chorobach zakaźnych (art. 46) tylko ogłasza i odwołuje stany. Luka realnie dotyczy kwalifikacji osób obsługujących 112 w czasie kryzysu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Nie stosuje się przepisów art. 16a ust. 4, 7 i 9–15.",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 28b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Certyfikat operatora numerów alarmowych uzyskany w przypadku, o którym mowa w ust. 1, traci ważność po upływie 90 dni po odwołaniu stanu zagrożenia epidemicznego albo stanu epidemii.",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 28b ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uzyskanie pozytywnego wyniku egzaminu potwierdza certyfikat operatora numerów alarmowych wydany przez KCMSPR.",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 16a ust. 15",
+     "zgodny": true
+    },
+    {
+     "tekst": "ukończyła szkolenie podstawowe dla operatorów numerów alarmowych i zdała egzamin;",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 16 ust. 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Tryb epidemiczny szkolenia operatorów nie określa, kto wydaje certyfikat, od kiedy liczyć utratę jego ważności i co z niej wynika",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Ustawa dopuszcza obsługę numerów z art. 3 ust. 3 w systemie (tryb art. 5), ale art. 20 ust. 1 pkt 2 lit. a kieruje połączenia na „inne numery alarmowe” wyłącznie do jednostek służb, nie do centrum; uzgodnienie z art. 5 ust. 1 nie nakłada na dostawcę ustawowego obowiązku zmiany kierunku i nie uchyla normy art. 20. Jednocześnie art. 14 ust. 1 zakłada dostęp centrum do lokalizacji dla „innego numeru alarmowego” przez centralny punkt, podczas gdy art. 337 ust. 4 pkt 1 PKE kieruje tam dane tylko dla 112 oraz numerów Policji, PSP i dyspozytorni medycznej, a pkt 2 kieruje pozostałe numery bezpośrednio do służb. W PKE nie ma przepisu nakładającego kierowanie tych połączeń do centrum. Instytucja włączenia numeru z art. 5 pozostaje więc bez ustawowej drogi realizacji i bez danych o lokalizacji w centrum.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W ramach systemu mogą być obsługiwane numery 991, 992, 993, 994 i 987 oraz inne niż wymienione w ust. 2 numery alarmowe podmiotów, do których zadań należy ochrona życia, zdrowia, bezpieczeństwa i porządku publicznego, mienia lub środowiska.",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 3 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "połączeń głosowych do numerów alarmowych 112, 997 i 998 do właściwego terytorialnie centrum powiadamiania ratunkowego oraz połączeń głosowych do innych numerów alarmowych do właściwych terytorialnie jednostek służb ustawowo powołanych do niesienia pomocy",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 20 ust. 1 pkt 2 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "centralnemu punktowi systemu powiadamiania ratunkowego – w przypadku połączeń do numeru alarmowego 112 oraz do numerów alarmowych ustalonych dla Policji, Państwowej Straży Pożarnej i dyspozytorni medycznej, chyba że służba ustawowo powołana do niesienia pomocy, wykorzystująca dany numer alarmowy, posiada własny punkt centralny mogący współpracować z systemem, albo",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 337 ust. 4 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "innym niż wymienione w pkt 1 służbom ustawowo powołanym do niesienia pomocy oraz podmiotom uprawnionym do wykonywania ratownictwa na podstawie przepisów szczególnych – w przypadku połączeń do innych numerów alarmowych.",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 337 ust. 4 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Numery włączone do systemu na podstawie art. 3 ust. 3 i art. 5 nie mają ustawowej drogi do centrum ani danych o lokalizacji",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 20 ust. 1 nakłada na dostawcę dwa odrębne obowiązki: bezpłatność połączeń (pkt 1) oraz kierowanie połączeń i SMS (pkt 2), ale art. 21 ust. 1 sankcjonuje literalnie wyłącznie niewykonanie obowiązku bezpłatności, podczas gdy art. 21 ust. 8 liczy dwuletni termin od stwierdzenia naruszenia całego art. 20 ust. 1. Przy ścisłej wykładni przepisów sankcyjnych (art. 189b KPA: administracyjna kara pieniężna to sankcja „określoną w ustawie”) błędne kierowanie połączeń alarmowych nie podlega karze z art. 21. Katalog kar z art. 444 ust. 1 PKE (pkt 60) obejmuje tylko obowiązki przekazywania danych z art. 337, nie kierowanie połączeń; art. 433 PKE daje Prezesowi UKE jedynie nakaz usunięcia nieprawidłowości na przyszłość, bez sankcji za naruszenie dokonane. Niespójność wymusza spór o podstawę kary w sprawie dotyczącej bezpieczeństwa życia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "który nie wykonuje obowiązku zapewnienia bezpłatnych połączeń z numerami alarmowymi, o którym mowa w art. 20, podlega karze pieniężnej.",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 21 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Urzędu Komunikacji Elektronicznej wydaje decyzję o wymierzeniu kary pieniężnej w terminie 2 lat od dnia stwierdzenia naruszenia obowiązku, o którym mowa w art. 20 ust. 1.",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 21 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie wypełnia lub nienależycie wypełnia obowiązki dotyczące przekazywania i aktualizacji danych, o których mowa w art. 337 ust. 1, 2 i 4,",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 444 ust. 1 pkt 60",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przez administracyjną karę pieniężną rozumie się określoną w ustawie sankcję o charakterze pieniężnym, nakładaną przez organ administracji publicznej, w drodze decyzji, w następstwie naruszenia prawa polegającego na niedopełnieniu obowiązku albo naruszeniu zakazu ciążącego na osobie fizycznej, osobie prawnej albo jednostce organizacyjnej nieposiadającej osobowości prawnej.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 189b KPA",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Zakres kary z art. 21 ust. 1 nie pokrywa się z obowiązkiem, do którego odsyła art. 21 ust. 8",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 21 ust. 12 przytacza nazwę „regulacji telekomunikacji i poczty”, podczas gdy Dział IVd Tytułu VII Księgi pierwszej KPC nosi obecnie nagłówek „Postępowanie w sprawach z zakresu regulacji komunikacji elektronicznej i poczty”. Odesłanie pozostaje jednak jednoznaczne dzięki wskazaniu numeracji (Tytuł VII, Dział IVd), więc wada ma charakter wyłącznie redakcyjno-porządkowy i nie wywołuje praktycznych skutków dla adresatów. Poprawka jednowyrazowa, do wykonania przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Postępowanie w sprawie odwołania toczy się według przepisów Tytułu VII Działu IVd Postępowania w sprawach z zakresu regulacji telekomunikacji i poczty Kodeksu postępowania cywilnego.",
+     "akt": "DU/2013/1635",
+     "jednostka": "art. 21 ust. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "Postępowanie w sprawach z zakresu regulacji komunikacji elektronicznej i poczty",
+     "akt": "DU/1964/296",
+     "jednostka": "Księga pierwsza, Tytuł VII, Dział IVd — nagłówek",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Art. 21 ust. 12 przytacza nieaktualny tytuł działu Kodeksu postępowania cywilnego",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.5,
+ "koszt_usd": null,
+ "proby": 1
+}

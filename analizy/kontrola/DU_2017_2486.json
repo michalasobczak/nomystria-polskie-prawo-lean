@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2017/2486",
+ "tytul": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+ "raport": "analizy/DU_2017_2486.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2017_2486.md": "e2dd439ea0170abbad9c2bb0538413f432bcd6157bc06e8eaec617d94be13119",
+  "dane/ustawy/2017/2017-2486-o-dystrybucji-ubezpieczen.md": "54dda6c2e5f8ef2850c077a6a9f9573348059dc8a122c58121059bd7eb8a81e8",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2017_2486.json": "d76a0f2921b2bb5d88204cca9b5a2fa9b392b64ca62ebed56a6e2c802a385ee7"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista. Art. 16 ust. 4 łączy uznanie reklamacji tylko z terminem z ust. 1 i 2, czyli 30 dni. Ust. 3 pozwala odpowiedzieć do 60. dnia, ale ust. 4 go nie wymienia. Wykładnia celowościowa przemawia za uwzględnieniem dłuższego terminu, bo inaczej ust. 3 traci większość sensu. Przeciwko niej stoi jednak wyraźne brzmienie ust. 4 oraz art. 8 ustawy o rozpatrywaniu reklamacji, który w tej samej konstrukcji wymienia oba terminy. Tamta ustawa nie pomoże wprost, bo w sprawach ubezpieczeniowych obejmuje klientów będących osobami fizycznymi (art. 2 pkt 1 lit. a, b i e). Spółka i zakład mogą więc spierać się o to, czy roszczenie uznano. Niejasny jest też skutek przekroczenia terminu wydłużonego. Skomplikowane reklamacje firm są typowe, a poprawka jest prosta.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nie udzielą odpowiedzi na reklamację w terminie, o którym mowa w ust. 1 i 2, uważa się, że uznali oni reklamację.",
+     "akt": "DU/2017/2486",
+     "jednostka": "art. 16 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "określa przewidywany termin rozpatrzenia reklamacji i udzielenia odpowiedzi, który nie może przekroczyć 60 dni od dnia otrzymania reklamacji.",
+     "akt": "DU/2017/2486",
+     "jednostka": "art. 16 ust. 3 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niedotrzymania terminu określonego w art. 6, a w określonych przypadkach terminu określonego w art. 7, reklamację uważa się za rozpatrzoną zgodnie z wolą klienta.",
+     "akt": "DU/2015/1348",
+     "jednostka": "art. 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Fikcja uznania reklamacji pomija termin wydłużony na podstawie art. 16 ust. 3",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2017/2486 art. 65 ust. 2–4 i art. 84 ust. 1 pkt 1; DU/2006/1119 art. 18a ust. 1 i 3, art. 18b ust. 2",
+   "uzasadnienie": "Zarzut broni się co do nakazów i kar, a co do braku jakichkolwiek narzędzi jest przesadzony. KNF może wszcząć postępowanie wyjaśniające, wezwać każdego do wyjaśnień i działać w lokalu oddziału (art. 18a i 18b ustawy o nadzorze nad rynkiem finansowym). W sprawach pilnych może użyć uprawnień wobec pośredników (art. 65 ust. 4). Może też wydać publiczne oświadczenie, bo art. 84 ust. 1 pkt 1 nie ogranicza adresata do dystrybutora. Zwykły nakaz i kara z art. 84 ust. 1 pkt 2, 4 i 5 dotyczą jednak „dystrybutora”, czyli przy pośrednikach podmiotu z polskim wpisem lub zezwoleniem (art. 3 ust. 1). Art. 90 ust. 1 odróżnia od niego podmiot z art. 42 ust. 1. Kara dla oddziału ma więc niepewną podstawę, choć art. 42 ust. 2 powierza KNF nadzór.",
+   "uwaga_do_kontroli": "Kontrola pominęła postępowanie wyjaśniające z art. 18a i 18b ustawy o nadzorze nad rynkiem finansowym oraz art. 84 ust. 1 pkt 1, więc zawyżyła rozmiar luki.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wykonywana na terytorium Rzeczypospolitej Polskiej przez oddział działalność podmiotu, o którym mowa w ust. 1, podlega nadzorowi organu nadzoru w zakresie obowiązków i wymogów określonych w art. 7‒11",
+     "akt": "DU/2017/2486",
+     "jednostka": "art. 42 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto, nie będąc dystrybutorem ubezpieczeń, dystrybutorem reasekuracji ani podmiotem, o którym mowa w art. 42 ust. 1",
+     "akt": "DU/2017/2486",
+     "jednostka": "art. 90 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nakazać dystrybutorowi ubezpieczeń lub dystrybutorowi reasekuracji zaprzestanie naruszania prawa oraz powstrzymanie się od ponownego jego naruszania;",
+     "akt": "DU/2017/2486",
+     "jednostka": "art. 84 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do złożenia oświadczenia lub pisemnych albo ustnych wyjaśnień oraz do wydania dokumentu lub innego nośnika informacji można wezwać każdego, kto dysponuje określoną wiedzą, dokumentem lub nośnikiem.",
+     "akt": "DU/2006/1119",
+     "jednostka": "art. 18a ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "KNF nadzoruje oddziały zagranicznych pośredników, ale nie ma wobec nich instrumentów kontroli ani sankcji",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2017/2486 art. 56 ust. 1–3 i art. 57 ust. 6 (tylko zakończenie sporu bez rozstrzygnięcia)",
+   "uzasadnienie": "Główny zarzut jest zasadny. Art. 57 ust. 5 każe wykreślić informacje „z ust. 3 lub 4” po rozstrzygnięciu o prawidłowości albo wadliwości rozwiązania umowy, ale nie mówi, co usunąć przy którym wyniku. Rozsądne dopasowanie do wyniku wynika tylko z celu przepisu. Agent, który przegrał, może żądać usunięcia adnotacji o naruszeniu. Agent, który wygrał, nie ma wyraźnej gwarancji, że znikną obie. Informacje te trafiają do zakładów ubezpieczeń (art. 52 ust. 6) i wpływają na dalszą współpracę. Drugi zarzut, o cofnięciu lub umorzeniu, jest słabszy. Zakład odpowiada za zgodność informacji ze stanem faktycznym (art. 57 ust. 6) i zgłasza zmiany danych (art. 56 ust. 2), choć nie jest pewne, czy obejmuje to adnotacje. Sama wzmianka o sporze mniej szkodzi agentowi.",
+   "uwaga_do_kontroli": "Kontrola nie rozważyła obowiązku aktualizacji danych z art. 56 ust. 1–3, który osłabia zarzut dotyczący sporu zakończonego bez rozstrzygnięcia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "O prawomocnym rozstrzygnięciu przez sąd lub inny właściwy organ w przedmiocie prawidłowości albo wadliwości rozwiązania umowy agencyjnej",
+     "akt": "DU/2017/2486",
+     "jednostka": "art. 57 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W takim przypadku wykreśla się z rejestru informacje, o których mowa w ust. 3 lub 4.",
+     "akt": "DU/2017/2486",
+     "jednostka": "art. 57 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zmiany danych objętych wpisem do rejestru agentów zakład ubezpieczeń zgłasza niezwłocznie, jednak nie później niż w terminie 7 dni od dnia powzięcia wiadomości o ich zaistnieniu.",
+     "akt": "DU/2017/2486",
+     "jednostka": "art. 56 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wykreślenie adnotacji o przyczynie rozwiązania umowy agencyjnej nie zależy od wyniku sporu, a postępowanie zakończone bez rozstrzygnięcia nie ma skutku",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka istnieje, ale jest drobna. Art. 12 ust. 8 pkt 3 i ust. 9 pkt 2 wymagają przy braku numeru PESEL daty urodzenia oraz numeru wpisu do rejestru. Pracownicy zakładów ubezpieczeń i reasekuracji podlegają szkoleniom, lecz nie są wpisywani do rejestru, co potwierdza art. 12 ust. 2. Problem dotyczy tylko wąskiej grupy: osób bez numeru PESEL i zarazem bez numeru w rejestrze. Rozsądna wykładnia prowadzi do pominięcia numeru, którego nie nadano. Imię, nazwisko i data urodzenia zwykle wystarczą do ustalenia uczestnika. Nikt nie traci prawa ani pieniędzy, a sankcja za brak nieistniejącego numeru jest czysto teoretyczna. Warto to poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła usterkę i niską wagę, ale uznała ją za istotną, choć ryzyko sankcji za brak nieistniejącego numeru jest teoretyczne.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "imię i nazwisko oraz numer PESEL uczestnika szkolenia, a w przypadku braku numeru PESEL – datę urodzenia oraz numer wpisu do rejestru pośredników ubezpieczeniowych;",
+     "akt": "DU/2017/2486",
+     "jednostka": "art. 12 ust. 8 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "a w przypadku osoby wykonującej czynności dystrybucyjne zakładu ubezpieczeń lub osoby wykonującej czynności dystrybucyjne zakładu reasekuracji ‒ z pierwszym dniem roku kalendarzowego następującego po roku, w którym osoba ta faktycznie rozpoczęła wykonywanie tych czynności.",
+     "akt": "DU/2017/2486",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dokument szkoleniowy wymaga numeru wpisu do rejestru od osób, których się do rejestru nie wpisuje",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 1.332,
+ "proby": 1
+}

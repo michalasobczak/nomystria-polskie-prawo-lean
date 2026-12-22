@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2017/599",
+ "tytul": "Ustawa z dnia 24 lutego 2017 r. o uzyskiwaniu tytułu specjalisty w dziedzinach mających zastosowanie w ochronie zdrowia",
+ "raport": "analizy/DU_2017_599.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2017_599.md": "363cd9829e0f605c60daf0b484b4c7fc90b4104ffdc7d97d22c6c1705145235d",
+  "dane/ustawy/2017/2017-0599-o-uzyskiwaniu-tytulu-specjalisty-w-dziedzinach-majacych-zastosowanie-w-ochronie.md": "c0405ccba2c4ce65431d449b52b63141f7256a53bdebc1f19c7354815a4f2b17",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2017_599.json": "659cc7644b61c66af79e27872f8103ce97ac54893a461b0bb131e47981fe0e80"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się w części dotyczącej art. 47. Dla osób z decyzją z art. 28 ust. 1 wykładnia daje jeden wynik: art. 2 pkt 2 przewiduje dla nich PESoz, a art. 29 ust. 2 pkt 6 każe podać numer tej decyzji we wniosku. To tylko usterka redakcyjna. Inaczej jest z osobą, której tytuł zagraniczny ma być uznany po złożeniu PESoz (art. 47 ust. 6 pkt 3). Przy stażu uzupełniającym ustawa reguluje skierowanie, umowę i opinię końcową (art. 47 ust. 9–11). Przy egzaminie nie mówi, kto kieruje, na jakiej podstawie składa się wniosek do CEM ani kiedy minister wydaje decyzję. Art. 29 ust. 1 i art. 9 ust. 1 tej osoby nie obejmują. Specjalista z zagranicy może więc utknąć między ministrem a CEM. Przypadki są raczej nieliczne, ale przewidziane wprost w ustawie.",
+   "uwaga_do_kontroli": "Kontrola potraktowała jednakowo obie grupy, choć osoby z art. 28 chroni jasna wykładnia art. 2 pkt 2 i art. 29 ust. 2 pkt 6, a rzeczywista luka dotyczy art. 47 ust. 6 pkt 3.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "uznanie tytułu specjalisty po złożeniu PESoz;",
+     "akt": "DU/2017/599",
+     "jednostka": "art. 47 ust. 6 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoba, która uzyskała potwierdzenie ukończenia szkolenia specjalizacyjnego, o którym mowa w art. 27 ust. 3 pkt 1, składa, za pomocą SMK, do dyrektora Centrum Egzaminów Medycznych",
+     "akt": "DU/2017/599",
+     "jednostka": "art. 29 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "numer i datę wydania decyzji, o której mowa w art. 28 ust. 1 albo art. 57 ust. 1, jeżeli taką posiada;",
+     "akt": "DU/2017/599",
+     "jednostka": "art. 29 ust. 2 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "minister właściwy do spraw zdrowia kieruje osobę, o której mowa w ust. 1, do odbycia tego stażu",
+     "akt": "DU/2017/599",
+     "jednostka": "art. 47 ust. 9",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Osoba z uznanym dorobkiem (art. 28) i osoba skierowana na PESoz w trybie art. 47 nie mają w ustawie podstawy do złożenia wniosku o PESoz",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2017/599 art. 6 ust. 18 i art. 22 ust. 3",
+   "uzasadnienie": "Zarzut jest zasadny dla wygaśnięcia wpisu przez sam upływ 5 lat. Gdy ocena przed końcem okresu wykaże niespełnianie warunków, dyrektor CMKP ma podstawę do skreślenia jednostki (art. 6 ust. 18), a skreślenie uruchamia art. 22 ust. 1. Tego przypadku znalezisko nie dostrzega. Luka zostaje, gdy ocena się spóźni albo jednostka nie stara się o ponowny wpis. Wpis wygasa wtedy bez skreślenia, a ustawa go nie przedłuża. Jednostka nie może szkolić (art. 6 ust. 1), choć osoby są w trakcie płatnego szkolenia. Obowiązek wojewody z art. 22 ust. 1 nie obejmuje wprost tej sytuacji. Art. 22 ust. 3 pomaga, ale jest uznaniowy i wymaga wniosku oraz wolnego miejsca. Każdy wpis jest terminowy, więc problem da się przewidzieć. Grozi przerwa w szkoleniu i spór o jego ważność.",
+   "uwaga_do_kontroli": "Kontrola pominęła, że przy negatywnej ocenie przed upływem 5 lat art. 6 ust. 18 pozwala skreślić jednostkę i uruchomić art. 22 ust. 1, więc luka dotyczy głównie wygaśnięcia bez rozstrzygnięcia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "na okres 5 lat, wraz z określeniem maksymalnej liczby miejsc szkoleniowych",
+     "akt": "DU/2017/599",
+     "jednostka": "art. 6 ust. 12 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "skreśla z listy jednostek posiadających akredytację jednostkę szkolącą, która przestała spełniać warunki, o których mowa w ust. 2",
+     "akt": "DU/2017/599",
+     "jednostka": "art. 6 ust. 18",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli jednostka szkoląca zostanie zlikwidowana, poddana restrukturyzacji uniemożliwiającej prowadzenie szkolenia specjalizacyjnego albo skreślona z listy jednostek posiadających akredytację",
+     "akt": "DU/2017/599",
+     "jednostka": "art. 22 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W szczególnie uzasadnionym przypadku wojewoda może, na wniosek osoby odbywającej szkolenie specjalizacyjne, wskazać jej inną jednostkę szkolącą posiadającą wolne miejsce szkoleniowe.",
+     "akt": "DU/2017/599",
+     "jednostka": "art. 22 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wygaśnięcie akredytacji po 5 latach bez ponownego wpisu nie uruchamia przeniesienia szkolących się do innej jednostki",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2002/1270 art. 3 § 2 pkt 4 i 8",
+   "uzasadnienie": "Zarzut jest zasadny co do braku terminu i niejasnej drogi zaskarżenia. Art. 27 ust. 5 nie mówi, kiedy wojewoda ma rozpatrzyć wniosek o weryfikację, choć przy podobnej weryfikacji art. 12 ust. 12 daje mu 7 dni. Potwierdzenie i odmowa następują „w SMK”, a nie w drodze decyzji, więc stosowanie art. 35 KPA jest sporne. Skarga na bezczynność (art. 3 § 2 pkt 8 PPSA) jest możliwa, ale powolna wobec dwóch terminów zgłoszeń w roku (art. 29 ust. 3). Zwłoka może kosztować pół roku. Nie wiadomo też, czy weryfikacja jest środkiem zaskarżenia, a od tego zależy bieg terminu skargi na odmowę (art. 52 i 53 PPSA). Słabszy jest zarzut braku rodzajów rozstrzygnięć: wynikiem może być tylko potwierdzenie albo podtrzymanie odmowy. Art. 58 ust. 8 to przepis przejściowy o malejącym znaczeniu.",
+   "uwaga_do_kontroli": "Kontrola nie zauważyła ryzyka dla terminu skargi z art. 53 § 2 PPSA ani przejściowego charakteru art. 58 ust. 8, a brak katalogu rozstrzygnięć uznała za wadę, choć możliwe wyniki są oczywiste.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "może zwrócić się do wojewody o weryfikację rozstrzygnięcia.",
+     "akt": "DU/2017/599",
+     "jednostka": "art. 27 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "O wyniku weryfikacji wojewoda zawiadamia tę osobę, za pomocą SMK, w terminie 7 dni od dnia otrzymania wniosku.",
+     "akt": "DU/2017/599",
+     "jednostka": "art. 12 ust. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "w sprawach indywidualnych rozstrzyganych w drodze decyzji administracyjnych albo załatwianych milcząco;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli ustawa nie przewiduje środków zaskarżenia w sprawie będącej przedmiotem skargi, skargę na akty lub czynności, o których mowa w art. 3 § 2 pkt 4, wnosi się w terminie trzydziestu dni od dnia, w którym skarżący dowiedział się o wydaniu aktu lub podjęciu innej czynności.",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 53 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Weryfikacja odmowy potwierdzenia ukończenia szkolenia (art. 27 ust. 5, art. 58 ust. 8) nie ma terminu ani określonego rozstrzygnięcia",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.92,
+ "proby": 1
+}

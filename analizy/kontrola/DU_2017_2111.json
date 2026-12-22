@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2017/2111",
+ "tytul": "Ustawa z dnia 15 września 2017 r. o ochronie zdrowia przed następstwami korzystania z solarium",
+ "raport": "analizy/DU_2017_2111.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2017_2111.md": "cb3655d50c1c5ad1e9078c0cc2557c5512afc8425fd0f2ed42a1076e94e4803e",
+  "dane/ustawy/2017/2017-2111-o-ochronie-zdrowia-przed-nastepstwami-korzystania-z-solarium.md": "b6db250767ff7405bad452c73a2602ad8bcaea49fd7b0c21450f9d91bbe9b8cb",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2017_2111.json": "90f52abb70ac941da59f749d3509147c8bab8aa065e6e9890be4799044eaeed1"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 156 § 1 pkt 1 i 3 oraz art. 189f § 1 pkt 2; Prawo przedsiębiorców (DU/2018/646) art. 54 ust. 1",
+   "uzasadnienie": "Usterka jest prawdziwa, ale mało dotkliwa. Art. 8 ust. 1 daje prawo karania „organom” z art. 7 ust. 1, bez zamkniętej listy, więc kompetencja Inspekcji Handlowej może być sporna. Główny skutek ze scenariusza, czyli podwójna kara, jest jednak w dużej mierze wyłączony. Druga decyzja w sprawie rozstrzygniętej już ostatecznie jest nieważna (art. 156 § 1 pkt 3 KPA). Gdyby uznać, że chodzi o inną sprawę, po prawomocnej karze działa art. 189f § 1 pkt 2 KPA. Równoczesne kontrole przedsiębiorcy co do zasady wyklucza art. 54 ust. 1 Prawa przedsiębiorców. Organem wprost wyznaczonym do pilnowania tej ustawy jest Inspekcja Sanitarna (art. 4 ust. 1 pkt 11 ustawy o PIS), więc kary mogą być nakładane bez przeszkód. Zostaje rzadki spór o kompetencję innego organu. Wystarczy doprecyzowanie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola twierdzi, że nic nie zapobiega podwójnemu ukaraniu przed uprawomocnieniem decyzji, a pomija art. 156 § 1 pkt 3 KPA i art. 54 ust. 1 Prawa przedsiębiorców, przez co zawyża wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Organy, o których mowa w art. 7 ust. 1, mogą, w drodze decyzji, nałożyć na podmiot świadczący usługi w zakresie udostępniania solarium karę pieniężną",
+     "akt": "DU/2017/2111",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "dotyczy sprawy już poprzednio rozstrzygniętej inną decyzją ostateczną albo sprawy, którą załatwiono milcząco;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 156 § 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie można równocześnie podejmować i prowadzić więcej niż jednej kontroli działalności przedsiębiorcy",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 54 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wymagań określonych w ustawie z dnia 15 września 2017 r. o ochronie zdrowia przed następstwami korzystania z solarium (Dz. U. poz. 2111).",
+     "akt": "DU/1985/49",
+     "jednostka": "art. 4 ust. 1 pkt 11",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Otwarty krąg organów uprawnionych do nakładania kar pieniężnych",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "ustawa o ochronie konkurencji i konsumentów (DU/2007/331) art. 24 ust. 1 i 2 oraz art. 106 ust. 1 pkt 4; ustawa o radiofonii i telewizji (DU/1993/34) art. 16b ust. 1 pkt 7",
+   "uzasadnienie": "Luka jest realna, choć węższa, niż twierdzi znalezisko. Art. 4 zakazuje reklamy i promocji każdemu, a karę z art. 8 ust. 1 pkt 3 można nałożyć tylko na podmiot świadczący usługi. Serwis z kuponami, portal lub dystrybutor zachęcający konsumentów we własnym imieniu nie podlega tej karze. Reklama zlecona przez salon pozostaje karalna, a nadawców obejmuje art. 16b ust. 1 pkt 7 ustawy o radiofonii i telewizji. Nieprawdą jest, że nie ma żadnego innego organu: Prezes UOKiK może karać przedsiębiorców za czyny nieuczciwej konkurencji (art. 24 i art. 106 ust. 1 pkt 4), ale tylko gdy godzą w zbiorowe interesy konsumentów. To droga niepewna i niedostosowana do ochrony zdrowia. Skutek: zakaz łatwo obejść przez pośrednika. Ustawodawca powinien rozstrzygnąć, czy sankcja ma objąć osoby trzecie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Zabrania się reklamy i promocji usług w zakresie udostępniania solarium, w szczególności:",
+     "akt": "DU/2017/2111",
+     "jednostka": "art. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "nałożyć na podmiot świadczący usługi w zakresie udostępniania solarium karę pieniężną w wysokości od 1000 zł do 50 000 zł za:",
+     "akt": "DU/2017/2111",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przez praktykę naruszającą zbiorowe interesy konsumentów rozumie się godzące w nie sprzeczne z prawem lub dobrymi obyczajami zachowanie przedsiębiorcy",
+     "akt": "DU/2007/331",
+     "jednostka": "art. 24 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "reklamuje lub promuje wyroby lub produkty wbrew postanowieniom art. 8 ust. 1,",
+     "akt": "DU/1996/55",
+     "jednostka": "art. 12 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz reklamy i promocji dotyczy wszystkich, a karę można nałożyć tylko na usługodawcę",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Przepis jest nieprecyzyjny, ale skutek jest znikomy. Zarzut trzech stawek jest przesadzony. Art. 8 ust. 3 sam reguluje odsetki, a dział III Ordynacji stosuje się tylko odpowiednio (ust. 4), więc odsetki za zwłokę z art. 53 Ordynacji odpadają jako wyparte przepisem szczególnym. Zostaje wybór między odsetkami z art. 359 § 2 KC (stopa referencyjna + 3,5 pkt proc.) a odsetkami za opóźnienie z art. 481 § 2 KC (+ 5,5 pkt proc.). Różnica to 2 punkty procentowe rocznie: 200 zł od kary 10 000 zł, a najwyżej 1000 zł od kary maksymalnej 50 000 zł. Spór nie podważa samej kary ani obowiązku jej zapłaty. Wystarczy ujednolicić określenie przy okazji innej nowelizacji, najlepiej razem z takim samym przepisem ustawy tytoniowej.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną bez policzenia różnicy stawek i bez uwzględnienia, że art. 8 ust. 3 wypiera odsetki z Ordynacji, a na nowelizację KC z 2015 r. powołała się, choć nie ma jej w materiale źródłowym.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Od kary pieniężnej nieuiszczonej w terminie nalicza się odsetki ustawowe.",
+     "akt": "DU/2017/2111",
+     "jednostka": "art. 8 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "należą się odsetki ustawowe w wysokości równej sumie stopy referencyjnej Narodowego Banku Polskiego i 3,5 punktów procentowych.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 359 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "należą się odsetki ustawowe za opóźnienie w wysokości równej sumie stopy referencyjnej Narodowego Banku Polskiego i 5,5 punktów procentowych.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 481 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niejednoznaczne „odsetki ustawowe” od nieuiszczonej kary",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.744,
+ "proby": 1
+}
