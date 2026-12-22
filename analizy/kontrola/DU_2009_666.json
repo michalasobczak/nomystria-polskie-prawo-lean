@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2009/666",
+ "tytul": "Ustawa z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach",
+ "raport": "analizy/DU_2009_666.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2009_666.md": "97607f6cb417b8f7e70c9bb7282309dc736cdbe5e4d868b7463b4e8e718d7ab6",
+  "dane/ustawy/2009/2009-0666-o-bateriach-i-akumulatorach.md": "ce18ec3083557b642f9bf78341f23259ede03e0b5a5f306428aa016975b23ca7",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2009_666.json": "9aae4867b8252efa82b4a2d550fea0c85cf43c118cb71baa650f6747d09b435c"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "art. 11 ust. 1 i 2 ustawy o postępowaniu w sprawach dotyczących pomocy publicznej (DU/2004/1291)",
+   "uzasadnienie": "Luka jest prawdziwa, ale błaha. Art. 4a ust. 3 liczy pomoc od opłaty produktowej, a ta dotyczy tylko baterii przenośnych (art. 38 ust. 2, art. 40 ust. 1). Dla baterii przemysłowych i samochodowych wzór nie daje sensownej kwoty. Nie blokuje to jednak zwolnienia: art. 4a ust. 2 wymaga dokumentów i spełnienia zasad pomocy de minimis, a nie wyliczenia według ust. 3. Pomocniczo działa ogólna reguła wyceny z art. 11 ust. 1 ustawy o postępowaniu w sprawach dotyczących pomocy publicznej. Stawka kwoty jest znikoma: nawet 100 kg razy najwyższa stawka 12 zł daje 1200 zł rocznie. Przedsiębiorca nie traci prawa ani istotnych pieniędzy, a spór dotyczy głównie wpisu w zaświadczeniu. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała, że ustawa o pomocy publicznej nie zawiera reguły wyceny, choć ogólną regułę daje jej art. 11, i nie zauważyła, że chodzi najwyżej o kwoty rzędu 1200 zł rocznie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wartość pomocy de minimis odpowiada wartości zwolnienia z opłaty produktowej, obliczanej z zastosowaniem stawki opłaty produktowej dla zużytych baterii przenośnych lub zużytych akumulatorów przenośnych",
+     "akt": "DU/2009/666",
+     "jednostka": "art. 4a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Stawka opłaty produktowej dla zużytych baterii przenośnych i zużytych akumulatorów przenośnych wynosi od 0,80 zł do 12 zł za kilogram.",
+     "akt": "DU/2009/666",
+     "jednostka": "art. 40 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wartość pomocy publicznej jest wyrażana w kwocie pieniężnej, po przeliczeniu jej w sposób pozwalający na ustalenie kwoty, jaką otrzymałby beneficjent pomocy, gdyby została ona udzielona w formie dotacji.",
+     "akt": "DU/2004/1291",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wartości pomocy de minimis nie da się ustalić dla wprowadzających baterie przemysłowe i samochodowe zwolnionych na podstawie art. 4a ust. 1 pkt 2",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "art. 27 ust. 1 i art. 31 ust. 1 ustawy o bateriach i akumulatorach (DU/2009/666)",
+   "uzasadnienie": "Niespójność jest w tekście, ale nie szkodzi w praktyce. Art. 31 ust. 1 każe wprowadzającemu odebrać także baterie niklowo-kadmowe, a art. 45 ust. 3 wskazuje użytkownikowi tylko zakład przetwarzania. W ust. 1 i 2 wprowadzający jest wymieniony, w ust. 3 go brakuje. Oba przepisy da się jednak wykonać naraz: wprowadzający organizuje i finansuje zbieranie (art. 27 ust. 1), a odebrane baterie musi przekazać do przetwarzania (art. 31 ust. 1), może więc zorganizować odbiór wprost do właściwego zakładu. Użytkownikowi nic nie grozi, bo przepisy karne (art. 74–102) nie obejmują art. 45. Wprowadzający uniknie grzywny z art. 81 pkt 1, gdy odbierze baterie. Nikt nie traci prawa ani pieniędzy. Wystarczy dopisać wprowadzającego przy innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie obniżyła wagę i wskazała sposób pogodzenia przepisów, ale mimo to uznała wadę za istotną i pominęła art. 27 ust. 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Użytkownik końcowy jest obowiązany do przekazania zużytych baterii przemysłowych niklowo-kadmowych i zużytych akumulatorów przemysłowych niklowo-kadmowych prowadzącemu zakład przetwarzania zużytych baterii",
+     "akt": "DU/2009/666",
+     "jednostka": "art. 45 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "w ilości nie większej niż ilość przekazana temu użytkownikowi końcowemu, i przekazania ich do przetwarzania i recyklingu.",
+     "akt": "DU/2009/666",
+     "jednostka": "art. 31 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wprowadzający baterie lub akumulatory jest obowiązany do zorganizowania i sfinansowania zbierania, przetwarzania, recyklingu i unieszkodliwiania zużytych baterii i zużytych akumulatorów",
+     "akt": "DU/2009/666",
+     "jednostka": "art. 27 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Użytkownik końcowy nie może zgodnie z prawem wydać wprowadzającemu zużytych baterii przemysłowych niklowo-kadmowych, choć wprowadzający ma obowiązek je odebrać",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "art. 21 § 1 pkt 3 KPA (DU/1960/168); pomocniczo art. 17 § 1 Ordynacji podatkowej (DU/1997/926)",
+   "uzasadnienie": "Brak jest prawdziwy, ale wykładnia daje rozsądny wynik. Art. 56 ust. 1 mówi tylko o „siedzibie” sprzedawcy, a definicje z art. 6 pkt 8 i 18 go pomijają. Sprzedawcą bywa osoba fizyczna, która siedziby nie ma. Odpowiednikiem siedziby jest wtedy miejsce zamieszkania: tak zestawia te pojęcia sama ustawa dla wprowadzających (art. 6 pkt 8 lit. a), tak samo KPA (art. 21 § 1 pkt 3) i Ordynacja podatkowa (art. 17 § 1). Te dwa ostatnie przepisy nie wskazują wprost rachunku do wpłaty, ale potwierdzają kierunek wykładni. Kłopot powstaje tylko wtedy, gdy sprzedawca mieszka w innym województwie, niż prowadzi sklep. Kara z art. 100a dotyczy nieprzekazania opłaty lub opóźnienia, więc ryzyko przy wpłacie w terminie do niewłaściwego urzędu jest niewielkie. Wystarczy dopisać „lub miejsce zamieszkania” przy okazji.",
+   "uwaga_do_kontroli": "Kontrola trafnie przyjęła niską wagę, ale nazwała wadę istotną i nie oceniła, że zwykła wykładnia prowadzi do miejsca zamieszkania, a spór może powstać tylko w rzadkim układzie dwóch województw.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przekazuje nieodebraną opłatę depozytową na odrębny rachunek bankowy urzędu marszałkowskiego właściwego ze względu na siedzibę tego sprzedawcy",
+     "akt": "DU/2009/666",
+     "jednostka": "art. 56 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w innych sprawach – według miejsca zamieszkania (siedziby) w kraju",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 21 § 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "właściwość miejscową organów podatkowych ustala się według miejsca zamieszkania albo adresu siedziby podatnika",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 17 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie wskazuje marszałka i urzędu marszałkowskiego właściwego dla sprzedawcy detalicznego, który jest osobą fizyczną",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "art. 45 ust. 8 i 9, art. 203 i art. 232 ust. 1 ustawy o odpadach (DU/2013/21)",
+   "uzasadnienie": "Nazwy są przestarzałe, ale nie zmienia to niczyich praw. Art. 6 pkt 24 lit. a, art. 61 ust. 2 i art. 64 ust. 3 używają nazw innych niż obecna ustawa o odpadach. Ta ustawa łączy jednak stare pojęcia z nowymi: odesłania do dawnej ustawy odnosi do nowej (art. 203), a dawne zezwolenia na odzysk lub unieszkodliwianie uznała za zezwolenia na przetwarzanie (art. 232 ust. 1). Pozwolenie na wytwarzanie odpadów i pozwolenie zintegrowane mogą być jednocześnie takim zezwoleniem (art. 45 ust. 8 i 9), więc limit i podstawa odmowy obejmują także te zakłady. Poziomy wydajności recyklingu i tak wiążą każdy zakład (art. 64 ust. 2). Zostaje porządkowanie nazw przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola stwierdziła, że żaden przepis przejściowy nie ujednolica nazw, i pominęła art. 203 oraz art. 232 ust. 1 ustawy o odpadach, które łączą dawne pojęcia z obecnymi.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Właściwy organ odmawia wydania zezwolenia na prowadzenie działalności w zakresie odzysku i unieszkodliwiania odpadów",
+     "akt": "DU/2009/666",
+     "jednostka": "art. 64 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zezwolenia na zbieranie odpadów oraz zezwolenia na odzysk lub unieszkodliwianie odpadów wydane na podstawie przepisów dotychczasowych stają się odpowiednio zezwoleniami na zbieranie odpadów i zezwoleniami na przetwarzanie odpadów",
+     "akt": "DU/2013/21",
+     "jednostka": "art. 232 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli pozwolenie zintegrowane obejmuje zbieranie odpadów lub ich przetwarzanie, przepis ust. 8 stosuje się odpowiednio.",
+     "akt": "DU/2013/21",
+     "jednostka": "art. 45 ust. 9",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nazwy zezwoleń niezgodne z ustawą o odpadach i z definicją „decyzji związanych z gospodarką odpadami”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.878,
+ "proby": 1
+}

@@ -1,0 +1,117 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2007/850",
+ "tytul": "Ustawa z dnia 15 czerwca 2007 r. o licencji doradcy restrukturyzacyjnego",
+ "raport": "analizy/DU_2007_850.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2007_850.md": "270ab4ab5d7553bedee9c2e16c9cd6e052cf3c8c859a672684d887ce969ce60d",
+  "dane/ustawy/2007/2007-0850-o-licencji-doradcy-restrukturyzacyjnego.md": "549478276d8341886d134fa3f32798564d49371e5c70fd2ac1dd9f6cf84b14cf",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2007_850.json": "30967c12eefcdf374d3634d82861e9d962c29a22a51ee58a353b189e7bb281c3"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Z art. 19 wynika tylko zawiadomienie Ministra o toczącym się postępowaniu karnym, nie o jego prawomocnym zakończeniu. Tymczasem art. 18 ust. 1 pkt 5 nakazuje obligatoryjne cofnięcie licencji przy prawomocnym skazaniu za umyślne przestępstwo, a art. 20 ust. 4 pkt 1 kończy zawieszenie z chwilą ustania przyczyny. W korpusie brak przepisu przekazującego Ministrowi informację o wyroku: art. 11 dotyczy tylko kandydatów na licencję, art. 21 § 1 KPK nie obejmuje doradców restrukturyzacyjnych (brak samorządu zawodowego), ustawa o KRK przewiduje jedynie zapytanie na żądanie (art. 6 ust. 1 pkt 9), a art. 170 ust. 6 Prawa upadłościowego dotyczy tylko odwołania syndyka. Skazany prawomocnie może więc pozostać na liście i pełnić funkcję.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Organ prowadzący postępowanie karne o przestępstwo lub przestępstwo skarbowe przeciwko osobie posiadającej licencję doradcy restrukturyzacyjnego, zawiadamia o tym Ministra Sprawiedliwości.",
+     "akt": "DU/2007/850",
+     "jednostka": "art. 19",
+     "zgodny": true
+    },
+    {
+     "tekst": "5) została skazana prawomocnym wyrokiem za umyślne przestępstwo lub umyślne przestępstwo skarbowe;",
+     "akt": "DU/2007/850",
+     "jednostka": "art. 18 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) w ust. 1 lub ust. 2 pkt 1, trwa do czasu ustania przyczyny zawieszenia;",
+     "akt": "DU/2007/850",
+     "jednostka": "art. 20 ust. 4 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister Sprawiedliwości zasięga z Krajowego Rejestru Karnego informacji o osobie ubiegającej się o licencję doradcy restrukturyzacyjnego.",
+     "akt": "DU/2007/850",
+     "jednostka": "art. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) osobom będącym członkami samorządu zawodowego – należy bezzwłocznie zawiadomić właściwy organ tego samorządu; 3) komornikom sądowym, asesorom komorniczym i aplikantom komorniczym – należy bezzwłocznie zawiadomić Ministra Sprawiedliwości",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 21 § 1 pkt 2–3",
+     "zgodny": true
+    },
+    {
+     "tekst": "9) organom administracji rządowej, organom samorządu terytorialnego oraz innym organom wykonującym zadania publiczne, w przypadkach kiedy jest to uzasadnione potrzebą wykonania nałożonych na nie zadań, określonych w ustawie;",
+     "akt": "DU/2000/580",
+     "jednostka": "art. 6 ust. 1 pkt 9",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Minister Sprawiedliwości nie dostaje informacji o prawomocnym zakończeniu postępowania karnego przeciwko doradcy restrukturyzacyjnemu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "NIE",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2016/65, art. 26; DU/2007/850, art. 17 ust. 1",
+   "uzasadnienie": "Art. 17 ust. 1 wpisuje osobę posiadającą decyzję o uznaniu kwalifikacji wprost na listę „osób posiadających licencję doradcy restrukturyzacyjnego”, więc przepisy odwołujące się do tej listy i do „osoby posiadającej licencję” (art. 18 ust. 4, art. 20, art. 20b, art. 157 ust. 1 Prawa upadłościowego, art. 24 Prawa restrukturyzacyjnego) obejmują ją wykładnią systemową. Art. 26 ustawy o uznawaniu kwalifikacji nakazuje „takie same zasady” wykonywania zawodu. Rozróżnienie numeru licencji i numeru decyzji w art. 17 ust. 2 pkt 3 dotyczy wyłącznie danych wpisu, nie statusu osoby. Pozostała wątpliwość co do ślubowania i sankcji to kwestia redakcyjna, którą rozstrzyga ta sama wykładnia, a nie luka materialna.",
+   "uwaga_do_kontroli": "Kontrola pominęła, że art. 17 ust. 1 sam wpisuje osobę z uznanymi kwalifikacjami na listę „osób posiadających licencję”, co wraz z art. 26 ustawy o uznawaniu kwalifikacji wykładniowo przesądza jej status; błędnie też uznała, że potrzebna jest osobna podstawa ustawowa w rozumieniu art. 7 Konstytucji, który dotyczy aktów wykonawczych, nie wykładni ustawy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Osobę, której przyznano licencję doradcy restrukturyzacyjnego, oraz osobę posiadającą decyzję o uznaniu kwalifikacji w zawodzie regulowanym doradcy restrukturyzacyjnego, wydaną na podstawie odrębnych przepisów, wpisuje się na listę osób posiadających licencję doradcy restrukturyzacyjnego, prowadzoną przez Ministra Sprawiedliwości.",
+     "akt": "DU/2007/850",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) numer licencji i datę jej wystawienia, a w przypadku osoby posiadającej decyzję o uznaniu kwalifikacji w zawodzie regulowanym doradcy restrukturyzacyjnego, wydaną na podstawie odrębnych przepisów – numer decyzji i datę jej wydania;",
+     "akt": "DU/2007/850",
+     "jednostka": "art. 17 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osobom, którym zostały uznane kwalifikacje zawodowe do wykonywania zawodu regulowanego albo do podjęcia lub wykonywania działalności regulowanej, zapewnia się prawo wykonywania w Rzeczypospolitej Polskiej tego zawodu albo tej działalności na takich samych zasadach jak osobom, które uzyskały kwalifikacje zawodowe do ich podejmowania lub wykonywania w Rzeczypospolitej Polskiej.",
+     "akt": "DU/2016/65",
+     "jednostka": "art. 26",
+     "zgodny": true
+    },
+    {
+     "tekst": "Funkcję syndyka może pełnić osoba fizyczna, która posiada pełną zdolność do czynności prawnych i licencję doradcy restrukturyzacyjnego",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 157 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Status osoby wpisanej na listę na podstawie decyzji o uznaniu kwalifikacji jest nieokreślony wobec przepisów o licencji",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 3.0,
+ "koszt_usd": null,
+ "proby": 1
+}

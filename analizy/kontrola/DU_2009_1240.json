@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2009/1240",
+ "tytul": "Ustawa z dnia 27 sierpnia 2009 r. o finansach publicznych",
+ "raport": "analizy/DU_2009_1240.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2009_1240.md": "629f642b10af572fc91841da75fe22d7f88a7b98b42ac3e78d73990a5dbb737f",
+  "dane/ustawy/2009/2009-1240-o-finansach-publicznych.md": "a9f4c782905cf6b3c6534136d7f505bb0e03dcac17ff48d877bf87bdde68e44f",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2009_1240.json": "24c94ff6f9c193681f48a60015f2de01378a380933f8c1a965ad460b7f129340"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu. Kandydatem jest osoba po pozytywnej weryfikacji i po wniesieniu całej opłaty egzaminacyjnej (art. 286a ust. 3, art. 286c ust. 1), a liczba kandydatów jest ustalana najwcześniej w połowie kwietnia (art. 286g ust. 1–2 w zw. z art. 286d ust. 8 pkt 2), tymczasem ogłoszenie o nieprzeprowadzeniu egzaminu ma nastąpić do 15 marca (art. 286a ust. 7). Gdy wpłynie co najmniej 100 wniosków, a kandydatów okaże się mniej niż 100, termin z ust. 7 już minął i ustawa nie przewiduje ogłoszenia później. Art. 286c ust. 4 zwraca tylko opłatę wstępną, a ust. 5 nie obejmuje przypadku z art. 286a ust. 4, więc 90% opłaty zostaje bez podstawy zwrotu. KPA (art. 1 pkt 1) nie ma tu zastosowania, a art. 60 i 67 ustawy nie obejmują przychodu KSAP.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do egzaminu może zostać zakwalifikowana osoba, która złożyła wniosek o zakwalifikowanie do egzaminu, który został pozytywnie zweryfikowany i osoba ta wniosła w terminie opłatę egzaminacyjną, zwana dalej „kandydatem”. 4. Egzaminu nie przeprowadza się w roku, w którym liczba kandydatów jest mniejsza niż 100.",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 286a ust. 3 i 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niespełnienia warunku, o którym mowa w ust. 4, dyrektor KSAP ogłasza, w terminie do dnia 15 marca danego roku, w Biuletynie Informacji Publicznej na stronie podmiotowej KSAP, informację o nieprzeprowadzeniu egzaminu w danym roku",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 286a ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w art. 286a ust. 4, opłata wstępna podlega zwrotowi w pełnej wysokości.",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 286c ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoba, która została zakwalifikowana do egzaminu, w terminie 7 dni od dnia doręczenia informacji, o której mowa w ust. 1, uiszcza opłatę za egzamin.",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 286g ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin ogłoszenia o nieprzeprowadzeniu egzaminu (15 marca) mija, zanim da się ustalić liczbę kandydatów, a opłata za egzamin nie ma podstawy zwrotu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu. Art. 286d ust. 10 stwierdza tylko, że przy awarii systemu egzamin nie dochodzi do skutku w wyznaczonym terminie; ustawa nie wskazuje organu, trybu ani terminu wyznaczenia nowej daty, a art. 286a ust. 2 zamyka przeprowadzenie egzaminu w okresie 1–30 września. Art. 286c ust. 5 przewiduje zwrot opłaty za egzamin wyłącznie przy uwzględnieniu odwołania i przy unieważnieniu (art. 286n dotyczy uchybień w przebiegu egzaminu), a art. 286c ust. 6 wymaga, by egzamin został przeprowadzony, i zwraca tylko 25%. Przy awarii pod koniec września kandydaci zostają więc bez egzaminu i bez podstawy zwrotu opłaty. KPA i art. 60/67 ustawy luki nie zamykają.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku awarii systemu uniemożliwiającej przeprowadzenie egzaminu nie dochodzi on do skutku w wyznaczonym terminie.",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 286d ust. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Egzamin przeprowadza się raz w roku w okresie od dnia 1 września do dnia 30 września, w terminie ustalonym przez Ministra Finansów w porozumieniu z dyrektorem Krajowej Szkoły Administracji Publicznej im. Prezydenta Rzeczypospolitej Polskiej Lecha Kaczyńskiego, zwanej dalej „KSAP”.",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 286a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Opłata za egzamin stanowi 90 % opłaty egzaminacyjnej i podlega zwrotowi w całości w przypadku: 1) uwzględnienia odwołania, o którym mowa w art. 286m ust. 3; 2) unieważnienia egzaminu.",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 286c ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Część opłaty za egzamin w wysokości 25 % tej opłaty podlega zwrotowi na wniosek kandydata, który nie przystąpił do egzaminu, złożony w terminie 14 dni od dnia, w którym został przeprowadzony egzamin.",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 286c ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Awaria systemu w dniu egzaminu: brak nowego terminu i brak zwrotu opłaty za egzamin",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.6,
+ "koszt_usd": null,
+ "proby": 1
+}

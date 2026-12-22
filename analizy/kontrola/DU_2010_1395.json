@@ -1,0 +1,99 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2010/1395",
+ "tytul": "Ustawa z dnia 8 października 2010 r. o współpracy Rady Ministrów z Prezydentem Rzeczypospolitej Polskiej oraz Sejmem i Senatem w sprawach związanych z członkostwem Rzeczypospolitej Polskiej w Unii Europejskiej",
+ "raport": "analizy/DU_2010_1395.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2010_1395.md": "7c86a21d2ef0d7e3b760d9394548d828a02a95dbe60e8781b67bea54117e2785",
+  "dane/ustawy/2010/2010-1395-o-wspolpracy-rady-ministrow-z-prezydentem-rzeczypospolitej-polskiej-oraz-sejmem.md": "ec49f3a85ba72344228984c8e3559d8f9fb395e26925d1ab6f72ab8f4019e1fc",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2010_1395.json": "5f352a8ed7ada518ca8a0a71829c443cf2ba69fc9017ce3179f3afe455ff6cf7"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2010/1395 art. 11 ust. 1 i 3, art. 13 ust. 2",
+   "uzasadnienie": "Usterka istnieje, ale ma mały skutek. Art. 7 ust. 6 mówi o terminie na opinię z ust. 5, a ust. 5 wyznacza termin tylko Radzie Ministrów. Nikt jednak nie traci istotnego prawa i nic nie staje. Opinia jest fakultatywna (art. 7 ust. 4) i nie wiąże: Rada Ministrów może jej nie uwzględnić, jeżeli wyjaśni przyczyny (art. 13 ust. 2). Ustawa nie zakazuje też zajęcia stanowiska przed upływem 49 dni, inaczej niż art. 20 ust. 3 przy kandydaturach. Przed rozpatrzeniem projektu w Radzie organy izb są co do zasady pytane o opinię ponownie (art. 11 ust. 1), a wyjątek z art. 11 ust. 3 wymaga wyjaśnień. Wystarczy uzupełnić ust. 5 przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola dobrze odczytała lukę, ale zawyżyła jej wagę: pominęła niewiążący charakter opinii (art. 13 ust. 2) i ponowne zasięganie opinii z art. 11 ust. 1, a na regulaminy izb powołała się, choć nie ma ich w danych.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli termin na wyrażenie opinii określony przez Komisję Europejską dla państw członkowskich jest krótszy niż 56 dni, Rada Ministrów przedstawia projekt stanowiska Rzeczypospolitej Polskiej w terminie odpowiadającym 1/4 czasu określonego przez Komisję Europejską.",
+     "akt": "DU/2010/1395",
+     "jednostka": "art. 7 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Niewyrażenie opinii w terminach, o których mowa w ust. 4 lub 5, uważa się za niezgłoszenie uwag do projektu.",
+     "akt": "DU/2010/1395",
+     "jednostka": "art. 7 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy stanowisko, o którym mowa w ust. 1, nie uwzględnia opinii organu właściwego na podstawie regulaminu Sejmu, członek Rady Ministrów ma obowiązek niezwłocznie wyjaśnić organowi właściwemu na podstawie regulaminu Sejmu przyczyny rozbieżności.",
+     "akt": "DU/2010/1395",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przed rozpatrzeniem w Radzie projektu aktu ustawodawczego Unii Europejskiej albo projektu aktu prawnego Unii Europejskiej przyjmowanego na podstawie art. 352 ust. 1 Traktatu o funkcjonowaniu Unii Europejskiej",
+     "akt": "DU/2010/1395",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu na opinię organów Sejmu i Senatu, gdy Komisja Europejska wyznacza termin krótszy niż 56 dni",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna. Prezydent ma 21 dni na zgodę albo odmowę (art. 18a ust. 2), a ustawa nie mówi, co wynika z milczenia. Do Sejmu trafiają tylko kandydatury „uzgodnione” z Prezydentem (art. 20 ust. 1), a bez tego etapu Rada Ministrów nie może bezpiecznie desygnować kandydata (art. 20 ust. 3). Tekst przemawia raczej przeciw milczącej zgodzie, ale to nie usuwa problemu: milczenie nie jest też odmową, więc procedura stoi mimo upływu terminu. Art. 14 ust. 4 pokazuje, że skutek bezczynności Prezydenta ustawa potrafi określić wprost. Art. 133 ust. 3 Konstytucji nakazuje tylko współdziałanie. Przy sporze obu organów Polska może spóźnić się z kandydaturą. Sytuacja jest rzadka, a obejściem bywa inna kandydatura, stąd waga średnia. Wybór skutku milczenia należy do ustawodawcy.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola traktuje zgodę i odmowę jako równie prawdopodobne skutki milczenia, choć wymóg kandydatur „uzgodnionych” przemawia przeciw milczącej zgodzie, a istotą wady jest brak dalszego kroku.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Prezydent Rzeczypospolitej Polskiej wyraża zgodę albo odmawia zgody na desygnowanie kandydatów na stanowiska, o których mowa w ust. 1, w terminie 21 dni od dnia przedłożenia przez Radę Ministrów propozycji kandydatur.",
+     "akt": "DU/2010/1395",
+     "jednostka": "art. 18a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada Ministrów przedkłada organowi właściwemu na podstawie regulaminu Sejmu uzgodnione z Prezydentem Rzeczypospolitej Polskiej propozycje kandydatur na stanowiska, o których mowa w art. 18a ust. 1",
+     "akt": "DU/2010/1395",
+     "jednostka": "art. 20 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedstawiciel Rzeczypospolitej Polskiej opowiada się za odrzuceniem projektu aktu prawnego Unii Europejskiej, jeżeli Prezydent Rzeczypospolitej Polskiej nie podjął decyzji, o której mowa w ust. 1.",
+     "akt": "DU/2010/1395",
+     "jednostka": "art. 14 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak skutku bezczynności Prezydenta w terminie na zgodę na desygnowanie kandydatów na stanowiska w UE",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.4,
+ "koszt_usd": 0.292,
+ "proby": 1
+}

@@ -1,0 +1,93 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2008/1507",
+ "tytul": "Ustawa z dnia 21 listopada 2008 r. o emeryturach kapitałowych",
+ "raport": "analizy/DU_2008_1507.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2008_1507.md": "1137860cfa337a7959b2cec3354834aa58fe4981d8dec110aa3ff706e80f0538",
+  "dane/ustawy/2008/2008-1507-o-emeryturach-kapitalowych.md": "5996e393c191eb2845804e28807eb9cc8a9490ab1c2521b4ef84124bb9290000",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2008_1507.json": "c71fb3de420a6b50fab71984ef28e9ef6d7af0f2ded2b2219159f04da0d1e23d"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: zasadna. Art. 25 ust. 1 zd. 2 odsyła do art. 24 „odpowiednio – z tym, że” i zmienia wyłącznie dzielnik (średnie dalsze trwanie życia dla wieku w dniu wniosku). Art. 24 jako licznik wskazuje kwotę środków na subkoncie z dnia określonego w art. 8 pkt 2, czyli sprzed pierwotnego przyznania emerytury. Ustawa nie określa więc ani dnia ustalenia kwoty środków, ani sposobu uwzględnienia nowych składek przy ponownym ustaleniu — wysokość świadczenia zależy od wyboru jednej z kilku możliwych wykładni przez organ. Art. 6 pkt 2 nie odsyła do art. 108 FUS, a żaden przepis w dane/ nie zamyka tej luki. Dotyczy realnej grupy: pracujących emerytów w wieku 60–65 lat.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepis art. 24 stosuje się odpowiednio – z tym, że wyrażone w miesiącach średnie dalsze trwanie życia ustala się dla wieku danego ubezpieczonego w dniu złożenia wniosku o ponowne ustalenie wysokości emerytury.",
+     "akt": "DU/2008/1507",
+     "jednostka": "art. 25 ust. 1 zd. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wysokość okresowej emerytury kapitałowej stanowi iloraz kwoty środków zewidencjonowanych na subkoncie ustalonych na dzień, o którym mowa w art. 8 pkt 2, i średniego dalszego trwania życia",
+     "akt": "DU/2008/1507",
+     "jednostka": "art. 24",
+     "zgodny": true
+    },
+    {
+     "tekst": "kwota środków zewidencjonowanych na subkoncie, ustalona na ostatni dzień miesiąca poprzedzającego miesiąc, od którego zostanie przyznana emerytura",
+     "akt": "DU/2008/1507",
+     "jednostka": "art. 8 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ponowne ustalenie okresowej emerytury kapitałowej nie wskazuje, jaką kwotę z subkonta przyjąć",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "NIE",
+   "pokrycie": "pelne",
+   "waga": "srednia",
+   "decyzja": "ODRZUCIC",
+   "powod": "pokryte_innym_przepisem",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1998/1118, art. 26c ust. 1–4",
+   "uzasadnienie": "Wynik: niezasadna — główny zarzut w pełni pokryty innym przepisem. Art. 26c ust. 1 FUS (znajdujący się w dane/) nakazuje ponowne obliczenie emerytury z FUS z urzędu po osiągnięciu 65 lat przez osobę pobierającą okresową emeryturę kapitałową, przyjmując średnie dalsze trwanie życia dla wieku 65 lat; ust. 2 określa podstawę obliczenia z uwzględnieniem kwoty środków z subkonta; ust. 3 gwarantuje nieobniżenie świadczenia; ust. 4 obejmuje także przypadek zawieszenia prawa na podstawie art. 103a FUS. Tryb (z urzędu) i dzień przeliczenia są więc uregulowane wprost. Pozostały wątek wstrzymania wypłaty z innych przyczyn nie podważa tego wyniku.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Po osiągnięciu wieku emerytalnego wynoszącego 65 lat przez osobę, która pobierała okresową emeryturę kapitałową do dnia poprzedzającego osiągnięcie tego wieku, emeryturę z Funduszu oblicza się ponownie z urzędu na zasadach określonych w art. 26, z tym że do obliczenia emerytury przyjmuje się średnie dalsze trwanie życia ustalone dla wieku 65 lat, obowiązujące w dacie osiągnięcia tego wieku.",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 26c ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "oraz kwoty środków zewidencjonowanych na subkoncie, o którym mowa w art. 40a ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 26c ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy ust. 1–3 stosuje się odpowiednio do ustalenia wysokości emerytury z Funduszu dla osoby, której ustalono prawo do tej emerytury oraz do okresowej emerytury kapitałowej, a która do dnia poprzedzającego dzień osiągnięcia wieku emerytalnego wynoszącego 65 lat nie pobrała emerytury wskutek zawieszenia prawa do świadczenia, zgodnie z art. 103a.",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 26c ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu i dnia przeliczenia emerytury z FUS po wygaśnięciu okresowej emerytury kapitałowej oraz niepełny krąg osób w art. 17a ust. 3",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.6,
+ "koszt_usd": null,
+ "proby": 1
+}

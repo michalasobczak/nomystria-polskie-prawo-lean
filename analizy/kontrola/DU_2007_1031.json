@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2007/1031",
+ "tytul": "Ustawa z dnia 6 lipca 2007 r. o ekwiwalencie pieniężnym z tytułu prawa do bezpłatnego węgla dla osób uprawnionych z przedsiębiorstw robót górniczych",
+ "raport": "analizy/DU_2007_1031.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2007_1031.md": "b2c3efc1b83b2ffb32c09d9fcbb570b0304cc83c92ed123da5b3aeb882ca2cb5",
+  "dane/ustawy/2007/2007-1031-o-ekwiwalencie-pienieznym-z-tytulu-prawa-do-bezplatnego-wegla-dla-osob-uprawnion.md": "92b76cd4fbaca68e2fc307594565a59be6bd10708e10ff71af2f628d515c7f91",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2007_1031.json": "62f156c21d2c50b07905fdf049547bef49e7736dd87bbaf2757624a5c95ab103"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka wynika z tekstu. Ekwiwalent ma wymiar roczny (art. 5 ust. 1) i od 2016 r. wypłaca się go z góry za cały rok do końca I kwartału (art. 7 ust. 6 pkt 2a), ale ustawa reguluje rozliczenie miesięczne tylko przy powstaniu prawa (art. 6), nie przy jego końcu. Art. 8 ust. 1 mówi o „należnym” ekwiwalencie bez cezury czasowej, a art. 10 ust. 1 odsyła do ustawy o FUS wyłącznie co do dochodzenia zwrotu, nie co do zasad wypłaty. Art. 136 i 136a ustawy o FUS oraz art. 12 ust. 14 ustawy o funkcjonowaniu górnictwa dotyczą innych świadczeń lub innej grupy i nie mają tu zastosowania bez odesłania. Śmierć uprawnionego lub ustanie prawa do renty w trakcie roku to sytuacja powtarzalna, a spór o część rocznej kwoty (lub jej zwrot) oznacza realną stratę pieniężną i niepewność prawną dla rodziny.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "za rok 2016 i kolejne lata – w terminie do końca I kwartału roku, w którym ekwiwalent ma zostać wypłacony, odpowiednio za dany rok;",
+     "akt": "DU/2007/1031",
+     "jednostka": "art. 7 ust. 6 pkt 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy prawo do emerytury lub renty powstało w trakcie miesiąca, ekwiwalent wypłaca się za pełny miesiąc.",
+     "akt": "DU/2007/1031",
+     "jednostka": "art. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie śmierci osoby uprawnionej, która zgłosiła wniosek o wypłatę ekwiwalentu, należny jej ekwiwalent wypłaca się małżonkowi oraz dzieciom, z którymi prowadziła wspólne gospodarstwo domowe",
+     "akt": "DU/2007/1031",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do dochodzenia zwrotu nienależnie pobranego ekwiwalentu stosuje się odpowiednio przepisy ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych",
+     "akt": "DU/2007/1031",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak reguły na wypadek śmierci osoby uprawnionej lub ustania prawa do emerytury albo renty w roku, za który ekwiwalent wypłaca się z góry",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 7 ust. 3 kategorycznie wymaga („należy dołączyć”) dokumentu potwierdzającego uprawnienie i określającego wysokość ekwiwalentu, ale żaden przepis ustawy nie wskazuje wystawcy tego dokumentu ani obowiązku jego wydania. Art. 7 ust. 6 pkt 3 nadal przewiduje pierwsze wnioski, a przedsiębiorstwa robót górniczych mogły zostać zlikwidowane. Wymóg „określania wysokości” koliduje z art. 5 ust. 1 i art. 9 ust. 1 — wysokość wylicza ZUS według ustawowego wzoru. KPA nie zamyka luki: art. 64 § 2 pozwala jedynie wezwać do uzupełnienia braków pod rygorem pozostawienia wniosku bez rozpoznania, a art. 75 § 1 KPA dotyczy postępowania dowodowego, nie uchyla wymogu formalnego wniosku. Art. 12 ust. 11 ustawy o funkcjonowaniu górnictwa pokazuje wzorzec ze wskazanym podmiotem, ale to inna ustawa i nie ma do niej odesłania. Wnioskodawca (np. wdowa po pracowniku zlikwidowanego przedsiębiorstwa) realnie może nie uzyskać świadczenia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do wniosku, o którym mowa w ust. 2, należy dołączyć dokument potwierdzający uprawnienie do ekwiwalentu i określający jego wysokość oraz oświadczenie osoby uprawnionej o niepobieraniu w latach 2002–2007 lub za ich część, ekwiwalentu lub bezpłatnego węgla w naturze.",
+     "akt": "DU/2007/1031",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzję w sprawie ekwiwalentu wydaje i ekwiwalent ten wypłaca jednostka organizacyjna ZUS, która ustaliła prawo do emerytury lub renty.",
+     "akt": "DU/2007/1031",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli podanie nie spełnia innych wymagań ustalonych w przepisach prawa, należy wezwać wnoszącego do usunięcia braków w wyznaczonym terminie, nie krótszym niż siedem dni, z pouczeniem, że nieusunięcie tych braków spowoduje pozostawienie podania bez rozpoznania.",
+     "akt": "DU/1960/0168",
+     "jednostka": "art. 64 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa wymaga dokumentu potwierdzającego uprawnienie, ale nie wskazuje, kto go wydaje",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada tekstu istnieje: art. 1 definiuje „ekwiwalent” jako świadczenie przysługujące osobom uprawnionym, a art. 2 pkt 1 wyklucza z tego kręgu osoby, które po 31 grudnia 2001 r. „nie pobierali ekwiwalentu” — dosłownie błędne koło, kolidujące też z art. 3 ust. 2 i art. 7 ust. 3 („lub za ich część”). Jednak wykładnia celowościowa i systemowa daje jeden rozsądny wynik: w art. 2 pkt 1 chodzi o ekwiwalent wypłacany wcześniej przez przedsiębiorstwo robót górniczych, a art. 3 ust. 2 rozstrzyga przypadek częściowego zaspokojenia. Nikt poważny nie zakwestionuje, że art. 7 ust. 7 nie wyłącza osób już pobierających ekwiwalent z ZUS. To usterka redakcyjna/terminologiczna bez realnego sporu w praktyce — do poprawki przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Ustawa określa zasady i sposób realizacji uprawnienia do ekwiwalentu pieniężnego z tytułu prawa do bezpłatnego węgla, zwanego dalej „ekwiwalentem”, przysługującego osobom uprawnionym z przedsiębiorstw robót górniczych od dnia 1 stycznia 2002 r.",
+     "akt": "DU/2007/1031",
+     "jednostka": "art. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "i którzy uzyskali emeryturę lub rentę przed dniem 1 stycznia 2007 r., a po dniu 31 grudnia 2001 r. nie pobierali ekwiwalentu;",
+     "akt": "DU/2007/1031",
+     "jednostka": "art. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy roszczenia, o których mowa w ust. 1, zostały częściowo zaspokojone ekwiwalent przysługuje w części niezaspokojonego roszczenia.",
+     "akt": "DU/2007/1031",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Definicja osoby uprawnionej opiera się na terminie „ekwiwalent”, który sama współtworzy, i koliduje z art. 3 ust. 2",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.0,
+ "koszt_usd": null,
+ "proby": 1
+}

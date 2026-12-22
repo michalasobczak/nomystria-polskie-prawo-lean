@@ -2,33 +2,33 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 480. Ocenione problemy: 1886.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1824.
+- Ustawy z wynikiem: 490. Ocenione problemy: 1913.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1851.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1072 | 57% |
-| drobna | 741 | 39% |
+| rozpatrzyć | 1083 | 57% |
+| drobna | 755 | 39% |
 | sprawdzić poza korpusem | 30 | 2% |
-| odrzucić | 43 | 2% |
+| odrzucić | 45 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 308 | 1290 | 686 (53%) | 558 (43%) | 15 (1%) | 31 (2%) |
+| Claude Opus 5.6 | 312 | 1303 | 688 (53%) | 569 (44%) | 15 (1%) | 31 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 155 | 528 | 343 (65%) | 168 (32%) | 11 (2%) | 6 (1%) |
+| Mistral Large 4 | 161 | 542 | 352 (65%) | 171 (32%) | 11 (2%) | 8 (1%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1071 |
-| mala waga | 608 |
-| rozwiazuje wykladnia | 139 |
+| realny skutek | 1082 |
+| mala waga | 621 |
+| rozwiazuje wykladnia | 141 |
 | zalezy od innego aktu | 30 |
-| pokryte innym przepisem | 19 |
+| pokryte innym przepisem | 20 |
 | bledne odczytanie | 8 |
 | przepis wygasly | 6 |
 | celowy wybor ustawodawcy | 4 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 901 |
-| powierzchowna | 744 |
-| nietrafna | 241 |
+| trafna | 919 |
+| powierzchowna | 750 |
+| nietrafna | 244 |
 
-## Problemy do rozpatrzenia (1072)
+## Problemy do rozpatrzenia (1083)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -63,6 +63,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | wysoka | [DU/2015/1485](DU_2015_1485.md) Z1 | Zarządzenie zastępcze wojewody o zakazie zgromadzenia nie ma trybu publikacji, doręczenia ani odwołania |
 | wysoka | [DU/2011/1038](DU_2011_1038.md) Z1 | Brak środka zaskarżenia od orzeczeń Naczelnego Sądu wydanych w pierwszej instancji |
 | wysoka | [DU/2008/1570](DU_2008_1570.md) Z3 | Przymusowa hospitalizacja, izolacja lub kwarantanna na podstawie art. 35 bez decyzji, bez limitu czasu i bez kontroli sądowej |
+| wysoka | [DU/2007/850](DU_2007_850.md) Z1 | Minister Sprawiedliwości nie dostaje informacji o prawomocnym zakończeniu postępowania karnego przeciwko doradcy restrukturyzacyjnemu |
 | wysoka | [DU/2006/1410](DU_2006_1410.md) Z2 | Brak terminu i skutku milczenia przy zatwierdzaniu aktualizacji wojewódzkiego planu działania systemu |
 | wysoka | [DU/2006/546](DU_2006_546.md) Z1 | Zakaz i wymóg pozwolenia w obrocie usługami nie mają organu kontroli ani sankcji |
 | wysoka | [DU/2004/897](DU_2004_897.md) Z1 | Klauzula siły wyższej bez granic czasowych blokuje cofnięcie uznania organizacji, która trwale utraciła warunki uznania |
@@ -534,6 +535,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2011/112](DU_2011_112.md) Z3 | Sprzeczność między art. 151 § 3 a art. 148 co do dotacji po wyborach do Parlamentu Europejskiego przy odrzuconym sprawozdaniu |
 | średnia | [DU/2010/1427](DU_2010_1427.md) Z1 | Spójnik „lub” w art. 40 ust. 3 obejmuje obowiązkiem osobistego stawiennictwa grupy, które przepis miał z niego wyłączyć |
 | średnia | [DU/2010/1427](DU_2010_1427.md) Z5 | Art. 53 nie rozstrzyga, czy kwalifikowani dostawcy usług zaufania (art. 46 ust. 2 pkt 5) płacą za udostępnienie danych |
+| średnia | [DU/2010/1395](DU_2010_1395.md) Z2 | Brak skutku bezczynności Prezydenta w terminie na zgodę na desygnowanie kandydatów na stanowiska w UE |
 | średnia | [DU/2010/963](DU_2010_963.md) Z1 | Termin na żądanie wykupu upływa, zanim powstanie ograniczenie, od którego zależy prawo do wykupu |
 | średnia | [DU/2010/963](DU_2010_963.md) Z3 | Obowiązki wobec działkowców i stowarzyszenia ogrodowego nie mają organu, który ustala ich zakres, wartość i termin |
 | średnia | [DU/2010/857](DU_2010_857.md) Z2 | Obowiązek ubezpieczenia NNW nie ma adresata, gdy zawodnik nie należy do klubu będącego członkiem polskiego związku sportowego |
@@ -560,6 +562,9 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2009/1708](DU_2009_1708.md) Z3 | Brak trybu na wypadek niezwołania zjazdu przez radę lekarską |
 | średnia | [DU/2009/1708](DU_2009_1708.md) Z5 | Art. 77 (tymczasowe zawieszenie): niespójny adresat środka, nieistniejący „przewodniczący” rady, „sąd” sprzeczny z definicją i brak drogi zaskarżenia postanowienia Naczelnego Sądu Lekarskiego |
 | średnia | [DU/2009/1708](DU_2009_1708.md) Z6 | Wniosek o wznowienie wymaga podpisu adwokata, choć kasację może sporządzić także radca prawny |
+| średnia | [DU/2009/1540](DU_2009_1540.md) Z1 | Zabezpieczenie finansowe trzeba zwolnić, zanim przestanie być potrzebne na podatek od gier |
+| średnia | [DU/2009/1240](DU_2009_1240.md) Z1 | Termin ogłoszenia o nieprzeprowadzeniu egzaminu (15 marca) mija, zanim da się ustalić liczbę kandydatów, a opłata za egzamin nie ma podstawy zwrotu |
+| średnia | [DU/2009/1240](DU_2009_1240.md) Z2 | Awaria systemu w dniu egzaminu: brak nowego terminu i brak zwrotu opłaty za egzamin |
 | średnia | [DU/2009/1052](DU_2009_1052.md) Z1 | Niepełnoletni praktykant nie jest chroniony zakazem pracy nocnej, nadliczbowej i prac wzbronionych młodocianym |
 | średnia | [DU/2009/1052](DU_2009_1052.md) Z2 | Niejednoznaczna podstawa obliczania dofinansowania: „pełny miesiąc praktyki”, „120 godzin miesięcznie” i godziny „w poszczególnych miesiącach” |
 | średnia | [DU/2009/800](DU_2009_800.md) Z2 | Wskaźnik korygujący 19,52/12,22 dla członków OFE nakłada się na środki z subkonta wliczane do podstawy z art. 25 FUS |
@@ -576,6 +581,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2009/157](DU_2009_157.md) Z3 | Sprzeciw wobec dodatkowego zatrudnienia aplikanta nie ma terminu, formy ani pełnego trybu odwoławczego |
 | średnia | [DU/2008/1570](DU_2008_1570.md) Z4 | Oświadczenie o postępowaniu cywilnym we wniosku o świadczenie kompensacyjne jest albo puste, albo surowsze niż przesłanka odmowy |
 | średnia | [DU/2008/1570](DU_2008_1570.md) Z5 | Termin zapłaty kary pieniężnej liczony od „wydania” decyzji, choć decyzja wiąże i jest wykonalna od doręczenia |
+| średnia | [DU/2008/1507](DU_2008_1507.md) Z1 | Ponowne ustalenie okresowej emerytury kapitałowej nie wskazuje, jaką kwotę z subkonta przyjąć |
 | średnia | [DU/2008/1505](DU_2008_1505.md) Z1 | Nikt nie może polecić wszczęcia postępowania wyjaśniającego wobec wojewódzkiego inspektora jakości handlowej i powiatowego lekarza weterynarii |
 | średnia | [DU/2008/1505](DU_2008_1505.md) Z2 | Termin wszczęcia postępowania dyscyplinarnego i wykonanie kary są związane z dyrektorem generalnym także wtedy, gdy obwinionym jest sam dyrektor generalny albo kierownik urzędu |
 | średnia | [DU/2008/1459](DU_2008_1459.md) Z1 | Wykaz osób uprawnionych w CEEB nie ma trybu wykreślenia i odebrania dostępu, a obowiązek zgłaszania zmian obejmuje tylko część osób |
@@ -589,6 +595,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2007/1280](DU_2007_1280.md) Z1 | Ustawa przewiduje odmowę przedłużenia ważności Karty Polaka, ale nie podaje jej przesłanek |
 | średnia | [DU/2007/1280](DU_2007_1280.md) Z3 | Dziesięcioletni okres przechowywania danych nie ma początku i nie pasuje do bezterminowej Karty |
 | średnia | [DU/2007/1033](DU_2007_1033.md) Z1 | Obowiązek zgłoszenia produktu pofermentacyjnego przeznaczonego na potrzeby własne nie ma sankcji ani organu kontroli |
+| średnia | [DU/2007/1031](DU_2007_1031.md) Z1 | Brak reguły na wypadek śmierci osoby uprawnionej lub ustania prawa do emerytury albo renty w roku, za który ekwiwalent wypłaca się z góry |
+| średnia | [DU/2007/1031](DU_2007_1031.md) Z2 | Ustawa wymaga dokumentu potwierdzającego uprawnienie, ale nie wskazuje, kto go wydaje |
 | średnia | [DU/2007/859](DU_2007_859.md) Z1 | Przepis karny w art. 31 ust. 2 wskazuje jako sprawcę wykroczenia jednostkę organizacyjną, której nie da się ukarać w trybie, do którego odsyła ust. 3 |
 | średnia | [DU/2007/859](DU_2007_859.md) Z2 | Przy wywozie art. 6 ust. 4 wymaga od zagranicznego odbiorcy polskich dokumentów (polskich zezwoleń, wpisu do KRS lub CEIDG), których nie może on uzyskać |
 | średnia | [DU/2007/859](DU_2007_859.md) Z3 | Kara z art. 32 ust. 1 używa terminu „odbiorca odpadów przemieszczanych nielegalnie”, który różni się od definicji legalnej z domniemaniem w art. 2 ust. 1 pkt 4 |
@@ -629,6 +637,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2006/1077](DU_2006_1077.md) Z4 | Środek przeciw nadużyciom (art. 100) nie działa w SCE, w której nie powołano organu przedstawicielskiego |
 | średnia | [DU/2006/1043](DU_2006_1043.md) Z1 | Art. 54 i art. 61 ust. 1 posługują się węższym pojęciem członka rodziny niż art. 48 ust. 2, przez co karta stałego pobytu członka rodziny obywatela polskiego wypada poza obowiązek zwrotu i sankcję |
 | średnia | [DU/2006/1043](DU_2006_1043.md) Z2 | Art. 65p pozwala wydalić osobę, która przebywa legalnie na podstawie art. 15 ust. 1, w tym osobę poszukującą pracy |
+| średnia | [DU/2006/710](DU_2006_710.md) Z1 | Brak ekwiwalentu za niewykorzystany urlop przy zwolnieniu na podstawie art. 19 ust. 2 pkt 7a i pkt 9 |
 | średnia | [DU/2006/709](DU_2006_709.md) Z1 | Uprawnienia żołnierzy w zespołach zadaniowych SKW i SWW opierają się na odesłaniach do przepisów drugiej służby |
 | średnia | [DU/2006/709](DU_2006_709.md) Z3 | Wyjątek od zakazu ujawniania informacji na potrzeby lustracji przysługuje zniesionemu Rzecznikowi Interesu Publicznego |
 | średnia | [DU/2006/708](DU_2006_708.md) Z2 | Po trzech miesiącach od zwolnienia stanowiska Szefa CBA nikt nie ma podstawy do wykonywania jego niedelegowalnych kompetencji |
@@ -859,6 +868,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1998/1016](DU_1998_1016.md) Z2 | Brak ciągłości Kolegium IPN po upływie kadencji i brak terminu powołania nowego składu |
 | średnia | [DU/1998/1016](DU_1998_1016.md) Z3 | Martwe odesłanie do uchylonej ustawy o jednostkach badawczo-rozwojowych |
 | średnia | [DU/1998/887](DU_1998_887.md) Z6 | Termin na zakwestionowanie zmiany danych dokonanej przez Zakład może upłynąć, zanim Zakład o zmianie zawiadomi |
+| średnia | [DU/1998/872](DU_1998_872.md) Z2 | Art. 32 opisuje ustrój Komendy Stołecznej Policji niezgodnie z obecną ustawą o Policji |
+| średnia | [DU/1998/872](DU_1998_872.md) Z3 | Art. 17 ust. 6 posługuje się nieaktualnym pojęciem „przewodniczącego zarządu” i konkuruje z trybami ustaw szczególnych |
 | średnia | [DU/1998/578](DU_1998_578.md) Z1 | Radny, który uzyskał mandat w trakcie kadencji, nie może dotrzymać terminu na wniosek o urlop bezpłatny, a jego niedotrzymanie oznacza zrzeczenie się mandatu |
 | średnia | [DU/1998/578](DU_1998_578.md) Z2 | Termin na odwołanie osoby, która nie złożyła oświadczenia majątkowego, może upłynąć, zanim minie ustawowy termin dodatkowy na jego złożenie |
 | średnia | [DU/1998/578](DU_1998_578.md) Z3 | Obowiązek odwołania osoby, która nie złożyła oświadczenia majątkowego, nie ma środka nadzorczego wymuszającego jego wykonanie |
