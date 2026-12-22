@@ -1,0 +1,187 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2008/1459",
+ "tytul": "Ustawa z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków",
+ "raport": "analizy/DU_2008_1459.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2008_1459.md": "217c57f6e57cc9de0af2119096fdda95fad4a3cfb90957f3db8a7b063de07a8d",
+  "dane/ustawy/2008/2008-1459-o-wspieraniu-termomodernizacji-i-remontow-oraz-o-centralnej-ewidencji-emisyjnosc.md": "f4bdd7ceca4cdf062fcfcca35d24f1d2f1a67130c95b42da6b6710c36d4d0fe0",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2008_1459.json": "4a4e23dff95da316b8b0917410889d3ba2ce7048d095ea8119111fc38991a616"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Rozstrzygnięcie zasadne. Art. 27b reguluje wyłącznie wpis do wykazu (ust. 3), zmianę danych (ust. 9, 11) i przyznanie dostępu (ust. 8); w całej ustawie brak trybu wykreślenia z wykazu i odebrania dostępu. Obowiązek zgłoszenia zmian z ust. 9 obciąża tylko osoby z ust. 1 pkt 4 i 9 oraz podmioty właściwe dla pkt 5–7, więc za osoby wpisane na wniosek starosty, marszałka, wójta czy IOŚ nikt nie zawiadamia GINB. Osoba, która utraciła status, zachowuje dostęp do danych o świadczeniach socjalnych (art. 27a ust. 2 pkt 1 lit. h) i danych właścicieli (pkt 3). KPA nie ma tu zastosowania (wpis nie jest decyzją), a art. 51 ust. 2 Konstytucji wyznacza tylko standard. Wzór art. 21 ustawy o charakterystyce energetycznej budynków pokazuje, że ustawodawca potrafi uregulować wykreślenie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku zmiany danych, o których mowa w ust. 4, osoba, o której mowa w ust. 1 pkt 4 i 9, albo organ lub podmiot w przypadku osób, o których mowa w ust. 1 pkt 5–7, składa do Głównego Inspektora Nadzoru Budowlanego wniosek o zmianę tych danych, w terminie 14 dni od dnia zaistnienia zmiany",
+     "akt": "DU/2008/1459",
+     "jednostka": "art. 27b ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Główny Inspektor Nadzoru Budowlanego przyznaje osobie uprawnionej dostęp do systemu teleinformatycznego obsługującego ewidencję.",
+     "akt": "DU/2008/1459",
+     "jednostka": "art. 27b ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Główny Inspektor Nadzoru Budowlanego dokonuje zmian w wykazie w przypadku powzięcia informacji o zmianie danych, o denen mowa w ust. 4.",
+     "akt": "DU/2008/1459",
+     "jednostka": "art. 27b ust. 11",
+     "zgodny": false
+    },
+    {
+     "tekst": "przyznanych świadczeń z pomocy społecznej lub innych form wsparcia finansowego ze środków publicznych w zakresie:",
+     "akt": "DU/2008/1459",
+     "jednostka": "art. 27a ust. 2 pkt 1 lit. h",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa wydaje decyzję o wykreśleniu osoby uprawnionej z wykazu, o którym mowa w art. 31 ust. 1 pkt 1, w przypadku:",
+     "akt": "DU/2014/1200",
+     "jednostka": "art. 21",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Wykaz osób uprawnionych w CEEB nie ma trybu wykreślenia i odebrania dostępu, a obowiązek zgłaszania zmian obejmuje tylko część osób",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Rozstrzygnięcie zasadne. Definicja „premii” z art. 2 pkt 10 nie obejmuje premii powodziowej ani premii MZG, więc obowiązek zawiadomienia o przyznaniu z art. 17 ust. 4 pkt 1 ich literalnie nie dotyczy; art. 17 ust. 4 pkt 2 lit. b obejmuje tylko premię MZG wraz z grantem MZG, a art. 11l odsyła wyłącznie do art. 16 i art. 17 ust. 1 i 2. Ustawa nie wyznacza BGK żadnego terminu rozpatrzenia wniosku ani nie nakazuje zawiadomienia o odmowie z przyczyn merytorycznych, choć od „dnia przyznania” biegnie 210-dniowy termin rozpoczęcia prac (art. 9e ust. 2 pkt 1, art. 11k ust. 3 pkt 1). KPA nie zamyka luki, bo przyznanie premii przez BGK nie jest decyzją administracyjną w rozumieniu art. 1 pkt 1 KPA. Inwestor może nie wiedzieć, od kiedy liczyć termin, i nie ma środka reakcji na bezczynność.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "premia – premię termomodernizacyjną, premię remontową oraz premię kompensacyjną;",
+     "akt": "DU/2008/1459",
+     "jednostka": "art. 2 pkt 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do premii MZG przepisy art. 16 i art. 17 ust. 1 i 2 stosuje się odpowiednio.",
+     "akt": "DU/2008/1459",
+     "jednostka": "art. 11l",
+     "zgodny": true
+    },
+    {
+     "tekst": "w ust. 2, oraz stwierdzenia, że zostały spełnione warunki przyznania premii, BGK zawiadamia inwestora i bank kredytujący o przyznaniu premii, podając jej wysokość;",
+     "akt": "DU/2008/1459",
+     "jednostka": "art. 17 ust. 4 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "rozpoczęcia realizacji przedsięwzięcia remontowego niedłuższym niż 210 dni, licząc od dnia przyznania przez BGK premii powodziowej;",
+     "akt": "DU/2008/1459",
+     "jednostka": "art. 9e ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "BGK bezzwłocznie zawiadamia inwestora i bank kredytujący o pozostawieniu bez rozpatrzenia złożonych wniosków o przyznanie premii, premii MZG oraz premii powodziowej.",
+     "akt": "DU/2008/1459",
+     "jednostka": "art. 16 ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Procedura premii powodziowej i premii MZG nie ma terminu rozpatrzenia ani obowiązku zawiadomienia o przyznaniu lub odmowie, choć od dnia przyznania biegnie termin dla inwestora",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Rozstrzygnięcie zasadne. W art. 11f ustawodawca konsekwentnie wymienia obok budynku także „lokal, o którym mowa w art. 11d ust. 6” (ust. 1, 2, 3, 4), natomiast ust. 10 zwalnia ze zwrotu tylko przy przeniesieniu „budynku” na osobę bliską. Zgodnie z art. 2 ust. 1 ustawy o własności lokali wyodrębniony lokal stanowi odrębną nieruchomość, więc jego przeniesienie nie jest przeniesieniem części budynku — wykładnia językowa i a contrario w tym samym artykule wyklucza beneficjenta umowy lokalowej ze zwolnienia. Wyjątki od zwrotu środków publicznych należy czytać ściśle, a uznaniowa ulga z ust. 9 nie zastępuje ustawowego wyłączenia; gmina rozliczająca środki Funduszu (ust. 8, art. 22c ust. 3 pkt 2) ryzykuje zarzut rozszerzenia wyjątku. Skutek realny: przy przekazaniu lokalu osobie bliskiej w okresie trwałości powstaje obowiązek zwrotu 100% kosztów.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli przed upływem 5 lat od daty zakończenia realizacji porozumienia beneficjent przeniesie w całości lub w części własność albo udział we współwłasności lub przysługujący mu zakres posiadania samoistnego budynku, o którym mowa w art. 11d ust. 1 pkt 1, lub lokalu, o którym mowa w art. 11d ust. 6, na rzecz osoby trzeciej",
+     "akt": "DU/2008/1459",
+     "jednostka": "art. 11f ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obowiązek zwrotu kosztów realizacji przedsięwzięcia niskoemisyjnego, o którym mowa w ust. 1, nie powstaje, jeżeli beneficjent przeniesie w całości lub w części własność albo udział we współwłasności lub przysługujący mu zakres posiadania samoistnego budynku na rzecz osoby bliskiej",
+     "akt": "DU/2008/1459",
+     "jednostka": "art. 11f ust. 10",
+     "zgodny": false
+    },
+    {
+     "tekst": "Samodzielny lokal mieszkalny, a także lokal o innym przeznaczeniu, zwane dalej „lokalami”, mogą stanowić odrębne nieruchomości.",
+     "akt": "DU/1994/388",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Zwolnienie z obowiązku zwrotu przy przeniesieniu na osobę bliską (art. 11f ust. 10) pomija lokal, który art. 11f ust. 1 i 2 wymieniają odrębnie",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Rozstrzygnięcie zasadne, ale waga niska. Art. 9c ust. 2 pkt 1 lit. b i art. 9d ust. 2 pkt 2 lit. b w tym samym zdaniu cytują ustawę z 26 października 1995 r. raz pod tytułem aktualnym, raz pod dawnym („o niektórych formach popierania budownictwa mieszkaniowego”) i odsyłają do art. 18 pkt 1, który w obowiązującym tekście tej ustawy nie istnieje — rozdział 3 został uchylony. To rzeczywista wada techniki prawodawczej (martwe odesłanie bez wskazania brzmienia), jednak sens normy da się odtworzyć, bo przepis nazywa zlikwidowany Krajowy Fundusz Mieszkaniowy, a skutki materialnoprawne są pomijalne. Poprawka redakcyjna do wprowadzenia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "lub ze środków zlikwidowanego Krajowego Funduszu Mieszkaniowego, zgodnie z art. 18 pkt 1 ustawy z dnia 26 października 1995 r. o niektórych formach popierania budownictwa mieszkaniowego;",
+     "akt": "DU/2008/1459",
+     "jednostka": "art. 9c ust. 2 pkt 1 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rozdział 3\n\n(uchylony)",
+     "akt": "DU/1995/654",
+     "jednostka": "rozdział 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 15g. (uchylony)",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 15g",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 9c ust. 2 pkt 1 lit. b i art. 9d ust. 2 pkt 2 lit. b odsyłają do uchylonego przepisu i cytują ten sam akt pod dwoma różnymi tytułami",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.7,
+ "koszt_usd": null,
+ "proby": 1
+}

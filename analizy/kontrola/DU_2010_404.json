@@ -1,0 +1,199 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2010/404",
+ "tytul": "Ustawa z dnia 18 marca 2010 r. o szczególnych uprawnieniach ministra właściwego do spraw aktywów państwowych oraz ich wykonywaniu w niektórych spółkach kapitałowych lub grupach kapitałowych prowadzących działalność w sektorach energii elektrycznej, ropy naftowej oraz paliw gazowych",
+ "raport": "analizy/DU_2010_404.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2010_404.md": "9811f39e36e805cdd81c38621719d66a89e3f2480ffa6b0616c8e2e4886199d0",
+  "dane/ustawy/2010/2010-0404-o-szczegolnych-uprawnieniach-ministra-wlasciwego-do-spraw-aktywow-panstwowych-or.md": "d56d2398c65c22bfd1bd04e52f0455d3242e37841d3ed6c0d0b9d6fa4d642366",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2010_404.json": "db63044216f7db850cdba156c931a05f8b3c4cfc4fc9776acfaab2eae2f27ab2"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 7a ust. 1 i 3 ustawy czyni adresatem kary pieniężnej „zarząd spółki”, czyli organ osoby prawnej, który nie ma podmiotowości prawnej ani zdolności do bycia stroną (art. 29 KPA: stronami mogą być tylko osoby fizyczne, osoby prawne oraz określone jednostki nieposiadające osobowości prawnej). Art. 189b KPA dopuszcza karę tylko za naruszenie ciążące na osobie fizycznej, osobie prawnej albo jednostce organizacyjnej — zarząd nie mieści się w żadnej z tych kategorii. Art. 38 KC przypisuje spółce działania organu, ale nie rozstrzyga, komu doręczać decyzję o karze; grozi to nieważnością na podstawie art. 156 § 1 pkt 4 KPA (decyzja skierowana do osoby niebędącej stroną) i sporem o stronę w egzekucji. Kara do 1 000 000 zł uzasadnia interwencję ustawodawcy; obejście (ponowne wydanie decyzji wobec spółki) istnieje, więc waga średnia, nie wysoka.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Zarząd spółki może podlegać karze pieniężnej za nierealizowanie zadań, o których mowa w:",
+     "akt": "DU/2010/404",
+     "jednostka": "art. 7a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli zarząd spółki uporczywie narusza przepisy art. 5 ust. 1 lub art. 6 ust. 1 lub 2, może podlegać karze w wysokości do 1 000 000 zł.",
+     "akt": "DU/2010/404",
+     "jednostka": "art. 7a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Stronami mogą być osoby fizyczne i osoby prawne, a gdy chodzi o państwowe i samorządowe jednostki organizacyjne i organizacje społeczne – również jednostki nieposiadające osobowości prawnej.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 29 KPA",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przez administracyjną karę pieniężną rozumie się określoną w ustawie sankcję o charakterze pieniężnym, nakładaną przez organ administracji publicznej, w drodze decyzji, w następstwie naruszenia prawa polegającego na niedopełnieniu obowiązku albo naruszeniu zakazu ciążącego na osobie fizycznej, osobie prawnej albo jednostce organizacyjnej nieposiadającej osobowości prawnej.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 189b KPA",
+     "zgodny": false
+    },
+    {
+     "tekst": "została skierowana do osoby niebędącej stroną w sprawie;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 156 § 1 pkt 4 KPA",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Kara pieniężna ma jako adresata organ bez podmiotowości („zarząd spółki”)",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 2 ust. 7 ustawy wiąże nieważność ex tunc uchwały lub czynności prawnej wyłącznie z „nieuwzględnieniem skargi przez właściwy sąd administracyjny” albo upływem terminu do jej wniesienia — bez wymogu prawomocności. W PPSA „nieuwzględnienie” to oddalenie skargi (art. 151), odrzucenie (art. 58 § 1) i umorzenie po cofnięciu (art. 60 i art. 161 § 1 pkt 1) to osobne instytucje, a od wyroku WSA przysługuje skarga kasacyjna (art. 173 § 1). Przy cofnięciu skargi wniesionej w terminie nie zachodzi ani „nieuwzględnienie”, ani „upływ terminu do wniesienia”, więc wstrzymanie z art. 2 ust. 4 pkt 3 trwa bez końca, a przy oddaleniu przez nieprawomocny wyrok WSA ustawa przesądza nieważność czynności o dużej wartości majątkowej przed rozpoznaniem kasacji. Ani odesłanie do KPA (art. 2 ust. 8), ani PPSA nie rozstrzyga tych luk; wykładnia może łagodzić część ryzyka (art. 170 PPSA), ale nie usuwa bezterminowego wstrzymania. Skutek dotyczy transakcji o istotnej wartości, stąd waga średnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku nieuwzględnienia skargi przez właściwy sąd administracyjny albo po upływie terminu do jej wniesienia, ostateczna decyzja wyrażająca sprzeciw ministra właściwego do spraw aktywów państwowych wywołuje skutek w postaci nieważności uchwały lub czynności prawnej, o których mowa w ust. 1 i 2, od chwili podjęcia uchwały lub dokonania czynności prawnej.",
+     "akt": "DU/2010/404",
+     "jednostka": "art. 2 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku złożenia wniosku o ponowne rozpatrzenie sprawy lub złożenia skargi na decyzję ministra właściwego do spraw aktywów państwowych do właściwego sądu administracyjnego, odpowiednio do chwili zmiany decyzji, jej uchylenia albo stwierdzenia jej nieważności.",
+     "akt": "DU/2010/404",
+     "jednostka": "art. 2 ust. 4 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie nieuwzględnienia skargi w całości albo w części sąd oddala skargę odpowiednio w całości albo w części.",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 151 PPSA",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd odrzuca skargę:",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 58 § 1 PPSA",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skarżący może cofnąć skargę. Cofnięcie skargi wiąże sąd.",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 60 PPSA",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od wydanego przez wojewódzki sąd administracyjny wyroku lub postanowienia kończącego postępowanie w sprawie, z wyłączeniem przypadków, o których mowa w art. 58 § 1 pkt 2–4, art. 161 § 1 oraz art. 220 § 3, przysługuje skarga kasacyjna do Naczelnego Sądu Administracyjnego.",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 173 § 1 PPSA",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Skutek sprzeciwu zależy od nieprawomocnego „nieuwzględnienia skargi” i nie obejmuje odrzucenia skargi ani umorzenia postępowania",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 5 ust. 1 ustawy liczy terminy powołania pełnomocnika (30 dni) i zastępcy (60 dni) wyłącznie od powiadomienia o wpisie do wykazu (art. 4 ust. 2); ustawa nie nakazuje ponownego powołania po odwołaniu (także na podstawie art. 5a ust. 2) ani po ustaniu stosunku pracy. Przy wakacie obu osób zarząd nie ma komu przekazać informacji z art. 6 ust. 1, a termin 45 dni na sprzeciw z art. 2 ust. 3 biegnie od informacji „od pełnomocnika” — więc nie biegnie, a po bezwzględnym terminie 60 dni minister traci możliwość sprzeciwu wobec czynności zagrażającej infrastrukturze krytycznej. Sankcja z art. 7a ust. 1 pkt 1 odsyła tylko do art. 5 ust. 1, więc kara za zwłokę w obsadzeniu wakatu nie ma wyraźnej podstawy. Delegacja z art. 6 ust. 8 pkt 1 do rozporządzenia nie może tej luki zamknąć (rozporządzenie nie zmieni art. 2 ust. 3 ani nie rozszerzy sankcji ustawowej). Luka ma realny skutek dla działania instrumentu sprzeciwu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Zarząd spółki, w porozumieniu z ministrem właściwym do spraw aktywów państwowych oraz dyrektorem Rządowego Centrum Bezpieczeństwa, powołuje i odwołuje pełnomocnika do spraw ochrony infrastruktury krytycznej oraz jego zastępcę, przy czym powołanie pełnomocnika następuje w terminie 30 dni, a powołanie jego zastępcy w terminie 60 dni od dnia otrzymania powiadomienia, o którym mowa w art. 4 ust. 2.",
+     "akt": "DU/2010/404",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zarząd spółki obowiązany jest do przekazywania pełnomocnikowi do spraw ochrony infrastruktury krytycznej lub jego zastępcy dokumentów lub informacji o podjęciu uchwały lub o dokonaniu przez organy spółki czynności prawnych, o których mowa w art. 2 ust. 1 i 2, w terminie 3 dni od dnia ich podjęcia lub dokonania.",
+     "akt": "DU/2010/404",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sprzeciw jest wyrażany w formie decyzji administracyjnej, w terminie 45 dni od dnia otrzymania przez ministra właściwego do spraw aktywów państwowych od pełnomocnika do spraw ochrony infrastruktury krytycznej, o którym mowa w art. 5, informacji o podjęciu przez organy spółki uchwały lub dokonaniu przez zarząd spółki czynności prawnej, o której mowa w ust. 1 i 2, jednak niepóźniej niż w terminie 60 dni od dnia ich dokonania.",
+     "akt": "DU/2010/404",
+     "jednostka": "art. 2 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) art. 5 ust. 1 – w wysokości do 50 000 zł;",
+     "akt": "DU/2010/404",
+     "jednostka": "art. 7a ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu na ponowne obsadzenie funkcji pełnomocnika i brak kanału informacyjnego na czas wakatu",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 5a ust. 1–2 i art. 7a ust. 5–6 ustawy regulują ten sam stan faktyczny (nierealizowanie obowiązków z art. 5 ust. 2), ale rozbieżnie: art. 5a obejmuje pełnomocnika i jego zastępcę, art. 7a ust. 5–6 mówi tylko o pełnomocniku. Powtórzenie z węższym zakresem pozwala jednak argumentować z przeciwieństwa, a w praktyce minister może oprzeć powiadomienie na art. 5a, który jest przepisem szerszym i jednoznacznym. To usterka redakcyjna (dublet) bez bezpośredniego, dającego się wykazać uszczerbku w konkretnym stanie faktycznym — do uporządkowania przy okazji nowelizacji art. 7a (por. Z1 i Z3), nie wymaga osobnej interwencji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku nierealizowania przez pełnomocnika do spraw ochrony infrastruktury krytycznej lub jego zastępcę obowiązków, o których mowa w art. 5 ust. 2, minister właściwy do spraw aktywów państwowych może uznać, że pełnomocnik lub jego zastępca przestał dawać rękojmię prawidłowego wykonywania obowiązków, o czym powiadamia zarząd spółki.",
+     "akt": "DU/2010/404",
+     "jednostka": "art. 5a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku nierealizowania przez pełnomocnika do spraw ochrony infrastruktury krytycznej lub jego zastępcę obowiązków, o których mowa w art. 5 ust. 2, minister właściwy do spraw aktywów państwowych może uznać, że pełnomocnik przestał dawać rękojmię prawidłowego wykonywania obowiązków, o czym powiadamia zarząd spółki.",
+     "akt": "DU/2010/404",
+     "jednostka": "art. 7a ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zarząd spółki, w terminie 30 dni od dnia powiadomienia, o którym mowa w ust. 5, obowiązany jest do odwołania pełnomocnika w trybie określonym w art. 5 ust. 1.",
+     "akt": "DU/2010/404",
+     "jednostka": "art. 7a ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zdublowana i rozbieżna regulacja odwołania pełnomocnika (art. 5a i art. 7a ust. 5–6)",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.2,
+ "koszt_usd": null,
+ "proby": 1
+}

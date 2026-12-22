@@ -1,0 +1,158 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2004/2702",
+ "tytul": "Ustawa z dnia 25 listopada 2004 r. o zawodzie tłumacza przysięgłego",
+ "raport": "analizy/DU_2004_2702.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2004_2702.md": "145b599d7bc268a36b9e858843359f9bf288132e31cdd7ef1248106d58639c3a",
+  "dane/ustawy/2004/2004-2702-o-zawodzie-tlumacza-przysieglego.md": "e00c77adf53520c8d52a9230a69d7b6b4147788bc2b5f0ed11857109289879d5",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2004_2702.json": "bef8b3f14edc8ff0a41eeef0648e84f22dac1a8c04c97da5082e0781ebc67587"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu. Art. 27 każe przesłać Ministrowi odpis orzeczenia o karze zawieszenia (art. 21 ust. 2 pkt 4) „w celu skreślenia” z listy, ale art. 12 pkt 4 wiąże skreślenie wyłącznie z karą pozbawienia prawa wykonywania zawodu (pkt 5), a art. 12 pkt 5 dotyczy zawieszenia administracyjnego z art. 11 — nie dyscyplinarnego. Dla kary pkt 5 oraz kar pkt 1–3 ustawa w ogóle nie przewiduje przesłania orzeczenia, choć Minister ma wpisywać wszystkie kary (art. 8 ust. 1 pkt 9) i usuwać je po zatarciu (art. 23 ust. 2). Obowiązek zgłoszenia przez samego tłumacza (art. 8 ust. 2) tylko częściowo łagodzi lukę w obiegu orzeczeń sądów apelacyjnych. Wykładnia „pkt 4 = pkt 5” byłaby korektą wbrew brzmieniu, nie wykładnią. Lista w BIP może więc wykazywać osobę pozbawioną prawa wykonywania zawodu albo błędnie sugerować skreślenie przy zawieszeniu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 27. Odpis prawomocnego orzeczenia o karze określonej w art. 21 ust. 2 pkt 4 organ, który je wydał, przesyła niezwłocznie Ministrowi Sprawiedliwości w celu skreślenia tłumacza przysięgłego z listy.",
+     "akt": "DU/2004/2702",
+     "jednostka": "art. 27",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) prawomocnego orzeczenia kary pozbawienia prawa wykonywania zawodu tłumacza przysięgłego;",
+     "akt": "DU/2004/2702",
+     "jednostka": "art. 12 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) zawieszenie prawa wykonywania zawodu tłumacza przysięgłego na okres od 3 miesięcy do roku;",
+     "akt": "DU/2004/2702",
+     "jednostka": "art. 21 ust. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "9) informację o orzeczonych karach z tytułu odpowiedzialności zawodowej tłumacza przysięgłego;",
+     "akt": "DU/2004/2702",
+     "jednostka": "art. 8 ust. 1 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Z chwilą zatarcia ukaranie uważa się za niebyłe; wpis o ukaraniu usuwa się z listy tłumaczy przysięgłych.",
+     "akt": "DU/2004/2702",
+     "jednostka": "art. 23 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 27 odsyła do kary zawieszenia zamiast do kary pozbawienia prawa wykonywania zawodu i nie obejmuje pozostałych kar",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Ustawa przyznaje odwołanie do sądu apelacyjnego (art. 26 ust. 1), ale sama nie określa ani terminu, ani trybu jego wniesienia, pozostawiając to odesłaniu „stosuje się odpowiednio” KPK (art. 28). KPK zna jednak dwa konkurencyjne wzorce: apelację — 14 dni od doręczenia wyroku z uzasadnieniem (art. 445 § 1), poprzedzoną wnioskiem o uzasadnienie w terminie 7 dni (art. 422 § 1) — oraz zażalenie — 7 dni (art. 460). Ustawa nie wskazuje, który wzorzec odpowiada uchwale Komisji (art. 25 ust. 2), a kasacja jest wyłączona (art. 26 ust. 3), więc błąd w terminie zamyka drogę sądową. Art. 78 Konstytucji wymaga, by tryb zaskarżania określała ustawa; porównanie z ustawą o komornikach (art. 252 ust. 1: „w terminie 21 dni od dnia doręczenia orzeczenia albo postanowienia, wraz z uzasadnieniem”) i Kartą Nauczyciela (art. 85m ust. 1: 14 dni) pokazuje, że ustawodawca potrafi ten termin określić wprost.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1. Od orzeczenia Komisji Odpowiedzialności Zawodowej tłumaczowi przysięgłemu oraz podmiotowi, który złożył wniosek o wszczęcie postępowania w sprawie odpowiedzialności zawodowej, przysługuje odwołanie do sądu apelacyjnego właściwego ze względu na miejsce zamieszkania tłumacza przysięgłego.",
+     "akt": "DU/2004/2702",
+     "jednostka": "art. 26 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Od prawomocnego orzeczenia kończącego postępowanie sądowe nie przysługuje kasacja.",
+     "akt": "DU/2004/2702",
+     "jednostka": "art. 26 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 445. § 1. Termin do wniesienia apelacji wynosi 14 dni i biegnie dla każdego uprawnionego od daty doręczenia mu wyroku z uzasadnieniem.",
+     "akt": "DU/1997/0555",
+     "jednostka": "art. 445 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 460. Zażalenie lub sprzeciw wnosi się w terminie 7 dni od daty ogłoszenia postanowienia, a jeżeli ustawa nakazuje doręczenie postanowienia – od daty doręczenia.",
+     "akt": "DU/1997/0555",
+     "jednostka": "art. 460",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 78. Każda ze stron ma prawo do zaskarżenia orzeczeń i decyzji wydanych w pierwszej instancji. Wyjątki od tej zasady oraz tryb zaskarżania określa ustawa.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 78",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie określa terminu ani trybu wniesienia odwołania od orzeczenia Komisji Odpowiedzialności Zawodowej",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 20 ust. 2 przyznaje wojewodzie jedynie uprawnienie „może żądać” okazania repertorium i wyjaśnień — nie nakłada na tłumacza skorelowanego obowiązku, nie wyznacza terminu ani nie przewiduje sankcji za odmowę. Zamknięty katalog deliktów zawodowych w art. 21 ust. 1 (art. 8 ust. 2, art. 14, art. 15, art. 17 ust. 1, art. 18 ust. 2) nie obejmuje art. 20, a w postępowaniu o charakterze represyjnym nie należy go rozszerzać wykładnią (art. 14 ust. 1 pkt 1 dotyczy „powierzonych zadań”, nie współpracy z kontrolującym). Żaden inny akt z korpusu nie wypełnia luki: art. 225 KK penalizuje utrudnianie kontroli tylko w zakresie ochrony środowiska, inspekcji pracy i pomocy społecznej; KW nie zna takiego wykroczenia; ustawa o kontroli w administracji rządowej (art. 1–2) nie obejmuje tłumaczy przysięgłych; KPA nie ma zastosowania, bo kontrola nie kończy się decyzją; środki przymusu są wyłączone w postępowaniu przed Komisją (art. 28). Kontrola wojewody może więc zostać sparaliżowana przez bierność tłumacza bez żadnej konsekwencji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2. W ramach sprawowanej kontroli wojewoda może żądać: 1) okazania przez tłumacza przysięgłego repertorium; 2) udzielenia przez tłumacza przysięgłego wyjaśnień, w formie pisemnej lub ustnej, dotyczących wykonywanych czynności, w tym informacji zawartych w repertorium.",
+     "akt": "DU/2004/2702",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Tłumacz przysięgły niewypełniający obowiązków, o których mowa w art. 8 ust. 2, art. 14, art. 15, art. 17 ust. 1 i art. 18 ust. 2 albo wypełniający te obowiązki nienależycie lub nierzetelnie podlega odpowiedzialności zawodowej.",
+     "akt": "DU/2004/2702",
+     "jednostka": "art. 21 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 225. § 1. Kto osobie uprawnionej do przeprowadzania kontroli w zakresie ochrony środowiska lub osobie przybranej jej do pomocy udaremnia lub utrudnia wykonanie czynności służbowej, podlega karze pozbawienia wolności do lat 3.",
+     "akt": "DU/1997/0553",
+     "jednostka": "art. 225 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Przepisy ustawy stosuje się również do kontroli: 1) działalności organów samorządu terytorialnego w sprawach dotyczących wykonywania zadań z zakresu administracji rządowej; 2) wykonywania przez inne podmioty zadań z zakresu administracji rządowej w zakresie, w jakim zadania te są finansowane z budżetu państwa.",
+     "akt": "DU/2011/1092",
+     "jednostka": "art. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązki tłumacza wobec kontroli wojewody nie są objęte odpowiedzialnością zawodową",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 5.0,
+ "koszt_usd": null,
+ "proby": 1
+}

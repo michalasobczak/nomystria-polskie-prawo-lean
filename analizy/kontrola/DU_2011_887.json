@@ -1,0 +1,198 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2011/887",
+ "tytul": "Ustawa z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej",
+ "raport": "analizy/DU_2011_887.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2011_887.md": "1be4d976d3a228d103cb14ab8a93770f2e3050f4fb383392f354c8644b682ec2",
+  "dane/ustawy/2011/2011-0887-o-wspieraniu-rodziny-i-systemie-pieczy-zastepczej.md": "f398975e6129eeee351a23731971467b84d6e796a9b380ff7e5fbef439d0a0cc",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2011_887.json": "accf376c4fe12fb6e49d6b98637b7333b0bb9525d87f10fdf54d571f162e083f"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista. Piecza zastępcza kończy się z pełnoletnością (art. 37 ust. 1), więc dalszy pobyt wlicza się do wymaganego roku tylko dzięki art. 141 ust. 2 pkt 2. Ten przepis pomija regionalną placówkę opiekuńczo-terapeutyczną, choć wymieniają ją art. 37 ust. 2, art. 140 ust. 1, art. 141 ust. 1 pkt 2 i art. 191 ust. 11. Art. 113 ust. 1 nie rozciąga art. 141 na te placówki. Wykładnia systemowa przemawia za wliczaniem, ale literalne wyliczenie daje podstawę do odmowy pomocy pieniężnej. Traci osoba, która trafiła do pieczy krótko przed 18. rokiem życia. Grupa jest wąska: wcześniejsze okresy pieczy się sumują, a przebywający w domu pomocy społecznej są wyłączeni (art. 140 ust. 3 pkt 1). Dlatego waga jest średnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Objęcie dziecka jedną z form pieczy zastępczej następuje na okres niedłuższy niż do osiągnięcia pełnoletności.",
+     "akt": "DU/2011/887",
+     "jednostka": "art. 37 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "okres pobytu osoby pełnoletniej w rodzinie zastępczej, rodzinnym domu dziecka, placówce opiekuńczo-wychowawczej, na zasadach określonych w art. 37 ust. 2– 6;",
+     "akt": "DU/2011/887",
+     "jednostka": "art. 141 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "po osiągnięciu pełnoletności, w rodzinie zastępczej, rodzinnym domu dziecka, placówce opiekuńczo-wychowawczej lub regionalnej placówce opiekuńczo-terapeutycznej, na zasadach określonych w art. 37 ust. 2–6.",
+     "akt": "DU/2011/887",
+     "jednostka": "art. 191 ust. 11",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Pełnoletni wychowanek RPOT traci zaliczenie okresu pobytu do pomocy dla osób usamodzielnianych",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2024/858 art. 40 i 41 (ZUS, dane z wniosków); DU/2011/887 art. 38f ust. 3 (wojewoda)",
+   "uzasadnienie": "Odesłania są nieaktualne, ale skutek jest niewielki. Art. 38f ust. 4, 11, 13 i 17 obejmuje punkty uchylone, a pomija nowych odbiorców danych oraz art. 38e ust. 6 pkt 6a. Część luki zamykają inne przepisy. ZUS ma termin 10 lat albo roku dla informacji z wniosków (art. 40 ustawy „Aktywny rodzic”), a wojewoda jako administrator musi co roku usuwać dane zbędne (art. 38f ust. 2 i 3). Bez terminu pozostają głównie dane pobrane przez ZUS z rejestru oraz dane u organu świadczeń rodzinnych. Wolno je przetwarzać tylko w celu, w jakim je udostępniono (art. 38f ust. 1). Nikt nie traci świadczenia ani prawa i żadne postępowanie nie staje. Wystarczy poprawić zakresy odesłań przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie stwierdziła błędne odesłania, ale pominęła art. 40 ustawy „Aktywny rodzic” i to, że wojewoda podlega przeglądowi z art. 38f ust. 3, przez co zawyżyła wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Podmioty wymienione w art. 38e ust. 6 pkt 7–9",
+     "akt": "DU/2011/887",
+     "jednostka": "art. 38f ust. 17",
+     "zgodny": true
+    },
+    {
+     "tekst": "Administrator danych osobowych dokonuje co najmniej raz na rok przeglądu danych osobowych, o których mowa w art. 38d ust. 3–9, i niezwłocznie po dokonaniu przeglądu usuwa dane osobowe, których przetwarzanie nie jest uzasadnione.",
+     "akt": "DU/2011/887",
+     "jednostka": "art. 38f ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "przez okres 10 lat od dnia zaprzestania udzielania świadczenia „aktywny rodzic”",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 40",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Okresy przechowywania danych z rejestru pieczy nie obejmują odbiorców dodanych po 2024 r. i odsyłają do punktów uchylonych",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłanie jest martwe, ale to usterka redakcyjna. Art. 99 ust. 1 wyłącza sytuację z art. 97 ust. 2, a ten przepis jest uchylony od 1 stycznia 2016 r. Wyjątek jest więc pusty i działa reguła: dyrektor może być równocześnie wychowawcą. Wyjątku nie można domyślnie rozciągnąć na art. 97 ust. 1a, 1b lub 2a, bo art. 99 ust. 1 ich nie wymienia. Przepisy te i tak wymagają wyznaczenia wychowawcy w poszczególnych placówkach. Opisany spór z organem kontroli jest mało prawdopodobny, a znalezisko nie wskazuje nikogo, kto traciłby prawo lub pieniądze. Skreślenie odesłania wystarczy przeprowadzić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie uznała odesłanie za martwe, ale bez wykazania skutku nazwała usterkę istotną, choć pusty wyjątek pozostawia jasną regułę ogólną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dyrektor placówki opiekuńczo-wychowawczej, z wyłączeniem sytuacji, o której mowa w art. 97 ust. 2",
+     "akt": "DU/2011/887",
+     "jednostka": "art. 99 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "placówkami tymi może kierować jeden dyrektor przy pomocy wyznaczonego w poszczególnych placówkach opiekuńczo-wychowawczych wychowawcy.",
+     "akt": "DU/2011/887",
+     "jednostka": "art. 97 ust. 2a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 99 ust. 1 odsyła do uchylonego art. 97 ust. 2",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista i dotyczy pieniędzy. Art. 86 ust. 2 nakazuje waloryzować kwoty z art. 54, 62 i 75, a te przepisy nie podają żadnej kwoty, tylko każą określić wynagrodzenie w umowie. Możliwe są dwa odczytania. Według pierwszego odesłanie jest puste, za czym przemawia ogłaszanie kwot przez ministra (art. 86 ust. 3). Według drugiego waloryzacji podlegają wynagrodzenia umowne, bo przepis nie powinien być zbędny. Od wyboru zależy, czy rodzina zawodowa z wieloletnią umową może żądać podwyżki od powiatu. Niepewność pogłębia pominięcie w art. 86 ust. 2 minimalnego wynagrodzenia z art. 85 ust. 1. Samo skreślenie odesłań nie jest neutralne, bo przesądza spór na niekorzyść rodzin. Ustawodawca powinien wprost rozstrzygnąć, co podlega waloryzacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kwoty, o których mowa w art. 54, art. 62, art. 75, art. 80 ust. 1 i art. 81, podlegają waloryzacji",
+     "akt": "DU/2011/887",
+     "jednostka": "art. 86 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wysokość wynagrodzenia przysługującego rodzinie zastępczej oraz sposób wypłaty;",
+     "akt": "DU/2011/887",
+     "jednostka": "art. 54 ust. 3 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rodzinie zastępczej zawodowej oraz prowadzącemu rodzinny dom dziecka przysługuje miesięczne wynagrodzenie nieniższe niż kwota 4100 zł.",
+     "akt": "DU/2011/887",
+     "jednostka": "art. 85 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 86 ust. 2 waloryzuje „kwoty” z art. 54, 62 i 75, które nie zawierają żadnych kwot",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2002/1270 art. 3 § 2 pkt 4 i 8 (możliwa, lecz niepewna droga sądowa); DU/2011/887 art. 54 ust. 3a (umowa z innym powiatem)",
+   "uzasadnienie": "Zarzut broni się co do formy odmowy. Starosta „zawiera” umowę z rodziną z art. 54 ust. 1, ale tylko w ramach rocznego limitu (art. 56). Odmowa jest więc możliwa i przewidywalna. Obowiązek pisemnej, uzasadnionej odmowy obejmuje jednak tylko umowy fakultatywne z ust. 2 (art. 54 ust. 7b). Rodzina z silniejszym uprawnieniem ma słabszą ochronę: nie musi poznać przyczyny ani dalszego losu wniosku, co utrudnia dochodzenie praw. Skarga z art. 3 § 2 pkt 4 PPSA jest możliwa, lecz niepewna, bo umowa podlega przepisom o zleceniu (art. 54 ust. 8). Nie broni się zarzut kolizji: art. 56 wprost wymienia ust. 1, więc limit wiąże. Wystarczy objąć ust. 1 przepisem ust. 7b. Podobną lukę ma art. 61a ust. 3.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie zbadała skargi z art. 3 § 2 pkt 4 PPSA i nie zaznaczyła, że art. 56 sam rozstrzyga pierwszeństwo limitu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "starosta zawiera, na wniosek tej rodziny, umowę o pełnienie funkcji rodziny zastępczej zawodowej.",
+     "akt": "DU/2011/887",
+     "jednostka": "art. 54 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku odmowy zawarcia przez starostę umowy, o której mowa w ust. 2, odmowa ta wydawana jest pisemnie w postaci papierowej lub elektronicznej, ze szczegółowym uzasadnieniem przyczyn odmowy.",
+     "akt": "DU/2011/887",
+     "jednostka": "art. 54 ust. 7b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umowy, o których mowa w art. 54 ust. 1 i 2, zawiera się w ramach limitu rodzin zastępczych zawodowych na dany rok kalendarzowy",
+     "akt": "DU/2011/887",
+     "jednostka": "art. 56",
+     "zgodny": true
+    },
+    {
+     "tekst": "akty lub czynności z zakresu administracji publicznej dotyczące uprawnień lub obowiązków wynikających z przepisów prawa",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odmowa zawarcia umowy z rodziną uprawnioną z art. 54 ust. 1 przy wyczerpanym limicie nie ma formy ani trybu",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": 1.227,
+ "proby": 1
+}

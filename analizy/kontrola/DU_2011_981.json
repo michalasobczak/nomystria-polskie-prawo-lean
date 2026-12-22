@@ -1,0 +1,210 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2011/981",
+ "tytul": "Ustawa z dnia 9 czerwca 2011 r. - Prawo geologiczne i górnicze",
+ "raport": "analizy/DU_2011_981.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2011_981.md": "0d0961f0402c63a6abd95499a37b36abf65d69e30ebd1b767d8bcedfee402c87",
+  "dane/ustawy/2011/2011-0981-prawo-geologiczne-i-gornicze.md": "737b15c641b079749408dfb915accea817c9c4304f6ec8cb23724e6cf14e9320",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2011_981.json": "aafcc4dee687b9f81950a9c60c313776e89fedb0972c86d44eb89cce52401030"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2011/981 art. 127j ust. 6 pkt 2 i ust. 9, art. 127g ust. 2 pkt 3, art. 28d ust. 1 pkt 1",
+   "uzasadnienie": "Usterka jest prawdziwa, ale redakcyjna. Pkt 6 w art. 127j ust. 1 opisuje osobny przypadek małych składowisk, a stoi wśród warunków łącznych. Dosłownie blokuje więc składowiska od 100 kiloton. Ten sam artykuł wyklucza jednak takie odczytanie: ust. 6 pkt 2 wymaga stanowiska Komisji Europejskiej przy przekazaniu składowisk od 100 kiloton, a ust. 9 każe przesyłać jej kopie tych decyzji. To samo potwierdzają art. 127g ust. 2 pkt 3 i art. 28d ust. 1 pkt 1. Przy odczytaniu dosłownym przepisy te byłyby puste, więc rozsądny wynik wykładni jest jeden. Spór mógłby powstać dopiero po zamknięciu składowiska i co najmniej 20 latach monitoringu. Warto poprawić przy okazji, uwzględniając także małe składowiska przejęte po cofnięciu koncesji (art. 39a ust. 1, art. 127i ust. 4), które proponowany ust. 1a pomija.",
+   "uwaga_do_kontroli": "Kontrola sama wskazała art. 127j ust. 6 pkt 2 i ust. 9, ale nie zauważyła, że przesądzają one wykładnię, i zawyżyła wagę usterki.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "koncesja na podziemne składowanie dwutlenku węgla w łącznej ilości mniejszej niż 100 kiloton wygasła z powodów, o których mowa w art. 38 ust. 1 pkt 4 i 5.",
+     "akt": "DU/2011/981",
+     "jednostka": "art. 127j ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "uzyskania stanowiska Komisji Europejskiej – w przypadku podziemnego składowania dwutlenku węgla w łącznej ilości równej lub większej niż 100 kiloton.",
+     "akt": "DU/2011/981",
+     "jednostka": "art. 127j ust. 6 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku podziemnego składowania dwutlenku węgla w łącznej ilości równej lub większej niż 100 kiloton albo w przypadku, o którym mowa w art. 28d ust. 1a – etap po przekazaniu",
+     "akt": "DU/2011/981",
+     "jednostka": "art. 127g ust. 2 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Warunek dotyczący wyłącznie małych składowisk CO₂ zapisany jako warunek łączny blokuje przekazanie odpowiedzialności za duże składowiska",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2011/981 art. 95 ust. 3 pkt 2 i art. 96 ust. 1 pkt 2",
+   "uzasadnienie": "Luka istnieje, choć jest węższa, niż twierdzi znalezisko. Roczny termin z art. 95 ust. 4 dotyczy postępowania z art. 94a ust. 1, a art. 94b do tego ustępu nie odsyła. Obowiązek wprowadzenia zakazu zabudowy z art. 95a nie ma więc terminu, a szybkie zarządzenie zastępcze z art. 96 ust. 1 pkt 1 nie ma od czego biec. Częściowo pomaga ogólny termin 2 lat od doręczenia decyzji zatwierdzającej dokumentację (art. 95 ust. 3 pkt 2) i zarządzenie z art. 96 ust. 1 pkt 2. Termin ten nie jest jednak powiązany z decyzją o uznaniu złoża za strategiczne ani z jej warunkami. Przy uznaniu złoża wiele lat po udokumentowaniu powstaje realny spór, czy i kiedy wojewoda może wymusić zakaz. W tym czasie złoże może zostać zabudowane.",
+   "uwaga_do_kontroli": "Kontrola pominęła, że samo udokumentowane złoże jest częściowo chronione terminem z art. 95 ust. 3 pkt 2 i zarządzeniem z art. 96 ust. 1 pkt 2.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "może z urzędu wszcząć postępowanie w przedmiocie uznania takiego złoża albo jego części za złoże strategiczne. Przepisy art. 94a ust. 2–15 stosuje się.",
+     "akt": "DU/2011/981",
+     "jednostka": "art. 94b",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku wszczęcia postępowania, o którym mowa w art. 94a ust. 1, termin na uwzględnienie w planie ogólnym oraz w miejscowym planie zagospodarowania przestrzennego występowania udokumentowanych złóż kopalin wynosi:",
+     "akt": "DU/2011/981",
+     "jednostka": "art. 95 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "2 lat od dnia doręczenia właściwemu organowi wykonawczemu gminy kopii decyzji zatwierdzającej dokumentację geologiczną albo dodatek do tej dokumentacji.",
+     "akt": "DU/2011/981",
+     "jednostka": "art. 95 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2 lat po bezskutecznym upływie terminu na uwzględnienie obszarów innych niż wymienione w pkt 1.",
+     "akt": "DU/2011/981",
+     "jednostka": "art. 96 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu na uwzględnienie w planach miejscowych złoża uznanego za strategiczne w trybie art. 94b, a przez to brak zarządzenia zastępczego",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2003/717 art. 43 ust. 1 i art. 42 ust. 3",
+   "uzasadnienie": "Niespójność jest, ale o małym znaczeniu. Zarzut dotyczący kosztów w dużej mierze odpada: koszty sporządzenia planu województwa obciążają budżet województwa (art. 43 ust. 1 ustawy o planowaniu i zagospodarowaniu przestrzennym), a plan zmienia się w trybie jego uchwalania (art. 42 ust. 3). Karę z art. 96 ust. 1a wymierza się gminie za uchybienie terminu. Rozsądna wykładnia nie pozwala karać jej za bezczynność sejmiku, na którą nie ma wpływu. Początek terminu wiąże się z doręczeniem organowi gminy, co jest niezręczne, ale da się ustalić. Brak przyspieszonej rozprawy dla województwa nie odbiera mu skargi. Pozostaje niedopasowanie redakcyjne art. 95 ust. 3 i art. 96 do planów województw, do poprawienia przy okazji.",
+   "uwaga_do_kontroli": "Kontrola stwierdziła, że ustawa o planowaniu nie usuwa niespójności, a pominęła jej art. 43 ust. 1 o kosztach planu województwa.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Koszty sporządzenia planu zagospodarowania przestrzennego województwa obciążają budżet województwa, z zastrzeżeniem ust. 2.",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 43 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zmiana planu zagospodarowania przestrzennego województwa następuje w trybie, w jakim jest uchwalany ten plan.",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 42 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku wydania zarządzenia zastępczego wojewoda wymierza gminie, w drodze postanowienia, na które przysługuje zażalenie do ministra właściwego do spraw środowiska, karę w wysokości:",
+     "akt": "DU/2011/981",
+     "jednostka": "art. 96 ust. 1a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Plan zagospodarowania przestrzennego województwa objęty obowiązkiem i zarządzeniem zastępczym, ale termin, kary, koszty i tryb skargi uregulowane tylko dla gminy",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2011/981 art. 122 ust. 17 zd. 2 i art. 171 ust. 1 pkt 2–4; DU/1960/168 art. 155 i art. 161 § 1",
+   "uzasadnienie": "Wada jest realna. Zwolnienie z art. 122 ust. 17 zależy od poziomu zagrożeń naturalnych, a ten może wzrosnąć. Ust. 18 każe jednak uchylać tylko decyzję z ust. 16. Zwolnienie daje przedsiębiorcy prawo, więc art. 155 KPA wymaga jego zgody, a art. 161 KPA jest środkiem wyjątkowym, zastrzeżonym dla ministra i rodzącym odszkodowanie. Ryzyko częściowo łagodzi ust. 17 zd. 2: zwolniony przedsiębiorca nadal musi zapewnić akcję ratowniczą przez podmiot zawodowy. Organ może też nakazać środki profilaktyczne albo wstrzymać ruch (art. 171 ust. 1). Żaden z tych środków nie przywraca jednak wprost obowiązku z ust. 6 pkt 1. Organ nadzoru pozostaje z nieaktualnym zwolnieniem i sporem o podstawę działania w sprawie bezpieczeństwa górników. Poprawka jest prosta.",
+   "uwaga_do_kontroli": "Wynik jest trafny, ale kontrola pominęła art. 122 ust. 17 zd. 2, który utrzymuje obowiązek zapewnienia akcji ratowniczej i zmniejsza ryzyko.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku istotnej zmiany okoliczności, stanowiących podstawę wydania decyzji, o której mowa w ust. 16, właściwy organ nadzoru górniczego niezwłocznie uchyla tę decyzję.",
+     "akt": "DU/2011/981",
+     "jednostka": "art. 122 ust. 18",
+     "zgodny": true
+    },
+    {
+     "tekst": "właściwy organ nadzoru górniczego może, w drodze decyzji, zwolnić przedsiębiorcę z tego obowiązku, w całości lub w części.",
+     "akt": "DU/2011/981",
+     "jednostka": "art. 122 ust. 17",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedsiębiorca, który uzyskał zwolnienie, jest obowiązany zabezpieczyć możliwość prowadzenia akcji ratowniczej przez podmioty trudniące się zawodowo ratownictwem górniczym",
+     "akt": "DU/2011/981",
+     "jednostka": "art. 122 ust. 17 zd. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister może uchylić lub zmienić w niezbędnym zakresie każdą decyzję ostateczną, jeżeli w inny sposób nie można usunąć stanu zagrażającego życiu lub zdrowiu ludzkiemu",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 161 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak podstawy do uchylenia zwolnienia z obowiązku posiadania służb ratownictwa górniczego przy wzroście zagrożeń; art. 122 ust. 18 odsyła do decyzji nakazowej (ust. 16), a nie do zwolnienia (ust. 17)",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłania są błędne, ale nie szkodzą. Art. 210 ust. 3 pkt 1–4 odsyła do liter a i b w art. 53 ust. 1 pkt 5 i 6, których dziś nie ma. Pkt 5 dotyczy geologa, a pkt 6 geofizyka, więc odesłania wskazują też niewłaściwy zawód. Sam art. 210 ust. 3 nazywa jednak zawód (mierniczy albo geolog górniczy) i rodzaj zakładu, w którym można go wykonywać. Zakres uprawnień da się więc odczytać bez odesłania i nikt nie traci kwalifikacji. Przepis jest przejściowy i dotyczy malejącej grupy osób z dawnymi uprawnieniami. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "mierniczego górniczego w podziemnych zakładach górniczych – mogą wykonywać czynności mierniczego górniczego, o których mowa w art. 53 ust. 1 pkt 5 lit. a, oraz czynności osób kierownictwa i dozoru ruchu w tych zakładach górniczych;",
+     "akt": "DU/2011/981",
+     "jednostka": "art. 210 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "5) geologa górniczego,",
+     "akt": "DU/2011/981",
+     "jednostka": "art. 53 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "6) geofizyka górniczego,",
+     "akt": "DU/2011/981",
+     "jednostka": "art. 53 ust. 1 pkt 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Martwe odesłania w przepisie przejściowym o kwalifikacjach mierniczego i geologa górniczego",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.863,
+ "proby": 1
+}

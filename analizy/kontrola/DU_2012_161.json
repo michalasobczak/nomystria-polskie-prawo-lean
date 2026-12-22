@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2012/161",
+ "tytul": "Ustawa z dnia 2 kwietnia 2009 r. o obywatelstwie polskim",
+ "raport": "analizy/DU_2012_161.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2012_161.md": "cbce6868a1c430cfb99d92d3ab6eb24cbfb99ec0613912dcd310a62d44dbc4d6",
+  "dane/ustawy/2012/2012-0161-o-obywatelstwie-polskim.md": "d4d35fa4e680e97a01bf3e790a755a2df8ceb2b73c2f9c7e17a513605a3fa969",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2012_161.json": "64c24690d8802c09cee9b33b18060d0c4cc773b14218bddd300cbe0c5a7a6cb9"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna. Art. 8 wymaga zgody 16-latka na utratę obywatelstwa tylko wtedy, gdy zrzekają się go rodzice. W trybie art. 47 ust. 2 rodzice nie mają obywatelstwa polskiego, a zrzeka się go samo dziecko, więc art. 8 tego nie obejmuje. Art. 48 ust. 3 (przez ust. 2 pkt 2) każe jednak podać informację o oświadczeniu z art. 8. To wskazuje na przeoczenie, a nie świadomy wybór, ale wymóg dotyczący treści wniosku nie tworzy obowiązku uzyskania zgody. Art. 95 § 4 KRO daje tylko wysłuchanie przez rodziców. Kontrolę sądową wyłącza art. 10 ust. 1. Prezydent może odmówić, lecz ustawa nie gwarantuje, że dowie się o sprzeciwie dziecka. Przypadki będą rzadkie, ale stawką jest utrata obywatelstwa chronionego w art. 34 ust. 2 Konstytucji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "utraty przez niego obywatelstwa polskiego wskutek wyrażenia zgody na zrzeczenie się obywatelstwa przez jego rodziców jest wymagane oświadczenie o wyrażeniu zgody złożone przez małoletniego",
+     "akt": "DU/2012/161",
+     "jednostka": "art. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wyrażenie zgody na zrzeczenie się obywatelstwa polskiego przez małoletniego pozostającego pod wyłączną władzą rodzicielską osoby lub osób nieposiadających obywatelstwa polskiego następuje na wniosek jego przedstawicieli ustawowych.",
+     "akt": "DU/2012/161",
+     "jednostka": "art. 47 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "zawiera dane i informacje określone w ust. 1 pkt 1, 2 i 5 oraz ust. 2 pkt 2",
+     "akt": "DU/2012/161",
+     "jednostka": "art. 48 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Rodzice-cudzoziemcy mogą bez zgody 16–17-latka złożyć wniosek o zgodę na zrzeczenie się przez niego obywatelstwa polskiego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się głównie co do rodzica żyjącego, ale bez władzy rodzicielskiej. Art. 30 ust. 1 pkt 4 i 5 wymaga zgody „drugiego z rodziców” bez wyjątku, a art. 31 pkt 1 nakazuje odmowę, gdy wymóg nie jest spełniony. Art. 7 ust. 2 pkt 1 taki wyjątek przewiduje, co pozwala wnioskować a contrario. Rodzic pozbawiony władzy może więc zablokować uznanie dziecka albo być nieuchwytny. Art. 32 ust. 2 nie pomaga, bo dotyczy sporu między przedstawicielami ustawowymi, a art. 94 § 1 KRO rozstrzyga tylko o władzy rodzicielskiej. Przy rodzicu zmarłym lub nieznanym rozsądna wykładnia pomija niemożliwy warunek, więc ryzyko jest mniejsze. Krąg spraw zawęża też art. 7 ust. 2 pkt 1. Pozostaje uznaniowe nadanie przez Prezydenta (art. 18), które nie zastępuje uznania.",
+   "uwaga_do_kontroli": "Kontrola traktuje jednakowo rodzica zmarłego, nieznanego i pozbawionego władzy, choć w dwóch pierwszych przypadkach wykładnia celowościowa jest znacznie mocniejsza niż w trzecim.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "którego co najmniej jednemu z rodziców zostało przywrócone obywatelstwo polskie, a drugie z rodziców, nieposiadające obywatelstwa polskiego, wyraziło zgodę na to uznanie",
+     "akt": "DU/2012/161",
+     "jednostka": "art. 30 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie spełnia wymogów, o których mowa w art. 30",
+     "akt": "DU/2012/161",
+     "jednostka": "art. 31 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "drugiemu z rodziców nie przysługuje władza rodzicielska",
+     "akt": "DU/2012/161",
+     "jednostka": "art. 7 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku braku porozumienia między przedstawicielami ustawowymi każdy z nich może zwrócić się o rozstrzygnięcie do sądu.",
+     "akt": "DU/2012/161",
+     "jednostka": "art. 32 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Warunek zgody „drugiego z rodziców” przy uznaniu małoletniego nie przewiduje rodzica zmarłego, pozbawionego władzy rodzicielskiej lub nieznanego",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168 art. 227 i art. 237 § 1 (skarga powszechna, bez wiążącego skutku dla sprawy)",
+   "uzasadnienie": "Zarzut broni się co do braku terminu dla wojewody i ministra. Art. 21 ust. 3 i 4 nie wymaga nawet działania „niezwłocznie”, choć art. 49 ust. 3 wymaga tego od wojewody przy zrzeczeniu się. Art. 10 ust. 1 wyłącza ponaglenie i skargę na bezczynność, a termin 6 miesięcy z art. 10 ust. 3a tych spraw nie obejmuje. Wnioskodawca może więc długo czekać, zanim Prezydent dostanie wniosek. Uznaniowość Prezydenta uzasadnia brak roszczenia o nadanie, ale nie dowolną zwłokę organów przygotowujących sprawę. Skarga powszechna (art. 227 KPA) może najwyżej zwrócić uwagę na opóźnienie. Nie broni się zarzut o milczeniu Policji lub ABW: art. 21 ust. 4 każe ministrowi zwrócić się o informacje, a nie uzależnia przekazania wniosku od odpowiedzi.",
+   "uwaga_do_kontroli": "Kontrola przyjęła bez sprawdzenia, że brak odpowiedzi Policji lub ABW blokuje ministra, choć art. 21 ust. 4 wymaga tylko zwrócenia się o informacje.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wojewoda i konsul przekazują Prezydentowi Rzeczypospolitej Polskiej, za pośrednictwem ministra właściwego do spraw wewnętrznych, wniosek o nadanie obywatelstwa polskiego",
+     "akt": "DU/2012/161",
+     "jednostka": "art. 21 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wojewoda i konsul przekazują niezwłocznie Prezydentowi Rzeczypospolitej Polskiej",
+     "akt": "DU/2012/161",
+     "jednostka": "art. 49 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Załatwienie spraw innych niż wymienione w ust. 1 i 2 następuje w terminie 6 miesięcy",
+     "akt": "DU/2012/161",
+     "jednostka": "art. 10 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "a także przewlekłe lub biurokratyczne załatwianie spraw",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 227",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Etap przekazania wniosku o nadanie obywatelstwa przez wojewodę i ministra nie ma żadnego terminu",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.528,
+ "proby": 1
+}

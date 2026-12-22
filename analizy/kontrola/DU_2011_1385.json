@@ -1,0 +1,204 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2011/1385",
+ "tytul": "Ustawa z dnia 16 września 2011 r. o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi",
+ "raport": "analizy/DU_2011_1385.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2011_1385.md": "97e02f02c8a52e042029a6002269e819c4dee094d76ac5ca8098440ff7883e9c",
+  "dane/ustawy/2011/2011-1385-o-szczegolnych-rozwiazaniach-zwiazanych-z-usuwaniem-skutkow-powodzi.md": "1e0452d2e5ad20f8115e235599e13a62c1327010a1c0b7decd4c44eb1cabb447",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2011_1385.json": "e7e0a3f7f07eab51a481fb3a0e2709a2e26391f46f025a35c928e5f256475645"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna. Zasiłek ma pomóc poszkodowanemu dziecku lub uczniowi (art. 5d ust. 1), a wniosek może złożyć także „inna osoba” za zgodą rodziców (ust. 3). Mimo to gminę wyznacza szkoda wnioskodawcy (ust. 3) i to on oświadcza pod rygorem karnym, że sam doznał szkody (ust. 6). Krewny spoza terenu powodzi nie złoży takiego oświadczenia zgodnie z prawdą. Zwrot zależy z kolei od szkody rodziny (ust. 8), więc nie jest jasne, kogo obciąża, gdy wnioskował ktoś spoza niej. Wykładnia celowościowa może pomóc co do właściwości, ale nie usuwa ryzyka karnego. Rozporządzenie z ust. 9 nie zmieni treści ustawy. Typowy wniosek poszkodowanego rodzica działa bez przeszkód, dlatego waga jest średnia, a nie wysoka.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "albo na wniosek innej osoby za zgodą rodziców dziecka lub ucznia",
+     "akt": "DU/2011/1385",
+     "jednostka": "art. 5d ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wnioskodawca dołącza oświadczenie, że w wyniku powodzi doznał szkody majątkowej wraz z określeniem jej wartości, nie ubiegał się o zasiłek losowy na terenie innej gminy",
+     "akt": "DU/2011/1385",
+     "jednostka": "art. 5d ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "która otrzymała zasiłek losowy, nie poniosły szkody w wyniku wystąpienia powodzi, organ wypłacający zasiłek losowy wydaje decyzję o jego zwrocie",
+     "akt": "DU/2011/1385",
+     "jednostka": "art. 5d ust. 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Właściwość gminy, oświadczenie o szkodzie i zwrot zasiłku losowego wskazują różne osoby, a nie poszkodowane dziecko",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168 art. 35 § 1 i 3, art. 37 § 1",
+   "uzasadnienie": "Luka jest realna. Po odmowie rekultywacji starosta ma obowiązek wydzielić grunt w scaleniu i dać zamienny (art. 57d ust. 1). Scalenie wszczyna się jednak tylko z urzędu, po analizie uzgadnianej z samorządem województwa (art. 57f), i żaden z tych kroków nie ma terminu. O wykup można wnioskować dopiero, gdy analiza wykaże brak gruntu zamiennego (art. 57l ust. 1). Terminy KPA liczą się od wszczęcia postępowania (art. 35 § 3), więc przed wszczęciem pomagają słabo. Można bronić ponaglenia lub skargi, bo obowiązek jest stanowczy, ale ich dopuszczalność na tym etapie jest sporna. Właściciel zniszczonego gruntu może latami czekać na grunt albo pieniądze. Przypadki są nieliczne, lecz dotkliwe.",
+   "uwaga_do_kontroli": "Kontrola zbyt kategorycznie przyjęła brak skutecznego środka prawnego: obowiązek z art. 57d ust. 1 jest stanowczy, więc skarga na bezczynność jest sporna, a nie oczywiście wykluczona.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Postępowanie scaleniowe wszczyna się z urzędu.",
+     "akt": "DU/2011/1385",
+     "jednostka": "art. 57f ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przed wszczęciem postępowania scaleniowego starosta, w uzgodnieniu z samorządem województwa, dokonuje analizy możliwości przeprowadzenia postępowania scaleniowego",
+     "akt": "DU/2011/1385",
+     "jednostka": "art. 57f ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dotychczasowemu właścicielowi tych gruntów wydziela się w zamian grunty o równej wartości szacunkowej ustalonej zgodnie z art. 57i.",
+     "akt": "DU/2011/1385",
+     "jednostka": "art. 57d ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie później niż w ciągu dwóch miesięcy od dnia wszczęcia postępowania",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 35 § 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Po odmowie rekultywacji właściciel gruntu czeka bez terminu na scalenie albo wykup",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka jest realna. Art. 27c ust. 6 odsyła przy spółdzielczym własnościowym prawie do lokalu tylko do ust. 1–3. Pomija ust. 4 (dopłata przy większym lokalu gminnym, jej brak przy mniejszym) i ust. 5 (przekazanie dopłaty do Funduszu Dopłat). Zostaje przelicznik 1 m2 za 1 m2, a lokale rzadko mają równą powierzchnię. Art. 15 ustawy o gospodarce nieruchomościami dotyczy zamiany nieruchomości, użytkowania wieczystego i udziałów, a nie tego ograniczonego prawa rzeczowego, i liczy dopłatę od różnicy wartości. Dopłatę można próbować ustalić umową lub przez analogię, ale wyraźne odesłanie tylko do ust. 1–3 daje argument przeciwny. Gmina może więc odmówić zamiany albo spierać się o pieniądze. Tekst nie wskazuje powodu, by traktować spółdzielców inaczej niż właścicieli.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "do którego posiadał spółdzielcze własnościowe prawo do lokalu, lub udział w takim prawie",
+     "akt": "DU/2011/1385",
+     "jednostka": "art. 27c ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "przepisy ust. 1–3 stosuje się odpowiednio",
+     "akt": "DU/2011/1385",
+     "jednostka": "art. 27c ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "zamiany dokonuje się po dokonaniu przez poszkodowanego na rzecz gminy dopłaty w kwocie stanowiącej wartość rynkową różnicy powierzchni tych lokali",
+     "akt": "DU/2011/1385",
+     "jednostka": "art. 27c ust. 4 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jest ono ograniczonym prawem rzeczowym.",
+     "akt": "DU/2001/27",
+     "jednostka": "art. 17[2] ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Spółdzielcy bez reguł rozliczenia różnicy powierzchni przy zamianie lokalu z gminą",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2011/1385 art. 35e ust. 4, art. 35b ust. 1",
+   "uzasadnienie": "Niespójność istnieje, ale jej skutek jest mały. Art. 35e ust. 2 wymaga stanu klęski żywiołowej, a ust. 1 obszaru z rozporządzenia o powodzi. Najważniejsze ryzyko, czyli zwrot dotacji za niewykonanie planu, usuwa jednak ust. 4, który stanu klęski nie wymaga. Organizacje pozarządowe mają też art. 35b ust. 1, oparty na skutkach powodzi. Luka dotyczy głównie nowych działań podjętych bez stanu klęski. Wymagają one zgody organu, a uznanie wydatków i tak jest fakultatywne. Szersza swoboda tylko przy najcięższych klęskach mogła być świadomym wyborem. Znalezisko przecenia też limit 30 dni, bo stan klęski można przedłużyć za zgodą Sejmu. Wystarczy ujednolicić kryterium przy okazji innej zmiany.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną mimo niskiej wagi i pominęła możliwość przedłużenia stanu klęski żywiołowej ponad 30 dni (art. 6 ust. 1 ustawy o stanie klęski żywiołowej).",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "bądź innych nowych działań w ramach realizacji zadania publicznego w związku z wprowadzonym stanem klęski żywiołowej, zrealizowanych za zgodą organu zlecającego zadanie publiczne",
+     "akt": "DU/2011/1385",
+     "jednostka": "art. 35e ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie może skutkować uznaniem dotacji na realizację zadania publicznego w tej części za wykorzystaną niezgodnie z przeznaczeniem, pobraną nienależnie lub w nadmiernej wysokości i podlegającą zwrotowi",
+     "akt": "DU/2011/1385",
+     "jednostka": "art. 35e ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Stan klęski żywiołowej może zostać przedłużony na czas oznaczony, w drodze rozporządzenia Rady Ministrów, po wyrażeniu przez Sejm zgody na to przedłużenie.",
+     "akt": "DU/2002/558",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Uznanie wydatków na zadania publiczne uzależnione od stanu klęski żywiołowej, a nie od powodzi objętej rozporządzeniem",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "To usterka czysto redakcyjna. Art. 5 ust. 1 nazywa „zasiłkiem” zasiłek powodziowy, a art. 5d ust. 1 wprowadza osobny skrót „zasiłek losowy”. Art. 5d ust. 5 mówi mimo to o „wypłacie zasiłku”. Sens jest jednak oczywisty: to samo zdanie dotyczy decyzji z ust. 4, czyli decyzji o zasiłku losowym, a upoważnienie do wypłaty zasiłku powodziowego jest już w art. 5 ust. 6a. Inne odczytanie czyniłoby przepis zbędnym. Nikt nie traci pieniędzy ani prawa, a spór o ważność upoważnienia jest teoretyczny. Słowo „losowego” warto dopisać przy okazji innej zmiany art. 5d.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "do wydawania decyzji, o których mowa w ust. 4, oraz do wypłaty zasiłku.",
+     "akt": "DU/2011/1385",
+     "jednostka": "art. 5d ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzję o przyznaniu zasiłku losowego wydaje wójt (burmistrz, prezydent miasta), o którym mowa w ust. 3, niezwłocznie",
+     "akt": "DU/2011/1385",
+     "jednostka": "art. 5d ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Upoważnienie do wypłaty zasiłku losowego odsyła do zdefiniowanego „zasiłku” powodziowego",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.73,
+ "proby": 1
+}
