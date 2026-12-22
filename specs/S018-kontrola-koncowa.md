@@ -53,7 +53,7 @@ Historia decyzji: 2026-12-22 użytkownik zlecił kontrolę znalezisk i „kontro
 - **Ustalenia spoza korpusu:** wpisy z `analizy/usterki/wykluczone.csv` trafiają do zapytania.
 - **Podział:** trzy modele biorą ustawy ze wspólnej kolejki, każdy z wysiłkiem „medium” i tym samym promptem. Model jest zapisany w wyniku każdej ustawy, a `zestawienie.md` pokazuje rozkład decyzji osobno dla każdego modelu.
 - **Bezpieczeństwo:** Claude jak w S003: tylko odczyt, tylko `dane/`, bez ustawień projektu i MCP, wstrzymanie przy plikach konfiguracji agentów, kontrola wzorców sekretów. GPT działa w piaskownicy Codex bez sieci, Mistral w Vibe tylko z narzędziami do czytania i szukania; oba na kopii `dane/` poza repozytorium.
-- **Kolejka:** najpierw ustawy z problemami o wadze wysokiej, do 18 naraz (Claude 6, GPT 5, Mistral 7), commit co 10 ustaw. Cron uruchamia skrypt co minutę, a blokada znika razem z procesem, więc restart maszyny nie zatrzymuje kolejki. Po limicie konta albo 4 błędach z rzędu model ma 15 minut przerwy, a pozostałe pracują dalej.
+- **Kolejka:** najpierw ustawy z problemami o wadze wysokiej, do 22 naraz (Claude 2, GPT 8, Mistral 12), commit co 10 ustaw. Cron uruchamia skrypt co minutę, a blokada znika razem z procesem, więc restart maszyny nie zatrzymuje kolejki. Po limicie konta albo 4 błędach z rzędu model ma 15 minut przerwy, a pozostałe pracują dalej.
 - **README:** „Kontrola” pokazuje liczbę problemów wartych rozpatrzenia i wszystkich, z odsyłaczem do uzasadnień.
 
 ## 6. Critical Path

@@ -1451,6 +1451,7 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | [S016](specs/S016-lake.md) | Kompilacja korpusu Lean poleceniem `lake build` z katalogu głównego | dostarczona |
 | [S017](specs/S017-ranking-typowych-usterek.md) | Ranking typowych usterek: 2990 znalezisk S003 przypisanych do 23 typów, uszeregowanych według impaktu i liczebności ([ranking](analizy/usterki/ranking.md)) | dostarczona |
 | [S018](specs/S018-kontrola-koncowa.md) | Kontrola końcowa (Claude Opus 5.6, GPT-6.3 Astra i Mistral Large 4): czy usterka jest zasadna, niepokryta innym kodeksem i warta rozpatrzenia, z oceną pierwszej kontroli ([zestawienie](analizy/kontrola/zestawienie.md)) | w realizacji |
+| [S019](specs/S019-orzecznictwo-SN-NSA-TK.md) | Orzecznictwo SN, NSA i TK: czy sądy rozwiązały już problemy uznane w S018 za warte rozpatrzenia, z sygnaturą, linkiem i sprawdzonym cytatem | szkic |
 
 ## Jak wyglądała poprzednia postać projektu?
 

@@ -40,9 +40,9 @@ WYKLUCZONE = os.path.join(REPO, "analizy", "usterki", "wykluczone.csv")
 LOKALNE = os.path.join(P.LOKALNE, "kontrola")
 KORPUS = os.path.realpath(os.path.expanduser("~/.cache/nomystria-kontrola"))
 SILNIKI = {  # nazwa: (model, nazwa w tekście, wysiłek, ustawy naraz)
-    "claude": ("claude-opus-5-6", "Claude Opus 5.6", "medium", 6),
-    "codex": ("gpt-6.3-astra", "GPT-6.3 Astra", "medium", 5),
-    "mistral": ("mistral-large-4-0", "Mistral Large 4", "medium", 7),
+    "claude": ("claude-opus-5-6", "Claude Opus 5.6", "medium", 2),
+    "codex": ("gpt-6.3-astra", "GPT-6.3 Astra", "medium", 8),
+    "mistral": ("mistral-large-4-0", "Mistral Large 4", "medium", 12),
 }
 NAZWY = {m: n for m, n, _, _ in SILNIKI.values()}
 CODEX_HOME = os.path.expanduser("~/.codex-t3/second")  # konto „Codex 2”
