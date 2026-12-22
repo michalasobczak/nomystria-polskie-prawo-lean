@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1991/17",
+ "tytul": "Ustawa z dnia 25 października 1990 r. o zwrocie majątku utraconego przez związki zawodowe i organizacje społeczne w wyniku wprowadzenia stanu wojennego.",
+ "raport": "analizy/DU_1991_17.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1991_17.md": "4f00a03a63abe590781ccfd964198dbc5f2063799d9ab66d837fe95fc956fc9a",
+  "dane/ustawy/1991/1991-0017-o-zwrocie-majatku-utraconego-przez-zwiazki-zawodowe-i-organizacje-spoleczne-w-wy.md": "0b6200a0990b3728cb2a02f91f31f0ee0e5d70fa3e66f62391581e47534256a8",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1991_17.json": "de34ba65f575173d20cbecdab738287dfaa3fce77bdf32f3af3970175f64f4cc"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu: art. 2 ust. 3 i art. 3 ust. 1 służą temu samemu celowi, lecz każdy każe waloryzować innym miernikiem, a art. 2 ust. 3a nakazuje przy jednym odszkodowaniu zastosować oba. Szereg „gospodarki uspołecznionej” nie ma następcy w tekście ustawy ani w żadnym przepisie ogólnym korpusu, a art. 8 odsyła tylko do KPA, który nie zna reguł waloryzacji. W nielicznych, lecz realnych sprawach (art. 7 ust. 6, art. 10 ust. 2–3) Komisja musiałaby sama wybrać szereg zastępczy, co rodzi spór o wysokość zobowiązania Skarbu Państwa. Wykładnia celowościowa może doraźnie pomóc, ale nie usuwa niejasności ustawowej.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "podwyższonej w relacji do wzrostu przeciętnego wynagrodzenia miesięcznego, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego",
+     "akt": "DU/1991/17",
+     "jednostka": "art. 2 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wzrostu przeciętnego miesięcznego wynagrodzenia pracowników w gospodarce uspo-łecznionej ogłaszanego przez Prezesa Głównego Urzędu Statystycznego",
+     "akt": "DU/1991/17",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od odszkodowania, o którym mowa w ust. 3, potrąca się - waloryzowaną na zasadach przewidzianych w art. 3 ust. 1 - wartość składników majątkowych zużytych na potrzeby osób będących członkami podmiotów uprawnionych do odszkodowania.",
+     "akt": "DU/1991/17",
+     "jednostka": "art. 2 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nie uregulowanych w niniejszej ustawie stosuje się przepisy Kodeksu postępowania administracyjnego.",
+     "akt": "DU/1991/17",
+     "jednostka": "art. 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dwa różne wskaźniki waloryzacji, w tym wskaźnik „gospodarki uspołecznionej”, którego GUS prawdopodobnie już nie ogłasza",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Oba uchybienia są tekstowo potwierdzone: art. 5 ust. 1–3 wiąże Komisję ze zniesionym Ministrem Pracy i Polityki Socjalnej, a art. 3¹⁰ pkt 1 lit. c nazywa organ „Społeczną Komisją Rewizyjną” zamiast „Rewindykacyjną”. Art. 90 ustawy o działach administracji rządowej nie wypełnia luki, bo dotyczy wyłącznie „ministerstwa”, nie „ministra”. To jednak usterka głównie redakcyjna i kompetencyjna o nikłym realnym skutku — praktyka ustala właściwość przez rozporządzenia Rady Ministrów, a błędną nazwę organu rozstrzyga kontekst. Do poprawy przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "działającą przy Ministrze Pracy i Polityki So-cjalnej.",
+     "akt": "DU/1991/17",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister Pracy i Polityki Socjalnej określi, w drodze rozporządzenia",
+     "akt": "DU/1991/17",
+     "jednostka": "art. 5 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "sprawdzenie zgodności tych informacji z treścią orzeczeń Społecznej Komisji Rewizyjnej, mających być źródłem zobowiązań Skarbu Państwa",
+     "akt": "DU/1991/17",
+     "jednostka": "art. 3¹⁰ pkt 1 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ilekroć w przepisach obowiązujących jest mowa o ministerstwie, należy przez to rozumieć urząd obsługujący ministra właściwego do danych spraw w rozumieniu ustawy.",
+     "akt": "DU/1997/943",
+     "jednostka": "art. 90",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nieaktualna nazwa ministra przy Komisji i błędna nazwa Komisji w przepisie upoważniającym",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 6.8,
+ "koszt_usd": null,
+ "proby": 1
+}

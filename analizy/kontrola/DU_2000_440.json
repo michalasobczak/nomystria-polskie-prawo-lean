@@ -1,0 +1,64 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2000/440",
+ "tytul": "Ustawa z dnia 16 marca 2000 r. o Chrześcijańskiej Akademii Teologicznej w Warszawie.",
+ "raport": "analizy/DU_2000_440.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2000_440.md": "db49225c745a76550ee3ec3b7e71226183135468ac0effab310589a1847c1ed9",
+  "dane/ustawy/2000/2000-0440-o-chrzescijanskiej-akademii-teologicznej-w-warszawie.md": "ed1a05a2e278752c38d975748e23ecc8b69834e8c731cbb2b4d4c114cc6378c3",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2000_440.json": "f4c626dc092a1dec01571220fc77cb50984b026d4d3c0c3432f39dfdaadd2f58"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "NIEROZSTRZYGNIETE",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2018/1668 art. 368 ust. 1–3, 8 i 9 oraz art. 402 pkt 1",
+   "uzasadnienie": "Wynik zależy od rozporządzenia z art. 402 pkt 1 PSWN. Dwa z trzech zarzutów odpadają. Zwiększenia z art. 368 ust. 8 i 9 PSWN dotyczą subwencji już przyznanej, więc nie są kwotą ustaloną „na podstawie algorytmu”. Słowo „odpowiednio” w art. 3a ust. 1 łączy pkt 1 z art. 368 ust. 2, a pkt 2 z ust. 3, więc gwarancję liczy się osobno dla każdej części. Zostaje jedno pytanie: czy po spadku wyniku punktem odniesienia w kolejnym roku jest surowy wynik algorytmu, czy kwota podniesiona już gwarancją. Ustawa tego nie mówi, a różnica może oznaczać dla Akademii realną stratę pieniędzy. Algorytm określa jednak wyłącznie rozporządzenie. Jeżeli uwzględnia ono gwarancję albo kwotę z poprzedniego roku, wątpliwość może zniknąć. Jeżeli milczy, usterka zasługuje na rozpatrzenie.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała sporny punkt odniesienia, ale potwierdziła wadę bez sprawdzenia rozporządzenia, które określa algorytm, i nie rozstrzygnęła zarzutu o częściach subwencji, choć art. 368 ust. 2 i 3 PSWN są dostępne w dane/.",
+   "do_sprawdzenia": "Obowiązujące rozporządzenie ministra właściwego do spraw szkolnictwa wyższego i nauki wydane na podstawie art. 402 pkt 1 PSWN (podział subwencji dla uczelni publicznych): czy algorytm uwzględnia gwarancję z art. 3a ust. 1 ustawy o ChAT i jaką kwotę z roku poprzedniego przyjmuje za podstawę.",
+   "cytaty": [
+    {
+     "tekst": "w wysokości nie niższej niż ustalona na rok poprzedni na podstawie algorytmu podziału środków finansowych, o którym mowa odpowiednio w art. 368 ust. 2 lub 3 tej ustawy",
+     "akt": "DU/2000/440",
+     "jednostka": "art. 3a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest ustalana na podstawie algorytmów okreś-lonych w przepisach wydanych na podstawie art. 402",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 368 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister może dokonać zwiększenia wysokości subwencji przyznanej ze środków finansowych",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 368 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "sposób podziału środków finansowych, o których mowa w art. 365 pkt 1 lit. a–c i pkt 2 lit. a–d, dla nadzorowanych przez niego uczelni publicznych",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 402 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niejednoznaczna podstawa gwarancji minimalnej wysokości subwencji dla Akademii",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.4,
+ "koszt_usd": 0.292,
+ "proby": 1
+}

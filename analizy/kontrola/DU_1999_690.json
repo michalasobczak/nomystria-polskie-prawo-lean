@@ -1,0 +1,99 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1999/690",
+ "tytul": "Ustawa z dnia 8 lipca 1999 r. o dopłatach do oprocentowania kredytów bankowych udzielonych na usuwanie skutków powodzi.",
+ "raport": "analizy/DU_1999_690.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1999_690.md": "3b489e8a0a2cd2d917655db817fbd2f689d07cfe479a0c21a9a0b1075f600f0c",
+  "dane/ustawy/1999/1999-0690-o-doplatach-do-oprocentowania-kredytow-bankowych-udzielonych-na-usuwanie-skutkow.md": "159761a66d4946de48c318f47e8ed34a6f31dc93cbbdb37a808926ac02ae01f8",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1999_690.json": "2a4b5b81db55c3c0a5c78f3b771ba394bbdfac9f5c79b65f8656e190f6c4d94a"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1997/943, art. 4 ust. 2 w zw. z art. 9a ust. 1 pkt 7",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 8 ust. 1 i art. 9 pkt 1 nadal wymieniają Prezesa Urzędu Mieszkalnictwa i Rozwoju Miast, choć w obowiązujących przepisach w dane/ nie widać podstawy działania tego organu. Wykładnia daje jednak jeden rozsądny wynik. Wspieranie mieszkalnictwa należy do działu budownictwo (art. 9a ust. 1 pkt 7 ustawy o działach), a minister kierujący działem jest właściwy w jego sprawach (art. 4 ust. 2). Przepis dotyczy tylko technicznego przepływu pieniędzy między budżetem a BGK. Nie zmienia prawa do dopłaty ani obowiązków kredytobiorcy. Opóźnienia i spory o właściwość są w znalezisku jedynie hipotezą. Ewentualna klauzula przejęcia kompetencji w akcie spoza dane/ tylko wzmocniłaby ten wniosek. Nazwę organu warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała sprawę za nierozstrzygalną bez aktu znoszącego urząd i pominęła art. 4 ust. 2 oraz art. 9a ustawy o działach, które są w dane/ i pozwalają ocenić usterkę jako drobną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dopłaty będą dokonywane ze środków budżetowych przekazywanych przez Prezesa Urzędu Mieszkalnictwa i Rozwoju Miast na wyodrębniony rachunek w Banku Gospodarstwa Krajowego.",
+     "akt": "DU/1999/690",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister kierujący działem administracji rządowej jest właściwy w sprawach z zakresu administracji rządowej określonych w ustawie, z wyjątkiem spraw zastrzeżonych w odrębnych przepisach do kompetencji innego organu.",
+     "akt": "DU/1997/943",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wspierania mieszkalnictwa,",
+     "akt": "DU/1997/943",
+     "jednostka": "art. 9a ust. 1 pkt 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Środki na dopłaty przekazuje i rozlicza organ, którego żaden akt w korpusie już nie określa",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1999/690, art. 6 ust. 1 pkt 1 w zw. z art. 3 ust. 2; art. 5 ust. 1 pkt 2",
+   "uzasadnienie": "Niespójność jest prawdziwa, ale jej skutek jest mały. W 2001 r. do art. 3 ust. 2 dodano „lub zakup” (art. 31 pkt 3 lit. b ustawy DU/2001/907), a nie dostosowano art. 4 ust. 1 pkt 2 lit. b oraz art. 6 ust. 1 pkt 2 i ust. 5. Główny scenariusz rozwiązuje jednak art. 6 ust. 1 pkt 1. Celem kredytu jest zakup mieszkań dla osób, które utraciły lokal w powodzi, więc przydzielenie ich komu innemu to użycie niezgodne z przeznaczeniem. Limit kwoty wynika z art. 5 ust. 1 pkt 2, który obejmuje też zakup z art. 3 ust. 2. Zostaje luka w zakazie podwójnego finansowania: ust. 4 mówi o „robotach”, a ust. 5 pomija zakup przez gminę. To przypadek rzadki, do poprawienia przy okazji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi niespójność i niską wagę, ale uznaje sprawę za istotną i pomija, że art. 3 ust. 2 wpisuje powodzian w samo przeznaczenie kredytu, co otwiera drogę do art. 6 ust. 1 pkt 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dopłaty mogą być stosowane do oprocentowania kredytów udzielonych gminom na budowę lub zakup mieszkań komunalnych dla osób, które w wyniku powodzi utraciły lokal lub budynek mieszkalny",
+     "akt": "DU/1999/690",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "kredyt został w części lub w całości wykorzystany niezgodnie z przeznaczeniem,",
+     "akt": "DU/1999/690",
+     "jednostka": "art. 6 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "kwota kredytu nie przekracza odpowiednio ceny nabycia albo wartości kosztorysowej przedsięwzięcia, o którym mowa w art. 3 ust. 1 i 2,",
+     "akt": "DU/1999/690",
+     "jednostka": "art. 5 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepis ust. 4 stosuje się odpowiednio w przypadku kredytu na zakup lokalu mieszkalnego albo budynku mieszkalnego, o którym mowa w art. 3 ust. 1 pkt 6.",
+     "akt": "DU/1999/690",
+     "jednostka": "art. 6 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakup mieszkań komunalnych przez gminę nie trafił do przepisów o utracie dopłat, limicie kredytu i zakazie podwójnego finansowania",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.528,
+ "proby": 1
+}

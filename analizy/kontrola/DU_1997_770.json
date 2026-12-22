@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/770",
+ "tytul": "Ustawa z dnia 20 sierpnia 1997 r. - Przepisy wprowadzające ustawę o Krajowym Rejestrze Sądowym.",
+ "raport": "analizy/DU_1997_770.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_770.md": "34e38ead301d0458bc9249ce484b7e7abcdd433affa2fc5c96ec9add1d4b0980",
+  "dane/ustawy/1997/1997-0770-przepisy-wprowadzajace-ustawe-o-krajowym-rejestrze-sadowym.md": "09cf35dc527fd0b061cb301b3f48b71db952c7e02392e987e1eedd25514b53af",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_770.json": "1d54c9847e30a53e17894b2c18feb3b54946967980826f222eac34a68bc8b399"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Przypis 1 do art. 9 ust. 2b stwierdza, że zdanie trzecie (wygasanie praw wspólników, członków spółdzielni i innych uprawnionych do majątku likwidacyjnego) utraciło moc na mocy wyroku TK P 13/18, podczas gdy zdanie pierwsze nadal przewiduje nieodpłatne nabycie mienia przez Skarb Państwa. Ustawa nie określa już treści, trybu, terminu ani kolejności dochodzenia tych praw: art. 9 ust. 2c dotyczy wyłącznie wierzycieli, a art. 9 ust. 2i uzależnia wykreślenie użytkowania wieczystego tylko od roszczeń z ust. 2c. Wspólnik może realnie utracić prawo majątkowe (art. 64 Konstytucji) bez ustawowego mechanizmu ochrony; przepisy ogólne dostępne w korpusie luki nie zamykają.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Z dniem 1 stycznia 2016 r. Skarb Państwa nabywa nieodpłatnie z mocy prawa mienie podmiotów, o których mowa w ust. 2a. Skarb Państwa ponosi odpowiedzialność z nabytego mienia za zobowiązania podmiotów, o których mowa w ust. 2a. Prawa wspólników, członków spółdzielni i innych osób uprawnionych do udziału w majątku likwidacyjnym wygasają z chwilą wykreślenia podmiotu z rejestru.[^1]",
+     "akt": "DU/1997/770",
+     "jednostka": "art. 9 ust. 2b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zdanie trzecie utraciło moc z dniem 17 grudnia 2019 r. na podstawie wyroku TK z dnia 11 grudnia 2019 r. sygn. akt P 13/18 (Dz. U. poz. 2421).",
+     "akt": "DU/1997/770",
+     "jednostka": "przypis 1 do art. 9 ust. 2b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Roszczenia wierzycieli podmiotów, o których mowa w ust. 2a, wygasają, jeżeli nie będą dochodzone przeciwko Skarbowi Państwa w terminie roku od chwili nabycia mienia przez Skarb Państwa.",
+     "akt": "DU/1997/770",
+     "jednostka": "art. 9 ust. 2c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli nie ma praw obciążających użytkowanie wieczyste lub prawa takie wygasły ani nie zostało wszczęte postępowanie w celu dochodzenia lub zaspokojenia roszczeń określonych w ust. 2c, Skarb Państwa może złożyć wniosek o wykreślenie prawa użytkowania wieczystego z księgi wieczystej.",
+     "akt": "DU/1997/770",
+     "jednostka": "art. 9 ust. 2i",
+     "zgodny": true
+    },
+    {
+     "tekst": "Każdy ma prawo do własności, innych praw majątkowych oraz prawo dziedziczenia.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 64 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Po wyroku TK P 13/18 ustawa nie określa, jakie prawa do przejętego mienia mają wspólnicy i członkowie podmiotów uznanych za wykreślone",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 1a ust. 2 i 3 wyznaczają terminy obowiązków przez odesłanie do „ustawy, o której mowa w ust. 1”, podczas gdy art. 1a ust. 1 jest uchylony — w obowiązującym tekście odesłanie wskazuje jednostkę nieistniejącą. Wykładnia historyczna pozwala odtworzyć dawny sens, a obowiązki z terminami z 2001 r. są dawno wyczerpane, więc praktyczny skutek wady jest znikomy. Najczystszą poprawką jest uchylenie całego art. 1a przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 1a. 1. (uchylony).",
+     "akt": "DU/1997/770",
+     "jednostka": "art. 1a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Osoby fizyczne, które do dnia 31 grudnia 2000 r. wykonywały działalność gospodarczą nieobjętą obowiązkiem ewidencjonowania, są obowiązane w terminie 6 miesięcy od dnia wejścia w życie ustawy, o której mowa w ust. 1, zgłosić wykonywanie tej działalności do ewidencji działalności gospodarczej.",
+     "akt": "DU/1997/770",
+     "jednostka": "art. 1a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Osoby fizyczne, które do dnia 31 grudnia 2000 r. wykonywały działalność gospodarczą jako wspólnicy spółek cywilnych, są obowiązane w terminie 3 miesięcy od dnia wejścia w życie ustawy, o której mowa w ust. 1, dostosować formę wykonywanej działalności do wymogów tej ustawy.",
+     "akt": "DU/1997/770",
+     "jednostka": "art. 1a ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 1a ust. 2 i 3 odsyłają do „ustawy, o której mowa w ust. 1”, choć ust. 1 jest uchylony",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.7,
+ "koszt_usd": null,
+ "proby": 1
+}

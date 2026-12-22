@@ -2,32 +2,32 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 690. Ocenione problemy: 2465.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2379.
+- Ustawy z wynikiem: 700. Ocenione problemy: 2480.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2394.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1337 | 54% |
-| drobna | 1028 | 42% |
-| sprawdzić poza korpusem | 42 | 2% |
+| rozpatrzyć | 1342 | 54% |
+| drobna | 1037 | 42% |
+| sprawdzić poza korpusem | 43 | 2% |
 | odrzucić | 58 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 400 | 1536 | 760 (49%) | 718 (47%) | 22 (1%) | 36 (2%) |
+| Claude Opus 5.6 | 405 | 1542 | 760 (49%) | 723 (47%) | 23 (1%) | 36 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 273 | 861 | 534 (62%) | 295 (34%) | 16 (2%) | 16 (2%) |
+| Mistral Large 4 | 278 | 870 | 539 (62%) | 299 (34%) | 16 (2%) | 16 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1336 |
-| mala waga | 863 |
+| realny skutek | 1341 |
+| mala waga | 872 |
 | rozwiazuje wykladnia | 169 |
-| zalezy od innego aktu | 42 |
+| zalezy od innego aktu | 43 |
 | pokryte innym przepisem | 27 |
 | przepis wygasly | 12 |
 | bledne odczytanie | 10 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1270 |
-| powierzchowna | 900 |
-| nietrafna | 295 |
+| trafna | 1279 |
+| powierzchowna | 902 |
+| nietrafna | 299 |
 
-## Problemy do rozpatrzenia (1337)
+## Problemy do rozpatrzenia (1342)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -1069,6 +1069,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2000/306](DU_2000_306.md) Z3 | Nagrody rocznej kierownika SPZOZ nie można przyznać tam, gdzie nie ma rady społecznej ani organu wskazanego w art. 10 ust. 6 |
 | średnia | [DU/2000/69](DU_2000_69.md) Z1 | Brak osoby pełniącej obowiązki Rzecznika po wygaśnięciu kadencji przed jej upływem |
 | średnia | [DU/2000/69](DU_2000_69.md) Z2 | Zrzeczenie się urzędu i skazanie za przestępstwo umyślne nie kończą kadencji bez dwóch uchwał, bez terminu i bez skutku odmowy |
+| średnia | [DU/1999/1063](DU_1999_1063.md) Z1 | Droga do sądu przeciwko Skarbowi Państwa otwiera się tylko przy sporze o kwotę, a nie przy odmowie lub bezczynności |
 | średnia | [DU/1999/999](DU_1999_999.md) Z2 | Ponowne sprawdzenie pracy egzaminacyjnej nie ma terminu, skutku ani trybu usuwania braków wniosku |
 | średnia | [DU/1999/999](DU_1999_999.md) Z3 | Unieważnienie egzaminu przez przewodniczącego komisji egzaminacyjnej nie podlega żadnej kontroli |
 | średnia | [DU/1999/930](DU_1999_930.md) Z1 | CBA nie ma określonego organu nadrzędnego i nie musi zawiadamiać finansowego organu postępowania przygotowawczego |
@@ -1115,6 +1116,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1997/779](DU_1997_779.md) Z1 | Na ujęcie osoby przez strażnika nie przysługuje zażalenie do sądu |
 | średnia | [DU/1997/777](DU_1997_777.md) Z2 | Nieokreślony zakres zwolnienia z „niepodatkowych należności budżetowych” obejmuje także wpłaty na Fundusz Aktywizacji |
 | średnia | [DU/1997/776](DU_1997_776.md) Z3 | Przesłanki przywrócenia statusu zakładu pracy chronionej odsyłają do jednostek art. 28, które nie są warunkami |
+| średnia | [DU/1997/770](DU_1997_770.md) Z1 | Po wyroku TK P 13/18 ustawa nie określa, jakie prawa do przejętego mienia mają wspólnicy i członkowie podmiotów uznanych za wykreślone |
 | średnia | [DU/1997/753](DU_1997_753.md) Z1 | Kara pieniężna liczona od składników wynagrodzenia, których sędzia sądu wojskowego nie otrzymuje |
 | średnia | [DU/1997/753](DU_1997_753.md) Z3 | Brak terminu na rozpatrzenie zastrzeżenia sędziego do uwagi z art. 15 § 3 |
 | średnia | [DU/1997/741](DU_1997_741.md) Z2 | Art. 59 ust. 3 unieważnia czynności „z naruszeniem” przepisu, który nie zawiera zakazu |
@@ -1124,6 +1126,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1997/724](DU_1997_724.md) Z1 | Zakaz z art. 12 ust. 4d odsyła do uchylonego przepisu ustawy, której tytuł zmieniono |
 | średnia | [DU/1997/724](DU_1997_724.md) Z2 | Dwie nowelizacje z 2026 r. obsadzają ten sam art. 4 pkt 26, przez co od 28.07.2027 r. zniknie definicja „domu tymczasowego” |
 | średnia | [DU/1997/724](DU_1997_724.md) Z3 | Brak zdarzenia kończącego czasowe odebranie zwierzęcia przy odmowie wszczęcia postępowania, przy wykroczeniu i przy warunkowym umorzeniu |
+| średnia | [DU/1997/687](DU_1997_687.md) Z1 | Nie wiadomo, kto powołuje likwidatorów Spółki: Rada Mediów Narodowych czy walne zgromadzenie według KSH |
 | średnia | [DU/1997/679](DU_1997_679.md) Z1 | Oświadczenie majątkowe prezesa SKO trafia do nieistniejącego organu, a nazwy stanowisk w SKO są nieaktualne |
 | średnia | [DU/1997/679](DU_1997_679.md) Z2 | Przepis karny art. 15 nie obejmuje osób z art. 2 pkt 6c, choć obejmuje je zakaz z art. 7 |
 | średnia | [DU/1997/679](DU_1997_679.md) Z3 | Pierwsze zgłoszenie do Rejestru Korzyści nie ma terminu ani sankcji za niedokonanie |
@@ -1271,6 +1274,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1991/27](DU_1991_27.md) Z5 | Wymóg zaświadczenia o prawie wykonywania zawodu w państwie członkowskim (art. 2 ust. 2 pkt 1) obejmuje osoby, które nie mogą go uzyskać |
 | średnia | [DU/1991/24](DU_1991_24.md) Z1 | Ustawa nie określa skutku odmowy odroczenia terminu płatności składki dla ubezpieczenia na wniosek |
 | średnia | [DU/1991/24](DU_1991_24.md) Z2 | Bieg przedawnienia przy niezapłaconej racie zależy od decyzji Kasy, która nie ma terminu |
+| średnia | [DU/1991/17](DU_1991_17.md) Z1 | Dwa różne wskaźniki waloryzacji, w tym wskaźnik „gospodarki uspołecznionej”, którego GUS prawdopodobnie już nie ogłasza |
 | średnia | [DU/1990/462](DU_1990_462.md) Z2 | Przepisy o zażaleniu na przeglądanie bagaży odsyłają do „kontroli osobistej” |
 | średnia | [DU/1990/462](DU_1990_462.md) Z3 | Odesłania do przełożonych dyscyplinarnych pomijają Rektora-Komendanta WSSG |
 | średnia | [DU/1990/461](DU_1990_461.md) Z2 | Nieokreślona stopa i początek biegu odsetek od nienależnej rekompensaty |
@@ -1383,3 +1387,4 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1936/240](DU_1936_240.md) Z1 | Siedziba w Wilnie i pośrednictwo nieistniejącego Wojewody Wileńskiego blokują literalne wykonanie procedury wyboru Muftiego |
 | średnia | [DU/1936/240](DU_1936_240.md) Z4 | Brak terminu i skutku milczenia ministra przy sprzeciwie wobec kandydatów na Muftiego i członków Najwyższego Kolegium |
 | średnia | [DU/1933/311](DU_1933_311.md) Z1 | Brak podstawy do udzielenia dotacji na zadania już wykonane, choć ustawa określa treść umowy o taką dotację |
+| średnia | [DU/1920/178](DU_1920_178.md) Z2 | Brak kryterium „kontrolowania” osoby prawnej niebędącej spółką handlową, mimo że od niego zależy obowiązek uzyskania zezwolenia pod rygorem nieważności |

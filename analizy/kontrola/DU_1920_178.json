@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1920/178",
+ "tytul": "Ustawa z dnia 24 marca 1920 r. o nabywaniu nieruchomości przez cudzoziemców",
+ "raport": "analizy/DU_1920_178.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1920_178.md": "2eb644810fdc8a20a580d6e0e62c4b184270c87125f6d542242bbdcac8298dfe",
+  "dane/ustawy/1920/1920-0178-o-nabywaniu-nieruchomosci-przez-cudzoziemcow.md": "186cff49b561076e3e56ade73b26c77e06eec66d728d754af2a575ac03dbc2a0",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1920_178.json": "89cf0baf8567eb74bb430c87a1c68a57bcae7f0b1eab424e10c6cdf14733eb63"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada tekstu jest realna: art. 8a ust. 2 przejmuje termin z ust. 1 („7 dni od dnia sporządzenia”), choć sąd przesyła odpis orzeczenia prawomocnego (ust. 2 pkt 1), a dokumentów złożonych do akt rejestrowych w ogóle nie sporządza (pkt 2). Sporządzenie orzeczenia poprzedza jego uprawomocnienie, więc literalnie termin może upłynąć przed powstaniem przedmiotu obowiązku. Korpus zna w tym miejscu tylko konstrukcję liczenia od uprawomocnienia (art. 588 § 2 KPC, art. 4 § 1 prawa o aktach stanu cywilnego, art. 8 ustawy o pomocy osobom uprawnionym do alimentów), a KPA nie stosuje się do czynności sądów. Wykładnia celowościowa może jednak dać rozsądny wynik, a termin jest instrukcyjny i pozbawiony sankcji — stąd waga niska i decyzja DROBNA.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Notariusz przesyła ministrowi właściwemu do spraw wewnętrznych, w terminie 7 dni od dnia sporządzenia:",
+     "akt": "DU/1920/178",
+     "jednostka": "art. 8a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd, w terminie określonym w ust. 1, przesyła ministrowi właściwemu do spraw wewnętrznych:",
+     "akt": "DU/1920/178",
+     "jednostka": "art. 8a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "odpis prawomocnego orzeczenia o stwierdzeniu nabycia spadku oraz odpis prawomocnego orzeczenia, na którego podstawie cudzoziemiec nabył nieruchomość położoną na terytorium Rzeczypospolitej Polskiej",
+     "akt": "DU/1920/178",
+     "jednostka": "art. 8a ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd w terminie 7 dni od dnia uprawomocnienia się postanowienia orzekającego przysposobienie przesyła odpis tego postanowienia do ośrodka adopcyjnego, który dokonał kwalifikacji dziecka do przysposobienia krajowego.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 588 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin przesłania przez sąd odpisów prawomocnych orzeczeń zaczyna biec przed uprawomocnieniem się orzeczenia",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 1 ust. 2 pkt 4 uznaje za cudzoziemca każdą krajową osobę prawną „kontrolowaną” przez cudzoziemców, ale art. 1 ust. 3 definiuje kontrolę wyłącznie „w przypadku spółki handlowej”. Dla spółdzielni, fundacji (także rodzinnych) i stowarzyszeń brak ustawowych kryteriów, choć od tego pojęcia zależy obowiązek zezwolenia, a jego brak skutkuje bezwzględną nieważnością nabycia (art. 6 ust. 1) i zakazem czynności prawnych (art. 5). Żaden inny akt w korpusie nie wypełnia tej luki: KSH art. 4 § 1 pkt 4 dotyczy tylko spółki dominującej będącej spółką handlową, a KC, ustawy o fundacjach, o fundacji rodzinnej, prawo o stowarzyszeniach i prawo spółdzielcze nie definiują kontroli takich podmiotów. Przy sankcji nieważności ex lege sama wykładnia „potoczna” nie daje notariuszowi, stronom ani MSWiA pewności co do wymogu zezwolenia — realny skutek w dającej się przewidzieć sytuacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "4) osoba prawna i spółka handlowa nieposiadająca osobowości prawnej mająca siedzibę na terytorium Rzeczypospolitej Polskiej, kontrolowana bezpośrednio lub pośrednio przez osoby lub spółki wymienione w pkt 1, 2 i 3.",
+     "akt": "DU/1920/178",
+     "jednostka": "art. 1 ust. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. W przypadku spółki handlowej za kontrolowaną, w rozumieniu ustawy, uważa się spółkę, w której cudzoziemiec lub cudzoziemcy dysponują bezpośrednio lub pośrednio powyżej 50% głosów na zgromadzeniu wspólników lub na walnym zgromadzeniu, także jako zastawnik, użytkownik lub na podstawie porozumień z innymi osobami, albo mają pozycję dominującą w rozumieniu przepisów art. 4 § 1 pkt 4 lit. b lub c, lub e ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2017 r. poz. 1577).",
+     "akt": "DU/1920/178",
+     "jednostka": "art. 1 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Nabycie nieruchomości przez cudzoziemca wbrew przepisom ustawy jest nieważne.",
+     "akt": "DU/1920/178",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) spółka dominująca – spółkę handlową w przypadku, gdy:",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 4 § 1 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak kryterium „kontrolowania” osoby prawnej niebędącej spółką handlową, mimo że od niego zależy obowiązek uzyskania zezwolenia pod rygorem nieważności",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 11.2,
+ "koszt_usd": null,
+ "proby": 1
+}
