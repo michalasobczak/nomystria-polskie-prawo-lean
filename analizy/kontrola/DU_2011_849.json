@@ -1,0 +1,76 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2011/849",
+ "tytul": "Ustawa z dnia 13 maja 2011 r. o finansowaniu Prawosławnego Seminarium Duchownego w Warszawie z budżetu państwa",
+ "raport": "analizy/DU_2011_849.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2011_849.md": "12a71d040ada8ce96edf45f53e66fbf56a1eb1e8c21acf60653f130132a4638c",
+  "dane/ustawy/2011/2011-0849-o-finansowaniu-prawoslawnego-seminarium-duchownego-w-warszawie-z-budzetu-panstwa.md": "404c9d74aa0104b6bc4a7847f72992553e2d03075c8885308bb672b5f262912d",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2011_849.json": "adf13e51abef6a5e43839d209c57653af1b56d8bbd8252a095634ad5768c979e"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest zasadna. Art. 1 ustawy DU/2011/849 wyłącza „finansowanie kosztów realizacji inwestycji budowlanych” przedmiotowo, bez wskazania formy środków. Tymczasem w PSWN inwestycje budowlane finansuje się dwojako: przez odrębną dotację celową (art. 365 pkt 4 lit. a i b, art. 371 ust. 3, art. 373 ust. 1 pkt 1 i ust. 3 pkt 2) oraz w ramach jednej, niepodzielnej subwencji, której cele obejmują wprost „realizację inwestycji” (art. 365 pkt 1 lit. b i pkt 2 lit. b, art. 366 ust. 2, art. 371 ust. 1). Art. 8 ust. 1 PSWN otwiera seminarium dostęp do działu XII, ale nie rozstrzyga zakresu wyjątku; przepisy wprowadzające PSWN nie zawierają żadnego przepisu o uczelniach kościelnych. Oba odczytania są obronalne, a wątpliwości nie da się rozstrzygnąć z góry (art. 373 ust. 4a i art. 368 ust. 11 PSWN wyłączają Kpa), więc ryzyko ujawnia się dopiero przy kontroli NIK. Ustawa jednoartykułowa powinna zakres finansowania określać wprost.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Prawosławne Seminarium Duchowne w Warszawie otrzymuje dotacje i inne środki z budżetu państwa na zasadach określonych dla uczelni publicznych, z wyjątkiem finansowania kosztów realizacji inwestycji budowlanych.",
+     "akt": "DU/2011/849",
+     "jednostka": "art. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "b) utrzymanie i rozwój uczelni, w tym domów i stołówek studenckich oraz realizację inwestycji w obszarze działalności dydaktycznej,",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 365 pkt 1 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Środki finansowe, o których mowa w art. 365 pkt 1 i 2, dla publicznych uczelni akademickich są przyznawane w ramach jednej subwencji.",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 366 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W formie subwencji przyznaje się środki finansowe, o których mowa w art. 365 pkt 1–2a i 13a.",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 371 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W formie dotacji celowej przyznaje się środki finansowe, o których mowa w art. 365 pkt 2b, 4, 10–12 i 13b.",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 371 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisów działów II–IV, art. 180, działu VI rozdziału 1 oraz działów VII–IX i XII–XIV nie stosuje się do uczelni i wyższych seminariów duchownych prowadzonych przez kościoły i inne związki wyznaniowe, z wyjątkiem Katolickiego Uniwersytetu Lubelskiego Jana Pawła II, chyba że ustawa lub umowa między Radą Ministrów a władzami kościoła albo innego związku wyznaniowego stanowią inaczej.",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyjątek dla „inwestycji budowlanych” nie pasuje do systemu subwencji z PSWN: nie wiadomo, czy obejmuje część subwencji przeznaczoną na inwestycje",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.0,
+ "koszt_usd": null,
+ "proby": 1
+}

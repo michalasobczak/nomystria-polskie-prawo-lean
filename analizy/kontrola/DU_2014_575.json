@@ -1,0 +1,58 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2014/575",
+ "tytul": "Ustawa z dnia 4 kwietnia 2014 r. o europejskiej inicjatywie obywatelskiej",
+ "raport": "analizy/DU_2014_575.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2014_575.md": "da13aab807a6eb7c86d7b3d3f5e90d6618e35193b4d1066afd20c8a25b62ad33",
+  "dane/ustawy/2014/2014-0575-o-europejskiej-inicjatywie-obywatelskiej.md": "b01db586185d94ed582a7b9af27edd4b5e3b2c120283a4b7651ab0367637219f",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2014_575.json": "f805c7c2c168d747cf6b16d8f8c2301d6dc0cf6983824972cff26e200b995ad2"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "NIEROZSTRZYGNIETE",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik zależy od prawa UE, którego nie ma w `dane/`. Tekst potwierdza same odesłania: art. 1, 2 i 4 wskazują wyłącznie rozporządzenie nr 211/2011, a art. 4 pkt 3 bierze z niego terminy będące znamieniem przestępstwa. Wadą staje się to dopiero wtedy, gdy rozporządzenie uchylono, a klauzula o odczytywaniu odesłań nie wystarcza. Jeśli tak jest, art. 91 ust. 3 Konstytucji zapewnia stosowanie nowego aktu, ale nie uzupełnia znamion czynu, których wymaga art. 42 ust. 1. Niepewna byłaby wtedy karalność organizatora, a pośrednio, przez definicję z art. 1 ust. 2, także ochrona inicjatywy z art. 3. W części kompetencyjnej (art. 2) klauzula może wystarczyć. Waga najwyżej średnia: ustawa dotyczy wąskiej grupy spraw, a zablokowania zbiórek ani weryfikacji podpisów nie wykazano.",
+   "uwaga_do_kontroli": "Kontrola podaje uchylenie rozporządzenia nr 211/2011 i treść nowego aktu jako pewne, choć nie da się ich potwierdzić w `dane/`, i podnosi wagę bez wykazania, że ktoś realnie traci prawo albo że postępowanie staje.",
+   "do_sprawdzenia": "EUR-Lex, rozporządzenie (UE) 2019/788: (1) przepis uchylający rozporządzenie nr 211/2011, data uchylenia i przepisy przejściowe; (2) klauzula o odczytywaniu odesłań i tabela korelacji, w tym odpowiedniki art. 6 ust. 3, art. 8 ust. 1 i 2 oraz art. 12 ust. 3 i 5; (3) terminy niszczenia deklaracji, pojęcie organizatora i zadania państw członkowskich. ISAP: czy po tekście jednolitym Dz.U. 2016 poz. 861 ustawę zmieniono, uchylono lub zastąpiono.",
+   "cytaty": [
+    {
+     "tekst": "nie niszczy deklaracji poparcia otrzymanych w związku z europejską inicjatywą obywatelską oraz ich kopii w terminach przewidzianych w art. 12 ust. 3 i 5 rozporządzenia (UE) nr 211/2011",
+     "akt": "DU/2014/575",
+     "jednostka": "art. 4 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ilekroć w ustawie jest mowa o europejskiej inicjatywie obywatelskiej, należy przez to rozumieć inicjatywę obywatelską w rozumieniu przepisów rozporządzenia (UE) nr 211/2011.",
+     "akt": "DU/2014/575",
+     "jednostka": "art. 1 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odpowiedzialności karnej podlega ten tylko, kto dopuścił się czynu zabronionego pod groźbą kary przez ustawę obowiązującą w czasie jego popełnienia.",
+     "akt": "Konstytucja",
+     "jednostka": "art. 42 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Statyczne odesłania do konkretnych jednostek rozporządzenia (UE) nr 211/2011, również w przepisie karnym, bez aktualizacji od 2015 r.",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.3,
+ "koszt_usd": 0.161,
+ "proby": 1
+}

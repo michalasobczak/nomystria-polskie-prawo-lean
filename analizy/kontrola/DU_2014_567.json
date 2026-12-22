@@ -1,0 +1,64 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2014/567",
+ "tytul": "Ustawa z dnia 4 kwietnia 2014 r. o ustaleniu i wypłacie zasiłków dla opiekunów",
+ "raport": "analizy/DU_2014_567.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2014_567.md": "aa9696535c6514edee6a096fb49bf2deeafdbc3b769349d3c2a26bdf58ea2303",
+  "dane/ustawy/2014/2014-0567-o-ustaleniu-i-wyplacie-zasilkow-dla-opiekunow.md": "71c3b0935c7face0e98f131b7a7874ec631ea5a4180dd139bed62f738b4db683",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2014_567.json": "ab855a270710fb976da8817d45fac7f124acb7776232eba3bb5f2cd5ec37e86d"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2014/567 art. 10 ust. 2 w związku z DU/2003/2255 art. 18 ust. 1 i art. 19 ust. 1 i 4",
+   "uzasadnienie": "Usterka jest redakcyjna. Art. 10 ust. 3 rzeczywiście nie podaje terminu ani wytycznych. Nie można go jednak czytać bez art. 10 ust. 2, który każe weryfikować zasiłek „na zasadach określonych w rozdziale 4” ustawy o świadczeniach rodzinnych. To odesłanie obejmuje cały rozdział: weryfikację co 3 lata z uwzględnieniem progu wsparcia (art. 18 ust. 1), propozycję rządu (art. 19 ust. 1) oraz termin 15 sierpnia i dolną granicę (art. 19 ust. 4). To, że rozdział 4 nie wymienia zasiłku dla opiekuna, niczego nie zmienia, bo właśnie po to jest odesłanie. Art. 10 ust. 3 dopowiada kompetencję i nie wyłącza tych zasad. Obniżka poniżej propozycji lub spór o ważność rozporządzenia to scenariusz teoretyczny, a grupa uprawnionych jest zamknięta (art. 2 ust. 1). Warto dopisać termin i wytyczne przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola sama wskazała wykładnię systemową przez art. 10 ust. 2, ale odrzuciła ją tylko dlatego, że ust. 3 odsyła do art. 19 ust. 2, i bez wykazania realnej szkody utrzymała wagę średnią.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wysokość zasiłku dla opiekuna podlega weryfikacji, o której mowa w ustawie z dnia 28 listopada 2003 r. o świadczeniach rodzinnych, na zasadach określonych w rozdziale 4 tej ustawy.",
+     "akt": "DU/2014/567",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada Ministrów ustala jego wysokość w drodze rozporządzenia.",
+     "akt": "DU/2014/567",
+     "jednostka": "art. 10 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "podlegają weryfikacji co 3 lata, z uwzględnieniem wyników badań progu wsparcia dochodowego rodzin.",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie do dnia 15 sierpnia danego roku, na poziomie nieniższym niż wynika to z propozycji, o których mowa w ust. 1 pkt 1 i 2.",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 19 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Upoważnienie dla Rady Ministrów do ustalenia wysokości zasiłku dla opiekuna nie ma wytycznych ani terminu",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.3,
+ "koszt_usd": 0.308,
+ "proby": 1
+}

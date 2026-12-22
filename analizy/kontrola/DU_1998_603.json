@@ -1,0 +1,170 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1998/603",
+ "tytul": "Ustawa z dnia 24 lipca 1998 r. o wprowadzeniu zasadniczego trójstopniowego podziału terytorialnego państwa.",
+ "raport": "analizy/DU_1998_603.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1998_603.md": "add101d4d8bd8f74d02eeaf0d9cd140a34b8987af82a3f4b6fbaf8459f2eb66d",
+  "dane/ustawy/1998/1998-0603-o-wprowadzeniu-zasadniczego-trojstopniowego-podzialu-terytorialnego-panstwa.md": "6769bdb49858c1e2896af8501c26b317dcba97b576868a7ee9fed2e19a6305c1",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1998_603.json": "702c6b944791d243d4fef8e07166a6687cdb15f6635aea3edec04287fa16c22f"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Tak — art. 3 ustawy wskazuje siedzibę wyłącznie wojewody i sejmiku województwa, choć art. 10 ustawy o samorządzie województwa zastrzega siedziby „władz samorządu województwa” (art. 15: sejmik i zarząd województwa) dla odrębnej ustawy, a art. 20 ust. 3 ustawy o ochronie roszczeń pracowniczych i art. 2a ust. 2 ustawy o SKO wiążą z tymi siedzibami właściwość. Pełne przeskanie korpusu potwierdza, że żaden przepis nie określa siedziby zarządu ani marszałka województwa. Wykładnia systemowa (urząd marszałkowski powstaje w siedzibie sejmiku — art. 27 przepisów wprowadzających) daje jednak jednoznaczny wynik praktyczny, którego nikt poważnie nie kwestionuje, więc to usterka redakcyjna o niskiej wadze — do doprecyzowania przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 3. Siedzibą wojewody i sejmiku województwa są:",
+     "akt": "DU/1998/603",
+     "jednostka": "art. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) w województwie kujawsko-pomorskim – wojewody – Bydgoszcz, sejmiku województwa – Toruń,",
+     "akt": "DU/1998/603",
+     "jednostka": "art. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 10. Odrębna ustawa określa siedziby władz samorządu województwa.",
+     "akt": "DU/1998/576",
+     "jednostka": "art. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 15. Organami samorządu województwa są: 1) sejmik województwa; 2) zarząd województwa.",
+     "akt": "DU/1998/576",
+     "jednostka": "art. 15",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Organem wyższego stopnia w stosunku do organów samorządu województwa jest kolegium mające siedzibę w mieście będącym siedzibą władz samorządu województwa.",
+     "akt": "DU/1994/593",
+     "jednostka": "art. 2a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. O rozstrzygnięcie sporu wnosi się do sądu właściwego ze względu na siedzibę marszałka województwa, o którym mowa w art. 15 ust. 3, w terminie 30 dni od daty doręczenia zawiadomienia, o którym mowa w ust. 1.",
+     "akt": "DU/2006/1121",
+     "jednostka": "art. 20 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie określa siedziby zarządu województwa, choć ustawa o samorządzie województwa odsyła do niej w sprawie siedzib „władz samorządu województwa”",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Częściowo — tekst art. 5a faktycznie ogranicza zmiany granic województw do przypadków związanych z tworzeniem, łączeniem, dzieleniem lub znoszeniem powiatów, podczas gdy art. 4a ust. 1 ustawy o samorządzie gminnym i art. 3a ust. 1 ustawy o samorządzie powiatowym wprost przewidują zmiany granic gmin i powiatów naruszające granice województw. Sam korpus nie rozstrzyga jednak, czy to luka: zgodnie z art. 2 ust. 2–3 analizowanej ustawy województwo stanowi wykaz gmin, więc zmiana granicy gminy może przesuwać granicę województwa z definicji, a art. 4a/3a przewidują dla tego osobny tryb z opinią sejmików. Czy mimo to konstytucyjnie (art. 92 ust. 1 Konstytucji, art. 4 pkt 3 ustawy o wojewodzie) wymagane jest rozporządzenie na podstawie art. 5a z jego wytycznymi, zależy od orzecznictwa TK i praktyki rozporządzeń — spoza dane/.",
+   "uwaga_do_kontroli": "Werdykt POTWIERDZAM pomija rozważenie wykładni, w której granica województwa wynika z wykazu gmin (art. 2 ust. 2–3 ustawy) i zmian granic gmin dokonywanych na podstawie art. 4 ust. 1 pkt 1 u.s.g. z trybem art. 4a, oraz nie wskazuje, że rozstrzygnięcie zależy od orzecznictwa TK (K 10/99) i praktyki rozporządzeń spoza korpusu.",
+   "do_sprawdzenia": "Wyrok TK z 14.12.1999 r., sygn. K 10/99 (Dz.U. Nr 101, poz. 1182) w części dotyczącej wymogów upoważnienia przy zmianach granic województw; ustawa z 2001 r. (Dz.U. Nr 45, poz. 497) dodająca art. 5a wraz z uzasadnieniem projektu; orzecznictwo TK i NSA oraz praktyka rozporządzeń (ISAP) — czy zmiany granic gmin lub powiatów naruszające granice województw były dokonywane na podstawie art. 4 ust. 1 pkt 1 u.s.g. / art. 3 ust. 1 pkt 1 u.s.p. bez równoległego rozporządzenia na podstawie art. 5a.",
+   "cytaty": [
+    {
+     "tekst": "Art. 5a. Rada Ministrów, w drodze rozporządzeń, dokonuje zmian granic województw związanych z tworzeniem, łączeniem, dzieleniem lub znoszeniem powiatów po zasięgnięciu opinii organów stanowiących jednostek samorządu terytorialnego, których zmiany dotyczą.",
+     "akt": "DU/1998/603",
+     "jednostka": "art. 5a",
+     "zgodny": true
+    },
+    {
+     "tekst": "a w przypadku zmian granic gmin naruszających granice powiatów lub województw – dodatkowo opinii odpowiednich rad powiatów lub sejmików województw, z zastrzeżeniem ust. 2.",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 4a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "a w przypadku zmian granic powiatów naruszających granice województw – dodatkowo opinii odpowiednich sejmików województw.",
+     "akt": "DU/1998/578",
+     "jednostka": "art. 3a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) zasady i tryb ustalania granic województw oraz dokonywania ich zmian;",
+     "akt": "DU/2009/206",
+     "jednostka": "art. 4 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Zasadniczy podział terytorialny państwa uwzględniający więzi społeczne, gospodarcze lub kulturowe i zapewniający jednostkom terytorialnym zdolność wykonywania zadań publicznych określa ustawa.",
+     "akt": "Konstytucja RP (dane/konstytucja.md)",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Prezes Rady Ministrów ogłasza, w drodze obwieszczenia, wykaz gmin i powiatów wchodzących w skład województw, uwzględniając nazwy i siedziby władz jednostek samorządu terytorialnego, aktualizując wykaz w przypadku dokonania zmian granic, nazw i siedzib władz lub utworzenia albo zniesienia jednostek.",
+     "akt": "DU/1998/603",
+     "jednostka": "art. 2 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 5a nie obejmuje zmian granic województw wynikających ze zmiany granic gmin lub powiatów, choć ustawy ustrojowe takie zmiany przewidują",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Tak — art. 5a uzależnia rozporządzenie od zasięgnięcia opinii organów stanowiących jednostek samorządu terytorialnego, których zmiany dotyczą, ale nie określa terminu wyrażenia opinii ani skutku jej niewyrażenia, choć w równoległych procedurach (art. 4a ust. 3 ustawy o samorządzie gminnym, art. 3a ust. 3 ustawy o samorządzie powiatowym) ustawodawca wyraźnie przewidział klauzulę 3 miesięcy. KPA (art. 1 pkt 1 — tylko sprawy indywidualne) i PPSA nie mają tu zastosowania, a analizowana ustawa nie zawiera odesłania „stosuje się odpowiednio”. Brak klauzuli rodzi niepewność co do ważności rozporządzenia w razie sporu, ale w praktyce procedury prowadzi się łącznie z 3-miesięcznym terminem, a doktryna przyjmuje „rozsądny czas” — waga niska, poprawka przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 5a. Rada Ministrów, w drodze rozporządzeń, dokonuje zmian granic województw związanych z tworzeniem, łączeniem, dzieleniem lub znoszeniem powiatów po zasięgnięciu opinii organów stanowiących jednostek samorządu terytorialnego, których zmiany dotyczą.",
+     "akt": "DU/1998/603",
+     "jednostka": "art. 5a",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. W przypadku niewyrażenia opinii, o której mowa w ust. 1, w terminie 3 miesięcy od dnia otrzymania wystąpienia o opinię, wymóg zasięgnięcia opinii uznaje się za spełniony.",
+     "akt": "DU/1998/578",
+     "jednostka": "art. 3a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. W przypadku niewyrażenia opinii, o której mowa w ust. 1, w terminie 3 miesięcy od dnia otrzymania wystąpienia o opinię, wymóg zasięgnięcia opinii uznaje się za spełniony.",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 4a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) postępowanie przed organami administracji publicznej w należących do właściwości tych organów sprawach indywidualnych rozstrzyganych w drodze decyzji administracyjnych albo załatwianych milcząco;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Opinia, o której mowa w art. 5a, nie ma terminu ani skutku jego upływu",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 16.7,
+ "koszt_usd": null,
+ "proby": 1
+}

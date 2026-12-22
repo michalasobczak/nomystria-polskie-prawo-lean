@@ -1,0 +1,93 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2013/1160",
+ "tytul": "Ustawa z dnia 30 sierpnia 2013 r. o dotacji przeznaczonej dla niektórych podmiotów",
+ "raport": "analizy/DU_2013_1160.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2013_1160.md": "684a20bb4dfaa6391dde5ccf558aa2d8cb53444167ec618fe57097773297460f",
+  "dane/ustawy/2013/2013-1160-o-dotacji-przeznaczonej-dla-niektorych-podmiotow.md": "05b4680efe1e807bfcc0c025cc4728947bb0c827ea8ee892cbff05183929361f",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2013_1160.json": "d41c5e7efbf00dda03568cbce1afe62c0e8b991cfefa634e2c9d1588c5e85c43"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — art. 13 jest niejednoznaczny. Ustawa rozróżnia „zadania” (art. 3 ust. 1 pkt 1, art. 4) i „działania” (art. 3 ust. 1 pkt 2–3), a gdy chce objąć oba rodzaje, wymienia je razem: „zadań i działań” (art. 6 ust. 1, art. 7, art. 11). Art. 13 mówi tylko o „zadaniach”, kierując je jednak do wszystkich podmiotów z art. 1, w tym pkt 3 i 5, które realizują wyłącznie działania. Wykładnia a contrario i odczytanie potoczne są obie rozsądne, a stawką jest czasowa granica podstawy prawnej wydatkowania środków publicznych (art. 169 ust. 3 ustawy o finansach publicznych). Warto, by ustawodawca to rozstrzygnął.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 13. Dotacje na zadania określone w ustawie są przekazywane podmiotom, o których mowa w art. 1, do dnia 31 grudnia 2027 r.",
+     "akt": "DU/2013/1160",
+     "jednostka": "art. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podstawą przyznania dotacji na realizację zadań i wykonanie działań określonych w ustawie jest umowa zawarta między ministrem właściwym do spraw gospodarki surowcami energetycznymi a podmiotem, o którym mowa w art. 1.",
+     "akt": "DU/2013/1160",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) działań wykonywanych po zakończeniu likwidacji zakładu górniczego wchodzącego w skład byłych Zakładów Górniczo-Hutniczych „Orzeł Biały” w Bytomiu, realizowanych przez podmiot, o którym mowa w art. 1 pkt 3;",
+     "akt": "DU/2013/1160",
+     "jednostka": "art. 3 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Dotacjami nienależnymi są dotacje udzielone bez podstawy prawnej.",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 169 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, czy termin przekazywania dotacji z art. 13 obejmuje dotacje na „działania” (SRK S.A., KS „Machów” S.A. w likwidacji)",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — niespójność redakcyjna wynika z tekstu: art. 9 ust. 1 i ust. 2 pkt 1 konsekwentnie posługują się pojęciem „transzy” dotacji, podczas gdy jedyny przepis sankcyjny, art. 10 ust. 4, nakazuje wstrzymać przekazywanie „kolejnych rat dotacji”. Wykładnia systemowa nie pozostawia jednak wątpliwości, że chodzi o to samo (transze), a w opisanym przypadku wypłatę blokuje też samodzielnie art. 9 ust. 2 pkt 2. To czysta usterka językowa bez realnego skutku — do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przyznana przez ministra właściwego do spraw gospodarki surowcami energetycznymi dotacja jest wypłacana w transzach, na specjalnie w tym celu wyodrębniony przez podmiot, o którym mowa w art. 1, rachunek bankowy.",
+     "akt": "DU/2013/1160",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "minister właściwy do spraw gospodarki surowcami energetycznymi wstrzymuje przekazywanie kolejnych rat dotacji do czasu ustania przyczyn wstrzymania.",
+     "akt": "DU/2013/1160",
+     "jednostka": "art. 10 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepis sankcyjny art. 10 ust. 4 mówi o „ratach” dotacji, choć ustawa wypłaca dotację w „transzach”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.7,
+ "koszt_usd": null,
+ "proby": 1
+}
