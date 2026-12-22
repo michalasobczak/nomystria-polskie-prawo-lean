@@ -1,0 +1,99 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1991/75",
+ "tytul": "Ustawa z dnia 24 stycznia 1991 r. o kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego.",
+ "raport": "analizy/DU_1991_75.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1991_75.md": "602d91367e51b89f9d52d9107ac30fc944667f4dc1e0ed98da992ccf639e9a2f",
+  "dane/ustawy/1991/1991-0075-o-kombatantach-oraz-niektorych-osobach-bedacych-ofiarami-represji-wojennych-i-ok.md": "fb26cef9bc3377acbb66b0261d775491f262c218f3162ca0b201783b65372f2d",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1991_75.json": "9508b2da6806e3531435e8e8b53f85200ce03ccf09dce1a566f98c60c5f4322a"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "NIE",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odrzucam. Art. 12 ust. 5 faktycznie odsyła literalnie do ust. 1, ale wykładnia systemowa jednoznacznie rozstrzyga adresata dokumentu: ustawodawca nazwał go „legitymacją osoby represjonowanej”, a ust. 6 nakazuje jej anulowanie z dniem śmierci osoby represjonowanej, podczas gdy art. 5 pkt 22 ustawy o świadczeniach opieki zdrowotnej definiuje osobę represjonowaną jako osobę z art. 12 ust. 2 pkt 1 ustawy o kombatantach. Osoby te korzystają z uprawnień przewidzianych w ustawie z 1974 r. — tej samej kategorii uprawnień, którą wskazuje ust. 1. Lektura ograniczająca legitymację do kombatantów-inwalidów prowadzi do absurdu systemowego. Żaden organ nie kwestionuje mocy legitymacji wobec osób represjonowanych, a równoległość z książką inwalidy wojennego (art. 23c ustawy z 1974 r.) nie jest wadą.",
+   "uwaga_do_kontroli": "Kontrola przeoczyła, że wykładnia systemowa (nazwa dokumentu, art. 12 ust. 6 i definicja legalna w art. 5 pkt 22 ustawy o świadczeniach opieki zdrowotnej) jednoznacznie przypisuje legitymację osobom represjonowanym, więc wadze przypisano błędną istotność.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dokumentem potwierdzającym prawo do korzystania z uprawnień, o których mowa w ust. 1, jest legitymacja osoby represjonowanej wystawiona przez organ rentowy.",
+     "akt": "DU/1991/75",
+     "jednostka": "art. 12 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Legitymacja osoby represjonowanej, o której mowa w ust. 5, podlega z dniem śmierci osoby represjonowanej anulowaniu przez organ rentowy.",
+     "akt": "DU/1991/75",
+     "jednostka": "art. 12 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "osoba represjonowana – osobę, o której mowa w art. 12 ust. 2 pkt 1 ustawy z dnia 24 stycznia 1991 r. o kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego;",
+     "akt": "DU/2004/2135",
+     "jednostka": "art. 5 pkt 22",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Legitymacja osoby represjonowanej przypisana niewłaściwej grupie uprawnionych",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale o niskiej wadze. Art. 20⁴ ust. 4 wydaje kartę kombatanta bezterminowo, a zamknięty katalog przypadków z ust. 5 nie przewiduje utraty ważności po pozbawieniu uprawnień kombatanckich (art. 25–26), zaś art. 6² w ogóle nie reguluje losu legitymacji członka Korpusu ani obowiązku zwrotu dokumentów. Skutek materialny jest jednak zabezpieczony: art. 20⁴ ust. 1 przyznaje przywilej wyłącznie członkowi Korpusu legitymującemu się kartą, a osoba pozbawiona prawomocną decyzją uprawnień przestaje nim być (art. 6² ust. 2, art. 26). Pozostaje formalna ważność dokumentu i brak podstawy do żądania zwrotu — realne, lecz rzadkie (pozbawienie uprawnień to wyjątek) i możliwe do usunięcia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kartę kombatanta wydaje się członkowi Korpusu Weteranów Walk o Niepodległość Rzeczypospolitej Polskiej bezterminowo.",
+     "akt": "DU/1991/75",
+     "jednostka": "art. 20⁴ ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Karta kombatanta traci ważność: 1) w przypadku zgłoszenia utraty karty przez osobę, której wydano kartę; 2) w przypadku zwrotu karty organowi, który ją wydał; 3) w razie śmierci osoby, której wydano kartę.",
+     "akt": "DU/1991/75",
+     "jednostka": "art. 20⁴ ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członek Korpusu Weteranów Walk o Niepodległość Rzeczypospolitej Polskiej legitymujący się kartą kombatanta kierujący pojazdem samochodowym oznaczonym tą kartą może nie stosować się do niektórych znaków drogowych dotyczących zakazu ruchu lub postoju",
+     "akt": "DU/1991/75",
+     "jednostka": "art. 20⁴ ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoby, o których mowa w art. 25, pozbawione prawomocną decyzją uprawnień kombatanckich tracą uprawnienia wynikające z ustawy",
+     "akt": "DU/1991/75",
+     "jednostka": "art. 26",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Karta kombatanta i legitymacja członka Korpusu Weteranów nie tracą ważności po utracie uprawnień",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.2,
+ "koszt_usd": null,
+ "proby": 1
+}

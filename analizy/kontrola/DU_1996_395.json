@@ -1,0 +1,76 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1996/395",
+ "tytul": "Ustawa z dnia 31 maja 1996 r. o osobach deportowanych do pracy przymusowej oraz osadzonych w obozach pracy przez III Rzeszę i Związek Socjalistycznych Republik Radzieckich",
+ "raport": "analizy/DU_1996_395.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1996_395.md": "00a55c4e32ae62b180d497d170f4477d1461276d2177583040e8be9caa58a364",
+  "dane/ustawy/1996/1996-0395-o-osobach-deportowanych-do-pracy-przymusowej-oraz-osadzonych-w-obozach-pracy-prz.md": "d846a2c729145c7ffce1f18bddf6efb29fd71f8b617acf9135b4f9ea21b7c4c3",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1996_395.json": "4c8c4068c614d45a3d27094587d98f4c44d34c50bc1e0c6f2095f9eb15b4f782"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale niska waga. Art. 6a ust. 1 ustawy DU/1996/395 wiąże wydanie legitymacji wyłącznie z wydaniem decyzji z art. 4 ust. 1, a ust. 4 deleguje do rozporządzenia tylko wzór; ustawa nie reguluje wtórnika, wymiany ani unieważnienia legitymacji. KPA tego nie uzupełnia: art. 217 pozwala wydać jedynie zaświadczenie, a art. 162 § 1 pkt 1 dotyczy tylko wygaśnięcia decyzji. Jednak legitymacja jest tylko dokumentem potwierdzającym (art. 6a ust. 2), a prawo do świadczeń wynika z decyzji — art. 5 pkt 19a ustawy o świadczeniach opieki zdrowotnej uzależnia uprawnienie od przyznania świadczenia pieniężnego, nie od legitymacji. Utrata dokumentu to więc głównie praktyczna niedogodność z obejściem w postaci zaświadczenia, stąd waga niska i decyzja DROBNA.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 6a. 1. Legitymację wydaje Szef Urzędu do Spraw Kombatantów i Osób Represjonowanych wraz z wydaniem decyzji, o której mowa w art. 4 ust. 1.",
+     "akt": "DU/1996/395",
+     "jednostka": "art. 6a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Legitymacja jest dokumentem potwierdzającym prawo do korzystania z uprawnień, o których mowa w art. 6b i art. 6c, oraz z uprawnień, o których mowa w art. 47c ust. 1 i art. 57 ust. 2 pkt 10 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2021 r. poz. 1285, 1292 i 1559).",
+     "akt": "DU/1996/395",
+     "jednostka": "art. 6a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "4. Minister właściwy do spraw zabezpieczenia społecznego określi, w drodze rozporządzenia, wzór legitymacji, mając na względzie konieczność zapewnienia sprawności postępowania przy wydawaniu tej legitymacji i zapewnienie jej trwałości.",
+     "akt": "DU/1996/395",
+     "jednostka": "art. 6a ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "7. Minister właściwy do spraw zabezpieczenia społecznego określi, w drodze rozporządzenia, tryb wydawania i anulowania legitymacji osoby represjonowanej, dokumenty wymagane do wydania legitymacji osoby represjonowanej oraz wzór legitymacji osoby represjonowanej, kierując się koniecznością zapewnienia sprawności postępowania przy wydawaniu legitymacji osób represjonowanych.",
+     "akt": "DU/1991/75",
+     "jednostka": "art. 12 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 217. § 1. Organ administracji publicznej wydaje zaświadczenie na żądanie osoby ubiegającej się o zaświadczenie.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 217 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "19a) osoba deportowana do pracy przymusowej – osobę deportowaną do pracy przymusowej lub osadzoną w obozie pracy przez III Rzeszę lub Związek Socjalistycznych Republik Radzieckich, której przyznano uprawnienie do świadczenia pieniężnego, o którym mowa w art. 1a ust. 1 ustawy z dnia 31 maja 1996 r.",
+     "akt": "DU/2004/2135",
+     "jednostka": "art. 5 pkt 19a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie pozwala wymienić legitymacji, wydać jej później ani ją unieważnić",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.3,
+ "koszt_usd": null,
+ "proby": 1
+}

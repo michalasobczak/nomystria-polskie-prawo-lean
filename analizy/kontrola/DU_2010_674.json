@@ -1,0 +1,88 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2010/674",
+ "tytul": "Ustawa z dnia 6 maja 2010 r. o przywróceniu terminu do wypłaty świadczeń pracowniczych z Funduszu Gwarantowanych Świadczeń Pracowniczych",
+ "raport": "analizy/DU_2010_674.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2010_674.md": "ccaae6793a230594cda2b0330800f0b30039b733b32475dc0f6421d9cc0e8ac7",
+  "dane/ustawy/2010/2010-0674-o-przywroceniu-terminu-do-wyplaty-swiadczen-pracowniczych-z-funduszu-gwarantowan.md": "a26d66a4bbe25d1cab24dad8c8e59960d52dc66a65f118443e4a3e4bdbe106ac",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2010_674.json": "dec2755bea789380308c39ab89e607fadf59f9a96c1b90672349f88baef98eff"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Z tekstu art. 6 DU/2010/674 wynika, że granica czasowa opiera się wyłącznie na „terminie określonym w art. 291 § 5” KP, który — jak wynika z pełnego tekstu KP w dane/ — biegnie tylko dla roszczeń stwierdzonych orzeczeniem lub ugodą (10 lat). Art. 1 ust. 3 i art. 2 ustawy dopuszczają jednak wnioski bez wyroku, dla których termin z § 5 nie ma zdarzenia początkowego; odwołanie do art. 291 § 1 KP (3 lata od wymagalności) pozbawiłoby art. 1 ust. 3 i art. 2 sensu. Art. 6 nie mówi też, czy egzekucja wymagana art. 1 ust. 4 przerywa bieg terminu (art. 295 § 2 KP), ani czy decyduje data złożenia wniosku czy data wypłaty. Wzorzec art. 43 ust. 7 ustawy z 2006 r. („stosuje się odpowiednio … oraz art. 291 § 5 Kodeksu pracy”) pokazuje, że ustawodawca potrafił uregulować to wyraźnie. Skutek realny: marszałek województwa rozstrzyga bez podstawy ustawowej, a pracownik ryzykuje utratę świadczenia z Funduszu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Po upływie terminu określonego w art. 291 § 5 ustawy z dnia 26 czerwca 1974 r. - Kodeks pracy",
+     "akt": "DU/2010/674",
+     "jednostka": "art. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "roszczenie pracownika nie podlega zaspokojeniu z Funduszu.",
+     "akt": "DU/2010/674",
+     "jednostka": "art. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy ust. 1 i 2 mają również zastosowanie, z wyłączeniem warunku prawomocnego wyroku sądu przeciwko syndykowi, likwidatorowi lub byłemu niewypłacalnemu pracodawcy",
+     "akt": "DU/2010/674",
+     "jednostka": "art. 1 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "przywraca termin do wypłaty świadczeń ze środków Funduszu z tytułu niezaspokojonych roszczeń",
+     "akt": "DU/2010/674",
+     "jednostka": "art. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Roszczenie stwierdzone prawomocnym orzeczeniem organu powołanego do rozstrzygania sporów, jak również roszczenie stwierdzone ugodą zawartą w trybie określonym w kodeksie przed takim organem, ulega przedawnieniu z upływem 10 lat od dnia uprawomocnienia się orzeczenia lub zawarcia ugody.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 291 § 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Roszczenia ze stosunku pracy ulegają przedawnieniu z upływem 3 lat od dnia, w którym roszczenie stało się wymagalne.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 291 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po każdym przerwaniu przedawnienia biegnie ono na nowo. Jeżeli przerwa biegu przedawnienia nastąpiła wskutek jednej z przyczyn przewidzianych w § 1 pkt 1, przedawnienie nie biegnie na nowo, dopóki postępowanie wszczęte w celu dochodzenia lub ustalenia albo zaspokojenia lub zabezpieczenia roszczenia nie zostanie zakończone.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 295 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wypłaty świadczeń, o których mowa w ust. 1 i 2, stosuje się odpowiednio art. 7 ust. 3 i 4, art. 8, art. 9 ust. 1 i art. 10 ustawy, o której mowa w art. 50 pkt 1 w brzmieniu obowiązującym w okresie, za który roszczenia nie zostały zaspokojone, oraz art. 291 § 5 Kodeksu pracy.",
+     "akt": "DU/2006/1121",
+     "jednostka": "art. 43 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Granica czasowa z art. 6 nie mówi, jak liczyć termin bez orzeczenia sądu, czy uwzględniać przerwanie biegu i która data decyduje",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 18.8,
+ "koszt_usd": null,
+ "proby": 1
+}

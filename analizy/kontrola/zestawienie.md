@@ -2,31 +2,31 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 929. Ocenione problemy: 2910.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2806.
+- Ustawy z wynikiem: 939. Ocenione problemy: 2922.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2818.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1470 | 51% |
-| drobna | 1312 | 45% |
+| rozpatrzyć | 1471 | 50% |
+| drobna | 1322 | 45% |
 | sprawdzić poza korpusem | 58 | 2% |
-| odrzucić | 70 | 2% |
+| odrzucić | 71 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 515 | 1746 | 802 (46%) | 877 (50%) | 29 (2%) | 38 (2%) |
+| Claude Opus 5.6 | 521 | 1753 | 802 (46%) | 884 (50%) | 29 (2%) | 38 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 397 | 1096 | 625 (57%) | 420 (38%) | 25 (2%) | 26 (2%) |
+| Mistral Large 4 | 401 | 1101 | 626 (57%) | 423 (38%) | 25 (2%) | 27 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1469 |
-| mala waga | 1127 |
-| rozwiazuje wykladnia | 186 |
+| realny skutek | 1470 |
+| mala waga | 1137 |
+| rozwiazuje wykladnia | 187 |
 | zalezy od innego aktu | 58 |
 | pokryte innym przepisem | 38 |
 | przepis wygasly | 16 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1513 |
-| powierzchowna | 1052 |
-| nietrafna | 345 |
+| trafna | 1519 |
+| powierzchowna | 1057 |
+| nietrafna | 346 |
 
-## Problemy do rozpatrzenia (1470)
+## Problemy do rozpatrzenia (1471)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -826,6 +826,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2010/857](DU_2010_857.md) Z3 | Brak skutku utraty warunków członka zarządu polskiego związku sportowego w trakcie kadencji |
 | średnia | [DU/2010/675](DU_2010_675.md) Z1 | Operator sieci może zablokować decyzję o warunkach dostępu do infrastruktury technicznej, nie odpowiadając na wezwanie Prezesa UKE |
 | średnia | [DU/2010/675](DU_2010_675.md) Z2 | Brak podstawy do usuwania drzew przy budowie regionalnej sieci szerokopasmowej bez pozwolenia na budowę albo poza zasięgiem decyzji lokalizacyjnej |
+| średnia | [DU/2010/674](DU_2010_674.md) Z1 | Granica czasowa z art. 6 nie mówi, jak liczyć termin bez orzeczenia sądu, czy uwzględniać przerwanie biegu i która data decyduje |
 | średnia | [DU/2010/619](DU_2010_619.md) Z1 | Zgoda na oddanie aktywów trwałych Akademii do korzystania jest uregulowana dla „uczelni publicznej” zamiast dla Akademii |
 | średnia | [DU/2010/619](DU_2010_619.md) Z2 | Brak wyrównania wynagrodzenia pracownika zawieszonego w toku postępowania wyjaśniającego, gdy postępowanie nie zakończyło się wnioskiem dyscyplinarnym |
 | średnia | [DU/2010/619](DU_2010_619.md) Z4 | Kompetencje „rady naukowej” w sprawach pracowniczych bez odpowiednika dla pomocniczych jednostek naukowych |

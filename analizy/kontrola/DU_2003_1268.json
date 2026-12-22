@@ -1,0 +1,82 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2003/1268",
+ "tytul": "Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej",
+ "raport": "analizy/DU_2003_1268.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2003_1268.md": "fc85fb079222df67d5bad9c0c36150afb36e9d40528bbb4ded039599cbc8b8ba",
+  "dane/ustawy/2003/2003-1268-o-rencie-socjalnej.md": "e8828a084b892f67151f3c2b23e6bf6de881d23cdbf80b2730e074e5338be437",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2003_1268.json": "2ef9d24473816821f9dee88e4f12e0cd44a0503a5b818a1e7b4eb92937da2a2a"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 65 § 1 i 2: przekazanie wniosku organowi właściwemu z zachowaniem terminu; ustawa z 8 lutego 2023 r. (DU/2023/658) art. 11: odpowiednie stosowanie przepisów o zaopatrzeniu emerytalnym służb",
+   "uzasadnienie": "Usterka istnieje, ale jest redakcyjna. Art. 14 ust. 3 wymienia zasiłek pogrzebowy wypłacany przez organy inne niż ZUS i KRUS, a art. 12a ust. 2 daje kompetencję tylko ZUS albo KRUS. Nie mówi też wprost, kiedy właściwa jest KRUS. Nie ma jednak luki kompetencyjnej: art. 12a ust. 2 jest przepisem szczególnym o właściwości, a art. 14 dotyczy tylko finansowania. Gdy rentę socjalną wypłacał organ resortowy, pozostaje ZUS. KRUS rozsądnie wiąże się ze sprawami, w których sama wypłacała rentę socjalną. Prawo do zasiłku i jego wysokość wynikają z art. 12a ust. 1. Wniosek złożony w złym organie podlega przekazaniu, a termin jest zachowany (art. 65 KPA). Scenariusz jest rzadki, bo zasiłek często przysługuje z innego tytułu, np. po członku rodziny ubezpieczonego (art. 77 ust. 1 pkt 4 ustawy o emeryturach i rentach z FUS).",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała niespójność art. 12a ust. 2 z art. 14 ust. 3 i niską wagę, ale uznała sprawę za istotną, pomijając art. 65 KPA, zasiłek po członku rodziny ubezpieczonego (art. 77 ust. 1 pkt 4 ustawy o emeryturach i rentach z FUS) oraz odesłanie z art. 11 ustawy z 2023 r.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Decyzję w sprawie przyznania zasiłku pogrzebowego wydaje oraz zasiłek wypłaca jednostka organizacyjna Zakładu albo Kasa Rolniczego Ubezpieczenia Społecznego.",
+     "akt": "DU/2003/1268",
+     "jednostka": "art. 12a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Renta socjalna, dodatek dopełniający, zasiłek pogrzebowy oraz koszty ich obsługi wypłacane przez organy emerytalno-rentowe, z wyłączeniem Kasy Rolniczego Ubezpieczenia Społecznego, są finansowane ze środków budżetu państwa.",
+     "akt": "DU/2003/1268",
+     "jednostka": "art. 14 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "o ile zasiłek pogrzebowy lub świadczenie w wysokości zasiłku pogrzebowego nie przysługuje z innego tytułu",
+     "akt": "DU/2003/1268",
+     "jednostka": "art. 12a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli organ administracji publicznej, do którego podanie wniesiono, jest niewłaściwy w sprawie, niezwłocznie przekazuje je do organu właściwego, zawiadamiając jednocześnie o tym wnoszącego podanie.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 65 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podanie wniesione do organu niewłaściwego przed upływem przepisanego terminu uważa się za wniesione z zachowaniem terminu.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 65 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "członka rodziny osoby wymienionej w pkt 1 i 2",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 77 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W zakresie nieuregulowanym w ustawie stosuje się odpowiednio przepisy ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji",
+     "akt": "DU/2023/658",
+     "jednostka": "art. 11",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 12a ust. 2 nie przyznaje kompetencji w sprawie zasiłku pogrzebowego organom, których wypłatę zasiłku zakłada art. 14 ust. 3, i nie podaje kryterium wyboru między ZUS a KRUS",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.4,
+ "koszt_usd": 0.516,
+ "proby": 1
+}
