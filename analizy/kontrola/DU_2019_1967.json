@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/1967",
+ "tytul": "Ustawa z dnia 30 sierpnia 2019 r. o lotach najważniejszych osób w państwie",
+ "raport": "analizy/DU_2019_1967.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_1967.md": "3d62f3ad7f3785f69eeeee1b1befa100569a64829f00ce1764f72f1725620f6f",
+  "dane/ustawy/2019/2019-1967-o-lotach-najwazniejszych-osob-w-panstwie.md": "d4877a379c52d574a241426c2e61e8391ee2ee9c32928ebc6a9bf82dbef81eb9",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_1967.json": "ae818861dfec1b523b8907e767f6b1dbf61655b1c6a360f26c4c93bf0d6e9391"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się tylko co do terminów. Art. 4 ust. 2 i 3 nie mówi, kiedy poinformować o locie ani do kiedy zgłosić wątpliwości. KPA tego nie uzupełnia, bo nie jest to sprawa indywidualna. Skutek informacji z ust. 4 da się jednak ustalić. Procedura wyjaśniająca kończy się stwierdzeniem „braku możliwości organizacji lotu”, a gdyby można je było pominąć, ust. 3 i 4 nie miałyby sensu. Ust. 1 wskazuje, kto organizuje lot, a ust. 4 jest wobec niego wyjątkiem dla lotów Marszałków. Brak terminów też ma rozsądne rozwiązanie: informacja dotyczy lotu „organizowanego”, więc musi poprzedzać start, a termin wyjaśnień wyznacza Szef KPRM. Pozostaje ryzyko sporu między kancelariami przy późnym zgłoszeniu. Nie dotyka ono praw obywateli. Doprecyzować przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie stwierdziła brak terminów, ale nie sprawdziła, że wiążący skutek informacji z art. 4 ust. 4 wynika ze zwykłej wykładni, i przez to zawyżyła wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "informują Szefa Kancelarii Prezesa Rady Ministrów o organizowanym locie osoby, o której mowa w art. 1",
+     "akt": "DU/2019/1967",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Szef Kancelarii Prezesa Rady Ministrów występuje o wyjaśnienie tych wątpliwości, wyznaczając termin do ich usunięcia",
+     "akt": "DU/2019/1967",
+     "jednostka": "art. 4 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "o braku możliwości organizacji lotu",
+     "akt": "DU/2019/1967",
+     "jednostka": "art. 4 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Uzgadnianie lotów Marszałków z Szefem KPRM nie ma terminów ani określonego skutku",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Ustawa o dostępie do informacji publicznej (DU/2001/1198), art. 13 ust. 1, art. 16 ust. 1, art. 21",
+   "uzasadnienie": "Broni się zarzut do przesłanki wyłączenia, a zarzut braku trybu w zasadzie nie. Art. 8 ust. 1–3 pozwala ukryć dane ze względu na „ważny interes państwa”. Art. 61 ust. 3 Konstytucji wymienia ograniczenia wyczerpująco i zna tylko bezpieczeństwo, porządek publiczny, ważny interes gospodarczy państwa oraz prawa innych osób. Wnioskodawca może więc dostać odmowę z powodu, którego Konstytucja nie przewiduje, na przykład ze względów wizerunkowych. Wykładnia zawężająca jest możliwa, ale wymaga sporu z organem. Tryb uzupełnia UDIP: art. 8 ust. 4 określa tylko formę wniosku i adresata, a art. 1 ust. 2 UDIP ustępuje jedynie regulacjom odmiennym. Działają zatem 14-dniowy termin, decyzja odmowna i skarga. Odesłanie do UDIP byłoby tylko doprecyzowaniem. Poprawić należy przede wszystkim przesłankę.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała wadę przesłanki, ale nie rozstrzygnęła, że brakujący termin, formę odmowy i skargę uzupełnia UDIP.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "może wyłączyć dane, o których mowa w art. 7 ust. 2, z publicznego udostępnienia, ze względu na ważny interes państwa lub bezpieczeństwo osoby, o której mowa w art. 1.",
+     "akt": "DU/2019/1967",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "może nastąpić wyłącznie ze względu na określone w ustawach ochronę wolności i praw innych osób i podmiotów gospodarczych oraz ochronę porządku publicznego, bezpieczeństwa lub ważnego interesu gospodarczego państwa.",
+     "akt": "Konstytucja",
+     "jednostka": "art. 61 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy ustawy nie naruszają przepisów innych ustaw określających odmienne zasady i tryb dostępu do informacji będących informacjami publicznymi.",
+     "akt": "DU/2001/1198",
+     "jednostka": "art. 1 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Udostępnianie informacji publicznej na wniosek następuje bez zbędnej zwłoki, nie później jednak niż w terminie 14 dni od dnia złożenia wniosku",
+     "akt": "DU/2001/1198",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Udostępnianie danych z Rejestru nie ma trybu, a przesłanka wyłączenia wykracza poza art. 61 ust. 3 Konstytucji",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka istnieje, ale ma małą wagę. Art. 7 ust. 2 pkt 3 nie wymienia osób z art. 2 ust. 3, czyli rodziny i innych gości Prezydenta, a obejmuje rodzinę pozostałych osób (art. 3 ust. 3). Pominięcie może być celowe: ustawa odrębnie traktuje loty Prezydenta (art. 2 ust. 2), a wyliczenie w art. 7 jest szczegółowe i pomija też obsługę lotu. Tekst tego jednak nie przesądza. Skutek jest ograniczony. Posłowie, senatorowie, przedstawiciele władz, eksperci i dziennikarze lecący z Prezydentem i tak trafiają do Rejestru, bo art. 3 ust. 1 i 2 dotyczy wszystkich osób z art. 1. Brakuje tylko rodziny i pozostałych gości. Nikt nie traci prawa ani pieniędzy, a jedynie Rejestr jest mniej pełny. Uzupełnić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła lukę i niską wagę, ale uznała ją za istotną, nie wskazując, kto i co przez nią traci.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "imiona i nazwiska pasażerów lotu, o których mowa w art. 1 oraz w art. 3 ust. 1 pkt 3, ust. 2 i 3 – ze wskazaniem, do której kategorii pasażerów należą.",
+     "akt": "DU/2019/1967",
+     "jednostka": "art. 7 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezydentowi Rzeczypospolitej Polskiej mogą towarzyszyć członkowie rodziny oraz inne zaproszone przez Prezydenta Rzeczypospolitej Polskiej osoby.",
+     "akt": "DU/2019/1967",
+     "jednostka": "art. 2 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członkami delegacji, o których mowa w ust. 1 pkt 1, mogą być zaproszeni posłowie, senatorowie, przedstawiciele władz publicznych oraz eksperci.",
+     "akt": "DU/2019/1967",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Rejestr pomija pasażerów lotów Prezydenta z art. 2 ust. 3",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.348,
+ "proby": 1
+}

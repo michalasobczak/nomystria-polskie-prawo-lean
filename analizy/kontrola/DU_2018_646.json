@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2018/646",
+ "tytul": "Ustawa z dnia 6 marca 2018 r. - Prawo przedsiębiorców",
+ "raport": "analizy/DU_2018_646.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2018_646.md": "8f19ce2860cc6869f19f59d045d53c1d159d9e34add5d42be7cfc44e296dc650",
+  "dane/ustawy/2018/2018-0646-prawo-przedsiebiorcow.md": "7e8049487244e13da4b5b8f73aa4379c5098cec67c0b5ecc7388e024ecfa3342",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2018_646.json": "fbeeac9272f3e7f30b19e964b4df897e4edd31651b2a430ae2cb93b01306aef2"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 34 ust. 13 Prawa przedsiębiorców zawiera martwe odesłanie do uchylonego art. 46 § 4 KPA, który nie przewiduje już żadnego zawiadomienia. W obecnym modelu doręczeń elektronicznych (KPA art. 39 § 1, art. 39⁴; ustawa o doręczeniach elektronicznych art. 42 ust. 2) doręczenie może nastąpić dopiero 15. dnia po wpłynięciu pisma na adres przedsiębiorcy, co przy wysyłce interpretacji w 28. dniu prowadzi do powstania dwóch sprzecznych, wiążących interpretacji (art. 34 ust. 12 zdanie drugie i art. 35 ust. 2). Art. 122b KPA, stosowany na mocy art. 34 ust. 12 zdanie trzecie, reguluje dzień wydania tylko przy milczącym załatwieniu sprawy i nie usuwa wady lex specialis. Ordynacja podatkowa (art. 14d § 2) została już dostosowana do nowego modelu, co potwierdza, że zmiana art. 34 ust. 13 jest potrzebna i wykonalna.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "13. W przypadku doręczenia interpretacji indywidualnej za pomocą środków komunikacji elektronicznej interpretację indywidualną uważa się za wydaną z zachowaniem terminu, o którym mowa w ust. 12, jeżeli zawiadomienie, o którym mowa w art. 46 § 4 Kodeksu postępowania administracyjnego, zostało przesłane przed upływem tego terminu.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 34 ust. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 4. (uchylony)",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 46 § 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 2. W przypadku, o którym mowa w art. 41 ust. 1 pkt 3, korespondencję uznaje się za doręczoną w dniu następującym po upływie 14 dni od wskazanego w dowodzie otrzymania dnia wpłynięcia korespondencji na adres do doręczeń elektronicznych podmiotu niepublicznego.",
+     "akt": "DU/2020/2320",
+     "jednostka": "art. 42 ust. 2",
+     "zgodny": false
+    },
+    {
+     "tekst": "§ 2. W przypadku doręczenia interpretacji indywidualnej za pomocą środków komunikacji elektronicznej interpretację indywidualną uważa się za wydaną z zachowaniem terminu, o którym mowa w § 1, jeżeli dowód wysłania, o którym mowa w art. 40 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych, został wystawiony przed upływem tego terminu.",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 14d § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Reguła terminowości interpretacji doręczanej elektronicznie odsyła do uchylonego art. 46 § 4 KPA",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zestawienie art. 59 ust. 9, 11, 12 i 13 Prawa przedsiębiorców ujawnia lukę: ust. 12 przewiduje wygaśnięcie zabezpieczenia dowodów już następnego dnia po doręczeniu postanowienia o kontynuowaniu kontroli (ust. 7 pkt 2), podczas gdy zażalenie można wnieść w ciągu 3 dni (ust. 9), a ust. 13 zakłada, że zabezpieczenie trwa do rozpatrzenia zażalenia. Gdy zażalenie wpływa w 2. lub 3. dniu, zabezpieczenie wygasło ex lege i nie ma czego przedłużać. Ust. 11 wiąże kontynuację kontroli z ostatecznością postanowienia, pokazując, że ustawodawca potrafił zgrać oba momenty, ale w ust. 12 tego nie uczynił. W dniu D+1 organ nie wie, czy zwolnić zabezpieczone rzeczy, a dowody pozostają niezabezpieczone przez cały czas rozpatrywania zażalenia (do 7 dni). KPA stosowany na mocy ust. 16 nie wypełnia luki, bo moment wygaśnięcia jest uregulowany wprost w ust. 12.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "12. Postanowienie, o którym mowa w ust. 6, wygasa w dniu następującym po dniu doręczenia przedsiębiorcy postanowienia, o którym mowa w ust. 7, a w przypadku, o którym mowa w ust. 8, w dniu następującym po dniu upływu terminu do rozpatrzenia sprzeciwu.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 59 ust. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "9. Na postanowienie, o którym mowa w ust. 7 pkt 2, przedsiębiorcy przysługuje zażalenie w terminie 3 dni od dnia doręczenia postanowienia.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 59 ust. 9 zdanie pierwsze",
+     "zgodny": true
+    },
+    {
+     "tekst": "13. W przypadku wniesienia przez przedsiębiorcę zażalenia, postanowienie, o którym mowa w ust. 6, wygasa w dniu następującym po dniu doręczenia przedsiębiorcy postanowienia, o którym mowa w ust. 9 pkt 1 lub 2, a w przypadku, o którym mowa w ust. 10, w dniu następującym po dniu upływu terminu do rozpatrzenia zażalenia.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 59 ust. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "11. Organ kontroli może kontynuować czynności kontrolne z dniem, w którym postanowienie, o którym mowa w ust. 7 pkt 2, stało się ostateczne, a w przypadku wniesienia przez przedsiębiorcę zażalenia – z dniem, w którym postanowienie, o którym mowa w ust. 9 pkt 1, zostało doręczone przedsiębiorcy.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 59 ust. 11",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zabezpieczenie dowodów wygasa przed upływem terminu na zażalenie, więc art. 59 ust. 13 nie może zadziałać",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2018/646, art. 46 ust. 3",
+   "uzasadnienie": "Art. 51 ust. 4 Prawa przedsiębiorców rzeczywiście wymienia tylko ust. 2 i 3a w zakazie dowodowym, pomijając ust. 3 (kontrola w siedzibie organu bez zgody), mimo że art. 55 ust. 6a traktuje ust. 3 i 3a jako parę. To niespójność redakcyjna. Jednak jej realny skutek jest ograniczony: art. 46 ust. 3 zapewnia częściową ochronę (zakaz dowodowy przy istotnym wpływie na wynik kontroli), a scenariusz wymuszenia stawienia się z dokumentacją w siedzibie organu bez zgody i bez przesłanek art. 55 ust. 6a jest rzadki. Wykładnia rozszerzająca ust. 4 na ust. 3 lub uznanie dorozumianej zgody przez fizyczne dostarczenie dokumentów są możliwe do obrony. Wada zasługuje na poprawę przy okazji nowelizacji, ale nie wymaga pilnej interwencji.",
+   "uwaga_do_kontroli": "Werdykt POTWIERDZAM jest trafny co do istnienia luki, ale nazwanie znaleziska „istotnym” przy podanej wadze niskiej przeszacza jego znaczenie praktyczne, skoro art. 46 ust. 3 zapewnia częściową ochronę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "4. Dokumenty oraz informacje zebrane w toku czynności wykonywanych przez organ kontroli z naruszeniem przepisów ust. 2 i 3a nie stanowią dowodu w postępowaniu kontrolnym.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 51 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Za zgodą przedsiębiorcy kontrola lub poszczególne czynności kontrolne mogą być przeprowadzane również w siedzibie organu kontroli, jeżeli może to usprawnić prowadzenie kontroli.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 51 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Czynności te mogą być przeprowadzane w siedzibie organu kontroli lub w sposób zdalny, o którym mowa w art. 51 ust. 3a, bez zgody przedsiębiorcy.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 55 ust. 6a zdanie drugie",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Dowody przeprowadzone w toku kontroli przez organ kontroli z naruszeniem przepisów ustawy lub z naruszeniem innych przepisów prawa w zakresie kontroli działalności gospodarczej przedsiębiorcy, jeżeli miały istotny wpływ na wyniki kontroli, nie mogą stanowić dowodu w postępowaniu administracyjnym, podatkowym, karnym lub karnym skarbowym dotyczącym przedsiębiorcy.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 46 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz dowodowy z art. 51 ust. 4 pomija ust. 3 (kontrola w siedzibie organu bez zgody przedsiębiorcy)",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.0,
+ "koszt_usd": null,
+ "proby": 1
+}

@@ -1,0 +1,158 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2018/1629",
+ "tytul": "Ustawa z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw",
+ "raport": "analizy/DU_2018_1629.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2018_1629.md": "3b7e85ceeb1af7d4176ae14e2521ad782f7067a388c8794ef7bebba2981709d2",
+  "dane/ustawy/2018/2018-1629-o-zarzadzie-sukcesyjnym-przedsiebiorstwem-osoby-fizycznej-i-innych-ulatwieniach.md": "76bb82a4159e5a1d528f63218b1bb053e44c9b588c59bf59173ca3a0bae33a0d",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2018_1629.json": "d338035dc96e87dd05e2a6ebe42f2d03228b70c1e863fe5daa775ad36359cf4d"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Kolizja wynika z tekstu. Art. 37 ust. 1 pkt 1 wiąże wygaśnięcie decyzji z samym faktem ustanowienia zarządu (trzy miesiące), a ratuje ją wyłącznie wniosek zarządcy z art. 38 ust. 1. Jeśli zarząd wygasł wcześniej (np. przez szybkie poświadczenie dziedziczenia jedynego spadkobiercy, art. 59 ust. 1 pkt 2), zarządca nie może już złożyć tego wniosku, a jednocześnie art. 42 ust. 1 pkt 2 i art. 43 ust. 1 przyznają właścicielowi sześć miesięcy od wygaśnięcia zarządu. Ustawa nie zawiera reguły kolizyjnej; analogiczna luka zachodzi między art. 41 ust. 2 a art. 43 ust. 1. Wygaśnięcie decyzji z mocy prawa jest nieodwracalne, a organ może umorzyć postępowanie z art. 42 na podstawie art. 105 § 1 KPA. Koncesja zostaje utracona mimo złożonego w terminie wniosku o przeniesienie. Wykładnia lex specialis na rzecz art. 43 jest rozsądna, ale tekst jej nie przesądza, więc przy nieodwracalnym skutku warto rozstrzygnąć ustawowo.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) jeżeli został ustanowiony zarząd sukcesyjny – z upływem trzech miesięcy od dnia ustanowienia zarządu sukcesyjnego, chyba że w tym terminie został złożony wniosek, o którym mowa w art. 38 ust. 1;",
+     "akt": "DU/2018/1629",
+     "jednostka": "art. 37 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 43. 1. Decyzja związana z przedsiębiorstwem wygasa z upływem sześciu miesięcy od dnia wygaśnięcia zarządu sukcesyjnego, chyba że przed tym dniem został złożony wniosek, o którym mowa w art. 42 ust. 1 albo 5.",
+     "akt": "DU/2018/1629",
+     "jednostka": "art. 43 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) wygaśnięcia zarządu sukcesyjnego.",
+     "akt": "DU/2018/1629",
+     "jednostka": "art. 42 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) dniem uprawomocnienia się postanowienia o stwierdzeniu nabycia spadku, zarejestrowania aktu poświadczenia dziedziczenia albo wydania europejskiego poświadczenia spadkowego, jeżeli jeden spadkobierca albo zapisobierca windykacyjny nabył przedsiębiorstwo w spadku w całości;",
+     "akt": "DU/2018/1629",
+     "jednostka": "art. 59 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Jeżeli zarządca sukcesyjny nie złożył wniosku, o którym mowa w ust. 1, z upływem trzech miesięcy od dnia, w którym poprzedni zarządca sukcesyjny został wykreślony z CEIDG, decyzja związana z przedsiębiorstwem wygasa.",
+     "akt": "DU/2018/1629",
+     "jednostka": "art. 41 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kolizja terminów wygaśnięcia decyzji związanej z przedsiębiorstwem, gdy zarząd sukcesyjny wygasa przed złożeniem wniosku przez zarządcę",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka wynika wprost z zestawienia przepisów. Art. 7 ust. 2 pkt 2 wyłącza automatyczny zarząd sukcesyjny, gdy chwila śmierci została oznaczona w postanowieniu uznającym za zmarłego, lecz art. 12 ust. 10 zd. 2, art. 59 ust. 2 i art. 60 ust. 1 przesuwają bieg terminów wyłącznie na wypadek stwierdzenia zgonu. Przy uznaniu za zmarłego wniosek można zgłosić dopiero po upływie terminu z art. 30 KC (np. sześć miesięcy przy katastrofie morskiej, art. 528 KPC), a domniemana chwila śmierci (art. 31 § 2 KC) poprzedza uprawomocnienie postanowienia o co najmniej kilka miesięcy. Dwumiesięczne uprawnienie do powołania zarządcy z art. 12 ust. 10 wygasa, zanim stanie się wykonalne; wygasają też NIP (art. 12 ust. 1b ustawy o NIP) oraz decyzje po sześciu miesiącach od dnia śmierci (art. 37 ust. 1 pkt 2, art. 42 ust. 1 pkt 1), które to terminy nie są przesuwane nawet przy stwierdzeniu zgonu. Cała instytucja zarządu sukcesyjnego staje się niedostępna mimo zaplanowanej sukcesji. KPA i KPC nie oferują obejścia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) chwila śmierci przedsiębiorcy została oznaczona w postanowieniu stwierdzającym zgon albo uznającym przedsiębiorcę za zmarłego.",
+     "akt": "DU/2018/1629",
+     "jednostka": "art. 7 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "10. Uprawnienie do powołania zarządcy sukcesyjnego wygasa z upływem dwóch miesięcy od dnia śmierci przedsiębiorcy. Jeżeli akt zgonu przedsiębiorcy nie zawiera daty zgonu albo chwila śmierci przedsiębiorcy została oznaczona w postanowieniu stwierdzającym zgon, termin ten biegnie od dnia znalezienia zwłok przedsiębiorcy albo uprawomocnienia się postanowienia stwierdzającego zgon.",
+     "akt": "DU/2018/1629",
+     "jednostka": "art. 12 ust. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) jeżeli nie został ustanowiony zarząd sukcesyjny – z upływem sześciu miesięcy od dnia śmierci przedsiębiorcy, chyba że w tym terminie został złożony wniosek, o którym mowa w art. 42 ust. 1 albo 5.",
+     "akt": "DU/2018/1629",
+     "jednostka": "art. 37 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto zaginął w czasie podróży powietrznej lub morskiej w związku z katastrofą statku lub okrętu albo w związku z innym szczególnym zdarzeniem, ten może być uznany za zmarłego po upływie sześciu miesięcy od dnia, w którym nastąpiła katastrofa albo inne szczególne zdarzenie.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 30 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Gdy jednak uznanie za zmarłego może nastąpić po upływie roku lub krótszego niż rok terminu od zdarzenia, które uzasadnia prawdopodobieństwo śmierci zaginionego, wniosek o uznanie za zmarłego zgłosić można dopiero po upływie tego terminu.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 528",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jako chwilę domniemanej śmierci zaginionego oznacza się chwilę, która według okoliczności jest najbardziej prawdopodobna, a w braku wszelkich danych – pierwszy dzień terminu, z którego upływem uznanie za zmarłego stało się możliwe.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 31 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Terminy liczone od „dnia śmierci” upływają przed uprawomocnieniem się postanowienia o uznaniu za zmarłego, a przy stwierdzeniu zgonu przesunięto je tylko częściowo",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka redakcyjna jest realna: w art. 45d ust. 1 „przed tym dniem” gramatycznie odnosi się do dnia nabycia przedsiębiorstwa, a wniosek z art. 45c ust. 1 może złożyć wyłącznie nabywca, czyli dopiero po nabyciu — warunek dosłownie niemożliwy do spełnienia. W art. 43 ust. 1 to samo wyrażenie koliduje z sześciomiesięcznym terminem z art. 42 ust. 1 pkt 2 i przewidzianym w art. 37 ust. 2 wnioskiem składanym w czasie trwania zarządu. Jednak wykładnia systemowa i celowościowa jednoznacznie prowadzi do odczytania „przed upływem tego terminu” — inne odczytanie czyniłoby martwymi art. 42 ust. 1 pkt 2 i art. 45c ust. 1, czego nikt poważny nie zakwestionuje. Brak sporu w praktyce, skutek czysto redakcyjny; poprawka bezkosztowa, do dołączenia przy okazji nowelizacji (np. z Z1).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 45d. 1. Decyzja związana z przedsiębiorstwem wygasa z upływem trzech miesięcy od dnia nabycia przedsiębiorstwa przez nabywcę przedsiębiorstwa, chyba że przed tym dniem został złożony wniosek, o którym mowa w art. 45c ust. 1.",
+     "akt": "DU/2018/1629",
+     "jednostka": "art. 45d ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 45c. 1. Nabywca przedsiębiorstwa może złożyć do organu administracji publicznej, który wydał decyzję związaną z przedsiębiorstwem, wniosek o przeniesienie na niego tej decyzji w terminie trzech miesięcy od dnia nabycia przedsiębiorstwa.",
+     "akt": "DU/2018/1629",
+     "jednostka": "art. 45c ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 43. 1. Decyzja związana z przedsiębiorstwem wygasa z upływem sześciu miesięcy od dnia wygaśnięcia zarządu sukcesyjnego, chyba że przed tym dniem został złożony wniosek, o którym mowa w art. 42 ust. 1 albo 5.",
+     "akt": "DU/2018/1629",
+     "jednostka": "art. 43 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyrażenie „przed tym dniem” w przepisach o wygaśnięciu decyzji wskazuje na zdarzenie, przed którym złożenie wniosku jest niemożliwe",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.3,
+ "koszt_usd": null,
+ "proby": 1
+}

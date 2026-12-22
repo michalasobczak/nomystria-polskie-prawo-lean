@@ -1,0 +1,211 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2018/317",
+ "tytul": "Ustawa z dnia 11 stycznia 2018 r. o elektromobilności i paliwach alternatywnych",
+ "raport": "analizy/DU_2018_317.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2018_317.md": "9b4160ae05c977fcc5300f238d78df9ba5cf752eede1d4989509424ed308fa15",
+  "dane/ustawy/2018/2018-0317-o-elektromobilnosci-i-paliwach-alternatywnych.md": "b4f66e857a79cd5e57f2e3d6ed2e90cc0560931196057b59bdd8844afde75f16",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2018_317.json": "3a5b8a56a8687b67608e08d61b9c9c52d59ee6f0ef8590d401a8134d5f5eed9b"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — wada wynika z tekstu art. 12b. Ust. 4 i 5 nakładają na zarząd dwa terminy 30-dniowe, ale skutek bezskutecznego upływu terminu (ust. 7) ustawa wiąże wyłącznie z przypadkiem, gdy ekspertyza nie jest wymagana, tj. gdy budynek ma już instalację do zasilania punktów ładowania (ust. 6). W typowym budynku wielorodzinnym bez takiej instalacji bezczynność zarządu nie wywołuje żadnego skutku ustawowego, a ust. 8 wylicza tylko przesłanki odmowy, nie nakazuje zgody. KPA i PPSA odpadają (zgoda to czynność zwykłego zarządu, art. 12b ust. 2), u.w.l. nie zna zaskarżenia milczenia zarządu (art. 25 dotyczy uchwał), a art. 64 KC wymaga obowiązku złożenia oświadczenia, który z ust. 8 wynika tylko a contrario. Wnioskodawca realnie traci możliwość instalacji mimo ustawowych terminów.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W terminie 30 dni od dnia złożenia wniosku, o którym mowa w ust. 1, podmiot, o którym mowa w ust. 1, zleca sporządzenie ekspertyzy dopuszczalności instalacji punktów ładowania, zwanej dalej „ekspertyzą”, i niezwłocznie po jej otrzymaniu udostępnia ją wnioskodawcy.",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 12b ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot, o którym mowa w ust. 1, rozpatruje wniosek, o którym mowa w ust. 1, w terminie 30 dni od dnia otrzymania ekspertyzy albo, w przypadku gdy sporządzenie ekspertyzy nie jest wymagane, w terminie 30 dni od dnia złożenia wniosku.",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 12b ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku braku obowiązku sporządzenia ekspertyzy oraz gdy wszelkie koszty związane z instalacją punktu ładowania, w tym koszt jego zakupu i montażu, zostaną pokryte przez wnioskodawcę, może on przystąpić do instalacji i eksploatacji tego punktu po bezskutecznym upływie terminu, o którym mowa w ust. 5.",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 12b ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot, o którym mowa w ust. 1, odmawia udzielenia zgody na zainstalowanie i eksploatację punktu ładowania w przypadku gdy:",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 12b ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściciel lokalu może zaskarżyć uchwałę do sądu z powodu jej niezgodności z przepisami prawa lub z umową właścicieli lokali albo jeśli narusza ona zasady prawidłowego zarządzania nieruchomością wspólną lub w inny sposób narusza jego interesy.",
+     "akt": "DU/1994/388",
+     "jednostka": "art. 25 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawomocne orzeczenie sądu stwierdzające obowiązek danej osoby do złożenia oznaczonego oświadczenia woli, zastępuje to oświadczenie.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 64",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Procedura zgody na punkt ładowania w budynku wielorodzinnym nie ma skutku bezczynności zarządu, gdy wymagana jest ekspertyza",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — art. 39 ust. 3a nakłada na radę gminy obowiązek ustanowienia strefy czystego transportu, ale nie wyznacza terminu jego wykonania ani skutku niewykonania. Sformułowanie „od dnia 1 stycznia roku następującego (…) rada gminy ustanawia” dopuszcza dwa odczytania, a nawet przy odczytaniu, że strefa ma obowiązywać od 1 stycznia, ustawa nie przewiduje żadnej sankcji za bezczynność rady. Art. 40 ust. 1 jest sformułowany dla strefy fakultatywnej („W przypadku gdy rada gminy podejmie decyzję”), a procedura z art. 40 ust. 3–5 rusza dopiero, gdy prezydent przygotuje projekt. Przepisy ogólne nie domykają luki: zarządzenie zastępcze z art. 98a u.s.g. dotyczy wyłącznie enumeratywnie wskazanych obowiązków, skarga z art. 3 § 2 pkt 8 PPSA nie obejmuje bezczynności przy stanowieniu aktów prawa miejscowego, a art. 101a u.s.g. wymaga indywidualnego interesu prawnego. Obowiązek ochrony zdrowia pozostaje bez mechanizmu wykonania.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "to od dnia 1 stycznia roku następującego po roku, w którym prezydent tego miasta otrzymał wyniki oceny zgodnie z art. 89 ust. 1a tej ustawy, rada gminy ustanawia w drodze uchwały strefę czystego transportu w tym mieście.",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 39 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy rada gminy podejmie decyzję o ustanowieniu strefy czystego transportu, strefę tę ustanawia w drodze uchwały.",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 40 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli ocena wykazała przekroczenie średniorocznego poziomu dopuszczalnego dwutlenku azotu w mieście, w którym liczba mieszkańców jest większa niż 100 000, Główny Inspektor Ochrony Środowiska przekazuje niezwłocznie wyniki tej oceny także prezydentowi tego miasta.",
+     "akt": "DU/2001/627",
+     "jednostka": "art. 89 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli właściwy organ gminy, wbrew obowiązkowi wynikającemu z przepisów art. 383 § 2 i 6 oraz art. 492 § 2 i 5 ustawy, o której mowa w art. 24b ust. 6, oraz art. 5 ust. 2 i 3 ustawy z dnia 21 sierpnia 1997 r. o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 98a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "bezczynność lub przewlekłe prowadzenie postępowania w przypadkach określonych w pkt 1–4 lub przewlekłe prowadzenie postępowania w przypadku określonym w pkt 4a;",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązkowa strefa czystego transportu nie ma terminu podjęcia uchwały ani trybu na wypadek bezczynności rady gminy",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2021/464, art. 7 pkt 7",
+   "uzasadnienie": "TAK, ale waga niska — art. 34 ust. 2 pkt 1 (obowiązujący od 1 stycznia 2026 r. na mocy art. 86 pkt 3) odsyła definicyjnie do ustawy z 27 lipca 2001 r. o służbie zagranicznej, która utraciła moc z dniem 16 czerwca 2021 r. (art. 91 ustawy z 2021 r., przypis 4 do art. 34). Odesłanie prowadzi więc do aktu uchylonego. Nie zmienia to praktycznego zakresu wyłączenia, bo ustawa z 2021 r. definiuje placówkę zagraniczną w art. 7 pkt 7 w niemal tożsamym zakresie, a wykładnia systemowa usuwa wątpliwość. To usterka redakcyjna do poprawy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "ministra właściwego do spraw zagranicznych w zakresie pojazdów wykorzystywanych w placówkach zagranicznych Rzeczypospolitej Polskiej w rozumieniu ustawy z dnia 27 lipca 2001 r. o służbie zagranicznej (Dz. U. z 2020 r. poz. 1854)",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 34 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa utraciła moc na podstawie art. 91 ustawy z dnia 21 stycznia 2021 r. o służbie zagranicznej (Dz. U. z 2026 r. poz. 788), która weszła w życie z dniem 16 czerwca 2021 r.",
+     "akt": "DU/2018/317",
+     "jednostka": "przypis 4 do art. 34 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "art. 34, który wchodzi w życie z dniem 1 stycznia 2026 r.;",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 86 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Traci moc ustawa z dnia 27 lipca 2001 r. o służbie zagranicznej (Dz. U. z 2020 r. poz. 1854).",
+     "akt": "DU/2021/464",
+     "jednostka": "art. 91",
+     "zgodny": true
+    },
+    {
+     "tekst": "placówce zagranicznej Rzeczypospolitej Polskiej, zwanej dalej „placówką zagraniczną” – oznacza to przedstawicielstwo dyplomatyczne, stałe przedstawicielstwo przy organizacji międzynarodowej, konsulat generalny, konsulat, wicekonsulat, agencję konsularną, instytut polski lub inną placówkę podległą ministrowi właściwemu do spraw zagranicznych mającą siedzibę poza granicami Rzeczypospolitej Polskiej",
+     "akt": "DU/2021/464",
+     "jednostka": "art. 7 pkt 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyłączenie dla placówek zagranicznych odsyła do ustawy, która utraciła moc",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK, ale waga niska — art. 23 pkt 5 nakazuje operatorowi stacji gazu ziemnego świadczyć usługę tankowania wyłącznie CNG, podczas gdy art. 21 ust. 1 pkt 1 dopuszcza budowę punktów CNG lub LNG, a art. 2 pkt 8 i 28 obejmują oba paliwa definicjami operatora i tankowania gazu ziemnego. Przy stacji wyłącznie LNG obowiązek z art. 23 pkt 5 jest niewykonalny. Nie ma za to sankcji (art. 45 nie wymienia art. 23 pkt 5), a zakres usług precyzuje umowa z art. 22 ust. 1, więc skutek praktyczny jest znikomy. Drobne niedopatrzenie redakcyjne do poprawy przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "świadczy usługę tankowania sprężonym gazem ziemnym (CNG).",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 23 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "buduje stację gazu ziemnego zgodnie z programem, o którym mowa w art. 20, w tym punkty tankowania sprężonego gazu ziemnego (CNG) lub punkty tankowania skroplonego gazu ziemnego (LNG);",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 21 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "operator stacji gazu ziemnego – podmiot świadczący usługę tankowania gazu ziemnego w postaci sprężonego gazu ziemnego (CNG) lub skroplonego gazu ziemnego (LNG), w tym pochodzącego z biometanu;",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 2 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "tankowanie gazu ziemnego – napełnianie zbiorników pojazdów samochodowych sprężonym gazem ziemnym (CNG) lub skroplonym gazem ziemnym (LNG), w tym pochodzącym z biometanu, służącym do napędu tych pojazdów;",
+     "akt": "DU/2018/317",
+     "jednostka": "art. 2 pkt 28",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Operator stacji gazu ziemnego jest zobowiązany do tankowania wyłącznie CNG, choć stacja może obsługiwać tylko LNG",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.5,
+ "koszt_usd": null,
+ "proby": 1
+}

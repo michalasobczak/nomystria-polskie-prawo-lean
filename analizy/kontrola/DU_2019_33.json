@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/33",
+ "tytul": "Ustawa z dnia 9 listopada 2018 r. o restrukturyzacji zadłużenia podmiotów prowadzących gospodarstwa rolne",
+ "raport": "analizy/DU_2019_33.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_33.md": "10ecd2e042671061d68770917463ba4994a62115f41143fdaeeaad9f4a85b0e1",
+  "dane/ustawy/2019/2019-0033-o-restrukturyzacji-zadluzenia-podmiotow-prowadzacych-gospodarstwa-rolne.md": "e3e58f7d49408b8375c90c09d52821ed81fb30054589427b56ed33f30f681104",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_33.json": "1a94255c42844caa69e035acfce3925557a485f7e92d4c3456697ae77adc311a"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPC (DU/1964/296) art. 763 § 1, art. 827 § 1; UPEA (DU/1966/151) art. 56 § 1 pkt 5 i § 3, art. 57 § 1",
+   "uzasadnienie": "Zasadna w głównej części. Art. 7 ust. 6a wstrzymuje egzekucję do „rozpatrzenia” wniosku, ale ustawa nie określa, kiedy wniosek jest rozpatrzony odmownie, ani nie każe nikogo o tym zawiadomić. Art. 7 ust. 7 podaje tylko 60 dni na zawarcie umowy. Gdy KOWR milczy, wierzyciel i komornik nie wiedzą, czy egzekucja może ruszyć. KPC i UPEA regulują zawieszenie i podjęcie egzekucji, lecz nie wskazują, skąd organ ma znać losy wniosku. Słabsza jest część o umorzeniu: wierzyciel ma sześć miesięcy od ustania przyczyny (art. 824 § 1[1] KPC), może pytać KOWR i komornika, a umorzenie nie zamyka drogi do nowej egzekucji (art. 826 § 1 KPC). Początek zawieszenia zwykle zgłosi sam dłużnik. Dlatego waga jest średnia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola przyjęła bez zastrzeżeń ryzyko umorzenia, choć wierzyciel ma sześć miesięcy na działanie i może wszcząć egzekucję ponownie (art. 826 § 1 KPC).",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "powoduje zawieszenie postępowań egzekucyjnych prowadzonych w sprawach długu objętego wnioskiem do czasu odpowiednio rozpatrzenia albo pozostawienia bez rozpatrzenia tego wniosku.",
+     "akt": "DU/2019/33",
+     "jednostka": "art. 7 ust. 6a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umowa przejęcia długu, o którym mowa w ust. 1, jest zawierana w terminie 60 dni od dnia złożenia wniosku o przejęcie tego długu.",
+     "akt": "DU/2019/33",
+     "jednostka": "art. 7 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ egzekucyjny podejmuje zawieszone postępowanie egzekucyjne po ustaniu przyczyny zawieszenia, zawiadamiając o tym zobowiązanego.",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 57 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "a w razie zawieszenia postępowania – od dnia ustania przyczyny zawieszenia.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 824 § 1[1]",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umorzenie postępowania egzekucyjnego powoduje uchylenie dokonanych czynności egzekucyjnych, lecz nie pozbawia wierzyciela możności wszczęcia ponownej egzekucji",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 826 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zawieszenie egzekucji z art. 7 ust. 6a nie ma mechanizmu zawiadomienia ani określonego końca",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna w części. Limit długu i zasada zaspokojenia mogą pełnić różne funkcje, więc same różne odliczenia nie są jeszcze sprzecznością. Przepis nie mówi jednak, do czego wypłata ma być „proporcjonalna” ani jak dzielić pieniądze między kilku wierzycieli. Przykład: nieruchomość bez hipoteki warta 1 000 000 zł, VAT 187 000 zł. KOWR może przejąć dług do 1 000 000 zł, a zaspokojenie liczy się od 813 000 zł. Dłużnik jest zwolniony z długu (art. 519 § 1 KC), więc nie wiadomo, kto ponosi różnicę. KC i art. 30 ustawy o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa tego nie rozstrzygają. Zgoda wierzycieli łagodzi problem, ale nie wyjaśnia, na jaką kwotę się godzą. Nie broni się teza, że zawsze trzeba odjąć oba składniki: to wybór ustawodawcy.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie rozważyła, że zdania mogą pełnić różne funkcje, i pominęła najważniejszy skutek: niejasny los długu przejętego ponad kwotę zaspokojenia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nie może przekroczyć wartości nieruchomości rolnej, której własność jest przenoszona na rzecz Skarbu Państwa, pomniejszonej o wysokość sumy hipoteki ustanowionej na tej nieruchomości.",
+     "akt": "DU/2019/33",
+     "jednostka": "art. 7 ust. 11 zdanie pierwsze",
+     "zgodny": true
+    },
+    {
+     "tekst": "następuje w wysokości proporcjonalnej do wartości przejętej nieruchomości rolnej, pomniejszonej o wartość podatku od towarów i usług.",
+     "akt": "DU/2019/33",
+     "jednostka": "art. 7 ust. 11 zdanie drugie",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoba trzecia może wstąpić na miejsce dłużnika, który zostaje z długu zwolniony (przejęcie długu).",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 519 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 7 ust. 11 dwa razy określa tę samą kwotę i za każdym razem odlicza co innego",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale tylko redakcyjna. W art. 6 ust. 8, 9, 11 i 12 zdanie pierwsze oraz w art. 10 ust. 3 i 4 mowa o „wniosku o zawarcie umowy o udzielenie gwarancji”, a w art. 6 ust. 12 zdanie drugie o „wniosku o udzielenie gwarancji”. Ustawa nie zna innego wniosku w sprawie gwarancji. Zdanie drugie stoi w tym samym ustępie co zdanie pierwsze i dotyczy tego samego dokumentu. Umowę zawiera się na wniosek podmiotu prowadzącego gospodarstwo (art. 6 ust. 7), więc wezwanie do wyjaśnień z art. 5 ust. 7 trafia właśnie do niego. Opisany w znalezisku spór jest teoretyczny i nikt nie traci prawa ani pieniędzy. Wystarczy poprawić nazwę przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wniosek o zawarcie umowy o udzielenie gwarancji pozostawia się bez rozpatrzenia, jeżeli nie spełnia wymagań określonych w ust. 8",
+     "akt": "DU/2019/33",
+     "jednostka": "art. 6 ust. 12 zdanie pierwsze",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do rozpatrywania wniosku o udzielenie gwarancji przepis art. 5 ust. 7 stosuje się odpowiednio.",
+     "akt": "DU/2019/33",
+     "jednostka": "art. 6 ust. 12 zdanie drugie",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umowa o udzielenie gwarancji jest zawierana na wniosek podmiotu prowadzącego gospodarstwo rolne.",
+     "akt": "DU/2019/33",
+     "jednostka": "art. 6 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 6 ust. 12 nazywa wniosek inaczej niż reszta ustawy",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.576,
+ "proby": 1
+}

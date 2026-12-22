@@ -1,0 +1,152 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/2200",
+ "tytul": "Ustawa z dnia 16 października 2019 r. o rozstrzyganiu sporów dotyczących podwójnego opodatkowania oraz zawieraniu uprzednich porozumień cenowych",
+ "raport": "analizy/DU_2019_2200.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_2200.md": "4d15c71c791c4b99d3e499bcb328fe75bdf1e246b86bfdd03e40e2ac88fba9db",
+  "dane/ustawy/2019/2019-2200-o-rozstrzyganiu-sporow-dotyczacych-podwojnego-opodatkowania-oraz-zawieraniu-uprz.md": "51fea2bc52024e880b3741e043dd4b0aa8b1c48c897935027e1c4b6de1b62434",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_2200.json": "6f6c1ee64943612c70489c7a3e6dad1f928949d2e1eaf4c3d0dd6926fd9c3e12"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna co do terminu i drogi sądowej, słabsza co do podmiotu. Kto ustanawia nową komisję, wynika z art. 44 ust. 1: robią to organy zainteresowanych państw. Art. 55 ust. 2 nie podaje jednak terminu ani zdarzenia, od którego miałby biec. Termin 120 dni z art. 44 ust. 1 liczy się od otrzymania wniosku, a art. 55 nowego wniosku nie przewiduje. Od upływu tych 120 dni zależy wniosek do sądu (art. 45 ust. 1) i 30 dni na jego złożenie (art. 45 ust. 6). Skargi na bezczynność nie ma, bo art. 8 ust. 1 zawiera zamknięty katalog. Gdy organy zwlekają, podatnik traci wprowadzone rozstrzygnięcie i nie ma pewnego środka, by wymusić dokończenie sprawy. Przypadki będą rzadkie, dlatego waga jest średnia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola uznała też brak wskazania podmiotu, choć wynika on z art. 44 ust. 1; rzeczywista luka to termin i droga do sądu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "ustanawia się nową komisję doradczą, a etap rozstrzygania sporów przy udziale komisji doradczej podlega wznowieniu.",
+     "akt": "DU/2019/2200",
+     "jednostka": "art. 55 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organy zainteresowanych państw ustanawiają komisję doradczą nie później niż w terminie 120 dni od dnia otrzymania przez ostatni z organów zainteresowanych państw wniosku o ustanowienie komisji doradczej.",
+     "akt": "DU/2019/2200",
+     "jednostka": "art. 44 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wnioski, o których mowa w ust. 1–3, składa się w terminie 30 dni od dnia, w którym upłynął termin, o którym mowa w art. 44 ust. 1.",
+     "akt": "DU/2019/2200",
+     "jednostka": "art. 45 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "sąd administracyjny orzeka wyłącznie w przypadku skargi na postanowienie, o której mowa w art. 18 ust. 3, oraz skarg na bezczynność, o których mowa w art. 39 ust. 1, art. 41 ust. 1 i art. 61 ust. 1.",
+     "akt": "DU/2019/2200",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nowa komisja doradcza po uwzględnieniu skargi na brak niezależności eksperta nie ma podmiotu ustanawiającego, terminu ani trybu zastępczego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 54 ust. 2 i 3 nie określa terminu na skargę, a odesłanie do postępowania nieprocesowego (art. 54 ust. 4) go nie wprowadza. Terminy z art. 407 i 408 KPC dotyczą wznowienia postępowania, a nie tej skargi. Skutek z art. 55 ust. 1 pkt 2 jest poważny, ale musi się zbiec kilka rzadkich zdarzeń: opinia komisji, konflikt interesów eksperta powstały w ciągu 12 miesięcy od opinii, późne ujawnienie i uwzględnienie skargi. Krąg skarżących jest wąski: Minister Finansów i osoba, której dotyczy spór. Brak terminu nikomu nie zamyka drogi do sądu ani nie wstrzymuje postępowania, a może służyć ochronie niezależności ekspertów. Termin końcowy warto dodać przy okazji zmiany art. 55.",
+   "uwaga_do_kontroli": "Kontrola trafnie stwierdza brak terminu, ale uznaje sprawę za istotną mimo niskiej wagi i nie ocenia, jak rzadko może dojść do takiej sytuacji.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku gdy Minister Finansów poweźmie informacje wskazujące na naruszenie ust. 1, wnosi do Sądu Okręgowego w Warszawie skargę na brak niezależności eksperta.",
+     "akt": "DU/2019/2200",
+     "jednostka": "art. 54 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skargę na brak niezależności eksperta może wnieść również osoba, której dotyczy spór.",
+     "akt": "DU/2019/2200",
+     "jednostka": "art. 54 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W okresie 12 miesięcy od dnia wydania opinii przez komisję doradczą niezależny ekspert będący członkiem komisji nie może znaleźć się w sytuacji",
+     "akt": "DU/2019/2200",
+     "jednostka": "art. 54 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku wprowadzenia w życie ostatecznego rozstrzygnięcia – wydane na jego podstawie akty i dokonane czynności są nieważne.",
+     "akt": "DU/2019/2200",
+     "jednostka": "art. 55 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Skarga na brak niezależności eksperta nie ma terminu, choć jej uwzględnienie unieważnia wprowadzone rozstrzygnięcie",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 77 stoi w rozdziale 4 o umowach podatkowych, a używa nazwy procedury z art. 2 pkt 6 lit. c, uregulowanej w rozdziale 3. Umiejscowienie przemawia za stosowaniem oddziału 2 do spraw o korektę zysku prowadzonych na podstawie umów, ale definicja temu przeczy, bo procedura umowna to osobna lit. b. Od odczytania zależy, czy podatnik musi w 60 dni wyrazić zgodę i zrzec się środków zaskarżenia (art. 69 ust. 2 w związku z art. 26 ust. 2) i czy pozna treść porozumienia (art. 68). Zależy też skutek przedawnienia: art. 26 ust. 5 je pomija, a art. 70d pkt 2 Ordynacji podatkowej tylko wtedy, gdy pozwala na to umowa. Art. 78 nie wyjaśnia zakresu odesłania. Możliwy jest więc spór o prawa i pieniądze podatnika.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 70d pkt 2 Ordynacji podatkowej, który pokazuje ważny skutek sporu: przedawnienie w procedurach opartych na umowach podatkowych.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do procedur eliminowania podwójnego opodatkowania w przypadku korekty zysku podmiotów powiązanych przepisy rozdziału 3 oddziału 2 stosuje się odpowiednio.",
+     "akt": "DU/2019/2200",
+     "jednostka": "art. 77",
+     "zgodny": true
+    },
+    {
+     "tekst": "wzajemnego porozumiewania się prowadzoną na podstawie umów o unikaniu podwójnego opodatkowania,",
+     "akt": "DU/2019/2200",
+     "jednostka": "art. 2 pkt 6 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "złożenia pisemnej zgody na wprowadzenie w życie porozumienia przez osobę, której dotyczy spór, w terminie 60 dni od dnia doręczenia zawiadomienia o zawartym porozumieniu;",
+     "akt": "DU/2019/2200",
+     "jednostka": "art. 26 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zawarte porozumienie wprowadza się w życie bez względu na terminy przedawnienia określone w przepisach Ordynacji podatkowej.",
+     "akt": "DU/2019/2200",
+     "jednostka": "art. 26 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli umowa ta przewiduje możliwość wprowadzenia w życie rozstrzygnięcia bez względu na upływ terminu przedawnienia.",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 70d pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 77 odsyła z procedury korekty zysku do przepisów tej samej procedury, więc nie wiadomo, do czego stosuje się przepisy o Konwencji Arbitrażowej",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.83,
+ "proby": 1
+}
