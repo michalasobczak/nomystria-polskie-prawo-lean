@@ -2,35 +2,35 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 370. Ocenione problemy: 1544.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1504.
+- Ustawy z wynikiem: 380. Ocenione problemy: 1580.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1540.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 904 | 59% |
-| drobna | 586 | 38% |
+| rozpatrzyć | 922 | 58% |
+| drobna | 603 | 38% |
 | sprawdzić poza korpusem | 20 | 1% |
-| odrzucić | 34 | 2% |
+| odrzucić | 35 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 265 | 1156 | 634 (55%) | 485 (42%) | 12 (1%) | 25 (2%) |
+| Claude Opus 5.6 | 268 | 1167 | 640 (55%) | 489 (42%) | 12 (1%) | 26 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 88 | 320 | 227 (71%) | 86 (27%) | 4 (1%) | 3 (1%) |
+| Mistral Large 4 | 95 | 345 | 239 (69%) | 99 (29%) | 4 (1%) | 3 (1%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 903 |
-| mala waga | 468 |
-| rozwiazuje wykladnia | 123 |
+| realny skutek | 921 |
+| mala waga | 482 |
+| rozwiazuje wykladnia | 125 |
 | zalezy od innego aktu | 20 |
 | pokryte innym przepisem | 15 |
-| bledne odczytanie | 6 |
-| przepis wygasly | 4 |
+| bledne odczytanie | 7 |
+| przepis wygasly | 5 |
 | celowy wybor ustawodawcy | 4 |
 | blad konwersji | 1 |
 
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 668 |
-| powierzchowna | 655 |
-| nietrafna | 221 |
+| trafna | 698 |
+| powierzchowna | 660 |
+| nietrafna | 222 |
 
-## Problemy do rozpatrzenia (904)
+## Problemy do rozpatrzenia (922)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -839,9 +839,13 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1992/428](DU_1992_428.md) Z1 | Brak osoby wykonującej funkcje prezesa izby w razie wakatu przed upływem kadencji |
 | średnia | [DU/1992/428](DU_1992_428.md) Z2 | Nieokreślony skutek rozwiązania kolegium dla członkostwa i stosunku pracy pozostałych członków kolegium |
 | średnia | [DU/1992/428](DU_1992_428.md) Z3 | Niespójny tryb zawiadamiania i odwołania w konkursie na prezesa izby |
+| średnia | [DU/1992/254](DU_1992_254.md) Z1 | Ulga dla współmałżonków emerytów i rencistów zależy od warunku, którego nie da się dziś spełnić |
+| średnia | [DU/1992/254](DU_1992_254.md) Z2 | Ustawa nie określa, czym różnią się kategorie pociągów i rodzaje komunikacji autobusowej, od których zależy wymiar ulgi |
+| średnia | [DU/1992/254](DU_1992_254.md) Z3 | Ulga dla żołnierzy niezawodowych wyłącza nieistniejące rodzaje służby, przez co jej zakres po ustawie o obronie Ojczyzny jest niejasny |
 | średnia | [DU/1991/493](DU_1991_493.md) Z2 | Żądanie zaświadczenia o spełnieniu wymagań nie ma terminu ani skutku i jest oderwane od terminu na zakaz imprezy |
 | średnia | [DU/1991/444](DU_1991_444.md) Z1 | Wyłączenia służbowe i właścicielskie z art. 29 ust. 3 nie obejmują jazdy konnej (ust. 1a) ani postoju pojazdów (ust. 2) |
 | średnia | [DU/1991/444](DU_1991_444.md) Z2 | Drogi do jazdy konnej w lasach niepaństwowych wyznacza wyłącznie nadleśniczy, który nie ma w tych lasach kompetencji ani trybu działania |
+| średnia | [DU/1991/425](DU_1991_425.md) Z1 | Okres przechowywania danych w SIOEO i SIOEZ nie zaczyna biegu dla osób, które nie uzyskały certyfikatu, świadectwa ani zaświadczenia |
 | średnia | [DU/1991/351](DU_1991_351.md) Z3 | Termin na unieważnienie uzgodnienia projektu nie działa dla obiektów oddawanych do użytkowania na podstawie zawiadomienia |
 | średnia | [DU/1991/351](DU_1991_351.md) Z4 | Brak trybu zakończenia zawieszenia prawa do wykonywania zawodu rzeczoznawcy |
 | średnia | [DU/1991/351](DU_1991_351.md) Z5 | Art. 44 nakłada na właściciela budynku wszystkie koszty utrzymania jednostek, sprzecznie z art. 32 ust. 1 i z ustawą o OSP |
@@ -849,6 +853,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1991/335](DU_1991_335.md) Z1 | Nieokreślona kwalifikacja czynu z art. 31b: wykroczenie czy przestępstwo |
 | średnia | [DU/1991/335](DU_1991_335.md) Z2 | Odesłanie w art. 5a ust. 6 do art. 55 ust. 7 Prawa przedsiębiorców wprowadza przesłanki sprzeczne z obowiązkiem ponownej kontroli |
 | średnia | [DU/1991/335](DU_1991_335.md) Z3 | Brak maksymalnego okresu między kontrolami instalacji IED o pośrednim poziomie zagrożenia i nakładanie się kategorii w art. 5a ust. 4 |
+| średnia | [DU/1991/287](DU_1991_287.md) Z1 | Tryb postępowania regulacyjnego oparty na zarządzeniu i niezdefiniowany „zespół orzekający” |
+| średnia | [DU/1991/287](DU_1991_287.md) Z2 | Postępowanie regulacyjne bez terminu i bez wyjścia na wypadek bezczynności Komisji |
+| średnia | [DU/1991/234](DU_1991_234.md) Z1 | Sąd ma ustalić liczbę członków na datę niezgodną z datą informacji z art. 25¹ ust. 3 |
+| średnia | [DU/1991/234](DU_1991_234.md) Z2 | Termin na zgodę organu związkowego i skutek jego milczenia nie obejmują komitetu założycielskiego ani organu z art. 32 ust. 9 |
 | średnia | [DU/1991/179](DU_1991_179.md) Z4 | Przepis o odszkodowaniu za niesłuszne ukaranie odsyła do nieistniejącej rewizji nadzwyczajnej i nie wskazuje izby zobowiązanej ani adresata wniosku |
 | średnia | [DU/1991/131](DU_1991_131.md) Z1 | Termin zakończenia postępowania rozstrzygającego liczony od zdarzenia, które może nie nastąpić |
 | średnia | [DU/1991/131](DU_1991_131.md) Z2 | Dwa organy właściwe do nałożenia tej samej kary z art. 55 ust. 2 |
@@ -873,6 +881,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1989/163](DU_1989_163.md) Z1 | Nie wiadomo, czy przy czynie będącym przestępstwem obowiązuje 5-letnia granica karalności przewinienia dyscyplinarnego |
 | średnia | [DU/1989/163](DU_1989_163.md) Z2 | Fikcja zaniechania prac biegnie także wtedy, gdy wykonawca kwestionuje negatywny wynik weryfikacji, a ustawa nie określa skutku uwzględnienia jego stanowiska |
 | średnia | [DU/1989/163](DU_1989_163.md) Z3 | Art. 12c ust. 1 pkt 2 odsyła do uchylonego art. 2 ust. 2 ustawy o informatyzacji |
+| średnia | [DU/1989/155](DU_1989_155.md) Z1 | Odesłanie do uchylonej „ustawy o zgromadzeniach” w art. 29 ust. 1 i jego kolizja z art. 2 pkt 2 Prawa o zgromadzeniach |
+| średnia | [DU/1989/155](DU_1989_155.md) Z2 | Termin na zastrzeżenia ministra wobec cudzoziemca liczony od powiadomienia, którego ustawa przed objęciem stanowiska nie przewiduje; nieokreślona forma zastrzeżeń |
 | średnia | [DU/1989/154](DU_1989_154.md) Z2 | Odesłanie w art. 23 ust. 3a do uchylonej ustawy o wyższych szkołach zawodowych |
 | średnia | [DU/1989/106](DU_1989_106.md) Z2 | Związek skreślony z rejestru ma się zlikwidować dopiero po skreśleniu, choć majątek przechodzi wtedy na Skarb Państwa |
 | średnia | [DU/1989/104](DU_1989_104.md) Z1 | Wpis do ewidencji stowarzyszeń zwykłych nie ma domkniętej procedury po złożeniu wniosku z art. 41 |
@@ -894,6 +904,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1984/268](DU_1984_268.md) Z2 | Ustawa nie określa, do kiedy trzeba zapłacić podatek, żeby organ przekazał 1,5% do 31 grudnia |
 | średnia | [DU/1984/97](DU_1984_97.md) Z1 | Likwidacja fundacji nie ma likwidatora, przebiegu ani zakończenia |
 | średnia | [DU/1984/97](DU_1984_97.md) Z2 | Zarządca przymusowy działa bezterminowo, a o uchylenie jego wyznaczenia może wnosić tylko zawieszony zarząd |
+| średnia | [DU/1983/207](DU_1983_207.md) Z1 | Uchylenie decyzji po spełnieniu się warunku rozwiązującego nie ma trybu i pomija podatek pobrany przez płatnika |
+| średnia | [DU/1983/207](DU_1983_207.md) Z2 | Solidarna odpowiedzialność za „wypłatę z naruszeniem przepisów” odsyła do przepisów, które wypłaty nie warunkują |
 | średnia | [DU/1983/163](DU_1983_163.md) Z1 | Wyrok TK K 6/15 nie został wykonany: brak trybu zgody pracownika na udostępnienie jego danych społecznemu inspektorowi pracy |
 | średnia | [DU/1983/163](DU_1983_163.md) Z2 | Sprzeciw od zalecenia społecznego inspektora pracy: brak terminu na jego rozpatrzenie i skutku dla wykonania zalecenia |
 | średnia | [DU/1982/230](DU_1982_230.md) Z1 | Opłata za pobyt w jednostce Policji nie ma w ustawie wskazanego zobowiązanego |
@@ -903,6 +915,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1982/217](DU_1982_217.md) Z2 | Nie wiadomo, czy orzeczenie kolegium wiąże strony, a art. 9 każe szukać „porozumienia” w trybie, który kończy się orzeczeniem |
 | średnia | [DU/1982/217](DU_1982_217.md) Z3 | Sprzeciw z art. 6 ust. 2 nie ma adresata, gdy podmiot nie ma jednostki wyższego stopnia |
 | średnia | [DU/1982/217](DU_1982_217.md) Z4 | Nie można utworzyć obowiązkowego kolegium arbitrażu, jeśli jedna ze stron nie wyznaczy członków |
+| średnia | [DU/1982/210](DU_1982_210.md) Z1 | Ustawa nie mówi, kiedy wykluczenie staje się skuteczne, jeśli walne zgromadzenie nie rozpatrzyło odwołania, a członek nie wniósł pozwu |
+| średnia | [DU/1982/210](DU_1982_210.md) Z2 | Termin na pozew w sprawie podziału spółdzielni liczy się od walnego zgromadzenia, które mogło się nie odbyć |
 | średnia | [DU/1982/145](DU_1982_145.md) Z1 | Oświadczenie o rezygnacji z ubezpieczenia grupowego OC trafia do innej izby niż ta, która zgłasza radcę do umowy, a radca mieszkający za granicą nie ma właściwego dziekana |
 | średnia | [DU/1982/145](DU_1982_145.md) Z2 | Obowiązkowa przynależność do samorządu nie ma łącznika dla radcy, który nie mieszka w Polsce |
 | średnia | [DU/1982/124](DU_1982_124.md) Z1 | Żądanie zwołania Nadzwyczajnego Krajowego Zjazdu Adwokatury nie wiąże nikogo: brak organu zwołującego i terminu |
@@ -926,10 +940,14 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1981/101](DU_1981_101.md) Z1 | Upoważnienie do określenia wynagrodzeń w art. 3 ust. 3 nie zawiera wytycznych dotyczących treści rozporządzenia |
 | średnia | [DU/1981/101](DU_1981_101.md) Z2 | Prawo do lokalu z art. 5b nie ma adresata, a upoważnienie z ust. 4 nie zawiera wytycznych |
 | średnia | [DU/1981/101](DU_1981_101.md) Z3 | Art. 5 ust. 1 nie obejmuje osób, które przestają pełnić funkcję wskutek przyjęcia dymisji albo powołania nowej Rady Ministrów |
+| średnia | [DU/1980/18](DU_1980_18.md) Z2 | Upoważnienia do określania sposobu podnoszenia flag, wzorów flag służby państwowej i układów hymnu nie określają formy aktu ani wytycznych |
 | średnia | [DU/1978/130](DU_1978_130.md) Z1 | Brak skutku niewydania w terminie opinii ministra o symbolach jednostki samorządu terytorialnego |
 | średnia | [DU/1978/130](DU_1978_130.md) Z2 | Zgoda Prezydenta na wzór odznaki honorowej bez terminu i trybu |
 | średnia | [DU/1974/141](DU_1974_141.md) Z1 | Dwa tryby ustalania reguł antymobbingowych do wyboru pracodawcy pozwalają ominąć udział przedstawicieli pracowników |
+| średnia | [DU/1974/117](DU_1974_117.md) Z2 | Reguła o okresowej emeryturze kapitałowej (art. 54 ust. 1e) objęła warianty, do których nie pasuje |
 | średnia | [DU/1971/114](DU_1971_114.md) Z2 | Częściowe wykonanie kary ograniczenia wolności zapisano jako samodzielną przesłankę zarządzenia zastępczej kary aresztu |
+| średnia | [DU/1966/151](DU_1966_151.md) Z1 | W katalogu praw zajmowanych przez Urząd Patentowy jest dawny „wzór zdobniczy” zamiast obecnego wzoru przemysłowego |
+| średnia | [DU/1966/151](DU_1966_151.md) Z2 | Skargi na bezczynność wierzyciela i na przewlekłość postępowania egzekucyjnego nie mają określonego skutku uwzględnienia |
 | średnia | [DU/1964/276](DU_1964_276.md) Z2 | Zatwierdzanie statutu nie ma kryteriów ani terminu, a delegacja nie zawiera wytycznych |
 | średnia | [DU/1963/169](DU_1963_169.md) Z1 | Statut zatwierdza starosta, a spółkę przymusową tworzy wójt, gdy statutu nie przedstawiono wójtowi |
 | średnia | [DU/1963/169](DU_1963_169.md) Z2 | Brak zakończenia drugiego etapu ustalania uprawnionych (art. 6a), gdy w wyznaczonym terminie nie wpłynie żaden wniosek |

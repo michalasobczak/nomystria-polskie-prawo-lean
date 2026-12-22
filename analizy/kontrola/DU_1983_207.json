@@ -1,0 +1,181 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1983/207",
+ "tytul": "Ustawa z dnia 28 lipca 1983 r. o podatku od spadków i darowizn.",
+ "raport": "analizy/DU_1983_207.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1983_207.md": "2673344d07bea18572abff255ae76a218b637dbec64c5219b28c737715153dc7",
+  "dane/ustawy/1983/1983-0207-o-podatku-od-spadkow-i-darowizn.md": "dc0e16c4ffc60bef9fcca2aa8a34149dfdc9aace574a5753b26a61868ea86095",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1983_207.json": "5bdbe94fb1b6d130bedcd0d93ac7babfa08a80a077c314e394d694ffa455ab57"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Część luki jest realna i wynika z tekstu. Art. 6 ust. 3 zd. 2 przewiduje tylko, że decyzja „podlega uchyleniu”, nie wskazując organu ani trybu; art. 253b pkt 1 OP wyłącza tu art. 253–253a, art. 240 § 1 pkt 5 OP wymaga okoliczności istniejących w dniu wydania decyzji, a art. 258 OP prowadzi do stwierdzenia wygaśnięcia, nie uchylenia. Szczególnie wyraźna jest luka przy poborze przez płatnika: przy darowiznie w formie aktu notarialnego notariusz pobiera podatek (art. 18 ust. 1 pkt 1, ust. 2 pkt 2), żadna decyzja nie zapada, a zeznanie nie jest wymagane (art. 17a ust. 2), więc art. 6 ust. 3 nie ma czego uchylić, a art. 72 § 1 pkt 2 OP zakłada podatek pobrany nienależnie, choć w chwili poboru był należny. Podatnik traci realne pieniądze bez jasnej podstawy zwrotu. Waga średnia, bo przypadki są rzadkie (art. 157 § 1 KC wyklucza nieruchomości).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Nabycie pod warunkiem rozwiązującym uważa się w rozumieniu ustawy za nabycie bezwarunkowe. W razie spełnienia się warunku rozwiązującego w ciągu 3 lat od dnia nabycia, decyzja ustalająca zobowiązanie podatkowe podlega uchyleniu.",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 6 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "pobrać należny podatek z chwilą sporządzenia aktu notarialnego, z zastrzeżeniem ust. 3;",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 18 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obowiązek składania zeznań podatkowych nie dotyczy przypadków, w których podatek jest pobierany przez płatnika.",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 17a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisów art. 253 i art. 253a nie stosuje się do decyzji: 1) ustalającej albo określającej wysokość zobowiązania podatkowego;",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 253b pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) podatku pobraną przez płatnika nienależnie lub w wysokości większej od należnej;",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 72 § 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Uchylenie decyzji po spełnieniu się warunku rozwiązującego nie ma trybu i pomija podatek pobrany przez płatnika",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu: art. 19 ust. 2 i 3 są uchylone, a ust. 1 i 4 nakładają wyłącznie obowiązek informacyjny powstający dopiero po wypłacie (14 dni od dnia wypłaty), więc sama wypłata nie może naruszyć ust. 1–4. Przesłanka odpowiedzialności solidarnej z art. 19 ust. 5 jest więc logicznie niejasna — można ją czytać jako brak informacji albo uznać przepis za pusty. Odpowiedzialność majątkowa za cudzy podatek wymaga jednak jednoznacznej podstawy ustawowej (art. 217 Konstytucji); art. 107 i 108 OP określają tylko tryb orzekania, nie przesłanki, a art. 80 § 1 KKS przewiduje osobną sankcję karną, nie majątkową. Spór o decyzję z art. 19 ust. 5 jest realny i dotyczy istotnych kwot.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Osoby, które dopuściły do wypłaty z naruszeniem przepisów ust. 1–4, odpowiadają za zobowiązania podatkowe solidarnie z podatnikiem do wysokości wypłaconych kwot.",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 19 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "są obowiązani przekazać naczelnikowi urzędu skarbowego właściwemu ze względu na miejsce zamieszkania wierzyciela, informację o dokonanych wypłatach (zwrocie długu) i ich wysokości, w terminie 14 dni od dnia wypłaty.",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. (uchylony)",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 19 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nakładanie podatków, innych danin publicznych, określanie podmiotów, przedmiotów opodatkowania i stawek podatkowych, a także zasad przyznawania ulg i umorzeń oraz kategorii podmiotów zwolnionych od podatków następuje w drodze ustawy.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 217",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Solidarna odpowiedzialność za „wypłatę z naruszeniem przepisów” odsyła do przepisów, które wypłaty nie warunkują",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność wynika z tekstu: art. 6 ust. 1 pkt 2b uznaje postanowienie częściowe stwierdzające nabycie przedmiotu zapisu windykacyjnego (por. art. 677 § 3 KPC) za odrębne zdarzenie rodzące obowiązek podatkowy, tymczasem art. 4b ust. 1 pkt 1 liczy 6-miesięczny termin zgłoszenia wyłącznie od stwierdzenia nabycia spadku, aktu poświadczenia dziedziczenia lub europejskiego poświadczenia spadkowego, pomijając postanowienie częściowe; od tego terminu zależy też termin zeznania (art. 17a ust. 1a). Zwolnienie dla przedsiębiorstwa z zapisu windykacyjnego (por. art. 981¹ § 2 pkt 3 KC) może więc zostać utracone przez niejasny bieg terminu. Waga jednak niska: art. 4c przewiduje przywrócenie terminu, gdy uchybienie nastąpiło bez winy podatnika, a takie przypadki są nieliczne.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zgłoszenia przez nabywcę nabycia własności przedsiębiorstwa lub udziału w nim właściwemu naczelnikowi urzędu skarbowego w terminie 6 miesięcy od dnia uprawomocnienia się orzeczenia sądu stwierdzającego nabycie spadku, zarejestrowania aktu poświadczenia dziedziczenia lub wydania europejskiego poświadczenia spadkowego;",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 4b ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "przy nabyciu w drodze zapisu windykacyjnego – z chwilą uprawomocnienia się orzeczenia sądu stwierdzającego nabycie spadku, postanowienia częściowego stwierdzającego nabycie przedmiotu zapisu windykacyjnego, zarejestrowania aktu poświadczenia dziedziczenia lub wydania europejskiego poświadczenia spadkowego;",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 6 ust. 1 pkt 2b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Stwierdzenie nabycia przedmiotu zapisu windykacyjnego może nastąpić również przez wydanie przez sąd postanowienia częściowego.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 677 § 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin zgłoszenia przedsiębiorstwa nabytego zapisem windykacyjnym pomija postanowienie częściowe",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka redakcyjna wynika z tekstu: art. 17 ust. 1 i 3 obejmują waloryzacją kwoty zwolnione z art. 4 ust. 1 pkt 5, ale upoważnienie w art. 17 ust. 4 odsyła obie kategorie do art. 9 ust. 1, który zawiera wyłącznie kwoty niepodlegające opodatkowaniu. Wykładnia systemowa jednak daje jeden rozsądny wynik — ust. 4 nakazuje uwzględnić „zasady określone w ust. 1–3”, a te wymieniają art. 4 ust. 1 pkt 5, co potwierdza też przypis 1 do art. 4 ust. 1 pkt 5. Podwyższanie kwot działa wyłącznie na korzyść podatników, więc praktyczne ryzyko sporu o zakres upoważnienia (art. 92 ust. 1 Konstytucji) jest znikome. Wada do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw finansów publicznych ustala, w drodze rozporządzenia, kwoty wartości rzeczy i praw majątkowych zwolnione od podatku i niepodlegające opodatkowaniu, o których mowa w art. 9 ust. 1, oraz skale podatkowe, o których mowa w art. 15 ust. 1, z uwzględnieniem zasad określonych w ust. 1–3.",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 17 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kwoty wartości rzeczy i praw majątkowych zwolnione od podatku, określone w art. 4 ust. 1 pkt 5, oraz niepodlegające opodatkowaniu, określone w art. 9 ust. 1, a także przedziały nadwyżki kwot wartości rzeczy i praw majątkowych podlegających opodatkowaniu, określone w art. 15 ust. 1, podwyższa się w przypadku wzrostu cen towarów nieżywnościowych trwałego użytku o ponad 6 %, w stopniu odpowiadającym wzrostowi tych cen.",
+     "akt": "DU/1983/207",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Upoważnienie powinno określać organ właściwy do wydania rozporządzenia i zakres spraw przekazanych do uregulowania oraz wytyczne dotyczące treści aktu.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 92 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Upoważnienie do waloryzacji kwot pomija art. 4 ust. 1 pkt 5, choć ust. 1 i 3 tego samego artykułu go obejmują",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.7,
+ "koszt_usd": null,
+ "proby": 1
+}

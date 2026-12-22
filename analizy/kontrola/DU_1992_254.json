@@ -1,0 +1,181 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1992/254",
+ "tytul": "Ustawa z dnia 20 czerwca 1992 r. o uprawnieniach do ulgowych przejazdów środkami publicznego transportu zbiorowego",
+ "raport": "analizy/DU_1992_254.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1992_254.md": "a1ac424533478b11b0f1c155ea903c1fdc29fd5306a89e57df18b5157f70947a",
+  "dane/ustawy/1992/1992-0254-o-uprawnieniach-do-ulgowych-przejazdow-srodkami-publicznego-transportu-zbioroweg.md": "f9adca0dadf8ec70484bb99cba9c926dea067127c4223a799fe1420e7399b326",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1992_254.json": "760a88c2a126f758c77a6fa8329c3ca88c4c6104cfb232665a027e18b6a392a4"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny. Art. 3 daje ulgę 37 % współmałżonkom emerytów i rencistów, na których pobiera się zasiłki rodzinne. Według art. 4 ust. 1 i 2 ustawy o świadczeniach rodzinnych taki zasiłek służy utrzymaniu dziecka albo przysługuje osobie uczącej się. Art. 7 pkt 1 wyklucza go przy pozostawaniu w związku małżeńskim. W `dane/` nie ma innego zasiłku rodzinnego na małżonka. Wykładnia nie pomaga, bo warunek jest wyraźny i nie da się go zastąpić innym kryterium. Cała wymieniona w ustawie grupa nie może więc skorzystać z ulgi. Kwoty są małe (dwa przejazdy w roku), ale sytuacja jest powszechna i przewidywalna. Ustawodawca powinien zdecydować, czy ulgę skreślić, czy oprzeć na nowym kryterium. Uboczny zarzut o wzorze dokumentu dla pustej grupy jest nietrafny: art. 6 ust. 1 obejmuje też samych emerytów i rencistów.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "uprawnieni są emeryci i renciści oraz ich współmałżonkowie, na których pobierane są zasiłki rodzinne.",
+     "akt": "DU/1992/254",
+     "jednostka": "art. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zasiłek rodzinny ma na celu częściowe pokrycie wydatków na utrzymanie dziecka.",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "dziecko lub osoba ucząca się pozostają w związku małżeńskim;",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 7 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ulga dla współmałżonków emerytów i rencistów zależy od warunku, którego nie da się dziś spełnić",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny. Od kategorii pociągu lub rodzaju komunikacji zależy wysokość wielu ulg, np. 49 % albo 37 % w art. 4 ust. 1 i 2. Art. 1b ust. 1 pkt 6 wyłącza też ustawę w komunikacji autobusowej ekspresowej, poza ulgą z art. 2 ust. 2a. Ustawa nie definiuje tych pojęć i nie upoważnia do ich określenia. Definicji nie znalazłem też w Prawie przewozowym ani w ustawach o transporcie drogowym, transporcie kolejowym i publicznym transporcie zbiorowym. Znaczenie potoczne nie wyznacza granicy między kursem przyspieszonym, pospiesznym i ekspresowym. Oznaczenie nadane przez przewoźnika może więc obniżyć lub odebrać ulgę, a pasażer nie ma ustawowego kryterium, by je podważyć. Od tego zależą też dopłaty z art. 55 ustawy o publicznym transporcie zbiorowym. Przed pracami warto przejrzeć rozporządzenia o rozkładach jazdy, ale brak kryterium w ustawie jest pewny.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przysługują w klasie 2 wyłącznie w określonych kategoriach pociągów i na podstawie określonych rodzajów biletów.",
+     "akt": "DU/1992/254",
+     "jednostka": "art. 1a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "osób w komunikacji autobusowej ekspresowej, z zastrzeżeniem art. 2 ust. 2a.",
+     "akt": "DU/1992/254",
+     "jednostka": "art. 1b ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "w pociągach innych niż osobowe oraz autobusowego w komunikacji innej niż zwykła, na podstawie biletów jednorazowych, są uprawnione osoby wymienione w ust. 1.",
+     "akt": "DU/1992/254",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "operatorowi i przewoźnikowi przysługuje dopłata do utraconych przychodów z tego tytułu.",
+     "akt": "DU/2011/13",
+     "jednostka": "art. 55 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie określa, czym różnią się kategorie pociągów i rodzaje komunikacji autobusowej, od których zależy wymiar ulgi",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2022/655, art. 130 ust. 1 pkt 3 (tylko aktywna rezerwa)",
+   "uzasadnienie": "Zarzut broni się co do terytorialnej służby wojskowej pełnionej dyspozycyjnie. Art. 130 ust. 1 pkt 2 ustawy o obronie Ojczyzny zalicza całą służbę terytorialną do czynnej, a gdy ustawa chce wyłączyć służbę dyspozycyjną, mówi to wprost (art. 330 ust. 1 pkt 1). To przemawia za ulgą. Przeciw przemawia art. 6 ust. 2 ustawy o ulgach, który każe określić dokumenty wydawane tylko na czas wykonywania czynności, także z art. 2 ust. 6. Służbę dyspozycyjną pełni się poza jednostką przez wszystkie dni poza rotacją (art. 171 ust. 2 i 4). Spór dotyczy więc ulgi 78 % przez większość miesiąca. Pozostałe zarzuty są słabe: aktywną rezerwę rozstrzyga art. 130 ust. 1 pkt 3, a wyłączenie dawnych rodzajów służby to usterka redakcyjna.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała służbę dyspozycyjną, ale pominęła końcówkę art. 6 ust. 2 o dokumentach tylko na czas czynności i przyjęła niską wagę mimo realnego sporu o ulgę 78 %.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "są uprawnieni żołnierze odbywający niezawodową służbę wojskową, z wyjątkiem służby okresowej i nadterminowej, oraz osoby spełniające obowiązek tej służby w formach równorzędnych.",
+     "akt": "DU/1992/254",
+     "jednostka": "art. 2 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "określenia dokumentów wydawanych tylko na czas wykonywania czynności, o których mowa w art. 2 ust. 1 pkt 2–5, ust. 2a oraz ust. 6.",
+     "akt": "DU/1992/254",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W pozostałe dni żołnierz OT pełni służbę dyspozycyjnie.",
+     "akt": "DU/2022/655",
+     "jednostka": "art. 171 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "służby w aktywnej rezerwie w dniach tej służby oraz odbywaniu ćwiczeń wojskowych w ramach pasywnej rezerwy;",
+     "akt": "DU/2022/655",
+     "jednostka": "art. 130 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "bezpłatne wyżywienie lub równoważnik pieniężny, z wyjątkiem żołnierzy OT pełniących terytorialną służbę wojskową dyspozycyjnie;",
+     "akt": "DU/2022/655",
+     "jednostka": "art. 330 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ulga dla żołnierzy niezawodowych wyłącza nieistniejące rodzaje służby, przez co jej zakres po ustawie o obronie Ojczyzny jest niejasny",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "NIE",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "bledne_odczytanie",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1992/254, art. 6 ust. 3 w związku z art. 5 ust. 2 pkt 3 oraz art. 6 ust. 1",
+   "uzasadnienie": "Zarzut jest niezasadny. Art. 6 ust. 3 nie ogranicza dokumentu konsula do autobusów. Mówi o dokumentach poświadczających uprawnienie do ulgowych przejazdów określonych osób, a odesłanie do art. 5 ust. 2 pkt 3 wskazuje krąg osób, nie środek transportu. Nauczyciele z art. 4 ust. 7 pkt 3 (kolej) i z art. 5 ust. 2 pkt 3 (autobus) to ta sama grupa, opisana tymi samymi słowami. Konsul może więc wydać nauczycielowi dokument, który potwierdza jego status przy obu ulgach. Rodzaje dokumentów dla osób z art. 3–5, także do ulgi kolejowej, określa rozporządzenie z art. 6 ust. 1. Nie trzeba do tego nowej kompetencji konsula. Dopisanie art. 4 ust. 7 pkt 3 byłoby tylko kosmetyką.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dokumenty poświadczające uprawnienie do korzystania z ulgowych przejazdów osób, o których mowa w art. 4 ust. 4 pkt 2a i art. 5 ust. 2 pkt 3, wydaje oraz przedłuża ich ważność konsul Rzeczypospolitej Polskiej",
+     "akt": "DU/1992/254",
+     "jednostka": "art. 6 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "nauczyciele uczący języka polskiego, historii, geografii, kultury polskiej lub innych przedmiotów nauczanych w języku polskim w szkołach i sekcjach, o których mowa w ust. 4 pkt 2a;",
+     "akt": "DU/1992/254",
+     "jednostka": "art. 4 ust. 7 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "nauczyciele uczący języka polskiego, historii, geografii, kultury polskiej lub innych przedmiotów nauczanych w języku polskim w szkołach i sekcjach, o których mowa w art. 4 ust. 4 pkt 2a.",
+     "akt": "DU/1992/254",
+     "jednostka": "art. 5 ust. 2 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Konsul wydaje dokumenty nauczycielom szkół polskich za granicą tylko do ulgi autobusowej, a nie do kolejowej",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": 0.881,
+ "proby": 1
+}

@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1991/234",
+ "tytul": "Ustawa z dnia 23 maja 1991 r. o związkach zawodowych.",
+ "raport": "analizy/DU_1991_234.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1991_234.md": "a0408d82ff9cff5e61770da1a2cd251b64653eb074bbdd47ac4eaf2f627ad886",
+  "dane/ustawy/1991/1991-0234-o-zwiazkach-zawodowych.md": "db208d3d9cb15e8801e56f665e0d560bea46124e7d70d4c425d43c350ea62771",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1991_234.json": "fd408c1c850ac7c9483dccdd9697bd948355fbc039c5746a648d63aa2452e56c"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 25¹ ust. 7 pozwala zgłosić zastrzeżenie zarówno do informacji półrocznej (ust. 2, stan na 30 czerwca/31 grudnia), jak i do pierwszej informacji nowej organizacji (ust. 3, stan na dzień złożenia informacji w trakcie półrocza). Tymczasem ust. 8 każe wystąpić o ustalenie liczby członków „na ostatni dzień danego półrocza” – przy pierwszej informacji prowadzi to do daty przyszłej (koniec bieżącego półrocza) albo poprzedzającej powstanie organizacji (koniec poprzedniego). Ust. 9 grozi utratą uprawnień, a ust. 11 każe zastąpić liczbę z informacji liczbą ustaloną przez sąd, więc organizacja nie wie, jaki stan faktyczny ma być przedmiotem wniosku. KPC o postępowaniu nieprocesowym nie wyznacza daty ustalenia; żaden inny przepis w korpusie jej nie wyznacza. Wykładnia celowościowa pomaga, ale nie usuwa sprzeczności z brzmieniem „ostatni dzień”.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Organizacja wskazana w ust. 1, która została utworzona w ciągu 6-miesięcznego okresu sprawozdawczego, przedstawia pracodawcy pierwszą informację o liczbie członków – według stanu na dzień złożenia informacji – w terminie 2 miesięcy od dnia utworzenia organizacji związkowej.",
+     "akt": "DU/1991/234",
+     "jednostka": "art. 25¹ ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "występuje do sądu rejonowego – sądu pracy właściwego ze względu na siedzibę pracodawcy z wnioskiem o ustalenie liczby członków na ostatni dzień danego półrocza.",
+     "akt": "DU/1991/234",
+     "jednostka": "art. 25¹ ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracodawca lub działająca u niego organizacja związkowa może zgłosić pisemne zastrzeżenie co do liczebności danej zakładowej organizacji związkowej w terminie 30 dni od dnia przedstawienia przez tę organizację informacji, o której mowa w ust. 2 lub 3.",
+     "akt": "DU/1991/234",
+     "jednostka": "art. 25¹ ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Sąd ma ustalić liczbę członków na datę niezgodną z datą informacji z art. 25¹ ust. 3",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Terminy z art. 32 ust. 1¹ i fikcja zgody z ust. 1² odnoszą się wyłącznie do „zarządu zakładowej organizacji związkowej”. Tymczasem zgodę w trybie ust. 9 wyraża „właściwy statutowo organ organizacji związkowej” spoza zakładu, a w okresie 6 miesięcy od utworzenia komitetu założycielskiego (ust. 7) zarząd jeszcze nie istnieje i ustawa nie wskazuje organu właściwego do zgody. Dla tych podmiotów nie ma ani terminu, ani skutku milczenia: pracodawca ryzykuje rekompensatę z ust. 1³ i odpowiedzialność karną, a organ może blokować czynność bez końca. KC (art. 63) nie nakłada terminu na zgodę osoby trzeciej, art. 42 dotyczy braku organu, nie braku terminu; ustawa z 2023 r. (art. 51) reguluje inną materię. Rozszerzająca analogia ust. 1² byłaby wykładnią contra legem na niekorzyść osób chronionych.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Termin na wyrażenie zgody lub odmowę wyrażenia zgody przez zarząd zakładowej organizacji związkowej wynosi:",
+     "akt": "DU/1991/234",
+     "jednostka": "art. 32 ust. 1¹",
+     "zgodny": true
+    },
+    {
+     "tekst": "Bezskuteczny upływ terminów, o których mowa w ust. 1[1], jest równoznaczny z wyrażeniem zgody przez zarząd zakładowej organizacji związkowej.",
+     "akt": "DU/1991/234",
+     "jednostka": "art. 32 ust. 1²",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zgodę, o której mowa w ust. 1, wyraża właściwy statutowo organ organizacji związkowej, w której dana osoba pełni albo pełniła tę funkcję.",
+     "akt": "DU/1991/234",
+     "jednostka": "art. 32 ust. 9 zdanie trzecie",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ochrona przewidziana w ust. 1 przysługuje, przez okres 6 miesięcy od dnia utworzenia komitetu założycielskiego zakładowej organizacji związkowej, niewięcej niż trzem osobom wykonującym pracę zarobkową wskazanym uchwałą komitetu założycielskiego.",
+     "akt": "DU/1991/234",
+     "jednostka": "art. 32 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na zgodę organu związkowego i skutek jego milczenia nie obejmują komitetu założycielskiego ani organu z art. 32 ust. 9",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 34¹ ust. 1 pkt 2, ust. 2 i ust. 3 rozróżniają trzy rodzaje zwolnień, w tym „od pracy z zachowaniem prawa do wynagrodzenia” na podstawie art. 31 ust. 4 (osoby niebędące pracownikami). Ust. 5 przyznaje kompetencję do określenia sposobu i trybu ponoszenia kosztów tylko przy dwóch pierwszych rodzajach, pomijając trzeci – wygląda to na przeoczenie redakcyjne, bo ustawodawca konsekwentnie używa odrębnych zwrotów. Skutek jest jednak ograniczony: obowiązek współfinansowania z ust. 1 istnieje nadal i jest sankcjonowany (art. 35 ust. 1 pkt 7), a spór o rozliczenie między pracodawcami można prowadzić na podstawie KC; brak jest tylko jednostronnej kompetencji do wyznaczenia trybu. To usterka porządkowa do poprawy przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Sposób i tryb ponoszenia kosztów, o których mowa w ust. 1, określa każdy pracodawca, który zwolni osobę lub osoby wykonujące pracę zarobkową z obowiązku świadczenia pracy lub od pracy zawodowej z zachowaniem prawa do wynagrodzenia, w zakresie dotyczącym kosztów związanych z zatrudnianiem tej osoby lub tych osób wykonujących pracę zarobkową.",
+     "akt": "DU/1991/234",
+     "jednostka": "art. 34¹ ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "od pracy zawodowej z zachowaniem prawa do wynagrodzenia – na podstawie art. 31 ust. 3 lub od pracy z zachowaniem prawa do wynagrodzenia – na podstawie art. 31 ust. 4",
+     "akt": "DU/1991/234",
+     "jednostka": "art. 34¹ ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Inna niż pracownik osoba wykonująca pracę zarobkową ma prawo do zwolnienia od pracy na czas niezbędny do wykonania doraźnej czynności wynikającej z jej funkcji związkowej, jeżeli czynność ta nie może być wykonana w czasie wolnym od pracy.",
+     "akt": "DU/1991/234",
+     "jednostka": "art. 31 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 34¹ ust. 5 pomija zwolnienie z art. 31 ust. 4, choć ust. 1–3 je obejmują",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.9,
+ "koszt_usd": null,
+ "proby": 1
+}

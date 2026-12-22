@@ -1,0 +1,122 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1982/210",
+ "tytul": "Ustawa z dnia 16 września 1982 r. Prawo spółdzielcze.",
+ "raport": "analizy/DU_1982_210.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1982_210.md": "6901626f9448b52e237208f0734421c05591f5dd1e1b6914410c8b980afb60b4",
+  "dane/ustawy/1982/1982-0210-prawo-spoldzielcze.md": "53fdedb52bb889d9453d7ce11e85dda0ad5d5e8a6862d3de51d1947c6f8a29d9",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1982_210.json": "c7861909f9e611a461ba432ddd6afbfe369267808aefc83cadf4f19dfae9abf3"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 24 § 10 to zamknięte wyliczenie chwil skuteczności: pkt 1 wyłącza przypadek wniesienia odwołania, pkt 2 dotyczy jego niewniesienia, pkt 3 i 4 wymagają uchwały walnego zgromadzenia albo orzeczenia sądu. Gdy członek wniósł odwołanie, walne zgromadzenie nie rozpatrzyło go w terminie z § 9, a członek nie wniósł pozwu w terminie z § 7, żaden punkt nie wskazuje chwili skuteczności wykluczenia. Art. 32 § 2 tylko zawiesza bieg terminów. Od daty ustania członkostwa zależą wypłata udziałów (art. 26 § 1), prawo głosu i kworum oraz, w spółdzielniach pracy, wygaśnięcie spółdzielczej umowy o pracę (art. 186 § 1, art. 193 § 4). Wykładnia celowościowa może lukę załatać, ale wymaga odejścia od literalnego brzmienia pkt 1, więc spór jest realny.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) bezskutecznego upływu terminu do zaskarżenia do sądu uchwały rady nadzorczej, chyba że członek przed upływem tego terminu wniósł odwołanie od uchwały rady do walnego zgromadzenia;",
+     "akt": "DU/1982/210",
+     "jednostka": "art. 24 § 10 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W wypadku bezskutecznego upływu terminu do rozpatrzenia odwołania przez walne zgromadzenie, termin do zaskarżenia do sądu uchwały rady nadzorczej, o którym mowa w § 6 pkt 2, biegnie od dnia, w którym odwołanie powinno być najpóźniej rozpatrzone.",
+     "akt": "DU/1982/210",
+     "jednostka": "art. 24 § 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odwołanie powinno być rozpatrzone na najbliższym walnym zgromadzeniu, nie później jednak niż w ciągu dwunastu miesięcy od dnia wniesienia odwołania.",
+     "akt": "DU/1982/210",
+     "jednostka": "art. 24 § 9",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie mówi, kiedy wykluczenie staje się skuteczne, jeśli walne zgromadzenie nie rozpatrzyło odwołania, a członek nie wniósł pozwu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 108b § 4 wiąże sześciotygodniowy termin na pozew z dniem odbycia walnego zgromadzenia także w razie niepodjęcia uchwały w trzymiesięcznym terminie z § 3. Jeżeli zarząd nie zwoła walnego zgromadzenia, zdarzenie to nigdy nie następuje, a ustawa nie wskazuje innego początku terminu. Zastępcze zwołanie z art. 39 § 5 obejmuje tylko żądania z § 2 i 3, a art. 267c pkt 4 przewiduje wyłącznie sankcję karną. Dla analogicznego trybu art. 108a § 5 ustawodawca wyraźnie uregulował nierozpatrzenie żądania w ciągu trzech miesięcy, co przy wykładni a contrario osłabia analogię. Skutek jest realny: albo pozew nigdy nie wygasa i spółdzielnia pozostaje w niepewności, albo jest niedopuszczalny i członkowie tracą drogę sądową o podział majątku.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W razie niepodjęcia przez walne zgromadzenie dotychczasowej spółdzielni, w terminie określonym w § 3, uchwały o podziale spółdzielni, lub w razie podjęcia uchwały odmawiającej podziału, reprezentanci członków, którzy podjęli uchwałę, o której mowa w § 1, mogą w terminie sześciu tygodni od dnia odbycia walnego zgromadzenia, wystąpić do sądu o wydanie orzeczenia zastępującego uchwałę walnego zgromadzenia, o której mowa w § 3.",
+     "akt": "DU/1982/210",
+     "jednostka": "art. 108b § 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepis § 4 stosuje się odpowiednio w razie nierozpatrzenia przez walne zgromadzenie zgłoszonego przez członków żądania w terminie trzech miesięcy od dnia jego doręczenia.",
+     "akt": "DU/1982/210",
+     "jednostka": "art. 108a § 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W wypadkach wskazanych w § 2 i 3 walne zgromadzenie (zebranie przedstawicieli) zwołuje się w takim terminie, aby mogło się ono odbyć w ciągu sześciu tygodni od dnia wniesienia żądania.",
+     "akt": "DU/1982/210",
+     "jednostka": "art. 39 § 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na pozew w sprawie podziału spółdzielni liczy się od walnego zgromadzenia, które mogło się nie odbyć",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 125 § 1 pkt 2 odsyła do art. 272 ust. 3 i 4 ustawy o BFG, podczas gdy przypis 3 w samym tekście Prawa spółdzielczego wskazuje, że element odsyłający do ust. 4 został uchylony ustawą z dnia 7 kwietnia 2022 r. Odesłanie do uchylonego ustępu jest bez skutku, a obowiązujący nadal ust. 3 wyznacza zakres pierwszeństwa należności BFG z tytułu finansowania przymusowej restrukturyzacji, więc wada nie wywołuje realnych skutków dla likwidatora ani wierzycieli. To usterka redakcyjna do poprawienia przy najbliższej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "należności Bankowego Funduszu Gwarancyjnego z tytułu finansowania z funduszu gwarancyjnego banków przymusowej restrukturyzacji, o którym mowa w art. 272 ust. 3 i 4[^3] ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji",
+     "akt": "DU/1982/210",
+     "jednostka": "art. 125 § 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchylony przez art. 16 pkt 39 lit. b ustawy z dnia 7 kwietnia 2022 r. o zmianie ustawy o listach zastawnych i bankach hipotecznych oraz niektórych innych ustaw (Dz. U. poz. 872 oraz z 2023 r. poz. 1843), która weszła w życie z dniem 8 lipca 2022 r.; weszła w życie z dniem 7 maja 2022 r.",
+     "akt": "DU/1982/210",
+     "jednostka": "przypis 3 do art. 125 § 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 125 § 1 pkt 2 odsyła do uchylonego art. 272 ust. 4 ustawy o BFG",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.6,
+ "koszt_usd": null,
+ "proby": 1
+}

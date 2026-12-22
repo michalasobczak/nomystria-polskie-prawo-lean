@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1991/425",
+ "tytul": "Ustawa z dnia 7 września 1991 r. o systemie oświaty.",
+ "raport": "analizy/DU_1991_425.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1991_425.md": "89c521ece25f4a1877ff7066c4b3c0a04308c7b9e002c881738f2e8cc57c68a0",
+  "dane/ustawy/1991/1991-0425-o-systemie-oswiaty.md": "dd9acbfff583f10e6d3e2c9368610affd378ef9e8095be5918393bef23526ad2",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1991_425.json": "c6f69119fe390a6e1cf8af8af3580a427dfed911cdf541f01063f8f51d0b80cb"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 44zzzzi pkt 2 i 3 liczy okres przechowywania od roku wydania dokumentu z zamkniętej listy. Lista obejmuje informację dla osoby, która nie zdała matury (art. 44zzl ust. 5), ale pomija taką samą informację po niezdanym egzaminie zawodowym (art. 44zzzo ust. 5). Kto nie zda i nie wróci na egzamin, tego dane o niepełnosprawności lub rozpoznaniu (art. 44zzzze ust. 1 pkt 1 lit. k) nie mają ustawowego terminu usunięcia. U osoby, która zdała, termin wynosi rok. Niezdany egzamin zawodowy to sytuacja zwyczajna, a chodzi o dane o zdrowiu. Ustawa nie ma przepisu zastępczego; art. 44zzzzk ust. 3 dotyczy tylko historii modyfikacji. Ogólne zasady ochrony danych nie wyznaczają konkretnej daty. Słabszy jest wątek ósmoklasisty, bo uczeń zwykle później kończy szkołę i dostaje zaświadczenie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3) przez okres roku kalendarzowego, licząc od dnia 1 stycznia roku kalendarzowego następującego po roku wydania zdającemu odpowiednio zaświadczenia o szczegółowych wynikach egzaminu ósmoklasisty",
+     "akt": "DU/1991/425",
+     "jednostka": "art. 44zzzzi pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "d) egzaminu zawodowego, o których mowa w art. 44zzzze ust. 1 pkt 1 lit. k oraz o;",
+     "akt": "DU/1991/425",
+     "jednostka": "art. 44zzzzi pkt 3 lit. d",
+     "zgodny": true
+    },
+    {
+     "tekst": "5. Zdający, który nie zdał egzaminu zawodowego, otrzymuje informację o wynikach z poszczególnych części tego egzaminu opracowaną przez okręgową komisję egzaminacyjną.",
+     "akt": "DU/1991/425",
+     "jednostka": "art. 44zzzo ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Okres przechowywania danych w SIOEO i SIOEZ nie zaczyna biegu dla osób, które nie uzyskały certyfikatu, świadectwa ani zaświadczenia",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2016/862 art. 23a i art. 23c; DU/1991/425 art. 92p ust. 8 pkt 2",
+   "uzasadnienie": "Spójnik „albo” w art. 92p ust. 1 pkt 1 jest błędny, ale wykładnia daje jeden rozsądny wynik: obie przesłanki muszą być spełnione łącznie. Potwierdza to ust. 8 pkt 2, który na dowód spełnienia warunku każe złożyć oświadczenie o niekaralności, bez wzmianki o braku zakazu. Przy odczytaniu rozłącznym do opieki nad dziećmi dopuszczono by osobę objętą sądowym zakazem takiej pracy, co jest absurdem. Dopuszczenie osoby z zakazem jest zresztą przestępstwem (art. 23c ustawy z 2016 r.), a dopuszczenie skazanego za wiele z tych czynów jest karalne na podstawie art. 23a. Poza tymi przepisami zostają głównie czyny z rozdziału XXVI KK inne niż art. 207, np. art. 208, ale tu wystarcza wykładnia. Spójnik warto poprawić przy okazji, razem z art. 120 ust. 3a Prawa oświatowego.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, choć sama przyznała, że wykładnia ją usuwa, i pominęła art. 92p ust. 8 pkt 2 oraz art. 23c ustawy z 2016 r.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "albo wobec której nie orzeczono zakazu prowadzenia działalności związanej z wychowywaniem, leczeniem, edukacją małoletnich lub opieką nad nimi",
+     "akt": "DU/1991/425",
+     "jednostka": "art. 92p ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "składa w formie pisemnej oświadczenie o niekaralności za przestępstwa, o których mowa w ust. 1 pkt 1.",
+     "akt": "DU/1991/425",
+     "jednostka": "art. 92p ust. 8 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "osobę wiedząc, że osoba ta ma obowiązek stosowania się do orzeczonego przez sąd zakazu zajmowania wszelkich lub określonych stanowisk",
+     "akt": "DU/2016/862",
+     "jednostka": "art. 23c",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Warunek niekaralności kadry wypoczynku spełnia osoba skazana, jeżeli nie orzeczono wobec niej zakazu, bo przesłanki połączono spójnikiem „albo”",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1991/425 art. 22as ust. 2 pkt 3 i art. 22at ust. 1 pkt 2a",
+   "uzasadnienie": "Usterka jest prawdziwa, ale błaha. Art. 22as ust. 2 pkt 4 łączy dwa braki spójnikiem „i”, a przepis o skreśleniu z listy (art. 22at ust. 1 pkt 2a) używa „lub”. Zestawienie obu przepisów pokazuje, że brak jednego przymiotu ma wystarczyć. Pozbawienie praw publicznych przy skazaniu za przestępstwo umyślne wyklucza już pkt 3. Scenariusz z zatarciem skazania przy trwającym środku karnym odpada, bo zatarcie nie może nastąpić przed wykonaniem tego środka (art. 107 § 6 KK). Zostają przypadki rzadkie, np. kara Trybunału Stanu albo ubezwłasnowolnienie częściowe osoby z wyższym wykształceniem i rekomendacją instytucji. Nikt nie traci tu realnie prawa ani pieniędzy. Do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "4) nie ma pełnej zdolności do czynności prawnych i nie korzysta z pełni praw publicznych.",
+     "akt": "DU/1991/425",
+     "jednostka": "art. 22as ust. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "2a) w przypadku utraty przez rzeczoznawcę pełnej zdolności do czynności prawnych lub pełni praw publicznych;",
+     "akt": "DU/1991/425",
+     "jednostka": "art. 22at ust. 1 pkt 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) skazana prawomocnym wyrokiem za umyślne przestępstwo lub umyślne przestępstwo skarbowe;",
+     "akt": "DU/1991/425",
+     "jednostka": "art. 22as ust. 2 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz wpisu na listę rzeczoznawców obejmuje tylko osobę, która jednocześnie nie ma pełnej zdolności do czynności prawnych i nie korzysta z pełni praw publicznych",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1991/425 art. 44zzzb ust. 3 pkt 2 i 3, art. 44zzzu ust. 2 i 4",
+   "uzasadnienie": "Pominięcie jest prawdziwe, ale skutek mały. Art. 44zzzu ust. 1 wymienia tylko zdających z art. 44zzzb ust. 3 pkt 1, choć odsyła do zwolnień obejmujących także pkt 2. Uczeń u rzemieślnika nie traci jednak dostępu do egzaminu: art. 44zzzb ust. 3 pkt 2 pozwala mu przystąpić bez limitu podejść. Art. 44zzzu ust. 4 każe każdemu zdającemu zdawać w pełnym zakresie dopiero po 5 latach, więc wcześniej wystarcza niezdana część. Po ukończeniu szkoły jest absolwentem z pkt 3 i ma wyraźne prawo do poprawiania części z art. 44zzzu ust. 2. Wątpliwość dotyczy więc tylko powtórki w trakcie nauki i ma rozsądne rozwiązanie w wykładni. Dopisanie „i 2” wystarczy przy okazji innej zmiany.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała przeoczenie, ale zawyżyła istotność, bo pominęła prawo absolwenta z art. 44zzzu ust. 2 i ogólną regułę 5 lat z ust. 4.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 44zzzu. 1. Zdający, o którym mowa w art. 44zzzb ust. 3 pkt 1:",
+     "akt": "DU/1991/425",
+     "jednostka": "art. 44zzzu ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) mogą przystąpić absolwenci branżowych szkół I stopnia, branżowych szkół II stopnia, techników i szkół policealnych",
+     "akt": "DU/1991/425",
+     "jednostka": "art. 44zzzb ust. 3 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "– zdający ten przystępuje do egzaminu zawodowego w pełnym zakresie.",
+     "akt": "DU/1991/425",
+     "jednostka": "art. 44zzzu ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Uczniowie-młodociani pracownicy u rzemieślnika nie mają przyznanego prawa do ponownego przystąpienia do niezdanej części egzaminu zawodowego w trakcie nauki",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.936,
+ "proby": 1
+}
