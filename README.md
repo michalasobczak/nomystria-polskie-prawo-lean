@@ -1361,18 +1361,6 @@ Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); 
 
 **Ocena wagi się zmieniła.** Z 42 problemów, którym analiza dała wagę wysoką, utrzymało ją 16. Kolejne 34 kontrola podniosła ze średniej do wysokiej.
 
-**Przykłady problemów o wadze wysokiej:**
-
-- [Rejestr sprawców przestępstw na tle seksualnym](analizy/kontrola/DU_2016_862.md): dla części wpisanych nieletnich, wobec których środek wychowawczy ustał z mocy prawa, ustawa nie podaje terminu usunięcia danych, więc zostają w rejestrze do śmierci.
-- [Status sędziów Trybunału Konstytucyjnego](analizy/kontrola/DU_2016_2073.md): ustawa nie mówi, co dalej, gdy ślubowanie sędziego nie zostanie odebrane.
-- [Choroby zakaźne](analizy/kontrola/DU_2008_1570.md): lekarz może zatrzymać osobę w szpitalu lub izolacji bez jej zgody i bez decyzji, a ustawa nie wskazuje sądu, który to zbada.
-- [Trybunał Stanu](analizy/kontrola/DU_1982_84.md): po wyroku TK ustawa nie określa większości, jaką Sejm pociąga do odpowiedzialności Prezesa NBP.
-
-**Przykłady problemów odrzuconych:**
-
-- [Świadczenia z ubezpieczenia społecznego](analizy/kontrola/DU_1999_636.md), Z2: rzekomy brak organu odwoławczego zamyka ustawa o systemie ubezpieczeń społecznych (art. 66 ust. 5).
-- [Zapasy ropy i gazu](analizy/kontrola/DU_2007_343.md), Z2: właściwy organ Policji wskazuje ustawa o Policji (art. 6a).
-
 **Kto oceniał.** Każdą ustawę ocenił jeden model:
 
 | Model | Ustawy | Problemy | Rozpatrzyć |
