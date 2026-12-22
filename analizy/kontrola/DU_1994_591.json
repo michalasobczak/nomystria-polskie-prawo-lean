@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1994/591",
+ "tytul": "Ustawa z dnia 29 września 1994 r. o rachunkowości.",
+ "raport": "analizy/DU_1994_591.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1994_591.md": "ba6806baf1e8e726bfdcfb1d563b0e59b14690012161254ecb74c2499f163954",
+  "dane/ustawy/1994/1994-0591-o-rachunkowosci.md": "4605a5f61a6c26fcd60a9c7d98b1a5c0341b2f0b8a101639ca8b94896b8b3733",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1994_591.json": "ccd9f25775ace7c921c330c1bff9b64f6bcdc1dcfa80329cc2b3cd6668965cb0"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1994/591 art. 8 ust. 2 i art. 8 ust. 3 zdanie drugie (skutki zaprzestania stosowania MSR); art. 53 ust. 1 (zatwierdzenie sprawozdania)",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Nowela z 2024 r. dodała art. 45 ust. 1ba i objęła nim ust. 1 i 1d, a pominęła ust. 1c oraz art. 8 ust. 3 zdanie pierwsze. Nie wiadomo więc wprost, kto decyduje o przejściu na MSR. Skutek jest jednak mały. Spółka usuwa wątpliwość jedną uchwałą organu zatwierdzającego, a ten sam organ i tak zatwierdza sprawozdanie (art. 53 ust. 1). Ustawa nie przewiduje nieważności sprawozdania z powodu braku takiej decyzji. Powrót na zasady ustawy nie jest nieuregulowany: art. 8 ust. 3 zdanie drugie każe stosować ust. 1 i 2 do każdego zaprzestania stosowania MSR. Brakuje tylko szczególnej reguły dla kapitału z aktualizacji wyceny. Nikt nie traci prawa ani terminu. Warto dopisać ust. 1ba przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie potwierdziła pominięcie w tekście, ale przeoczyła art. 8 ust. 3 zdanie drugie i proste obejście przez uchwałę organu zatwierdzającego, przez co zawyżyła wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Decyzję w sprawie sporządzania sprawozdań finansowych zgodnie z MSR, przez jednostki, o których mowa w ust. 1a oraz 1b, podejmuje organ zatwierdzający.",
+     "akt": "DU/1994/591",
+     "jednostka": "art. 45 ust. 1c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do zmian zasad (polityki) rachunkowości polegających na zaprzestaniu stosowania MSR przy sporządzaniu sprawozdań finansowych stosuje się odpowiednio przepisy ust. 1 i 2.",
+     "akt": "DU/1994/591",
+     "jednostka": "art. 8 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skutki zmiany przyjętych zasad (polityki) rachunkowości odnosi się na kapitał (fundusz) własny i wykazuje jako zysk (stratę) z lat ubiegłych.",
+     "akt": "DU/1994/591",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "podlega zatwierdzeniu przez organ zatwierdzający",
+     "akt": "DU/1994/591",
+     "jednostka": "art. 53 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie wskazuje organu, który decyduje o stosowaniu MSR przez podatników krajowego podatku wyrównawczego (art. 45 ust. 1ba), ani skutków zaprzestania stosowania MSR przez te jednostki",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Broni się tylko zarzut redakcyjny. Art. 69 ust. 1 pkt 5 nie ma warunku, który ustawodawca zapisał w pkt 2 i w art. 68 ust. 1 pkt 3. Ryzyko karne jest pozorne. Atestacji podlega sprawozdawczość (art. 64 ust. 7), więc gdy jednostka zgodnie z prawem jej nie sporządza, nie ma dokumentu do złożenia. Art. 79 karze tylko działanie „wbrew przepisom ustawy”, a jednostka z art. 63u jest wprost „zwolniona z obowiązku”. Podobnie jest przy art. 63v i 84a. Dodatkowo art. 63v pkt 3 nakazuje złożyć w rejestrze dokumenty grupy, co potwierdza, że nie oczekuje się własnej atestacji jednostki zależnej. Wykładnia daje jeden rozsądny wynik. Pozostaje najwyżej wątpliwość techniczna przy składaniu dokumentów. Do poprawienia przy okazji.",
+   "uwaga_do_kontroli": "Niska waga jest trafna, ale kontrola uznała usterkę za istotną, choć sama wykluczyła skazanie, i pominęła znamię „wbrew przepisom ustawy” z art. 79 oraz art. 63v pkt 3.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "sprawozdanie z atestacji sprawozdawczości zrównoważonego rozwoju – w przypadku jednostek, o których mowa w art. 63r ust. 1",
+     "akt": "DU/1994/591",
+     "jednostka": "art. 69 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "sprawozdanie z badania sprawozdania finansowego, jeżeli podlegało ono badaniu,",
+     "akt": "DU/1994/591",
+     "jednostka": "art. 69 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest zwolniona z obowiązku sporządzenia sprawozdawczości zrównoważonego rozwoju, jeżeli są spełnione łącznie następujące warunki:",
+     "akt": "DU/1994/591",
+     "jednostka": "art. 63u ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto wbrew przepisom ustawy:",
+     "akt": "DU/1994/591",
+     "jednostka": "art. 79",
+     "zgodny": true
+    },
+    {
+     "tekst": "kierownik tej jednostki zależnej złoży we właściwym rejestrze sądowym, w terminie 12 miesięcy od dnia bilansowego, sprawozdawczość zrównoważonego rozwoju grupy kapitałowej",
+     "akt": "DU/1994/591",
+     "jednostka": "art. 63v pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek złożenia w rejestrze sprawozdania z atestacji, które w części przypadków zgodnie z prawem nie powstaje, sankcjonowany karnie",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.532,
+ "proby": 1
+}

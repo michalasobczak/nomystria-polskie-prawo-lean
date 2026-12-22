@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1992/86",
+ "tytul": "Ustawa z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych",
+ "raport": "analizy/DU_1992_86.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1992_86.md": "8c980d28d241ba6679e1b473bc4b7f6693543edd4f94dfe5c32901f9969e478b",
+  "dane/ustawy/1992/1992-0086-o-podatku-dochodowym-od-osob-prawnych.md": "607e58707097111d14cd4777220f84055a4bab17e29f1884f9fb343df89a4891",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1992_86.json": "3fc74bf8901e7e34d6eb87b3366fdd7f91fc3a1f94482752a5d9452297c14859"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK. Art. 28t ust. 3 CIT każe liczyć termin zapłaty ryczałtu od dnia poprzedzającego dzień zdarzenia z katalogu — w tym postawienia w stan upadłości czy zaprzestania działalności „z jakiejkolwiek innej przyczyny”, także gdy podatnik nie ma na nie wpływu i dowiaduje się o nich dopiero po ich zaistnieniu. Ordynacja podatkowa (art. 51 § 1, art. 53 § 1 i § 4) zamienia to automatycznie w zaległość podatkową z odsetkami; żaden przepis w korpusie tego nie uchyla (art. 54 nie obejmuje tej sytuacji, a art. 91 Prawa upadłościowego dotyczy tylko cywilnej wymagalności). Przesłanka „znacznie ograniczy zakres tej działalności” nie ma ustawowego kryterium ani daty. Podatnik mógł co prawda zapłacić wcześniej (art. 28t ust. 2), ale ustawowy termin z art. 28t ust. 1 pkt 2 pozostaje przy zdarzeniach niezależnych od niego pozorny.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3. Jeżeli przed terminem zapłaty ryczałtu, o którym mowa w ust. 1 pkt 2, podatnik zostanie postawiony w stan likwidacji albo upadłości, zostanie przejęty przez inny podmiot lub zaprzestanie prowadzenia działalności z jakiejkolwiek innej przyczyny, albo znacznie ograniczy zakres tej działalności, termin zapłaty tego ryczałtu upływa z dniem poprzedzającym dzień zaistnienia jednego z tych zdarzeń.",
+     "akt": "DU/1992/86",
+     "jednostka": "art. 28t ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) ryczałtu od rozdysponowanego dochodu z tytułu zysku netto – do końca trzeciego miesiąca roku podatkowego następującego po roku, w którym dokonano w całości lub w części wypłaty tego dochodu lub rozdysponowano nim w jakiejkolwiek innej formie;",
+     "akt": "DU/1992/86",
+     "jednostka": "art. 28t ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 1. Zaległością podatkową jest podatek niezapłacony w terminie płatności.",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 51 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 4. Odsetki za zwłokę naliczane są od dnia następującego po dniu upływu terminu płatności podatku lub terminu, w którym płatnik lub inkasent był obowiązany dokonać wpłaty podatku na rachunek organu podatkowego.",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 53 § 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin zapłaty ryczałtu upływa przed zdarzeniem, które go wyznacza, także gdy zdarzenie nie zależy od podatnika",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "CZESCIOWO. W dostępnym tekście ujednoliconym ustawy o rodzinnych ogrodach działkowych brak jakiegokolwiek zwolnienia z CIT — art. 33 ust. 2 pkt 3 wymienia wręcz podatki jako koszt funkcjonowania ROD — więc odesłania z art. 27 ust. 1 i art. 40 ust. 2 pkt 8 CIT prowadzą w korpusie do pustego zbioru i mogą wprowadzać adresatów w błąd. Nie można jednak rozstrzygnąć, czy zbiór jest faktycznie pusty: art. 53–64 ustawy o ROD są w korpusie pominięte, a to przepisy zmieniające inne ustawy, które mogły nowelizować CIT. Ostateczny wynik zależy od aktu spoza dane/.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "Art. 53–64 ustawy z dnia 13 grudnia 2013 r. o rodzinnych ogrodach działkowych w pierwotnym brzmieniu (Dz. U. 2014 poz. 40, ISAP WDU20140000040) oraz ich aktualne brzmienie w ISAP — czy którykolwiek z tych przepisów zmieniających nowelizował ustawę o CIT (art. 6, art. 17 lub art. 27), przyznając zwolnienie podmiotom ogrodowym; ewentualnie także orzecznictwo TK dotyczące zwolnienia PZD z CIT.",
+   "cytaty": [
+    {
+     "tekst": "Podatnicy, z wyjątkiem zwolnionych od podatku na podstawie art. 6 ust. 1, z zastrzeżeniem ust. 1d i 1da, art. 17 ust. 1 pkt 4a lit. a oraz przepisów ustawy wymienionej w art. 40 ust. 2 pkt 8, są obowiązani",
+     "akt": "DU/1992/86",
+     "jednostka": "art. 27 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "8) ustawy z dnia 13 grudnia 2013 r. o rodzinnych ogrodach działkowych (Dz. U. z 2021 r. poz. 1073).",
+     "akt": "DU/1992/86",
+     "jednostka": "art. 40 ust. 2 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) ubezpieczenia, podatki i inne opłaty publicznoprawne;",
+     "akt": "DU/2014/40",
+     "jednostka": "art. 33 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 53–64. (pominięte)",
+     "akt": "DU/2014/40",
+     "jednostka": "art. 53–64",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa zwalnia z obowiązku złożenia zeznania podmioty zwolnione na podstawie ustawy, która nie przewiduje żadnego zwolnienia",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.1,
+ "koszt_usd": null,
+ "proby": 1
+}

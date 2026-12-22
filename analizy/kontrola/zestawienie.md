@@ -2,32 +2,32 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 660. Ocenione problemy: 2406.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2322.
+- Ustawy z wynikiem: 670. Ocenione problemy: 2428.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2344.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1321 | 55% |
-| drobna | 989 | 41% |
-| sprawdzić poza korpusem | 41 | 2% |
+| rozpatrzyć | 1325 | 55% |
+| drobna | 1006 | 41% |
+| sprawdzić poza korpusem | 42 | 2% |
 | odrzucić | 55 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 384 | 1503 | 757 (50%) | 689 (46%) | 22 (1%) | 35 (2%) |
+| Claude Opus 5.6 | 390 | 1516 | 757 (50%) | 702 (46%) | 22 (1%) | 35 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 259 | 835 | 521 (62%) | 285 (34%) | 15 (2%) | 14 (2%) |
+| Mistral Large 4 | 263 | 844 | 525 (62%) | 289 (34%) | 16 (2%) | 14 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1320 |
-| mala waga | 826 |
-| rozwiazuje wykladnia | 166 |
-| zalezy od innego aktu | 41 |
+| realny skutek | 1324 |
+| mala waga | 841 |
+| rozwiazuje wykladnia | 168 |
+| zalezy od innego aktu | 42 |
 | pokryte innym przepisem | 25 |
 | przepis wygasly | 12 |
 | bledne odczytanie | 10 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1238 |
-| powierzchowna | 880 |
-| nietrafna | 288 |
+| trafna | 1247 |
+| powierzchowna | 887 |
+| nietrafna | 294 |
 
-## Problemy do rozpatrzenia (1321)
+## Problemy do rozpatrzenia (1325)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -1191,6 +1191,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1994/593](DU_1994_593.md) Z2 | Brak skutku naruszenia zakazu łączenia członkostwa w kolegium z zatrudnieniem w urzędzie jednostki samorządu albo w administracji państwowej |
 | średnia | [DU/1994/593](DU_1994_593.md) Z3 | Postępowanie dyscyplinarne wobec prezesa kolegium można wszcząć tylko na jego własny wniosek |
 | średnia | [DU/1994/593](DU_1994_593.md) Z5 | Świadczenia wypadkowe pozaetatowych członków kolegium nie mają zasad ustalania ani trybu przyznawania |
+| średnia | [DU/1994/567](DU_1994_567.md) Z1 | Warunek członkostwa najemców w spółdzielni nie da się spełnić według obecnego prawa spółdzielczego |
 | średnia | [DU/1994/535](DU_1994_535.md) Z1 | Dwa sprzeczne katalogi środków przymusu w sytuacji interwencji zespołu ratownictwa medycznego |
 | średnia | [DU/1994/535](DU_1994_535.md) Z2 | Brak początku biegu 14-dniowego terminu rozprawy po zawiadomieniach z art. 22 ust. 2b i ust. 6 |
 | średnia | [DU/1994/535](DU_1994_535.md) Z3 | Ocena zasadności przymusu zleconego przez pielęgniarkę w podmiocie leczniczym, gdy lekarz go nie zatwierdził |
@@ -1199,6 +1200,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1994/398](DU_1994_398.md) Z3 | Brak trybu wykonania art. 10 ust. 6 po upadłości Korporacji i brak ochrony wpływów po dniu ogłoszenia upadłości |
 | średnia | [DU/1994/388](DU_1994_388.md) Z1 | Formuła „zarządca, któremu zarząd powierzono w sposób określony w art. 18 ust. 1” pomija zarządcę powołanego uchwałą notarialną z art. 18 ust. 2a |
 | średnia | [DU/1994/388](DU_1994_388.md) Z3 | Zarząd nie ma terminu na zwołanie zebrania na wniosek właścicieli mających 1/10 udziałów, a bezczynność zarządu nie ma skutku |
+| średnia | [DU/1994/363](DU_1994_363.md) Z3 | Porozumienie w sprawie zwolnienia podatkowego z „właściwym organem skarbowym”, który nie jest organem podatkowym dla tych podatków |
 | średnia | [DU/1994/225](DU_1994_225.md) Z2 | Obowiązek pokrywania kosztów obiektów Wydziału Teologicznego nałożony na podmiot bez osobowości prawnej |
 | średnia | [DU/1994/214](DU_1994_214.md) Z1 | Odesłanie w art. 18h ust. 3 do uchylonego art. 15b pozostawia bez reguły emeryturę osoby, która pełniła służbę w organach bezpieczeństwa państwa i wybrała rozdział 1a |
 | średnia | [DU/1994/214](DU_1994_214.md) Z2 | Art. 42 ust. 3 pomija Straż Marszałkowską, więc emeryt może jednocześnie pobierać emeryturę i uposażenie po zwolnieniu ze służby |
@@ -1207,6 +1209,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1994/36](DU_1994_36.md) Z3 | „Renta wdowia” wojskowa nie obejmuje osoby, której małżonek zmarł w czasie służby, w odróżnieniu od ustawy policyjnej i ustawy FUS |
 | średnia | [DU/1993/211](DU_1993_211.md) Z1 | Zakres podmiotowy art. 15 ust. 3 opiera się na definicji z ustawy uchylonej w 2004 r. |
 | średnia | [DU/1993/211](DU_1993_211.md) Z3 | Zakaz z art. 17d nie określa adresata ani podstawy obliczenia progu 20 % |
+| średnia | [DU/1993/154](DU_1993_154.md) Z1 | Zakaz używania znaków Sił Zbrojnych poza wojskiem bez zgody MON i zakaz ich deformowania nie mają sankcji |
 | średnia | [DU/1993/34](DU_1993_34.md) Z1 | Za niewykonanie decyzji i żądań Przewodniczącego KRRiT nic nie grozi dostawcom platform udostępniania wideo, operatorom ani podmiotom naruszającym integralność usługi |
 | średnia | [DU/1993/34](DU_1993_34.md) Z2 | Skarga użytkownika platformy do KRRiT nie ma trybu, terminu, formy rozstrzygnięcia ani środka zaskarżenia odmowy |
 | średnia | [DU/1993/34](DU_1993_34.md) Z4 | Regulamin platformy nie musi informować o skardze na bezterminową blokadę konta, a mediację z art. 47u nazwano „rozstrzygnięciem dostawcy” |
@@ -1219,6 +1222,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1992/254](DU_1992_254.md) Z1 | Ulga dla współmałżonków emerytów i rencistów zależy od warunku, którego nie da się dziś spełnić |
 | średnia | [DU/1992/254](DU_1992_254.md) Z2 | Ustawa nie określa, czym różnią się kategorie pociągów i rodzaje komunikacji autobusowej, od których zależy wymiar ulgi |
 | średnia | [DU/1992/254](DU_1992_254.md) Z3 | Ulga dla żołnierzy niezawodowych wyłącza nieistniejące rodzaje służby, przez co jej zakres po ustawie o obronie Ojczyzny jest niejasny |
+| średnia | [DU/1992/86](DU_1992_86.md) Z1 | Termin zapłaty ryczałtu upływa przed zdarzeniem, które go wyznacza, także gdy zdarzenie nie zależy od podatnika |
 | średnia | [DU/1991/493](DU_1991_493.md) Z2 | Żądanie zaświadczenia o spełnieniu wymagań nie ma terminu ani skutku i jest oderwane od terminu na zakaz imprezy |
 | średnia | [DU/1991/464](DU_1991_464.md) Z1 | Dyrektor Generalny KOWR nie ma terminu na rozpatrzenie zastrzeżeń przetargowych, a do tego czasu nie można zawrzeć umowy |
 | średnia | [DU/1991/444](DU_1991_444.md) Z1 | Wyłączenia służbowe i właścicielskie z art. 29 ust. 3 nie obejmują jazdy konnej (ust. 1a) ani postoju pojazdów (ust. 2) |

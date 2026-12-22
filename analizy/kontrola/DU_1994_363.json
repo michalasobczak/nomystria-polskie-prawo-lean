@@ -1,0 +1,158 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1994/363",
+ "tytul": "Ustawa z dnia 10 czerwca 1994 r. o zagospodarowaniu nieruchomości Skarbu Państwa przejętych od wojsk Federacji Rosyjskiej.",
+ "raport": "analizy/DU_1994_363.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1994_363.md": "619084f44282020e5fa5c12bd4c72d2e69bd0f4c108cbc7fc312c45f71306bef",
+  "dane/ustawy/1994/1994-0363-o-zagospodarowaniu-nieruchomosci-skarbu-panstwa-przejetych-od-wojsk-federacji-ro.md": "254d6d3d83dccb388451433e40b06516563a0685f90f0104063bb7bca85e9269",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1994_363.json": "2230c11449697dac20e9b8a671d3f33911dcfd1c3431ac8985a6e98331ec5d87"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna w tekście: art. 4 nadal odsyła do uchylonego art. 16 ust. 1, a art. 23 wyłącza przepis, którego nie ma. Jednak zbiór „osób uprawnionych” z uchylonego przepisu jest pusty, więc odesłanie jest bezprzedmiotowe, a art. 4 działa normalnie w zakresie państwowych jednostek organizacyjnych. Żaden przepis z korpusu tego nie porządkuje (art. 240 ust. 1 ustawy o gospodarce nieruchomościami dotyczy tylko ustaw z jej art. 241). Nikt nie traci prawa ani pieniędzy; to wyłącznie usterka redakcyjna naruszająca czytelność przepisu o pierwszeństwie. Do poprawy przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 4. Przy gospodarowaniu nieruchomościami uwzględnia się, w pierwszej kolejności, potrzeby państwowych jednostek organizacyjnych nieposiadających osobowości prawnej oraz osób uprawnionych, o których mowa w art. 16 ust. 1.",
+     "akt": "DU/1994/363",
+     "jednostka": "art. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 16. (uchylony)",
+     "akt": "DU/1994/363",
+     "jednostka": "art. 16",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 23. Do nieruchomości przekazanych jednostce samorządu terytorialnego na własność stosuje się odpowiednio przepisy niniejszej ustawy, z wyjątkiem art. 16.",
+     "akt": "DU/1994/363",
+     "jednostka": "art. 23",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 240. 1. Jeżeli obowiązujące przepisy powołują się na ustawy uchylone przepisem art. 241 albo odsyłają ogólnie do przepisów o gospodarce gruntami i wywłaszczaniu nieruchomości, stosuje się w tym zakresie odpowiednio przepisy niniejszej ustawy.",
+     "akt": "DU/1997/741",
+     "jednostka": "art. 240 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 4 i art. 23 odsyłają do uchylonego art. 16",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Ust. 3 i 5 art. 15 faktycznie odsyłają do „ulg” z uchylonego ust. 2 albo z ust. 1, który zna tylko zwolnienie. W świetle art. 217 Konstytucji zasady przyznawania ulg muszą wynikać z ustawy, więc wzmianka o ulgach jest bezskuteczna i żadnej ulgi na tej podstawie przyznać nie można — spór o skutek wygrywa się łatwo. Pozostaje jednak myląca, martwa pozostałość redakcyjna w przepisie podatkowym. Brak realnej straty; waga niska, poprawka przez skreślenie wyrazów przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2. (uchylony)",
+     "akt": "DU/1994/363",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Warunki zwolnienia oraz ulgi, o których mowa w ust. 1 i 2, określa się w umowie, po porozumieniu z organem gminy lub właściwym organem skarbowym.",
+     "akt": "DU/1994/363",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "5. Zwolnienia oraz ulgi, o których mowa w ust. 1, nie powodują ograniczeń w przyznawaniu subwencji dla gmin.",
+     "akt": "DU/1994/363",
+     "jednostka": "art. 15 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 217. Nakładanie podatków, innych danin publicznych, określanie podmiotów, przedmiotów opodatkowania i stawek podatkowych, a także zasad przyznawania ulg i umorzeń oraz kategorii podmiotów zwolnionych od podatków następuje w drodze ustawy.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 217",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 15 ust. 3 i 5 odsyłają do „ulg” z uchylonego ust. 2",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Dla wszystkich trzech podatków z art. 15 ust. 1 organem podatkowym pierwszej instancji jest wójt (art. 6 ust. 4a ustawy o podatku rolnym, art. 1c ustawy o podatkach i opłatach lokalnych; analogicznie podatek leśny). Tymczasem art. 15 ust. 3 każe uzgadniać warunki zwolnienia „po porozumieniu z organem gminy lub właściwym organem skarbowym” — pojęcie „organ skarbowy” nie występuje w Ordynacji podatkowej (art. 13 § 1 zna „organ podatkowy” i wymienia wójta), a spójnik „lub” pozwala literalnie pominąć gminę, której dochody zwolnienie uszczupla. Nie wiadomo też, czy „organem gminy” jest wójt czy rada. W sporze o skuteczność zwolnienia przy art. 217 Konstytucji strona może realnie ponieść stratę podatkową; tekst wymaga doprecyzowania adresata uzgodnienia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3. Warunki zwolnienia oraz ulgi, o których mowa w ust. 1 i 2, określa się w umowie, po porozumieniu z organem gminy lub właściwym organem skarbowym.",
+     "akt": "DU/1994/363",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Podmioty, które przez zagospodarowanie nieruchomości zgodnie z umową przyczynią się znacznie do powstania nowych miejsc pracy albo poprawy stanu środowiska lub rozwoju infrastruktury technicznej i socjalnej, mogą być zwolnione, na okres 3 lat, od podatku od nieruchomości, podatku rolnego i podatku leśnego.",
+     "akt": "DU/1994/363",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) naczelnik urzędu skarbowego, naczelnik urzędu celno-skarbowego, wójt, burmistrz (prezydent miasta), starosta albo marszałek województwa – jako organ pierwszej instancji;",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 13 § 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "4a. Organem podatkowym właściwym w sprawach podatku rolnego jest wójt (burmistrz, prezydent miasta).",
+     "akt": "DU/1984/268",
+     "jednostka": "art. 6 ust. 4a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 1c. Organem podatkowym właściwym w sprawach podatków i opłat unormowanych w niniejszej ustawie jest wójt (burmistrz, prezydent miasta).",
+     "akt": "DU/1991/31",
+     "jednostka": "art. 1c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 217. Nakładanie podatków, innych danin publicznych, określanie podmiotów, przedmiotów opodatkowania i stawek podatkowych, a także zasad przyznawania ulg i umorzeń oraz kategorii podmiotów zwolnionych od podatków następuje w drodze ustawy.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 217",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Porozumienie w sprawie zwolnienia podatkowego z „właściwym organem skarbowym”, który nie jest organem podatkowym dla tych podatków",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.1,
+ "koszt_usd": null,
+ "proby": 1
+}

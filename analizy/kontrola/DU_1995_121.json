@@ -1,0 +1,117 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1995/121",
+ "tytul": "Ustawa z dnia 5 stycznia 1995 r. o fundacji - Zakład Narodowy imienia Ossolińskich.",
+ "raport": "analizy/DU_1995_121.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1995_121.md": "44a1329759122fa9303af8be216f1b2c2c84d73a0338ed1d05f256846a3522fc",
+  "dane/ustawy/1995/1995-0121-o-fundacji-zaklad-narodowy-imienia-ossolinskich.md": "cb6b61639d30ce0ee22501b1857c8b687a6e5e305778227cbfaa1e85271da593",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1995_121.json": "09a7c1fd71b9778aa65bf32514b858f1eb0c566371e4f90adee21c30ec49bafa"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1960/168 art. 162 § 1 pkt 1 i § 3, art. 154 § 1",
+   "uzasadnienie": "Usterka częściowo zasadna, ale drobna. Art. 15 nie określa końca zawieszenia ani zarządu tymczasowego. Zarządca jest jednak „tymczasowy”, a wyznacza się go obok żądania kandydatury nowego Dyrektora, więc jego rola kończy się z objęciem funkcji przez następcę. Formalny ślad decyzji minister usuwa, stwierdzając jej wygaśnięcie (art. 162 § 1 pkt 1 KPA). Gdy uchybienia usunięto, może ją uchylić (art. 154 § 1 KPA). Realnie brakuje dwóch rzeczy: skutku bierności Rady Kuratorów oraz odpowiednika wniosku z art. 14 ust. 4 ustawy o fundacjach. Bliźniacza ustawa o CBOS reguluje bierność Rady (art. 15 ust. 3). Zakład jednak wtedy działa, bo zarządca go reprezentuje, a Rada może przedstawić kandydata także po terminie. Dotyczy to jednej fundacji i wyjątkowego środka nadzoru.",
+   "uwaga_do_kontroli": "Kontrola słusznie widzi brak regulacji, ale zawyża jego istotność: pomija wykładnię słowa „tymczasowy” i ciągłość działania Zakładu, a art. 162 KPA odrzuca tylko dlatego, że nie działa automatycznie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "może zawiesić Dyrektora Zakładu, wyznaczyć zarządcę tymczasowego i zażądać od Rady Kuratorów przedstawienia w wyznaczonym terminie kandydatury nowego Dyrektora Zakładu.",
+     "akt": "DU/1995/121",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest on obowiązany wykonywać czynności potrzebne do prawidłowego działania Zakładu.",
+     "akt": "DU/1995/121",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "stała się bezprzedmiotowa, a stwierdzenie wygaśnięcia takiej decyzji nakazuje przepis prawa albo gdy leży to w interesie społecznym lub w interesie strony;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 162 § 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "może być w każdym czasie uchylona lub zmieniona przez organ administracji publicznej, który ją wydał, jeżeli przemawia za tym interes społeczny lub słuszny interes strony.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 154 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie niedokonania przez Radę czynności, o których mowa w ust. 2, w wyznaczonym terminie, czynności tych dokonuje Prezes Rady Ministrów",
+     "akt": "DU/1997/163",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zawieszenie Dyrektora i umocowanie zarządcy tymczasowego nie mają określonego końca",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1997/943 art. 9b ust. 1 i 2; DU/1990/95 art. 26 ust. 1 i art. 30 ust. 1",
+   "uzasadnienie": "Usterka zasadna, ale drobna. Art. 6 ust. 2 i art. 7 ust. 2 używają nazw organów, których już nie ma. Następców da się ustalić z obecnych przepisów. Sprawy mienia Skarbu Państwa prowadzi i reprezentuje go w nich minister właściwy do spraw aktywów państwowych (art. 9b ustawy o działach). Organem wykonawczym gminy jest wójt (art. 26 ust. 1 ustawy o samorządzie gminnym). Prawa do gruntów Zakład nabył z mocy prawa z chwilą wpisu do rejestru (art. 7 ust. 1), a decyzja tylko to stwierdza, więc stara nazwa organu nie odbiera mu prawa. Oba przepisy dotyczą jednorazowego wyposażenia Zakładu i mogą być już wykonane. Ustalenie tego przesądzi, czy je poprawić, czy uchylić, ale nie zmieni niskiej wagi usterki.",
+   "uwaga_do_kontroli": "Werdykt „niepewne” jest zbyt ostrożny: następców wskazują przepisy dostępne w korpusie, a nabycie z mocy prawa (art. 7 ust. 1) sprawia, że waga jest niska niezależnie od przepisów przejściowych.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw Skarbu Państwa w przypadku dokonania komercjalizacji przedsiębiorstwa państwowego",
+     "akt": "DU/1995/121",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "decyzją zarządu gminy w odniesieniu do nieruchomości stanowiących własność gminy.",
+     "akt": "DU/1995/121",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zakład staje się z chwilą wpisania do rejestru fundacji, z mocy prawa, użytkownikiem wieczystym gruntów",
+     "akt": "DU/1995/121",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw aktywów państwowych reprezentuje Skarb Państwa w zakresie określonym w ust. 1.",
+     "akt": "DU/1997/943",
+     "jednostka": "art. 9b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organem wykonawczym gminy jest wójt.",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 26 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepisy wskazują organy, które już nie istnieją (minister właściwy do spraw Skarbu Państwa, zarząd gminy)",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.419,
+ "proby": 1
+}
