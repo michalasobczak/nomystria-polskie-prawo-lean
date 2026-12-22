@@ -1,0 +1,170 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2023/1843",
+ "tytul": "Ustawa z dnia 7 lipca 2023 r. o ogólnoeuropejskim indywidualnym produkcie emerytalnym",
+ "raport": "analizy/DU_2023_1843.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2023_1843.md": "3de664b1f9d2df64ad62f80528acbe91dd827fa00a45eb80ae0d95a13d037916",
+  "dane/ustawy/2023/2023-1843-o-ogolnoeuropejskim-indywidualnym-produkcie-emerytalnym.md": "668b47b1207e0ce4e1517214574e5a79ce4229dbaafe1407d6ed234a5ccfcaaa",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2023_1843.json": "9c457a291e54bc61548fb838670c90485e130ef3ebfbc3f426f0b938d1818c1d"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadne. Art. 8 ust. 7 nakłada na oszczędzającego wyłącznie obowiązek zawarcia umowy z przejmującym, choć ust. 6 przewiduje też wypłatę transferową, a art. 8 ust. 8 łączy każde uchybienie z bezwarunkowym zwrotem — bez wyjątku analogicznego do art. 18 ust. 5 i bez podstawy transferu na IKE w art. 16 ust. 1. Art. 8 ust. 4 zakłada przejmującego „dostawcę”, tymczasem art. 89 ust. 4b ustawy o obrocie pozwala KNF nakazać przeniesienie do dowolnie wybranej firmy inwestycyjnej. Ten sam stan uruchamia równocześnie art. 18 ust. 1 pkt 3, a ustawa nie zawiera reguły kolizyjnej (w ustawie o IKE analogiczny przepis zawiera „z zastrzeżeniem art. 28”). Skutek: utrata zwolnienia podatkowego z przyczyny niezależnej od oszczędzającego, bez obejścia w tekście ustawy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Oszczędzający w przypadku, o którym mowa w ust. 4, jest obowiązany w terminie 45 dni od dnia otrzymania wezwania, o którym mowa w ust. 6, zawrzeć umowę o prowadzenie OIPE z dostawcą, do którego zostały przeniesione jego papiery wartościowe, instrumenty finansowe niebędące papierami wartościowymi i środki pieniężne.",
+     "akt": "DU/2023/1843",
+     "jednostka": "art. 8 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niedotrzymania przez oszczędzającego terminu, o którym mowa w ust. 7, środki zgromadzone na OIPE podlegają zwrotowi.",
+     "akt": "DU/2023/1843",
+     "jednostka": "art. 8 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niedopełnienia któregokolwiek z obowiązków, o których mowa w ust. 3, jeżeli oszczędzający nie spełnia warunków do wypłaty określonych w art. 14 ust. 1 pkt 1, następuje zwrot środków przyznanych w postępowaniu likwidacyjnym, upadłościowym lub postępowaniu określającym sposób przeprowadzania wypłat środków gwarantowanych, o którym mowa w ustawie z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji, na podstawie przepisów prawa właściwych dla danego dostawcy.",
+     "akt": "DU/2023/1843",
+     "jednostka": "art. 18 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy żadna firma inwestycyjna nie wyraziła zgody na przeniesienie, o którym mowa w ust. 4, Komisja nakazuje przeniesienie, o którym mowa w ust. 4, do wybranej firmy inwestycyjnej albo wybranych firm inwestycyjnych, mając na celu zapewnienie bezpieczeństwa obrotu i ochrony inwestorów i innych uczestników rynku.",
+     "akt": "DU/2005/1538",
+     "jednostka": "art. 89 ust. 4b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Oszczędzający w przypadku, o którym mowa w ust. 1, jest obowiązany w terminie 45 dni od daty otrzymania wezwania zawrzeć umowę o prowadzenie IKE lub IKZE z podmiotem, do którego zostały przeniesione jego papiery wartościowe, instrumenty finansowe niebędące papierami wartościowymi i środki pieniężne, albo dokonać wypłaty transferowej do innej instytucji finansowej lub do programu emerytalnego, do którego oszczędzający przystąpił.",
+     "akt": "DU/2004/1205",
+     "jednostka": "art. 28 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przymusowe przeniesienie rachunków firmy inwestycyjnej: brak wypłaty transferowej w obowiązkach oszczędzającego, brak reguły dla firmy niebędącej dostawcą i dwa równoległe tryby",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadne. Art. 7 ust. 4 każe zamieszczać w powiadomieniu o połączeniu funduszy informacje o terminie i skutkach z art. 18 ust. 2, gdy przejmujące TFI nie prowadzi OIPE, ale nie stosuje art. 18 ust. 3–5 — inaczej niż art. 7 ust. 5, który przy przejęciu zarządzania stosuje cały art. 18 odpowiednio. Połączenia funduszy nie ma w katalogu art. 18 ust. 1, więc nie obejmuje go też fikcja z art. 19 ust. 3, a TFI nieprowadzące OIPE nie jest „dostawcą” (art. 2 pkt 1) i nie wiąże go obowiązek wypłaty transferowej z art. 18 ust. 4. Powiadomienie zapowiada obowiązek i sankcję, których żaden przepis nie nakłada; status środków i ich preferencja podatkowa pozostają nieokreślone. Sankcji podatkowej nie może stworzyć wykładnia rozszerzająca (art. 217 Konstytucji).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Powiadomienie, o którym mowa w ust. 3, zawiera informacje określone w art. 18 ust. 2 wyłącznie w przypadku, gdy towarzystwo funduszy inwestycyjnych przejmujące fundusz inwestycyjny, w którym oszczędzający gromadził oszczędności na OIPE, nie prowadzi OIPE.",
+     "akt": "DU/2023/1843",
+     "jednostka": "art. 7 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy przejęcie zarządzania funduszem inwestycyjnym przez inne towarzystwo funduszy inwestycyjnych powoduje, że oszczędzający będzie posiadał jednostki uczestnictwa zapisane na OIPE w funduszach inwestycyjnych zarządzanych przez różne towarzystwa funduszy inwestycyjnych, stosuje się odpowiednio przepis art. 18.",
+     "akt": "DU/2023/1843",
+     "jednostka": "art. 7 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) skutkach niedostarczenia potwierdzenia, o którym mowa w pkt 1, w terminie 45 dni od dnia otrzymania powiadomienia.",
+     "akt": "DU/2023/1843",
+     "jednostka": "art. 18 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na równi ze zwrotem, w tym także do celów podatkowych, traktuje się pozostawienie środków zgromadzonych na subkoncie OIPE oszczędzającego, jeżeli umowa o prowadzenie OIPE wygasła w przypadkach, o których mowa w art. 18 ust. 1, a nie zachodzą przesłanki do wypłaty lub wypłaty transferowej.",
+     "akt": "DU/2023/1843",
+     "jednostka": "art. 19 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nakładanie podatków, innych danin publicznych, określanie podmiotów, przedmiotów opodatkowania i stawek podatkowych, a także zasad przyznawania ulg i umorzeń oraz kategorii podmiotów zwolnionych od podatków następuje w drodze ustawy.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 217",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Powiadomienie o połączeniu funduszy zapowiada termin i skutki, których ustawa w tym przypadku nie wprowadza",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadne. Art. 15 ust. 2 uzależnia „dokonanie … zwrotu” od podania przez oszczędzającego danych o właściwym naczelniku urzędu skarbowego, także gdy zwrot następuje bez jego udziału (wypowiedzenie przez dostawcę — art. 19 ust. 1 i 6; art. 8 ust. 8). Jeśli oszczędzający ich nie poda, dostawca nie może dokonać zwrotu przed upływem terminu wypowiedzenia, a fikcja z art. 19 ust. 3 nie obejmuje tego wygaśnięcia, bo odnosi się tylko do przypadków z art. 18 ust. 1 — inaczej niż art. 37 ust. 2 ustawy o IKE, gdzie fikcja obejmuje każde wygaśnięcie umowy. W ustawie o IKE obowiązek informacyjny dotyczy tylko wypłaty (art. 22 ust. 2 i 4), nie zwrotu. Depozyt sądowy (art. 467 KC) rozwiązuje tylko cywilną stronę świadczenia, nie ustawowy warunek ani skutek podatkowy. Środki zostają u dostawcy bez rozliczenia podatkowego.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Warunkiem dokonania wypłaty, o której mowa w art. 14 ust. 1, albo zwrotu jest poinformowanie dostawcy przez oszczędzającego albo osobę uprawnioną o właściwym naczelniku urzędu skarbowego w sprawach opodatkowania podatkiem dochodowym od osób fizycznych, a także o aktualnych danych identyfikujących, o których mowa w ust. 3 pkt 3.",
+     "akt": "DU/2023/1843",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zwrot następuje w przypadku wypowiedzenia umowy o prowadzenie OIPE przez którąkolwiek ze stron oraz likwidacji subkonta OIPE.",
+     "akt": "DU/2023/1843",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zwrot następuje przed upływem terminu wypowiedzenia umowy o prowadzenie OIPE.",
+     "akt": "DU/2023/1843",
+     "jednostka": "art. 19 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na równi ze zwrotem, w tym także do celów podatkowych, traktuje się pozostawienie środków zgromadzonych na IKE lub IKZE na rachunku oszczędzającego, jeżeli umowa o prowadzenie IKE lub IKZE wygasła, a nie zachodzą przesłanki do wypłaty lub wypłaty transferowej.",
+     "akt": "DU/2004/1205",
+     "jednostka": "art. 37 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Oszczędzający, przed dokonaniem wypłaty, jest obowiązany do poinformowania instytucji finansowej lub syndyka o właściwym dla podatku dochodowego od osób fizycznych oszczędzającego naczelniku urzędu skarbowego",
+     "akt": "DU/2004/1205",
+     "jednostka": "art. 22 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) jeżeli z powodu innych okoliczności dotyczących osoby wierzyciela świadczenie nie może być spełnione.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 467 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwrot, który „następuje” bez udziału oszczędzającego, jest uzależniony od jego współdziałania, a fikcja zwrotu obejmuje tylko zdarzenia z art. 18 ust. 1",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 4.4,
+ "koszt_usd": null,
+ "proby": 1
+}

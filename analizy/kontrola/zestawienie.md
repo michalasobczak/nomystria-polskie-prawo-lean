@@ -2,15 +2,15 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 340. Ocenione problemy: 1443.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1407.
+- Ustawy z wynikiem: 350. Ocenione problemy: 1478.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1440.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 837 | 58% |
-| drobna | 554 | 38% |
+| rozpatrzyć | 865 | 59% |
+| drobna | 560 | 38% |
 | sprawdzić poza korpusem | 19 | 1% |
-| odrzucić | 33 | 2% |
+| odrzucić | 34 | 2% |
 
 ## Kto oceniał
 
@@ -18,18 +18,18 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Claude Opus 5.6 | 262 | 1143 | 629 (55%) | 477 (42%) | 12 (1%) | 25 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 61 | 232 | 165 (71%) | 62 (27%) | 3 (1%) | 2 (1%) |
+| Mistral Large 4 | 71 | 267 | 193 (72%) | 68 (25%) | 3 (1%) | 3 (1%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 836 |
-| mala waga | 438 |
+| realny skutek | 864 |
+| mala waga | 444 |
 | rozwiazuje wykladnia | 121 |
 | zalezy od innego aktu | 19 |
 | pokryte innym przepisem | 15 |
-| bledne odczytanie | 5 |
+| bledne odczytanie | 6 |
 | przepis wygasly | 4 |
 | celowy wybor ustawodawcy | 4 |
 | blad konwersji | 1 |
@@ -38,15 +38,17 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 646 |
-| trafna | 578 |
+| powierzchowna | 647 |
+| trafna | 612 |
 | nietrafna | 219 |
 
-## Problemy do rozpatrzenia (837)
+## Problemy do rozpatrzenia (865)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
+| wysoka | [DU/2025/1661](DU_2025_1661.md) Z1 | Skuteczność czynności stron zależy od zgłoszenia, którego dokonuje tylko pracodawca i dla którego nie ma terminu |
 | wysoka | [DU/2023/1906](DU_2023_1906.md) Z1 | Ustalić jedną chwilę skuteczności zawiadomienia o decyzji i jeden początek terminu do wniesienia odwołania |
+| wysoka | [DU/2023/1843](DU_2023_1843.md) Z1 | Przymusowe przeniesienie rachunków firmy inwestycyjnej: brak wypłaty transferowej w obowiązkach oszczędzającego, brak reguły dla firmy niebędącej dostawcą i dwa równoległe tryby |
 | wysoka | [DU/2023/1692](DU_2023_1692.md) Z1 | Po autoryzacji warunkowej brak rozstrzygnięcia na podstawie wizyty autoryzacyjnej |
 | wysoka | [DU/2023/1523](DU_2023_1523.md) Z1 | Kompetencja PIP do nakładania kary z art. 33 ust. 1 jest zakładana, ale nie została przyznana |
 | wysoka | [DU/2023/588](DU_2023_588.md) Z1 | Wezwanie do uzupełnienia braków sprzeciwu i wniosku o cofnięcie trafia do niewłaściwego adresata |
@@ -79,6 +81,9 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2026/1003](DU_2026_1003.md) Z2 | Termin na wydanie opinii indywidualnej biegnie mimo braków wniosku, a jego upływ daje milczącą opinię zgodną ze stanowiskiem wnioskodawcy |
 | średnia | [DU/2026/1003](DU_2026_1003.md) Z4 | Wyłączenie z piaskownicy regulacyjnej „uchwałą”: niejasna forma, los decyzji o udziale i droga zaskarżenia |
 | średnia | [DU/2026/1003](DU_2026_1003.md) Z5 | Skład Komisji zależy od członków wskazywanych bez terminu, kadencji i zastępstwa, a pierwszy nabór Zastępców wymaga przedstawiciela nieistniejącej jeszcze Rady |
+| średnia | [DU/2026/465](DU_2026_465.md) Z1 | Art. 19 ust. 3 zwalnia z obowiązku zmiany zezwolenia przy zmianie zakresu i okresu ważności, czemu przeczą art. 19 ust. 4 i 5 |
+| średnia | [DU/2026/465](DU_2026_465.md) Z2 | Przeniesienie zezwolenia na podmiot zagraniczny (art. 23) jest niewykonalne, bo wniosek, zezwolenie i Rejestr wymagają siedziby w Polsce |
+| średnia | [DU/2026/465](DU_2026_465.md) Z3 | Art. 70 wyłącza procedurę dotyczącą znalezionych śmieci kosmicznych (rozdział 8) i przepis karny art. 66 dla obiektów wyniesionych przed 18 kwietnia 2026 r. |
 | średnia | [DU/2026/203](DU_2026_203.md) Z1 | ZUS wzywa w trybie szczególnym osoby wskazane martwym odesłaniem, a od tego wezwania zależą sankcje |
 | średnia | [DU/2026/203](DU_2026_203.md) Z2 | Wygaśnięcie ochrony czasowej z art. 109b ust. 1 pkt 2, 3 i 6 nie wywołuje zmiany statusu UKR w PESEL |
 | średnia | [DU/2026/203](DU_2026_203.md) Z3 | Dla dziecka urodzonego w Polsce termin na wniosek o PESEL ze statusem UKR liczy się od zdarzenia, które nigdy nie następuje |
@@ -87,11 +92,23 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2026/187](DU_2026_187.md) Z2 | Rejestr i zaświadczenie o wpisie nie pokazują tymczasowego zawieszenia ani tymczasowego ograniczenia z art. 87, choć Karta Nauczyciela wymaga ich potwierdzenia zaświadczeniem z rejestru |
 | średnia | [DU/2026/187](DU_2026_187.md) Z3 | Brak trybu zastępczego, gdy rada nie zwołuje zjazdu, przy bezterminowym działaniu organów |
 | średnia | [DU/2026/187](DU_2026_187.md) Z4 | Brak zaliczenia tymczasowego ograniczenia zakresu czynności na poczet kary ograniczenia |
+| średnia | [DU/2025/1846](DU_2025_1846.md) Z1 | Limit umorzenia pożyczek odsyła do kwoty, której upoważnienie ustawowe nie pozwala określić w rozporządzeniu |
+| średnia | [DU/2025/1846](DU_2025_1846.md) Z2 | Kwota zwrotu z art. 11 ust. 1 nie uwzględnia strat z inwestycji kapitałowych, które art. 11 ust. 3 każe pokryć z Funduszu Inwestycji Kapitałowych |
+| średnia | [DU/2025/1846](DU_2025_1846.md) Z3 | Brak rozstrzygnięcia, czy nieściągalne pożyczki pomniejszają zwrot środków przez BGK, mimo że BGK „nie odpowiada za ryzyka” |
+| średnia | [DU/2025/1826](DU_2025_1826.md) Z1 | Zwrot zapłaty za produkt z zakupu kontrolnego jest egzekwowany po „terminie”, którego ustawa nie wyznacza |
+| średnia | [DU/2025/1826](DU_2025_1826.md) Z2 | Kosztów utylizacji zwróconego produktu nie ustala żaden akt, a ustawa każe je ściągać w egzekucji |
+| średnia | [DU/2025/1826](DU_2025_1826.md) Z3 | Ustawa pozwala organowi podarować szkole lub fundacji produkt uznany decyzją za niebezpieczny |
+| średnia | [DU/2025/1795](DU_2025_1795.md) Z2 | Wypowiedzenie dzierżawy obwodu łowieckiego obejmuje różne nakazy zależnie od organu, który je wprowadził |
+| średnia | [DU/2025/1795](DU_2025_1795.md) Z3 | Naruszenie środków z rozporządzeń wydanych na podstawie art. 38 ust. 3 i art. 39 ust. 1 nie grozi karą pieniężną ani decyzją z art. 36 |
+| średnia | [DU/2025/1661](DU_2025_1661.md) Z2 | Ustawa nie określa losu warunków zatrudnienia po rozwiązaniu układu (art. 23) i po wystąpieniu z układu ponadzakładowego (art. 27) |
+| średnia | [DU/2025/1661](DU_2025_1661.md) Z3 | Niejasne skutki upływu 2-miesięcznego terminu z art. 22 ust. 10 |
 | średnia | [DU/2025/1540](DU_2025_1540.md) Z2 | Ustawa wymaga dokumentu o zakończeniu działalności, a jednocześnie przyznaje wsparcie tylko temu, kto jest przedsiębiorcą |
 | średnia | [DU/2025/1540](DU_2025_1540.md) Z3 | Niewykonanie zobowiązania do złomowania nie rodzi obowiązku zwrotu wsparcia |
 | średnia | [DU/2025/1235](DU_2025_1235.md) Z1 | Wniosek złożony do podmiotu, który nie zawarł umowy, na stałe blokuje wniosek do innego podmiotu certyfikującego |
 | średnia | [DU/2025/1235](DU_2025_1235.md) Z2 | Zastrzeżenia do wyniku aktualizacji są rozpatrywane, gdy certyfikacja już straciła ważność, a ustawa nie określa skutku ich uwzględnienia |
 | średnia | [DU/2025/1235](DU_2025_1235.md) Z3 | Po cofnięciu akredytacji podmiotowi certyfikującemu certyfikacja zostaje bez nadzoru, a ustawa nie określa jej losu |
+| średnia | [DU/2025/1080](DU_2025_1080.md) Z2 | Skutki zawiadomienia o wszczęciu postępowania bez końca, gdy decyzja o zezwoleniu nie zostanie wydana |
+| średnia | [DU/2025/1080](DU_2025_1080.md) Z3 | Zawieszenie postępowań o warunki zabudowy „do czasu ustanowienia strefy”, które może trwać bez końca |
 | średnia | [DU/2025/1017](DU_2025_1017.md) Z1 | Zezwolenia i zgody ministra mogą powstać przez jego bezczynność, bo nie wyłączono milczącego załatwienia sprawy |
 | średnia | [DU/2025/1017](DU_2025_1017.md) Z2 | Przy części naruszeń minister nie może ani zawiesić, ani cofnąć zezwolenia, choć art. 19 ust. 5 nakazuje jedno z dwojga |
 | średnia | [DU/2025/1017](DU_2025_1017.md) Z3 | Kontrola jednostek oceniających zgodność i podmiotów z certyfikowanym systemem zarządzania nie ma trybu ani uprawnień kontrolerów |
@@ -100,6 +117,9 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2025/779](DU_2025_779.md) Z2 | Warunkowa kwalifikacja do KSK nie ma formy, terminu rozstrzygnięcia ani środka zaskarżenia |
 | średnia | [DU/2025/779](DU_2025_779.md) Z3 | Ośrodki przejmujące pacjentów wskazuje się tylko po wykreśleniu z powodu jakości, a nie po innych wykreśleniach lub obniżeniu poziomu |
 | średnia | [DU/2025/779](DU_2025_779.md) Z4 | Przepisy o konflikcie interesów członków Rady nie obejmują opinii o kwalifikacji konkretnego podmiotu i o wskazaniu ośrodków przejmujących |
+| średnia | [DU/2025/621](DU_2025_621.md) Z1 | Powiadomienie o wcześniejszym zakończeniu pracy na podstawie oświadczenia nie ma terminu ani sankcji |
+| średnia | [DU/2025/621](DU_2025_621.md) Z2 | Przy wpisie oświadczenia nie ocenia się karalności osób działających w imieniu pracodawcy niebędącego osobą fizyczną |
+| średnia | [DU/2025/621](DU_2025_621.md) Z3 | Wyłączenie ponaglenia bez wskazania, czy przysługuje skarga na bezczynność |
 | średnia | [DU/2025/146](DU_2025_146.md) Z1 | Wykreślenie zagranicznego podmiotu obsługującego kredyty z rejestru nie ma określonego skutku dla prowadzenia działalności w Polsce |
 | średnia | [DU/2025/146](DU_2025_146.md) Z2 | Dobrowolne wyznaczenie podmiotu obsługującego dla kredytów MŚP przez nabywcę z UE nie podlega reżimowi umowy o obsługę kredytów |
 | średnia | [DU/2025/146](DU_2025_146.md) Z3 | Brak sankcji za niezawiadomienie Komisji o umowie o obsługę kredytów i o zmianie banku obsługującego |
@@ -126,6 +146,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2023/1972](DU_2023_1972.md) Z3 | Wykreślenie z rejestru z powodu „niezgodnego ze stanem faktycznym wpisu” następuje bez decyzji, choć odbiera prawo wykonywania zawodu |
 | średnia | [DU/2023/1906](DU_2023_1906.md) Z2 | Zastąpić odesłanie do zniesionego studium uwarunkowań odesłaniem do planu ogólnego gminy |
 | średnia | [DU/2023/1906](DU_2023_1906.md) Z3 | Doprecyzować, kto nabywa budynki po wygaśnięciu użytkowania wieczystego gruntu jednostki samorządu terytorialnego |
+| średnia | [DU/2023/1843](DU_2023_1843.md) Z2 | Powiadomienie o połączeniu funduszy zapowiada termin i skutki, których ustawa w tym przypadku nie wprowadza |
+| średnia | [DU/2023/1843](DU_2023_1843.md) Z3 | Zwrot, który „następuje” bez udziału oszczędzającego, jest uzależniony od jego współdziałania, a fikcja zwrotu obejmuje tylko zdarzenia z art. 18 ust. 1 |
 | średnia | [DU/2023/1784](DU_2023_1784.md) Z1 | Specjalny zespół negocjacyjny nie ma zdarzenia kończącego jego byt, gdy porozumienie nie zostanie zawarte |
 | średnia | [DU/2023/1784](DU_2023_1784.md) Z2 | Zespół przedstawicielski: brak podmiotu obowiązanego do wszczęcia jego tworzenia i termin na wybór formy uczestnictwa bez skutku upływu |
 | średnia | [DU/2023/1784](DU_2023_1784.md) Z4 | Brak trybu przyjęcia i zmiany regulaminu wyborów przedstawicieli pracowników do rady, gdy uprawniony zespół już się rozwiązał |
@@ -150,11 +172,17 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2023/1114](DU_2023_1114.md) Z1 | Obowiązek zwrotu premii nie obejmuje przebudowy lokalu lub domu stanowiącego własność |
 | średnia | [DU/2023/1114](DU_2023_1114.md) Z3 | Wypłata premii wymaga dokumentu nabycia prawa, którego posiadanie wyklucza złożenie wymaganego oświadczenia |
 | średnia | [DU/2023/1114](DU_2023_1114.md) Z4 | Niejasne, od kiedy liczy się 24-miesięczny okres karencji, gdy wcześniejsze konto przekształcono w lokatę |
+| średnia | [DU/2023/1113](DU_2023_1113.md) Z2 | Kara za zwłokę ministra w wydaniu pozwolenia wodnoprawnego obciąża wnioskodawcę, czyli Wody Polskie |
+| średnia | [DU/2023/1113](DU_2023_1113.md) Z3 | Decyzja lokalizacyjna wiąże „studium”, a nie plan ogólny gminy |
+| średnia | [DU/2023/1113](DU_2023_1113.md) Z4 | Brak wygaśnięcia ograniczonych praw rzeczowych na gruntach przejmowanych pod drogi i linie kolejowe, choć ustawa przyznaje za to odszkodowanie |
 | średnia | [DU/2023/1030](DU_2023_1030.md) Z1 | Grzywna do 50 000 zł nakładana przez Komisję nie ma pewnej drogi sądowej |
 | średnia | [DU/2023/1030](DU_2023_1030.md) Z2 | Komisja nie może rozstrzygać bez przewodniczącego, a ustawa nie przewiduje zastępstwa |
 | średnia | [DU/2023/1030](DU_2023_1030.md) Z3 | Częściowe uchylenie decyzji (art. 38 ust. 1 pkt 2) zostawia uchyloną część bez rozstrzygnięcia i jest sprzeczne z art. 38 ust. 2 |
 | średnia | [DU/2023/1030](DU_2023_1030.md) Z4 | Adresat decyzji uchylanej na podstawie art. 38 nie jest stroną postępowania przed Komisją |
 | średnia | [DU/2023/1030](DU_2023_1030.md) Z5 | Decyzja z art. 38 działa mimo zawieszenia skutków decyzji z art. 36 pkt 1, na której ustaleniu się opiera |
+| średnia | [DU/2023/658](DU_2023_658.md) Z1 | Brak organu, który wydaje decyzję o zaginięciu funkcjonariusza ABW, AW, CBA i Straży Marszałkowskiej |
+| średnia | [DU/2023/658](DU_2023_658.md) Z2 | Brak organu, podstawy wymiaru i dokumentu dla rodzin członków GOPR/TOPR zmarłych przed 1 stycznia 2012 r. |
+| średnia | [DU/2023/658](DU_2023_658.md) Z3 | Rodzice ratowników ochotniczych i żołnierzy niezawodowych podlegają różnym regułom zbiegu zależnie od daty śmierci |
 | średnia | [DU/2023/650](DU_2023_650.md) Z2 | Termin usunięcia z wykazu biegnie od zdarzenia, które przy dwóch z trzech podstaw usunięcia nie następuje |
 | średnia | [DU/2023/650](DU_2023_650.md) Z3 | Przepisy o wyłączeniu członka Rady z powodu konfliktu interesów pomijają opinię o planie naprawczym i przedłużenie terminu planu |
 | średnia | [DU/2023/650](DU_2023_650.md) Z4 | Wykaz sieci przestaje obowiązywać, zanim zgodnie z ustawą może zostać ogłoszony nowy |
