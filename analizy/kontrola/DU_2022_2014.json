@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/2014",
+ "tytul": "Ustawa z dnia 2 września 2022 r. o szczególnym wsparciu podmiotów poszkodowanych w związku z sytuacją ekologiczną na rzece Odrze",
+ "raport": "analizy/DU_2022_2014.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_2014.md": "b1c58c417d3a455ffe2f5d780f44c4cd3eea5a27ce656bbca884fc841a1fa9dd",
+  "dane/ustawy/2022/2022-2014-o-szczegolnym-wsparciu-podmiotow-poszkodowanych-w-zwiazku-z-sytuacja-ekologiczna.md": "81d8f9bf9d26e5bfb7df6bd4f363e3a97b640d1131f2518055da9a2770227929",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_2014.json": "3516b85d4f4dfbe915c31ee74d3f99e270bdcc1a7a038a8a4f9f1514d0868f7c"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "NIE",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "pokryte_innym_przepisem",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "art. 83 ust. 2 i art. 84 ust. 9 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (DU/1998/887) oraz art. 476 § 2 pkt 4 Kodeksu postępowania cywilnego (DU/1964/296)",
+   "uzasadnienie": "ODRZUCAM: rzekoma luka nie istnieje. Ustawa odrzańska nie musi powtarzać ogólnego trybu odwoławczego — art. 83 ust. 2 ustawy o systemie ubezpieczeń społecznych stanowi wprost, że od decyzji Zakładu przysługuje odwołanie do sądu według KPC, a art. 84 ust. 9 tej ustawy rozciąga reżim zwrotu na pieniężne świadczenia pozasystemowe wypłacane przez ZUS na mocy odrębnych przepisów, jakim jest jednorazowe świadczenie. Art. 476 § 2 pkt 4 KPC zalicza odwołania od decyzji organów rentowych dotyczących innych świadczeń w sprawach należących do właściwości ZUS do spraw z ubezpieczeń społecznych. Wzmianka w art. 8 ust. 2 ustawy odrzańskiej dotyczy dodatkowo samokontroli Zakładu (art. 83 ust. 5–7 i 83a sus); jej brak przy art. 10 ust. 2 nie uzasadnia wnioskowania a contrario. Tryb zaskarżenia wynika więc z ustawy, jak wymaga art. 78 Konstytucji.",
+   "uwaga_do_kontroli": "Kontrola przeceniła argument a contrario z art. 8 ust. 2 i art. 10 ust. 13 ustawy odrzańskiej, pomijając ogólną klauzulę art. 83 ust. 2 sus i art. 84 ust. 9 sus.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Od decyzji, o której mowa w ust. 1, przysługuje odwołanie do właściwego sądu w terminie i według zasad określonych w przepisach ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2021 r. poz. 1805, z późn. zm.) dla postępowań w sprawach z zakresu ubezpieczeń społecznych.",
+     "akt": "DU/2022/2014",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": false
+    },
+    {
+     "tekst": "Od decyzji Zakładu przysługuje odwołanie do właściwego sądu w terminie i według zasad określonych w przepisach Kodeksu postępowania cywilnego.",
+     "akt": "DU/1998/887",
+     "jednostka": "art. 83 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy ust. 1–8e i 11 stosuje się także do pieniężnych świadczeń innych niż świadczenia z ubezpieczeń społecznych, wypłacanych przez Zakład na mocy odrębnych przepisów.",
+     "akt": "DU/1998/887",
+     "jednostka": "art. 84 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przez sprawy z zakresu ubezpieczeń społecznych rozumie się sprawy, w których wniesiono odwołanie od decyzji organów rentowych, dotyczących: 4) innych świadczeń w sprawach należących do właściwości Zakładu Ubezpieczeń Społecznych;",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 476 § 2 pkt 4",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Ustawa nie wskazuje, gdzie zaskarżyć decyzję o zwrocie nienależnie pobranego świadczenia",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "NIE",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "pokryte_innym_przepisem",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "art. 71ab ust. 4 pkt 2 i ust. 6 pkt 2 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (DU/1998/887)",
+   "uzasadnienie": "ODRZUCAM: fikcja doręczenia po 14 dniach obejmuje także pisma w sprawie zwrotu. Wprowadzenie do art. 11 ust. 3 ustawy odrzańskiej obejmuje oba rodzaje pism („w sprawie jednorazowego świadczenia lub nienależnie pobranego jednorazowego świadczenia”), a zaimek „ich” w pkt 2 odnosi się do wszystkich pism wymienionych we wprowadzeniu, więc pkt 2 nie zawęża zakresu. Niezależnie od tego art. 71ab ust. 4 pkt 2 i ust. 6 pkt 2 ustawy o systemie ubezpieczeń społecznych przewiduje wprost fikcję 14-dniową dla każdego pisma Zakładu umieszczonego na profilu informacyjnym, bez potrzeby recypowania. Literalne zwężenie w pkt 2 to co najwyżej uchybienie redakcyjne bez skutku prawnego.",
+   "uwaga_do_kontroli": "Kontrola pominęła, że art. 71ab sus działa bezpośrednio jako norma ogólna doręczeń ZUS na profilu informacyjnym i nie wymaga recypowania w ustawie odrzańskiej.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 1, decyzje, postanowienia, zawiadomienia, wezwania, informacje i inne pisma w sprawie jednorazowego świadczenia lub nienależnie pobranego jednorazowego świadczenia uznaje się za doręczone: 1) w momencie ich odbioru na profilu informacyjnym; 2) po upływie 14 dni od dnia umieszczenia decyzji, postanowienia, zawiadomienia, wezwania, informacji lub innego pisma w sprawie jednorazowego świadczenia na profilu informacyjnym – w przypadku ich nieodebrania.",
+     "akt": "DU/2022/2014",
+     "jednostka": "art. 11 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) po upływie 14 dni od dnia wskazanego w urzędowym poświadczeniu odbioru jego umieszczenia na profilu informacyjnym w systemie teleinformatycznym Zakładu – w przypadku jego nieodebrania.",
+     "akt": "DU/1998/887",
+     "jednostka": "art. 71ab ust. 6 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Domniemanie doręczenia po 14 dniach literalnie nie obejmuje pism w sprawie zwrotu",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "DROBNA: wada jest realna, ale błaha. Art. 9 ust. 1 ustawy odrzańskiej odsyła do ustawy z 20 kwietnia 2004 r., która utraciła moc na mocy art. 460 ustawy z 2025 r. o rynku pracy i służbach zatrudnienia; w Dziale XIV tej ustawy nie ma klauzuli przeliczającej odesłań do ustawy uchylonej. Fundusz Pracy jednak istnieje nadal jako ten sam państwowy fundusz celowy z tym samym dysponentem (art. 257 ust. 1–2 ustawy z 2025 r.), więc odesłanie działa przez wykładnię dynamiczną i nie wywołuje żadnego skutku dla adresatów ani dla rozliczeń. Poprawka uzasadniona tylko przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Ustawa z 2025 r. znajduje się w dane/ — kontrola mogła sama sprawdzić, że nie zawiera klauzuli przeliczającej odesłań (art. 460 uchyla ustawę z 2004 r., art. 257 kontynuuje Fundusz Pracy z tym samym dysponentem).",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jednorazowe świadczenie oraz koszty obsługi wypłaty tego świadczenia są finansowane z Funduszu Pracy, o którym mowa w ustawie z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2023 r. poz. 735).",
+     "akt": "DU/2022/2014",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Traci moc ustawa z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy (Dz. U. z 2025 r. poz. 214).",
+     "akt": "DU/2025/620",
+     "jednostka": "art. 460",
+     "zgodny": true
+    },
+    {
+     "tekst": "Fundusz Pracy jest państwowym funduszem celowym. Dysponentem Funduszu Pracy jest minister właściwy do spraw pracy.",
+     "akt": "DU/2025/620",
+     "jednostka": "art. 257 ust. 1–2",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Odesłanie do uchylonej ustawy o promocji zatrudnienia przy określeniu Funduszu Pracy",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 5.4,
+ "koszt_usd": null,
+ "proby": 1
+}

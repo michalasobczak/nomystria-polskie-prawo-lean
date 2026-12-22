@@ -1,0 +1,122 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2023/332",
+ "tytul": "Ustawa z dnia 26 stycznia 2023 r. o finansowaniu wspólnej polityki rolnej na lata 2023-2027",
+ "raport": "analizy/DU_2023_332.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2023_332.md": "7399caf146e12b0ce87ba1d64224b6caf690b12dab295dcedfdce963f551d5fd",
+  "dane/ustawy/2023/2023-0332-o-finansowaniu-wspolnej-polityki-rolnej-na-lata-2023-2027.md": "587037b9fadb57d6681ad7051cd9fa22e565de49939463061883322104ff4a19",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2023_332.json": "b926855f58d896c2772d01cf4002b5008704bd56e05abed45bd46037e916c23f"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — luka potwierdzona tekstem. Art. 11 ust. 6 ogranicza obowiązek zwrotu do środków z ust. 3 pkt 1 i 2, choć przy operacjach scaleniowych (ust. 2) wkład krajowy finansowany jest osobnym strumieniem z pkt 3. Gdy refundacja EFRROW przepada z winy jednostki samorządu, dotacja z pkt 3 zostaje u niej bez podstawy: art. 12 ust. 1 tej ustawy i art. 169 ust. 1 ustawy o finansach publicznych wymagają wykorzystania niezgodnie z przeznaczeniem albo pobrania nienależnego, czego sama zawiniona odmowa refundacji nie przesądza. Ustawa z 2015 r. (art. 11 ust. 7) obejmowała zwrotem całe ust. 3, co wskazuje na przeoczenie przy rozdzieleniu strumieni. Strata budżetu państwa jest realna, choć występuje tylko przy zawinionym braku refundacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "6. Jeżeli jednostka samorządu terytorialnego nie otrzyma refundacji, o której mowa w ust. 5, z przyczyn leżących po stronie tej jednostki, zwraca środki, o których mowa w ust. 3 pkt 1 i 2, odpowiadające wkładowi:",
+     "akt": "DU/2023/332",
+     "jednostka": "art. 11 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) ust. 2 pkt 5 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, do wysokości wkładu krajowego – w przypadku operacji, o których mowa w ust. 2.",
+     "akt": "DU/2023/332",
+     "jednostka": "art. 11 ust. 3 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "7. Jeżeli jednostka samorządu terytorialnego, o której mowa w ust. 1 i 2, lub Państwowe Gospodarstwo Wodne Wody Polskie, nie otrzyma refundacji, o której mowa w ust. 5, zwraca środki, o których mowa w ust. 3:",
+     "akt": "DU/2015/1130",
+     "jednostka": "art. 11 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wkład krajowy na scalenie gruntów nie podlega zwrotowi, gdy jednostka samorządu z własnej winy traci refundację z EFRROW",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — wzór z art. 11 ust. 6 pkt 2 i art. 20 ust. 4 pkt 2 nie wyznacza kwoty. „Wysokość odpowiadająca stosunkowi” opisuje proporcję, nie jest kwotą pieniężną, a przepis zestawia niezrefundowaną część wkładu EFRROW (pkt 1) z całym wkładem krajowym, pomijając całkowity wkład EFRROW potrzebny do wyliczenia. Dosłowne odczytania dają różne kwoty (w przykładzie 20 000, 30 000 lub 45 000 zł), przy czym tylko jedno jest absurdalne, więc reductio ad absurdum nie rozstrzyga. Od kwoty zależą też odsetki z art. 21. Ustawa z 2015 r. (art. 23 ust. 4 pkt 2) miała jednoznaczny wzór proporcjonalny. Waga średnia — realne spory o kwotę zwrotu między jednostką a dysponentem.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) krajowemu – w wysokości odpowiadającej stosunkowi wkładu EFRROW, o którym mowa w pkt 1, do wkładu krajowego w finansowanie operacji",
+     "akt": "DU/2023/332",
+     "jednostka": "art. 11 ust. 6 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) krajowemu – w wysokości odpowiadającej stosunkowi wkładu EFRROW, o którym mowa w pkt 1, do wkładu krajowego w finansowanie operacji",
+     "akt": "DU/2023/332",
+     "jednostka": "art. 20 ust. 4 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) współfinansowanie krajowe wydatków realizowanych z udziałem środków EFRROW w wysokości odpowiadającej proporcjonalnie – w stosunku do wysokości środków, o których mowa w pkt 1 – udziałowi tego współfinansowania w finansowaniu operacji",
+     "akt": "DU/2015/1130",
+     "jednostka": "art. 23 ust. 4 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wzór na zwrot wkładu krajowego nie wyznacza kwoty",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — odesłanie z art. 23 ust. 2 jest w tej części puste: art. 3–6 regulują odpowiednio audyt przed przyznaniem, przyznanie akredytacji, współpracę w stałym nadzorze i cofnięcie akredytacji, a żaden z nich nie dotyczy okresu próbnego. Kompetencja wynika z art. 2 ust. 1 pkt 4, a materialne przesłanki z bezpośrednio stosowanego rozporządzenia 2022/128 (poza korpusem), więc praktyczny skutek to głównie niepewność co do krajowej formy aktu i początku okresu próbnego. KPA nie ma tu zastosowania (art. 1 pkt 1). To usterka redakcyjna o niskiej wadze — do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2. Do przyznania tymczasowej akredytacji, cofnięcia akredytacji oraz poddania akredytacji okresowi próbnemu, o którym mowa w art. 2 ust. 3 rozporządzenia 2022/128, stosuje się przepisy art. 3–6.",
+     "akt": "DU/2023/332",
+     "jednostka": "art. 23 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) poddawania akredytacji agencji płatniczej okresowi próbnemu, o którym mowa w art. 2 ust. 3 rozporządzenia 2022/128.",
+     "akt": "DU/2023/332",
+     "jednostka": "art. 2 ust. 1 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie dotyczące okresu próbnego akredytacji prowadzi do przepisów, które go nie regulują",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.4,
+ "koszt_usd": null,
+ "proby": 1
+}

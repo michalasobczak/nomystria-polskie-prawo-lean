@@ -1,0 +1,70 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1964/59",
+ "tytul": "Ustawa z dnia 25 lutego 1964 r. - Kodeks rodzinny i opiekuńczy.",
+ "raport": "analizy/DU_1964_59.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1964_59.md": "29723f7c5217653a5d58ade324058c5aa9aeb4b39df659ff449658b49dbc7624",
+  "dane/ustawy/1964/1964-0059-kodeks-rodzinny-i-opiekunczy.md": "c62ce3bdbeafcd9b1a6c9d0126ac42662a2fa1e45e07e6bf3eebc377003d48d5",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1964_59.json": "cf6c761d6430fd7fab032fc7a5ccfc256351c792a50512a5941c3633383858d2"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista. Gdy podopieczny nie ma środków, art. 179 § 1 KRO każe płacić temu, kto żądał ustanowienia kuratora. Przy kurateli z art. 183 jest to zwykle sama osoba niepełnosprawna (art. 600 § 1 KPC), a przy działaniu z urzędu (art. 600 § 2 KPC) nie ma żądającego. Art. 162 § 3 KRO nie wchodzi przez art. 178 § 2, bo art. 179 § 1 sam wskazuje płatników. Ustawa o pomocy społecznej finansuje tylko opiekę (art. 18 ust. 1 pkt 9), a ustawa o kosztach sądowych dotyczy kuratora strony w danej sprawie. Przy działaniu z urzędu można bronić obciążenia Skarbu Państwa, ale przy wniosku podopiecznego tekst na to nie pozwala. Kurator traci realną zapłatę. Waga jest średnia, bo część kuratel jest nieodpłatna (art. 179 § 2), a kuratelę nadal można ustanowić.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola powołuje orzecznictwo Sądu Najwyższego bez sygnatur i bez możliwości sprawdzenia w dane/, a pomija art. 179 § 2 KRO, który ogranicza skalę problemu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "a jeżeli osoba ta nie ma odpowiednich dochodów lub majątku, wynagrodzenie pokrywa ten, kto żądał ustanowienia kuratora.",
+     "akt": "DU/1964/59",
+     "jednostka": "art. 179 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W zakresie nieuregulowanym przez przepisy, które przewidują ustanowienie kuratora, stosuje się odpowiednio do kurateli przepisy o opiece z zachowaniem przepisów poniższych.",
+     "akt": "DU/1964/59",
+     "jednostka": "art. 178 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kuratora dla osoby niepełnosprawnej sąd opiekuńczy ustanawia na wniosek tej osoby",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 600 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "sąd może ustanowić kuratora z urzędu.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 600 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wypłacanie wynagrodzenia za sprawowanie opieki;",
+     "akt": "DU/2004/593",
+     "jednostka": "art. 18 ust. 1 pkt 9",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wynagrodzenie kuratora osoby bez środków obciąża ją samą albo nikogo",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.4,
+ "koszt_usd": 0.392,
+ "proby": 1
+}

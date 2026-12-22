@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2026/548",
+ "tytul": "Ustawa z dnia 27 marca 2026 r. o zarządzaniu danymi",
+ "raport": "analizy/DU_2026_548.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2026_548.md": "dee6573f87729eb48c0ff9907dc4068df2d4c737a7c705ad596a6d5b6b371184",
+  "dane/ustawy/2026/2026-0548-o-zarzadzaniu-danymi.md": "b6d7b496eba38beb70fd5b3d0ab5a857069c7967e9609f5aa7cd392f1a3e7e07",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2026_548.json": "c6f8ad4e70df37b2a7f4cd4026580fe0d5708769e23175eb3eb6232fc3dcafc2"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna. Sprzeciw służy z powodu naruszenia prawa w ofercie (art. 11 ust. 1), ale jego jedynym skutkiem jest odmowa dostępu (art. 14 ust. 1), bez badania, czy zarzut jest słuszny. Dostęp daje tylko przyjęcie oferty (art. 13). Minister rozpatruje odwołanie, lecz ustawa nie przewiduje decyzji o warunkach lub opłacie, więc art. 138 § 1 pkt 2 KPA nie ma tu pewnej treści do zastosowania. Wykładnia dopuszczająca uchylenie odmowy i nową ofertę jest możliwa, ale sporna wobec brzmienia art. 14 ust. 1. Ustawa o otwartych danych w art. 41 ust. 3 wprost każe rozstrzygnąć o warunkach lub opłacie. Wnioskodawca traci skuteczną ochronę przed zawyżoną opłatą. Waga jest średnia, nie wysoka, bo może złożyć nowy wniosek lub odwołanie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku złożenia sprzeciwu podmiot sektora publicznego, w drodze decyzji, odmawia udzielenia dostępu do celów ponownego wykorzystywania danych wskazanych we wniosku o ponowne wykorzystywanie.",
+     "akt": "DU/2026/548",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wnioskodawca, który otrzymał ofertę, może złożyć sprzeciw z powodu naruszenia przepisów ustawy lub rozporządzenia 2022/868",
+     "akt": "DU/2026/548",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku otrzymania sprzeciwu podmiot zobowiązany, w drodze decyzji, rozstrzyga o warunkach ponownego wykorzystywania lub o wysokości opłat za ponowne wykorzystywanie",
+     "akt": "DU/2021/1641",
+     "jednostka": "art. 41 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Sprzeciw od oferty prowadzi wyłącznie do odmowy, więc nie może naprawić wadliwych warunków ani opłaty",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 1 pkt 1 i 2, art. 127 § 1 i 2, art. 129 § 2",
+   "uzasadnienie": "To usterka redakcyjna, a nie realna luka. Art. 16 pkt 2 faktycznie pomija decyzję z art. 9 pkt 3, choć art. 14 ust. 2 daje od niej odwołanie. KPA działa jednak z własnej mocy: art. 1 pkt 1 i 2 KPA obejmuje sprawy indywidualne rozstrzygane decyzją, także przed innymi podmiotami powołanymi do tego z mocy prawa. Termin odwołania wynosi więc 14 dni (art. 129 § 2 KPA). Art. 16 pkt 1 nie wyłącza tych przepisów, bo mówi o czynnościach podmiotu sektora publicznego w sprawie wniosku, a nie o odwołaniu do ministra. Wniosek a contrario dałby odwołanie bez terminu i trybu, czyli wynik nierozsądny. Zostaje niespójność z art. 43 ust. 2 ustawy o otwartych danych, do poprawienia przy okazji, np. razem z Z1.",
+   "uwaga_do_kontroli": "Kontrola słusznie obniżyła wagę, ale mimo to uznała usterkę za istotną i pominęła, że art. 16 pkt 1 dotyczy czynności podmiotu sektora publicznego, a nie postępowania odwoławczego przed ministrem.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "decyzji, o których mowa w art. 14 ust. 1, stosuje się odpowiednio przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.",
+     "akt": "DU/2026/548",
+     "jednostka": "art. 16 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "postępowanie przed innymi organami państwowymi oraz przed innymi podmiotami, gdy są one powołane z mocy prawa lub na podstawie porozumień do załatwiania spraw określonych w pkt 1;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odwołanie wnosi się w terminie czternastu dni od dnia doręczenia decyzji stronie",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 129 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, czy do decyzji odmownej z art. 9 pkt 3 stosuje się KPA, bo art. 16 pkt 2 obejmuje tylko decyzje z art. 14 ust. 1",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 189f § 1–3 w związku z art. 2 ust. 1 ustawy DU/2026/548",
+   "uzasadnienie": "Niespójność istnieje, ale ma małe znaczenie. Art. 28 ust. 2 pkt 1 łączy stwierdzenie naruszenia z nałożeniem kary, a art. 31 mówi, że Prezes UODO „może” ją nałożyć. Główny scenariusz rozwiązuje KPA. Ustawa nie reguluje odstąpienia od kary, więc art. 189a § 2 pkt 2 KPA nie wyłącza art. 189f, a art. 2 ust. 1 ustawy każe stosować KPA odpowiednio. Art. 189f § 1 KPA sam wskazuje formę: decyzję o odstąpieniu z pouczeniem. Poza przypadkami z art. 189f organ może wymierzyć karę niską, bo art. 31 określa tylko górną granicę 2 000 000 zł. Zostaje niejasność, czy wolno nie karać w innych przypadkach. Wystarczy doprecyzowanie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie przyjęła niską wagę, ale uznała usterkę za istotną i nie zbadała art. 189a § 2 pkt 2 KPA, z którego wynika, że art. 189f KPA nie jest tu wyłączony.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "i nakłada administracyjną karę pieniężną, o której mowa w art. 31, albo",
+     "akt": "DU/2026/548",
+     "jednostka": "art. 28 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nieuregulowanych w ustawie do postępowań administracyjnych przed Prezesem Urzędu Ochrony Danych Osobowych",
+     "akt": "DU/2026/548",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ administracji publicznej, w drodze decyzji, odstępuje od nałożenia administracyjnej kary pieniężnej i poprzestaje na pouczeniu, jeżeli:",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 189f § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 28 ust. 2 wiąże stwierdzenie naruszenia z obowiązkowym nałożeniem kary, choć art. 31 przewiduje karę fakultatywną",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.5,
+ "koszt_usd": 0.417,
+ "proby": 1
+}

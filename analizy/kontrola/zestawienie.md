@@ -2,35 +2,35 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 620. Ocenione problemy: 2316.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2236.
+- Ustawy z wynikiem: 630. Ocenione problemy: 2343.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2260.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1287 | 56% |
-| drobna | 937 | 40% |
-| sprawdzić poza korpusem | 39 | 2% |
-| odrzucić | 53 | 2% |
+| rozpatrzyć | 1298 | 55% |
+| drobna | 950 | 41% |
+| sprawdzić poza korpusem | 40 | 2% |
+| odrzucić | 55 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 366 | 1468 | 749 (51%) | 663 (45%) | 21 (1%) | 35 (2%) |
+| Claude Opus 5.6 | 371 | 1478 | 752 (51%) | 670 (45%) | 21 (1%) | 35 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 237 | 780 | 495 (63%) | 259 (33%) | 14 (2%) | 12 (2%) |
+| Mistral Large 4 | 242 | 797 | 503 (63%) | 265 (33%) | 15 (2%) | 14 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1286 |
-| mala waga | 780 |
-| rozwiazuje wykladnia | 163 |
-| zalezy od innego aktu | 39 |
-| pokryte innym przepisem | 23 |
+| realny skutek | 1297 |
+| mala waga | 791 |
+| rozwiazuje wykladnia | 164 |
+| zalezy od innego aktu | 40 |
+| pokryte innym przepisem | 25 |
+| przepis wygasly | 10 |
 | bledne odczytanie | 10 |
-| przepis wygasly | 9 |
 | celowy wybor ustawodawcy | 5 |
 | blad konwersji | 1 |
 
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1181 |
-| powierzchowna | 854 |
-| nietrafna | 281 |
+| trafna | 1197 |
+| powierzchowna | 863 |
+| nietrafna | 283 |
 
-## Problemy do rozpatrzenia (1287)
+## Problemy do rozpatrzenia (1298)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -51,11 +51,13 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | wysoka | [DU/2025/620](DU_2025_620.md) Z1 | Niespójny i nieproporcjonalny zakaz ponownego wpisu po wykreśleniu z rejestru agencji zatrudnienia |
 | wysoka | [DU/2023/1906](DU_2023_1906.md) Z1 | Ustalić jedną chwilę skuteczności zawiadomienia o decyzji i jeden początek terminu do wniesienia odwołania |
 | wysoka | [DU/2023/1843](DU_2023_1843.md) Z1 | Przymusowe przeniesienie rachunków firmy inwestycyjnej: brak wypłaty transferowej w obowiązkach oszczędzającego, brak reguły dla firmy niebędącej dostawcą i dwa równoległe tryby |
+| wysoka | [DU/2023/1737](DU_2023_1737.md) Z1 | Pracownicy pracodawców zatrudniających mniej niż 20 osób nie mogą spełnić warunku porozumienia „o którym mowa w art. 1 ust. 1 lub art. 10 ust. 1 ustawy o zwolnieniach grupowych” |
 | wysoka | [DU/2023/1692](DU_2023_1692.md) Z1 | Po autoryzacji warunkowej brak rozstrzygnięcia na podstawie wizyty autoryzacyjnej |
 | wysoka | [DU/2023/1523](DU_2023_1523.md) Z1 | Kompetencja PIP do nakładania kary z art. 33 ust. 1 jest zakładana, ale nie została przyznana |
 | wysoka | [DU/2023/588](DU_2023_588.md) Z1 | Wezwanie do uzupełnienia braków sprzeciwu i wniosku o cofnięcie trafia do niewłaściwego adresata |
 | wysoka | [DU/2022/2705](DU_2022_2705.md) Z2 | Brak drugiej instancji w sprawach rozpoznawanych w pierwszej instancji przez Wyższy Sąd Dyscyplinarny |
 | wysoka | [DU/2022/1250](DU_2022_1250.md) Z1 | Kary za niepoinformowanie o odpadach i za ich niezdanie odsyłają do niewłaściwych ustępów art. 10 ustawy o zapobieganiu zanieczyszczaniu morza przez statki |
+| wysoka | [DU/2022/655](DU_2022_655.md) Z1 | Brak trybu stwierdzenia zaginięcia żołnierza i przywrócenia do służby żołnierza, który się odnalazł |
 | wysoka | [DU/2018/2073](DU_2018_2073.md) Z1 | Klauzula nieumyślności w art. 18 ust. 4 nie wskazuje typu czynu i odwraca relację kar |
 | wysoka | [DU/2018/5](DU_2018_5.md) Z1 | Brak terminu i trybu zastępczego przy wyznaczaniu sędziów Izby Odpowiedzialności Zawodowej, co zostawia okres bez sądu |
 | wysoka | [DU/2016/2073](DU_2016_2073.md) Z1 | Brak terminu i trybu zastępczego dla ślubowania sędziego Trybunału |
@@ -103,6 +105,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2026/912](DU_2026_912.md) Z3 | Przepis przejściowy o części stałej składki na lata 2027–2029 nie mówi, od jakiej kwoty liczyć proporcję |
 | średnia | [DU/2026/760](DU_2026_760.md) Z1 | Obowiązek rejestrowania operacji porównań na potrzeby ochrony porządku publicznego pomija ABW i SKW, choć obie służby mają prawo do takich porównań |
 | średnia | [DU/2026/760](DU_2026_760.md) Z3 | Obowiązek usunięcia danych po nabyciu obywatelstwa polskiego bez mechanizmu informowania Szefa Urzędu do Spraw Cudzoziemców |
+| średnia | [DU/2026/548](DU_2026_548.md) Z1 | Sprzeciw od oferty prowadzi wyłącznie do odmowy, więc nie może naprawić wadliwych warunków ani opłaty |
 | średnia | [DU/2026/465](DU_2026_465.md) Z1 | Art. 19 ust. 3 zwalnia z obowiązku zmiany zezwolenia przy zmianie zakresu i okresu ważności, czemu przeczą art. 19 ust. 4 i 5 |
 | średnia | [DU/2026/465](DU_2026_465.md) Z2 | Przeniesienie zezwolenia na podmiot zagraniczny (art. 23) jest niewykonalne, bo wniosek, zezwolenie i Rejestr wymagają siedziby w Polsce |
 | średnia | [DU/2026/465](DU_2026_465.md) Z3 | Art. 70 wyłącza procedurę dotyczącą znalezionych śmieci kosmicznych (rozdział 8) i przepis karny art. 66 dla obiektów wyniesionych przed 18 kwietnia 2026 r. |
@@ -183,6 +186,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2023/1784](DU_2023_1784.md) Z1 | Specjalny zespół negocjacyjny nie ma zdarzenia kończącego jego byt, gdy porozumienie nie zostanie zawarte |
 | średnia | [DU/2023/1784](DU_2023_1784.md) Z2 | Zespół przedstawicielski: brak podmiotu obowiązanego do wszczęcia jego tworzenia i termin na wybór formy uczestnictwa bez skutku upływu |
 | średnia | [DU/2023/1784](DU_2023_1784.md) Z4 | Brak trybu przyjęcia i zmiany regulaminu wyborów przedstawicieli pracowników do rady, gdy uprawniony zespół już się rozwiązał |
+| średnia | [DU/2023/1737](DU_2023_1737.md) Z2 | Ustawa nie określa skutków utraty urlopu energetycznego lub górniczego dla stosunku pracy i wypłaconego świadczenia |
 | średnia | [DU/2023/1722](DU_2023_1722.md) Z1 | Zakaz obrotu sankcjonowany nieważnością nie jest jawny dla osób trzecich i nie ma jasnej chwili początkowej |
 | średnia | [DU/2023/1722](DU_2023_1722.md) Z2 | W mieście na prawach powiatu ta sama osoba wnioskuje o wywłaszczenie i o nim orzeka |
 | średnia | [DU/2023/1719](DU_2023_1719.md) Z1 | Obowiązek i sankcja za niewykonanie planu biegną od ostateczności decyzji, a uprawnienia potrzebne do jego wykonania organ dostaje dopiero z jej prawomocnością |
@@ -191,6 +195,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2023/1703](DU_2023_1703.md) Z2 | Brak obowiązku i terminu zaprzestania blokowania SMS po wykreśleniu nadpisu z wykazu nadpisów podmiotów publicznych |
 | średnia | [DU/2023/1692](DU_2023_1692.md) Z2 | Postępowanie akredytacyjne staje, gdy Rada Akredytacyjna nie przedstawi rekomendacji |
 | średnia | [DU/2023/1692](DU_2023_1692.md) Z3 | Cofnięcie akredytacji nie podlega sprzeciwowi, choć odmowa udzielenia akredytacji mu podlega |
+| średnia | [DU/2023/1597](DU_2023_1597.md) Z1 | Po 31 sierpnia 2026 r. art. 19 ust. 3–5 nadal obowiązują, choć tryb uchwały lokalizacyjnej i studium, na którym opiera się ust. 4–5, już nie działają |
+| średnia | [DU/2023/1597](DU_2023_1597.md) Z2 | Wykreślenie z art. 7 ust. 5 nie uniemożliwia ponownego wpisu tego samego podmiotu, więc obowiązek z art. 7 ust. 3 pkt 2 nie ma skutecznej sankcji |
 | średnia | [DU/2023/1523](DU_2023_1523.md) Z2 | Brak sankcji dla przewoźnika i kierowcy z państwa trzeciego składających zgłoszenie przez IMI (art. 15) |
 | średnia | [DU/2023/1523](DU_2023_1523.md) Z3 | Brak zwrotu kaucji, gdy postępowanie kończy się inaczej niż nałożeniem albo uchyleniem kary |
 | średnia | [DU/2023/1501](DU_2023_1501.md) Z2 | Zwolnienie z prawa pierwokupu odsyła do uchylonego art. 5b ust. 7 pkt 1 ustawy o zarządzaniu kryzysowym |
@@ -237,6 +243,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2023/588](DU_2023_588.md) Z2 | Niepełne odesłania do art. 10: sprzeciw wobec zmiany specyfikacji wniesiony po terminie nie ma skutku, a przy cofnięciu brakuje kontroli formalnej sprzeciwu |
 | średnia | [DU/2023/412](DU_2023_412.md) Z1 | Wezwanie do aktualizacji danych na liście doradców nie dociera do osób z nieaktualnym adresem e-mail, więc nie można ich skreślić |
 | średnia | [DU/2023/412](DU_2023_412.md) Z2 | Obowiązek szkolenia uzupełniającego i egzaminu uzupełniającego nie ma terminu, a sankcja skreślenia dotyczy tylko „niezdania” egzaminu |
+| średnia | [DU/2023/332](DU_2023_332.md) Z1 | Wkład krajowy na scalenie gruntów nie podlega zwrotowi, gdy jednostka samorządu z własnej winy traci refundację z EFRROW |
+| średnia | [DU/2023/332](DU_2023_332.md) Z2 | Wzór na zwrot wkładu krajowego nie wyznacza kwoty |
 | średnia | [DU/2023/326](DU_2023_326.md) Z1 | Błędne odesłanie w art. 117 ust. 4: z urzędu wpisuje się dane o likwidacji (pkt 20) zamiast danych o upadłości i restrukturyzacji (pkt 23) |
 | średnia | [DU/2023/326](DU_2023_326.md) Z2 | Art. 105 ust. 1 pkt 3 odsyła do postępowania przymuszającego, którego w rejestrze fundacji rodzinnych nie ma |
 | średnia | [DU/2023/326](DU_2023_326.md) Z3 | Art. 108 ust. 1 i ust. 3 pkt 1 sprzecznie rozstrzygają los fundacji testamentowej, która ma majątek, ale nie wniosła funduszu założycielskiego |
@@ -282,6 +290,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2022/847](DU_2022_847.md) Z2 | Utrata prawa do nazwy następuje przed nadaniem nowej nazwy, a dawna nazwa pozostaje w innych ustawach |
 | średnia | [DU/2022/835](DU_2022_835.md) Z1 | Brak podmiotu obowiązanego do zapłaty odszkodowania i terminu zapłaty przy przejęciu własności |
 | średnia | [DU/2022/835](DU_2022_835.md) Z2 | Brak trybu zakończenia zarządu po wykreśleniu z listy lub uchyleniu decyzji o wpisie |
+| średnia | [DU/2022/655](DU_2022_655.md) Z2 | Art. 509 ust. 3 i ust. 4 obejmują tę samą sytuację w różnym zakresie |
 | średnia | [DU/2022/583](DU_2022_583.md) Z1 | Dziecko poniżej 6 lat nie może skutecznie złożyć wniosku o kartę pobytu z art. 42c i 42d |
 | średnia | [DU/2022/583](DU_2022_583.md) Z2 | Termin z art. 23b dotyczy uzyskania decyzji, a nie złożenia wniosku, więc wniosek złożony w terminie może nie zostać rozpatrzony |
 | średnia | [DU/2022/501](DU_2022_501.md) Z1 | Zwrot nienależnie pobranej płatności przez przedsiębiorcę nie ma terminu na wydanie decyzji ani terminu przedawnienia |
@@ -1314,6 +1323,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1966/151](DU_1966_151.md) Z1 | W katalogu praw zajmowanych przez Urząd Patentowy jest dawny „wzór zdobniczy” zamiast obecnego wzoru przemysłowego |
 | średnia | [DU/1966/151](DU_1966_151.md) Z2 | Skargi na bezczynność wierzyciela i na przewlekłość postępowania egzekucyjnego nie mają określonego skutku uwzględnienia |
 | średnia | [DU/1964/276](DU_1964_276.md) Z2 | Zatwierdzanie statutu nie ma kryteriów ani terminu, a delegacja nie zawiera wytycznych |
+| średnia | [DU/1964/59](DU_1964_59.md) Z1 | Wynagrodzenie kuratora osoby bez środków obciąża ją samą albo nikogo |
 | średnia | [DU/1963/169](DU_1963_169.md) Z1 | Statut zatwierdza starosta, a spółkę przymusową tworzy wójt, gdy statutu nie przedstawiono wójtowi |
 | średnia | [DU/1963/169](DU_1963_169.md) Z2 | Brak zakończenia drugiego etapu ustalania uprawnionych (art. 6a), gdy w wyznaczonym terminie nie wpłynie żaden wniosek |
 | średnia | [DU/1960/168](DU_1960_168.md) Z1 | Brak organu, który przejmuje sprawę po wyłączeniu ministra na podstawie art. 25 § 1 pkt 1 |
@@ -1333,3 +1343,4 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1936/241](DU_1936_241.md) Z2 | Zgoda na rozporządzanie nieruchomościami Związku i opinia o wyborze należą do nieistniejącego „wojewody wileńskiego” |
 | średnia | [DU/1936/240](DU_1936_240.md) Z1 | Siedziba w Wilnie i pośrednictwo nieistniejącego Wojewody Wileńskiego blokują literalne wykonanie procedury wyboru Muftiego |
 | średnia | [DU/1936/240](DU_1936_240.md) Z4 | Brak terminu i skutku milczenia ministra przy sprzeciwie wobec kandydatów na Muftiego i członków Najwyższego Kolegium |
+| średnia | [DU/1933/311](DU_1933_311.md) Z1 | Brak podstawy do udzielenia dotacji na zadania już wykonane, choć ustawa określa treść umowy o taką dotację |

@@ -1,0 +1,117 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2023/1737",
+ "tytul": "Ustawa z dnia 17 sierpnia 2023 r. o osłonach socjalnych dla pracowników sektora elektroenergetycznego i branży górnictwa węgla brunatnego",
+ "raport": "analizy/DU_2023_1737.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2023_1737.md": "5c25c69b9b0e726ee8a2b531d625567926c385ff3e818fb97018deec82f9c0ee",
+  "dane/ustawy/2023/2023-1737-o-oslonach-socjalnych-dla-pracownikow-sektora-elektroenergetycznego-i-branzy-gor.md": "577e371bde207e8417b8f17d3a9e7c1e7d51b81853c607dd0a15c2e3ced7e73f",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2023_1737.json": "831de908098d4ab97ea5cb030ca7bccdc194ec1f45c146b4fefa5e46be576917"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Z1 zasadne. Art. 3 ustawy obejmuje bez progu liczby zatrudnionych wszystkie podmioty sektora, w tym elektrownie będące pracodawcami (art. 2 pkt 3) i spółki zależne (art. 2 pkt 7). Tymczasem warunek przyznania urlopu (art. 9 ust. 3 pkt 1) i odprawy (art. 14 ust. 2) wymaga porozumienia stron „o którym mowa w art. 1 ust. 1 lub art. 10 ust. 1 ustawy o zwolnieniach grupowych”, a oba te przepisy stosuje się wyłącznie do pracodawcy zatrudniającego co najmniej 20 pracowników. Odesłanie jest precyzyjne i przenosi hipotezę wraz z progiem, więc u mniejszego pracodawcy warunek jest literalnie niemożliwy do spełnienia, a prawo z art. 4 ust. 1 staje się pozorne. Nie usuwa tego ani art. 30 § 1 pkt 1 KP, ani art. 4 ust. 8 ustawy. Realnie dotyczy to ostatnich zwalnianych pracowników wygaszanych zakładów, którzy tracą prawo do świadczeń.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "rozwiązania z pracownikiem stosunku pracy, przed przyznaniem tego urlopu, na mocy porozumienia stron, o którym mowa w art. 1 ust. 1 lub art. 10 ust. 1 ustawy o zwolnieniach grupowych, z dniem zakończenia tego urlopu oraz",
+     "akt": "DU/2023/1737",
+     "jednostka": "art. 9 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jednorazowa odprawa pieniężna jest przyznawana pod warunkiem rozwiązania z pracownikiem umowy o pracę na mocy porozumienia stron, o którym mowa w art. 1 ust. 1 lub art. 10 ust. 1 ustawy o zwolnieniach grupowych",
+     "akt": "DU/2023/1737",
+     "jednostka": "art. 14 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy ustawy stosuje się w razie konieczności rozwiązania przez pracodawcę zatrudniającego co najmniej 20 pracowników stosunków pracy z przyczyn niedotyczących pracowników, w drodze wypowiedzenia dokonanego przez pracodawcę, a także na mocy porozumienia stron",
+     "akt": "DU/2003/844",
+     "jednostka": "art. 1 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy art. 5 ust. 3–6 i art. 8 stosuje się odpowiednio w razie konieczności rozwiązania przez pracodawcę zatrudniającego co najmniej 20 pracowników stosunków pracy z przyczyn niedotyczących pracowników",
+     "akt": "DU/2003/844",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "oznaczona część przedsiębiorstwa energetycznego – oznacza elektrownię będącą pracodawcą, wchodzącą w skład przedsiębiorstwa energetycznego;",
+     "akt": "DU/2023/1737",
+     "jednostka": "art. 2 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Pracownicy pracodawców zatrudniających mniej niż 20 osób nie mogą spełnić warunku porozumienia „o którym mowa w art. 1 ust. 1 lub art. 10 ust. 1 ustawy o zwolnieniach grupowych”",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Z2 zasadne. Art. 9 ust. 5 pkt 1 przewiduje utratę urlopu energetycznego lub górniczego przy podjęciu zakazanej pracy zarobkowej, ale ustawa nie określa ani dnia zakończenia urlopu w tej sytuacji, ani skutku tej utraty dla stosunku pracy rozwiązanego porozumieniem „z dniem zakończenia tego urlopu” (art. 9 ust. 3 pkt 1), ani zasad zwrotu świadczenia socjalnego wypłacanego na podstawie art. 15 ust. 1. Dla odprawy ustawodawca uregulował analogiczną sytuację wprost (art. 14 ust. 4–5), co pokazuje, że sama konstrukcja porozumienia nie wystarcza. Powstaje realna niepewność: pracodawca nie wie, czy stosunek pracy ustał, czy nadal wypłacać świadczenie, a jednocześnie odpowiada za zwrot dotacji wykorzystanej niezgodnie z przeznaczeniem (art. 18 ust. 7) bez pewnej podstawy do odzyskania kwot od pracownika.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Pracownik korzystający z urlopu energetycznego lub z urlopu górniczego traci to uprawnienie, jeżeli w czasie korzystania z niego: 1) podjął pracę zarobkową na podstawie stosunku pracy, umowy cywilnoprawnej, w ramach jednoosobowej działalności gospodarczej lub na innej podstawie w podmiocie, o którym mowa w art. 3, lub w podmiocie świadczącym usługi na rzecz podmiotu, o którym mowa w art. 3;",
+     "akt": "DU/2023/1737",
+     "jednostka": "art. 9 ust. 5 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "rozwiązania z pracownikiem stosunku pracy, przed przyznaniem tego urlopu, na mocy porozumienia stron, o którym mowa w art. 1 ust. 1 lub art. 10 ust. 1 ustawy o zwolnieniach grupowych, z dniem zakończenia tego urlopu oraz",
+     "akt": "DU/2023/1737",
+     "jednostka": "art. 9 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracownik jest obowiązany do zwrotu jednorazowej odprawy pieniężnej, jeżeli w okresie 24 miesięcy od dnia rozwiązania umowy o pracę zgodnie z ust. 2 podejmie pracę zarobkową na podstawie stosunku pracy, umowy cywilnoprawnej, w ramach jednoosobowej działalności gospodarczej lub na innej podstawie w podmiocie, o którym mowa w art. 3, lub w podmiocie świadczącym usługi na rzecz takiego podmiotu.",
+     "akt": "DU/2023/1737",
+     "jednostka": "art. 14 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do postępowania w sprawie zwrotu jednorazowej odprawy pieniężnej stosuje się przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568, z późn. zm.[^1]) o postępowaniu w sprawach z zakresu prawa pracy.",
+     "akt": "DU/2023/1737",
+     "jednostka": "art. 14 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracownik, w okresie korzystania z urlopu energetycznego albo z urlopu górniczego, jest zwolniony z obowiązku świadczenia pracy i otrzymuje świadczenie socjalne w wysokości 80 % miesięcznego wynagrodzenia pracownika obliczanego jak wynagrodzenie za urlop wypoczynkowy.",
+     "akt": "DU/2023/1737",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie określa skutków utraty urlopu energetycznego lub górniczego dla stosunku pracy i wypłaconego świadczenia",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.6,
+ "koszt_usd": null,
+ "proby": 1
+}

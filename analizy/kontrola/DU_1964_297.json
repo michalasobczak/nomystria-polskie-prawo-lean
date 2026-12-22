@@ -1,0 +1,64 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1964/297",
+ "tytul": "Ustawa z dnia 17 listopada 1964 r. - Przepisy wprowadzające Kodeks postępowania cywilnego.",
+ "raport": "analizy/DU_1964_297.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1964_297.md": "5d1787841d411b34fbf11593d2fa46c7a9f7f23fe057cb1bd17e7a046f2a395f",
+  "dane/ustawy/1964/1964-0297-przepisy-wprowadzajace-kodeks-postepowania-cywilnego.md": "57d2110e2fa1f0ed0218d5c09d9dbaa6e231fefa4b913cb87d7bbe7bc06086ea",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1964_297.json": "f210920c3d236b24275142f418c01ada33823f186ef5438a99de245489d0ab4e"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1964/94 art. LI; DU/1964/296 art. 677 § 1¹ pkt 2 i 3",
+   "uzasadnienie": "Usterka istnieje, ale jest porządkowa. Art. XX § 1 i 2 służy ujawnieniu osób, które zachowały prawo dziedziczenia gospodarstwa według art. LVI PWKC. Według adnotacji w tekście PWKC art. LV i LVI są niezgodne z Konstytucją w sprawach rozstrzyganych od 14 lutego 2001 r. Sąd nie zostaje jednak bez reguły. Art. LI PWKC każe stosować prawo z chwili śmierci spadkodawcy, a art. 677 § 1¹ pkt 2 i 3 KPC nakazuje wskazać wszystkich spadkobierców i ich udziały. Art. XX sam nie przyznaje ani nie odbiera prawa do spadku, więc bez art. LVI osobna kategoria spadkobierców jest bezprzedmiotowa. § 3 zachowuje sens przy art. LVII PWKC. Znalezisko nie wykazuje realnej straty, a spadki sprzed 5 lipca 1963 r. to grupa wygasająca. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie obniżyła wagę, ale pominęła art. LI PWKC, który wskazuje prawo właściwe po odpadnięciu art. LV i LVI, i mimo braku realnej szkody uznała sprawę za istotną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wymienia się osobna spadkobierców, którzy zachowali prawo dziedziczenia gospodarstwa rolnego należącego do tego spadku.",
+     "akt": "DU/1964/297",
+     "jednostka": "art. XX § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do spraw spadkowych stosuje się prawo obowiązujące w chwili śmierci",
+     "akt": "DU/1964/94",
+     "jednostka": "art. LI",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. LVI niezgodny z Konsytucją w zakresie, w jakim odnosi się do spraw spadkowych, w których wydanie orzeczenia następuje od dnia 14.02.2001 r.",
+     "akt": "DU/1964/94",
+     "jednostka": "adnotacja pod art. LVI",
+     "zgodny": true
+    },
+    {
+     "tekst": "wszystkich spadkobierców, którym spadek przypadł",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 677 § 1¹ pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. XX opiera treść postanowienia spadkowego na art. LV–LVI Przepisów wprowadzających Kodeks cywilny, których w świetle wyroku TK nie stosuje się w sprawach rozstrzyganych od 14 lutego 2001 r.",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.3,
+ "koszt_usd": 0.209,
+ "proby": 1
+}

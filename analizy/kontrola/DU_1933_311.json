@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1933/311",
+ "tytul": "Ustawa z dnia 28 marca 1933 r. o grobach i cmentarzach wojennych.",
+ "raport": "analizy/DU_1933_311.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1933_311.md": "5caaf9b787e3d887f2bb5790b82f324e7d5087f40382f9896f2b5374c4f1662b",
+  "dane/ustawy/1933/1933-0311-o-grobach-i-cmentarzach-wojennych.md": "df95c43337083f8174156ea97a7aa1ee8136f23a8b9a719599a1d42c8ec6af06",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1933_311.json": "2b47ad8da765cb4244b13c882d0666c28962219454a9e92e4cfa96a23f58218a"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna. Art. 6 ust. 4l określa treść umowy o dotację na zadania wykonane w ciągu 3 lat przed rokiem wniosku, ale ust. 4m, który wyznacza czas wykonania dotowanych zadań, mówi tylko o zadaniach, które „zostaną wykonane”. Ogólne ust. 4c i 4d nie zawierają granicy czasowej i wraz z ust. 4l pozwalają bronić dopuszczalności refundacji. Nie jest to jednak wynik oczywisty, bo ust. 4m można czytać jako zakres zamknięty. Art. 126 ustawy o finansach publicznych odsyła do podstawy ustawowej, więc sporu nie usuwa. Art. 76 ust. 1 pkt 2 ustawy o ochronie zabytków podaje taką podstawę wprost. Ryzykują podmioty, które same sfinansowały remont, oraz minister wydający środki publiczne. Waga jest średnia, bo dotacja jest uznaniowa i nie ma roszczenia o jej przyznanie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "4l. Umowa o udzielenie dotacji na dofinansowanie zadań wykonanych w okresie 3 lat poprzedzających rok złożenia wniosku zawiera:",
+     "akt": "DU/1933/311",
+     "jednostka": "art. 6 ust. 4l",
+     "zgodny": true
+    },
+    {
+     "tekst": "które zostaną wykonane w roku złożenia wniosku o udzielenie dotacji lub w roku następującym po roku złożenia tego wniosku.",
+     "akt": "DU/1933/311",
+     "jednostka": "art. 6 ust. 4m",
+     "zgodny": true
+    },
+    {
+     "tekst": "które zostały przeprowadzone w okresie trzech lat poprzedzających rok złożenia przez wnioskodawcę wniosku o udzielenie dotacji;",
+     "akt": "DU/2003/1568",
+     "jednostka": "art. 76 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak podstawy do udzielenia dotacji na zadania już wykonane, choć ustawa określa treść umowy o taką dotację",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadny jest tylko zarzut niespójnych pojęć. Art. 7 ust. 1 mówi o poruczeniu „czynności dozoru” zrzeszeniom i organizacjom społecznym, a art. 6 ust. 4 o powierzeniu „obowiązku utrzymania” fundacjom, stowarzyszeniom i instytucjom społecznym. Art. 7 ust. 1 wprost odsyła jednak do art. 6 ust. 4, więc rozsądnie czytany oznacza, że gmina sprawuje dozór, dopóki nie przejął go podmiot społeczny w tym trybie. Zakres zadań może doprecyzować akt powierzenia, który wymaga zgody tego podmiotu. Scenariusz sporu o zawiadomienie wojewody jest słaby, bo art. 7 ust. 2 wymienia zarówno wójta, jak i inny podmiot sprawujący opiekę. Nad wykonywaniem utrzymania czuwa też wojewoda (art. 6 ust. 4a). Nikt nie traci prawa ani pieniędzy. Pojęcia warto ujednolicić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała wadę za istotną, choć nie wskazała realnej szkody i pominęła, że art. 7 ust. 2 wymienia jako zobowiązanych i wójta, i inny podmiot sprawujący opiekę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "jeżeli czynności dozoru nie poruczono zrzeszeniom i organizacjom społecznym w myśl art. 6 ust. 4.",
+     "akt": "DU/1933/311",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "może powierzyć fundacjom, stowarzyszeniom i instytucjom społecznym, za ich zgodą, obowiązek utrzymania grobów i cmentarzy wojennych.",
+     "akt": "DU/1933/311",
+     "jednostka": "art. 6 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "wójt (burmistrz, prezydent miasta) lub inny podmiot sprawujący opiekę nad grobami i cmentarzami wojennymi jest obowiązany zawiadomić o tym wojewodę.",
+     "akt": "DU/1933/311",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Warunek z art. 7 ust. 1 odsyła do powierzenia dozoru, którego art. 6 ust. 4 nie przewiduje",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1971/115 art. X § 1 i art. XII § 1; DU/2001/1148 art. 1 § 1 i art. 9 § 1; DU/1971/114 art. 48",
+   "uzasadnienie": "Tekst art. 9 jest przestarzały, ale stan prawny da się ustalić. Areszt uchylił art. X § 1 Przepisów wprowadzających Kodeks wykroczeń, a ustawy z 1933 r. nie ma wśród wyjątków z § 2. O wykroczeniach orzeka sąd rejonowy według KPW (art. 1 § 1 i art. 9 § 1), więc słowa „w drodze administracyjnej” nie tworzą odrębnego trybu. Granicę grzywny 375 zł podaje przypis 2, powołując ustawę z 1995 r. Zarzut wobec odesłania do art. 4 ust. 2 jest słaby: z wymogu zezwolenia wynika zakaz ekshumacji bez niego, a art. 5 wprost wymaga zezwolenia wojewody. Sprawca nie poniesie surowszej kary niż obowiązująca, a postępowanie może się toczyć. Pozostaje mylące brzmienie, do odświeżenia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała wadę za istotną, choć tryb i uchylenie aresztu rozstrzygają KPW i Przepisy wprowadzające Kodeks wykroczeń, a realnej szkody nie wskazała.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "ulega w drodze administracyjnej karze aresztu do 6 tygodni",
+     "akt": "DU/1933/311",
+     "jednostka": "art. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchyla się karę aresztu przewidzianą za wykroczenia zawarte w ustawach szczególnych wydanych przed dniem wejścia w życie Kodeksu wykroczeń.",
+     "akt": "DU/1971/115",
+     "jednostka": "art. X § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Postępowanie w sprawach o wykroczenia toczy się według przepisów niniejszego kodeksu.",
+     "akt": "DU/2001/1148",
+     "jednostka": "art. 1 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach o wykroczenia w pierwszej instancji orzeka sąd rejonowy",
+     "akt": "DU/2001/1148",
+     "jednostka": "art. 9 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepis karny art. 9 wskazuje nieistniejący tryb „administracyjny”, uchyloną karę aresztu i nieaktualną granicę grzywny",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "przepis_wygasly",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Klauzula śląska w art. 12 jest martwa, ale nieszkodliwa. Dotyczyła odrębnych przepisów autonomicznego województwa śląskiego; według przypisu 5 autonomię zniesiono w 1945 r. Dziś nie ma „odpowiednich przepisów, obowiązujących na tym obszarze”, które mogłyby zastąpić ustawę o cmentarzach i chowaniu zmarłych lub ustawę o IPN. Zbieżność nazwy z obecnym województwem śląskim nie zmienia wyniku, bo wykładnia historyczna i systemowa daje jedną odpowiedź: obie ustawy obowiązują tam tak jak w reszcie kraju. Spór opisany w scenariuszu jest czysto teoretyczny i nikt nie traci prawa ani pieniędzy. Klauzulę można skreślić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zamiast przepisów, powołanych w art. 6 ust. 1 i art. 10, stosuje się odpowiednie przepisy, obowiązujące na tym obszarze.",
+     "akt": "DU/1933/311",
+     "jednostka": "art. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "Autonomia Śląska została zniesiona z dniem 7 maja 1945 r. przez art. 1 ustawy konstytucyjnej z dnia 6 maja 1945 r. o zniesieniu statutu organicznego województwa śląskiego",
+     "akt": "DU/1933/311",
+     "jednostka": "przypis 5 do art. 12",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 12 odsyła do nieistniejących „przepisów obowiązujących” w województwie śląskim",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.457,
+ "proby": 1
+}
