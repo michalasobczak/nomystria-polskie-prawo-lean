@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/978",
+ "tytul": "Ustawa z dnia 15 maja 2015 r. - Prawo restrukturyzacyjne",
+ "raport": "analizy/DU_2015_978.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_978.md": "fc2baeec8874863e0033ef2be86fbad155a3c1885c79f2fd45d631ac06ae76af",
+  "dane/ustawy/2015/2015-0978-prawo-restrukturyzacyjne.md": "808907e25f1b99bfe39bbbeb169fd7e8c4c616a014b2023c4eb27e7ebe8c1564",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_978.json": "eb19c2ba14d053fdc339a8002cb2e9974377f7636f18aa6d43dce39fb5ba4339"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2015/978 art. 38 ust. 1a (tylko uznanie sądu) oraz art. 38 ust. 1c pkt 1 i 2 (tylko duże firmy i spółki z wykazu)",
+   "uzasadnienie": "Zasadna. Art. 38 ust. 1c pkt 3 odsyła do wykazu z ustawy uchylonej przez art. 823 pkt 10 ustawy o obronie Ojczyzny. Art. 807 utrzymał czasowo tylko decyzje i umowy, a art. 820–822 nie wymieniają wykazu. Obowiązek powołania kwalifikowanego doradcy przestał więc działać wobec mniejszych firm obronnych, choć dla zarządcy istnieje (art. 51 ust. 1c pkt 3). Wykładnia nie daje pewnego wyniku, bo dawny wykaz i art. 648 wyznaczają różne kręgi podmiotów. Art. 38 ust. 1a daje tylko uznanie. Przy wniosku dłużnika popartym przez wierzycieli mających ponad 30 % wierzytelności sąd co do zasady powołuje wskazaną osobę spełniającą wymogi art. 24, a ten nie wymaga tytułu kwalifikowanego. Przypadki będą rzadkie i nie blokują postępowania, stąd waga średnia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 38 ust. 2, który osłabia argument o swobodzie sądu, oraz to, że art. 648 wyznacza inny krąg podmiotów niż dawny wykaz.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przedsiębiorcy o szczególnym znaczeniu gospodarczo-obronnym, umieszczonego w wykazie określonym w przepisach wykonawczych wydanych na podstawie art. 6 ustawy z dnia 23 sierpnia 2001 r. o organizowaniu zadań na rzecz obronności państwa realizowanych przez przedsiębiorców",
+     "akt": "DU/2015/978",
+     "jednostka": "art. 38 ust. 1c pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "powołuje do pełnienia funkcji nadzorcy sądowego osobę spełniającą wymogi, o których mowa w art. 24, wskazaną przez dłużnika",
+     "akt": "DU/2015/978",
+     "jednostka": "art. 38 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "przedsiębiorcy realizującego zadania na rzecz Sił Zbrojnych, o których mowa w art. 648 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny",
+     "akt": "DU/2015/978",
+     "jednostka": "art. 51 ust. 1c pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "ustawa z dnia 23 sierpnia 2001 r. o organizowaniu zadań na rzecz obronności państwa realizowanych przez przedsiębiorców (Dz. U. z 2020 r. poz. 1669)",
+     "akt": "DU/2022/655",
+     "jednostka": "art. 823 pkt 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzje wydane na podstawie ustawy uchylanej w art. 823 pkt 10 oraz umowy zawarte na podstawie przepisów tej ustawy przed dniem wejścia w życie niniejszej ustawy zachowują ważność na okres, na jaki zostały zawarte",
+     "akt": "DU/2022/655",
+     "jednostka": "art. 807",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wymóg kwalifikowanego nadzorcy sądowego dla przedsiębiorców z sektora obronnego odsyła do uchylonej ustawy",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale tylko redakcyjnie. Art. 196 dopuszcza dowód z opinii biegłego wyłącznie w przypadku z art. 93 ust. 1, a art. 323 ust. 2b nakazuje ustalić cenę wykupu właśnie na podstawie takiego dowodu. Kolizję usuwa zwykła wykładnia: art. 323 ust. 2b jest przepisem szczególnym, wprost wymaga opinii i wskazuje, kto ponosi jej koszty. Odmienne odczytanie pozbawiłoby go treści. Skoro dowód jest dopuszczalny, sposób jego przeprowadzenia określają odpowiednio stosowane przepisy KPC (art. 209 ust. 1). Nikt nie traci prawa, pieniędzy ani terminu, a wykup przez MON zdarza się tylko w szczególnych sprawach. Wystarczy dopisać art. 323 ust. 2b do art. 196 przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W postępowaniu restrukturyzacyjnym nie przeprowadza się dowodu z opinii biegłego, z wyjątkiem określonym w art. 93 ust. 1.",
+     "akt": "DU/2015/978",
+     "jednostka": "art. 196",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wykup, o którym mowa w ust. 2, jest dokonywany po cenie sprzedaży ustalonej na podstawie dowodu z opinii biegłego",
+     "akt": "DU/2015/978",
+     "jednostka": "art. 323 ust. 2b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Koszty opinii biegłego ponosi Skarb Państwa.",
+     "akt": "DU/2015/978",
+     "jednostka": "art. 323 ust. 2b",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zamknięty wyjątek od zakazu dowodu z opinii biegłego pomija przypadek z art. 323 ust. 2b",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.474,
+ "proby": 1
+}

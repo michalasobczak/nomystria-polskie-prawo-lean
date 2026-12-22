@@ -1,0 +1,76 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2016/1155",
+ "tytul": "Ustawa z dnia 6 lipca 2016 r. o podatku od sprzedaży detalicznej",
+ "raport": "analizy/DU_2016_1155.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2016_1155.md": "ad2bfb27eeda489acf5395574823536675785f2bd6827e3f906c15bb74576f11",
+  "dane/ustawy/2016/2016-1155-o-podatku-od-sprzedazy-detalicznej.md": "418136e44e81c10cd4da532d2ecbe26c6adba6d872dc80f0749603133e8481ee",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2016_1155.json": "fb0f45379a39b16bd8d65b0469cd633511df9497167dee04c9df48f9eb2dc3d4"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "Ordynacja podatkowa (DU/1997/926), art. 2a",
+   "uzasadnienie": "Usterka jest redakcyjna. Art. 6 ust. 1, art. 8 i art. 10 ust. 2 rzeczywiście nie wyłączają wprost sprzedaży z art. 7. Wynik daje jednak zwykła wykładnia. Przedmiotem podatku jest przychód ze sprzedaży detalicznej (art. 5), a art. 7 część tej sprzedaży z opodatkowania wyłącza. Podstawa z art. 6 mierzy tylko to, co jest opodatkowane, więc przychód wyłączony nie wchodzi ani do progu, ani do nadwyżki. Zwroty z art. 6 ust. 5 pomniejszają tylko przychód, do którego należały. Gdyby wątpliwość co do progu pozostała, art. 2a Ordynacji każe rozstrzygnąć ją na korzyść podatnika. Niejasny dosłownie zostaje obowiązek deklaracji z art. 10 ust. 2, lecz art. 54 § 1 KKS wymaga narażenia podatku na uszczuplenie. Art. 11b dotyczy okresu zakończonego 30 czerwca 2023 r. Doprecyzowanie wystarczy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola sama uznała, że wykładnia systemowa silnie przemawia za jednym wynikiem, a mimo to utrzymała wagę średnią, pominęła art. 2a Ordynacji podatkowej i nie wyciągnęła wniosku z własnej uwagi o art. 54 § 1 KKS.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przedmiotem opodatkowania podatkiem jest przychód ze sprzedaży detalicznej.",
+     "akt": "DU/2016/1155",
+     "jednostka": "art. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podstawę opodatkowania podatkiem stanowi osiągnięta w danym miesiącu nadwyżka przychodów ze sprzedaży detalicznej ponad kwotę 17 000 000 zł.",
+     "akt": "DU/2016/1155",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie podlega opodatkowaniu podatkiem sprzedaż detaliczna:",
+     "akt": "DU/2016/1155",
+     "jednostka": "art. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sprzedawcy detaliczni, których miesięczny przychód ze sprzedaży detalicznej nie przekracza kwoty 17 000 000 zł, nie składają deklaracji podatkowej o wysokości podatku.",
+     "akt": "DU/2016/1155",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Niedające się usunąć wątpliwości co do treści przepisów prawa podatkowego rozstrzyga się na korzyść podatnika.",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie składa deklaracji, przez co naraża podatek na uszczuplenie",
+     "akt": "DU/1999/930",
+     "jednostka": "art. 54 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie rozstrzyga, czy przychód ze sprzedaży wyłączonej z opodatkowania wlicza się do progu 17 000 000 zł i do obowiązku złożenia deklaracji",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.4,
+ "koszt_usd": 0.262,
+ "proby": 1
+}

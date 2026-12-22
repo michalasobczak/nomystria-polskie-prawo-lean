@@ -1,0 +1,117 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/2292",
+ "tytul": "Ustawa z dnia 17 grudnia 2015 r. o Instytucie Zachodnim im. Zygmunta Wojciechowskiego",
+ "raport": "analizy/DU_2015_2292.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_2292.md": "51ff3bdc333406ad2bf08cdd673001b0c4eb13dc56bcdcc102ce4e5bffa37274",
+  "dane/ustawy/2015/2015-2292-o-instytucie-zachodnim-im-zygmunta-wojciechowskiego.md": "07f84430b3a8f8fa6b2732363dd7f9711100f2d433e665e53c508a3e8aa18369",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_2292.json": "ab63d13217d907403159a818a0e923aca37978351eeb2300026ea59fd9cb9fd1"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "art. 42 § 1 Kodeksu cywilnego (DU/1964/93) – kurator sądowy jako awaryjne zabezpieczenie reprezentacji, nie tryb zwykły",
+   "uzasadnienie": "TAK — luka wynika z tekstu i nic jej nie usuwa. Art. 6 ust. 1 czyni Dyrektora jedynym organem kierującym Instytutem i reprezentującym go na zewnątrz, a art. 6 ust. 4 kończy kadencję z upływem 5 lat. Art. 6 ust. 3 uruchamia procedurę wyboru następcy dopiero od dnia powstania wakatu, a ustawa nie przewiduje osoby pełniącej obowiązki Dyrektora przy upływie kadencji, śmierci ani bezczynności Rady. Odesłanie z art. 4 do ustawy o instytutach badawczych obejmuje pełnienie obowiązków tylko przy odwołaniu (art. 26 ust. 3 u.i.b.) i przy tworzeniu instytutu (art. 6 ust. 5 u.i.b.). Jedynym zabezpieczeniem pozostaje kurator sądowy z art. 42 § 1 KC — droga sądowa, awaryjna. Przypadek występuje cyklicznie co 5 lat, stąd waga średnia i ROZPATRZYC.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dyrektor Instytutu kieruje Instytutem i reprezentuje go na zewnątrz.",
+     "akt": "DU/2015/2292",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kandydata lub kandydatów na stanowisko Dyrektora Instytutu przedstawia Rada Instytutu w terminie 3 miesięcy od dnia powstania wakatu na tym stanowisku.",
+     "akt": "DU/2015/2292",
+     "jednostka": "art. 6 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kadencja Dyrektora Instytutu trwa 5 lat.",
+     "akt": "DU/2015/2292",
+     "jednostka": "art. 6 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku odwołania dyrektora instytutu minister nadzorujący wyznacza do pełnienia obowiązków dyrektora jednego z jego zastępców albo inną osobę spełniającą warunki określone w art. 24 ust. 6 pkt 1–3 i 5 na okres niedłuższy niż 6 miesięcy.",
+     "akt": "DU/2010/618",
+     "jednostka": "art. 26 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do czasu powołania dyrektora w tworzonym instytucie albo w instytucie powstałym w wyniku połączenia albo podziału minister nadzorujący wyznacza, na okres niedłuższy niż 6 miesięcy, osobę pełniącą obowiązki dyrektora.",
+     "akt": "DU/2010/618",
+     "jednostka": "art. 6 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli osoba prawna nie może być reprezentowana lub prowadzić swoich spraw ze względu na brak organu albo brak w składzie organu uprawnionego do jej reprezentowania, sąd ustanawia dla niej kuratora.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 42 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak zastępstwa Dyrektora po upływie kadencji i przy innych wakatach niż odwołanie oraz termin dla Rady liczony dopiero od wakatu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — niespójność terminologiczna jest faktem w tekście: art. 4 ustawy używa określenia „Ministrem właściwym”, podczas gdy ustawa o instytutach badawczych, do której art. 4 odsyła, kompetencje nadzorcze wiąże ze zdefiniowanym „ministrem nadzorującym” (art. 5 ust. 3 u.i.b.), a „minister właściwy” oznacza tam ministra działowego, np. ministra właściwego do spraw szkolnictwa wyższego i nauki (art. 34 ust. 1 u.i.b.). Wykładnia systemowa przez art. 3 ust. 1 i 2 ustawy (nadzór sprawuje Prezes Rady Ministrów, czynności wykonuje Szef Kancelarii) pozwala jednak bez realnego sporu przypisać te kompetencje Prezesowi Rady Ministrów, więc wadzie nie towarzyszy przewidywalny skutek dla adresatów. To usterka redakcyjna: waga niska, poprawić przy okazji nowelizacji (DROBNA).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W sprawach nieuregulowanych niniejszą ustawą do Instytutu stosuje się odpowiednio przepisy dotyczące instytutów badawczych. Ministrem właściwym w rozumieniu przepisów, o których mowa w zdaniu pierwszym, jest Prezes Rady Ministrów.",
+     "akt": "DU/2015/2292",
+     "jednostka": "art. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ministrem nadzorującym instytut jest minister wskazany w rozporządzeniu Rady Ministrów, o którym mowa w ust. 1, zwany dalej „ministrem nadzorującym”.",
+     "akt": "DU/2010/618",
+     "jednostka": "art. 5 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do kompetencji ministra właściwego do spraw szkolnictwa wyższego i nauki należy ocena poziomu działalności naukowej instytutu oraz zgodności działalności instytutu z zadaniami określonymi w art. 2 ust. 1 i 2.",
+     "akt": "DU/2010/618",
+     "jednostka": "art. 34 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nadzór nad Instytutem sprawuje Prezes Rady Ministrów.",
+     "akt": "DU/2015/2292",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 4 wskazuje „ministra właściwego”, a ustawa o instytutach badawczych powierza nadzór „ministrowi nadzorującemu”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.5,
+ "koszt_usd": null,
+ "proby": 1
+}

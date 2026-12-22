@@ -1,0 +1,58 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2016/2244",
+ "tytul": "Ustawa z dnia 15 grudnia 2016 r. o zasadach unikania podwójnego opodatkowania oraz zapobiegania uchylaniu się od opodatkowania w zakresie podatków od dochodu stosowanych przez Rzeczpospolitą Polską i terytorium, do którego stosuje się prawo podatkowe należące do właściwości Ministra Finansów Tajwanu",
+ "raport": "analizy/DU_2016_2244.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2016_2244.md": "b89552ea837a2f2bd076eebaad2e04d55ae1ade0705550294d632ec00d11466c",
+  "dane/ustawy/2016/2016-2244-o-zasadach-unikania-podwojnego-opodatkowania-oraz-zapobiegania-uchylaniu-sie-od.md": "f8128614a9b0e9a287a867dfeafa7c9000814153acac1c1c35a1c7065872b3d1",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2016_2244.json": "1eb745ec2966487c460e13a6a674986bf24594c319cbc21e7146d78460471115"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest drobna. Zarzut, że po ustaniu warunku minister nie musi nic ogłaszać, jest pozorny. Art. 3 ust. 2 służy informowaniu o warunku z ust. 1, więc nie może od niego zależeć. Zwrot „w przedmiocie stosowania” obejmuje także zaprzestanie stosowania. Broni się tylko to, że art. 3 ust. 2 nie wyznacza terminu i nie wymaga wprost podania dat. Skutek jest jednak mało prawdopodobny: wymaga ustania stosowania Porozumienia, spóźnionego obwieszczenia i niewiedzy płatnika. Odpowiedzialność płatnika wynika z art. 30 § 1 Ordynacji podatkowej, a nie z wady art. 3. Sam termin „niezwłocznie” by jej nie wyłączył. Obwieszczenie jest informacyjne, a warunek działa z mocy prawa. Wystarczy poprawka przy okazji innej nowelizacji. Treści załącznika nie ma w pliku, więc zasad wypowiedzenia Porozumienia nie sprawdzono; nie zmienia to oceny.",
+   "uwaga_do_kontroli": "Kontrola słusznie uznała wagę za zawyżoną i dostrzegła wykładnię celowościową, ale mimo to oceniła usterkę jako istotną, nie badając, jak mało prawdopodobna jest szkoda płatnika i że sam termin ogłoszenia nie wyłączyłby jego odpowiedzialności.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Ustawę stosuje się pod warunkiem stosowania Porozumienia na terytorium, do którego stosuje się prawo podatkowe należące do właściwości Ministra Finansów Tajwanu.",
+     "akt": "DU/2016/2244",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Informację w przedmiocie stosowania Porozumienia na terytorium, do którego stosuje się prawo podatkowe należące do właściwości Ministra Finansów Tajwanu, minister właściwy do spraw finansów publicznych podaje do publicznej wiadomości w drodze obwieszczenia",
+     "akt": "DU/2016/2244",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Płatnik, który nie wykonał obowiązków określonych w art. 8, odpowiada za podatek niepobrany lub podatek pobrany a niewpłacony.",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 30 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Warunek stosowania ustawy obejmuje obowiązek ogłoszenia informacji, a obowiązek ten nie ma terminu ani nie obejmuje wprost zaprzestania stosowania Porozumienia",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.2,
+ "koszt_usd": 0.145,
+ "proby": 1
+}

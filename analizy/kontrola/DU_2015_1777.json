@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/1777",
+ "tytul": "Ustawa z dnia 9 października 2015 r. o rewitalizacji",
+ "raport": "analizy/DU_2015_1777.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_1777.md": "44a47129254d64392375f9ccd2ba4e19cab12d9bebc8e6c0723319f3d35ee9f6",
+  "dane/ustawy/2015/2015-1777-o-rewitalizacji.md": "d8cd95392e58398637b1a9b635c3ec1c339861ea2e16338a808aaf4713675a6e",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_1777.json": "0495429e0957543966d64d403cdd70405b35129cee7bb83fee6b8f1cde368fa4"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2015/1777 art. 28 ust. 2; DU/1966/151 art. 26 § 5 pkt 1 i art. 143 § 1",
+   "uzasadnienie": "Zasadna w części. „Ten wniosek” to w wykładni wniosek z art. 29 ust. 1, bo innego w artykule nie ma. „Zawiadomienie” można odczytać jako doręczenie odpisu tytułu wykonawczego (art. 26 § 5 pkt 1 u.p.e.a.). Zostaje jednak realna luka: art. 29 ust. 1 i 2 nie wymagają podania lokalu zamiennego we wniosku ani w decyzji, a ust. 5 każe przeprowadzić egzekucję właśnie do niego. Pismo z art. 28 ust. 2 wskazuje lokal, ale nic nie zapewnia, że będzie to ten sam lokal co przy egzekucji. Tytuł wykonawczy powtarza treść obowiązku, więc może pominąć lokal. Lokator może nie mieć w decyzji czego zaskarżyć, gdy lokal nie spełnia wymagań, a gmina ryzykuje spór w egzekucji. Przypadki będą rzadkie (tylko Strefa), ale dotyczą przymusowego usunięcia z mieszkania.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie oddzieliła usterek usuwalnych wykładnią („ten wniosek”, „zawiadomienie”) od rzeczywistej luki, czyli braku lokalu zamiennego w decyzji i tytule wykonawczym.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wójt, burmistrz albo prezydent miasta może wystąpić do wojewody z wnioskiem o wydanie decyzji nakazującej opróżnienie lokalu.",
+     "akt": "DU/2015/1777",
+     "jednostka": "art. 29 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Egzekucję obowiązku wynikającego z decyzji przeprowadza się w terminie 30 dni od dnia doręczenia lokatorowi zawiadomienia o wszczęciu postępowania egzekucyjnego, do lokalu zamiennego",
+     "akt": "DU/2015/1777",
+     "jednostka": "art. 29 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Termin nie może być krótszy niż 60 dni, licząc od dnia doręczenia pisma wskazującego lokal zamienny.",
+     "akt": "DU/2015/1777",
+     "jednostka": "art. 28 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "treść podlegającego egzekucji obowiązku, podstawę prawną tego obowiązku oraz stwierdzenie, że obowiązek jest wymagalny",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 27 § 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "doręczenia zobowiązanemu odpisu tytułu wykonawczego;",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 26 § 5 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Egzekucja nakazu opróżnienia lokalu odsyła do lokalu „wskazanego w tym wniosku” i do nieistniejącego „zawiadomienia o wszczęciu postępowania egzekucyjnego”",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Nowe brzmienie art. 6 ust. 8 kieruje projekty do Rejestru Urbanistycznego, podobnie jak art. 67h ust. 4 u.p.z.p., a art. 20 ust. 4 nadal wymaga zamieszczenia projektu programu w BIP. Przepisy się jednak nie wykluczają. Art. 20 ust. 4 jest jasnym, samodzielnym warunkiem wcześniejszego wszczęcia procedury planistycznej. Gmina spełnia go jedną prostą czynnością: publikuje projekt także w BIP, z którego i tak korzysta przy ogłaszaniu konsultacji (art. 6 ust. 2 pkt 3). Nikt nie traci prawa ani pieniędzy, a pominięcie BIP to niezastosowanie się do wyraźnego przepisu, a nie skutek jego niejasności. Miejsce publikacji warto ujednolicić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi niespójność, ale uznaje ją za istotną, choć warunek z art. 20 ust. 4 jest jednoznaczny i gmina spełni go samą publikacją w BIP.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "a po sporządzeniu i zamieszczeniu na stronie podmiotowej gminy w Biuletynie Informacji Publicznej projektu gminnego programu rewitalizacji.",
+     "akt": "DU/2015/1777",
+     "jednostka": "art. 20 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "udostępnia się w Rejestrze Urbanistycznym, o którym mowa w art. 67d ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym",
+     "akt": "DU/2015/1777",
+     "jednostka": "art. 6 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "przez udostępnienie informacji na stronie podmiotowej gminy w Biuletynie Informacji Publicznej oraz na swojej stronie internetowej, jeżeli taką posiada;",
+     "akt": "DU/2015/1777",
+     "jednostka": "art. 6 ust. 2 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Warunek z art. 20 ust. 4 nadal odwołuje się do BIP, choć od zmiany art. 6 ust. 8 projekty dokumentów rewitalizacyjnych udostępnia się w Rejestrze Urbanistycznym",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2003/717 art. 8 ust. 4 i 5",
+   "uzasadnienie": "Usterka jest redakcyjna. Art. 17 ust. 2 pkt 4 lit. a mówi tylko o komisji gminnej, a u.p.z.p. używa szerszej formuły „gminnej lub innej właściwej”. Komisja innej gminy, której powierzono zadanie na podstawie art. 8 ust. 4 u.p.z.p., nadal jest komisją gminną, więc tu problemu nie ma. Zostaje komisja powiatowa. Art. 8 ust. 5 u.p.z.p. czyni ją na podstawie porozumienia organem doradczym wójta w gminie bez własnej komisji. Rozsądna wykładnia słowa „właściwą” prowadzi więc do niej. Wójt może bez ryzyka wysłać jej projekt, a brak odpowiedzi w terminie oznacza opinię pozytywną (art. 18 ust. 3). Realnej straty nie widać. Formułę warto ujednolicić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola sama przyznaje, że wykładnia pozwala wystąpić do komisji powiatowej, a mimo to uznaje sprawę za istotną i nie wskazuje realnej szkody.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "właściwą gminną komisję urbanistyczno-architektoniczną",
+     "akt": "DU/2015/1777",
+     "jednostka": "art. 17 ust. 2 pkt 4 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przy starostach powiatów mogą być powoływane powiatowe komisje urbanistyczno-architektoniczne jako organy doradcze starostów powiatów oraz, na podstawie stosownych porozumień, wójtów, burmistrzów gmin albo prezydentów miast",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 8 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "może powierzyć gminnej komisji urbanistyczno-architektonicznej powołanej w innej gminie pełnienie funkcji organu doradczego",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 8 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nieprzedstawienie opinii w wyznaczonym terminie uważa się za równoznaczne z pozytywnym zaopiniowaniem projektu gminnego programu rewitalizacji.",
+     "akt": "DU/2015/1777",
+     "jednostka": "art. 18 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek uzyskania opinii „właściwej gminnej komisji urbanistyczno-architektonicznej” nie obejmuje gmin, które korzystają z komisji powiatowej",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.751,
+ "proby": 1
+}

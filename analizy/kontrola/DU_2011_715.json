@@ -1,0 +1,127 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2011/715",
+ "tytul": "Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim",
+ "raport": "analizy/DU_2011_715.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2011_715.md": "076bd240ac3b88f114bbe9f60bf3a9d4d16e91e3757ea2e8f395d1734fd12ee9",
+  "dane/ustawy/2011/2011-0715-o-kredycie-konsumenckim.md": "e8c1a5c7149eda4488fbbd6bf363679ed99fbb1ef1386f75907f7d0aa8898d47",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2011_715.json": "8f6fbef1a413a99d8402e22f5b157775b95ffa63da4fb929c2d265221537e153"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "NIEROZSTRZYGNIETE",
+   "pokrycie": "brak",
+   "waga": "wysoka",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "W dostępnym korpusie tekst ustawy DU/2011/715 kończy się na art. 44; rozdział 5a (art. 59a–59j, w tym art. 59d) w nim nie występuje. Nie mogę więc zweryfikować ani cytatów znaleziska, ani tezy o kolizji art. 59d z art. 5 pkt 2a i art. 59aa. Opisany konflikt może być realny (niepewność karalności z art. 59e/59h i luka ochronna dla konsumenta), ale rozstrzygnięcie wymaga pełnego tekstu ustawy spoza dane/. Wynik: nierozstrzygnięte.",
+   "uwaga_do_kontroli": "Kontrola przyjęła za pewny tekst art. 59d i art. 59a–59j, których nie ma w dostępnym korpusie (tekst ustawy w dane/ kończy się na art. 44), więc jej weryfikacja nie mogła być oparta na dane/.",
+   "do_sprawdzenia": "Pełny tekst ustawy o kredycie konsumenckim w aktualnym brzmieniu (t.j. Dz.U. 2025 poz. 1362, z 2026 r. poz. 1206), w szczególności rozdział 5a: art. 59d ust. 1–2, art. 59a, 59aa, 59ac, 59ag, 59c, 59cc, 59dl, 59e, 59h.",
+   "cytaty": [
+    {
+     "tekst": "Instytucja pożyczkowa uzależnia udzielenie kredytu konsumenckiego od pozytywnej oceny zdolności kredytowej kredytobiorcy.",
+     "akt": "DU/2011/715",
+     "jednostka": "art. 9a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2a) instytucja pożyczkowa – kredytodawca inny niż:",
+     "akt": "DU/2011/715",
+     "jednostka": "art. 5 pkt 2a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niejasny status podmiotu z UE/EOG (art. 59d): wymóg wpisu, którego nie da się spełnić, albo brak ochrony konsumenta",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "NIEROZSTRZYGNIETE",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 5 pkt 13 faktycznie odsyła do ustawy z dnia 2 marca 2000 r., a art. 15, 20 i 21 posługują się pojęciem umowy zawieranej na odległość. Czy ustawa z 2000 r. rzeczywiście utraciła moc, zależy od aktu spoza korpusu: w dane/ nie ma ani ustawy z 2000 r., ani art. 52 ustawy o prawach konsumenta (dostępny tekst kończy się na art. 40). Do sprawdzenia poza korpusem.",
+   "uwaga_do_kontroli": "Kontrola powołała się na art. 52 pkt 1 ustawy o prawach konsumenta, którego nie ma w korpusie (dostępny tekst tej ustawy kończy się na art. 40), więc jej wniosek o utracie mocy przez ustawę z 2000 r. nie został zweryfikowany w dane/.",
+   "do_sprawdzenia": "Art. 52 ustawy o prawach konsumenta (DU/2014/827) w pełnym brzmieniu poza korpusem — czy uchyla ustawę z 2 marca 2000 r. — oraz ewentualne przepisy przejściowe/dostosowujące nakazujące inne odczytanie odesłania z art. 5 pkt 13.",
+   "cytaty": [
+    {
+     "tekst": "13) umowa o kredyt konsumencki zawierana na odległość – umowa o kredyt konsumencki zawierana z konsumentem bez jednoczesnej obecności obu stron, przy wykorzystaniu środków porozumiewania się na odległość, o której mowa w ustawie z dnia 2 marca 2000 r. o ochronie niektórych praw konsumentów oraz o odpowiedzialności za szkodę wyrządzoną przez produkt niebezpieczny (Dz. U. z 2012 r. poz. 1225)",
+     "akt": "DU/2011/715",
+     "jednostka": "art. 5 pkt 13",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Definicja umowy zawieranej na odległość odsyła do ustawy, która utraciła moc",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "NIEROZSTRZYGNIETE",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Rzekomy błąd odesłania w art. 59d ust. 1b („zawiadomienie, o którym mowa w ust. 2”) dotyczy przepisu, który nie występuje w dostępnym korpusie — tekst ustawy w dane/ kończy się na art. 44 (poniższy cytat to ostatnia jednostka dostępnego tekstu). Nie mogę zweryfikować ani brzmienia ust. 1a/1b/2, ani tezy o błędnym odesłaniu. Do sprawdzenia poza korpusem.",
+   "uwaga_do_kontroli": "Kontrola zweryfikowała brzmienie art. 59d ust. 1a/1b/2, które nie występuje w korpusie dane/ (tekst ustawy kończy się na art. 44), więc jej potwierdzenie nie mogło wynikać z dane/.",
+   "do_sprawdzenia": "Art. 59d ust. 1a, 1b i 2 w pełnym tekście ustawy o kredycie konsumenckim (t.j. Dz.U. 2025 poz. 1362, z 2026 r. poz. 1206) poza korpusem.",
+   "cytaty": [
+    {
+     "tekst": "2. Kredytodawca zawiadamia konsumenta, na trwałym nośniku, o przelewie wierzytelności, chyba że konsument nadal ma spełniać świadczenie do rąk kredytodawcy.",
+     "akt": "DU/2011/715",
+     "jednostka": "art. 44 ust. 2 (ostatnia jednostka tekstu dostępnego w korpusie)",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 59d ust. 1b odsyła do zawiadomienia „o którym mowa w ust. 2”, choć zawiadomienie reguluje ust. 1a",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: usterka redakcyjna potwierdzona. Art. 21a ust. 1 wyznacza termin od „otrzymania zawiadomienia”, choć dokument nazywa wezwaniem, a ust. 2 ten sam dokument określa jako „wezwanie”. W obrębie art. 21a występuje tylko jeden dokument, więc wykładnia systemowa jednoznacznie łączy oba określenia; kolizja z osobnym „zawiadomieniem” z art. 44 ust. 2 jest czysto teoretyczna, a Kodeks cywilny nie definiuje tych pojęć. Waga niska — poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku gdy konsument opóźnia się ze spłatą zobowiązania z tytułu udzielonego kredytu, kredytodawca wzywa go do dokonania spłaty, wyznaczając termin, nie krótszy niż 14 dni roboczych od dnia otrzymania zawiadomienia.",
+     "akt": "DU/2011/715",
+     "jednostka": "art. 21a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W wezwaniu, o którym mowa w ust. 1, kredytodawca informuje konsumenta o możliwości złożenia, w terminie 14 dni roboczych od dnia otrzymania wezwania, wniosku o restrukturyzację zadłużenia.",
+     "akt": "DU/2011/715",
+     "jednostka": "art. 21a ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 21a ust. 1 liczy termin od „otrzymania zawiadomienia”, choć dokumentem jest wezwanie",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.4,
+ "koszt_usd": null,
+ "proby": 1
+}

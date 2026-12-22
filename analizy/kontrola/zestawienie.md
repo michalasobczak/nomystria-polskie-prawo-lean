@@ -2,32 +2,32 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 810. Ocenione problemy: 2700.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2606.
+- Ustawy z wynikiem: 820. Ocenione problemy: 2718.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2624.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1407 | 52% |
-| drobna | 1180 | 44% |
-| sprawdzić poza korpusem | 49 | 2% |
+| rozpatrzyć | 1413 | 52% |
+| drobna | 1189 | 44% |
+| sprawdzić poza korpusem | 52 | 2% |
 | odrzucić | 64 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 461 | 1645 | 784 (48%) | 799 (49%) | 26 (2%) | 36 (2%) |
+| Claude Opus 5.6 | 466 | 1654 | 786 (48%) | 806 (49%) | 26 (2%) | 36 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 332 | 987 | 580 (59%) | 366 (37%) | 19 (2%) | 22 (2%) |
+| Mistral Large 4 | 337 | 996 | 584 (59%) | 368 (37%) | 22 (2%) | 22 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1406 |
-| mala waga | 1004 |
-| rozwiazuje wykladnia | 179 |
-| zalezy od innego aktu | 49 |
+| realny skutek | 1412 |
+| mala waga | 1010 |
+| rozwiazuje wykladnia | 182 |
+| zalezy od innego aktu | 52 |
 | pokryte innym przepisem | 32 |
 | przepis wygasly | 14 |
 | bledne odczytanie | 10 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1397 |
-| powierzchowna | 981 |
-| nietrafna | 322 |
+| trafna | 1404 |
+| powierzchowna | 990 |
+| nietrafna | 324 |
 
-## Problemy do rozpatrzenia (1407)
+## Problemy do rozpatrzenia (1413)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -574,6 +574,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2016/64](DU_2016_64.md) Z2 | Brak terminu na opinię Rady Interesariuszy w procedurze z terminem dla ministra |
 | średnia | [DU/2016/64](DU_2016_64.md) Z5 | Oświadczenie składane pod rygorem odpowiedzialności karnej dotyczy innego wniosku niż wniosek o wpis na listę |
 | średnia | [DU/2016/64](DU_2016_64.md) Z6 | Kwartalna opłata instytucji certyfikującej bez terminu płatności i bez wskazania organu |
+| średnia | [DU/2015/2292](DU_2015_2292.md) Z1 | Brak zastępstwa Dyrektora po upływie kadencji i przy innych wakatach niż odwołanie oraz termin dla Rady liczony dopiero od wakatu |
 | średnia | [DU/2015/1994](DU_2015_1994.md) Z1 | Dwa sprzeczne terminy na wniosek o weryfikację postępowania kwalifikacyjnego |
 | średnia | [DU/2015/1994](DU_2015_1994.md) Z2 | Odpowiedzialność zawodowa usługodawców transgranicznych ograniczona do obywateli UE, choć art. 27 obejmuje też EFTA i Szwajcarię |
 | średnia | [DU/2015/1926](DU_2015_1926.md) Z3 | Zakaz stosowania produktów fumigacyjnych przez osoby bez szkolenia nie ma sankcji i odsyła do warunku niewykonalnego dla użytkownika |
@@ -583,6 +584,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2015/1844](DU_2015_1844.md) Z1 | Brak podstawy do zablokowania aktywów i ustanowienia zarządu majątkiem krajowego zakładu reasekuracji po cofnięciu mu zezwolenia |
 | średnia | [DU/2015/1844](DU_2015_1844.md) Z2 | Obowiązek powiadomienia i ogłoszenia, obwarowany sankcją karną, odsyła do przepisów, które nie opisują „okoliczności” |
 | średnia | [DU/2015/1844](DU_2015_1844.md) Z3 | Sprzeciw kuratora może przyjść po wykonaniu uchwały, a kurator nie musi się o niej dowiedzieć |
+| średnia | [DU/2015/1777](DU_2015_1777.md) Z1 | Egzekucja nakazu opróżnienia lokalu odsyła do lokalu „wskazanego w tym wniosku” i do nieistniejącego „zawiadomienia o wszczęciu postępowania egzekucyjnego” |
 | średnia | [DU/2015/1688](DU_2015_1688.md) Z2 | Brak terminu i reguły kwotowej zwrotu nadwyżki zabezpieczenia (art. 33 ust. 4 i 7) |
 | średnia | [DU/2015/1688](DU_2015_1688.md) Z3 | Brak terminu wpłaty środków na kampanie edukacyjne przez wprowadzającego sprzęt (art. 15 ust. 3 pkt 2) |
 | średnia | [DU/2015/1688](DU_2015_1688.md) Z4 | Zwolnienie z art. 2 ust. 3 zależy od skorzystania ze zwolnienia z opłaty, która przy tym zwolnieniu nie powstaje |
@@ -612,6 +614,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2015/1223](DU_2015_1223.md) Z2 | Brak konsekwencji niewykonania obowiązku kompensacji przez operatora CORSIA i niezłożenia raportu o anulowaniu jednostek |
 | średnia | [DU/2015/1087](DU_2015_1087.md) Z1 | Zarodki przechodzą do dawstwa z mocy ustawy, ale nie można ich przenieść bez zgody dawców, której nie da się uzyskać |
 | średnia | [DU/2015/1087](DU_2015_1087.md) Z2 | Nie wiadomo, kogo dotyczy administracyjna kara pieniężna z art. 90 ani jakiego obowiązku |
+| średnia | [DU/2015/978](DU_2015_978.md) Z1 | Wymóg kwalifikowanego nadzorcy sądowego dla przedsiębiorców z sektora obronnego odsyła do uchylonej ustawy |
 | średnia | [DU/2015/881](DU_2015_881.md) Z1 | Kary za sprzedaż gazów F i za brak ewidencji nabywców odsyłają do wymogów, których art. 13a nie zawiera |
 | średnia | [DU/2015/881](DU_2015_881.md) Z2 | Brak reguły ciągłości działania Komitetu Odwoławczego po upływie kadencji |
 | średnia | [DU/2015/693](DU_2015_693.md) Z1 | Warunek rezygnacji z dodatku kombatanckiego obejmuje osoby, których nie dotyczy prawo wyboru z art. 7 ust. 2 |
@@ -649,10 +652,12 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2014/915](DU_2014_915.md) Z1 | Okres recydywy w art. 6 ust. 2 liczony od pierwszego w ogóle stwierdzenia naruszenia i niejasny sposób liczenia naruszeń |
 | średnia | [DU/2014/827](DU_2014_827.md) Z1 | Art. 3a ust. 2 odsyła do „art. 38 pkt 1, 3–6 i 8”, choć art. 38 dzieli się na ustępy, i nie przesądza, czy art. 38 ust. 2 ma zastosowanie |
 | średnia | [DU/2014/827](DU_2014_827.md) Z2 | Ustawa wymaga od konsumenta oświadczenia o utracie prawa odstąpienia, której przy nieumówionej wizycie i wycieczce nie ma |
+| średnia | [DU/2014/768](DU_2014_768.md) Z1 | Lista rzeczoznawców budowlanych nie pozwala skreślić osoby, której tytuł utracił ważność, i nie pokazuje terminu ważności |
 | średnia | [DU/2014/616](DU_2014_616.md) Z1 | Dwa różne organy właściwe do wydania tej samej decyzji z art. 14 w sprawach Straży Marszałkowskiej |
 | średnia | [DU/2014/616](DU_2014_616.md) Z3 | Wyłączenia z art. 7 ust. 1 adresowane tylko do funkcjonariusza, choć obejmują przypadek jego śmierci |
 | średnia | [DU/2014/498](DU_2014_498.md) Z1 | Odmowa ujawnienia zbiórki zależy od tego, kiedy minister opublikuje sprawozdanie, a na publikację nie ma terminu |
 | średnia | [DU/2014/498](DU_2014_498.md) Z3 | Tryb zmiany zgłoszenia (art. 12) nie określa, od kiedy zmiana jest skuteczna, i nie daje podstawy do odmowy ujawnienia zmiany celu niezgodnej z art. 12 ust. 2 |
+| średnia | [DU/2014/301](DU_2014_301.md) Z1 | Warunek zgodności ze „strategią rozwoju gminy” bez reguły na wypadek, gdy gmina zgodnie z prawem nie ma tej strategii |
 | średnia | [DU/2014/295](DU_2014_295.md) Z1 | Brak uprawnień z art. 9 ust. 1 pkt 5, gdy koordynatora operacji kilku służb wyznacza minister |
 | średnia | [DU/2014/169](DU_2014_169.md) Z2 | Brak koordynacji między obniżeniem podstawy emerytury z art. 6 a wyłączeniem art. 25 ust. 1b FUS dla osób urodzonych w 1953 r. (art. 194i–194j FUS) |
 | średnia | [DU/2014/40](DU_2014_40.md) Z1 | Procedura „wskazania osoby” przy odmowie zatwierdzenia przeniesienia praw do działki nie ma zakończenia |
@@ -661,6 +666,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2014/24](DU_2014_24.md) Z1 | Okresowa kontrola pobytu w Ośrodku nie została dostosowana do wyroku TK K 6/14 |
 | średnia | [DU/2014/24](DU_2014_24.md) Z2 | Przeniesienie z nadzoru prewencyjnego do Ośrodka bez gwarancji wymaganych przy pierwotnym umieszczeniu |
 | średnia | [DU/2014/24](DU_2014_24.md) Z3 | Brak właściwego komendanta Policji, gdy osoba nie ma miejsca stałego pobytu albo je zmienia |
+| średnia | [DU/2013/1650](DU_2013_1650.md) Z1 | Wezwanie z art. 106l ust. 5 dotyczy innych dokumentów niż te, od których art. 112a ust. 3a liczy termin na decyzję |
 | średnia | [DU/2013/1635](DU_2013_1635.md) Z1 | Tryb epidemiczny szkolenia operatorów nie określa, kto wydaje certyfikat, od kiedy liczyć utratę jego ważności i co z niej wynika |
 | średnia | [DU/2013/1635](DU_2013_1635.md) Z2 | Numery włączone do systemu na podstawie art. 3 ust. 3 i art. 5 nie mają ustawowej drogi do centrum ani danych o lokalizacji |
 | średnia | [DU/2013/1635](DU_2013_1635.md) Z3 | Zakres kary z art. 21 ust. 1 nie pokrywa się z obowiązkiem, do którego odsyła art. 21 ust. 8 |

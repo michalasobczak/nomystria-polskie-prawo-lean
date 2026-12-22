@@ -1,0 +1,93 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/337",
+ "tytul": "Ustawa z dnia 15 stycznia 2015 r. o przekształcaniu jednoosobowych spółek Skarbu Państwa prowadzących działalność z wykorzystaniem dóbr kultury w państwowe instytucje kultury",
+ "raport": "analizy/DU_2015_337.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_337.md": "85afdc842f3b4f9d7ebfca09cbb6299013b4261b8dc9a68f2bb58837f5b1b563",
+  "dane/ustawy/2015/2015-0337-o-przeksztalcaniu-jednoosobowych-spolek-skarbu-panstwa-prowadzacych-dzialalnosc.md": "c995081b3849e358fa369625310de36a134677855274d3ffa2312a6e17d86000",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_337.json": "73eeba43d2f476bcdcc62caf4a90fb948f881eb5ed3be277e0865d62b3f7463a"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2015/337 art. 9 ust. 4",
+   "uzasadnienie": "Usterka jest głównie redakcyjna. Definicja z art. 9 ust. 3 wiąże „dzień przekształcenia” z dniem dokonania wpisu, a ust. 4 osobno reguluje wpis późniejszy niż wykreślenie i nadaje mu moc wsteczną od dnia wykreślenia. Skutkiem wpisu jest właśnie to, że spółka staje się instytucją kultury, więc cofają się także następstwo prawne (art. 10) i przejście pracowników (art. 11 ust. 1). Inne odczytanie pozbawiłoby ust. 4 sensu. Po wpisie daty z art. 10–13 są więc spójne. Zostaje niedopasowana definicja i brak sztywnego terminu na wpis, gdy minister dowie się o wykreśleniu później. Ryzyko jest małe: minister sam przedkłada sądowi dokumenty (art. 9 ust. 1) i sam dokonuje wpisu, a ust. 2 każe mu to zrobić z dniem wykreślenia. Można to poprawić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola sama przyznaje, że wykładnia art. 9 ust. 4 rozciąga moc wsteczną na skutki z ust. 3, a mimo to uznaje usterkę za istotną i nie wskazuje realnej straty, która zostaje po wpisie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wpis ten ma moc wsteczną od dnia wykreślenia przekształcanej spółki z rejestru przedsiębiorców.",
+     "akt": "DU/2015/337",
+     "jednostka": "art. 9 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przekształcana spółka staje się państwową instytucją kultury z dniem dokonania wpisu państwowej instytucji kultury do rejestru instytucji kultury, zwanym dalej „dniem przekształcenia”.",
+     "akt": "DU/2015/337",
+     "jednostka": "art. 9 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z dniem wykreślenia przekształcanej spółki z rejestru przedsiębiorców, minister właściwy do spraw kultury i ochrony dziedzictwa narodowego dokonuje wpisu państwowej instytucji kultury do rejestru instytucji kultury.",
+     "akt": "DU/2015/337",
+     "jednostka": "art. 9 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dwie daty przekształcenia: dzień wpisu (art. 9 ust. 3) czy dzień wykreślenia (art. 9 ust. 4), przy braku terminu na wpis",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale błaha. Ustawa obejmuje każdą jednoosobową spółkę Skarbu Państwa (art. 2 pkt 2), a art. 6 ust. 4 pkt 2 bez zastrzeżenia wymaga odpisu aktu komercjalizacji. Taki akt sporządza się dla przedsiębiorstwa państwowego (art. 9 ust. 1 ustawy o komercjalizacji i niektórych uprawnieniach pracowników), więc spółka zawiązana bezpośrednio przez Skarb Państwa go nie ma. Skutku praktycznego prawie nie widać: przepis mówi o akcie, „na podstawie którego powstała spółka”, więc przy innym sposobie powstania wymóg jest bezprzedmiotowy. Pochodzenie spółki pokazuje wtedy akt założycielski, statut albo umowa z pkt 3. Ustawa nie przewiduje sankcji za brak tego załącznika, a wszyscy uczestnicy działają po stronie Skarbu Państwa. Zastrzeżenie „o ile” można dopisać przy innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdza wadę i niską wagę, ale oznacza ją jako istotną, choć nie wskazuje nikogo, kto realnie by na niej stracił.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "odpis aktu komercjalizacji, na podstawie którego powstała spółka;",
+     "akt": "DU/2015/337",
+     "jednostka": "art. 6 ust. 4 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "odpis statutu, aktu założycielskiego albo umowy spółki;",
+     "akt": "DU/2015/337",
+     "jednostka": "art. 6 ust. 4 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ założycielski sporządza za Skarb Państwa akt komercjalizacji przedsiębiorstwa państwowego.",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek dołączenia odpisu aktu komercjalizacji nie uwzględnia spółek, które nie powstały w wyniku komercjalizacji",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.4,
+ "koszt_usd": 0.267,
+ "proby": 1
+}
