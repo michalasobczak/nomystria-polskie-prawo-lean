@@ -2,47 +2,47 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 560. Ocenione problemy: 2140.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2065.
+- Ustawy z wynikiem: 570. Ocenione problemy: 2165.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2090.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1192 | 56% |
-| drobna | 862 | 40% |
+| rozpatrzyć | 1206 | 56% |
+| drobna | 872 | 40% |
 | sprawdzić poza korpusem | 36 | 2% |
-| odrzucić | 50 | 2% |
+| odrzucić | 51 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 339 | 1393 | 718 (52%) | 623 (45%) | 19 (1%) | 33 (2%) |
+| Claude Opus 5.6 | 344 | 1407 | 722 (51%) | 632 (45%) | 19 (1%) | 34 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 204 | 679 | 431 (63%) | 224 (33%) | 13 (2%) | 11 (2%) |
+| Mistral Large 4 | 209 | 690 | 441 (64%) | 225 (33%) | 13 (2%) | 11 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1191 |
-| mala waga | 720 |
-| rozwiazuje wykladnia | 149 |
+| realny skutek | 1205 |
+| mala waga | 726 |
+| rozwiazuje wykladnia | 153 |
 | zalezy od innego aktu | 36 |
 | pokryte innym przepisem | 22 |
 | bledne odczytanie | 10 |
 | przepis wygasly | 7 |
-| celowy wybor ustawodawcy | 4 |
+| celowy wybor ustawodawcy | 5 |
 | blad konwersji | 1 |
 
 ## Kontrola pierwszej kontroli (Gemini)
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1069 |
-| powierzchowna | 806 |
-| nietrafna | 265 |
+| trafna | 1084 |
+| powierzchowna | 811 |
+| nietrafna | 270 |
 
-## Problemy do rozpatrzenia (1192)
+## Problemy do rozpatrzenia (1206)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -56,6 +56,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | wysoka | [DU/2023/588](DU_2023_588.md) Z1 | Wezwanie do uzupełnienia braków sprzeciwu i wniosku o cofnięcie trafia do niewłaściwego adresata |
 | wysoka | [DU/2022/2705](DU_2022_2705.md) Z2 | Brak drugiej instancji w sprawach rozpoznawanych w pierwszej instancji przez Wyższy Sąd Dyscyplinarny |
 | wysoka | [DU/2022/1250](DU_2022_1250.md) Z1 | Kary za niepoinformowanie o odpadach i za ich niezdanie odsyłają do niewłaściwych ustępów art. 10 ustawy o zapobieganiu zanieczyszczaniu morza przez statki |
+| wysoka | [DU/2018/2073](DU_2018_2073.md) Z1 | Klauzula nieumyślności w art. 18 ust. 4 nie wskazuje typu czynu i odwraca relację kar |
 | wysoka | [DU/2018/5](DU_2018_5.md) Z1 | Brak terminu i trybu zastępczego przy wyznaczaniu sędziów Izby Odpowiedzialności Zawodowej, co zostawia okres bez sądu |
 | wysoka | [DU/2016/2073](DU_2016_2073.md) Z1 | Brak terminu i trybu zastępczego dla ślubowania sędziego Trybunału |
 | wysoka | [DU/2016/961](DU_2016_961.md) Z1 | Mechanizm prosumenta wirtualnego z art. 6g nie działa dla elektrowni przyłączonej do sieci przesyłowej |
@@ -311,12 +312,15 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2019/1532](DU_2019_1532.md) Z1 | Nie da się wymierzyć kary wnioskodawcy, który odmawia wglądu do ksiąg albo przedstawienia dokumentów |
 | średnia | [DU/2019/1532](DU_2019_1532.md) Z2 | Wzór zwiększenia rekompensaty w art. 7b ust. 1 nie ma dolnej ani górnej granicy |
 | średnia | [DU/2019/1532](DU_2019_1532.md) Z3 | Przy zwrocie z powodu zaprzestania produkcji (art. 13 pkt 3) nie wiadomo, czy należą się odsetki i jaka kwota podlega zwrotowi |
+| średnia | [DU/2019/1401](DU_2019_1401.md) Z2 | Obowiązek podawania określeń „bez GMO” przy „poszczególnych składnikach” bez wskazania, których składników dotyczy |
 | średnia | [DU/2019/1214](DU_2019_1214.md) Z4 | Obowiązek zbycia towarów po cofnięciu koncesji nie ma terminu ustawowego ani trybu postępowania z towarem niezbytym |
 | średnia | [DU/2019/1123](DU_2019_1123.md) Z1 | Kryterium zamożności dla związku uśrednia wskaźniki nieporównywalnych kategorii JST |
 | średnia | [DU/2019/1123](DU_2019_1123.md) Z2 | Art. 14 ust. 3 liczy deficyt linii inaczej niż definicja legalna |
 | średnia | [DU/2019/1123](DU_2019_1123.md) Z3 | Mechanizm korygujący z art. 53 ust. 3 nie zapewnia dotrzymania limitu |
+| średnia | [DU/2019/1078](DU_2019_1078.md) Z2 | Obowiązek poinformowania o prawie do sprzeciwu nie ma adresata i pomija uczniów przyjętych lub pełnoletnich w trakcie roku szkolnego |
 | średnia | [DU/2019/447](DU_2019_447.md) Z2 | Ustawa nie zapewnia ciągłości kierowania Agencją po upływie kadencji, odwołaniu lub śmierci Prezesa albo po nieudanym naborze |
 | średnia | [DU/2019/447](DU_2019_447.md) Z3 | Tryb protestu nie kończy się obowiązkowym rozstrzygnięciem doręczonym wnioskodawcy |
+| średnia | [DU/2019/125](DU_2019_125.md) Z2 | Art. 21 ust. 5 wyłącza ust. 3 dokładnie w tych przypadkach, które ust. 4 wskazuje jako przesłanki ograniczenia przetwarzania z ust. 3 |
 | średnia | [DU/2019/55](DU_2019_55.md) Z2 | Dane alimentacyjne zamieszczane przez organ, gdy komornik nie prowadzi egzekucji, wychodzą poza zakres przedmiotowy Rejestru |
 | średnia | [DU/2019/50](DU_2019_50.md) Z1 | Obowiązek przyznania co najmniej 10% wsparcia na animację koliduje z zasadą rozpatrywania wniosków według kolejności i nie ma reguły na brak wniosków |
 | średnia | [DU/2019/50](DU_2019_50.md) Z2 | Dwie różne podstawy obliczania wymaganego udokumentowanego finansowania 75% |
@@ -329,6 +333,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2018/2215](DU_2018_2215.md) Z3 | Zwolnienie z odpowiedzialności w art. 85 ust. 5 dosłownie obejmuje własne obowiązki instytucji finansowej |
 | średnia | [DU/2018/2212](DU_2018_2212.md) Z1 | Związek kół gospodyń wiejskich nie ma podstawy do wykreślenia z rejestru ani przepisów o likwidatorach i trybie sądowym |
 | średnia | [DU/2018/2212](DU_2018_2212.md) Z2 | Nie wiadomo, kiedy koło po nieudanej zmianie statutu przechodzi z mocy prawa w stan likwidacji |
+| średnia | [DU/2018/2161](DU_2018_2161.md) Z1 | Wygaśnięcie umowy o dofinansowanie zadania miejskiego lub powodziowego nie pozwala zmienić listy ani przesunąć środków na zadanie rezerwowe |
+| średnia | [DU/2018/2073](DU_2018_2073.md) Z2 | Kolizja art. 13 ust. 5 („spadkobiercy”) ze wskazaniem przez członka osoby uprawnionej do udziałów po jego śmierci |
+| średnia | [DU/2018/1735](DU_2018_1735.md) Z1 | Przedstawiciela ministra finansów w Radzie Instytutu nie można odwołać, bo art. 13 ust. 2 pomija art. 12 ust. 2 pkt 1a |
+| średnia | [DU/2018/1735](DU_2018_1735.md) Z2 | Mechanizm powierzenia obowiązków Dyrektora nie działa, gdy stosunek pracy Dyrektora wygasa bez odwołania (np. śmierć) |
 | średnia | [DU/2018/1716](DU_2018_1716.md) Z1 | Decyzja o braku obowiązku wnoszenia opłaty trafia do sądu, ale nie wywołuje wykreślenia roszczenia z urzędu |
 | średnia | [DU/2018/1716](DU_2018_1716.md) Z2 | Najwyższa bonifikata (60 %) jest niedostępna przy przekształceniu z art. 13, bo obowiązek wnoszenia opłaty powstaje dopiero w następnym roku |
 | średnia | [DU/2018/1716](DU_2018_1716.md) Z3 | Fikcja doręczenia informacji o waloryzacji opłaty na adres dawnego użytkownika wieczystego, choć opłatę płaci obecny właściciel |
@@ -348,6 +356,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2018/1293](DU_2018_1293.md) Z3 | Brak początku kadencji Komisji i ciągłości jej działania po upływie kadencji |
 | średnia | [DU/2018/1293](DU_2018_1293.md) Z4 | Brak trybu przekazania i publikacji rocznego sprawozdania, którego walne zebranie nie zatwierdziło |
 | średnia | [DU/2018/1162](DU_2018_1162.md) Z2 | Wyodrębnienie terenu dla innego zarządzającego koliduje z regułą stałej właściwości zarządzającego dla wydanych decyzji |
+| średnia | [DU/2018/1130](DU_2018_1130.md) Z1 | Katalog przestępstw nie obejmuje następców dwóch uchylonych ustaw, choć przy pozostałych uchylonych ustawach je obejmuje |
+| średnia | [DU/2018/1130](DU_2018_1130.md) Z2 | Obowiązek złożenia oświadczenia z art. 6 obejmuje szerszy krąg osób niż prawo żądania informacji |
 | średnia | [DU/2018/1000](DU_2018_1000.md) Z1 | Nikt nie przejmuje obowiązków Prezesa Urzędu, gdy jego kadencja wygaśnie, a zastępcy nie powołano |
 | średnia | [DU/2018/729](DU_2018_729.md) Z1 | Brak terminu zatarcia kary obniżenia stopnia Straży Marszałkowskiej |
 | średnia | [DU/2018/729](DU_2018_729.md) Z2 | Zażalenie na postanowienie rzecznika trafia do obwinionego Komendanta, a zażalenie na postanowienie przełożonego nie ma organu ani terminu |
@@ -398,6 +408,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2017/718](DU_2017_718.md) Z3 | Zatrzymanie i przymusowe doprowadzenie na wniosek Komisji bez wskazania organu wykonującego i trybu zażalenia |
 | średnia | [DU/2017/708](DU_2017_708.md) Z1 | Nie wiadomo, jak rozliczyć kaucję pobraną na poczet przyszłej kary (art. 31) |
 | średnia | [DU/2017/708](DU_2017_708.md) Z3 | Zatrzymanie towaru nie ma zakończenia, gdy właściciel jest ustalony, ale zgłoszenia nie złożono (art. 16 ust. 3) |
+| średnia | [DU/2017/648](DU_2017_648.md) Z1 | Jednostka, która składa informację o grupie podmiotów zastępczo (art. 84 ust. 1), nie podlega karze, choć art. 90 ust. 1 wymienia jej obowiązek |
+| średnia | [DU/2017/648](DU_2017_648.md) Z2 | Termin na decyzję o cofnięciu numeru operatora kryptoaktywów („nie wcześniej niż przed upływem”) jest wewnętrznie sprzeczny i może nie dać się dotrzymać |
 | średnia | [DU/2017/599](DU_2017_599.md) Z1 | Osoba z uznanym dorobkiem (art. 28) i osoba skierowana na PESoz w trybie art. 47 nie mają w ustawie podstawy do złożenia wniosku o PESoz |
 | średnia | [DU/2017/599](DU_2017_599.md) Z2 | Wygaśnięcie akredytacji po 5 latach bez ponownego wpisu nie uruchamia przeniesienia szkolących się do innej jednostki |
 | średnia | [DU/2017/599](DU_2017_599.md) Z3 | Weryfikacja odmowy potwierdzenia ukończenia szkolenia (art. 27 ust. 5, art. 58 ust. 8) nie ma terminu ani określonego rozstrzygnięcia |
@@ -436,6 +448,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2016/961](DU_2016_961.md) Z4 | Wymogi niekaralności i wyposażenia serwisu nie są podstawą odmowy wpisu ani wykreślenia |
 | średnia | [DU/2016/961](DU_2016_961.md) Z5 | Obowiązki inwestora z art. 6g nie mają organu kontroli ani sankcji |
 | średnia | [DU/2016/929](DU_2016_929.md) Z2 | Brak rozstrzygnięcia, gdy żaden zgłoszony kandydat nie może zostać powołany |
+| średnia | [DU/2016/906](DU_2016_906.md) Z1 | Odesłania do uchylonej ustawy – Prawo o szkolnictwie wyższym z 2005 r. w przepisach, które nadal obowiązują |
+| średnia | [DU/2016/906](DU_2016_906.md) Z2 | Wymóg opinii RGNiSW uzależniony od „obszaru kształcenia”, kategorii nieznanej obecnemu systemowi |
 | średnia | [DU/2016/904](DU_2016_904.md) Z1 | Decyzja starosty nie ustanawia służebności, tylko zobowiązuje do jej ustanowienia, a ustawa nie mówi, jak tę decyzję wykonać |
 | średnia | [DU/2016/904](DU_2016_904.md) Z3 | Ustawa nie wskazuje, który „organ odpowiedzialny za bezpieczeństwo i porządek publiczny” może nałożyć obowiązek na operatora ani w jakiej formie |
 | średnia | [DU/2016/868](DU_2016_868.md) Z1 | Sankcja za naruszenie art. 25c nie obejmuje adresata tego obowiązku |

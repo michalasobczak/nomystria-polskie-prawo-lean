@@ -1,0 +1,99 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/1401",
+ "tytul": "Ustawa z dnia 13 czerwca 2019 r. o oznakowaniu produktów wytworzonych bez wykorzystania organizmów genetycznie zmodyfikowanych jako wolnych od tych organizmów",
+ "raport": "analizy/DU_2019_1401.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_1401.md": "e8f660921c20c366fc4dd88563e6d4f67e0dcc98c69f448274552f6ac6cea3c1",
+  "dane/ustawy/2019/2019-1401-o-oznakowaniu-produktow-wytworzonych-bez-wykorzystania-organizmow-genetycznie-zm.md": "c1305ed24c3d9d3d65b55f15aa42c1bc2e8ae13266c6da6db5f902511ccb3300",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_1401.json": "d731a298653b278d3ba3c25ec9c4527efcadf002892acc26cf886d0a53cb277b"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Spójnik jest błędny, ale skutek pozorny. Art. 3 ust. 3 ma „lub”, a art. 3 ust. 1 pkt 2 i art. 4 ust. 1 pkt 3 mają „oraz”. Odczyt dosłowny prowadzi jednak do absurdu. Skoro wystarczałby brak jednej z trzech cech, zbędne byłyby: wyjątek dla dodatków i materiałów paszowych w końcówce ust. 3 oraz ust. 4 pkt 2, który paszę „wyprodukowaną z GMO” dopuszcza tylko wtedy, gdy jest paszą z art. 24 ust. 2 rozporządzenia 1829/2003. Temu odczytowi przeczy też tytuł ustawy. Zostaje więc jeden rozsądny wynik: żadna z trzech cech nie może wystąpić. Art. 7a § 1 KPA dotyczy wątpliwości, które „pozostają”, czyli nie usunęła ich wykładnia. Ryzyko przegrania sprawy o karę jest małe. Poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola sama uznała, że wykładnia silnie przemawia za koniunkcją, a mimo to nadała usterce istotność; pominęła też, że odczyt dosłowny czyni zbędnym wyjątek w końcówce art. 3 ust. 3, a art. 7a § 1 KPA działa dopiero, gdy wątpliwości pozostają po wykładni.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "jeżeli pasza ta nie zawiera, nie składa się lub nie została wyprodukowana z GMO, nawet jeżeli w tej paszy były zastosowane wytworzone z GMO lub za ich pomocą dodatki paszowe lub pomoce przetwórcze",
+     "akt": "DU/2019/1401",
+     "jednostka": "art. 3 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "pasza zawiera, składa się lub została wyprodukowana z GMO wpisanego do rejestru żywności i paszy GMO, dopuszcza się jej oznakowanie jako wolnej od GMO, jeżeli jest paszą, o której mowa w art. 24 ust. 2 rozporządzenia 1829/2003.",
+     "akt": "DU/2019/1401",
+     "jednostka": "art. 3 ust. 4 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "a w sprawie pozostają wątpliwości co do treści normy prawnej, wątpliwości te są rozstrzygane na korzyść strony",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 7a § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Warunek oznakowania paszy jako wolnej od GMO zapisany jako alternatywa zamiast koniunkcji",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna. Art. 5 ust. 4 nakazuje podać określenia przy „poszczególnych składnikach”, ale nie mówi, przy których. Ust. 5 w podobnej sytuacji ma kryterium: warunki z art. 3. Możliwe są dwa rozsądne odczyty. Pierwszy: każdy składnik, bo tak brzmi przepis, a cały produkt spełnia warunki. Drugi: tylko składniki z art. 4 ust. 1 pkt 1, bo roślina bez odpowiednika GMO nie spełnia art. 3 ust. 1 pkt 2, a art. 5 ust. 8 pkt 1 zakazuje wtedy oznakowania. Dla soli i wody ust. 3 nie przewiduje własnego określenia. Problem dotyczy każdego producenta wieloskładnikowej żywności lub paszy z tym znakiem. Przy żywności grozi kara do pięciokrotności korzyści, co najmniej 500 zł (art. 11 ust. 3 w związku z art. 40a ust. 1 pkt 3 ustawy o jakości handlowej), oraz koszt zmiany etykiet.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "na opakowaniu lub etykiecie w wykazie składników, w odniesieniu do poszczególnych składników, podaje się określenia, o których mowa w ust. 3.",
+     "akt": "DU/2019/1401",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "w odniesieniu do poszczególnych składników, jeżeli składniki te spełniają warunki określone w art. 3 ust. 1 i 2, ust. 4 pkt 1 oraz ust. 5.",
+     "akt": "DU/2019/1401",
+     "jednostka": "art. 5 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie spełniają warunków oznakowania jako wolne od GMO, oznakowania odnoszącego się do braku GMO;",
+     "akt": "DU/2019/1401",
+     "jednostka": "art. 5 ust. 8 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wprowadza do obrotu artykuły rolno-spożywcze nieodpowiadające jakości handlowej określonej w przepisach o jakości handlowej lub deklarowanej przez producenta w oznakowaniu tych artykułów",
+     "akt": "DU/2001/44",
+     "jednostka": "art. 40a ust. 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek podawania określeń „bez GMO” przy „poszczególnych składnikach” bez wskazania, których składników dotyczy",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.448,
+ "proby": 1
+}

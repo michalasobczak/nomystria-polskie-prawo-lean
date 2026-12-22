@@ -1,0 +1,169 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2018/894",
+ "tytul": "Ustawa z dnia 9 maja 2018 r. o przetwarzaniu danych dotyczących przelotu pasażera",
+ "raport": "analizy/DU_2018_894.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2018_894.md": "c1a76007ca10b52ed467bce4b1ae46eee03aa93b234798f923e91c8572c23b81",
+  "dane/ustawy/2018/2018-0894-o-przetwarzaniu-danych-dotyczacych-przelotu-pasazera.md": "36831fe6f17513249e28d53befa6506d6476639b79ef1b4ea2a9958f12e7ba51",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2018_894.json": "fed44d075b2e6bce38e73e7db1f83e8f1d3f020ddf6732e1defe2373c46ced71"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2011/1371 art. 18a ust. 1 i 2 w zw. z art. 1 ust. 2 pkt 5; art. 18d ust. 1 pkt 3",
+   "uzasadnienie": "Redakcja jest niezręczna, ale wynik wykładni jest jeden. Art. 54 ust. 1 zwalnia tylko z „uprzedniej zgody JIP PCz”, czyli z warunku z art. 53 ust. 1 pkt 4. Odczytanie, które każe odmawiać zawsze, czyni art. 53 i 54 martwymi, więc odpada. Art. 56 pkt 1 odsyła do trybu właściwego w danej sprawie. JIP jest komórką Straży Granicznej (art. 12 ust. 1), a ta jest podmiotem uprawnionym według ustawy z 2011 r. Art. 18a tej ustawy wymaga właściwego odbiorcy i ochrony danych, a wyjątek pilny ogranicza do zgody. Przy bezpośrednim, poważnym ryzyku art. 18d ust. 1 pkt 3 i tak dopuszcza przekazanie mimo braku odpowiednich zabezpieczeń, więc praktyczna różnica jest niewielka. Zostaje też odmowa z art. 56 pkt 5. Doprecyzowanie art. 54 i 56 można dołączyć do innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola wyłączyła art. 18a ustawy z 2011 r. tylko dlatego, że ustawa PNR do niego nie odsyła; pominęła, że JIP jest częścią Straży Granicznej objętej tą ustawą i że art. 18d dopuszcza przekazania w razie bezpośredniego ryzyka.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "JIP może przekazać dane PNR lub wyniki ich przetwarzania państwu trzeciemu, bez uprzedniej zgody JIP PCz, od której je uzyskano, w przypadku gdy:",
+     "akt": "DU/2018/894",
+     "jednostka": "art. 54 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Funkcję JIP pełni komórka organizacyjna Straży Granicznej utworzona przez Komendanta Głównego Straży Granicznej.",
+     "akt": "DU/2018/894",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przekazanie danych osobowych bez uprzedniej zgody innego państwa członkowskiego Unii Europejskiej, o której mowa w ust. 1 pkt 3, jest dozwolone wyłącznie wtedy, gdy takiej uprzedniej zgody nie da się uzyskać w odpowiednim terminie, a przekazanie jest:",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 18a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "dla zapobieżenia bezpośredniemu, poważnemu ryzyku naruszenia bezpieczeństwa publicznego państwa członkowskiego Unii Europejskiej lub państwa trzeciego;",
+     "akt": "DU/2011/1371",
+     "jednostka": "art. 18d ust. 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, czy art. 54 jest wyjątkiem tylko od zgody JIP PCz, a art. 56 pkt 1 przy dosłownym brzmieniu wyłącza albo art. 54, albo warunki ochrony danych",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale czysto porządkowa. Art. 53 ust. 2 jest uchylony, a art. 56 pkt 1 nadal odsyła do warunków z „art. 53 ust. 1 lub 2”. Odesłanie do ust. 2 jest puste i nie tworzy żadnej podstawy odmowy. Warunki z art. 53 ust. 1 i art. 54 ust. 1 działają bez zmian. Nikt nie traci prawa ani terminu, a JIP może bez przeszkód rozpatrzyć wniosek państwa trzeciego. Wystarczy skreślić wyrazy „lub 2” przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nie zostały spełnione warunki określone w art. 53 ust. 1 lub 2",
+     "akt": "DU/2018/894",
+     "jednostka": "art. 56 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. (uchylony)",
+     "akt": "DU/2018/894",
+     "jednostka": "art. 53 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 56 pkt 1 odsyła do uchylonego art. 53 ust. 2",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność nazw jest prawdziwa, ale nie ma skutku dla pasażera. Art. 62 ust. 3 pkt 1 mówi o skargach, a pkt 2 o „zażaleniu” tej samej osoby. Ustawa z 14 grudnia 2018 r., do której odsyła pkt 2, zna tylko skargę do Prezesa Urzędu (art. 50 ust. 1). Pasażer jest pouczany o skardze (art. 9 ust. 2 pkt 5) i ten środek mu przysługuje. Słowo „zażalenie” nie wprowadza odrębnego trybu, terminu ani opłaty, a Prezes może też działać z własnej inicjatywy. Wystarczy wymienić jeden wyraz przy innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "z własnej inicjatywy lub na podstawie zażalenia osoby, której dane PNR są przetwarzane.",
+     "akt": "DU/2018/894",
+     "jednostka": "art. 62 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "rozpatruje skargi złożone przez osoby, których dane PNR są przetwarzane;",
+     "akt": "DU/2018/894",
+     "jednostka": "art. 62 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "przysługuje prawo wniesienia skargi do Prezesa Urzędu w terminie 30 dni",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 50 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 62 ust. 3 pkt 2 nazywa „zażaleniem” środek, który ustawa i ustawa ogólna nazywają „skargą”",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2018/894 art. 44 ust. 1 zdanie drugie w zw. z art. 7 ust. 4 i art. 64 ust. 3",
+   "uzasadnienie": "Odesłanie mogłoby być pełniejsze, ale karę da się wyprowadzić z tekstu. Art. 44 ust. 1 nakazuje stosować odpowiednio art. 7 ust. 4–6, a obowiązek przewoźnika przekazania danych w terminie z wniosku wynika właśnie z art. 7 ust. 4. Wniosek JIP w tym trybie jest więc wnioskiem, o którym mowa w art. 7 ust. 4, i podpada pod art. 64 ust. 3. Argument o ścisłej wykładni kar można podnieść, ale jest słaby, bo obowiązek i jego adresat są określone w ustawie. Skutek jest wąski. Spór wymaga pilnej prośby innego państwa, zwolnienia z terminów z art. 6 ust. 1 i niewykonania wniosku. Bez zwolnienia działa art. 64 ust. 1, a suma kar z art. 64 ust. 3 to najwyżej 10 000 zł za lot.",
+   "uwaga_do_kontroli": "Kontrola uznała za istotne, że art. 44 nie wymienia art. 64 ust. 3, choć wystarcza odesłanie do art. 7 ust. 4, z którego wynika obowiązek objęty karą; pominęła też limit 10 000 zł i rzadkość takiej sytuacji.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisy art. 7 ust. 4–6 stosuje się odpowiednio.",
+     "akt": "DU/2018/894",
+     "jednostka": "art. 44 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "przewoźnik lotniczy, na wniosek JIP, przekazuje dane PNR w terminie lub terminach określonych w tym wniosku.",
+     "akt": "DU/2018/894",
+     "jednostka": "art. 7 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "w zakresie obowiązku przekazywania danych PNR na wniosek JIP, o którym mowa w art. 7 ust. 4, podlega administracyjnej karze pieniężnej",
+     "akt": "DU/2018/894",
+     "jednostka": "art. 64 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Suma administracyjnych kar pieniężnych nałożonych na podstawie art. 64 ust. 3 z tytułu jednego lotu PNR nie może przekroczyć wysokości 10 000 zł.",
+     "akt": "DU/2018/894",
+     "jednostka": "art. 65 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niepewna sankcja za niewykonanie wniosku JIP złożonego na prośbę JIP PCz (art. 44)",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.722,
+ "proby": 1
+}

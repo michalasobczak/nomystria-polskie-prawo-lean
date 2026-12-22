@@ -1,0 +1,99 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2018/2161",
+ "tytul": "Ustawa z dnia 23 października 2018 r. o Rządowym Funduszu Rozwoju Dróg",
+ "raport": "analizy/DU_2018_2161.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2018_2161.md": "f26d7d59eda25e47baa75ce561e8543f8f5b901f60473374e9d9b0668d0dc990",
+  "dane/ustawy/2018/2018-2161-o-rzadowym-funduszu-rozwoju-drog.md": "b1c61503911f39eed8eefea28bdb7d7b6dfdf0ab9672e569cd96a46f14657d7d",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2018_2161.json": "bbef055c26498cd6659cc6c3b94748a8fa5ee2108f85378a17ff930a5e954a37"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, najmocniej dla zadań miejskich. Art. 36j ust. 2 przenosi na nie wygaśnięcie umowy z art. 28 ust. 7 i 8, ale zamknięty katalog z art. 36h ust. 7 go nie wymienia. Bez przesłanki z ust. 7 nie działa przeniesienie zadania z listy rezerwowej (ust. 8). Wygaśnięcia nie da się uznać za rezygnację, bo art. 26 ust. 6 wymienia je osobno. Przy zadaniach obwodnicowych, dojazdowych i wojewódzkich ustawa nie odsyła do art. 28 ust. 7 i 8, więc tam luki nie ma. Traci miasto z listy rezerwowej, a pieniądze czekają na nowy nabór. Przy zadaniach powodziowych skutek jest słabszy: art. 36w ust. 5 też pomija wygaśnięcie (art. 36y ust. 2), ale ustawa w ogóle nie ma tam odpowiednika art. 36h ust. 8, więc samo dopisanie przesłanki nie przesunie środków.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola zrównała zadania miejskie z powodziowymi i pominęła, że przy powodziowych brakuje w ogóle odpowiednika art. 36h ust. 8.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przepisy art. 28 ust. 1a–3 i 4–8 stosuje się odpowiednio.",
+     "akt": "DU/2018/2161",
+     "jednostka": "art. 36j ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ostateczna lista, o której mowa w ust. 4 pkt 1, może ulec zmianie wyłącznie w przypadku:",
+     "akt": "DU/2018/2161",
+     "jednostka": "art. 36h ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "wygaśnięcia umowy na podstawie art. 28 ust. 7 albo 8;",
+     "akt": "DU/2018/2161",
+     "jednostka": "art. 26 ust. 6 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umowa, o której mowa w ust. 1, wygasa z mocy prawa, jeśli wnioskodawca nie rozpocznie w terminie 90 dni od dnia jej zawarcia:",
+     "akt": "DU/2018/2161",
+     "jednostka": "art. 36y ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wygaśnięcie umowy o dofinansowanie zadania miejskiego lub powodziowego nie pozwala zmienić listy ani przesunąć środków na zadanie rezerwowe",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "NIE",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "celowy_wybor_ustawodawcy",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niezasadna: skutek milczenia wynika z tekstu. Zadanie trafia na listę „wyłącznie po uzyskaniu pozytywnej opinii”, więc bez opinii nie trafia. Art. 24 ust. 5a dodała ustawa DU/2022/1846 (art. 37). Ta sama ustawa wprowadziła do ustawy o CPK przepisy, które milczenie wprost uznają za brak zastrzeżeń, np. art. 120zv ust. 2. Ustawodawca znał więc tę formułę, a tu wybrał wymóg wyraźnej zgody. Wniosek w praktyce przekazuje komisja, bo ona go ocenia i potrzebuje opinii. Termin 14 dni mieści się w 4 miesiącach z art. 25 ust. 1, a przy naborze 45-dniowym jest ciasny, ale wykonalny. Ustawa nie pozbawia skutku opinii wydanej po terminie. Gmina nie ma roszczenia o dofinansowanie, a Prezes Rady Ministrów może dodać zadanie (art. 26 ust. 1 pkt 2). Milcząca zgoda osłabiłaby ochronę obszaru CPK.",
+   "uwaga_do_kontroli": "Kontrola nie sprawdziła ustawy DU/2022/1846, która dodała art. 24 ust. 5a i w innych przepisach wprost nadała milczeniu skutek braku zastrzeżeń, co wskazuje na świadomy wybór.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wyłącznie po uzyskaniu pozytywnej opinii Pełnomocnika Rządu do spraw Centralnego Portu Komunikacyjnego, wydawanej w terminie 14 dni od dnia doręczenia wniosku temu pełnomocnikowi.",
+     "akt": "DU/2018/2161",
+     "jednostka": "art. 24 ust. 5a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Niewydanie opinii, o których mowa w ust. 1, w terminie 21 dni od dnia doręczenia wniosku o wydanie opinii traktuje się jako brak zastrzeżeń do wniosku.",
+     "akt": "DU/2022/1846",
+     "jednostka": "art. 120zv ust. 2 ustawy o CPK w brzmieniu dodanym tą ustawą",
+     "zgodny": true
+    },
+    {
+     "tekst": "wskazać do dofinansowania dodatkowe zadania powiatowe lub zadania gminne",
+     "akt": "DU/2018/2161",
+     "jednostka": "art. 26 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak skutku niewydania w terminie opinii Pełnomocnika Rządu do spraw CPK blokuje umieszczenie zadania na liście",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.609,
+ "proby": 1
+}

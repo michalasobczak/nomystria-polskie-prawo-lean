@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2018/1735",
+ "tytul": "Ustawa z dnia 20 lipca 2018 r. o Polskim Instytucie Ekonomicznym",
+ "raport": "analizy/DU_2018_1735.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2018_1735.md": "34a525a82c88d02181584256477b83ebd25c20e6e7065054bfb5e4208480b8d0",
+  "dane/ustawy/2018/2018-1735-o-polskim-instytucie-ekonomicznym.md": "d5170797cdad815be8f9ca070e94abf5548ea15189734c4daa022bfb6fea3644",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2018_1735.json": "399dcddbc3b3d80170649db1026b3ec465989a32c154c2edd3190b49c3ce0c35"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 13 ust. 2 ustawy o PIE wymienia dosłownie „art. 12 ust. 2 pkt 1 i 2”, pomijając dodany nowelizacją pkt 1a (przedstawiciel ministra finansów). Kadencja z art. 12 ust. 3 obejmuje wyłącznie pkt 3, więc przedstawiciel ministra finansów nie ma ani kadencji, ani swobodnego odwołania — pozostaje mu tylko katalog z art. 13 ust. 1. Wzorzec ustawy o Instytucie Europy Środkowej (art. 13 ust. 2 tam obejmuje wszystkich przedstawicieli) pokazuje, że ustawodawca potrafi objąć wszystkich przedstawicieli jednym odesłaniem. Żaden inny przepis w korpusie nie daje ministrowi podstawy odwołania; wnioskowanie a contrario z wyczerpującego katalogu art. 13 jest tu najsilniejsze. Realny skutek: zmiana ministra finansów bez podstawy do wymiany własnego przedstawiciela podważa skład Rady i pośrednio jej opinie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1a) przedstawiciel ministra właściwego do spraw finansów publicznych;",
+     "akt": "DU/2018/1735",
+     "jednostka": "art. 12 ust. 2 pkt 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw finansów publicznych może w każdym czasie odwołać członka Rady Instytutu, o którym mowa w art. 12 ust. 2 pkt 1 i 2.",
+     "akt": "DU/2018/1735",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kadencja członków Rady Instytutu, o których mowa w ust. 2 pkt 3, trwa 4 lata.",
+     "akt": "DU/2018/1735",
+     "jednostka": "art. 12 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Rady Ministrów może w każdym czasie odwołać członka Rady Instytutu, o którym mowa w art. 12 ust. 2 pkt 1 i 2.",
+     "akt": "DU/2018/2270",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przedstawiciela ministra finansów w Radzie Instytutu nie można odwołać, bo art. 13 ust. 2 pomija art. 12 ust. 2 pkt 1a",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1964/93, art. 42 § 1 Kodeksu cywilnego",
+   "uzasadnienie": "Art. 7 ust. 5 ustawy o PIE ogranicza powierzenie pełnienia obowiązków Dyrektora do „przypadków, o których mowa w ust. 3 i 4”, czyli wyłącznie odwołania przez ministra. Ustawa nie reguluje sytuacji, gdy stosunek pracy Dyrektora (nawiązany przez powołanie na podstawie art. 9 ust. 1) wygasa bez odwołania — np. śmierć. Art. 42 § 1 KC częściowo łagodzi skutek (sąd może ustanowić kuratora dla osoby prawnej pozbawionej organu reprezentacji), ale to rozwiązanie awaryjne i sądowe, nie ustawowy mechanizm ciągłości, na który sama ustawa wskazuje w art. 7 ust. 5 i art. 10 ust. 1 pkt 3. Statut z art. 2 ust. 3 obejmuje tylko organizację wewnętrzną i tryb pracy organów, więc nie może zastąpić podstawy ustawowej. Luka jest realna, choć nie blokuje Instytutu trwale — stąd waga średnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadkach, o których mowa w ust. 3 i 4, minister właściwy do spraw finansów publicznych powierza zastępcy Dyrektora Instytutu lub innej osobie pełnienie obowiązków Dyrektora Instytutu do czasu powołania nowego Dyrektora Instytutu.",
+     "akt": "DU/2018/1735",
+     "jednostka": "art. 7 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektora Instytutu powołuje i odwołuje minister właściwy do spraw finansów publicznych, po zasięgnięciu opinii Rady Instytutu.",
+     "akt": "DU/2018/1735",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) reprezentowanie Instytutu na zewnątrz;",
+     "akt": "DU/2018/1735",
+     "jednostka": "art. 10 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli osoba prawna nie może być reprezentowana lub prowadzić swoich spraw ze względu na brak organu albo brak w składzie organu uprawnionego do jej reprezentowania, sąd ustanawia dla niej kuratora.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 42 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Mechanizm powierzenia obowiązków Dyrektora nie działa, gdy stosunek pracy Dyrektora wygasa bez odwołania (np. śmierć)",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.7,
+ "koszt_usd": null,
+ "proby": 1
+}

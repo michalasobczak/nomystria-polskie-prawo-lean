@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2017/648",
+ "tytul": "Ustawa z dnia 9 marca 2017 r. o wymianie informacji podatkowych z innymi państwami",
+ "raport": "analizy/DU_2017_648.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2017_648.md": "0c1d0cdb33749867d19be237489f4be226d4c5d6e0cd9332f4376bab1dca9475",
+  "dane/ustawy/2017/2017-0648-o-wymianie-informacji-podatkowych-z-innymi-panstwami.md": "4e93260c7afd0935a93cda68cf976e67a436dc653a34bbc38deb8947546a036a",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2017_648.json": "f8ab39603b2aa40f586852066449b69019405f512d028a9137ccded8028cd6b7"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 84 ust. 1 nakłada na polską jednostkę zależną obowiązek złożenia informacji o grupie podmiotów, gdy jednostka dominująca nie raportuje, a art. 86 ust. 1 pkt 1 nazywa ją „inną jednostką” składającą informację. Art. 90 ust. 1 pkt 1 odsyła do art. 84 i art. 85, lecz art. 90 ust. 2 zawęża karę wyłącznie do jednostki dominującej albo wyznaczonej — „inna jednostka” z art. 84 ust. 1 wypada z kręgu karanych, choć kontrola z art. 87a nad nią pozostaje. KKS (art. 80d § 1) karze tylko nieprawdziwą informację, nie jej brak, a Ordynacja daje tylko kary porządkowe za niestawiennictwo. Obowiązek istnieje więc bez sankcji; luka występuje tylko w sytuacji z art. 84 ust. 1 pkt 1–3, stąd waga średnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2. W przypadku, o którym mowa w ust. 1 pkt 1, karze pieniężnej podlega wyłącznie jednostka dominująca albo wyznaczona jednostka wchodząca w skład grupy podmiotów.",
+     "akt": "DU/2017/648",
+     "jednostka": "art. 90 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) przekazania informacji o grupie podmiotów, o którym mowa w art. 83 ust. 1, art. 84 lub art. 85,",
+     "akt": "DU/2017/648",
+     "jednostka": "art. 90 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) jest jednostką dominującą, wyznaczoną jednostką albo inną jednostką, składającą informację o grupie podmiotów zgodnie z art. 84 ust. 1 albo",
+     "akt": "DU/2017/648",
+     "jednostka": "art. 86 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Jednostka, która składa informację o grupie podmiotów zastępczo (art. 84 ust. 1), nie podlega karze, choć art. 90 ust. 1 wymienia jej obowiązek",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 88zj ust. 2 każe podjąć decyzję „w terminie 90 dni od dnia doręczenia wezwania” z art. 88zu ust. 1, „lecz niewcześniej niż przed upływem terminu” z art. 88zu ust. 2 — zwrot „przed upływem” dosłownie pozwala wydać decyzję przed upływem 30-dniowego terminu drugiego wezwania, co kłóci się z przesłanką z ust. 1 pkt 4 („pomimo wezwań”). Jednocześnie okno 90 dni biegnie od pierwszego wezwania, a jego dolna granica zależy od doręczenia drugiego; przy fikcji doręczenia (art. 150 Ordynacji) i siedmiodniowym terminie z art. 200 § 1 Ordynacji okno może być mikroskopijne lub nie powstać. Decyzja jest natychmiast wykonalna (ust. 10), więc spór o jej terminowość jest realny. Art. 88zj ust. 9 nie usuwa wady, bo termin jest uregulowany wprost w ustawie szczególnej.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2. Decyzję o cofnięciu indywidualnego numeru operatora kryptoaktywów w przypadku, o którym mowa w ust. 1 pkt 4, podejmuje się w terminie 90 dni od dnia doręczenia wezwania, o którym mowa w art. 88zu ust. 1, lecz niewcześniej niż przed upływem terminu, o którym mowa w art. 88zu ust. 2.",
+     "akt": "DU/2017/648",
+     "jednostka": "art. 88zj ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) operator kryptoaktywów nie zrealizował obowiązku, o którym mowa w art. 88l ust. 1, pomimo wezwań, o których mowa w art. 88zu.",
+     "akt": "DU/2017/648",
+     "jednostka": "art. 88zj ust. 1 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na decyzję o cofnięciu numeru operatora kryptoaktywów („nie wcześniej niż przed upływem”) jest wewnętrznie sprzeczny i może nie dać się dotrzymać",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 75t ust. 4 pkt 5 nakazuje podać TIN „raportującego operatora platformy spoza Unii Europejskiej”, choć powiadomienie składa operator będący z definicji (art. 75a ust. 1 pkt 15) raportującym operatorem platformy z UE. Art. 88zj ust. 1 pkt 1 lit. e używa w dziale VB niezdefiniowanego pojęcia „raportującego operatora kryptoaktywów spoza Unii Europejskiej”, podczas gdy formularz rejestracyjny z art. 88zf ust. 3 pkt 1 lit. e żąda TIN „operatora kryptoaktywów”. To oczywiste omyłki redakcyjne; wykładnia celowościowa jednoznacznie wskazuje TIN składającego, więc praktyka formularzy sobie radzi. Waga niska — poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "5) każdy TIN nadany raportującemu operatorowi platformy spoza Unii Europejskiej oraz, jeżeli jest dostępny, numer identyfikacji VAT;",
+     "akt": "DU/2017/648",
+     "jednostka": "art. 75t ust. 4 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "e) każdy TIN nadany raportującemu operatorowi kryptoaktywów spoza Unii",
+     "akt": "DU/2017/648",
+     "jednostka": "art. 88zj ust. 1 pkt 1 lit. e",
+     "zgodny": true
+    },
+    {
+     "tekst": "e) każdy TIN nadany operatorowi kryptoaktywów,",
+     "akt": "DU/2017/648",
+     "jednostka": "art. 88zf ust. 3 pkt 1 lit. e",
+     "zgodny": true
+    },
+    {
+     "tekst": "który nie jest raportującym operatorem platformy z Unii Europejskiej ani kwalifikowanym operatorem platformy spoza Unii Europejskiej;",
+     "akt": "DU/2017/648",
+     "jednostka": "art. 75a ust. 1 pkt 15",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Formularze powiadomienia operatora z UE i zgłoszenia zaprzestania działalności przez operatora kryptoaktywów wymagają TIN „operatora spoza Unii Europejskiej”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.4,
+ "koszt_usd": null,
+ "proby": 1
+}

@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2018/2073",
+ "tytul": "Ustawa z dnia 4 października 2018 r. o spółdzielniach rolników",
+ "raport": "analizy/DU_2018_2073.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2018_2073.md": "e19d2c3fe0a01c008bcb157aeda8e3acad501488d2beb72b189d7334003a4bed",
+  "dane/ustawy/2018/2018-2073-o-spoldzielniach-rolnikow.md": "b849f607cbe5d0434307c412d10559c392ac8e55d22d9e714728f6f56852f584",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2018_2073.json": "3272c589128882f6e7c4d7fb162b9d4167dc5e686e484dfa830723d0558cb25b"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 18 ust. 4 ustawy o spółdzielniach rolników zawiera klauzulę nieumyślności bez wskazania typu czynu, do którego się odnosi. Dosłowne brzmienie obejmuje ust. 1–3, co dla czynów z ust. 2 prowadzi do absurdu: czyn nieumyślny (grzywna, ograniczenie wolności albo pozbawienie wolności do roku) byłby zagrożony surowszą karą niż ten sam czyn umyślny (tylko grzywna albo ograniczenie wolności). Art. 8 Kodeksu karnego uzależnia karalność nieumyślną od wyraźnego stanowienia ustawy, a art. 42 ust. 1 Konstytucji wymaga, by zakres kryminalizacji wynikał z tekstu ustawy. Wykładnia zawężająca ust. 4 do ust. 3 jest prawdopodobna, ale wymaga korygowania litery przepisu, co samo w sobie stanowi wadę normy karnej. Realny skutek: członek organu, który przez niedbalstwo nie zwoła walnego zgromadzenia, formalnie podlega pozbawieniu wolności do roku.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "4. Jeżeli sprawca działa nieumyślnie,\n\npodlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do roku.",
+     "akt": "DU/2018/2073",
+     "jednostka": "art. 18 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Kto, będąc członkiem organu spółdzielni rolników albo likwidatorem wbrew przepisom ustawy:\n\n1) nie poddaje spółdzielni rolników lustracji,\n\n2) nie udziela lub udziela niezgodnych ze stanem faktycznym wyjaśnień lustratorowi, nie dopuszcza go do pełnienia obowiązków lub nie przedkłada stosownych dokumentów,\n\n3) nie udostępnia członkom spółdzielni rolników protokołu lustracji,\n\n4) nie zwołuje walnego zgromadzenia, zebrania przedstawicieli albo zebrań grup członkowskich poprzedzających zebranie przedstawicieli,\n\n5) nie przygotowuje w terminie dokumentów dotyczących dokonania podziału w spółdzielni, o którym mowa w art. 108b ustawy – Prawo spółdzielcze, podlega grzywnie albo karze ograniczenia wolności.",
+     "akt": "DU/2018/2073",
+     "jednostka": "art. 18 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zbrodnię można popełnić tylko umyślnie; występek można popełnić także nieumyślnie, jeżeli ustawa tak stanowi.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odpowiedzialności karnej podlega ten tylko, kto dopuścił się czynu zabronionego pod groźbą kary przez ustawę obowiązującą w czasie jego popełnienia.",
+     "akt": "Konstytucja RP",
+     "jednostka": "art. 42 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Klauzula nieumyślności w art. 18 ust. 4 nie wskazuje typu czynu i odwraca relację kar",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1982/210, art. 16 § 4; DU/2018/2073, art. 11 ust. 4",
+   "uzasadnienie": "Art. 13 ust. 5 przyznaje bezwarunkowo „prawo do funduszu udziałowego” spadkobiercom zmarłego członka, podczas gdy art. 11 ust. 4 tej samej ustawy zakłada, że udziały po śmierci należą się osobie wskazanej przez członka, a art. 16 § 4 Prawa spółdzielczego stanowi, że prawo osoby wskazanej „nie należy do spadku”. Ponieważ fundusz udziałowy składa się wyłącznie z wpłat na udziały (art. 13 ust. 2 pkt 1), art. 13 ust. 5 w praktyce konkuruje z art. 16 § 4 PS. Odesłanie z art. 3 ustawy nie rozstrzyga, czy art. 13 ust. 5 jako przepis szczególny wyłącza stosowanie art. 16 § 4 PS. Brak jednoznacznego rozstrzygnięcia rodzi realne ryzyko sporu między osobą wskazaną a spadkobiercami oraz podwójnego świadczenia przez spółdzielnię.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "5. Prawo do funduszu udziałowego przysługuje spadkobiercom zmarłego członka.",
+     "akt": "DU/2018/2073",
+     "jednostka": "art. 13 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) fundusz udziałowy, na który składają się wpłaty udziałów członkowskich;",
+     "akt": "DU/2018/2073",
+     "jednostka": "art. 13 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "4. Były członek spółdzielni rolników oraz osoba, którą zmarły członek wskazał jako osobę, której spółdzielnia rolników jest obowiązana zwrócić udziały po jego śmierci, może zbyć swoje udziały innemu członkowi tej spółdzielni.",
+     "akt": "DU/2018/2073",
+     "jednostka": "art. 11 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 4. Członek może w deklaracji lub w odrębnym oświadczeniu złożonym na piśmie wskazać spółdzielni osobę, której spółdzielnia obowiązana jest po jego śmierci wypłacić udziały. Prawo z tego tytułu nie należy do spadku.",
+     "akt": "DU/1982/210",
+     "jednostka": "art. 16 § 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nieuregulowanych przepisami niniejszej ustawy do spółdzielni rolników stosuje się przepisy ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze",
+     "akt": "DU/2018/2073",
+     "jednostka": "art. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kolizja art. 13 ust. 5 („spadkobiercy”) ze wskazaniem przez członka osoby uprawnionej do udziałów po jego śmierci",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.2,
+ "koszt_usd": null,
+ "proby": 1
+}

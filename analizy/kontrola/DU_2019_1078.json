@@ -1,0 +1,123 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/1078",
+ "tytul": "Ustawa z dnia 12 kwietna 2019 r. o opiece zdrowotnej nad uczniami",
+ "raport": "analizy/DU_2019_1078.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_1078.md": "0de28ff036bf22bdc63a666d9908dee4bcf5802dfaa96005b6f4b9a48327470e",
+  "dane/ustawy/2019/2019-1078-o-opiece-zdrowotnej-nad-uczniami.md": "18a92be26cff39802a299f8b4bf97eabc2af0a57ddcc31a39165d80cbaef32a8",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_1078.json": "7195ae6a461ef6e429b473ada08005687866f793dbbeb264270e90b28ea0777d"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2009/417, art. 24 ust. 1, art. 26 ust. 1 i ust. 3 pkt 1, art. 29 ust. 1",
+   "uzasadnienie": "Usterka jest prawdziwa, ale skutek jest mały. Art. 15 ust. 3 i art. 27 ust. 3 pomijają lekarza POZ, choć art. 14 ust. 2 i art. 15 ust. 1 wskazują go na wypadek braku zespołu. Rozsądna wykładnia prowadzi jednak do tego samego adresata: lekarz POZ należy do zespołu i koordynuje jego pracę (art. 11 ust. 2 i 3 ustawy o POZ). Ustawa rzeczywiście milczy o uczniu, który przerwał naukę, przeszedł do szkoły wyłączonej albo nie wybrał POZ. Dokumentacja wtedy nie ginie. Art. 26 ust. 1 odsyła do ustawy o prawach pacjenta, która nakazuje świadczeniodawcy przechowywać ją 20 lat i udostępniać pacjentowi oraz kolejnym placówkom. Art. 27 ust. 1 pkt 1 można odczytać jako regułę o miejscu przechowywania w czasie nauki. Nikt nie traci istotnego prawa. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie odczytała tekst, ale zawyżyła wagę: nie wskazała, kto realnie traci, skoro ustawa o prawach pacjenta zapewnia przechowanie dokumentacji i dostęp do niej.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przekazuje, za pokwitowaniem, indywidualną dokumentację medyczną absolwenta zespołowi podstawowej opieki zdrowotnej, sprawującemu nad nim opiekę zdrowotną.",
+     "akt": "DU/2019/1078",
+     "jednostka": "art. 27 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "a w przypadku gdy nie został utworzony zespół podstawowej opieki zdrowotnej – z lekarzem podstawowej opieki zdrowotnej",
+     "akt": "DU/2019/1078",
+     "jednostka": "art. 14 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmioty sprawujące opiekę zdrowotną nad uczniami prowadzą dokumentację medyczną zgodnie z przepisami ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta",
+     "akt": "DU/2019/1078",
+     "jednostka": "art. 26 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot udzielający świadczeń zdrowotnych przechowuje dokumentację medyczną przez okres 20 lat, licząc od końca roku kalendarzowego, w którym dokonano ostatniego wpisu",
+     "akt": "DU/2009/417",
+     "jednostka": "art. 29 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "podmiotom udzielającym świadczeń zdrowotnych, jeżeli dokumentacja ta jest niezbędna do zapewnienia ciągłości świadczeń zdrowotnych;",
+     "akt": "DU/2009/417",
+     "jednostka": "art. 26 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W skład zespołu POZ wchodzą: lekarz POZ, pielęgniarka POZ i położna POZ.",
+     "akt": "DU/2017/2217",
+     "jednostka": "art. 11 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dokumentacja medyczna ucznia trafia do zespołu POZ, który według samej ustawy może nie istnieć, a uczeń odchodzący ze szkoły w innym trybie nie jest objęty żadną regułą",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2019/1078, art. 7 ust. 3 zdanie drugie, art. 17 ust. 1 pkt 1 lit. b; DU/2009/417, art. 9 ust. 2, art. 11 ust. 1, art. 16",
+   "uzasadnienie": "Zarzut broni się w głównej części: ustawa nie przewiduje indywidualnego poinformowania o sprzeciwie osób, które doszły w trakcie roku. Brak sprzeciwu otwiera drogę do świadczeń (art. 7 ust. 2), a informację przekazuje się tylko na pierwszym zebraniu i pierwszych zajęciach (art. 7 ust. 3). Rodzice ucznia przyjętego w lutym mogą się więc o tym prawie nie dowiedzieć przed badaniem. Podobnie uczeń, który w trakcie roku kończy 18 lat, choć on może odmówić na miejscu. Ogłoszenie w szkole i informacja o prawach pacjenta w lokalu świadczeniodawcy łagodzą problem, ale nie docierają pewnie do rodziców. Słabszy jest zarzut braku adresata: zebrania i zajęcia organizuje szkoła, a dyrektor zapewnia warunki organizacyjne opieki (art. 4 pkt 1). Sytuacje są typowe i dotyczą decyzji o świadczeniach zdrowotnych dziecka.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 11 ust. 1 ustawy o prawach pacjenta, który nakazuje świadczeniodawcy wywiesić informację o prawach pacjenta, także tych z przepisów odrębnych, i częściowo łagodzi lukę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "jest sprawowana w przypadku braku sprzeciwu rodziców albo pełnoletnich uczniów.",
+     "akt": "DU/2019/1078",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rodzice na pierwszym zebraniu rodziców oraz pełnoletni uczniowie na pierwszych zajęciach z wychowawcą w roku szkolnym uzyskują informację o zakresie opieki zdrowotnej oraz o prawie do wyrażenia sprzeciwu",
+     "akt": "DU/2019/1078",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Informację tę umieszcza się ponadto w miejscu ogólnie dostępnym w szkole.",
+     "akt": "DU/2019/1078",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiotami zapewniającymi warunki organizacyjne opieki zdrowotnej nad uczniami są:",
+     "akt": "DU/2019/1078",
+     "jednostka": "art. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot udzielający świadczeń zdrowotnych udostępnia tę informację w formie pisemnej, poprzez umieszczenie jej w swoim lokalu, w miejscu ogólnodostępnym.",
+     "akt": "DU/2009/417",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek poinformowania o prawie do sprzeciwu nie ma adresata i pomija uczniów przyjętych lub pełnoletnich w trakcie roku szkolnego",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.651,
+ "proby": 1
+}
