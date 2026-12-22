@@ -1,0 +1,239 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2021/234",
+ "tytul": "Ustawa z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych",
+ "raport": "analizy/DU_2021_234.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2021_234.md": "821e9383b9bfb2bdf9c249c04fa6f433e40b51d04de89b39f76309dff90b88ff",
+  "dane/ustawy/2021/2021-0234-o-promowaniu-wytwarzania-energii-elektrycznej-w-morskich-farmach-wiatrowych.md": "e4dbf63676a668077b3f5b9aaea09537c14d864055fc5abe3603b5d7a7258219",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2021_234.json": "0d98d7fa7e11889a536c503a3622a8a86c7f872d2298355c92719e98a57ebad6"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 5 ust. 12 każe zatrzymać połowę kaucji albo zrealizować gwarancję, gdy moc obniżono po upływie 24 miesięcy od ostateczności pozwolenia na budowę. Art. 22 ust. 1 i art. 32 ust. 1 pozwalają obniżyć moc tylko w ciągu tych 24 miesięcy. Przy jednym pozwoleniu sankcja nigdy nie zadziała. Jednocześnie art. 5 ust. 11 pkt 1 wiąże zwrot całej kaucji ze zgłoszeniem w ciągu 90 dni. Dla okresu od 91. dnia do 24. miesiąca nie wiadomo więc, czy kaucja wraca w całości. Wykładnia nie daje pewnego wyniku: brak podstawy przepadku przemawia za zwrotem, a warunek 90 dni przeciw niemu. Przy obniżeniu o 100 MW spór dotyczy 3 mln zł. Przepisu przejmującego tę sprawę nie ma; art. 5 ust. 13 dotyczy niewypełnienia zobowiązania.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "po upływie 24 miesięcy od dnia, w którym decyzja o pozwoleniu na budowę morskiej farmy wiatrowej stała się ostateczna",
+     "akt": "DU/2021/234",
+     "jednostka": "art. 5 ust. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie później jednak niż w terminie 24 miesięcy od dnia, w którym decyzja o pozwoleniu na budowę morskiej farmy wiatrowej stała się ostateczna",
+     "akt": "DU/2021/234",
+     "jednostka": "art. 22 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie później niż 90 dni od dnia, w którym decyzja o pozwoleniu na budowę obejmująca pierwszą morską turbinę wiatrową",
+     "akt": "DU/2021/234",
+     "jednostka": "art. 5 ust. 11 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepadek połowy kaucji przy obniżeniu mocy zależy od warunku, który nie może się spełnić",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2021/234 art. 64 ust. 3 pkt 1 i art. 65 ust. 1 i 4",
+   "uzasadnienie": "Zasadna. Nabywca farmy dołącza do wniosku tylko gwarancję, i to o ile ją ustanowiono (art. 64 ust. 3 pkt 3). Gdy zbywca wpłacił kaucję, ustawa nie wymaga od nabywcy dokumentu zabezpieczenia. Odmowa zgody jest przewidziana tylko za braki z art. 64 ust. 2 i 3, a zbywca odzyskuje zabezpieczenie w 60 dni (art. 65 ust. 3). Zaliczenie kaucji zależy od wspólnego wniosku stron (art. 65 ust. 4). Nabywca przejmuje wprawdzie obowiązki wytwórcy (art. 64 ust. 3 pkt 1, art. 65 ust. 1), ale brakuje terminu wniesienia nowego zabezpieczenia i skutku jego braku. Przy sprzedaży projektu przed uruchomieniem państwo może stracić zabezpieczenie rzędu 60 mln zł na 1 GW, a przepadek z art. 5 ust. 13 nie miałby przedmiotu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "gwarancję ubezpieczeniową lub bankową, o której mowa w art. 5 ust. 2 pkt 2, o ile zostały ustanowione dla danej instalacji.",
+     "akt": "DU/2021/234",
+     "jednostka": "art. 64 ust. 3 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes URE zwraca zabezpieczenie ustanowione na rzecz wytwórcy przenoszącego własność morskiej farmy wiatrowej w terminie 60 dni",
+     "akt": "DU/2021/234",
+     "jednostka": "art. 65 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "kaucja wniesiona przez tego wytwórcę może zostać zaliczona na poczet zabezpieczenia wnoszonego przez nabywcę tej morskiej farmy wiatrowej.",
+     "akt": "DU/2021/234",
+     "jednostka": "art. 65 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przejście prawa do pokrycia ujemnego salda na nabywcę bez zabezpieczenia, gdy zbywca wniósł kaucję",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168 art. 104 § 1 i art. 189i § 1; DU/1994/414 art. 35 ust. 6 i 7 (tylko pozwolenie na budowę)",
+   "uzasadnienie": "Zasadna co do trybu kary. Art. 88 nie podaje formy, środka zaskarżenia ani terminu zapłaty, choć art. 89 ust. 2 i 3 robi to dla organu odwoławczego. KPA nie daje pewnej odpowiedzi: art. 104 wskazuje na decyzję, ale art. 189b nie wymienia organu administracji wśród karanych. W podobnych karach ustawodawca wybierał raz postanowienie (art. 35 ust. 6 Prawa budowlanego), raz decyzję (art. 11 ustawy o KZN). Ukarany organ nie wie więc, jak się bronić i kiedy płacić, a kara rośnie o 1000 zł dziennie. Słabszy jest zarzut dwóch kar za pozwolenie na budowę: art. 76 ust. 2 i art. 88 to przepisy szczególne, więc wystarczy stosować 90 dni i 1000 zł. Niejasne zdanie drugie art. 88 warto jednak poprawić przy tej okazji.",
+   "uwaga_do_kontroli": "Kontrola przyjęła zbieg dwóch kar bez rozważenia, że art. 76 ust. 2 i art. 88 są przepisami szczególnymi wobec art. 35 ust. 6 Prawa budowlanego.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "organ wyższego stopnia wymierza temu organowi karę pieniężną w wysokości 1000 zł za każdy dzień zwłoki. Przepisu art. 35 ust. 6a ustawy z dnia 7 lipca 1994 r. – Prawo budowlane nie stosuje się.",
+     "akt": "DU/2021/234",
+     "jednostka": "art. 88",
+     "zgodny": true
+    },
+    {
+     "tekst": "wymierza, w drodze postanowienia, co do którego przysługuje wniosek o ponowne rozpatrzenie sprawy",
+     "akt": "DU/2021/234",
+     "jednostka": "art. 89 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "ciążącego na osobie fizycznej, osobie prawnej albo jednostce organizacyjnej nieposiadającej osobowości prawnej.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 189b",
+     "zgodny": true
+    },
+    {
+     "tekst": "wymierza temu organowi, w drodze postanowienia, na które przysługuje zażalenie, karę w wysokości 500 zł za każdy dzień zwłoki.",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 35 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kara z art. 88 bez trybu wymierzenia, środka zaskarżenia i terminu zapłaty, w niejasnym stosunku do art. 35 ust. 6 Prawa budowlanego",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 60 ust. 1 daje operatorowi „prawo opcji zakupu”, ale ust. 3 przewiduje tylko podjęcie negocjacji. Nie ma ich początku, końca ani sposobu wyjścia z impasu. Art. 58 ust. 4 i 8 pozwala Prezesowi URE ustalić treść umowy, lecz tylko gdy właściciel sam chce zbyć urządzenia. Art. 59 ust. 2 ma termin 12 miesięcy, ale dotyczy zwykłych negocjacji. Art. 64 KC wymaga oznaczonego oświadczenia, a ust. 4 pozostawia do uzgodnienia rozliczenia nakładów i obowiązki eksploatacyjne; art. 72 § 2 KC daje najwyżej odszkodowanie. Gdyby chodziło tylko o rozmowy, art. 60 niewiele dodawałby do art. 59. Traci operator, który potrzebuje urządzeń do inwestycji strategicznej, oraz właściciel, związany oświadczeniem bez terminu końcowego.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Właściciel zespołu urządzeń oraz operator systemu przesyłowego podejmują negocjacje dotyczące zawarcia umowy sprzedaży zespołu urządzeń służących do wyprowadzenia mocy.",
+     "akt": "DU/2021/234",
+     "jednostka": "art. 60 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wystąpić z wnioskiem do Prezesa URE o ustalenie treści tej umowy.",
+     "akt": "DU/2021/234",
+     "jednostka": "art. 58 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawomocne orzeczenie sądu stwierdzające obowiązek danej osoby do złożenia oznaczonego oświadczenia woli, zastępuje to oświadczenie.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 64",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Prawo opcji zakupu zespołu urządzeń (art. 60) bez trybu na wypadek braku porozumienia",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2021/234 art. 31 ust. 4 pkt 2; DU/1997/348 art. 28 ust. 1",
+   "uzasadnienie": "Rozbieżność jest prawdziwa, ale ma małe znaczenie. Art. 66 ust. 1 wymienia informacje z wniosku o zaświadczenie, a art. 69 i 70 ust. 1 informacje z oferty. Są to jednak te same dane: lokalizacja i moc w ofercie muszą być zgodne z zaświadczeniem (art. 31 ust. 4 pkt 2). Kontrola danych z wniosku pozwala więc ustalić, czy dane z oferty były prawdziwe. Rozejście następuje dopiero po obniżeniu mocy, które wytwórca sam zgłasza Prezesowi URE (art. 32 ust. 1) albo na które się zgadza (art. 33 ust. 5 pkt 1). Prezes URE może też żądać informacji o projektach inwestycyjnych na podstawie art. 28 ust. 1 Prawa energetycznego. Odesłania warto ujednolicić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi rozbieżność, ale zawyża jej skutek, bo nie docenia, że dane z oferty muszą być zgodne z zaświadczeniem, a ich późniejszą zmianę Prezes URE zna od wytwórcy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przekazanych informacji, o których mowa w art. 15 ust. 2 pkt 2 i art. 26 ust. 4 pkt 2",
+     "akt": "DU/2021/234",
+     "jednostka": "art. 66 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zgodne z zaświadczeniem o dopuszczeniu do udziału w aukcji",
+     "akt": "DU/2021/234",
+     "jednostka": "art. 31 ust. 4 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "może żądać przedstawienia informacji dotyczących wykonywanej przez to przedsiębiorstwo działalności gospodarczej, w tym informacji o jego projektach inwestycyjnych",
+     "akt": "DU/1997/348",
+     "jednostka": "art. 28 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Rozbieżny zakres kontroli (art. 66) oraz protokołu i sankcji (art. 69–70) co do informacji o mocy i lokalizacji",
+   "waga_s003": "średnia"
+  },
+  "Z6": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 73 ust. 2 każe przekazać operatorowi rozliczeń coroczną informację o harmonogramie w terminie liczonym od pierwszego wniosku o pokrycie ujemnego salda, czyli od zdarzenia jednorazowego. Przepis da się jednak wykonać: wytwórca przekazuje informację raz, w ciągu 30 dni od tego wniosku, według stanu harmonogramu na ten czas. Za późniejsze lata nie można zachować terminu, który już minął, a wątpliwości przy karze należy rozstrzygać na korzyść wytwórcy. Informacja dotyczy budowy, więc po uruchomieniu farmy ma niewielkie znaczenie, a Prezes URE i tak dostaje ją co roku (art. 73 ust. 1 pkt 1). Kara wynosi najwyżej 10 000 zł. Wystarczy poprawić odesłanie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, choć zgodziła się na wagę niską, i nie rozważyła odczytania przepisu jako obowiązku jednorazowego.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Informację, o której mowa w ust. 1 pkt 1, wytwórca przekazuje także operatorowi rozliczeń energii odnawialnej w terminie określonym w ust. 1 pkt 2.",
+     "akt": "DU/2021/234",
+     "jednostka": "art. 73 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie 30 dni od dnia wystąpienia z wnioskiem o pokrycie ujemnego salda po raz pierwszy",
+     "akt": "DU/2021/234",
+     "jednostka": "art. 73 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "podlega karze pieniężnej w wysokości do 10 000 zł.",
+     "akt": "DU/2021/234",
+     "jednostka": "art. 85 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin przekazania operatorowi rozliczeń energii odnawialnej corocznej informacji o harmonogramie liczony od zdarzenia jednorazowego",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 1.616,
+ "proby": 1
+}

@@ -2,24 +2,24 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 43. Ocenione problemy: 179.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 179.
+- Ustawy z wynikiem: 53. Ocenione problemy: 237.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 237.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 106 | 59% |
-| drobna | 69 | 39% |
-| sprawdzić poza korpusem | 1 | 1% |
-| odrzucić | 3 | 2% |
+| rozpatrzyć | 140 | 59% |
+| drobna | 90 | 38% |
+| sprawdzić poza korpusem | 1 | 0% |
+| odrzucić | 6 | 3% |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 106 |
-| mala waga | 56 |
-| rozwiazuje wykladnia | 12 |
-| pokryte innym przepisem | 2 |
+| realny skutek | 140 |
+| mala waga | 70 |
+| rozwiazuje wykladnia | 21 |
+| pokryte innym przepisem | 3 |
 | zalezy od innego aktu | 1 |
 | przepis wygasly | 1 |
 | celowy wybor ustawodawcy | 1 |
@@ -28,11 +28,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 92 |
-| trafna | 61 |
-| nietrafna | 26 |
+| powierzchowna | 119 |
+| trafna | 83 |
+| nietrafna | 35 |
 
-## Problemy do rozpatrzenia (106)
+## Problemy do rozpatrzenia (140)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -80,6 +80,13 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2021/1666](DU_2021_1666.md) Z3 | Nie wiadomo, od kiedy KZP jest w stanie likwidacji, a art. 20 ust. 7 odracza skuteczność uchwały o likwidacji |
 | średnia | [DU/2021/1666](DU_2021_1666.md) Z4 | Art. 20 ust. 6 daje jedno powództwo bez podstaw, a ust. 8 zakłada trzy rodzaje orzeczeń |
 | średnia | [DU/2021/1666](DU_2021_1666.md) Z5 | Ustawa nie reguluje losu KZP przy przejściu zakładu pracy i połączeniu pracodawców, choć art. 7 ust. 3 dopuszcza tylko jedną KZP u pracodawcy |
+| średnia | [DU/2021/234](DU_2021_234.md) Z1 | Przepadek połowy kaucji przy obniżeniu mocy zależy od warunku, który nie może się spełnić |
+| średnia | [DU/2021/234](DU_2021_234.md) Z2 | Przejście prawa do pokrycia ujemnego salda na nabywcę bez zabezpieczenia, gdy zbywca wniósł kaucję |
+| średnia | [DU/2021/234](DU_2021_234.md) Z3 | Kara z art. 88 bez trybu wymierzenia, środka zaskarżenia i terminu zapłaty, w niejasnym stosunku do art. 35 ust. 6 Prawa budowlanego |
+| średnia | [DU/2021/234](DU_2021_234.md) Z4 | Prawo opcji zakupu zespołu urządzeń (art. 60) bez trybu na wypadek braku porozumienia |
+| średnia | [DU/2019/2197](DU_2019_2197.md) Z1 | Wykroczenie z art. 62 ust. 1 pkt 3 nie obejmuje obowiązku armatora rozpatrzenia skargi, bo odsyła do przepisu bez procedury |
+| średnia | [DU/2019/2197](DU_2019_2197.md) Z3 | Termin rozpatrzenia przez armatora protestu w sprawie kary porządkowej może nigdy nie zacząć biec |
+| średnia | [DU/2019/2197](DU_2019_2197.md) Z5 | Odesłanie z art. 50 ust. 9 do art. 27 ustawy o bezpieczeństwie morskim obejmuje warunki pracy marynarzy według Konwencji MLC, a nie rybaków |
 | średnia | [DU/2019/1820](DU_2019_1820.md) Z1 | Wpisu dokonanego na podstawie postanowienia Komisji nie da się usunąć z Rejestru, gdy upadła jego podstawa |
 | średnia | [DU/2019/1820](DU_2019_1820.md) Z2 | Wakat na funkcji przewodniczącego Komisji blokuje wydawanie postanowień i uchwał |
 | średnia | [DU/2019/1820](DU_2019_1820.md) Z3 | Brak terminów zapewniających ukonstytuowanie Komisji kolejnej kadencji |
@@ -92,6 +99,9 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2016/2072](DU_2016_2072.md) Z1 | Po wyczerpaniu dwóch okresów trzymiesięcznych nikt nie wykonuje obowiązków Prezydenta przy przeszkodzie niezdrowotnej |
 | średnia | [DU/2016/2072](DU_2016_2072.md) Z2 | Zgromadzenie Ogólne nie może podejmować uchwał w czasie wakatu na stanowisku Prezesa ani w sprawach dotyczących Prezesa |
 | średnia | [DU/2016/2072](DU_2016_2072.md) Z3 | Prezes Trybunału rozstrzyga o własnym wyłączeniu, a skład rozpoznający wyłączenie może obejmować sędziego, którego ono dotyczy |
+| średnia | [DU/2016/1823](DU_2016_1823.md) Z1 | Odesłanie wyłączające spory o usługi zdrowotne prowadzi do uchylonego przepisu |
+| średnia | [DU/2016/1823](DU_2016_1823.md) Z4 | Wezwanie do uzupełnienia wniosku nie ma skutku, a przerwany bieg przedawnienia może trwać bez końca |
+| średnia | [DU/2016/1823](DU_2016_1823.md) Z5 | Naruszenia obowiązków proceduralnych nie są podstawą wykreślenia, choć ustawa posługuje się szerszym pojęciem „warunków określonych w ustawie” |
 | średnia | [DU/2016/961](DU_2016_961.md) Z2 | Widełki kary pieniężnej w art. 8q ust. 3 są puste, gdy 5% przychodu jest mniejsze niż 10 000 zł |
 | średnia | [DU/2016/961](DU_2016_961.md) Z3 | Brak sankcji za powierzenie serwisu podmiotowi spoza rejestru (art. 8b ust. 2) |
 | średnia | [DU/2016/961](DU_2016_961.md) Z4 | Wymogi niekaralności i wyposażenia serwisu nie są podstawą odmowy wpisu ani wykreślenia |
@@ -99,6 +109,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2016/862](DU_2016_862.md) Z2 | Zakaz wzywania na wysłuchanie „osób, o których mowa w art. 180 KPK” wyklucza praktycznie wszystkich profesjonalistów, których działania analiza ma ocenić |
 | średnia | [DU/2016/862](DU_2016_862.md) Z3 | Nie wiadomo, czy osoby wpisane do Rejestru przez Państwową Komisję mają karnie sankcjonowany obowiązek zgłaszania adresu pobytu |
 | średnia | [DU/2016/862](DU_2016_862.md) Z4 | Kontrola z art. 22x nie obejmuje wyraźnie obowiązków z art. 22c, w tym obowiązku hoteli i podmiotów turystycznych |
+| średnia | [DU/2016/831](DU_2016_831.md) Z2 | Oświadczenie z art. 14a ust. 3 wymaga potwierdzenia wykonania obowiązku, którego w terminie złożenia nie da się jeszcze wykonać |
+| średnia | [DU/2016/831](DU_2016_831.md) Z4 | Górna granica kar z art. 39 ust. 1 pkt 1–5 nie obejmuje części adresatów tych kar |
+| średnia | [DU/2016/831](DU_2016_831.md) Z5 | Oświadczenie z art. 16 ust. 5 nie odpowiada przesłankom opłaty zastępczej z art. 11 ust. 3 |
+| średnia | [DU/2016/831](DU_2016_831.md) Z6 | Kontrola oświadczenia o pomocy publicznej przeprowadzona po wydaniu świadectwa nie ma skutku |
 | średnia | [DU/2015/266](DU_2015_266.md) Z1 | Po upływie kadencji Komisja i lokalne komisje mogą zostać bez składu |
 | średnia | [DU/2015/266](DU_2015_266.md) Z2 | Organizacja ochrony zwierząt traci prawa pokrzywdzonego, gdy czyn skutkuje śmiercią zwierzęcia |
 | średnia | [DU/2014/1533](DU_2014_1533.md) Z1 | Brak pełniącego obowiązki Prezesa Agencji po upływie kadencji bez powołanego następcy i brak podstawy do ponownego naboru |
@@ -110,11 +124,18 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2009/1708](DU_2009_1708.md) Z5 | Art. 77 (tymczasowe zawieszenie): niespójny adresat środka, nieistniejący „przewodniczący” rady, „sąd” sprzeczny z definicją i brak drogi zaskarżenia postanowienia Naczelnego Sądu Lekarskiego |
 | średnia | [DU/2009/1708](DU_2009_1708.md) Z6 | Wniosek o wznowienie wymaga podpisu adwokata, choć kasację może sporządzić także radca prawny |
 | średnia | [DU/2009/800](DU_2009_800.md) Z2 | Wskaźnik korygujący 19,52/12,22 dla członków OFE nakłada się na środki z subkonta wliczane do podstawy z art. 25 FUS |
+| średnia | [DU/2009/417](DU_2009_417.md) Z1 | Pouczenie o sankcji, której ustawa nie przewiduje (informacje nieprawdziwe w postępowaniu w sprawie praktyk naruszających zbiorowe prawa pacjentów) |
+| średnia | [DU/2009/417](DU_2009_417.md) Z2 | Skład Komisji Lekarskiej niemożliwy do ustalenia, gdy opinię wydał lekarz bez specjalizacji lub z kilkoma specjalizacjami |
+| średnia | [DU/2009/417](DU_2009_417.md) Z3 | Brak określenia treści i skutku orzeczenia Komisji Lekarskiej |
+| średnia | [DU/2009/417](DU_2009_417.md) Z4 | Komisja Odwoławcza traci skład z upływem kadencji, bez reguły ciągłości |
 | średnia | [DU/2008/1570](DU_2008_1570.md) Z4 | Oświadczenie o postępowaniu cywilnym we wniosku o świadczenie kompensacyjne jest albo puste, albo surowsze niż przesłanka odmowy |
 | średnia | [DU/2008/1570](DU_2008_1570.md) Z5 | Termin zapłaty kary pieniężnej liczony od „wydania” decyzji, choć decyzja wiąże i jest wykonalna od doręczenia |
 | średnia | [DU/2004/880](DU_2004_880.md) Z1 | Park narodowy może zostać bez organu: zastępstwo dyrektora działa tylko po odwołaniu i najwyżej przez 6 miesięcy |
 | średnia | [DU/2004/880](DU_2004_880.md) Z2 | Brak skutku nieprzeprowadzenia oględzin w procedurze zgłoszenia usunięcia drzewa |
 | średnia | [DU/2004/880](DU_2004_880.md) Z3 | Nieoznaczony mechanizm waloryzacji maksymalnej opłaty za wstęp do parku narodowego i rezerwatu |
+| średnia | [DU/2004/287](DU_2004_287.md) Z1 | Zawieszenie kierownika inspektoratu nie ma górnej granicy czasu i nie wymaga wszczęcia postępowania |
+| średnia | [DU/2004/287](DU_2004_287.md) Z4 | Wpis wyrobu do diagnostyki in vitro do wykazu, odmowa wpisu i skreślenie nie mają formy prawnej ani trybu, choć od nich zależy dopuszczenie wyrobu do obrotu |
+| średnia | [DU/2004/287](DU_2004_287.md) Z5 | Obowiązek zgłoszenia „dostarczenia zwierząt, produktów lub czynników chorobotwórczych” nie ma określonego zakresu przedmiotowego ani sankcji |
 | średnia | [DU/2003/1568](DU_2003_1568.md) Z2 | Obowiązek powiadomienia o powrocie zabytku odsyła do pozwolenia na stały wywóz, a pomija jednorazowe pozwolenie na czasowy wywóz |
 | średnia | [DU/2003/1568](DU_2003_1568.md) Z3 | Nowe pozwolenie na wydobycie wielkogabarytowego zabytku ruchomego (art. 36 ust. 1 pkt 13) nie ma uprawnionego wnioskodawcy ani środków reakcji na działanie bez pozwolenia |
 | średnia | [DU/2003/1568](DU_2003_1568.md) Z4 | Organ odwoławczy dla nowego pozwolenia dyrektora urzędu morskiego na poszukiwania (art. 36 ust. 1b) nie jest wskazany w art. 93 ust. 2 |
@@ -135,10 +156,23 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1995/60](DU_1995_60.md) Z1 | Sprzeczne granice oprocentowania dla kredytobiorcy wykluczają dopłatę przy niskiej stopie redyskontowej |
 | średnia | [DU/1995/59](DU_1995_59.md) Z1 | Brak zastępstwa Prezesa NIK po wygaśnięciu kadencji przed jej upływem |
 | średnia | [DU/1995/59](DU_1995_59.md) Z2 | Członkowie Kolegium spoza NIK nie są związani tajemnicą kontrolerską poza sprawami zastrzeżeń |
+| średnia | [DU/1991/351](DU_1991_351.md) Z3 | Termin na unieważnienie uzgodnienia projektu nie działa dla obiektów oddawanych do użytkowania na podstawie zawiadomienia |
+| średnia | [DU/1991/351](DU_1991_351.md) Z4 | Brak trybu zakończenia zawieszenia prawa do wykonywania zawodu rzeczoznawcy |
+| średnia | [DU/1991/351](DU_1991_351.md) Z5 | Art. 44 nakłada na właściciela budynku wszystkie koszty utrzymania jednostek, sprzecznie z art. 32 ust. 1 i z ustawą o OSP |
+| średnia | [DU/1991/351](DU_1991_351.md) Z6 | Podstawa wpłat z art. 38 nazwana ubezpieczeniem, którego nie ma, i brak terminu przekazania |
 | średnia | [DU/1991/91](DU_1991_91.md) Z1 | Po śmierci notariusza nikt nie ma ustawowego umocowania do wydania depozytów i wypisów ani do przekazania akt |
 | średnia | [DU/1991/91](DU_1991_91.md) Z2 | Minister Sprawiedliwości i Rzecznik Praw Obywatelskich mają terminy liczone od doręczenia, którego ustawa nie przewiduje |
+| średnia | [DU/1991/27](DU_1991_27.md) Z2 | Skarga ministra do Sądu Najwyższego na uchwały samorządu nie ma terminu, trybu ani narzędzia pozyskania uchwały |
+| średnia | [DU/1991/27](DU_1991_27.md) Z4 | Skutek nieodbycia przeszkolenia uzupełniającego (art. 5) jest nazwany na trzy sposoby i nie ma ustawowego trybu |
+| średnia | [DU/1991/27](DU_1991_27.md) Z5 | Wymóg zaświadczenia o prawie wykonywania zawodu w państwie członkowskim (art. 2 ust. 2 pkt 1) obejmuje osoby, które nie mogą go uzyskać |
+| średnia | [DU/1990/95](DU_1990_95.md) Z1 | Wojewoda nie może wyegzekwować odwołania osób, które nie złożyły oświadczenia majątkowego |
+| średnia | [DU/1990/95](DU_1990_95.md) Z2 | Termin na odwołanie urzędnika, który nie złożył oświadczenia majątkowego, może upłynąć przed końcem terminu dodatkowego |
+| średnia | [DU/1990/95](DU_1990_95.md) Z3 | Brak trybu na wypadek, gdy przewodniczący nie zwołuje sesji na wniosek wójta albo 1/4 radnych |
+| średnia | [DU/1990/95](DU_1990_95.md) Z5 | Brak organu, który przyjmuje strategię ponadlokalną opracowaną przez związek powiatowo-gminny |
 | średnia | [DU/1989/106](DU_1989_106.md) Z2 | Związek skreślony z rejestru ma się zlikwidować dopiero po skreśleniu, choć majątek przechodzi wtedy na Skarb Państwa |
 | średnia | [DU/1982/84](DU_1982_84.md) Z2 | Wstępny wniosek komisji śledczej (oraz wnioski z art. 6 ust. 1 i 4) nie przerywa przedawnienia |
 | średnia | [DU/1982/84](DU_1982_84.md) Z3 | Termin wyboru oskarżyciela przez Sejm nie ma skutku, a zawieszenie w czynnościach trwa bez końca |
 | średnia | [DU/1936/241](DU_1936_241.md) Z1 | Wybór i działanie organów Związku są przypisane do miejscowości poza terytorium RP |
 | średnia | [DU/1936/241](DU_1936_241.md) Z2 | Zgoda na rozporządzanie nieruchomościami Związku i opinia o wyborze należą do nieistniejącego „wojewody wileńskiego” |
+| średnia | [DU/1936/240](DU_1936_240.md) Z1 | Siedziba w Wilnie i pośrednictwo nieistniejącego Wojewody Wileńskiego blokują literalne wykonanie procedury wyboru Muftiego |
+| średnia | [DU/1936/240](DU_1936_240.md) Z4 | Brak terminu i skutku milczenia ministra przy sprzeciwie wobec kandydatów na Muftiego i członków Najwyższego Kolegium |

@@ -1,0 +1,245 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1991/351",
+ "tytul": "Ustawa z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej.",
+ "raport": "analizy/DU_1991_351.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1991_351.md": "3fd119c60f63d0717225e3a96158f99a96448ecd34c06fde4ab1720d559d72be",
+  "dane/ustawy/1991/1991-0351-o-ochronie-przeciwpozarowej.md": "841931c57377e1dd72e8667c04e39e9626a5bb790e6b50fe1a2f89e72b2c3526",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1991_351.json": "3a9dbb49a6cfb1c31a016433b10f3d65fd3da3c285ffc7c7ae66561c866c82fd"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "NIE",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1998/1118 art. 20 pkt 2",
+   "uzasadnienie": "Usterka jest pozorna. Art. 7a ust. 6 nie powołuje żadnej uchylonej ustawy z tytułu ani daty. Opisuje przedmiot regulacji: „przepisy o waloryzacji oraz zasadach ustalania emerytur i rent”. Takie odesłanie prowadzi do przepisów obowiązujących w danym czasie, czyli dziś do ustawy o emeryturach i rentach z FUS. Jej art. 20 pkt 2 nakazuje Prezesowi GUS ogłaszać właśnie kwotę przeciętnego wynagrodzenia w poprzednim kwartale. Wskaźnik jest więc jeden, publiczny i możliwy do ustalenia, a górnej granicy opłaty nie da się rozsądnie podważyć. Art. 4a ust. 9 i art. 11d ust. 1 dotyczą innego wskaźnika, rocznego, więc nie dowodzą niespójności. Różnica stylu odesłania nikomu nie szkodzi.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "ogłoszonego przez Prezesa Głównego Urzędu Statystycznego na podstawie przepisów o waloryzacji oraz zasadach ustalania emerytur i rent.",
+     "akt": "DU/1991/351",
+     "jednostka": "art. 7a ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "do 7 roboczego dnia drugiego miesiąca każdego kwartału kwotę przeciętnego wynagrodzenia w poprzednim kwartale.",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 20 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Górna granica opłaty za opinię techniczną pojazdu pożarniczego odsyła do uchylonej ustawy",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1991/351 art. 17 ust. 1 i 2",
+   "uzasadnienie": "Pominięcie jest rzeczywiste, ale skutek mały. Art. 15 pkt 4a i art. 17 znają powiatową (miejską) zawodową straż pożarną, a wyliczenie w art. 18 jej nie wymienia. Zaliczenie jej do „innych jednostek ratowniczych” kłóci się z odrębnym pkt 8. Brakuje więc porozumienia z komendantem wojewódzkim PSP i jego nadzoru. Nikt jednak nie traci prawa ani pieniędzy, a jednostka może powstać i działać. Tworzący ustala jej organizację, utworzenie wymaga zgody ministra (art. 17), wymagania kadrowe i sprzętowe wynikają z art. 16a, a wojewoda może żądać informacji (art. 21). Znalezisko nie wykazuje, że takie jednostki istnieją ani że brak nadzoru wywołał spór. Wystarczy dopisać je w art. 18 przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi lukę, ale nie ocenia skutku i pomija zgodę ministra z art. 17 oraz wymagania z art. 16a, które ograniczają jej znaczenie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Organizację i szczegółowe zasady funkcjonowania zakładowej straży pożarnej, zakładowej służby ratowniczej, gminnej zawodowej straży pożarnej, terenowej służby ratowniczej oraz innych jednostek ratowniczych – określą osoby prawne lub fizyczne je tworzące",
+     "akt": "DU/1991/351",
+     "jednostka": "art. 18",
+     "zgodny": true
+    },
+    {
+     "tekst": "powiatowa (miejska) zawodowa straż pożarna;",
+     "akt": "DU/1991/351",
+     "jednostka": "art. 15 pkt 4a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw wewnętrznych, a za jego zgodą inni ministrowie, wojewodowie, organy jednostek samorządu terytorialnego, mogą, w drodze zarządzenia, tworzyć, przekształcać lub likwidować",
+     "akt": "DU/1991/351",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 18 pomija powiatową (miejską) zawodową straż pożarną, więc ta jednostka nie ma ustawowego trybu organizacji ani nadzoru PSP",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista. Art. 6e ust. 1 kończy kompetencję komendanta z dniem uzyskania pozwolenia na użytkowanie. Obiekty spoza art. 55 Prawa budowlanego oddaje się po zawiadomieniu (art. 54), więc ta granica dla nich nie nadchodzi. Z obowiązku pozwolenia wyłączono m.in. budynki składowe i chłodnie. Sama ustawa zakłada, że uzgodnione projekty dotyczą także takich obiektów: art. 11n ust. 8 pkt 1 wymienia obok pozwolenia zakończenie robót i zawiadomienie. Możliwe są dwa sprzeczne odczytania: unieważnienie bez limitu czasu albo do dnia legalnego przystąpienia do użytkowania. Inwestor nie wie, czy po latach nie straci uzgodnienia, a organ, czy może działać. Rozporządzenie z art. 6g wpływa na skalę problemu, ale go nie usuwa.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "do dnia uzyskania pozwolenia na jego użytkowanie unieważnia uzgodnienie projektu zagospodarowania działki lub terenu",
+     "akt": "DU/1991/351",
+     "jednostka": "art. 6e ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "dnia zakończenia robót budowlanych albo zawiadomienia o zakończeniu budowy lub wydania decyzji o pozwoleniu na użytkowanie obiektu budowlanego, w przypadkach dotyczących uzgodnienia przez rzeczoznawcę projektu",
+     "akt": "DU/1991/351",
+     "jednostka": "art. 11n ust. 8 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "po zawiadomieniu organu nadzoru budowlanego o zakończeniu budowy, jeżeli organ ten, w terminie 14 dni od dnia doręczenia zawiadomienia, nie zgłosi sprzeciwu w drodze decyzji.",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 54 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "XVIII – z wyjątkiem obiektów magazynowych: budynki składowe,",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 55 ust. 1 pkt 1 lit. c",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na unieważnienie uzgodnienia projektu nie działa dla obiektów oddawanych do użytkowania na podstawie zawiadomienia",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się co do końca zawieszenia. Art. 11k każe zawiesić prawo postanowieniem, a art. 11s pkt 2 zakłada, że przyczyny mogą ustać. Ustawa nie mówi jednak, czy zawieszenie ustaje samo, od jakiego dnia, czy potrzebny jest akt. To ważne, bo praca mimo zawieszenia oznacza obowiązkowe cofnięcie prawa (art. 11s pkt 1) i 3 lata bez dostępu do egzaminu (art. 11t). Rzeczoznawca po zdanym sprawdzianie nie wie, kiedy może bezpiecznie wrócić do pracy. Art. 126 KPA nie odsyła do art. 154, 155 ani 162. Nie broni się zarzut o sprawdzianie po terminie: skoro przyczyna zawieszenia może ustać w ciągu 2 lat, zawieszony musi móc do niego przystąpić.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola bez zastrzeżeń przyjęła też wątpliwość o sprawdzianie po terminie, którą rozwiązuje wykładnia art. 11s pkt 2.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "po upływie 2 lat od dnia zawieszenia mu prawa do wykonywania zawodu rzeczoznawcy, jeżeli w tym czasie nie ustały przyczyny tego zawieszenia;",
+     "akt": "DU/1991/351",
+     "jednostka": "art. 11s pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku gdy rzeczoznawca wykonuje zawód rzeczoznawcy, mimo zawieszenia prawa do wykonywania tego zawodu;",
+     "akt": "DU/1991/351",
+     "jednostka": "art. 11s pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komendant Główny Państwowej Straży Pożarnej zawiesza prawo do wykonywania zawodu rzeczoznawcy, w drodze postanowienia.",
+     "akt": "DU/1991/351",
+     "jednostka": "art. 11k",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do postanowień stosuje się odpowiednio przepisy art. 105, art. 107 § 2–5 oraz art. 109–113",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 126",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu zakończenia zawieszenia prawa do wykonywania zawodu rzeczoznawcy",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1991/351 art. 32 ust. 1; DU/2021/2490 art. 10 ust. 1 pkt 1 i art. 32 ust. 1",
+   "uzasadnienie": "Sprzeczność jest rzeczywista. Art. 44 obciąża właściciela, zarządcę lub użytkownika budynku „wszelkimi kosztami” utrzymania działającej w nim jednostki. Art. 32 ust. 1 tej samej ustawy obciąża tymi kosztami podmiot tworzący jednostkę. Obiekty i sprzęt OSP oraz ich utrzymanie zapewnia gmina (art. 10 ust. 1 pkt 1 ustawy o OSP). Dla OSP można bronić pierwszeństwa ustawy późniejszej. Dla zakładowej straży pożarnej obie normy są w jednym akcie i żadna reguła kolizyjna nie daje pewnego wyniku. Położenie wśród przepisów końcowych nie wystarcza, bo art. 44 nie ma ograniczenia czasowego. Gdy budynek należy do kogoś innego niż twórca jednostki, właściciel jest narażony na roszczenie o cudze koszty. Uchylenie przepisu jest proste.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "ponosi wszelkie koszty związane z utrzymaniem tych jednostek.",
+     "akt": "DU/1991/351",
+     "jednostka": "art. 44",
+     "zgodny": true
+    },
+    {
+     "tekst": "Koszty wyposażenia, utrzymania, wyszkolenia i zapewnienia gotowości bojowej jednostek ochrony przeciwpożarowej, o których mowa w art. 15 pkt 1a–5 i 8, ponoszą podmioty tworzące te jednostki.",
+     "akt": "DU/1991/351",
+     "jednostka": "art. 32 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "obiekty, tereny, pojazdy i sprzęt specjalistyczny, środki ochrony indywidualnej, umundurowanie, w tym umundurowanie wyjściowe, i środki łączności oraz ich utrzymanie;",
+     "akt": "DU/2021/2490",
+     "jednostka": "art. 10 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 44 nakłada na właściciela budynku wszystkie koszty utrzymania jednostek, sprzecznie z art. 32 ust. 1 i z ustawą o OSP",
+   "waga_s003": "średnia"
+  },
+  "Z6": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista. Art. 38 ust. 1 nakłada na zakłady ubezpieczeń przymusową wpłatę 10 % wpływów z „obowiązkowego ubezpieczenia od ognia”. Ubezpieczenia o tej nazwie nie ma. Ubezpieczenie budynków rolniczych obejmuje ogień i inne zdarzenia losowe (art. 4 pkt 3 ustawy o ubezpieczeniach obowiązkowych). Obowiązek ubezpieczenia od ognia dotyczy też zapasów ropy i paliw (art. 12 ust. 2 ustawy o zapasach), a art. 4 pkt 4 zalicza ubezpieczenia z odrębnych ustaw do obowiązkowych. Nie wiadomo więc na pewno, które składki i w jakiej części tworzą podstawę. Brakuje też okresu rozliczeniowego i terminu wpłaty. Od tego zależy kwota i data płatności dla PSP i ZOSP RP. Poprawka powinna rozstrzygnąć także sprawę zapasów paliw.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła obowiązkowe ubezpieczenie zapasów ropy i paliw od ognia (art. 12 ust. 2 ustawy o zapasach), które podważa także tezę, że podstawą są tylko budynki rolnicze.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Zakłady ubezpieczeń są obowiązane przekazywać 10 % sumy wpływów uzyskanych z tytułu obowiązkowego ubezpieczenia od ognia na określone cele ochrony przeciwpożarowej",
+     "akt": "DU/1991/351",
+     "jednostka": "art. 38 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "ubezpieczenie budynków wchodzących w skład gospodarstwa rolnego od ognia i innych zdarzeń losowych, zwane dalej „ubezpieczeniem budynków rolniczych”;",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 4 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "ubezpieczenia wynikające z przepisów odrębnych ustaw lub umów międzynarodowych ratyfikowanych przez Rzeczpospolitą Polską, nakładających na określone podmioty obowiązek zawarcia umowy ubezpieczenia.",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 4 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "są obowiązani ubezpieczyć zapasy obowiązkowe ropy naftowej lub paliw od ognia i innych zdarzeń losowych.",
+     "akt": "DU/2007/343",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Podstawa wpłat z art. 38 nazwana ubezpieczeniem, którego nie ma, i brak terminu przekazania",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.5,
+ "koszt_usd": 1.154,
+ "proby": 1
+}

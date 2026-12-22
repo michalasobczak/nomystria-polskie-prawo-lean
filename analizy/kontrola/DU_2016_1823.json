@@ -1,0 +1,251 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2016/1823",
+ "tytul": "Ustawa z dnia 23 września 2016 r. o pozasądowym rozwiązywaniu sporów konsumenckich",
+ "raport": "analizy/DU_2016_1823.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2016_1823.md": "525c3f7f380d6179b7ae62577dbdd7032d7224cb92dc3a28b3014da49a3269be",
+  "dane/ustawy/2016/2016-1823-o-pozasadowym-rozwiazywaniu-sporow-konsumenckich.md": "f37a469c661e6f7488065e4a6aa4a7d787136b49e5b529fff6615ee066cb5c0c",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2016_1823.json": "8cc8dd966521f30d7dfdc8e3e50b252dd7cd417843ae34a8c9953edd34a8fb48"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa. Art. 5 pkt 5 lit. b wskazuje art. 3 ust. 1 pkt 7 ustawy o prawach konsumenta, a ten punkt jest uchylony. Wyłączenie usług zdrowotnych jest dziś w art. 3a ust. 1. Wykładnia celowościowa przemawia za dalszym wyłączeniem, ale literalnie odesłanie jest puste, a wyjątki czyta się wąsko. Chodzi o zakres całej ustawy dla prywatnej ochrony zdrowia. Placówka nie wie, czy musi złożyć oświadczenie z art. 32 ust. 1 i czy jej milczenie oznacza zgodę (art. 32 ust. 3). Pacjent nie wie, czy wniosek przerwał bieg przedawnienia (art. 36), więc może stracić roszczenie. Spory o odpłatne leczenie są częste, a poprawka jest prosta.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pomija najważniejszy skutek, czyli niepewność co do przerwania biegu przedawnienia (art. 36), a ustawę uchylającą i dyrektywę przytacza spoza korpusu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wynikających z umów, o których mowa w art. 3 ust. 1 pkt 7 ustawy z dnia 30 maja 2014 r. o prawach konsumenta",
+     "akt": "DU/2016/1823",
+     "jednostka": "art. 5 pkt 5 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "7) (uchylony)",
+     "akt": "DU/2014/827",
+     "jednostka": "art. 3 ust. 1 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisów ustawy nie stosuje się do umów dotyczących usług zdrowotnych, które są świadczone przez pracowników służby zdrowia pacjentom",
+     "akt": "DU/2014/827",
+     "jednostka": "art. 3a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wszczęcie postępowania w sprawie pozasądowego rozwiązywania sporów konsumenckich przerywa bieg przedawnienia roszczenia będącego przedmiotem sporu.",
+     "akt": "DU/2016/1823",
+     "jednostka": "art. 36",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie wyłączające spory o usługi zdrowotne prowadzi do uchylonego przepisu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka istnieje, ale ma małą wagę. Art. 24 przewiduje wykreślenie tylko na wniosek albo po postępowaniu z art. 25 lub 26, a oba wymagają wezwania podmiotu. Śmierci osoby fizycznej ani ustania osoby prawnej przepis nie obejmuje, a KPA daje najwyżej umorzenie (art. 105 § 1). Skutek jest jednak głównie porządkowy: w Rejestrze zostaje martwy wpis. Nikt nie traci prawa, bo konsument może pójść do innego podmiotu albo do sądu. Usunięcia takiego wpisu nikt rozsądny by nie zakwestionował. Przypadek jest rzadki, a podmiot w likwidacji może wcześniej sam złożyć wniosek (art. 24 pkt 2). Wystarczy poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisuje lukę, ale uznaje ją za istotną bez wskazania, kto i co realnie traci.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "z urzędu – w przypadkach, o których mowa w art. 25 i art. 26;",
+     "akt": "DU/2016/1823",
+     "jednostka": "art. 24 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "na wniosek podmiotu uprawnionego.",
+     "akt": "DU/2016/1823",
+     "jednostka": "art. 24 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Gdy postępowanie z jakiejkolwiek przyczyny stało się bezprzedmiotowe w całości albo w części, organ administracji publicznej wydaje decyzję o umorzeniu postępowania",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 105 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak podstawy do wykreślenia z Rejestru podmiotu, który przestał istnieć",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2002/1112 art. 205a ust. 2",
+   "uzasadnienie": "Zarzut broni się tylko co do samej czynności wpisu i wykreślenia. Art. 29 ust. 1 wyłącza tryb wnioskowy i wykreślenie, a art. 68 obejmuje sześć wymienionych podmiotów. Brakuje więc stałego trybu dla podmiotów powołanych później. Nie broni się obawa, że Rzecznik Praw Pasażerów nie może działać. Art. 205a ust. 2 Prawa lotniczego wprost nadaje mu status podmiotu uprawnionego i jako przepis szczególny wyprzedza art. 7 ust. 1. Pasażer nie traci drogi ani skutków postępowania. Zostaje brak porządku w Rejestrze i w danych dla Komisji (art. 30). Nawet jeśli ustawa nowelizująca nie uregulowała wpisu, waga pozostaje niska. Utrata statusu ustawowego jest dziś przypadkiem teoretycznym.",
+   "uwaga_do_kontroli": "Kontrola pomija, że art. 205a ust. 2 Prawa lotniczego sam nadaje status podmiotu uprawnionego, więc luka nie blokuje postępowań i ma małą wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisów art. 21, art. 22, art. 23 ust. 3 i art. 24–28 nie stosuje się do podmiotów uprawnionych do prowadzenia postępowania",
+     "akt": "DU/2016/1823",
+     "jednostka": "art. 29 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Urzędu dokonuje wpisu do Rejestru podmiotów wymienionych w ust. 1, z urzędu, niezwłocznie po otrzymaniu danych.",
+     "akt": "DU/2016/1823",
+     "jednostka": "art. 68 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rzecznik Praw Pasażerów jest podmiotem uprawnionym do prowadzenia postępowania w sprawie pozasądowego rozwiązywania sporów konsumenckich w rozumieniu ustawy z dnia 23 września 2016 r.",
+     "akt": "DU/2002/1112",
+     "jednostka": "art. 205a ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu wpisu do Rejestru i wykreślenia dla podmiotów uprawnionych z mocy ustaw szczególnych, powołanych po wejściu ustawy w życie",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2016/1823 art. 40 ust. 3 i 4",
+   "uzasadnienie": "Zarzut jest w głównej części zasadny. Wniosek spełniający art. 33 ust. 2 wszczyna postępowanie i przerywa przedawnienie (art. 36). Gdy brakuje dokumentów z regulaminu, podmiot wzywa do uzupełnienia, ale ustawa nie podaje skutku milczenia. Terminy z art. 35 i 40 ust. 1 wtedy nie biegną, a braków nie ma wśród podstaw odmowy z art. 34 ust. 2. Teza o stanie „bez końca” jest przesadzona, bo podmiot może uznać wezwanie za ostatnią czynność i sporządzić protokół (art. 40 ust. 3 i 4). Nie ma jednak takiego nakazu ani terminu, więc strony nie wiedzą, kiedy przedawnienie rusza. Nieuzupełniony wniosek to zwykła sytuacja. Prawo lotnicze ma tu wyraźny rygor (art. 205a ust. 12). Brak też wezwania przy brakach z ust. 2.",
+   "uwaga_do_kontroli": "Kontrola nie rozważa, że podmiot może zamknąć sprawę protokołem z art. 40 ust. 3, co osłabia tezę o bezterminowym przerwaniu przedawnienia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nie spełnia wymagań, o których mowa w ust. 5, podmiot uprawniony wzywa wnioskodawcę do uzupełnienia wniosku w wyznaczonym terminie.",
+     "akt": "DU/2016/1823",
+     "jednostka": "art. 33 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedawnienie nie biegnie na nowo, dopóki postępowanie to nie zostanie zakończone.",
+     "akt": "DU/2016/1823",
+     "jednostka": "art. 36",
+     "zgodny": true
+    },
+    {
+     "tekst": "Datą zakończenia postępowania w sprawie pozasądowego rozwiązywania sporów konsumenckich jest dzień sporządzenia protokołu przebiegu tego postępowania.",
+     "akt": "DU/2016/1823",
+     "jednostka": "art. 40 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli skarga pasażera nie została uzupełniona w wyznaczonym terminie, pozostawia się ją bez rozpoznania.",
+     "akt": "DU/2002/1112",
+     "jednostka": "art. 205a ust. 12",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wezwanie do uzupełnienia wniosku nie ma skutku, a przerwany bieg przedawnienia może trwać bez końca",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2007/331 art. 24 ust. 2 w zw. z art. 4 pkt 1; DU/2016/1823 art. 42 ust. 1",
+   "uzasadnienie": "Zarzut jest zasadny co do braku sankcji rejestrowej. Art. 25 ust. 1 wylicza art. 8–13 i 14–19, a pomija cały rozdział 5: termin 90 dni, nieodpłatność i zgodę na wiążące rozstrzygnięcie. Prezes Urzędu ma monitorować działalność (art. 43 pkt 2), lecz podmiotu trwale łamiącego te zasady nie może z tego powodu wykreślić. Konsumenci nadal są do niego kierowani. Wobec podmiotów ustawowych jest reakcja na nieprawidłowości w postępowaniach (art. 29 ust. 2), więc trudno uznać lukę za świadomy wybór. Ochrona częściowa istnieje: narzucenie rozwiązania bez zgody jest niedopuszczalne (art. 42 ust. 1), a ustawa o ochronie konkurencji i konsumentów może objąć część podmiotów. Nie daje to jednak wykreślenia.",
+   "uwaga_do_kontroli": "Kontrola pomija szeroką definicję przedsiębiorcy z art. 4 pkt 1 ustawy o ochronie konkurencji i konsumentów, która może objąć także podmioty bez działalności gospodarczej, oraz nie rozważa celowego zawężenia art. 25.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku gdy podmiot uprawniony nie wykonuje obowiązków określonych w art. 8–13 lub przestał spełniać warunki określone w art. 14, art. 15, art. 16 ust. 2 i art. 17–19",
+     "akt": "DU/2016/1823",
+     "jednostka": "art. 25 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wykonywanie działalności przez podmioty uprawnione, w tym przez analizę sprawozdań z ich działalności.",
+     "akt": "DU/2016/1823",
+     "jednostka": "art. 43 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "O nieprawidłowościach w prowadzeniu przez podmioty, o których mowa w ust. 1, postępowań w sprawie pozasądowego rozwiązywania sporów konsumenckich Prezes Urzędu niezwłocznie informuje podmiot uprawniony",
+     "akt": "DU/2016/1823",
+     "jednostka": "art. 29 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przez praktykę naruszającą zbiorowe interesy konsumentów rozumie się godzące w nie sprzeczne z prawem lub dobrymi obyczajami zachowanie przedsiębiorcy",
+     "akt": "DU/2007/331",
+     "jednostka": "art. 24 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Naruszenia obowiązków proceduralnych nie są podstawą wykreślenia, choć ustawa posługuje się szerszym pojęciem „warunków określonych w ustawie”",
+   "waga_s003": "średnia"
+  },
+  "Z6": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2016/1823 art. 69",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 13 ust. 3 podaje długość okresu i termin 30 kwietnia, lecz nie mówi, od którego roku liczyć dwa lata, zwłaszcza przy wpisie w trakcie cyklu. Art. 45 ust. 3 nie zawiera terminu publikacji. Początek cyklu czteroletniego wynika jednak z art. 69: pierwszy okres kończy się 31 grudnia 2017 r., więc następny zaczyna się 1 stycznia 2018 r. Nikt nie traci prawa ani pieniędzy. Ryzyko wykreślenia za błędny okres jest znikome, bo art. 25 ust. 1 wymaga najpierw wezwania i wyznaczenia terminu na wykonanie obowiązku. Wątpliwość można usunąć zwykłym pytaniem do Prezesa Urzędu. Do poprawienia przy okazji.",
+   "uwaga_do_kontroli": "Kontrola uznaje sprawę za istotną z powodu groźby wykreślenia, a pomija, że art. 25 ust. 1 wymaga najpierw wezwania i terminu naprawczego.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "sporządza się za okres 2 lat kalendarzowych i przekazuje w terminie do dnia 30 kwietnia roku następującego po okresie sprawozdawczym.",
+     "akt": "DU/2016/1823",
+     "jednostka": "art. 13 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Urzędu sporządza za okres od dnia wejścia w życie niniejszej ustawy do dnia 31 grudnia 2017 r.",
+     "akt": "DU/2016/1823",
+     "jednostka": "art. 69",
+     "zgodny": true
+    },
+    {
+     "tekst": "wzywa ten podmiot do wykonania tych obowiązków lub dostosowania działalności do tych warunków w wyznaczonym terminie nie dłuższym niż 3 miesiące.",
+     "akt": "DU/2016/1823",
+     "jednostka": "art. 25 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Okresy sprawozdawcze nie mają punktu początkowego, a sprawozdanie Prezesa Urzędu nie ma terminu",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": 1.082,
+ "proby": 1
+}

@@ -1,0 +1,274 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/2197",
+ "tytul": "Ustawa z dnia 11 września 2019 r. o pracy na statkach rybackich",
+ "raport": "analizy/DU_2019_2197.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_2197.md": "544b1a5554ee11d83f3d9adc0ccf21f41898d0684a8d57d2d1569f2be8becf04",
+  "dane/ustawy/2019/2019-2197-o-pracy-na-statkach-rybackich.md": "2b3293f82da24d8604f57e5d9d16270dd2c1ae9d9d877caf9b9e97a88340e792",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_2197.json": "f606474ec66d7151d3fa1e61b241e0bb9ac74b7a785785a456388abbfc59e341"
+ },
+ "znaleziska": 7,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2007/589 art. 11 ust. 1 pkt 8 (wystąpienie lub polecenie inspektora pracy); DU/2019/2197 art. 54 ust. 1 (skarga do dyrektora urzędu morskiego)",
+   "uzasadnienie": "Zasadna. Art. 62 ust. 1 pkt 3 karze za naruszenie „procedur rozpatrywania skarg” z art. 51 i 54, ale art. 51 zawiera tylko prawo do skargi i zakaz represji. Obowiązek armatora rozpatrzenia skargi w 30 dni jest w art. 52 ust. 6, którego przepis karny nie wymienia. Znamion wykroczenia nie wolno rozszerzać wykładnią. Równoległa ustawa o pracy na morzu (art. 115 ust. 1 pkt 4) wskazuje przepis z terminem armatora (art. 97), co przemawia za błędem w numeracji. Eskalacja z art. 54 ust. 5 dotyczy sytuacji, gdy kapitan nie przekazał skargi, a nie milczenia armatora. Rybak może pójść do dyrektora lub inspekcji pracy, więc nie jest bezbronny, ale armator za zwłokę nie odpowiada wykroczeniowo.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dotyczące procedur rozpatrywania skarg rybaków, określonych w art. 51 i art. 54",
+     "akt": "DU/2019/2197",
+     "jednostka": "art. 62 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Armator rozpatruje skargę w terminie 30 dni od dnia jej otrzymania.",
+     "akt": "DU/2019/2197",
+     "jednostka": "art. 52 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "dotyczące procedur rozpatrywania skarg marynarzy, określonych w art. 97 i art. 99",
+     "akt": "DU/2015/1569",
+     "jednostka": "art. 115 ust. 1 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wykroczenie z art. 62 ust. 1 pkt 3 nie obejmuje obowiązku armatora rozpatrzenia skargi, bo odsyła do przepisu bez procedury",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "NIE",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "pokryte_innym_przepisem",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2009/417 art. 31 ust. 1, 2, 5 i 9",
+   "uzasadnienie": "Do odrzucenia. Art. 5 rzeczywiście pomija studentów i innych praktykantów, ale nie są oni bez środka. Art. 31 ustawy o prawach pacjenta daje sprzeciw od orzeczenia lekarskiego, które wpływa na prawa lub obowiązki wynikające z przepisów. Świadectwo zdrowia jest orzeczeniem lekarskim (art. 4 ust. 1), a od niego zależy dopuszczenie do praktyki (art. 3 ust. 6). Sprzeciw rozpoznaje Komisja Lekarska, w razie potrzeby po badaniu, w 30 dni. Termin na wniesienie wynosi 30 dni, więc jest dłuższy niż 7 dni z art. 5 ust. 3. Wyłączenie z art. 31 ust. 9 dotyczy orzeczeń z odrębnie uregulowanym odwołaniem, a znalezisko samo wykazuje, że dla tej grupy go nie ma. Różnica trybów nie jest luką wymagającą interwencji.",
+   "uwaga_do_kontroli": "Kontrola sprawdziła KPA, PPSA, Kodeks pracy i ustawę o pracy na morzu, ale pominęła sprzeciw do Komisji Lekarskiej z art. 31 ustawy o prawach pacjenta.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Pacjent lub jego przedstawiciel ustawowy mogą wnieść sprzeciw wobec opinii albo orzeczenia określonych w art. 2 ust. 1 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty, jeżeli opinia albo orzeczenie ma wpływ na prawa lub obowiązki pacjenta wynikające z przepisów prawa.",
+     "akt": "DU/2009/417",
+     "jednostka": "art. 31 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisów ust. 1–8 nie stosuje się w przypadku postępowania odwoławczego w odniesieniu do opinii i orzeczeń, uregulowanego w odrębnych przepisach.",
+     "akt": "DU/2009/417",
+     "jednostka": "art. 31 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Stan zdrowia rybaka potwierdza orzeczenie lekarskie wydawane w formie świadectwa zdrowia",
+     "akt": "DU/2019/2197",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kandydat i student uczelni odbywający praktykę oraz praktykant z art. 2 pkt 6 lit. b nie mogą odwołać się od świadectwa zdrowia",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1974/141 art. 112 § 1 i 2 oraz art. 113 § 1",
+   "uzasadnienie": "Zasadna w części. Termin armatora biegnie od przybycia rybaka do miejsca zawarcia umowy, a rybak może wrócić prosto do domu (art. 23 ust. 2 pkt 1). Termin może więc nigdy nie ruszyć, a ustawa nie określa skutku milczenia armatora. Przesadzona jest teza o zamkniętej drodze do sądu: protest składa się po odrzuceniu sprzeciwu przez kapitana, a art. 112 § 2 KP pozwala iść do sądu w 14 dni od zawiadomienia o odrzuceniu. Powstaje jednak inna pułapka: nie wiadomo, czy ten termin biegnie od decyzji kapitana, czy armatora. Rybak czekający na armatora może go stracić. Skutki łagodzi zatarcie kary po roku nienagannej pracy, ale nie usuwa ono sporu o termin.",
+   "uwaga_do_kontroli": "Kontrola nie zauważyła, że sprzeciw odrzuca już kapitan, co może otwierać drogę do sądu niezależnie od rozstrzygnięcia armatora.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Armator rozpatruje sprzeciw rybaka w terminie 14 dni od dnia przybycia rybaka do miejsca zawarcia rybackiej umowy o pracę.",
+     "akt": "DU/2019/2197",
+     "jednostka": "art. 56 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie 7 dni od dnia podjęcia przez kapitana statku rybackiego decyzji o odrzuceniu sprzeciwu wobec zastosowanej kary porządkowej",
+     "akt": "DU/2019/2197",
+     "jednostka": "art. 56 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracownik, który wniósł sprzeciw, może w ciągu 14 dni od dnia zawiadomienia o odrzuceniu tego sprzeciwu wystąpić do sądu pracy o uchylenie zastosowanej wobec niego kary.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 112 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin rozpatrzenia przez armatora protestu w sprawie kary porządkowej może nigdy nie zacząć biec",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2002/1270 art. 3 § 2 pkt 4 i 8",
+   "uzasadnienie": "Zasadna w części, ale o małej wadze. Brzmienie art. 46 ust. 6 pkt 2 jest za szerokie. Gdyby jednak obejmowało także inspekcje, które nie odbyły się bez winy armatora, warunek winy z pkt 1 byłby zbędny. Rozsądny wynik jest więc jeden: pkt 1 dotyczy braku inspekcji, a pkt 2 odmowy potwierdzenia po inspekcji, zgodnie z kolejnością z ust. 5. Karanie armatora za bezczynność urzędu, który sam nakłada karę, jest scenariuszem teoretycznym. Brak wzmianki o decyzji przy odmowie potwierdzenia to niedoskonałość, lecz nie pozbawia ochrony: czynności dotyczące uprawnień i bezczynność można zaskarżyć do sądu administracyjnego (art. 3 § 2 pkt 4 i 8 PPSA). Warto doprecyzować przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola poprzestała na literalnym brzmieniu pkt 2 i nie oceniła wykładni, która zachowuje sens warunku winy z pkt 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nie zostały przeprowadzone w terminie z winy armatora statku rybackiego;",
+     "akt": "DU/2019/2197",
+     "jednostka": "art. 46 ust. 6 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie została potwierdzona ważność certyfikatu;",
+     "akt": "DU/2019/2197",
+     "jednostka": "art. 46 ust. 6 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ważność certyfikatu jest potwierdzana przez dyrektora urzędu morskiego właściwego dla portu macierzystego statku rybackiego po przeprowadzeniu inspekcji",
+     "akt": "DU/2019/2197",
+     "jednostka": "art. 46 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Certyfikat traci ważność po niepotwierdzeniu ważności niezależnie od winy armatora, co odbiera sens zastrzeżeniu „z winy armatora”",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2007/589 art. 11 ust. 1 pkt 1 i 8; DU/2019/2197 art. 46 ust. 7, art. 54 ust. 6, art. 60 pkt 3",
+   "uzasadnienie": "Zasadna. Art. 50 ust. 9 każe dyrektorowi reagować na złe warunki pracy rybaków „zgodnie z art. 27” ustawy o bezpieczeństwie morskim. Art. 27 ust. 1 pozwala zatrzymać statek przy zagrożeniu albo gdy warunki „marynarzy” naruszają Konwencję MLC. O rybakach i Konwencji nr 188 milczy. Pozostałe ustępy nie dają łagodniejszego środka dla takich naruszeń: ust. 2 dotyczy zdatności statku do żeglugi. Możliwe są dwa odczytania: dyrektor nie ma środka albo może zatrzymać statek przez analogię. Drugie jest wątpliwe przy tak dotkliwej decyzji, a art. 54 ust. 6 wiąże zatrzymanie z zagrożeniem. Skutek łagodzą nakazy inspekcji pracy, grzywna i unieważnienie certyfikatu, ale spór o podstawę działania dyrektora pozostaje.",
+   "uwaga_do_kontroli": "Werdykt NIEPEWNE wynikał z braku tekstu art. 27, a jego pełne brzmienie jest w danych i potwierdza zarzut.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dyrektor urzędu morskiego podejmuje działania zgodnie z art. 27 ustawy o bezpieczeństwie morskim",
+     "akt": "DU/2019/2197",
+     "jednostka": "art. 50 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "lub warunki pracy lub życia marynarzy nie spełniają wymagań określonych w Konwencji MLC, organ inspekcyjny, w drodze decyzji, zatrzymuje statek lub wstrzymuje operacje",
+     "akt": "DU/2011/1368",
+     "jednostka": "art. 27 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nakazania usunięcia stwierdzonych uchybień w ustalonym terminie w przypadku, gdy naruszenie dotyczy przepisów i zasad bezpieczeństwa i higieny pracy;",
+     "akt": "DU/2007/589",
+     "jednostka": "art. 11 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie z art. 50 ust. 9 do art. 27 ustawy o bezpieczeństwie morskim obejmuje warunki pracy marynarzy według Konwencji MLC, a nie rybaków",
+   "waga_s003": "średnia"
+  },
+  "Z6": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1974/141 art. 9 § 1",
+   "uzasadnienie": "Rozbieżność istnieje, ale ma małą wagę. Art. 24 ust. 3 mówi, kto płaci przy ciężkim naruszeniu obowiązków, i wymienia regulamin wynagradzania. Art. 25 dotyczy szczegółowych uprawnień i wymienia regulamin pracy. Jeżeli armator w regulaminie pracy zobowiąże się pokrywać koszty zawsze, to postanowienie go wiąże, bo regulaminy są źródłem prawa pracy (art. 9 § 1 KP). Powołanie się na milczenie drugiego regulaminu byłoby słabym argumentem. Armator sam tworzy oba akty i łatwo uniknie sporu. Znalezisko myli się też co do wzorca: ustawa o pracy na morzu ma to samo rozróżnienie, bo art. 59 ust. 3 wskazuje regulamin wynagradzania, a art. 60 ust. 1 regulamin pracy. Do ujednolicenia przy okazji.",
+   "uwaga_do_kontroli": "Kontrola uznała sprawę za istotną, choć pominęła moc wiążącą regulaminu pracy z art. 9 KP i takie samo rozróżnienie w ustawie o pracy na morzu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli układ zbiorowy pracy, regulamin wynagradzania lub rybacka umowa o pracę nie stanowią inaczej, rybak ponosi koszty repatriacji",
+     "akt": "DU/2019/2197",
+     "jednostka": "art. 24 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "określa układ zbiorowy pracy lub regulamin pracy, a w przypadku armatorów nieobjętych tymi układami lub regulaminami – rybacka umowa o pracę.",
+     "akt": "DU/2019/2197",
+     "jednostka": "art. 25",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli układ zbiorowy pracy, regulamin wynagradzania lub marynarska umowa o pracę nie stanowią inaczej, marynarz ponosi koszty repatriacji:",
+     "akt": "DU/2015/1569",
+     "jednostka": "art. 59 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "regulaminów i statutów określających prawa i obowiązki stron stosunku pracy.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 9 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dwa przepisy o kosztach repatriacji wskazują różne akty wewnątrzzakładowe: regulamin wynagradzania i regulamin pracy",
+   "waga_s003": "niska"
+  },
+  "Z7": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale czysto redakcyjna. Art. 55 ust. 4 podaje numer rozdziału 5, a opisuje go nazwą rozdziału 3. Wynik wykładni jest jednak jeden: chodzi o rozdział 5. Wskazuje na to numer rozdziału, wyjątek dla art. 31 ust. 3, który leży w rozdziale 5, oraz osobne wyłączenie art. 16 z rozdziału 3 w art. 55 ust. 5. To ostatnie byłoby zbędne, gdyby ust. 4 wyłączał cały rozdział 3. Armator małej łodzi nie obroni więc tezy, że nie wiążą go przepisy o czasie pracy. Do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisów ustawy dotyczących warunków zatrudnienia i organizacji pracy na statku rybackim, o których mowa w rozdziale 5, nie stosuje się do statków rybackich o długości poniżej 12 m, z wyjątkiem przepisu art. 31 ust. 3.",
+     "akt": "DU/2019/2197",
+     "jednostka": "art. 55 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "warunków pracy i życia na statku rybackim, o których mowa w rozdziale 5;",
+     "akt": "DU/2019/2197",
+     "jednostka": "art. 55 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisu art. 16 nie stosuje się do statków rybackich o długości poniżej 12 m.",
+     "akt": "DU/2019/2197",
+     "jednostka": "art. 55 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 55 ust. 4 nazywa rozdział 5 tytułem rozdziału 3",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.7,
+ "koszt_usd": 1.237,
+ "proby": 1
+}

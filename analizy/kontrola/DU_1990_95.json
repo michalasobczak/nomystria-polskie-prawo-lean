@@ -1,0 +1,192 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1990/95",
+ "tytul": "Ustawa z dnia 8 marca 1990 r. o samorządzie gminnym",
+ "raport": "analizy/DU_1990_95.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1990_95.md": "4d9262470eb88fd3152b09f3816d5bb6eb5cf6b00d5e8eab97378aeaa35435a5",
+  "dane/ustawy/1990/1990-0095-o-samorzadzie-gminnym.md": "4755c933a7c83284922afb5de68543a187217d43ab736bf9334f573800f0152d",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1990_95.json": "2567f7bef85abc162f165464c6445a9e694c6d9d881284ba73f04db0dc35cad8"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1990/95 art. 96 ust. 2 (tylko powtarzające się naruszenia wójta); art. 24k ust. 1 pkt 2 (tylko utrata wynagrodzenia)",
+   "uzasadnienie": "Zasadna. Art. 24k ust. 2 i 3 nakazuje odwołać lub zwolnić osobę, która nie złożyła oświadczenia, ale art. 98a ust. 1 i 1a nie wymienia tego obowiązku. Art. 87 zabrania wojewodzie działać bez podstawy ustawowej. Przywołany w art. 98a art. 5 ust. 2 i 3 ustawy z 1997 r. dotyczy tylko zakazów z jej art. 4. Art. 96 ust. 2 działa wobec wójta dopiero przy powtarzających się naruszeniach i prowadzi do jego odwołania, a nie do zwolnienia urzędnika. Utrata wynagrodzenia (art. 24k ust. 1 pkt 2) naciska na urzędnika, ale nie na bierny organ. Skutek: skarbnik lub kierownik jednostki może pozostać na stanowisku mimo ustawowego nakazu odwołania. Przy radnym i wójcie wojewoda ma zarządzenie zastępcze, więc różnica wygląda na przeoczenie.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola zbyła art. 96 ogólnym stwierdzeniem i nie omówiła wezwania wójta przez wojewodę z art. 96 ust. 2, które częściowo łagodzi lukę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli skarbnik gminy nie złoży w terminie oświadczenia majątkowego, rada gminy odwołuje go, w drodze uchwały, najpóźniej po upływie 30 dni od dnia, w którym upłynął termin do złożenia oświadczenia.",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 24k ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organy nadzoru mogą wkraczać w działalność gminną tylko w przypadkach określonych ustawami.",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 87",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli zakazy, o których mowa w art. 4, narusza osoba, o której mowa w art. 2 pkt 6–6c",
+     "akt": "DU/1997/679",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wojewoda nie może wyegzekwować odwołania osób, które nie złożyły oświadczenia majątkowego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 24k ust. 1 wiąże sankcje z upływem terminu dodatkowego z art. 24h ust. 5a. Ust. 2 i 3 mówią tylko o „terminie do złożenia oświadczenia” i każą odwołać osobę najpóźniej po 30 dniach od jego upływu. Wezwanie wysyła się do 14 dni od stwierdzenia uchybienia, a dodatkowe 14 dni biegnie dopiero od doręczenia, więc 30 dni może minąć wcześniej. Wykładnia systemowa przemawia za terminem dodatkowym, ale różnica słów między ust. 1 a ust. 2 i 3 daje poważny argument przeciwny. Stawka jest wysoka: według ust. 4 odwołanie działa jak zwolnienie dyscyplinarne. Pracownik może stracić stanowisko, choć złożył oświadczenie w terminie dodatkowym, a gmina ryzykuje spór przed sądem pracy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Niezłożenie oświadczenia majątkowego mimo upływu dodatkowego terminu, o którym mowa w art. 24h ust. 5a przez:",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 24k ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "właściwy organ odwołuje ich albo rozwiązuje z nimi umowę o pracę najpóźniej po upływie 30 dni od dnia, w którym upłynął termin do złożenia oświadczenia.",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 24k ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Termin ten liczy się od dnia skutecznego dostarczenia wezwania.",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 24h ust. 5a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na odwołanie urzędnika, który nie złożył oświadczenia majątkowego, może upłynąć przed końcem terminu dodatkowego",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1990/95 art. 19 ust. 2 (tylko nieobecność przewodniczącego) i art. 19 ust. 7 (tylko po odwołaniu lub rezygnacji)",
+   "uzasadnienie": "Zasadna. Art. 20 ust. 3 każe przewodniczącemu zwołać sesję w ciągu 7 dni, ale ustawa nie mówi, kto ją zwoła, gdy on odmówi. Wiceprzewodniczący zastępuje go tylko przy nieobecności lub po wyznaczeniu (art. 19 ust. 2), a wojewoda zwołuje sesję dopiero po odwołaniu lub rezygnacji prezydium i braku następców (art. 19 ust. 7). Uznanie odmowy za „nieobecność” to wykładnia sporna, która naraża uchwały na zarzut nieważności. Tracą wójt i mniejszość rady: ich wniosek może czekać do sesji zwyczajnej, nawet około kwartału. Dotyczy to też wniosku o odwołanie samego przewodniczącego, który ma więc interes w zwłoce. Najbliższa sesja zwyczajna łagodzi skutek, dlatego waga jest średnia, a nie wysoka.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przewodniczący obowiązany jest zwołać sesję na dzień przypadający w ciągu 7 dni od dnia złożenia wniosku.",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 20 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku nieobecności przewodniczącego i niewyznaczenia wiceprzewodniczącego, zadania przewodniczącego wykonuje wiceprzewodniczący najstarszy wiekiem.",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 19 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu na wypadek, gdy przewodniczący nie zwołuje sesji na wniosek wójta albo 1/4 radnych",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2024/1572 art. 24 ust. 3; pomocniczo DU/2017/2203, słowniczek pkt 35",
+   "uzasadnienie": "Usterka jest głównie redakcyjna. Ustawa z 2024 r. nie używa słów „dochody podatkowe na mieszkańca”, ale jej art. 24 ust. 3 ustala dla każdej gminy wskaźnik: podstawowe dochody podatkowe podzielone przez przeliczeniową liczbę mieszkańców. Ustawa o finansowaniu zadań oświatowych wprost nazywa ten wskaźnik wskaźnikiem dochodów podatkowych na jednego mieszkańca. To mocny argument, że art. 4c i 4d odsyłają do tej samej wielkości. Próg to najniższy wynik w kraju, więc różnica metod rzadko przesądzi sprawę. Broni się zarzut do art. 4c ust. 3 pkt 2: analiza przed referendum odwołuje się do daty przyszłego rozporządzenia. Rozsądnie jest przyjąć ostatnie dostępne dane, a najmniejsza gmina rzadko zmienia się z roku na rok. Warto poprawić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola wstrzymała się z powodu braku tekstu ustawy z 2024 r., choć jest on w korpusie, a odpowiednik wskazuje też ustawa o finansowaniu zadań oświatowych.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Indywidualny wskaźnik zamożności jednostki samorządu terytorialnego oblicza się, dzieląc sumę podstawowych dochodów podatkowych danej jednostki samorządu terytorialnego przez przeliczeniową liczbę mieszkańców tej jednostki samorządu terytorialnego.",
+     "akt": "DU/2024/1572",
+     "jednostka": "art. 24 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wskaźniku dochodów podatkowych na jednego mieszkańca w gminie – należy przez to rozumieć wskaźnik, o którym mowa w art. 24 ust. 3 ustawy o dochodach jednostek samorządu terytorialnego;",
+     "akt": "DU/2017/2203",
+     "jednostka": "słowniczek ustawy, pkt 35",
+     "zgodny": true
+    },
+    {
+     "tekst": "według stanu na dzień 31 grudnia roku poprzedzającego ogłoszenie rozporządzenia, o którym mowa w art. 4.",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 4c ust. 3 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kryterium dochodowe w art. 4c i 4d odsyła do wielkości, której ustawa o dochodach JST z 2024 r. nie ustala",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1998/578 art. 72a ust. 2 w zw. z art. 69 ust. 1 i art. 71 ust. 1 (organy związku, bez kompetencji do przyjęcia strategii)",
+   "uzasadnienie": "Zasadna. Art. 10g ust. 4 dopuszcza związek powiatowo-gminny, ale ust. 4a, 5 i 7 pomijają go przy trybie, projekcie i przyjęciu strategii. Ustawa powiatowa wskazuje zgromadzenie jako organ stanowiący związku (art. 69 ust. 1 w zw. z art. 72a ust. 2), więc można bronić jego kompetencji. Wynik nie jest jednak jednoznaczny: według art. 10g ust. 8 zdanie drugie strategię opracowaną z udziałem powiatu przyjmuje również rada powiatu, a obowiązuje ona od przyjęcia przez ostatnią radę. Nie wiadomo więc, czy wystarczy uchwała zgromadzenia i od kiedy strategia obowiązuje. Od tego zależy zwolnienie gminy z obowiązku własnej strategii (art. 10e ust. 1a). Obejściem jest porozumienie międzygminne, a takich przypadków będzie raczej niewiele, stąd waga średnia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła, że art. 69 i 71 ustawy powiatowej wskazują organy związku, oraz nie rozważyła skutków art. 10g ust. 8 zdanie drugie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Strategia rozwoju ponadlokalnego jest przyjmowana przez organ stanowiący związku międzygminnego albo stowarzyszenia, w drodze uchwały.",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 10g ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Strategia rozwoju ponadlokalnego opracowana z udziałem powiatu jest przyjmowana również przez radę powiatu i obowiązuje od dnia jej przyjęcia przez ostatnią radę gminy lub powiatu.",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 10g ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organem stanowiącym i kontrolnym związku jest zgromadzenie związku, zwane dalej „zgromadzeniem”.",
+     "akt": "DU/1998/578",
+     "jednostka": "art. 69 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak organu, który przyjmuje strategię ponadlokalną opracowaną przez związek powiatowo-gminny",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 0.94,
+ "proby": 1
+}

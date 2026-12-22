@@ -1,0 +1,198 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1936/240",
+ "tytul": "Ustawa z dnia 21 kwietnia 1936 r. o stosunku Państwa do Muzułmańskiego Związku Religijnego w Rzeczypospolitej Polskiej.",
+ "raport": "analizy/DU_1936_240.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1936_240.md": "6283f45861f3cc0c8cf881fd7fd40e4cc3b26ecb37c84457c20ffeafa05ad33f",
+  "dane/ustawy/1936/1936-0240-o-stosunku-panstwa-do-muzulmanskiego-zwiazku-religijnego-w-rzeczypospolitej-pols.md": "27b4a401011dfbe270c2dc56717594d29c7f449e143d2f1d5c89ab56065c9834",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1936_240.json": "4a5d7892d5643c29c4643b1043934a9aa70d0f8f8a23ba47e5741e58f09dfb6b"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna. Ustawa umieszcza Muftiego, Kolegium i Kongres w Wilnie (art. 4 ust. 2, art. 10 ust. 3, art. 12 ust. 1), czyli poza granicami Polski. Statut tego nie zmieni, bo działa „w ramach praw obowiązujących” (art. 2). Wojewoda Wileński jest obowiązkowym uczestnikiem wyboru: uzgadnia terminy (art. 7) i opiniuje akta (art. 8 ust. 3). Ustawa odróżnia go od „właściwego wojewody” (art. 11, art. 18), więc następca nie wynika z tekstu. Można wskazać wojewodę według faktycznej siedziby Związku, ale ustawa zna tylko siedzibę w Wilnie. Skutek: w sporze wewnętrznym da się podważać prawidłowość Kongresu i wyboru władz. Waga jest średnia, bo wykładnia celowościowa pozwala Związkowi działać, a wybór Muftiego zdarza się rzadko.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Siedzibą jego jest m. Wilno.",
+     "akt": "DU/1936/240",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "odbywa się w Wilnie co najmniej raz na pięć lat pod przewodnictwem Muftiego",
+     "akt": "DU/1936/240",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wojewodzie Wileńskiemu, który przedkłada je ze swą opinją Ministrowi Wyznań Religijnych i Oświecenia Publicznego",
+     "akt": "DU/1936/240",
+     "jednostka": "art. 8 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Siedziba w Wilnie i pośrednictwo nieistniejącego Wojewody Wileńskiego blokują literalne wykonanie procedury wyboru Muftiego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1997/943 art. 8 ust. 1, art. 23 ust. 1 pkt 1 i art. 30 pkt 1",
+   "uzasadnienie": "Nazwy są przestarzałe, ale następców da się rozsądnie ustalić. Sprawy wyznań należą do działu z art. 30 ustawy o działach, a ustrój rolny do rozwoju wsi (art. 23 ust. 1 pkt 1). Minister Skarbu z 1936 r. odpowiadał za finanse państwa, więc jego następcą jest minister od finansów publicznych. Minister Skarbu Państwa powstał dopiero w 1996 r. jako inny urząd. „Wzmianka hipoteczna” to wpis w księdze wieczystej, a jego podstawą jest sam art. 43 ust. 4. Najsłabszy punkt to art. 21, bo nie wiadomo na pewno, czy zawiadomić starostę. Za brak zawiadomienia ustawa nie przewiduje jednak żadnego skutku. Realna strata mogłaby dotyczyć tylko rzadkiego nadania lub zamiany wakufu. Wystarczy poprawić nazwy przy nowelizacji dotyczącej Z1.",
+   "uwaga_do_kontroli": "Kontrola uznała przestarzałe nazwy za istotną wadę, choć następców większości organów daje się ustalić wykładnią, a naruszenie art. 21 nie ma w ustawie żadnego skutku.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dział finanse publiczne obejmuje sprawy realizacji dochodów i wydatków budżetu państwa, jak również ochrony interesów Skarbu Państwa",
+     "akt": "DU/1997/943",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "stosunków Państwa z Kościołem Katolickim oraz innymi kościołami i związkami wyznaniowymi;",
+     "akt": "DU/1997/943",
+     "jednostka": "art. 30 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "O nadaniu nieruchomości cech wakufa czyni się wzmiankę hipoteczną.",
+     "akt": "DU/1936/240",
+     "jednostka": "art. 43 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kompetencje przypisane organom, które nie istnieją: ministrowie z 1936 r., „powiatowa władza administracji ogólnej”, „wzmianka hipoteczna”",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1991/425 art. 12 ust. 1; Konstytucja art. 53 ust. 3 i 7",
+   "uzasadnienie": "Słowo „obowiązkowa” jest przestarzałe i mylące, ale nie tworzy dziś realnego przymusu. Art. 32 sam ogranicza obowiązek zastrzeżeniem „w ramach przepisów państwowych”. Te przepisy to art. 12 ust. 1 ustawy o systemie oświaty: szkoła organizuje naukę religii na życzenie rodziców lub uczniów. Reguła o pierwszeństwie wcześniejszego przepisu szczególnego nie ma więc tu znaczenia, bo art. 32 sam odsyła do przepisów ogólnych. Tak samo przemawia Konstytucja: o wychowaniu religijnym decydują rodzice (art. 53 ust. 3), a władza nie może żądać ujawnienia wyznania (art. 53 ust. 7). Szkoła nie ma zatem podstaw, by zmuszać ucznia bez wniosku rodziców. Tekst warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola zbyt łatwo pominęła zastrzeżenie „w ramach przepisów państwowych”, które podporządkowuje art. 32 ustawie o systemie oświaty, i nie wskazała nikogo, kto realnie traci.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "jest w ramach przepisów państwowych obowiązkowa",
+     "akt": "DU/1936/240",
+     "jednostka": "art. 32",
+     "zgodny": true
+    },
+    {
+     "tekst": "Publiczne przedszkola i szkoły podstawowe organizują naukę religii na życzenie rodziców",
+     "akt": "DU/1991/425",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nikt nie może być obowiązany przez organy władzy publicznej do ujawnienia swojego światopoglądu, przekonań religijnych lub wyznania.",
+     "akt": "Konstytucja",
+     "jednostka": "art. 53 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 32 nakazuje „obowiązkową” naukę religii muzułmańskiej, podczas gdy ustawa o systemie oświaty i Konstytucja uzależniają ją od woli rodziców lub uczniów",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1960/168 art. 35 § 3 i art. 37 § 1 (tylko jeśli stanowisko ministra uznać za sprawę załatwianą decyzją)",
+   "uzasadnienie": "Luka jest realna. Kolegium może ułożyć listę kandydatów na Muftiego dopiero po upewnieniu się, że minister nie zgłasza sprzeciwu (art. 6 ust. 1). Podobnie jest z członkami Kolegium (art. 10 ust. 2), wybieranymi co pięć lat. Minister nie ma terminu, a ustawa milczy o skutku braku odpowiedzi. Dla kandydatów na Imama art. 18 daje 30 dni i milczącą zgodę, więc brak wygląda na niekonsekwencję. KPA pomaga tylko warunkowo: art. 6 i 10 nie mówią o decyzji, a milczące załatwienie wymaga przepisu szczególnego (art. 122a § 1). Nawet ponaglenie nie zastąpiłoby stanowiska ministra. Związek może więc długo czekać na wybór władz. Waga jest średnia, bo do wyboru Muftiego działa zastępca z pełnymi uprawnieniami (art. 5 ust. 2).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "po uprzedniem upewnieniu się, że Minister Wyznań Religijnych i Oświecenia Publicznego przeciw ich wyborowi nie podnosi sprzeciwu",
+     "akt": "DU/1936/240",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Niezgłoszenie sprzeciwu ze strony wojewody w ciągu 30 dni od dnia wniesienia zapytania uważa się za wyrażenie zgody na osoby kandydatów.",
+     "akt": "DU/1936/240",
+     "jednostka": "art. 18",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sprawa może być załatwiona milcząco, jeżeli przepis szczególny tak stanowi.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 122a § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu i skutku milczenia ministra przy sprzeciwie wobec kandydatów na Muftiego i członków Najwyższego Kolegium",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się tylko w części. „Zbrodnia” ma jasną definicję (art. 7 § 2 KK) i można ją popełnić tylko umyślnie (art. 8 KK), więc przykład nieumyślnej zbrodni jest błędny. „Chęć zysku” nie jest pojęciem obcym obecnemu prawu, bo używa go ustawa o lasach (art. 45 ust. 2 pkt 8). Niejasne pozostają dwie rzeczy: czy „czyn karalny” obejmuje wykroczenia i co znaczy „przeciw moralności”. Typowe przypadki, czyli skazanie za kradzież, oszustwo lub przestępstwo seksualne, nie budzą jednak wątpliwości. Spór dotyczyłby tylko czynów z pogranicza, popełnionych przez nieliczne osoby z władz jednego małego związku. To przypadek głównie teoretyczny. Przepis warto unowocześnić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie sprostowała błąd o nieumyślnych zbrodniach, ale zawyżyła wagę i pominęła, że „chęć zysku” nadal występuje w obowiązującej ustawie o lasach.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "winną zbrodni lub czynu karalnego, pochodzącego z chęci zysku lub przeciw moralności",
+     "akt": "DU/1936/240",
+     "jednostka": "art. 25",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zbrodnię można popełnić tylko umyślnie",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie była karana sądownie za przestępstwo z chęci zysku lub z innych niskich pobudek",
+     "akt": "DU/1991/444",
+     "jednostka": "art. 45 ust. 2 pkt 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przesłanki usunięcia ze stanowiska z mocy prawa (art. 25) opisane pojęciami nieznanymi obecnemu prawu karnemu",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.4,
+ "koszt_usd": 0.965,
+ "proby": 1
+}
