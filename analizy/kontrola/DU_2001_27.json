@@ -1,0 +1,169 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/27",
+ "tytul": "Ustawa z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych.",
+ "raport": "analizy/DU_2001_27.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_27.md": "c53104789c7d67da31e24e67da3d716a24a13e9d0bae29bcb3ca2bbf5649e017",
+  "dane/ustawy/2001/2001-0027-o-spoldzielniach-mieszkaniowych.md": "96f1f222044c605a0bbb2eefd18c6ed3af1e50e833a628401990dfb552207ae1",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_27.json": "3e294967781f4d8b6d546322d592e644d28788146c668e7d9f810ed57c514e48"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2001/27 art. 49 ust. 1 i art. 49[1]; art. 12 ust. 1[2]; art. 17[14] ust. 1[1]",
+   "uzasadnienie": "Usterka jest prawdziwa, ale skutek mały. Od 2006 r. termin z art. 42 ust. 1 nie ma początku i nie da się go obliczyć. Uprawniony nie zostaje jednak bez ochrony. Gdy spółdzielnia nie podejmie czynności z art. 41 i 42, sąd na wniosek uprawnionego sam orzeka o odrębnej własności lokalu (art. 49 ust. 1). Koszty sądowe ponosi spółdzielnia (art. 49 ust. 2). Przepis odsyła do art. 39–43, a prawo żądania ma także najemca z art. 48. Dla praw lokatorskich i własnościowych działa ponadto termin 6 miesięcy. Przy nieuregulowanym gruncie przeszkodą jest brak prawa do gruntu (art. 36), a nie brak terminu na uchwałę. Poza art. 49 zostają lokale, które nie należały do spółdzielni przed upływem terminu z tego przepisu. To wąska grupa. Przepis warto uporządkować przy okazji.",
+   "uwaga_do_kontroli": "Kontrola uznała wadę za istotną, choć art. 49 ust. 1 daje sądową drogę właśnie na brak uchwały z art. 42 i obejmuje większość starszych lokali, w tym typowe żądania z art. 39 i 48.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "sąd na wniosek osoby, której zgodnie z przepisami ustawy przysługuje, z zastrzeżeniem art. 36, prawo żądania przeniesienia na nią własności lokalu należącego przed tym dniem do spółdzielni, orzeka o ustanowieniu odrębnej własności lokalu mieszkalnego lub lokalu o innym przeznaczeniu, na zasadach określonych w art. 39–43",
+     "akt": "DU/2001/27",
+     "jednostka": "art. 49 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Koszty sądowe postępowania ponosi spółdzielnia.",
+     "akt": "DU/2001/27",
+     "jednostka": "art. 49 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Utracił moc z dniem 29 kwietnia 2006 r. w zakresie, w jakim wyznacza początek biegu terminu realizacji przewidzianego w nim obowiązku spółdzielni mieszkaniowej",
+     "akt": "DU/2001/27",
+     "jednostka": "przypis 10 do art. 42 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek określenia przedmiotu odrębnej własności lokali ma termin bez punktu początkowego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1997/483 art. 190 ust. 1; DU/2001/27 art. 11 ust. 1[1]",
+   "uzasadnienie": "Rozbieżność istnieje, ale nie tworzy luki w prawie. Zdanie drugie art. 4 ust. 8 nadal brzmi tak, jakby obejmowało wszystkie opłaty. Wyrok K 64/07 wyłączył z niego opłaty niezależne od spółdzielni i wiąże wszystkich (art. 190 ust. 1 Konstytucji). Informuje o tym przypis przy samym przepisie. Zakres wyłączenia da się ustalić, bo art. 4 ust. 7[1] wymienia koszty niezależne od spółdzielni, m.in. energię, gaz i wodę. Osoba, która pominie przypis, może popaść w zaległość. Prawa lokatorskiego jednak nie straci, jeśli spłaci zaległe opłaty przed zamknięciem rozprawy, także w drugiej instancji (art. 11 ust. 1[1]). Sama propozycja nie zmienia stanu prawnego. To porządkowanie tekstu, dobre przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie obniżyła wagę i wskazała spłatę zaległości, ale mimo to uznała usterkę za istotną, choć chodzi tylko o uporządkowanie tekstu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku wystąpienia na drogę sądową ponoszą oni opłaty w dotychczasowej wysokości.",
+     "akt": "DU/2001/27",
+     "jednostka": "art. 4 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zdanie drugie utraciło moc z dniem 27 lipca 2009 r. w zakresie, w jakim dotyczy opłat niezależnych od spółdzielni mieszkaniowej",
+     "akt": "DU/2001/27",
+     "jednostka": "przypis 1 do art. 4 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Orzeczenia Trybunału Konstytucyjnego mają moc powszechnie obowiązującą i są ostateczne.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 190 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Tekst art. 4 ust. 8 nie odzwierciedla wyroku TK K 64/07 w sprawie opłat niezależnych od spółdzielni",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista. Termin 30 dni na zaskarżenie uchwały biegnie od jej doręczenia (art. 43 ust. 5), a żaden przepis nie nakazuje wprost jej doręczyć. Art. 43 ust. 4 każe tylko powiadomić o wynikach rozpatrzenia wniosków i o zmianach projektu. Gdy wniosków nie było, nie ma nawet tego. Uprawniony może więc nie wiedzieć, że uchwała zapadła, a termin może nie ruszyć przez lata. Tymczasem uchwała od razu jest podstawą oznaczania lokali i udziałów w umowach (art. 42 ust. 5). Późny spór uderza w spółdzielnię i nabywców lokali. Prawo spółdzielcze nie pomaga, bo terminy z jego art. 42 dotyczą uchwał walnego zgromadzenia. Spółdzielnia może sama doręczyć uchwałę i uruchomić termin, ale to zależy od jej staranności.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła, że spółdzielnia może dobrowolnie doręczyć uchwałę i sama uruchomić termin, więc niepewność nie jest nieunikniona.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Osoby, o których mowa w ust. 1, mogą, w terminie 30 dni od dnia jej doręczenia, zaskarżyć uchwałę do sądu",
+     "akt": "DU/2001/27",
+     "jednostka": "art. 43 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "O wynikach rozpatrzenia wniosków, o których mowa w ust. 2, oraz o treści zmian projektu uchwały, do którego wnioski zgłoszono, zarząd spółdzielni, w ciągu 7 dni od podjęcia uchwały, powiadamia na piśmie osoby, o których mowa w ust. 1",
+     "akt": "DU/2001/27",
+     "jednostka": "art. 43 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Powództwo o uchylenie uchwały walnego zgromadzenia powinno być wniesione w ciągu sześciu tygodni od dnia odbycia walnego zgromadzenia",
+     "akt": "DU/1982/210",
+     "jednostka": "art. 42 § 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin zaskarżenia uchwały z art. 43 biegnie od doręczenia, którego ustawa nie przewiduje",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2001/27 art. 8[3] ust. 10 zdanie drugie",
+   "uzasadnienie": "Zarzut broni się w części. Przepisy nie wykluczają się całkowicie: skoro członkowie mogą żądać dodania sprawy do 15 dni przed zebraniem (art. 8[3] ust. 11), ustawa musi dopuszczać głosowanie nad nią. Za ogłoszenie można uznać wyłożenie projektu na 14 dni przed zebraniem (ust. 10). To jednak nie zamyka sporu. Porządek obrad podaje się na piśmie co najmniej 21 dni wcześniej (ust. 6), a uchwały wolno podejmować tylko w sprawach tak podanych (ust. 7). O dodanych punktach nikt nie musi zawiadomić członków. Mogą więc nie przyjść na głosowanie w ważnej dla nich sprawie, a przeciwnik uchwały może zarzucić jej nieważność (Prawo spółdzielcze, art. 42 § 2). Statut nie daje pewnego rozwiązania, bo ust. 7 odsyła do ustawy. Sytuacja może się powtarzać przy corocznych zebraniach.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola przyjęła pełną kolizję i nie rozważyła, że ust. 10 i 11 można czytać jako przepisy szczególne dopuszczające głosowanie nad dodanymi sprawami.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Walne zgromadzenie może podejmować uchwały jedynie w sprawach objętych porządkiem obrad podanym do wiadomości członków w terminach i w sposób określony w ustawie.",
+     "akt": "DU/2001/27",
+     "jednostka": "art. 8[3] ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członkowie mają prawo zgłaszać projekty uchwał i żądania, o których mowa w ust. 10, w terminie do 15 dni przed dniem posiedzenia walnego zgromadzenia lub jego pierwszej części.",
+     "akt": "DU/2001/27",
+     "jednostka": "art. 8[3] ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Projekty uchwał, w tym uchwał przygotowanych w wyniku tych żądań, powinny być wykładane na co najmniej 14 dni przed terminem walnego zgromadzenia lub jego pierwszej części.",
+     "akt": "DU/2001/27",
+     "jednostka": "art. 8[3] ust. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchwała sprzeczna z ustawą jest nieważna.",
+     "akt": "DU/1982/210",
+     "jednostka": "art. 42 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Uzupełnienie porządku obrad walnego zgromadzenia na żądanie członków nie ma trybu ogłoszenia, a art. 8[3] ust. 7 dopuszcza uchwały tylko w sprawach z porządku ogłoszonego „w terminach i w sposób określony w ustawie”",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.742,
+ "proby": 1
+}

@@ -1,0 +1,186 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/1071",
+ "tytul": "Ustawa z dnia 27 lipca 2001 r. o kuratorach sądowych.",
+ "raport": "analizy/DU_2001_1071.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_1071.md": "009cbabd765e59ef03b86ff52f451b3db0cb3ceb22c6d75453bd474907d48a67",
+  "dane/ustawy/2001/2001-1071-o-kuratorach-sadowych.md": "b08a2f8752565eb369ea97cd31089016d325fe10c907217dc997e741f5657c9c",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_1071.json": "b7b5d3fb0d76e4bb258c1ce1ffefbb236da0a903eff74450b7257b84fa826ab4"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1997/555, art. 17 § 1 pkt 6 (przez art. 66 ustawy) – tylko co do ustania karalności",
+   "uzasadnienie": "Kolizja z terminem 90 dni jest realna. Art. 61d każe prezesowi wydać zarządzenie po procesie karnym, a art. 52e ust. 2 zakazuje wszczęcia po 90 dniach od wiadomości. Przełożeni dowiadują się o sprawie karnej wcześnie (art. 21 § 1 KPK), a proces zwykle trwa dłużej. Można bronić zarówno pierwszeństwa art. 61d, jak i ochronnej funkcji terminu, a od wyniku zależy dopuszczalność ukarania. Spór dotyczy głównie uniewinnień, umorzeń i przestępstw nieumyślnych, bo skazanie za umyślne przestępstwo z oskarżenia publicznego wygasza stosunek pracy (art. 26 pkt 3 lit. c). Zarzut o karalności odpada: przedawnienie wyklucza wszczęcie (art. 17 § 1 pkt 6 KPK w związku z art. 66). Przykład z aresztem jest słaby, bo nieobecność może wstrzymać termin (art. 52e ust. 3).",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła kolizję terminów, ale pominęła, że ustanie karalności rozwiązuje art. 17 § 1 pkt 6 KPK stosowany przez art. 66, a skazanie za przestępstwo umyślne – art. 26 pkt 3 lit. c.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Nie wszczyna się postępowania wyjaśniającego po upływie 90 dni od dnia powzięcia wiadomości o możliwości popełnienia przewinienia dyscyplinarnego.",
+     "akt": "DU/2001/1071",
+     "jednostka": "art. 52e ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli postępowanie dyscyplinarne nie było wszczęte, prezes sądu okręgowego wydaje zarządzenie, o którym mowa w art. 52e ust. 1, chociażby w postępowaniu karnym został wydany wyrok uniewinniający.",
+     "akt": "DU/2001/1071",
+     "jednostka": "art. 61d",
+     "zgodny": true
+    },
+    {
+     "tekst": "nastąpiło przedawnienie karalności",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 17 § 1 pkt 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek wszczęcia postępowania po zakończeniu procesu karnego (art. 61d) koliduje z 90-dniowym zakazem wszczęcia (art. 52e ust. 2)",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Broni się zarzut dotyczący zastępcy. Art. 37a ust. 2 każe stosować do niego odpowiednio art. 36 ust. 3, który przez 6 lat zakazuje powołania na kuratora okręgowego i zastępcę. Nie wiadomo więc, czy zastępca po zakończeniu funkcji może od razu zostać kuratorem okręgowym. Obie odpowiedzi da się obronić, a stawką jest 6 lat wyłączenia ze stanowiska w typowej sytuacji awansu. Niejasne jest też, czy karencja obejmuje osobę, która odeszła po jednej kadencji. Zarzut, że przepis wyklucza drugą kolejną kadencję, jest pozorny: słowa „dwie kolejne kadencje” straciłyby wtedy sens. Pominięcie delegowania z art. 37b może być celowe, bo trwa ono najwyżej 6 miesięcy.",
+   "uwaga_do_kontroli": "Kontrola oparła się na literalnej sprzeczności z drugą kadencją, którą usuwa zwykła wykładnia, i nie oddzieliła jej od rzeczywistego problemu awansu zastępcy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nie może być powołany na stanowisko kuratora okręgowego oraz zastępcy kuratora okręgowego albo delegowany na podstawie art. 38 ust. 2, przed upływem 6 lat od zakończenia pełnienia tej funkcji.",
+     "akt": "DU/2001/1071",
+     "jednostka": "art. 36 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do zastępcy kuratora okręgowego stosuje się odpowiednio przepisy art. 36 ust. 1 i 3–10",
+     "akt": "DU/2001/1071",
+     "jednostka": "art. 37a ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Limit „dwóch kolejnych kadencji” kuratora okręgowego wyklucza sam siebie i blokuje awans zastępcy",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłanie jest błędne, ale nie szkodzi w stosowaniu. Art. 90 ust. 2 zawiera stały przedział procentowy, więc nie ma „przepisów”, które byłyby co roku ogłaszane. Nietrafne jest też słowo „wynagrodzenie”, bo kurator społeczny dostaje ryczałt z tytułu zwrotu kosztów (art. 90 ust. 1). Sens ust. 3 jest jednak jasny: wymienia on ustawę budżetową i nakazuje do czasu ogłoszenia nowych przepisów stosować kwotę bazową z grudnia poprzedniego roku. Kwotę tę określa ustawa budżetowa (art. 14 ust. 1). Prezes sądu wie więc, jak liczyć ryczałt. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W wypadku gdy ogłoszenie przepisów, o których mowa w ust. 2, nastąpi po dniu 1 stycznia roku, którego dotyczy ustawa budżetowa, podstawę obliczenia wynagrodzenia za okres od 1 stycznia do dnia ogłoszenia nowych przepisów stanowi kwota bazowa w wysokości obowiązującej w grudniu roku poprzedniego.",
+     "akt": "DU/2001/1071",
+     "jednostka": "art. 90 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ryczałt za sprawowanie jednego dozoru lub nadzoru wynosi od 4 % do 8 % kwoty bazowej, o której mowa w art. 14 ust. 1.",
+     "akt": "DU/2001/1071",
+     "jednostka": "art. 90 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 90 ust. 3 odsyła do „ogłoszenia przepisów” z ust. 2, który nie zawiera przepisów podlegających ogłoszeniu",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2001/1071, art. 51 ust. 1 pkt 2 i art. 50 ust. 3",
+   "uzasadnienie": "Niespójność istnieje, ale jej skutki są małe. Art. 5b ust. 5 nie powtarza zastrzeżenia z art. 72 ust. 4, że kuratora wybiera się spośród zgłoszonych. Art. 51 ust. 1 pkt 2 wprost jednak mówi o kandydatach do komisji z art. 5b ust. 5, więc rozsądne odczytanie każe wybierać spośród nich. Brak trybu zastępczego przy aplikacji ujawni się dopiero, gdy odpadną obaj kandydaci albo zgromadzenie ich nie zgłosi. Prezes sądu okręgowego może wtedy sam zwołać zgromadzenie (art. 50 ust. 3), a ustawa nie zakazuje zgłoszenia po 31 marca ani uzupełniającego. Grozi więc raczej opóźnienie naboru niż jego trwała blokada. Wystarczy ujednolicenie przy okazji.",
+   "uwaga_do_kontroli": "Kontrola uznała wadę za istotną, choć pominęła możliwość zwołania zgromadzenia przez prezesa (art. 50 ust. 3) i nie wskazała, kto realnie traci.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zgłaszanie prezesowi sądu okręgowego raz w roku do dnia 31 marca dwóch kandydatów na członków komisji konkursowej, o której mowa w art. 5b ust. 5",
+     "akt": "DU/2001/1071",
+     "jednostka": "art. 51 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Posiedzenie okręgowego zgromadzenia kuratorów może zwołać również prezes sądu okręgowego.",
+     "akt": "DU/2001/1071",
+     "jednostka": "art. 50 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Komisje konkursowe: zgłoszenia zgromadzenia nie wiążą przy konkursie na kuratora, a przy konkursie na aplikację brak trybu zastępczego",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2001/1071, art. 4 ust. 3 i 4 oraz art. 64 ust. 2 – tylko co do organu wykonującego karę",
+   "uzasadnienie": "Treść kary jest rzeczywiście nieokreślona. Art. 52 ust. 6 powtarza tylko jej nazwę. „Stanowisko” oznacza w ustawie zarówno funkcję kierowniczą (art. 36 ust. 10), jak i stanowisko kuratora zawodowego (art. 5b ust. 1, art. 42a ust. 2). Kurator bez funkcji nie wie więc, czy grozi mu utrata pracy, przeniesienie czy nic. Stosunek pracy wygasa tylko przy karze z pkt 5 (art. 26 pkt 3 lit. a), a ustawa nie wskazuje innego sposobu wykonania kary z pkt 4. To niepewność co do drugiej najsurowszej kary. Słabszy jest zarzut o organie: podział między prezesów da się wyprowadzić z art. 4 ust. 3 i 4, choć relacja do odwołania przez Ministra (art. 36 ust. 5) pozostaje niedopowiedziana.",
+   "uwaga_do_kontroli": "Kontrola trafnie oceniła brak treści kary, ale pominęła art. 4 ust. 3 i 4, z których można wyprowadzić podział wykonania kary między prezesów sądów.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kara usunięcia z zajmowanego stanowiska oznacza usunięcie z zajmowanego dotychczas stanowiska.",
+     "akt": "DU/2001/1071",
+     "jednostka": "art. 52 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "ukarania karą dyscyplinarną, o której mowa w art. 52 ust. 3 pkt 5",
+     "akt": "DU/2001/1071",
+     "jednostka": "art. 26 pkt 3 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "W wypadku zwolnienia stanowiska kuratora zawodowego",
+     "akt": "DU/2001/1071",
+     "jednostka": "art. 42a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Czynności z zakresu stosunku pracy wobec kuratora okręgowego i zastępcy kuratora okręgowego podejmuje prezes sądu okręgowego.",
+     "akt": "DU/2001/1071",
+     "jednostka": "art. 4 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kara „usunięcia z zajmowanego stanowiska” nie ma określonej treści wobec kuratora bez funkcji, a jej wykonanie jest przypisane „odpowiednio” bez kryterium",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.815,
+ "proby": 1
+}

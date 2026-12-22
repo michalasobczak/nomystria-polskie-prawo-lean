@@ -1,0 +1,187 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/42",
+ "tytul": "Ustawa z dnia 15 grudnia 2000 r. o samorządach zawodowych architektów oraz inżynierów budownictwa",
+ "raport": "analizy/DU_2001_42.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_42.md": "aada055425f4371377577186442b7d5694b4c13c3f369c45ca21e05fe6c1773e",
+  "dane/ustawy/2001/2001-0042-o-samorzadach-zawodowych-architektow-oraz-inzynierow-budownictwa.md": "3cd61c37a2419e8c7a73151f8155e86bad331ed47523746fba08c21d1bdb2aec",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_42.json": "dd1a87948ea1dad2691de36f2d3c7902d5e4aaaf0cf6c7f935d460ecba6d02c8"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2001/42 art. 8 pkt 4 i art. 36 ust. 1 (organ pozbawiający tytułu); DU/1960/168 art. 162 § 1 pkt 1 (wygaśnięcie decyzji, bez skutku dla listy)",
+   "uzasadnienie": "Zasadna co do listy, nie co do organu. Tytuł nadaje się na czas określony (art. 8b ust. 2), ale skreślenie z listy następuje tylko po decyzji o pozbawieniu tytułu albo po śmierci (art. 8b ust. 5). Lista nie pokazuje daty ważności (art. 8c ust. 1). Odejście z izby nie jest przesłanką pozbawienia tytułu, choć członkostwo jest warunkiem nadania. Skutek jest realny: od opinii rzeczoznawcy zależy odstąpienie nabywcy od umowy deweloperskiej (DU/2021/1177 art. 41 ust. 13 i 15), a nabywca może w dobrej wierze wybrać z listy osobę bez ważnego tytułu. Zarzut braku organu jest słaby: pozbawianie tytułu to zadanie samorządu (art. 8 pkt 4), a katalog zadań Krajowej Komisji Kwalifikacyjnej jest otwarty (art. 36 ust. 1: „w szczególności”).",
+   "uwaga_do_kontroli": "Kontrola przyjęła zarzut braku organu, pomijając art. 8 pkt 4 i zwrot „w szczególności” w art. 36 ust. 1, a nie wskazała realnego skutku wadliwej listy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "określając zakres rzeczoznawstwa oraz okres do kiedy tytuł zachowuje ważność.",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 8b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skreślenie z listy rzeczoznawców budowlanych następuje:",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 8b ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "uznawanie kwalifikacji zawodowych oraz nadawanie i pozbawianie tytułu rzeczoznawcy budowlanego;",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 8 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Krajowa Komisja Kwalifikacyjna w szczególności:",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 36 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku stwierdzenia przez rzeczoznawcę budowlanego w opinii, o której mowa w ust. 13, istnienia wady istotnej nabywca może odstąpić od umowy.",
+     "akt": "DU/2021/1177",
+     "jednostka": "art. 41 ust. 15",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Lista rzeczoznawców budowlanych nie ma podstawy do skreślenia po upływie ważności tytułu ani po utracie członkostwa, a organ pozbawiający tytułu nie jest wskazany",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2001/42 art. 26 pkt 1 i 2 oraz art. 54 ust. 4 (oskarżyciel w sprawach członków okręgowej izby)",
+   "uzasadnienie": "Zasadna co do kar i sprawy samego rzecznika okręgowego. Krajowy Sąd Dyscyplinarny sądzi w pierwszej instancji członków organów Krajowej Izby i izb okręgowych (art. 37 ust. 1 pkt 2), ale katalog kar i prawo wzywania świadków przyznano tylko sądowi okręgowemu (art. 54 ust. 1 i 2). Obwiniony może więc podważać podstawę każdej kary orzeczonej w tym trybie, a podstawa kary nie powinna zależeć od wykładni. Brak oskarżyciela jest węższy, niż twierdzi autor: rzecznik okręgowy oskarża w sprawach dyscyplinarnych członków swojej izby (art. 26 pkt 1) i odwołuje się od orzeczeń sądu krajowego (art. 26 pkt 2). Rozwiązanie to zawodzi, gdy obwinionym jest on sam, bo rzecznik krajowy ma tylko sprawy członków organów Krajowej Izby (art. 38 pkt 1).",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 26 pkt 2 i art. 54 ust. 4, które przemawiają za udziałem rzecznika okręgowego przed sądem krajowym i zawężają lukę głównie do kar oraz sprawy samego rzecznika.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "rozpatruje jako sąd pierwszej instancji sprawy członków organów Krajowej Izby i okręgowych izb z zakresu odpowiedzialności dyscyplinarnej",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 37 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Okręgowy sąd dyscyplinarny w sprawach dyscyplinarnych może orzekać następujące kary:",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 54 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "a od orzeczeń Krajowego Sądu Dyscyplinarnego składa odwołania do właściwego sądu apelacyjnego w zakresie odpowiedzialności dyscyplinarnej",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 26 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "i dyscyplinarnej członków organów Krajowej Izby;",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 38 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Krajowy Sąd Dyscyplinarny jako sąd pierwszej instancji nie ma ustawowo wskazanego oskarżyciela w sprawach członków organów okręgowych izb ani katalogu kar",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2001/42 art. 29 ust. 5 (coroczny zjazd sprawozdawczy) i art. 12 ust. 3 (wniosek ministra o uchwałę)",
+   "uzasadnienie": "Zasadna, ale mało ważna. Ustawa rzeczywiście nie mówi, co zrobić, gdy Krajowa Rada nie zwoła zjazdu nadzwyczajnego w 2 miesiące (art. 29 ust. 6 i 7). Obowiązek Rady jest jednak jasny, a zwykły zjazd musi się odbyć co najmniej raz w roku (art. 29 ust. 5) i to on decyduje o absolutorium (art. 31 pkt 9). Minister może też żądać uchwały na najbliższym zjeździe (art. 12 ust. 3). Skutkiem jest więc zwykle opóźnienie, a nie trwała utrata prawa. Podobnie, bez zastępczego zwołania w samym przepisie o zjeździe, uregulowano to u radców prawnych (DU/1982/145 art. 58) i lekarzy weterynarii (DU/1991/27). Rozwiązanie z ustawy o fizjoterapeutach to możliwy wzór, a nie dowód poważnej wady.",
+   "uwaga_do_kontroli": "Kontrola trafnie stwierdziła lukę, ale zawyżyła jej wagę, bo pominęła coroczny zjazd z art. 29 ust. 5 i podobne przepisy innych samorządów.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Nadzwyczajny Krajowy Zjazd Izby powinien być zwołany w terminie 2 miesięcy od dnia wpływu wniosku o zwołanie zjazdu.",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 29 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Krajowa Rada Izby zwołuje Krajowy Zjazd Izby, co najmniej raz w roku jako sprawozdawczy, a co 4 lata jako sprawozdawczo-wyborczy.",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 29 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nadzwyczajny Krajowy Zjazd powinien być zwołany w ciągu dwóch miesięcy od dnia wpływu wniosku o zwołanie Zjazdu.",
+     "akt": "DU/1982/145",
+     "jednostka": "art. 58 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak skutku niezwołania Nadzwyczajnego Krajowego Zjazdu Izby w ustawowym terminie",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168 art. 35, art. 37, art. 154 § 1 i art. 162 § 1 pkt 1 (przez art. 11 ust. 1 ustawy)",
+   "uzasadnienie": "Zasadna. Zawieszenie za składki lub na własny wniosek (art. 42 ust. 3 pkt 3 i 4) oznacza zakaz wykonywania zawodu „na okres zawieszenia” (art. 43 ust. 3), a ustawa nie mówi, kiedy ten okres się kończy. Nie wiadomo, czy wystarczy zapłata lub oświadczenie, czy potrzebna jest uchwała. Prawa wyborcze wracają dopiero po „zatarciu kary” (art. 43 ust. 1), której tu nie ma. KPA pomaga częściowo: daje terminy i ponaglenie (art. 35 i 37) oraz możliwość uchylenia decyzji (art. 154), ale nie określa, kiedy członek ma prawo do przywrócenia. Inne ustawy zawodowe przewidują wniosek o uchylenie zawieszenia po ustaniu przyczyny, np. DU/2021/97. Sytuacja jest typowa: przerwa w pracy albo zaległe składki.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła, że przez art. 11 ust. 1 do wniosku o przywrócenie praw można stosować terminy i ponaglenie z art. 35 i 37 KPA, więc luka dotyczy głównie przesłanek i chwili ustania zawieszenia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Członkowi izby zawieszonemu w prawach członka izby, do czasu zatarcia kary zawieszenia w prawach członka, nie przysługuje czynne i bierne prawo wyborcze.",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 43 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zawieszenie w prawach członka izby powoduje zakaz wykonywania samodzielnych funkcji technicznych w budownictwie",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 43 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wniosku członka izby, który czasowo zaprzestał wykonywania samodzielnej funkcji technicznej w budownictwie.",
+     "akt": "DU/2001/42",
+     "jednostka": "art. 42 ust. 3 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "może wystąpić do okręgowej rady aptekarskiej o uchylenie uchwały, jeżeli ustaną przyczyny zawieszenia lub ograniczenia.",
+     "akt": "DU/2021/97",
+     "jednostka": "przepis o zawieszeniu prawa wykonywania zawodu farmaceuty, ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak przesłanek i trybu ustania zawieszenia w prawach członka, gdy zawieszenie nie jest karą",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.987,
+ "proby": 1
+}

@@ -1,0 +1,233 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/43",
+ "tytul": "Ustawa z dnia 21 grudnia 2000 r. o żegludze śródlądowej.",
+ "raport": "analizy/DU_2001_43.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_43.md": "a8e98bd53962b0e66014272bbad7637cddcc42d722d5324847276f247667ee05",
+  "dane/ustawy/2001/2001-0043-o-zegludze-srodladowej.md": "6aaf5ccc337a5584894d1fc99ec7f54b5a7161503540ee508885be2a6b3837bb",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_43.json": "fcaf00949f77a00fb6a25fff0b6ec54c1e26d4e9b80d2bdb099abc9abf68b95d"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 50 ust. 2 wymaga patentu żeglarskiego do kierowania wszystkimi statkami. Art. 35b ust. 1 pkt 5 zna tylko patenty przewoźnika, młodszego stermotorzysty i stermotorzysty, a żaden nie daje takiego uprawnienia. Kierowanie każdym statkiem umożliwia unijne świadectwo kapitana (art. 35b ust. 14 pkt 6), które art. 35 ust. 2 wymienia jako odrębny dokument. Nowy kapitan nie spełnia więc dosłownie warunku dostępu do zawodu pilota. Nie wiadomo też wprost, od kiedy liczyć 12 miesięcy praktyki. Wykładnia celowościowa może pomóc, ale działa wbrew nazwom z ustawy. Ewentualne utrzymanie dawnych patentów nie pomoże osobom, które ich nigdy nie miały. W art. 10a ust. 2 problem jest ten sam, lecz mniej dotkliwy: chodzi o dobór eksperta, a nie o prawo jednostki.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Pilotem żeglugi śródlądowej może zostać osoba posiadająca patent żeglarski uprawniający do kierowania wszystkimi statkami, co najmniej 12-miesięczną praktykę pływania nabytą po uzyskaniu patentu na drodze wodnej, której ma dotyczyć uprawnienie",
+     "akt": "DU/2001/43",
+     "jednostka": "art. 50 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "patent żeglarski stermotorzysty żeglugi śródlądowej uprawnia do zajmowania stanowiska kierownika na każdym małym statku żeglugi śródlądowej.",
+     "akt": "DU/2001/43",
+     "jednostka": "art. 35b ust. 14 pkt 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "unijne świadectwo kwalifikacji kapitana żeglugi śródlądowej uprawnia do zajmowania stanowiska kierownika na każdym statku żeglugi śródlądowej",
+     "akt": "DU/2001/43",
+     "jednostka": "art. 35b ust. 14 pkt 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Warunek uzyskania uprawnień pilota i członkostwa w komisji inspekcyjnej odsyła do dokumentu, którego nie ma już w katalogu art. 35 ust. 2",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1964/93 (Kodeks cywilny), art. 33[1] § 1",
+   "uzasadnienie": "Zasadna. Art. 5 ust. 3 wymienia Skarb Państwa, osoby prawne i obywateli polskich, a pomija spółki osobowe, które mogą być właścicielami statków (art. 8 § 1 KSH). Od tej definicji zależą prawo do żeglugi (art. 15 ust. 1 pkt 1), wpis do rejestru (art. 18 ust. 1) i dowód przynależności statku (art. 20 ust. 4). Art. 33[1] § 1 KC pozwala bronić wpisu, ale jego użycie do administracyjnej definicji jest sporne. Przeciw niemu przemawia art. 73 Kodeksu morskiego: przy takim samym katalogu właścicieli ustawodawca dodał spółki osobowe w § 2. Także art. 48 ust. 2 tej ustawy osobno wymienia jednostki bez osobowości prawnej. Spółka osobowa z barką ryzykuje odmowę wpisu. Spółka to zwykła forma prowadzenia firmy, więc sytuacja jest przewidywalna.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola uznała za pewne, że art. 33[1] § 1 KC nie działa poza prawem cywilnym, choć to kwestia sporna i główny argument przeciw znalezisku.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "osoby prawnej mającej siedzibę w Rzeczypospolitej Polskiej;",
+     "akt": "DU/2001/43",
+     "jednostka": "art. 5 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Statek polski podlega obowiązkowi wpisu do rejestru administracyjnego polskich statków żeglugi śródlądowej",
+     "akt": "DU/2001/43",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Statkiem stanowiącym polską własność jest również statek wchodzący w skład majątku spółki osobowej wpisanej do polskiego rejestru przedsiębiorców.",
+     "akt": "DU/2001/1545",
+     "jednostka": "art. 73 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do jednostek organizacyjnych niebędących osobami prawnymi, którym ustawa przyznaje zdolność prawną, stosuje się odpowiednio przepisy o osobach prawnych.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 33[1] § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Statek należący do polskiej spółki osobowej nie jest „statkiem polskim”, więc nie może zostać wpisany do rejestru",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 39a ust. 5 daje na każdy wpis osobne 15 miesięcy od dnia jego dokonania. Ust. 7 wyklucza jednak zatwierdzenie wpisów dokonanych po upływie terminu, czyli nowszych, a nie spóźnionych. Dosłownie odbiera więc skuteczność wpisom, dla których własny termin jeszcze biegnie, a o spóźnionych milczy. Cel przepisu da się odgadnąć z ust. 5, lecz trzeba w tym celu odwrócić treść wyraźnej sankcji, i to na niekorzyść osoby spóźnionej. Skutek jest konkretny: tylko zatwierdzone wpisy z książeczki dokumentują praktykę potrzebną do wyższych kwalifikacji (art. 35d ust. 3 pkt 2 lit. a). Spór grozi każdemu, kto złoży wniosek obejmujący dłuższy okres. Różnica między wnioskiem a przedłożeniem książeczki ma mniejsze znaczenie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "występuje z wnioskiem o ich weryfikację w okresie nieprzekraczającym 15 miesięcy liczonych od dnia dokonania wpisu, który ma zostać zatwierdzony.",
+     "akt": "DU/2001/43",
+     "jednostka": "art. 39a ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "wpisy dokonane po tym terminie nie będą zatwierdzone.",
+     "akt": "DU/2001/43",
+     "jednostka": "art. 39a ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "zatwierdzonych wpisów w żeglarskiej książeczce pracy lub w dokumencie",
+     "akt": "DU/2001/43",
+     "jednostka": "art. 35d ust. 3 pkt 2 lit. a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Skutek niedotrzymania terminu na zatwierdzenie wpisów w żeglarskiej książeczce pracy dotyczy „wpisów dokonanych po terminie”, a nie wpisów spóźnionych",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168 (KPA), art. 154 § 1",
+   "uzasadnienie": "Zasadna częściowo. Zakaz z art. 36g ust. 5 trwa do rozpatrzenia wniosku przez organ innego państwa, a ustawa nie mówi, co dzieje się przy jego milczeniu. Limit 12 miesięcy z ust. 8 dotyczy tylko zawieszeń z ust. 2 i ust. 7 pkt 2. Osoba objęta zakazem może więc długo nie pracować na statkach w Polsce. Art. 154 § 1 KPA pozwala wnosić o uchylenie decyzji, ale ust. 5 nakazuje zakaz do czasu rozpatrzenia wniosku, więc wynik jest niepewny. Nie broni się zarzut braku obowiązku uchylenia po rozpatrzeniu: zakaz kończy się wtedy z samej treści ust. 5. Limit nie powinien też objąć osób, które trwale nie spełniają wymogów (ust. 1), bo polski dokument w takim przypadku się cofa, a nie zawiesza.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała lukę, ale pominęła, że zakaz dotyczy też osób trwale niespełniających wymogów, dla których porównanie z 12-miesięcznym zawieszeniem jest błędne.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do czasu rozpatrzenia wniosku, o którym mowa w ust. 3, dyrektor urzędu żeglugi śródlądowej, w drodze decyzji, zakazuje osobie, której dotyczy wniosek, zajmowania stanowiska członka załogi statku",
+     "akt": "DU/2001/43",
+     "jednostka": "art. 36g ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zawieszenie dokumentów, o których mowa w ust. 2 i 7 pkt 2, następuje na okres nie dłuższy niż 12 miesięcy.",
+     "akt": "DU/2001/43",
+     "jednostka": "art. 36g ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzja ostateczna, na mocy której żadna ze stron nie nabyła prawa, może być w każdym czasie uchylona lub zmieniona przez organ administracji publicznej, który ją wydał, jeżeli przemawia za tym interes społeczny lub słuszny interes strony.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 154 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz zajmowania stanowiska wobec posiadacza zagranicznego świadectwa nie ma granicy czasowej, gdy organ państwa wydania nie rozpatruje wniosku",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2001/43, art. 36 ust. 1 i 2",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 35d ust. 8 pkt 1 rzeczywiście nie wymienia art. 36 ust. 1 i 2 wśród podstaw odmowy, choć pkt 2 odsyła do warunku zdrowia z art. 36a. Nie powoduje to jednak realnej luki. Art. 36 ust. 1 i 2 wprost stanowi, że dokument może uzyskać tylko osoba w odpowiednim wieku i stanie zdrowia. Do wniosku trzeba dołączyć świadectwo zdrowia (art. 35d ust. 3 pkt 7), a dokument wydaje się na okres jego ważności (ust. 5). Osoba niespełniająca tych warunków nie ma prawa do dokumentu, więc organ odmówi na podstawie art. 36. Trudno poważnie bronić tezy, że musi wydać dokument osobie uznanej za niezdolną do pracy. Wystarczy uzupełnić odesłanie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola sama przyznała, że odmowa jest możliwa na podstawie art. 36, a mimo to oznaczyła usterkę jako istotną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w przypadku gdy nie zostały spełnione warunki dla wydania takiego dokumentu określone w art. 35a, art. 35b ust. 2–13 i art. 35c ust. 2 i 3",
+     "akt": "DU/2001/43",
+     "jednostka": "art. 35d ust. 8 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Unijne świadectwo kwalifikacji do wykonywania szczególnych operacji, o którym mowa w art. 35 ust. 2 pkt 2, może uzyskać osoba, która:",
+     "akt": "DU/2001/43",
+     "jednostka": "art. 36 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wykazuje się stanem zdrowia odpowiednim do zakresu pracy na statkach żeglugi śródlądowej potwierdzonym świadectwem zdrowia, o którym mowa w art. 36b ust. 2;",
+     "akt": "DU/2001/43",
+     "jednostka": "art. 36 ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Katalog przesłanek odmowy wydania dokumentu kwalifikacyjnego pomija warunki wieku i stanu zdrowia z art. 36",
+   "waga_s003": "niska"
+  },
+  "Z6": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale czysto redakcyjna. Art. 70 ust. 2 nadal wymienia wśród wyjątków ust. 3, który jest uchylony. Wyjątek jest pusty, więc nie zmienia tego, kto pobiera opłaty: robią to organy administracji żeglugi śródlądowej, poza pozostałymi wskazanymi przypadkami. Nikt nie traci prawa ani pieniędzy i nie powstaje spór o właściwość. Martwe odesłanie można usunąć przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Opłaty, z wyjątkiem ust. 3, 3a, art. 26a ust. 1, art. 34d ust. 1 oraz art. 37a ust. 9 i 10, pobierają organy administracji żeglugi śródlądowej.",
+     "akt": "DU/2001/43",
+     "jednostka": "art. 70 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. (uchylony)",
+     "akt": "DU/2001/43",
+     "jednostka": "art. 70 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie w przepisie o poborze opłat do uchylonego art. 70 ust. 3",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 1.001,
+ "proby": 1
+}

@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2002/556",
+ "tytul": "Ustawa z dnia 5 kwietnia 2002 r. o europejskich radach zakładowych.",
+ "raport": "analizy/DU_2002_556.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2002_556.md": "8c52ca93dce6fad37e92fec51e10a15e57965dae5e74a19509bdab90040aa012",
+  "dane/ustawy/2002/2002-0556-o-europejskich-radach-zakladowych.md": "d39f9d65e04a02e601713f2cb50fee741583934448e674b5cfd7c7844eb5622f",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2002_556.json": "ece27159a49d0fe8251f1bf9088f0b3258b70447e2c0fa779ecea1293c4919fe"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest zasadna. Definicje z art. 2 pkt 8 i 9 obejmują tylko rady i zespoły utworzone według rozdziałów 2–4 tej ustawy, a art. 1 ust. 2 wiąże ją z zarządem centralnym w Polsce albo jego odpowiednikiem. Dla organów działających według prawa innego państwa art. 10 rozciąga tylko art. 8 i 9, bez art. 37. Kodeks pracy nie daje takiej ochrony, a art. 32 ustawy o związkach zawodowych chroni tylko wskazanych działaczy. Ustawa o zwolnieniach grupowych (art. 5 ust. 5 pkt 4a) jedynie zakłada istnienie ochrony. Wykładnia celowościowa może objąć tych pracowników, ale kłóci się z definicją legalną. Pracownik może stracić pracę bez wymaganej zgody i dopiero w sądzie dowodzić ochrony. Dotyczy to każdej grupy z centralą w innym państwie członkowskim i pracownikami w Polsce, więc sytuacja jest przewidywalna.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "europejskiej radzie zakładowej – należy przez to rozumieć radę ustanowioną zgodnie z rozdziałem 3 albo utworzoną zgodnie z rozdziałem 4",
+     "akt": "DU/2002/556",
+     "jednostka": "art. 2 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy art. 8 i 9 stosuje się także do wyłaniania przedstawicieli pracowników zatrudnionych w Polsce do specjalnego zespołu negocjacyjnego lub europejskiej rady zakładowej w liczbie określonej przez ustawodawstwo innego państwa członkowskiego",
+     "akt": "DU/2002/556",
+     "jednostka": "art. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracodawca nie może wypowiedzieć ani rozwiązać stosunku pracy z pracownikiem będącym członkiem specjalnego zespołu negocjacyjnego lub europejskiej rady zakładowej w czasie trwania mandatu",
+     "akt": "DU/2002/556",
+     "jednostka": "art. 37 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Polscy członkowie zespołów i rad działających według prawa innego państwa nie są wyraźnie objęci ochroną z art. 37",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2002/556 art. 25 ust. 1 i art. 35 ust. 1 (początek kadencji); art. 23 ust. 1 zdanie pierwsze i art. 8 ust. 4 (tryb wyłonienia członków, bez terminu odnowienia)",
+   "uzasadnienie": "Zarzut broni się w części. Początek kadencji da się ustalić wykładnią: art. 25 ust. 1 i art. 35 ust. 1 wskazują na dzień ukonstytuowania się rady. Tryb wyłonienia członków także istnieje (art. 23 ust. 1 w związku z art. 8 i 9). Brakuje natomiast terminu wyłonienia następnego składu oraz reguły, kto działa po upływie 4 lat. Trzymiesięczny termin z art. 23 ust. 1 dotyczy tylko pierwszego utworzenia rady. Art. 35 ust. 1 każe radzie podjąć uchwałę po 4 latach, czyli wtedy, gdy jej kadencja już minęła. Spór o mandat jest więc wpisany w sam tekst, a pracownicy mogą czasowo stracić organ konsultacji. Problem dotyczy rad z rozdziału 4; w porozumieniu kadencję określają strony (art. 19 ust. 1 pkt 2).",
+   "uwaga_do_kontroli": "Kontrola przyjęła zarzut w całości, choć początek kadencji można rozsądnie ustalić z art. 25 ust. 1 i art. 35 ust. 1, a realna luka dotyczy odnowienia składu i działania rady po upływie kadencji.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kadencja europejskiej rady zakładowej trwa 4 lata.",
+     "akt": "DU/2002/556",
+     "jednostka": "art. 23 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Europejska rada zakładowa po upływie 4 lat od dnia ukonstytuowania się rozważy, czy rozpocznie z zarządem centralnym negocjacje",
+     "akt": "DU/2002/556",
+     "jednostka": "art. 35 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "podejmuje się w okresie 3 miesięcy od postanowienia, o którym mowa w art. 20 pkt 1, lub od dnia upływu okresów, o których mowa w art. 20 pkt 2 i 3",
+     "akt": "DU/2002/556",
+     "jednostka": "art. 23 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie określa początku kadencji rady, jej działania po upływie kadencji ani trybu wyłonienia rady następnej kadencji",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2002/556 art. 23 ust. 1 zdanie pierwsze w związku z art. 8 i 9 (tryb wyłonienia członka, bez obowiązku i terminu obsadzenia wakatu)",
+   "uzasadnienie": "Wada jest zasadna. Art. 23 ust. 3 przejmuje dla rady przyczyny utraty mandatu z art. 12, ale nie przejmuje członków rezerwowych z art. 11. Art. 22 ust. 3 każe zarządowi działać tylko przy zmianie liczby pracowników. Art. 23 ust. 1 daje tryb wyłonienia członka, więc związek może wyznaczyć następcę. Gdy członków wybierają pracownicy, wybory organizuje zarząd, a żaden przepis nie nakazuje mu ich przeprowadzić po powstaniu wakatu. Zmiana pracy lub ponad 3 miesiące nieobecności w ciągu 4 lat to zwykłe zdarzenia. Przy jednym lub kilku miejscach polscy pracownicy mogą stracić reprezentację na lata, także przy konsultacji zwolnień grupowych. W ustawie o informowaniu pracowników ustawodawca wprost przewidział wybory uzupełniające (art. 12 ust. 2).",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pisze o braku podstawy prawnej, choć art. 23 ust. 1 zdanie pierwsze daje tryb ponownego wyłonienia członka, a brakuje jedynie obowiązku i terminu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Członkostwo w europejskiej radzie zakładowej ustaje w przypadkach określonych w art. 12 i 22 ust. 3.",
+     "akt": "DU/2002/556",
+     "jednostka": "art. 23 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie wygaśnięcia mandatu członka specjalnego zespołu negocjacyjnego, do składu specjalnego zespołu negocjacyjnego wchodzi członek rezerwowy",
+     "akt": "DU/2002/556",
+     "jednostka": "art. 11 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadkach, o których mowa w ust. 1, przeprowadza się wybory uzupełniające na zasadach określonych w art. 9 i 10.",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu uzupełniania składu rady po wygaśnięciu członkostwa w trakcie kadencji",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest zasadna. Art. 8 ust. 1 dopuszcza wybory przez pracowników tylko przy braku reprezentatywnej organizacji, a art. 8 ust. 3 tylko spośród kandydatów zgłoszonych przez organizacje. Ustawa nie daje związkom terminu ani nie mówi, co zrobić, gdy nikogo nie wyznaczą lub nie zgłoszą. Art. 13 ust. 1 dotyczy zawiadomienia o już wyznaczonych członkach. Uznanie biernej organizacji za brakującą jest ryzykowne: zarząd naraża się na spór i zarzut z art. 39 pkt 1. Bez polskich członków trudno ustalić skład zespołu, od którego biegnie termin z art. 14 ust. 1. Tracą pracownicy, także niezrzeszeni. Ustawa o spółce europejskiej rozwiązuje ten sam problem w art. 65 ust. 3 i 4, więc brak nie wygląda na świadomy wybór. Blokada jest najpełniejsza przy jednym zakładzie w Polsce.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "są wyznaczani przez reprezentatywną zakładową organizację związkową, a w przypadku jej braku – wybierani przez pracowników",
+     "akt": "DU/2002/556",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "członków specjalnego zespołu negocjacyjnego wybierają pracownicy spośród kandydatów zgłoszonych przez te organizacje",
+     "akt": "DU/2002/556",
+     "jednostka": "art. 8 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy reprezentatywne zakładowe organizacje związkowe nie zgłoszą kandydatów, członków specjalnego zespołu negocjacyjnego wybiera zebranie załogi.",
+     "akt": "DU/2005/551",
+     "jednostka": "art. 65 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Bezczynność reprezentatywnej organizacji związkowej blokuje wyłonienie polskich członków zespołu i rady",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.659,
+ "proby": 1
+}

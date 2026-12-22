@@ -1,0 +1,210 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1999/999",
+ "tytul": "Ustawa z dnia 7 października 1999 r. o języku polskim.",
+ "raport": "analizy/DU_1999_999.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1999_999.md": "443b54a2f514c89b37d18c7a483761672a28a9d6590df2f9e2b3c72d8ef441ea",
+  "dane/ustawy/1999/1999-0999-o-jezyku-polskim.md": "311a21542c8f724725ba59e9cf749d2fa1bb25fae3d6f8101bbd6f7cbbbf2928",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1999_999.json": "9d47c8c1cbbe51e2e6e0068403b96a460bc6620cebc1b7bd59f05c2f90d8466e"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 35 § 3, art. 37 § 1, art. 106 § 3",
+   "uzasadnienie": "Usterka jest, ale mała. Ustawa nie mówi, co dzieje się z uprawnieniem, gdy decyzja o przedłużeniu zapadnie po jego upływie. Podmiot może jednak złożyć wniosek już 6 miesięcy wcześniej (art. 11b ust. 7). KPA daje organowi miesiąc, a w sprawie szczególnie skomplikowanej dwa miesiące (art. 35 § 3), a Komisji na opinię dwa tygodnie (art. 106 § 3). Przy wczesnym wniosku zapas jest kilkumiesięczny. Przerwa grozi głównie temu, kto zwleka z wnioskiem, albo przy rażącej zwłoce organu, na którą służy ponaglenie. Podmiot może też wystąpić o nowe uprawnienie (art. 11b ust. 4). Czasowość uprawnienia i ryzyko wnioskodawcy wyglądają na świadomy wybór. Przepis o zachowaniu ważności warto dodać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazuje lukę, ale nie zauważa, że sześciomiesięczne okno na wniosek znacznie przekracza terminy z KPA, więc zawyża istotność.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "7. Wniosek, o którym mowa w ust. 5, składa się niewcześniej niż 6 miesięcy",
+     "akt": "DU/1999/999",
+     "jednostka": "art. 11b ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Załatwienie sprawy wymagającej postępowania wyjaśniającego powinno nastąpić nie później niż w ciągu miesiąca, a sprawy szczególnie skomplikowanej – nie później niż w ciągu dwóch miesięcy od dnia wszczęcia postępowania",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 35 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "obowiązany jest przedstawić je niezwłocznie, jednak nie później niż w terminie dwóch tygodni od dnia doręczenia mu żądania",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 106 § 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Uprawnienie wygasa w toku postępowania o jego przedłużenie",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "ustawa o języku polskim (DU/1999/999) art. 11a ust. 4a (tylko skutek pozytywnego wyniku)",
+   "uzasadnienie": "Zarzut broni się co do terminu, zawiadomienia o wyniku, braków wniosku i usuwania danych. Art. 11ha wiąże terminami tylko zdającego. Dla wniosków o certyfikat bez egzaminu i o duplikat ustawa daje Komisji 60 dni i każe zawiadomić o wyniku (art. 11aa ust. 8 i 9, art. 11ab ust. 3 i 4), a tu milczy. Ponownej ocenie nie nadano formy decyzji, więc terminy z KPA nie działają wprost. Dane osoby, która nie zdała, są usuwane po 6 miesiącach od końca sesji (art. 11g ust. 3b pkt 1), bez wyjątku dla trwającej ponownej oceny. Zdający płaci i nie wie, kiedy dostanie wynik, często potrzebny do obywatelstwa. Nie broni się zarzut braku skutku: kto po korekcie zdał, dostaje certyfikat (art. 11a ust. 4a). Rozporządzenie ma określić sposób oceny, nie termin.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola przyjęła zarzut w całości i nie odnotowała, że skutek pozytywnej ponownej oceny wynika z art. 11a ust. 4a.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wniosek o ponowne sprawdzenie i ocenę pracy z części pisemnej egzaminu.",
+     "akt": "DU/1999/999",
+     "jednostka": "art. 11ha ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w art. 11a ust. 4, w terminie 60 dni od dnia wpływu tego wniosku do NAWA.",
+     "akt": "DU/1999/999",
+     "jednostka": "art. 11aa ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) pkt 1, 4 i 9–11, dotyczące osób, które przystąpiły do egzaminu i go nie zdały,",
+     "akt": "DU/1999/999",
+     "jednostka": "art. 11g ust. 3b pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "6 miesięcy od dnia zakończenia danej sesji egzaminacyjnej;",
+     "akt": "DU/1999/999",
+     "jednostka": "art. 11g ust. 3b pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ponowne sprawdzenie pracy egzaminacyjnej nie ma terminu, skutku ani trybu usuwania braków wniosku",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "PPSA (DU/2002/1270) art. 3 § 2 pkt 4 (zastosowanie niepewne)",
+   "uzasadnienie": "Wada jest realna. Przewodniczący sam ustala fakty, np. czy zdający się komunikował, i unieważnia egzamin (art. 11h ust. 13), co oznacza niezdanie (ust. 14). Wniosek z art. 11ha dotyczy tylko oceny pracy pisemnej. Nadzór Komisji (art. 11k ust. 1 pkt 8) nie obejmuje wprost uchylenia unieważnienia. Podmiot uprawniony może wnieść zastrzeżenia do protokołu wizytacji (art. 11l ust. 6a), a zdający nie ma żadnego środka. Skarga z art. 3 § 2 pkt 4 PPSA jest możliwa, lecz niepewna, zwłaszcza przy podmiocie zagranicznym. Kandydat traci opłatę i czas, choć może zdawać ponownie, dlatego waga jest średnia. Przykład z wyłączonym telefonem jest słaby, bo ustawa zakazuje samego wniesienia urządzenia (ust. 9). Spór o fakty pozostaje jednak realny.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie zauważyła, że scenariusz z telefonem opisuje unieważnienie zgodne z art. 11h ust. 9 i 13, a nie błąd w ustaleniach.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "– przewodniczący komisji egzaminacyjnej przerywa i unieważnia egzamin osobie",
+     "akt": "DU/1999/999",
+     "jednostka": "art. 11h ust. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "14. Unieważnienie egzaminu jest równoznaczne z jego niezdaniem.",
+     "akt": "DU/1999/999",
+     "jednostka": "art. 11h ust. 14",
+     "zgodny": true
+    },
+    {
+     "tekst": "wizytacji, może zgłosić Komisji na piśmie umotywowane zastrzeżenia do tego",
+     "akt": "DU/1999/999",
+     "jednostka": "art. 11l ust. 6a",
+     "zgodny": true
+    },
+    {
+     "tekst": "akty lub czynności z zakresu administracji publicznej dotyczące uprawnień lub obowiązków wynikających z przepisów prawa",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Unieważnienie egzaminu przez przewodniczącego komisji egzaminacyjnej nie podlega żadnej kontroli",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest częściowo zasadny, ale skutek jest znikomy. Art. 10 ust. 2 wskazuje organ i zakres spraw (wypadki i granice przekładów), więc upoważnienie da się z niego odczytać. Brakuje wyraźnych wytycznych, których wymaga art. 92 ust. 1 Konstytucji. Kierunek wynika jednak z art. 10 ust. 1: tekst polski jest obowiązkowy, a przekład może mu tylko towarzyszyć. Znalezisko nie wskazuje nikogo, kto traci prawo lub pieniądze. Przepis karny (art. 15) obejmuje naruszenia art. 7, 7a i 8, a nie art. 10. Kontrola z art. 7b także dotyczy tylko art. 7 i 7a. Za dwujęzyczny napis ta ustawa nie przewiduje więc kary. Wytyczne warto dopisać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała sprawę za istotną bez wskazania poszkodowanego i nie sprawdziła, że art. 7b i 15 nie obejmują art. 10; powołała też rozporządzenie z 2002 r., którego nie ma w dane/.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "na język obcy w wypadkach i granicach określonych w rozporządzeniu ministra",
+     "akt": "DU/1999/999",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Upoważnienie powinno określać organ właściwy do wydania rozporządzenia i zakres spraw przekazanych do uregulowania oraz wytyczne dotyczące treści aktu.",
+     "akt": "Konstytucja",
+     "jednostka": "art. 92 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "przepisom art. 7 i art. 8, w obrocie lub przy wykonywaniu przepisów z zakresu prawa",
+     "akt": "DU/1999/999",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 10 ust. 2 odsyła do rozporządzenia bez upoważnienia spełniającego wymogi art. 92 Konstytucji",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale porządkowa. Art. 12 ust. 1 odsyła do art. 34 ustawy o PAN z 1997 r., która utraciła moc w 2010 r. W przepisach wprowadzających nie znalazłem reguły, która zastępowałaby takie odesłania. Praktycznego problemu nie widać: art. 12 ust. 1 sam nazywa Radę komitetem problemowym, a tę instytucję reguluje dziś art. 37 ustawy o PAN z 2010 r. Określa on, kto tworzy komitet, kto powołuje jego członków i przy jakim organie może działać. Pomyłka z obecnym art. 34 nie grozi, bo ten dotyczy komitetów naukowych. Zadania Rady wynikają wprost z art. 12–14 ustawy o języku polskim. Nikt nie traci prawa ani pieniędzy. Odesłanie wystarczy poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "problemowy w rozumieniu art. 34 ustawy z dnia 25 kwietnia 1997 r. o Polskiej",
+     "akt": "DU/1999/999",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komitet problemowy może być utworzony przez Prezydium Akademii na wniosek Prezesa Akademii.",
+     "akt": "DU/2010/619",
+     "jednostka": "art. 37 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przewodniczącego oraz członków komitetu problemowego powołuje Prezydium Akademii.",
+     "akt": "DU/2010/619",
+     "jednostka": "art. 37 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Status Rady Języka Polskiego określa odesłanie do uchylonej ustawy o PAN z 1997 r.",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 1.029,
+ "proby": 1
+}

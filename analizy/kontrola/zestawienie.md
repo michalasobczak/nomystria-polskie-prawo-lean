@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 73. Ocenione problemy: 336.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 336.
+- Ustawy z wynikiem: 83. Ocenione problemy: 383.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 383.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 200 | 60% |
-| drobna | 127 | 38% |
+| rozpatrzyć | 228 | 60% |
+| drobna | 146 | 38% |
 | sprawdzić poza korpusem | 1 | 0% |
 | odrzucić | 8 | 2% |
 
@@ -16,10 +16,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 200 |
-| mala waga | 102 |
-| rozwiazuje wykladnia | 27 |
-| pokryte innym przepisem | 3 |
+| realny skutek | 228 |
+| mala waga | 118 |
+| rozwiazuje wykladnia | 29 |
+| pokryte innym przepisem | 4 |
 | bledne odczytanie | 1 |
 | zalezy od innego aktu | 1 |
 | przepis wygasly | 1 |
@@ -29,11 +29,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 177 |
-| trafna | 109 |
-| nietrafna | 50 |
+| powierzchowna | 206 |
+| trafna | 120 |
+| nietrafna | 57 |
 
-## Problemy do rozpatrzenia (200)
+## Problemy do rozpatrzenia (228)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -160,10 +160,37 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2003/1568](DU_2003_1568.md) Z4 | Organ odwoławczy dla nowego pozwolenia dyrektora urzędu morskiego na poszukiwania (art. 36 ust. 1b) nie jest wskazany w art. 93 ust. 2 |
 | średnia | [DU/2003/717](DU_2003_717.md) Z2 | Zarządzenie zastępcze wojewody z art. 13k ust. 2 nie ma trybu i stoi w kolizji z wymogiem zgodności z planem ogólnym |
 | średnia | [DU/2002/1673](DU_2002_1673.md) Z1 | Współpracujący z przedsiębiorcą na „uldze na start” płacą składkę wypadkową, ale ustawa nie zna ich wypadku przy pracy |
+| średnia | [DU/2002/556](DU_2002_556.md) Z1 | Polscy członkowie zespołów i rad działających według prawa innego państwa nie są wyraźnie objęci ochroną z art. 37 |
+| średnia | [DU/2002/556](DU_2002_556.md) Z2 | Ustawa nie określa początku kadencji rady, jej działania po upływie kadencji ani trybu wyłonienia rady następnej kadencji |
+| średnia | [DU/2002/556](DU_2002_556.md) Z3 | Brak trybu uzupełniania składu rady po wygaśnięciu członkostwa w trakcie kadencji |
+| średnia | [DU/2002/556](DU_2002_556.md) Z4 | Bezczynność reprezentatywnej organizacji związkowej blokuje wyłonienie polskich członków zespołu i rady |
+| średnia | [DU/2001/1071](DU_2001_1071.md) Z1 | Obowiązek wszczęcia postępowania po zakończeniu procesu karnego (art. 61d) koliduje z 90-dniowym zakazem wszczęcia (art. 52e ust. 2) |
+| średnia | [DU/2001/1071](DU_2001_1071.md) Z2 | Limit „dwóch kolejnych kadencji” kuratora okręgowego wyklucza sam siebie i blokuje awans zastępcy |
+| średnia | [DU/2001/1071](DU_2001_1071.md) Z5 | Kara „usunięcia z zajmowanego stanowiska” nie ma określonej treści wobec kuratora bez funkcji, a jej wykonanie jest przypisane „odpowiednio” bez kryterium |
+| średnia | [DU/2001/1070](DU_2001_1070.md) Z1 | Zażalenie na zarządzenie o odmowie przyjęcia wniosku dotyczącego asesora sądowego przysługuje, choć ustawa nie upoważnia nikogo do wydania takiego zarządzenia |
+| średnia | [DU/2001/1070](DU_2001_1070.md) Z2 | Reguły wymierzania kary łącznej pomijają karę pieniężną i część zbiegów kar różnego rodzaju |
+| średnia | [DU/2001/1070](DU_2001_1070.md) Z4 | Zastrzeżenie od uwagi prezesa sądu przełożonego lub Ministra Sprawiedliwości może utknąć: brak terminu, formy rozstrzygnięcia i skutku po przekazaniu sprawy |
+| średnia | [DU/2001/1070](DU_2001_1070.md) Z5 | Wygaśnięcie stosunku służbowego asesora z powodu trwałej niezdolności: ustawa nie wskazuje organu, trybu ani środka zaskarżenia |
+| średnia | [DU/2001/761](DU_2001_761.md) Z1 | Przepis karny penalizuje obrót materiałem z rejestrów UE, który art. 28 wprost dopuszcza |
+| średnia | [DU/2001/761](DU_2001_761.md) Z2 | Materiał przywieziony z państw trzecich na podstawie pozwolenia nie może być przedmiotem obrotu, a art. 36 odsyła do nieistniejącego „dokumentu” z art. 44 ust. 2 |
 | średnia | [DU/2001/86](DU_2001_86.md) Z1 | Warunek niekaralności pomija podstawowe przestępstwo znęcania się nad zwierzęciem |
 | średnia | [DU/2001/86](DU_2001_86.md) Z2 | Art. 19 przewiduje odwołanie od decyzji o zakazie działalności, której nic nie przewiduje; organizatora nie da się wykreślić z rejestru |
 | średnia | [DU/2001/86](DU_2001_86.md) Z4 | Opłata 2% od zakładów wzajemnych bez mechanizmu ustalenia podstawy i wysokości |
 | średnia | [DU/2001/86](DU_2001_86.md) Z6 | Kara zawieszenia pozwolenia na kierowanie stajnią bez górnej granicy i bez przeszkody do uzyskania nowego pozwolenia |
+| średnia | [DU/2001/43](DU_2001_43.md) Z1 | Warunek uzyskania uprawnień pilota i członkostwa w komisji inspekcyjnej odsyła do dokumentu, którego nie ma już w katalogu art. 35 ust. 2 |
+| średnia | [DU/2001/43](DU_2001_43.md) Z2 | Statek należący do polskiej spółki osobowej nie jest „statkiem polskim”, więc nie może zostać wpisany do rejestru |
+| średnia | [DU/2001/43](DU_2001_43.md) Z3 | Skutek niedotrzymania terminu na zatwierdzenie wpisów w żeglarskiej książeczce pracy dotyczy „wpisów dokonanych po terminie”, a nie wpisów spóźnionych |
+| średnia | [DU/2001/43](DU_2001_43.md) Z4 | Zakaz zajmowania stanowiska wobec posiadacza zagranicznego świadectwa nie ma granicy czasowej, gdy organ państwa wydania nie rozpatruje wniosku |
+| średnia | [DU/2001/42](DU_2001_42.md) Z1 | Lista rzeczoznawców budowlanych nie ma podstawy do skreślenia po upływie ważności tytułu ani po utracie członkostwa, a organ pozbawiający tytułu nie jest wskazany |
+| średnia | [DU/2001/42](DU_2001_42.md) Z2 | Krajowy Sąd Dyscyplinarny jako sąd pierwszej instancji nie ma ustawowo wskazanego oskarżyciela w sprawach członków organów okręgowych izb ani katalogu kar |
+| średnia | [DU/2001/42](DU_2001_42.md) Z4 | Brak przesłanek i trybu ustania zawieszenia w prawach członka, gdy zawieszenie nie jest karą |
+| średnia | [DU/2001/27](DU_2001_27.md) Z3 | Termin zaskarżenia uchwały z art. 43 biegnie od doręczenia, którego ustawa nie przewiduje |
+| średnia | [DU/2001/27](DU_2001_27.md) Z4 | Uzupełnienie porządku obrad walnego zgromadzenia na żądanie członków nie ma trybu ogłoszenia, a art. 8[3] ust. 7 dopuszcza uchwały tylko w sprawach z porządku ogłoszonego „w terminach i w sposób określony w ustawie” |
+| średnia | [DU/2000/985](DU_2000_985.md) Z1 | Odesłanie w sprawie protestów referendalnych prowadzi do przepisów o pełnomocnictwie do głosowania i do jednostek uchylonych |
+| średnia | [DU/2000/985](DU_2000_985.md) Z2 | Komisarz ma zarządzić referendum po oddaleniu skargi na unieważnienie uchwały, a nie po jej uwzględnieniu |
+| średnia | [DU/2000/985](DU_2000_985.md) Z3 | Ustawa nie uwzględnia trybu „wotum zaufania”: art. 5 ust. 1c pomija art. 28aa ust. 10 USG, a art. 67 ust. 3 rozwiązuje radę po referendum zainicjowanym z powodu nieudzielenia wotum zaufania |
+| średnia | [DU/1999/999](DU_1999_999.md) Z2 | Ponowne sprawdzenie pracy egzaminacyjnej nie ma terminu, skutku ani trybu usuwania braków wniosku |
+| średnia | [DU/1999/999](DU_1999_999.md) Z3 | Unieważnienie egzaminu przez przewodniczącego komisji egzaminacyjnej nie podlega żadnej kontroli |
 | średnia | [DU/1999/688](DU_1999_688.md) Z2 | Zakaz finansowania z art. 16 nie ma żadnej konsekwencji naruszenia |
 | średnia | [DU/1999/688](DU_1999_688.md) Z3 | Wniesienie projektu po terminie nie kończy się żadnym rozstrzygnięciem podlegającym kontroli |
 | średnia | [DU/1998/1016](DU_1998_1016.md) Z2 | Brak ciągłości Kolegium IPN po upływie kadencji i brak terminu powołania nowego składu |
@@ -173,6 +200,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1998/578](DU_1998_578.md) Z3 | Obowiązek odwołania osoby, która nie złożyła oświadczenia majątkowego, nie ma środka nadzorczego wymuszającego jego wykonanie |
 | średnia | [DU/1997/938](DU_1997_938.md) Z1 | Zakaz łączenia funkcji przez członków RPP i Zarządu NBP nie ma sankcji |
 | średnia | [DU/1997/938](DU_1997_938.md) Z2 | RPP nie może podjąć żadnej uchwały pod nieobecność lub w razie braku Prezesa NBP |
+| średnia | [DU/1997/738](DU_1997_738.md) Z2 | Art. 21 ust. 3 odsyła do postanowienia, którego art. 21 ust. 1 nie przewiduje; brak organu ustalającego kwotę i wierzyciela zwrotu pomocy |
 | średnia | [DU/1996/492](DU_1996_492.md) Z1 | Brak zastępstwa Prezesa Rady Ministrów, jeżeli nie wyznaczył zastępcy i nie może tego zrobić |
 | średnia | [DU/1996/3](DU_1996_3.md) Z1 | Minister nadzoruje Krajową Radę Izb Rolniczych, ale nie ma żadnych środków nadzoru |
 | średnia | [DU/1996/3](DU_1996_3.md) Z2 | Po rozwiązaniu walnego zgromadzenia z mocy prawa ustawa nie wyznacza terminu nowych wyborów |
