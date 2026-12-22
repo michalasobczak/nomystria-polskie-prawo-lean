@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 600. Ocenione problemy: 2263.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2184.
+- Ustawy z wynikiem: 610. Ocenione problemy: 2291.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2211.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1257 | 56% |
-| drobna | 916 | 40% |
+| rozpatrzyć | 1275 | 56% |
+| drobna | 926 | 40% |
 | sprawdzić poza korpusem | 38 | 2% |
 | odrzucić | 52 | 2% |
 
@@ -16,17 +16,17 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 357 | 1446 | 740 (51%) | 652 (45%) | 20 (1%) | 34 (2%) |
+| Claude Opus 5.6 | 361 | 1458 | 746 (51%) | 658 (45%) | 20 (1%) | 34 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 226 | 749 | 474 (63%) | 249 (33%) | 14 (2%) | 12 (2%) |
+| Mistral Large 4 | 232 | 765 | 486 (64%) | 253 (33%) | 14 (2%) | 12 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1256 |
-| mala waga | 763 |
-| rozwiazuje wykladnia | 159 |
+| realny skutek | 1274 |
+| mala waga | 772 |
+| rozwiazuje wykladnia | 160 |
 | zalezy od innego aktu | 38 |
 | pokryte innym przepisem | 22 |
 | bledne odczytanie | 10 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1147 |
-| powierzchowna | 840 |
-| nietrafna | 276 |
+| trafna | 1164 |
+| powierzchowna | 850 |
+| nietrafna | 277 |
 
-## Problemy do rozpatrzenia (1257)
+## Problemy do rozpatrzenia (1275)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -174,9 +174,12 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2023/1906](DU_2023_1906.md) Z3 | Doprecyzować, kto nabywa budynki po wygaśnięciu użytkowania wieczystego gruntu jednostki samorządu terytorialnego |
 | średnia | [DU/2023/1843](DU_2023_1843.md) Z2 | Powiadomienie o połączeniu funduszy zapowiada termin i skutki, których ustawa w tym przypadku nie wprowadza |
 | średnia | [DU/2023/1843](DU_2023_1843.md) Z3 | Zwrot, który „następuje” bez udziału oszczędzającego, jest uzależniony od jego współdziałania, a fikcja zwrotu obejmuje tylko zdarzenia z art. 18 ust. 1 |
+| średnia | [DU/2023/1831](DU_2023_1831.md) Z1 | Obowiązek utworzenia centrum zlokalizowanego z urzędu nie ma adresata, który mógłby go wykonać |
 | średnia | [DU/2023/1784](DU_2023_1784.md) Z1 | Specjalny zespół negocjacyjny nie ma zdarzenia kończącego jego byt, gdy porozumienie nie zostanie zawarte |
 | średnia | [DU/2023/1784](DU_2023_1784.md) Z2 | Zespół przedstawicielski: brak podmiotu obowiązanego do wszczęcia jego tworzenia i termin na wybór formy uczestnictwa bez skutku upływu |
 | średnia | [DU/2023/1784](DU_2023_1784.md) Z4 | Brak trybu przyjęcia i zmiany regulaminu wyborów przedstawicieli pracowników do rady, gdy uprawniony zespół już się rozwiązał |
+| średnia | [DU/2023/1722](DU_2023_1722.md) Z1 | Zakaz obrotu sankcjonowany nieważnością nie jest jawny dla osób trzecich i nie ma jasnej chwili początkowej |
+| średnia | [DU/2023/1722](DU_2023_1722.md) Z2 | W mieście na prawach powiatu ta sama osoba wnioskuje o wywłaszczenie i o nim orzeka |
 | średnia | [DU/2023/1719](DU_2023_1719.md) Z1 | Obowiązek i sankcja za niewykonanie planu biegną od ostateczności decyzji, a uprawnienia potrzebne do jego wykonania organ dostaje dopiero z jej prawomocnością |
 | średnia | [DU/2023/1719](DU_2023_1719.md) Z2 | Prezydent miasta na prawach powiatu ocenia wykonanie planu, który sam wykonuje |
 | średnia | [DU/2023/1703](DU_2023_1703.md) Z1 | Sprzeciw wobec wpisu na listę ostrzeżeń jest rozpatrywany według innych przesłanek niż sam wpis |
@@ -195,6 +198,9 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2023/1285](DU_2023_1285.md) Z2 | Przedsiębiorca, który rozpoczął działalność w trybie art. 39 ust. 6a, nie może podać numeru rejestrowego wymaganego w formularzu i w umowie |
 | średnia | [DU/2023/1273](DU_2023_1273.md) Z1 | Pozostawienie wniosku o wybór LSR i sprzeciwu bez rozpatrzenia nie podlega kontroli sądowej, a sprzeciwu nie można uzupełnić |
 | średnia | [DU/2023/1273](DU_2023_1273.md) Z3 | RLGD nie ma obowiązku uzasadnić rozstrzygnięcia ani pouczyć o proteście, a przepisy przejęte z ustawy wdrożeniowej zakładają takie pouczenie |
+| średnia | [DU/2023/1234](DU_2023_1234.md) Z1 | Okres przechowywania danych profilu mObywatel liczy się od zdarzenia, którego ustawa nie przewiduje |
+| średnia | [DU/2023/1234](DU_2023_1234.md) Z2 | Ustawa nie określa skutku unieważnienia certyfikatu podstawowego ani wydania nowego dokumentu mObywatel dla ważności dotychczasowego dokumentu |
+| średnia | [DU/2023/1130](DU_2023_1130.md) Z2 | Nie wiadomo, na jaki dzień ocenia się przedawnienie wierzytelności objętej wnioskiem o rekompensatę |
 | średnia | [DU/2023/1114](DU_2023_1114.md) Z1 | Obowiązek zwrotu premii nie obejmuje przebudowy lokalu lub domu stanowiącego własność |
 | średnia | [DU/2023/1114](DU_2023_1114.md) Z3 | Wypłata premii wymaga dokumentu nabycia prawa, którego posiadanie wyklucza złożenie wymaganego oświadczenia |
 | średnia | [DU/2023/1114](DU_2023_1114.md) Z4 | Niejasne, od kiedy liczy się 24-miesięczny okres karencji, gdy wcześniejsze konto przekształcono w lokatę |
@@ -246,6 +252,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2022/1715](DU_2022_1715.md) Z4 | Niejasny zakres kar objętych odstąpieniem z art. 48 ust. 1 |
 | średnia | [DU/2022/1700](DU_2022_1700.md) Z1 | Zatrzymanie nieletniego na podstawie art. 59 nie ma granicy czasowej po przekazaniu materiałów sądowi |
 | średnia | [DU/2022/1700](DU_2022_1700.md) Z3 | Postanowienie o wykonywaniu środka poprawczego po 21. roku życia może nie uprawomocnić się przed 21. urodzinami, a ustawa tego nie rozstrzyga |
+| średnia | [DU/2022/1488](DU_2022_1488.md) Z1 | Brak obowiązku zachowania w tajemnicy faktu udzielenia informacji Straży Granicznej |
+| średnia | [DU/2022/1488](DU_2022_1488.md) Z2 | Zawieszenie członka zarządu trwa do uchwały w sprawie „wniosku”, którego ustawa nie przewiduje |
 | średnia | [DU/2022/1459](DU_2022_1459.md) Z1 | Odwołanie od uchwały o pozbawieniu członkostwa nie ma terminu, trybu ani określonego skutku |
 | średnia | [DU/2022/1459](DU_2022_1459.md) Z3 | Brak przepisu o zastępstwie oraz odwołaniu Dyrektora Centrum i Dyrektora Biura Akademii |
 | średnia | [DU/2022/1459](DU_2022_1459.md) Z4 | Członkostwo laureata Nagrody z mocy prawa nie jest powiązane z warunkami członkostwa i granicą 80 lat |
@@ -258,12 +266,18 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2022/1079](DU_2022_1079.md) Z1 | Bezczynność instytucji w procedurze protestowej nie ma skutku ani środka prawnego |
 | średnia | [DU/2022/974](DU_2022_974.md) Z2 | Krajowy producent wyrobu na zamówienie musi dołączyć dokumenty, których nie może uzyskać |
 | średnia | [DU/2022/974](DU_2022_974.md) Z4 | Obowiązki wpisu z art. 21 ust. 4 i art. 22 ust. 4 są zagrożone karą, ale nie mają terminu |
+| średnia | [DU/2022/847](DU_2022_847.md) Z1 | Nie wiadomo, od kiedy liczyć termin na spełnienie wymogu nazwy „politechnika” |
+| średnia | [DU/2022/847](DU_2022_847.md) Z2 | Utrata prawa do nazwy następuje przed nadaniem nowej nazwy, a dawna nazwa pozostaje w innych ustawach |
 | średnia | [DU/2022/835](DU_2022_835.md) Z1 | Brak podmiotu obowiązanego do zapłaty odszkodowania i terminu zapłaty przy przejęciu własności |
 | średnia | [DU/2022/835](DU_2022_835.md) Z2 | Brak trybu zakończenia zarządu po wykreśleniu z listy lub uchyleniu decyzji o wpisie |
 | średnia | [DU/2022/583](DU_2022_583.md) Z1 | Dziecko poniżej 6 lat nie może skutecznie złożyć wniosku o kartę pobytu z art. 42c i 42d |
 | średnia | [DU/2022/583](DU_2022_583.md) Z2 | Termin z art. 23b dotyczy uzyskania decyzji, a nie złożenia wniosku, więc wniosek złożony w terminie może nie zostać rozpatrzony |
+| średnia | [DU/2022/501](DU_2022_501.md) Z1 | Zwrot nienależnie pobranej płatności przez przedsiębiorcę nie ma terminu na wydanie decyzji ani terminu przedawnienia |
+| średnia | [DU/2022/501](DU_2022_501.md) Z2 | Ustawa każe ustalić „odsetki ustawowe za opóźnienie”, ale nie wskazuje, od kiedy biegną |
 | średnia | [DU/2022/350](DU_2022_350.md) Z1 | Odciski palców pozostają w rejestrze bezterminowo, gdy postępowanie kończy się inaczej niż przyjęciem paszportu albo odmową jego wydania |
 | średnia | [DU/2022/350](DU_2022_350.md) Z2 | Wniosek sądu lub organu o odmowę wydania albo unieważnienie paszportu nie wygasa i nie ma obowiązku jego wycofania |
+| średnia | [DU/2022/202](DU_2022_202.md) Z1 | Kara pieniężna z art. 16 ust. 1 ma dolną granicę wyższą od górnej dla mniejszych sprzedawców gazu |
+| średnia | [DU/2022/202](DU_2022_202.md) Z2 | Opłata prowizyjna od gwarancji kredytów z art. 14b nie jest uregulowana dla piątego i szóstego roku |
 | średnia | [DU/2022/24](DU_2022_24.md) Z1 | Trzyletni zakaz ponownego wpisu dla podmiotu działającego bez wpisu nie ma od czego biec i nie jest przesłanką odmowy wpisu |
 | średnia | [DU/2022/24](DU_2022_24.md) Z2 | Znamię wykroczenia z art. 42 pkt 9 łączy niezłożenie deklaracji w terminie ustawowym z wezwaniem, które następuje dopiero po jego upływie |
 | średnia | [DU/2022/24](DU_2022_24.md) Z3 | Warunek niekaralności dla spółki komandytowo-akcyjnej odsyła do nieistniejącego w niej organu („członek zarządu”) |
@@ -274,6 +288,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2021/2490](DU_2021_2490.md) Z4 | Zgoda wójta na imprezę OSP nie ma terminu, formy ani trybu odwoławczego, a wniosek składa się tylko 14 dni przed imprezą |
 | średnia | [DU/2021/2133](DU_2021_2133.md) Z3 | Najem, użyczenie albo zmiana sposobu użytkowania lokalu ze spółdzielczym prawem nie powodują zwrotu spłaty rodzinnej |
 | średnia | [DU/2021/2133](DU_2021_2133.md) Z4 | Niejednolite wyłączenie zbycia na rzecz drugiego z kredytobiorców w art. 8 ust. 7 pkt 2 |
+| średnia | [DU/2021/1992](DU_2021_1992.md) Z1 | Dwa tryby wywłaszczenia o tej samej hipotezie i różnym odszkodowaniu, bez reguły wyboru |
+| średnia | [DU/2021/1992](DU_2021_1992.md) Z2 | Zakaz przebywania z art. 8 bez formy aktu, bez oznakowania i ogłoszenia i bez sankcji |
 | średnia | [DU/2021/1803](DU_2021_1803.md) Z1 | Okres bazowy rekompensaty za czasowy zakaz przebywania może przypaść na okres samego zakazu |
 | średnia | [DU/2021/1803](DU_2021_1803.md) Z2 | Odesłanie „podmiotom, o których mowa w art. 1” w art. 2a ust. 1 przenosi warunki obszaru i czasu stanu wyjątkowego z 2021 r. |
 | średnia | [DU/2021/1718](DU_2021_1718.md) Z1 | Po odmowie zwolnienia z działań zaradczych podmiot władający nie ma terminu, a gmina nie może przeprowadzić działań na jego koszt |
@@ -313,6 +329,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2020/425](DU_2020_425.md) Z3 | Brak drogi złożenia wniosku o pokrycie kosztów zwalczania agrofaga, gdy wojewódzki inspektor nie wydał decyzji |
 | średnia | [DU/2020/424](DU_2020_424.md) Z1 | Wpis do rejestru zaufanych eksporterów nie ma terminu ani formy odmowy |
 | średnia | [DU/2020/424](DU_2020_424.md) Z2 | Wyznaczenie obszaru w art. 20 ust. 2 pkt 1 nie ma formy, ogłoszenia ani zakończenia, a wyłącza status nadany aktem prawa miejscowego |
+| średnia | [DU/2020/374](DU_2020_374.md) Z1 | Obowiązek usunięcia danych z kontroli kwarantanny zależy od zdarzenia, które nie nastąpi |
+| średnia | [DU/2020/374](DU_2020_374.md) Z3 | Termin na wniosek o wypłatę z Turystycznego Funduszu Pomocowego może upłynąć przed ogłoszeniem komunikatu, który uruchamia wypłaty |
 | średnia | [DU/2019/2200](DU_2019_2200.md) Z1 | Nowa komisja doradcza po uwzględnieniu skargi na brak niezależności eksperta nie ma podmiotu ustanawiającego, terminu ani trybu zastępczego |
 | średnia | [DU/2019/2200](DU_2019_2200.md) Z3 | Art. 77 odsyła z procedury korekty zysku do przepisów tej samej procedury, więc nie wiadomo, do czego stosuje się przepisy o Konwencji Arbitrażowej |
 | średnia | [DU/2019/2197](DU_2019_2197.md) Z1 | Wykroczenie z art. 62 ust. 1 pkt 3 nie obejmuje obowiązku armatora rozpatrzenia skargi, bo odsyła do przepisu bez procedury |

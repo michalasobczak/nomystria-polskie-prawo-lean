@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2023/1234",
+ "tytul": "Ustawa z dnia 26 maja 2023 r. o aplikacji mObywatel",
+ "raport": "analizy/DU_2023_1234.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2023_1234.md": "65b2c1f25aff2c25992be5bf61b2b383307209a23df7c1f806027322ea59a914",
+  "dane/ustawy/2023/2023-1234-o-aplikacji-mobywatel.md": "6cd492696c9e036a2f4987c97b9c8c9782e94db8cbeb084aba9ce57ee054ce62",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2023_1234.json": "26201de5b96351b459cc9c1d46a44bc8a137f2dbd8b824668fa9c8ba1b72d4b0"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2016/1579, art. 21p ust. 1 pkt 3",
+   "uzasadnienie": "Wada istnieje, ale jest węższa, niż twierdzi znalezisko. Unieważnienie środka identyfikacji elektronicznej, a takim środkiem jest profil mObywatel (art. 2 pkt 11), prawo przewiduje w art. 21p ust. 1 pkt 3 ustawy o usługach zaufania. Termin z art. 20 ust. 3 pkt 2 może więc w części przypadków ruszyć. Nie obejmuje jednak zwykłego wygaśnięcia profilu wraz z rocznym certyfikatem (art. 10 ust. 2, art. 14 ust. 3), a to przypadek typowy i masowy. Pkt 1 tego samego ustępu wymienia upływ ważności i unieważnienie osobno, więc pominięcia upływu w pkt 2 nie da się pewnie uzupełnić wykładnią. Nie wiadomo, czy po wygaśnięciu dane trzymać 20 lat, krócej czy bezterminowo. Art. 20ac ustawy o informatyzacji okresu nie określa. Traci użytkownik: nie wie, kiedy jego dane zostaną usunięte.",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 21p ust. 1 pkt 3 ustawy o usługach zaufania, który przewiduje unieważnianie środków identyfikacji elektronicznej, więc wada dotyczy tylko zwykłego wygaśnięcia profilu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "20 lat od dnia unieważnienia profilu mObywatel – w przypadku danych, które są przetwarzane w systemie identyfikacji elektronicznej, w którym jest wydawany profil mObywatel.",
+     "akt": "DU/2023/1234",
+     "jednostka": "art. 20 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "6 lat od dnia upływu ważności albo dnia unieważnienia certyfikatu użytkownika",
+     "akt": "DU/2023/1234",
+     "jednostka": "art. 20 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Profil mObywatel zachowuje ważność przez okres ważności certyfikatu podstawowego oraz traci ważność w przypadku utraty ważności albo unieważnienia tego certyfikatu.",
+     "akt": "DU/2023/1234",
+     "jednostka": "art. 14 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wydaje, zawiesza i unieważnia środki identyfikacji elektronicznej;",
+     "akt": "DU/2016/1579",
+     "jednostka": "art. 21p ust. 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Okres przechowywania danych profilu mObywatel liczy się od zdarzenia, którego ustawa nie przewiduje",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka jest rzeczywista. Dokument mObywatel wydaje się na 5 lat (art. 7 ust. 2), a ustawa unieważnia go tylko po zgonie, utracie obywatelstwa (art. 7 ust. 3) i braku aktualizacji danych (art. 8 ust. 3). W obu przepisach dokument i certyfikat wymieniono osobno, więc unieważnienie certyfikatu nie oznacza samo przez się unieważnienia dokumentu. Dla profilu taki skutek zapisano wprost (art. 14 ust. 3). Art. 13 ust. 3 tylko sugeruje, że dawny dokument przestaje działać. Po kradzieży telefonu i zgłoszeniu telefonicznym status dokumentu równoważnego dowodowi (art. 7 ust. 4) jest niejasny dla posiadacza i dla weryfikującego, który może poprzestać na zabezpieczeniach wizualnych (art. 9 ust. 2 pkt 4). Ryzyko zmniejsza możliwość sprawdzenia certyfikatu (art. 9 ust. 2 pkt 3), ale jest ono dobrowolne. Ustawa o dowodach osobistych nie reguluje unieważnienia dokumentu mObywatel.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dokument mObywatel oraz certyfikat podstawowy są automatycznie unieważniane.",
+     "akt": "DU/2023/1234",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dokument mObywatel jest wydawany użytkownikowi aplikacji mObywatel automatycznie, po ustaleniu jego tożsamości, w sposób określony w art. 4 ust. 1, na okres 5 lat.",
+     "akt": "DU/2023/1234",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Profil mObywatel zachowuje ważność przez okres ważności certyfikatu podstawowego oraz traci ważność w przypadku utraty ważności albo unieważnienia tego certyfikatu.",
+     "akt": "DU/2023/1234",
+     "jednostka": "art. 14 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "zabezpieczenia wizualne tego dokumentu, lub",
+     "akt": "DU/2023/1234",
+     "jednostka": "art. 9 ust. 2 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie określa skutku unieważnienia certyfikatu podstawowego ani wydania nowego dokumentu mObywatel dla ważności dotychczasowego dokumentu",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "To drobna usterka redakcyjna. Zarzut dotyczący cudzoziemców się nie broni: art. 7 ust. 2 mówi o „dokumencie mObywatel”, a ten z definicji stwierdza obywatelstwo polskie (art. 2 pkt 8). Przepisu nie da się rozsądnie czytać jako nakazu wydania go cudzoziemcowi. Potwierdza to unieważnienie dokumentu po utracie obywatelstwa (art. 7 ust. 3). Broni się tylko część o obywatelu bez dowodu osobistego. Fotografia z Rejestru Dowodów Osobistych jest obowiązkowym elementem dokumentu (art. 7 ust. 1 pkt 2), a ustawa nie mówi wprost, że bez niej dokumentu się nie wydaje. Wynik jest jednak oczywisty: dokument bez wymaganej treści nie może powstać. Taka osoba może uzyskać dowód osobisty, a korzystanie z aplikacji jest dobrowolne (art. 4 ust. 8). Wystarczy doprecyzowanie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, choć definicja z art. 2 pkt 8 wyklucza wydanie dokumentu cudzoziemcowi, a pozostała część zarzutu ma znaczenie tylko redakcyjne.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dokument mObywatel – dokument mobilny stwierdzający tożsamość i obywatelstwo polskie użytkownika aplikacji mObywatel na terytorium Rzeczypospolitej Polskiej w relacjach wzajemnej fizycznej obecności stron;",
+     "akt": "DU/2023/1234",
+     "jednostka": "art. 2 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "fotografię użytkownika aplikacji mObywatel pobraną z Rejestru Dowodów Osobistych;",
+     "akt": "DU/2023/1234",
+     "jednostka": "art. 7 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dowód osobisty wydaje się obywatelowi Rzeczypospolitej Polskiej.",
+     "akt": "DU/2010/1131",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepis o wydaniu dokumentu mObywatel nie zawiera warunku obywatelstwa polskiego ani dostępności fotografii w Rejestrze Dowodów Osobistych",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.785,
+ "proby": 1
+}

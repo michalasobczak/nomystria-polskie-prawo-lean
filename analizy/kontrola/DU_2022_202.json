@@ -1,0 +1,117 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/202",
+ "tytul": "Ustawa z dnia 26 stycznia 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców paliw gazowych w związku z sytuacją na rynku gazu",
+ "raport": "analizy/DU_2022_202.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_202.md": "44c2be2ea223a082e703ffa5e219a65a3605c0a37f1d74df768c6cd065754055",
+  "dane/ustawy/2022/2022-0202-o-szczegolnych-rozwiazaniach-sluzacych-ochronie-odbiorcow-paliw-gazowych-w-zwiaz.md": "643e4619fe8c19f4c86b2dcf3c06cd3f65fdf688805962c71f7c9f50ecaf69db",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_202.json": "36550bc2a04471e56a7230971bf3c77f8b42233d39281f3d2048e698efbc0dd3"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK. Art. 16 ust. 1 wyznacza dwa progi kary: stały dolny 1 000 000 zł i górny 15% przychodu z poprzedniego roku podatkowego (w wariancie koncesjonowanym 15% przychodu z działalności koncesjonowanej). Gdy przychód jest niższy niż ok. 6,67 mln zł, górna granica jest niższa od dolnej, a przy zerowym przychodzie wynosi 0 zł — każda wymierzona kwota narusza jeden z progów. Art. 16 ust. 5 odsyła wyłącznie do art. 56 ust. 4 i 6–7a PE, pomijając ust. 3a–3c, które w PE rozwiązują przypadek braku przychodu i kolizję progów. KPA (art. 189d, 189f) nie rozstrzyga pierwszeństwa granic. Przy sankcji represyjnej sama niepewność wysokości kary jest wadą; obowiązki z art. 10 ust. 1 i 3 obowiązywały do 31.12.2022 r., a pięcioletnie przedawnienie (art. 189g § 1 KPA) pozwala karać do końca 2027 r.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przedsiębiorstwo energetyczne prowadzące działalność w zakresie obrotu paliwami gazowymi, które nie stosuje się do obowiązku wskazanego w art. 10 ust. 1 lub 3, podlega karze pieniężnej w wysokości nie niższej niż 1 000 000 zł i nie wyższej niż 15% przychodu ukaranego przedsiębiorstwa osiągniętego w poprzednim roku podatkowym, a jeżeli kara pieniężna jest związana z działalnością prowadzoną na podstawie koncesji, to wysokość tej kary nie może być niższa niż 1 000 000 zł i nie wyższa niż 15% przychodu ukaranego przedsiębiorstwa osiągniętego z działalności koncesjonowanej osiągniętego w poprzednim roku podatkowym.",
+     "akt": "DU/2022/202",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do kar pieniężnych, o których mowa w ust. 1 i 3, stosuje się przepisy art. 56 ust. 4 i 6–7a ustawy zmienianej w art. 1.",
+     "akt": "DU/2022/202",
+     "jednostka": "art. 16 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kara pieniężna wymierzana w przypadku, o którym mowa w ust. 3a, nie może być niższa niż dolny próg kary określony odpowiednio w ust. 1 pkt 1, 1b–1e, 1g, 1k, 2, 3a–6c, 7–12, 12d–17b, 18a–27, 30a, 30d, 30g, 30h, 30r–30t, 31, 32, 32a, 35–38.",
+     "akt": "DU/1997/348",
+     "jednostka": "art. 56 ust. 3b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Administracyjna kara pieniężna nie może zostać nałożona, jeżeli upłynęło pięć lat od dnia naruszenia prawa albo wystąpienia skutków naruszenia prawa.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 189g § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kara pieniężna z art. 16 ust. 1 ma dolną granicę wyższą od górnej dla mniejszych sprzedawców gazu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK. Art. 14b ust. 5 pozwala BGK udzielać kredytów o okresie spłaty do 6 lat, a art. 14b ust. 2 nakazuje do ich gwarancji stosować art. 14a. Tymczasem art. 14a ust. 1 ustala stawki opłaty prowizyjnej tylko dla lat 1–4, a ust. 3 i 4 określają podstawę naliczenia i termin zapłaty tylko na dni po 12, 24 i 36 miesiącach — dla piątego i szóstego roku nie ma ani stawki, ani dnia ustalenia kwoty, ani terminu zapłaty. Ten sam art. 14b ust. 4 przewiduje marżę „za 4–6 rok”, co pokazuje, że ustawodawca uwzględnił lata 5–6 w ust. 4, ale nie dostosował do nich art. 14a. Ustawa z 8 maja 1997 r. o poręczeniach i gwarancjach jest wyłączona (art. 14 ust. 3), więc opłaty nie można oprzeć na jej art. 2c. Skutek: minister nie ma ustawowej podstawy do pobrania opłaty za lata 5–6 albo Skarb Państwa ponosi ryzyko gwarancyjne bez wynagrodzenia; piąty rok zaczyna się od grudnia 2026 r.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3) 2% wartości kwoty gwarancji w czwartym roku obowiązywania.",
+     "akt": "DU/2022/202",
+     "jednostka": "art. 14a ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Opłata prowizyjna za każdy kolejny rok obowiązywania gwarancji jest naliczana od kwoty zobowiązania z tytułu udzielonej gwarancji ustalonej przez ministra właściwego do spraw finansów publicznych na dzień przypadający po upływie odpowiednio 12, 24 i 36 miesięcy od dnia zaciągnięcia zobowiązania objętego gwarancją, o której mowa w art. 14 ust. 1.",
+     "akt": "DU/2022/202",
+     "jednostka": "art. 14a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do gwarancji, o których mowa w zdaniu poprzedzającym, stosuje się przepisy art. 14 ust. 3–5, 6– 8 i 10 oraz art. 14a.",
+     "akt": "DU/2022/202",
+     "jednostka": "art. 14b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "przy czym okres ich spłaty nie może być dłuższy niż 6 lat.",
+     "akt": "DU/2022/202",
+     "jednostka": "art. 14b ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "c) za 4–6 rok – 100 bps;",
+     "akt": "DU/2022/202",
+     "jednostka": "art. 14b ust. 4 pkt 1 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do gwarancji, o której mowa w ust. 1, nie stosuje się przepisów ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2021 r. poz. 442, 1535, 2133 i 2232), z wyjątkiem przepisów art. 2b ust. 1, art. 2d, art. 43, art. 44, art. 45 i art. 46, które stosuje się odpowiednio.",
+     "akt": "DU/2022/202",
+     "jednostka": "art. 14 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Opłata prowizyjna od gwarancji kredytów z art. 14b nie jest uregulowana dla piątego i szóstego roku",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 3.1,
+ "koszt_usd": null,
+ "proby": 1
+}

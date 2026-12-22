@@ -1,0 +1,158 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2023/1831",
+ "tytul": "Ustawa z dnia 17 sierpnia 2023 r. o szczególnej opiece geriatrycznej",
+ "raport": "analizy/DU_2023_1831.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2023_1831.md": "9bb149c231f5f9ae1a70db7c92a5d26eb27e458917d5c0c373a766b9ba41329f",
+  "dane/ustawy/2023/2023-1831-o-szczegolnej-opiece-geriatrycznej.md": "94641393ecd6c9fce87f8982bf0dd90bbeb8b50937a2cf3827e157811e94f749",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2023_1831.json": "0bea8417ecc70ac49b8f4a7b4b120243194b17588b04145e7d8c6f76eaca6ca6"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2023/1831 art. 7 pkt 2, art. 13 ust. 2, art. 16 i art. 19 ust. 1",
+   "uzasadnienie": "Zasadna w głównej części. Art. 11 ust. 3 pozwala umieścić centrum w podmiocie leczniczym bez jego zgody, choć oddział geriatryczny wymaga deklaracji (art. 10 ust. 4). Żaden przepis ustawy nie nakazuje temu podmiotowi utworzenia centrum. Obowiązek ma powiat (art. 8 pkt 3, art. 55), ale nie dostał środka wobec cudzego podmiotu. Przy obszarze obejmującym kilka powiatów (art. 11 ust. 1) nie wiadomo, który z nich odpowiada. Zarzut jest jednak przesadzony co do braku wyjścia: powiat może przy aktualizacji planu zgłosić własny podmiot (art. 16 w związku z art. 13 ust. 2), a sąsiednie powiaty mogą zawrzeć porozumienie (art. 19 ust. 1). Wymaga to jednak ich dobrej woli, a tryb z art. 11 ust. 3 ma działać właśnie bez niej. Tracą osoby po 75. roku życia, które mogą nie mieć centrum.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pomija, że powiat może przy aktualizacji planu zgłosić własny podmiot (art. 16 w związku z art. 13 ust. 2), a powiaty mogą podzielić się zadaniem na podstawie art. 19 ust. 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "centrum lokalizuje się w podmiocie leczniczym wykonującym działalność na obszarze działania centrum, biorąc pod uwagę kryteria określone w art. 12.",
+     "akt": "DU/2023/1831",
+     "jednostka": "art. 11 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Lokalizację oddziału geriatrycznego wojewoda określa po otrzymaniu pisemnej deklaracji podmiotu leczniczego prowadzącego szpital",
+     "akt": "DU/2023/1831",
+     "jednostka": "art. 10 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obszar działania centrum obejmuje teren powiatu, jego części, kilku powiatów albo ich części",
+     "akt": "DU/2023/1831",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Powiat jest obowiązany do utworzenia centrum, w przypadku gdy wynika to z wojewódzkiego planu",
+     "akt": "DU/2023/1831",
+     "jednostka": "art. 55",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do aktualizacji wojewódzkiego planu stosuje się odpowiednio przepisy art. 9–15.",
+     "akt": "DU/2023/1831",
+     "jednostka": "art. 16",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek utworzenia centrum zlokalizowanego z urzędu nie ma adresata, który mógłby go wykonać",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2011/654 art. 24 ust. 1 pkt 7",
+   "uzasadnienie": "Usterka redakcyjna bez istotnego skutku. Art. 20 ust. 1 nazywa centrum zakładem leczniczym, a art. 18 ust. 1 i art. 35 ust. 2 traktują je jak podmiot. Zwykła wykładnia daje jednak jeden wynik: stroną porozumienia jest podmiot prowadzący centrum. Gdy oddział i centrum prowadzi ten sam podmiot, porozumienie jest zbędne, bo współdziałanie jednostek zakładu określa regulamin organizacyjny. Zagrożenie karne jest pozorne. Art. 46 ust. 1 dotyczy osoby nieuprawnionej, a art. 17 ust. 1 pkt 1 wprost pozwala tworzyć centrum w strukturze podmiotu wskazanego w planie. Sama ustawa nazywa takie placówki „centrami zdrowia 75+” (art. 2 pkt 2). Trudno więc uznać prowadzącego legalne centrum za nieuprawnionego. Nikt nie traci prawa ani pieniędzy; brzmienie można poprawić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola zawyża wagę: pomija regulamin organizacyjny jako rozwiązanie przy jednym podmiocie oraz to, że art. 46 ust. 1 karze tylko nieuprawnionego, a uprawnienie wynika z art. 17 ust. 1 pkt 1 i planu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Centrum jest zakładem leczniczym w rozumieniu art. 2 ust. 1 pkt 14 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej",
+     "akt": "DU/2023/1831",
+     "jednostka": "art. 20 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "określa porozumienie zawarte pomiędzy podmiotem leczniczym prowadzącym szpital a centrum.",
+     "akt": "DU/2023/1831",
+     "jednostka": "art. 35 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w ramach struktury organizacyjnej podmiotu leczniczego wskazanego w wojewódzkim planie albo",
+     "akt": "DU/2023/1831",
+     "jednostka": "art. 17 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "centrach zdrowia 75+, zwanych dalej „centrami”;",
+     "akt": "DU/2023/1831",
+     "jednostka": "art. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "organizację i zadania poszczególnych jednostek lub komórek organizacyjnych zakładu leczniczego oraz warunki współdziałania tych jednostek lub komórek",
+     "akt": "DU/2011/654",
+     "jednostka": "art. 24 ust. 1 pkt 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Centrum jest zakładem leczniczym, ale ustawa traktuje je jak podmiot: strona porozumienia i nosiciel chronionej nazwy",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Błąd jest prawdziwy, ale drobny. Art. 43 ust. 2 zdanie drugie obejmuje pkt 2–11, a więc także konsultantów krajowych z pkt 4, którzy nie są niczyimi przedstawicielami. Wymogu wniosku nie da się do nich zastosować. Wynik wykładni jest jednak oczywisty: konsultantów powołuje i odwołuje sam minister na podstawie zdania pierwszego. To on powołuje ich także na funkcję konsultanta, więc nie ma z kim się spierać. Brak przepisu o wygaśnięciu członkostwa nie blokuje zmiany, bo minister może odwołać poprzednika i powołać następcę. Zagrożenie kworum jest teoretyczne, a Rada tylko opiniuje i doradza (art. 42 ust. 1). Zakres odesłania można poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Wada i niska waga są ustalone dobrze, ale ocena „istotne” jest zawyżona, bo minister może sam wymienić konsultanta w Radzie, a wpływ na kworum jest teoretyczny.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "minister właściwy do spraw zdrowia powołuje i odwołuje na wniosek podmiotów, których są przedstawicielami.",
+     "akt": "DU/2023/1831",
+     "jednostka": "art. 43 ust. 2 zdanie drugie",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członków Krajowej Rady, o których mowa w ust. 1, powołuje i odwołuje minister właściwy do spraw zdrowia.",
+     "akt": "DU/2023/1831",
+     "jednostka": "art. 43 ust. 2 zdanie pierwsze",
+     "zgodny": true
+    },
+    {
+     "tekst": "Krajowa Rada jest organem opiniodawczo-doradczym ministra właściwego do spraw zdrowia.",
+     "akt": "DU/2023/1831",
+     "jednostka": "art. 42 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw zdrowia może powołać konsultanta krajowego spośród specjalistów z poszczególnych dziedzin medycyny",
+     "akt": "DU/2009/419",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wymóg wniosku „podmiotu, którego są przedstawicielami” obejmuje konsultantów krajowych, którzy nikogo nie reprezentują",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.392,
+ "proby": 1
+}

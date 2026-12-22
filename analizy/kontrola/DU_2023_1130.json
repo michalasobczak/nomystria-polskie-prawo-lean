@@ -1,0 +1,193 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2023/1130",
+ "tytul": "Ustawa z dnia 9 maja 2023 r. o Funduszu Ochrony Rolnictwa",
+ "raport": "analizy/DU_2023_1130.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2023_1130.md": "859cf060c8709c2dfa27d3b03d5541f765da2f364a63c683bb0aaedff238dfd3",
+  "dane/ustawy/2023/2023-1130-o-funduszu-ochrony-rolnictwa.md": "ac7e0d7f44248c2f13e2e8f11998511813a8bb074469d64dbe7274e3c49d27cb",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2023_1130.json": "324db7e19be442977b276425f195a528f86e73b6c4b7261d84d7637675ce9b33"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 4 ust. 2 nie mówi wprost, że próg liczy się od sumy z kwotą przeniesioną, a art. 5 ust. 1b mówi to wyraźnie. Przepisy da się jednak rozsądnie pogodzić: kwota zaliczona na kolejny rok powiększa wpłatę za ten rok, a ust. 1b jest regułą szczególną wobec ust. 1a. Stawka sporu jest znikoma. Każda z dwóch kwot rocznych nie przekracza pięciokrotności kosztów upomnienia, więc ich suma nie przekracza dziesięciokrotności. Do tej granicy wierzyciel może w ogóle nie wszczynać egzekucji (art. 6 § 1 ustawy egzekucyjnej), a drobnych odsetek nie nalicza się (art. 54 § 1 pkt 5 Ordynacji podatkowej). Brzmienie warto ujednolicić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała rozbieżność, ale nie sprawdziła, jak małych kwot dotyczy spór ani że przy takich kwotach egzekucja nie jest obowiązkowa, a drobnych odsetek się nie nalicza.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "tę kwotę zalicza się na poczet wpłat na Fundusz za kolejny rok, w którym wysokość kwoty naliczonej z tytułu tych wpłat przekroczyła pięciokrotność kosztów tego upomnienia",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w którym wysokość kwoty naliczonej z tytułu wpłaty na Fundusz po uwzględnieniu kwoty, o której mowa w ust. 1a, przekroczyła pięciokrotność kosztów upomnienia",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 5 ust. 1b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wierzyciel może nie podejmować czynności zmierzających do zastosowania środków egzekucyjnych, jeżeli wysokość należności pieniężnej nie przekracza dziesięciokrotności kosztów upomnienia",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 6 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli wysokość odsetek nie przekraczałaby trzykrotności wartości opłaty pobieranej przez operatora wyznaczonego",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 54 § 1 pkt 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dwie różne reguły przenoszenia drobnych kwot wpłat na kolejny rok",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2003/535 art. 239a (tylko gdy ogłoszono upadłość i zgłoszono wierzytelność)",
+   "uzasadnienie": "Wada jest realna. Art. 10 ust. 2a pkt 1 wskazuje dzień wydania decyzji, a pkt 2 nie wskazuje dnia oceny przedawnienia. Bliższa tekstowi jest ocena na dzień decyzji, ale wtedy rolnik może stracić całą rekompensatę przez samo trwanie sprawy. Wniosek nie wstrzymuje przedawnienia, bo przerywa je dopiero ostateczna decyzja przyznająca (art. 12 ust. 1). Roszczenia rolników przedawniają się po dwóch latach, z końcem roku (art. 554 i 118 KC). Decyzja wydana do 30 listopada zwykle zdąży przed tą datą, ale opóźnienie lub odwołanie od odmowy może ją przekroczyć. Zgłoszenie wierzytelności chroni tylko w upadłości, nie przy oddaleniu wniosku z braku majątku. Pozostaje pozew przeciw niewypłacalnemu dłużnikowi, czyli obejście kosztowne. Dotyczy to węższej grupy spraw, stąd waga średnia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła, że przedawnienie kończy się 31 grudnia, a decyzja ma zapaść do 30 listopada, więc problem dotyczy głównie spraw opóźnionych i odwoławczych.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "istniejącą w dniu wydania decyzji, o której mowa w art. 12 ust. 1;",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 10 ust. 2a pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku której nie minął termin jej przedawnienia;",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 10 ust. 2a pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wydanie decyzji o przyznaniu rekompensaty przerywa bieg terminu przedawnienia wierzytelności, o której mowa w art. 11 ust. 1, w dniu, w którym ta decyzja stała się ostateczna",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "roszczenia prowadzących gospodarstwa rolne z tytułu sprzedaży płodów rolnych i leśnych przedawniają się z upływem lat dwóch",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 554",
+     "zgodny": true
+    },
+    {
+     "tekst": "koniec terminu przedawnienia przypada na ostatni dzień roku kalendarzowego",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 118",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zgłoszenie wierzytelności przerywa bieg terminu przedawnienia.",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 239a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, na jaki dzień ocenia się przedawnienie wierzytelności objętej wnioskiem o rekompensatę",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "To drobna luka rachunkowa. Art. 8 rzeczywiście nie wymienia zwrotów rekompensaty ani odsetek z art. 14 ust. 3. Nie wynika z tego jednak, że Krajowy Ośrodek może te pieniądze zatrzymać. Rekompensatę wypłaca się ze środków Funduszu (art. 10 ust. 1), a Fundusz jest wyodrębnionym rachunkiem (art. 2 ust. 1). Zwrot świadczenia naturalnie wraca więc na ten rachunek, a odsetki jako należność uboczna dzielą jego los. Plan finansowy obejmuje też stan środków i należności (art. 9 ust. 2 pkt 1), więc zwroty z późniejszych lat da się w nim ująć. Obowiązek zwrotu i prawa rolników nie są zagrożone, a wpływ na stawkę rekompensat jest hipotetyczny. Katalog można uzupełnić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola przyjęła ryzyko zaliczenia zwrotów do przychodów Krajowego Ośrodka, choć nie rozważyła, że Fundusz jest wyodrębnionym rachunkiem, z którego rekompensatę wypłacono.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Fundusz stanowi wyodrębniony rachunek bankowy, którym dysponuje Krajowy Ośrodek Wsparcia Rolnictwa",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ze środków finansowych Funduszu przyznaje się i wypłaca rekompensatę producentowi rolnemu",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "stanie środków na początek i na koniec roku kalendarzowego obejmującym środki finansowe, należności i zobowiązania;",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 9 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nadmiernie lub nienależnie pobrana rekompensata podlega zwrotowi wraz z odsetkami za zwłokę",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 14 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwroty nienależnie pobranej rekompensaty wraz z odsetkami nie należą do zamkniętego katalogu dochodów Funduszu",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Brak terminu i sankcji jest faktem, ale skutek jest niewielki. Art. 11 ust. 5 nie określa terminu, a art. 17 ust. 1 karze tylko za naruszenia dotyczące wykazu z art. 11 ust. 1. Przypadek jest jednak rzadki: chodzi o zagraniczny podmiot z oddziałem lub przedstawicielstwem w Polsce, wobec którego za granicą odmówiono wszczęcia upadłości. Prawo do rekompensaty nie zależy od wykonania tych obowiązków, bo rolnik składa wniosek sam. Ma na to dużo czasu: art. 12 ust. 2 obejmuje niewypłacalność od 1 stycznia drugiego roku wstecz, co daje cztery lub pięć naborów. Nawet informacja spóźniona o rok pozostawia co najmniej dwa nabory. Kara wobec podmiotu bez majątku lub definitywnie zamkniętego miałaby małą skuteczność. Wystarczy dodać termin przy okazji innej zmiany.",
+   "uwaga_do_kontroli": "Kontrola powołała ryzyko przegapienia naborów, ale nie zauważyła, że jedna niewypłacalność mieści się w czterech lub pięciu kolejnych naborach.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "informuje producenta rolnego i grupę, którzy nie otrzymali zapłaty za zbyte produkty rolne, o przekazaniu dokumentów, o których mowa w pkt 1.",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 11 ust. 5 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie przekazuje wykazu, o którym mowa w art. 11 ust. 1, albo nie przekazuje tego wykazu w terminie określonym w tym przepisie",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 17 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku gdy podmiot skupujący stał się niewypłacalny niewcześniej niż 1 stycznia drugiego roku poprzedzającego dany rok i niepóźniej niż 30 czerwca danego roku",
+     "akt": "DU/2023/1130",
+     "jednostka": "art. 12 ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązki osoby upoważnionej przy niewypłacalności podmiotu zagranicznego nie mają terminu ani sankcji",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.646,
+ "proby": 1
+}

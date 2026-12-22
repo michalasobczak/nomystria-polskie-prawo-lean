@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2023/1722",
+ "tytul": "Ustawa z dnia 13 lipca 2023 r. o szczególnych rozwiązaniach dotyczących regulacji stanu prawnego niektórych dróg ogólnodostępnych",
+ "raport": "analizy/DU_2023_1722.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2023_1722.md": "09e4cb7ae6245af34053926d8126cd0c2d9bd50e0dff2620ac49047e7f73c223",
+  "dane/ustawy/2023/2023-1722-o-szczegolnych-rozwiazaniach-dotyczacych-regulacji-stanu-prawnego-niektorych-dro.md": "78cfb7dafc55064dece27b627e5b08a5b4a1a8c1a281f22011b620c6c271ebdc",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2023_1722.json": "04fdbe73d5d77eb103bf8a71750e3c7162cc29cfb72d552445a0e99f9f452d9e"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1997/741 art. 117 ust. 1 i 2 w zw. z DU/2023/1722 art. 11 ust. 2",
+   "uzasadnienie": "Usterka jest zasadna. Art. 5 ust. 4 i 5 unieważniają także obrót nieruchomościami prywatnymi, a ustawa nie nakazuje ujawnić zakazu ani wszczęcia postępowania w księdze wieczystej. Właściciel dowiaduje się o zakazie z zawiadomienia (art. 5 ust. 2 pkt 3), nabywca i notariusz nie. Przy skutecznym doręczeniu na nieaktualny adres nie wie nawet właściciel. Nabywca płaci wtedy za nieważną umowę. Art. 117 ugn można próbować stosować przez art. 11 ust. 2, ale dotyczy on postępowania wywłaszczeniowego, więc obowiązek starosty nie jest pewny. Nie usuwa on też drugiej wady: zawiadomienie trafia do kilku adresatów w różnych dniach, a przy nieuregulowanym stanie prawnym doręcza się je tylko wnioskodawcy. Od daty zakazu zależy ważność umowy. Sytuacja jest przewidywalna, bo drogi osiedlowe bywają zbywane razem z domami.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola opiera się na art. 16 ust. 1 ukwh, który dotyczy praw osobistych i roszczeń, a nie wzmianki o wszczęciu postępowania, i nie ocenia, jak realna jest strata nabywcy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Z dniem doręczenia zawiadomienia, o którym mowa w ust. 1, nieruchomości objęte wnioskiem, o którym mowa w art. 4 ust. 2, nie mogą być przedmiotem obrotu",
+     "akt": "DU/2023/1722",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Czynność dokonana z naruszeniem ust. 4 jest nieważna.",
+     "akt": "DU/2023/1722",
+     "jednostka": "art. 5 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "starosta wysyła zawiadomienie, o którym mowa w ust. 1, jedynie wnioskodawcy, zaś pozostałe strony postępowania zawiadamia, w drodze obwieszczenia",
+     "akt": "DU/2023/1722",
+     "jednostka": "art. 5 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "składa w sądzie wniosek o ujawnienie w księdze wieczystej wszczęcia postępowania wywłaszczeniowego",
+     "akt": "DU/1997/741",
+     "jednostka": "art. 117 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz obrotu sankcjonowany nieważnością nie jest jawny dla osób trzecich i nie ma jasnej chwili początkowej",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168 art. 24 § 1 pkt 4 i art. 26 § 2 i 3",
+   "uzasadnienie": "Usterka jest zasadna. W mieście na prawach powiatu prezydent składa wniosek za gminę (art. 4 ust. 2), a jako starosta orzeka o odebraniu własności i ustala odszkodowanie, które płaci to miasto (art. 9 ust. 2 i 8). Art. 25 KPA obejmuje tylko interes majątkowy kierownika i jego bliskich. Można powołać art. 24 § 1 pkt 4 KPA (przedstawiciel strony), ale przepis mówi o pracowniku, więc wynik jest sporny. W innych sprawach ustawodawca wpisywał wyłączenie wprost (art. 142 ust. 2 ugn). Kontrargument: zwykłe wywłaszczenie na wniosek gminy (art. 112 ust. 4 i art. 115 ust. 1 ugn) też nie ma takiej reguły, więc brak może być świadomy. Nie usuwa to jednak sporu o bezstronność ani ryzyka wznowienia (art. 145 § 1 pkt 3 KPA). Odwołanie do wojewody łagodzi skutek, stąd waga średnia.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazuje art. 24 § 1 pkt 4 KPA, ale powołuje rozbieżne orzecznictwo bez wskazania orzeczeń i pomija, że ugn w zwykłym wywłaszczeniu na wniosek gminy (art. 112 ust. 4, art. 115 ust. 1) też nie wyłącza prezydenta miasta.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Decyzję o nabyciu nieruchomości wydaje właściwy miejscowo starosta wykonujący zadania z zakresu administracji rządowej na wniosek wójta (burmistrza, prezydenta miasta).",
+     "akt": "DU/2023/1722",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Miasto na prawach powiatu jest gminą wykonującą zadania powiatu na zasadach określonych w tej ustawie.",
+     "akt": "DU/1998/578",
+     "jednostka": "art. 92 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w której był świadkiem lub biegłym albo był lub jest przedstawicielem jednej ze stron",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 24 § 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "w których stroną postępowania jest gmina lub powiat, prezydent miasta na prawach powiatu sprawujący funkcję starosty podlega wyłączeniu",
+     "akt": "DU/1997/741",
+     "jednostka": "art. 142 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "W mieście na prawach powiatu ta sama osoba wnioskuje o wywłaszczenie i o nim orzeka",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.573,
+ "proby": 1
+}

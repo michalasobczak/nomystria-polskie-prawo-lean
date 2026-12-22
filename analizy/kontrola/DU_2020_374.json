@@ -1,0 +1,193 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2020/374",
+ "tytul": "Ustawa z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych",
+ "raport": "analizy/DU_2020_374.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2020_374.md": "d1cf1be011dfa8c1de192bf6fb2aa871add48d147f9e7fcbf870c663f5de5b26",
+  "dane/ustawy/2020/2020-0374-o-szczegolnych-rozwiazaniach-zwiazanych-z-zapobieganiem-przeciwdzialaniem-i-zwal.md": "03ee9f35ec69aa16297d09625ad8990e5c1c65eec9cd581a20b51c68a5283669",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2020_374.json": "6974bd601ba322172a3f866fe7191c2dcd494b4cd2b974973a8b93ee3f2d84f5"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu. Art. 11d ust. 2 każe usunąć dane Policji „w terminie jednego miesiąca po upływie obowiązywania niniejszej ustawy”, ale ustawa jako całość nigdy nie przestaje obowiązywać: art. 36 wygasza tylko wyliczone jednostki (art. 11–11c, nie 11d), a art. 37 reguluje wyłącznie wejście w życie; przepisy takie jak art. 35 czy art. 15kc działają bezterminowo. Termin z ust. 2 nigdy nie zacznie biec, więc gwarancja retencyjna jest niewykonalna. W korpusie nie ma przepisu dającego termin usunięcia (Konstytucja art. 51 ust. 2 to standard, KPA art. 189g § 1 dotyczy tylko kar). Ewentualne ograniczenie wynikałoby z RODO, aktu spoza korpusu, co nie usuwa wady przepisu szczególnego. Osoba, której dane dotyczą, realnie nie może dochodzić ich usunięcia w oznaczonym terminie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2. Wszystkie informacje, w tym dane osobowe, uzyskane w toku realizacji czynności, o których mowa w ust. 1, usuwa się lub niszczy w terminie jednego miesiąca po upływie obowiązywania niniejszej ustawy.",
+     "akt": "DU/2020/374",
+     "jednostka": "art. 11d ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Przepisy art. 4b–4d, art. 5, art. 6 ust. 1, art. 7b, art. 7d, art. 8, art. 10– 10c, art. 11–11c, art. 12, art. 12b, art. 13, art. 14–14b tracą moc po upływie 180 dni od dnia wejścia w życie niniejszej ustawy.",
+     "akt": "DU/2020/374",
+     "jednostka": "art. 36 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 37. Ustawa wchodzi w życie z dniem następującym po dniu ogłoszenia[^27].",
+     "akt": "DU/2020/374",
+     "jednostka": "art. 37",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek usunięcia danych z kontroli kwarantanny zależy od zdarzenia, które nie nastąpi",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna i wynika z tekstu: art. 15zo pkt 1, pozostający w mocy bezterminowo, określa kompetencję organu JST wyłącznie przez odesłanie do art. 15zn pkt 1 i 2, a art. 15zn utracił moc z dniem 1 stycznia 2021 r. na podstawie art. 36 ust. 2. Żaden przepis nie utrzymuje skuteczności odesłania do jednostki, która wygasła. Jednak skutek może wystąpić tylko przy ponownym ogłoszeniu stanu zagrożenia epidemicznego albo stanu epidemii z powodu COVID-19 (art. 2 ust. 1), a stan epidemii został odwołany 16 maja 2022 r. (przypis do ustawy) — obecnie jest to przypadek czysto teoretyczny. Usterka redakcyjna do poprawienia przy okazji nowelizacji, nie wymaga pilnej interwencji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) wójt (burmistrz, prezydent miasta), zarząd powiatu lub zarząd województwa może dokonać zmian i czynności, o których mowa w art. 15zn pkt 1 i 2,",
+     "akt": "DU/2020/374",
+     "jednostka": "art. 15zo pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 15zn. (utracił moc)",
+     "akt": "DU/2020/374",
+     "jednostka": "art. 15zn",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Przepisy art. 6 ust. 2, art. 15zn, art. 15va i art. 15vb tracą moc z dniem 1 stycznia 2021 r.",
+     "akt": "DU/2020/374",
+     "jednostka": "art. 36 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 15zo pkt 1 odsyła do art. 15zn, który utracił moc",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika z zestawienia przepisów. Wypłaty z Funduszu Pomocowego uruchamia komunikat ministra (art. 15kc ust. 14), którego ustawa nie lokalizuje w czasie ani miejscu ogłoszenia, a termin złożenia wniosków wiąże sztywno z 14-dniowym terminem zwrotu z art. 47 ust. 6 ustawy o imprezach turystycznych (art. 15kc ust. 16, pod rygorem z ust. 16a). Jeśli komunikat ukaże się później niż 14 dni po rozwiązaniu umowy, uprawnienie powstaje po upływie terminu na jego realizację. Odesłanie przez art. 15kc ust. 23 do art. 15ka ust. 19 nie ratuje sytuacji, bo ten uznaje termin za zachowany tylko do dnia z art. 36a ust. 2, czyli 31 grudnia 2020 r. — data martwa. Podróżny, który najszybciej odstąpił od umowy, traci dostęp do wypłaty; zachowuje jedynie roszczenie cywilne przeciw organizatorowi (art. 47 ust. 6 ustawy o imprezach), więc waga średnia, nie wysoka. KPA nie ma tu zastosowania — UFG działa w formach cywilnoprawnych.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "16. Organizator turystyki oraz podróżny składa wniosek o wypłatę przed upływem terminu zwrotu określonego w art. 47 ust. 6 ustawy z dnia 24 listopada 2017 r. o imprezach turystycznych i powiązanych usługach turystycznych.",
+     "akt": "DU/2020/374",
+     "jednostka": "art. 15kc ust. 16",
+     "zgodny": true
+    },
+    {
+     "tekst": "16a. W przypadku niezłożenia w terminie, o którym mowa w art. 47 ust. 6 ustawy z dnia 24 listopada 2017 r. o imprezach turystycznych i powiązanych usługach turystycznych, wniosku organizatora turystyki albo wniosku podróżnego umożliwiających powiązanie tych wniosków, złożony wniosek pozostawia się bez rozpoznania, o czym informuje się organizatora turystyki albo podróżnego za pośrednictwem systemu teleinformatycznego Ubezpieczeniowego Funduszu Gwarancyjnego.",
+     "akt": "DU/2020/374",
+     "jednostka": "art. 15kc ust. 16a",
+     "zgodny": true
+    },
+    {
+     "tekst": "23. W zakresie wypłat, o которых mowa w ust. 14, przepisy art. 15ka ust. 1–19, 22–28, 31, 32 i 37 oraz art. 15kb ust. 5, 6, 7c i 8, stosuje się odpowiednio, przy czym wypłata podlega zwrotowi do Funduszu Pomocowego.",
+     "akt": "DU/2020/374",
+     "jednostka": "art. 15kc ust. 23",
+     "zgodny": false
+    },
+    {
+     "tekst": "19. W przypadku złożenia przez organizatora turystyki oraz podróżnego wniosku o wypłatę przed upływem terminu zwrotu określonego w art. 47 ust. 6 ustawy z dnia 24 listopada 2017 r. o imprezach turystycznych i powiązanych usługach turystycznych, jak również po jego upływie, lecz w terminie nie dłuższym niż do dnia, o którym mowa w art. 36a ust. 2, termin zwrotu poniesionych opłat i wpłat, o którym mowa w art. 47 ust. 6 ustawy z dnia 24 listopada 2017 r. o imprezach turystycznych i powiązanych usługach turystycznych, uznaje się za zachowany, w przypadku dokonania wypłaty, o której mowa w ust. 1, na rzecz podróżnych przez Ubezpieczeniowy Fundusz Gwarancyjny.",
+     "akt": "DU/2020/374",
+     "jednostka": "art. 15ka ust. 19",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Wnioski, o których mowa w art. 15ka ust. 2 oraz ust. 9, są składane do dnia 31 grudnia 2020 r.",
+     "akt": "DU/2020/374",
+     "jednostka": "art. 36a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "6. Organizator turystyki dokonuje zwrotu poniesionych opłat i wpłat, o których mowa w ust. 4 i 5, w terminie 14 dni od dnia rozwiązania umowy o udział w imprezie turystycznej. Przepis ust. 2 stosuje się odpowiednio.",
+     "akt": "DU/2017/2361",
+     "jednostka": "art. 47 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Termin na wniosek o wypłatę z Turystycznego Funduszu Pomocowego może upłynąć przed ogłoszeniem komunikatu, który uruchamia wypłaty",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłania do wygasłych przepisów rzeczywiście istnieją: art. 8b i art. 15zzzj ust. 1 odsyłają do art. 8 („utracił moc” na podstawie art. 36 ust. 1), a art. 6 ust. 3 i 4 dotyczą zamówień z ust. 1 lub 2, które również utraciły moc (art. 36 ust. 1 i 2). Nie ma jednak realnego skutku prawnego: w art. 15zzzj ust. 1 występuje alternatywa „lub”, więc podstawa z art. 8a działa samodzielnie, a naruszenia z okresu obowiązywania art. 8 nie mogą być już ukarane — przedawnienie pięcioletnie z art. 189g § 1 KPA zamknęło ten okres. Obowiązek publikacji z art. 6 ust. 4 wygasł najpóźniej w styczniu 2021 r. To usterka czysto porządkowa w przepisie represyjnym; do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 8. (utracił moc)",
+     "akt": "DU/2020/374",
+     "jednostka": "art. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 8b. Zakazuje się stosowania w obrocie na terytorium Rzeczypospolitej Polskiej cen lub marż wyższych niż maksymalne ceny lub marże ustalone zgodnie z przepisami art. 8 i art. 8a.",
+     "akt": "DU/2020/374",
+     "jednostka": "art. 8b",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Karze pieniężnej podlega ten, kto wbrew przepisowi art. 8b stosuje ceny lub marże wyższe niż ustalone zgodnie z obwieszczeniem, o którym mowa w art. 8, lub z przepisami wykonawczymi wydanymi na podstawie art. 8a.",
+     "akt": "DU/2020/374",
+     "jednostka": "art. 15zzzj ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Do zamówień, o których mowa w ust. 1, w zakresie, w jakim dotyczą inwestycji, o której mowa w art. 95d ust. 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2020 r. poz. 1398, 1492, 1493, 1578 i 1875), nie stosuje się warunku uzyskania opinii o celowości inwestycji, o której mowa w tym przepisie.",
+     "akt": "DU/2020/374",
+     "jednostka": "art. 6 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 1. Administracyjna kara pieniężna nie może zostać nałożona, jeżeli upłynęło pięć lat od dnia naruszenia prawa albo wystąpienia skutków naruszenia prawa.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 189g § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepisy odsyłają do art. 8 oraz art. 6 ust. 1 i 2, które utraciły moc",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 5.5,
+ "koszt_usd": null,
+ "proby": 1
+}
