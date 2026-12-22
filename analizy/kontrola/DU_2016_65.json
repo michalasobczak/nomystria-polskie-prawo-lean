@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2016/65",
+ "tytul": "Ustawa z dnia 22 grudnia 2015 r. o zasadach uznawania kwalifikacji zawodowych nabytych w państwach członkowskich Unii Europejskiej",
+ "raport": "analizy/DU_2016_65.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2016_65.md": "dbf0b10130efc171b3c552910ba0cdff3c512185124cbb93c1630f726775068c",
+  "dane/ustawy/2016/2016-0065-o-zasadach-uznawania-kwalifikacji-zawodowych-nabytych-w-panstwach-czlonkowskich.md": "8132aeee222234ad5da4bc1beb2cca16d2171af3cc109747e7bf68773764d2a3",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2016_65.json": "f831c933eb5d8da21fe0eaece2c261e1745595b2c40574e4f5db41fb790667e1"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "NIEROZSTRZYGNIETE",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: na podstawie samej ustawy nie można rozstrzygnąć. Dosłowne brzmienie art. 45 ust. 7 uzależnia automatyczne wydanie legitymacji wyłącznie od jej niewydania w terminie, a art. 45 ust. 2 pkt 2 pozwala w tym terminie nałożyć staż lub test; rozdział 6 nie zawiera odpowiednika art. 25 ust. 2 ani art. 34 ust. 4, więc literalnie luka istnieje. Jednak art. 40 ust. 2 nakazuje w tym postępowaniu stosować rozporządzenie (UE) 2015/983, które może wyłączać fikcję przy nałożonym środku wyrównawczym i regulować termin po jego zakończeniu. Tego aktu nie ma w korpusie, a od niego zależy wynik.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "Art. 4d dyrektywy 2005/36/WE oraz rozporządzenie wykonawcze Komisji (UE) 2015/983 (EUR-Lex): czy terminowe nałożenie środka wyrównawczego wyłącza automatyczne wydanie europejskiej legitymacji zawodowej przez system IMI i jaki termin biegnie po zakończeniu stażu adaptacyjnego lub testu umiejętności; praktyka działania modułu EPC w systemie IMI; orzecznictwo sądów administracyjnych dotyczące art. 45 ust. 7.",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli właściwy organ nie wyda europejskiej legitymacji zawodowej w terminach określonych w ust. 2 albo 3, albo w terminach przedłużonych zgodnie z ust. 6, europejska legitymacja zawodowa zostaje automatycznie wydana przez system IMI i wysłana za jego pośrednictwem do składającego wniosek o jej wydanie.",
+     "akt": "DU/2016/65",
+     "jednostka": "art. 45 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) może zobowiązać: a) osobę, o której mowa w ust. 1 pkt 1, do odbycia stażu adaptacyjnego lub przystąpienia do testu umiejętności, zgodnie z art. 20 ust. 1, b) usługodawcę, o którym mowa w ust. 1 pkt 2, do przystąpienia do testu umiejętności, zgodnie z art. 34 ust. 2 pkt 3.",
+     "akt": "DU/2016/65",
+     "jednostka": "art. 45 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku wnioskodawcy, który odbywa staż adaptacyjny lub przystępuje do testu umiejętności, bieg terminu, o którym mowa w ust. 1, ulega zawieszeniu do dnia uzyskania przez właściwy organ oceny, o której mowa w przepisach wydanych na podstawie art. 22.",
+     "akt": "DU/2016/65",
+     "jednostka": "art. 25 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W postępowaniu, o którym mowa w ust. 1, stosuje się przepisy rozporządzenia wykonawczego Komisji (UE) 2015/983 z dnia 24 czerwca 2015 r. w sprawie procedury wydawania europejskiej legitymacji zawodowej oraz stosowania mechanizmu ostrzegania na podstawie dyrektywy 2005/36/WE Parlamentu Europejskiego i Rady.",
+     "akt": "DU/2016/65",
+     "jednostka": "art. 40 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Fikcja wydania europejskiej legitymacji zawodowej działa także wtedy, gdy organ w terminie nałożył środek wyrównawczy, a po tym środku brak terminu na rozstrzygnięcie",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: luka potwierdzona tekstem. Art. 56 ust. 7 każe usunąć ostrzeżenie z IMI w ciągu trzech dni od wykonania albo uchylenia orzeczenia, ale ust. 3 nakłada obowiązek informacyjny tylko co do wygaśnięcia okresu sankcji (pkt 2) i orzeczeń wydanych na skutek wznowienia (pkt 3). Uchylenie wyroku w kasacji czy uznanie środka karnego za wykonany nie mieszczą się w tych kategoriach, a KPK i KK nie nakładają na sądy obowiązku zawiadomienia właściwego organu; KPA nie ma tu zastosowania. Wniosek osoby zainteresowanej o usunięcie (ust. 5–6) łagodzi skutek, więc waga niska — poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Ostrzeżenia usuwa się z systemu IMI w terminie trzech dni od dnia wykonania albo uchylenia orzeczenia.",
+     "akt": "DU/2016/65",
+     "jednostka": "art. 56 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "o wygaśnięciu okresu obowiązywania sankcji, o których mowa w ust. 1;",
+     "akt": "DU/2016/65",
+     "jednostka": "art. 56 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "o orzeczeniach wydanych na skutek wznowienia postępowania w sprawie, w której zostały nałożone sankcje, o których mowa w ust. 1.",
+     "akt": "DU/2016/65",
+     "jednostka": "art. 56 ust. 3 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściwy organ zawiadamia osobę, której dotyczy informacja, o której mowa w ust. 1 albo 2, o przekazaniu tej informacji organom państw członkowskich i jej treści oraz o możliwości złożenia wniosku o jej sprostowanie albo usunięcie.",
+     "akt": "DU/2016/65",
+     "jednostka": "art. 56 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak obowiązku informowania właściwego organu o uchyleniu orzeczenia i o uznaniu środka karnego za wykonany, choć od tych zdarzeń biegnie 3-dniowy termin usunięcia ostrzeżenia z systemu IMI",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: niespójność terminologiczna potwierdzona, ale o niskiej wadze. Art. 29 ust. 4 pkt 2 wskazuje jako przeprowadzającego egzamin właściwy organ, natomiast ust. 5 i ust. 9 pkt 3 mówią o „jednostce przeprowadzającej egzamin”, którą minister może wskazać w rozporządzeniu. Część zarzutu — wątpliwość, czy egzamin zdany przed wskazaną jednostką ma moc na podstawie ust. 4 pkt 2 — słabnie wobec ust. 7, który zaświadczenie uzależnia od „wyniku egzaminu” bez względu na podmiot. Pozostaje redakcyjna niezręczność co do ustalania opłaty, gdy egzamin przeprowadza sam organ. Poprawka przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "złożenie egzaminu z języka polskiego, przeprowadzanego przez właściwy organ.",
+     "akt": "DU/2016/65",
+     "jednostka": "art. 29 ust. 4 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Za przeprowadzenie egzaminu z języka polskiego jest pobierana opłata, której wysokość ustala jednostka przeprowadzająca egzamin. Opłatę wnosi się na rachunek bankowy jednostki przeprowadzającej egzamin.",
+     "akt": "DU/2016/65",
+     "jednostka": "art. 29 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "jednostki przeprowadzające egzamin z języka polskiego",
+     "akt": "DU/2016/65",
+     "jednostka": "art. 29 ust. 9 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "właściwy organ na podstawie dokumentu, o którym mowa w ust. 4 pkt 1, lub na podstawie wyniku egzaminu z języka polskiego wydaje zaświadczenie",
+     "akt": "DU/2016/65",
+     "jednostka": "art. 29 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niespójne określenie podmiotu przeprowadzającego egzamin z języka polskiego",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.4,
+ "koszt_usd": null,
+ "proby": 1
+}

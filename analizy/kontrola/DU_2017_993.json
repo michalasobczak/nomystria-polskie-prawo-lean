@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2017/993",
+ "tytul": "Ustawa z dnia 7 kwietnia 2017 r. o czasie pracy na statkach żeglugi śródlądowej",
+ "raport": "analizy/DU_2017_993.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2017_993.md": "191ed9cc1cc309c809fa80a9e36e979bac4cad3409866768843fa88c9377a7cb",
+  "dane/ustawy/2017/2017-0993-o-czasie-pracy-na-statkach-zeglugi-srodladowej.md": "90d34ea1798d0f6735af6d25484db861e1c4f7c765fe32c8c5cd3180d24f1397",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2017_993.json": "4d38f90cb6a4908f50d726d2b3c2604feb4b765e12bfe33d64b5513f33de11df"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "Kodeks pracy (DU/1974/141) art. 229 § 4 i art. 231; ustawa o żegludze śródlądowej (DU/2001/43) art. 36b ust. 7",
+   "uzasadnienie": "Wada jest zasadna, najwyraźniej wobec personelu pokładowego. Art. 9 ust. 3 obejmuje wszystkich pracowników z art. 1, ale uruchamia go tylko świadectwo z art. 36b ust. 2 ustawy o żegludze śródlądowej. Obowiązek posiadania świadectwa ma członek załogi (art. 36b ust. 1), a personel pokładowy to osoby spoza załogi (art. 2 pkt 5). Świadectwo stwierdza ogólną zdolność do pracy na statkach, nie do pracy w nocy. Załodze mogą częściowo pomóc ograniczenia z art. 36b ust. 7. Kodeks pracy luki nie zamyka: art. 229 § 4 tylko zakazuje dopuszczenia do pracy, a art. 231 wymaga wypadku przy pracy lub choroby zawodowej. Kelner lub pokojowa na statku z noclegami może więc stracić pracę zamiast przejść na dzień. Brak wskazania pracodawcy w art. 9 ust. 3 to drobiazg, jasny w wykładni.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "którzy zostali uznani za niezdolnych do wykonywania pracy w porze nocnej na podstawie świadectwa zdrowia, o którym mowa w art. 36b ust. 2 ustawy z dnia 21 grudnia 2000 r. o żegludze śródlądowej",
+     "akt": "DU/2017/993",
+     "jednostka": "art. 9 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "osoby wykonujące pracę na statku pasażerskim zatrudnione na podstawie umowy o pracę, niebędące członkami załogi",
+     "akt": "DU/2017/993",
+     "jednostka": "art. 2 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członek załogi statku ma wykazywać się stanem zdrowia odpowiednim do zakresu pracy na statkach żeglugi śródlądowej, potwierdzonym świadectwem zdrowia.",
+     "akt": "DU/2001/43",
+     "jednostka": "art. 36b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "stwierdzenie o zdolności albo niezdolności badanej osoby do pracy na statkach żeglugi śródlądowej",
+     "akt": "DU/2001/43",
+     "jednostka": "art. 36b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracodawca nie może dopuścić do pracy pracownika bez aktualnego orzeczenia lekarskiego stwierdzającego brak przeciwwskazań do pracy na określonym stanowisku",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 229 § 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "który stał się niezdolny do wykonywania dotychczasowej pracy wskutek wypadku przy pracy lub choroby zawodowej",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 231",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Prawo do przeniesienia poza porę nocną zależy od dokumentu, który nie obejmuje personelu pokładowego i nie ocenia zdolności do pracy w nocy",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "NIE",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "pokryte_innym_przepisem",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "Kodeks pracy (DU/1974/141) art. 94[12] w zw. z art. 94 pkt 9a i art. 5",
+   "uzasadnienie": "Zarzut upada, bo pracownik ma roszczenie o kopię. Art. 94[12] Kodeksu pracy nakazuje pracodawcy wydać na wniosek pracownika kopię całości lub części dokumentacji pracowniczej. Należy do niej dokumentacja w sprawach związanych ze stosunkiem pracy (art. 94 pkt 9a), a więc i ewidencja czasu pracy. Ustawa z 2017 r. nie reguluje wydawania kopii, więc Kodeks stosuje się przez art. 5. Pracownik może składać wniosek co miesiąc, po przedstawieniu ewidencji z art. 11 ust. 4. Oryginał pozostaje dostępny, bo pracodawca przechowuje dokumentację przez okres zatrudnienia i 10 lat po nim (art. 94 pkt 9b). Ustawa nie przewiduje też sankcji dla pracownika za brak kopii. Automatyczne wydawanie kopii byłoby wygodniejsze, ale jego brak nie odbiera nikomu prawa.",
+   "uwaga_do_kontroli": "Kontrola sama wskazała art. 94[12] KP, który daje roszczenie o kopię i obala główną tezę znaleziska, a mimo to je potwierdziła; przypisany temu przepisowi termin 30 dni nie wynika z jego treści.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Pracodawca wydaje kopię całości lub części dokumentacji pracowniczej na wniosek:",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 94[12]",
+     "zgodny": true
+    },
+    {
+     "tekst": "prowadzić i przechowywać w postaci papierowej lub elektronicznej dokumentację w sprawach związanych ze stosunkiem pracy oraz akta osobowe pracowników (dokumentacja pracownicza)",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 94 pkt 9a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kopię ewidencji pracownik przechowuje przez okres roku.",
+     "akt": "DU/2017/993",
+     "jednostka": "art. 11 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Pracownik ma przechowywać kopię ewidencji, której nikt nie musi mu wydać",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.5,
+ "koszt_usd": 0.451,
+ "proby": 1
+}

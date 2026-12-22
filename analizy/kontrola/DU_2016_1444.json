@@ -1,0 +1,182 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2016/1444",
+ "tytul": "Ustawa z dnia 5 września 2016 r. o szczególnych rozwiązaniach związanych z wystąpieniem afrykańskiego pomoru świń na terytorium Rzeczypospolitej Polskiej",
+ "raport": "analizy/DU_2016_1444.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2016_1444.md": "480d9b7771621e0e3c33e697aeffaeea8af245df4097680ad0b42ef9a6d3e62c",
+  "dane/ustawy/2016/2016-1444-o-szczegolnych-rozwiazaniach-zwiazanych-z-wystapieniem-afrykanskiego-pomoru-swin.md": "a914d583f51c1c724b5bdb7456cc463a3c9b10821b3a8de77a0e4e2e12e1ab3f",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2016_1444.json": "189ad7cb94647970656fb6432efb8698ab6b793d1ee369b531a1246f54f0ad6a"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 5 ust. 1 nakłada na wszystkie jednostki sektora finansów publicznych obowiązek pierwszeństwa dla «mięsa» i «produktów mięsnych» z art. 1 ust. 1 bez żadnego limitu wartości, a art. 5 ust. 2 sankcjonuje jego naruszenie jako delikt dyscypliny finansów publicznych, przy czym art. 19 ust. 1 ustawy o ndfp wymaga czynu «określonego przez ustawę» — «w pierwszej kolejności» tego nie zapewnia, podobnie jak ustawa nie określa, kiedy obowiązek jest wykonany (np. po bezskutecznym postępowaniu z art. 2). Powyżej progów unijnych (art. 1 ust. 1 pkt 6) stosuje się PZP, którego art. 99 ust. 4 zakazuje wskazywania pochodzenia w opisie przedmiotu, co koliduje z art. 17 ust. 1 pkt 1 ustawy o ndfp. Kierownik jednostki staje więc między dwiema sankcjami; to realna niepewność w przewidywalnej sytuacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jednostki sektora finansów publicznych, udzielając zamówień na dostawę:",
+     "akt": "DU/2016/1444",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "– w pierwszej kolejności udzielają takich zamówień na dostawy mięsa lub produktów mięsnych.",
+     "akt": "DU/2016/1444",
+     "jednostka": "art. 5 ust. 1 część wspólna",
+     "zgodny": true
+    },
+    {
+     "tekst": "Udzielenie zamówienia niezgodnie z ust. 1 stanowi naruszenie dyscypliny finansów publicznych.",
+     "akt": "DU/2016/1444",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "przedmiot zamówienia jest związany z zapewnieniem bezpieczeństwa i porządku publicznego, życia lub zdrowia ludzi lub wartość zamówienia jest mniejsza niż progi unijne, o których mowa w art. 3 ust. 1 ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych.",
+     "akt": "DU/2016/1444",
+     "jednostka": "art. 1 ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedmiotu zamówienia nie można opisywać w sposób, który mógłby utrudniać uczciwą konkurencję, w szczególności przez wskazanie znaków towarowych, patentów lub pochodzenia, źródła lub szczególnego procesu, który charakteryzuje produkty lub usługi dostarczane przez konkretnego wykonawcę, jeżeli mogłoby to doprowadzić do uprzywilejowania lub wyeliminowania niektórych wykonawców lub produktów.",
+     "akt": "DU/2019/2019",
+     "jednostka": "art. 99 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) opisanie przedmiotu zamówienia publicznego w sposób, który mógłby utrudniać uczciwą konkurencję;",
+     "akt": "DU/2005/114",
+     "jednostka": "art. 17 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odpowiedzialność za naruszenie dyscypliny finansów publicznych ponosi osoba, która popełniła czyn naruszający dyscyplinę finansów publicznych określony przez ustawę obowiązującą w czasie jego popełnienia.",
+     "akt": "DU/2005/114",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek pierwszeństwa z art. 5 ust. 1, zagrożony sankcją, nie ma określonego zakresu ani warunku wykonania",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "Ustawa o działach administracji rządowej (DU/1997/943), art. 4 ust. 1 — co do funkcjonalnego utożsamienia nazwy ministra z działem; kwestia fakultatywnego biuletynu pozostaje niepokryta",
+   "uzasadnienie": "Zasadna, ale niska waga. Art. 1 ust. 1 pkt 4 uzależnia wyłączenie z PZP od publikacji cen w «biuletynie informacyjnym urzędu obsługującego Ministra Rolnictwa i Rozwoju Wsi», podczas gdy art. 5 ust. 2 ustawy o rolniczych badaniach rynkowych przewiduje biuletyn tylko jako jedną z alternatywnych form udostępniania («lub»), a jej art. 3 ust. 1 powierza badania ministrowi właściwemu do spraw rynków rolnych. Art. 4 ust. 1 ustawy o działach administracji rządowej pozwala jednak funkcjonalnie utożsamić nazwę własną ministra z działem, co częściowo rozładowuje zarzut. Pozostaje redakcyjna kruchość kryterium wyłączenia wobec zmiany nazwy urzędu lub formy publikacji notowań — usterka do poprawy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "– opublikowanych w tygodniu poprzedzającym tydzień, w którym dokonano nabycia, w biuletynie informacyjnym urzędu obsługującego Ministra Rolnictwa i Rozwoju Wsi wydawanym na podstawie przepisów o rolniczych badaniach rynkowych;",
+     "akt": "DU/2016/1444",
+     "jednostka": "art. 1 ust. 1 pkt 4 część wspólna",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rolnicze badania rynkowe prowadzi minister właściwy do spraw rynków rolnych.",
+     "akt": "DU/2001/471",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wyniki rolniczych badań rynkowych są udostępniane i rozpowszechniane w szczególności przez:",
+     "akt": "DU/2001/471",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) wydawanie biuletynów informacyjnych lub",
+     "akt": "DU/2001/471",
+     "jednostka": "art. 5 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) zamieszczanie ich na stronie internetowej ministerstwa obsługującego urząd ministra właściwego do spraw rynków rolnych.",
+     "akt": "DU/2001/471",
+     "jednostka": "art. 5 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ministra kierującego określonym działem określa się jako ministra właściwego do spraw oznaczonych nazwą danego działu, określoną w art. 5.",
+     "akt": "DU/1997/943",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kryterium cenowe opiera się na nazwie konkretnego ministra i na „biuletynie”, którego publikacja jest fakultatywna",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "Kodeks karny (DU/1997/553), art. 297 § 1 — częściowo penalizuje nierzetelne oświadczenie w związku z zamówieniem publicznym, ale nie daje zamawiającemu podstawy żądania oświadczenia o pochodzeniu mięsa nieprzetworzonego",
+   "uzasadnienie": "Zasadna, niska waga. Katalog oświadczeń z art. 3 ust. 1 w pkt 3 wymaga potwierdzenia pochodzenia z art. 1 ust. 1 tylko dla «mięsa wchodzącego w skład produktów mięsnych», nie dla oferowanego mięsa nieprzetworzonego; pkt 1 dotyczy jedynie zgodności produkcji z przepisami sanitarnymi, a nie strefy i okresu utrzymywania świń. Przy rygorze art. 233 § 6 KK, który wymaga ustawowej podstawy zakresu oświadczenia, zamawiający nie może żądać oświadczenia o pochodzeniu surowego mięsa. Art. 297 § 1 KK częściowo penalizuje nierzetelne oświadczenia, ale nie daje podstawy ich żądania. To luka w narzędziu weryfikacji i penalizacji, nie w samej przesłance wyłączenia z PZP — do poprawy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3) że mięso wchodzące w skład produktów mięsnych stanowi mięso, o którym mowa w art. 1 ust. 1;",
+     "akt": "DU/2016/1444",
+     "jednostka": "art. 3 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) o wyprodukowaniu oferowanego mięsa oraz oferowanych produktów mięsnych zgodnie z przepisami dotyczącymi produkcji produktów pochodzenia zwierzęcego pochodzących z obszarów podlegających ograniczeniom, nakazom lub zakazom lub przepisami o ochronie zdrowia zwierząt oraz zwalczaniu chorób zakaźnych zwierząt;",
+     "akt": "DU/2016/1444",
+     "jednostka": "art. 3 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia",
+     "akt": "DU/2016/1444",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 6. Przepisy § 1–3 oraz 5 stosuje się odpowiednio do osoby, która składa fałszywe oświadczenie, jeżeli przepis ustawy przewiduje możliwość odebrania oświadczenia pod rygorem odpowiedzialności karnej.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 233 § 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "nierzetelne, pisemne oświadczenie dotyczące okoliczności o istotnym znaczeniu dla uzyskania wymienionego wsparcia finansowego, instrumentu płatniczego lub zamówienia publicznego, podlega karze pozbawienia wolności od 3 miesięcy do lat 5.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 297 § 1",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Oświadczenie wykonawcy nie obejmuje pochodzenia samego mięsa, a obejmuje pochodzenie mięsa w produktach",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.0,
+ "koszt_usd": null,
+ "proby": 1
+}

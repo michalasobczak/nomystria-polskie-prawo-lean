@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2017/820",
+ "tytul": "Ustawa z dnia 24 lutego 2017 r. o inwestycjach w zakresie budowy drogi wodnej łączącej Zalew Wiślany z Zatoką Gdańską",
+ "raport": "analizy/DU_2017_820.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2017_820.md": "5e21deb421e70b0790328ba168d8e015cc69d7f0771764536fcfc477e0a9f433",
+  "dane/ustawy/2017/2017-0820-o-inwestycjach-w-zakresie-budowy-drogi-wodnej-laczacej-zalew-wislany-z-zatoka-gd.md": "25bb44f337f276d133a630faa58ec79e59426639af4b3af7d1969830a5f2c5b8",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2017_820.json": "02b8fe42d357cc4113de076bacfbebb23efa71a0d129f77feb55a044ddaa95ee"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1964/296 (KPC), art. 626[8] § 1 i 7 – tylko wykreślenie wpisu z księgi wieczystej na wniosek",
+   "uzasadnienie": "Zasadna co do braku końca zakazu. Art. 6 ust. 4 pkt 1 podaje tylko jego początek, a pkt 2–4 działają „do czasu wydania” decyzji. Cel przepisu przemawia za wygaśnięciem zakazu po zakończeniu postępowania, ale nie wskazuje, czy decyduje wydanie decyzji, czy jej ostateczność. Wynik nie jest oczywisty: przy podobnym zakazie w art. 9o ustawy o transporcie kolejowym ustawodawca osobno wyłączył obrót po wydaniu decyzji (ust. 10 pkt 2). Skutkiem naruszenia jest nieważność czynności (art. 6 ust. 7), także najmu i dzierżawy. Ryzyko ponosi głównie gmina, której działka nie przeszła na Skarb Państwa: objęta tylko art. 23 ust. 1, pominięta w decyzji albo po odmowie. Krąg takich nieruchomości jest wąski. Zarzut dotyczący księgi wieczystej jest słabszy, bo wykreślenie następuje na wniosek według KPC; brakuje tylko obowiązku wojewody.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola przyjęła zarzut braku trybu wykreślenia wpisu bez sprawdzenia art. 626[8] KPC i nie oceniła, jak wąski jest krąg dotkniętych nieruchomości.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nie mogą być przedmiotem obrotu w rozumieniu przepisów o gospodarce nieruchomościami;",
+     "akt": "DU/2017/820",
+     "jednostka": "art. 6 ust. 4 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Czynność prawna dokonana z naruszeniem ust. 4 pkt 1 jest nieważna.",
+     "akt": "DU/2017/820",
+     "jednostka": "art. 6 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "na rzecz których została wydana decyzja o ustaleniu lokalizacji linii kolejowej, albo dokonywanego za ich zgodą",
+     "akt": "DU/2003/789",
+     "jednostka": "art. 9o ust. 10 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wpisem w księdze wieczystej jest również wykreślenie.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 626[8] § 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz obrotu nieruchomościami SP i JST objętymi wnioskiem nie ma terminu końcowego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale tylko redakcyjna. Art. 24 ust. 3 mówi o porozumieniu „o którym mowa w ust. 1”, a ust. 1 daje inwestorowi jedynie prawo zajęcia terenu. Porozumienie przewiduje ust. 2. W całym art. 24 jest tylko jedno porozumienie, a ust. 3 powtarza jego przedmiot: zakres, termin i warunki zajęcia terenu. Wykładnia daje więc jeden wynik i kompetencja Wojewody Pomorskiego nie budzi poważnych wątpliwości. Zarzut odwołania oparty na samym błędnym numerze ustępu nie miałby realnych szans. Nikt nie traci prawa ani terminu. Późniejsza ustawa o Muzeum Westerplatte ma w tym samym miejscu poprawne odesłanie do ust. 2, co potwierdza pomyłkę. Wystarczy poprawić numer przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nie dojdzie do zawarcia porozumienia, o którym mowa w ust. 1, zakres, termin i warunki zajęcia terenu ustala Wojewoda Pomorski w drodze decyzji.",
+     "akt": "DU/2017/820",
+     "jednostka": "art. 24 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "uzgadnia w drodze pisemnego porozumienia z zarządcą drogi, zarządcą infrastruktury kolejowej",
+     "akt": "DU/2017/820",
+     "jednostka": "art. 24 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie dojdzie do zawarcia porozumienia, o którym mowa w ust. 2, zakres, termin i warunki zajęcia terenu ustala Wojewoda Pomorski, w drodze decyzji.",
+     "akt": "DU/2019/1589",
+     "jednostka": "art. 24 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 24 ust. 3 odsyła do porozumienia „o którym mowa w ust. 1”, a porozumienie reguluje ust. 2",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna tylko na przyszłość i bez istotnego skutku. Dziś odesłanie z art. 11 ust. 1 działa, bo art. 57 ust. 4 ustawy o planowaniu i zagospodarowaniu przestrzennym nadal obowiązuje. Według adnotacji w tekście ujednoliconym zostanie uchylony 1 lipca 2029 r. Od tej daty odesłanie do ust. 4 będzie martwe. Ustawodawca znosi jednak ten obowiązek także dla zwykłych decyzji o lokalizacji inwestycji celu publicznego, więc brak przekazywania kopii marszałkowi może być świadomym wyborem. Skutek ogranicza się do kompletności rejestru: nikt nie traci prawa, pieniędzy ani terminu, a ważność decyzji od tego nie zależy. Gminy nadal dostaną decyzję na podstawie art. 11 ust. 2. Takie samo odesłanie mają inne specustawy, np. o terminalu i o portach zewnętrznych, więc najlepiej poprawić je razem, przy okazji.",
+   "uwaga_do_kontroli": "Werdykt NIEPEWNE był zbędny, bo art. 57 z adnotacją o uchyleniu i art. 67h są w dane/, a niska waga nie zależy od treści ustawy zmieniającej.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "z wyjątkiem art. 57 ust. 1 i 4 tej ustawy, które mają zastosowanie do decyzji o zezwoleniu na realizację inwestycji w zakresie infrastruktury dostępowej.",
+     "akt": "DU/2017/820",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "kopie decyzji, o których mowa w ust. 1 i 2, w terminie 7 dni od dnia ich wydania.",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 57 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wojewoda Pomorski przekazuje niezwłocznie wydaną decyzję o zezwoleniu na realizację inwestycji w zakresie infrastruktury dostępowej właściwym wójtom (burmistrzom, prezydentom miast).",
+     "akt": "DU/2017/820",
+     "jednostka": "art. 11 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do art. 57 ust. 4 ustawy o planowaniu i zagospodarowaniu przestrzennym, który ma zostać uchylony z dniem 1 lipca 2029 r.",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.803,
+ "proby": 1
+}

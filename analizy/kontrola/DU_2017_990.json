@@ -1,0 +1,99 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2017/990",
+ "tytul": "Ustawa z dnia 7 kwietnia 2017 r. o inwestycjach w zakresie budowy lub przebudowy toru wodnego Świnoujście - Szczecin do głębokości 12,5 metra",
+ "raport": "analizy/DU_2017_990.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2017_990.md": "95226ada692a2cb42f09332fafba82e5da91ae92858299dd9392bcaaa47956e0",
+  "dane/ustawy/2017/2017-0990-o-inwestycjach-w-zakresie-budowy-lub-przebudowy-toru-wodnego-swinoujscie-szczeci.md": "64124039960c3cd4a5cee0ee016e9ac9d07f60969839381b51ec36e5db45f979",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2017_990.json": "ff3f44c4d57935d38adc0d9bb2b4b27470365a1c865b13cb5dcda4151594ca3c"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 5 ustawy DU/2017/990 wyłącza zamkniętym katalogiem art. 80 ust. 2 ustawy OOŚ, ale nie wyłącza art. 59a ust. 1 i ust. 3 pkt 1, które nakazują organowi wstępną analizę zgodności lokalizacji z miejscowym planem i odmowę zgody przy niezgodności. Katalog zwolnień z art. 59a ust. 4 (pkt 1–23) obejmuje bliźniaczą drogę wodną przez Mierzeję Wiślaną (pkt 11), lecz nie tor wodny Świnoujście – Szczecin, więc inwestycja nie jest „inwestycją strategiczną” w rozumieniu ustawy OOŚ. Rozszerzanie art. 5 na art. 59a byłoby niedopuszczalną wykładnią rozszerzającą wyjątków. Skutek realny: mimo art. 5 organ odmówi zgody na podstawie art. 59a ust. 3 pkt 1, gdy plan miejscowy przewiduje inne przeznaczenie (np. pola refulacyjne czy Baza Oznakowania Nawigacyjnego z art. 2 ust. 1 pkt 4–5).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do inwestycji nie stosuje się art. 64 ust. 2 pkt 3, art. 74 ust. 1 pkt 5, art. 77 ust. 2 pkt 3, art. 80 ust. 2 i art. 96 ust. 3 pkt 5 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko",
+     "akt": "DU/2017/990",
+     "jednostka": "art. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "– organ właściwy do wydania decyzji o środowiskowych uwarunkowaniach poprzedza analizą zgodności lokalizacji przedsięwzięcia z ustaleniami miejscowego planu zagospodarowania przestrzennego, a w przypadku gdy przedsięwzięcie jest realizowane na obszarze morskim – z ustaleniami planu zagospodarowania przestrzennego morskich wód wewnętrznych, morza terytorialnego i wyłącznej strefy ekonomicznej, jeżeli plany te zostały odpowiednio uchwalone albo przyjęte.",
+     "akt": "DU/2008/1227",
+     "jednostka": "art. 59a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) stwierdzenia niezgodności lokalizacji przedsięwzięcia z ustaleniami miejscowego planu zagospodarowania przestrzennego, a w przypadku gdy przedsięwzięcie jest realizowane na obszarze morskim – z ustaleniami planu zagospodarowania przestrzennego morskich wód wewnętrznych, morza terytorialnego i wyłącznej strefy ekonomicznej, 2) naruszenia kryterium oceny lokalizacji przedsięwzięcia, o którym mowa w ust. 2 – organ właściwy do wydania decyzji o środowiskowych uwarunkowaniach odmawia zgody na realizację przedsięwzięcia.",
+     "akt": "DU/2008/1227",
+     "jednostka": "art. 59a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "11) inwestycji w zakresie infrastruktury dostępowej realizowanej na podstawie ustawy z dnia 24 lutego 2017 r. o inwestycjach w zakresie budowy drogi wodnej łączącej Zalew Wiślany z Zatoką Gdańską (Dz. U. z 2024 r. poz. 285),",
+     "akt": "DU/2008/1227",
+     "jednostka": "art. 59a ust. 4 pkt 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściwy organ wydaje decyzję o środowiskowych uwarunkowaniach po stwierdzeniu zgodności lokalizacji przedsięwzięcia z ustaleniami miejscowego planu zagospodarowania przestrzennego",
+     "akt": "DU/2008/1227",
+     "jednostka": "art. 80 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwolnienie z art. 5 nie obejmuje nowego wymogu zgodności z planem miejscowym z art. 59a ustawy OOŚ",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "przepis_wygasly",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 5 ustawy DU/2017/990 wyłącza art. 96 ust. 3 pkt 5 ustawy OOŚ, który w obowiązującym tekście oznaczony jest jako „5) (uchylony)”. Odesłanie do uchylonej jednostki redakcyjnej jest martwe i nie wywołuje żadnych skutków prawnych dla adresatów, dlatego waga jest niska. Usunięcie go to czysto porządkowa poprawka redakcyjna, do wykonania przy okazji nowelizacji art. 5 (por. Z1).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do inwestycji nie stosuje się art. 64 ust. 2 pkt 3, art. 74 ust. 1 pkt 5, art. 77 ust. 2 pkt 3, art. 80 ust. 2 i art. 96 ust. 3 pkt 5 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko",
+     "akt": "DU/2017/990",
+     "jednostka": "art. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "5) (uchylony)",
+     "akt": "DU/2008/1227",
+     "jednostka": "art. 96 ust. 3 pkt 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 5 wyłącza uchylony przepis ustawy OOŚ",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": null,
+ "proby": 1
+}

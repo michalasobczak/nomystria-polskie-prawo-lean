@@ -2,34 +2,34 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 829. Ocenione problemy: 2734.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2640.
+- Ustawy z wynikiem: 839. Ocenione problemy: 2756.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2660.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1419 | 52% |
-| drobna | 1198 | 44% |
-| sprawdzić poza korpusem | 53 | 2% |
-| odrzucić | 64 | 2% |
+| rozpatrzyć | 1426 | 52% |
+| drobna | 1210 | 44% |
+| sprawdzić poza korpusem | 55 | 2% |
+| odrzucić | 65 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 472 | 1665 | 789 (47%) | 813 (49%) | 27 (2%) | 36 (2%) |
+| Claude Opus 5.6 | 476 | 1673 | 792 (47%) | 817 (49%) | 27 (2%) | 37 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 340 | 1001 | 587 (59%) | 370 (37%) | 22 (2%) | 22 (2%) |
+| Mistral Large 4 | 346 | 1015 | 591 (58%) | 378 (37%) | 24 (2%) | 22 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1418 |
-| mala waga | 1019 |
+| realny skutek | 1425 |
+| mala waga | 1030 |
 | rozwiazuje wykladnia | 182 |
-| zalezy od innego aktu | 53 |
-| pokryte innym przepisem | 32 |
-| przepis wygasly | 14 |
+| zalezy od innego aktu | 55 |
+| pokryte innym przepisem | 33 |
+| przepis wygasly | 15 |
 | bledne odczytanie | 10 |
 | celowy wybor ustawodawcy | 5 |
 | blad konwersji | 1 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1410 |
-| powierzchowna | 998 |
-| nietrafna | 326 |
+| trafna | 1426 |
+| powierzchowna | 1000 |
+| nietrafna | 330 |
 
-## Problemy do rozpatrzenia (1419)
+## Problemy do rozpatrzenia (1426)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -454,6 +454,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2018/1089](DU_2018_1089.md) Z1 | Odszkodowanie z art. 29g liczone według „planu rezerwacji”, którego reżim art. 28–29 nie zna |
 | średnia | [DU/2018/1089](DU_2018_1089.md) Z2 | Niejasny organ odwoławczy od decyzji uchylającej pozwolenie na budowę na obszarze planu rezerwacji |
 | średnia | [DU/2018/1000](DU_2018_1000.md) Z1 | Nikt nie przejmuje obowiązków Prezesa Urzędu, gdy jego kadencja wygaśnie, a zastępcy nie powołano |
+| średnia | [DU/2018/770](DU_2018_770.md) Z1 | Dwa sprzeczne warunki zwrotu ryczałtu za utrwalanie czynności komornika |
 | średnia | [DU/2018/729](DU_2018_729.md) Z1 | Brak terminu zatarcia kary obniżenia stopnia Straży Marszałkowskiej |
 | średnia | [DU/2018/729](DU_2018_729.md) Z2 | Zażalenie na postanowienie rzecznika trafia do obwinionego Komendanta, a zażalenie na postanowienie przełożonego nie ma organu ani terminu |
 | średnia | [DU/2018/729](DU_2018_729.md) Z3 | Ponowne nawiązanie stosunku służbowego następuje z mocy prawa przed spełnieniem warunku, od którego ustawa je uzależnia |
@@ -479,6 +480,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2017/2486](DU_2017_2486.md) Z1 | Fikcja uznania reklamacji pomija termin wydłużony na podstawie art. 16 ust. 3 |
 | średnia | [DU/2017/2486](DU_2017_2486.md) Z2 | KNF nadzoruje oddziały zagranicznych pośredników, ale nie ma wobec nich instrumentów kontroli ani sankcji |
 | średnia | [DU/2017/2486](DU_2017_2486.md) Z3 | Wykreślenie adnotacji o przyczynie rozwiązania umowy agencyjnej nie zależy od wyniku sporu, a postępowanie zakończone bez rozstrzygnięcia nie ma skutku |
+| średnia | [DU/2017/2383](DU_2017_2383.md) Z1 | Odesłanie do art. 169 ustawy o finansach publicznych nie określa terminu zwrotu ani początku naliczania odsetek w przypadkach zwrotu z art. 5 ust. 5 i od dochodu z art. 5 ust. 4 |
 | średnia | [DU/2017/2361](DU_2017_2361.md) Z1 | Brak terminu zwrotu wpłat po odstąpieniu od umowy za opłatą i sprzeczne odesłanie w art. 47 ust. 6 |
 | średnia | [DU/2017/2361](DU_2017_2361.md) Z2 | Brak trybu wypłaty z Turystycznego Funduszu Gwarancyjnego, gdy zabezpieczeniem jest turystyczny rachunek powierniczy |
 | średnia | [DU/2017/2303](DU_2017_2303.md) Z1 | Osoba pełniąca obowiązki Dyrektora Instytutu nie musi spełniać wymagań stawianych Dyrektorowi i nie podlega zakazom z art. 7 |
@@ -501,6 +503,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2017/1086](DU_2017_1086.md) Z2 | Zajęcie z art. 23 nie wygasa, gdy upadają podstawy ochrony zagranicznego dobra kultury |
 | średnia | [DU/2017/1051](DU_2017_1051.md) Z1 | Kto kieruje Agencją i Laboratorium po upływie kadencji dyrektora, gdy nie powołano następcy |
 | średnia | [DU/2017/1051](DU_2017_1051.md) Z2 | Brak reguły ciągłości Panelu Dyscyplinarnego po upływie kadencji, w tym dla spraw w toku |
+| średnia | [DU/2017/993](DU_2017_993.md) Z1 | Prawo do przeniesienia poza porę nocną zależy od dokumentu, który nie obejmuje personelu pokładowego i nie ocenia zdolności do pracy w nocy |
+| średnia | [DU/2017/990](DU_2017_990.md) Z1 | Zwolnienie z art. 5 nie obejmuje nowego wymogu zgodności z planem miejscowym z art. 59a ustawy OOŚ |
+| średnia | [DU/2017/973](DU_2017_973.md) Z1 | Kryteria nadania Krzyża osobie zmarłej nie pasują do kryteriów z art. 2 |
+| średnia | [DU/2017/820](DU_2017_820.md) Z1 | Zakaz obrotu nieruchomościami SP i JST objętymi wnioskiem nie ma terminu końcowego |
 | średnia | [DU/2017/819](DU_2017_819.md) Z1 | Wpis powiązanego pośrednika do rejestru nie ma terminu, trybu odmowy ani podstaw wykreślenia |
 | średnia | [DU/2017/819](DU_2017_819.md) Z2 | Odesłanie w art. 57 ust. 4 przywraca egzamin KNF dla zarządu powiązanego pośrednika, który nie jest osobą fizyczną |
 | średnia | [DU/2017/819](DU_2017_819.md) Z3 | Warunki udostępnienia informacji w art. 70 ust. 4 dotyczą przekazania obowiązkowego, a pomijają odbiorców z ust. 3 pkt 2 i 3 |
@@ -543,6 +549,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2016/1579](DU_2016_1579.md) Z1 | Brak obowiązku ciągłości ubezpieczenia OC systemu identyfikacji elektronicznej i brak momentu, od którego powstaje przesłanka odłączenia |
 | średnia | [DU/2016/1579](DU_2016_1579.md) Z2 | Negatywna opinia Szefa ABW wobec podwykonawcy systemu identyfikacji elektronicznej nie ma terminu wykonania ani skutku zaniechania |
 | średnia | [DU/2016/1454](DU_2016_1454.md) Z1 | Decyzję po upływie przedawnienia można wydać bez żadnego terminu końcowego, a ustawa nie mówi, czy określone nią zobowiązanie nadal istnieje i czy można je ściągnąć |
+| średnia | [DU/2016/1444](DU_2016_1444.md) Z1 | Obowiązek pierwszeństwa z art. 5 ust. 1, zagrożony sankcją, nie ma określonego zakresu ani warunku wykonania |
 | średnia | [DU/2016/1202](DU_2016_1202.md) Z1 | Obowiązkowy cel zarządczy odsyła do obowiązków, które nie dotyczą spółek komunalnych |
 | średnia | [DU/2016/1202](DU_2016_1202.md) Z2 | Spółka bez zakończonego roku obrotowego nie należy do żadnej grupy wielkości, więc nie ma limitu wynagrodzenia rady nadzorczej |
 | średnia | [DU/2016/996](DU_2016_996.md) Z1 | Brak zakończenia przymusowej restrukturyzacji kasy, domu maklerskiego i podmiotów z art. 102 po umorzeniu lub konwersji zobowiązań |

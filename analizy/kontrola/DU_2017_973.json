@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2017/973",
+ "tytul": "Ustawa z dnia 7 kwietnia 2017 r. o ustanowieniu Krzyża Zachodniego",
+ "raport": "analizy/DU_2017_973.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2017_973.md": "4c5ff18fa71df5e5e5b440744b8143979c06fcba81f344ddbd2cb867566cc900",
+  "dane/ustawy/2017/2017-0973-o-ustanowieniu-krzyza-zachodniego.md": "f6417715d765400682a8eac09ce328c16aa11979e09a5f87616d7de91a08b48c",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2017_973.json": "af6d9f1cdda50aa68e63ae2eee231d8a46e2005d51d106135a338c8be9eafa14"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Ustawa o Krzyżu Zachodnim nie reguluje kwestii nadawania pośmiertnego, więc art. 7 odsyła do ustawy o orderach. Art. 32 tej ustawy uzależnia wniosek o osobę zmarłą od „wyjątkowości” i „zasług dla Rzeczypospolitej Polskiej”, podczas gdy art. 2 ust. 1 Krzyża Zachodniego nagradza pomoc „Polakom lub obywatelom polskim” — rozróżnienie potwierdzone w art. 4 ust. 2 ustawy o orderach. Wnioskodawca (minister) musi więc stosować węższe kryterium wobec głównej grupy adresatów (osoby pomagające w latach 1939–1945 już nie żyją). Wykładnia lex specialis może łagodzić problem, ale nie usuwa słowa „wyjątkowo”. Ustawodawca potrafi wyłączyć art. 32, gdy chce (art. 15a ust. 4 ustawy o orderach). Brak sądowej kontroli (nadanie nie jest decyzją administracyjną, art. 1 pkt 1 KPA).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W sprawach nieuregulowanych w ustawie stosuje się przepisy ustawy z dnia 16 października 1992 r. o orderach i odznaczeniach (Dz. U. z 2020 r. poz. 138 oraz z 2021 r. poz. 2490), z wyjątkiem art. 8 i art. 36 ust. 3.",
+     "akt": "DU/2017/973",
+     "jednostka": "art. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Krzyż jest nadawany osobom narodowości innej niż polska, które udzielały pomocy Polakom lub obywatelom polskim w latach 1939–1989.",
+     "akt": "DU/2017/973",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ordery i odznaczenia mogą być nadawane pośmiertnie.",
+     "akt": "DU/1992/450",
+     "jednostka": "art. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z wnioskiem o odznaczenie zasłużonych osób zmarłych można występować wyjątkowo w uznaniu szczególnych i godnych upamiętnienia zasług dla Rzeczypospolitej Polskiej.",
+     "akt": "DU/1992/450",
+     "jednostka": "art. 32",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ordery i odznaczenia mogą być nadawane również cudzoziemcom za zasługi położone dla Rzeczypospolitej Polskiej lub jej obywateli, a także stosownie do zwyczajów międzynarodowych.",
+     "akt": "DU/1992/450",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisu art. 32 nie stosuje się.",
+     "akt": "DU/1992/450",
+     "jednostka": "art. 15a ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kryteria nadania Krzyża osobie zmarłej nie pasują do kryteriów z art. 2",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Preambuła wymienia sowiecką okupację jako jedno ze źródeł represji, ale art. 2 ust. 2 kataloguje tylko okupanta niemieckiego i władze komunistyczne w powojennej Polsce. Art. 2 ust. 3 kieruje zasługi na Kresach i w byłym ZSRR do Krzyża Wschodniego, więc pomoc ofiarom represji sowieckich poza tymi terytoriami (np. na Górnym Śląsku w 1945 r.) pozostaje poza literalnym zakresem. Lukę można łagodzić wykładnią celowościową (preambuła) lub rozszerzającą („aspiracje niepodległościowe”), więc wada jest wąska i praktycznie mało istotna. Medal Virtus et Fraternitas ma inną przesłankę (ofiary „zbrodni”) i nie pokrywa w pełni. Poprawienie wyliczenia przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "gdy stawialiśmy opór dwóm totalitaryzmom (niemieckiemu nazizmowi, sowieckiej okupacji oraz komunistycznej dominacji ziem polskich)",
+     "akt": "DU/2017/973",
+     "jednostka": "preambuła",
+     "zgodny": true
+    },
+    {
+     "tekst": "Krzyż jest nadawany za pomoc na rzecz polskich aspiracji niepodległościowych oraz pomoc represjonowanym, prześladowanym, deportowanym, więzionym lub zmuszonym do emigracji przez okupanta niemieckiego oraz władze komunistyczne w powojennej Polsce, w tym za pomoc w obliczu zagrożenia życia, udzielenie schronienia i pomoc charytatywną.",
+     "akt": "DU/2017/973",
+     "jednostka": "art. 2 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Krzyż jest nadawany za nieobjęte ustawą z dnia 15 grudnia 2016 r. o ustanowieniu Krzyża Wschodniego (Dz. U. z 2022 r. poz. 74) zasługi położone poza terytorium Kresów Wschodnich pierwszej i drugiej Rzeczypospolitej Polskiej oraz terytorium byłego Związku Sowieckiego.",
+     "akt": "DU/2017/973",
+     "jednostka": "art. 2 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyliczenie w art. 2 ust. 2 pomija represje okupanta sowieckiego, choć preambuła je wymienia",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": null,
+ "proby": 1
+}
