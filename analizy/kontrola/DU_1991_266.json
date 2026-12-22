@@ -1,0 +1,87 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1991/266",
+ "tytul": "Ustawa z dnia 14 czerwca 1991 r. o Krajowej Szkole Administracji Publicznej im. Prezydenta Rzeczypospolitej Polskiej Lecha Kaczyńskiego",
+ "raport": "analizy/DU_1991_266.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1991_266.md": "09133b7ccef6018989360e9a731894c71cb5e2a633dfa9bf2dab7c3d51d97de6",
+  "dane/ustawy/1991/1991-0266-o-krajowej-szkole-administracji-publicznej-im-prezydenta-rzeczypospolitej-polski.md": "33f4bddde6e7902695005862267ab52fcf472326d1403cfb9599c917651773e8",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1991_266.json": "4835fb19ba03204ad5a1a916b5c8bb9b7b4ceb93414bdcf2bd67c9e42dc1e219"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny. Art. 7 nakazuje zwrot tylko po skreśleniu z listy słuchaczy (ust. 1) i po rozwiązaniu stosunku pracy (ust. 2). Art. 7a pkt 2 i 3 zwalnia jednak ze zwrotu także przy „niepodjęciu pracy”, choć żaden przepis nie nakłada wtedy takiego obowiązku. Z wyjątku nie da się bezpiecznie wywieść obowiązku zapłaty podwójnego stypendium, nakładanego decyzją (art. 7b ust. 1), bo organ musi mieć podstawę prawną (art. 7 Konstytucji). Art. 471 KC wymaga szkody i nie zastępuje tej decyzji. O świadomym wyborze ustawodawcy trudno mówić, skoro sam przewidział zwolnienia dla tego przypadku. Skutek: absolwent, który odmówi pracy, może nie zwrócić nic, a ten, który szybko odejdzie, zwraca prawie wszystko. Szkoła ryzykuje utratę środków, absolwent spór o znaczną kwotę. Podobna ustawa o KSSiP wprost wymienia nieprzyjęcie pracy (art. 41c ust. 1 pkt 3).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku rozwiązania stosunku pracy, o której mowa w art. 5 ust. 1, koszty kształcenia liczone jako stypendium w podwójnej wysokości oraz koszty utrzymania za granicą:",
+     "akt": "DU/1991/266",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "niepodjęcia pracy lub rezygnacji z pracy przez absolwenta w urzędach administracji publicznej za zgodą Prezesa Rady Ministrów.",
+     "akt": "DU/1991/266",
+     "jednostka": "art. 7a pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie przyjął propozycji pracy na stanowisku asesora sądowego albo asesora prokuratury",
+     "akt": "DU/2009/157",
+     "jednostka": "art. 41c ust. 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zobowiązanie absolwenta do pracy w administracji nie ma skutku, gdy absolwent w ogóle nie podejmie pracy, choć art. 7a zakłada, że taki skutek istnieje",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2004/2135, art. 66 ust. 1 pkt 22 i art. 67",
+   "uzasadnienie": "Zarzut jest zasadny, ale dotyczy tylko porządku w tekście. Art. 6 ust. 3 nadal mówi o „zakładach społecznej służby zdrowia”, a według przypisu 1 utracił moc jedynie w zakresie uregulowanym ustawą z 1997 r. Prawo słuchaczy do świadczeń wynika dziś z ustawy o świadczeniach opieki zdrowotnej: art. 66 ust. 1 pkt 22 obejmuje ich ubezpieczeniem, a art. 67 reguluje zgłoszenie do ubezpieczenia, także członków rodziny. Nikt więc nie traci ochrony. Spór o resztkową treść art. 6 ust. 3 jest czysto teoretyczny. Nowsza ustawa rozwiązuje sprawę merytorycznie, ale nie usuwa martwego przepisu z tekstu. Wystarczy uchylić go przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "są uprawnieni do korzystania ze świadczeń zakładów społecznej służby zdrowia na zasadach ustalonych dla pracowników i ich rodzin.",
+     "akt": "DU/1991/266",
+     "jednostka": "art. 6 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "słuchacze Krajowej Szkoły Administracji Publicznej im. Prezydenta Rzeczypospolitej Polskiej Lecha Kaczyńskiego;",
+     "akt": "DU/2004/2135",
+     "jednostka": "art. 66 ust. 1 pkt 22",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 6 ust. 3 odsyła do nieistniejących „zakładów społecznej służby zdrowia”, a jego zakres obowiązywania jest niejasny",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.5,
+ "koszt_usd": 0.335,
+ "proby": 1
+}

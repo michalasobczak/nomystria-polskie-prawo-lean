@@ -1,0 +1,93 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1991/236",
+ "tytul": "Ustawa z dnia 23 maja 1991 r. o rozwiązywaniu sporów zbiorowych.",
+ "raport": "analizy/DU_1991_236.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1991_236.md": "51a2babe8e5a930d7b112c512556df83b4e2e89bae35f9f280cb83b16337e948",
+  "dane/ustawy/1991/1991-0236-o-rozwiazywaniu-sporow-zbiorowych.md": "86cf5f27aee4b90f5694e1511afee96f5f8e10e850c6c28c5cbde7e38827133e",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1991_236.json": "4d1f38eb735d1dbe839aeceb86d633b631d7add00c0b7952679b2f548509ec29"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: luka terminowa jest rzeczywista. Art. 11 ust. 2 ogranicza w czasie tylko strony (5 dni), nie ministra wskazującego mediatora. Mediacja kończąca się protokołem rozbieżności (art. 14) jest warunkiem legalnego strajku (art. 15, art. 17 ust. 2 zd. 1), a wyjątek z art. 17 ust. 2 zd. 2 obejmuje wyłącznie bezprawne działanie pracodawcy — nie bezczynność organu. KPA nie pokrywa luki: wskazanie mediatora nie jest decyzją administracyjną w rozumieniu art. 1 pkt 1 KPA, więc art. 35 i art. 37 KPA nie mają wprost zastosowania; skarga na bezczynność z PPSA nie wyznacza ustawowego punktu odniesienia i trwa dłużej niż dynamika sporu. Konstytucyjne prawo do strajku (art. 59 ust. 3 Konstytucji) realnie zależy więc od niezwiązanego terminem działania organu. Waga średnia, bo scenariusz wymaga zwłoki ministra, ale gdy wystąpi, związek nie ma ustawowego środka przejścia do strajku.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli strony sporu zbiorowego nie porozumieją się w ciągu 5 dni w sprawie wyboru mediatora, dalsze postępowanie jest prowadzone z udziałem mediatora wskazanego, na wniosek jednej ze stron, przez ministra właściwego do spraw pracy z listy, o której mowa w ust. 1.",
+     "akt": "DU/1991/236",
+     "jednostka": "art. 11 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nieosiągnięcie porozumienia rozwiązującego spór zbiorowy w postępowaniu mediacyjnym uprawnia do podjęcia akcji strajkowej.",
+     "akt": "DU/1991/236",
+     "jednostka": "art. 15",
+     "zgodny": true
+    },
+    {
+     "tekst": "Strajk jest środkiem ostatecznym i nie może być ogłoszony bez uprzedniego wyczerpania możliwości rozwiązania sporu według zasad określonych w art. 7–14. Strajk może być zorganizowany bez zachowania tych zasad, jeżeli bezprawne działanie pracodawcy uniemożliwiło przeprowadzenie rokowań lub mediacji, a także w wypadku, gdy pracodawca rozwiązał stosunek pracy z prowadzącym spór działaczem związkowym.",
+     "akt": "DU/1991/236",
+     "jednostka": "art. 17 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu na wskazanie mediatora przez ministra blokuje przejście do strajku",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "KC, art. 379 § 1 (podział długu na równe części przy kilku dłużnikach, po ustaleniu kręgu dłużników wykładnią)",
+   "uzasadnienie": "Wynik: niespójność terminologiczna jest realna, ale drobna. Art. 5 definiuje „pracodawcę”, tymczasem art. 13 ust. 2 zd. 2 obciąża kosztami ekspertyzy „zakład pracy” — przez odesłanie z art. 16 ust. 5 także w sporze wielozakładowym, gdzie pracodawców jest wielu. Zwykła wykładnia rozwiązuje jednak praktyczny problem: w prawie pracy „zakład pracy” czyta się jako pracodawca, a przy kilku pracodawcach art. 379 § 1 KC prowadzi do podziału na równe części; strony mogą też postanowić inaczej. Ustawa sama zna taką regułę (art. 11[1] ust. 4 dla kosztów mediacji). Brak ustawowej reguły podziału ekspertyzy to usterka redakcyjna bez ostrego skutku — stąd waga niska i decyzja DROBNA.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli strony nie postanowią inaczej, koszty ekspertyzy obciążają zakład pracy.",
+     "akt": "DU/1991/236",
+     "jednostka": "art. 13 ust. 2 zdanie drugie",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracodawcą w rozumieniu ustawy jest podmiot, o którym mowa w art. 1[1] pkt 2 ustawy z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2025 r. poz. 440 i 1661).",
+     "akt": "DU/1991/236",
+     "jednostka": "art. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Koszty postępowania mediacyjnego, o których mowa w ust. 2, ponoszą strony sporu zbiorowego w równych częściach, chyba że uzgodnią inny ich podział.",
+     "akt": "DU/1991/236",
+     "jednostka": "art. 11[1] ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "„Zakład pracy” jako podmiot ponoszący koszty ekspertyzy, niezgodnie z definicją pracodawcy i bez reguły podziału w sporze wielozakładowym",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": null,
+ "proby": 1
+}

@@ -1,0 +1,87 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1974/142",
+ "tytul": "Ustawa z dnia 26 czerwca 1974 r. - Przepisy wprowadzające Kodeks pracy.",
+ "raport": "analizy/DU_1974_142.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1974_142.md": "7092ecf07cc6ee5f9d28d78ce11f6729c0a8f7b770430e07863c5d48a074f176",
+  "dane/ustawy/1974/1974-0142-przepisy-wprowadzajace-kodeks-pracy.md": "403787cffa3246795f6deba9eba30a22e132d20e37e8cde285cf702991f80a22",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1974_142.json": "9b82f34838007d56e7c36bc5bc7dbac07399d975fdd0a06052726c252f855cce"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1994/386 art. 4 ust. 6 (przeliczenie z mocy prawa); DU/1971/114 art. 24 § 1 (ogólne granice grzywny)",
+   "uzasadnienie": "Zasadna, ale drobna. Art. XII § 2 DU/1974/142 podaje grzywnę „do 5 000 złotych” w walucie sprzed denominacji; z mocy art. 4 ust. 6 ustawy o denominacji (DU/1994/386) wartość ta odpowiada 0,50 zł, a faktyczną górną granicę ustalają późniejsze ustawy waloryzacyjne spoza korpusu — tekst nie pokazuje więc rzeczywistej granicy. Nie ma jednak realnego skutku: przeliczenie działa z mocy prawa, a art. 24 § 1 KW (DU/1971/114) wyznacza ogólne granice grzywny „chyba że ustawa stanowi inaczej”; sąd orzeka według prawa obowiązującego, nie według surowej litery tekstu. Wada ma charakter redakcyjny — do poprawy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "podlegają karze grzywny do 5 000 złotych. Orzekanie następuje w trybie przepisów o postępowaniu w sprawach o wykroczenia.",
+     "akt": "DU/1974/142",
+     "jednostka": "art. XII § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "6. Wszelkie wartości pieniężne wynikające z obowiązujących przepisów lub prze-pisów, jakie zostaną ogłoszone do dnia wejścia w życie niniejszej ustawy, pod-legają z dniem 1 stycznia 1995 r. przeliczeniu z mocy prawa w stosunku, o któ-rym mowa w art. 2 ust. 2.",
+     "akt": "DU/1994/386",
+     "jednostka": "art. 4 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 24. § 1. Grzywnę wymierza się w wysokości od 20 do 5000 złotych, chyba że ustawa stanowi inaczej.",
+     "akt": "DU/1971/114",
+     "jednostka": "art. 24 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kwota grzywny w art. XII § 2 nie pokazuje rzeczywistej granicy kary",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. XVII DU/1974/142 odsyła w nawiasie do art. 156 § 2 Kodeksu pracy, przepisu uchylonego; art. VIII tej samej ustawy obejmuje tylko odesłania w innych aktach do uchylonych przepisów dotychczasowych, nie odesłania wewnątrz samego Kodeksu pracy. Nawias pełni jednak funkcję opisową, a reguła wliczania okresów sprzed 1975 r. „według przepisów dotychczasowych” jest zrozumiała sama w sobie. Po ponad 50 latach praktyczny zasięg przepisu jest znikomy — to martwe odesłanie bez istotnego skutku, do korekty przy okazji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "do okresu pracy, od którego zależy wymiar urlopu (art. 156 §2 Kodeksu pra-cy), według przepisów dotychczasowych.",
+     "akt": "DU/1974/142",
+     "jednostka": "art. XVII",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli obowiązujące przepisy powołują się na uchylone przepisy dotyczące przed-miotów unormowanych w Kodeksie pracy lub odsyłają ogólnie do powszechnie obowiązujących przepisów ustawodawstwa pracy lub przepisów prawa pracy, stosu-je się w tym zakresie przepisy Kodeksu pracy.",
+     "akt": "DU/1974/142",
+     "jednostka": "art. VIII",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. XVII odsyła do uchylonego art. 156 § 2 Kodeksu pracy",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.9,
+ "koszt_usd": null,
+ "proby": 1
+}

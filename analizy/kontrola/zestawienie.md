@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 650. Ocenione problemy: 2384.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2301.
+- Ustawy z wynikiem: 660. Ocenione problemy: 2406.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2322.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1313 | 55% |
-| drobna | 975 | 41% |
+| rozpatrzyć | 1321 | 55% |
+| drobna | 989 | 41% |
 | sprawdzić poza korpusem | 41 | 2% |
 | odrzucić | 55 | 2% |
 
@@ -16,16 +16,16 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 380 | 1496 | 754 (50%) | 685 (46%) | 22 (1%) | 35 (2%) |
+| Claude Opus 5.6 | 384 | 1503 | 757 (50%) | 689 (46%) | 22 (1%) | 35 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 253 | 820 | 516 (63%) | 275 (34%) | 15 (2%) | 14 (2%) |
+| Mistral Large 4 | 259 | 835 | 521 (62%) | 285 (34%) | 15 (2%) | 14 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1312 |
-| mala waga | 812 |
+| realny skutek | 1320 |
+| mala waga | 826 |
 | rozwiazuje wykladnia | 166 |
 | zalezy od innego aktu | 41 |
 | pokryte innym przepisem | 25 |
@@ -38,16 +38,17 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1221 |
-| powierzchowna | 876 |
-| nietrafna | 287 |
+| trafna | 1238 |
+| powierzchowna | 880 |
+| nietrafna | 288 |
 
-## Problemy do rozpatrzenia (1313)
+## Problemy do rozpatrzenia (1321)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
 | wysoka | [DU/2026/912](DU_2026_912.md) Z1 | Ustawa przekazuje komunikację miejską z mocy prawa, ale odsyła do statusu organizatora opartego na porozumieniu i nie mówi, co się dzieje bez porozumienia |
 | wysoka | [DU/2026/755](DU_2026_755.md) Z1 | Termin oznakowania i rejestracji psa nie upływa, dopóki pies nie zostanie zaszczepiony |
+| wysoka | [DU/2026/451](DU_2026_451.md) Z1 | Opinia o zasadności kształcenia w zawodzie bez wnioskodawcy, bez właściwości miejscowej, bez terminu i bez skutku bezczynności |
 | wysoka | [DU/2025/1661](DU_2025_1661.md) Z1 | Skuteczność czynności stron zależy od zgłoszenia, którego dokonuje tylko pracodawca i dla którego nie ma terminu |
 | wysoka | [DU/2025/620](DU_2025_620.md) Z1 | Niespójny i nieproporcjonalny zakaz ponownego wpisu po wykreśleniu z rejestru agencji zatrudnienia |
 | wysoka | [DU/2023/1906](DU_2023_1906.md) Z1 | Ustalić jedną chwilę skuteczności zawiadomienia o decyzji i jeden początek terminu do wniesienia odwołania |
@@ -113,6 +114,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2026/465](DU_2026_465.md) Z1 | Art. 19 ust. 3 zwalnia z obowiązku zmiany zezwolenia przy zmianie zakresu i okresu ważności, czemu przeczą art. 19 ust. 4 i 5 |
 | średnia | [DU/2026/465](DU_2026_465.md) Z2 | Przeniesienie zezwolenia na podmiot zagraniczny (art. 23) jest niewykonalne, bo wniosek, zezwolenie i Rejestr wymagają siedziby w Polsce |
 | średnia | [DU/2026/465](DU_2026_465.md) Z3 | Art. 70 wyłącza procedurę dotyczącą znalezionych śmieci kosmicznych (rozdział 8) i przepis karny art. 66 dla obiektów wyniesionych przed 18 kwietnia 2026 r. |
+| średnia | [DU/2026/451](DU_2026_451.md) Z2 | Członkostwo pracownika urzędu marszałkowskiego w WZK nie wygasa po ustaniu zatrudnienia i nie ma podstawy do jego odwołania |
 | średnia | [DU/2026/435](DU_2026_435.md) Z1 | Termin złożenia oświadczenia biegnie także od powrotu do kraju w trakcie służby, przed datą, którą oświadczenie musi podać |
 | średnia | [DU/2026/435](DU_2026_435.md) Z2 | Obowiązek oświadczenia zagrożony karą (art. 6–7) nie jest powiązany z zakresem abolicji z art. 1 |
 | średnia | [DU/2026/203](DU_2026_203.md) Z1 | ZUS wzywa w trybie szczególnym osoby wskazane martwym odesłaniem, a od tego wezwania zależą sankcje |
@@ -1197,6 +1199,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1994/398](DU_1994_398.md) Z3 | Brak trybu wykonania art. 10 ust. 6 po upadłości Korporacji i brak ochrony wpływów po dniu ogłoszenia upadłości |
 | średnia | [DU/1994/388](DU_1994_388.md) Z1 | Formuła „zarządca, któremu zarząd powierzono w sposób określony w art. 18 ust. 1” pomija zarządcę powołanego uchwałą notarialną z art. 18 ust. 2a |
 | średnia | [DU/1994/388](DU_1994_388.md) Z3 | Zarząd nie ma terminu na zwołanie zebrania na wniosek właścicieli mających 1/10 udziałów, a bezczynność zarządu nie ma skutku |
+| średnia | [DU/1994/225](DU_1994_225.md) Z2 | Obowiązek pokrywania kosztów obiektów Wydziału Teologicznego nałożony na podmiot bez osobowości prawnej |
 | średnia | [DU/1994/214](DU_1994_214.md) Z1 | Odesłanie w art. 18h ust. 3 do uchylonego art. 15b pozostawia bez reguły emeryturę osoby, która pełniła służbę w organach bezpieczeństwa państwa i wybrała rozdział 1a |
 | średnia | [DU/1994/214](DU_1994_214.md) Z2 | Art. 42 ust. 3 pomija Straż Marszałkowską, więc emeryt może jednocześnie pobierać emeryturę i uposażenie po zwolnieniu ze służby |
 | średnia | [DU/1994/163](DU_1994_163.md) Z1 | Zwolnienie z art. 6 ust. 2a obejmuje dosłownie także pracodawców obowiązanych do tworzenia Funduszu (art. 3 ust. 1c i 2) |
@@ -1227,11 +1230,14 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1991/351](DU_1991_351.md) Z4 | Brak trybu zakończenia zawieszenia prawa do wykonywania zawodu rzeczoznawcy |
 | średnia | [DU/1991/351](DU_1991_351.md) Z5 | Art. 44 nakłada na właściciela budynku wszystkie koszty utrzymania jednostek, sprzecznie z art. 32 ust. 1 i z ustawą o OSP |
 | średnia | [DU/1991/351](DU_1991_351.md) Z6 | Podstawa wpłat z art. 38 nazwana ubezpieczeniem, którego nie ma, i brak terminu przekazania |
+| średnia | [DU/1991/350](DU_1991_350.md) Z1 | Warunek „małego przedsiębiorcy” w art. 44 ust. 7c pkt 2 odsyła do nieokreślonych przepisów i przy obecnej definicji pomija mikroprzedsiębiorców |
 | średnia | [DU/1991/335](DU_1991_335.md) Z1 | Nieokreślona kwalifikacja czynu z art. 31b: wykroczenie czy przestępstwo |
 | średnia | [DU/1991/335](DU_1991_335.md) Z2 | Odesłanie w art. 5a ust. 6 do art. 55 ust. 7 Prawa przedsiębiorców wprowadza przesłanki sprzeczne z obowiązkiem ponownej kontroli |
 | średnia | [DU/1991/335](DU_1991_335.md) Z3 | Brak maksymalnego okresu między kontrolami instalacji IED o pośrednim poziomie zagrożenia i nakładanie się kategorii w art. 5a ust. 4 |
 | średnia | [DU/1991/287](DU_1991_287.md) Z1 | Tryb postępowania regulacyjnego oparty na zarządzeniu i niezdefiniowany „zespół orzekający” |
 | średnia | [DU/1991/287](DU_1991_287.md) Z2 | Postępowanie regulacyjne bez terminu i bez wyjścia na wypadek bezczynności Komisji |
+| średnia | [DU/1991/266](DU_1991_266.md) Z1 | Zobowiązanie absolwenta do pracy w administracji nie ma skutku, gdy absolwent w ogóle nie podejmie pracy, choć art. 7a zakłada, że taki skutek istnieje |
+| średnia | [DU/1991/236](DU_1991_236.md) Z1 | Brak terminu na wskazanie mediatora przez ministra blokuje przejście do strajku |
 | średnia | [DU/1991/235](DU_1991_235.md) Z1 | Postępowanie w sprawie zastrzeżeń sądu do zmiany statutu nie ma rozstrzygnięcia ani skutku |
 | średnia | [DU/1991/235](DU_1991_235.md) Z2 | Likwidacja związku przewidziana po jego skreśleniu z KRS, bez likwidatora i bez skutku niewykonania |
 | średnia | [DU/1991/234](DU_1991_234.md) Z1 | Sąd ma ustalić liczbę członków na datę niezgodną z datą informacji z art. 25¹ ust. 3 |
@@ -1261,6 +1267,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1990/95](DU_1990_95.md) Z2 | Termin na odwołanie urzędnika, który nie złożył oświadczenia majątkowego, może upłynąć przed końcem terminu dodatkowego |
 | średnia | [DU/1990/95](DU_1990_95.md) Z3 | Brak trybu na wypadek, gdy przewodniczący nie zwołuje sesji na wniosek wójta albo 1/4 radnych |
 | średnia | [DU/1990/95](DU_1990_95.md) Z5 | Brak organu, który przyjmuje strategię ponadlokalną opracowaną przez związek powiatowo-gminny |
+| średnia | [DU/1989/195](DU_1989_195.md) Z1 | Likwidacja izby rozwiązanej przez sąd nie ma likwidatora wyznaczanego z mocy ustawy ani reguły zastępczej co do majątku |
 | średnia | [DU/1989/194](DU_1989_194.md) Z1 | Próg założycielski zależy od rodzaju działalności założycieli, a nie od rodzaju tworzonej organizacji, więc nie wiadomo, jak liczyć grupy mieszane |
 | średnia | [DU/1989/163](DU_1989_163.md) Z1 | Nie wiadomo, czy przy czynie będącym przestępstwem obowiązuje 5-letnia granica karalności przewinienia dyscyplinarnego |
 | średnia | [DU/1989/163](DU_1989_163.md) Z2 | Fikcja zaniechania prac biegnie także wtedy, gdy wykonawca kwestionuje negatywny wynik weryfikacji, a ustawa nie określa skutku uwzględnienia jego stanowiska |
@@ -1301,6 +1308,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1982/217](DU_1982_217.md) Z2 | Nie wiadomo, czy orzeczenie kolegium wiąże strony, a art. 9 każe szukać „porozumienia” w trybie, który kończy się orzeczeniem |
 | średnia | [DU/1982/217](DU_1982_217.md) Z3 | Sprzeciw z art. 6 ust. 2 nie ma adresata, gdy podmiot nie ma jednostki wyższego stopnia |
 | średnia | [DU/1982/217](DU_1982_217.md) Z4 | Nie można utworzyć obowiązkowego kolegium arbitrażu, jeśli jedna ze stron nie wyznaczy członków |
+| średnia | [DU/1982/214](DU_1982_214.md) Z1 | Odwołania do „organu nadrzędnego” nie działają w urzędach niezależnych organów dopisanych do art. 1 ust. 1 bez zmiany art. 48 ust. 3 |
 | średnia | [DU/1982/210](DU_1982_210.md) Z1 | Ustawa nie mówi, kiedy wykluczenie staje się skuteczne, jeśli walne zgromadzenie nie rozpatrzyło odwołania, a członek nie wniósł pozwu |
 | średnia | [DU/1982/210](DU_1982_210.md) Z2 | Termin na pozew w sprawie podziału spółdzielni liczy się od walnego zgromadzenia, które mogło się nie odbyć |
 | średnia | [DU/1982/145](DU_1982_145.md) Z1 | Oświadczenie o rezygnacji z ubezpieczenia grupowego OC trafia do innej izby niż ta, która zgłasza radcę do umowy, a radca mieszkający za granicą nie ma właściwego dziekana |

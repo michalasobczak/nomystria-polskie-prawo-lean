@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1989/195",
+ "tytul": "Ustawa z dnia 30 maja 1989 r. o izbach gospodarczych.",
+ "raport": "analizy/DU_1989_195.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1989_195.md": "1b504007a4f773e09313ecbb5497abd159489f1fe1dc5e02e553ea32a51efe00",
+  "dane/ustawy/1989/1989-0195-o-izbach-gospodarczych.md": "07ca0e80c644011c205253da3d8905b97302c0d9bfac7b424915ede8318c0272",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1989_195.json": "7e378145ad45d2ae204404d0898c0149d3bfb990dd739d95451acc5b84b8bb24"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka wynika wprost z tekstu. Art. 13 ust. 2 pkt 3 pozwala sądowi rozwiązać izbę, ale katalog środków z ust. 2 nie zawiera zarządzenia likwidacji ani wyznaczenia likwidatora. Art. 14 ust. 3 powierza powołanie likwidatora wyłącznie ustaleniom statutu, podczas gdy art. 7 ust. 3 pkt 7 nie wymaga, by statut określał tryb powołania likwidatora. Żaden przepis ogólny tego nie domyka: art. 42 KC ustanawia tylko tymczasowego kuratora przy braku organu (organy izby formalnie istnieją), art. 25d ustawy o KRS wyklucza podmioty z majątkiem, a art. 36 ust. 2 i art. 38 Prawa o stowarzyszeniach nie stosują się, bo izby gospodarcze są wyłączone spod tej ustawy (art. 7 ust. 1 pkt 1 PoS). Przy rozwiązaniu przymusowym izba z majątkiem zostaje bez podmiotu uprawnionego do zakończenia jej spraw. Rzadkość przymusowych rozwiązań uzasadnia wagę średnią, nie wysoką.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3) rozwiązać izbę, jeżeli jej działanie rażąco narusza prawo lub postanowienie statutu.",
+     "akt": "DU/1989/195",
+     "jednostka": "art. 13 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie rozwiązania izb, o których mowa w ust. 1, likwidator, powołany stosownie do ustaleń statutu, wykonuje postanowienia statutu dotyczące przeznaczenia majątku izb.",
+     "akt": "DU/1989/195",
+     "jednostka": "art. 14 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "7) zasady dokonywania zmian statutu, rozwiązania izby i przeznaczenia jej majątku w razie likwidacji izby;",
+     "akt": "DU/1989/195",
+     "jednostka": "art. 7 ust. 3 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 2. Do czasu powołania albo uzupełnienia składu organu, o którym mowa w § 1, albo ustanowienia likwidatora kurator reprezentuje osobę prawną oraz prowadzi jej sprawy w granicach określonych w zaświadczeniu sądu.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 42 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) organizacje społeczne działające na podstawie odrębnych ustaw lub umów międzynarodowych, których Rzeczpospolita Polska jest stroną;",
+     "akt": "DU/1989/104",
+     "jednostka": "art. 7 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Likwidacja izby rozwiązanej przez sąd nie ma likwidatora wyznaczanego z mocy ustawy ani reguły zastępczej co do majątku",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka logiczna w brzmieniu jest realna: art. 7 ust. 1 ustanawia progi 50 i 100 odpowiednio dla obszaru „obejmującego” i „przekraczającego” województwo, pomijając izbę o zasięgu mniejszym niż województwo, mimo że art. 7 ust. 3 pkt 1 dopuszcza dowolny zakres terytorialny. Jednak argument a maiori ad minus prowadzi jednoznacznie do progu 50 dla izby lokalnej — mniejszy obszar to mniejszy wymóg — i taki wynik nikt poważny nie zakwestionuje. To usterka redakcyjna bez realnego sporu w praktyce, do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Izba gospodarcza może być utworzona, jeżeli taką inicjatywę podejmie co najmniej 50 przedsiębiorców, zwanych dalej „założycielami”, na obszarze działania tworzonej izby obejmującym obszar województwa. W wypadku gdy terytorialny zakres działania izby będzie przekraczać obszar województwa, liczba założycieli powinna wynosić co najmniej 100.",
+     "akt": "DU/1989/195",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) nazwę izby, siedzibę oraz zakres terytorialny działania izby;",
+     "akt": "DU/1989/195",
+     "jednostka": "art. 7 ust. 3 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Próg liczby założycieli nie obejmuje izby o zasięgu mniejszym niż województwo",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niejasność wynika z tekstu: art. 11 ust. 4 odsyła do „art. 7 ust. 2–5”, a ust. 5 zawiera zastrzeżenie „Z zastrzeżeniem ust. 6”, którego samo odesłanie nie obejmuje. Rozsądna wykładnia jednak daje jeden wynik: stosowanie ust. 5 „odpowiednio” pociąga za sobą jego integralne zastrzeżenie, więc statut KIG może przewidzieć zgromadzenie delegatów na podstawie art. 7 ust. 6. To czysto redakcyjna rozbieżność bez przewidywalnego realnego sporu — poprawka „ust. 2–6” przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do utworzenia Krajowej Izby Gospodarczej, jej statutu i władz, a także do postępowania rejestrowego przepisy art. 7 ust. 2–5 i art. 8 stosuje się odpowiednio.",
+     "akt": "DU/1989/195",
+     "jednostka": "art. 11 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z zastrzeżeniem ust. 6, najwyższą władzą izby gospodarczej jest walne zgromadzenie członków izby;",
+     "akt": "DU/1989/195",
+     "jednostka": "art. 7 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Statut izby gospodarczej może przewidywać zamiast walnego zgromadzenia członków izby zgromadzenie delegatów lub zastąpienie walnego zgromadzenia członków izby zgromadzeniem delegatów, jeżeli liczba członków izby przekroczy określoną w statucie liczbę.",
+     "akt": "DU/1989/195",
+     "jednostka": "art. 7 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie w art. 11 ust. 4 obejmuje art. 7 ust. 5 z zastrzeżeniem ust. 6, ale nie obejmuje samego ust. 6",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": null,
+ "proby": 1
+}
