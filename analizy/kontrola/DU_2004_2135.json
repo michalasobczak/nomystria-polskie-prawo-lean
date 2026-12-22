@@ -1,0 +1,116 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2004/2135",
+ "tytul": "Ustawa z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych",
+ "raport": "analizy/DU_2004_2135.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2004_2135.md": "0458ca1e8ca1c66ba699486aeff1a523ff5d4ec4210daab8da0572bc65936a22",
+  "dane/ustawy/2004/2004-2135-o-swiadczeniach-opieki-zdrowotnej-finansowanych-ze-srodkow-publicznych.md": "651a7f89141ac6ac74fe521e48513d53f5bb879123cf727c53d044272fd5e942",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2004_2135.json": "c610f9b25e01ed4cb25063968e5fc6115301af3b63f84f447a976dacbee572fe"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 106 ust. 10 pkt 12 rzeczywiście odsyła do art. 107 ust. 4, który jest uchylony, więc katalog „przypadków” jest pusty, a kompetencja rady pozbawiona przedmiotu. To jednak martwe odesłanie bez realnego skutku: minister odwołuje dyrektora według własnego uznania (art. 107 ust. 2), a rada może nieformalnie zasygnalizować potrzebę odwołania; analogiczną kompetencję bez katalogu przesłanek ma Prezes Funduszu (art. 102 ust. 5 pkt 16). Wadę należy poprawić przy okazji nowelizacji, ewentualnie uchylając pkt 12.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "12) występowanie z wnioskiem do ministra właściwego do spraw zdrowia o odwoływanie dyrektora oddziału wojewódzkiego Funduszu w przypadkach, o których mowa w art. 107 ust. 4.",
+     "akt": "DU/2004/2135",
+     "jednostka": "art. 106 ust. 10 pkt 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "4. (uchylony)",
+     "akt": "DU/2004/2135",
+     "jednostka": "art. 107 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "16) występowanie z wnioskiem do ministra właściwego do spraw zdrowia o odwoływanie dyrektora oddziału wojewódzkiego Funduszu;",
+     "akt": "DU/2004/2135",
+     "jednostka": "art. 102 ust. 5 pkt 16",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wniosek rady oddziału wojewódzkiego o odwołanie dyrektora odsyła do uchylonego art. 107 ust. 4",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 106 ust. 10 pkt 5 zawiera dwa wadliwe odesłania: do uchylonego art. 21 oraz do art. 23 ust. 2, który nakazuje Funduszowi publikację danych na stronie internetowej, a nie przekazywanie informacji przez dyrektora radzie. Żaden przepis nie nakłada na dyrektora obowiązku cyklicznego przekazywania radzie danych o listach oczekujących; art. 107 ust. 5 pkt 9 przewiduje udzielanie informacji tylko na żądanie. Wadliwe odesłanie przenosi się też na zadanie Prezesa z art. 102 ust. 5 pkt 13. Skutek łagodzi art. 106 ust. 12 (żądanie sprawozdań), dlatego waga niska; poprawka redakcyjna do rozważenia przy nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "5) monitorowanie, na podstawie przekazanych przez dyrektora oddziału wojewódzkiego informacji, o których mowa w art. 23 ust. 2, sposobu wykonywania przez świadczeniodawców obowiązków, o których mowa w art. 20 i art. 21;",
+     "akt": "DU/2004/2135",
+     "jednostka": "art. 106 ust. 10 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 21. (uchylony)",
+     "akt": "DU/2004/2135",
+     "jednostka": "art. 21",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Fundusz publikuje na swojej stronie internetowej, aktualizując co najmniej raz w miesiącu, informację o:",
+     "akt": "DU/2004/2135",
+     "jednostka": "art. 23 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Monitorowanie list oczekujących przez radę oddziału opiera się na uchylonym art. 21 i na art. 23 ust. 2, który dotyczy czegoś innego",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 151 ust. 6 używa nazwy „Urząd Oficjalnych Publikacji Wspólnot Europejskich”, która jest nieaktualna — obecnym następcą instytucjonalnym tego urzędu jest Urząd Publikacji Unii Europejskiej. Wykładnia funkcjonalna jednoznacznie wskazuje adresata obowiązku, więc nie ma realnego ryzyka błędnego wykonania; to wada czysto redakcyjna polegająca na przestarzałej nazwie. Zmiana nazwy na „Urząd Publikacji Unii Europejskiej” ujednoliciłaby ustawę z nowszymi aktami i byłaby uzasadniona przy najbliższej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "6. Ogłoszenie o wyniku rozstrzygnięcia postępowania Prezes Funduszu przekazuje Urzędowi Oficjalnych Publikacji Wspólnot Europejskich, jeżeli wartość przedmiotu umowy o udzielanie świadczeń opieki zdrowotnej przekracza wyrażoną w złotych równowartość kwoty 130 000 euro według średniego kursu euro ogłoszonego przez Narodowy Bank Polski w dniu rozstrzygnięcia postępowania.",
+     "akt": "DU/2004/2135",
+     "jednostka": "art. 151 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 151 ust. 6 posługuje się nieaktualną nazwą urzędu publikacji Unii Europejskiej",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.6,
+ "koszt_usd": null,
+ "proby": 1
+}

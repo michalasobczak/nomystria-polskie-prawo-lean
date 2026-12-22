@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 949. Ocenione problemy: 2934.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2828.
+- Ustawy z wynikiem: 959. Ocenione problemy: 2948.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2841.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1471 | 50% |
-| drobna | 1333 | 45% |
+| rozpatrzyć | 1472 | 50% |
+| drobna | 1346 | 46% |
 | sprawdzić poza korpusem | 58 | 2% |
 | odrzucić | 72 | 2% |
 
@@ -16,16 +16,16 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 525 | 1757 | 802 (46%) | 888 (51%) | 29 (2%) | 38 (2%) |
+| Claude Opus 5.6 | 529 | 1761 | 802 (46%) | 892 (51%) | 29 (2%) | 38 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 407 | 1109 | 626 (56%) | 430 (39%) | 25 (2%) | 28 (3%) |
+| Mistral Large 4 | 413 | 1119 | 627 (56%) | 439 (39%) | 25 (2%) | 28 (3%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1470 |
-| mala waga | 1147 |
+| realny skutek | 1471 |
+| mala waga | 1160 |
 | rozwiazuje wykladnia | 187 |
 | zalezy od innego aktu | 58 |
 | pokryte innym przepisem | 39 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1526 |
-| powierzchowna | 1062 |
-| nietrafna | 346 |
+| trafna | 1537 |
+| powierzchowna | 1064 |
+| nietrafna | 347 |
 
-## Problemy do rozpatrzenia (1471)
+## Problemy do rozpatrzenia (1472)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -1135,6 +1135,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2001/747](DU_2001_747.md) Z3 | Właściwość wojskowego inspektora sanitarnego dla budynków zależy od statusu dostawcy wody, a nie właściciela budynku |
 | średnia | [DU/2001/734](DU_2001_734.md) Z1 | Obowiązki zwrotu dodatku nie mają aktu ustalającego kwotę ani określonych odsetek |
 | średnia | [DU/2001/734](DU_2001_734.md) Z2 | Obowiązek zarządcy potwierdzenia wniosku nie ma terminu, sankcji ani drogi zastępczej |
+| średnia | [DU/2001/726](DU_2001_726.md) Z1 | Przy Medalu nadanym pośmiertnie ustawa nie wskazuje, kto odbiera odznakę, a rodzina zmarłego nie może wystąpić o wtórnik |
 | średnia | [DU/2001/639](DU_2001_639.md) Z1 | Definicja „przedsiębiorcy” nie obejmuje adresatów opłaty za kubki i pojemniki ani innych podmiotów, do których ustawa stosuje to słowo |
 | średnia | [DU/2001/639](DU_2001_639.md) Z2 | Prowadzący portowe urządzenia nie ponosi konsekwencji za niewystawienie zaświadczenia o zebranych narzędziach połowowych |
 | średnia | [DU/2001/639](DU_2001_639.md) Z3 | Brak reguły przypisania zebranej masy narzędzi połowowych konkretnemu wprowadzającemu pozwala wykazać tę samą masę kilka razy |

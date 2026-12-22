@@ -1,0 +1,117 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/726",
+ "tytul": "Ustawa z dnia 7 czerwca 2001 r. o ustanowieniu Medalu za Zasługi dla Policji oraz Medalu imienia podkomisarza Policji Andrzeja Struja",
+ "raport": "analizy/DU_2001_726.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_726.md": "ababd65b0c358139fde4afb40d01a56b9edf84bebbcd0fd9ef08d514a62c7a5b",
+  "dane/ustawy/2001/2001-0726-o-ustanowieniu-medalu-za-zaslugi-dla-policji-oraz-medalu-imienia-podkomisarza-po.md": "96ac0f79a497430fcc192bf60ede3a8876281901d93956549b914dfe2fc06d69",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_726.json": "29f88c4d4baa8fc31544f2d547bea93d3733f03e3f3ebbd1c572b2e1fe669513"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — luka realna. Ustawa sama dopuszcza nadanie pośmiertnie (art. 3), ale art. 5 ust. 2 wiąże odbiór odznaki i legitymacji wyłącznie z „osobą wyróżnioną”, a art. 9a wtórnik z wnioskiem tej osoby; nikomu innemu ustawa nie daje podstawy. Ustawa o orderach i odznaczeniach tego nie pokrywa — jej art. 35 dotyczy odznaczeń nadawanych przez Prezydenta (art. 2 ust. 1), a Medal nadaje minister, bez odesłania „stosuje się odpowiednio”. Wzorzec ustawowy istnieje: art. 6 ust. 2 ustawy o Medalu za Zasługi dla Straży Granicznej wprost przewiduje doręczenie odznaki najbliższej rodzinie. Skutek realny: rodzina poległego policjanta (zwłaszcza przy Medalu Struja) nie może udokumentować nadania, a legitymacja jest dowodem przy podwyższeniu emerytury/renty o 1% (art. 15 ust. 3b i art. 18e ust. 2a DU/1994/214).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 3. Medal, o którym mowa w art. 1 pkt 1 lub 2, może być nadany pośmiertnie.",
+     "akt": "DU/2001/726",
+     "jednostka": "art. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Osoba wyróżniona otrzymuje odznakę Medalu, o którym mowa w art. 1 pkt 1 i 2, i legitymację potwierdzającą jego nadanie.",
+     "akt": "DU/2001/726",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 9a. W przypadku zagubienia lub zniszczenia odznaki Medalu, o którym mowa w art. 1 pkt 1 i 2, albo legitymacji, na wniosek osoby wyróżnionej, wydaje się ich wtórniki.",
+     "akt": "DU/2001/726",
+     "jednostka": "art. 9a",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Jeżeli osoba, której nadano Medal, zmarła przed wręczeniem odznaki Medalu, odznakę doręcza się najbliższej rodzinie zmarłego.",
+     "akt": "DU/2004/2662",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 2. 1. Ordery i odznaczenia nadaje Prezydent Rzeczypospolitej Polskiej.",
+     "akt": "DU/1992/450",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3b. Emeryturę podwyższa się o 1 % podstawy wymiaru z tytułu przyznania Medalu imienia podkomisarza Policji Andrzeja Struja.",
+     "akt": "DU/1994/214",
+     "jednostka": "art. 15 ust. 3b",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przy Medalu nadanym pośmiertnie ustawa nie wskazuje, kto odbiera odznakę, a rodzina zmarłego nie może wystąpić o wtórnik",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "CZESCIOWO — art. 9 ust. 1 faktycznie ma formę bezosobową („podlegają ewidencji”) i nie wskazuje podmiotu, co odbiega od wzorca art. 10 pkt 1 ustawy o Medalu dla Straży Granicznej („podmiot właściwy w sprawach prowadzenia ewidencji”). Nie broni się jednak główny zarzut, że nie można ustalić administratora: wykładnia systemowa jednoznacznie wskazuje ministra właściwego do spraw wewnętrznych, bo tylko on nadaje Medal (art. 5 ust. 1) i go pozbawia (art. 8 ust. 1), a ewidencja zawiera numery i daty właśnie tych decyzji (art. 9 ust. 2 pkt 7). Komendant Główny Policji jedynie wnioskuje. Brak wyraźnego wskazania to drobna kwestia redakcyjna bez realnego skutku — do doprecyzowania przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola nie zauważyła, że tylko minister wydaje decyzje o nadaniu i pozbawieniu Medalu (art. 5 ust. 1, art. 8 ust. 1), więc wykładnia systemowa jednoznacznie wskazuje go jako podmiot prowadzący ewidencję, co praktycznie eliminuje zarzucaną lukę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1. Dane osób wyróżnionych i pozbawionych Medalu, o którym mowa w art. 1 pkt 1 i 2, podlegają ewidencji.",
+     "akt": "DU/2001/726",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Medal, o którym mowa w art. 1 pkt 1 i 2, nadaje minister właściwy do spraw wewnętrznych z własnej inicjatywy albo na wniosek Komendanta Głównego Policji.",
+     "akt": "DU/2001/726",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Minister właściwy do spraw wewnętrznych, z własnej inicjatywy albo na wniosek Komendanta Głównego Policji, może pozbawić Medalu, o którym mowa w art. 1 pkt 1 i 2, osobę wyróżnioną, jeżeli została ona skazana prawomocnym wyrokiem za przestępstwo popełnione umyślnie, za które wymierzono karę pozbawienia wolności, ograniczenia wolności albo grzywny.",
+     "akt": "DU/2001/726",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) szczegółowy tryb postępowania w sprawach o nadanie Medalu, sposób wręczania i noszenia odznaki Medalu oraz prowadzenia ewidencji, uwzględniając terminy przedkładania wniosków o nadanie Medalu, terminy wręczania odznaki Medalu, podmiot właściwy w sprawach prowadzenia ewidencji i możliwość jej prowadzenia w formie elektronicznej, a także uroczysty charakter aktu wręczania odznaki Medalu;",
+     "akt": "DU/2004/2662",
+     "jednostka": "art. 10 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie wskazuje organu prowadzącego ewidencję danych osobowych osób wyróżnionych i pozbawionych Medalu",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.6,
+ "koszt_usd": null,
+ "proby": 1
+}

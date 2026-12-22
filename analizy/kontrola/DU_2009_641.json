@@ -1,0 +1,64 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2009/641",
+ "tytul": "Ustawa z dnia 24 kwietnia 2009 r. Przepisy wprowadzające ustawę o prawach pacjenta i Rzeczniku Praw Pacjenta, ustawę o akredytacji w ochronie zdrowia oraz ustawę o konsultantach w ochronie zdrowia",
+ "raport": "analizy/DU_2009_641.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2009_641.md": "a7250bb48a8929bafa0b48b9524b60c52b2e97ad018030759bc35fbc7442a12f",
+  "dane/ustawy/2009/2009-0641-przepisy-wprowadzajace-ustawe-o-prawach-pacjenta-i-rzeczniku-praw-pacjenta-ustaw.md": "5e0d62707ee437b5247743e91c0b86de33d5f3a5e96025002958507274168be9",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2009_641.json": "4b3ca8363b4b2f9ad5e918a9d8dd5821603cf50b561b17d14039337075aa6818"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale bez uchwytnego skutku. Art. 18 pkt 2 wskazuje ustawę z 2008 r. o akredytacji, którą od 1 stycznia 2024 r. uchylił art. 66 ustawy o jakości w opiece zdrowotnej. Ustawa ta nie przenosi odesłań na siebie; art. 58–60 dotyczą wniosków, certyfikatów i wizytatorów. Art. 218 ust. 2 ustawy o działalności leczniczej zastępuje tylko pojęcie zakładu. Sama ustawa o zakładach opieki zdrowotnej też jest uchylona (art. 220 pkt 1 tej ustawy), a w ustawach z „dane/” nie znalazłem odesłania do niej w sprawach akredytowania zakładów. Nikt nie traci prawa, pieniędzy ani terminu: o akredytację występuje się wprost na podstawie ustawy z 2023 r., a dawne certyfikaty chroni jej art. 59. Wystarczy uchylić albo poprawić pkt 2 przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "akredytowania zakładów opieki zdrowotnej – rozumie się przez to ustawę z dnia 6 listopada 2008 r. o akredytacji w ochronie zdrowia;",
+     "akt": "DU/2009/641",
+     "jednostka": "art. 18 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Traci moc ustawa z dnia 6 listopada 2008 r. o akredytacji w ochronie zdrowia (Dz. U. z 2016 r. poz. 2135).",
+     "akt": "DU/2023/1692",
+     "jednostka": "art. 66",
+     "zgodny": true
+    },
+    {
+     "tekst": "Certyfikaty akredytacyjne wydane na podstawie ustawy uchylanej w art. 66 zachowują ważność przez okres, na jaki zostały wydane.",
+     "akt": "DU/2023/1692",
+     "jednostka": "art. 59",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ilekroć w przepisach odrębnych jest mowa o zakładzie opieki zdrowotnej, rozumie się przez to przedsiębiorstwo podmiotu leczniczego.",
+     "akt": "DU/2011/654",
+     "jednostka": "art. 218 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Reguła interpretacyjna art. 18 pkt 2 kieruje do uchylonej ustawy o akredytacji w ochronie zdrowia",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.3,
+ "koszt_usd": 0.22,
+ "proby": 1
+}
