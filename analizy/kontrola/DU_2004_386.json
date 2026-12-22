@@ -1,0 +1,164 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2004/386",
+ "tytul": "Ustawa z dnia 11 marca 2004 r. o organizacji niektórych rynków rolnych",
+ "raport": "analizy/DU_2004_386.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2004_386.md": "40f1e3deda7291229319b03debbf9bfc3f340ea13b04becad93db9765088834d",
+  "dane/ustawy/2004/2004-0386-o-organizacji-niektorych-rynkow-rolnych.md": "dcd34586d4d13505b4bcaffe22b97984156c308e456bb004fbc1330284d33d8f",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2004_386.json": "016bf7b552dcac0de7c13c75c43bc424f6b645cf2dc1e91a172dd363944713a5"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka wynika z tekstu. Art. 20 ust. 1 obejmuje kontrolą wszystkie „podmioty uczestniczące w mechanizmach”, w tym producentów rolnych objętych dopłatami do materiału siewnego (art. 40c ust. 1, art. 40d ust. 5b), z których wielu nie jest przedsiębiorcami (art. 3 pkt 3 ustawy o ewidencji producentów; art. 6 ust. 1 pkt 1 Prawa przedsiębiorców wyłącza działalność wytwórczą w rolnictwie). Tymczasem ust. 7 i 8 wiążą podpis raportu i adnotację o odmowie wyłącznie z „przedsiębiorcą”, mimo że ust. 5 pkt 1a przewiduje wstęp na teren gospodarstwa rolnego. KPA (art. 75 § 1, art. 80) pozwala ocenić raport jako dowód w postępowaniu o dopłatę, ale nie usuwa luki w samym przepisie kontrolnym wyznaczającym uprawnienie kontrolowanego. Wzorzec ustawy o KOWR (art. 19 ust. 7: „podmiot, o którym mowa w ust. 1”) pokazuje, że poprawna redakcja jest możliwa. Rolnik niebędący przedsiębiorcą traci wyraźną podstawę do podpisu raportu i dokumentowania odmowy, co rodzi spór o wartość dowodową raportu przy obniżeniu dopłaty.",
+   "uwaga_do_kontroli": "Werdykt trafny, ale uzasadnienie błędnie zakłada, że lukę w ust. 7 i 8 da się bez sporu usunąć „wykładnią funkcjonalną” – rozszerzanie przepisu przyznającego uprawnienie kontrolowanemu przez analogię jest kontrowersyjne, a podana waga średnia nie jest zawyżona.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Agencja przeprowadza kontrole podmiotów uczestniczących w mechanizmach administrowanych przez Agencję określonych w ustawie.",
+     "akt": "DU/2004/386",
+     "jednostka": "art. 20 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wstępu na teren gospodarstwa rolnego;",
+     "akt": "DU/2004/386",
+     "jednostka": "art. 20 ust. 5 pkt 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Raport podpisuje osoba wykonująca czynności kontrolne oraz przedsiębiorca.",
+     "akt": "DU/2004/386",
+     "jednostka": "art. 20 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku odmowy podpisania raportu przez przedsiębiorcę, raport podpisuje tylko osoba wykonująca czynności kontrolne, dokonując w raporcie stosownej adnotacji o tej odmowie.",
+     "akt": "DU/2004/386",
+     "jednostka": "art. 20 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "wysokość dopłaty nie może być wyższa niż przysługująca do powierzchni ustalonej w wyniku kontroli, o której mowa w art. 20 ust. 1",
+     "akt": "DU/2004/386",
+     "jednostka": "art. 40d ust. 5b",
+     "zgodny": true
+    },
+    {
+     "tekst": "działalności wytwórczej w rolnictwie w zakresie upraw rolnych oraz chowu i hodowli zwierząt, ogrodnictwa, warzywnictwa, leśnictwa i rybactwa śródlądowego;",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 6 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Raport, o którym mowa w ust. 6, podpisuje osoba wykonująca czynności kontrolne oraz podmiot, o którym mowa w ust. 1.",
+     "akt": "DU/2017/623",
+     "jednostka": "art. 19 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Raport z kontroli Agencji podpisuje „przedsiębiorca”, choć kontrolowany jest też rolnik, który nie jest przedsiębiorcą",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka realna: art. 38k ust. 2 określa tylko podstawę i moment wpisu do rejestru, a ust. 5 pkt 7 nakazuje ujawniać „datę ich wykreślenia z rejestru”, jednak ustawa nie określa podstawy, trybu ani chwili wykreślenia po cofnięciu uznania (art. 38j ust. 3). KPA art. 162 § 1 pkt 1 reguluje wygaśnięcie decyzji, nie czynność wykreślenia z jawnego rejestru (art. 38k ust. 4). Wpis ma jednak charakter deklaratoryjny – status organizacji wynika z ostatecznej decyzji, nie z rejestru – więc skutek jest ograniczony do niepewności co do aktualności publicznego rejestru, istotnej głównie dla weryfikacji wyłączenia z art. 38q ust. 1b pkt 4. Ustawa o rynku mleka (art. 48e ust. 5) reguluje identyczny rejestr tego samego organu wprost, co pokazuje, że luka jest niezamierzona i łatwa do usunięcia. Waga niska: do poprawienia przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wpis do każdego z rejestrów, o których mowa w ust. 1, następuje na podstawie ostatecznej decyzji o uznaniu organizacji albo zrzeszenia.",
+     "akt": "DU/2004/386",
+     "jednostka": "art. 38k ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "datę wpisu do rejestru organizacji producentów albo zrzeszenia organizacji producentów, albo organizacji międzybranżowej oraz datę ich wykreślenia z rejestru;",
+     "akt": "DU/2004/386",
+     "jednostka": "art. 38k ust. 5 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektor oddziału regionalnego Agencji cofa, w drodze decyzji, uznanie:",
+     "akt": "DU/2004/386",
+     "jednostka": "art. 38j ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektor oddziału regionalnego Agencji wykreśla organizację producentów albo zrzeszenie organizacji producentów, albo organizację międzybranżową z rejestrów, o których mowa w art. 48c ust. 1, z dniem, w którym decyzja o cofnięciu uznania tych organizacji albo tego zrzeszenia stała się ostateczna.",
+     "akt": "DU/2004/897",
+     "jednostka": "art. 48e ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak przepisu o wykreśleniu z rejestru organizacji producentów i organizacji międzybranżowych",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka wynika z tekstu: art. 40hd ust. 1 nakłada na producenta obowiązek powiadomienia co najmniej 3 dni robocze przed zniszczeniem, a ust. 3 i 4 uzależniają legalność zniszczenia od nadzoru osoby upoważnionej przez Dyrektora Generalnego KOWR i sporządzenia protokołu, ale ustawa nie wyznacza terminu zapewnienia nadzoru ani nie przewiduje trybu na wypadek niestawiennictwa kontrolera. KPA nie ma tu zastosowania (art. 1 pkt 1 obejmuje tylko sprawy decyzyjne; art. 1a ust. 1 ustawy odsyła do KPA wyłącznie w takich sprawach), a skarga z art. 3 § 2 pkt 4 i 8 PPSA działa dopiero po fakcie i nie pozwala producentowi zniszczyć surowiec w terminie. Art. 40k ust. 1 nie przewiduje sankcji za zniszczenie bez nadzoru. Skutek dotyczy jednak wąskiej grupy producentów surowca tytoniowego i rzadkiego zdarzenia, a obowiązek zapewnienia nadzoru można wywieść z samego ust. 3 – stąd waga niska, do poprawienia przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "o zamiarze tym powiadamia dyrektora oddziału terenowego Krajowego Ośrodka, który wydał decyzję w sprawie wpisu do rejestru, o którym mowa w art. 40ha, co najmniej na 3 dni robocze przed dokonaniem zniszczenia",
+     "akt": "DU/2004/386",
+     "jednostka": "art. 40hd ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Czynność zniszczenia surowca tytoniowego odbywa się pod nadzorem osoby upoważnionej przez Dyrektora Generalnego Krajowego Ośrodka do wykonywania czynności kontrolnych.",
+     "akt": "DU/2004/386",
+     "jednostka": "art. 40hd ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z czynności zniszczenia surowca tytoniowego osoba, o której mowa w ust. 3, sporządza protokół.",
+     "akt": "DU/2004/386",
+     "jednostka": "art. 40hd ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "inne niż określone w pkt 1–3 akty lub czynności z zakresu administracji publicznej dotyczące uprawnień lub obowiązków wynikających z przepisów prawa",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zniszczenie surowca tytoniowego wymaga nadzoru Krajowego Ośrodka, ale ustawa nie zobowiązuje go do zapewnienia nadzoru w terminie",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.7,
+ "koszt_usd": null,
+ "proby": 1
+}

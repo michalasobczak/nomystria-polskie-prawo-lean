@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2004/1843",
+ "tytul": "Ustawa z dnia 17 czerwca 2004 r. o skardze na naruszenie prawa strony do rozpoznania sprawy w postępowaniu przygotowawczym prowadzonym lub nadzorowanym przez prokuratora i postępowaniu sądowym bez nieuzasadnionej zwłoki",
+ "raport": "analizy/DU_2004_1843.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2004_1843.md": "6b9a943f162667cbb775b52c0bfe9fa0fba572ff6b8bef7febb152b398ec75ff",
+  "dane/ustawy/2004/2004-1843-o-skardze-na-naruszenie-prawa-strony-do-rozpoznania-sprawy-w-postepowaniu-przygo.md": "800655dd08e5454c725a6e56df34607b63ce143ec7a558d4ab3311428442bfa1",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2004_1843.json": "2e32a33d89d1b6a06e7e3f6eb99e83e227d7a3057c0424fd54c4de59a28154fd"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna: ustawa nadal nie wykonuje wyroku TK SK 14/18. Art. 1 ust. 2 obejmuje tylko sprawy egzekucyjne i „inne dotyczące wykonania orzeczenia sądowego”, a przypis 1 do tego przepisu dokumentuje, że TK uznał pominięcie postępowania o nadanie klauzuli wykonalności za niekonstytucyjne; tekst jednolity z 2023 r. i brak jakiejkolwiek zmiany w latach 2024–2026 w dostępnych danych pokazują, że ustawodawca wyroku nie wykonał. Art. 4 ust. 4 i art. 5 ust. 3 kierują skargę do sądu okręgowego „w okręgu egzekucji”, co nie przystaje do postępowania klauzulowego toczącego się przed sądem wydającym orzeczenie — brak jasnej właściwości i adresata skargi. Wierzyciel traci pewny środek przyspieszenia; art. 45 ust. 1 Konstytucji gwarantuje prawo do rozpatrzenia bez zwłoki, ale nie środek procesowy. Waga średnia: realna luka w ochronie strony.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisy ustawy stosuje się odpowiednio, gdy na skutek działania lub bezczynności sądu albo komornika sądowego doszło do naruszenia prawa strony do przeprowadzenia i zakończenia bez nieuzasadnionej zwłoki sprawy egzekucyjnej lub innej sprawy dotyczącej wykonania orzeczenia sądowego.",
+     "akt": "DU/2004/1843",
+     "jednostka": "art. 1 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uznany za niezgodny z Konstytucją Rzeczypospolitej Polskiej z dniem 19 lipca 2019 r. w zakresie, w jakim nie dotyczy postępowania o nadanie klauzuli wykonalności orzeczeniu wydanemu w sprawie prowadzonej w trybie ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2018 r. poz. 1360, ze zm.), na podstawie wyroku Trybunału Konstytucyjnego z dnia 3 lipca 2019 r. sygn. akt SK 14/18 (Dz. U. poz. 1349).",
+     "akt": "DU/2004/1843",
+     "jednostka": "przypis 1 do art. 1 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sądem właściwym do rozpoznania skargi dotyczącej przewlekłości postępowania egzekucyjnego lub innego postępowania dotyczącego wykonania orzeczenia sądowego jest sąd okręgowy, w którego okręgu prowadzona jest egzekucja lub wykonywane są inne czynności",
+     "akt": "DU/2004/1843",
+     "jednostka": "art. 4 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Każdy ma prawo do sprawiedliwego i jawnego rozpatrzenia sprawy bez nieuzasadnionej zwłoki przez właściwy, niezależny, bezstronny i niezawisły sąd.",
+     "akt": "Konstytucja RP",
+     "jednostka": "art. 45 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyrok TK SK 14/18 nie został wykonany: ustawa nie obejmuje skargi na przewlekłość postępowania o nadanie klauzuli wykonalności",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale waga niska. Art. 13 ust. 1 nakłada na prezesa sądu obowiązek podjęcia czynności nadzoru „przewidzianych w” Prawie o ustroju sądów powszechnych, które zgodnie z art. 1 § 1 tej ustawy dotyczy tylko sądów rejonowych, okręgowych i apelacyjnych, podczas gdy ustawa o skardze obejmuje także postępowania przed WSA i NSA (art. 3 pkt 6, art. 4 ust. 3), Sądem Najwyższym (art. 4 ust. 2) oraz sądami wojskowymi. PUSA (art. 22 § 3, art. 35 § 1) i PUSW (art. 15 § 1) przyznają prezesom tych sądów jedynie uprawnienia („mogą”), nie obowiązek; art. 49 § 1 PUSA odsyła do USP tylko subsydiarnie i tylko dla NSA. Skutek ogranicza się jednak do słabszej reakcji administracyjnej po już stwierdzonej przewlekłości — strona dysponuje orzeczeniem i ewentualnie sumą pieniężną. Poprawka redakcyjna do rozważenia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Prezes sądu, któremu doręczono orzeczenie, jest obowiązany do podjęcia czynności nadzoru przewidzianych w ustawie z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych",
+     "akt": "DU/2004/1843",
+     "jednostka": "art. 13 ust. 1 zdanie drugie",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sądami powszechnymi są sądy rejonowe, sądy okręgowe oraz sądy apelacyjne.",
+     "akt": "DU/2001/1070",
+     "jednostka": "art. 1 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku stwierdzenia uchybienia w zakresie sprawności postępowania sądowego, Prezes Naczelnego Sądu Administracyjnego oraz prezes wojewódzkiego sądu administracyjnego mogą zwrócić na nie uwagę i żądać usunięcia skutków uchybienia.",
+     "akt": "DU/2002/1269",
+     "jednostka": "art. 22 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoby powołane do kierowania i nadzoru nad działalnością administracyjną sądów wojskowych mają prawo wglądu w czynności tych sądów, mogą żądać wyjaśnień oraz usunięcia uchybień.",
+     "akt": "DU/1997/753",
+     "jednostka": "art. 15 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli skarga dotyczy przewlekłości postępowania przed wojewódzkim sądem administracyjnym lub Naczelnym Sądem Administracyjnym – właściwy do jej rozpoznania jest Naczelny Sąd Administracyjny.",
+     "akt": "DU/2004/1843",
+     "jednostka": "art. 4 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 13 ust. 1 nakłada na prezesów sądów administracyjnych, wojskowych i SN obowiązek nadzoru według ustawy, która ich nie dotyczy",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.9,
+ "koszt_usd": null,
+ "proby": 1
+}

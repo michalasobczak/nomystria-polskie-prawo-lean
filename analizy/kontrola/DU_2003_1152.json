@@ -1,0 +1,170 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2003/1152",
+ "tytul": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+ "raport": "analizy/DU_2003_1152.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2003_1152.md": "44e2b35b624422d6e0bec96a36932bfda2aad9a66c2ee871fb7c6ae515d208dc",
+  "dane/ustawy/2003/2003-1152-o-ubezpieczeniach-obowiazkowych-ubezpieczeniowym-funduszu-gwarancyjnym-i-polskim.md": "c7a344ccdeb1b2bea8d9a8630f2f8641845f70996e0326796a663bf1424d18ec",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2003_1152.json": "1d6d9960eb30440322edd3f6baa28ee0946afdc98e443bce02a973794bab48ae"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada potwierdzona: art. 11 ust. 3 przyznaje Funduszowi regres z tytułu ubezpieczeń z art. 4 pkt 4, ale odsyła do art. 98 ust. 2 pkt 1, który obejmuje wyłącznie ubezpieczenia z art. 4 pkt 2 i 3. Ubezpieczenia z art. 4 pkt 4 Fundusz zaspokaja na podstawie art. 98 ust. 2 pkt 2, więc zakres normy regresowej z art. 11 ust. 3 jest pusty. Art. 110 ust. 1 dotyczy tylko art. 98 ust. 1 pkt 3 i ust. 1a; art. 111 ust. 5 i art. 113 ust. 4 to roszczenia do masy upadłości, a art. 828 § 1 i art. 518 § 1 KC nie obejmują regresu wobec własnego ubezpieczonego. Art. 98c pkt 1 pokazuje, że ustawodawca zakładał istnienie tego regresu. Regres wobec ubezpieczonego wymaga wyraźnej podstawy i ścisłej wykładni, więc spór jest realny. Scenariusz jest wąski (upadłość zakładu OC z art. 4 pkt 4 przy zawinionym czynie sprawcy), ale kosztuje Fundusz dochodów regresowych (art. 117 ust. 2 pkt 5).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Zakładowi ubezpieczeń oraz Ubezpieczeniowemu Funduszowi Gwarancyjnemu, w przypadkach określonych w art. 98 ust. 2 pkt 1, przysługuje prawo dochodzenia od ubezpieczonego lub osób, za które ponosi on odpowiedzialność, zwrotu wypłaconego z tytułu ubezpieczeń obowiązkowych, o których mowa w art. 4 pkt 4, odszkodowania za szkody określone w ust. 2",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 11 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) umów ubezpieczeń obowiązkowych, o których mowa w art. 4 pkt 2 i 3, za szkody powstałe na terytorium Rzeczypospolitej Polskiej, w granicach określonych na podstawie przepisów rozdziałów 3 i 4;",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 98 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) umów ubezpieczeń obowiązkowych, o których mowa w art. 4 pkt 4, oraz umów ubezpieczenia na życie, w wysokości 50 % wierzytelności",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 98 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zakładowi ubezpieczeń oraz Ubezpieczeniowemu Funduszowi Gwarancyjnemu, w przypadkach określonych w art. 98 ust. 2 pkt 1, przysługuje uprawnienie do dochodzenia od sprawcy szkody zwrotu wypłaconego z tytułu ubezpieczenia OC rolników odszkodowania",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 58",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) dochodzenia zwrotu odszkodowania, o którym mowa w art. 11 ust. 3, art. 43 i art. 58;",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 98c pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Regres Funduszu z art. 11 ust. 3 odsyła do przypadku, który nie obejmuje ubezpieczeń z art. 4 pkt 4",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "art. 813 § 1 Kodeksu cywilnego (DU/1964/93) w zw. z art. 22 ust. 1 DU/2003/1152",
+   "uzasadnienie": "Wada potwierdzona: art. 76 ust. 1 pkt 4 uzależnia zwrot składki po wypowiedzeniu z art. 62a ust. 1 od tego, by wypowiadającym była osoba obejmująca gospodarstwo rolne w posiadanie, choć art. 62a ust. 1 daje to prawo każdemu podwójnie ubezpieczonemu posiadaczowi budynków rolniczych, a art. 63 ust. 1 wyłącza wobec nabywcy stosowanie art. 62. W bliźniaczych art. 41 ust. 1 pkt 7 i art. 56 ust. 1 pkt 5 tego zawężenia brak. Częściowe pokrycie daje art. 813 § 1 KC w zw. z art. 22 ust. 1 ustawy, ale tylko przy założeniu, że art. 76 ust. 1 nie reguluje zwrotu składki wyczerpująco — a to właśnie jest przedmiotem sporu. Skutkiem są pieniądze rolnika w dość częstej sytuacji podwójnego ubezpieczenia, jednak z realną alternatywną podstawą kodeksową, więc waga niska.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "4) rozwiązania umowy w związku z jej wypowiedzeniem przez osobę obejmującą gospodarstwo rolne w posiadanie w przypadku określonym w art. 62a ust. 1 – zwrot składki przysługuje z uwzględnieniem prawa zakładu ubezpieczeń do żądania zapłaty składki za okres świadczonej ochrony.",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 76 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli posiadacz budynków rolniczych w tym samym czasie jest ubezpieczony w dwóch lub więcej zakładach ubezpieczeń, przy czym co najmniej jedna z umów ubezpieczenia budynków rolniczych została zawarta w trybie art. 62 ust. 1, umowa zawarta w tym trybie może zostać przez niego wypowiedziana na piśmie.",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 62a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "7) rozwiązania umowy w związku z jej wypowiedzeniem zgodnie z art. 28a ust. 1 – zwrot składki przysługuje z uwzględnieniem prawa zakładu ubezpieczeń do żądania zapłaty składki za okres świadczonej ochrony;",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 41 ust. 1 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku wygaśnięcia stosunku ubezpieczenia przed upływem okresu na jaki została zawarta umowa, ubezpieczającemu przysługuje zwrot składki za okres niewykorzystanej ochrony ubezpieczeniowej.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 813 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do umów ubezpieczenia obowiązkowego, w sprawach nieuregulowanych w ustawie, stosuje się przepisy Kodeksu cywilnego.",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 22 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwrot składki po wypowiedzeniu podwójnej umowy ubezpieczenia budynków rolniczych opisano jako wypowiedzenie przez nabywcę gospodarstwa",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada potwierdzona: art. 83b ust. 1 wyznacza tylko termin podjęcia czynności (60 dni), a ust. 3 wyłącznie najwcześniejszy moment odpowiedzi i wypłaty („niewcześniej niż po upływie 60 dni”); żaden przepis nie wyznacza terminu końcowego ani sankcji (art. 126 ust. 1 dotyczy tylko art. 125 ust. 1, art. 127 tylko art. 123). KPA i PPSA nie mają zastosowania, bo Biuro nie jest organem administracji publicznej, a jego odpowiedź nie jest decyzją administracyjną (art. 1 pkt 1 KPA; art. 3 § 2 pkt 8 PPSA). Dla porównania art. 125a ust. 1 i art. 109 ust. 1a przewidują termin 3 miesięcy w analogicznych przypadkach. Poszkodowany zachowuje pełną drogę sądową przeciwko zakładowi ubezpieczeń (art. 83c), więc nie traci prawa do odszkodowania — stąd waga niska: niepewność i możliwość przewlekłości procedury pozasądowej.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Organ odszkodowawczy podejmuje czynności w celu ustalenia odpowiedzialności za spowodowanie szkody i wysokości odszkodowania w terminie 60 dni od dnia otrzymania żądania odszkodowawczego.",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 83b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ odszkodowawczy udziela odpowiedzi na zgłoszone żądanie odszkodowawcze i wypłaca odszkodowanie lub jego bezsporną część niewcześniej niż po upływie 60 dni od dnia otrzymania żądania odszkodowawczego.",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 83b ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Biuro, w przypadku zgłoszenia roszczenia, o którym mowa w art. 83e, jest obowiązane złożyć oświadczenie o wysokości uznanego odszkodowania lub świadczenia wraz z uzasadnieniem, o którym mowa w art. 83g ust. 2, albo udzielić odpowiedzi z uzasadnieniem, o której mowa w art. 83g ust. 3, w terminie 3 miesięcy od dnia otrzymania zgłoszenia tego roszczenia.",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 125a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niedopełnienia obowiązków, o których mowa w art. 125 ust. 1, minister właściwy do spraw instytucji finansowych może, w drodze decyzji, nałożyć na Biuro karę pieniężną",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 126 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odpowiedź organu odszkodowawczego na zgłoszone mu żądanie odszkodowawcze jest ostateczna. Poszkodowanemu lub uprawnionemu przysługuje prawo dochodzenia roszczeń w drodze postępowania cywilnego przeciwko zakładowi ubezpieczeń posiadacza pojazdu mechanicznego, którym spowodowano szkodę.",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 83c",
+     "zgodny": true
+    },
+    {
+     "tekst": "postępowanie przed organami administracji publicznej w należących do właściwości tych organów sprawach indywidualnych rozstrzyganych w drodze decyzji administracyjnych albo załatwianych milcząco",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Organ odszkodowawczy (Biuro) nie ma maksymalnego terminu na odpowiedź na żądanie z art. 83",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.9,
+ "koszt_usd": null,
+ "proby": 1
+}

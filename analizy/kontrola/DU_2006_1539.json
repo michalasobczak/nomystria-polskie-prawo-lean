@@ -1,0 +1,117 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2006/1539",
+ "tytul": "Ustawa z dnia 18 października 2006 r. o wyrobie napojów spirytusowych",
+ "raport": "analizy/DU_2006_1539.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2006_1539.md": "55bd39feae983bfe5e1b0b074a6f4a9642a826749c6c81b2e1198f66dcc87ce3",
+  "dane/ustawy/2006/2006-1539-o-wyrobie-napojow-spirytusowych.md": "3123d66312800bcc834718c38b06a40bf8018176c1b75f08418836badb07e22e",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2006_1539.json": "9127d81e8ba5f2c29e3d245fc38e81cc263faf44f4a7f3db0e5d5a1540de0a8e"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2009/11 (ustawa o podatku akcyzowym): art. 47 ust. 1, art. 48 ust. 1 pkt 3, art. 52 ust. 1 pkt 1 i ust. 2 pkt 4, art. 93 ust. 2; w ustawie badanej art. 8 ust. 1 pkt 4 lit. b",
+   "uzasadnienie": "Błąd jest prawdziwy, ale jego skutek jest znikomy. Spółka komandytowo-akcyjna nie ma zarządu (art. 137 § 1 KSH), więc art. 4 ust. 3 pkt 2 lit. d nie obejmuje nikogo. Podobnie lit. a przy radzie dyrektorów. Znalezisko myli się jednak co do rozlewu: według art. 93 ust. 2 ustawy akcyzowej rozlew jest produkcją alkoholu etylowego, a ta co do zasady wymaga składu podatkowego (art. 47 ust. 1). Zezwolenie na skład dostaje tylko podmiot, którego działalnością kierują osoby nieskazane za te same rodzaje przestępstw (art. 48 ust. 1 pkt 3). Naruszenie warunku oznacza cofnięcie zezwolenia (art. 52 ust. 2 pkt 4), a potem zakaz działalności (art. 8 ust. 1 pkt 4 lit. b). Poza ochroną zostają wyjątki, głównie gorzelnie poniżej 10 hl rocznie. Warto poprawić przy okazji, razem z ustawami bliźniaczymi.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła błąd w lit. d, ale pominęła, że wyrób i rozlew napojów spirytusowych co do zasady wymagają składu podatkowego, więc wymóg niekaralności osób kierujących działa przez ustawę akcyzową prawie zawsze.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "d) spółką komandytowo-akcyjną – którego członek zarządu nie był skazany",
+     "akt": "DU/2006/1539",
+     "jednostka": "art. 4 ust. 3 pkt 2 lit. d",
+     "zgodny": true
+    },
+    {
+     "tekst": "Spółkę reprezentują komplementariusze, których z mocy statutu lub prawomocnego orzeczenia sądu nie pozbawiono prawa reprezentowania spółki.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 137 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Produkcją alkoholu etylowego w rozumieniu ustawy jest wytwarzanie, przetwarzanie, oczyszczanie, skażanie lub odwadnianie alkoholu etylowego, a także jego rozlew.",
+     "akt": "DU/2009/11",
+     "jednostka": "art. 93 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest podmiotem, którego działalnością kierują osoby nieskazane prawomocnym wyrokiem sądu za przestępstwo przeciwko wiarygodności dokumentów, przeciwko mieniu, przeciwko obrotowi gospodarczemu, przeciwko obrotowi pieniędzmi i papierami wartościowymi lub przestępstwo skarbowe;",
+     "akt": "DU/2009/11",
+     "jednostka": "art. 48 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "został naruszony którykolwiek z warunków określonych w art. 48;",
+     "akt": "DU/2009/11",
+     "jednostka": "art. 52 ust. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "mniej niż 10 hektolitrów w ciągu roku kalendarzowego, alkoholu etylowego, dokonywanej przez gorzelnie prawnie i ekonomicznie niezależne od wszelkich innych gorzelni oraz niedziałające na podstawie licencji uzyskanej od innego podmiotu;",
+     "akt": "DU/2009/11",
+     "jednostka": "art. 47 ust. 1 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wymóg niekaralności dla spółki komandytowo-akcyjnej i dla prostej spółki akcyjnej z radą dyrektorów odnosi się do nieistniejącego organu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność istnieje, ale nikt przez nią istotnie nie traci. Art. 9a ust. 1 nie wymienia zakończenia działalności jako podstawy wykreślenia, więc samo zawiadomienie z art. 9 nie usuwa wpisu z rejestru. Przedsiębiorca może jednak w każdej chwili uzyskać wykreślenie prostym wnioskiem (art. 9a ust. 1 pkt 1), a organ może go zapytać, czy tego chce. Uśpiony wpis nie zwalnia z wymagań: po wznowieniu nadal obowiązuje art. 4, a rażące naruszenie warunków lub nieusunięcie naruszeń prowadzi do zakazu (art. 8 ust. 1 pkt 2 i 3). Pozostaje mniejsza aktualność jawnego rejestru. Pozostawienie wykreślenia woli przedsiębiorcy da się też obronić jako wybór ustawodawcy. Wystarczy doprecyzowanie przy innej nowelizacji, na przykład na wzór ustawy o konsumenckiej pożyczce lombardowej.",
+   "uwaga_do_kontroli": "Kontrola poprawnie odczytała katalog z art. 9a ust. 1, ale uznała sprawę za istotną, nie wskazując nikogo, kto traci prawo, pieniądze lub termin.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przedsiębiorca zawiadamia Dyrektora Generalnego KOWR o zakończeniu albo zawieszeniu wykonywania działalności gospodarczej w zakresie wyrobu lub rozlewu napojów spirytusowych w terminie 14 dni",
+     "akt": "DU/2006/1539",
+     "jednostka": "art. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) na jego wniosek;",
+     "akt": "DU/2006/1539",
+     "jednostka": "art. 9a ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "stwierdzenia przez Dyrektora Generalnego KOWR rażącego naruszenia warunków wymaganych prawem do wykonywania działalności, o której mowa w art. 3, przez przedsiębiorcę;",
+     "akt": "DU/2006/1539",
+     "jednostka": "art. 8 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komisja Nadzoru Finansowego z urzędu dokonuje wykreślenia wpisu z rejestru w przypadku zakończenia działalności lombardowej przez przedsiębiorcę wykonującego działalność lombardową",
+     "akt": "DU/2023/1285",
+     "jednostka": "przepis o wykreśleniu wpisu z rejestru, ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zawiadomienie o zakończeniu działalności nie prowadzi do wykreślenia z rejestru",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.734,
+ "proby": 1
+}

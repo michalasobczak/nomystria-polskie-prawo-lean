@@ -1,0 +1,164 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2004/879",
+ "tytul": "Ustawa z dnia 16 kwietnia 2004 r. o czasie pracy kierowców",
+ "raport": "analizy/DU_2004_879.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2004_879.md": "f95d1a27013542bc28f38dabf27278abd0d57f7cdfe24e0cdc5db392221ddf59",
+  "dane/ustawy/2004/2004-0879-o-czasie-pracy-kierowcow.md": "68a9c7260d41263b2f90f2be930b40f730263f90298411f56c24e39af047b197",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2004_879.json": "4e9adca39abef8338af1d7ea927ac6808ce7317abe6a4d2154d9eae0f928d9e4"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 2 pkt 6a wyznacza tylko ramy pory nocnej (cztery godziny między 00.00 a 07.00), nie wskazując, które to godziny, czy mają być ciągłe, ani kto i w jakim akcie je ustala. Od tego zależy limit 10 godzin z art. 21 oraz kara z lp. 5.12 załącznika nr 3 do ustawy o transporcie drogowym. Art. 4 nie domyka luki: definicja kodeksowa (art. 151[7] § 1 KP – 8 godzin między 21.00 a 7.00) jest wyłączona dla celów ustalania czasu pracy, regulamin pracy ustala porę nocną tylko u części pracodawców (art. 104 § 2 KP), obwieszczenie z art. 18 ust. 1 pory nocnej nie obejmuje, a kierowcy niebędący pracownikami (art. 26c ust. 4) nie mają żadnego aktu. Niepewność dotyczy realnej podstawy kary, więc waga średnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "6a) pora nocna – okres czterech godzin pomiędzy godziną 00.00 i godziną 07.00; definicję pory nocnej zawartą w tym przepisie stosuje się wyłącznie do celów ustalania czasu pracy;",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 2 pkt 6a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 21. W przypadku gdy praca jest wykonywana w porze nocnej, czas pracy kierowcy nie może przekraczać 10 godzin między dwoma kolejnymi okresami dziennego odpoczynku albo dziennego i tygodniowego okresu odpoczynku.",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 21",
+     "zgodny": true
+    },
+    {
+     "tekst": "4. Przepisy art. 13 ust. 1, art. 21 i art. 27 ust. 4 stosuje się odpowiednio.",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 26c ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "5.12. Przekroczenie dopuszczalnego dobowego 10-godzinnego czasu pracy, jeżeli praca jest wykonywana w porze nocnej:",
+     "akt": "DU/2001/1371",
+     "jednostka": "załącznik nr 3 lp. 5.12",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 1. Pora nocna obejmuje 8 godzin między godzinami 2100 a 700.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 151[7] § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 18. 1. Systemy i rozkłady czasu pracy oraz przyjęte okresy rozliczeniowe czasu pracy ustala się w układzie zbiorowym pracy lub w regulaminie pracy albo w obwieszczeniu, jeżeli pracodawca nie jest objęty układem zbiorowym pracy lub nie jest obowiązany do ustalenia regulaminu pracy.",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, które cztery godziny są „porą nocną”, a od tego zależy limit z art. 21 i kara",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 31e ust. 1 nakazuje rozkład czasu pracy także kierowcom wykonującym przewozy regularne do 50 km niebędącym pracownikami, jednak art. 31e ust. 3 wskazuje jako ustalających tylko pracodawcę i podmiot, na rzecz którego kierowca wykonuje przewozy. Przedsiębiorca osobiście obsługujący własną linię (art. 1 pkt 1a lit. b) nie mieści się wprost w żadnej z tych kategorii, choć wykładnia systemowa (por. art. 26d ust. 1 i art. 31 ust. 4, gdzie ustawodawca adresuje przedsiębiorcę wprost) pozwala przyjąć, że rozkład ustala on sam. Załącznik nr 3 do ustawy o transporcie drogowym nie przewiduje kary za brak samego rozkładu (lp. 2.12 dotyczy tylko harmonogramu okresów pracy), więc skutek ogranicza się do ustalania dziennego czasu prowadzenia pojazdu (art. 31a ust. 2).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3. Rozkład czasu pracy kierowcy ustala i podpisuje pracodawca lub podmiot, na rzecz którego kierowca wykonuje przewozy.",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 31e ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Rozkład czasu pracy ustala się na okres co najmniej jednego miesiąca.",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 31e ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Dzienny czas prowadzenia pojazdu oznacza łączny czas prowadzenia pojazdu określony w rozkładzie czasu pracy kierowcy na daną dobę, zgodnie z ustalonym rozkładem jazdy.",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 31a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "4. Przepisy ust. 1–3 stosuje się odpowiednio do kierowcy niezatrudnionego przez przedsiębiorcę, lecz wykonującego osobiście przewozy na jego rzecz, oraz do przedsiębiorcy osobiście wykonującego przewozy drogowe.",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 31 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Ewidencję czasu pracy przedsiębiorcy, o którym mowa w art. 1 pkt 1a, prowadzi ten przedsiębiorca.",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 26d ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak podmiotu, który ustala rozkład czasu pracy przedsiębiorcy osobiście obsługującego linię regularną do 50 km",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1974/141, art. 85 § 2",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 26i pkt 1 lit. a i b dzielą kierowców delegowanych według kryterium „niższy niż” oraz „wyższy niż” przeciętne wynagrodzenie, pomijając przychód dokładnie równy przeciętnemu wynagrodzeniu; dla tego przypadku nie określono minimalnej wysokości pierwszej raty. Luka wynika wprost z tekstu, ale przepis jest fakultatywny („może być płatne w dwóch ratach”), a gdy pracodawca nie zastosuje dwóch rat, wynagrodzenie wypłaca się jednorazowo na podstawie art. 85 § 2 Kodeksu pracy w ciągu 10 dni następnego miesiąca. Nikt nie pozostaje więc bez wynagrodzenia ani terminu; jedyną stratą jest niepewność co do minimalnej pierwszej raty w dobrowolnym trybie dwóch rat.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W drodze odstępstwa od art. 85 § 1 i 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, wynagrodzenie za pracę kierowcy wykonującego międzynarodowe przewozy drogowe, uznanego za pracownika delegowanego do celów dyrektywy 96/71/WE Parlamentu Europejskiego i Rady z dnia 16 grudnia 1996 r. dotyczącej delegowania pracowników w ramach świadczenia usług (Dz. Urz. WE L 18 z 21.01.1997, str. 1 – Dz. Urz. UE Polskie wydanie specjalne rozdz. 5, t. 2, str. 431, Dz. Urz. UE L 252 z 19.09.2012, str. 59 oraz Dz. Urz. UE L 173 z 09.07.2018, str. 16), w rozumieniu krajowych przepisów państwa, na terytorium którego kierowca jest delegowany, może być płatne w dwóch ratach, w stałym i ustalonym z góry terminie:",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 26i",
+     "zgodny": true
+    },
+    {
+     "tekst": "a) w przypadku kierowców, których miesięczny przychód jest niższy niż przeciętne wynagrodzenie – w wysokości co najmniej minimalnego wynagrodzenia za pracę ogłoszonego albo ustalonego na podstawie art. 2 ust. 4 albo ust. 5 ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773),",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 26i pkt 1 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "b) w przypadku kierowców, których miesięczny przychód jest wyższy niż przeciętne wynagrodzenie – w wysokości przeciętnego wynagrodzenia;",
+     "akt": "DU/2004/879",
+     "jednostka": "art. 26i pkt 1 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 2. Wynagrodzenie za pracę płatne raz w miesiącu wypłaca się z dołu, niezwłocznie po ustaleniu jego pełnej wysokości, niepóźniej jednak niż w ciągu pierwszych 10 dni następnego miesiąca kalendarzowego.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 85 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zasady pierwszej raty wynagrodzenia kierowcy delegowanego pomijają przypadek przychodu równego przeciętnemu wynagrodzeniu",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.0,
+ "koszt_usd": null,
+ "proby": 1
+}

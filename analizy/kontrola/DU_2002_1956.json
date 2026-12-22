@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2002/1956",
+ "tytul": "Ustawa z dnia 23 listopada 2002 r. o restrukturyzacji zobowiązań koncesyjnych operatorów stacjonarnych publicznych sieci telefonicznych.",
+ "raport": "analizy/DU_2002_1956.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2002_1956.md": "d311f0059c8150dd306aa3cb3757740fde9c67c364cd0f8bcc2aac0c68a9efe9",
+  "dane/ustawy/2002/2002-1956-o-restrukturyzacji-zobowiazan-koncesyjnych-operatorow-stacjonarnych-publicznych.md": "084874aa4a2f7f0648e51b9ff7100a78c4fd9e8105b31ddc571244a135e1bae2",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2002_1956.json": "2c24fc461aa3791a114883679c4a4b0978feb5f473a3a50543776e507b658aa6"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Częściowo zasadne: art. 2 pkt 10, art. 12 ust. 9 i art. 14 ust. 3 ustawy wprost odsyłają do art. 67 Ordynacji podatkowej, a żaden przepis dostępny w dane/ tych odesłań nie usuwa. Czy art. 67 OP został uchylony, wykracza jednak poza korpus (Ordynacja w dane/ kończy się na dziale II), więc ta część zarzutu wymaga weryfikacji poza dane/. Niezależnie od wyniku waga jest niska: ścieżka umorzeniowa zamknęła się z dniem 31 grudnia 2004 r. (art. 3 ust. 2), okres nakładów najpóźniej do 2008 r. (art. 3 ust. 5), a obligacyjna do 2010 r. (art. 13 ust. 2). Poprawka ma charakter wyłącznie porządkowy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "10) „umorzeniu” – rozumie się przez to decyzję ministra właściwego do spraw informatyzacji wydaną na podstawie przepisów art. 67 ustawy – Ordynacja podatkowa oraz przepisów niniejszej ustawy.",
+     "akt": "DU/2002/1956",
+     "jednostka": "art. 2 pkt 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "zawieszeniu ulega bieg terminów płatności rat opłat koncesyjnych oraz opłat prolongacyjnych. Art. 67 Ordynacji podatkowej stosuje się odpowiednio.",
+     "akt": "DU/2002/1956",
+     "jednostka": "art. 12 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wszczęcie postępowania następuje na wniosek operatora, złożony przed upływem terminu płatności, o którym mowa w art. 1 ust. 2, niepóźniej jednak niż przed dniem 31 grudnia 2004 r.",
+     "akt": "DU/2002/1956",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Definicja „umorzenia” i dwa przepisy „stosuje się odpowiednio” odsyłają do uchylonego art. 67 Ordynacji podatkowej",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Częściowo zasadne: art. 2 pkt 2 wiąże KŚT z przepisami wydanymi na podstawie art. 40 ust. 2 ustawy o statystyce publicznej. Czy ust. 2 nadal zawiera delegację ustawową, wykracza poza dane/ (w korpusie dostępny jest tylko początek art. 40). Niezależnie od tego definicja ma dziś znaczenie wyłącznie teoretyczne: służy wyłącznie art. 6 ust. 1 pkt 1 w ścieżce art. 3–10, a wniosek w tej ścieżce należało złożyć do 31 grudnia 2004 r. (art. 3 ust. 2). Waga niska; ewentualna aktualizacja odesłania to poprawka redakcyjna przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) „Klasyfikacji Środków Trwałych” – rozumie się przez to klasyfikację, o której mowa w przepisach wydanych na podstawie art. 40 ust. 2 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799 oraz z 2025 r. poz. 1792);",
+     "akt": "DU/2002/1956",
+     "jednostka": "art. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "zaliczanych według Klasyfikacji Środków Trwałych do:",
+     "akt": "DU/2002/1956",
+     "jednostka": "art. 6 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wszczęcie postępowania następuje na wniosek operatora, złożony przed upływem terminu płatności, o którym mowa w art. 1 ust. 2, niepóźniej jednak niż przed dniem 31 grudnia 2004 r.",
+     "akt": "DU/2002/1956",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Definicja „Klasyfikacji Środków Trwałych” odsyła do art. 40 ust. 2 ustawy o statystyce publicznej, który nie jest już upoważnieniem ustawowym",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadne: art. 12 ust. 7 i art. 14 ust. 1 regulują analogiczną procedurę zmniejszenia zobowiązań na wzór zatwierdzonego układu, lecz art. 12 ust. 7 odsyła wyłącznie do rozporządzenia z 1934 r., które zgodnie z przypisem 6 do ustawy utraciło moc z dniem 1 października 2003 r., podczas gdy art. 14 ust. 1 odsyła do Prawa restrukturyzacyjnego z 2015 r. i Prawa upadłościowego z 2003 r. Niespójność wynika wprost z tekstu ustawy i nic w dane/ jej nie usuwa. Waga niska: zastosowanie wymaga istnienia operatora z układem restrukturyzacyjnym i nierozliczonych zobowiązań koncesyjnych, a ścieżka obligacyjna zamknęła się w 2010 r. (art. 13 ust. 2). Poprawka porządkowa przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku gdy wnioskodawca jest podmiotem, wobec którego został przyjęty oraz zatwierdzony układ w rozumieniu przepisów rozporządzenia Prezydenta Rzeczypospolitej z dnia 24 października 1934 r. – Prawo o postępowaniu układowym",
+     "akt": "DU/2002/1956",
+     "jednostka": "art. 12 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy operator jest podmiotem, wobec którego został przyjęty oraz zatwierdzony układ w rozumieniu ustawy z dnia 15 maja 2015 r. – Prawo restrukturyzacyjne",
+     "akt": "DU/2002/1956",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Utraciło moc z dniem 1 października 2003 r. na podstawie art. 545 pkt 3 ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe i naprawcze (Dz. U. poz. 535), która weszła w życie z dniem 1 października 2003 r.",
+     "akt": "DU/2002/1956",
+     "jednostka": "przypis 6 do art. 12 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "o maksymalnym terminie wykupu nieprzekraczającym 2010 r.",
+     "akt": "DU/2002/1956",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 12 ust. 7 i art. 14 ust. 1 regulują tę samą procedurę zmniejszenia zobowiązań, ale odsyłają do różnych reżimów układowych",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 5.2,
+ "koszt_usd": null,
+ "proby": 1
+}

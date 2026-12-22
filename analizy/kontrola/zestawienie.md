@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 750. Ocenione problemy: 2581.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2491.
+- Ustawy z wynikiem: 760. Ocenione problemy: 2605.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2515.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1375 | 53% |
-| drobna | 1100 | 43% |
+| rozpatrzyć | 1381 | 53% |
+| drobna | 1118 | 43% |
 | sprawdzić poza korpusem | 45 | 2% |
 | odrzucić | 61 | 2% |
 
@@ -16,17 +16,17 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 432 | 1592 | 774 (49%) | 758 (48%) | 24 (2%) | 36 (2%) |
+| Claude Opus 5.6 | 435 | 1599 | 774 (48%) | 765 (48%) | 24 (2%) | 36 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 301 | 921 | 558 (61%) | 327 (36%) | 17 (2%) | 19 (2%) |
+| Mistral Large 4 | 308 | 938 | 564 (60%) | 338 (36%) | 17 (2%) | 19 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1374 |
-| mala waga | 930 |
-| rozwiazuje wykladnia | 173 |
+| realny skutek | 1380 |
+| mala waga | 947 |
+| rozwiazuje wykladnia | 174 |
 | zalezy od innego aktu | 45 |
 | pokryte innym przepisem | 29 |
 | przepis wygasly | 14 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1335 |
-| powierzchowna | 939 |
-| nietrafna | 307 |
+| trafna | 1353 |
+| powierzchowna | 944 |
+| nietrafna | 308 |
 
-## Problemy do rozpatrzenia (1375)
+## Problemy do rozpatrzenia (1381)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -838,7 +838,9 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2006/1592](DU_2006_1592.md) Z2 | Osoba lustrowana nadal nie może wnieść kasacji, choć TK uznał to wyłączenie za niekonstytucyjne |
 | średnia | [DU/2006/1592](DU_2006_1592.md) Z3 | Wyłączenie jawności danych wrażliwych pomija dane wskazane przez TK i opiera się na uchylonej ustawie |
 | średnia | [DU/2006/1592](DU_2006_1592.md) Z4 | Publikacja w BIP informacji o kandydacie, który nie objął funkcji, nie ma końca |
+| średnia | [DU/2006/1537](DU_2006_1537.md) Z1 | Nie wiadomo, od kiedy biegnie termin do odbioru depozytu, gdy wezwanie ogłoszono publicznie |
 | średnia | [DU/2006/1410](DU_2006_1410.md) Z1 | Minimalna stawka za zajęcia z pierwszej pomocy jest liczona według stopnia awansu, którego Karta Nauczyciela już nie przewiduje |
+| średnia | [DU/2006/1381](DU_2006_1381.md) Z1 | Brak obowiązku zwrotu wyprzedzającego finansowania udziału EFRROW, gdy refundacji nie wypłacono z winy jednostki samorządu terytorialnego |
 | średnia | [DU/2006/1354](DU_2006_1354.md) Z1 | Brak ustawowej podstawy obowiązku zwrotu zastosowanych dopłat przez kredytobiorcę |
 | średnia | [DU/2006/1354](DU_2006_1354.md) Z2 | Termin wpłaty do Funduszu Dopłat zależy od zakończenia egzekucji, która może się nigdy nie odbyć |
 | średnia | [DU/2006/1353](DU_2006_1353.md) Z2 | Nieokreślony moment udzielenia pomocy i początek biegu odsetek przy zwrocie pomocy |
@@ -917,6 +919,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2004/2702](DU_2004_2702.md) Z3 | Obowiązki tłumacza wobec kontroli wojewody nie są objęte odpowiedzialnością zawodową |
 | średnia | [DU/2004/2507](DU_2004_2507.md) Z2 | Niejasna granica między nieodpłatną pomocą w sporządzaniu dokumentacji a odpłatnym wypełnianiem wniosków o pomoc |
 | średnia | [DU/2004/1925](DU_2004_1925.md) Z1 | Niezłożenie oświadczenia majątkowego przez posła do PE nie ma skutku, bo sankcja dotyczy uposażenia, którego żaden obecny poseł do PE nie pobiera |
+| średnia | [DU/2004/1843](DU_2004_1843.md) Z1 | Wyrok TK SK 14/18 nie został wykonany: ustawa nie obejmuje skargi na przewlekłość postępowania o nadanie klauzuli wykonalności |
 | średnia | [DU/2004/1546](DU_2004_1546.md) Z1 | Niejasny los SFIO i FIZ po cofnięciu zezwolenia na zarządzanie AFI: brak wyraźnego terminu przejęcia, skutku jego upływu i wejścia depozytariusza w umowy |
 | średnia | [DU/2004/1291](DU_2004_1291.md) Z1 | Nakaz „wydania decyzji o zwrocie pomocy” obejmuje podmioty, które nie wydają decyzji, a pomoc udzieliły umową |
 | średnia | [DU/2004/1291](DU_2004_1291.md) Z2 | Termin zapłaty kary liczony od „ostateczności” decyzji Prezesa Urzędu, od której przysługuje odwołanie do sądu powszechnego |
@@ -932,12 +935,14 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2004/880](DU_2004_880.md) Z1 | Park narodowy może zostać bez organu: zastępstwo dyrektora działa tylko po odwołaniu i najwyżej przez 6 miesięcy |
 | średnia | [DU/2004/880](DU_2004_880.md) Z2 | Brak skutku nieprzeprowadzenia oględzin w procedurze zgłoszenia usunięcia drzewa |
 | średnia | [DU/2004/880](DU_2004_880.md) Z3 | Nieoznaczony mechanizm waloryzacji maksymalnej opłaty za wstęp do parku narodowego i rezerwatu |
+| średnia | [DU/2004/879](DU_2004_879.md) Z1 | Nie wiadomo, które cztery godziny są „porą nocną”, a od tego zależy limit z art. 21 i kara |
 | średnia | [DU/2004/625](DU_2004_625.md) Z2 | Spójnik „i” / „oraz” w przepisach karnych zawęża penalizację względem zakazów |
 | średnia | [DU/2004/625](DU_2004_625.md) Z4 | Wyliczenie przyczyn skreślenia z rejestru lekarzy upoważnionych do wydawania paszportów pomija utratę przesłanki wpisu |
 | średnia | [DU/2004/622](DU_2004_622.md) Z2 | Przedawnienie kary pieniężnej za INTRASTAT liczone od „zaksięgowania”, które przy karze nie następuje, i brak terminu na nałożenie kary |
 | średnia | [DU/2004/622](DU_2004_622.md) Z4 | Wniosek o zmianę powierzchni wolnego obszaru celnego nie ma rozstrzygnięcia odmownego, które można zaskarżyć |
 | średnia | [DU/2004/593](DU_2004_593.md) Z1 | Powiatowe centrum pomocy rodzinie nie może żądać od banku zwrotu świadczeń przelanych po śmierci uprawnionego |
 | średnia | [DU/2004/593](DU_2004_593.md) Z2 | Skarga wojewody z art. 129 ust. 3 nie ma określonych środków orzeczniczych ani wskazanego organu |
+| średnia | [DU/2004/386](DU_2004_386.md) Z1 | Raport z kontroli Agencji podpisuje „przedsiębiorca”, choć kontrolowany jest też rolnik, który nie jest przedsiębiorcą |
 | średnia | [DU/2004/287](DU_2004_287.md) Z1 | Zawieszenie kierownika inspektoratu nie ma górnej granicy czasu i nie wymaga wszczęcia postępowania |
 | średnia | [DU/2004/287](DU_2004_287.md) Z4 | Wpis wyrobu do diagnostyki in vitro do wykazu, odmowa wpisu i skreślenie nie mają formy prawnej ani trybu, choć od nich zależy dopuszczenie wyrobu do obrotu |
 | średnia | [DU/2004/287](DU_2004_287.md) Z5 | Obowiązek zgłoszenia „dostarczenia zwierząt, produktów lub czynników chorobotwórczych” nie ma określonego zakresu przedmiotowego ani sankcji |
@@ -963,6 +968,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2003/1300](DU_2003_1300.md) Z3 | Brak trybu unieważnienia prawa przyznanego wbrew art. 4 albo osobie nieuprawnionej, adekwatnego do 25–30 lat ochrony |
 | średnia | [DU/2003/1176](DU_2003_1176.md) Z2 | Obowiązek opuszczenia ośrodka odsyła do nieistniejącej decyzji „o pozbawieniu pomocy socjalnej” |
 | średnia | [DU/2003/1176](DU_2003_1176.md) Z3 | Po upływie kadencji Rada do Spraw Uchodźców może zostać bez członków i bez możliwości orzekania |
+| średnia | [DU/2003/1152](DU_2003_1152.md) Z1 | Regres Funduszu z art. 11 ust. 3 odsyła do przypadku, który nie obejmuje ubezpieczeń z art. 4 pkt 4 |
 | średnia | [DU/2003/1143](DU_2003_1143.md) Z1 | Niepomyślny okres próbny nie ma skutku prawnego, formy rozstrzygnięcia ani środka zaskarżenia |
 | średnia | [DU/2003/1143](DU_2003_1143.md) Z2 | Status Centrum może wygasnąć w toku postępowania o jego przedłużenie |
 | średnia | [DU/2003/1143](DU_2003_1143.md) Z4 | Wzór dotacji gminnej obejmuje dotacje wszystkich jednostek samorządu, ale odsyła tylko do uchwały rady gminy |

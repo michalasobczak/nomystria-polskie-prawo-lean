@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2007/1170",
+ "tytul": "Ustawa z dnia 24 sierpnia 2007 r. o udziale Rzeczypospolitej Polskiej w Systemie Informacyjnym Schengen oraz Wizowym Systemie Informacyjnym",
+ "raport": "analizy/DU_2007_1170.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2007_1170.md": "476ca7d5e4f65f37cdb10646fe2f84fd7e4b1fd5cdef44789d1d1c4f335931e0",
+  "dane/ustawy/2007/2007-1170-o-udziale-rzeczypospolitej-polskiej-w-systemie-informacyjnym-schengen-oraz-wizow.md": "a432290ce8aee7d7f0e6efaf55542efa68fce50ca2053d41385e2dfe0e6aba40",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2007_1170.json": "40cd93f7d488d86592dbdd70781301ed09e4b66f22a4c93192994aa664841a5a"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2018/1000 art. 89 ust. 1 (w zw. z DU/2019/125 art. 6)",
+   "uzasadnienie": "Usterka jest częściowo prawdziwa, ale drobna. Art. 30–32 i 34 nie dają Prezesowi UODO terminu na rozpoczęcie kontroli, wydanie opinii ani rozpatrzenie zastrzeżeń. Samą kontrolę ograniczają jednak przepisy ogólne: art. 89 ust. 1 ustawy o ochronie danych osobowych daje na nią 30 dni od okazania upoważnienia. Brak skutku milczenia da się obronić jako świadomy wybór: zmiana wpływająca na bezpieczeństwo danych ma czekać na opinię niezależnego organu, a uruchomienie KSI też wymaga pozytywnych opinii (art. 33). Terminu nie ma również minister (art. 34 ust. 2 i 3). Spór dotyczy współpracy dwóch organów państwa; obywatel nie traci bezpośrednio prawa ani terminu. Blokada zakłada długą bierność Prezesa UODO, na którą znalezisko nie podaje żadnego przykładu. Termin można dopisać przy okazji innej nowelizacji, bez zgody domniemanej.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała brak terminu na opinię, ale pominęła 30-dniowy limit kontroli z art. 89 ust. 1 ustawy o ochronie danych osobowych i zawyżyła istotność, nie wskazując, kto realnie traci.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Uzyskanie opinii Prezesa Urzędu Ochrony Danych Osobowych, o której mowa w ust. 1, następuje w zakresie i w trybie określonych w art. 30–32.",
+     "akt": "DU/2007/1170",
+     "jednostka": "art. 34 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uruchomienie Krajowego Systemu Informatycznego (KSI) może nastąpić pod warunkiem uzyskania pozytywnych opinii",
+     "akt": "DU/2007/1170",
+     "jednostka": "art. 33",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kontrolę prowadzi się nie dłużej niż 30 dni od dnia okazania kontrolowanemu lub innej osobie wskazanej w przepisach imiennego upoważnienia do przeprowadzenia kontroli",
+     "akt": "DU/2018/1000",
+     "jednostka": "art. 89 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do prowadzenia kontroli stosuje się odpowiednio przepisy rozdziału 9 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Opinia Prezesa UODO, od której zależy wdrożenie zmian w KSI, nie ma terminu ani trybu na wypadek bezczynności",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłanie jest błędne, ale nie ma to praktycznego skutku. Art. 16 ust. 2 pkt 1 mówi o wykazie zarejestrowanych przypadków z art. 27 ust. 1 pkt 10, a ten punkt dotyczy współdziałania przy wpisach SIS. Rejestrowanie dostępów jest w pkt 9 i tam prawidłowo odsyła art. 28. Słowa „zarejestrowanych przypadków” pasują tylko do pkt 9, więc wykładnia daje jeden wynik. Minister ma też otwarty katalog uprawnień nadzorczych („w szczególności”, art. 16 ust. 2) i może żądać informacji na podstawie art. 19 pkt 1. Komendant Główny Policji nie ma więc realnej podstawy, by odmówić wglądu. Wystarczy zmienić numer punktu przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dostępu do wykazu zarejestrowanych przypadków, o których mowa w art. 27 ust. 1 pkt 10;",
+     "akt": "DU/2007/1170",
+     "jednostka": "art. 16 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zapewnienia rejestrowania wszystkich przypadków, w których uzyskano dostęp do danych lub wykorzystano dane w inny sposób poprzez Krajowy System Informatyczny (KSI);",
+     "akt": "DU/2007/1170",
+     "jednostka": "art. 27 ust. 1 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "żądać przedłożenia informacji w zakresie niezbędnym do ustalenia stanu faktycznego;",
+     "akt": "DU/2007/1170",
+     "jednostka": "art. 19 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Prawo wglądu ministra do rejestru dostępów odsyła do niewłaściwego punktu art. 27 ust. 1",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłanie jest nieaktualne, ale nikomu nie szkodzi. Art. 44 wskazuje przepisy wydane na podstawie art. 25 ust. 3, a ten ustęp dotyczy dziś nadawania uprawnień użytkownikom i nie zawiera upoważnienia do wydania rozporządzenia. Upoważnienie w sprawie szkoleń i kwalifikacji szkolących jest w art. 25 ust. 11. Obowiązek szkolenia działa niezależnie od art. 44: organ musi szkolić wszystkie osoby z dostępem (art. 25 ust. 1), a bez szkolenia nie wolno nadać upoważnienia (art. 25 ust. 2). Kontrola z art. 16 ust. 2 pkt 3 ma więc jasną podstawę. Art. 44 jest przepisem przejściowym, dziś zbędnym. Można go uchylić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "muszą być przeszkolone w sposób określony w przepisach wydanych na podstawie art. 25 ust. 3, przez osoby posiadające kwalifikacje określone w tych przepisach.",
+     "akt": "DU/2007/1170",
+     "jednostka": "art. 44",
+     "zgodny": true
+    },
+    {
+     "tekst": "określi, w drodze rozporządzenia, sposób przeprowadzania szkoleń w zakresie określonym w ust. 1",
+     "akt": "DU/2007/1170",
+     "jednostka": "art. 25 ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "stanowi warunek nadania tego upoważnienia (szkolenie dostępowe).",
+     "akt": "DU/2007/1170",
+     "jednostka": "art. 25 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 44 odsyła do przepisów wydanych na podstawie art. 25 ust. 3, który nie zawiera upoważnienia ustawowego",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.753,
+ "proby": 1
+}

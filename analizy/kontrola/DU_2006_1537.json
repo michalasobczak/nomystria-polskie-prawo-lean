@@ -1,0 +1,93 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2006/1537",
+ "tytul": "Ustawa z dnia 18 października 2006 r. o likwidacji niepodjętych depozytów",
+ "raport": "analizy/DU_2006_1537.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2006_1537.md": "3731dacd4e1c6bc0525a26efbe7c063d5813f3b0be802d68f94fffad5d47bb40",
+  "dane/ustawy/2006/2006-1537-o-likwidacji-niepodjetych-depozytow.md": "128ab9a15f93a75ff5ba9ea2c9d2f3e59bd38e98b3112bef708762b58dfea521",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2006_1537.json": "0dca99eb28102c4c5c1cbacb59ce6af6906d287f793848035f51bea23949409f"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — luka wynika wprost z tekstu. Art. 4 ust. 2 liczy trzyletni termin od „dnia doręczenia wezwania”, ale wezwanie z art. 6 ust. 5 wydaje się właśnie wtedy, gdy doręczenie jest niemożliwe albo uprawniony nieznany; ustawa nie mówi, czy termin biegnie od dnia wywieszenia, od upływu 6 miesięcy wywieszenia, czy od ogłoszenia w dzienniku lub BIP (przy wartości powyżej 5 000 zł). Żaden przepis ustawy tego nie rozstrzyga, a art. 49 § 1 KPA wymaga przepisu szczególnego i postępowania administracyjnego — ustawa nie ma takiego odesłania; art. 61 § 1 KC nie wyznacza daty dla ogłoszenia publicznego wobec osoby nieznanej. Od spornej daty zależy z mocy prawa przejście praw do depozytu na Skarb Państwa (art. 4 ust. 1, art. 2 pkt 3), czyli utrata istotnego prawa majątkowego na podstawie niejasnej daty — przy czym art. 64 ust. 3 Konstytucji przemawia za jednoznacznym określeniem tego momentu w ustawie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Termin do odbioru depozytu wynosi 3 lata od dnia doręczenia wezwania do odbioru uprawnionemu lub wezwania, o którym mowa w art. 6 ust. 5.",
+     "akt": "DU/2006/1537",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku braku możliwości doręczenia wezwania do odbioru depozytu lub nieustalenia uprawnionego, przechowujący depozyt jest obowiązany dokonać wezwania poprzez jego wywieszenie na tablicy informacyjnej w swojej siedzibie na okres 6 miesięcy.",
+     "akt": "DU/2006/1537",
+     "jednostka": "art. 6 ust. 5 zdanie pierwsze",
+     "zgodny": true
+    },
+    {
+     "tekst": "likwidacją niepodjętego depozytu jest przejście praw do tego depozytu na rzecz Skarbu Państwa.",
+     "akt": "DU/2006/1537",
+     "jednostka": "art. 2 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, od kiedy biegnie termin do odbioru depozytu, gdy wezwanie ogłoszono publicznie",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK, ale waga niska. Art. 10 posługuje się węższym pojęciem „przeszedł na własność Skarbu Państwa”, podczas gdy definicja legalna z art. 2 pkt 3 określa likwidację jako przejście „praw do tego depozytu”, a depozytami są też środki pieniężne i papiery wartościowe (art. 2 pkt 1 lit. a i c), co do których własność w świetle art. 45 KC (rzeczy to tylko przedmioty materialne) nie przysługuje. Nikt poważny nie zakwestionuje jednak wykładni systemowej, zgodnie z którą art. 10 obejmuje wszystkie prawa do depozytu, a art. 693[22] KPC zapewnia przymusowe wykonanie orzeczenia. To usterka czysto redakcyjna, bez realnego skutku dla adresatów — do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "likwidacją niepodjętego depozytu jest przejście praw do tego depozytu na rzecz Skarbu Państwa.",
+     "akt": "DU/2006/1537",
+     "jednostka": "art. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Depozyt, który przeszedł na własność Skarbu Państwa, przechowujący depozyt przekazuje naczelnikowi właściwego urzędu skarbowego.",
+     "akt": "DU/2006/1537",
+     "jednostka": "art. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rzeczami w rozumieniu niniejszego kodeksu są tylko przedmioty materialne.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 45",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 10 mówi o „własności” depozytu, choć ustawa i definicja likwidacji dotyczą także praw, które nie są własnością",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.7,
+ "koszt_usd": null,
+ "proby": 1
+}
