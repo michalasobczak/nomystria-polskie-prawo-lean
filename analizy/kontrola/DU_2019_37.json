@@ -1,0 +1,147 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/37",
+ "tytul": "Ustawa z dnia 22 listopada 2018 r. o europejskich partiach politycznych i europejskich fundacjach politycznych",
+ "raport": "analizy/DU_2019_37.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_37.md": "352b2221df72e267e0094c97dcf3bb43d5d0ac135a03a9f49195e787bb4a3a53",
+  "dane/ustawy/2019/2019-0037-o-europejskich-partiach-politycznych-i-europejskich-fundacjach-politycznych.md": "57b7275603934d3c21ed74cb59a62bb0aa10fb16db629fd54492bb12b49351c2",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_37.json": "09921f794810f2fd6deee58c0515152e90850a10377820ece1a0821c2d7b0f83"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. W jednym rozdziale ustawa używa trzech różnych określeń daty: „dzień opublikowania decyzji” (art. 11 ust. 1), „dzień wejścia w życie decyzji” (art. 12 ust. 1–2) oraz niezdefiniowany „dzień wykreślenia z rejestru” (art. 12 ust. 4, art. 14, art. 32 ust. 4, art. 34). W przepisach o solidarnej odpowiedzialności majątkowej (art. 14, art. 34) oznacza to realny spór o krąg dłużników; art. 14 pomija też użyte w art. 5 ust. 2 słowa „według statutu”, więc nie wiadomo, czy w spornym dniu organem reprezentującym są członkowie zarządu czy likwidatorzy, a rezygnacja w okresie przejściowym pozwalałaby członkom zarządu uchylić się od odpowiedzialności. Luki nie zamykają przepisy ogólne: art. 3 pkt 1 wyłącza art. 48 zdanie drugie ustawy o partiach politycznych, a art. 39 Prawa o stowarzyszeniach nie zna odpowiedzialności osobistej. Waga średnia: realne pieniądze, choć przypadki są nieliczne.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Z dniem opublikowania decyzji o wykreśleniu z rejestru europejskiej partii politycznej posiadającej siedzibę w Rzeczypospolitej Polskiej następuje otwarcie jej likwidacji.",
+     "akt": "DU/2019/37",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po wejściu w życie decyzji, o której mowa w ust. 1, na czas prowadzenia likwidacji europejska partia polityczna wykreślona z rejestru nabywa zdolność prawną, a ponadto przysługują jej wszystkie prawa i obowiązki, które przysługiwały europejskiej partii politycznej w dniu wejścia w życie decyzji o wykreśleniu z rejestru.",
+     "akt": "DU/2019/37",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli jest to możliwe, likwidatorami wyznacza się osoby, które były członkami organu uprawnionego do reprezentowania europejskiej partii politycznej wykreślonej z rejestru według stanu na dzień wykreślenia z rejestru.",
+     "akt": "DU/2019/37",
+     "jednostka": "art. 12 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli majątek europejskiej partii politycznej wystarcza jedynie na pokrycie części kosztów jej likwidacji, odpowiedzialność za pokrycie pozostałej części tych kosztów ponoszą solidarnie członkowie organu uprawnionego do reprezentowania europejskiej partii politycznej według stanu na dzień wykreślenia z rejestru.",
+     "akt": "DU/2019/37",
+     "jednostka": "art. 14",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wniosek o wydanie zaświadczenia składa organ uprawniony według statutu europejskiej partii politycznej do jej reprezentowania.",
+     "akt": "DU/2019/37",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) art. 1 ust. 2, art. 5, art. 11–16, art. 18–23, art. 24–25a, art. 26a–36a, art. 37–38d, art. 39a, art. 42–47 oraz art. 48 zdanie drugie ustawy z dnia 27 czerwca 1997 r. o partiach politycznych;",
+     "akt": "DU/2019/37",
+     "jednostka": "art. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Koszt likwidacji pokrywa się z majątku likwidowanej partii politycznej. Jeżeli majątek partii wystarcza jedynie na pokrycie części kosztów jej likwidacji, pozostałą część tych kosztów pokrywa Skarb Państwa.",
+     "akt": "DU/1997/604",
+     "jednostka": "art. 48",
+     "zgodny": true
+    },
+    {
+     "tekst": "Koszty likwidacji pokrywa się z majątku likwidowanego stowarzyszenia.",
+     "akt": "DU/1989/104",
+     "jednostka": "art. 39",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nieokreślony „dzień wykreślenia z rejestru” wyznacza krąg osób solidarnie odpowiedzialnych za koszty likwidacji",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1964/296, art. 694¹ § 1 KPC (postępowanie rejestrowe dla europejskiej fundacji politycznej rozpoznawanej przez sąd rejestrowy)",
+   "uzasadnienie": "Zasadna co do europejskiej partii politycznej. Art. 7 poddaje postępowaniu nieprocesowemu wyłącznie postępowanie o wydanie zaświadczenia, tymczasem sąd właściwy do prowadzenia ewidencji wyznacza likwidatorów (art. 12 ust. 4) i stwierdza zakończenie likwidacji (art. 13) bez wskazania trybu, podstawy działania z urzędu, legitymacji wnioskodawcy ani środka zaskarżenia. Art. 13 § 1 KPC czyni proces zasadą, a art. 506 KPC wymaga wyraźnej ustawowej podstawy do wszczęcia postępowania z urzędu. Luki nie zamykają przepisy ogólne: art. 3 pkt 1 wyłącza art. 18–23 oraz art. 42–47 ustawy o partiach politycznych, a pozostały art. 49 prowadzi do rozdziału 5 Prawa o stowarzyszeniach, który trybu sądowego nie określa. Dla fundacji tryb wynika z art. 694¹ § 1 KPC, więc luka dotyczy w zasadzie partii.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W zakresie nieuregulowanym w ustawie do postępowania o wydanie zaświadczenia stosuje się odpowiednio przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego",
+     "akt": "DU/2019/37",
+     "jednostka": "art. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku braku likwidatorów, o których mowa w ust. 3, likwidatorów wyznacza sąd właściwy do prowadzenia ewidencji.",
+     "akt": "DU/2019/37",
+     "jednostka": "art. 12 ust. 4 zdanie pierwsze",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd właściwy do prowadzenia ewidencji stwierdza zakończenie likwidacji.",
+     "akt": "DU/2019/37",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W zakresie nieuregulowanym w art. 12–14 do likwidacji prowadzonej od dnia wejścia w życie decyzji o wykreśleniu z rejestru europejskiej partii politycznej stosuje się odpowiednio przepisy o likwidacji partii politycznej.",
+     "akt": "DU/2019/37",
+     "jednostka": "art. 15",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd rozpoznaje sprawy w procesie, chyba że ustawa stanowi inaczej.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 13 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd wszczyna postępowanie nieprocesowe na wniosek; w wypadkach wskazanych w ustawie sąd może wszcząć postępowanie także z urzędu.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 506",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy zawarte w niniejszym dziale stosuje się do postępowań w sprawach, w których właściwy jest sąd rejonowy (sąd gospodarczy) prowadzący Krajowy Rejestr Sądowy (sprawy rejestrowe).",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 694¹ § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Tryb postępowania sądu w sprawach likwidacji europejskiej partii politycznej nie jest określony",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 3.6,
+ "koszt_usd": null,
+ "proby": 1
+}

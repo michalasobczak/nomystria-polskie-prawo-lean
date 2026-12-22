@@ -2,32 +2,32 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 590. Ocenione problemy: 2232.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2155.
+- Ustawy z wynikiem: 600. Ocenione problemy: 2263.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2184.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1243 | 56% |
-| drobna | 901 | 40% |
-| sprawdzić poza korpusem | 37 | 2% |
-| odrzucić | 51 | 2% |
+| rozpatrzyć | 1257 | 56% |
+| drobna | 916 | 40% |
+| sprawdzić poza korpusem | 38 | 2% |
+| odrzucić | 52 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 352 | 1431 | 735 (51%) | 642 (45%) | 20 (1%) | 34 (2%) |
+| Claude Opus 5.6 | 357 | 1446 | 740 (51%) | 652 (45%) | 20 (1%) | 34 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 221 | 733 | 465 (63%) | 244 (33%) | 13 (2%) | 11 (2%) |
+| Mistral Large 4 | 226 | 749 | 474 (63%) | 249 (33%) | 14 (2%) | 12 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1242 |
-| mala waga | 751 |
-| rozwiazuje wykladnia | 155 |
-| zalezy od innego aktu | 37 |
+| realny skutek | 1256 |
+| mala waga | 763 |
+| rozwiazuje wykladnia | 159 |
+| zalezy od innego aktu | 38 |
 | pokryte innym przepisem | 22 |
 | bledne odczytanie | 10 |
 | przepis wygasly | 9 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1131 |
-| powierzchowna | 829 |
-| nietrafna | 272 |
+| trafna | 1147 |
+| powierzchowna | 840 |
+| nietrafna | 276 |
 
-## Problemy do rozpatrzenia (1243)
+## Problemy do rozpatrzenia (1257)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -201,6 +201,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2023/1113](DU_2023_1113.md) Z2 | Kara za zwłokę ministra w wydaniu pozwolenia wodnoprawnego obciąża wnioskodawcę, czyli Wody Polskie |
 | średnia | [DU/2023/1113](DU_2023_1113.md) Z3 | Decyzja lokalizacyjna wiąże „studium”, a nie plan ogólny gminy |
 | średnia | [DU/2023/1113](DU_2023_1113.md) Z4 | Brak wygaśnięcia ograniczonych praw rzeczowych na gruntach przejmowanych pod drogi i linie kolejowe, choć ustawa przyznaje za to odszkodowanie |
+| średnia | [DU/2023/1073](DU_2023_1073.md) Z1 | Skazanie po przyznaniu świadczenia nie ma określonego skutku dla prawa do świadczenia |
+| średnia | [DU/2023/1073](DU_2023_1073.md) Z2 | Brak reguły o świadczeniu należnym do dnia śmierci wnioskodawcy lub uprawnionego |
 | średnia | [DU/2023/1030](DU_2023_1030.md) Z1 | Grzywna do 50 000 zł nakładana przez Komisję nie ma pewnej drogi sądowej |
 | średnia | [DU/2023/1030](DU_2023_1030.md) Z2 | Komisja nie może rozstrzygać bez przewodniczącego, a ustawa nie przewiduje zastępstwa |
 | średnia | [DU/2023/1030](DU_2023_1030.md) Z3 | Częściowe uchylenie decyzji (art. 38 ust. 1 pkt 2) zostawia uchyloną część bez rozstrzygnięcia i jest sprzeczne z art. 38 ust. 2 |
@@ -233,7 +235,9 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2022/2727](DU_2022_2727.md) Z2 | Brak sankcji za przekroczenie terminów zgłoszeń z art. 30 i art. 30a |
 | średnia | [DU/2022/2705](DU_2022_2705.md) Z1 | Brak katalogu dokumentów dla osób z kwalifikacjami uzyskanymi w Zjednoczonym Królestwie |
 | średnia | [DU/2022/2705](DU_2022_2705.md) Z3 | Wpis na listę podmiotów uprawnionych do prowadzenia kursu doskonalącego: brak rozstrzygnięcia odmownego i niejasny termin uzupełnienia braków |
+| średnia | [DU/2022/2687](DU_2022_2687.md) Z1 | Refundacje VAT przyznane po 15 listopada 2025 r. albo 15 listopada 2026 r. nie mają ustawowej drogi finansowania, a art. 23 ust. 5 pkt 3 i 4 nie mają czego obsługiwać |
 | średnia | [DU/2022/2463](DU_2022_2463.md) Z2 | Pełniący obowiązki Dyrektora jest przewidziany tylko po odwołaniu Dyrektora, a nie po jego śmierci, po upływie kadencji ani gdy nie ma zastępcy |
+| średnia | [DU/2022/2417](DU_2022_2417.md) Z1 | Przesłanka „braku możliwości ponownego przeprowadzenia postępowania scaleniowego” nie ma organu, formy ani daty stwierdzenia, a termin z art. 4 ust. 2 nie ma pewnego początku |
 | średnia | [DU/2022/2280](DU_2022_2280.md) Z2 | Domniemanie znajomości języka polskiego odsyła do studiów, które nie dają kwalifikacji diagnosty |
 | średnia | [DU/2022/2280](DU_2022_2280.md) Z3 | Termin na odwołanie od rozstrzygnięcia w sprawie unieważnienia PESDL biegnie od zdarzenia, które dla części uprawnionych nie następuje |
 | średnia | [DU/2022/2280](DU_2022_2280.md) Z4 | Część uchwał Krajowej Rady o zawieszeniu prawa wykonywania zawodu nie ma określonego trybu ani środka zaskarżenia |
@@ -251,6 +255,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2022/1250](DU_2022_1250.md) Z3 | Ustawa nie określa reakcji organu na zgłoszenie nieprawidłowości przez kapitana w polskim porcie |
 | średnia | [DU/2022/1095](DU_2022_1095.md) Z2 | Zgoda GIF na wywóz leków zawierających środki odurzające nie ma terminu, formy ani trybu odmowy |
 | średnia | [DU/2022/1095](DU_2022_1095.md) Z3 | Brak zasad udostępniania dokumentacji ZPHM po śmierci osoby poszkodowanej oraz osobie przez nią upoważnionej |
+| średnia | [DU/2022/1079](DU_2022_1079.md) Z1 | Bezczynność instytucji w procedurze protestowej nie ma skutku ani środka prawnego |
 | średnia | [DU/2022/974](DU_2022_974.md) Z2 | Krajowy producent wyrobu na zamówienie musi dołączyć dokumenty, których nie może uzyskać |
 | średnia | [DU/2022/974](DU_2022_974.md) Z4 | Obowiązki wpisu z art. 21 ust. 4 i art. 22 ust. 4 są zagrożone karą, ale nie mają terminu |
 | średnia | [DU/2022/835](DU_2022_835.md) Z1 | Brak podmiotu obowiązanego do zapłaty odszkodowania i terminu zapłaty przy przejęciu własności |
@@ -279,6 +284,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2021/1666](DU_2021_1666.md) Z4 | Art. 20 ust. 6 daje jedno powództwo bez podstaw, a ust. 8 zakłada trzy rodzaje orzeczeń |
 | średnia | [DU/2021/1666](DU_2021_1666.md) Z5 | Ustawa nie reguluje losu KZP przy przejściu zakładu pracy i połączeniu pracodawców, choć art. 7 ust. 3 dopuszcza tylko jedną KZP u pracodawcy |
 | średnia | [DU/2021/1623](DU_2021_1623.md) Z1 | Termin wykreślenia roszczenia o zwrot upływa w chwili, w której roszczenie dopiero powstaje |
+| średnia | [DU/2021/1551](DU_2021_1551.md) Z1 | Brak skutku niewydania opinii przez Radę Odbudowy, choć ta opinia jest obowiązkowym załącznikiem wniosków |
+| średnia | [DU/2021/1551](DU_2021_1551.md) Z2 | Po rozwiązaniu Spółki Celowej jej ustawowe prawa i obowiązki nie mają następcy, z wyjątkiem praw z rękojmi i gwarancji |
 | średnia | [DU/2021/1494](DU_2021_1494.md) Z1 | Termin „do zakończenia drugiej, po utworzeniu Akademii, ewaluacji” nie ma wyznaczalnego dnia końcowego |
 | średnia | [DU/2021/1494](DU_2021_1494.md) Z2 | Utrata nazwy następuje z mocy prawa, a nowej nazwy minister nie musi nadać w żadnym terminie ani według wytycznych |
 | średnia | [DU/2021/1177](DU_2021_1177.md) Z2 | Bank nie musi wstrzymać wypłaty mimo braku pozwolenia na użytkowanie albo oświadczenia dewelopera ujawniającego zaległości |
@@ -311,7 +318,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2019/2197](DU_2019_2197.md) Z1 | Wykroczenie z art. 62 ust. 1 pkt 3 nie obejmuje obowiązku armatora rozpatrzenia skargi, bo odsyła do przepisu bez procedury |
 | średnia | [DU/2019/2197](DU_2019_2197.md) Z3 | Termin rozpatrzenia przez armatora protestu w sprawie kary porządkowej może nigdy nie zacząć biec |
 | średnia | [DU/2019/2197](DU_2019_2197.md) Z5 | Odesłanie z art. 50 ust. 9 do art. 27 ustawy o bezpieczeństwie morskim obejmuje warunki pracy marynarzy według Konwencji MLC, a nie rybaków |
+| średnia | [DU/2019/2019](DU_2019_2019.md) Z2 | Brak reguły o prawomocności orzeczenia Izby o karze finansowej z art. 564 |
 | średnia | [DU/2019/1967](DU_2019_1967.md) Z2 | Udostępnianie danych z Rejestru nie ma trybu, a przesłanka wyłączenia wykracza poza art. 61 ust. 3 Konstytucji |
+| średnia | [DU/2019/1924](DU_2019_1924.md) Z1 | Odesłania do nieistniejącego art. 4 ust. 4 nie pozwalają ustalić organu wyższego stopnia ani obowiązku zawiadomienia |
+| średnia | [DU/2019/1924](DU_2019_1924.md) Z2 | Zakaz obrotu i blokada innych postępowań nie mają końca, gdy lokalizacji nie ustalono |
 | średnia | [DU/2019/1820](DU_2019_1820.md) Z1 | Wpisu dokonanego na podstawie postanowienia Komisji nie da się usunąć z Rejestru, gdy upadła jego podstawa |
 | średnia | [DU/2019/1820](DU_2019_1820.md) Z2 | Wakat na funkcji przewodniczącego Komisji blokuje wydawanie postanowień i uchwał |
 | średnia | [DU/2019/1820](DU_2019_1820.md) Z3 | Brak terminów zapewniających ukonstytuowanie Komisji kolejnej kadencji |
@@ -346,6 +356,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2019/50](DU_2019_50.md) Z1 | Obowiązek przyznania co najmniej 10% wsparcia na animację koliduje z zasadą rozpatrywania wniosków według kolejności i nie ma reguły na brak wniosków |
 | średnia | [DU/2019/50](DU_2019_50.md) Z2 | Dwie różne podstawy obliczania wymaganego udokumentowanego finansowania 75% |
 | średnia | [DU/2019/50](DU_2019_50.md) Z5 | Odmowa przyznania wsparcia i odmowa wydania certyfikatu nie mają określonej formy, uzasadnienia ani trybu weryfikacji |
+| średnia | [DU/2019/42](DU_2019_42.md) Z1 | Brak terminu zwrotu kaucji, gdy aukcja lub nabór nie zostały rozstrzygnięte albo zostały unieważnione |
+| średnia | [DU/2019/42](DU_2019_42.md) Z2 | Termin wydania gwarancji pochodzenia liczony od sprawozdania, którego wytwórca spoza systemu wsparcia nie składa |
+| średnia | [DU/2019/37](DU_2019_37.md) Z1 | Nieokreślony „dzień wykreślenia z rejestru” wyznacza krąg osób solidarnie odpowiedzialnych za koszty likwidacji |
+| średnia | [DU/2019/37](DU_2019_37.md) Z2 | Tryb postępowania sądu w sprawach likwidacji europejskiej partii politycznej nie jest określony |
 | średnia | [DU/2019/33](DU_2019_33.md) Z1 | Zawieszenie egzekucji z art. 7 ust. 6a nie ma mechanizmu zawiadomienia ani określonego końca |
 | średnia | [DU/2019/33](DU_2019_33.md) Z2 | Art. 7 ust. 11 dwa razy określa tę samą kwotę i za każdym razem odlicza co innego |
 | średnia | [DU/2018/2529](DU_2018_2529.md) Z1 | Nie ma organu właściwego do potwierdzenia przy wpisie grobu położonego za granicą |

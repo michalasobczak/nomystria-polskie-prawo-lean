@@ -1,0 +1,117 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2023/1073",
+ "tytul": "Ustawa z dnia 26 maja 2023 r. o świadczeniu pieniężnym z tytułu pełnienia funkcji sołtysa",
+ "raport": "analizy/DU_2023_1073.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2023_1073.md": "9fe9829d78cd69af484bc5dc297dc645342e36adcd090bba96837bf5e45fa0ba",
+  "dane/ustawy/2023/2023-1073-o-swiadczeniu-pienieznym-z-tytulu-pelnienia-funkcji-soltysa.md": "83f596c545bae863cb411dbbf0e23dcbc77eab698d348052b2babc0843ea953b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2023_1073.json": "17d6923b13b32da8bbda7978aa932aca086aa29755cfcb67b7e6413593549831"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1998/1118 art. 134 ust. 1 pkt 1 i ust. 2 pkt 2 w zw. z art. 10 pkt 1 ustawy; DU/1960/168 art. 162 § 1 pkt 1",
+   "uzasadnienie": "Zarzut broni się w głównej części: ustawa nie rozstrzyga, czy skazanie po przyznaniu świadczenia odbiera prawo. Art. 2 ust. 4 mówi, że świadczenie „nie przysługuje” skazanemu, ale art. 6 jako przyczynę ustania wskazuje tylko śmierć. Ustawa nie odsyła do art. 101 ustawy emerytalnej, a art. 163 KPA wymaga przepisu szczególnego. Przesada dotyczy braku trybu: art. 134 ustawy emerytalnej pozwala wstrzymać wypłatę decyzją i określa, od którego miesiąca. Działa jednak dopiero wtedy, gdy prawo ustało, a to jest sporne. Brak też obowiązku zawiadomienia KRUS. Pouczenie organ może zamieścić w decyzji sam, więc zwrot nie jest z góry wykluczony. Przypadki będą rzadkie, ale spór dotyczy dożywotniego świadczenia i dalszej wypłaty z budżetu osobie skazanej.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała brak odesłania do art. 101 ustawy emerytalnej, ale nie oceniła, że stosowany odpowiednio art. 134 daje tryb i chwilę wstrzymania wypłaty.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Świadczenie nie przysługuje osobie skazanej prawomocnym wyrokiem za przestępstwo lub przestępstwo skarbowe popełnione w związku z pełnieniem funkcji sołtysa.",
+     "akt": "DU/2023/1073",
+     "jednostka": "art. 2 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawo do świadczenia ustaje wraz ze śmiercią osoby uprawnionej.",
+     "akt": "DU/2023/1073",
+     "jednostka": "art. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "powstaną okoliczności uzasadniające zawieszenie prawa do świadczeń lub ustanie tego prawa;",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 134 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "gdy ustanie którykolwiek z warunków wymaganych do uzyskania tego prawa;",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 101 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "o ile przewidują to przepisy szczególne.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 163",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Skazanie po przyznaniu świadczenia nie ma określonego skutku dla prawa do świadczenia",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1964/93 art. 922 § 1; DU/1960/168 art. 30 § 4",
+   "uzasadnienie": "Zarzut jest zasadny: ustawa nie mówi, co dzieje się z pieniędzmi należnymi do dnia śmierci. Świadczenie przysługuje od miesiąca wniosku (art. 5 ust. 4), decyzja może zapaść po 60 dniach (art. 5 ust. 3), a prawo ustaje ze śmiercią (art. 6). Art. 10 pkt 1 pomija art. 136 i art. 136a ustawy emerytalnej. Raty już przyznane decyzją można uznać za wierzytelność spadkową (art. 922 § 1 KC). Przy śmierci przed decyzją nie wiadomo, czy spadkobiercy wstępują do sprawy (art. 30 § 4 KPA), czy postępowanie się umarza (art. 105 § 1 KPA). Niejasna jest też rata za miesiąc śmierci. Kwoty są małe, ale uprawnieni mają co najmniej 60 lub 65 lat, więc sytuacja będzie się powtarzać. Bliźniacze świadczenie ratownicze ma taką regulację.",
+   "uwaga_do_kontroli": "Kontrola potraktowała jednakowo raty sprzed decyzji i raty już przyznane, choć te drugie dużo łatwiej uznać za wierzytelność spadkową z art. 922 § 1 KC.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Świadczenie przysługuje od miesiąca, w którym został złożony wniosek o jego przyznanie.",
+     "akt": "DU/2023/1073",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawo do świadczenia ustaje wraz ze śmiercią osoby uprawnionej.",
+     "akt": "DU/2023/1073",
+     "jednostka": "art. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach dotyczących praw zbywalnych lub dziedzicznych w razie zbycia prawa lub śmierci strony w toku postępowania na miejsce dotychczasowej strony wstępują jej następcy prawni.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 30 § 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie należą do spadku prawa i obowiązki zmarłego ściśle związane z jego osobą",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 922 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie śmierci osoby, która złożyła wniosek o przyznanie świadczenia ratowniczego, świadczenie ratownicze należne jej do dnia śmierci przysługuje na zasadach określonych w art. 47 ustawy zaopatrzeniowej.",
+     "akt": "DU/2021/2490",
+     "jednostka": "art. 19 ust. 4a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak reguły o świadczeniu należnym do dnia śmierci wnioskodawcy lub uprawnionego",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.487,
+ "proby": 1
+}

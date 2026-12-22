@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/42",
+ "tytul": "Ustawa z dnia 14 grudnia 2018 r. o promowaniu energii elektrycznej z wysokosprawnej kogeneracji",
+ "raport": "analizy/DU_2019_42.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_42.md": "1c46ab324dca46a08faa91a5a4131436dc6f7c157fafccf28d2da44799f6792f",
+  "dane/ustawy/2019/2019-0042-o-promowaniu-energii-elektrycznej-z-wysokosprawnej-kogeneracji.md": "8f711f308268a612062741c8f997277dbbef202038db27c89d629ec39c590dba",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_42.json": "14098c47f2dd7b3d7de7e8047a23be5213d82f3b328d8f03fdc0940031d6883a"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1964/93, art. 410 § 2 i art. 455 KC (roszczenie cywilne o zwrot świadczenia nienależnego, wymagające wezwania; nie wyznacza automatycznego terminu ustawowego ani zwolnienia gwarancji bankowej)",
+   "uzasadnienie": "Zasadna. Art. 23 ust. 2 przewiduje trzy wyniki aukcji (rozstrzygnięcie, brak rozstrzygnięcia, unieważnienie), a art. 50 ust. 5–6 analogiczne wyniki naboru, lecz art. 23 ust. 4 i art. 50 ust. 7 określają termin zwrotu kaucji tylko dla zwycięzcy i dla oferty przegranej w postępowaniu rozstrzygniętym, licząc go od dnia rozstrzygnięcia. W aukcji nierozstrzygniętej lub unieważnionej takiego dnia nie ma, a wytwórca, który wniósł kaucję i nie złożył oferty, nie mieści się w żadnym punkcie wyliczenia. KC (art. 410 § 2, art. 455) daje tylko roszczenie cywilne po wezwaniu — nie usuwa luki ustawowej. Kaucja sięga 3 mln zł (art. 46 ust. 3 pkt 1), więc zamrożenie środków bez ustawowego terminu to realny skutek.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kaucja, o której mowa w art. 20 ust. 3 pkt 1, podlega zwrotowi w terminie: 1) 60 dni od dnia: a) wytworzenia po raz pierwszy energii elektrycznej w nowej jednostce kogeneracji, b) wytworzenia po raz pierwszy energii elektrycznej po zakończeniu znacznej modernizacji jednostki kogeneracji – w przypadku wytwórcy, którego oferta wygrała aukcję; 2) 14 dni od dnia rozstrzygnięcia aukcji – w przypadku wytwórcy, którego oferta nie wygrała aukcji.",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 23 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) podaje do publicznej wiadomości na swojej stronie internetowej informację o braku rozstrzygnięcia aukcji w związku ze złożeniem mniej niż trzech ofert spełniających wymagania określone w ustawie, albo 3) unieważnia aukcję.",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 23 ust. 2 pkt 2–3",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) 14 dni od dnia rozstrzygnięcia naboru – w przypadku wytwórcy, którego oferta nie wygrała naboru.",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 50 ust. 7 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Świadczenie jest nienależne, jeżeli ten, kto je spełnił, nie był w ogóle zobowiązany lub nie był zobowiązany względem osoby, której świadczył, albo jeżeli podstawa świadczenia odpadła lub zamierzony cel świadczenia nie został osiągnięty, albo jeżeli czynność prawna zobowiązująca do świadczenia była nieważna i nie stała się ważna po spełnieniu świadczenia.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 410 § 2 KC",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu zwrotu kaucji, gdy aukcja lub nabór nie zostały rozstrzygnięte albo zostały unieważnione",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1960/168, art. 217 § 3 KPA (7-dniowy termin zaświadczenia, stosowany odpowiednio na podstawie art. 82 ust. 4 DU/2019/42; nie rozstrzyga jednak, czy art. 83 ust. 2 jest tu lex specialis, ani nie wskazuje podstawy ilościowej bez sprawozdania)",
+   "uzasadnienie": "Zasadna. Art. 82 ust. 1 pozwala każdemu przedsiębiorstwu wytwarzającemu energię w wysokosprawnej kogeneracji (w tym jednostkom węglowym objętym art. 80a) wystąpić o gwarancję pochodzenia, ale art. 83 ust. 2 wiąże jedyny ustawowy termin (60 dni) i podstawę ilościową wyłącznie ze sprawozdaniem z art. 77 ust. 1, które składają tylko wytwórcy uprawnieni do premii; art. 77 ust. 5 wyłącza z tego obowiązku wytwórców spoza systemów wsparcia. Dla nich zdarzenie początkowe biegu terminu nie istnieje, a art. 77 ust. 5 wymieniający rozdział 9 pogłębia niejasność. Art. 82 ust. 4 w zw. z art. 217 § 3 KPA daje częściowe pokrycie, lecz pozostaje realna wątpliwość co do bezczynności organu; gwarancja traci ważność po 12 miesiącach (art. 83 ust. 3).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Prezes URE wydaje gwarancję pochodzenia w terminie 60 dni od dnia otrzymania sprawozdania, o którym mowa w art. 77 ust. 1, wraz z wnioskiem o wydanie odpowiedniej liczby gwarancji pochodzenia w stosunku do rzeczywistej ilości energii elektrycznej wytworzonej w wysokosprawnej kogeneracji przez daną jednostkę kogeneracji w poprzednim roku kalendarzowym i wykazanej w tym sprawozdaniu.",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 83 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wytwórca energii elektrycznej z wysokosprawnej kogeneracji, który jest uprawniony do otrzymania premii kogeneracyjnej albo premii gwarantowanej, albo premii gwarantowanej indywidualnej, albo premii kogeneracyjnej indywidualnej, przedkłada Prezesowi URE do dnia 15 marca każdego roku sprawozdanie",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 77 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obowiązek złożenia sprawozdania, o którym mowa w ust. 1, nie dotyczy wytwórcy energii elektrycznej z wysokosprawnej kogeneracji, który nie uczestniczy w systemie wsparcia, o którym mowa w rozdziałach 3–5 i 9",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 77 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zaświadczenie powinno być wydane bez zbędnej zwłoki, nie później jednak niż w terminie siedmiu dni.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 217 § 3 KPA",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin wydania gwarancji pochodzenia liczony od sprawozdania, którego wytwórca spoza systemu wsparcia nie składa",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale niska waga. W art. 14 ust. 7 pkt 4 objaśnienie symbolu Csn odsyła do oświadczenia z ust. 6 (składanego z ofertą albo wnioskiem o dopuszczenie, czyli przed udzieleniem nowej pomocy inwestycyjnej), co pozostaje w bezpośredniej sprzeczności z objaśnieniem symbolu Cs w tym samym punkcie oraz z art. 14 ust. 8 i ust. 12. Wykładnia systemowa jednoznacznie prowadzi do oświadczenia z ust. 7, więc praktyka rozliczeń nie jest zagrożona, ale dosłowne brzmienie dotyczy świadczeń pieniężnych i podstawy kary z art. 87 ust. 1 pkt 1. Korekta redakcyjna przy najbliższej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Csn – nową premię kogeneracyjną skorygowaną albo nową premię gwarantowaną skorygowaną, wyrażoną w zł/MWh, która staje się premią kogeneracyjną skorygowaną albo premią gwarantowaną skorygowaną (Cs) obowiązującą od miesiąca następującego po miesiącu złożenia oświadczenia, o którym mowa w ust. 6,",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 14 ust. 7 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Cs – premię kogeneracyjną skorygowaną albo premię gwarantowaną skorygowaną, wyrażoną w zł/MWh, obowiązującą do końca miesiąca, w którym złożono oświadczenie,",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 14 ust. 7 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nowa premia skorygowana obowiązuje od miesiąca liczonego od niewłaściwego oświadczenia",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, niska waga. Art. 16 ust. 4 pkt 1, art. 29 ust. 2 pkt 1 i art. 36 ust. 2 pkt 1 wiążą górny limit energii objętej premią z ilością, jaka mogłaby zostać wytworzona przy mocy „przewyższającej” maksymalną moc zainstalowaną czynną — dosłownie bez granicy górnej. Ta sama ustawa w art. 10 ust. 2 pkt 2 używa poprawnej formuły „z mocą równą mocy zainstalowanej elektrycznej”. Wykładnia celowościowa jednoznacznie odczytuje limit przy mocy maksymalnej, więc wada nie blokuje rozliczeń, ale tekst powinien zostać skorygowany przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "lecz nieprzewyższającą ilości energii elektrycznej, jaka mogłaby zostać wytworzona w tej jednostce przy założeniu, że jednostka ta pracowała w tym czasie z mocą przewyższającą maksymalną moc zainstalowaną czynną przy współczynniku mocy cos φ = 0,9;",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 16 ust. 4 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "przy założeniu, że jednostka ta pracowała w tym czasie z mocą równą mocy zainstalowanej elektrycznej.",
+     "akt": "DU/2019/42",
+     "jednostka": "art. 10 ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Limit energii objętej premią określony przez „moc przewyższającą” moc maksymalną",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.4,
+ "koszt_usd": null,
+ "proby": 1
+}

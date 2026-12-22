@@ -1,0 +1,170 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/2019",
+ "tytul": "Ustawa z dnia 11 września 2019 r. - Prawo zamówień publicznych",
+ "raport": "analizy/DU_2019_2019.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_2019.md": "5e21d6fc72b0e4d6aa5ce3b58191da4775c17c7cf076f9e48137a02d7a6701ba",
+  "dane/ustawy/2019/2019-2019-prawo-zamowien-publicznych.md": "f73a546ad42d186348e0707b9a8985d01e16992f1e15f2f66f86d3df53e5f4a6",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_2019.json": "04e403ef9120903f2efb3e7a5a719a67b9f9ff1f139f56e5e406e58ccfda1ff1"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "NIE",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niezasadne. Art. 616 ust. 3 odsyła do „materiałów, o których mowa w art. 605 ust. 1”, a art. 605 ust. 1 pkt 1 i art. 615 ust. 1 opisują te same materiały niemal identycznymi słowami: kopię dokumentów/dokumentacji postępowania potwierdzoną za zgodność przez kierownika zamawiającego. Wykładnia celowościowa i systemowa dają jeden wynik: termin 14/30 dni biegnie od doręczenia dokumentacji, które wszczyna kontrolę uprzednią (art. 613 ust. 4). Odczytanie literalne, że przy braku żądań termin nie ma początku, prowadzi do absurdu (bezterminowy zakaz umowy z art. 616 ust. 4) i nikt poważny go nie przyjmie. Pozostałe uwagi (wstrzymanie z art. 615 ust. 2, sposób uznania kontroli za szczególnie skomplikowaną) to drobne niedopowiedzenia bez istotnego skutku dla stron.",
+   "uwaga_do_kontroli": "Kontrola przeoczyła, że art. 605 ust. 1 pkt 1 i art. 615 ust. 1 opisują te same materiały niemal identycznymi słowami, co ustala początek biegu terminu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Doręczenie informacji o wyniku kontroli uprzedniej następuje niepóźniej niż w terminie 14 dni od dnia doręczenia materiałów, o których mowa w art. 605 ust. 1, a w przypadku kontroli uprzedniej szczególnie skomplikowanej niepóźniej niż w terminie 30 dni od dnia doręczenia materiałów, o których mowa w art. 605 ust. 1.",
+     "akt": "DU/2019/2019",
+     "jednostka": "art. 616 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "żądać od kierownika zamawiającego niezwłocznego przekazania kopii dokumentów związanych z postępowaniem o udzielenie zamówienia, potwierdzonych za zgodność z oryginałem przez kierownika zamawiającego, w formie pisemnej albo w formie elektronicznej;",
+     "akt": "DU/2019/2019",
+     "jednostka": "art. 605 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zamawiający, niezwłocznie po wydaniu przez Izbę wyroku lub postanowienia kończącego postępowanie odwoławcze, dotyczących wyboru najkorzystniejszej oferty, albo po upływie terminu do wniesienia odwołania, a przed zawarciem umowy, przekazuje Prezesowi Urzędu, w formie pisemnej, kopię dokumentacji postępowania o udzielenie zamówienia potwierdzoną za zgodność z oryginałem przez kierownika zamawiającego, własnoręcznym podpisem, albo w formie elektronicznej, w celu przeprowadzenia kontroli uprzedniej.",
+     "akt": "DU/2019/2019",
+     "jednostka": "art. 615 ust. 1",
+     "zgodny": false
+    },
+    {
+     "tekst": "Wszczęciem kontroli uprzedniej jest doręczenie Prezesowi Urzędu kopii dokumentacji postępowania o udzielenie zamówienia w celu przeprowadzenia kontroli uprzedniej.",
+     "akt": "DU/2019/2019",
+     "jednostka": "art. 613 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do czasu doręczenia informacji, o której mowa w ust. 1, nie można zawrzeć umowy.",
+     "akt": "DU/2019/2019",
+     "jednostka": "art. 616 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Termin zakończenia kontroli uprzedniej liczy się od zdarzenia, które w tej kontroli nie musi nastąpić",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadne. Art. 565 ust. 1 określa chwilę prawomocności wyłącznie orzeczeń z art. 554 ust. 3 pkt 2 lit. b albo c, pomijając karę z art. 564, choć art. 588 ust. 2 stosuje w postępowaniu skargowym cały zespół art. 563–567. Od prawomocności zależy przesłanie odpisu Prezesowi Urzędu (art. 566 ust. 1), 30-dniowy termin zapłaty (art. 567 ust. 1) i egzekucja administracyjna (art. 567 ust. 2). Sam art. 565 ust. 1 jest wadliwy także wewnętrznie: mówi o jednym „terminie do wniesienia skargi”, choć art. 580 ust. 2 i 4 przewidują dwa terminy (14 dni od doręczenia, 30 dni od wydania), i nie obejmuje odrzucenia skargi (art. 584). Luki nie domyka KPC: art. 579 ust. 2 odsyła tylko do przepisów o apelacji, a art. 363 § 1 KPC dotyczy orzeczeń sądu, nie Izby. Moment wymagalności kary do 5% wynagrodzenia nie może zależeć od analogii.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Izba, stwierdzając naruszenie przepisu art. 264 ust. 1, art. 308 ust. 2 lub art. 577, które nie było połączone z naruszeniem innego przepisu ustawy, nakłada na zamawiającego karę finansową w wysokości do 5 % wartości wynagrodzenia wykonawcy przewidzianego w zawartej umowie, biorąc pod uwagę wszystkie istotne okoliczności dotyczące udzielenia zamówienia.",
+     "akt": "DU/2019/2019",
+     "jednostka": "art. 564",
+     "zgodny": true
+    },
+    {
+     "tekst": "Orzeczenie Izby, wydane na podstawie art. 554 ust. 3 pkt 2 lit. b albo c, staje się prawomocne odpowiednio z dniem upływu terminu do wniesienia skargi lub z dniem wydania przez sąd w wyniku rozpatrzenia skargi na orzeczenie Izby wyroku oddalającego skargę.",
+     "akt": "DU/2019/2019",
+     "jednostka": "art. 565 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Karę finansową uiszcza się w terminie 30 dni od dnia uprawomocnienia się orzeczenia Izby lub sądu o nałożeniu kary finansowej, na rachunek bankowy Urzędu.",
+     "akt": "DU/2019/2019",
+     "jednostka": "art. 567 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skargę wnosi się za pośrednictwem Prezesa Izby, w terminie 14 dni od dnia doręczenia orzeczenia Izby lub postanowienia Prezesa Izby, o którym mowa w art. 519 ust. 1, przesyłając jednocześnie jej odpis przeciwnikowi skargi.",
+     "akt": "DU/2019/2019",
+     "jednostka": "art. 580 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skargę może wnieść również Prezes Urzędu, w terminie 30 dni od dnia wydania orzeczenia Izby lub postanowienia Prezesa Izby, o którym mowa w art. 519 ust. 1.",
+     "akt": "DU/2019/2019",
+     "jednostka": "art. 580 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku uwzględnienia skargi sąd zmienia zaskarżone orzeczenie i orzeka wyrokiem co do istoty sprawy, a w pozostałych sprawach wydaje postanowienie. Przepisy art. 553–557 i art. 563–567 stosuje się odpowiednio.",
+     "akt": "DU/2019/2019",
+     "jednostka": "art. 588 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak reguły o prawomocności orzeczenia Izby o karze finansowej z art. 564",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2019/2019, art. 264 ust. 1 w związku z art. 395 ust. 1 pkt 1 lit. a",
+   "uzasadnienie": "Zasadne, ale niskiej wagi. Art. 564 wymienia tylko art. 264 ust. 1, art. 308 ust. 2 i art. 577, podczas gdy art. 457 ust. 1 pkt 2 wymienia obok nich także art. 421 ust. 1 lub 2 — ustawodawca sam traktuje art. 421 jako osobną podstawę. Luka jest jednak częściowo pokryta: art. 395 ust. 1 pkt 1 lit. a stosuje dział II (w tym art. 264, niewyłączony) do zamówień obronnych, a przy zawiadomieniu elektronicznym lub w inny sposób art. 421 ust. 1 i art. 264 ust. 1 wyznaczają identyczny termin, więc naruszenie art. 421 ust. 1 pociąga naruszenie art. 264 ust. 1 i art. 564 znajduje zastosowanie. Niezgodność pozostaje głównie przy zawiadomieniu faksem (10 dni w art. 421 wobec 15 dni w art. 264). Przepis sankcyjny wymaga wykładni ścisłej, więc uzupełnienie art. 564 o art. 421 ust. 1 jest uzasadnione przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola nie rozważyła, że przy zawiadomieniu elektronicznym art. 264 ust. 1 nadal obowiązuje w dziale VI i sam pokrywa naruszenie art. 421 ust. 1, więc luka w art. 564 dotyczy wąskiego przypadku faksu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Izba, stwierdzając naruszenie przepisu art. 264 ust. 1, art. 308 ust. 2 lub art. 577, które nie było połączone z naruszeniem innego przepisu ustawy, nakłada na zamawiającego karę finansową w wysokości do 5 % wartości wynagrodzenia wykonawcy przewidzianego w zawartej umowie, biorąc pod uwagę wszystkie istotne okoliczności dotyczące udzielenia zamówienia.",
+     "akt": "DU/2019/2019",
+     "jednostka": "art. 564",
+     "zgodny": true
+    },
+    {
+     "tekst": "zawarł umowę z naruszeniem art. 264 lub art. 308 ust. 2 lub 3 lub art. 421 ust. 1 lub 2 albo art. 577, jeżeli uniemożliwiło to Krajowej Izbie Odwoławczej uwzględnienie odwołania przed zawarciem umowy;",
+     "akt": "DU/2019/2019",
+     "jednostka": "art. 457 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zamawiający zawiera umowę w sprawie zamówienia publicznego, z uwzględnieniem art. 577, w terminie niekrótszym niż 10 dni od dnia przesłania zawiadomienia o wyborze najkorzystniejszej oferty, jeżeli zawiadomienie to zostało przesłane przy użyciu środków komunikacji elektronicznej lub faksu, albo 15 dni – jeżeli zostało przesłane w inny sposób.",
+     "akt": "DU/2019/2019",
+     "jednostka": "art. 421 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zamawiający zawiera umowę w sprawie zamówienia publicznego, z uwzględnieniem art. 577, w terminie niekrótszym niż 10 dni od dnia przesłania zawiadomienia o wyborze najkorzystniejszej oferty, jeżeli zawiadomienie to zostało przesłane przy użyciu środków komunikacji elektronicznej, albo 15 dni – jeżeli zostało przesłane w inny sposób.",
+     "akt": "DU/2019/2019",
+     "jednostka": "art. 264 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "a) działu II: – z wyjątkiem art. 83, art. 87 ust. 2, art. 89 ust. 1 i 3, art. 91 ust. 2, art. 92, art. 94, art. 100–102, art. 110 ust. 2 i 3, art. 115 ust. 2, art. 125 ust. 2, 3 i 6, art. 126 ust. 1 i 2, art. 127, art. 222 ust. 2–5, art. 245 ust. 6 i art. 262, – rozdziału 3, z wyjątkiem art. 129 i art. 130 ust. 2, chyba, że przepisy niniejszego działu stanowią inaczej,",
+     "akt": "DU/2019/2019",
+     "jednostka": "art. 395 ust. 1 pkt 1 lit. a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Naruszenie terminu zawarcia umowy w dziedzinach obronności i bezpieczeństwa (art. 421 ust. 1) nie podlega karze z art. 564",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 4.6,
+ "koszt_usd": null,
+ "proby": 1
+}

@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/2687",
+ "tytul": "Ustawa z dnia 15 grudnia 2022 r. o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. oraz w 2024 r. w związku z sytuacją na rynku gazu",
+ "raport": "analizy/DU_2022_2687.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_2687.md": "411fcfc108669fefca5c00540db85c7e5fe41fc4d6a7c11f428dec4ad315afbf",
+  "dane/ustawy/2022/2022-2687-o-szczegolnej-ochronie-niektorych-odbiorcow-paliw-gazowych-w-2023-r-oraz-w-2024.md": "4a763b685a3175c5711d279c58868697ce41572464d67b8f4f4051d62b7bf9fc",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_2687.json": "d0b8fa0636db776b78c82c4217e2a712d6883a7e7b387db671bddebe108a242f"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "ustawa o dochodach jednostek samorządu terytorialnego (DU/2024/1572), art. 49 ust. 1, 4 i 5",
+   "uzasadnienie": "Wada jest zasadna. Art. 23 ust. 4 pozwala gminie wystąpić o środki najpóźniej 15 listopada 2025 r. albo 2026 r. Art. 23 ust. 5 pkt 3 i 4 otwierają drogę do rezerwy celowej dopiero od następnego 1 stycznia, bez daty końcowej. Spór o odmowę może zakończyć się później, a gmina i tak musi wypłacić refundację (art. 22 ust. 1). Można bronić poglądu, że wojewoda złoży wniosek mimo spóźnienia gminy, ale przeczy temu zwrot „jednak nie później niż”. Trzy podobne ustawy (DU/2022/1692, DU/2022/1967, DU/2022/2127) takiego terminu dla gminy nie mają. Art. 49 ustawy o dochodach JST daje gminie roszczenie o dotację, lecz w razie odmowy trzeba iść do sądu. Spraw będzie zapewne niewiele, a odbiorca prawa nie traci, dlatego waga jest średnia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola błędnie „poprawiła” art. 49 ustawy o dochodach JST na art. 47 (właściwy jest art. 49) i nie rozważyła wykładni, w której wojewoda składa wniosek mimo spóźnienia gminy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wójt, burmistrz albo prezydent miasta może zwrócić się do wojewody z wnioskiem o przyznanie środków na ten cel po terminie, o którym mowa w ust. 3, jednak nie później niż:",
+     "akt": "DU/2022/2687",
+     "jednostka": "art. 23 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "od dnia 1 stycznia 2027 r. – do ministra właściwego do spraw finansów publicznych – z rezerwy celowej budżetu państwa na zobowiązania wymagalne Skarbu Państwa – w przypadku refundacji podatku VAT za paliwa gazowe dostarczone w 2024 r.",
+     "akt": "DU/2022/2687",
+     "jednostka": "art. 23 ust. 5 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Refundacja podatku VAT jest zadaniem zleconym gminie. Refundację podatku VAT wypłacają gminy.",
+     "akt": "DU/2022/2687",
+     "jednostka": "art. 22 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niedotrzymania warunku określonego w ust. 4 jednostce samorządu terytorialnego przysługuje prawo dochodzenia należnego świadczenia wraz z odsetkami w wysokości ustalonej jak dla zaległości podatkowych w postępowaniu sądowym.",
+     "akt": "DU/2024/1572",
+     "jednostka": "art. 49 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wypłata dodatków, o których mowa w ust. 8, od dnia 1 stycznia 2025 r. jest zadaniem zleconym gminie, finansowanym ze środków budżetu państwa.",
+     "akt": "DU/2022/1692",
+     "jednostka": "art. 5 ust. 9",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Refundacje VAT przyznane po 15 listopada 2025 r. albo 15 listopada 2026 r. nie mają ustawowej drogi finansowania, a art. 23 ust. 5 pkt 3 i 4 nie mają czego obsługiwać",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2022/2687, art. 9 ust. 12",
+   "uzasadnienie": "Zarzut broni się tylko w części i ma małą wagę. Zwroty nienależnych rekompensat mają wskazane miejsce: rachunek rekompensaty, a po jego likwidacji budżet państwa (art. 9 ust. 12). Skierowanie do budżetu także zwrotów za piekarnie wynika z wyraźnego przepisu, więc nie jest luką. Brakuje natomiast terminu przekazania wpływów późniejszych niż rozliczenia z art. 9 ust. 6 i 6a. Brakuje też dalszego przeznaczenia korekty z art. 63b ust. 7 pkt 2. Korekta dotyczy jednego rodzaju rozliczenia, a informację o niej składano do 28 lutego 2025 r., więc późny wpływ jest mało prawdopodobny. Nikt nie traci prawa ani pieniędzy: obowiązek zwrotu i jego adresat są określone, a niejasny jest tylko dalszy przepływ środków publicznych. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała sprawę za istotną, choć nie wskazała nikogo, kto traci, i potraktowała wyraźne skierowanie zwrotów do budżetu państwa jak lukę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Środki wypłacone w ramach rekompensaty, które zostały pobrane nienależnie, podlegają zwrotowi wraz z odsetkami ustawowymi za opóźnienie na rachunek rekompensaty ceny maksymalnej paliw gazowych, a w przypadku jego likwidacji – do budżetu państwa.",
+     "akt": "DU/2022/2687",
+     "jednostka": "art. 9 ust. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "nadmiernego odzyskania kosztów paliw gazowych – zwraca się zarządcy rozliczeń w terminie 14 dni od dnia doręczenia decyzji, o której mowa w ust. 6.",
+     "akt": "DU/2022/2687",
+     "jednostka": "art. 63b ust. 7 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "do dnia 28 lutego 2025 r. przedstawia Prezesowi URE w celu weryfikacji informację zawierającą kwotę korekty wraz z uzasadnieniem.",
+     "akt": "DU/2022/2687",
+     "jednostka": "art. 63b ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie określa przeznaczenia środków, które wpływają do zarządcy rozliczeń po zbiorczym rozliczeniu, w tym zwrotu korekty z art. 63b ust. 7 pkt 2",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2022/2687, art. 11 ust. 1; DU/2019/1532, art. 23 pkt 5",
+   "uzasadnienie": "Zarzut jest zasadny w części, ale skutek pozostaje hipotetyczny. Ustawa nie określa, co dalej po informacji dla ministra (art. 11 ust. 5), a limity na tę rekompensatę kończą się na 2025 r. Nie jest jednak tak, że los roszczenia jest całkiem nieznany. Art. 11 ust. 1 tylko wstrzymuje wypłatę „do czasu zapewnienia środków”, więc prawo nie wygasa, a Fundusz Rekompensat Pośrednich Kosztów Emisji może je finansować (art. 23 pkt 5 DU/2019/1532). Brak rozliczenia w taryfie ma sens, bo cena dla piekarni wynika z umowy, nie z taryfy (art. 4 ust. 4). Strata powstałaby tylko przy wyczerpaniu limitów, łącznie 628 mln zł, w zamkniętym już okresie. Znalezisko nie wykazuje, że do tego doszło. Gdyby niedobór potwierdzono, wagę trzeba podnieść.",
+   "uwaga_do_kontroli": "Kontrola nie zauważyła, że skutek zależy od niewykazanego niedoboru środków, oraz pominęła art. 23 pkt 5 ustawy DU/2019/1532 i umowny charakter ceny dla piekarni.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zarządca rozliczeń wstrzymuje wypłaty do czasu zapewnienia środków na ten cel.",
+     "akt": "DU/2022/2687",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zarządca rozliczeń informuje o tym ministra właściwego do spraw gospodarki.",
+     "akt": "DU/2022/2687",
+     "jednostka": "art. 11 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "cenę paliwa gazowego określoną w umowie między odbiorcą, o którym mowa w art. 3a ust. 1, a podmiotem uprawnionym (zł/MWh)",
+     "akt": "DU/2022/2687",
+     "jednostka": "art. 4 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "wypłaty i obsługę rekompensat, o których mowa w art. 4 ustawy z dnia 15 grudnia 2022 r. o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. oraz w 2024 r. w związku z sytuacją na rynku gazu, w przypadkach, o których mowa w art. 3a tej ustawy;",
+     "akt": "DU/2019/1532",
+     "jednostka": "art. 23 pkt 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niewypłacona rekompensata z tytułu ceny maksymalnej dla odbiorców z art. 3a nie ma rozstrzygnięcia końcowego, bo ustawa przewiduje tylko informację dla ministra",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 1.089,
+ "proby": 1
+}
