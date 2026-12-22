@@ -1,0 +1,117 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1993/82",
+ "tytul": "Ustawa z dnia 3 lutego 1993 r. o restrukturyzacji finansowej przedsiębiorstw i banków oraz o zmianie niektórych ustaw.",
+ "raport": "analizy/DU_1993_82.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1993_82.md": "af14d7da3ab1e2dc403e4b65d60359b84a4cf7ab74b5e54a798e85919e98ae36",
+  "dane/ustawy/1993/1993-0082-o-restrukturyzacji-finansowej-przedsiebiorstw-i-bankow-oraz-o-zmianie-niektorych.md": "d497b786684cdac05db17d2e508dcde0c12a9e43eae110b53d09d919a661ace2",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1993_82.json": "ec59a0600fd94d7d362e3dcef24e546a1d0434dac4324368399137c325ce1b4c"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 42 ustawy DU/1993/82 wyłącza „przepisy ustawy Prawo bankowe o przestrzeganiu tajemnicy obrotów i stanów rachunków bankowych” — instytucję, która istniała tylko w Prawie bankowym z 31 stycznia 1989 r. (por. art. 11 pkt 5 tej ustawy), uchylonym z dniem 1 stycznia 1998 r. przez art. 193 Prawa bankowego z 1997 r. (DU/1997/939). Art. 190–192 tego Prawa bankowego są „(pominięte)”, więc brak klauzuli przekierowującej odesłania do ustawy uchylonej. Obecne Prawo bankowe zna tylko „tajemnicę bankową” (art. 104 ust. 1), a jej wyjątki obejmują sprzedaż wierzytelności wyłącznie wąsko — m.in. wierzytelności „straconych” (art. 104 ust. 2 pkt 4) — nie zaś publiczną sprzedaż wymagalnych wierzytelności z art. 38 ustawy. Naruszenie tajemnicy bankowej to przestępstwo (art. 171 ust. 5 Prawa bankowego), więc dwuznaczność art. 42 realnie zagraża bankom korzystającym z trybu art. 38–40. Wykładnia dynamiczna jest możliwa, ale przy odpowiedzialności karnej podstawa wyłączenia powinna być jednoznaczna.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 42. Przy publicznej sprzedaży wymagalnych wierzytelności bankowych nie stosuje się przepisów ustawy Prawo bankowe o przestrzeganiu tajemnicy obrotów i stanów rachunków bankowych, w zakresie wierzytelności oferowanych do sprzedaży.",
+     "akt": "DU/1993/82",
+     "jednostka": "art. 42",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 38. Bank jest uprawniony do publicznej sprzedaży wymagalnych wierzytelności bankowych po cenie rynkowej.",
+     "akt": "DU/1993/82",
+     "jednostka": "art. 38",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 193. Traci moc ustawa z dnia 31 stycznia 1989 r. – Prawo bankowe (Dz. U. z 1992 r. poz. 359, z późn. zm.[^23]), z wyjątkiem przepisów art. 121 ust. 2 i 3.",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 193",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) udzielenie informacji objętych tajemnicą bankową jest niezbędne do zawarcia i wykonywania umów sprzedaży wierzytelności zaklasyfikowanych zgodnie z odrębnymi przepisami do kategorii straconych;",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 104 ust. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "5. Kto, będąc obowiązany do zachowania tajemnicy bankowej, ujawnia lub wykorzystuje informacje stanowiące tajemnicę bankową, niezgodnie z upoważnieniem określonym w ustawie, podlega grzywnie do 1 000 000 złotych i karze pozbawienia wolności do lat 3.",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 171 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 42 wyłącza przepisy uchylonego Prawa bankowego z 1989 r., więc nie wiadomo, czy przy publicznej sprzedaży wierzytelności nadal nie obowiązuje tajemnica bankowa",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Rozdział 3 ustawy DU/1993/82 (art. 38–42) obowiązuje bezterminowo — limit czasowy dotyczy tylko rozdziału 2 (art. 37) — a mimo to art. 40 ust. 2 pkt 4 nakazuje powiadamiać Ministra Przekształceń Własnościowych, urząd zlikwidowany: jego kompetencje przeszły w 1996 r. na Ministra Skarbu Państwa (art. 9 pkt 1 ustawy DU/1996/497), a ten z kolei z dniem 1 stycznia 2017 r.; ustawa wprowadzająca z 2016 r. (DU/2016/2260) nie zawiera ogólnej klauzuli sukcesji kompetencji ustawowych (art. 100 dotyczy spraw niezakończonych, art. 115 ust. 1 tylko umów i statutów spółek). Aktualny wykaz działów zna dział „aktywa państwowe” (art. 5 ust. 1 pkt 1b ustawy o działach administracji rządowej, DU/1997/943), a art. 9b ust. 2 tej ustawy wskazuje ministra właściwego do spraw aktywów państwowych jako reprezentanta Skarbu Państwa. Wada jest jednak głównie redakcyjna: powiadomienie ma charakter informacyjny, nie ma sankcji za jego brak, a adresata można ustalić wykładnią — stąd niska waga, do poprawy przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "4) organ założycielski oraz Ministra Przekształceń Własnościowych, jeżeli dłużnikiem jest przedsiębiorstwo państwowe.",
+     "akt": "DU/1993/82",
+     "jednostka": "art. 40 ust. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "1b) aktywa państwowe;",
+     "akt": "DU/1997/943",
+     "jednostka": "art. 5 ust. 1 pkt 1b",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Minister właściwy do spraw aktywów państwowych reprezentuje Skarb Państwa w zakresie określonym w ust. 1.",
+     "akt": "DU/1997/943",
+     "jednostka": "art. 9b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 115. 1. Ilekroć w umowie spółki albo statucie jest mowa o ministrze właściwym do spraw Skarbu Państwa, należy przez to rozumieć organ, pełnomocnika Rządu lub państwową osobę prawną uprawnione do wykonywania praw z akcji lub udziałów należących do Skarbu Państwa w tej spółce.",
+     "akt": "DU/2016/2260",
+     "jednostka": "art. 115 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "o ile minister właściwy do spraw aktywów państwowych nie zgłosi sprzeciwu, wraz z uzasadnieniem, w terminie dwóch tygodni.",
+     "akt": "DU/1981/122",
+     "jednostka": "art. 19 ust. 2",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Art. 40 ust. 2 pkt 4 każe powiadamiać nieistniejącego Ministra Przekształceń Własnościowych",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 5.4,
+ "koszt_usd": null,
+ "proby": 1
+}

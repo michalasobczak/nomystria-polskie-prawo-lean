@@ -1,0 +1,152 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/939",
+ "tytul": "Ustawa z dnia 29 sierpnia 1997 r. - Prawo bankowe.",
+ "raport": "analizy/DU_1997_939.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_939.md": "04718a26bff6cf327ebb70de9f64dbb05e29602b098d8933813dc89174bf620e",
+  "dane/ustawy/1997/1997-0939-prawo-bankowe.md": "aad28b4cd6d8327c322db8942e4e337dbaaa04cda6b7282de0d170f80683cdaa",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_939.json": "59b2383350709e3ee66ecdbe97aa95c1cde60ed5c0b1afa61667804dc8a8cf9a"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale redakcyjna. Art. 10 ust. 2 odsyła do art. 9d ust. 2, a art. 9d jest uchylony. To samo martwe odesłanie jest w art. 22i ust. 4 ustawy o funkcjonowaniu banków spółdzielczych, gdzie zaznacza je urzędowy przypis. Przepis nadal działa: pierwsza część odesłania wskazuje obowiązujący art. 9c ust. 2 pkt 3, czyli audyt wewnętrzny. Uchylona jednostka niczego dziś nie dodaje, więc obowiązkowe powierzenie obejmuje audyt. Komórka do spraw zgodności i funkcja kontroli mają osobne punkty (art. 9c ust. 2 pkt 1 i 2), których art. 10 ust. 2 nie wymienia. Nikt nie traci prawa, pieniędzy ani terminu. Wystarczy skreślić martwe odesłanie w obu ustawach przy okazji innej nowelizacji, po sprawdzeniu dawnego brzmienia art. 9d ust. 2.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale twierdzenie, że uchylony art. 9d ust. 2 dotyczył komórki audytu wewnętrznego, podano jako pewne, choć nie wynika ono z tekstów w „dane/”.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "kontrola wewnętrzna, o której mowa w art. 9c ust. 2 pkt 3 i art. 9d ust. 2, wykonywana jest w tych bankach na zasadach określonych w umowie systemu ochrony.",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 9d. (uchylony)",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 9d",
+     "zgodny": true
+    },
+    {
+     "tekst": "niezależną komórkę audytu wewnętrznego mającą za zadanie badanie i ocenę, w sposób niezależny i obiektywny, adekwatności i skuteczności systemu zarządzania ryzykiem i systemu kontroli wewnętrznej",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 9c ust. 2 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 10 ust. 2 odsyła do uchylonego art. 9d ust. 2",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1997/555 (KPK) art. 302 § 1 i 3",
+   "uzasadnienie": "Luka jest realna. Prokurator może wstrzymać transakcję albo zablokować środki do 6 miesięcy (art. 106a ust. 3a i 6), ale ust. 7 daje zażalenie do sądu tylko na blokadę. Ust. 7a stosuje ust. 7 odpowiednio do przedłużenia obu środków, więc sąd wprost skontroluje dopiero przedłużenie. KPK pomaga częściowo: osoba niebędąca stroną ma zażalenie, lecz do prokuratora przełożonego (art. 302 § 1 i 3). Podejrzany potrzebuje wyraźnej podstawy (art. 459 § 2 w zw. z art. 465 § 1). Wykładnia rozszerzająca ust. 7 jest możliwa, ale niepewna, bo sąsiednie ustępy rozróżniają oba środki. Na celowy wybór nic nie wskazuje: ustawa o przeciwdziałaniu praniu pieniędzy daje zażalenie na oba środki (art. 86 ust. 11, art. 89 ust. 6). Tę samą lukę ma art. 16 ust. 8 ustawy o SKOK; warto poprawić obie ustawy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Na postanowienie prokuratora w przedmiocie stosowania blokady środków na rachunku przysługuje zażalenie do sądu właściwego do rozpoznania sprawy.",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 106a ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie wszczęcia postępowania prokurator może, w drodze postanowienia, wstrzymać określoną transakcję lub dokonać blokady środków na rachunku na czas oznaczony, nie dłuższy niż 6 miesięcy",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 106a ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osobom niebędącym stronami przysługuje zażalenie na postanowienia i zarządzenia naruszające ich prawa.",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 302 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "rozpoznaje prokurator bezpośrednio przełożony.",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 302 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W postanowieniu, o którym mowa w ust. 4, określa się zakres, sposób i termin wstrzymania transakcji lub blokady rachunku. Na postanowienie przysługuje zażalenie do sądu właściwego do rozpoznania sprawy.",
+     "akt": "DU/2018/723",
+     "jednostka": "art. 89 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zażalenie przysługuje na blokadę środków, ale nie na prokuratorskie wstrzymanie transakcji",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1997/939 art. 146b ust. 1 zdanie drugie, art. 153 ust. 1, art. 154 pkt 2",
+   "uzasadnienie": "Usterka jest prawdziwa, ale bez istotnego skutku. Art. 156 łączy przejęcie banku z decyzją z art. 147 ust. 1, która dotyczy tylko likwidacji, i nie wymienia decyzji z art. 147 ust. 2. Praktyczne potrzeby zaspokajają inne przepisy. Warunki przejęcia może określić sama decyzja o przejęciu (art. 146b ust. 1). Likwidatora powołuje KNF na podstawie art. 153 ust. 1. Tryb likwidacji wyznacza art. 154, a jej program zatwierdza KNF (art. 154 pkt 2). Decyzja z art. 147 ust. 2 to ta sama decyzja o likwidacji, wydana „również w terminie innym”, więc wykładnia prowadzi do jednego wyniku. Zarzut rady nadzorczej, że KNF nie mogła określić trybu likwidacji, miałby małe szanse. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Wada jest potwierdzona słusznie, ale ocena „istotne” jest zawyżona, bo kontrola pominęła art. 154 (tryb likwidacji i zatwierdzanie jej programu przez KNF) oraz to, że art. 147 ust. 2 dotyczy tej samej decyzji o likwidacji.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Szczegółowe warunki i tryb przejęcia lub likwidacji banku oraz powołanie likwidatora określa decyzja, o której mowa w art. 147 ust. 1.",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 156",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzję o likwidacji banku Komisja Nadzoru Finansowego może wydać również w terminie innym niż określony w ust. 1",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 147 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzja może zawierać warunki i terminy przejęcia banku przez inny bank.",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 146b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zarząd nad majątkiem likwidowanego banku obejmuje powołany przez Komisję Nadzoru Finansowego likwidator",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 153 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "bilans otwarcia likwidacji, program likwidacji oraz rachunek z przeprowadzonej likwidacji podlegają zatwierdzeniu przez Komisję Nadzoru Finansowego",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 154 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 156 odsyła w sprawie warunków przejęcia do decyzji, która przejęcia nie dotyczy, i pomija decyzję z art. 147 ust. 2",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.62,
+ "proby": 1
+}

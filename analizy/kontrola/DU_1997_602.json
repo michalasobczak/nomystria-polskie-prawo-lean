@@ -1,0 +1,99 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/602",
+ "tytul": "Ustawa z dnia 20 czerwca 1997 r. - Prawo o ruchu drogowym.",
+ "raport": "analizy/DU_1997_602.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_602.md": "164ec37838f1ca81ff860ac6057418dfd65214133082480fc4032cb3f3b0fd12",
+  "dane/ustawy/1997/1997-0602-prawo-o-ruchu-drogowym.md": "6b068a173bc559982ea439ef45f86f1f5b34681f716669ac95113290a25b4e89",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_602.json": "15bda3a09e5de66ae7ce85c8963b2ccd786853a20ec02e470ce297141a819191"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK. Art. 131 ust. 2 pkt 2 nakazuje Ministrowi Obrony Narodowej uregulować współdziałanie Żandarmerii Wojskowej z Policją „w sprawach, o których mowa w art. 130 ust. 1”, podczas gdy art. 130 jest uchylony w całości. Upoważnienie ma więc pusty zakres spraw, co narusza wymóg art. 92 ust. 1 Konstytucji. W ustawie nie ma innego przepisu wypełniającego ten zakres: art. 129 ust. 4 i art. 134 przyznają ŻW kompetencje bezpośrednio, nie regulując współdziałania z Policją. Wada jest jednak wąska podmiotowo — dotyczy współdziałania służb, nie praw obywateli — więc niska waga i decyzja DROBNA są trafne.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) warunki i tryb współdziałania Żandarmerii Wojskowej z Policją w sprawach, o których mowa w art. 130 ust. 1.",
+     "akt": "DU/1997/602",
+     "jednostka": "art. 131 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 130. (uchylony)",
+     "akt": "DU/1997/602",
+     "jednostka": "art. 130",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rozporządzenia są wydawane przez organy wskazane w Konstytucji, na podstawie szczegółowego upoważnienia zawartego w ustawie i w celu jej wykonania. Upoważnienie powinno określać organ właściwy do wydania rozporządzenia i zakres spraw przekazanych do uregulowania oraz wytyczne dotyczące treści aktu.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 92 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Upoważnienie dla Ministra Obrony Narodowej odsyła do uchylonego art. 130 ust. 1",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK. Zgodnie z odnośnikiem 67 do art. 130a ust. 5c, przepis ten utracił moc z dniem 13 września 2019 r. w zakresie uzależniającym pozostawanie pojazdu na parkingu od uiszczenia opłaty dla przypadków z ust. 1–2 (wyrok TK K 6/17), a art. 130a ust. 7 pkt 1 utracił moc w całości (odnośnik 69). Ustawa nie określa więc ani ustawowych przesłanek wydania pojazdu usuniętego w przypadkach z ust. 1–2, ani trybu i terminu ściągnięcia opłaty z ust. 5c oraz kosztów z ust. 2a. Art. 130a ust. 11 pkt 2 nie może tego zastąpić, bo warunki wydania pojazdu właścicielowi ograniczają prawo własności, które może być ograniczone tylko w drodze ustawy (art. 64 ust. 3 Konstytucji). Luka realnie dotyka właścicieli pojazdów, prowadzących parkingi i powiaty, stąd ROZPATRZYC.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "5c.[^67] Pojazd usunięty z drogi w przypadkach określonych w ust. 1–2 oraz art. 140ad ust. 7 umieszcza się na wyznaczonym przez starostę parkingu strzeżonym do czasu uiszczenia opłaty za jego usunięcie i parkowanie, z uwzględnieniem ust. 7.",
+     "akt": "DU/1997/602",
+     "jednostka": "art. 130a ust. 5c",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) (utracił moc)[^69]",
+     "akt": "DU/1997/602",
+     "jednostka": "art. 130a ust. 7 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Utracił moc z dniem 13 września 2019 r. w zakresie, w jakim przewiduje, że pojazd usunięty z drogi w przypadkach określonych w art. 130a ust. 1 i 2 ustawy – Prawo o ruchu drogowym pozostaje na parkingu strzeżonym wyznaczonym przez starostę do czasu uiszczenia opłaty za jego usunięcie i parkowanie, na podstawie wyroku Trybunału Konstytucyjnego z dnia 5 grudnia 2018 r. sygn. akt K 6/17 (Dz. U. poz. 2322).",
+     "akt": "DU/1997/602",
+     "jednostka": "odnośnik 67 do art. 130a ust. 5c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Własność może być ograniczona tylko w drodze ustawy i tylko w zakresie, w jakim nie narusza ona istoty prawa własności.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 64 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Po wyroku TK K 6/17 ustawa nie określa warunków wydania pojazdu usuniętego w przypadkach z art. 130a ust. 1–2 ani trybu ściągnięcia nieuiszczonej opłaty",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.7,
+ "koszt_usd": null,
+ "proby": 1
+}

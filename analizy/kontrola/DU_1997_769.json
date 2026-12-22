@@ -1,0 +1,99 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/769",
+ "tytul": "Ustawa z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym.",
+ "raport": "analizy/DU_1997_769.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_769.md": "fed02d8cc5224e0512139b1147d882c08079c969833b1e2eef779e1fabecdd6a",
+  "dane/ustawy/1997/1997-0769-o-krajowym-rejestrze-sadowym.md": "a31840759456d7a08dd51143ff47d8c1848d94d4a57e26117f88915343856669",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_769.json": "de79c8cb5574f1af4475ed15806bdbaa0a26dc53a7c0f1094ff98226130a9927"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale tylko porządkowa. Art. 3a ust. 3 odsyła do ustawy z 1997 r. o ochronie danych osobowych, którą uchylił art. 175 ustawy z 10 maja 2018 r. Przepisy zachowane przejściowo wygasły 6 lutego 2019 r. W ustawie z 2018 r. nie znaleziono reguły przenoszącej to odesłanie na nowe przepisy. Nikt jednak nie traci prawa ani terminu: przepis sam wskazuje administratora, czyli Ministra Sprawiedliwości, a ustawa z 2018 r. służy stosowaniu rozporządzenia 2016/679 (przypis 1 do niej). Użytkownik systemu wie więc, do kogo się zwrócić. Odesłanie warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Minister Sprawiedliwości jest administratorem danych użytkowników systemu teleinformatycznego, o którym mowa w ust. 1, w rozumieniu przepisów ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych",
+     "akt": "DU/1997/769",
+     "jednostka": "art. 3a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Traci moc ustawa z dnia 29 sierpnia 1997 r. o ochronie danych osobowych",
+     "akt": "DU/2018/1000",
+     "jednostka": "art. 175",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 3a ust. 3 określa status administratora danych przez odesłanie do ustawy, która utraciła moc",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1997/769 art. 9 ust. 1, art. 9a ust. 3 i 4, art. 10 ust. 1, 1a i 6",
+   "uzasadnienie": "Niespójność istnieje, ale skutek jest mały. Art. 8a ust. 1 pomija prostą spółkę akcyjną, choć art. 4a pkt 1 każe udostępniać przy niej listę dokumentów z katalogu. Dokumenty tej spółki są jednak dostępne inną drogą: akta przegląda każdy przez internet (art. 10 ust. 1 i 1a), sądy wydają z nich dokumenty elektroniczne (art. 10 ust. 6), a sprawozdania są bezpłatne w repozytorium (art. 9a ust. 4). Zarzut do art. 47a ust. 2 jest słaby: ust. 1 wymienia tę spółkę, więc odesłanie do art. 8a ust. 1 rozsądnie wskazuje rodzaje dokumentów, a składa się je do akt, nie do katalogu. Art. 4a pkt 7 nie wymienia prostej spółki akcyjnej. Pozostaje luka w kanale integracji rejestrów, bez wykazanej utraty prawa. Prawo UE może wpłynąć na kierunek poprawki.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi niespójność, ale zawyża jej wagę, bo pomija wydawanie dokumentów z akt przez sądy (art. 10 ust. 6) i nie wskazuje, kto realnie traci.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Katalog obejmuje następujące dokumenty spółek z ograniczoną odpowiedzialnością, spółek akcyjnych, spółek komandytowo-akcyjnych i spółek europejskich:",
+     "akt": "DU/1997/769",
+     "jednostka": "art. 8a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Każdy ma prawo przeglądania akt rejestrowych podmiotów wpisanych do Rejestru",
+     "akt": "DU/1997/769",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sądy rejestrowe wydają w postaci elektronicznej dokumenty złożone do akt rejestrowych w postaci elektronicznej oraz w postaci papierowej ich kopie i odpisy.",
+     "akt": "DU/1997/769",
+     "jednostka": "art. 10 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Centralna Informacja bezpłatnie udostępnia dokumenty z repozytorium dokumentów finansowych za pośrednictwem ogólnodostępnych sieci teleinformatycznych.",
+     "akt": "DU/1997/769",
+     "jednostka": "art. 9a ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Spółki, o których mowa w ust. 1, mogą złożyć dodatkowo do prowadzonych dla nich akt rejestrowych, dokumenty wymienione w art. 8a ust. 1",
+     "akt": "DU/1997/769",
+     "jednostka": "art. 47a ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Katalog dokumentów (art. 8a ust. 1) pomija prostą spółkę akcyjną, choć inne przepisy ustawy zakładają, że jej dokumenty są w katalogu",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.5,
+ "koszt_usd": 0.457,
+ "proby": 1
+}
