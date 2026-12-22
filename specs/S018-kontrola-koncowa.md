@@ -29,9 +29,10 @@ Historia decyzji: 2026-12-22 użytkownik zlecił kontrolę znalezisk i „kontro
 | `prompty/kontrola-koncowa.md` | prompt 1.0 | utworzony |
 | `narzedzia/kontrola.py`, `narzedzia/test_kontrola.py` | skrypt i testy | utworzony |
 | `narzedzia/przebieg.py` | kolumna „Kontrola” i podsumowanie w README; parametry modelu w `uruchom_agenta` | zmieniony |
-| `analizy/kontrola/DU_RRRR_POZ.json` | dane: decyzje, cytaty, SHA-256 wejść | w trakcie |
-| `analizy/kontrola/DU_RRRR_POZ.md` | czytelna wersja tych samych danych | w trakcie |
-| `analizy/kontrola/zestawienie.md` | liczby i lista problemów do rozpatrzenia | w trakcie |
+| `README.md` | sekcja „Co znalazła pogłębiona kontrola?”, krok 2b na diagramie | zmieniony |
+| `analizy/kontrola/DU_RRRR_POZ.json` | dane: decyzje, cytaty, SHA-256 wejść | utworzony |
+| `analizy/kontrola/DU_RRRR_POZ.md` | czytelna wersja tych samych danych | utworzony |
+| `analizy/kontrola/zestawienie.md` | liczby i lista problemów do rozpatrzenia | utworzony |
 | `analizy/kontrola/kalibracja-{claude,codex,mistral}.json` | wynik kalibracji każdego modelu | utworzony |
 | `analizy/kontrola/porownanie-{codex,mistral}.json` | decyzje modelu obok decyzji Claude dla tych samych ustaw | utworzony |
 
@@ -92,3 +93,4 @@ Warunek ukończenia: każda ustawa z problemami ma wynik.
 - **Pilot i kalibracja (2026-12-22):** G1: 12 z 12 odrzuconych, każde z przepisem, który pominięto. Pilot na DU/1998/578, DU/2023/1972 i DU/2025/1540: 14 znalezisk, 7 rozpatrzyć, 5 drobnych, 2 odrzucone, wszystkie cytaty zgodne, około minuty na ustawę.
 - **Dopuszczenie GPT i Mistrala (2026-12-22):** kalibracja 12 z 12 u obu. Zgodność z Claude w podziale „rozpatrzyć” albo nie: GPT 56 z 70 (80%, 15 ustaw), Mistral 28 z 34 (82%, 8 ustaw). Problemy ze wszystkimi cytatami zgodnymi: GPT 70 z 70, Mistral 32 z 34. Próg jak w G6: 80%; GPT spełnia go na styk.
 - **Środki konta GPT (2026-12-22, 13:08):** konto „Codex 2” wyczerpało środki po kilkunastu ustawach. Skrypt ponawia je co 15 minut, a resztę kolejki oceniają Claude i Mistral.
+- **Koniec przebiegu (2026-12-22, 15:46):** G3 zaliczona: 986 ustaw i 2990 znalezisk z decyzją. G4 zaliczona: 2880 z 2990 (96%). G5 zaliczona: `git diff` nie pokazuje zmian w raportach S003 i werdyktach S013. G6 jeszcze niewykonana, dlatego status to nadal „w realizacji”.

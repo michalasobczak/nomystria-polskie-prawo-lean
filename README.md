@@ -44,6 +44,7 @@ Automatyczna analiza Konstytucji RP i 1176 ustaw: Lean 4 sprawdza strukturę ode
 - [Lista kontrolna](#lista-kontrolna)
 - [Co znalazł Lean?](#co-znalazł-lean)
 - [Co znalazła pogłębiona analiza ustaw?](#co-znalazła-pogłębiona-analiza-ustaw)
+- [Co znalazła pogłębiona kontrola?](#co-znalazła-pogłębiona-kontrola)
 - [Katalog pojęć — jak mówią polskie ustawy?](#katalog-pojęć--jak-mówią-polskie-ustawy)
 - [Jak publikuje się prawo w Polsce?](#jak-publikuje-się-prawo-w-polsce)
 - [Skąd dane i jaka metoda?](#skąd-dane-i-jaka-metoda)
@@ -93,38 +94,43 @@ Wady w obowiązujących ustawach szukają tu dwa niezależne mechanizmy:
   │ 1a. KONTROLA KRZYŻOWA (S006)  │      ┌───────────────────────────────┐
   ├───────────────────────────────┤      │ 2a. WERYFIKACJA GEMINI (S013) │
   │ Claude ocenia każde z 585     │      ├───────────────────────────────┤
-  │   w kontekście ustawy         │      │ osobny proces, po analizie    │
-  │ porównanie z tekstem          │      │ drugi model ocenia ślepo      │
-  │   jednolitym (Dziennik Ustaw) │      │   każdy problem z raportu     │
-  │                               │      │ cytaty sprawdzane w korpusie  │
-  │ → 522 trafne, 63 fałszywe     │      │                               │
-  └───────────────┬───────────────┘      │ → 334 z 348 potwierdzonych    │
-                  ▼                      │   w 105 raportach             │
-  ┌───────────────────────────────┐      └───────────────┬───────────────┘
-  │ 1b. WERYFIKACJA GPT (S007)    │                      ▼
-  ├───────────────────────────────┤        werdykty w analizy/weryfikacja/,
-  │ własny lokalizator tekstu,    │        kolumna „Weryfikacja” w tabeli
-  │   ponownie pobrane teksty     │
-  │   jednolite i ujednolicone,   │
-  │   HTML ELI, nowelizacje       │
-  │                               │
-  │ → 515 potwierdzonych          │
-  │   w 204 ustawach              │
-  └───────────────┬───────────────┘
-                  ▼
-    martwe odesłania i zdublowane numery
-    → lean/wyniki/
+  │   w kontekście ustawy         │      │ drugi model ocenia ślepo      │
+  │ porównanie z tekstem          │      │   każdy problem z raportu     │
+  │   jednolitym (Dziennik Ustaw) │      │ cytaty sprawdzane w korpusie  │
+  │                               │      │                               │
+  │ → 522 trafne, 63 fałszywe     │      │ → 2876 z 2990 potwierdzonych  │
+  └───────────────┬───────────────┘      └───────────────┬───────────────┘
+                  ▼                                      ▼
+  ┌───────────────────────────────┐      ┌───────────────────────────────┐
+  │ 1b. WERYFIKACJA GPT (S007)    │      │ 2b. KONTROLA KOŃCOWA (S018)   │
+  ├───────────────────────────────┤      ├───────────────────────────────┤
+  │ własny lokalizator tekstu,    │      │ Claude, GPT i Mistral, każdą  │
+  │   ponownie pobrane teksty     │      │   ustawę ocenia jeden model   │
+  │   jednolite i ujednolicone,   │      │ czy problem jest zasadny      │
+  │   HTML ELI, nowelizacje       │      │ czy nie zamyka go inna ustawa │
+  │                               │      │ czy warto się nim zająć       │
+  │ → 515 potwierdzonych          │      │                               │
+  │   w 204 ustawach              │      │ → 1474 do rozpatrzenia        │
+  └───────────────┬───────────────┘      │   1381 drobnych               │
+                  ▼                      │   59 do sprawdzenia dalej     │
+    martwe odesłania i zdublowane numery │   76 odrzuconych              │
+    → lean/wyniki/                       └───────────────┬───────────────┘
+                                                         ▼
+                                           werdykty i uzasadnienia
+                                           → analizy/weryfikacja/
+                                           → analizy/kontrola/
 ```
 
 - **Lean 4** sprawdza strukturę: czy przepis, do którego odsyła ustawa, istnieje i obowiązuje. Wynik jest powtarzalny i obejmuje cały zbiór naraz. Każde wskazanie martwego odesłania ocenia potem Claude w kontekście ustawy i porównuje z tekstem jednolitym ([S006](specs/S006-przeglad-martwych-odeslan.md)), a GPT weryfikuje je niezależnie ([S007](specs/S007-niezalezna-weryfikacja-S006.md)).
 - **Analiza AI** czyta jedną ustawę i szuka wad treści, takich jak luki, sprzeczności czy niedokończone procedury, a dla każdej proponuje brzmienie poprawki. Co minutę (gdy poprzednia analiza już się skończyła) skrypt [`narzedzia/przebieg.py`](narzedzia/przebieg.py) bierze następną ustawę, od najnowszej, zapisuje raport w [`analizy/`](analizy/) i dopisuje wiersz do tabeli w sekcji [Co znalazła pogłębiona analiza ustaw](#co-znalazła-pogłębiona-analiza-ustaw). Wyniki nie są sprawdzone przez prawnika.
 - **Weryfikacja krzyżowa** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md)) to osobny proces: drugi model (Gemini 4 Neon) ocenia ślepo każdy problem z raportów analizy, nie wiedząc, kto go znalazł. Werdykty trafiają do [`analizy/weryfikacja/`](analizy/weryfikacja/), a tabela analiz pokazuje, ile problemów potwierdził. Raporty analizy się nie zmieniają. Weryfikacja idzie zawsze po analizie, więc najnowsze raporty czekają na nią.
+- **Kontrola końcowa** ([S018](specs/S018-kontrola-koncowa.md)) sprawdza wynik obu poprzednich kroków. Claude Opus 5.6, GPT-6.3 Astra albo Mistral Large 4 przeszukuje cały korpus i ocenia, czy problem jest zasadny, czy nie zamyka go inna ustawa (np. KPA, KPC, KC) i czy warto się nim zająć. Wyniki: [Co znalazła pogłębiona kontrola](#co-znalazła-pogłębiona-kontrola).
 
 ## Lista kontrolna
 
 1. **Lean strukturalny** ([S001](specs/S001-readme-opis-danych.md), [S004](specs/S004-lean-strukturalny.md)) i **kontrola** ([S005](specs/S005-weryfikacja-krzyzowa.md), [S006](specs/S006-przeglad-martwych-odeslan.md), [S007](specs/S007-niezalezna-weryfikacja-S006.md), [S008](specs/S008-przeglad-watpliwych-odeslan.md))
 2. **Analiza głęboka każdej ustawy** ([S002](specs/S002-prompt-analizy-ustawy.md), [S003](specs/S003-przebieg-analiz.md))
-3. **Analiza krzyżowa kontroli głębokiej** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md))
+3. **Analiza krzyżowa kontroli głębokiej** ([S013](specs/S013-weryfikacja-krzyzowa-gemini.md)) i **kontrola końcowa** ([S018](specs/S018-kontrola-koncowa.md))
 4. **Katalog pojęć do analizy znaczeniowej** ([S009](specs/S009-katalog-jezykowy.md))
 5. **Klasyfikacja pojęć za pomocą katalogu znaczeniowego** ([S010](specs/S010-klasyfikacja-leksykalna.md))
 6. **Budowa drzewa** ([S011](specs/S011-budowa-drzewa.md))
@@ -1358,6 +1364,48 @@ Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); 
 | 1 | 2018-07-20 | [DU/2018/1540](analizy/DU_2018_1540-2026-12-08.md) | 5 | [5/5 (100%)](analizy/weryfikacja/DU_2018_1540.json) | [4/5](analizy/kontrola/DU_2018_1540.md) | 2026-12-08 |
 
 <!-- analizy:end -->
+
+## Co znalazła pogłębiona kontrola?
+
+**1474 z 2990 problemów (49%) warto rozpatrzyć, w 772 ustawach.** To wynik kontroli końcowej ([S018](specs/S018-kontrola-koncowa.md)) z 2026-12-22. Objęła wszystkie problemy z analizy, w 986 ustawach.
+
+| Decyzja | Problemy | Udział | Co oznacza |
+| --- | ---: | ---: | --- |
+| **rozpatrzyć** | **1474** | 49% | problem zasadny, waga wysoka (50) albo średnia (1424) |
+| drobna | 1381 | 46% | problem zasadny, ale małej wagi; do poprawienia przy okazji |
+| odrzucić | 76 | 3% | problem pozorny albo zamknięty innym przepisem |
+| sprawdzić | 59 | 2% | wynik zależy od aktu lub orzeczenia spoza korpusu |
+
+**Ocena wagi się zmieniła.** Z 42 problemów, którym analiza dała wagę wysoką, utrzymało ją 16. Kolejne 34 kontrola podniosła ze średniej do wysokiej.
+
+**Przykłady problemów o wadze wysokiej:**
+
+- [Związki zawodowe rolników indywidualnych](analizy/kontrola/DU_1989_106.md): rejestracja związku ogólnokrajowego wymaga założycieli z co najmniej 25 województw, a jest ich 16.
+- [Status sędziów Trybunału Konstytucyjnego](analizy/kontrola/DU_2016_2073.md): ustawa nie mówi, co dalej, gdy ślubowanie sędziego nie zostanie odebrane.
+- [Choroby zakaźne](analizy/kontrola/DU_2008_1570.md): lekarz może zatrzymać osobę w szpitalu lub izolacji bez jej zgody i bez decyzji, a ustawa nie wskazuje sądu, który to zbada.
+- [Trybunał Stanu](analizy/kontrola/DU_1982_84.md): po wyroku TK ustawa nie określa większości, jaką Sejm pociąga do odpowiedzialności Prezesa NBP.
+
+**Przykłady problemów odrzuconych:**
+
+- [Świadczenia z ubezpieczenia społecznego](analizy/kontrola/DU_1999_636.md), Z2: rzekomy brak organu odwoławczego zamyka ustawa o systemie ubezpieczeń społecznych (art. 66 ust. 5).
+- [Zapasy ropy i gazu](analizy/kontrola/DU_2007_343.md), Z2: właściwy organ Policji wskazuje ustawa o Policji (art. 6a).
+
+**Kto oceniał.** Każdą ustawę ocenił jeden model:
+
+| Model | Ustawy | Problemy | Rozpatrzyć |
+| --- | ---: | ---: | ---: |
+| Claude Opus 5.6 | 540 | 1778 | 803 (45%) |
+| Mistral Large 4 | 429 | 1144 | 628 (55%) |
+| GPT-6.3 Astra | 17 | 68 | 43 (63%) |
+
+**Jak czytać te liczby:**
+
+- Przy 2880 z 2990 decyzji (96%) wszystkie cytaty zgadzają się z tekstem ustaw; sprawdza to skrypt.
+- Modele nie są jednakowo surowe. Na tych samych ustawach GPT i Mistral częściej niż Claude wybierały „rozpatrzyć”, więc lista 1474 problemów może być za długa.
+- Kontrola nie obejmuje orzecznictwa ani rozporządzeń. Część problemów mogły już rozstrzygnąć sądy; ma to sprawdzić [S019](specs/S019-orzecznictwo-SN-NSA-TK.md).
+- To ocena AI, niesprawdzona przez prawnika. Powtarzalność decyzji nie została jeszcze zmierzona.
+
+Pełna lista: [zestawienie](analizy/kontrola/zestawienie.md). Uzasadnienia i cytaty dla każdej ustawy: [`analizy/kontrola/`](analizy/kontrola/).
 
 ## Katalog pojęć — jak mówią polskie ustawy?
 
