@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1989/10",
+ "tytul": "Ustawa z dnia 31 stycznia 1989 r. o gospodarce finansowej przedsiębiorstw państwowych.",
+ "raport": "analizy/DU_1989_10.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1989_10.md": "a77360ee51c7f2482e97b7e61a1b101b5ce14584ad846421e0b4fea1770ae0b1",
+  "dane/ustawy/1989/1989-0010-o-gospodarce-finansowej-przedsiebiorstw-panstwowych.md": "b77719b9bf96ce54c16f52fbace2ea54adccc6e5b0cba02ae28a066745737326",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1989_10.json": "f7215baf6253e6082ab8cb0ca6df9760f3d61d50d02dc052046692361be3d8de"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 12 ust. 2b DU/1989/10 zwalnia wszystkie przedsiębiorstwa z wpłat za rok obrotowy, w którym „wystąpił” stan zagrożenia epidemicznego lub stan epidemii, nie określając żadnego obszaru obowiązywania stanu. Definicje legalne (art. 2 pkt 22 i 23 DU/2008/1570) określają oba stany jako sytuacje wprowadzane „na danym obszarze”, a art. 46 ust. 1 tej ustawy pozwala wojewodzie ogłosić je na części województwa. Dosłowna wykładnia daje więc zwolnienie wszystkich przedsiębiorstw w kraju przy lokalnym ogłoszeniu, wykładnia zawężająca wymaga zaś kryterium, którego ustawa nie podaje. Przy daninie publicznej art. 217 Konstytucji wymaga ustawowej określoności kategorii zwolnionych; odesłanie z art. 15 ust. 1 do działu III Ordynacji podatkowej reguluje tylko tryb poboru. Niejasność realnie prowadzi do sporów o istnienie zobowiązania w postępowaniu podatkowym.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Z wpłat, o których mowa w ust. 1, zwolnione są także przedsiębiorstwa za okres roku obrotowego, w którym wystąpił stan zagrożenia epidemicznego lub stan epidemii, oraz za okres roku obrotowego poprzedzającego rok obrotowy, w którym wystąpił którykolwiek z wyżej wymienionych stanów.",
+     "akt": "DU/1989/10",
+     "jednostka": "art. 12 ust. 2b",
+     "zgodny": true
+    },
+    {
+     "tekst": "stan epidemii – sytuację prawną wprowadzoną na danym obszarze w związku z wystąpieniem epidemii w celu podjęcia określonych w ustawie działań przeciwepidemicznych i zapobiegawczych dla zminimalizowania skutków epidemii;",
+     "akt": "DU/2008/1570",
+     "jednostka": "art. 2 pkt 22",
+     "zgodny": true
+    },
+    {
+     "tekst": "Stan zagrożenia epidemicznego lub stan epidemii na obszarze województwa lub jego części ogłasza i odwołuje wojewoda, w drodze rozporządzenia, na wniosek państwowego wojewódzkiego inspektora sanitarnego.",
+     "akt": "DU/2008/1570",
+     "jednostka": "art. 46 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nakładanie podatków, innych danin publicznych, określanie podmiotów, przedmiotów opodatkowania i stawek podatkowych, a także zasad przyznawania ulg i umorzeń oraz kategorii podmiotów zwolnionych od podatków następuje w drodze ustawy.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 217",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, gdzie musi obowiązywać stan epidemii, żeby powstało zwolnienie z wpłat z zysku",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "przepis_wygasly",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale waga niska. Art. 25 DU/1989/10 adresowany jest do przedsiębiorstw państwowych prowadzących terenowe gry liczbowe, jednak zgodnie z art. 5 ust. 1 i 2 DU/2009/1540 gry liczbowe są objęte monopolem państwa wykonywanym wyłącznie przez jednoosobowe spółki Skarbu Państwa, więc hipoteza art. 25 jest obecnie pusta. Słowo „dywidendy” występuje w ustawie tylko w art. 25; bieżącym obciążeniem zysku na rzecz budżetu państwa jest wpłata z art. 12 ust. 1, a podział pozostałego zysku reguluje art. 11. Przepis martwy nikomu bezpośrednio nie szkodzi i zaciemnia jedynie system — do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przedsiębiorstwach państwowych prowadzących terenowe gry liczbowe wojewoda określa część zysku osiągniętego przez te przedsiębiorstwa, która ma być przeznaczona na cele społeczne i rozwój gospodarki narodowej, po opodatkowaniu zweryfikowanego zysku i odliczeniu dywidendy oraz uwzględnieniu własnych potrzeb przedsiębiorstwa.",
+     "akt": "DU/1989/10",
+     "jednostka": "art. 25",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prowadzenie działalności w zakresie gier liczbowych, loterii pieniężnych, gry telebingo oraz gier na automatach poza kasynem gry jest objęte monopolem państwa.",
+     "akt": "DU/2009/1540",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wykonywanie monopolu państwa należy do ministra właściwego do spraw aktywów państwowych, który tworzy w tym celu, w porozumieniu z ministrem właściwym do spraw finansów publicznych, jednoosobowe spółki Skarbu Państwa.",
+     "akt": "DU/2009/1540",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedsiębiorstwa są obowiązane do dokonywania wpłat z zysku po opodatkowaniu podatkiem dochodowym na rzecz budżetu państwa.",
+     "akt": "DU/1989/10",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 25 daje wojewodzie uprawnienie wobec przedsiębiorstw, które nie mogą już istnieć, i odwołuje się do dywidendy, której ustawa nie reguluje",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": null,
+ "proby": 1
+}

@@ -1,0 +1,70 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1989/390",
+ "tytul": "Ustawa z dnia 7 grudnia 1989 r. o amnestii.",
+ "raport": "analizy/DU_1989_390.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1989_390.md": "e1962bac38112f9297fa354c03ef23362bdf16c289e24d302710806e5c03b20c",
+  "dane/ustawy/1989/1989-0390-o-amnestii.md": "b72750f63af98683a7b51b730a7f21f7d024f4874f5c72a99c46abf963624707",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1989_390.json": "9cd5c9573d5f0f710f4f3488414784e7812c0b84fe97795ba004454b5e6741d1"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Konstytucja (dane/konstytucja.md), art. 42 ust. 3; Kodeks postępowania karnego (DU/1997/555), art. 5 § 1",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 1 ust. 2 mówi tylko „orzeczono karę”, a art. 4 ust. 2 i art. 5 ust. 3 wymagają prawomocności. Zbędny jest też średnik. Nie broni się teza, że wystarczy wyrok nieprawomocny: przesłanką jest popełnienie nowego przestępstwa, a do prawomocnego wyroku sprawcę uważa się za niewinnego (art. 42 ust. 3 Konstytucji, art. 5 § 1 KPK). Skutek jest dziś szczątkowy. Ustawa obejmuje czyny sprzed 12 września 1989 r. (art. 15), a cofnięcie amnestii wymaga nowego przestępstwa w ciągu 2 lat od jej zastosowania. Karalność takich czynów co do zasady dawno ustała (art. 101 i 102 KK). Wyjątkiem mogą być nieprzedawniające się zbrodnie komunistyczne (art. 4 ustawy o IPN), lecz to przypadki jednostkowe. Osobna nowelizacja jest zbędna.",
+   "uwaga_do_kontroli": "Trafnie obniża wagę, ale opiera się na ogólnym stwierdzeniu przedawnienia bez podania przepisów i pomija wyjątek dla zbrodni komunistycznych z art. 4 ustawy o IPN.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "za które orzeczono karę pozbawienia wolności, wydane orzeczenie w przedmiocie amnestii ulega uchyleniu i postępowanie karne podejmuje się na nowo.",
+     "akt": "DU/1989/390",
+     "jednostka": "art. 1 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "popełnił umyślne przestępstwo podobne, za które orzeczono prawomocnie karę pozbawienia wolności.",
+     "akt": "DU/1989/390",
+     "jednostka": "art. 5 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawę stosuje się do czynów popełnionych przed dniem 12 września 1989 r.",
+     "akt": "DU/1989/390",
+     "jednostka": "art. 15",
+     "zgodny": true
+    },
+    {
+     "tekst": "Każdego uważa się za niewinnego, dopóki jego wina nie zostanie stwierdzona prawomocnym wyrokiem sądu.",
+     "akt": "dane/konstytucja.md",
+     "jednostka": "art. 42 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Oskarżonego uważa się za niewinnego, dopóki wina jego nie zostanie udowodniona i stwierdzona prawomocnym wyrokiem.",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 5 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Postępowanie umorzone na podstawie amnestii można podjąć na nowo na podstawie nieprawomocnego skazania za nowe przestępstwo",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.4,
+ "koszt_usd": 0.243,
+ "proby": 1
+}

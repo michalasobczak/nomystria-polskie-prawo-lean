@@ -1,0 +1,99 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1984/272",
+ "tytul": "Ustawa z dnia 15 listopada 1984 r. Prawo przewozowe.",
+ "raport": "analizy/DU_1984_272.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1984_272.md": "6da7b85e04ea9e7f5c1b6b0b9285ac15574097dd93682cf6f51210a95305b43b",
+  "dane/ustawy/1984/1984-0272-prawo-przewozowe.md": "8d7d40ca405b768fcf6f80d12c267cbe26c8c40328cea79fce08c2eb43a18eba",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1984_272.json": "d97aef7efd0469daf28c4c5fef0edfec7b1d40e22afb3e60786d441ad59850a7"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2011/13 art. 44",
+   "uzasadnienie": "Zarzut broni się tylko w wąskim zakresie. Art. 8 ust. 1 pkt 2 rzeczywiście nie wymienia organu dla spółek gminnych, spółek Skarbu Państwa i przewoźników prywatnych. Znalezisko pomija jednak art. 44 ustawy o publicznym transporcie zbiorowym: przy okolicznościach uniemożliwiających przewóz zgodny z umową zgodę wyraża i warunki określa organizator. Obejmuje to główny scenariusz, czyli gminną spółkę tramwajową działającą na podstawie umowy. Niejasność dotyczy więc głównie przewoźników bez takiej umowy. Wobec nich rozsądna wykładnia jest jedna: zgoda jest potrzebna tylko „w odniesieniu do przewoźników” wymienionych w lit. a i c, bo nie można wymagać zgody, której nikt nie może udzielić. Lit. b uchylił sam ustawodawca (DU/2016/2260 art. 4), nie wskazując innego organu. Ustawa nie przewiduje kary za brak zgody. Brzmienie warto doprecyzować przy okazji.",
+   "uwaga_do_kontroli": "Kontrola błędnie stwierdziła, że ustawa o publicznym transporcie zbiorowym nie wskazuje brakującego organu, a jej art. 44 powierza zgodę organizatorowi wobec operatorów związanych umową.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "organizator wyraża zgodę na ograniczenie świadczenia usługi w zakresie publicznego transportu zbiorowego oraz określa warunki, na jakich może być ona wykonywana w tych okolicznościach, na zasadach określonych w przepisach ustawy z dnia 15 listopada 1984 r. – Prawo przewozowe",
+     "akt": "DU/2011/13",
+     "jednostka": "art. 44",
+     "zgodny": true
+    },
+    {
+     "tekst": "c) marszałka województwa albo starostę – w odniesieniu do przewoźników,",
+     "akt": "DU/1984/272",
+     "jednostka": "art. 8 ust. 1 pkt 2 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zgoda nie jest wymagana, jeżeli ograniczenie obowiązku przewozu następuje na okres nie dłuższy niż 7 dni.",
+     "akt": "DU/1984/272",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w art. 8 w ust. 1 w pkt 2 uchyla się lit. b.",
+     "akt": "DU/2016/2260",
+     "jednostka": "art. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak organu, który wyraża zgodę na ograniczenie obowiązku przewozu przez większość przewoźników",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale tylko redakcyjna. Art. 19 nazywa „organizatorem” organizatora przewozu grupowego, a późniejszy art. 34 ust. 1 używa tego słowa na oznaczenie organizatora publicznego transportu zbiorowego. Zarzut do art. 16 ust. 3 jest słabszy: przepis stoi przed art. 19, więc skrót „zwany dalej” go nie obejmuje, a ust. 1 i 2 tego samego artykułu podają pełną nazwę. W obu przepisach znaczenie jest oczywiste, bo mowa o regularnym przewozie osób i rozkładzie jazdy. Potwierdza to art. 64 ust. 1 pkt 2 ustawy o publicznym transporcie zbiorowym, który za brak zgłoszenia „właściwemu organizatorowi” przewiduje karę 1000 zł. Obrona przewoźnika oparta na definicji z art. 19 nie miałaby realnych szans. Wystarczy poprawka przy innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Umowę grupowego przewozu osób zawiera z przewoźnikiem organizator takiego przewozu, zwany dalej „organizatorem”.",
+     "akt": "DU/1984/272",
+     "jednostka": "art. 19",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przewoźnik wykonujący regularne przewozy osób w transporcie drogowym jest obowiązany zgłaszać na piśmie właściwemu organizatorowi zmiany dotyczące rozkładu jazdy",
+     "akt": "DU/1984/272",
+     "jednostka": "art. 34 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie zgłosił na piśmie właściwemu organizatorowi zmiany dotyczącej rozkładu jazdy w terminach określonych w ustawie z dnia 15 listopada 1984 r. – Prawo przewozowe",
+     "akt": "DU/2011/13",
+     "jednostka": "art. 64 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin „organizator” użyty niezgodnie z definicją z art. 19",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.686,
+ "proby": 1
+}

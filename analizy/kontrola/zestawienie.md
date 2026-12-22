@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 640. Ocenione problemy: 2366.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2283.
+- Ustawy z wynikiem: 650. Ocenione problemy: 2384.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2301.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1308 | 55% |
-| drobna | 962 | 41% |
+| rozpatrzyć | 1313 | 55% |
+| drobna | 975 | 41% |
 | sprawdzić poza korpusem | 41 | 2% |
 | odrzucić | 55 | 2% |
 
@@ -16,20 +16,20 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 374 | 1486 | 753 (51%) | 676 (45%) | 22 (1%) | 35 (2%) |
+| Claude Opus 5.6 | 380 | 1496 | 754 (50%) | 685 (46%) | 22 (1%) | 35 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 249 | 812 | 512 (63%) | 271 (33%) | 15 (2%) | 14 (2%) |
+| Mistral Large 4 | 253 | 820 | 516 (63%) | 275 (34%) | 15 (2%) | 14 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1307 |
-| mala waga | 800 |
+| realny skutek | 1312 |
+| mala waga | 812 |
 | rozwiazuje wykladnia | 166 |
 | zalezy od innego aktu | 41 |
 | pokryte innym przepisem | 25 |
-| przepis wygasly | 11 |
+| przepis wygasly | 12 |
 | bledne odczytanie | 10 |
 | celowy wybor ustawodawcy | 5 |
 | blad konwersji | 1 |
@@ -38,15 +38,16 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1213 |
-| powierzchowna | 868 |
-| nietrafna | 285 |
+| trafna | 1221 |
+| powierzchowna | 876 |
+| nietrafna | 287 |
 
-## Problemy do rozpatrzenia (1308)
+## Problemy do rozpatrzenia (1313)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
 | wysoka | [DU/2026/912](DU_2026_912.md) Z1 | Ustawa przekazuje komunikację miejską z mocy prawa, ale odsyła do statusu organizatora opartego na porozumieniu i nie mówi, co się dzieje bez porozumienia |
+| wysoka | [DU/2026/755](DU_2026_755.md) Z1 | Termin oznakowania i rejestracji psa nie upływa, dopóki pies nie zostanie zaszczepiony |
 | wysoka | [DU/2025/1661](DU_2025_1661.md) Z1 | Skuteczność czynności stron zależy od zgłoszenia, którego dokonuje tylko pracodawca i dla którego nie ma terminu |
 | wysoka | [DU/2025/620](DU_2025_620.md) Z1 | Niespójny i nieproporcjonalny zakaz ponownego wpisu po wykreśleniu z rejestru agencji zatrudnienia |
 | wysoka | [DU/2023/1906](DU_2023_1906.md) Z1 | Ustalić jedną chwilę skuteczności zawiadomienia o decyzji i jeden początek terminu do wniesienia odwołania |
@@ -107,6 +108,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2026/912](DU_2026_912.md) Z3 | Przepis przejściowy o części stałej składki na lata 2027–2029 nie mówi, od jakiej kwoty liczyć proporcję |
 | średnia | [DU/2026/760](DU_2026_760.md) Z1 | Obowiązek rejestrowania operacji porównań na potrzeby ochrony porządku publicznego pomija ABW i SKW, choć obie służby mają prawo do takich porównań |
 | średnia | [DU/2026/760](DU_2026_760.md) Z3 | Obowiązek usunięcia danych po nabyciu obywatelstwa polskiego bez mechanizmu informowania Szefa Urzędu do Spraw Cudzoziemców |
+| średnia | [DU/2026/755](DU_2026_755.md) Z2 | Niespójny zakres obowiązku znakowania wolno żyjących kotów, w tym kotów z gospodarstw rolnych |
 | średnia | [DU/2026/548](DU_2026_548.md) Z1 | Sprzeciw od oferty prowadzi wyłącznie do odmowy, więc nie może naprawić wadliwych warunków ani opłaty |
 | średnia | [DU/2026/465](DU_2026_465.md) Z1 | Art. 19 ust. 3 zwalnia z obowiązku zmiany zezwolenia przy zmianie zakresu i okresu ważności, czemu przeczą art. 19 ust. 4 i 5 |
 | średnia | [DU/2026/465](DU_2026_465.md) Z2 | Przeniesienie zezwolenia na podmiot zagraniczny (art. 23) jest niewykonalne, bo wniosek, zezwolenie i Rejestr wymagają siedziby w Polsce |
@@ -1252,12 +1254,14 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1990/461](DU_1990_461.md) Z2 | Nieokreślona stopa i początek biegu odsetek od nienależnej rekompensaty |
 | średnia | [DU/1990/461](DU_1990_461.md) Z4 | Obowiązek znoszenia czynności Straży Granicznej obciąża użytkowników, ale odszkodowanie przysługuje tylko właścicielowi |
 | średnia | [DU/1990/310](DU_1990_310.md) Z1 | Nieokreślony tryb przeprowadzenia i oceny dowodu z zeznań świadków oraz forma odmowy wydania zaświadczenia |
+| średnia | [DU/1990/255](DU_1990_255.md) Z1 | Niejasna pozycja procesowa podmiotów pozywających o wyrównanie cudzej straty, innych niż związek zawodowy i organ samorządu |
 | średnia | [DU/1990/179](DU_1990_179.md) Z1 | Reguła usuwania danych eliminacyjnych ze zbiorów biometrycznych nie obejmuje kategorii, której dotyczy |
 | średnia | [DU/1990/179](DU_1990_179.md) Z2 | Art. 21d przypisuje cele przetwarzania danych w zbiorze DNA niezgodnie z celem ich pobrania |
 | średnia | [DU/1990/95](DU_1990_95.md) Z1 | Wojewoda nie może wyegzekwować odwołania osób, które nie złożyły oświadczenia majątkowego |
 | średnia | [DU/1990/95](DU_1990_95.md) Z2 | Termin na odwołanie urzędnika, który nie złożył oświadczenia majątkowego, może upłynąć przed końcem terminu dodatkowego |
 | średnia | [DU/1990/95](DU_1990_95.md) Z3 | Brak trybu na wypadek, gdy przewodniczący nie zwołuje sesji na wniosek wójta albo 1/4 radnych |
 | średnia | [DU/1990/95](DU_1990_95.md) Z5 | Brak organu, który przyjmuje strategię ponadlokalną opracowaną przez związek powiatowo-gminny |
+| średnia | [DU/1989/194](DU_1989_194.md) Z1 | Próg założycielski zależy od rodzaju działalności założycieli, a nie od rodzaju tworzonej organizacji, więc nie wiadomo, jak liczyć grupy mieszane |
 | średnia | [DU/1989/163](DU_1989_163.md) Z1 | Nie wiadomo, czy przy czynie będącym przestępstwem obowiązuje 5-letnia granica karalności przewinienia dyscyplinarnego |
 | średnia | [DU/1989/163](DU_1989_163.md) Z2 | Fikcja zaniechania prac biegnie także wtedy, gdy wykonawca kwestionuje negatywny wynik weryfikacji, a ustawa nie określa skutku uwzględnienia jego stanowiska |
 | średnia | [DU/1989/163](DU_1989_163.md) Z3 | Art. 12c ust. 1 pkt 2 odsyła do uchylonego art. 2 ust. 2 ustawy o informatyzacji |
@@ -1268,6 +1272,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1989/104](DU_1989_104.md) Z1 | Wpis do ewidencji stowarzyszeń zwykłych nie ma domkniętej procedury po złożeniu wniosku z art. 41 |
 | średnia | [DU/1989/104](DU_1989_104.md) Z2 | Grzywna z art. 26: niewskazany sąd i termin bez początku biegu |
 | średnia | [DU/1989/92](DU_1989_92.md) Z1 | Waloryzacja opłat egzaminacyjnych nie ma daty bazowej, daty stosowania ani organu, który ogłasza kwoty |
+| średnia | [DU/1989/10](DU_1989_10.md) Z1 | Nie wiadomo, gdzie musi obowiązywać stan epidemii, żeby powstało zwolnienie z wpłat z zysku |
 | średnia | [DU/1985/91](DU_1985_91.md) Z1 | Prawo pierwszeństwa pozwala obejść sądowy zakaz ubiegania się o obwód rybacki |
 | średnia | [DU/1985/91](DU_1985_91.md) Z2 | Zawieszenie uprawnienia do gospodarki rybackiej z mocy prawa nie ma określonego końca |
 | średnia | [DU/1985/91](DU_1985_91.md) Z3 | Warunki przejęcia umowy przez następcę prawnego odsyłają do nieistniejących przepisów wykonawczych i do „skazania” za wykroczenie |
