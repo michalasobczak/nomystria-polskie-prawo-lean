@@ -2,32 +2,32 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 360. Ocenione problemy: 1508.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1468.
+- Ustawy z wynikiem: 370. Ocenione problemy: 1544.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1504.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 885 | 59% |
-| drobna | 570 | 38% |
-| sprawdzić poza korpusem | 19 | 1% |
+| rozpatrzyć | 904 | 59% |
+| drobna | 586 | 38% |
+| sprawdzić poza korpusem | 20 | 1% |
 | odrzucić | 34 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 262 | 1143 | 629 (55%) | 477 (42%) | 12 (1%) | 25 (2%) |
+| Claude Opus 5.6 | 265 | 1156 | 634 (55%) | 485 (42%) | 12 (1%) | 25 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 81 | 297 | 213 (72%) | 78 (26%) | 3 (1%) | 3 (1%) |
+| Mistral Large 4 | 88 | 320 | 227 (71%) | 86 (27%) | 4 (1%) | 3 (1%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 884 |
-| mala waga | 453 |
-| rozwiazuje wykladnia | 122 |
-| zalezy od innego aktu | 19 |
+| realny skutek | 903 |
+| mala waga | 468 |
+| rozwiazuje wykladnia | 123 |
+| zalezy od innego aktu | 20 |
 | pokryte innym przepisem | 15 |
 | bledne odczytanie | 6 |
 | przepis wygasly | 4 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 649 |
-| trafna | 639 |
-| nietrafna | 220 |
+| trafna | 668 |
+| powierzchowna | 655 |
+| nietrafna | 221 |
 
-## Problemy do rozpatrzenia (885)
+## Problemy do rozpatrzenia (904)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -858,10 +858,14 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1991/27](DU_1991_27.md) Z2 | Skarga ministra do Sądu Najwyższego na uchwały samorządu nie ma terminu, trybu ani narzędzia pozyskania uchwały |
 | średnia | [DU/1991/27](DU_1991_27.md) Z4 | Skutek nieodbycia przeszkolenia uzupełniającego (art. 5) jest nazwany na trzy sposoby i nie ma ustawowego trybu |
 | średnia | [DU/1991/27](DU_1991_27.md) Z5 | Wymóg zaświadczenia o prawie wykonywania zawodu w państwie członkowskim (art. 2 ust. 2 pkt 1) obejmuje osoby, które nie mogą go uzyskać |
+| średnia | [DU/1991/24](DU_1991_24.md) Z1 | Ustawa nie określa skutku odmowy odroczenia terminu płatności składki dla ubezpieczenia na wniosek |
+| średnia | [DU/1991/24](DU_1991_24.md) Z2 | Bieg przedawnienia przy niezapłaconej racie zależy od decyzji Kasy, która nie ma terminu |
 | średnia | [DU/1990/462](DU_1990_462.md) Z2 | Przepisy o zażaleniu na przeglądanie bagaży odsyłają do „kontroli osobistej” |
 | średnia | [DU/1990/462](DU_1990_462.md) Z3 | Odesłania do przełożonych dyscyplinarnych pomijają Rektora-Komendanta WSSG |
 | średnia | [DU/1990/461](DU_1990_461.md) Z2 | Nieokreślona stopa i początek biegu odsetek od nienależnej rekompensaty |
 | średnia | [DU/1990/461](DU_1990_461.md) Z4 | Obowiązek znoszenia czynności Straży Granicznej obciąża użytkowników, ale odszkodowanie przysługuje tylko właścicielowi |
+| średnia | [DU/1990/179](DU_1990_179.md) Z1 | Reguła usuwania danych eliminacyjnych ze zbiorów biometrycznych nie obejmuje kategorii, której dotyczy |
+| średnia | [DU/1990/179](DU_1990_179.md) Z2 | Art. 21d przypisuje cele przetwarzania danych w zbiorze DNA niezgodnie z celem ich pobrania |
 | średnia | [DU/1990/95](DU_1990_95.md) Z1 | Wojewoda nie może wyegzekwować odwołania osób, które nie złożyły oświadczenia majątkowego |
 | średnia | [DU/1990/95](DU_1990_95.md) Z2 | Termin na odwołanie urzędnika, który nie złożył oświadczenia majątkowego, może upłynąć przed końcem terminu dodatkowego |
 | średnia | [DU/1990/95](DU_1990_95.md) Z3 | Brak trybu na wypadek, gdy przewodniczący nie zwołuje sesji na wniosek wójta albo 1/4 radnych |
@@ -871,16 +875,23 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1989/163](DU_1989_163.md) Z3 | Art. 12c ust. 1 pkt 2 odsyła do uchylonego art. 2 ust. 2 ustawy o informatyzacji |
 | średnia | [DU/1989/154](DU_1989_154.md) Z2 | Odesłanie w art. 23 ust. 3a do uchylonej ustawy o wyższych szkołach zawodowych |
 | średnia | [DU/1989/106](DU_1989_106.md) Z2 | Związek skreślony z rejestru ma się zlikwidować dopiero po skreśleniu, choć majątek przechodzi wtedy na Skarb Państwa |
+| średnia | [DU/1989/104](DU_1989_104.md) Z1 | Wpis do ewidencji stowarzyszeń zwykłych nie ma domkniętej procedury po złożeniu wniosku z art. 41 |
+| średnia | [DU/1989/104](DU_1989_104.md) Z2 | Grzywna z art. 26: niewskazany sąd i termin bez początku biegu |
+| średnia | [DU/1989/92](DU_1989_92.md) Z1 | Waloryzacja opłat egzaminacyjnych nie ma daty bazowej, daty stosowania ani organu, który ogłasza kwoty |
 | średnia | [DU/1985/91](DU_1985_91.md) Z1 | Prawo pierwszeństwa pozwala obejść sądowy zakaz ubiegania się o obwód rybacki |
 | średnia | [DU/1985/91](DU_1985_91.md) Z2 | Zawieszenie uprawnienia do gospodarki rybackiej z mocy prawa nie ma określonego końca |
 | średnia | [DU/1985/91](DU_1985_91.md) Z3 | Warunki przejęcia umowy przez następcę prawnego odsyłają do nieistniejących przepisów wykonawczych i do „skazania” za wykroczenie |
 | średnia | [DU/1985/91](DU_1985_91.md) Z4 | Przepis karny o przegradzaniu łożyska nie pasuje do zezwoleń z art. 17a, a ustawianie sieci na szlaku żeglownym bez zezwolenia nie ma sankcji |
+| średnia | [DU/1985/90](DU_1985_90.md) Z1 | Kompetencję do powołania Komitetu i finansowanie jego Biura przypisano zlikwidowanemu organowi |
+| średnia | [DU/1985/90](DU_1985_90.md) Z3 | Warunek finansowania odsyła do „planów społeczno-gospodarczych miasta Krakowa”, których obecne prawo nie przewiduje |
 | średnia | [DU/1985/60](DU_1985_60.md) Z1 | Termin w art. 24n ust. 2a działa odwrotnie: czytany dosłownie, wyklucza świeże szkolenie audytora |
 | średnia | [DU/1985/60](DU_1985_60.md) Z3 | W jednym artykule występują dwa terminy: „obszar zabudowany” i niezdefiniowany „teren zabudowy” |
 | średnia | [DU/1985/60](DU_1985_60.md) Z4 | Sprzeciw na usunięcie danych z rejestru opłaty elektronicznej nie ma terminu rozpatrzenia ani formy rozstrzygnięcia |
 | średnia | [DU/1985/49](DU_1985_49.md) Z1 | Brak podstawy do wykreślenia laboratorium z ewidencji laboratoriów wykonujących badania wody |
 | średnia | [DU/1985/49](DU_1985_49.md) Z4 | Postępowanie w sprawie atestu NIZP PZH – PIB bez terminu na ocenę i bez skutku niewykonania obowiązków wnioskodawcy |
 | średnia | [DU/1985/49](DU_1985_49.md) Z5 | Sprzeciw państwowego inspektora sanitarnego (art. 28) bez trybu przekazania, terminu i treści rozstrzygnięcia organu wyższego stopnia |
+| średnia | [DU/1984/268](DU_1984_268.md) Z1 | Termin przekazania i odsetki z art. 6e nie obejmują kwoty przekazywanej za współwłaściciela (art. 6d ust. 2) |
+| średnia | [DU/1984/268](DU_1984_268.md) Z2 | Ustawa nie określa, do kiedy trzeba zapłacić podatek, żeby organ przekazał 1,5% do 31 grudnia |
 | średnia | [DU/1984/97](DU_1984_97.md) Z1 | Likwidacja fundacji nie ma likwidatora, przebiegu ani zakończenia |
 | średnia | [DU/1984/97](DU_1984_97.md) Z2 | Zarządca przymusowy działa bezterminowo, a o uchylenie jego wyznaczenia może wnosić tylko zawieszony zarząd |
 | średnia | [DU/1983/163](DU_1983_163.md) Z1 | Wyrok TK K 6/15 nie został wykonany: brak trybu zgody pracownika na udostępnienie jego danych społecznemu inspektorowi pracy |
@@ -892,6 +903,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1982/217](DU_1982_217.md) Z2 | Nie wiadomo, czy orzeczenie kolegium wiąże strony, a art. 9 każe szukać „porozumienia” w trybie, który kończy się orzeczeniem |
 | średnia | [DU/1982/217](DU_1982_217.md) Z3 | Sprzeciw z art. 6 ust. 2 nie ma adresata, gdy podmiot nie ma jednostki wyższego stopnia |
 | średnia | [DU/1982/217](DU_1982_217.md) Z4 | Nie można utworzyć obowiązkowego kolegium arbitrażu, jeśli jedna ze stron nie wyznaczy członków |
+| średnia | [DU/1982/145](DU_1982_145.md) Z1 | Oświadczenie o rezygnacji z ubezpieczenia grupowego OC trafia do innej izby niż ta, która zgłasza radcę do umowy, a radca mieszkający za granicą nie ma właściwego dziekana |
+| średnia | [DU/1982/145](DU_1982_145.md) Z2 | Obowiązkowa przynależność do samorządu nie ma łącznika dla radcy, który nie mieszka w Polsce |
 | średnia | [DU/1982/124](DU_1982_124.md) Z1 | Żądanie zwołania Nadzwyczajnego Krajowego Zjazdu Adwokatury nie wiąże nikogo: brak organu zwołującego i terminu |
 | średnia | [DU/1982/124](DU_1982_124.md) Z2 | Tymczasowe zawieszenie adwokata w postępowaniu o niezdolność nie ma końca ani trybu uchylenia |
 | średnia | [DU/1982/124](DU_1982_124.md) Z4 | Niewykonany wyrok TK SK 68/19: tekst art. 66 ust. 1 pkt 5 nadal pomija asystentów radców Prokuratorii Generalnej |
@@ -913,9 +926,15 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1981/101](DU_1981_101.md) Z1 | Upoważnienie do określenia wynagrodzeń w art. 3 ust. 3 nie zawiera wytycznych dotyczących treści rozporządzenia |
 | średnia | [DU/1981/101](DU_1981_101.md) Z2 | Prawo do lokalu z art. 5b nie ma adresata, a upoważnienie z ust. 4 nie zawiera wytycznych |
 | średnia | [DU/1981/101](DU_1981_101.md) Z3 | Art. 5 ust. 1 nie obejmuje osób, które przestają pełnić funkcję wskutek przyjęcia dymisji albo powołania nowej Rady Ministrów |
+| średnia | [DU/1978/130](DU_1978_130.md) Z1 | Brak skutku niewydania w terminie opinii ministra o symbolach jednostki samorządu terytorialnego |
+| średnia | [DU/1978/130](DU_1978_130.md) Z2 | Zgoda Prezydenta na wzór odznaki honorowej bez terminu i trybu |
 | średnia | [DU/1974/141](DU_1974_141.md) Z1 | Dwa tryby ustalania reguł antymobbingowych do wyboru pracodawcy pozwalają ominąć udział przedstawicieli pracowników |
 | średnia | [DU/1971/114](DU_1971_114.md) Z2 | Częściowe wykonanie kary ograniczenia wolności zapisano jako samodzielną przesłankę zarządzenia zastępczej kary aresztu |
 | średnia | [DU/1964/276](DU_1964_276.md) Z2 | Zatwierdzanie statutu nie ma kryteriów ani terminu, a delegacja nie zawiera wytycznych |
+| średnia | [DU/1963/169](DU_1963_169.md) Z1 | Statut zatwierdza starosta, a spółkę przymusową tworzy wójt, gdy statutu nie przedstawiono wójtowi |
+| średnia | [DU/1963/169](DU_1963_169.md) Z2 | Brak zakończenia drugiego etapu ustalania uprawnionych (art. 6a), gdy w wyznaczonym terminie nie wpłynie żaden wniosek |
+| średnia | [DU/1960/168](DU_1960_168.md) Z1 | Brak organu, który przejmuje sprawę po wyłączeniu ministra na podstawie art. 25 § 1 pkt 1 |
+| średnia | [DU/1960/168](DU_1960_168.md) Z2 | Sprostowanie pouczenia w decyzji nie ma określonej formy i nie otwiera na nowo terminu do zaskarżenia |
 | średnia | [DU/1959/62](DU_1959_62.md) Z2 | Art. 11 ust. 6 wymaga adnotacji o zarejestrowaniu zgonu, choć inne przepisy dopuszczają pochówek na podstawie adnotacji o jego zgłoszeniu |
 | średnia | [DU/1959/62](DU_1959_62.md) Z3 | Ustawa nie określa, jakie dokumenty są potrzebne do pochowania zwłok osoby zmarłej za granicą |
 | średnia | [DU/1959/62](DU_1959_62.md) Z5 | Art. 10 ust. 7 nakłada koszty transportu zwłok tylko na uczelnię, choć zwłoki można przekazać także federacji |

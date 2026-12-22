@@ -1,0 +1,198 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1990/179",
+ "tytul": "Ustawa z dnia 6 kwietnia 1990 r. o Policji.",
+ "raport": "analizy/DU_1990_179.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1990_179.md": "9b24f5a34cf85d6995a385b2cc2397d2d52d0b0e5545f0c97ac10fc267f52b58",
+  "dane/ustawy/1990/1990-0179-o-policji.md": "925cfd132e809968ec374975d924c58ba3df52f9bf1fbd9d75186a6cbcc166f8",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1990_179.json": "f6fbb5674d5281e12964ab1e1952c415c8a06481ac6a59b44acc3b56ea47761d"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2019/125 art. 16 ust. 1 i 2 oraz art. 31 ust. 1 pkt 5",
+   "uzasadnienie": "Zasadna. Art. 21l ust. 2 obejmuje tylko dane z art. 21h ust. 2 pkt 1 lit. a–c, e, f oraz k. Pkt 3 dotyczy zaś wyłącznie osób z art. 20 ust. 1l, czyli pominiętej lit. j. Według brzmienia limit 5 lat nigdy nie zadziała. W zbiorze DNA ten sam limit działa (art. 21e ust. 2 pkt 4), więc to błąd w wyliczeniu. Art. 21l ust. 4 nie podaje, czego ma dotyczyć „wiarygodna informacja”, ani terminu. Ogólna ustawa o ochronie danych nakazuje usuwać dane zbędne, ale weryfikacja może następować co 10 lat. Wykładnia celowościowa jest możliwa, lecz musi przełamać zamknięte wyliczenie. Skutek dotyczy każdego technika lub policjanta, od którego pobrano odciski: po odejściu ze służby nie ma pewnego terminu ich usunięcia. Poprawka jest prosta: dopisać lit. j.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "o których mowa w art. 21h ust. 2 pkt 1 lit. a–c, e, f oraz k, usuwa się ze zbiorów danych biometrycznych, w przypadku gdy:",
+     "akt": "DU/1990/179",
+     "jednostka": "art. 21l ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "utracą swoją przydatność eliminacyjną, jednakże nie dłużej niż po upływie 5 lat od dnia ustania stosunku służbowego lub pracy – w przypadku osób, o których mowa w art. 20 ust. 1l.",
+     "akt": "DU/1990/179",
+     "jednostka": "art. 21l ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie rzadziej niż co 10 lat od dnia zebrania, uzyskania, pobrania lub aktualizacji danych.",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Reguła usuwania danych eliminacyjnych ze zbiorów biometrycznych nie obejmuje kategorii, której dotyczy",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1990/179 art. 20 ust. 1l i art. 21c; DU/2019/125 art. 13 ust. 2",
+   "uzasadnienie": "Zasadna głównie co do art. 21d ust. 1. DNA policjantów i pracowników pobiera się tylko po to, by wyeliminować ich ślady (art. 20 ust. 1l). Art. 21d ust. 1 każe je jednak przetwarzać w celach wykrywczych lub identyfikacyjnych, a eliminacji nie wymienia. Ogólna ustawa o ochronie danych dopuszcza nowy cel, gdy zezwala na to odrębny przepis i jest to niezbędne i proporcjonalne (art. 13 ust. 2). Art. 21d ust. 1 można więc uznać za takie zezwolenie. Osoba, która oddała próbkę do eliminacji, nie ma pewności, do czego posłuży jej profil. Słabszy jest zarzut co do zwłok i zaginionych: art. 21c przewiduje udostępnianie danych organom prowadzącym czynności identyfikacyjne. Art. 21k ust. 1 i 3 pokazuje prawidłowy podział celów.",
+   "uwaga_do_kontroli": "Wynik dobry, ale kontrola pominęła art. 21c, który osłabia zarzut co do zwłok i zaginionych, oraz art. 13 ust. 2 ustawy DU/2019/125 o zmianie celu przetwarzania.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "o których mowa w art. 20 ust. 1l, są przetwarzane w zbiorze danych DNA w celu prowadzenia czynności wykrywczych lub identyfikacyjnych.",
+     "akt": "DU/1990/179",
+     "jednostka": "art. 21d ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w celach wyeliminowania pozostawionych przez nich śladów.",
+     "akt": "DU/1990/179",
+     "jednostka": "art. 20 ust. 1l",
+     "zgodny": true
+    },
+    {
+     "tekst": "udostępnia się bezpłatnie organom prowadzącym postępowanie karne, postępowanie w sprawach nieletnich lub prowadzącym czynności wykrywcze lub identyfikacyjne.",
+     "akt": "DU/1990/179",
+     "jednostka": "art. 21c",
+     "zgodny": true
+    },
+    {
+     "tekst": "administratorowi wolno przetwarzać takie dane osobowe w innym nowym celu na mocy odrębnych przepisów;",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 13 ust. 2 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 21d przypisuje cele przetwarzania danych w zbiorze DNA niezgodnie z celem ich pobrania",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1990/179 art. 33 ust. 3",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 33 ust. 5 mówi o 3-miesięcznym okresie rozliczeniowym, a art. 33 ust. 2 zna tylko okresy półroczne. To niedopasowanie przepisów. Limit da się jednak rozsądnie odczytać: półrocze dzieli się na dwa kwartały i w każdym obowiązuje 1/4 tygodniowego wymiaru. Przeliczenie na 20 godzin w półroczu nie ma oparcia w tekście. Limit dotyczy tylko rekompensaty z porozumienia z gminą lub powiatem (art. 13 ust. 4a pkt 1). Za pozostałe nadgodziny policjant zachowuje czas wolny albo rekompensatę na zasadach ogólnych (art. 33 ust. 3). Spór dotyczy więc głównie źródła finansowania kilku godzin, a nie utraty prawa. Warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi niespójność, ale zawyża jej istotność, bo pomija, że art. 33 ust. 3 chroni policjanta także ponad limit z ust. 5.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nie może przekraczać 1/4 tygodniowego wymiaru czasu służby policjanta w 3-miesięcznym okresie rozliczeniowym.",
+     "akt": "DU/1990/179",
+     "jednostka": "art. 33 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "w okresach rozliczeniowych od dnia 1 stycznia do dnia 30 czerwca danego roku oraz od dnia 1 lipca do dnia 31 grudnia danego roku.",
+     "akt": "DU/1990/179",
+     "jednostka": "art. 33 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W zamian za czas służby przekraczający normę określoną w ust. 2 policjantowi przysługuje w okresie rozliczeniowym czas wolny od służby w tym samym wymiarze albo po zakończeniu okresu rozliczeniowego rekompensata pieniężna",
+     "akt": "DU/1990/179",
+     "jednostka": "art. 33 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Limit rekompensaty za nadgodziny odwołuje się do 3-miesięcznego okresu rozliczeniowego, którego ustawa nie przewiduje",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1990/179 art. 133 ust. 3a i 7 oraz art. 134i ust. 5b",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 135j ust. 8 wymienia tylko przełożonych z art. 133 ust. 2 i 3, a pomija Inspektora Nadzoru Wewnętrznego z ust. 3a. Nie blokuje to jednak sprawy. Art. 133 ust. 3a sam wskazuje, kto wymierza kary z art. 134 pkt 3–7: przełożony z art. 32 ust. 1. Aby mógł to zrobić, musi dostać akta, więc obowiązek przekazania wynika z podziału kompetencji. Wspiera to art. 134i ust. 5b, który nakazuje przekazać sprawę uprawnionemu przełożonemu w razie braku właściwości. Wątpliwości co do właściwości rozstrzyga wyższy przełożony (art. 133 ust. 7). Obwiniony nie traci żadnego prawa, a przypadek dotyczy wąskiej grupy oddelegowanych policjantów. Wystarczy dopisać ust. 3a przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała lukę za istotną, choć art. 133 ust. 3a sam wskazuje organ wymierzający karę, a art. 133 ust. 7, którego nie zbadała, pozwala rozstrzygnąć wątpliwości co do właściwości.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli przełożony dyscyplinarny, o którym mowa w art. 133 ust. 2 i 3, uzna, że należy wymierzyć karę dyscyplinarną, do której wymierzenia nie jest uprawniony",
+     "akt": "DU/1990/179",
+     "jednostka": "art. 135j ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "z wyłączeniem możliwości orzekania kar określonych w art. 134 pkt 3–7, które wymierza przełożony, o którym mowa w art. 32 ust. 1.",
+     "akt": "DU/1990/179",
+     "jednostka": "art. 133 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wątpliwości w zakresie ustalenia właściwości przełożonego w sprawach dyscyplinarnych rozstrzyga wyższy przełożony dyscyplinarny w drodze postanowienia.",
+     "akt": "DU/1990/179",
+     "jednostka": "art. 133 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu przekazania sprawy, gdy Inspektor Nadzoru Wewnętrznego uzna za właściwą karę, której nie może wymierzyć",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 129 każe ministrowi zasięgać opinii związków przy wykonywaniu uprawnienia z art. 110 ust. 1. Ten przepis nie daje jednak ministrowi żadnego uprawnienia, tylko określa prawo policjanta do nagrody rocznej i jej wysokość. Odesłanie jest martwe. Minister ma wprawdzie kompetencję w art. 110 ust. 14 (przyznaje nagrody Komendantowi Głównemu Policji i jego zastępcom), ale art. 129 jej nie wskazuje. Nikt nie traci prawa ani pieniędzy, bo wysokość nagrody wynika wprost z ustawy i nie ma czego opiniować. Pozostałe odesłania w art. 129 działają niezależnie. Wystarczy skreślić zbędne wyrazy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "art. 110 ust. 1, art. 112 ust. 2, art. 113 ust. 2 i art. 120 ust. 2 minister właściwy do spraw wewnętrznych wykonuje po zasięgnięciu opinii związków zawodowych.",
+     "akt": "DU/1990/179",
+     "jednostka": "art. 129",
+     "zgodny": true
+    },
+    {
+     "tekst": "Policjantowi za służbę pełnioną w danym roku kalendarzowym przysługuje nagroda roczna w wysokości 1/12 uposażenia otrzymanego w roku kalendarzowym, za który nagroda przysługuje.",
+     "akt": "DU/1990/179",
+     "jednostka": "art. 110 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 129 wskazuje jako uprawnienie ministra przepis, który takiego uprawnienia nie zawiera",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.7,
+ "proby": 1
+}

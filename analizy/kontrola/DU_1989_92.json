@@ -1,0 +1,180 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1989/92",
+ "tytul": "Ustawa z dnia 22 marca 1989 r. o rzemiośle.",
+ "raport": "analizy/DU_1989_92.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1989_92.md": "8f2ed325556f70345bcf4ce93de7a5df0cbc54d59c4e717b7051cb231fa424d9",
+  "dane/ustawy/1989/1989-0092-o-rzemiosle.md": "d3300c1487d68f6f19ae64982b591477d59d8575a45c9d81838ad16270c5bacd",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1989_92.json": "81d42e2117bed06aef9a0bd9fc5350b8cd4c6b4ac79921c9a50895c674b5ebf7"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 3 ust. 3ga nakazuje waloryzację opłat za egzaminy, ale nie podaje, od kiedy stosuje się nową kwotę, czy wskaźnik nalicza się od kwoty ustawowej, czy już podwyższonej, jak zaokrąglać i kto ogłasza wynik. Wykładnia nie daje jednej odpowiedzi, zwłaszcza co do daty i kumulacji, a różnica rośnie z każdym rokiem. Izba tylko informuje o wysokości opłaty (ust. 3g pkt 4), a upoważnienie z ust. 4 nie obejmuje opłat egzaminacyjnych. Skutek dotyczy każdego płacącego kandydata: izby mogą żądać różnych kwot za ten sam egzamin, a kandydat nie ma jak sprawdzić, która jest prawidłowa. Kwoty sporne są zwykle niewielkie, lecz problem wraca co roku. Ustawa o Karcie Dużej Rodziny (art. 30 ust. 1) określa datę waloryzacji i zaokrąglenie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "podlegają waloryzacji wskaźnikiem cen towarów i usług konsumpcyjnych ogółem, jeżeli ten wskaźnik w poprzednim roku kalendarzowym wynosi co najmniej",
+     "akt": "DU/1989/92",
+     "jednostka": "art. 3 ust. 3ga",
+     "zgodny": true
+    },
+    {
+     "tekst": "informuje kandydatów o wysokości opłaty za egzaminy",
+     "akt": "DU/1989/92",
+     "jednostka": "art. 3 ust. 3g pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wysokość ustalonych w ten sposób kwot zaokrągla się do pełnych złotych w górę.",
+     "akt": "DU/2014/1863",
+     "jednostka": "art. 30 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Waloryzacja opłat egzaminacyjnych nie ma daty bazowej, daty stosowania ani organu, który ogłasza kwoty",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1989/92 art. 3 ust. 3c pkt 1, ust. 3d i ust. 3f",
+   "uzasadnienie": "Zasadna częściowo, ale o małej wadze. Art. 3 ust. 3e rzeczywiście nie daje Związkowi terminu na rozpatrzenie zastrzeżeń i nie nakazuje komisji zgłosić wykonania zaleceń, gdy zastrzeżeń nie było. Początek 30 dni ustala zwykła wykładnia: komisja musi najpierw dowiedzieć się o nieuwzględnieniu zastrzeżeń. Braki dotyczą wewnętrznych relacji w samorządzie rzemiosła. Związek sam decyduje, kiedy odpowie, więc zwłoka zależy od niego. Może też skontrolować komisję, wejrzeć w jej dokumentację (ust. 3c pkt 1, ust. 3d), a przy istotnych uchybieniach wyznaczyć termin, odwołać skład lub unieważnić egzamin (ust. 3f). Kandydat ma odrębną drogę skargi (ust. 3c pkt 2, ust. 3g pkt 6). Nikt nie traci prawa ani pieniędzy, a nadzór nie staje.",
+   "uwaga_do_kontroli": "Kontrola uznała lukę za istotną, choć nie wskazała, kto traci, i pominęła, że Związek może sprawdzić wykonanie zaleceń kontrolą i wglądem do dokumentacji (art. 3 ust. 3c pkt 1 i ust. 3d).",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku nieuwzględnienia zastrzeżeń przez Związek Rzemiosła Polskiego komisja egzaminacyjna jest obowiązana powiadomić Związek Rzemiosła Polskiego o realizacji zaleceń w terminie 30 dni.",
+     "akt": "DU/1989/92",
+     "jednostka": "art. 3 ust. 3e",
+     "zgodny": true
+    },
+    {
+     "tekst": "Związek Rzemiosła Polskiego może wezwać komisję do usunięcia uchybień w wyznaczonym terminie",
+     "akt": "DU/1989/92",
+     "jednostka": "art. 3 ust. 3f",
+     "zgodny": true
+    },
+    {
+     "tekst": "wglądu do prowadzonej przez komisję egzaminacyjną dokumentacji komisji",
+     "akt": "DU/1989/92",
+     "jednostka": "art. 3 ust. 3d",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Procedura zaleceń nadzorczych wobec komisji egzaminacyjnej jest niekompletna",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale redakcyjna. Art. 3 ust. 2 odsyła do art. 2 ust. 1 pkt 7 i 8, a ten ustęp kończy się na pkt 6. Numeracja pasuje do art. 2 ust. 6. Skutku praktycznego nie widać: osoby fizyczne, wspólnicy spółek cywilnych i spółki handlowe mieszczą się w istniejących pkt 1–6, więc także spółki rodzinne z ust. 6 pkt 7 i 8 są objęte. Sam obowiązek posiadania szczególnych kwalifikacji wynika z odrębnych ustaw, co przepis mówi wprost. Art. 4 ust. 5 korzysta z art. 3 ust. 2 tylko po to, by wskazać rodzaj dowodów kwalifikacji, a tego błędny numer nie zmienia. Do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Osoba fizyczna, o której mowa w art. 2 ust. 1 pkt 1, 2 i 8, oraz wspólnik spółki, o której mowa w art. 2 ust. 1 pkt 3–7, jest obowiązany wykazać się innymi dowodami kwalifikacji zawodowych niż określone w ust. 1, jeżeli z przepisów odrębnych ustaw wynika obowiązek posiadania takich kwalifikacji.",
+     "akt": "DU/1989/92",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "spółkę kapitałową z wykorzystaniem pracy własnej co najmniej jednego wspólnika albo akcjonariusza będących osobami fizycznymi",
+     "akt": "DU/1989/92",
+     "jednostka": "art. 2 ust. 1 pkt 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 3 ust. 2 odsyła do nieistniejących punktów art. 2 ust. 1",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale bez skutku praktycznego. Art. 12 ust. 1 i 3 odsyłają do art. 7 ust. 3 pkt 2, który jest uchylony. Odesłanie do uchylonego punktu jest po prostu puste: pozostają cechy i izby (ust. 1) oraz izby i cechy ogólnopolskie (ust. 3), więc krąg inicjatorów da się ustalić bez sięgania do dawnego brzmienia. Różnica między ust. 1 a ust. 2 też nie blokuje niczego, bo ust. 2 i 3 dokładniej określają członków i inicjatorów. Przepisy dotyczą utworzenia Związku, a ustawa traktuje go już jako działającą organizację z własnymi zadaniami (art. 3 ust. 3a i 3c, art. 7 ust. 3 pkt 4). Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Związek Rzemiosła Polskiego może być utworzony z inicjatywy co najmniej 10 organizacji samorządu gospodarczego rzemiosła, wymienionych w art. 7 ust. 3 pkt 2 i 3, oraz cechów ogólnopolskich",
+     "akt": "DU/1989/92",
+     "jednostka": "art. 12 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W Związku Rzemiosła Polskiego mogą się zrzeszać izby rzemieślnicze, a także cechy o zasięgu ogólnopolskim.",
+     "akt": "DU/1989/92",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 12 odsyła do uchylonego art. 7 ust. 3 pkt 2",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale oczywista w wykładni. Art. 4 ust. 5 mówi o małżonku i zstępnych „o których mowa w ust. 3 i 4”, a małżonek występuje tylko w ust. 2. Ust. 5 wymienia jednak małżonka wprost, więc odczytanie, że go nie obejmuje, pozbawiałoby to słowo treści. Jedyny małżonek w tym artykule to współmałżonek z ust. 2. Ponadto ust. 2 pozwala mu działać tylko „w warunkach i na zasadach obowiązujących” zmarłego, a wymóg szczególnych kwalifikacji wynika z odrębnych ustaw (art. 3 ust. 2). Realnego sporu ani straty nie widać. Poprawić numer ustępu i ujednolicić słowo „małżonek” przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "małżonek lub zstępni, o których mowa w ust. 3 i 4, wykonują działalność za pośrednictwem osoby posiadającej wymagane kwalifikacje",
+     "akt": "DU/1989/92",
+     "jednostka": "art. 4 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "współmałżonek pozostający do chwili śmierci na jego utrzymaniu oraz małoletni zstępni mają prawo nadal wykonywać rzemiosło w warunkach i na zasadach obowiązujących tę osobę",
+     "akt": "DU/1989/92",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 4 ust. 5 szuka małżonka w ust. 3 i 4, a małżonek występuje w ust. 2",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.37,
+ "proby": 1
+}
