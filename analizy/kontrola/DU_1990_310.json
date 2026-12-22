@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1990/310",
+ "tytul": "Ustawa z dnia 20 lipca 1990 r. o wliczaniu okresów pracy w indywidualnym gospodarstwie rolnym do pracowniczego stażu pracy.",
+ "raport": "analizy/DU_1990_310.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1990_310.md": "b047f9c4f4c671271098adc090edb436e92ecd46d678135039446ec121d2ac38",
+  "dane/ustawy/1990/1990-0310-o-wliczaniu-okresow-pracy-w-indywidualnym-gospodarstwie-rolnym-do-pracowniczego.md": "355ab8b99414e7a94c4a1476b108fda00790d32832394afda013268adc11f5e0",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1990_310.json": "0fc1d4c9356f1a1a40ba4b884faeacb95a2072d8b154571e4218bfe87dc03e28"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1960/168, art. 218 § 2 i art. 219 KPA",
+   "uzasadnienie": "Art. 3 ust. 3 ustawy faktycznie nie wskazuje, wobec kogo okresy pracy „mogą być udowodnione” zeznaniami świadków, nie określa formy zeznań ani podmiotu oceniającego ich wiarygodność. KPA częściowo łata lukę: postępowanie zaświadczeniowe podlega art. 1 pkt 4 KPA, art. 218 § 2 pozwala organowi przeprowadzić postępowanie wyjaśniające (w tym przesłuchanie świadków na podstawie art. 75 § 1), a art. 219 przewiduje postanowienie z zażaleniem przy odmowie. Ale zestawienie art. 3 ust. 2 i 3 sugeruje, że po pisemnym zawiadomieniu o braku dokumentów dowód ze świadków miałby być przeprowadzany poza urzędem gminy, co ustawa pozostawia nieprzesądzone. Ta niepewność prowadzi do rozbieżnych praktyk pracodawców przy ustalaniu uprawnień stażowych i do sporów sądowych.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W wypadku, o którym mowa w ust. 2, okresy pracy w indywidualnym gospodarstwie rolnym mogą być udowodnione zeznaniami co najmniej dwóch świadków zamieszkujących w tym czasie na terenie, na którym jest położone to gospodarstwo rolne.",
+     "akt": "DU/1990/310",
+     "jednostka": "art. 3 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ administracji publicznej, przed wydaniem zaświadczenia, może przeprowadzić w koniecznym zakresie postępowanie wyjaśniające.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 218 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odmowa wydania zaświadczenia bądź zaświadczenia o treści żądanej przez osobę ubiegającą się o nie następuje w drodze postanowienia, na które służy zażalenie.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 219",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nieokreślony tryb przeprowadzenia i oceny dowodu z zeznań świadków oraz forma odmowy wydania zaświadczenia",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 1 ust. 1 rzeczywiście wymienia „porozumienie w sprawie zakładowego systemu wynagradzania” – instytucję nieistniejącą od reformy zbiorowego prawa pracy z lat 90., zastąpioną przez regulamin wynagradzania (art. 77[2] KP). Wyodrębnienie układu zbiorowego obok „przepisów prawa” pozwalałoby bronić argumentu a contrario, ale wykładnia celowościowa ustawy (ochrona stażu osób pracujących w gospodarstwach rolnych) jednoznacznie prowadzi do objęcia zakresem art. 1 także regulaminu wynagradzania, który zgodnie z art. 9 § 1 KP stanowi źródło prawa pracy. Art. 9 § 1 definiuje to pojęcie jednak tylko „w Kodeksie pracy”, więc tekst ustawy z 1990 r. faktycznie zawiera przestarzałą nazwę, ale bez realnego skutku spornego. To usterka redakcyjna do poprawy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Ilekroć przepisy prawa lub postanowienia układu zbiorowego pracy albo porozumienia w sprawie zakładowego systemu wynagradzania przewidują wliczanie do stażu pracy, od którego zależą uprawnienia pracownika wynikające ze stosunku pracy, okresów zatrudnienia w innych zakładach pracy, do stażu tego wlicza się pracownikowi także:",
+     "akt": "DU/1990/310",
+     "jednostka": "art. 1 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W regulaminie wynagradzania pracodawca może ustalić także inne świadczenia związane z pracą i zasady ich przyznawania.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 77[2] § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ilekroć w Kodeksie pracy jest mowa o prawie pracy, rozumie się przez to przepisy Kodeksu pracy oraz przepisy innych ustaw i aktów wykonawczych, określające prawa i obowiązki pracowników i pracodawców, a także postanowienia układów zbiorowych pracy i innych opartych na ustawie porozumień zbiorowych, regulaminów i statutów określających prawa i obowiązki stron stosunku pracy.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 9 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zdezaktualizowany katalog źródeł uprawnień stażowych w art. 1 ust. 1",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 1 ust. 1 pkt 3 odsyła do „przepisów o ubezpieczeniu społecznym rolników indywidualnych i członków ich rodzin” – tytułu wyłącznie ustawy z 1982 r., uchylonej art. 122 ustawy z 1990 r. (DU/1991/24) z dniem 1 stycznia 1991 r., czyli tego samego dnia, w którym weszła w życie analizowana ustawa. Odesłanie ma jednak charakter opisowy, nie do konkretnego aktu, więc wykładnia międzyczasowa nakazuje stosować definicję domownika obowiązującą w danym okresie: do 1990 r. ustawę z 1982 r., od 1991 r. art. 6 pkt 2 ustawy z 1990 r. Wynik jest jednoznaczny i zgodny z celem ustawy, więc martwe odesłanie do uchylonego aktu to drobna usterka redakcyjna bez praktycznego skutku.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3) przypadające po dniu 31 grudnia 1982 r. okresy pracy w indywidualnym gospodarstwie rolnym w charakterze domownika w rozumieniu przepisów o ubezpieczeniu społecznym rolników indywidualnych i członków ich rodzin.",
+     "akt": "DU/1990/310",
+     "jednostka": "art. 1 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Trací moc ustawa z dnia 14 grudnia 1982 r. o ubezpieczeniu społecznym rolników indywidualnych i członków ich rodzin (Dz. U. z 1989 r. poz. 133 i 190 oraz z 1990 r. poz. 90 i 198).",
+     "akt": "DU/1991/24",
+     "jednostka": "art. 122",
+     "zgodny": false
+    },
+    {
+     "tekst": "2) domowniku – rozumie się osobę bliską rolnikowi, która: a) ukończyła 16 lat, b) pozostaje z rolnikiem we wspólnym gospodarstwie domowym lub zamieszkuje na terenie jego gospodarstwa rolnego albo w bliskim sąsiedztwie, c) stale pracuje w tym gospodarstwie rolnym i nie jest związana z rolnikiem stosunkiem pracy;",
+     "akt": "DU/1991/24",
+     "jednostka": "art. 6 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Odesłanie do „przepisów o ubezpieczeniu społecznym rolników indywidualnych i członków ich rodzin”, które utraciły moc",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.3,
+ "koszt_usd": null,
+ "proby": 1
+}

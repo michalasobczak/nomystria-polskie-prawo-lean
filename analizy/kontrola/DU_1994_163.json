@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1994/163",
+ "tytul": "Ustawa z dnia 4 marca 1994 r. o zakładowym funduszu świadczeń socjalnych.",
+ "raport": "analizy/DU_1994_163.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1994_163.md": "584d034675407d456a0a8b68d7ad02ed229001cb6eb97c52b20749750d754eda",
+  "dane/ustawy/1994/1994-0163-o-zakladowym-funduszu-swiadczen-socjalnych.md": "bd9d28e962c13183f00a7d1f631e9e2c8cf7cc95ce889b73acbbb63bfde0439c",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1994_163.json": "4404cf651637d417bdad71c579537b8c27220085e06f86aeb1db72460bd86b0b"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — art. 6 ust. 2a zwalnia z art. 6 ust. 2 i art. 12 ust. 1 całą grupę z art. 3 ust. 3, którą tekst definiuje wyłącznie kryterium poniżej 50 etatów. Do tej grupy literalnie należą też pracodawcy obowiązani tworzyć Fundusz na podstawie art. 3 ust. 1c (20–49 etatów, wniosek związku) i art. 3 ust. 2 (jednostki budżetowe). W korpusie brak przepisu, który określałby termin przekazania odpisu lub nakazywał odrębny rachunek tym pracodawcom. Wykładnia systemowa („mogą tworzyć”, osobne wymienienie w art. 6a ust. 1a) przemawia za wyłączeniem funduszy obowiązkowych, ale tekst tego nie mówi, co rodzi realny spór o wymagalność roszczenia z art. 8 ust. 3, skuteczność ochrony z art. 12 ust. 2 i określoność czynu z art. 12a wobec art. 42 ust. 1 Konstytucji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisów ust. 2 oraz art. 12 ust. 1 nie stosuje się do pracodawców, o których mowa w art. 3 ust. 3.",
+     "akt": "DU/1994/163",
+     "jednostka": "art. 6 ust. 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracodawcy zatrudniający według stanu na dzień 1 stycznia danego roku mniej niż 50 pracowników w przeliczeniu na pełne etaty mogą tworzyć Fundusz do wysokości i na zasadach określonych w art. 5 lub mogą wypłacać świadczenie urlopowe, o którym mowa w ust. 4–6.",
+     "akt": "DU/1994/163",
+     "jednostka": "art. 3 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracodawcy zatrudniający według stanu na dzień 1 stycznia danego roku, co najmniej 20 i mniej niż 50 pracowników w przeliczeniu na pełne etaty, tworzą Fundusz na wniosek zakładowej organizacji związkowej.",
+     "akt": "DU/1994/163",
+     "jednostka": "art. 3 ust. 1c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracodawcy prowadzący działalność w formie jednostek budżetowych i samorządowych zakładów budżetowych tworzą Fundusz, bez względu na liczbę zatrudnianych pracowników.",
+     "akt": "DU/1994/163",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwolnienie z art. 6 ust. 2a obejmuje dosłownie także pracodawców obowiązanych do tworzenia Funduszu (art. 3 ust. 1c i 2)",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK, ale waga niska — art. 5 ust. 8a i art. 6 ust. 2 odsyłają do art. 13 i 14, które w tekście jednolitym są oznaczone jako „(pominięty)”, a zgodnie z przypisami 3–4 zmieniały one Kartę Nauczyciela i nieobowiązującą już ustawę o szkolnictwie wyższym z 12 września 1990 r. Przepisy wprowadzające Prawo o szkolnictwie wyższym i nauce z 2018 r. (art. 27) zaktualizowały tylko art. 5 ust. 8 pkt 1, pozostawiając ust. 8a i art. 6 ust. 2. Odesłanie do przepisu zmieniającego rozumie się jednak jako odesłanie do przepisów, które wprowadził, a po zmianie aktu — do ich następców, więc termin z art. 6 ust. 2 stosuje się do uczelni i szkół w praktyce. Brak realnego skutku dla adresatów: usterka porządkowa do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Odpisy i zwiększenia, o których mowa w art. 5, 13[^3] i 14[^4], u pracodawcy tworzą jeden Fundusz.",
+     "akt": "DU/1994/163",
+     "jednostka": "art. 5 ust. 8a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 14. (pominięty)",
+     "akt": "DU/1994/163",
+     "jednostka": "art. 14",
+     "zgodny": true
+    },
+    {
+     "tekst": "Artykuł 14 zawiera zmiany do ustawy z dnia 12 września 1990 r. o szkolnictwie wyższym.",
+     "akt": "DU/1994/163",
+     "jednostka": "przypis 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "na dany rok kalendarzowy pracodawca przekazuje na rachunek bankowy Funduszu w terminie do dnia 30 września tego roku, z tym że w terminie do dnia 31 maja tego roku przekazuje kwotę stanowiącą co najmniej 75% równowartości odpisów, o których mowa w art. 5 ust. 1–3.",
+     "akt": "DU/1994/163",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłania do pominiętych art. 13 i 14, w tym do zmian w nieobowiązującej ustawie o szkolnictwie wyższym z 1990 r.",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK, waga niska — art. 3 ust. 3a obejmuje tylko pracodawców z ust. 3 nieobjętych układem zbiorowym pracy i niezobowiązanych do wydania regulaminu wynagradzania, a ust. 3b tylko zatrudniających co najmniej 50 pracowników. Pracodawca z 20–49 etatów objęty układem zbiorowym albo zobowiązany do regulaminu wynagradzania nie mieści się w żadnym z tych przepisów i nie ma ustawowego obowiązku informowania o nietworzeniu Funduszu. Zdanie drugie ust. 3b („u takich pracodawców” — czyli objętych układem — „pracownicy nie są objęci układem zbiorowym pracy”) jest wewnętrznie sprzeczne. Skutek jednak niewielki: świadczenie urlopowe przysługuje z mocy art. 3 ust. 4–6 niezależnie od informacji, więc luka dotyczy wyłącznie wiedzy pracowników. Do poprawienia przy okazji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Pracodawcy, o których mowa w ust. 3, nieobjęci układem zbiorowym pracy oraz niezobowiązani do wydania regulaminu wynagradzania, informacje w sprawie nietworzenia Funduszu i niewypłacania świadczenia urlopowego przekazują pracownikom w pierwszym miesiącu danego roku kalendarzowego, w sposób przyjęty u danego pracodawcy.",
+     "akt": "DU/1994/163",
+     "jednostka": "art. 3 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "U pracodawców, o których mowa w ust. 3, zatrudniających co najmniej 50 pracowników, objętych układem zbiorowym pracy, postanowienia w sprawie nietworzenia Funduszu i niewypłacania świadczenia urlopowego zawiera się w układzie zbiorowym pracy. Jeżeli u takich pracodawców pracownicy nie są objęci układem zbiorowym pracy, postanowienia w sprawie nietworzenia Funduszu i niewypłacania świadczenia urlopowego zawiera się w regulaminie wynagradzania; art. 4 ust. 3 stosuje się odpowiednio.",
+     "akt": "DU/1994/163",
+     "jednostka": "art. 3 ust. 3b",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek informowania o nietworzeniu Funduszu nie obejmuje części małych pracodawców, a art. 3 ust. 3b jest wewnętrznie sprzeczny",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.0,
+ "koszt_usd": null,
+ "proby": 1
+}

@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1995/439",
+ "tytul": "Ustawa z dnia 29 czerwca 1995 r. o statystyce publicznej.",
+ "raport": "analizy/DU_1995_439.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1995_439.md": "ea4d991a12f30f8ed89144651a41297838acfa65a5474b6a993ba351095e5cf0",
+  "dane/ustawy/1995/1995-0439-o-statystyce-publicznej.md": "247ed9174be2b2576e9d541d0e78e77772c1ae16f211f5ad5dee18297d939664",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1995_439.json": "bd814d3347202c6a9f512dd42859fc101033dab256f81009ac19be5afa322fd4"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu: art. 48a ust. 2 odsyła do „art. 47 ust. 1 pkt 1–2a”, tymczasem art. 47 ust. 1 jest uchylony, a wyliczenie systemów TERYT znajduje się w art. 47 ust. 2. Równoległe przepisy tej samej nowelizacji (art. 47h ust. 1, art. 48 ust. 3) odsyłają poprawnie do ust. 2, więc wykładnia systemowa jednoznacznie ustala zakres obowiązku i żaden poważny spór o jego istnienie nie jest realny. To oczywista omyłka redakcyjna w przepisie wchodzącym w życie 17.06.2027 r.; korekta jednowyrazowa, do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Po każdorazowej aktualizacji systemów, o których mowa w art. 47 ust. 1 pkt 1–2a, organy i sądy, o których mowa w ust. 1, są obowiązane do niezwłocznego dokonania zmian wynikających z tej aktualizacji w prowadzonych przez siebie rejestrach i systemach informacyjnych administracji publicznej",
+     "akt": "DU/1995/439",
+     "jednostka": "art. 48a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 47. 1. (uchylony)",
+     "akt": "DU/1995/439",
+     "jednostka": "art. 47 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przestrzennej identyfikacji informacji zawartych w systemach, o których mowa w art. 47 ust. 2 pkt 1–2a i 4, dokonuje się na podstawie danych przestrzennych udostępnianych z baz danych",
+     "akt": "DU/1995/439",
+     "jednostka": "art. 47h ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dane z systemów, o których mowa w art. 47 ust. 2, są powszechnie i nieodpłatnie dostępne na stronie internetowej Głównego Urzędu Statystycznego oraz za pośrednictwem usług sieciowych.",
+     "akt": "DU/1995/439",
+     "jednostka": "art. 48 ust. 3",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Odesłanie w art. 48a ust. 2 do uchylonego art. 47 ust. 1",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 17 ust. 1 ustawy o statystyce publicznej kończy kadencję całego składu Rady bez klauzuli pełnienia funkcji do powołania następców i bez terminu powołania nowego składu. Tymczasem Rada jest ustawowym, niezbędnym ogniwem trybu ustalania programu badań (art. 2 pkt 7, art. 15 ust. 3 pkt 1–2, art. 20 ust. 2). Ani ustawa o Radzie Ministrów (art. 14 ust. 2d dotyczy tylko Rady Legislacyjnej i osób powołanych w trakcie kadencji), ani KPA/PPSA nie zapewniają ciągłości organu kadencyjnego. Przerwa między kadencjami realnie blokuje projekt programu i wnioski z art. 20 ust. 2; ustawodawca zamyka takie luki jednym zdaniem, jak w art. 21 ust. 2 ustawy o służbie cywilnej.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kadencja Rady trwa pięć lat, licząc od dnia jej powołania. Członek powołany w skład Rady kończy kadencję wraz z zakończeniem kadencji całego składu Rady.",
+     "akt": "DU/1995/439",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) przedstawianie Radzie Ministrów, niepóźniej niż do dnia 30 czerwca każdego roku, projektu programu badań statystycznych statystyki publicznej;",
+     "akt": "DU/1995/439",
+     "jednostka": "art. 15 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada Ministrów, na wniosek Rady, może w programie badań statystycznych ustalić, że badanie statystyczne będzie prowadzone przez:",
+     "akt": "DU/1995/439",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członkowie Rady pełnią swoje funkcje do czasu powołania ich następców.",
+     "akt": "DU/2008/1505",
+     "jednostka": "art. 21 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak ciągłości działania Rady Statystyki po upływie kadencji",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka wynika z tekstu: art. 16 ust. 1 pkt 5–6 wiąże członkostwo przedstawicieli pracodawców i związków z statusem reprezentatywności w rozumieniu ustawy o RDS, który może wygasnąć w trakcie 5-letniej kadencji (art. 25 ust. 3 ustawy o RDS), podczas gdy art. 17 ust. 2 zamyka katalog odwołania słowem „wyłącznie” i ustawa nie przewiduje wygaśnięcia członkostwa. To jednak niespójność ustrojowa organu opiniodawczo-doradczego niskiej wagi: mandat trwa z mocy art. 17 ust. 1–2, więc uchwały Rady nie tracą przez to ważności; poprawka do rozważenia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "5) organizacje pracodawców, reprezentatywne w rozumieniu ustawy z dnia 24 lipca 2015 r. o Radzie Dialogu Społecznego i innych instytucjach dialogu społecznego (Dz. U. z 2018 r. poz. 2232, z późn. zm.), zwanej dalej „ustawą o Radzie Dialogu Społecznego” – po jednej osobie z każdej organizacji,",
+     "akt": "DU/1995/439",
+     "jednostka": "art. 16 ust. 1 pkt 5",
+     "zgodny": false
+    },
+    {
+     "tekst": "Prezes Rady Ministrów może odwołać członka Rady przed upływem kadencji wyłącznie w przypadku:",
+     "akt": "DU/1995/439",
+     "jednostka": "art. 17 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z upływem 4 lat od uprawomocnienia się orzeczenia sądu w sprawie wniosku o ponowne stwierdzenie reprezentatywności organizacja związkowa i organizacja pracodawców traci uprawnienia organizacji reprezentatywnej w rozumieniu art. 23 i art. 24, chyba że udokumentuje Prezydium Rady złożenie wniosku o ponowne stwierdzenie reprezentatywności.",
+     "akt": "DU/2015/1240",
+     "jednostka": "art. 25 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Członek Rady reprezentujący organizację, która utraciła reprezentatywność, nie może zostać odwołany",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.8,
+ "koszt_usd": null,
+ "proby": 1
+}

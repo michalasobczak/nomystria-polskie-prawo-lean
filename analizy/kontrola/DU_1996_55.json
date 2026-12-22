@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1996/55",
+ "tytul": "Ustawa z dnia 9 listopada 1995 r. o ochronie zdrowia przed następstwami używania tytoniu i wyrobów tytoniowych.",
+ "raport": "analizy/DU_1996_55.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1996_55.md": "8e7166d151f9c590dd16459573c9f824418c46e5d81e6455be1325c35e46a54c",
+  "dane/ustawy/1996/1996-0055-o-ochronie-zdrowia-przed-nastepstwami-uzywania-tytoniu-i-wyrobow-tytoniowych.md": "85160db06282355805387c259496f38ddcd5bd9159b2cb997492a7496fa4803f",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1996_55.json": "1e2a8ec629ead6ae0436b153ebffc7eeb07169c210d5551bb179d0aa6c4f4d82"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale redakcyjna. Zwrot „dodatki, w tym takie ich ilości” w art. 7c ust. 1 pkt 2 jest niezręczny, a wyłączenie z ust. 2 niczego nie wyłącza. Całkowitego zakazu dodatków nie da się jednak pogodzić z resztą ustawy. Zbędny byłby zakaz wybranych dodatków w art. 7c ust. 3. Bez sensu byłyby maksymalne poziomy dodatków z art. 7d ust. 7 i badania papierosów z dodatkami z wykazu (art. 8aa ust. 2). Sam ust. 2 mówi o dodatkach „niezbędnych w produkcji”. Wykładnia daje więc jeden rozsądny wynik: zakazane są dodatki zwiększające szkodliwość. Działa on na korzyść producenta, także przy art. 12c pkt 2. Skazanie za sam cukier lub glicerol jest czysto teoretyczne. Brzmienie warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisała wadę tekstu, ale uznała ją za istotną, choć przywołane przez nią przepisy prowadzą do jednego, niespornego wyniku wykładni.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zawierających dodatki, w tym takie ich ilości lub stężenia, które zwiększają znacznie lub w wymiernym stopniu właściwości uzależniające",
+     "akt": "DU/1996/55",
+     "jednostka": "art. 7c ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "maksymalne poziomy zawartości dodatków, które zwiększają znacznie lub w wymiernym stopniu właściwości uzależniające, toksyczność lub właściwości CMR wyrobów tytoniowych na etapie spożycia",
+     "akt": "DU/1996/55",
+     "jednostka": "art. 7d ust. 7 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "zawiera dodatki w ilościach, które znacznie lub w wymiernym stopniu zwiększają jego właściwości uzależniające, toksyczność lub właściwości CMR.",
+     "akt": "DU/1996/55",
+     "jednostka": "art. 7d ust. 1 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz dodatków w art. 7c ust. 1 pkt 2 jest za szeroki, a wyłączenie z ust. 2 odsyła do niewłaściwego punktu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale ma małe znaczenie. Art. 10b ust. 5 powtarza listę adresatów z art. 10aa ust. 10, więc nie wymienia dostawców elementów potwierdzających autentyczność, którzy składają dokumenty z art. 10b ust. 4. Nikt nie traci jednak prawa ani pieniędzy i żadne postępowanie nie staje. Dotyczy to wąskiej grupy dostawców, a minister i tak dostaje od nich pełne dokumenty co roku do 19 maja. Skutkiem jest najwyżej kilkumiesięczne opóźnienie informacji. Ustawa nie przewiduje też kary za naruszenie art. 10b ust. 4 lub 5: art. 12c pkt 7 obejmuje tylko art. 10b ust. 1, a art. 15a ust. 1 pomija art. 10b. Listę adresatów należy poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wykryła błąd w liście adresatów, ale nazwała go istotnym, pomijając coroczne składanie dokumentów i brak sankcji, a o skutkach decyzji 2018/576 wypowiedziała się bez dostępu do jej tekstu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dostawcy elementów potwierdzających autentyczność, a także w stosownych przypadkach ich podwykonawcy, zgodnie z decyzją wykonawczą Komisji (UE) 2018/576, dostarczają co roku, najpóźniej do dnia 19 maja",
+     "akt": "DU/1996/55",
+     "jednostka": "art. 10b ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "podmiot wydający identyfikatory, dostawcy usług gromadzenia i przechowywania danych w ośrodku oraz dostawcy elementów uniemożliwiających naruszenie opakowania, a także w stosownych przypadkach ich podwykonawcy składają zaktualizowane dokumenty, o których mowa w ust. 4",
+     "akt": "DU/1996/55",
+     "jednostka": "art. 10b ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie dopełnia obowiązków, o których mowa w art. 10a ust. 6, 7 lub 9 lub art. 10b ust. 1",
+     "akt": "DU/1996/55",
+     "jednostka": "art. 12c pkt 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek aktualizacji dokumentów z art. 10b ust. 5 nie obejmuje podmiotów zobowiązanych w ust. 4",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Broni się głównie zarzut dotyczący oznakowania. Zakaz w strefie gminnej wynika z sensu art. 5 ust. 4: rada wskazuje „inne niż wymienione w ust. 1 miejsca” jako strefy wolne od dymu, czyli rozszerza listę miejsc bez palenia. Gdyby palić tam było wolno, ust. 4 nie miałby żadnej treści. Tak samo ustawa używa tego pojęcia w art. 5a ust. 2. Art. 13 ust. 2 karze za naruszenie całego art. 5, a nie tylko ust. 1. Zakaz można było zapisać wprost, ale wynik wykładni jest czytelny. Art. 5 ust. 1a rzeczywiście nie wskazuje, kto oznacza otwarty teren, np. bulwar. Nic jednak nie zabrania gminie ustawić tam znaków, a brak oznaczenia nie uchyla zakazu. Do doprecyzowania przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała lukę w oznakowaniu, ale pominęła, że odczytanie bez zakazu pozbawia art. 5 ust. 4 treści, i powołała się na praktykę sądów bez wskazania źródła.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Rada gminy może ustalić, w drodze uchwały, dla terenu gminy inne niż wymienione w ust. 1 miejsca przeznaczone do użytku publicznego jako strefy wolne od dymu tytoniowego",
+     "akt": "DU/1996/55",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "uwzględniając potrzebę zachowania miejsc pracy, nauki i służby jako stref wolnych od dymu tytoniowego",
+     "akt": "DU/1996/55",
+     "jednostka": "art. 5a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto pali wyroby tytoniowe, nowatorskie wyroby tytoniowe lub papierosy elektroniczne wbrew postanowieniom art. 5",
+     "akt": "DU/1996/55",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściciel lub zarządzający obiektem lub środkiem transportu, w którym obowiązuje zakaz palenia wyrobów tytoniowych i palenia papierosów elektronicznych, jest obowiązany umieścić w widocznych miejscach odpowiednie oznaczenie",
+     "akt": "DU/1996/55",
+     "jednostka": "art. 5 ust. 1a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie mówi wprost, że w gminnej strefie wolnej od dymu obowiązuje zakaz palenia, kto ją oznacza i czy za palenie grozi kara",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.685,
+ "proby": 1
+}

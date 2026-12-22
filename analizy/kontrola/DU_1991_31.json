@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1991/31",
+ "tytul": "Ustawa z dnia 12 stycznia 1991 r. o podatkach i opłatach lokalnych.",
+ "raport": "analizy/DU_1991_31.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1991_31.md": "d25b8f997da2af318190198a5e2195eccce15c3a86e59dcbce5816ac8be24cd7",
+  "dane/ustawy/1991/1991-0031-o-podatkach-i-oplatach-lokalnych.md": "1e4ff16f6efed67a6c7b458e1343cc51c62c7e38243f61c90f9688c35f433d3d",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1991_31.json": "c666c753f64b91a20452307acacb7e89424e03b44764331f38487f1145dcc755"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika z tekstu. Art. 1c ustanawia tylko właściwość rzeczową (wójt/burmistrz/prezydent), a nowy art. 17 ust. 16 nakazuje płatnikowi składać informację „właściwemu organowi podatkowemu” i wpłacać opłatę „na rachunek właściwego organu podatkowego”, nie definiując właściwości miejscowej — choć ustawodawca uczynił to wyraźnie dla podatku od nieruchomości (art. 6 ust. 9 pkt 1) i opłaty reklamowej (art. 19 pkt 5). Dla płatnika z obiektami w kilku gminach domyślna reguła (siedziba płatnika) kieruje opłatę do gminy, która jej nie wprowadziła, a informacja jest podstawą tytułu wykonawczego (art. 17 ust. 17 pkt 9). Wykładnia systemowa może wyprowadzić właściwość gminy położenia obiektu, ale tekst jej nie zawiera, a a contrario przemawia przeciw; stąd realna niepewność i spory od 1.01.2027 r. Jedno zdanie w ustawie usuwa wątpliwość.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Organem podatkowym właściwym w sprawach podatków i opłat unormowanych w niniejszej ustawie jest wójt (burmistrz, prezydent miasta).",
+     "akt": "DU/1991/31",
+     "jednostka": "art. 1c",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) składa właściwemu organowi podatkowemu informację o wysokości opłaty miejscowej albo opłaty uzdrowiskowej pobranej w danym miesiącu oraz 2) wpłaca pobraną opłatę miejscową albo opłatę uzdrowiskową na rachunek właściwego organu podatkowego, pomniejszoną o przysługujące wynagrodzenie z tytułu terminowego wpłacania prawidłowo pobranej opłaty miejscowej albo opłaty uzdrowiskowej.",
+     "akt": "DU/1991/31",
+     "jednostka": "art. 17 ust. 16 pkt 1–2 (brzmienie od 1.01.2027 r.)",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) składać, w terminie do dnia 31 stycznia, organowi podatkowemu właściwemu ze względu na miejsce położenia przedmiotów opodatkowania, deklaracje na podatek od nieruchomości na dany rok podatkowy",
+     "akt": "DU/1991/31",
+     "jednostka": "art. 6 ust. 9 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "5) może wprowadzić obowiązek składania organowi podatkowemu właściwemu ze względu na miejsce położenia tablic reklamowych lub urządzeń reklamowych, deklaracji na opłatę reklamową",
+     "akt": "DU/1991/31",
+     "jednostka": "art. 19 pkt 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie określa, który organ jest właściwy miejscowo dla opłaty miejscowej i uzdrowiskowej pobieranej przez płatnika",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika z tekstu. Art. 4 ust. 9 ustanawia dla wszystkich budowli na obszarze dwóch lub więcej gmin jedno kryterium podziału wartości — proporcję „długości odcinka”. Tymczasem załącznik nr 4 sam rozróżnia obiekty, „których charakterystycznym parametrem jest długość” (poz. 13), od budowli nieliniowych, takich jak składowisko odpadów (poz. 23) czy parkingi i place (poz. 24), dla których „odcinek” nie ma określonego kierunku pomiaru. Żaden przepis w korpusie nie przewiduje innego kryterium (np. proporcji do powierzchni), więc sąsiednie gminy mogą ustalić części wartości, których suma nie wynosi 100%, co grozi podwójnym opodatkowaniem części podstawy albo jej pominięciem przy podatku od nieruchomości (2% wartości). Wykładnia celowościowa może prowadzić do podziału powierzchniowego, ale wynik zależy od uzgodnienia dwóch organów, których żaden nie wiąże drugiego. Przypadek budowli przygranicznych jest przewidywalny, choć rzadki.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "9. Wartość części budowli położonych w danej gminie, w przypadku budowli usytuowanych na obszarze dwóch lub więcej gmin, określa się proporcjonalnie do długości odcinka budowli położonego na terenie danej gminy.",
+     "akt": "DU/1991/31",
+     "jednostka": "art. 4 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "występujące samodzielnie lub stanowiące element sieci obiekty, których charakterystycznym parametrem jest długość",
+     "akt": "DU/1991/31",
+     "jednostka": "załącznik nr 4 poz. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "składowisko odpadów",
+     "akt": "DU/1991/31",
+     "jednostka": "załącznik nr 4 poz. 23",
+     "zgodny": true
+    },
+    {
+     "tekst": "parking znajdujący się poza budynkiem, plac postojowy, plac składowy, plac pod śmietnik, podjazd, zadaszenie",
+     "akt": "DU/1991/31",
+     "jednostka": "załącznik nr 4 poz. 24",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Reguła podziału wartości budowli położonej w kilku gminach działa tylko dla budowli liniowych",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.4,
+ "koszt_usd": null,
+ "proby": 1
+}

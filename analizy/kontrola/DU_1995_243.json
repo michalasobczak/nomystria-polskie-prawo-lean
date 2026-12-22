@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1995/243",
+ "tytul": "Ustawa z dnia 16 marca 1995 r. o zapobieganiu zanieczyszczaniu morza przez statki.",
+ "raport": "analizy/DU_1995_243.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1995_243.md": "856107285ab54b66b2ad18f29203cc44c18f28128af11b2331d9d4438840ebb7",
+  "dane/ustawy/1995/1995-0243-o-zapobieganiu-zanieczyszczaniu-morza-przez-statki.md": "1a615d5526a32ed1919bd7d9b086fe2f82ca55e0df8a5631764512b86405ff1e",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1995_243.json": "c17cdeb5326e52656d95af7405b470c672bbffa3592a2dad4e9d44a795972f8c"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1995/243 art. 37 pkt 8 (tylko kapitan i załoga, znamiona połączone spójnikiem „i”); art. 28a ust. 1 (środek prewencyjny, nie kara)",
+   "uzasadnienie": "Zasadna. Odesłania w obu przepisach o karach są błędne. Art. 36a pkt 11 karze za nieinformowanie „zgodnie z art. 10 ust. 7”, a ten ustęp dotyczy zdawania odpadów. Obowiązek informowania wynika z art. 10 ust. 2 i 3. Art. 37 pkt 23 karze za niezdanie odpadów „zgodnie z art. 10 ust. 6”, który jest tylko upoważnieniem do wydania rozporządzenia. Te same błędy są w ustawie zmieniającej z 2022 r. (DU/2022/1250, art. 34), więc nie powstały przy konwersji. Sens przepisów da się odgadnąć, ale kara do 50 000 SDR nie powinna zależeć od poprawiania odesłania wykładnią. Art. 37 pkt 8 nie obejmuje armatora, a wobec kapitana łączy oba naruszenia spójnikiem „i”. Skutkiem jest spór o podstawę kary przy zwykłych zawinięciach do portów.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nie informuje portu lub przystani morskiej o odpadach ze statków znajdujących się na statku zgodnie z art. 10 ust. 7",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 36a pkt 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie zdaje odpadów ze statków do portowych urządzeń do odbioru odpadów ze statków zgodnie z art. 10 ust. 6",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 37 pkt 23",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw gospodarki morskiej określi, w drodze rozporządzenia, wzór formularza, o którym mowa w ust. 2",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 10 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest obowiązany zdać do portowych urządzeń do odbioru odpadów ze statków wszystkie odpady ze statków, których zrzut do Morza Bałtyckiego jest niedozwolony",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 10 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepisy o karach pieniężnych za naruszenie obowiązków dotyczących odpadów odsyłają do niewłaściwych ustępów art. 10",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1995/243 art. 34 ust. 2 w związku z art. 4 pkt 6, art. 29 i art. 35 ust. 2 i 3; DU/1960/168 art. 154 § 1",
+   "uzasadnienie": "Zasadna tylko częściowo. Art. 13g ust. 6a–6e rzeczywiście pomija wynik potwierdzający naruszenie. Statek nie zostaje jednak bez wyjścia. Zanieczyszczeniem jest też emisja do atmosfery (art. 4 pkt 6), więc sprawa siarki może należeć do postępowania z rozdziału 6 (art. 29). Potwierdza to art. 35 ust. 2 i 3 z tego rozdziału, który wprost mówi o statku z potwierdzonym wynikiem badania paliwa. Art. 34 ust. 2 nakazuje wtedy niezwłocznie zwolnić statek po wpłaceniu kaucji. Zakaz jako decyzję ostateczną można też uchylić na podstawie art. 154 § 1 KPA. Kaucja jest z ustawy wpłacana „na poczet ewentualnej kary”, więc jej przeznaczenie jest jasne. Brakuje wyraźnego powiązania art. 13g z art. 34 ust. 2 oraz zasad zwrotu nadwyżki. To warto doprecyzować przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola wykluczyła art. 34 ust. 2, choć art. 4 pkt 6 obejmuje emisje do atmosfery, a art. 35 ust. 2 i 3 z tego samego rozdziału wprost dotyczy statków z potwierdzonym przekroczeniem zawartości siarki.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "statek zostanie niezwłocznie zwolniony po wpłaceniu kaucji lub złożeniu innego odpowiedniego zabezpieczenia finansowego",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 34 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "a znane są już wyniki badania laboratoryjnego próbki paliwa potwierdzające używanie przez ten statek takiego paliwa żeglugowego",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 35 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "oznacza jakąkolwiek emisję lub zrzut ze statku substancji, energii, lub wprowadzenie szkodliwych organizmów wodnych lub patogenów do morza lub atmosfery",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 4 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzja ostateczna, na mocy której żadna ze stron nie nabyła prawa, może być w każdym czasie uchylona lub zmieniona przez organ administracji publicznej, który ją wydał",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 154 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz wyjścia statku z portu z art. 13g ust. 6a nie ma trybu zakończenia, gdy badania potwierdzą naruszenie",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1966/151 art. 3 § 1 w związku z art. 2 § 1 pkt 10 i art. 119 § 1",
+   "uzasadnienie": "Zasadna, ale o małej wadze. Obowiązek przekazania wyników testów w 5 miesięcy jest taki sam w art. 13df ust. 1 i art. 13da ust. 2b, a art. 36aa ust. 3 karze tylko za naruszenie drugiego z nich. Art. 13dd i art. 37 pkt 15 tej luki nie wypełniają. Skutek jest jednak ograniczony. Chodzi o wąską grupę armatorów testujących metody redukcji emisji na podstawie pozwolenia. Obowiązek wynika wprost z ustawy, więc można go wymusić w egzekucji administracyjnej grzywną w celu przymuszenia. Nikt nie traci prawa ani pieniędzy, a organ może najwyżej dostać dane z opóźnieniem. Wyniki testów uwzględnia się też przy zatwierdzaniu metod z art. 13dg ust. 2, więc armator często sam ma interes w ich przekazaniu. Wystarczy dopisać art. 13df ust. 1 do art. 36aa ust. 3 przy innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wykazała lukę, ale uznała ją za istotną bez oceny, jak rzadki jest ten przypadek i że wykonanie obowiązku można wymusić grzywną w egzekucji administracyjnej.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli armator statku nie przekazuje wyników testów metod redukcji emisji zgodnie z art. 13da ust. 2b, podlega karze pieniężnej do wysokości 100 000 SDR.",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 36aa ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Armator przekazuje wyniki testów metod redukcji emisji dyrektorowi urzędu morskiego, który wydał pozwolenie na ich przeprowadzenie, w terminie nie później niż po upływie 5 miesięcy od dnia ich zakończenia.",
+     "akt": "DU/1995/243",
+     "jednostka": "art. 13df ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w zakresie administracji rządowej i jednostek samorządu terytorialnego – bezpośrednio z przepisu prawa",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 3 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Grzywnę w celu przymuszenia nakłada się, gdy egzekucja dotyczy spełnienia przez zobowiązanego obowiązku znoszenia lub zaniechania albo obowiązku wykonania czynności",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 119 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Za nieprzekazanie wyników testów metod redukcji emisji karany jest tylko armator działający bez polskiego pozwolenia",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.879,
+ "proby": 1
+}

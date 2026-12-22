@@ -1,0 +1,186 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1994/627",
+ "tytul": "Ustawa z dnia 27 października 1994 r. o autostradach płatnych oraz o Krajowym Funduszu Drogowym",
+ "raport": "analizy/DU_1994_627.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1994_627.md": "c928098886ac4e333bc0c64bfbfe0ef3893ea871cfd3240604d50bccd8351e36",
+  "dane/ustawy/1994/1994-0627-o-autostradach-platnych-oraz-o-krajowym-funduszu-drogowym.md": "6a14fe92ccae7bb5d80ef927cf57226f81a0abfcfb7d33f1222b663b0e25f50e",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1994_627.json": "42735158d31a03bcdd17321385e8d7b920557812b5fce501fac69d054995a263"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "NIE",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1994/627 art. 37h ust. 4 pkt 2 i art. 37q ust. 1 pkt 1 w zw. z DU/2009/11 art. 3 ust. 2",
+   "uzasadnienie": "Odrzucić. Różnica kodów istnieje, ale nie prowadzi do niższej stawki. Olej zgłoszony pod kodem 2710 19 42 lub 2710 19 44 podpada wprost pod art. 37h ust. 4 pkt 2 i stawkę za 1000 l z art. 37m ust. 1 pkt 2. Gdyby w obrocie pojawił się kod 2710 19 43 z ustawy akcyzowej, art. 37q ust. 1 pkt 1 każe odpowiednio stosować art. 3 ust. 2 tej ustawy: zmiany w CN nie zmieniają opodatkowania. Pkt 5 obejmuje tylko wyroby „inne niż określone w pkt 1–4”, więc zwykły olej napędowy tam nie trafia. Kodami 42 i 44 posługują się też Prawo ochrony środowiska i ustawa o efektywności energetycznej. Propozycja wpisania 2710 19 43 usunęłaby kody, które dziś działają, i mogłaby sama wywołać spór.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) oleje napędowe o kodzie CN 2710 19 42, CN 2710 19 44 lub CN 2710 20 11 oraz wyroby powstałe ze zmieszania tych olejów z biokomponentami, spełniające wymagania jakościowe określone w odrębnych przepisach;",
+     "akt": "DU/1994/627",
+     "jednostka": "art. 37h ust. 4 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Zmiany w Nomenklaturze Scalonej (CN) nie powodują zmian w opodatkowaniu akcyzą wyrobów akcyzowych i samochodów osobowych, jeżeli nie zostały określone w niniejszej ustawie.",
+     "akt": "DU/2009/11",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kody CN olejów napędowych w opłacie paliwowej są niezgodne z ustawą akcyzową, choć obie daniny mają tę samą podstawę",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1994/627 art. 39l ust. 1 pkt 1 oraz art. 39n ust. 3 i 5",
+   "uzasadnienie": "Drobna. Art. 39k ust. 4 i art. 39l ust. 2 rzeczywiście pomijają pkt 5a i 5b, zapewne przez przeoczenie. Nie jest jednak prawdą, że brak trybu wypłaty. Art. 39l ust. 1 pkt 1 obejmuje porozumieniem ministra transportu z BGK wszystkie wypłaty poza pkt 5, 6 lit. b i 9, czyli także pkt 5a i 5b. Podstawą wypłat jest plan finansowy (art. 39n ust. 5), który uzgadnia również minister finansów (ust. 3). Art. 39k nie jest zresztą pełnym wykazem: nie wymienia też pkt 6 lit. a. Dostawca EETS ma roszczenie o wynagrodzenie wprost z art. 16t ust. 1 ustawy o drogach publicznych, niezależnie od rozliczeń z Funduszem. Zostaje niewskazany wnioskodawca i niewłaściwe porozumienie, do poprawienia przy okazji.",
+   "uwaga_do_kontroli": "Kontrola słusznie widzi pominięcie pkt 5a i 5b, ale zawyża wagę, bo nie uwzględnia, że art. 39l ust. 1 pkt 1 obejmuje te wypłaty, a art. 39k nie wylicza wszystkich wydatków Funduszu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) szczegółowy sposób i terminy dokonywania wypłat ze środków Funduszu, z wyjątkiem wypłat na cele, o których mowa w art. 39f ust. 1 pkt 5, pkt 6 lit. b, pkt 9;",
+     "akt": "DU/1994/627",
+     "jednostka": "art. 39l ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "– dokonuje wypłat ze środków Funduszu na cele, o których mowa w art. 39f ust. 1 pkt 5, pkt 6 lit. b i pkt 9.",
+     "akt": "DU/1994/627",
+     "jednostka": "art. 39k ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Plan finansowy Funduszu stanowi podstawę dokonywania wypłat ze środków Funduszu",
+     "akt": "DU/1994/627",
+     "jednostka": "art. 39n ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot pobierający opłaty na obszarze EETS wypłaca wynagrodzenie dostawcy EETS z tytułu świadczenia usługi EETS na obszarze EETS.",
+     "akt": "DU/1985/60",
+     "jednostka": "art. 16t ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wydatki z art. 39f ust. 1 pkt 5a i 5b nie mają trybu wypłaty ze środków Funduszu",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1994/627 art. 39b ust. 1 pkt 11b i 14",
+   "uzasadnienie": "Drobna. Pkt 5d wskazuje organ, który opłaty elektronicznej już nie pobiera: robi to Szef KAS (art. 13hb ust. 1ba ustawy o drogach publicznych), a opłatę z art. 16x ust. 6 może pobierać podmiot pobierający opłaty na obszarze EETS. Nazwa jest więc przestarzała. Wpływ nie wypada jednak z katalogu przychodów Funduszu. Pkt 11b obejmuje inne wpływy z opłat określonych w ustawie o drogach publicznych, a pkt 14 wpływy z innych tytułów. Opłata jest fakultatywna i ustalana w umowie, dotyczy wąskiej grupy dostawców EETS, a dostawca nic nie traci. Pozostaje kwestia księgowania między budżetem a Funduszem. Wystarczy zmiana nazwy organu przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi przestarzałe wskazanie GITD, ale pomija art. 39b ust. 1 pkt 11b i bez podstaw uznaje sprawę za istotną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "5d) środków pochodzących z opłat, o których mowa w art. 16x ust. 6 ustawy z dnia 21 marca 1985 r. o drogach publicznych, pobieranych przez Głównego Inspektora Transportu Drogowego;",
+     "akt": "DU/1994/627",
+     "jednostka": "art. 39b ust. 1 pkt 5d",
+     "zgodny": true
+    },
+    {
+     "tekst": "11b) innych wpływów z opłat i kar określonych w ustawie z dnia 21 marca 1985 r. o drogach publicznych",
+     "akt": "DU/1994/627",
+     "jednostka": "art. 39b ust. 1 pkt 11b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Opłatę elektroniczną pobiera Szef Krajowej Administracji Skarbowej, zwany dalej „Szefem KAS”.",
+     "akt": "DU/1985/60",
+     "jednostka": "art. 13hb ust. 1ba",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 39b ust. 1 pkt 5d nadal wskazuje GITD jako podmiot pobierający opłaty z art. 16x ust. 6 ustawy o drogach publicznych",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Drobna. Pkt 5da i 5e w art. 39b ust. 1 opisują to samo: odsetki z art. 16j ust. 3 ustawy o drogach publicznych od opłat, które są przychodem Funduszu. Różni je tylko składnia. Powtórzenie nie ma skutków. Odsetki trafiają do Funduszu na podstawie każdego z tych punktów, a przepisy o przeznaczeniu środków (art. 39b ust. 2, art. 39f ust. 4–4b) nie wiążą z żadnym z nich odrębnych reguł. Nikt nie traci prawa ani pieniędzy, a wybór pozycji w ewidencji jest sprawą techniczną. Jeden z punktów można uchylić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "5da) odsetek, o których mowa w art. 16j ust. 3 ustawy z dnia 21 marca 1985 r. o drogach publicznych, naliczanych od opłat, które stanowią przychód Funduszu;",
+     "akt": "DU/1994/627",
+     "jednostka": "art. 39b ust. 1 pkt 5da",
+     "zgodny": true
+    },
+    {
+     "tekst": "5e) odsetek, o których mowa w art. 16j ust. 3 ustawy z dnia 21 marca 1985 r. o drogach publicznych, w przypadku gdy opłaty, od których nalicza się odsetki, stanowią przychód Funduszu;",
+     "akt": "DU/1994/627",
+     "jednostka": "art. 39b ust. 1 pkt 5e",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 39b ust. 1 pkt 5da i 5e dwukrotnie wymieniają to samo źródło przychodu Funduszu",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Drobna. Art. 39n ust. 2 pkt 1 odsyła do art. 39f ust. 5, który jest uchylony. Odesłanie w tej części jest puste i pomija się je bez żadnej wątpliwości. Pozostała część, czyli odesłanie do ust. 1–3, działa normalnie. Wyliczenie elementów planu jest otwarte („w szczególności”), więc plan finansowy może objąć także inne przeznaczenia środków, a jego ważność nie jest zagrożona. Nikt nie ponosi straty. Wystarczy skreślić wyrazy „i 5” przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) przeznaczenie środków Funduszu zgodnie z art. 39f ust. 1–3 i 5;",
+     "akt": "DU/1994/627",
+     "jednostka": "art. 39n ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Plan finansowy Funduszu określa w szczególności:",
+     "akt": "DU/1994/627",
+     "jednostka": "art. 39n ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 39n ust. 2 pkt 1 odsyła do uchylonego art. 39f ust. 5",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.661,
+ "proby": 1
+}

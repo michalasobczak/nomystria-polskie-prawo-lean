@@ -2,31 +2,31 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 380. Ocenione problemy: 1580.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1540.
+- Ustawy z wynikiem: 390. Ocenione problemy: 1611.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1563.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 922 | 58% |
-| drobna | 603 | 38% |
+| rozpatrzyć | 932 | 58% |
+| drobna | 623 | 39% |
 | sprawdzić poza korpusem | 20 | 1% |
-| odrzucić | 35 | 2% |
+| odrzucić | 36 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 268 | 1167 | 640 (55%) | 489 (42%) | 12 (1%) | 26 (2%) |
+| Claude Opus 5.6 | 272 | 1180 | 642 (54%) | 499 (42%) | 12 (1%) | 27 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 95 | 345 | 239 (69%) | 99 (29%) | 4 (1%) | 3 (1%) |
+| Mistral Large 4 | 101 | 363 | 247 (68%) | 109 (30%) | 4 (1%) | 3 (1%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 921 |
-| mala waga | 482 |
-| rozwiazuje wykladnia | 125 |
+| realny skutek | 931 |
+| mala waga | 496 |
+| rozwiazuje wykladnia | 132 |
 | zalezy od innego aktu | 20 |
 | pokryte innym przepisem | 15 |
 | bledne odczytanie | 7 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 698 |
-| powierzchowna | 660 |
-| nietrafna | 222 |
+| trafna | 720 |
+| powierzchowna | 666 |
+| nietrafna | 225 |
 
-## Problemy do rozpatrzenia (922)
+## Problemy do rozpatrzenia (932)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -794,6 +794,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1996/561](DU_1996_561.md) Z2 | Akcje pracownicze w okresie zakazu obrotu nie są chronione przed przymusowym wykupem w grupie spółek (art. 21¹¹ KSH) |
 | średnia | [DU/1996/561](DU_1996_561.md) Z3 | Ekwiwalent prawa do nieodpłatnego nabycia akcji nie ma ustalonej wysokości, chwili powstania ani terminu wypłaty |
 | średnia | [DU/1996/492](DU_1996_492.md) Z1 | Brak zastępstwa Prezesa Rady Ministrów, jeżeli nie wyznaczył zastępcy i nie może tego zrobić |
+| średnia | [DU/1996/491](DU_1996_491.md) Z2 | Odpowiedzialność dyscyplinarna Inspektora Nadzoru Wewnętrznego i jego zastępcy, którzy nie są funkcjonariuszami, opiera się na pustym odesłaniu |
 | średnia | [DU/1996/475](DU_1996_475.md) Z1 | Zakaz z art. 32 nie obejmuje doradców, którzy odchodzą z administracji podatkowej po wpisie na listę |
 | średnia | [DU/1996/475](DU_1996_475.md) Z2 | Brak formy i trybu zgody KRDP na dopuszczenie cudzoziemca do egzaminu |
 | średnia | [DU/1996/475](DU_1996_475.md) Z3 | Nie wiadomo, kto rozpatruje wniosek o zatarcie kary pozbawienia prawa wykonywania zawodu |
@@ -811,8 +812,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1995/480](DU_1995_480.md) Z1 | Wniosek o nadanie osobowości prawnej (art. 6) nie ma terminu, rozstrzygnięcia odmownego ani środka zaskarżenia |
 | średnia | [DU/1995/480](DU_1995_480.md) Z2 | Art. 16 ust. 2 chroni absolwentów przed „przeszkoleniem wojskowym”, którego obecne prawo nie zna |
 | średnia | [DU/1995/480](DU_1995_480.md) Z4 | Opinia władzy kościelnej przed wnioskiem o rozwiązanie organizacji baptystycznej: brak terminu, skutku milczenia i wskazania organu |
+| średnia | [DU/1995/439](DU_1995_439.md) Z2 | Brak ciągłości działania Rady Statystyki po upływie kadencji |
 | średnia | [DU/1995/433](DU_1995_433.md) Z2 | Tryb wezwania i decyzji o opróżnieniu lokalu obejmuje tylko obowiązek z art. 41 ust. 2, choć ust. 1 i 3 przewidują inne przypadki |
 | średnia | [DU/1995/433](DU_1995_433.md) Z4 | Ochrona przed wzrostem opłat obejmuje wdowy, ale nie wdowców po żołnierzach |
+| średnia | [DU/1995/243](DU_1995_243.md) Z1 | Przepisy o karach pieniężnych za naruszenie obowiązków dotyczących odpadów odsyłają do niewłaściwych ustępów art. 10 |
 | średnia | [DU/1995/60](DU_1995_60.md) Z1 | Sprzeczne granice oprocentowania dla kredytobiorcy wykluczają dopłatę przy niskiej stopie redyskontowej |
 | średnia | [DU/1995/59](DU_1995_59.md) Z1 | Brak zastępstwa Prezesa NIK po wygaśnięciu kadencji przed jej upływem |
 | średnia | [DU/1995/59](DU_1995_59.md) Z2 | Członkowie Kolegium spoza NIK nie są związani tajemnicą kontrolerską poza sprawami zastrzeżeń |
@@ -828,6 +831,9 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1994/398](DU_1994_398.md) Z3 | Brak trybu wykonania art. 10 ust. 6 po upadłości Korporacji i brak ochrony wpływów po dniu ogłoszenia upadłości |
 | średnia | [DU/1994/388](DU_1994_388.md) Z1 | Formuła „zarządca, któremu zarząd powierzono w sposób określony w art. 18 ust. 1” pomija zarządcę powołanego uchwałą notarialną z art. 18 ust. 2a |
 | średnia | [DU/1994/388](DU_1994_388.md) Z3 | Zarząd nie ma terminu na zwołanie zebrania na wniosek właścicieli mających 1/10 udziałów, a bezczynność zarządu nie ma skutku |
+| średnia | [DU/1994/214](DU_1994_214.md) Z1 | Odesłanie w art. 18h ust. 3 do uchylonego art. 15b pozostawia bez reguły emeryturę osoby, która pełniła służbę w organach bezpieczeństwa państwa i wybrała rozdział 1a |
+| średnia | [DU/1994/214](DU_1994_214.md) Z2 | Art. 42 ust. 3 pomija Straż Marszałkowską, więc emeryt może jednocześnie pobierać emeryturę i uposażenie po zwolnieniu ze służby |
+| średnia | [DU/1994/163](DU_1994_163.md) Z1 | Zwolnienie z art. 6 ust. 2a obejmuje dosłownie także pracodawców obowiązanych do tworzenia Funduszu (art. 3 ust. 1c i 2) |
 | średnia | [DU/1993/211](DU_1993_211.md) Z1 | Zakres podmiotowy art. 15 ust. 3 opiera się na definicji z ustawy uchylonej w 2004 r. |
 | średnia | [DU/1993/211](DU_1993_211.md) Z3 | Zakaz z art. 17d nie określa adresata ani podstawy obliczenia progu 20 % |
 | średnia | [DU/1993/34](DU_1993_34.md) Z1 | Za niewykonanie decyzji i żądań Przewodniczącego KRRiT nic nie grozi dostawcom platform udostępniania wideo, operatorom ani podmiotom naruszającym integralność usługi |
@@ -843,6 +849,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1992/254](DU_1992_254.md) Z2 | Ustawa nie określa, czym różnią się kategorie pociągów i rodzaje komunikacji autobusowej, od których zależy wymiar ulgi |
 | średnia | [DU/1992/254](DU_1992_254.md) Z3 | Ulga dla żołnierzy niezawodowych wyłącza nieistniejące rodzaje służby, przez co jej zakres po ustawie o obronie Ojczyzny jest niejasny |
 | średnia | [DU/1991/493](DU_1991_493.md) Z2 | Żądanie zaświadczenia o spełnieniu wymagań nie ma terminu ani skutku i jest oderwane od terminu na zakaz imprezy |
+| średnia | [DU/1991/464](DU_1991_464.md) Z1 | Dyrektor Generalny KOWR nie ma terminu na rozpatrzenie zastrzeżeń przetargowych, a do tego czasu nie można zawrzeć umowy |
 | średnia | [DU/1991/444](DU_1991_444.md) Z1 | Wyłączenia służbowe i właścicielskie z art. 29 ust. 3 nie obejmują jazdy konnej (ust. 1a) ani postoju pojazdów (ust. 2) |
 | średnia | [DU/1991/444](DU_1991_444.md) Z2 | Drogi do jazdy konnej w lasach niepaństwowych wyznacza wyłącznie nadleśniczy, który nie ma w tych lasach kompetencji ani trybu działania |
 | średnia | [DU/1991/425](DU_1991_425.md) Z1 | Okres przechowywania danych w SIOEO i SIOEZ nie zaczyna biegu dla osób, które nie uzyskały certyfikatu, świadectwa ani zaświadczenia |
@@ -863,6 +870,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1991/131](DU_1991_131.md) Z4 | Brak końca terminu płatności ostatniej raty opłaty dodatkowej, której niezapłacenie powoduje utratę ważności pozwolenia |
 | średnia | [DU/1991/91](DU_1991_91.md) Z1 | Po śmierci notariusza nikt nie ma ustawowego umocowania do wydania depozytów i wypisów ani do przekazania akt |
 | średnia | [DU/1991/91](DU_1991_91.md) Z2 | Minister Sprawiedliwości i Rzecznik Praw Obywatelskich mają terminy liczone od doręczenia, którego ustawa nie przewiduje |
+| średnia | [DU/1991/31](DU_1991_31.md) Z1 | Ustawa nie określa, który organ jest właściwy miejscowo dla opłaty miejscowej i uzdrowiskowej pobieranej przez płatnika |
+| średnia | [DU/1991/31](DU_1991_31.md) Z2 | Reguła podziału wartości budowli położonej w kilku gminach działa tylko dla budowli liniowych |
 | średnia | [DU/1991/27](DU_1991_27.md) Z2 | Skarga ministra do Sądu Najwyższego na uchwały samorządu nie ma terminu, trybu ani narzędzia pozyskania uchwały |
 | średnia | [DU/1991/27](DU_1991_27.md) Z4 | Skutek nieodbycia przeszkolenia uzupełniającego (art. 5) jest nazwany na trzy sposoby i nie ma ustawowego trybu |
 | średnia | [DU/1991/27](DU_1991_27.md) Z5 | Wymóg zaświadczenia o prawie wykonywania zawodu w państwie członkowskim (art. 2 ust. 2 pkt 1) obejmuje osoby, które nie mogą go uzyskać |
@@ -872,6 +881,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1990/462](DU_1990_462.md) Z3 | Odesłania do przełożonych dyscyplinarnych pomijają Rektora-Komendanta WSSG |
 | średnia | [DU/1990/461](DU_1990_461.md) Z2 | Nieokreślona stopa i początek biegu odsetek od nienależnej rekompensaty |
 | średnia | [DU/1990/461](DU_1990_461.md) Z4 | Obowiązek znoszenia czynności Straży Granicznej obciąża użytkowników, ale odszkodowanie przysługuje tylko właścicielowi |
+| średnia | [DU/1990/310](DU_1990_310.md) Z1 | Nieokreślony tryb przeprowadzenia i oceny dowodu z zeznań świadków oraz forma odmowy wydania zaświadczenia |
 | średnia | [DU/1990/179](DU_1990_179.md) Z1 | Reguła usuwania danych eliminacyjnych ze zbiorów biometrycznych nie obejmuje kategorii, której dotyczy |
 | średnia | [DU/1990/179](DU_1990_179.md) Z2 | Art. 21d przypisuje cele przetwarzania danych w zbiorze DNA niezgodnie z celem ich pobrania |
 | średnia | [DU/1990/95](DU_1990_95.md) Z1 | Wojewoda nie może wyegzekwować odwołania osób, które nie złożyły oświadczenia majątkowego |
