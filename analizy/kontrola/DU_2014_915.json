@@ -1,0 +1,122 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2014/915",
+ "tytul": "Ustawa z dnia 9 maja 2014 r. o informowaniu o cenach towarów i usług",
+ "raport": "analizy/DU_2014_915.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2014_915.md": "bc50cd3944c2cca979184f6a8dfe055534461d09df064b413c133a809fefdde3",
+  "dane/ustawy/2014/2014-0915-o-informowaniu-o-cenach-towarow-i-uslug.md": "d7df1c19c847c5a43253b901566907f2e7b8d9c45810e51a8f5894d4c2d07806",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2014_915.json": "90738554bb109ae181bca28c3ccef6f13261f5452ad34b14ff81135478a02e21"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2018/646 art. 11 ust. 1; DU/1960/168 art. 7a § 1",
+   "uzasadnienie": "Zasadna, warto poprawić. Art. 6 ust. 2 liczy 12 miesięcy od dnia, gdy naruszenie stwierdzono „po raz pierwszy”. Nie mówi, czy chodzi o pierwsze naruszenie w ogóle, czy pierwsze w serii. Nie rozstrzyga też, czy trzy towary bez ceny w jednej kontroli to naruszenie „trzykrotne”. Od tego zależy górna granica kary: 20 000 zł albo 40 000 zł. Art. 6 ust. 3 dotyczy tylko wymiaru kary, a dział IVa KPA nie zawiera reguły liczenia. Wykładnia celowościowa przemawia za serią, ale art. 11 ust. 1 Prawa przedsiębiorców każe wątpliwości prawne rozstrzygać co do zasady na korzyść przedsiębiorcy. Chroni go to częściowo, lecz przy odczytaniu dosłownym osłabia sankcję za późniejszą recydywę. Spór może powstać przy zwykłych, powtarzanych kontrolach sklepów. Zdanie o jednej kontroli w propozycji to wybór polityki karania.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 11 ust. 1 Prawa przedsiębiorców i art. 7a § 1 KPA, które częściowo chronią przedsiębiorcę przed niejasną normą.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "co najmniej trzykrotnie w okresie 12 miesięcy, licząc od dnia, w którym stwierdzono naruszenie tych obowiązków po raz pierwszy",
+     "akt": "DU/2014/915",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "a w sprawie pozostają wątpliwości co do treści normy prawnej, wątpliwości te są rozstrzygane na korzyść przedsiębiorcy",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Okres recydywy w art. 6 ust. 2 liczony od pierwszego w ogóle stwierdzenia naruszenia i niejasny sposób liczenia naruszeń",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2014/915 art. 3 ust. 1 pkt 1 i art. 6 ust. 1; DU/2018/646 art. 11 ust. 1",
+   "uzasadnienie": "Zasadna tylko w wąskim zakresie, do poprawienia przy okazji. Forma bezosobowa nie jest wadą, bo adresata da się ustalić. Art. 6 ust. 1 wskazuje przedsiębiorcę, a według art. 3 ust. 1 pkt 1 cena to kwota, którą kupujący płaci przedsiębiorcy za towar lub usługę. Obowiązanym jest więc sprzedawca albo usługodawca, także gdy oferuje towar na cudzej platformie lub zleca reklamę. Niedopowiedzenie zostaje przy reklamie z ceną, którą producent lub inny podmiot publikuje z własnej inicjatywy (art. 4 ust. 5). To przypadek rzadszy. Ukaraniu podmiotu, którego obowiązek jest wątpliwy, przeciwdziała art. 11 ust. 1 Prawa przedsiębiorców. Znalezisko nie wykazuje, by spór o adresata utrudniał typowe sprawy. Doprecyzowanie byłoby pożyteczne, ale nie wymaga osobnej interwencji.",
+   "uwaga_do_kontroli": "Kontrola zawyżyła wagę: sama przyznała, że adresata wskazuje definicja ceny, a nie wyjaśniła, dlaczego nie wystarcza to także przy sprzedaży przez platformę i reklamie zleconej przez sprzedawcę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "cena – wartość wyrażoną w jednostkach pieniężnych, którą kupujący jest obowiązany zapłacić przedsiębiorcy za towar lub usługę;",
+     "akt": "DU/2014/915",
+     "jednostka": "art. 3 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do reklamy towaru lub usługi wraz z ceną przepisy ust. 1–4 stosuje się odpowiednio.",
+     "akt": "DU/2014/915",
+     "jednostka": "art. 4 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "wątpliwości te są rozstrzygane na korzyść przedsiębiorcy",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązki informacyjne z art. 4 bez wskazanego adresata, istotne przy reklamie i sprzedaży przez pośredników",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 4 ust. 6 pkt 2 pozwala określić tylko „wykaz towarów”, choć obowiązek z art. 4 ust. 1 i wytyczne obejmują też usługi. Wytyczne nie zastępują zakresu spraw przekazanych, bo art. 92 ust. 1 Konstytucji wymienia je osobno. Zwolnienie usług w rozporządzeniu byłoby więc wątpliwe. Skutek praktyczny jest jednak niewielki. Cena jednostkowa dotyczy tylko usług, których ilość lub liczba są wyrażone w jednostkach miar (art. 3 ust. 1 pkt 2), więc wiele usług w ogóle jej nie ma. Znalezisko nie wskazuje konkretnej usługi, dla której zwolnienie jest potrzebne, a scenariusz jest hipotetyczny. Rozbieżność warto usunąć przy okazji innej nowelizacji, dopisując usługi do wykazu.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisała rozbieżność, ale uznała ją za istotną bez wskazania usługi, której problem realnie dotyczy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wykaz towarów, w przypadku których nie jest wymagane uwidocznienie ceny jednostkowej towarów lub usług",
+     "akt": "DU/2014/915",
+     "jednostka": "art. 4 ust. 6 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "których ilość lub liczba są wyrażone w jednostkach miar w rozumieniu przepisów o miarach;",
+     "akt": "DU/2014/915",
+     "jednostka": "art. 3 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Upoważnienie powinno określać organ właściwy do wydania rozporządzenia i zakres spraw przekazanych do uregulowania oraz wytyczne dotyczące treści aktu.",
+     "akt": "Konstytucja",
+     "jednostka": "art. 92 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Delegacja z art. 4 ust. 6 pkt 2 pozwala zwolnić z obowiązku ceny jednostkowej tylko towary, choć art. 4 ust. 1 i wytyczne obejmują usługi",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.425,
+ "proby": 1
+}

@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2012/1551",
+ "tytul": "Ustawa z dnia 9 listopada 2012 r. o umorzeniu należności powstałych z tytułu nieopłaconych składek przez osoby prowadzące pozarolniczą działalność",
+ "raport": "analizy/DU_2012_1551.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2012_1551.md": "352c5a0c8aed55200573abbaf25220f2de56542556bc82dabb9895d7e7b2ebbe",
+  "dane/ustawy/2012/2012-1551-o-umorzeniu-naleznosci-powstalych-z-tytulu-nieoplaconych-skladek-przez-osoby-pro.md": "438e5ed8ab1a88e0868bf0d1e6a083ddb8a6ee9a43975e1a6c74331bbe6edc8b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2012_1551.json": "b46a3e47920082faa472a285b78fa72330e44aa513b58f91051329b7f45c8871"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka jest realna i wynika z tekstu. Art. 5 ust. 1 uzależnia stosowanie art. 1 ust. 8 i 13 wobec osób z art. 1 ust. 1 pkt 2 wyłącznie od pozytywnej decyzji Komisji Europejskiej; ustawa nie reguluje ani decyzji negatywnej, ani jej braku. Art. 1 ust. 15 zawiesza bieg przedawnienia do uprawomocnienia się decyzji z ust. 13 bez żadnego limitu czasu, choć ustawodawca potrafi taki limit wprowadzić (art. 24 ust. 5e ustawy o systemie ubezpieczeń społecznych ogranicza zawieszenie przy zagadnieniu wstępnym do 2 lat). KPA luki nie wypełnia: art. 97 § 4 KPA po trzech latach obejmuje tylko przyczyny z § 1 pkt 1–3a, nie zagadnienie wstępne z pkt 4, a art. 105 § 1 wymaga bezprzedmiotowości, której nie ma przy oczekiwaniu na KE. Skutek: postępowanie i przedawnienie mogą trwać bez końca, a wnioskodawca nie otrzymuje rozstrzygnięcia, które mógłby zaskarżyć. Praktyczne znaczenie scenariusza zależy od tego, czy KE wydała decyzję pozytywną, co wykracza poza dane/.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do osób, o których mowa w art. 1 ust. 1 pkt 2, przepisy art. 1 ust. 8 i 13 stosuje się od dnia ogłoszenia decyzji Komisji Europejskiej stwierdzającej, że umorzenie, o którym mowa w art. 1, nie stanowi pomocy publicznej w rozumieniu art. 107 ust. 1 Traktatu o funkcjonowaniu Unii Europejskiej",
+     "akt": "DU/2012/1551",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Bieg terminu przedawnienia należności, o których mowa w ust. 1, 6, 10 i 12, ulega zawieszeniu na okres od dnia złożenia wniosku o umorzenie do dnia uprawomocnienia się decyzji, o której mowa w ust. 13.",
+     "akt": "DU/2012/1551",
+     "jednostka": "art. 1 ust. 15",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zawieszenie biegu terminu przedawnienia trwa do dnia, w którym decyzja innego organu stała się ostateczna lub orzeczenie sądu uprawomocniło się, niedłużej jednak niż przez 2 lata.",
+     "akt": "DU/1998/887",
+     "jednostka": "art. 24 ust. 5e",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli w okresie trzech lat od daty zawieszenia postępowania, wszczętego na żądanie strony, nie ustąpią przyczyny uzasadniające zawieszenie postępowania, o których mowa w § 1 pkt 1–3a, organ administracji publicznej może wydać decyzję o umorzeniu postępowania",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 97 § 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Postępowanie osób z art. 1 ust. 1 pkt 2 nie ma zakończenia, gdy Komisja Europejska nie wyda decyzji pozytywnej, a zawieszenie przedawnienia nie ma końca",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Ominięcie w tekście jest potwierdzone: art. 2 ust. 4 nakazuje odpowiednie stosowanie wyłącznie art. 1 i 3, pomijając art. 5, którego adresatami są tylko osoby z art. 1 ust. 1 pkt 2. Powstaje więc wątpliwość, czy wnioski spadkobierców i osób trzecich dotyczące należności dłużników z pkt 2 można rozstrzygać przed decyzją KE. Waga jest jednak niska: krąg adresatów jest wąski, a samo umorzenie na rzecz osoby trzeciej zwalnia dłużnika z pkt 2, więc względy pomocy publicznej przemawiają za stosowaniem art. 5 także tu; ponadto bezpośrednio skuteczne prawo UE (art. 108 ust. 3 TFUE, poza korpusem danych) i tak zakazuje ZUS wprowadzenia pomocy przed decyzją KE. Doprecyzowanie odesłania warto wprowadzić przy okazji nowelizacji rozpatrywanej w Z1.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do postępowania w sprawach, o których mowa w ust. 1, przepisy art. 1 i 3 stosuje się odpowiednio.",
+     "akt": "DU/2012/1551",
+     "jednostka": "art. 2 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do osób, o których mowa w art. 1 ust. 1 pkt 2, przepisy art. 1 ust. 8 i 13 stosuje się od dnia ogłoszenia decyzji Komisji Europejskiej stwierdzającej, że umorzenie, o którym mowa w art. 1, nie stanowi pomocy publicznej w rozumieniu art. 107 ust. 1 Traktatu o funkcjonowaniu Unii Europejskiej",
+     "akt": "DU/2012/1551",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie w art. 2 ust. 4 pomija art. 5, więc dla spadkobierców i osób trzecich nie wiadomo, czy umorzenie należności osób z pkt 2 zależy od decyzji Komisji Europejskiej",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "przepis_wygasly",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada potwierdzona, ale czysto porządkowa. Zdanie drugie art. 1 ust. 14 wyłącza stosowanie art. 823 KPC, który w obecnym brzmieniu kodeksu figuruje jako uchylony, więc odesłanie nie ma przedmiotu. Nie wywołuje to jednak realnych skutków dla stron: art. 824 § 1[1] KPC przewiduje, że termin bezczynności wierzyciela z § 1 pkt 4 biegnie dopiero od dnia ustania przyczyny zawieszenia, więc egzekucja zawieszona na podstawie art. 1 ust. 14 nie ulegnie umorzeniu. Skreślenie martwego odesłania należy do poprawek redakcyjnych przy najbliższej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do postępowania egzekucyjnego nie stosuje się art. 823 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego",
+     "akt": "DU/2012/1551",
+     "jednostka": "art. 1 ust. 14 zdanie drugie",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 823. (uchylony)",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 823",
+     "zgodny": true
+    },
+    {
+     "tekst": "Termin, o którym mowa w § 1 pkt 4, biegnie od dnia dokonania ostatniej czynności egzekucyjnej, a w razie zawieszenia postępowania – od dnia ustania przyczyny zawieszenia.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 824 § 1[1]",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do uchylonego art. 823 Kodeksu postępowania cywilnego",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.1,
+ "koszt_usd": null,
+ "proby": 1
+}

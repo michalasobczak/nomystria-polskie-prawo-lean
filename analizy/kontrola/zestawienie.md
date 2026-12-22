@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 510. Ocenione problemy: 1986.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1919.
+- Ustawy z wynikiem: 520. Ocenione problemy: 2013.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1944.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1115 | 56% |
-| drobna | 793 | 40% |
+| rozpatrzyć | 1129 | 56% |
+| drobna | 806 | 40% |
 | sprawdzić poza korpusem | 31 | 2% |
 | odrzucić | 47 | 2% |
 
@@ -16,21 +16,21 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 319 | 1332 | 695 (52%) | 589 (44%) | 16 (1%) | 32 (2%) |
+| Claude Opus 5.6 | 324 | 1344 | 700 (52%) | 596 (44%) | 16 (1%) | 32 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 174 | 586 | 377 (64%) | 189 (32%) | 11 (2%) | 9 (2%) |
+| Mistral Large 4 | 179 | 601 | 386 (64%) | 195 (32%) | 11 (2%) | 9 (1%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1114 |
-| mala waga | 656 |
+| realny skutek | 1128 |
+| mala waga | 668 |
 | rozwiazuje wykladnia | 145 |
 | zalezy od innego aktu | 31 |
 | pokryte innym przepisem | 21 |
 | bledne odczytanie | 8 |
-| przepis wygasly | 6 |
+| przepis wygasly | 7 |
 | celowy wybor ustawodawcy | 4 |
 | blad konwersji | 1 |
 
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 967 |
-| powierzchowna | 773 |
-| nietrafna | 246 |
+| trafna | 984 |
+| powierzchowna | 778 |
+| nietrafna | 251 |
 
-## Problemy do rozpatrzenia (1115)
+## Problemy do rozpatrzenia (1129)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -62,6 +62,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | wysoka | [DU/2016/862](DU_2016_862.md) Z1 | Dane nieletnich, wobec których środek wychowawczy ustał z mocy prawa po 18. roku życia, nigdy nie są usuwane z Rejestru |
 | wysoka | [DU/2015/1485](DU_2015_1485.md) Z1 | Zarządzenie zastępcze wojewody o zakazie zgromadzenia nie ma trybu publikacji, doręczenia ani odwołania |
 | wysoka | [DU/2011/1038](DU_2011_1038.md) Z1 | Brak środka zaskarżenia od orzeczeń Naczelnego Sądu wydanych w pierwszej instancji |
+| wysoka | [DU/2011/696](DU_2011_696.md) Z1 | Umorzenie postępowania kontynuacyjnego zależy od zwłoki organu, a nie wnioskodawcy |
 | wysoka | [DU/2008/1570](DU_2008_1570.md) Z3 | Przymusowa hospitalizacja, izolacja lub kwarantanna na podstawie art. 35 bez decyzji, bez limitu czasu i bez kontroli sądowej |
 | wysoka | [DU/2007/850](DU_2007_850.md) Z1 | Minister Sprawiedliwości nie dostaje informacji o prawomocnym zakończeniu postępowania karnego przeciwko doradcy restrukturyzacyjnemu |
 | wysoka | [DU/2006/1410](DU_2006_1410.md) Z2 | Brak terminu i skutku milczenia przy zatwierdzaniu aktualizacji wojewódzkiego planu działania systemu |
@@ -470,12 +471,17 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2014/1533](DU_2014_1533.md) Z1 | Brak pełniącego obowiązki Prezesa Agencji po upływie kadencji bez powołanego następcy i brak podstawy do ponownego naboru |
 | średnia | [DU/2014/1200](DU_2014_1200.md) Z1 | Brak karencji na ponowny wpis po pierwszym wykreśleniu za sporządzenie dokumentu poza systemem |
 | średnia | [DU/2014/1200](DU_2014_1200.md) Z3 | Obowiązek przekazania świadectwa przy akcie notarialnym (art. 11) jest szerszy niż obowiązek jego sporządzenia (art. 3) |
+| średnia | [DU/2014/1195](DU_2014_1195.md) Z1 | Termin na wezwanie do uzupełnienia petycji może upłynąć, zanim podmiot właściwy otrzyma petycję |
+| średnia | [DU/2014/1195](DU_2014_1195.md) Z2 | Obowiązek publikacji skanu petycji ujawnia dane osobowe, których publikację ustawa uzależnia od zgody |
 | średnia | [DU/2014/932](DU_2014_932.md) Z1 | Wygaśnięcie umowy offsetowej przy częściowym wykonaniu i częściowej zapłacie kar jest nieokreślone |
 | średnia | [DU/2014/932](DU_2014_932.md) Z2 | Definicja „zagranicznego dostawcy” jest kolista i nie wskazuje, kto ma obowiązek złożyć ofertę offsetową |
 | średnia | [DU/2014/932](DU_2014_932.md) Z3 | Brak trybu na wypadek, gdy umowa offsetowa nie dochodzi do skutku z przyczyn nieleżących po stronie dostawcy |
 | średnia | [DU/2014/932](DU_2014_932.md) Z4 | Okres karencji w podstawach wyłączenia liczony od dnia złożenia oferty nie obejmuje fazy wykonania umowy |
+| średnia | [DU/2014/915](DU_2014_915.md) Z1 | Okres recydywy w art. 6 ust. 2 liczony od pierwszego w ogóle stwierdzenia naruszenia i niejasny sposób liczenia naruszeń |
 | średnia | [DU/2014/616](DU_2014_616.md) Z1 | Dwa różne organy właściwe do wydania tej samej decyzji z art. 14 w sprawach Straży Marszałkowskiej |
 | średnia | [DU/2014/616](DU_2014_616.md) Z3 | Wyłączenia z art. 7 ust. 1 adresowane tylko do funkcjonariusza, choć obejmują przypadek jego śmierci |
+| średnia | [DU/2014/295](DU_2014_295.md) Z1 | Brak uprawnień z art. 9 ust. 1 pkt 5, gdy koordynatora operacji kilku służb wyznacza minister |
+| średnia | [DU/2014/169](DU_2014_169.md) Z2 | Brak koordynacji między obniżeniem podstawy emerytury z art. 6 a wyłączeniem art. 25 ust. 1b FUS dla osób urodzonych w 1953 r. (art. 194i–194j FUS) |
 | średnia | [DU/2014/40](DU_2014_40.md) Z1 | Procedura „wskazania osoby” przy odmowie zatwierdzenia przeniesienia praw do działki nie ma zakończenia |
 | średnia | [DU/2014/40](DU_2014_40.md) Z2 | Wynagrodzenie za nasadzenia i obiekty po wygaśnięciu prawa do działki nie ma dłużnika ani trybu ustalenia w większości przypadków wygaśnięcia |
 | średnia | [DU/2014/40](DU_2014_40.md) Z4 | Obowiązek zwołania zebrania w sprawie wyodrębnienia ROD (art. 74 ust. 3) nie ma środka na wypadek bezczynności zarządu ROD |
@@ -490,9 +496,12 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2013/1289](DU_2013_1289.md) Z2 | Brak terminu i reguły oprocentowania przy zwrocie należności z art. 2 pkt 4–6, mimo że art. 80 i 81 odsyłają do art. 82 |
 | średnia | [DU/2013/888](DU_2013_888.md) Z1 | Brak kary za niewystawienie lub nierzetelne wystawienie DPR/EDPR dla odpadów z systemu kaucyjnego i za niezłożenie wniosku w imieniu podmiotu reprezentującego |
 | średnia | [DU/2013/888](DU_2013_888.md) Z2 | Załącznik nr 2 ust. 7 przewiduje potrójną stawkę opłaty, której art. 40h ust. 2b i art. 34 ust. 2d nie przewidują |
+| średnia | [DU/2013/403](DU_2013_403.md) Z1 | Wierzyciel z umowy bez terminu zapłaty nie ma rekompensaty za koszty odzyskiwania należności |
+| średnia | [DU/2013/403](DU_2013_403.md) Z2 | Prawo odstąpienia od umowy z art. 7 ust. 3a może nie przysługiwać MŚP wobec dużego dłużnika |
 | średnia | [DU/2013/21](DU_2013_21.md) Z1 | Po wygaśnięciu, uchyleniu lub stwierdzeniu nieważności zezwolenia obowiązek usunięcia odpadów nie ma terminu ani organu, który by go skonkretyzował |
 | średnia | [DU/2013/21](DU_2013_21.md) Z2 | Fikcja niezłożenia sprawozdania obejmuje tylko „posiadacza odpadów”, a większość sprawozdań składają podmioty, które nie są posiadaczami |
 | średnia | [DU/2013/21](DU_2013_21.md) Z5 | Cofnięcie zezwolenia z art. 48a ust. 14 pominięte w katalogu zadań zleconych, choć cofnięcie z ust. 15 jest w nim ujęte |
+| średnia | [DU/2012/1551](DU_2012_1551.md) Z1 | Postępowanie osób z art. 1 ust. 1 pkt 2 nie ma zakończenia, gdy Komisja Europejska nie wyda decyzji pozytywnej, a zawieszenie przedawnienia nie ma końca |
 | średnia | [DU/2012/1529](DU_2012_1529.md) Z2 | Brak trybu wskazania operatora tymczasowego, gdy operator wyznaczony nie może dalej świadczyć usług z przyczyn od siebie niezależnych |
 | średnia | [DU/2012/1529](DU_2012_1529.md) Z4 | Przedawnienie obowiązku zapłaty kary biegnie od ostateczności decyzji, a termin zapłaty od jej prawomocności |
 | średnia | [DU/2012/1512](DU_2012_1512.md) Z2 | Po złożeniu wniosku o ponowną ocenę polową obowiązuje zakaz zmian na plantacji, ale nie ma terminu ponownej oceny |
@@ -532,14 +541,19 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2011/789](DU_2011_789.md) Z2 | Odszkodowanie za wygaśnięcie najmu i dzierżawy nie ma wskazanego zobowiązanego ani trybu ustalenia |
 | średnia | [DU/2011/714](DU_2011_714.md) Z1 | Wybór uzupełniający członka Rady spośród sędziów odsyła wprost do procedury przewidzianej wyłącznie dla wyboru piętnastu członków |
 | średnia | [DU/2011/714](DU_2011_714.md) Z4 | Obowiązek zwołania posiedzenia Rady na wniosek nie ma terminu ani trybu zastępczego |
+| średnia | [DU/2011/696](DU_2011_696.md) Z2 | Prawo zwrotu towaru z art. 34a nie obejmuje uchylenia decyzji refundacyjnej |
 | średnia | [DU/2011/654](DU_2011_654.md) Z1 | Organ nie może odmówić wpisu fizjoterapeucie ani diagnoście laboratoryjnemu, który nie spełnia warunków ustawy |
 | średnia | [DU/2011/654](DU_2011_654.md) Z2 | Termin przekazania programu naprawczego może upłynąć przed terminem jego sporządzenia |
 | średnia | [DU/2011/654](DU_2011_654.md) Z3 | Wyłączenie Prawa zamówień publicznych dla umów z agencjami zatrudnienia odsyła do uchylonej ustawy |
 | średnia | [DU/2011/654](DU_2011_654.md) Z4 | Kara za samowolne zaprzestanie działalności nie działa, gdy kierownikiem jest organ wieloosobowy albo osoba bez wynagrodzenia |
 | średnia | [DU/2011/529](DU_2011_529.md) Z2 | Postanowienie o zabezpieczeniu wyrobów (art. 37 ust. 1 pkt 2) nie ma środka zaskarżenia ani aktu kończącego zabezpieczenie |
 | średnia | [DU/2011/529](DU_2011_529.md) Z3 | Ustawa nie wskazuje, kto ponosi opłatę za ekspertyzę wyrobów zabezpieczonych w toku kontroli |
+| średnia | [DU/2011/408](DU_2011_408.md) Z1 | Brak zastępstwa Dyrektora Centrum po upływie kadencji, przy braku zastępcy i po sześciu miesiącach |
+| średnia | [DU/2011/408](DU_2011_408.md) Z2 | Niejasne zasady zwrotu dofinansowania, gdy przedsięwzięcie przyniosło zysk |
 | średnia | [DU/2011/235](DU_2011_235.md) Z1 | Obowiązek weryfikacji w KRK obejmuje osoby, których danych identyfikacyjnych nie ma w rejestrze |
 | średnia | [DU/2011/235](DU_2011_235.md) Z2 | Milcząca zgoda na rozpoczęcie działalności nie jest skoordynowana z procedurą wpisu punktu opieki dziennej |
+| średnia | [DU/2011/168](DU_2011_168.md) Z1 | Za nieprzechowywanie dokumentów sprzedaży nie grozi kara, choć zakłada ją art. 16 pkt 2 lit. c |
+| średnia | [DU/2011/168](DU_2011_168.md) Z2 | Obowiązek zgłoszenia osiągnięcia progu obrotu nie ma terminu, a jego niewykonanie jest zagrożone karą |
 | średnia | [DU/2011/151](DU_2011_151.md) Z1 | Brzmienie art. 12 ust. 2 i art. 18 ust. 2 pkt 2 nie uwzględnia częściowej utraty mocy orzeczonej przez Trybunał Konstytucyjny |
 | średnia | [DU/2011/112](DU_2011_112.md) Z1 | Brak organu i trybu stwierdzenia wygaśnięcia mandatu wójta z powodu braku prawa wybieralności z przyczyn innych niż orzeczenie sądu |
 | średnia | [DU/2011/112](DU_2011_112.md) Z2 | Niejasny moment pomniejszenia dotacji i subwencji przy zaskarżeniu odrzucenia sprawozdania („odrzucenie skargi” zamiast jej nieuwzględnienia) |

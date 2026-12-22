@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2014/1195",
+ "tytul": "Ustawa z dnia 11 lipca 2014 r. o petycjach",
+ "raport": "analizy/DU_2014_1195.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2014_1195.md": "423bc4ea191250681971e1ddd0219126bc79078408f5a5ffc305a8e73a6d64ec",
+  "dane/ustawy/2014/2014-1195-o-petycjach.md": "02fdfe140d66c9367d9e750e58a5d8c345e3e84e3fd3ff0ded596534e2b00182",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2014_1195.json": "321dd71d20c023479807adb71fc97948c56916821d73652dd6007e98fe9abc65"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Ustawa sama rozróżnia „dzień złożenia petycji” (wniesienie do adresata, który może być niewłaściwy – art. 6 ust. 1) od „dnia otrzymania petycji przez właściwy podmiot” i tylko ten drugi przesuwa jako początek terminu rozpatrzenia (art. 10 ust. 2). Terminy z art. 7 ust. 2 (wezwanie do uzupełnienia) i art. 5 ust. 3 (potwierdzenie zgody) liczą się nadal od złożenia, więc przy przekazaniu w 30. dniu podmiot właściwy może otrzymać petycję, gdy jego termin na wezwanie już minął. Art. 5 ust. 3 przyznaje kompetencję „adresatowi”, który po przekazaniu przestaje być właściwy. KPA nie zamyka luki: art. 15 ustawy odsyła do KPA tylko w zakresie nieuregulowanym, art. 64 § 2 KPA nie wyznacza organowi terminu, a art. 65 § 2 chroni termin wnoszącego. Wykładnia instrukcyjna pozwala organowi działać, ale nie usuwa wątpliwości co do skuteczności pouczenia i kompetencji z art. 5 ust. 3.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Adresat petycji, który jest niewłaściwy do jej rozpatrzenia, przesyła ją niezwłocznie, nie później jednak niż w terminie 30 dni od dnia jej złożenia, do podmiotu właściwego do rozpatrzenia petycji",
+     "akt": "DU/2014/1195",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "podmiot właściwy do rozpatrzenia petycji wzywa, w terminie 30 dni od dnia złożenia petycji, podmiot wnoszący petycję do uzupełnienia lub wyjaśnienia treści petycji w terminie 14 dni z pouczeniem, że petycja, której treść nie zostanie uzupełniona lub wyjaśniona, nie będzie rozpatrzona",
+     "akt": "DU/2014/1195",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": false
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w art. 6 oraz art. 7 ust. 2, termin na rozpatrzenie petycji liczy się odpowiednio od dnia otrzymania petycji przez właściwy podmiot albo od dnia uzupełnienia lub wyjaśnienia treści petycji",
+     "akt": "DU/2014/1195",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie powstania wątpliwości co do istnienia lub zakresu zgody, o której mowa w ust. 2, adresat petycji może, w terminie 30 dni od dnia złożenia petycji, zwrócić się do podmiotu, w interesie którego petycja jest składana, o potwierdzenie zgody",
+     "akt": "DU/2014/1195",
+     "jednostka": "art. 5 ust. 3",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Termin na wezwanie do uzupełnienia petycji może upłynąć, zanim podmiot właściwy otrzyma petycję",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 8 ust. 1 bezwarunkowo nakazuje zamieścić „odwzorowanie cyfrowe (skan) petycji”, choć petycja z mocy art. 4 ust. 2 pkt 1–2 i ust. 4 oraz art. 5 ust. 1 zawiera imię i nazwisko, adres zamieszkania, adres do korespondencji, podpis i dane podmiotu trzeciego, a w tym samym zdaniu art. 8 ust. 1 ujawnienie nawet imienia i nazwiska uzależnia od zgody z art. 4 ust. 3. Powstaje też rozbieżność między zakresem zgody („dane osobowe”, art. 4 ust. 3) a zakresem publikacji („imię i nazwisko albo nazwa”, art. 8 ust. 1). Konstytucja (art. 47, art. 51 ust. 2) wymusza wykładnię prokonstytucyjną z anonimizacją, ale nie określa jej zakresu, więc praktyka organów może być różna, a przepis zobowiązujący do publikacji sam powinien wyznaczać granicę ujawnianych danych. RODO i stanowisko UODO mogłyby doprecyzować obowiązki, ale sama wada tekstu wynika z ustawy i Konstytucji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Na stronie internetowej podmiotu rozpatrującego petycję lub urzędu go obsługującego niezwłocznie zamieszcza się informację zawierającą odwzorowanie cyfrowe (skan) petycji, datę jej złożenia oraz – w przypadku wyrażenia zgody, o której mowa w art. 4 ust. 3 – imię i nazwisko albo nazwę podmiotu wnoszącego petycję lub podmiotu, w interesie którego petycja jest składana",
+     "akt": "DU/2014/1195",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": false
+    },
+    {
+     "tekst": "Petycja może zawierać zgodę na ujawnienie na stronie internetowej podmiotu rozpatrującego petycję lub urzędu go obsługującego danych osobowych podmiotu wnoszącego petycję lub podmiotu, o którym mowa w art. 5 ust. 1",
+     "akt": "DU/2014/1195",
+     "jednostka": "art. 4 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wskazanie miejsca zamieszkania albo siedziby podmiotu wnoszącego petycję oraz adresu do korespondencji",
+     "akt": "DU/2014/1195",
+     "jednostka": "art. 4 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Władze publiczne nie mogą pozyskiwać, gromadzić i udostępniać innych informacji o obywatelach niż niezbędne w demokratycznym państwie prawnym",
+     "akt": "Konstytucja RP",
+     "jednostka": "art. 51 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Obowiązek publikacji skanu petycji ujawnia dane osobowe, których publikację ustawa uzależnia od zgody",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": null,
+ "proby": 1
+}

@@ -1,0 +1,93 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2014/169",
+ "tytul": "Ustawa z dnia 13 grudnia 2013 r. o ustaleniu i wypłacie emerytur, do których prawo uległo zawieszeniu w okresie od dnia 1 października 2011 r. do dnia 21 listopada 2012 r.",
+ "raport": "analizy/DU_2014_169.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2014_169.md": "93b53292b38d2c5d88eb6b056317a20567d3bcc9854ef335cad9ba602916e6fe",
+  "dane/ustawy/2014/2014-0169-o-ustaleniu-i-wyplacie-emerytur-do-ktorych-prawo-uleglo-zawieszeniu-w-okresie-od.md": "e3b0e6e34477b06f6f622a231aeecf205907daebff61b5c54504ec67be56710b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2014_169.json": "3bb7cd16672a266e57dfc64552c9c7371d06d5236654dcff0348ee8c11a52ac0"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Kodeks cywilny (DU/1964/93), art. 359 § 2 – tylko stopa odsetek, nie dzień początkowy",
+   "uzasadnienie": "Usterka jest prawdziwa tylko w części i ma małą wagę. Art. 8 ust. 1 podaje dzień końcowy odsetek, a pomija dzień początkowy. Art. 3 wyłącza przy tym art. 4 i art. 10. Brak stopy nie jest jednak luką: art. 359 § 2 KC wskazuje odsetki ustawowe, gdy ustawa nie określa ich wysokości. Dzień początkowy da się rozsądnie ustalić z celu ustawy. Art. 4 ust. 1 liczy emerytury tak, jak przysługiwałyby w okresie zawieszenia, więc odsetki powinny biec od terminów płatności kolejnych emerytur. Inne traktowanie emerytów z wyrokiem byłoby trudne do obrony. Przepis dotyczy zamkniętej grupy i odsetek kończących bieg najpóźniej w dniu wejścia ustawy w życie w 2014 r. Po ponad dwunastu latach nowe spory są mało prawdopodobne, a proponowana zmiana nie otwiera spraw zakończonych.",
+   "uwaga_do_kontroli": "Kontrola trafnie odczytała art. 3 i art. 8, ale zawyżyła wagę: nie oceniła wykładni celowościowej dnia początkowego ani tego, że przepis dotyczy zamkniętej grupy i odsetek kończących bieg najpóźniej w 2014 r.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "mogą złożyć wniosek o wypłatę odsetek od zasądzonej kwoty:",
+     "akt": "DU/2014/169",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W celu obliczenia kwoty zawieszonej emerytury sumuje się emerytury w wysokości, w jakiej przysługiwałyby w okresie, o którym mowa w art. 1, z uwzględnieniem ich waloryzacji.",
+     "akt": "DU/2014/169",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli wysokość odsetek nie jest w inny sposób określona, należą się odsetki ustawowe",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 359 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie określa stopy ani dnia początkowego odsetek przyznawanych na wniosek z art. 8, a art. 3 wyłącza dla tych emerytów art. 4 i art. 10",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna i warta rozpatrzenia. Art. 194i ustawy o emeryturach i rentach z FUS wyłącza dla rocznika 1953 tylko art. 25 ust. 1b. O takim samym w skutku pomniejszeniu z art. 6 badanej ustawy milczy. Literalnie art. 6 nadal działa. Cel art. 194i i odesłanie w art. 194j ust. 2 do podstawy z pierwotnej decyzji przemawiają za jego pominięciem. Obu odczytań można poważnie bronić. Zbieg jest realny: kobieta urodzona w 1953 r. kończyła 60 lat w 2013 r., a ustawa o wypłacie zawieszonych emerytur weszła w życie w lutym 2014 r. Wypłata mogła więc łatwo nastąpić po przyznaniu emerytury z art. 24. Stawką jest trwale niższa emerytura, pomniejszona o świadczenia z nawet kilkunastu miesięcy, i to wyłącznie z powodu opóźnionej wypłaty. Grupa jest wąska, ale skutek trwa nadal.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola twierdzi, że przepisy przejściowe nowelizacji z 2020 r. nie zawierają normy kolizyjnej, choć tej ustawy nie ma w dane/, i nie rozważa wykładni przeciwnej opartej na art. 194j ust. 2.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "ustala się ponownie, jeżeli po przyznaniu tej emerytury nastąpiła wypłata wcześniej przyznanej, zawieszonej emerytury.",
+     "akt": "DU/2014/169",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do ustalenia podstawy obliczenia emerytury, o której mowa w art. 24, ubezpieczonego urodzonego w 1953 r., nie stosuje się przepisu art. 25 ust. 1b",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 194i",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przeliczeniu podlega podstawa obliczenia emerytury przyjęta w decyzji o ustaleniu prawa do emerytury.",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 194j ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak koordynacji między obniżeniem podstawy emerytury z art. 6 a wyłączeniem art. 25 ust. 1b FUS dla osób urodzonych w 1953 r. (art. 194i–194j FUS)",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.4,
+ "proby": 1
+}

@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2011/696",
+ "tytul": "Ustawa z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych",
+ "raport": "analizy/DU_2011_696.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2011_696.md": "7c1cb65ebac5a63eb4b0511aa4498f92bedfa9264246e2cf485c6cdae2460d33",
+  "dane/ustawy/2011/2011-0696-o-refundacji-lekow-srodkow-spozywczych-specjalnego-przeznaczenia-zywieniowego-or.md": "7e46d6cc5ccdd10087a798e016fcd57b02a3b366a5b464e404afd664d8eae612",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2011_696.json": "c5abe22568922a190daabd77a29b7a3658aa3ba6e5a862dfc2f5d225c4420255"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — art. 25c ust. 3 nakazuje umorzyć postępowanie kontynuacyjne z chwilą wygaśnięcia dotychczasowej decyzji, bez badania, czy wnioskodawca złożył wniosek w terminie 180 dni z ust. 1 i kto spowodował opóźnienie. Tymczasem bieg 180-dniowego terminu organu z art. 31 ust. 4 zawiesza się przy uzupełnianiu danych, art. 31 ust. 3b pozwala ministrowi zawiesić postępowanie z urzędu na 90 dni, a dla wniosków z art. 24 ust. 1 pkt 1 negocjacje (art. 36 ust. 4) nie mają limitu czasu. Wnioskodawca dochowujący terminu może więc stracić tryb kontynuacyjny z przyczyn od niego niezależnych, co oznacza przerwę w refundacji dla pacjentów i utratę zwolnienia z art. 30 ust. 2. Żaden przepis ogólny tego nie naprawia: art. 37b obejmuje tylko programy lekowe i chemioterapię, a ponaglenie czy skarga na bezczynność nie wstrzymują wygaśnięcia decyzji. Wewnętrznym wzorem obciążenia organu zwłoką jest art. 31 ust. 9.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli po złożeniu wniosku kontynuacyjnego, o którym mowa w ust. 1, następuje wygaśnięcie dotychczasowej decyzji dotyczącej refundacji leku, środka spożywczego specjalnego przeznaczenia żywieniowego lub wyrobu medycznego, minister właściwy do spraw zdrowia umarza postępowanie wszczęte na podstawie tego wniosku.",
+     "akt": "DU/2011/696",
+     "jednostka": "art. 25c ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku wniosków, o których mowa w art. 24 ust. 1 pkt 1, 1a i 1b, które dotyczą leku, środka spożywczego specjalnego przeznaczenia żywieniowego, wyrobu medycznego znajdującego się w wykazie, o którym mowa w art. 37 ust. 1, w danym wskazaniu (wniosek kontynuacyjny), wnioskodawca ma obowiązek złożyć je najpóźniej na 180 dni przed wygaśnięciem dotychczasowych decyzji.",
+     "akt": "DU/2011/696",
+     "jednostka": "art. 25c ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw zdrowia może z urzędu, w drodze postanowienia, zawiesić postępowanie wszczęte na podstawie wniosku, o którym mowa w art. 24 ust. 1, na okres niedłuższy niż 90 dni, jeżeli wymaga tego interes społeczny.",
+     "akt": "DU/2011/696",
+     "jednostka": "art. 31 ust. 3b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli wniosek, o którym mowa w art. 24 ust. 1 pkt 2 albo 3, nie zostanie rozpatrzony w terminie, o którym mowa odpowiednio w ust. 5 albo 7 z uwzględnieniem ust. 8, to w decyzji ustala się cenę określoną we wniosku.",
+     "akt": "DU/2011/696",
+     "jednostka": "art. 31 ust. 9",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Umorzenie postępowania kontynuacyjnego zależy od zwłoki organu, a nie wnioskodawcy",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — art. 34a ust. 1 i 2 przyznaje aptece i hurtowni prawo zwrotu towaru tylko przy decyzji skracającej okres obowiązywania (wniosek z art. 24 ust. 1 pkt 5) albo przy wygaśnięciu decyzji. Uchylenie na podstawie art. 33, które również usuwa produkt z wykazu (art. 33 ust. 3) i to z natychmiastowym skutkiem (art. 33 ust. 4), nie zostało objęte, choć ustawa konsekwentnie rozróżnia wygaśnięcie, uchylenie i skrócenie (art. 11 ust. 5a, art. 33 ust. 1a, art. 37a). Przepis przyznaje uprawnienie cywilne między przedsiębiorcami, więc nie rozszerza się go wykładnią na uchylenie. Przy sztywnych cenach i marżach (art. 8) apteka zostaje z zapasem, którego nie może zwrócić; rękojmia z KC utraty refundacji nie obejmuje. To realna strata finansowa w przewidywalnej sytuacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Podmiot prowadzący aptekę, który posiada lek, środek spożywczy specjalnego przeznaczenia żywieniowego lub wyrób medyczny objęty refundacją w kategorii dostępności refundacyjnej, o której mowa w art. 6 ust. 1 pkt 1, dla którego została wydana decyzja administracyjna, o której mowa w art. 24 ust. 1 pkt 5, albo dla którego wygasła decyzja administracyjna o objęciu refundacją, nabyty przed tymi zmianami, może w terminie 30 dni od daty obowiązywania wykazu ustalonego w nowym obwieszczeniu, o którym mowa w art. 37 ust. 1, zwrócić lek, środek spożywczy specjalnego przeznaczenia żywieniowego lub wyrób medyczny podmiotowi, od którego nabył dany lek, środek lub wyrób, z żądaniem zwrotu zapłaconej ceny.",
+     "akt": "DU/2011/696",
+     "jednostka": "art. 34a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ostateczna decyzja uchylająca decyzję administracyjną o objęciu refundacją stanowi podstawę aktualizacji wykazów, o których mowa w art. 37.",
+     "akt": "DU/2011/696",
+     "jednostka": "art. 33 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzja uchylająca decyzję administracyjną o objęciu refundacją leku, środka spożywczego specjalnego przeznaczenia żywieniowego, wyrobu medycznego podlega natychmiastowemu wykonaniu.",
+     "akt": "DU/2011/696",
+     "jednostka": "art. 33 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "może on być rozliczany w sposób określony w tym instrumencie, nawet jeżeli decyzja ta wygasła albo została uchylona.",
+     "akt": "DU/2011/696",
+     "jednostka": "art. 11 ust. 5a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Prawo zwrotu towaru z art. 34a nie obejmuje uchylenia decyzji refundacyjnej",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK, ale waga niska — art. 34a ust. 1 i 2 odsyła do „decyzji administracyjnej, o której mowa w art. 24 ust. 1 pkt 5”, podczas gdy ten przepis opisuje jedynie przedmiot wniosku o skrócenie okresu obowiązywania; samą decyzję skracającą przewiduje art. 11 ust. 10. To błąd redakcyjny odesłania. Nie wywołuje on jednak realnego skutku: przy odmowie skrócenia (art. 11 ust. 11) produkt pozostaje w wykazie, więc zwrot byłby bezprzedmiotowy, co wykładnia celowościowa jednoznacznie rozstrzyga. Poprawka porządkowa do wprowadzenia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dla którego została wydana decyzja administracyjna, o której mowa w art. 24 ust. 1 pkt 5, albo dla którego wygasła decyzja administracyjna o objęciu refundacją",
+     "akt": "DU/2011/696",
+     "jednostka": "art. 34a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "skrócenie okresu obowiązywania decyzji, o której mowa w art. 11 ust. 1 albo ust. 6.",
+     "akt": "DU/2011/696",
+     "jednostka": "art. 24 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skrócenie okresu obowiązywania decyzji, o którym mowa w ust. 3 albo ust. 8, następuje w drodze decyzji ministra właściwego do spraw zdrowia.",
+     "akt": "DU/2011/696",
+     "jednostka": "art. 11 ust. 10",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 34a odsyła do „decyzji” z art. 24 ust. 1 pkt 5, który dotyczy wniosku",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.3,
+ "koszt_usd": null,
+ "proby": 1
+}

@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2013/403",
+ "tytul": "Ustawa z dnia 8 marca 2013 r. o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych",
+ "raport": "analizy/DU_2013_403.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2013_403.md": "f3af0df72c53196c482b5134d5533c63ffb227c0f901f6afb4b3494fb056f3ff",
+  "dane/ustawy/2013/2013-0403-o-przeciwdzialaniu-nadmiernym-opoznieniom-w-transakcjach-handlowych.md": "a84b81a72c4e61822778ee12d6cb324e03a9ed05232add18b9eed31826d43a78",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2013_403.json": "6ee30945ddfab292cff14bc2750db2c5c43728b35a4fd918d8c54f2d9c05910c"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1964/93 (KC), art. 471, art. 476 i art. 477 § 1",
+   "uzasadnienie": "Zarzut jest zasadny. Art. 10 ust. 1 przyznaje rekompensatę tylko od nabycia odsetek z art. 7 ust. 1 lub art. 8 ust. 1, a te wymagają braku zapłaty „w terminie określonym w umowie”. Wierzyciel z umowy bez terminu ma odsetki z art. 6 ust. 1, ale według tekstu nie ma ryczałtu 40/70/100 euro ani zwrotu nadwyżki z art. 10 ust. 2. Art. 12 ust. 1 i art. 13 ust. 1 wymieniają art. 6 ust. 1 osobno, więc wykładnia nie usuwa problemu w sposób pewny. KC daje tylko odszkodowanie, po wezwaniu dłużnika i wykazaniu szkody. Zamówienia bez terminu zapłaty są w obrocie zwyczajne, więc spór jest realny. Kwoty jednostkowe są małe, stąd waga średnia. Zgodność z dyrektywą 2011/7/UE warto sprawdzić przy pracach nad zmianą, ale lukę widać już z ustawy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wierzycielowi, od dnia nabycia uprawnienia do odsetek, o których mowa w art. 7 ust. 1 lub art. 8 ust. 1, przysługuje od dłużnika, bez wezwania, rekompensata za koszty odzyskiwania należności",
+     "akt": "DU/2013/403",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli strony transakcji handlowej nie przewidziały w umowie terminu zapłaty, wierzycielowi, bez wezwania, przysługują odsetki ustawowe za opóźnienie w transakcjach handlowych",
+     "akt": "DU/2013/403",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wierzyciel nie otrzymał zapłaty w terminie określonym w umowie.",
+     "akt": "DU/2013/403",
+     "jednostka": "art. 7 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie zwłoki dłużnika wierzyciel może żądać, niezależnie od wykonania zobowiązania, naprawienia szkody wynikłej ze zwłoki.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 477 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wierzyciel z umowy bez terminu zapłaty nie ma rekompensaty za koszty odzyskiwania należności",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2013/403, art. 7 ust. 3 i art. 13 ust. 2 pkt 2",
+   "uzasadnienie": "Zarzut jest zasadny: tekst nie rozstrzyga, czy MŚP może odejść od umowy z dużym dłużnikiem przy terminie ponad 120 dni. Art. 7 ust. 3a wymaga naruszenia ust. 2, a ust. 2 działa „z wyłączeniem ust. 2a”. Ust. 3 i art. 13 ust. 2 traktują oba naruszenia jako osobne podstawy. Można bronić wykładni, że naruszenie ust. 2a jest zarazem naruszeniem ust. 2 albo że MŚP należy się ochrona co najmniej równa. Nie jest to jednak wynik bezsporny, a wierzyciel, który błędnie wypowie umowę, ryzykuje odpowiedzialność. MŚP zachowuje odsetki po 60 dniach i ustawowy termin 60 dni, ale niepewne są wyjście z umowy i wymagalność w 7 dni (ust. 3b). KC wymaga co do zasady zwłoki i dodatkowego terminu (art. 491 § 1).",
+   "uwaga_do_kontroli": "Kontrola uznaje wadę za wynikającą wprost z tekstu i pomija wykładnię, według której „z wyłączeniem ust. 2a” wyłącza tylko możliwość umówienia dłuższego terminu, więc MŚP byłby objęty ust. 3a.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "i został ustalony z naruszeniem przepisu ust. 2.",
+     "akt": "DU/2013/403",
+     "jednostka": "art. 7 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "pod warunkiem że ustalenie to nie jest rażąco nieuczciwe wobec wierzyciela, z wyłączeniem ust. 2a.",
+     "akt": "DU/2013/403",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli termin zapłaty został określony w umowie niezgodnie z ust. 2 albo ust. 2a",
+     "akt": "DU/2013/403",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "art. 7 ust. 2a – stosuje się termin zapłaty 60 dni,",
+     "akt": "DU/2013/403",
+     "jednostka": "art. 13 ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Prawo odstąpienia od umowy z art. 7 ust. 3a może nie przysługiwać MŚP wobec dużego dłużnika",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest prawdziwy, ale błahy. Art. 13i ust. 3 odsyła do art. 105a ust. 3–5 ustawy o ochronie konkurencji i konsumentów, a ust. 3 tego artykułu jest uchylony. Działają nadal ust. 4 (treść upoważnienia) i ust. 5 (kto je wydaje), więc kontrola ma pełną podstawę. Osoby z wiadomościami specjalnymi upoważnia Prezes Urzędu wprost na podstawie art. 13i ust. 2. Doręczenie upoważnienia i okazanie legitymacji reguluje art. 105a ust. 6, stosowany przez art. 13n. Nikt nie traci prawa ani terminu, a odesłanie do uchylonego ustępu jest po prostu puste. Wystarczy poprawić zakres na „ust. 4 i 5” przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Werdykt „NIEPEWNE” był zbędny, bo uchylenie art. 105a ust. 3 widać wprost w tekście ustawy w dane/; trafna jest tylko ocena, że usterka jest nieistotna.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do upoważnień do przeprowadzenia kontroli lub do udziału w kontroli stosuje się odpowiednio przepisy art. 105a ust. 3–5 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów.",
+     "akt": "DU/2013/403",
+     "jednostka": "art. 13i ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. (uchylony)",
+     "akt": "DU/2007/331",
+     "jednostka": "art. 105a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Upoważnienie do przeprowadzenia kontroli, o której mowa w ust. 1, wydają odpowiednio: Prezes Urzędu oraz, na jego wniosek, wojewódzcy inspektorzy Inspekcji Handlowej.",
+     "akt": "DU/2007/331",
+     "jednostka": "art. 105a ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie w art. 13i ust. 3 obejmuje uchylony art. 105a ust. 3 ustawy o ochronie konkurencji i konsumentów",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.586,
+ "proby": 1
+}
