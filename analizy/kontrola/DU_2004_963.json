@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2004/963",
+ "tytul": "Ustawa z dnia 16 kwietnia 2004 r. o administrowaniu obrotem towarowym z zagranicą",
+ "raport": "analizy/DU_2004_963.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2004_963.md": "b6001174ef926d9e32a277e6c4c9b7d437a23474871e0bd8c19a453c6d19bcbb",
+  "dane/ustawy/2004/2004-0963-o-administrowaniu-obrotem-towarowym-z-zagranica.md": "acacfd282e77736a7596676dbcab6c3bd65da3f81451aed17c2e67d32bd24b19",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2004_963.json": "d61e72023c599e2665fed7a0901ecbd2de027b3b6321ea9feff4333d06317f36"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 12 ust. 1 upoważnia ministra wyłącznie do rozporządzeń „w przypadkach, o których mowa w art. 9”, podczas gdy art. 9a ust. 1 wprowadza osobny przypadek automatycznej rejestracji (towary podobne lub konkurencyjne wobec środków ochronnych z art. 8j ust. 1), nie wskazując ani organu, ani formy aktu. Art. 9a ust. 2 i art. 14 ust. 1 zakładają kompetencję ministra, lecz przy wymogu szczegółowego upoważnienia z art. 92 ust. 1 Konstytucji kompetencji nie można domniemywać. Środki ochronne wymienione w art. 8j ust. 1 (m.in. antydumpingowe i antysubsydyjne) nie mieszczą się w wyliczeniu art. 9, więc rozporządzenie wydane dla przypadku z art. 9a grozi zarzutem wydania bez podstawy ustawowej — realna niepewność aktu wykonawczego i obciążeń dla importerów.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "może określić, w drodze rozporządzenia, z uwzględnieniem ust. 2, w przypadkach, o których mowa w art. 9:",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "automatyczna rejestracja polegająca na rejestracji przez organ celny przywozu towarów z krajów trzecich może być",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 9a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w stosunku do towarów objętych środkami ochronnymi",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 9a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rozporządzenia są wydawane przez organy wskazane w Konstytucji, na podstawie szczegółowego upoważnienia zawartego w ustawie i w celu jej wykonania. Upoważnienie powinno określać organ właściwy do wydania rozporządzenia i zakres spraw przekazanych do uregulowania oraz wytyczne dotyczące treści aktu.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 92 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak upoważnienia do ustanowienia automatycznej rejestracji w przypadku z art. 9a",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna co do istnienia niejednoznaczności: ustawa dwukrotnie wyłącza część KPA (art. 4 ust. 1 w dziale II i art. 11 w przepisach ogólnych działu III), oba razy z identycznym katalogiem, lecz dział IIIA z karą pieniężną orzekaną decyzją administracyjną (art. 39a ust. 3) nie zawiera własnej klauzuli i z samego tekstu nie wynika na pewno, czy któraś klauzula ogólna go obejmuje, czy obowiązuje pełny KPA. W grę wchodzą dla strony istotne zasady (czynny udział, dowody). Nie rozstrzyga tego ani tekst ustawy, ani dostępny korpus. Sens i waga ewentualnej nowelizacji zależą od orzecznictwa oraz od tego, czy art. 39a pozostaje żywą podstawą kar.",
+   "uwaga_do_kontroli": "Werdykt trafny, ale uzasadnienie opiera się m.in. na art. 81a KPA i dziale IVa KPA (art. 189a), których nie ma w dostępnym korpusie.",
+   "do_sprawdzenia": "Orzecznictwo sądów administracyjnych (CBOSA) co do zakresu stosowania art. 4 ust. 1 i art. 11 ustawy do postępowania o karę pieniężną z art. 39a (dział IIIA); status rozporządzenia Komisji (WE) nr 245/2001 i aktualne stosowanie art. 39a.",
+   "cytaty": [
+    {
+     "tekst": "w sprawach indywidualnych rozstrzyganych w drodze decyzji administracyjnej stosuje się przepisy Kodeksu postępowania administracyjnego, z wyłączeniem art. 10, art. 57 § 5, art. 58–60, art. 75, art. 76 § 2 i 3, art. 77 § 2–4, art. 78–88 oraz art. 97–103.",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli przepisy ustawy nie stanowią inaczej, w sprawach indywidualnych rozstrzyganych w drodze decyzji administracyjnej stosuje się przepisy Kodeksu postępowania administracyjnego, z wyłączeniem art. 10, art. 57 § 5, art. 58–60, art. 75, art. 76 § 2 i 3, art. 77 § 2–4, art. 78–88 oraz art. 97–103.",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wysokość kary pieniężnej ustala, w drodze decyzji administracyjnej, Dyrektor Generalny Krajowego Ośrodka Wsparcia Rolnictwa.",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 39a ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, które przepisy KPA stosuje się w postępowaniu o karę pieniężną z art. 39a",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, lecz drobna. Dosłowne brzmienie art. 14 ust. 3 pkt 3 oraz art. 19 pkt 3, art. 20 pkt 7 i art. 21 pkt 9 łączy spójnikiem „a” warunek z rozporządzenia z brakiem wniosku o krótszy okres, co literalnie prowadziłoby do absurdu (wniosek o krótszy okres skutkowałby okresem 120 dni). Wykładnia celowościowa razem z art. 29 ust. 1 („Pozwolenia udziela się na czas określony”) jednoznacznie koryguje sens przepisu, więc usterka nie wywołuje realnego skutku dla adresatów. Poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "okres ważności pozwolenia wynosi 120 dni, chyba że w rozporządzeniu o ustanowieniu automatycznej rejestracji określono inny termin, a wnioskodawca nie wystąpił o udzielenie pozwolenia na krótszy okres, z zastrzeżeniem art. 29 ust. 3.",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 14 ust. 3 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pozwolenia udziela się na czas określony.",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 29 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wadliwa składnia przepisu o okresie ważności pozwolenia pomija wniosek o okres krótszy",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, lecz niska waga. Art. 17 ust. 5 pozwala określić transzę wyłącznie „dla importerów nietradycyjnych”, choć definicja z art. 2 pkt 11, art. 17 ust. 4 oraz art. 21 pkt 5–7 konsekwentnie obejmują importerów lub eksporterów. Przy kontyngencie wywozowym rozdysponowywanym według art. 18 ust. 1 pkt 3 minister nie może więc ograniczyć transzą eksporterów nietradycyjnych, a jeden z nich może wyczerpać kwotę gwarantowaną. Kontyngenty wywozowe są jednak rzadkie, a określenie transzy fakultatywne, więc skutek praktyczny jest nikły. Korekta redakcyjna przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw gospodarki, określając sposób rozdysponowania kontyngentu, stosownie do art. 18 ust. 1 pkt 3, może określić wielkość transzy dla importerów nietradycyjnych.",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 17 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "kontyngent jest rozdysponowywany na rzecz importerów lub eksporterów nietradycyjnych do wysokości kwoty gwarantowanej, według kolejności otrzymania wniosków;",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 21 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "importer lub eksporter nietradycyjny – importera lub eksportera wspólnotowego, który nie dokonywał obrotu z zagranicą towarem objętym kontyngentem, w określonej minimalnej ilości lub o określonej minimalnej wartości, w okresie odniesienia;",
+     "akt": "DU/2004/963",
+     "jednostka": "art. 2 pkt 11",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak podstawy do ustalenia transzy dla eksporterów nietradycyjnych",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.6,
+ "koszt_usd": null,
+ "proby": 1
+}

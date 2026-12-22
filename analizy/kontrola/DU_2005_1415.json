@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2005/1415",
+ "tytul": "Ustawa z dnia 7 lipca 2005 r. o państwowej kompensacie przysługującej ofiarom niektórych czynów zabronionych",
+ "raport": "analizy/DU_2005_1415.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2005_1415.md": "5791d09dcd3e8f86a6cd4dcc8fbb66d44c593f3da3256fe83aede9dbb30aca96",
+  "dane/ustawy/2005/2005-1415-o-panstwowej-kompensacie-przyslugujacej-ofiarom-niektorych-czynow-zabronionych.md": "8a530ec4f200788a998fd9acdd1f9900fe34056966f9e11cefe34d4600152901",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2005_1415.json": "14583254d76f83166e96a902ecd1ed603984ac3b42acfb7a295d5ad325a49d12"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPC (DU/1964/296): art. 403, art. 407 § 1, art. 415 i art. 524 § 1",
+   "uzasadnienie": "Zasadna w części: ustawa nie mówi, czy przed żądaniem zwrotu trzeba wzruszyć prawomocne postanowienie. Znalezisko przesądza, że trzeba. To niepewne, bo osobne powództwo z art. 13 ust. 3–4 przemawia za samodzielnym roszczeniem. Art. 13 nie wyłącza jednak wprost art. 365 § 1 KPC, więc pozwany ma poważny zarzut, że sąd jest związany postanowieniem. KPC daje tylko drogę wznowienia, a skargę wnosi się w trzy miesiące od poznania podstawy (art. 407 § 1). Prokurator, który najpierw wezwie do zwrotu (30 dni), a potem wytoczy powództwo, może ten termin stracić. Skarb Państwa ryzykuje utratę do 25 000 zł, a przy śmierci ofiary do 60 000 zł (art. 6 ust. 1). Odbiorca nie wie, czy prawomocne orzeczenie go chroni. Takich spraw jest zapewne niewiele, ale spór jest przewidywalny.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała kolizję, ale pominęła trzymiesięczny termin skargi o wznowienie (art. 407 § 1 KPC), który nadaje jej praktyczne znaczenie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Osoba, której przyznano kompensatę z naruszeniem przepisów ustawy, jest obowiązana ją zwrócić.",
+     "akt": "DU/2005/1415",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Powództwo dotyczące roszczenia, o którym mowa w ust. 3, wytacza w postępowaniu cywilnym prokurator.",
+     "akt": "DU/2005/1415",
+     "jednostka": "art. 13 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Orzeczenie prawomocne wiąże nie tylko strony i sąd, który je wydał, lecz również inne sądy",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 365 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skargę o wznowienie wnosi się w terminie trzymiesięcznym; termin ten liczy się od dnia, w którym strona dowiedziała się o podstawie wznowienia",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 407 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek zwrotu kompensaty nie jest powiązany z uchyleniem prawomocnego postanowienia o jej przyznaniu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPK (DU/1997/555): art. 298 § 1, art. 300 § 2 i art. 326 § 1; Prawo o prokuraturze (DU/2016/177): art. 9",
+   "uzasadnienie": "Zasadna, ale drobna. KPK odróżnia prowadzenie postępowania od nadzoru (art. 298 § 1, art. 326 § 1), a ustawa mówi tylko o prokuratorze „prowadzącym”. Rozsądna wykładnia daje jeden wynik: chodzi o prokuratora, który sprawę prowadzi lub nadzoruje, także po jej zakończeniu. Dosłowne odczytanie czyniłoby art. 10 i art. 13 ust. 2 martwymi w dużej części spraw. Przełożony może powierzać i przejmować czynności (art. 9 Prawa o prokuraturze). Ofiara nie traci informacji, bo pouczenie pokrzywdzonego obejmuje kompensatę państwową (art. 300 § 2 KPK). Zarzut, że wezwał niewłaściwy prokurator, jest słaby: powództwo wytacza po prostu „prokurator” (art. 13 ust. 4), a wezwanie można ponowić, bo ustawa nie wiąże spóźnienia z utratą roszczenia. Warto poprawić przy okazji zmiany art. 13.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi rozbieżność z KPK, ale zawyża wagę: pomija pouczenie z art. 300 § 2 KPK, możliwość ponowienia wezwania i oczywistą wykładnię celowościową.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "prokurator prowadzący postępowanie przygotowawcze w sprawie o czyn zabroniony, o którym mowa w art. 2 pkt 1, wzywa osobę, której przyznano kompensatę",
+     "akt": "DU/2005/1415",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prokurator sprawuje nadzór nad postępowaniem przygotowawczym w zakresie, w jakim go sam nie prowadzi",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 326 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "możliwościach naprawienia szkody przez oskarżonego lub uzyskania kompensaty państwowej",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 300 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prokurator przełożony może przejmować sprawy prowadzone przez prokuratorów podległych i wykonywać ich czynności",
+     "akt": "DU/2016/177",
+     "jednostka": "art. 9 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa wskazuje „prokuratora prowadzącego postępowanie przygotowawcze” także wtedy, gdy postępowanie prowadzi Policja albo zostało zakończone",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 12 zakłada, że kompensatę zawsze przyznaje sąd rejonowy. Tymczasem po apelacji może ją przyznać sąd drugiej instancji, zmieniając postanowienie (art. 518 i art. 386 § 1 w związku z art. 13 § 2 KPC). Wtedy dosłownie nie ma sądu rejonowego, „który wydał orzeczenie o przyznaniu”. Wykładnia daje jednak jeden wynik: płaci sąd rejonowy, który rozpoznawał sprawę w pierwszej instancji, bo to on jest organem właściwym (art. 8 ust. 1). Samo prawo do wypłaty, miesięczny termin i źródło pieniędzy, czyli budżet państwa, nie budzą wątpliwości. Ofiara niczego trwale nie traci. Wystarczy poprawka redakcyjna przy innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kompensata wypłacana jest przez sąd rejonowy, który wydał orzeczenie o przyznaniu kompensaty, w terminie miesiąca od dnia uprawomocnienia się orzeczenia. Wypłata następuje ze środków budżetu państwa.",
+     "akt": "DU/2005/1415",
+     "jednostka": "art. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organem właściwym w sprawach o przyznanie kompensaty jest sąd rejonowy właściwy ze względu na miejsce stałego pobytu osoby uprawnionej",
+     "akt": "DU/2005/1415",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie uwzględnienia apelacji sąd drugiej instancji zmienia zaskarżony wyrok i orzeka co do istoty sprawy.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 386 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 12 nie wskazuje sądu wypłacającego, gdy kompensatę przyznał sąd drugiej instancji",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.509,
+ "proby": 1
+}

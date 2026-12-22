@@ -1,0 +1,122 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2005/141",
+ "tytul": "Ustawa z dnia 6 stycznia 2005 r. o mniejszościach narodowych i etnicznych oraz o języku regionalnym",
+ "raport": "analizy/DU_2005_141.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2005_141.md": "9f3c712ba0c3ae0543e5a66fa49ddea8f5efd538c81731d19183ebd247ddc6cf",
+  "dane/ustawy/2005/2005-0141-o-mniejszosciach-narodowych-i-etnicznych-oraz-o-jezyku-regionalnym.md": "650357f817a6401de5b36b3016952b0f0fc62db636289d25e3a9964e0e321615",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2005_141.json": "b25801a1a8a8306dc43f69efc737ab0e76fba5b8e09a4f07455cfbd8146f5ad0"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka wynika wprost z tekstu. Art. 9 ust. 2 uzależnia używanie języka pomocniczego łącznie od progu 20% i od wpisu do Urzędowego Rejestru, w czasie teraźniejszym („jest nie mniejsza”), a art. 14 każe liczbę mieszkańców należących do mniejszości ustalać według „ostatniego spisu powszechnego” — który z każdym kolejnym spisem się zmienia. Art. 10 ust. 6 przewiduje wykreślenie gminy wyłącznie na wniosek rady gminy, więc po spadku poniżej progu gmina nadal figuruje w rejestrze, choć dosłowne brzmienie art. 9 ust. 2 przestaje być spełnione. Powstaje realny spór o prawo obywatela z art. 9 ust. 3–4 i o zasadność dodatku z art. 11 ust. 1; przez art. 19 ust. 2 problem dotyczy też języka regionalnego. Żaden inny akt w korpusie tego nie reguluje, a KPA i PPSA mają tu charakter wyłącznie proceduralny. Waga średnia: sytuacja występuje rzadko (po spisie, w pojedynczych gminach), ale gdy wystąpi, ustawa nie daje jednoznacznej odpowiedzi.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Język pomocniczy może być używany jedynie w gminach, w których liczba mieszkańców gminy należących do mniejszości, której język ma być używany jako język pomocniczy, jest nie mniejsza niż 20 % ogólnej liczby mieszkańców gminy i które zostały wpisane do Urzędowego Rejestru Gmin",
+     "akt": "DU/2005/141",
+     "jednostka": "art. 9 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przez liczbę mieszkańców gminy należących do mniejszości, o której mowa w art. 9 ust. 2, art. 10 ust. 4 i art. 12 ust. 7 pkt 1, należy rozumieć liczbę urzędowo ustaloną jako wynik ostatniego spisu powszechnego.",
+     "akt": "DU/2005/141",
+     "jednostka": "art. 14",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych na wniosek rady gminy wykreśla gminę z Urzędowego Rejestru.",
+     "akt": "DU/2005/141",
+     "jednostka": "art. 10 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, co się dzieje z gminą w Urzędowym Rejestrze, gdy nowy spis wykaże mniej niż 20% mniejszości",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Nieprecyzja terminologiczna jest realna — art. 2 ust. 1 definiuje mniejszość jako grupę obywateli, a art. 24 ust. 5–6 i art. 25 ust. 1 pkt 2 każe „mniejszości” zgłaszać kandydatów i występować z wnioskiem. Jednak wykładnia systemowa daje jeden rozsądny wynik: ta sama ustawa konsekwentnie adresuje swoje zawiadomienia do „organizacji mniejszości” (art. 24 ust. 3, art. 39, por. art. 18 ust. 5, art. 22 ust. 2, art. 31 ust. 1), więc „mniejszość zgłasza” należy czytać jako działanie przez jej organizacje. Konflikt rozbieżnych zgłoszeń zamyka art. 24 ust. 6 (minister przedstawia własnych kandydatów), więc Komisję zawsze da się powołać. Pozostała wątpliwość przy art. 25 ust. 1 pkt 2 ma nikły skutek — minister jedynie wnioskuje o odwołanie do Prezesa Rady Ministrów. Waga niska; poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola pominęła, że ustawa sama w art. 24 ust. 3 i art. 39 adresuje czynności do „organizacji mniejszości”, co wykładnią systemową rozwiązuje większość zarzutu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Mniejszością narodową, w rozumieniu ustawy, jest grupa obywateli polskich, która spełnia łącznie następujące warunki:",
+     "akt": "DU/2005/141",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Poszczególne mniejszości, o których mowa w art. 2, oraz społeczność posługująca się językiem, o którym mowa w art. 19, zgłaszają ministrowi właściwemu do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych swoich kandydatów na członków Komisji Wspólnej",
+     "akt": "DU/2005/141",
+     "jednostka": "art. 24 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw wyznań religijnych oraz mniejszości narodowych i etnicznych zawiadamia organy, o których mowa w ust. 1 pkt 1, oraz organizacje mniejszości oraz społeczności posługującej się językiem, o którym mowa w art. 19, o zamiarze wystąpienia do Prezesa Rady Ministrów z wnioskiem",
+     "akt": "DU/2005/141",
+     "jednostka": "art. 24 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kandydatów do Komisji Wspólnej mają zgłaszać „mniejszości”, które nie mogą działać jako podmiot",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Rozbieżność terminologiczna jest w tekście: członkowie Komisji to „przedstawiciele mniejszości” (art. 24 ust. 1 pkt 2, art. 30a ust. 1), a zwrot kosztów przysługuje „przedstawicielom organizacji mniejszości uczestniczącym w pracach Komisji” (art. 29 ust. 2). Wykładnia celowościowa daje jednak rozsądny wynik: „uczestniczącym w pracach Komisji Wspólnej” obejmuje członków, którzy co do zasady wywodzą się z organizacji (art. 24 ust. 3). Przypadek członka bez żadnej organizacji (kandydat ministra z art. 24 ust. 6) to margines, a spór dotyczy zwrotu kosztów kilku podróży rocznie. Usterka redakcyjna bez istotnego skutku — do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przedstawiciele mniejszości w liczbie:",
+     "akt": "DU/2005/141",
+     "jednostka": "art. 24 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedstawicielom organizacji mniejszości oraz społeczności posługującej się językiem, o którym mowa w art. 19, uczestniczącym w pracach Komisji Wspólnej przysługuje zwrot kosztów podróży i noclegów",
+     "akt": "DU/2005/141",
+     "jednostka": "art. 29 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwrot kosztów podróży przysługuje „przedstawicielom organizacji mniejszości”, a członkami Komisji są „przedstawiciele mniejszości”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.6,
+ "koszt_usd": null,
+ "proby": 1
+}

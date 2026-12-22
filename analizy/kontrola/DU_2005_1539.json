@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2005/1539",
+ "tytul": "Ustawa z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych",
+ "raport": "analizy/DU_2005_1539.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2005_1539.md": "bc7ba0cb9a111877689f6cf0ee7d2b47c55b07d78fe50a2fc5decd9a2f2ed090",
+  "dane/ustawy/2005/2005-1539-o-ofercie-publicznej-i-warunkach-wprowadzania-instrumentow-finansowych-do-zorgan.md": "68322459ada12246bb40c5dc20fc6f10404579f516625398ff5717b3a547d42b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2005_1539.json": "c64f8999026d26cb20b46e4cb2d226351750321f1839a063c8afff86958b6493"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna. Art. 58 ust. 1b rozciąga na emitentów z OTF i uczestników rynku uprawnień tylko ust. 1. Ten dotyczy raportów z rynku regulowanego i obowiązków spółek publicznych, których te podmioty z tego tytułu nie mają. Informacje poufne są w ust. 1a, a on wymienia wyłącznie emitentów z rynku regulowanego i ASO. Tymczasem art. 58 ust. 2 pkt 2 i art. 96 ust. 1m zakładają, że uczestnik rynku uprawnień podlega ust. 1a. Wola ustawodawcy jest czytelna, ale kara do 4 145 600 zł wymagałaby zastąpienia wskazanego ustępu innym, co ukarany może skutecznie podważać. Art. 96 ust. 1j karze za naruszenie art. 17 rozporządzenia 596/2014, a nie za pominięcie agencji informacyjnej. Krąg adresatów jest wąski, więc waga jest średnia. Poprawka jest prosta: „ust. 1a” zamiast „ust. 1”.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1b. Przepis ust. 1 stosuje się do emitenta papierów wartościowych, które są przedmiotem obrotu na zorganizowanej platformie obrotu, oraz uczestnika rynku uprawnień do emisji.",
+     "akt": "DU/2005/1539",
+     "jednostka": "art. 58 ust. 1b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli uczestnik rynku uprawnień do emisji nie wykonuje albo nienależycie wykonuje obowiązki, o których mowa w art. 58 ust. 1a, Komisja może nałożyć karę pieniężną do wysokości 4 145 600 zł.",
+     "akt": "DU/2005/1539",
+     "jednostka": "art. 96 ust. 1m",
+     "zgodny": true
+    },
+    {
+     "tekst": "obowiązki przekazywania do publicznej wiadomości informacji, o których mowa w art. 19 ust. 3 rozporządzenia 596/2014, oraz informacji poufnych wykonują za pośrednictwem jednej agencji informacyjnej lub większej liczby agencji informacyjnych.",
+     "akt": "DU/2005/1539",
+     "jednostka": "art. 58 ust. 1a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 58 ust. 1b odsyła do ust. 1 zamiast do ust. 1a, przez co obowiązek z ust. 1a i kara z art. 96 ust. 1m nie mają adresata",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna. Art. 77g pkt 2 zakazuje wzywającemu zbywania akcji w trakcie wezwania, ale art. 97 ust. 1 pkt 9a karze tylko za naruszenie pkt 1 i 3. Art. 97 ust. 1 pkt 3b mówi o zbywaniu, lecz odsyła do art. 77d, który ustala jedynie terminy transakcji i rozliczenia. Trudno uznać lukę za celową: skoro ustawodawca karze za zbywanie akcji z naruszeniem przepisów o wezwaniu, odesłanie do art. 77d wygląda na pomyłkę. Kary nie można oprzeć na domyśle. Art. 89 ust. 2b dotyczy tylko nabycia lub objęcia akcji. Nieważność z art. 58 KC nie daje Komisji kary i przy obrocie giełdowym słabo chroni akcjonariuszy. Naruszenia będą rzadkie, ale mogą wpływać na kurs i decyzje inwestorów. Najprościej poprawić odesłanie w pkt 3b albo dopisać pkt 2 do katalogu kar.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) nie mogą zbywać akcji spółki publicznej, której dotyczy wezwanie, ani zawierać umów, z których mógłby wynikać obowiązek zbycia przez nie tych akcji;",
+     "akt": "DU/2005/1539",
+     "jednostka": "art. 77g pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3b) bezpośrednio lub pośrednio nabywa lub zbywa akcje z naruszeniem art. 77d,",
+     "akt": "DU/2005/1539",
+     "jednostka": "art. 97 ust. 1 pkt 3b",
+     "zgodny": true
+    },
+    {
+     "tekst": "9a) bezpośrednio lub pośrednio nabywa lub obejmuje akcje z naruszeniem art. 77g pkt 1 lub 3 albo art. 88a,",
+     "akt": "DU/2005/1539",
+     "jednostka": "art. 97 ust. 1 pkt 9a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Transakcja nabycia akcji objętych zapisami złożonymi w ramach wezwania następuje nie później niż w terminie 3 dni roboczych od dnia zakończenia przyjmowania zapisów.",
+     "akt": "DU/2005/1539",
+     "jednostka": "art. 77d ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz zbywania akcji przez wzywającego w trakcie wezwania (art. 77g pkt 2) nie ma sankcji administracyjnej, a art. 97 ust. 1 pkt 3b odsyła do art. 77d, który nie zawiera zakazu nabywania ani zbywania",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna, ale błaha. Ustawa o ofercie nie przewiduje zatwierdzania memorandum: w art. 37b i 40 emitent sam je udostępnia, a w art. 38b tylko składa je Komisji. Opłata z art. 93b nie ma więc w tej ustawie przedmiotu, także w brzmieniu od 11.02.2027 r. Nikt jednak nie traci: bez wniosku o zatwierdzenie nie ma podstawy do pobrania 3000 euro. Znalezisko błędnie podaje, że poza tą ustawą takie zatwierdzanie wspomina tylko KSH. Mówi o nim też art. 118 ust. 3 ustawy o funduszach inwestycyjnych, ale art. 118 ust. 1 odsyła co do zatwierdzania do ustawy o ofercie, która procedury nie zawiera. Przepisy trzeba uporządkować łącznie, przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola pozostawiła sprawę nierozstrzygniętą z powodu niepełnego wyciągu, choć pełny tekst ustawy zawiera art. 40 i 93b–93c i pozwala potwierdzić usterkę jako drobną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wniosek o zatwierdzenie memorandum informacyjnego podlega opłacie w wysokości równowartości w złotych 3000 euro.",
+     "akt": "DU/2005/1539",
+     "jednostka": "art. 93b",
+     "zgodny": true
+    },
+    {
+     "tekst": "emitent lub oferujący składa do Komisji memorandum informacyjne sporządzone w formie jednolitego dokumentu w języku polskim.",
+     "akt": "DU/2005/1539",
+     "jednostka": "art. 38b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Z wnioskiem o zatwierdzenie prospektu emisyjnego lub memorandum informacyjnego, o których mowa w ust. 1, występuje towarzystwo",
+     "akt": "DU/2004/1546",
+     "jednostka": "art. 118 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Opłata za „zatwierdzenie memorandum informacyjnego”, którego ustawa nie przewiduje",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.741,
+ "proby": 1
+}

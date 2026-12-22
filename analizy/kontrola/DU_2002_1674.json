@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2002/1674",
+ "tytul": "Ustawa z dnia 30 października 2002 r. o zaopatrzeniu z tytułu wypadków lub chorób zawodowych powstałych w szczególnych okolicznościach.",
+ "raport": "analizy/DU_2002_1674.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2002_1674.md": "016b061e2077698df0bcf9d851e9140bbb3641500079026ac7de5aa37eff4dcc",
+  "dane/ustawy/2002/2002-1674-o-zaopatrzeniu-z-tytulu-wypadkow-lub-chorob-zawodowych-powstalych-w-szczegolnych.md": "2616dc774975e85c0f44d491afd2294705c4fd0119db9488896df3e9c0d7a8ee",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2002_1674.json": "bcb7c779448a92f3a3590ca0add6ae68a6b88e19395b2d8c3a8beabb11985875"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "art. 95a ust. 2 pkt 1 i ust. 9 pkt 6 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (DU/1998/1118)",
+   "uzasadnienie": "Zasadna. Art. 8 ust. 5 DU/2002/1674 jest dosłowną kopią art. 25 ust. 6 ustawy wypadkowej (DU/2002/1673) i mówi o rencie rodzinnej „z ubezpieczenia wypadkowego”, której ta ustawa nie przyznaje — jej świadczenia finansuje budżet państwa (art. 12 ust. 1). Wdowa lub wdowiec z rentą rodzinną z tej ustawy i rentą z odrębnych przepisów nie mieści się ani w art. 8 ust. 4, ani w ust. 5, więc przed wiekiem emerytalnym dostaje jedno świadczenie (art. 8 ust. 2). Lukę łata tylko art. 95a ustawy o FUS, i to dopiero po osiągnięciu wieku emerytalnego (art. 95a ust. 2 pkt 1) z limitem trzykrotności (ust. 4). Asymetria wobec art. 8 ust. 4 oraz art. 68aa ust. 1 pkt 7 ustawy o sus wskazują na błąd kopii, nie celowy wybór. Skutek: realna strata 25% świadczenia dla małej, konkretnej grupy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Osobie uprawnionej do renty rodzinnej z ubezpieczenia wypadkowego, jeśli prawo do niej nabyła z tytułu bycia wdową lub wdowcem pozostałym po osobie wskazanej w tych przepisach, oraz do przysługującej na podstawie odrębnych przepisów renty z tytułu niezdolności do pracy, wojskowej renty inwalidzkiej albo policyjnej renty inwalidzkiej wypłaca się, zależnie od jej wyboru:",
+     "akt": "DU/2002/1674",
+     "jednostka": "art. 8 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Świadczenia określone w ustawie są finansowane ze środków budżetu państwa.",
+     "akt": "DU/2002/1674",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie zbiegu prawa do renty określonej w ustawie z prawem do emerytury lub renty przysługującej na podstawie odrębnych przepisów wypłaca się jedno świadczenie – wyższe lub wybrane przez osobę uprawnioną.",
+     "akt": "DU/2002/1674",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osobie uprawnionej do renty rodzinnej z ubezpieczenia wypadkowego, jeśli prawo do niej nabyła z tytułu bycia wdową lub wdowcem pozostałym po osobie wskazanej w tych przepisach, oraz do przysługującej na podstawie odrębnych przepisów renty z tytułu niezdolności do pracy, wojskowej renty inwalidzkiej albo policyjnej renty inwalidzkiej wypłaca się, zależnie od jej wyboru:",
+     "akt": "DU/2002/1673",
+     "jednostka": "art. 25 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoba uprawniona ma prawo do wypłaty świadczeń na zasadach określonych w ust. 1 w przypadku: 1) osiągnięcia wieku emerytalnego określonego w art. 24 ust. 1;",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 95a ust. 2 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 8 ust. 5 dotyczy renty spoza ustawy i nie obejmuje renty rodzinnej przyznanej na jej podstawie",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Ustawa przyznaje nieubezpieczonym poszkodowanym świadczenia opieki zdrowotnej (art. 3 ust. 1 pkt 3) i wskazuje płatnika (art. 12 ust. 5), ale art. 12 ust. 2 powierza ZUS przyznawanie i wypłatę tylko świadczeń z pkt 1, 2, ust. 4 i art. 5, a ustawa nie określa, kto rozlicza udzielone świadczenia, według jakich stawek i na podstawie jakiego dokumentu. Ustawa o świadczeniach opieki zdrowotnej tej grupy nie obejmuje: nie ma jej w wykazie art. 12, delegacja art. 13a dotyczy tylko grup z art. 12 pkt 5 i 10–12 oraz art. 12a, a osoba nieubezpieczona nie jest świadczeniobiorcą z art. 2 ust. 1. Art. 11 ust. 3 daje tylko decyzję ZUS. Prawo z art. 3 ust. 1 pkt 3 pozostaje więc bez ustawowego trybu realizacji wobec świadczeniodawcy; praktyka administracyjna może łagodzić skutek, ale ustawowej luki nie usuwa.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "świadczenia opieki zdrowotnej określone w przepisach o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, w zakresie niezbędnym do leczenia następstw wypadku lub choroby zawodowej, pod warunkiem że osoby te nie są objęte ubezpieczeniem zdrowotnym.",
+     "akt": "DU/2002/1674",
+     "jednostka": "art. 3 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Świadczenia, o których mowa w art. 3 ust. 1 pkt 1 i 2, w ust. 4 oraz w art. 5, przyznaje i wypłaca Zakład Ubezpieczeń Społecznych na wniosek osoby uprawnionej do tych świadczeń.",
+     "akt": "DU/2002/1674",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Świadczenia, o których mowa w art. 3 ust. 1 pkt 3, są finansowane ze środków pozostających w dyspozycji ministra właściwego do spraw zdrowia.",
+     "akt": "DU/2002/1674",
+     "jednostka": "art. 12 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw zdrowia w porozumieniu z Ministrem Sprawiedliwości oraz ministrem właściwym do spraw wewnętrznych określi, w drodze rozporządzenia, sposób i tryb finansowania z budżetu państwa świadczeń opieki zdrowotnej, o których mowa w art. 12 pkt 5 i 10–12 oraz art. 12a, uwzględniając zasady i sposób wydatkowania środków publicznych oraz konieczność zapewnienia skuteczności udzielania świadczeń opieki zdrowotnej.",
+     "akt": "DU/2004/2135",
+     "jednostka": "art. 13a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu finansowania i rozliczania świadczeń opieki zdrowotnej z art. 3 ust. 1 pkt 3",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 2 ust. 1 pkt 7 używa określeń „szkoła wyższa” i „studia doktoranckie”, podczas gdy Prawo o szkolnictwie wyższym i nauce posługuje się pojęciami „uczelnia” i „szkoła doktorska” (art. 198 ust. 1), a zaopatrzenie uczestników studiów doktoranckich wygasło z dniem 31 grudnia 2023 r. (art. 289 przepisów wprowadzających, DU/2018/1669). W korpusie nie ma ogólnej reguły zastępującej „szkołę wyższą” przez „uczelnię”, ale wykładnia funkcjonalna daje tu oczywisty wynik, a wygasła przesłanka nie wywołuje szkodliwych skutków dla adresatów. Poprawka czysto porządkowa, do wykonania przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w czasie zajęć dydaktycznych, wychowawczych lub opiekuńczych realizowanych przez jednostki organizacyjne systemu oświaty, zajęć w szkole wyższej lub zajęć na studiach doktoranckich albo w czasie odbywania praktyki przewidzianej organizacją studiów lub nauki;",
+     "akt": "DU/2002/1674",
+     "jednostka": "art. 2 ust. 1 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uczestnicy studiów doktoranckich rozpoczętych przed rokiem akademickim 2019/2020 podlegają zaopatrzeniu z tytułu wypadków lub chorób zawodowych powstałych w szczególnych okolicznościach oraz powszechnemu ubezpieczeniu zdrowotnemu realizowanemu i finansowanemu na zasadach dotychczasowych, jednak nie dłużej niż do dnia 31 grudnia 2023 r.",
+     "akt": "DU/2018/1669",
+     "jednostka": "art. 289",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kształcenie doktorantów przygotowuje do uzyskania stopnia doktora i odbywa się w szkole doktorskiej.",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 198 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nieaktualne określenia „szkoła wyższa” i „studia doktoranckie” w art. 2 ust. 1 pkt 7",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.8,
+ "koszt_usd": null,
+ "proby": 1
+}

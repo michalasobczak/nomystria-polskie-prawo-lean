@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2005/67",
+ "tytul": "Ustawa z dnia 17 grudnia 2004 r. o prawie pomocy w postępowaniu w sprawach cywilnych prowadzonym w państwach członkowskich Unii Europejskiej oraz o prawie pomocy w celu ugodowego załatwienia sporu przed wszczęciem takiego postępowania",
+ "raport": "analizy/DU_2005_67.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2005_67.md": "53a60e1b2caf5df7c7a2a9e452357613ef35cc7cf91fbaf5405362506caea3e0",
+  "dane/ustawy/2005/2005-0067-o-prawie-pomocy-w-postepowaniu-w-sprawach-cywilnych-prowadzonym-w-panstwach-czlo.md": "c2728649fd1c8e8467c6b643f0f5b96756596355242726d550b10ae062934c4e",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2005_67.json": "0bfe80206e2301722755fe0be3421454b440557df42a8328add312fe7a656cde"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Drobna luka redakcyjna. Art. 30 rzeczywiście nie wymienia zwrotu wniosku (art. 23 ust. 3) ani odmowy przekazania (art. 24 ust. 1). Skutek jest jednak znikomy. Pomoc z art. 26 pkt 2 służy tylko potrzebom postępowania zagranicznego, do czasu przejęcia sprawy przez tamtejszy organ. Po prawomocnym zwrocie lub odmowie pełnomocnik nie ma więc w tej sprawie dalszych zadań, chyba że wnioskodawca ponowi wniosek, a wtedy dalsza pomoc jest zgodna z celem ustawy. Nikt nie traci prawa ani terminu, a znalezisko nie wskazuje konkretnej straty. Wynagrodzenie zależy od stawek za czynności (art. 16 ust. 2 pkt 1 w związku z art. 27), a nie od samego trwania umocowania. Rozbieżność między art. 26 pkt 2 a art. 30 da się pogodzić: art. 30 jako przepis szczególny chroni czynności podjęte przed zawiadomieniem. Obowiązek zawiadomienia przez sąd wynika z art. 30 pośrednio.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi lukę w art. 30, ale uznaje ją za istotną bez wskazania realnej straty i pomija cel pomocy z art. 26 pkt 2 oraz zasady wynagradzania z art. 16 ust. 2 pkt 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "działa do chwili, w której zostanie poinformowany przez sąd o otrzymaniu wniosku o przyznanie prawa pomocy w innym państwie członkowskim przez właściwy organ tego państwa.",
+     "akt": "DU/2005/67",
+     "jednostka": "art. 30",
+     "zgodny": true
+    },
+    {
+     "tekst": "ustanowienia adwokata albo radcy prawnego w celu udzielenia przez niego wnioskodawcy pomocy prawnej w Rzeczypospolitej Polskiej na potrzeby postępowania, które ma być wszczęte lub jest prowadzone w innym państwie członkowskim",
+     "akt": "DU/2005/67",
+     "jednostka": "art. 26 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wynagrodzenie odpowiednio według stawek opłat za czynności adwokatów albo czynności radców prawnych ustanowionych z urzędu, określone w odrębnych przepisach;",
+     "akt": "DU/2005/67",
+     "jednostka": "art. 16 ust. 2 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Umocowanie pełnomocnika z art. 26 pkt 2 nie wygasa, gdy wniosku nie przekazano za granicę",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2005/67 art. 25 ust. 1 in fine (początek terminu przekazania); DU/2005/1398 art. 112 ust. 1 w związku z art. 3 DU/2005/67 (kolejność czynności, tylko w drodze odpowiedniego stosowania)",
+   "uzasadnienie": "Zasadna co do zwrotu kosztów i kolejności czynności. Art. 22 każe złożyć wniosek i dokumenty od razu w obcym języku, a brak grozi zwrotem (art. 23 ust. 3). Osoba uboga, która spełni ten wymóg, płaci tłumaczowi przed rozpoznaniem wniosku o zwolnienie z art. 26 pkt 1. Art. 16 ust. 1 wprost przewiduje zwrot takich kosztów, lecz art. 27 odsyła tylko do art. 16 ust. 2. Sąd może więc odmówić zwrotu, choć szersza wykładnia słów „ponosi koszty” też jest możliwa. Ustawa nie mówi, że wniosek o zwolnienie wstrzymuje wezwanie do usunięcia braków. Art. 112 ust. 1 ustawy o kosztach sądowych pomaga tylko przez analogię, bo dotyczy powoda i pozwu. Niezasadny jest zarzut co do terminu: przy brakach 15 dni biegnie od ich usunięcia (art. 25 ust. 1).",
+   "uwaga_do_kontroli": "Kontrola pomija końcową część art. 25 ust. 1, która wyznacza początek terminu po usunięciu braków, oraz art. 112 ust. 1 ustawy o kosztach sądowych, który częściowo łagodzi problem kolejności czynności.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dokumenty te składa się także w tłumaczeniu na język wymagany przez prawo państwa członkowskiego, do którego wniosek ma być przekazany",
+     "akt": "DU/2005/67",
+     "jednostka": "art. 22 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie nieusunięcia przez wnioskodawcę w terminie braków przewodniczący zwraca wniosek.",
+     "akt": "DU/2005/67",
+     "jednostka": "art. 23 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "a ponadto zwrot poniesionych przez wnioskodawcę kosztów tłumaczenia dokumentów niezbędnych do rozpatrzenia wniosku o przyznanie prawa pomocy.",
+     "akt": "DU/2005/67",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skarb Państwa ponosi koszty ustanowienia adwokata albo radcy prawnego oraz tłumaczenia, o którym mowa w art. 26 pkt 1. Przepis art. 16 ust. 2 stosuje się odpowiednio.",
+     "akt": "DU/2005/67",
+     "jednostka": "art. 27",
+     "zgodny": true
+    },
+    {
+     "tekst": "a jeżeli wniosek wymagał poprawienia lub uzupełnienia – w terminie 15 dni od dnia usunięcia jego braków.",
+     "akt": "DU/2005/67",
+     "jednostka": "art. 25 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie wstrzymuje biegu toczącego się postępowania, chyba że chodzi o zwolnienie powoda od kosztów sądowych na skutek wniosku zgłoszonego w pozwie lub przed wytoczeniem powództwa.",
+     "akt": "DU/2005/1398",
+     "jednostka": "art. 112 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak reguły łączącej wymóg tłumaczenia z prawem pomocy na tłumaczenie oraz brak zwrotu kosztów tłumaczenia poniesionych przez wnioskodawcę",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.446,
+ "proby": 1
+}

@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2005/565",
+ "tytul": "Ustawa z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne",
+ "raport": "analizy/DU_2005_565.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2005_565.md": "fccce12edad5803da00ff9962c515f66dbc2a08ef07314acd2332af7c5e5ea0d",
+  "dane/ustawy/2005/2005-0565-o-informatyzacji-dzialalnosci-podmiotow-realizujacych-zadania-publiczne.md": "176f2496d523e6a5fcba0711b70336f1f3f795c25362055a8667d803331774d4",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2005_565.json": "676d582ff25d7aaa7054c8df93fc99d46899f0934a4be7b3460e7f71bf961e0f"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2005/565 art. 20n ust. 2 pkt 2 oraz art. 20i ust. 1 pkt 1",
+   "uzasadnienie": "Zasadna. Art. 20m ust. 2 wymaga łącznie trzech warunków, w tym rozliczalności (pkt 1) i zabezpieczeń (pkt 2). Art. 20n ust. 2 pkt 3 pozwala cofnąć dostęp tylko przy braku warunku z pkt 3. Przesłanka z art. 20n ust. 2 pkt 2 (brak uzasadnienia dalszej wymiany) jest otwarta, ale jej przykład dotyczy zaprzestania zadań, więc oparcie na niej decyzji z powodu złych zabezpieczeń jest sporne. Art. 20i ust. 1 pkt 1 nakazuje chronić rejestr, lecz nie daje przesłanki decyzji. Przy podobnych warunkach art. 51 ust. 1 pkt 2 ustawy o ewidencji ludności obejmuje cofnięciem wszystkie. Skutek: po incydencie minister ryzykuje uchylenie decyzji, a dane osób, które podały je dobrowolnie, są słabiej chronione. Sytuacja rzadka, ale przewidywalna, a poprawka prosta.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie rozważyła otwartej przesłanki z art. 20n ust. 2 pkt 2, czyli najsilniejszego argumentu przeciw znalezisku.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "jeżeli nie zostały spełnione warunki, o których mowa w art. 20m ust. 2 pkt 3",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 20n ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "posiada zabezpieczenia techniczne i organizacyjne właściwe dla przetwarzania danych osobowych",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 20m ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w szczególności w przypadku gdy podmiot lub organ zaprzestał realizacji usług lub zadań, o których mowa w art. 20h ust. 2",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 20n ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "albo cofa zgodę na ich udostępnianie za pomocą urządzeń teletransmisji danych, jeżeli warunki te przestały być spełniane – w drodze decyzji administracyjnej",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 51 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak podstawy do cofnięcia dostępu do rejestru danych kontaktowych podmiotowi, który utracił zabezpieczenia danych",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2005/565 art. 17j (tryb działania Komitetu w regulaminie) oraz art. 17a ust. 2 i 5 (zwolnienie z opiniowania)",
+   "uzasadnienie": "Wynik zależy od regulaminu Komitetu. Ustawa rzeczywiście nie podaje terminu opinii ani skutku zwłoki, a bez pozytywnej opinii nie wolno realizować ani finansować przedsięwzięcia (art. 17b ust. 1). Dotyczy to także np. uczelni i sądów powszechnych. Art. 17j celowo przekazuje jednak tryb działania do regulaminu. Regulamin nie wiąże podmiotów zewnętrznych (art. 93 ust. 1 Konstytucji), ale może związać terminem sam Komitet. Jeśli termin tam jest i działa, zostaje tylko brak skutku jego przekroczenia, a to może być świadomy wybór: milcząca zgoda osłabiłaby kontrolę wydatków. Jeśli terminu nie ma, luka jest realna i warta zmiany. Zwolnienie z art. 17a ust. 2 wymaga szczególnego interesu publicznego, więc nie zastępuje środka na bezczynność.",
+   "uwaga_do_kontroli": "Kontrola słusznie wskazała, że regulamin nie wiąże podmiotów zewnętrznych, ale pominęła, że może związać terminem sam Komitet i że jego treści nie sprawdzono.",
+   "do_sprawdzenia": "Regulamin Komitetu do spraw Cyfryzacji zatwierdzony uchwałą Rady Ministrów na podstawie art. 17j: czy określa termin wydania opinii o założeniach przedsięwzięcia, tryb uzupełnień i skutek zwłoki; pomocniczo orzecznictwo sądów administracyjnych o dopuszczalności skargi na bezczynność Komitetu.",
+   "cytaty": [
+    {
+     "tekst": "pozytywna opinia Komitetu dotycząca założeń przedsięwzięcia stanowi warunek niezbędny do realizacji takiego przedsięwzięcia informatycznego oraz jego finansowania ze środków publicznych",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 17b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Szczegółowy sposób i tryb działania Komitetu jest określony w regulaminie przyjętym przez Komitet i zatwierdzonym uchwałą Rady Ministrów.",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 17j",
+     "zgodny": true
+    },
+    {
+     "tekst": "mają charakter wewnętrzny i obowiązują tylko jednostki organizacyjnie podległe organowi wydającemu te akty",
+     "akt": "Konstytucja",
+     "jednostka": "art. 93 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu na opinię Komitetu do spraw Cyfryzacji, od której zależy realizacja i finansowanie przedsięwzięcia",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale błaha. Art. 19a ust. 2b odsyła do banku lub przedsiębiorcy „o którym mowa w ust. 1”, a ust. 1 mówi tylko o zapewnianiu funkcjonowania ePUAP. Podmioty te wprowadza ust. 2a. Bliźniaczy art. 20c ust. 9 odsyła prawidłowo do ustępu o zgodzie (ust. 8). Sens przepisu jest jednak oczywisty: ust. 2a mówi o udzieleniu zgody, ust. 2b o sprawdzaniu warunków, ust. 2c o cofnięciu zgody, a wszystkie trzy odwołują się do przepisów wydanych na podstawie ust. 3. Innego banku ani przedsiębiorcy ten artykuł nie dotyczy. Cofnięcie zgody ma własną, poprawną podstawę w ust. 2c, więc błąd nikogo nie pozbawia prawa ani nie blokuje ministra. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw informatyzacji może sprawdzać, czy bank krajowy lub inny przedsiębiorca, o którym mowa w ust. 1, spełnia warunki",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 19a ust. 2b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw informatyzacji zapewnia funkcjonowanie ePUAP.",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 19a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw informatyzacji cofa zgodę, o której mowa w ust. 2a, w przypadku gdy bank krajowy lub inny przedsiębiorca nie spełnia warunków",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 19a ust. 2c",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie w art. 19a ust. 2b do ust. 1, w którym nie ma mowy o banku krajowym ani innym przedsiębiorcy",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale bez praktycznego skutku. Art. 61 ust. 2 pkt 3 wyłącza regułę interpretacyjną z ust. 1 wobec ustawy o elektronicznych instrumentach płatniczych, która według przypisu 7 utraciła moc 7 października 2013 r. Odesłanie jest dziś w zasadzie martwe. Nikt nie traci prawa, pieniędzy ani terminu. Sama reguła z ust. 1 działa tylko „w przypadku wątpliwości interpretacyjnych” i tylko w przepisach dotyczących informatyzacji, więc pytanie, czy wyłączenie powinno objąć ustawę o usługach płatniczych, też ma znaczenie głównie teoretyczne. Uchylenie pkt 3 można dołączyć do innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "ustawy z dnia 12 września 2002 r. o elektronicznych instrumentach płatniczych (Dz. U. z 2012 r. poz. 1232)",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 61 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa utraciła moc z dniem 7 października 2013 r. na podstawie art. 38 ustawy z dnia 12 lipca 2013 r.",
+     "akt": "DU/2005/565",
+     "jednostka": "przypis 7 do art. 61 ust. 2 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyłączenie w art. 61 ust. 2 pkt 3 odsyła do ustawy, która utraciła moc w 2013 r.",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.627,
+ "proby": 1
+}
