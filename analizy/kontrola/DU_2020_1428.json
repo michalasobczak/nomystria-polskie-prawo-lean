@@ -1,0 +1,158 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2020/1428",
+ "tytul": "Ustawa z dnia 14 sierpnia 2020 r. o świadczeniu pieniężnym przysługującym osobom zesłanym lub deportowanym przez władze Związku Socjalistycznych Republik Radzieckich",
+ "raport": "analizy/DU_2020_1428.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2020_1428.md": "8a6d561fa730986b2d41760dce89d90bc4c42b2268ae95c5e4dbf09d6325d884",
+  "dane/ustawy/2020/2020-1428-o-swiadczeniu-pienieznym-przyslugujacym-osobom-zeslanym-lub-deportowanym-przez-w.md": "0cd73b74e257410ce0fed636bab94339f9fc852e252f2e32e10b4386be8df330",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2020_1428.json": "f7f3fc97ee84cf260d825612057509a658ff3266ee0cf401aec21612ade88e56"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Ustawa DU/2020/1428 w całości (art. 1–13) nie reguluje śmierci wnioskodawcy ani w toku postępowania, ani między doręczeniem decyzji a wypłatą w miesięcznym terminie z art. 8. Przepisy ogólne nie zamykają luki: art. 30 § 4 KPA działa tylko przy prawie dziedzicznym, art. 105 § 1 KPA zakłada bezprzedmiotowość, a art. 922 § 2 KC nie klasyfikuje tego świadczenia. W tej samej materii ustawodawca w art. 8 ust. 1 zdanie drugie ustawy DU/1991/149 wyraźnie przewidział przejście uprawnienia na małżonka, dzieci i rodziców, a w art. 8 ust. 6 tej ustawy wyłączył roszczenie z ust. 2a już od samego „przyznania” świadczenia — przy wykładni ściśle osobistej rodzina może stracić oba tytuły. Ustawa DU/2007/1031 (art. 8) pokazuje, że ustawodawca potrafi taką kwestię uregulować. Populacja uprawnionych jest w podeszłym wieku, więc przypadek jest realny. Luka zasadna, waga średnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Świadczenie pieniężne jest wypłacane przez Urząd do Spraw Kombatantów i Osób Represjonowanych w terminie miesiąca od dnia doręczenia decyzji o przyznaniu świadczenia pieniężnego.",
+     "akt": "DU/2020/1428",
+     "jednostka": "art. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie śmierci tej osoby uprawnienie to przechodzi na małżonka, dzieci i rodziców.",
+     "akt": "DU/1991/149",
+     "jednostka": "art. 8 ust. 1 zdanie drugie",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisu ust. 2a nie stosuje się do osób, którym Szef Urzędu do Spraw Kombatantów i Osób Represjonowanych przyznał świadczenie pieniężne na podstawie ustawy z dnia 14 sierpnia 2020 r. o świadczeniu pieniężnym przysługującym osobom zesłanym lub deportowanym przez władze Związku Socjalistycznych Republik Radzieckich (Dz. U. z 2021 r. poz. 2029).",
+     "akt": "DU/1991/149",
+     "jednostka": "art. 8 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach dotyczących praw zbywalnych lub dziedzicznych w razie zbycia prawa lub śmierci strony w toku postępowania na miejsce dotychczasowej strony wstępują jej następcy prawni.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 30 § 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie śmierci osoby uprawnionej, która zgłosiła wniosek o wypłatę ekwiwalentu, należny jej ekwiwalent wypłaca się małżonkowi oraz dzieciom, z którymi prowadziła wspólne gospodarstwo domowe, a w razie ich braku – małżonkowi i dzieciom, z którymi osoba ta nie prowadziła wspólnego gospodarstwa domowego, a w razie ich braku – innym członkom rodziny uprawnionym do renty rodzinnej lub na których utrzymaniu pozostawała ta osoba.",
+     "akt": "DU/2007/1031",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie rozstrzyga losu świadczenia po śmierci wnioskodawcy przed wypłatą",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1960/168 art. 145 § 1 pkt 1 i 5 oraz art. 146 § 1 (wznowienie i uchylenie decyzji); DU/1964/93 art. 410 § 2 (condictio); DU/1997/553 art. 233 § 6 (odpowiedzialność karna za fałszywe oświadczenie)",
+   "uzasadnienie": "Ustawa DU/2020/1428 faktycznie nie nakłada obowiązku aktualizacji oświadczenia z art. 5 ust. 2 pkt 2 ani nie przewiduje administracyjnego trybu zwrotu świadczenia nienależnie wypłaconego (art. 3 i art. 10 jej nie regulują). System prawa jednak częściowo to rekompensuje: art. 145 § 1 pkt 1 i 5 KPA pozwalają wznowić postępowanie i uchylić decyzję, art. 410 § 2 KC daje roszczenie kondykcyjne, a art. 233 § 6 KK sankcjonuje fałszywe oświadczenie. Brak własnego przepisu o zwrocie nie blokuje działania ustawy; przypadki podwójnego zaspokojenia są rzadkie, a spór o dopuszczalność drogi cywilnej przy świadczeniu publicznoprawnym pozostaje teoretyczny dla tej wąskiej grupy. Wada redakcyjno-proceduralna o niskiej wadze — do poprawy przy okazji innej nowelizacji, wzorem art. 10 ustawy DU/2007/1031.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Świadczenie pieniężne nie przysługuje osobie, która uzyskała odszkodowanie lub zadośćuczynienie na podstawie art. 8 ust. 2a ustawy z dnia 23 lutego 1991 r. o uznaniu za nieważne orzeczeń wydanych wobec osób represjonowanych za działalność na rzecz niepodległego bytu Państwa Polskiego (Dz. U. z 2021 r. poz. 1693).",
+     "akt": "DU/2020/1428",
+     "jednostka": "art. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wyjdą na jaw istotne dla sprawy nowe okoliczności faktyczne lub nowe dowody istniejące w dniu wydania decyzji, nieznane organowi, który wydał decyzję;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 145 § 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Świadczenie jest nienależne, jeżeli ten, kto je spełnił, nie był w ogóle zobowiązany lub nie był zobowiązany względem osoby, której świadczył, albo jeżeli podstawa świadczenia odpadła lub zamierzony cel świadczenia nie został osiągnięty, albo jeżeli czynność prawna zobowiązująca do świadczenia była nieważna i nie stała się ważna po spełnieniu świadczenia.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 410 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy § 1–3 oraz 5 stosuje się odpowiednio do osoby, która składa fałszywe oświadczenie, jeżeli przepis ustawy przewiduje możliwość odebrania oświadczenia pod rygorem odpowiedzialności karnej.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 233 § 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak obowiązku aktualizacji oświadczenia i brak trybu zwrotu nienależnie wypłaconego świadczenia",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 5 ust. 2 pkt 1 DU/2020/1428 bezwarunkowo wymaga numeru PESEL, podczas gdy zakres podmiotowy obejmuje obywateli polskich zamieszkałych za granicą (art. 2 pkt 2, art. 6 ust. 1), którzy zgodnie z art. 7 ust. 1 pkt 2 ustawy o ewidencji ludności nie otrzymują PESEL z urzędu. Brak PESEL jest brakiem formalnym podania z art. 64 § 2 KPA, grożącym pozostawieniem wniosku bez rozpoznania mimo spełnienia przesłanek materialnych. Nie ma też rozwiązania zastępczego w samej ustawie, choć ta sama dziedzina zna takie rozwiązanie (art. 24b ust. 2 pkt 4 ustawy o kombatantach). Wadę łagodzi jednak istnienie drogi uzyskania PESEL (wniosek paszportowy albo na podstawie art. 7 ust. 2 ustawy o ewidencji ludności), tożsamość wnioskodawcy potwierdza ponadto decyzja kombatancka i dokument obywatelstwa (art. 5 ust. 3), a grupa osób bez PESEL jest wąska. Usterka redakcyjna o niskiej wadze — do poprawy przy okazji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "imię i nazwisko, datę i miejsce urodzenia, imiona rodziców, numer PESEL oraz adres zamieszkania osoby zainteresowanej;",
+     "akt": "DU/2020/1428",
+     "jednostka": "art. 5 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na wniosek osoby zainteresowanej zamieszkałej za granicą świadczenie pieniężne wypłaca się w państwie zamieszkania na rachunek bankowy tej osoby za granicą.",
+     "akt": "DU/2020/1428",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "obywateli polskich zamieszkujących poza granicami Rzeczypospolitej Polskiej w związku z ubieganiem się o polski dokument tożsamości;",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 7 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "numer PESEL, a w przypadku osób, którym nie nadano numeru PESEL – numer dokumentu potwierdzającego tożsamość;",
+     "akt": "DU/1991/75",
+     "jednostka": "art. 24b ust. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli podanie nie spełnia innych wymagań ustalonych w przepisach prawa, należy wezwać wnoszącego do usunięcia braków w wyznaczonym terminie, nie krótszym niż siedem dni, z pouczeniem, że nieusunięcie tych braków spowoduje pozostawienie podania bez rozpoznania.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 64 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wymóg podania numeru PESEL bez rozwiązania zastępczego dla uprawnionych obywateli zamieszkałych za granicą",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.1,
+ "koszt_usd": null,
+ "proby": 1
+}

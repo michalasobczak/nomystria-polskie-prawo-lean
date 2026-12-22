@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/2375",
+ "tytul": "Ustawa z dnia 4 listopada 2022 r. o Centralnym Azylu dla Zwierząt",
+ "raport": "analizy/DU_2022_2375.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_2375.md": "bffdfd39f35bd9b0a2b523911fac806b95a59bc2b0e80b131b1057ea453105cd",
+  "dane/ustawy/2022/2022-2375-o-centralnym-azylu-dla-zwierzat.md": "7405876e40212c8ec564b5f829acfba4e19383fce23d0e9803b31a056930a99a",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_2375.json": "3f6c3d46a76053eb33cb5e0b374de45b5ee7b98be577b9bb3323020c8b6c1b41"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "art. 7 ust. 1b i 1c ustawy o ochronie zwierząt (DU/1997/724) – tylko dla zwierząt odbieranych decyzją wójta",
+   "uzasadnienie": "Wada jest realna, choć węższa niż w opisie. Art. 4 pkt 2 i 3 wymagają zgody przed przetrzymywaniem zwierzęcia, a art. 7 ust. 3 nadaje jej formę protokołu, który potwierdza przyjęcie, zawiera jego datę i podpis przekazującego (art. 6 ust. 1–3). Składający prośbę nie ma więc przewidzianej w ustawie odrębnej, uprzedniej zgody. Odmowa i zgoda na transport mają własną formę pisemną (art. 7 ust. 6, art. 7a ust. 1). Brakuje też terminu na odpowiedź, a art. 7b wyłącza formę decyzji, więc nie działają art. 35 i 37 KPA. Znalazca lub organ może czekać bezterminowo, utrzymując trudne zwierzę. Przykład wójta jest słabszy: art. 7 ust. 1b ustawy o ochronie zwierząt nie określa formy zgody, a ust. 1c pozwala przekazać zwierzę komu innemu.",
+   "uwaga_do_kontroli": "Kontrola powtórzyła przykład wójta, pomijając art. 7 ust. 1c ustawy o ochronie zwierząt, który daje wyjście przy braku zgody, oraz to, że ust. 1b nie określa formy zgody.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Zgody na przyjęcie zwierzęcia do Centralnego Azylu udziela się w formie protokołu przyjęcia, o którym mowa w art. 6.",
+     "akt": "DU/2022/2375",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przyjęcie zwierzęcia do Centralnego Azylu potwierdza się protokołem przyjęcia",
+     "akt": "DU/2022/2375",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie są decyzjami administracyjnymi w rozumieniu ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego",
+     "akt": "DU/2022/2375",
+     "jednostka": "art. 7b",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku braku zgody, o której mowa w ust. 1b, lub wystąpienia innych okoliczności uniemożliwiających przekazanie zwierzęcia podmiotom, o których mowa w ust. 1, zwierzę może zostać nieodpłatnie przekazane innej osobie prawnej",
+     "akt": "DU/1997/724",
+     "jednostka": "art. 7 ust. 1c",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zgoda na przyjęcie zwierzęcia ma formę protokołu, który można sporządzić dopiero po przyjęciu, a na jej udzielenie nie ma terminu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka istnieje, ale jest tylko redakcyjna. Art. 5 pkt 2 mówi o „organie zarządzającym”, a wskazany w nim art. 61 ust. 1 ustawy o ochronie przyrody używa nazwy „organ administracyjny”. Adresat jest jednak pewny: odesłanie podaje dokładną jednostkę, a ta wskazuje jeden organ, ministra właściwego do spraw środowiska. Art. 61 ust. 2 dotyczy innego podmiotu, organu naukowego. Znaczenie z art. 14 ust. 6 (organ osoby prawnej) nie wprowadza w błąd, bo kontekst jest zupełnie inny. Nikt nie traci prawa, pieniędzy ani terminu, a współpraca w sprawach CITES może przebiegać bez przeszkód. Obawa o przyszłą zmianę numeracji jest teoretyczna. Nazwę można poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Werdykt „niepewne” był zbędny, bo brzmienie art. 61 ust. 1 ustawy o ochronie przyrody jest w dane/ i potwierdza rozbieżność; trafna była tylko ocena, że jest ona nieistotna.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "organem zarządzającym, o którym mowa w art. 61 ust. 1 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody",
+     "akt": "DU/2022/2375",
+     "jednostka": "art. 5 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organem administracyjnym w rozumieniu art. 2 lit. g rozporządzenia Rady 338/97 jest minister właściwy do spraw środowiska.",
+     "akt": "DU/2004/880",
+     "jednostka": "art. 61 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do „organu zarządzającego” z art. 61 ust. 1 ustawy o ochronie przyrody, który ustawa ta nazywa „organem administracyjnym”",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "art. 6 ust. 1 pkt 4 lit. a ustawy o dostępie do informacji publicznej (DU/2001/1198); art. 4 ust. 1 ustawy o Inspekcji Weterynaryjnej (DU/2004/287)",
+   "uzasadnienie": "Niespójność jest prawdziwa, ale skutek niewielki. Art. 14 ust. 9 pkt 2 wymienia dokumenty z kontroli trzech organów, a ust. 10 każe pytać tylko dwa, bez Inspekcji Weterynaryjnej. Nie broni się jednak teza, że Dyrektor nie ma drogi do wykrycia luki. Ust. 10 nakłada obowiązek zapytania dwóch organów, lecz nie zakazuje pytać trzeciego. Dokumentacja kontroli jest co do zasady informacją publiczną, a Inspekcja współpracuje z organami administracji rządowej. Dyrektor musi też brać pod uwagę możliwość zapewnienia zwierzęciu właściwej opieki (art. 14 ust. 5 pkt 1), więc ma powód, by o to zapytać. Szkoda wymaga zatajenia dokumentu przez podmiot i zaniechania zapytania przez Dyrektora. Brakujący organ warto dopisać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie widzi niespójność, ale zawyża jej istotność, bo pomija dostęp do dokumentacji kontroli na podstawie ustawy o dostępie do informacji publicznej i obowiązek z art. 14 ust. 5 pkt 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dyrektor Centralnego Azylu zwraca się do właściwego regionalnego dyrektora ochrony środowiska i Państwowej Inspekcji Sanitarnej w celu weryfikacji",
+     "akt": "DU/2022/2375",
+     "jednostka": "art. 14 ust. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "sporządzone na podstawie kontroli przeprowadzonych przez regionalnego dyrektora ochrony środowiska, Państwową Inspekcję Sanitarną lub Inspekcję Weterynaryjną",
+     "akt": "DU/2022/2375",
+     "jednostka": "art. 14 ust. 9 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "dokumentacja przebiegu i efektów kontroli oraz wystąpienia, stanowiska, wnioski i opinie podmiotów ją przeprowadzających",
+     "akt": "DU/2001/1198",
+     "jednostka": "art. 6 ust. 1 pkt 4 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organy Inspekcji, przy wykonywaniu swoich zadań, współpracują z właściwymi organami prokuratury i administracji rządowej",
+     "akt": "DU/2004/287",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Weryfikacja kontroli podmiotu przejmującego zwierzę pomija Inspekcję Weterynaryjną, choć jej dokumenty pokontrolne są wymagane",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.664,
+ "proby": 1
+}

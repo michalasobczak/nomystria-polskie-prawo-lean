@@ -1,0 +1,82 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/1846",
+ "tytul": "Ustawa z dnia 22 lipca 2022 r. o usprawnieniu procesu inwestycyjnego Centralnego Portu Komunikacyjnego",
+ "raport": "analizy/DU_2022_1846.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_1846.md": "fe1f9d927676ab3a1ca0e0505535ea15c653148493fd97654731f71c92713c0c",
+  "dane/ustawy/2022/2022-1846-o-usprawnieniu-procesu-inwestycyjnego-centralnego-portu-komunikacyjnego.md": "00acbfd28d25b096771f58edd18e9c84d279d9a3e061d960bc88893d7f288627",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_1846.json": "b71e56afe048890b37035458e8df675ea49f19ee667fd0d5c1956b30207af19b"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu. Art. 3 ustawy CPK stosuje do Spółki art. 4b oraz art. 11–38 u.k., czyli przepisy uzależniające powstanie prawa pracowników od zbycia akcji „na zasadach ogólnych” (art. 38 ust. 2 u.k.). Tymczasem art. 12 ust. 3 i 6 ustawy CPK dopuszcza wyłącznie wniesienie akcji do Spółki Celowej — a Spółka Celowa to jednoosobowa spółka Skarbu Państwa (art. 2 pkt 10 ustawy o CPK), czyli zbycie, które zgodnie z art. 4b ust. 1 pkt 2 u.k. zasad ogólnych nie stanowi. Właściwy dla tej sytuacji ekwiwalent z art. 38b ust. 3 u.k. został pominięty w katalogu art. 3 (zakres „art. 11–38, art. 38c–56”), choć objęty nim art. 4b ust. 2 u.k. każe stosować art. 38b odpowiednio. Obie wykładnie są rozsądnie bronialne, a od rozstrzygnięcia zależy istnienie majątkowego roszczenia pracowników wobec Spółki Celowej. Żaden przepis z dane/ (KPA, PPSA, Konstytucja) tej kolizji nie usuwa — roszczenie jest cywilnoprawne. Ustawodawca powinien doprecyzować, czy ekwiwalent przysługuje.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 3. W zakresie nieuregulowanym w przepisach niniejszego rozdziału do przekształcenia PPL oraz do Spółki stosuje się odpowiednio przepisy art. 1, art. 4b, art. 5, art. 11–38, art. 38c–56, art. 69b ust. 2 i art. 69e ustawy z dnia 30 sierpnia 1996 r. o komercjalizacji i niektórych uprawnieniach pracowników (Dz. U. z 2022 r. poz. 318 i 807).",
+     "akt": "DU/2022/1846",
+     "jednostka": "art. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Należące do Skarbu Państwa akcje Spółki mogą zostać zbyte wyłącznie przez wniesienie na podwyższenie kapitału zakładowego Spółki Celowej, o której mowa w art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym.",
+     "akt": "DU/2022/1846",
+     "jednostka": "art. 12 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) spółek, której akcjonariuszami są wyłącznie Skarb Państwa lub inne państwowe osoby prawne.",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 4b ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uprawnieni pracownicy w spółce powstałej w wyniku komercjalizacji przedsiębiorstwa państwowego albo przez wniesienie przedsiębiorstwa do spółki, której akcje zostały zbyte zgodnie z ust. 1, zachowują uprawnienia do nieodpłatnego nabycia akcji. Przepisy art. 36–38 oraz art. 38b i art. 38c stosuje się odpowiednio",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 4b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawo do nieodpłatnego nabycia akcji powstaje po upływie 3 miesięcy od dnia zbycia przez Skarb Państwa pierwszych akcji na zasadach ogólnych i wygasa z upływem 24 miesięcy od dnia powstania tego prawa.",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 38 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku wniesienia 100 % akcji należących do Skarbu Państwa w jednoosobowej spółce Skarbu Państwa powstałej w wyniku komercjalizacji do innej jednoosobowej spółki Skarbu Państwa uprawnionym pracownikom oraz rolnikom lub rybakom przysługuje ekwiwalent prawa do nieodpłatnego nabycia akcji w postaci wynagrodzenia należnego z tytułu umorzenia akcji wypłaconego przez spółkę, do której Skarb Państwa wniósł akcje.",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 38b ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "10) Spółce Celowej – należy przez to rozumieć spółkę z ograniczoną odpowiedzialnością utworzoną przez Skarb Państwa w celu zapewnienia przygotowania i realizacji Programu oraz koordynacji i kontroli realizacji Przedsięwzięć;",
+     "akt": "DU/2018/1089",
+     "jednostka": "art. 2 pkt 10",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Pracownicy PPL nie mogą ustalić, czy i jak zrealizują prawo do nieodpłatnego nabycia akcji, bo odesłanie w art. 3 jest niespójne z art. 12",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": null,
+ "proby": 1
+}

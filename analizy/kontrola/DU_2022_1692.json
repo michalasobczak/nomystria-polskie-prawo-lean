@@ -1,0 +1,70 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/1692",
+ "tytul": "Ustawa z dnia 5 sierpnia 2022 r. o dodatku węglowym",
+ "raport": "analizy/DU_2022_1692.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_1692.md": "a0f3e247dc9a7cfad4425ab918281b6d60eaed00e854230db2bf129db802ef93",
+  "dane/ustawy/2022/2022-1692-o-dodatku-weglowym.md": "4a01904380a9bbb3bfdf650101e0638db80b84921160fce93738319ab4d9fe2c",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_1692.json": "45508a6a60b0f30f23972b30c5c4a9703888d63e0f710f6b7e0a28237251b5fe"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Ustawa o świadczeniach rodzinnych (DU/2003/2255) art. 30 ust. 2 pkt 2 i ust. 5, stosowane odpowiednio na podstawie art. 3 ust. 1 ustawy o dodatku węglowym (DU/2022/1692)",
+   "uzasadnienie": "Częściowo zasadna: art. 2 ust. 16 zd. 2 rzeczywiście nie wskazuje przedmiotu ani przesłanek „uchylenia”, a zwykłe przyznanie następuje bez decyzji (art. 2 ust. 16 zd. 1, ust. 17). Ale zarzut realnego skutku słabnie: odzyskanie nienależnie pobranego dodatku nie wymaga uchylenia, bo art. 3 ust. 1 odsyła do art. 30 ustawy o świadczeniach rodzinnych, którego ust. 2 pkt 2 uznaje za nienależnie pobrane świadczenie przyznane na podstawie fałszywych zeznań lub dokumentów, z 10-letnim limitem orzekania (ust. 5). Dodatek węglowy to świadczenie jednorazowe (3000 zł, art. 2 ust. 8), więc „uchylenie” przyznania nie ma samodzielnego przedmiotu; tryby nadzwyczajne KPA (art. 16 § 1) dotyczą decyzji, której tu nie ma. Zostaje usterka redakcyjna do poprawy przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "Pierwsza kontrola nie uwzględniła, że art. 30 ust. 2 pkt 2 ustawy o świadczeniach rodzinnych (stosowany przez art. 3 ust. 1 ustawy o dodatku węglowym) daje samodzielną podstawę odzyskania dodatku bez uprzedniego uchylenia, a dodatek węglowy jako świadczenie jednorazowe nie pozostawia „uchyleniu” realnego przedmiotu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przyznanie przez wójta, burmistrza albo prezydenta miasta dodatku węglowego nie wymaga wydania decyzji. Odmowa przyznania dodatku węglowego, uchylenie oraz rozstrzygnięcie w sprawie nienależnie pobranego dodatku węglowego wymagają wydania decyzji.",
+     "akt": "DU/2022/1692",
+     "jednostka": "art. 2 ust. 16",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do postępowania w sprawie wypłaty dodatku węglowego przepisy art. 23 ust. 3, 12 i 13, art. 24a ust. 1 i 2, art. 25 ust. 3 i 4, art. 29, art. 30 i art. 30a ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych stosuje się odpowiednio, przy czym ilekroć w tych przepisach jest mowa o rodzinie, rozumie się przez to gospodarstwo domowe, o którym mowa w art. 2 ust. 2.",
+     "akt": "DU/2022/1692",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "świadczenia rodzinne przyznane lub wypłacone na podstawie fałszywych zeznań lub dokumentów albo w innych przypadkach świadomego wprowadzenia w błąd przez osobę pobierającą te świadczenia;",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 30 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzja o ustaleniu i zwrocie nienależnie pobranych świadczeń rodzinnych nie jest wydawana, jeżeli od terminu ich pobrania upłynęło więcej niż 10 lat.",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 30 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchylenie lub zmiana takich decyzji, stwierdzenie ich nieważności oraz wznowienie postępowania może nastąpić tylko w przypadkach przewidzianych w kodeksie lub ustawach szczególnych.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 16 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 2 ust. 16 nie określa przedmiotu ani przesłanek „uchylenia”, a przyznanie dodatku następuje bez decyzji",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.6,
+ "koszt_usd": null,
+ "proby": 1
+}

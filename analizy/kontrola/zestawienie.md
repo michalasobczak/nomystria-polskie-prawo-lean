@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 869. Ocenione problemy: 2816.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2719.
+- Ustawy z wynikiem: 879. Ocenione problemy: 2835.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2738.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1448 | 51% |
-| drobna | 1244 | 44% |
+| rozpatrzyć | 1455 | 51% |
+| drobna | 1256 | 44% |
 | sprawdzić poza korpusem | 56 | 2% |
 | odrzucić | 68 | 2% |
 
@@ -16,17 +16,17 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 489 | 1702 | 799 (47%) | 838 (49%) | 28 (2%) | 37 (2%) |
+| Claude Opus 5.6 | 492 | 1709 | 800 (47%) | 844 (49%) | 28 (2%) | 37 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 363 | 1046 | 606 (58%) | 391 (37%) | 24 (2%) | 25 (2%) |
+| Mistral Large 4 | 370 | 1058 | 612 (58%) | 397 (38%) | 24 (2%) | 25 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1447 |
-| mala waga | 1061 |
-| rozwiazuje wykladnia | 184 |
+| realny skutek | 1454 |
+| mala waga | 1072 |
+| rozwiazuje wykladnia | 185 |
 | zalezy od innego aktu | 56 |
 | pokryte innym przepisem | 36 |
 | przepis wygasly | 16 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1460 |
-| powierzchowna | 1021 |
-| nietrafna | 335 |
+| trafna | 1471 |
+| powierzchowna | 1027 |
+| nietrafna | 337 |
 
-## Problemy do rozpatrzenia (1448)
+## Problemy do rozpatrzenia (1455)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -275,10 +275,12 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2022/2687](DU_2022_2687.md) Z1 | Refundacje VAT przyznane po 15 listopada 2025 r. albo 15 listopada 2026 r. nie mają ustawowej drogi finansowania, a art. 23 ust. 5 pkt 3 i 4 nie mają czego obsługiwać |
 | średnia | [DU/2022/2463](DU_2022_2463.md) Z2 | Pełniący obowiązki Dyrektora jest przewidziany tylko po odwołaniu Dyrektora, a nie po jego śmierci, po upływie kadencji ani gdy nie ma zastępcy |
 | średnia | [DU/2022/2417](DU_2022_2417.md) Z1 | Przesłanka „braku możliwości ponownego przeprowadzenia postępowania scaleniowego” nie ma organu, formy ani daty stwierdzenia, a termin z art. 4 ust. 2 nie ma pewnego początku |
+| średnia | [DU/2022/2375](DU_2022_2375.md) Z1 | Zgoda na przyjęcie zwierzęcia ma formę protokołu, który można sporządzić dopiero po przyjęciu, a na jej udzielenie nie ma terminu |
 | średnia | [DU/2022/2280](DU_2022_2280.md) Z2 | Domniemanie znajomości języka polskiego odsyła do studiów, które nie dają kwalifikacji diagnosty |
 | średnia | [DU/2022/2280](DU_2022_2280.md) Z3 | Termin na odwołanie od rozstrzygnięcia w sprawie unieważnienia PESDL biegnie od zdarzenia, które dla części uprawnionych nie następuje |
 | średnia | [DU/2022/2280](DU_2022_2280.md) Z4 | Część uchwał Krajowej Rady o zawieszeniu prawa wykonywania zawodu nie ma określonego trybu ani środka zaskarżenia |
 | średnia | [DU/2022/2243](DU_2022_2243.md) Z1 | Trzy różne reżimy odsetek od tej samej zaległości w składce solidarnościowej |
+| średnia | [DU/2022/1846](DU_2022_1846.md) Z1 | Pracownicy PPL nie mogą ustalić, czy i jak zrealizują prawo do nieodpłatnego nabycia akcji, bo odesłanie w art. 3 jest niespójne z art. 12 |
 | średnia | [DU/2022/1715](DU_2022_1715.md) Z1 | Nieskoordynowane skutki szkolenia odnawiającego i skreślenia z wykazu dla zatwierdzenia instruktora |
 | średnia | [DU/2022/1715](DU_2022_1715.md) Z3 | Termin na dowody nieumyślnego działania liczony od złożenia wniosku, a nie od wezwania organu |
 | średnia | [DU/2022/1715](DU_2022_1715.md) Z4 | Niejasny zakres kar objętych odstąpieniem z art. 48 ust. 1 |
@@ -321,6 +323,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2021/2490](DU_2021_2490.md) Z1 | Prawo do odszkodowania i rekompensaty za wypadek na szkoleniu, ćwiczeniach lub zawodach zależy od wpisu do SWD PSP, którego nikt nie musi dokonać |
 | średnia | [DU/2021/2490](DU_2021_2490.md) Z2 | Wniosek o świadczenie ratownicze bez potwierdzenia wójta pozostaje bez rozpoznania, bez wezwania do uzupełnienia |
 | średnia | [DU/2021/2490](DU_2021_2490.md) Z4 | Zgoda wójta na imprezę OSP nie ma terminu, formy ani trybu odwoławczego, a wniosek składa się tylko 14 dni przed imprezą |
+| średnia | [DU/2021/2389](DU_2021_2389.md) Z1 | Niewypłacalna spółka celowa nie ma prawnej drogi do zakończenia działalności po Igrzyskach |
+| średnia | [DU/2021/2314](DU_2021_2314.md) Z1 | Art. 12 wyłącza stosowanie przepisu, którego w ustawie o świadczeniach rodzinnych już nie ma |
 | średnia | [DU/2021/2290](DU_2021_2290.md) Z1 | Nie wiadomo, czy wymóg wytworzenia w gospodarstwie rolnym dotyczy wszystkich towarów i czy chodzi o gospodarstwo sprzedawcy. Od tego zależy zakres zwolnienia z opłaty targowej |
 | średnia | [DU/2021/2262](DU_2021_2262.md) Z1 | Obowiązek nabywcy z art. 8 ust. 5 (pisemny szacunek opłat i kosztów) nie ma sankcji ani trybu egzekwowania |
 | średnia | [DU/2021/2133](DU_2021_2133.md) Z3 | Najem, użyczenie albo zmiana sposobu użytkowania lokalu ze spółdzielczym prawem nie powodują zwrotu spłaty rodzinnej |
@@ -357,9 +361,12 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2021/36](DU_2021_36.md) Z3 | Kontrola KCHZ dla zwierząt z art. 2 pkt 1 lit. b i rejestrów kończy się wnioskiem o cofnięcie zezwolenia, którego minister nie może uwzględnić |
 | średnia | [DU/2021/36](DU_2021_36.md) Z4 | Wykroczenie z art. 39 ust. 1 pkt 3 obejmuje zachowania, których ustawa nie zakazuje |
 | średnia | [DU/2021/36](DU_2021_36.md) Z5 | Wpis do księgi hodowlanej lub rejestru nie ma terminu ani środka na bezczynność |
+| średnia | [DU/2020/2320](DU_2020_2320.md) Z1 | Brak trybu aktualizacji nazwy, numerów identyfikacyjnych i administratora skrzynki podmiotu publicznego spoza KRS |
 | średnia | [DU/2020/1875](DU_2020_1875.md) Z2 | Od 2030 r. limit dotacji z art. 31 ust. 4 odsyła do limitu, którego ustawa już nie określa |
 | średnia | [DU/2020/1875](DU_2020_1875.md) Z3 | Ustawa wyłącza „ponowną ocenę” w konkursach inwestycyjnych, ale nigdzie jej nie ustanawia |
 | średnia | [DU/2020/1875](DU_2020_1875.md) Z4 | Konkurs z art. 29: nie wiadomo, od kiedy biegnie termin ogłoszenia listy ani czy „decyzja” ministra jest decyzją administracyjną |
+| średnia | [DU/2020/1610](DU_2020_1610.md) Z1 | Mechanizm korygujący limitu wydatków wojewodów powierzono organowi, który nie dysponuje tymi wydatkami |
+| średnia | [DU/2020/1428](DU_2020_1428.md) Z1 | Ustawa nie rozstrzyga losu świadczenia po śmierci wnioskodawcy przed wypłatą |
 | średnia | [DU/2020/1339](DU_2020_1339.md) Z2 | Usunięcie wpisu z rejestru zależy wyłącznie od wniosku organu, a przedsiębiorca nie ma sposobu, żeby je uruchomić |
 | średnia | [DU/2020/1298](DU_2020_1298.md) Z1 | Okres karencji dla nabywcy aktywów liczony od „jednego z” zdarzeń zamiast od najpóźniejszego |
 | średnia | [DU/2020/1262](DU_2020_1262.md) Z1 | Termin przechowywania danych (art. 31 ust. 2) kończy się przed upływem terminów na odzyskanie nienależnych świadczeń (art. 22 ust. 5 i 6) |

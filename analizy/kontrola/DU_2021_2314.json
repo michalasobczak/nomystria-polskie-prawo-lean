@@ -1,0 +1,58 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2021/2314",
+ "tytul": "Ustawa z dnia 29 października 2021 r. o świadczeniu wyrównawczym dla osób uprawnionych do wcześniejszej emerytury z tytułu opieki nad dziećmi wymagającymi stałej opieki",
+ "raport": "analizy/DU_2021_2314.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2021_2314.md": "e201a4c069fbb454a413542825693b8c1d2821ea491c27f2595d8c5f396f41b1",
+  "dane/ustawy/2021/2021-2314-o-swiadczeniu-wyrownawczym-dla-osob-uprawnionych-do-wczesniejszej-emerytury-z-ty.md": "331e0c96da552e8417bb7ac46b0343d188b39d88262385c3a0e3a87821ce6175",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2021_2314.json": "97b3ad700255614b1c9cc78bedf1b7e8ab829c910ff86111c005fe12658039db"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "art. 63 ust. 1 i 2 ustawy z dnia 7 lipca 2023 r. o świadczeniu wspierającym (DU/2023/1429) – utrzymuje dotychczasowe brzmienie art. 17 ustawy o świadczeniach rodzinnych (w tym ust. 5 pkt 1 lit. a) dla osób, którym prawo do świadczenia pielęgnacyjnego powstało do dnia 31 grudnia 2023 r.",
+   "uzasadnienie": "Art. 12 ustawy DU/2021/2314 odsyła do art. 17 ust. 5 pkt 1 lit. a ustawy o świadczeniach rodzinnych, ale w aktualnym brzmieniu tej ustawy (t.j. Dz.U. 2026 poz. 1240) ust. 5 pkt 1 nie dzieli się na litery i dotyczy tylko zbiegu z innymi świadczeniami opiekuńczymi – dawna lit. a (wyłączenie przy prawie do emerytury lub renty) zniknęła. Dla osób z prawem nabytym do 31.12.2023 art. 63 ustawy o świadczeniu wspierającym zachowuje jednak przepisy dotychczasowe, więc odesłanie ma przedmiot tylko dla tej grupy. Dla pozostałych osób odesłanie jest puste, a samodzielny warunek „jeśli jest korzystniejsze” rodzi spór, czy organ musi wybierać między świadczeniami – przy błędnej wykładni ktoś realnie traci kilka tysięcy złotych miesięcznie. Wada wynika wprost z tekstu i nic jej w pełni nie usuwa.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "– przysługuje świadczenie pielęgnacyjne, jeśli jest korzystniejsze, przy czym art. 17 ust. 5 pkt 1 lit. a ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych nie stosuje się.",
+     "akt": "DU/2021/2314",
+     "jednostka": "art. 12 część wspólna",
+     "zgodny": true
+    },
+    {
+     "tekst": "5. Świadczenie pielęgnacyjne nie przysługuje, jeżeli: 1) osoba sprawująca opiekę ma ustalone prawo do specjalnego zasiłku opiekuńczego, świadczenia pielęgnacyjnego lub zasiłku dla opiekuna, o którym mowa w ustawie z dnia 4 kwietnia 2014 r. o ustaleniu i wypłacie zasiłków dla opiekunów;",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 17 ust. 5 pkt 1 (tekst ujednolicony z 2026-10-12)",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach o świadczenie pielęgnacyjne i specjalny zasiłek opiekuńczy, o których mowa w ustawie zmienianej w art. 43 w brzmieniu dotychczasowym, do których prawo powstało do dnia 31 grudnia 2023 r., stosuje się przepisy dotychczasowe.",
+     "akt": "DU/2023/1429",
+     "jednostka": "art. 63 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 12 wyłącza stosowanie przepisu, którego w ustawie o świadczeniach rodzinnych już nie ma",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.4,
+ "koszt_usd": null,
+ "proby": 1
+}

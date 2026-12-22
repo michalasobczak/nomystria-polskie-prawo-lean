@@ -1,0 +1,76 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/2088",
+ "tytul": "Ustawa z dnia 29 września 2022 r. o zasadach realizacji programów wsparcia przedsiębiorców w związku z sytuacją na rynku energii w latach 2022-2024",
+ "raport": "analizy/DU_2022_2088.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_2088.md": "7fbbcbeaddad67c28d90be598cf893dcc020bb0e9800108f30c10000a26e104f",
+  "dane/ustawy/2022/2022-2088-o-zasadach-realizacji-programow-wsparcia-przedsiebiorcow-w-zwiazku-z-sytuacja-na.md": "3435474db1376ced809a91d0cad911335ed762464aa2c316baed790c5f7a405d",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_2088.json": "822a591f76468c6d3331835fde00594f8ddc40493f3001ef0d4d29d5cf72c3c6"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2022/2088 art. 7 ust. 1 i ust. 2 pkt 4, art. 8 ust. 1 i 3; KPA (DU/1960/168) art. 75 § 1 i art. 77 § 1",
+   "uzasadnienie": "Usterka jest, ale drobna. Art. 4 ust. 2 i 3 nie nazywa kontrolera, a art. 45 ust. 3 Prawa przedsiębiorców wymaga wskazania organu w odrębnych przepisach. Wykładnia systemowa prowadzi jednak do operatora programu: przyjmuje wniosek, zawiera umowę określającą tryb kontroli (art. 7 ust. 1 i ust. 2 pkt 4), stwierdza nienależność pomocy i wydaje decyzję o zwrocie (art. 8 ust. 1 i 3). Przedsiębiorca zgadza się na kontrolę, składając wniosek, a Prawo przedsiębiorców stosuje się tylko odpowiednio. Spór o kontrolę nie blokuje zwrotu: w postępowaniu o wydanie decyzji operator sam zbiera dowody (art. 75 § 1 i art. 77 § 1 KPA). Kolizja kontroli ministra i operatora jest hipotetyczna, bo ustawa nie przyznaje ministrowi kontroli beneficjentów. Pomoc dotyczy wzrostu cen z lat 2022–2024, więc znaczenie luki maleje. Doprecyzowanie wystarczy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie dostrzegła brak wskazania kontrolera, ale zawyżyła jego wagę: zbyt łatwo odrzuciła wykładnię wskazującą operatora i pominęła, że dowody do decyzji o zwrocie może on zebrać w postępowaniu według KPA.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Złożenie wniosku jest równoznaczne z wyrażeniem przez przedsiębiorę zgody na poddanie się kontroli w zakresie wysokości otrzymanej pomocy",
+     "akt": "DU/2022/2088",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podstawą udzielenia pomocy jest umowa o udzielenie pomocy zawarta przez operatora programu, działającego w imieniu ministra właściwego do spraw gospodarki, z przedsiębiorcą.",
+     "akt": "DU/2022/2088",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku stwierdzenia przez operatora programu, że pomoc została przyznana nienależnie lub w wysokości wyższej niż należna",
+     "akt": "DU/2022/2088",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "operator programu wydaje decyzję określającą kwotę przypadającą do zwrotu",
+     "akt": "DU/2022/2088",
+     "jednostka": "art. 8 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jako dowód należy dopuścić wszystko, co może przyczynić się do wyjaśnienia sprawy, a nie jest sprzeczne z prawem.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 75 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ administracji publicznej jest obowiązany w sposób wyczerpujący zebrać i rozpatrzyć cały materiał dowodowy.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 77 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa przewiduje kontrolę beneficjentów pomocy, ale nie wskazuje podmiotu uprawnionego do jej przeprowadzenia",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.3,
+ "koszt_usd": 0.25,
+ "proby": 1
+}

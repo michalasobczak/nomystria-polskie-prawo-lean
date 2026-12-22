@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/2127",
+ "tytul": "Ustawa z dnia 7 października 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców energii elektrycznej w 2023 roku oraz w 2024 roku w związku z sytuacją na rynku energii elektrycznej",
+ "raport": "analizy/DU_2022_2127.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_2127.md": "2688cb7945a7bcda6d59fb7990e65935e30f9244fca4bd2d0e75be378c8f9a1b",
+  "dane/ustawy/2022/2022-2127-o-szczegolnych-rozwiazaniach-sluzacych-ochronie-odbiorcow-energii-elektrycznej-w.md": "dff5ca65a93d2036a957712155e6db0cdfd8a80c3d095e05c526aa0e1373c611",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_2127.json": "46b127993026ef756e99b8487872d9d028d60c489ff8ac32f2a29492aeb97140"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Kwota łączna z art. 57 ust. 1 równa się sumie pkt 1 i 2, a pomija pkt 3 (20 mln zł) i pkt 4 (300 tys. zł). Kończy się też na 2025 r., choć pkt 4 sięga 2035 r. Różnica to 20,3 mln zł, czyli około 0,08 % limitu, więc podstawa progów 80 % i 95 % prawie się nie zmienia. Rekompensaty dotyczą 2023 r. i upustu stosowanego w 2024 r., a terminy z art. 57 ust. 4 upłynęły w 2024 r. Po 2025 r. w tym limicie pozostaje tylko odrębna kwota z pkt 4. Znalezisko nie wskazuje nikogo, kto przez tę rozbieżność traci pieniądze lub prawo. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Rachunek jest poprawny, ale kontrola uznała sprawę za istotną, nie sprawdzając, że różnica to około 0,08 % limitu, a terminy z art. 57 ust. 4 już upłynęły.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w latach 2023–2025 – wynosi 24 255 459 679 zł, w tym na wypłatę:",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 57 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w latach 2025–2035 – dodatków elektrycznych, o których mowa w art. 27 ust. 1 – 300 000 zł.",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 57 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "do dnia 25 stycznia 2024 r. – w przypadku rekompensat za 2023 r. oraz do dnia 25 lipca 2024 r. – w przypadku rekompensat za 2024 r.",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 57 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Łączny limit wydatków z Funduszu jest niższy od sumy limitów cząstkowych i obejmuje krótszy okres",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2022/2127 art. 36 ust. 7 i ust. 8 pkt 2",
+   "uzasadnienie": "Broni się tylko zarzut niespójności redakcyjnej. Źródło pieniędzy od 2025 r. wskazuje wprost art. 36 ust. 7: budżet państwa. Art. 36 ust. 8 pkt 2 podaje adresata wniosku i rezerwę celową. To przepisy szczególne wobec art. 36 ust. 1, więc gmina i wojewoda wiedzą, dokąd wystąpić. Obniżenie z art. 57 ust. 3 zależy od wykorzystania środków z ust. 1 lub 1a, czyli limitów wydatków z Funduszu. Wypłata z budżetu ich nie zużywa, więc nie ma podstaw do obniżenia dodatku. Zbędny lub źle nazwany pozostaje limit Funduszu na lata 2025–2035 w art. 57 ust. 1 pkt 4. Podobny układ ma ustawa o dodatku węglowym (art. 27 ust. 1 pkt 4). Chodzi o pojedyncze sprawy po 1000 lub 1500 zł, a spór jest mało prawdopodobny.",
+   "uwaga_do_kontroli": "Kontrola sama uznała art. 36 ust. 7 i 8 za przepis szczególny, ale pominęła wniosek, że wypłaty z budżetu nie podlegają obniżeniu z art. 57 ust. 3, które dotyczy limitów Funduszu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wypłata dodatku, o którym mowa w ust. 6, od dnia 1 stycznia 2025 r. jest zadaniem zleconym gminie, finansowanym ze środków budżetu państwa.",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 36 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "od dnia 1 stycznia 2025 r. – do ministra właściwego do spraw finansów publicznych – z rezerwy celowej budżetu państwa na zobowiązania wymagalne Skarbu Państwa.",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 36 ust. 8 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy wykorzystanie środków wyniesie więcej niż 95 % środków, o których mowa w ust. 1 lub 1a",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 57 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Maksymalny limit wydatków z Funduszu przeznaczonych na rekompensaty dla przedsiębiorstw energetycznych",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 57 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dwa źródła finansowania dodatku przyznanego po prawomocnym rozstrzygnięciu i ryzyko jego proporcjonalnego obniżenia",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłania są nieaktualne, ale skutek jest znikomy. Art. 3 pkt 29a i art. 5ab Prawa energetycznego mówią dziś tylko o paliwach gazowych, a sprzedaż rezerwową prądu regulują art. 3 pkt 29b i art. 5ac. Ceny z art. 3–6 stosowano jednak tylko w 2023 r. i do 30 czerwca 2024 r., a prawo do rekompensaty ocenia się według stanu z tamtego okresu. Ustawa dotyczy wyłącznie energii elektrycznej, więc odczytanie art. 11 jako przepisu o gazie pozbawiałoby go treści. Kontrola z art. 25 trwa do końca 2027 r., ale dotyczy wysokości rekompensaty już wypłaconej. Zarzut braku podstawy z powodu późniejszej zmiany innej ustawy byłby słaby. Dawnego brzmienia Prawa energetycznego nie ma w `dane/`, lecz jego sprawdzenie byłoby tylko uzupełnieniem.",
+   "uwaga_do_kontroli": "Kontrola trafnie uznała sprawę za nieistotną, ale wstrzymała się od rozstrzygnięcia z powodu braku tekstu Prawa energetycznego, choć jego obecne brzmienie jest w `dane/` i potwierdza nieaktualność odesłań.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku korzystania przez odbiorcę uprawnionego z usług sprzedawcy rezerwowego w rozumieniu art. 3 pkt 29a ustawy – Prawo energetyczne",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "sprzedawca rezerwowy paliw gazowych – przedsiębiorstwo energetyczne posiadające koncesję na obrót paliwami gazowymi",
+     "akt": "DU/1997/348",
+     "jednostka": "art. 3 pkt 29a",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy dotychczasowy sprzedawca zaprzestał sprzedaży paliw gazowych odbiorcy końcowemu",
+     "akt": "DU/1997/348",
+     "jednostka": "art. 5ab ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w rozliczeniach z odbiorcami uprawnionymi w 2023 r. oraz w okresie od dnia 1 stycznia 2024 r. do dnia 30 czerwca 2024 r. stosuje ceny energii elektrycznej, o których mowa w ust. 1.",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłania do Prawa energetycznego prowadzą dziś do przepisów o sprzedaży rezerwowej paliw gazowych",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 1.018,
+ "proby": 1
+}
