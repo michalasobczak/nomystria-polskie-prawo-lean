@@ -1,0 +1,93 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1998/930",
+ "tytul": "Ustawa z dnia 20 listopada 1998 r. o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne.",
+ "raport": "analizy/DU_1998_930.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1998_930.md": "d13b163023976d55d5666d5d3e9952631f2ae17246bcc755b2fbb3b9f0e1fc7f",
+  "dane/ustawy/1998/1998-0930-o-zryczaltowanym-podatku-dochodowym-od-niektorych-przychodow-osiaganych-przez-os.md": "bb4a0aef7b2a4d9eb90f3c55c57abb121f1c254ac391deaf975eafc7ba13660f",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1998_930.json": "448ad96b2e64bc02b52ae4c136ea6449fb51907b3e9dd34d50152df79dad3bd4"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Rozjazd stawek jest prawdziwy, ale nie ma dziś praktycznego skutku. Art. 57h ust. 1 mówi o 1 %, a art. 21b ust. 1 i 3 o 1,5 % podatku. Art. 57h ust. 2 odsyła do art. 21b tylko w zakresie nieuregulowanym, więc nie usuwa różnicy. Przepis działa jednak wyłącznie wtedy, gdy trwa stan epidemii ogłoszony z powodu COVID-19, więc jego ponowne użycie jest czysto teoretyczne. Nietrafny jest zarzut, że przepis pogarsza sytuację wobec reguły ogólnej. Art. 21b ust. 1 pkt 1 i 2 wymaga zeznania w terminie albo korekty w ciągu miesiąca, więc bez art. 57h wniosek spóźniony nie dałby organizacji nic. Podatnik nie traci własnych pieniędzy. Wystarczy poprawić stawkę lub uchylić przepis przy okazji, razem z art. 52va ustawy o PIT.",
+   "uwaga_do_kontroli": "Trafnie potwierdza rozjazd stawek i niską wagę, ale uznaje usterkę za istotną i pomija, że bez art. 57h spóźniony wniosek w ogóle nie dałby przekazania.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nie zostanie odwołany stan epidemii ogłoszony z powodu COVID-19, przekazanie kwoty nieprzekraczającej 1 % podatku należnego następuje również w przypadku, gdy wniosek, o którym mowa w art. 21b ust. 3, zostanie złożony po terminie do jego złożenia",
+     "akt": "DU/1998/930",
+     "jednostka": "art. 57h ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "oraz kwoty do przekazania na rzecz tej organizacji, w wysokości nieprzekraczającej 1,5 % podatku należnego.",
+     "akt": "DU/1998/930",
+     "jednostka": "art. 21b ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "z korekty zeznania, o którym mowa w pkt 1, jeżeli została dokonana w ciągu miesiąca od upływu terminu dla złożenia zeznania podatkowego",
+     "akt": "DU/1998/930",
+     "jednostka": "art. 21b ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepis epidemiczny o spóźnionym wniosku nadal ogranicza przekazanie do 1% podatku, choć ogólna stawka wynosi 1,5%",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłanie jest najpewniej martwe, ale szkoda jest znikoma. W `dane/` nie znalazłem ustawy, która ustala wykaz z art. 36 ust. 4 pkt 1 albo upoważnia do jego wydania. Przepis wprost wymaga jednak, by gmina była wymieniona w wykazie. Bez wykazu warunek nie jest spełniony i wykładnia nie budzi wątpliwości. Scenariusz przesadza ze skutkiem: art. 40 ust. 1 pkt 3 dotyczy braku zawiadomienia w terminie lub danych niezgodnych ze stanem faktycznym. Podatnik, który zawiadomi o utracie warunków, przechodzi na inną formę dopiero od dnia ich utraty (art. 39 ust. 1 i 2). Krąg adresatów jest zamknięty i maleje, bo kartę mogą tylko kontynuować dotychczasowi podatnicy (art. 25 ust. 1 pkt 1). Przepis warto uporządkować przy okazji, razem z wygasłymi pkt 3 i 4.",
+   "uwaga_do_kontroli": "Słusznie podważa sankcję z art. 40 ust. 1 pkt 3, ale mimo to uznaje usterkę za istotną, pomija art. 39 i zamknięty krąg podatników, a historię uchylonego upoważnienia podaje bez potwierdzenia w dane/.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "jeżeli podatnik prowadzi działalność na terenie gmin wymienionych w odrębnych przepisach, określających wykaz gmin zagrożonych szczególnie wysokim bezrobociem strukturalnym oraz zawiadomi o tym naczelnika urzędu skarbowego, albo",
+     "akt": "DU/1998/930",
+     "jednostka": "art. 36 ust. 4 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "za podstawę do ustalenia podatku dochodowego za ten okres przyjmuje się dochód osiągnięty od dnia utraty warunków do opodatkowania w formie karty podatkowej.",
+     "akt": "DU/1998/930",
+     "jednostka": "art. 39 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "kontynuują stosowanie opodatkowania w tej formie po dniu 31 grudnia 2021 r. oraz nie zrezygnowali z opodatkowania w tej formie po dniu 31 grudnia 2021 r.",
+     "akt": "DU/1998/930",
+     "jednostka": "art. 25 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Preferencja zatrudnieniowa dla karty podatkowej odsyła do wykazu gmin, dla którego żadna obowiązująca ustawa nie daje podstawy",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.417,
+ "proby": 1
+}

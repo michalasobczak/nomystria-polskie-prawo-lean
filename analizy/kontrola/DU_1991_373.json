@@ -1,0 +1,70 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1991/373",
+ "tytul": "Ustawa z dnia 30 sierpnia 1991 r. o waloryzacji udziałów członkowskich w spółdzielniach i zmianie niektórych ustaw.",
+ "raport": "analizy/DU_1991_373.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1991_373.md": "b42f7e3c4979c064c1399a2c571a3f9676404f75aa8e9f5e694681f2083259ac",
+  "dane/ustawy/1991/1991-0373-o-waloryzacji-udzialow-czlonkowskich-w-spoldzielniach-i-zmianie-niektorych-ustaw.md": "8795706c968a31c88f6ed9c2b8fcc83e638c8c39711f86e80374b2ec136b5657",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1991_373.json": "5f5c22c02ef4001e68b53b5d57b4e5fb3eccfdc8399f64c29e9dfb8ae4e7a2cd"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1964/93 Kodeks cywilny, art. 117 § 1 i art. 120 § 1 (przedawnienie — tylko pod warunkiem uznania żądania za roszczenie majątkowe) oraz art. 5 KC (nadużycie prawa, kazuistycznie); DU/1982/210 Prawo spółdzielcze, art. 29 § 1 nie obejmuje przywrócenia członkostwa",
+   "uzasadnienie": "Wynik: luka tekstowa jest realna, lecz jej waga praktyczna jest znikoma. Art. 6 ust. 1 wiąże 3-miesięczny termin wyłącznie z otrzymaniem imiennego zawiadomienia, a art. 6 ust. 4 przewiduje stałą datę końcową (30 września 1992 r.) tylko dla spółdzielni bez uchwały — dla spółdzielni z uchwałą takiej daty brak, więc przy braku doręczenia termin formalnie się nie rozpoczyna. Żaden przepis tego nie usuwa: przedawnienie z art. 117 § 1 i art. 120 § 1 KC dotyczy tylko roszczeń majątkowych, a czy przywrócenie członkostwa ma taki charakter, jest sporne; art. 5 KC działa tylko kazuistycznie; art. 29 § 1 Prawa spółdzielczego obejmuje tylko wypłatę udziałów. Krąg adresatów jest zamknięty i nieliczny, a od uchwał waloryzacyjnych minęło ponad 30 lat. Poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przywraca się członkostwo na ich wniosek złożony w terminie 3 miesięcy od daty otrzymania zawiadomienia spółdzielni o podjęciu uchwały o waloryzacji udziałów. Organy spółdzielni obowiązane są do imiennego zawiadamiania tych osób o uchwale.",
+     "akt": "DU/1991/373",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy ust. | mają również zastosowanie w tych spółdzielniach, w których nie podjęto uchwały o waloryzacji udziałów, przy czym w tym przypadku termin złożenia wniosku o przywrócenie członkostwa upływa z dniem 30 września 1992 r.",
+     "akt": "DU/1991/373",
+     "jednostka": "art. 6 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z zastrzeżeniem wyjątków w ustawie przewidzianych, roszczenia majątkowe ulegają przedawnieniu.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 117 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Bieg przedawnienia rozpoczyna się od dnia, w którym roszczenie stało się wymagalne. Jeżeli wymagalność roszczenia zależy od podjęcia określonej czynności przez uprawnionego, bieg terminu rozpoczyna się od dnia, w którym roszczenie stałoby się wymagalne, gdyby uprawniony podjął czynność w najwcześniej możliwym terminie.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 120 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Roszczenia o wypłatę udziałów, udziału w nadwyżce bilansowej oraz z tytułu zwrotu wkładów albo ich równowartości pieniężnej ulegają przedawnieniu z upływem trzech lat.",
+     "akt": "DU/1982/210",
+     "jednostka": "art. 29 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na wniosek o przywrócenie członkostwa może się nigdy nie rozpocząć, bo biegnie od zawiadomienia, którego spółdzielnia mogła nie wysłać",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.8,
+ "koszt_usd": null,
+ "proby": 1
+}

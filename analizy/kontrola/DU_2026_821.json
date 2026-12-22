@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2026/821",
+ "tytul": "Ustawa z dnia 29 maja 2026 r. o utworzeniu Wojskowej Akademii Medycznej",
+ "raport": "analizy/DU_2026_821.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2026_821.md": "29b97b3d6035fa44351710f6f278c3df115a2a6643889c597e1ca72a40a75b39",
+  "dane/ustawy/2026/2026-0821-o-utworzeniu-wojskowej-akademii-medycznej.md": "9ae3dc4424e175aae72002b80be552195d567ce0c0c193217997b666a91ecc19",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2026_821.json": "30d9ddb3c668f46987576ee03b4d0c5f755beeabfc5fdeab15adbf5b0408bde3"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu: art. 106 ust. 1d ustawy o PSP (brzmienie nadane art. 19 DU/2026/821) wymienia dwie wykluczające się wysokości zwrotu kosztów nauki, nie wskazując kryterium, kiedy stosuje się każdą z nich. Tymczasem równoległe przepisy uchwalone lub zmienione tą samą ustawą — art. 157a ust. 5 ustawy o SOP, art. 34a ust. 5 ustawy o Policji, art. 90a ust. 4 ustawy o SG — zawierają wyraźne rozgraniczenie („w przypadkach, o których mowa... / w pozostałych przypadkach”), co wskazuje na przeoczenie ustawodawcy, a nie celowy wybór. Żaden inny przepis ustawy o PSP nie określa wysokości zwrotu, a delegacja z art. 106 ust. 2 jej nie obejmuje. Skutek jest realny: strażak zwolniony na własne żądanie (art. 43 ust. 2 pkt 5) przed upływem okresu z ust. 1b nie wie, czy ma zwrócić pełny koszt studiów (przy koszcie przekraczającym dziesięciokrotność minimalnego wynagrodzenia może chodzić o bardzo dużą kwotę), czy kwotę proporcjonalną; spór rozstrzyga dopiero sąd pracy (art. 111a ustawy o PSP).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1d. Zwrot poniesionych kosztów następuje w wysokości: 1) kosztów poniesionych przez Państwową Straż Pożarną; 2) proporcjonalnej do pozostałego, wynikającego z umowy, okresu służby pełnionej po zakończeniu nauki.",
+     "akt": "DU/1991/400",
+     "jednostka": "art. 106 ust. 1d",
+     "zgodny": true
+    },
+    {
+     "tekst": "5. Zwrot kosztów poniesionych na naukę i utrzymanie funkcjonariusza następuje w wysokości: 1) kosztów poniesionych przez SOP – w przypadkach, o których mowa w ust. 4 pkt 1 oraz art. 107 ust. 1 pkt 2–8 i ust. 2 pkt 2 i 6; 2) proporcjonalnej do pozostałego wynikającego z umowy okresu służby pełnionej po zakończeniu nauki – w pozostałych przypadkach.",
+     "akt": "DU/2026/821",
+     "jednostka": "art. 21 pkt 4 (art. 157a ust. 5 ustawy o SOP)",
+     "zgodny": true
+    },
+    {
+     "tekst": "5. Zwrot poniesionych kosztów następuje w wysokości: 1) kosztów poniesionych przez Policję – w przypadkach, o których mowa w ust. 4 pkt 1 oraz art. 41 ust. 1 pkt 2–5 i ust. 2 pkt 2 i 8; 2) proporcjonalnej do pozostałego, wynikającego z umowy, okresu służby pełnionej po zakończeniu nauki – w pozostałych przypadkach.",
+     "akt": "DU/1990/179",
+     "jednostka": "art. 34a ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, kiedy strażak zwraca pełny koszt nauki, a kiedy kwotę proporcjonalną",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka wynika z tekstu: art. 11 ustawy wiąże koniec mocy pierwszego statutu z dniem zatwierdzenia statutu przez MON, podczas gdy art. 441 PSWN dopuszcza, by statut uczelni wojskowej wchodził w życie w późniejszym terminie określonym w statucie. Jeśli senat taki termin ustali (a art. 12 ust. 3 ustawy i art. 30 ust. 1 PSWN skłaniają do 1 września 2028 r.), między zatwierdzeniem a wejściem w życie nowego statutu Akademia nie ma żadnego obowiązującego statutu; żaden przepis PSWN nie przedłuża mocy pierwszego statutu. Skutek jest jednak ograniczony: dotyczy jednorazowego, przejściowego okresu, senat może go uniknąć, nie ustanawiając późniejszego terminu, a podstawowe organy uczelni wynikają z ustawy (art. 436 PSWN). Poprawka redakcyjna do wprowadzenia przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 11. Pierwszy statut Akademii obowiązuje do dnia zatwierdzenia przez Ministra Obrony Narodowej statutu uchwalonego przez senat Akademii.",
+     "akt": "DU/2026/821",
+     "jednostka": "art. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 441. Statut uczelni wojskowej oraz statut uczelni służb państwowych wchodzi w życie z dniem wydania przez ministra nadzorującego uczelnię decyzji zatwierdzającej statut, chyba że został w nim określony termin późniejszy.",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 441",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Pierwsza kadencja senatu Akademii wybranego zgodnie z ust. 1 trwa do dnia 31 sierpnia 2028 r.",
+     "akt": "DU/2026/821",
+     "jednostka": "art. 12 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Kadencja senatu trwa 4 lata i rozpoczyna się w dniu 1 września.",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 30 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Pierwszy statut przestaje obowiązywać przed wejściem w życie nowego statutu",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność istnieje w tekście: art. 22 ustawy nadaje art. 444 ust. 2, 3 i 3a PSWN brzmienie odwołujące się wyłącznie do nazwy „Wojskowa Akademia Medyczna”, podczas gdy art. 2 ust. 2 tej samej ustawy przewiduje, że po drugiej ewaluacji Akademia posługuje się nazwą „Wojskowa Uczelnia Medyczna”; ustawa nie zawiera klauzuli, że odesłania imienne stosuje się do uczelni o nowej nazwie. Nazwa ta oznaczała też uczelnię zniesioną w 2002 r. (art. 3 ust. 2 ustawy z 2002 r., art. 13 ust. 1 ustawy), więc nie jest jednoznacznym identyfikatorem. Wykładnia celowościowa prowadzi jednak do jednego rozsądnego wyniku — art. 444 refers to the Academy utworzonej w art. 1 ust. 1, bo wprowadziła je ta sama ustawa — a ryzyko sporu kompetencyjnego o podstawę rozporządzenia (rekrutacja odbywa się wyłącznie „w ramach limitów przyjęć”, art. 444 ust. 1 PSWN; delegacje wykłada się ściśle, art. 92 ust. 1 Konstytucji) jest przyszłe i zależne od wyniku ewaluacji. Waga niska; do poprawienia przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2. W przypadku nieuzyskania kategorii naukowej A+, A albo B+ w co najmniej jednej dyscyplinie naukowej w następstwie drugiej po utworzeniu Akademii ewaluacji jakości działalności naukowej Akademia posługuje się nazwą „Wojskowa Uczelnia Medyczna”.",
+     "akt": "DU/2026/821",
+     "jednostka": "art. 2 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3a. Minister Obrony Narodowej w porozumieniu z ministrem właściwym do spraw zdrowia określi, w drodze rozporządzenia, limit przyjęć na studia na kierunkach lekarskim i lekarsko-dentystycznym w Wojskowej Akademii Medycznej, uwzględniając możliwości dydaktyczne uczelni oraz zapotrzebowanie na absolwentów tych studiów w Siłach Zbrojnych Rzeczypospolitej Polskiej.",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 444 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Minister właściwy do spraw zdrowia w porozumieniu z ministrem właściwym do spraw szkolnictwa wyższego i nauki określi, w drodze rozporządzenia, limit przyjęć na studia na kierunkach lekarskim i lekarsko-dentystycznym w poszczególnych uczelniach, z wyłączeniem Wojskowej Akademii Medycznej, uwzględniając możliwości dydaktyczne uczelni oraz zapotrzebowanie na absolwentów tych studiów.",
+     "akt": "DU/2026/821",
+     "jednostka": "art. 22 pkt 1 (art. 444 ust. 2 PSWN)",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rekrutacja na studia na kierunkach lekarskim i lekarsko-dentystycznym albo przyjęcia na studia kandydatów na żołnierzy zawodowych, strażaków i funkcjonariuszy Służby Więziennej w służbie kandydackiej oraz strażaków i funkcjonariuszy Służby Więziennej w służbie stałej skierowanych na studia przez właściwego przełożonego odbywają się w ramach limitów przyjęć.",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 444 ust. 1",
+     "zgodny": false
+    },
+    {
+     "tekst": "2. Z dniem utworzenia Uniwersytetu znosi się Akademię Medyczną i Wojskową Akademię Medyczną.",
+     "akt": "DU/2002/1184",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Przepisy PSWN o limitach przyjęć wskazują Akademię nazwą, którą ustawa każe zmienić",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.5,
+ "koszt_usd": null,
+ "proby": 1
+}

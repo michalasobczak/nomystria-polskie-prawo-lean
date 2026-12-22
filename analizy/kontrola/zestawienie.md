@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 919. Ocenione problemy: 2895.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2793.
+- Ustawy z wynikiem: 929. Ocenione problemy: 2910.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2806.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1469 | 51% |
-| drobna | 1298 | 45% |
+| rozpatrzyć | 1470 | 51% |
+| drobna | 1312 | 45% |
 | sprawdzić poza korpusem | 58 | 2% |
 | odrzucić | 70 | 2% |
 
@@ -16,16 +16,16 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 510 | 1738 | 802 (46%) | 869 (50%) | 29 (2%) | 38 (2%) |
+| Claude Opus 5.6 | 515 | 1746 | 802 (46%) | 877 (50%) | 29 (2%) | 38 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 392 | 1089 | 624 (57%) | 414 (38%) | 25 (2%) | 26 (2%) |
+| Mistral Large 4 | 397 | 1096 | 625 (57%) | 420 (38%) | 25 (2%) | 26 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1468 |
-| mala waga | 1113 |
+| realny skutek | 1469 |
+| mala waga | 1127 |
 | rozwiazuje wykladnia | 186 |
 | zalezy od innego aktu | 58 |
 | pokryte innym przepisem | 38 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1504 |
-| powierzchowna | 1046 |
+| trafna | 1513 |
+| powierzchowna | 1052 |
 | nietrafna | 345 |
 
-## Problemy do rozpatrzenia (1469)
+## Problemy do rozpatrzenia (1470)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -113,6 +113,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2026/912](DU_2026_912.md) Z2 | Kadencja zarządu kończy się po 5 latach, ale ustawa nie mówi, kto działa po jej upływie ani w jakim terminie wybrać nowy zarząd |
 | średnia | [DU/2026/912](DU_2026_912.md) Z3 | Przepis przejściowy o części stałej składki na lata 2027–2029 nie mówi, od jakiej kwoty liczyć proporcję |
 | średnia | [DU/2026/830](DU_2026_830.md) Z1 | Niezłożenie dodatkowej kaucji pozwala powodowi zniweczyć korzystny dla pozwanego wyrok i ponowić powództwo |
+| średnia | [DU/2026/821](DU_2026_821.md) Z1 | Nie wiadomo, kiedy strażak zwraca pełny koszt nauki, a kiedy kwotę proporcjonalną |
 | średnia | [DU/2026/760](DU_2026_760.md) Z1 | Obowiązek rejestrowania operacji porównań na potrzeby ochrony porządku publicznego pomija ABW i SKW, choć obie służby mają prawo do takich porównań |
 | średnia | [DU/2026/760](DU_2026_760.md) Z3 | Obowiązek usunięcia danych po nabyciu obywatelstwa polskiego bez mechanizmu informowania Szefa Urzędu do Spraw Cudzoziemców |
 | średnia | [DU/2026/755](DU_2026_755.md) Z2 | Niespójny zakres obowiązku znakowania wolno żyjących kotów, w tym kotów z gospodarstw rolnych |

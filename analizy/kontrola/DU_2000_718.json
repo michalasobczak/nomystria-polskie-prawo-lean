@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2000/718",
+ "tytul": "Ustawa z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych.",
+ "raport": "analizy/DU_2000_718.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2000_718.md": "705ba41cd9d0e370d0d442af244a5e62b2bf08a795c97ab3a955132c86952a17",
+  "dane/ustawy/2000/2000-0718-o-oglaszaniu-aktow-normatywnych-i-niektorych-innych-aktow-prawnych.md": "d8b3d33e8a4a45a9076f436bcf04dfd12a862bd8c983e36b995b9b07769d9d10",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2000_718.json": "f544c7d2f25ff2feffc8f43e907e302299ef9d065f1f56e8c6a0f8cbd3c86b37"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "ustawa o narodowym zasobie archiwalnym i archiwach (DU/1983/173): art. 1, art. 3, art. 5 ust. 1, art. 6 ust. 1 i 2",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 20b ust. 5 odsyła do „oryginałów aktów” z uchylonego ust. 2, więc ta część przepisu jest martwa. Nie powstaje jednak groźna luka. Art. 20b ust. 1 nakazuje organowi przechowywać dokumenty elektroniczne i nie wyznacza końca tego obowiązku. Jeżeli dokumenty te, tak jak papierowe podstawy ogłoszenia z art. 23a, mają wartość historyczną, są materiałami archiwalnymi, które przechowuje się wieczyście (art. 1 i 3 ustawy archiwalnej). Okresy dla pozostałej dokumentacji ustala wykaz akt (art. 5 ust. 1 pkt 2 i art. 6 ust. 2 tej ustawy). Otwarte zostaje najwyżej to, czy po 25 latach pliki trzyma organ, czy archiwum państwowe. Nikt nie traci przez to prawa ani pieniędzy. Wystarczy poprawić odesłanie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała martwe odesłanie, ale pominęła art. 3 ustawy archiwalnej o wieczystym przechowywaniu materiałów archiwalnych i bez wykazania szkody uznała sprawę za istotną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dzienniki w formie wydruków, o których mowa w ust. 3, oraz oryginały aktów, o których mowa w ust. 2, przechowuje się wieczyście.",
+     "akt": "DU/2000/718",
+     "jednostka": "art. 20b ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ wydający dziennik urzędowy przechowuje akty normatywne i inne akty prawne ogłoszone w tym dzienniku w formie dokumentów elektronicznych, o których mowa w art. 15 ust. 1 i 4.",
+     "akt": "DU/2000/718",
+     "jednostka": "art. 20b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Materiały archiwalne stanowiące narodowy zasób archiwalny przechowuje się wieczyście.",
+     "akt": "DU/1983/173",
+     "jednostka": "art. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek wieczystego przechowywania „oryginałów aktów” odsyła do uchylonego art. 20b ust. 2",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka istnieje, ale ma znikome znaczenie praktyczne. Art. 9 ust. 1 pkt 5 przewiduje tekst jednolity Konstytucji, a art. 16 nie wskazuje wprost, kto go ogłasza. Podobnie art. 16 ust. 3 pkt 1 pomija regulamin Zgromadzenia Narodowego. Najrozsądniej przyjąć, że właściwy jest Marszałek Sejmu: ogłasza teksty jednolite ustaw (art. 16 ust. 1), Konstytucję zmienia się ustawą (art. 235 Konstytucji), a Zgromadzeniu przewodniczy Marszałek Sejmu (art. 114 ust. 1 Konstytucji). Odrębne wymienienie Konstytucji i ustaw w art. 9 osłabia tę wykładnię, dlatego doprecyzowanie jest uzasadnione. Brak tekstu jednolitego nie zmienia jednak treści ani mocy tych aktów. Nikt nie traci prawa, terminu ani pieniędzy, a sprawa dotyczy dwóch rzadko zmienianych aktów. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisała lukę, ale nie rozważyła wykładni wskazującej Marszałka Sejmu i uznała sprawę za istotną, choć nie wskazała nikogo, kto coś traci.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "teksty jednolite aktów określonych w pkt 1–4;",
+     "akt": "DU/2000/718",
+     "jednostka": "art. 9 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "regulaminów Sejmu i Senatu – odpowiednio Marszałek Sejmu i Marszałek Senatu;",
+     "akt": "DU/2000/718",
+     "jednostka": "art. 16 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Marszałek Sejmu ogłasza tekst jednolity ustawy nie rzadziej niż raz na 12 miesięcy, jeżeli była ona nowelizowana.",
+     "akt": "DU/2000/718",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sejm i Senat, obradując wspólnie pod przewodnictwem Marszałka Sejmu lub w jego zastępstwie Marszałka Senatu, działają jako Zgromadzenie Narodowe.",
+     "akt": "Konstytucja",
+     "jednostka": "art. 114 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie wskazuje organu ogłaszającego tekst jednolity Konstytucji i regulaminu Zgromadzenia Narodowego",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest słuszny, ale to usterka porządkowa. Art. 1 ust. 3 mówi, że zasady wydawania Dziennika UE określają przepisy Unii, a art. 29a mimo to opisuje jego wydawcę i zawartość serii L, C i S. Przepis nikomu niczego nie nakazuje ani nie przyznaje, a opis może się zdezaktualizować niezależnie od polskiego ustawodawcy. Obowiązek udostępniania zbiorów wynika z art. 29b i działa bez art. 29a. Żaden inny przepis tej ustawy nie odsyła do art. 29a. Ewentualna nieaktualność opisu nie wpływa na niczyje prawa ani obowiązki, bo o zasadach wydawania Dziennika UE rozstrzyga prawo Unii. Przepis można uchylić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "określają przepisy Unii Europejskiej.",
+     "akt": "DU/2000/718",
+     "jednostka": "art. 1 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dziennik Urzędowy Unii Europejskiej wydawany przez Urząd Oficjalnych Publikacji Komisji Europejskiej, zawiera:",
+     "akt": "DU/2000/718",
+     "jednostka": "art. 29a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Terenowe organy administracji rządowej udostępniają nieodpłatnie zbiory Dziennika UE w języku polskim w postaci elektronicznej.",
+     "akt": "DU/2000/718",
+     "jednostka": "art. 29b ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 29a opisuje zawartość Dziennika Urzędowego UE, choć art. 1 ust. 3 pozostawia tę materię prawu Unii",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.5,
+ "koszt_usd": 0.465,
+ "proby": 1
+}

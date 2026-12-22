@@ -1,0 +1,76 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1996/497",
+ "tytul": "Ustawa z dnia 8 sierpnia 1996 r. - Przepisy wprowadzające ustawy reformujące funkcjonowanie gospodarki i administracji publicznej.",
+ "raport": "analizy/DU_1996_497.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1996_497.md": "a858e17fe9716f60f798b0ff4f6502b57476fba8400cd8320a7bab6f9e58f269",
+  "dane/ustawy/1996/1996-0497-przepisy-wprowadzajace-ustawy-reformujace-funkcjonowanie-gospodarki-i-administra.md": "fe0285eedcc5703aeb3ac086a4dcc01230f6ccf13a69155a86d87e39709989f6",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1996_497.json": "14daeb3280fd17307ca0e1e116a81ad865b3f8c3e8b66f1c7d43fa076161aa32"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "art. 75 ustawy z dnia 30 sierpnia 1996 r. o komercjalizacji i niektórych uprawnieniach pracowników (DU/1996/561) – odesłanie do uchylonej ustawy o prywatyzacji; art. 3 ust. 1 tejże ustawy – kompetencja organu założycielskiego; art. 9b ust. 2 ustawy o działach administracji rządowej (DU/1997/943) – reprezentacja Skarbu Państwa",
+   "uzasadnienie": "Wynik: art. 17 DU/1996/497 faktycznie wskazuje organ „Minister Skarbu Państwa”, którego nie ma w obecnym ustroju działów (art. 9b ust. 2 ustawy o działach wyznacza ministra właściwego do spraw aktywów państwowych; art. 90 tej ustawy dotyczy tylko „ministerstwa”, a art. 115 DU/2016/2260 tylko umów i statutów spółek), oraz odsyła do kategorii z uchylonej ustawy z 1993 r. (art. 30 pkt 9). Część zarzutu jest jednak pokryta: art. 75 ustawy o komercjalizacji każe ogólne odesłania do przepisów o prywatyzacji czytać jako odesłania do ustawy o komercjalizacji, a art. 3 ust. 1 tej ustawy (brzmienie z 2016 r.) wskazuje organ założycielski jako dokonującego komercjalizacji. Kategoria przedsiębiorstw „o szczególnym znaczeniu” była zamkniętym wykazem z aktu wykonawczego do uchylonej ustawy, więc realny skutek przepisu jest znikomy — pozostaje wada redakcyjna (przestarzała nazwa organu, martwa kategoria). Do poprawienia przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie wstrzymała się od werdyktu, ale jej uzasadnienie pominęło art. 75 ustawy o komercjalizacji (znajdujący się w korpusie), który częściowo rozwiązuje zarzut odesłania do uchylonej ustawy o prywatyzacji.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przekształcenia w jednoosobową spółkę Skarbu Państwa przedsiębiorstw zaliczonych zgodnie z przepisami, o których mowa w art. 30 pkt 9, do mających szczególne znaczenie dla gospodarki państwa dokonuje Minister Skarbu Państwa, w porozumieniu z ministrem właściwym ze względu na przedmiot działania przedsiębiorstwa. W tym przypadku przepisy o prywatyzacji przedsiębiorstw państwowych stosuje się odpowiednio.",
+     "akt": "DU/1996/497",
+     "jednostka": "art. 17",
+     "zgodny": false
+    },
+    {
+     "tekst": "9) z dnia 5 lutego 1993 r. o przekształceniach własnościowych niektórych przedsiębiorstw państwowych o szczególnym znaczeniu dla gospodarki państwa (Dz.U. Nr 16, poz. 69 i z 1994 r. Nr 43, poz. 161).",
+     "akt": "DU/1996/497",
+     "jednostka": "art. 30 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli obowiązujące przepisy powołują się na uchyloną przepisem art. 74 ustawę lub odsyłają ogólnie do przepisów o prywatyzacji przedsiębiorstw państwowych, stosuje się w tym zakresie odpowiednio przepisy ustawy o komercjalizacji i prywatyzacji przedsiębiorstw państwowych.",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 75",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Komercjalizacji przedsiębiorstwa państwowego dokonuje organ założycielski.",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Minister właściwy do spraw aktywów państwowych reprezentuje Skarb Państwa w zakresie określonym w ust. 1.",
+     "akt": "DU/1997/943",
+     "jednostka": "art. 9b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 90. Ilekroć w przepisach obowiązujących jest mowa o ministerstwie, należy przez to rozumieć urząd obsługujący ministra właściwego do danych spraw w rozumieniu ustawy.",
+     "akt": "DU/1997/943",
+     "jednostka": "art. 90",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Art. 17 powierza komercjalizację przedsiębiorstw „o szczególnym znaczeniu” nieistniejącemu organowi i odsyła do uchylonej ustawy, wbrew art. 3 ust. 1 ustawy o komercjalizacji",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.7,
+ "koszt_usd": null,
+ "proby": 1
+}

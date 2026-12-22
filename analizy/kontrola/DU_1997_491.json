@@ -1,0 +1,64 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/491",
+ "tytul": "Ustawa z dnia 17 lipca 1997 r. o stosowaniu szczególnych rozwiązań w związku z likwidacją skutków powodzi, która miała miejsce w lipcu 1997 r.",
+ "raport": "analizy/DU_1997_491.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_491.md": "83f308a16858ece74456cab86af528b4188130ac7b43d22f3ef69ae329af1567",
+  "dane/ustawy/1997/1997-0491-o-stosowaniu-szczegolnych-rozwiazan-w-zwiazku-z-likwidacja-skutkow-powodzi-ktora.md": "dd0bcf041cab6473609c6c4136d56c70c7cef40bb62efd76243ad1900c7b746b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_491.json": "b19a863fa384332bf698d35752b8e0ad18d64ea442541d6cdc2429ccfc68f7a9"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna w tekście: ustawa epizodyczna o powodzi z lipca 1997 r. formalnie obowiązuje (art. 26 nie zawiera klauzuli wygaśnięcia), a jej przepisy bez terminu końcowego odsyłają do aktu nieobecnego w korpusie (art. 2 ust. 1 do ustawy z 1975 r.) lub do jednostki uchylonej (art. 19a do art. 49 ust. 3 ustawy o przedsiębiorstwach państwowych, oznaczonego „(uchylony)”); art. 15 ust. 1 literalnie nie wymaga związku z powodzią. Jednak skutek jest porządkowy: normy wygasły wraz ze stanem faktycznym z 1997 r., a ryzyko art. 15 ust. 1 ograniczają późniejsze ustawy sanitarne i weterynaryjne. To usterka redakcyjno-systemowa bez realnej straty dla adresatów, do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Członkom rodziny osoby, która zmarła w związku z powodzią, przysługuje jed-norazowe świadczenie pieniężne w wysokości jednorazowego odszkodowania przewidzianego ustawą z dnia 12 czerwca 1975 r. o świadczeniach z tytułu wy-padków przy pracy i chorób zawodowych",
+     "akt": "DU/1997/491",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wojewoda, w razie zagrożenia epizootycznego lub epidemicznego, może:",
+     "akt": "DU/1997/491",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa wchodzi w życie z dniem ogłoszenia, z tym że art. 4, 10, 11 i 24 wchodzą w życie z mocą od dnia 6 lipca 1997 r.",
+     "akt": "DU/1997/491",
+     "jednostka": "art. 26",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 49. 1. Z dniem wykreślenia przedsiębiorstwa państwowego z rejestru przedsiębiorców mienie pozostałe po tym przedsiębiorstwie przejmuje wojewoda. 2. (uchylony)\n\n3. (uchylony)",
+     "akt": "DU/1981/122",
+     "jednostka": "art. 49 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa epizodyczna o powodzi z 1997 r. formalnie obowiązuje, choć jej odesłania prowadzą do aktów i jednostek uchylonych lub o zmienionej treści",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": null,
+ "proby": 1
+}
