@@ -1,0 +1,87 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1995/481",
+ "tytul": "Ustawa z dnia 30 czerwca 1995 r. o stosunku Państwa do Kościoła Adwentystów Dnia Siódmego w Rzeczypospolitej Polskiej.",
+ "raport": "analizy/DU_1995_481.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1995_481.md": "7ea69294a607dec1e8d1f9fd502d3094b248e6bcb8e9a0d8a5ab11a0a4e89c39",
+  "dane/ustawy/1995/1995-0481-o-stosunku-panstwa-do-kosciola-adwentystow-dnia-siodmego-w-rzeczypospolitej-pols.md": "750da0127adbd1fd269c9f1655e0d1f29ecc59eb84d05485cccc00cf25284680",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1995_481.json": "55d00cd20201130223eb88bcfc4a14e23f770d84d168f31441626d9617613b88"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2018/1668 art. 34 ust. 1 pkt 5 i art. 442; DU/2000/440 art. 3 ust. 2",
+   "uzasadnienie": "Usterka jest prawdziwa, ale redakcyjna. Art. 15 ust. 4 odsyła do „ustawy o szkolnictwie wyższym” i do „samodzielnej jednostki naukowo-dydaktycznej”, a dziś typy jednostek uczelni określa statut (art. 34 ust. 1 pkt 5 Prawa o szkolnictwie wyższym i nauce). Odesłanie nie podaje daty ani miejsca publikacji, więc naturalnie czyta się je jako odesłanie do aktualnej ustawy regulującej szkolnictwo wyższe. Sama gwarancja kształcenia w Akademii jest wyrażona wprost i nie zależy od nazwy jednostki. Postanowienia statutu związane z kształceniem teologicznym wymagają porozumienia z właściwymi władzami kościołów (art. 442), co ogranicza ryzyko opisanego sporu. Nie widać osoby, która traci prawo lub pieniądze. Wystarczy poprawka przy okazji, razem z bliźniaczymi przepisami DU/1995/479 i DU/1995/480.",
+   "uwaga_do_kontroli": "Trafnie potwierdza wadę i niską wagę, ale ocenia ją jako istotną, choć nie wskazuje realnej straty i nie docenia ochrony, jaką daje porozumienie z art. 442.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w ramach samodzielnej jednostki naukowo-dydaktycznej utworzonej zgodnie z ustawą o szkolnictwie wyższym.",
+     "akt": "DU/1995/481",
+     "jednostka": "art. 15 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "typy jednostek organizacyjnych uczelni;",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 34 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "porozumienie z właściwymi władzami kościołów i innych związków wyznaniowych dotyczy tylko postanowień statutu związanych z prowadzeniem tego kształcenia.",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 442 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Gwarancja kształcenia w ChAT odsyła do uchylonej „ustawy o szkolnictwie wyższym”",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność jest prawdziwa, ale drobna. Art. 13 ust. 1 mówi o placówkach „opiekuńczo-wychowawczych”, a ust. 2 o „oświatowo-opiekuńczych”. Tego drugiego określenia nie ma w żadnym innym akcie w zbiorze. Wykładnia daje jednak rozsądny wynik: ust. 2 reguluje status pracowników tych samych szkół i „innych placówek”, które ust. 1 pozwala zakładać. Nic nie wskazuje, że ustawodawca chciał wyłączyć placówki opiekuńczo-wychowawcze albo stworzyć nową, niezdefiniowaną kategorię. Samo znalezisko przyznaje, że sąd najpewniej tak by orzekł. Ponadto ust. 2 każe stosować przepisy o placówkach publicznych tylko „odpowiednio”, więc sama zmiana nazwy nie przesądza o konkretnych uprawnieniach. Spór jest mało prawdopodobny. Wystarczy ujednolicić wyraz przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Trafnie stwierdza niespójność i niską wagę, ale ocenia ją jako istotną, mimo że sama przyznaje, iż wykładnia systemowa przemawia za objęciem placówek z ust. 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kościelne osoby prawne mają prawo zakładać i prowadzić szkoły oraz inne placówki oświatowo-wychowawcze i opiekuńczo-wychowawcze na zasadach określonych w odrębnych przepisach.",
+     "akt": "DU/1995/481",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do nauczycieli, wychowawców i pracowników zatrudnionych w szkołach i innych placówkach oświatowo-wychowawczych i oświatowo-opiekuńczych",
+     "akt": "DU/1995/481",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 13 ust. 2 posługuje się terminem „placówki oświatowo-opiekuńcze”, którego nie ma w ust. 1 ani w korpusie",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.5,
+ "koszt_usd": 0.327,
+ "proby": 1
+}

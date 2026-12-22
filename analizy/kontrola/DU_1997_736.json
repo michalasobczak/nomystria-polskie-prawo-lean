@@ -1,0 +1,70 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/736",
+ "tytul": "Ustawa z dnia 27 sierpnia 1997 r. o stosowaniu szczególnych rozwiązań podatkowych w związku z likwidacją skutków powodzi, która miała miejsce w lipcu 1997 r.",
+ "raport": "analizy/DU_1997_736.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_736.md": "af20f7f20035375428dea00cd6825b085177f6d3465e6a959ce6a18ecfddda74",
+  "dane/ustawy/1997/1997-0736-o-stosowaniu-szczegolnych-rozwiazan-podatkowych-w-zwiazku-z-likwidacja-skutkow-p.md": "f3871a4343c20d9ea418e52cb63649c106c4c8d045778fd617f0b0d4773e799d",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_736.json": "a38716dc4d5dfd5140b9cfa810d2c86c7cbcc5cc29bb8484805129272d5fb175"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest porządkowa i nadaje się do zbiorczej ustawy uchylającej. Broni się zarzut, że wyczerpany akt nadal figuruje jako obowiązujący, a art. 4 ust. 1 odsyła do uchylonych art. 18a ustawy o CIT i art. 26a ustawy o PIT. To odesłanie jest dziś bez skutku, bo ulga obejmowała pięć lat podatkowych od roku obejmującego lipiec 1997 r. Zarzut braku granic w art. 3 ust. 1 pkt 1–3 i art. 5 ust. 5–7 jest przesadzony. Art. 1 ogranicza ustawę do podatników, którzy ponieśli szkody w powodzi z lipca 1997 r., a art. 6 ust. 1 wymagał oświadczenia do 31 października 1998 r. Krąg adresatów jest więc zamknięty. Scenariusz odpisu w 2026 r. wierzytelności nieściągalnej wskutek tamtej powodzi jest czysto teoretyczny. Nikt nie traci prawa, pieniędzy ani terminu.",
+   "uwaga_do_kontroli": "Kontrola słusznie uznała wadę za porządkową, ale pominęła, że art. 1 ogranicza ustawę do poszkodowanych w powodzi z lipca 1997 r., co wraz z terminem z art. 6 ust. 1 zamyka krąg adresatów i osłabia zarzut braku granic czasowych.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "którzy faktycznie ponieśli szkody materialne w związku z powodzią mającą miejsce w lipcu 1997 r.",
+     "akt": "DU/1997/736",
+     "jednostka": "art. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie do dnia 31 października 1998 r.",
+     "akt": "DU/1997/736",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W okresie pięciu lat podatkowych, począwszy od roku podatkowego obejmującego lipiec 1997 r., podatnicy wymienieni w art. 1 mogą korzystać z ulg inwestycyjnych",
+     "akt": "DU/1997/736",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 18a. (uchylony)",
+     "akt": "DU/1992/86",
+     "jednostka": "art. 18a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 26a. (uchylony)",
+     "akt": "DU/1991/350",
+     "jednostka": "art. 26a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyczerpana ustawa epizodyczna nadal obowiązuje, odsyła do uchylonych przepisów i ma przepisy bez granic czasowych",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.2,
+ "koszt_usd": 0.18,
+ "proby": 1
+}

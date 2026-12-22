@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/593",
+ "tytul": "Ustawa z dnia 27 czerwca 1997 r. o służbie medycyny pracy.",
+ "raport": "analizy/DU_1997_593.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_593.md": "baf386fb4fff522defb4cbbd7e236691cbfaf09b4500679c382784dcfee9ad25",
+  "dane/ustawy/1997/1997-0593-o-sluzbie-medycyny-pracy.md": "abe2900ca61f49e678e4b34d68da19c74d1a08d026710358b86729de83bde548",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_593.json": "82eb8791da93b5479edcf6eb5a766c2d88b3009df6a0ed36d451736e076fc462"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale błaha. Art. 9 ust. 1 ustawy odsyła po wymagania kwalifikacyjne lekarzy do art. 229 § 8 pkt 4 Kodeksu pracy, a ten punkt dotyczy zakresu profilaktycznej opieki zdrowotnej. Wymagania kwalifikacyjne są w pkt 5. Pomyłkę łatwo rozpoznać, bo art. 9 ust. 1 sam nazywa przedmiot odesłania „dodatkowymi wymaganiami kwalifikacyjnymi”, a w art. 229 § 8 mówi o nich tylko pkt 5. Wszystkie punkty § 8 wykonuje ten sam minister w drodze rozporządzenia. Lekarz nie traci więc uprawnień, a ośrodek może wydać potwierdzenie z art. 10 ust. 5. Wystarczy poprawić numer punktu przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "uprawnieni są lekarze spełniający dodatkowe wymagania kwalifikacyjne, określone w trybie art. 229 § 8 pkt 4 Kodeksu pracy",
+     "akt": "DU/1997/593",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zakres profilaktycznej opieki zdrowotnej, o której mowa w § 6 zdanie drugie",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 229 § 8 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "dodatkowe wymagania kwalifikacyjne, jakie powinni spełniać lekarze przeprowadzający badania, o których mowa w § 1, 2 i 5",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 229 § 8 pkt 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 9 ust. 1 wskazuje w Kodeksie pracy upoważnienie o innej treści niż wymagania kwalifikacyjne lekarzy",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale skutek ma znikomy. Art. 10 ust. 3 pkt 2 odsyła do art. 2 ust. 2 pkt 1 lit. c, a ten punkt nie ma liter. Sam obowiązek zgłoszenia nie budzi wątpliwości: wynika z art. 10 ust. 1 i 2 i obejmuje każdą podstawową jednostkę, także lekarza prowadzącego praktykę. Niejasny jest tylko jeden element zgłoszenia, czyli adres praktyki. Sens da się odtworzyć: pkt 2 mówi o „praktyce”, a pkt 3 wyłącza praktyki lekarskie z obowiązku podania danych podmiotu leczniczego. Właściwość ośrodka zależy od miejsca wykonywania działalności, więc adres i tak trzeba wskazać. Ustawa nie przewiduje sankcji za brak adresu. Do poprawienia przy okazji.",
+   "uwaga_do_kontroli": "Kontrola uznała wadę za istotną, choć pominęła, że miejsce wykonywania działalności i tak trzeba wskazać dla ustalenia właściwego ośrodka (art. 10 ust. 1), a ustawa nie przewiduje sankcji za brak adresu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "adres miejsca wykonywania praktyki, o której mowa w art. 2 ust. 2 pkt 1 lit. c i ust. 3 pkt 1",
+     "akt": "DU/1997/593",
+     "jednostka": "art. 10 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wymaga zgłoszenia, w formie pisemnej, we właściwym ze względu na miejsce jej wykonywania wojewódzkim ośrodku medycyny pracy",
+     "akt": "DU/1997/593",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "niebędąca lekarzem wykonującym zawód w ramach działalności leczniczej jako indywidualną praktykę lekarską",
+     "akt": "DU/1997/593",
+     "jednostka": "art. 10 ust. 3 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 10 ust. 3 pkt 2 odsyła do nieistniejącej lit. c w art. 2 ust. 2 pkt 1",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "art. 67 ust. 1 ustawy o izbach lekarskich (DU/2009/1708); art. 38 ust. 1 ustawy o samorządzie pielęgniarek i położnych (DU/2011/1038)",
+   "uzasadnienie": "Odesłania są martwe, ale nie blokują żadnej sprawy. Art. 18 ust. 3 pkt 2 wskazuje ustawy z 1991 r. i 1989 r., które utraciły moc. Przepis nazywa jednak wprost przedmiot wniosku (postępowanie w sprawie odpowiedzialności zawodowej) i adresata (organ właściwej okręgowej izby). Oba samorządy nadal prowadzą takie postępowania na podstawie nowych ustaw. Rzecznik lekarski musi wydać postanowienie po każdej informacji o możliwym przewinieniu (art. 67 ust. 1 ustawy o izbach lekarskich), więc błędny numer artykułu we wniosku nie ma znaczenia. U pielęgniarek postępowanie reguluje obecnie również art. 38, tyle że nowej ustawy. Ośrodek ani pacjent niczego nie tracą. Odesłania warto zaktualizować przy innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zawodowej, o którym mowa w art. 41 ustawy z dnia 17 maja 1989 r.",
+     "akt": "DU/1997/593",
+     "jednostka": "art. 18 ust. 3 pkt 2 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rzecznik odpowiedzialności zawodowej niezwłocznie po otrzymaniu informacji wskazującej na możliwość popełnienia przewinienia zawodowego jest obowiązany wydać postanowienie o wszczęciu bądź o odmowie wszczęcia postępowania wyjaśniającego.",
+     "akt": "DU/2009/1708",
+     "jednostka": "art. 67 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Postępowanie w przedmiocie odpowiedzialności zawodowej obejmuje:",
+     "akt": "DU/2011/1038",
+     "jednostka": "art. 38 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 18 ust. 3 pkt 2 odsyła do przepisów o odpowiedzialności zawodowej z ustaw, które utraciły moc",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "art. 218 ust. 1 i 2 ustawy o działalności leczniczej (DU/2011/654)",
+   "uzasadnienie": "Usterka jest prawdziwa, ale bez praktycznego skutku. Art. 24 odsyła do ustawy o zakładach opieki zdrowotnej, uchylonej przez art. 220 pkt 1 ustawy o działalności leczniczej. Pojęcie „zakład opieki zdrowotnej” przekłada na nowy język art. 218 ust. 1 i 2 tej ustawy. Brakuje tylko reguły, która przekierowałaby odesłanie do samej uchylonej ustawy. Luki jednak nie ma: podstawowe jednostki to z definicji podmioty wykonujące działalność leczniczą (art. 2 ust. 2 pkt 1), a ośrodek będący podmiotem leczniczym podlega ustawie o działalności leczniczej wprost. Art. 24 jest dziś zbędny, a nie szkodliwy. Można go zaktualizować albo uchylić przy okazji innej zmiany.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w zakresie nieuregulowanym w ustawie, stosuje się przepisy ustawy o zakładach opieki zdrowotnej",
+     "akt": "DU/1997/593",
+     "jednostka": "art. 24",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ilekroć w przepisach odrębnych jest mowa o zakładzie opieki zdrowotnej, rozumie się przez to przedsiębiorstwo podmiotu leczniczego.",
+     "akt": "DU/2011/654",
+     "jednostka": "art. 218 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "ustawa z dnia 30 sierpnia 1991 r. o zakładach opieki zdrowotnej",
+     "akt": "DU/2011/654",
+     "jednostka": "art. 220 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 24 odsyła do ustawy o zakładach opieki zdrowotnej, która utraciła moc",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.427,
+ "proby": 1
+}

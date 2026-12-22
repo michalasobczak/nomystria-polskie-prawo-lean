@@ -1,0 +1,76 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1993/200",
+ "tytul": "Ustawa z dnia 16 kwietnia 1993 r. o włączeniu Akademii Medycznej im. Mikołaja Kopernika w Krakowie do Uniwersytetu Jagiellońskiego w Krakowie.",
+ "raport": "analizy/DU_1993_200.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1993_200.md": "be8fae9629111c2fa578fd0df3fffdbe9ee66a87be1de290ba05a304f435d2fb",
+  "dane/ustawy/1993/1993-0200-o-wlaczeniu-akademii-medycznej-im-mikolaja-kopernika-w-krakowie-do-uniwersytetu.md": "30d14a378844ae1408d3a2c17462dd4f7a2531cc707a846c53df5bb15eb358aa",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1993_200.json": "60eb67f9c58d798e914dcccd72c4efce2601e1ec509eceb754c3b1370d095e7f"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista i wynika wprost z tekstu: art. 2 ust. 1 pkt 2 i 3 ustawy DU/1993/200 nadal odsyłają do ustawy z 1990 r. o szkolnictwie wyższym i ustawy z 1991 r. o zakładach opieki zdrowotnej, które przypisy do tekstu ujednoliconego same oznaczają jako utracone mocno odpowiednio z dniem 1 września 2005 r. i 1 lipca 2011 r. Nowelizacja z 2018 r. (art. 25 przepisów wprowadzających PSWN) uchyliła tylko ust. 2 i 3 art. 2, pozostawiając martwe odesłania w ust. 1. Nie istnieje w korpusie ogólna klauzula konwersji odesłań do ustawy z 1990 r. Jednak żaden adresat nie traci realnie prawa ani pieniędzy: zadania i status Uniwersytetu jako uczelni medycznej prowadzącej działalność leczniczą wynikają dziś wprost z art. 11 ust. 4 PSWN oraz ustawy o działalności leczniczej. To usterka czysto redakcyjna, do poprawienia przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) prowadzi działalność leczniczą, z uwzględnieniem przepisów ustawy z dnia 12 września 1990 r. o szkolnictwie wyższym (Dz. U. poz. 385, z późn. zm.)",
+     "akt": "DU/1993/200",
+     "jednostka": "art. 2 ust. 1 pkt 2",
+     "zgodny": false
+    },
+    {
+     "tekst": "3) uczestniczy w sprawowaniu opieki zdrowotnej przez zakłady opieki zdrowotnej, na zasadach określonych w ustawie z dnia 30 sierpnia 1991 r. o zakładach opieki zdrowotnej (Dz. U. z 2007 r. poz. 89, z późn. zm.)",
+     "akt": "DU/1993/200",
+     "jednostka": "art. 2 ust. 1 pkt 3",
+     "zgodny": false
+    },
+    {
+     "tekst": "Ustawa utraciła moc z dniem 1 września 2005 r. na podstawie art. 276 pkt 2 ustawy z dnia 27 lipca 2005 r. – Prawo o szkolnictwie wyższym (Dz. U. poz. 1365), która weszła w życie z dniem 1 września 2005 r.",
+     "akt": "DU/1993/200",
+     "jednostka": "przypis 2 do art. 2 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa utraciła moc z dniem 1 lipca 2011 r. na podstawie art. 220 pkt 1 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. poz. 654), która weszła w życie z dniem 1 lipca 2011 r.",
+     "akt": "DU/1993/200",
+     "jednostka": "przypis 4 do art. 2 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 25. W ustawie z dnia 16 kwietnia 1993 r. o włączeniu Akademii Medycznej im. Mikołaja Kopernika w Krakowie do Uniwersytetu Jagiellońskiego w Krakowie (Dz. U. poz. 200 oraz z 1998 r. poz. 1115) w art. 2 uchyla się ust. 2 i 3.",
+     "akt": "DU/2018/1669",
+     "jednostka": "art. 25",
+     "zgodny": true
+    },
+    {
+     "tekst": "4. Zadaniem uczelni publicznej prowadzącej kształcenie w zakresie nauk medycznych lub nauk o zdrowiu albo w zakresie nauk weterynaryjnych może być także uczestniczenie w sprawowaniu opieki medycznej albo weterynaryjnej w zakresie i formach określonych w przepisach o działalności leczniczej albo przepisach o zakładach leczniczych dla zwierząt.",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 11 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Art. 2 ust. 1 pkt 2 i 3 nadal odsyłają do uchylonych ustaw o szkolnictwie wyższym (1990) i o zakładach opieki zdrowotnej (1991)",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": null,
+ "proby": 1
+}

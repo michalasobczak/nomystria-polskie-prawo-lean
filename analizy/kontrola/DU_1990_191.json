@@ -1,0 +1,70 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1990/191",
+ "tytul": "Ustawa z dnia 10 maja 1990 r. Przepisy wprowadzające ustawę o samorządzie terytorialnym i ustawę o pracownikach samorządowych.",
+ "raport": "analizy/DU_1990_191.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1990_191.md": "160b0694951d17498e8a983f8a354813a1bcff6242c308fa9b30a984f1198770",
+  "dane/ustawy/1990/1990-0191-przepisy-wprowadzajace-ustawe-o-samorzadzie-terytorialnym-i-ustawe-o-pracownikac.md": "a29134f2f20bd45716ad8c4ac571970b59a4be94ebbe9b7c07f28bc3f21515e1",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1990_191.json": "43673c800ab0145abefc04e415cf7f986c932ec94bc42701eef8543c8cb0a024"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1982/147, art. 36 ust. 1 i 3 oraz art. 35 ust. 1 ustawy o księgach wieczystych i hipotece",
+   "uzasadnienie": "Z1 jest zasadna: art. 20 ust. 2 DU/1990/191 wciąż każe przesyłać prawomocną decyzję komunalizacyjną do „właściwego biura notarialnego”, instytucji zniesionej art. 3 § 1 ustawy DU/1991/92, która przepisy o księgach wieczystych znowelizowała wprost (art. 24 tej ustawy), lecz tego jednego przepisu nie poprawiła i nie wprowadziła reguły ogólnej. Przepis nie wskazuje też, kto ma przesłać decyzję, ani jaki skutek ma przesłanie wobec zasady wnioskowości z art. 626[8] § 1 KPC. Wada jest jednak głównie redakcyjna: gmina jako właściciel sama musi złożyć wniosek o ujawnienie prawa (art. 35 ust. 1 u.k.w.h.), a organ administracji rządowej zawiadamia sąd o zmianie właściciela, co skutkuje ostrzeżeniem z urzędu (art. 36 ust. 1 i 3 u.k.w.h.), więc rejestr nie stoi. Należy poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Prawomocną decyzję, o której mowa w ust. 1, przesyła się w terminie 30 dni od jej uprawomocnienia do właściwego biura notarialnego.",
+     "akt": "DU/1990/191",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister Sprawiedliwości znosi państwowe biura notarialne i przekazuje prowadzenie ksiąg wieczystych właściwym sądom rejonowym po utworzeniu kancelarii notarialnych na obszarze właściwości znoszonego biura - w okresie nie dłuższym niż 2 lata od dnia wejścia w życie niniejszej ustawy.",
+     "akt": "DU/1991/92",
+     "jednostka": "art. 3 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prowadzenie ksiąg wieczystych należy do właściwości sądów rejonowych.",
+     "akt": "DU/1982/147",
+     "jednostka": "art. 23",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sądy, organy administracji rządowej i jednostek samorządu terytorialnego, a także notariusze sporządzający akty poświadczenia dziedziczenia, jeżeli nie złożyli wniosku, o którym mowa w art. 95j § 2 ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie (Dz. U. z 2026 r. poz. 614), w dniu sporządzenia aktu poświadczenia dziedziczenia, zawiadamiają sąd właściwy do prowadzenia księgi wieczystej o każdej zmianie właściciela nieruchomości, dla której jest założona księga wieczysta.",
+     "akt": "DU/1982/147",
+     "jednostka": "art. 36 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie otrzymania zawiadomienia sąd z urzędu dokonuje wpisu ostrzeżenia, że stan prawny nieruchomości ujawniony w księdze wieczystej stał się niezgodny z rzeczywistym stanem prawnym.",
+     "akt": "DU/1982/147",
+     "jednostka": "art. 36 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Prawomocna decyzja komunalizacyjna ma trafiać do państwowego biura notarialnego, którego już nie ma, i nie wiadomo, kto ma ją wysłać",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.6,
+ "koszt_usd": null,
+ "proby": 1
+}

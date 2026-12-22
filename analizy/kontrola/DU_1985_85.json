@@ -1,0 +1,122 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1985/85",
+ "tytul": "Ustawa z dnia 18 kwietnia 1985 r. o rozpoznawaniu przez sądy spraw z zakresu prawa pracy i ubezpieczeń społecznych.",
+ "raport": "analizy/DU_1985_85.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1985_85.md": "d617d904a892c5c5762e8bf66f076011f6710e5f64d2de0ca37042164b802e71",
+  "dane/ustawy/1985/1985-0085-o-rozpoznawaniu-przez-sady-spraw-z-zakresu-prawa-pracy-i-ubezpieczen-spolecznych.md": "d5449ed582e4dbbbae967b1919255a05dffcfc9b871d7308b0a2013abe2d6c76",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1985_85.json": "10238fad2bcc4161da99a17dcc7025eef3584ae5c2d9912041d3b390f65bed83"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2001/1070, art. 12 § 1 pkt 4, art. 16 § 1 pkt 3, art. 18 § 1 pkt 3",
+   "uzasadnienie": "Art. 1 ust. 1 ustawy DU/1985/85 wciąż powierza sprawy „odrębnym jednostkom organizacyjnym sądów wojewódzkich”, których nie ma od reformy ustroju — PUSP (DU/2001/1070) zna sądy rejonowe, okręgowe i apelacyjne oraz fakultatywne wydziały (art. 12 § 1 pkt 4, art. 16 § 1 pkt 3, art. 18 § 1 pkt 3), a wyliczenie art. 1 pomija sądy apelacyjne. Wada jest realna i wynika z tekstu, ale w praktyce właściwość i organizację sądów pracy określają późniejsze przepisy (PUSP, KPC), więc nikt realnie nie traci prawa ani nie staje postępowanie. To usterka porządkowa do poprawienia przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) sądom pracy – stanowiącym odrębne jednostki organizacyjne sądów rejonowych oraz 2) sądom pracy i ubezpieczeń społecznych – stanowiącym odrębne jednostki organizacyjne sądów wojewódzkich.",
+     "akt": "DU/1985/85",
+     "jednostka": "art. 1 ust. 1 pkt 1–2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) pracy, ubezpieczeń społecznych albo pracy i ubezpieczeń społecznych – do spraw odpowiednio z zakresu prawa pracy lub z zakresu ubezpieczeń społecznych;",
+     "akt": "DU/2001/1070",
+     "jednostka": "art. 16 § 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) pracy i ubezpieczeń społecznych – do spraw z zakresu prawa pracy i ubezpieczeń społecznych.",
+     "akt": "DU/2001/1070",
+     "jednostka": "art. 18 § 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 1 przydziela sprawy pracy i ubezpieczeń społecznych jednostkom sądów, które w tym kształcie nie istnieją, i pomija sądy apelacyjne",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 17 pkt 2 i 3 ustawy DU/1985/85 nadal, w brzmieniu „Ilekroć w obowiązujących przepisach”, każe rozumieć stare nazwy sądów jako „sądy wojewódzkie”, których nie ma w obecnym ustroju (PUSP DU/2001/1070 nie zna tego pojęcia), a „sądy pracy” utożsamia wyłącznie z sądami rejonowymi i wojewódzkimi. Przepis przejściowy wyczerpał się funkcjonalnie i w praktyce kolizję rozwiązuje wykładnia oraz późniejsze przepisy, więc wada nie wywołuje realnych skutków — ale reguła interpretacyjna wskazująca nieistniejące sądy pozostaje w akcie oznaczonym jako obowiązujący i warto ją uporządkować przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) okręgowych sądach pracy i ubezpieczeń społecznych, okręgowych sądach ubezpieczeń społecznych lub sądach ubezpieczeń społecznych – rozumie się przez to sądy wojewódzkie,",
+     "akt": "DU/1985/85",
+     "jednostka": "art. 17 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) sądach pracy – rozumie się przez to odpowiednio sądy rejonowe lub sądy wojewódzkie.",
+     "akt": "DU/1985/85",
+     "jednostka": "art. 17 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ilekroć w obowiązujących przepisach jest mowa o:",
+     "akt": "DU/1985/85",
+     "jednostka": "art. 17",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Reguła interpretacyjna z art. 17 pkt 2 i 3 wskazuje nieistniejące sądy wojewódzkie i jest niezgodna z definicją „sądów pracy” w art. 262 § 1 Kodeksu pracy",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 16 ustawy DU/1985/85 odsyła do „komisji pojednawczych, o których mowa w art. 2”, podczas gdy art. 2 ustawy ma brzmienie „(uchylony)” — odesłanie prowadzi donikąd, a „jednostki organizacyjne wymienione w art. 1” także już nie istnieją w tym kształcie. Komisje pojednawcze przy sądach pracy zniknęły dekady temu, więc nikt nie może doznać realnej szkody z martwego odesłania; to jednak przepis bez desygnatu, który zgodnie z techniką prawodawczą należało uchylić razem z art. 2. Poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 2. (uchylony).",
+     "akt": "DU/1985/85",
+     "jednostka": "art. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 16. Ławnicy powołani do komisji pojednawczych, o których mowa w art. 2, zachowują, przez czas pełnienia funkcji członków komisji, prawa przysługujące im w związku z udziałem w orzekaniu w jednostkach organizacyjnych wymienionych w art. 1.",
+     "akt": "DU/1985/85",
+     "jednostka": "art. 16",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 16 odsyła do uchylonego art. 2 i do instytucji, której już nie ma",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.5,
+ "koszt_usd": null,
+ "proby": 1
+}

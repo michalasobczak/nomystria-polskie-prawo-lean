@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 909. Ocenione problemy: 2878.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2777.
+- Ustawy z wynikiem: 919. Ocenione problemy: 2895.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2793.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1467 | 51% |
-| drobna | 1283 | 45% |
+| rozpatrzyć | 1469 | 51% |
+| drobna | 1298 | 45% |
 | sprawdzić poza korpusem | 58 | 2% |
 | odrzucić | 70 | 2% |
 
@@ -16,16 +16,16 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 505 | 1729 | 802 (46%) | 860 (50%) | 29 (2%) | 38 (2%) |
+| Claude Opus 5.6 | 510 | 1738 | 802 (46%) | 869 (50%) | 29 (2%) | 38 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 387 | 1081 | 622 (58%) | 408 (38%) | 25 (2%) | 26 (2%) |
+| Mistral Large 4 | 392 | 1089 | 624 (57%) | 414 (38%) | 25 (2%) | 26 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1466 |
-| mala waga | 1098 |
+| realny skutek | 1468 |
+| mala waga | 1113 |
 | rozwiazuje wykladnia | 186 |
 | zalezy od innego aktu | 58 |
 | pokryte innym przepisem | 38 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1493 |
-| powierzchowna | 1040 |
+| trafna | 1504 |
+| powierzchowna | 1046 |
 | nietrafna | 345 |
 
-## Problemy do rozpatrzenia (1467)
+## Problemy do rozpatrzenia (1469)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -107,6 +107,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2026/1003](DU_2026_1003.md) Z5 | Skład Komisji zależy od członków wskazywanych bez terminu, kadencji i zastępstwa, a pierwszy nabór Zastępców wymaga przedstawiciela nieistniejącej jeszcze Rady |
 | średnia | [DU/2026/986](DU_2026_986.md) Z1 | Bon senioralny nie ma ustawowej formy rozstrzygnięcia, trybu zaskarżenia ani trybu na wypadek ustania warunków |
 | średnia | [DU/2026/986](DU_2026_986.md) Z2 | Brak ścieżki przekazania informacji o osobie bez wybranego świadczeniodawcy POZ |
+| średnia | [DU/2026/985](DU_2026_985.md) Z1 | Wstrzymanie spłat nie wraca po uchyleniu prawomocnego wyroku przez Sąd Najwyższy, a zabezpieczenie jest wyłączone |
 | średnia | [DU/2026/971](DU_2026_971.md) Z1 | Szczególny reżim nie ma końca, gdy podmiot nie zostanie objęty trzecią ewaluacją w danej dyscyplinie |
 | średnia | [DU/2026/971](DU_2026_971.md) Z3 | Zwrot opłaty dla absolwentów szkoły doktorskiej (art. 3 ust. 4) zależy od „utraty uprawnienia”, której podmiot z kategorią B formalnie nie doznaje aż do trzeciej ewaluacji |
 | średnia | [DU/2026/912](DU_2026_912.md) Z2 | Kadencja zarządu kończy się po 5 latach, ale ustawa nie mówi, kto działa po jej upływie ani w jakim terminie wybrać nowy zarząd |
@@ -133,6 +134,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2025/1846](DU_2025_1846.md) Z1 | Limit umorzenia pożyczek odsyła do kwoty, której upoważnienie ustawowe nie pozwala określić w rozporządzeniu |
 | średnia | [DU/2025/1846](DU_2025_1846.md) Z2 | Kwota zwrotu z art. 11 ust. 1 nie uwzględnia strat z inwestycji kapitałowych, które art. 11 ust. 3 każe pokryć z Funduszu Inwestycji Kapitałowych |
 | średnia | [DU/2025/1846](DU_2025_1846.md) Z3 | Brak rozstrzygnięcia, czy nieściągalne pożyczki pomniejszają zwrot środków przez BGK, mimo że BGK „nie odpowiada za ryzyka” |
+| średnia | [DU/2025/1840](DU_2025_1840.md) Z1 | Warunek celowego wykorzystania środków Funduszu Reprywatyzacji przez spółki nie ma adresata, kontroli ani skutku |
 | średnia | [DU/2025/1826](DU_2025_1826.md) Z1 | Zwrot zapłaty za produkt z zakupu kontrolnego jest egzekwowany po „terminie”, którego ustawa nie wyznacza |
 | średnia | [DU/2025/1826](DU_2025_1826.md) Z2 | Kosztów utylizacji zwróconego produktu nie ustala żaden akt, a ustawa każe je ściągać w egzekucji |
 | średnia | [DU/2025/1826](DU_2025_1826.md) Z3 | Ustawa pozwala organowi podarować szkole lub fundacji produkt uznany decyzją za niebezpieczny |

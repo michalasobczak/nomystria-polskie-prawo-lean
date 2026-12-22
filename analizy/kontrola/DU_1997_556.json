@@ -1,0 +1,64 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/556",
+ "tytul": "Ustawa z dnia 6 czerwca 1997 r. - Przepisy wprowadzające Kodeks postępowania karnego.",
+ "raport": "analizy/DU_1997_556.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_556.md": "1d1195faf61c37f8e44504137307c8434f5a6dd3d928a67ed5642623250f8547",
+  "dane/ustawy/1997/1997-0556-przepisy-wprowadzajace-kodeks-postepowania-karnego.md": "b01122ce9ec00dd3859e369882cd09e3b9c7486c56ed39569d4fb02432000d86",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_556.json": "bcf3b82d75e0f7b93276ffb88fd296cea92e594b04063f3c381385b2d689ffc1"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1997/555, art. 37 § 1",
+   "uzasadnienie": "Odesłanie jest nieprecyzyjne, ale skutek praktyczny jest znikomy. Art. 11a wymienia tylko art. 101 KK, a po wszczęciu postępowania karalność ustaje zwykle w terminie przedłużonym z art. 102 § 1 KK. Cel przepisu jest jednak zapisany wprost: „uniknięcie przedawnienia karalności”. Art. 102 KK liczy przedłużenie od końca okresu z art. 101, a art. 104 KK tylko wstrzymuje jego bieg. Rozsądny wynik wykładni jest więc jeden: liczy się rzeczywista data przedawnienia. Także w scenariuszu z 2032 r. dosłowne odczytanie nie blokuje przekazania, bo dotrzymanie minionego terminu jest niemożliwe, więc warunek jest spełniony. Sąd apelacyjny „może” przekazać sprawę, zatem oceni, czy zagrożenie jest realne. Dodatkową drogę, przy innej przesłance, daje art. 37 § 1 KPK. Odesłanie można doprecyzować przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała rozbieżność i niską wagę, ale uznała usterkę za istotną i nie tylko redakcyjną, choć nie zbadała, że cel zapisany w art. 11a prowadzi do jednego wyniku, a dosłowne odczytanie nie blokuje przekazania sprawy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nie jest możliwe w ter-minie zabezpieczającym uniknięcie przedawnienia karalności przestępstwa określo-nym w art. 101 Kodeksu karnego",
+     "akt": "DU/1997/556",
+     "jednostka": "art. 11a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli w okresie, o którym mowa w art. 101, wszczęto postępowanie, karalność przestępstw określonych w art. 101 § 1 ustaje z upływem 10 lat, a w pozostałych wypadkach – z upływem 5 lat od zakończenia tego okresu.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 102 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedawnienie nie biegnie, jeżeli przepis ustawy nie pozwala na wszczęcie lub dalsze prowadzenie postępowania karnego",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 104 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd Najwyższy może z inicjatywy właściwego sądu lub na wniosek prokuratora przekazać sprawę do rozpoznania innemu sądowi równorzędnemu, jeżeli wymaga tego dobro wymiaru sprawiedliwości.",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 37 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 11a wiąże przekazanie sprawy z terminem z samego art. 101 KK, pomijając przedłużenie karalności z art. 102 KK",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.3,
+ "koszt_usd": 0.212,
+ "proby": 1
+}

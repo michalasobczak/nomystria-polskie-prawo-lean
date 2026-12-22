@@ -1,0 +1,93 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2026/985",
+ "tytul": "Ustawa z dnia 29 maja 2026 r. o szczególnych rozwiązaniach w zakresie rozpoznawania spraw dotyczących zawartych z konsumentami umów kredytu denominowanego lub indeksowanego do franka szwajcarskiego",
+ "raport": "analizy/DU_2026_985.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2026_985.md": "e07f559125ad49e8917b96f8997b351d8c6e36e6b7176d4907ff7f6d5089c9da",
+  "dane/ustawy/2026/2026-0985-o-szczegolnych-rozwiazaniach-w-zakresie-rozpoznawania-spraw-dotyczacych-zawartyc.md": "431fcd2ed08ebbe82dbc0409689126601dd510568126357b17c5fbe4aeb20706",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2026_985.json": "a1554ab138457fb35311a4adf3a288648ac2cad1b1c23403e01986f6bfa5707d"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — luka wynika z tekstu ustawy. Art. 3 ust. 1 uruchamia wstrzymanie jednorazowo, z chwilą doręczenia pozwu albo pozwu wzajemnego, i wiąże jego koniec wyłącznie z „prawomocnym zakończeniem postępowania”. Ustawa nigdzie nie przewiduje powrotu tego skutku, gdy Sąd Najwyższy uchyli wyrok i przekaże sprawę do ponownego rozpoznania — art. 20 ust. 1 pokazuje, że ustawodawca zna etap kasacyjny, lecz nie reguluje ochrony konsumenta po uchyleniu. Art. 3 ust. 5 bezwzględnie pozostawia wniosek o zabezpieczenie w aktach bez dalszych czynności, więc w okresie ponownego rozpoznania konsument może zostać pozbawiony ochrony przed zgłoszeniem do BIK lub wypowiedzeniem umowy, a o tym, czy ochrona trwa, decyduje dziś wyłącznie spór o wykładnię. Zdarzenie rzadkie, ale skutek poważny — waga średnia.",
+   "uwaga_do_kontroli": "Werdykt trafny, ale uzasadnienie pierwszej kontroli opiera się na przepisach KPC (art. 398¹, 398¹⁵), których nie ma w korpusie dane/.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Z chwilą doręczenia pozwanemu pozwu wniesionego przez konsumenta albo z chwilą doręczenia powodowi pozwu wzajemnego wniesionego przez konsumenta obowiązek spełniania przez konsumenta świadczeń wynikających z umowy kredytu ulega wstrzymaniu z mocy prawa do czasu prawomocnego zakończenia postępowania.",
+     "akt": "DU/2026/985",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wniosek o udzielenie zabezpieczenia roszczenia przez wstrzymanie obowiązku spełniania przez konsumenta świadczeń, o których mowa w ust. 1, lub zakazanie pozwanemu dokonywania czynności, o których mowa w ust. 3, a także w inny sposób prowadzący do osiągnięcia skutków przewidzianych w ust. 1, 3 i 4 przewodniczący pozostawia w aktach sprawy bez żadnych dalszych czynności.",
+     "akt": "DU/2026/985",
+     "jednostka": "art. 3 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach, o których mowa w art. 1 ust. 1 lub 2, w których przed dniem wejścia w życie niniejszej ustawy przyjęto do rozpoznania skargę kasacyjną kredytodawcy, Sąd Najwyższy może zmienić postanowienie o przyjęciu do rozpoznania skargi kasacyjnej i odmówić przyjęcia jej do rozpoznania",
+     "akt": "DU/2026/985",
+     "jednostka": "art. 20 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wstrzymanie spłat nie wraca po uchyleniu prawomocnego wyroku przez Sąd Najwyższy, a zabezpieczenie jest wyłączone",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — usterka redakcyjna w przepisie przejściowym. Art. 18 ust. 2 przesuwa bieg dwumiesięcznego terminu na powiadomienie tylko wtedy, gdy „pozew” nie został doręczony przed wejściem ustawy w życie, podczas gdy art. 3 ust. 1 i 4 oraz art. 17 ust. 2 konsekwentnie wymieniają także pozew wzajemny konsumenta. W sprawie wszczętej przez bank przed 7 sierpnia 2026 r. termin z art. 18 ust. 1 może literalnie upłynąć, zanim wstrzymanie w ogóle powstanie, a po doręczeniu pozwu wzajemnego nie wiadomo, czy obowiązuje termin miesięczny z art. 3 ust. 4, czy dwumiesięczny z art. 18 ust. 1. Skutek jest wąski i porządkowy — do poprawienia przy najbliższej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli pozew nie został doręczony przed dniem wejścia w życie niniejszej ustawy, termin, o którym mowa w ust. 1, biegnie od dnia doręczenia pozwu.",
+     "akt": "DU/2026/985",
+     "jednostka": "art. 18 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli w sprawie, o której mowa w art. 1 ust. 1 lub 2, doręczenie pozwu konsumenta albo pozwu wzajemnego konsumenta nastąpiło przed dniem wejścia w życie niniejszej ustawy, skutki przewidziane w art. 3 ust. 1 i 3 następują z dniem wejścia w życie niniejszej ustawy.",
+     "akt": "DU/2026/985",
+     "jednostka": "art. 17 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku zgłoszenia lub udostępnienia informacji o niespełnieniu świadczeń, o których mowa w ust. 1, przed doręczeniem pozwu albo pozwu wzajemnego, kredytodawca ma obowiązek powiadomić instytucje, podmioty lub biura, o których mowa w ust. 3, że nastąpił skutek przewidziany w ust. 1, w terminie miesiąca od dnia doręczenia pozwu albo pozwu wzajemnego.",
+     "akt": "DU/2026/985",
+     "jednostka": "art. 3 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek powiadomienia z art. 18 ust. 1 może upłynąć przed wstrzymaniem, o którym bank ma powiadomić (pozew wzajemny)",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.6,
+ "koszt_usd": null,
+ "proby": 1
+}
