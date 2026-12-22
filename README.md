@@ -1447,6 +1447,8 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | [S013](specs/S013-weryfikacja-krzyzowa-gemini.md) | Weryfikacja krzyżowa analiz S003 modelem Gemini 4 Neon: kalibracja 12 z 12, 348 werdyktów (334 potwierdzone, 6 odrzucone, 8 niepewne), kontrola ręczna 34 pozycji | dostarczona |
 | [S014](specs/S014-strona-katalogu-pojec.md) | Strona katalogu pojęć (lokalna): przeglądarka zwrotów z filtrami, mapy cieplne warstw, typów i składników według dekady; jeden plik HTML bez sieci | w realizacji |
 | [S015](specs/S015-ci-lean.md) | CI: `lake build` całego korpusu Lean w GitHub Actions przy zmianie `lean/`, co tydzień i na żądanie | dostarczona |
+| [S016](specs/S016-lake.md) | Kompilacja korpusu Lean poleceniem `lake build` z katalogu głównego | dostarczona |
+| [S017](specs/S017-ranking-typowych-usterek.md) | Ranking typowych usterek: 2990 znalezisk S003 przypisanych do 23 typów, uszeregowanych według impaktu i liczebności ([ranking](analizy/usterki/ranking.md)) | dostarczona |
 
 ## Jak wyglądała poprzednia postać projektu?
 
