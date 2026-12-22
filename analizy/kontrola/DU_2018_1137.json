@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2018/1137",
+ "tytul": "Ustawa z dnia 12 kwietnia 2018 r. o rejestracji jachtów i innych jednostek pływających o długości do 24 m",
+ "raport": "analizy/DU_2018_1137.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2018_1137.md": "29201b70f8d18a6f58c1b0d50e96469aa9753754ef8f51dabfd86a46d5458963",
+  "dane/ustawy/2018/2018-1137-o-rejestracji-jachtow-i-innych-jednostek-plywajacych-o-dlugosci-do-24-m.md": "483cd9152bb44d5818b6d8a3beeea08b5733188e4b2e149851a162e8b3f33a66",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2018_1137.json": "b3762def068c5821aa173c60b2cc5636cc8fec633ccae316c6b6fbce64271210"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 130 § 1 i 2 w zw. z art. 12 ustawy",
+   "uzasadnienie": "Usterka jest redakcyjna. Art. 11 ust. 3 liczy 14 dni od doręczenia decyzji, czyli równolegle z terminem na odwołanie. To niezręczne, zwłaszcza przy grzywnie z art. 19 ust. 1 pkt 6. Obowiązek dotyczy jednak tylko właściciela jednostki, „która została wykreślona z rejestru”. Przez art. 12 stosuje się art. 130 § 1 i 2 KPA: przed upływem terminu na odwołanie i po jego wniesieniu decyzji się nie wykonuje. Jednostka pozostaje więc w rejestrze, a warunek obowiązku i kary nie jest spełniony. Taka wykładnia działa na korzyść właściciela, więc nie kłóci się ze ścisłym czytaniem przepisu karnego. Jeżeli wykreślenie uchylono, organ nie ma podstawy zatrzymać dokumentu. Spór dotyczy rzadkich wykreśleń z urzędu. Termin warto doprecyzować przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola pominęła warunek „która została wykreślona z rejestru”, który razem z art. 130 KPA pozwala uznać, że w toku odwołania obowiązek i kara nie działają, więc zawyżyła wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Właściciel jednostki pływającej, która została wykreślona z rejestru z urzędu, jest obowiązany zwrócić dokument rejestracyjny do organu rejestrującego w terminie 14 dni, licząc od dnia doręczenia decyzji o wykreśleniu z rejestru.",
+     "akt": "DU/2018/1137",
+     "jednostka": "art. 11 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przed upływem terminu do wniesienia odwołania decyzja nie ulega wykonaniu.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 130 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wniesienie odwołania w terminie wstrzymuje wykonanie decyzji.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 130 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek zwrotu dokumentu rejestracyjnego powstaje przed tym, jak decyzja o wykreśleniu staje się ostateczna",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka istnieje, ale jest prawie teoretyczna. Art. 11 ust. 2 daje wykreślenie z urzędu organowi, który wydał dokument, i nie wskazuje zastępcy na wypadek, gdy polski związek sportowy straci status. Nie znalazłem przepisu, który to uzupełnia. Problem wymaga jednak zdarzenia wyjątkowego: prawomocnej decyzji ministra (art. 12b ustawy o sporcie) albo rozwiązania związku, np. przez sąd (art. 23). Potem musi jeszcze zajść podstawa wykreślenia z urzędu. Właściciel nadal może złożyć wniosek o wykreślenie (art. 11 ust. 1), a o zmianie wymagającej wykreślenia musi zawiadomić organ (art. 10 ust. 2 pkt 2). Zarzut o kilku dokumentach się nie broni: przy zmianie danych stary dokument dołącza się do wniosku (art. 10 ust. 3), więc rozsądnie chodzi o organ, który wydał dokument aktualny.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała brak następcy, ale nie oceniła, jak rzadkie jest to zdarzenie, pominęła wymóg prawomocnej decyzji ministra z art. 12b i bezkrytycznie przyjęła zarzut o kilku dokumentach.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jednostkę pływającą wykreśla z rejestru z urzędu, w drodze decyzji, organ, który wydał dokument rejestracyjny, w przypadkach:",
+     "akt": "DU/2018/1137",
+     "jednostka": "art. 11 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jednostkę pływającą wykreśla się z rejestru na wniosek właściciela, do którego dołącza się dokument rejestracyjny.",
+     "akt": "DU/2018/1137",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "staje się związkiem sportowym działającym w formie związku stowarzyszeń z dniem, w którym decyzja, o której mowa w ust. 2, stała się prawomocna.",
+     "akt": "DU/2010/857",
+     "jednostka": "art. 12b ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nikt nie może wykreślić jednostki z urzędu, gdy organ, który wydał dokument, przestał być organem rejestrującym",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 64 § 2; PPSA (DU/2002/1270) art. 149 § 1",
+   "uzasadnienie": "Zarzut jest częściowo trafny, ale błahy. Art. 9 ust. 4 nie wymienia wprost nazwy sprzecznej z art. 7 ust. 1 jako podstawy odmowy. Organ nie jest jednak bezradny. Art. 9 ust. 1 pkt 1 zalicza wymogi art. 7 do treści i formy wniosku, więc może wezwać do poprawy na podstawie art. 64 § 2 KPA. Przy nazwie rażąco obraźliwej można też rozważać odmowę ze względu na ważny interes publiczny (art. 9 ust. 4, drugi pkt 3). Właściciel traci najwyżej odwołanie do ministra w sporze o samą nazwę. Pozostaje mu skarga na bezczynność (art. 149 § 1 PPSA). Nazwa jest dobrowolna (art. 6 ust. 1 pkt 2 lit. g), więc jednostkę można zarejestrować bez niej albo z inną. Takie spory będą rzadkie.",
+   "uwaga_do_kontroli": "Kontrola słusznie przyjęła niską wagę, ale uznała sprawę za istotną, choć nazwa jest dobrowolna, a art. 9 ust. 1 pkt 1 sam traktuje wymogi art. 7 jako wymogi treści i formy wniosku.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wniosek i dołączone do niego dokumenty lub materiały odpowiadają pod względem treści i formy wymogom określonym w art. 6 i art. 7;",
+     "akt": "DU/2018/1137",
+     "jednostka": "art. 9 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "o nazwie jednostki pływającej, o ile została nadana przez właściciela,",
+     "akt": "DU/2018/1137",
+     "jednostka": "art. 6 ust. 1 pkt 2 lit. g",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest to uzasadnione względami bezpieczeństwa, obronności lub innym ważnym interesem publicznym.",
+     "akt": "DU/2018/1137",
+     "jednostka": "art. 9 ust. 4 pkt 3 (drugi)",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli podanie nie spełnia innych wymagań ustalonych w przepisach prawa, należy wezwać wnoszącego do usunięcia braków w wyznaczonym terminie",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 64 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak podstawy do odmowy rejestracji, gdy nazwa jednostki narusza dobre obyczaje",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.568,
+ "proby": 1
+}

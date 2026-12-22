@@ -1,0 +1,116 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2017/1089",
+ "tytul": "Ustawa z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym",
+ "raport": "analizy/DU_2017_1089.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2017_1089.md": "aa61718b4139ac33bc11898352b7fb29f967cb68f2d24a50405e014c847284ec",
+  "dane/ustawy/2017/2017-1089-o-bieglych-rewidentach-firmach-audytorskich-oraz-nadzorze-publicznym.md": "0fdf6455dac89c4c6fec6727eb19ff0f68355d4e0883b94014fb0e041fbc98ea",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2017_1089.json": "0dc4a83d45886bcbddd11c4f7a26e5a20c95ef33785b7ec721b457c2abe2a985"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "NIE",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "bledne_odczytanie",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Nie ma sprzeczności. Art. 162 ust. 2 pkt 2 nie ogranicza kary łącznej do 250 000 zł, lecz do „sumy tych kar i kwoty 250 000 zł”. Dolna granica (najwyższa z kar jednostkowych) nigdy nie przekracza sumy tych kar, a ta z kolei nie przekracza sumy plus 250 000 zł, więc przedział „od najwyższej kary do limitu” jest zawsze niepusty — także gdy jedna kara wynosi 500 000 zł na podstawie art. 159 ust. 5a. Mechanizm z art. 162 ust. 3 odsyła do tej samej zasady. Znalezisko i pierwsza kontrola błędnie odczytały „sumy tych kar i kwoty 250 000 zł” jako sam limit 250 000 zł.",
+   "uwaga_do_kontroli": "Pierwsza kontrola powtórzyła błędne odczytanie art. 162 ust. 2 pkt 2, traktując „sumę tych kar i kwoty 250 000 zł” jako sam limit 250 000 zł, przez co nie dostrzegła, że obie granice nigdy się nie wykluczają.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przy karach pieniężnych łączna kara pieniężna nie może przekraczać sumy tych kar i kwoty 250 000 zł ani nie może być niższa od najwyższej z orzeczonych kar pieniężnych;",
+     "akt": "DU/2017/1089",
+     "jednostka": "art. 162 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "– karę, o której mowa w ust. 1 pkt 2, wymierza się do kwoty 500 000 zł.",
+     "akt": "DU/2017/1089",
+     "jednostka": "art. 159 ust. 5a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kary łącznej nie da się wymierzyć, gdy jedna z kar jednostkowych przekracza 250 000 zł",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2017/1089, art. 90 ust. 6",
+   "uzasadnienie": "Wada wynika wprost z tekstu. Art. 61 ust. 7b nakłada na skreślonego biegłego rewidenta prowadzącego działalność w formie art. 46 pkt 1 obowiązek przekazania akt z 8 lat, ale nie wyznacza terminu; mechanizm terminu i solidarnej odpowiedzialności z ust. 7 pkt 2 oraz kary z ust. 8–9 obejmuje wyłącznie przypadki z ust. 7 pkt 2 lub 3, a skreślenie z listy na podstawie art. 18 ust. 5 do nich nie należy. Osoba skreślona nie jest już ani biegłym rewidentem (art. 4 ust. 1, art. 139 ust. 1), ani firmą audytorską (art. 46, art. 182 ust. 1), więc nie grozi jej ani odpowiedzialność dyscyplinarna, ani kara administracyjna. Art. 90 ust. 6 pozwala Agencji żądać dokumentów z wyznaczonym terminem, ale sankcję przewidziano tylko za niewykonanie ust. 6a (art. 182 ust. 1 pkt 30), więc egzekwowanie obowiązku pozostaje iluzoryczne. Dodatkowo art. 18 ust. 1 pkt 1 dopuszcza skreślenie z powodu śmierci, co czyni obowiązek z ust. 7b niewykonalnym. Agencja realnie traci możliwość dokończenia nadzoru nad zakończoną działalnością.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Biegły rewident prowadzący działalność w formie określonej w art. 46 pkt 1, który został skreślony z rejestru, jest obowiązany przekazać Agencji, w postaci elektronicznej, akta zleceń usług atestacyjnych lub akta zleceń usług pokrewnych wykonanych zgodnie z krajowymi standardami wykonywania zawodu w okresie ostatnich 8 lat, dokumentację systemu zarządzania jakością oraz informacje za dany rok kalendarzowy objęte sprawozdaniem, o którym mowa w art. 51 ust. 1, a także wnieść opłatę z tytułu nadzoru, o której mowa w art. 55, za dany rok kalendarzowy oraz dokonać rozliczenia tej opłaty. Przepis ust. 7a stosuje się.",
+     "akt": "DU/2017/1089",
+     "jednostka": "art. 61 ust. 7b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli obowiązki, o których mowa w ust. 7, nie zostały wykonane, w przypadkach, o których mowa w ust. 7 pkt 2 lub 3, odpowiedzialność za ich wykonanie, w terminie 2 miesięcy od dnia, w którym rozstrzygnięcie o skreśleniu firmy audytorskiej z listy stało się ostateczne, ciąży solidarnie na:",
+     "akt": "DU/2017/1089",
+     "jednostka": "art. 61 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Agencja może żądać, w określonym terminie i zakresie niezbędnym do wykonywania zadań, udzielenia informacji, wyjaśnień i przekazania dokumentów lub sporządzenia ich kopii, w tym objętych obowiązkiem zachowania tajemnicy, w szczególności od osób i podmiotów wskazanych w art. 23 ust. 3 akapit drugi rozporządzenia nr 537/2014.",
+     "akt": "DU/2017/1089",
+     "jednostka": "art. 90 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek przekazania akt przez biegłego rewidenta skreślonego z rejestru nie ma terminu ani sankcji",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka tekstowa jest realna: wstęp do art. 157 ust. 6 obejmuje zażalenia także na kary z ust. 3a, ale pkt 1 wskazuje sąd rejonowy „właściwy według miejsca zamieszkania świadka albo biegłego”, podczas gdy osoba ukarana na podstawie ust. 3a (kierownik podmiotu, osoba fizyczna zobowiązana do przekazania dokumentów) nie jest ani świadkiem, ani biegłym. Przez art. 172 ust. 3 pkt 2 wada dotyczy też postępowań Agencji. Niepewność odesłania z art. 171 pkt 1 do KPK („w sprawach nieuregulowanych”) konkuruje z wykładnią rozszerzającą pkt 1. Jednak skutek ogranicza się do właściwości miejscowej sądu rozpoznającego zażalenie — ewentualnie przekazanie sprawy i zwłoka, bez utraty prawa materialnego — więc wada kwalifikuje się jako drobna, do poprawy przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Zażalenie na postanowienie o nałożeniu kary, o której mowa w ust. 3 albo 3a, przez: 1) Krajowego Rzecznika Dyscyplinarnego – rozpoznaje sąd rejonowy właściwy według miejsca zamieszkania świadka albo biegłego;",
+     "akt": "DU/2017/1089",
+     "jednostka": "art. 157 ust. 6 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na kierownika firmy audytorskiej, innej osoby prawnej, jednostki organizacyjnej nieposiadającej osobowości prawnej lub osobę fizyczną, którzy bez należytego usprawiedliwienia nie wykonali obowiązku udzielenia informacji lub przekazania poświadczonych za zgodność z oryginałem dokumentów, Krajowy Sąd Dyscyplinarny lub Krajowy Rzecznik Dyscyplinarny może nałożyć karę porządkową w wysokości do 5000 zł.",
+     "akt": "DU/2017/1089",
+     "jednostka": "art. 157 ust. 3a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, który sąd rozpoznaje zażalenie na karę porządkową nałożoną na kierownika podmiotu (art. 157 ust. 3a)",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.9,
+ "koszt_usd": null,
+ "proby": 1
+}
