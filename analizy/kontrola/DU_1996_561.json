@@ -1,0 +1,246 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1996/561",
+ "tytul": "Ustawa z dnia 30 sierpnia 1996 r. o komercjalizacji i niektórych uprawnieniach pracowników",
+ "raport": "analizy/DU_1996_561.md",
+ "model": "gpt-6.3-astra",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1996_561.md": "c01a468f872940a16e7c10c1c42faca2e839874720e9bc551308c01531533ec7",
+  "dane/ustawy/1996/1996-0561-o-komercjalizacji-i-niektorych-uprawnieniach-pracownikow.md": "6ab95525b5d0d6b8362dc74bceeffd8cd7198bdd31bf701fb2092066357294eb",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1996_561.json": "e8babb9f33afdab4d5cda158d11b5473ce911a364f1b902967439a58af1e4bbc"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Ustawa o przedsiębiorstwach państwowych, art. 33a i art. 50 ust. 1–2, Kodeks cywilny, art. 42 § 1",
+   "uzasadnienie": "Zarzut jest zasadny w zakresie uprawnień zarządcy. Umowa wygasa na podstawie art. 3 ust. 3a wcześniej niż następuje skutek wykreślenia z art. 10 ust. 2. Zarządca nie spełnia więc literalnego warunku art. 2 pkt 5 lit. b, co zagraża jego prawu do akcji z art. 36 ust. 1. Sytuacja dotyczy wąskiej grupy osób, ale skutek majątkowy jest konkretny. Przejściowy paraliż przedsiębiorstwa nie jest natomiast nieuchronny. Art. 33a ustawy o przedsiębiorstwach państwowych zawiera otwarty katalog przypadków wyznaczenia tymczasowego kierownika, a art. 50 pozwala działać dotychczasowym pełnomocnikom w granicach umocowania. Pozostaje także możliwość ustanowienia kuratora.",
+   "uwaga_do_kontroli": "Kontrola prawidłowo rozpoznała problem uprawnień zarządcy, ale pominęła art. 33a i art. 50 ustawy o przedsiębiorstwach państwowych przy ocenie możliwości dalszego działania przedsiębiorstwa.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Umowy o zarządzanie przedsiębiorstwem państwowym, o których mowa w rozdziale 8a ustawy z dnia 25 września 1981 r. o przedsiębiorstwach państwowych, wygasają z dniem wpisania spółki do rejestru.",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 3 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dniem komercjalizacji jest pierwszy dzień miesiąca przypadającego po wpisaniu spółki do rejestru przedsiębiorców. Z tym dniem następuje skutek wykreślenia przedsiębiorstwa państwowego z rejestru.",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ uprawniony do powołania dyrektora może wyznaczyć tymczasowego kierownika przedsiębiorstwa również w innych przypadkach niż określone w art. 33 i 41, a w szczególności:",
+     "akt": "DU/1981/122",
+     "jednostka": "art. 33a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zastępcy dyrektora oraz pełnomocnicy przedsiębiorstwa działają w granicach ich umocowania.",
+     "akt": "DU/1981/122",
+     "jednostka": "art. 50 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zarządca na podstawie umowy o zarządzanie nie może spełnić warunku nabycia statusu uprawnionego pracownika, a przedsiębiorstwo zostaje przejściowo bez organu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny. Art. 38 ust. 3a wymienia wyłącznie wykup z art. 418 KSH. Art. 21¹¹ § 1 KSH ustanawia samodzielną podstawę wykupu i odsyła tylko do wybranych przepisów proceduralnych art. 418. Art. 38 ust. 4 dotyczy umów, a ogólny zakaz obrotu z ust. 3 nie zapewnia jednoznacznej ochrony przed wykupem przymusowym. Art. 5 ust. 2 rozróżnia oba tryby przy ochronie akcji Skarbu Państwa. W kwalifikującej się grupie spółek pracownicy posiadający 8% kapitału mogą zatem utracić uczestnictwo w spółce przed końcem okresu ochronnego, choć otrzymają cenę wykupu. Wyłączenia z art. 21¹⁶ § 2 KSH ograniczają zakres problemu, lecz go nie usuwają.",
+   "uwaga_do_kontroli": "Kontrola pominęła zakres odpowiedniego stosowania art. 418 KSH oraz dodatkowe wyłączenia z art. 21¹⁶ § 2 pkt 2 i 3 KSH.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Akcje nabyte nieodpłatnie przez uprawnionych pracowników oraz przez rolników lub rybaków nie mogą być przedmiotem przymusowego wykupu, o którym mowa w art. 418 Kodeksu spółek handlowych, w terminach określonych w ust. 3.",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 38 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do akcji Skarbu Państwa nie stosuje się przepisów art. 21[11], art. 199 i art. 359 w zakresie dotyczącym umorzenia przymusowego oraz art. 418 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zgromadzenie wspólników albo walne zgromadzenie spółki zależnej uczestniczącej w grupie spółek może podjąć uchwałę o przymusowym wykupie udziałów albo akcji wspólników albo akcjonariuszy reprezentujących nie więcej niż 10% kapitału zakładowego przez spółkę dominującą, która reprezentuje bezpośrednio co najmniej 90% kapitału zakładowego.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 21¹¹ § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy art. 417 § 1–3 i art. 418 § 2, 2b oraz § 3 zdanie drugie i trzecie stosuje się odpowiednio.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 21¹¹ § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Akcje pracownicze w okresie zakazu obrotu nie są chronione przed przymusowym wykupem w grupie spółek (art. 21¹¹ KSH)",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Kodeks cywilny, art. 118, art. 120 § 1 i art. 455, ustawa o komercjalizacji i niektórych uprawnieniach pracowników, art. 4b ust. 2–3 i art. 38b ust. 1",
+   "uzasadnienie": "Zarzut jest zasadny przede wszystkim w zakresie wyceny ekwiwalentu i granic spłaty ratalnej. Samo wniesienie akcji z art. 38b ust. 3 nie powoduje ich umorzenia. Art. 199 § 2 i art. 359 § 2 KSH nie wyznaczają więc automatycznie należnej kwoty. Art. 38d ust. 3 reguluje inną formę realizacji uprawnienia. Art. 4b ust. 2–3 i art. 38b ust. 1 pomagają odtworzyć uprawnienie podstawowe, lecz nie przesądzają wszystkich warunków ekwiwalentu. Wymagalność świadczenia bezterminowego reguluje art. 455 KC, a przedawnienie art. 118 i 120 KC. Nadal możliwy jest rzeczywisty spór o kwotę wypłaty i dopuszczalny okres jej rozłożenia na raty.",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 4b ust. 2–3 oraz ogólne przepisy o przedawnieniu i zbyt szeroko uznała brak regulacji terminów za lukę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "uprawnionym pracownikom oraz rolnikom lub rybakom przysługuje ekwiwalent prawa do nieodpłatnego nabycia akcji w postaci wynagrodzenia należnego z tytułu umorzenia akcji wypłaconego przez spółkę, do której Skarb Państwa wniósł akcje.",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 38b ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wypłata tego wynagrodzenia może być dokonana w ratach przez spółkę, do której Skarb Państwa wniósł akcje.",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 38b ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do ustalenia momentu powstania prawa do nieodpłatnego nabycia akcji przez uprawnionych pracowników oraz rolników lub rybaków stosuje się odpowiednio przepis art. 38 ust. 2.",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 4b ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umorzenie akcji wymaga uchwały walnego zgromadzenia.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 359 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli termin spełnienia świadczenia nie jest oznaczony ani nie wynika z właściwości zobowiązania, świadczenie powinno być spełnione niezwłocznie po wezwaniu dłużnika do wykonania.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 455",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ekwiwalent prawa do nieodpłatnego nabycia akcji nie ma ustalonej wysokości, chwili powstania ani terminu wypłaty",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "NIE",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "celowy_wybor_ustawodawcy",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "Ustawa o finansach publicznych, art. 111 pkt 4 i art. 113 ust. 2 pkt 4, ustawa o zasadach zarządzania mieniem państwowym, art. 33a ust. 1 i art. 33b ust. 1 pkt 2 oraz ust. 3",
+   "uzasadnienie": "Zarzut wady legislacyjnej jest niezasadny. Art. 69h ust. 3 jednoznacznie ogranicza szczególne przeznaczenie wpływów do podstaw z ust. 1 i 5. Ust. 1b ustanawia odrębny mechanizm finansowania określonych celów bezpieczeństwa. Żaden wskazany przepis nie wymaga, aby wszystkie wpływy wracały do funduszu finansującego objęcie akcji. Ponadto art. 33b ust. 1 pkt 2 ustawy o zasadach zarządzania mieniem państwowym przewiduje przekazanie 30% dywidendy do Funduszu Inwestycji Kapitałowych. Twierdzenie o przeznaczeniu całej dywidendy dla budżetu jest więc niepełne. Proponowana zmiana przesądzałaby o innym podziale środków publicznych, a samo zróżnicowanie tego podziału nie dowodzi błędu.",
+   "uwaga_do_kontroli": "Kontrola utożsamiła odmienny podział wpływów z wadą legislacyjną i pominęła ustawowe przeznaczenie części dywidend na Fundusz Inwestycji Kapitałowych.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dochody uzyskane z tytułu posiadania akcji nabytych, na podstawie ust. 1 oraz 5, ze środków Funduszu, o którym mowa w art. 56 ust. 1.",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 69h ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "środki finansowe uzyskane przez spółki z tytułu tego objęcia będą przeznaczone na wzmocnienie potencjału militarnego lub bezpieczeństwa energetycznego, żywnościowego lub zdrowotnego.",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 69h ust. 1b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Fundusz Inwestycji Kapitałowych, zwany dalej „Funduszem”, jest państwowym funduszem celowym.",
+     "akt": "DU/2016/2259",
+     "jednostka": "art. 33a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "środki w wysokości 30 % każdej wypłaconej dywidendy, a także zaliczki na poczet przewidywanej dywidendy, z akcji należących do Skarbu Państwa;",
+     "akt": "DU/2016/2259",
+     "jednostka": "art. 33b ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przychody i dochody z akcji objętych w 2026 r. ze środków Funduszu Reprywatyzacji nie wracają do Funduszu",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny w odniesieniu do martwych zastrzeżeń w art. 3 ust. 3 i art. 12 ust. 1. Przywołane ustępy uchylono, a pozostawione odesłania nie wpływają na dopuszczalność komercjalizacji ani skład rady nadzorczej. Można je usunąć przy okazji nowelizacji. Art. 57 wyczerpał zastosowanie po sześciu miesiącach od wejścia ustawy w życie, więc ocena jego historycznych odesłań według obecnej numeracji jest niemiarodajna. Dawny tytuł w art. 75 pozwala jednoznacznie zidentyfikować ustawę w kontekście art. 74. Żaden ze wskazanych przypadków nie powoduje obecnie utraty praw ani sporu o obowiązki adresatów.",
+   "uwaga_do_kontroli": "Kontrola trafnie oceniła wagę usterek, ale nie odróżniła martwych zastrzeżeń w obowiązujących normach od historycznych odesłań w wyczerpanym przepisie przejściowym.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Z zastrzeżeniem ust. 4[^1] komercjalizacji mogą podlegać przedsiębiorstwa państwowe, z wyjątkiem:",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 3 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "4. (uchylony)",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 3 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "dwie piąte składu rady nadzorczej stanowią, z zastrzeżeniem ust. 2[^2], osoby wybrane przez pracowników",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. (uchylony)",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W okresie sześciu miesięcy od dnia wejścia w życie ustawy, w stosunku do przedsiębiorstw państwowych, o których mowa w art. 39 ust. 2, przepisu art. 4 ust. 1 pkt 3 nie stosuje się.",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 57",
+     "zgodny": true
+    },
+    {
+     "tekst": "stosuje się w tym zakresie odpowiednio przepisy ustawy o komercjalizacji i prywatyzacji przedsiębiorstw państwowych.",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 75",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Martwe odesłania wewnętrzne i nieaktualny tytuł ustawy",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.1,
+ "koszt_usd": null,
+ "proby": 1
+}

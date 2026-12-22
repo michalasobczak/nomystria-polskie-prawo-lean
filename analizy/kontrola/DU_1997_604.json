@@ -1,0 +1,175 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/604",
+ "tytul": "Ustawa z dnia 27 czerwca 1997 r. o partiach politycznych.",
+ "raport": "analizy/DU_1997_604.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_604.md": "b2cb5605001c495a3f9379892f8429cc97466e541c9c9e14879fa91bb99838a8",
+  "dane/ustawy/1997/1997-0604-o-partiach-politycznych.md": "5cb444b43edc093b3e169d87046612f54b3313f918f4f1ec96281c7349ac61fb",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_604.json": "f8c5997259e9c8142999309e8c6259834222e8d79580a50f0a17d813bc4e3547"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1997/604 art. 49 w zw. z DU/1989/104 art. 36 ust. 2 (tylko przez odpowiednie stosowanie)",
+   "uzasadnienie": "Wada jest rzeczywista. Art. 45 pkt 2 wymienia uchylony art. 39 i art. 21, który mówi tylko o odmowie wpisu zmian statutu. Pomija art. 38c ust. 2, czyli wykreślenie za brak sprawozdania. Art. 47 każe zarządzić likwidację i wyznaczyć likwidatora tylko po postanowieniu z art. 45 pkt 2. Przypadek jest przewidywalny, bo w razie braku sprawozdania w terminie PKW występuje o wykreślenie. Wierzyciele i sąd nie mają wtedy wprost podstawy do rozliczenia majątku partii. Lukę łagodzi art. 49 w związku z art. 36 ust. 2 Prawa o stowarzyszeniach. Trzeba jednak uznać wykreślenie za rozwiązanie przez sąd, a art. 49 dotyczy spraw likwidacji, której art. 45 tu nie przewiduje. Dlatego waga jest średnia, nie wysoka. Wystarczy poprawić samo wyliczenie.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie omawia art. 36 ust. 2 Prawa o stowarzyszeniach, czyli najbliższej podstawy łagodzącej lukę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "postanowienia Sądu o wykreśleniu wpisu partii z ewidencji z przyczyn, o których mowa w art. 20, 21, 39 i 44.",
+     "akt": "DU/1997/604",
+     "jednostka": "art. 45 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd po przeprowadzeniu rozprawy wydaje postanowienie o wykreśleniu wpisu partii politycznej z ewidencji.",
+     "akt": "DU/1997/604",
+     "jednostka": "art. 38c ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd po uprawomocnieniu się postanowienia, o którym mowa w art. 45 pkt 2, zarządza likwidację partii politycznej i wyznacza likwidatora tej partii.",
+     "akt": "DU/1997/604",
+     "jednostka": "art. 47",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie rozwiązania stowarzyszenia przez sąd, zarządza on jego likwidację, wyznaczając likwidatora.",
+     "akt": "DU/1989/104",
+     "jednostka": "art. 36 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyliczenie przyczyn likwidacji w art. 45 pkt 2 odsyła do uchylonego przepisu i pomija wykreślenie z art. 38c",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2011/112 art. 160 § 3a pkt 2 (organ); DU/1960/168 art. 1 pkt 2 i 5, art. 189b i 189i § 1 (forma, termin zapłaty); DU/1966/151 art. 2 § 1 pkt 2 (egzekucja)",
+   "uzasadnienie": "Zarzut broni się tylko częściowo. Organ jest wskazany: art. 160 § 3a pkt 2 Kodeksu wyborczego powierza nakładanie tych kar PKW. Znalezisko błędnie twierdzi, że takiego przepisu nie ma. Formę decyzji i termin zapłaty można wywieść z działu IVa KPA, a egzekucję z ustawy egzekucyjnej. Zostaje niejasny adresat. Obowiązek ciąży na partii, a karze podlega „kto” nie wykonuje lub „nie dopuszcza do wykonania”, jak w przepisach karnych o osobach fizycznych (art. 49d). Nie wiadomo więc, czy do 30 000 zł płaci partia, czy członek jej władz. Niepewna jest też droga zaskarżenia: sąd administracyjny czy Sąd Najwyższy, jak w art. 34b. Nowelizacja powinna objąć adresata i zaskarżenie; ust. 3 z propozycji w części wskazującej organ jest zbędny.",
+   "uwaga_do_kontroli": "Kontrola przeoczyła art. 160 § 3a pkt 2 Kodeksu wyborczego, który wprost daje PKW kompetencję, więc teza o niewykonalnej sankcji i zaniżonej wadze jest błędna.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nakładanie kar pieniężnych, o których mowa w art. 27c ustawy z dnia 27 czerwca 1997 r. o partiach politycznych.",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 160 § 3a pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto nie wykonuje lub nie dopuszcza do wykonania obowiązku prowadzenia, aktualizacji lub udostępnienia rejestru wpłat",
+     "akt": "DU/1997/604",
+     "jednostka": "art. 27c ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Partia polityczna jest obowiązana do prowadzenia i bieżącego aktualizowania rejestru umów.",
+     "akt": "DU/1997/604",
+     "jednostka": "art. 27a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nakładaną przez organ administracji publicznej, w drodze decyzji",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 189b",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kara pieniężna z art. 27c nie ma organu, trybu, środka zaskarżenia ani jednoznacznego adresata",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1997/604 art. 34b ust. 4 (tylko przypadek uwzględnienia skargi)",
+   "uzasadnienie": "Zarzut jest zasadny co do roku sankcji. Gdy Sąd Najwyższy uwzględni skargę, PKW wydaje postanowienie o przyjęciu informacji (art. 34b ust. 4), więc rozsądna wykładnia usuwa skutek odrzucenia. Inaczej jest, gdy PKW odrzuci informację w jednym roku, a skarga zostanie oddalona w następnym. Art. 34c ust. 1 wymienia oba zdarzenia osobno, a ust. 2 liczy rok utraty od zdarzenia. Nie wiadomo wtedy, za który rok partia traci subwencję. PKW ma 6 miesięcy na badanie informacji, a Sąd Najwyższy 60 dni na skargę, więc przełom roku jest możliwy, zwłaszcza przy opóźnieniu. Chodzi o całoroczną subwencję. Równoległy art. 38d wprost wskazuje, że po skardze liczy się jej oddalenie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Utrata przez partię polityczną prawa do subwencji następuje w następnym roku kalendarzowym po roku, w którym wystąpiło zdarzenie, o którym mowa w ust. 1.",
+     "akt": "DU/1997/604",
+     "jednostka": "art. 34c ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "informacja zostanie odrzucona przez Państwową Komisję Wyborczą albo",
+     "akt": "DU/1997/604",
+     "jednostka": "art. 34c ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Państwowa Komisja Wyborcza niezwłocznie wydaje postanowienie o przyjęciu informacji.",
+     "akt": "DU/1997/604",
+     "jednostka": "art. 34b ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "w razie złożenia skargi na postanowienie o odrzuceniu sprawozdania termin ten liczy się od początku kwartału następującego po kwartale, w którym nastąpiło oddalenie skargi przez Sąd Najwyższy.",
+     "akt": "DU/1997/604",
+     "jednostka": "art. 38d",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Utrata subwencji po odrzuceniu informacji (art. 34c) nie uwzględnia wyniku skargi do Sądu Najwyższego, inaczej niż art. 38d",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale tylko redakcyjna. Art. 22 mówi o „kasacji”, a Kodeks postępowania cywilnego, do którego odsyła, zna skargę kasacyjną do Sądu Najwyższego (art. 398[1] i art. 519[1]). Sens przepisu jest jednak oczywisty: chodzi o środek do Sądu Najwyższego od postanowień sądu drugiej instancji w sprawach wpisu lub wykreślenia. Nikt rozsądny nie uzna, że ograniczenie straciło przedmiot przez samą zmianę nazwy. Żaden uczestnik nie traci prawa ani terminu. Wystarczy poprawić nazwę przy okazji innej nowelizacji tej ustawy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "z tym że kasacja przysługuje jedynie od postanowień sądu drugiej instancji w przedmiocie wpisu lub wykreślenia wpisu z ewidencji.",
+     "akt": "DU/1997/604",
+     "jednostka": "art. 22",
+     "zgodny": true
+    },
+    {
+     "tekst": "przysługuje skarga kasacyjna do Sądu Najwyższego, chyba że przepis szczególny stanowi inaczej.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 519[1] § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 22 posługuje się pojęciem „kasacja”, którego Kodeks postępowania cywilnego już nie używa",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.919,
+ "proby": 1
+}

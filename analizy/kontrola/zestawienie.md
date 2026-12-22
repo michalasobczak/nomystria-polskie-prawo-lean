@@ -2,47 +2,47 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 173. Ocenione problemy: 799.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 797.
+- Ustawy z wynikiem: 183. Ocenione problemy: 838.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 836.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 467 | 58% |
-| drobna | 305 | 38% |
-| sprawdzić poza korpusem | 10 | 1% |
-| odrzucić | 17 | 2% |
+| rozpatrzyć | 494 | 59% |
+| drobna | 313 | 37% |
+| sprawdzić poza korpusem | 11 | 1% |
+| odrzucić | 20 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 158 | 741 | 429 (58%) | 291 (39%) | 7 (1%) | 14 (2%) |
-| GPT-6.3 Astra | 10 | 40 | 23 (58%) | 11 (28%) | 3 (8%) | 3 (8%) |
-| Mistral Large 4 | 5 | 18 | 15 (83%) | 3 (17%) | 0 (0%) | 0 (0%) |
+| Claude Opus 5.6 | 162 | 757 | 439 (58%) | 296 (39%) | 7 (1%) | 15 (2%) |
+| GPT-6.3 Astra | 14 | 57 | 35 (61%) | 13 (23%) | 4 (7%) | 5 (9%) |
+| Mistral Large 4 | 7 | 24 | 20 (83%) | 4 (17%) | 0 (0%) | 0 (0%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 467 |
-| mala waga | 239 |
-| rozwiazuje wykladnia | 71 |
-| zalezy od innego aktu | 10 |
+| realny skutek | 494 |
+| mala waga | 246 |
+| rozwiazuje wykladnia | 73 |
+| zalezy od innego aktu | 11 |
 | pokryte innym przepisem | 6 |
 | bledne odczytanie | 3 |
+| celowy wybor ustawodawcy | 3 |
 | blad konwersji | 1 |
 | przepis wygasly | 1 |
-| celowy wybor ustawodawcy | 1 |
 
 ## Kontrola pierwszej kontroli (Gemini)
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 415 |
-| trafna | 254 |
-| nietrafna | 130 |
+| powierzchowna | 432 |
+| trafna | 270 |
+| nietrafna | 136 |
 
-## Problemy do rozpatrzenia (467)
+## Problemy do rozpatrzenia (494)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -395,9 +395,31 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1997/938](DU_1997_938.md) Z1 | Zakaz łączenia funkcji przez członków RPP i Zarządu NBP nie ma sankcji |
 | średnia | [DU/1997/938](DU_1997_938.md) Z2 | RPP nie może podjąć żadnej uchwały pod nieobecność lub w razie braku Prezesa NBP |
 | średnia | [DU/1997/738](DU_1997_738.md) Z2 | Art. 21 ust. 3 odsyła do postanowienia, którego art. 21 ust. 1 nie przewiduje; brak organu ustalającego kwotę i wierzyciela zwrotu pomocy |
+| średnia | [DU/1997/724](DU_1997_724.md) Z1 | Zakaz z art. 12 ust. 4d odsyła do uchylonego przepisu ustawy, której tytuł zmieniono |
+| średnia | [DU/1997/724](DU_1997_724.md) Z2 | Dwie nowelizacje z 2026 r. obsadzają ten sam art. 4 pkt 26, przez co od 28.07.2027 r. zniknie definicja „domu tymczasowego” |
+| średnia | [DU/1997/724](DU_1997_724.md) Z3 | Brak zdarzenia kończącego czasowe odebranie zwierzęcia przy odmowie wszczęcia postępowania, przy wykroczeniu i przy warunkowym umorzeniu |
+| średnia | [DU/1997/604](DU_1997_604.md) Z1 | Wyliczenie przyczyn likwidacji w art. 45 pkt 2 odsyła do uchylonego przepisu i pomija wykreślenie z art. 38c |
+| średnia | [DU/1997/604](DU_1997_604.md) Z2 | Kara pieniężna z art. 27c nie ma organu, trybu, środka zaskarżenia ani jednoznacznego adresata |
+| średnia | [DU/1997/604](DU_1997_604.md) Z3 | Utrata subwencji po odrzuceniu informacji (art. 34c) nie uwzględnia wyniku skargi do Sądu Najwyższego, inaczej niż art. 38d |
+| średnia | [DU/1997/348](DU_1997_348.md) Z1 | Wykreślenie społeczności z wykazu z urzędu odsyła do przesłanek odmowy wpisu zamiast do przesłanek wykreślenia |
+| średnia | [DU/1997/348](DU_1997_348.md) Z3 | Art. 11zi ust. 3 przyznaje uprawnienia decyzyjne podmiotom, które definicja z art. 3 pkt 13f lit. a wyklucza |
+| średnia | [DU/1997/44](DU_1997_44.md) Z1 | Dwa przepisy wskazują różnych uprawnionych do pierwokupu w porcie bez podmiotu zarządzającego |
+| średnia | [DU/1997/44](DU_1997_44.md) Z2 | Brak terminu na wykonanie pierwokupu i pierwszeństwa w egzekucji sądowej z nieruchomości portowej |
+| średnia | [DU/1997/44](DU_1997_44.md) Z3 | Prawo Skarbu Państwa zależy od „nieskorzystania” przez podmiot zarządzający, ale musi być wykonane w tym samym terminie |
 | średnia | [DU/1997/24](DU_1997_24.md) Z1 | Odesłanie do uchylonej ustawy o jednostkach badawczo-rozwojowych przy zatrudnianiu pracowników naukowych muzeów |
 | średnia | [DU/1997/24](DU_1997_24.md) Z3 | Postępowanie w sprawie objęcia ochroną prawną rzeczy wypożyczonej z zagranicy nie ma terminu na rozstrzygnięcie, a KPA jest wyłączony |
+| średnia | [DU/1996/703](DU_1996_703.md) Z1 | Nabywca przedmiotu zastawu w postępowaniu sanacyjnym nie ma dokumentu, na podstawie którego mógłby wykreślić wygasły zastaw |
+| średnia | [DU/1996/703](DU_1996_703.md) Z2 | Brak reguły wyceny instrumentów finansowych niedopuszczonych do obrotu zorganizowanego przy przejęciu ich na własność |
+| średnia | [DU/1996/622](DU_1996_622.md) Z1 | Termin na pierwszą deklarację biegnie od podjęcia uchwały, więc może upłynąć przed jej wejściem w życie |
+| średnia | [DU/1996/622](DU_1996_622.md) Z2 | Właściciel, który wyłączył się z systemu na podstawie art. 6c ust. 3a, nadal jest literalnie obowiązany składać deklarację i ponosić opłatę |
+| średnia | [DU/1996/622](DU_1996_622.md) Z3 | Przepis o właściwości wiąże karę za odbieranie odpadów bez wpisu z miejscem wpisu, którego brakuje |
+| średnia | [DU/1996/561](DU_1996_561.md) Z1 | Zarządca na podstawie umowy o zarządzanie nie może spełnić warunku nabycia statusu uprawnionego pracownika, a przedsiębiorstwo zostaje przejściowo bez organu |
+| średnia | [DU/1996/561](DU_1996_561.md) Z2 | Akcje pracownicze w okresie zakazu obrotu nie są chronione przed przymusowym wykupem w grupie spółek (art. 21¹¹ KSH) |
+| średnia | [DU/1996/561](DU_1996_561.md) Z3 | Ekwiwalent prawa do nieodpłatnego nabycia akcji nie ma ustalonej wysokości, chwili powstania ani terminu wypłaty |
 | średnia | [DU/1996/492](DU_1996_492.md) Z1 | Brak zastępstwa Prezesa Rady Ministrów, jeżeli nie wyznaczył zastępcy i nie może tego zrobić |
+| średnia | [DU/1996/475](DU_1996_475.md) Z1 | Zakaz z art. 32 nie obejmuje doradców, którzy odchodzą z administracji podatkowej po wpisie na listę |
+| średnia | [DU/1996/475](DU_1996_475.md) Z2 | Brak formy i trybu zgody KRDP na dopuszczenie cudzoziemca do egzaminu |
+| średnia | [DU/1996/475](DU_1996_475.md) Z3 | Nie wiadomo, kto rozpatruje wniosek o zatarcie kary pozbawienia prawa wykonywania zawodu |
 | średnia | [DU/1996/32](DU_1996_32.md) Z1 | Termin na uzupełnienie dokumentów liczony od złożenia wniosku zamiast od wezwania |
 | średnia | [DU/1996/3](DU_1996_3.md) Z1 | Minister nadzoruje Krajową Radę Izb Rolniczych, ale nie ma żadnych środków nadzoru |
 | średnia | [DU/1996/3](DU_1996_3.md) Z2 | Po rozwiązaniu walnego zgromadzenia z mocy prawa ustawa nie wyznacza terminu nowych wyborów |
@@ -420,11 +442,16 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1994/535](DU_1994_535.md) Z2 | Brak początku biegu 14-dniowego terminu rozprawy po zawiadomieniach z art. 22 ust. 2b i ust. 6 |
 | średnia | [DU/1994/535](DU_1994_535.md) Z3 | Ocena zasadności przymusu zleconego przez pielęgniarkę w podmiocie leczniczym, gdy lekarz go nie zatwierdził |
 | średnia | [DU/1994/398](DU_1994_398.md) Z3 | Brak trybu wykonania art. 10 ust. 6 po upadłości Korporacji i brak ochrony wpływów po dniu ogłoszenia upadłości |
+| średnia | [DU/1994/388](DU_1994_388.md) Z1 | Formuła „zarządca, któremu zarząd powierzono w sposób określony w art. 18 ust. 1” pomija zarządcę powołanego uchwałą notarialną z art. 18 ust. 2a |
+| średnia | [DU/1994/388](DU_1994_388.md) Z3 | Zarząd nie ma terminu na zwołanie zebrania na wniosek właścicieli mających 1/10 udziałów, a bezczynność zarządu nie ma skutku |
 | średnia | [DU/1993/211](DU_1993_211.md) Z1 | Zakres podmiotowy art. 15 ust. 3 opiera się na definicji z ustawy uchylonej w 2004 r. |
 | średnia | [DU/1993/211](DU_1993_211.md) Z3 | Zakaz z art. 17d nie określa adresata ani podstawy obliczenia progu 20 % |
 | średnia | [DU/1993/34](DU_1993_34.md) Z1 | Za niewykonanie decyzji i żądań Przewodniczącego KRRiT nic nie grozi dostawcom platform udostępniania wideo, operatorom ani podmiotom naruszającym integralność usługi |
 | średnia | [DU/1993/34](DU_1993_34.md) Z2 | Skarga użytkownika platformy do KRRiT nie ma trybu, terminu, formy rozstrzygnięcia ani środka zaskarżenia odmowy |
 | średnia | [DU/1993/34](DU_1993_34.md) Z4 | Regulamin platformy nie musi informować o skardze na bezterminową blokadę konta, a mediację z art. 47u nazwano „rozstrzygnięciem dostawcy” |
+| średnia | [DU/1992/450](DU_1992_450.md) Z1 | Kapituł Orderu Wojennego Virtuti Militari i Orderu Krzyża Niepodległości może z czasem nie dać się skompletować |
+| średnia | [DU/1992/450](DU_1992_450.md) Z2 | Postanowienie o pozbawieniu orderu trzeba opublikować także wtedy, gdy samego nadania nie opublikowano ze względu na ważny interes państwa |
+| średnia | [DU/1992/450](DU_1992_450.md) Z3 | Art. 2 ust. 2 i art. 31 różnie określają, kto może wnioskować o nadanie orderu, a wnioski ministrów omijają opinię kapituły |
 | średnia | [DU/1992/428](DU_1992_428.md) Z1 | Brak osoby wykonującej funkcje prezesa izby w razie wakatu przed upływem kadencji |
 | średnia | [DU/1992/428](DU_1992_428.md) Z2 | Nieokreślony skutek rozwiązania kolegium dla członkostwa i stosunku pracy pozostałych członków kolegium |
 | średnia | [DU/1992/428](DU_1992_428.md) Z3 | Niespójny tryb zawiadamiania i odwołania w konkursie na prezesa izby |

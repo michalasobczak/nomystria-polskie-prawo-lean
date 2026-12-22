@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1994/388",
+ "tytul": "Ustawa z dnia 24 czerwca 1994 r. o własności lokali.",
+ "raport": "analizy/DU_1994_388.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1994_388.md": "aae0f849122f2d9d2a0c0955cdaaffbdb60f8b44ad826306ca98f6a68a38319d",
+  "dane/ustawy/1994/1994-0388-o-wlasnosci-lokali.md": "434e3c9753f34566458ec7a7519f167ae3033f225b6fc8db91a59632ae6f6347",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1994_388.json": "96093a522f528d27381abe062f010d12c501ec3654a7e5611428e3585d32706a"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 18 ust. 3 uznaje za równorzędne źródła określenia sposobu zarządu umowę z ust. 1 oraz uchwałę zaprotokołowaną przez notariusza (ust. 2a), podczas gdy art. 24, 29–32a i 33 odsyłają wyłącznie do art. 18 ust. 1, a art. 33 mówi tylko o postanowieniach umowy. Zarządca powołany uchwałą notarialną — instytucja powszechna w praktyce — nie jest więc literalnie adresatem obowiązków sprawozdawczych i ewidencyjnych z rozdziału 4. KC (art. 199, 201) luki nie wypełnia (art. 1 ust. 2, art. 19 ustawy). Wykładnia celowościowa zapewne rozciąga te obowiązki, lecz nie wynika ona z tekstu, co przy tak częstej sytuacji uzasadnia doprecyzowanie ustawowe.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli sposobu zarządu nie określono w umowie, o której mowa w ust. 1, lub w uchwale zaprotokołowanej przez notariusza, obowiązują zasady określone w niniejszym rozdziale.",
+     "akt": "DU/1994/388",
+     "jednostka": "art. 18 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zmiana ustalonego w trybie ust. 1 sposobu zarządu nieruchomością wspólną może nastąpić na podstawie uchwały właścicieli lokali zaprotokołowanej przez notariusza.",
+     "akt": "DU/1994/388",
+     "jednostka": "art. 18 ust. 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zarząd lub zarządca, któremu zarząd nieruchomością wspólną powierzono w sposób określony w art. 18 ust. 1, jest obowiązany:",
+     "akt": "DU/1994/388",
+     "jednostka": "art. 30 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie powierzenia zarządu osobie fizycznej lub prawnej, w trybie przewidzianym w art. 18 ust. 1, w braku odmiennych postanowień umowy, stosuje się odpowiednio przepisy niniejszego rozdziału.",
+     "akt": "DU/1994/388",
+     "jednostka": "art. 33",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Formuła „zarządca, któremu zarząd powierzono w sposób określony w art. 18 ust. 1” pomija zarządcę powołanego uchwałą notarialną z art. 18 ust. 2a",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna jako usterka redakcyjna, ale o niskiej wadze. Art. 25 ust. 1a nie określa wprost początku 6-tygodniowego terminu prekluzyjnego dla uchwały podjętej w trybie mieszanym dopuszczonym w art. 23 ust. 1, choć art. 23 ust. 3 nakazuje w każdym takim przypadku pisemne powiadomienie. Wykładnia systemowa daje tu jeden rozsądny wynik: termin biegnie od dnia powiadomienia, bo liczenie go od zebrania, na którym uchwała jeszcze nie zapadła, byłoby absurdalne, a art. 45 ust. 1 i art. 77 ust. 2 Konstytucji nakazują wykładnię sprzyjającą dostępowi do sądu. Ostrożny pełnomocnik złoży pozew w najwcześniejszym możliwym terminie, więc realna strata jest znikoma — to kwestia doprecyzowania formuły przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Uchwały właścicieli lokali są podejmowane bądź na zebraniu, bądź w drodze indywidualnego zbierania głosów przez zarząd; uchwała może być wynikiem głosów oddanych częściowo na zebraniu, częściowo w drodze indywidualnego ich zbierania.",
+     "akt": "DU/1994/388",
+     "jednostka": "art. 23 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "O treści uchwały, która została podjęta z udziałem głosów zebranych indywidualnie, każdy właściciel lokalu powinien zostać powiadomiony na piśmie.",
+     "akt": "DU/1994/388",
+     "jednostka": "art. 23 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Powództwo, o którym mowa w ust. 1, może być wytoczone przeciwko wspólnocie mieszkaniowej w terminie 6 tygodni od dnia podjęcia uchwały na zebraniu ogółu właścicieli lokali albo od dnia powiadomienia wytaczającego powództwo o treści uchwały podjętej w trybie indywidualnego zbierania głosów.",
+     "akt": "DU/1994/388",
+     "jednostka": "art. 25 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Każdy ma prawo do sprawiedliwego i jawnego rozpatrzenia sprawy bez nieuzasadnionej zwłoki przez właściwy, niezależny, bezstronny i niezawisły sąd.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 45 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niejasny początek 6-tygodniowego terminu na zaskarżenie uchwały podjętej w trybie mieszanym",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 31 lit. b nakłada na zarząd obowiązek zwołania zebrania na wniosek właścicieli dysponujących co najmniej 1/10 udziałów, lecz nie wyznacza ani terminu, ani skutku niewykonania — inaczej niż art. 30 ust. 1a, który dla zebrania corocznego przewiduje mechanizm zastępczy. Właściciele nie mogą obejść bezczynności zarządu (art. 23 ust. 1 — głosy indywidualne zbiera wyłącznie zarząd), a przepisy KC o współwłasności (art. 201, 203 KC) mają zastosowanie tylko przy wspólnotach do trzech lokali (art. 19; art. 18 ust. 3 a contrario). Jedyny środek, zarządca przymusowy z art. 26 ust. 1, wymaga postępowania sądowego i pozbawia zarząd kompetencji — jest nieproporcjonalny wobec wniosku mniejszości. Prawo z art. 31 lit. b staje się zależne od woli zarządu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "b) zwoływane są na wniosek właścicieli lokali dysponujących co najmniej 1/10 udziałów w nieruchomości wspólnej przez zarząd lub zarządcę, któremu zarząd nieruchomością wspólną powierzono w sposób określony w art. 18 ust. 1.",
+     "akt": "DU/1994/388",
+     "jednostka": "art. 31 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "W wypadku gdy zarząd lub zarządca, któremu zarząd nieruchomością wspólną powierzono w sposób określony w art. 18 ust. 1, nie zwoła zebrania ogółu właścicieli lokali w terminie, o którym mowa w ust. 1 pkt 3, zebranie coroczne może zwołać każdy z właścicieli.",
+     "akt": "DU/1994/388",
+     "jednostka": "art. 30 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchwały właścicieli lokali są podejmowane bądź na zebraniu, bądź w drodze indywidualnego zbierania głosów przez zarząd",
+     "akt": "DU/1994/388",
+     "jednostka": "art. 23 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli zarząd nie został powołany lub pomimo powołania nie wypełnia swoich obowiązków albo narusza zasady prawidłowej gospodarki, każdy właściciel lokalu może żądać ustanowienia zarządcy przymusowego przez sąd, który określi zakres jego uprawnień oraz należne mu wynagrodzenie.",
+     "akt": "DU/1994/388",
+     "jednostka": "art. 26 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zarząd nie ma terminu na zwołanie zebrania na wniosek właścicieli mających 1/10 udziałów, a bezczynność zarządu nie ma skutku",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.9,
+ "koszt_usd": null,
+ "proby": 1
+}

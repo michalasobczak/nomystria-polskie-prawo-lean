@@ -1,0 +1,164 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1996/622",
+ "tytul": "Ustawa z dnia 13 września 1996 r. o utrzymaniu czystości i porządku w gminach.",
+ "raport": "analizy/DU_1996_622.md",
+ "model": "gpt-6.3-astra",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1996_622.md": "a53ceede2ec0a3ba5dcb9362db129dfa0e57719ff8fbc2de010b298ce03b5dcb",
+  "dane/ustawy/1996/1996-0622-o-utrzymaniu-czystosci-i-porzadku-w-gminach.md": "1a2c301815d5c14385726653e46e74929bd07f3e793970cd94e2582476ccd81b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1996_622.json": "91f2ab4a6c093e05a2017bb140dfab16778bcfa75c1461233f9a1919b3233e79"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Termin rzeczywiście może upłynąć przed ogłoszeniem uchwały. Art. 6m ust. 1¹ pkt 2 liczy go od podjęcia uchwały, a art. 88 ust. 1 Konstytucji i art. 4 ust. 1 ustawy o ogłaszaniu aktów normatywnych nie przesuwają tego terminu. Art. 12 § 1 Ordynacji podatkowej reguluje jedynie jego obliczanie. Właściciel może więc dowiedzieć się o obowiązku po terminie, jeszcze przed upływem czasu na wyłączenie się z systemu. Art. 2a ust. 5 dotyczy jednak innych odpadów i innych zobowiązanych, więc bezpośredniej sprzeczności nie ma. Odpowiedzialność z art. 10 ust. 2b wymaga przypisania winy zgodnie z art. 1 § 2 i art. 48 KW.",
+   "uwaga_do_kontroli": "Kontrola przeoczyła końcową część art. 2a ust. 5, która rozdziela zakresy obowiązków, oraz przesłankę winy przy odpowiedzialności za wykroczenie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "11. Pierwszą deklarację o wysokości opłaty składa się w terminie 14 dni odpowiednio od dnia:",
+     "akt": "DU/1996/622",
+     "jednostka": "art. 6m ust. 1¹",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) podjęcia uchwały, o której mowa w art. 2a ust. 1, albo uchwały, o której mowa w art. 6c ust. 2.",
+     "akt": "DU/1996/622",
+     "jednostka": "art. 6m ust. 1¹ pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "– w stosunku do odpadów komunalnych wytworzonych na nieruchomościach zabudowanych budynkami wielolokalowymi, z wyłączeniem odpadów komunalnych wytworzonych w lokalach objętych tą uchwałą.",
+     "akt": "DU/1996/622",
+     "jednostka": "art. 2a ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Akty normatywne, zawierające przepisy powszechnie obowiązujące, ogłaszane w dziennikach urzędowych wchodzą w życie po upływie czternastu dni od dnia ich ogłoszenia, chyba że dany akt normatywny określi termin dłuższy.",
+     "akt": "DU/2000/718",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie popełnia wykroczenia sprawca czynu zabronionego, jeżeli nie można mu przypisać winy w czasie czynu.",
+     "akt": "DU/1971/114",
+     "jednostka": "art. 1 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na pierwszą deklarację biegnie od podjęcia uchwały, więc może upłynąć przed jej wejściem w życie",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1996/622, art. 6c ust. 3 i 3a oraz art. 6r ust. 2d",
+   "uzasadnienie": "Pominięcie art. 6c ust. 3a w przepisach o deklaracjach powoduje realną niepewność. Art. 6m ust. 1 pkt 3 i art. 6o ust. 4 pkt 3 wymieniają wyłącznie ust. 3b, co przy sankcji z art. 10 ust. 2b uzasadnia doprecyzowanie obowiązku. Słabszy jest zarzut podwójnej opłaty. Art. 6c ust. 3 pozwala ograniczyć zakres uchwały, ust. 3a skutecznie wyłącza właściciela z systemu, a art. 6r ust. 2d wiąże opłatę z zapewnieniem odbioru. Samo podjęcie uchwały nie wystarcza zatem do obciążenia każdego właściciela. Art. 6 ust. 1 wymaga udokumentowania umowy właśnie od osób nieobowiązanych do zapłaty gminie.",
+   "uwaga_do_kontroli": "Kontrola słusznie dostrzegła niespójność odesłań, lecz pominęła znaczenie art. 6c ust. 3 i art. 6r ust. 2d dla ustalenia kręgu zobowiązanych do zapłaty.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Uchwała, o której mowa w ust. 2, może dotyczyć wszystkich właścicieli nieruchomości lub właścicieli określonych nieruchomości, w szczególności nieruchomości na których jest prowadzony określony rodzaj działalności.",
+     "akt": "DU/1996/622",
+     "jednostka": "art. 6c ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Oświadczenie jest skuteczne od dnia wejścia w życie uchwały, o której mowa w ust. 2",
+     "akt": "DU/1996/622",
+     "jednostka": "art. 6c ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) właściciele nieruchomości, na których nie zamieszkują mieszkańcy, jeżeli rada gminy podjęła uchwałę, o której mowa w art. 6c ust. 2, a właściciele nieruchomości nie złożyli skutecznego oświadczenia, o którym mowa w art. 6c ust. 3b.",
+     "akt": "DU/1996/622",
+     "jednostka": "art. 6m ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W zamian za pobraną opłatę za gospodarowanie odpadami komunalnymi gmina zapewnia właścicielom nieruchomości pozbywanie się wszystkich rodzajów odpadów komunalnych",
+     "akt": "DU/1996/622",
+     "jednostka": "art. 6r ust. 2d",
+     "zgodny": true
+    },
+    {
+     "tekst": "oraz właściciele nieruchomości, którzy nie są obowiązani do ponoszenia opłat za gospodarowanie odpadami komunalnymi na rzecz gminy",
+     "akt": "DU/1996/622",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Właściciel, który wyłączył się z systemu na podstawie art. 6c ust. 3a, nadal jest literalnie obowiązany składać deklarację i ponosić opłatę",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168, art. 21 § 1 i 2 oraz art. 22 § 1 pkt 1",
+   "uzasadnienie": "Kryterium właściwości jest wadliwe przy braku wymaganego wpisu. Art. 9b ust. 2 i art. 9c ust. 1 pozwalają ustalić gminę, w której wpis powinien nastąpić, ale art. 9zb ust. 1 odwołuje się do miejsca wpisania. Wpis w innej gminie nie przesądza jej właściwości, zwłaszcza gdy przedsiębiorca ma kilka wpisów. Art. 9zf odsyła jedynie do działu III Ordynacji podatkowej. Do postępowania zakończonego decyzją stosuje się KPA. Jego art. 21 i 22 pozwalają ustalić organ lub rozstrzygnąć spór, lecz nie gwarantują właściwości gminy odbioru. Przy karze od 5000 zł ryzyko zakwestionowania decyzji na podstawie art. 156 § 1 pkt 1 KPA uzasadnia zmianę.",
+   "uwaga_do_kontroli": "Kontrola zbyt stanowczo przypisała właściwość gminie innego wpisu, pomijając terytorialny zakres poszczególnych rejestrów i możliwość istnienia wielu wpisów.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kary pieniężne, o których mowa w art. 9x ust. 1 i 2, nakłada, w drodze decyzji, wójt, burmistrz lub prezydent miasta, właściwy ze względu na miejsce wpisania przedsiębiorcy do rejestru działalności regulowanej, o którym mowa w art. 9b ust. 2.",
+     "akt": "DU/1996/622",
+     "jednostka": "art. 9zb ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "odbiera odpady komunalne bez wymaganego wpisu do rejestru działalności regulowanej, o którym mowa w art. 9b ust. 2 – podlega karze pieniężnej w wysokości 5000 zł za pierwszy miesiąc wykonywania działalności bez wymaganego wpisu do rejestru",
+     "akt": "DU/1996/622",
+     "jednostka": "art. 9x ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedsiębiorca odbierający odpady komunalne od właścicieli nieruchomości jest obowiązany do uzyskania wpisu do rejestru w gminie, na terenie której zamierza odbierać odpady komunalne od właścicieli nieruchomości.",
+     "akt": "DU/1996/622",
+     "jednostka": "art. 9c ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli nie można ustalić właściwości miejscowej w sposób wskazany w § 1, sprawa należy do organu właściwego dla miejsca, w którym nastąpiło zdarzenie powodujące wszczęcie postępowania",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 21 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "między organami jednostek samorządu terytorialnego, z wyjątkiem przypadków określonych w pkt 2–4 – wspólny dla nich organ wyższego stopnia, a w razie braku takiego organu – sąd administracyjny",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 22 § 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepis o właściwości wiąże karę za odbieranie odpadów bez wpisu z miejscem wpisu, którego brakuje",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.4,
+ "koszt_usd": null,
+ "proby": 1
+}

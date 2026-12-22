@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1996/703",
+ "tytul": "Ustawa z dnia 6 grudnia 1996 r. o zastawie rejestrowym i rejestrze zastawów.",
+ "raport": "analizy/DU_1996_703.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1996_703.md": "cd944dacd0a9a11035cf216d321920b1c41c4e702b68492fa95fd4891ed627c3",
+  "dane/ustawy/1996/1996-0703-o-zastawie-rejestrowym-i-rejestrze-zastawow.md": "97568887506e3e7ad3c0b1ec0ae89bfaf88ad62b46d66401eb2c1d8b9469a002",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1996_703.json": "471f1ee6ceb8197d11c336bcc9285b70854746bb70e2ee67b9d7dde7e3087de9"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny. Art. 323 ust. 3 Prawa restrukturyzacyjnego daje sprzedaży w sanacji skutki sprzedaży syndyka, a ta ma skutki sprzedaży egzekucyjnej (art. 313 ust. 1 Prawa upadłościowego). Mimo to art. 19 ust. 3 pkt 3 lit. c dopuszcza tylko zaświadczenie z postępowania upadłościowego. Art. 313 ust. 2 Prawa upadłościowego podaje podstawę wykreślenia, ale dla praw na nieruchomości, więc luki nie zamyka. Analogia do lit. c jest rozsądna, lecz niepewna: sąd bada tylko treść i formę wniosku oraz dokumentów (art. 40 ust. 3). Gdy zastawnik milczy, nabywcy pozostaje proces (lit. d). Do tego czasu rejestr pokazuje wygasły zastaw, co utrudnia odsprzedaż i finansowanie. Waga jest średnia, bo obejście istnieje, ale kosztuje czas i pieniądze.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "c) zaświadczenie sędziego komisarza o nabyciu przedmiotu zastawu rejestrowego w postępowaniu upadłościowym, albo",
+     "akt": "DU/1996/703",
+     "jednostka": "art. 19 ust. 3 pkt 3 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rozpoznając wniosek o wpis, sąd bada jedynie treść i formę wniosku oraz dokumentów stanowiących podstawę wpisu w zakresie danych podlegających wpisowi.",
+     "akt": "DU/1996/703",
+     "jednostka": "art. 40 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wywołują takie skutki jak sprzedaż dokonana przez syndyka w postępowaniu upadłościowym.",
+     "akt": "DU/2015/978",
+     "jednostka": "art. 323 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sprzedaż dokonana w postępowaniu upadłościowym ma skutki sprzedaży egzekucyjnej.",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 313 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nabywca przedmiotu zastawu w postępowaniu sanacyjnym nie ma dokumentu, na podstawie którego mógłby wykreślić wygasły zastaw",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2004/871 art. 5 ust. 2 (tylko zabezpieczenia finansowe w rozumieniu tej ustawy)",
+   "uzasadnienie": "Zarzut jest zasadny. Art. 22 ust. 1 pkt 1 pozwala przejąć każde instrumenty finansowe zapisane na rachunku i nie wymaga umownej wyceny. Art. 23 ust. 1 podaje regułę tylko dla dopuszczonych do obrotu zorganizowanego, choć przy pozostałych rzeczach i prawach wycenę zapewnia art. 23 ust. 2 albo wymóg z art. 22 ust. 1 pkt 3. Od wartości zależy, ile długu wygasło i czy w 14 dni trzeba oddać nadwyżkę (art. 23 ust. 3). Można przyjąć wartość rynkową, ale dla instrumentów nienotowanych nie ma oczywistej ceny, a przejęcie następuje bez sądu. Zastawca może stracić nadwyżkę albo musi o nią procesować się z udziałem biegłego. Waga jest średnia, bo strony mogą ustalić wycenę w umowie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zastaw rejestrowy ustanowiony został na instrumentach finansowych zapisanych na rachunku papierów wartościowych lub na innym rachunku",
+     "akt": "DU/1996/703",
+     "jednostka": "art. 22 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wartość przejętych instrumentów finansowych ustala się po kursie notowań z końca dnia przejęcia.",
+     "akt": "DU/1996/703",
+     "jednostka": "art. 23 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zastawnik jest zobowiązany do uiszczenia kwoty nadwyżki w terminie 14 dni od dnia przejęcia.",
+     "akt": "DU/1996/703",
+     "jednostka": "art. 23 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "sposób wyceny przedmiotu zabezpieczenia i zasady rozliczenia stron.",
+     "akt": "DU/2004/871",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak reguły wyceny instrumentów finansowych niedopuszczonych do obrotu zorganizowanego przy przejęciu ich na własność",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "NIE",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "celowy_wybor_ustawodawcy",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1996/703 art. 25 ust. 4 i 5 (zakaz rozporządzania przy zbiorze stanowiącym całość gospodarczą)",
+   "uzasadnienie": "Zarzut nie jest zasadny. Art. 25 ust. 1 wprost wymienia art. 22 i 24, czyli sposoby, w których zastawca traci własność. Zarząd i dzierżawa z art. 27 jej nie odbierają i wymagają zgody w umowie, która może też przewidzieć zawiadomienie. Teza, że przy art. 27 zastawnik nie ma zakazu z ust. 5, jest błędna: przy zbiorze stanowiącym całość gospodarczą uruchamia go zawiadomienie z ust. 4. Zastawca może wytoczyć powództwo o ustalenie (art. 189 KPC), a ograniczenie zabezpieczenia z art. 25 ust. 3 wiąże się tylko z terminem z ust. 2. Za szkody zastawnik odpowiada solidarnie z zarządcą (art. 27 ust. 2). Art. 21a określa jedynie skutek zajęcia i nie nakazuje jednolitego trybu. Obowiązek uprzedzenia o zarządzie to postulat, nie wada.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła dostępne zastawcy powództwo o ustalenie bez ograniczenia z art. 25 ust. 3 i nie wyjaśniła, że odesłanie do KPC w art. 27 ust. 2 samo nie zapewnia uprzedzenia o zarządzie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "o których mowa w art. 22 i art. 24, zastawnik powinien na piśmie zawiadomić zastawcę",
+     "akt": "DU/1996/703",
+     "jednostka": "art. 25 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od chwili zawiadomienia, o którym mowa w ust. 1 i 4, zastawca nie może bez zgody zastawnika rozporządzać przedmiotem zastawu ani jego składnikami majątkowymi.",
+     "akt": "DU/1996/703",
+     "jednostka": "art. 25 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli powództwo zostało wniesione po upływie terminu, o którym mowa w ust. 2, zabezpieczenie roszczenia jest niedopuszczalne.",
+     "akt": "DU/1996/703",
+     "jednostka": "art. 25 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "zastawnik jest odpowiedzialny solidarnie z zarządcą za szkody wyrządzone zastawcy przez zarządcę.",
+     "akt": "DU/1996/703",
+     "jednostka": "art. 27 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zawiadomienie zastawcy nie obejmuje zaspokojenia przez zarząd albo dzierżawę przedsiębiorstwa",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.756,
+ "proby": 1
+}
