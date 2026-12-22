@@ -1,0 +1,193 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2023/1285",
+ "tytul": "Ustawa z dnia 14 kwietnia 2023 r. o konsumenckiej pożyczce lombardowej",
+ "raport": "analizy/DU_2023_1285.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2023_1285.md": "408048ce048a34307306b2a85bce29618eae13d5ba741ce92b15631f6ce34ff4",
+  "dane/ustawy/2023/2023-1285-o-konsumenckiej-pozyczce-lombardowej.md": "4ef879a582a682368f955ecc0dd3b67db6de543b20665f63fed15b36cc788306",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2023_1285.json": "c64fae54ec4f71e11646813aed85858fcb9ed57f4312d0643edc1f02037888d6"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Z art. 11 ust. 3 wynika, że po upływie terminu zapłaty przedmiot staje się własnością przedsiębiorcy przy każdej formie zabezpieczenia z art. 3 pkt 10. Art. 17 ust. 1 daje konsumentowi 30 dni na zapłatę po terminie; art. 17 ust. 2 przewiduje wtedy tylko wygaśnięcie zabezpieczenia i zwrot rzeczy, a automatyczny powrót własności w art. 17 ust. 3 pkt 1 ustawodawca ograniczył wyraźnie do formy z lit. a (przeniesienie własności). Przy zastawie, zobowiązaniu do przeniesienia własności lub upoważnieniu do sprzedaży żaden przepis ustawy nie przywraca własności, a KC w dostępnym zakresie takiej normy nie zawiera. Konsument zostaje z rzeczą w ręku, ale bez pewności własności (ryzyko przy egzekucji lub upadłości lombardu). Luka wynika wprost z tekstu i warto, by ustawodawca ją usunął.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku braku zapłaty przez konsumenta całości albo części całkowitej kwoty do spłaty w umówionym terminie albo w terminie ustalonym zgodnie z art. 16 ust. 2, przedmiot zabezpieczenia lombardowego staje się własnością przedsiębiorcy wykonującego działalność lombardową, chyba że",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 11 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zabezpieczenie lombardowe wygasa z chwilą zapłaty przez konsumenta kwoty obliczonej zgodnie z ust. 1. W takim przypadku przedsiębiorca wykonujący działalność lombardową niezwłocznie zwraca przedmiot zabezpieczenia lombardowego.",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 17 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy ustanowienie zabezpieczenia lombardowego nastąpiło przez przeniesienie własności przedmiotu zabezpieczenia lombardowego na przedsiębiorcę wykonującego działalność lombardową, z chwilą zapłaty przez konsumenta kwoty obliczonej zgodnie z ust. 1:",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 17 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zapłata po terminie (art. 17) nie przywraca konsumentowi własności przedmiotu, który przeszedł na lombard z mocy art. 11 ust. 3",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Od 1 stycznia 2027 r. art. 39 ust. 6a pozwala rozpocząć działalność lombardową po 45 dniach bezczynności KNF, a art. 39 ust. 6b uznaje to za działalność wykonywaną na podstawie wpisu. Numer rejestrowy KNF nadaje jednak dopiero przy dokonaniu wpisu (art. 39 ust. 6), tymczasem art. 7 ust. 1 pkt 2 i art. 10 ust. 1 pkt 3 wymagają podania go w formularzu i w umowie bezwarunkowo. W okresie przejściowym przedsiębiorca nie może więc spełnić tego wymogu, a naruszenie art. 10 uruchamia sankcję darmowej pożyczki z art. 15 ust. 1. Fikcja prawna z art. 39 ust. 6b nie kreuje numeru rejestrowego. Luka jest realna i najlepiej usunąć ją przed wejściem przepisów w życie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Komisja Nadzoru Finansowego, dokonując wpisu do rejestru, nadaje przedsiębiorcy numer rejestrowy.",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 39 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie zamieści danych w rejestrze lub nie wyda decyzji, o której",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 39 ust. 6a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do dnia dokonania wpisu do rejestru uważa się, że przedsiębiorca od dnia określonego w ust. 6a wykonuje działalność lombardową na podstawie wpisu do rejestru.",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 39 ust. 6b",
+     "zgodny": true
+    },
+    {
+     "tekst": "numer rejestrowy, o którym mowa w art. 38 ust. 2 pkt 3;",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 10 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku naruszenia przez przedsiębiorcę wykonującego działalność lombardową przepisów art. 10, art. 13 ust. 2 lub art. 14:",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przedsiębiorca, który rozpoczął działalność w trybie art. 39 ust. 6a, nie może podać numeru rejestrowego wymaganego w formularzu i w umowie",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "art. 58 § 1 i § 3 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (dane/ustawy/1964/1964-0093-kodeks-cywilny.md)",
+   "uzasadnienie": "Ustawa w art. 13 ust. 1 nakłada wzór limitu pozaodsetkowych kosztów, ale art. 15 ust. 1 sankcjonuje tylko naruszenie art. 13 ust. 2 (45%), a sama ustawa nie określa wprost skutku cywilnego przekroczenia wzoru z ust. 1 — to faktyczny brak doprecyzowania. Jednak art. 58 § 1 i § 3 KC, dostępne w dane/, dają jeden rozsądny wynik: postanowienie umowy sprzeczne z ustawą jest nieważne w części przekraczającej limit, a umowa pozostaje w mocy co do pozostałych części, więc koszty ponad limit po prostu nie należą się. Niepewność sugerowana przez kontrolę praktycznie nie występuje, więc to kwestia redakcyjnego doprecyzowania przy okazji nowelizacji, a nie pilna luka.",
+   "uwaga_do_kontroli": "Kontrola pominęła, że art. 58 § 1 i § 3 KC jednoznacznie rozstrzyga skutek przekroczenia limitu z art. 13 ust. 1, co obniża wagę znaleziska.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "MPKPL ≤ (KPL × 10 %) + (KPL× n/R × 10 %)",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pozaodsetkowe koszty konsumenckiej pożyczki lombardowej, o których mowa w ust. 1, nie mogą być wyższe niż 45 % kwoty konsumenckiej pożyczki lombardowej.",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku naruszenia przez przedsiębiorcę wykonującego działalność lombardową przepisów art. 10, art. 13 ust. 2 lub art. 14:",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Czynność prawna sprzeczna z ustawą albo mająca na celu obejście ustawy jest nieważna, chyba że właściwy przepis przewiduje inny skutek, w szczególności ten, iż na miejsce nieważnych postanowień czynności prawnej wchodzą odpowiednie przepisy ustawy.",
+     "akt": "1964-0093 Kodeks cywilny",
+     "jednostka": "art. 58 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli nieważnością jest dotknięta tylko część czynności prawnej, czynność pozostaje w mocy co do pozostałych części, chyba że z okoliczności wynika, iż bez postanowień dotkniętych nieważnością czynność nie zostałaby dokonana.",
+     "akt": "1964-0093 Kodeks cywilny",
+     "jednostka": "art. 58 § 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak skutku przekroczenia limitu pozaodsetkowych kosztów z art. 13 ust. 1",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Załącznik jest częścią ustawy i zgodnie z art. 7 ust. 2 obowiązkowo stosowanym wzorem. W pkt 4 każe on wybierać tryb sprzedaży według szacunkowej wartości przedmiotu, podczas gdy art. 27 ust. 1 uzależnia obowiązek aukcji od kwoty pożyczki (do 500 zł sprzedaż bezpośrednia). Pkt 5 opisuje zaś prawo z art. 17 ust. 1 jako „odkup” za cenę ustalaną „na dzień odkupu”, a ustawa przewiduje zapłatę według stanu na dzień terminu zapłaty. Niezgodność wzoru z przepisami merytorycznymi jest faktem i może wprowadzić konsumenta w błąd, ale to wada redakcyjna formularza bez głębszych skutków — do poprawy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Sprzedaż przedmiotu zabezpieczenia lombardowego odbywa się w formie aukcji elektronicznej, zwanej dalej „aukcją”, kierowanej do nieograniczonego kręgu podmiotów, chyba że wartość kwoty konsumenckiej pożyczki lombardowej nie przekracza 500 zł.",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 27 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "(należy wskazać tryb sprzedaży – w zależności od szacunkowej wartości przedmiotu zabezpieczenia lombardowego: aukcja elektroniczna / sprzedaż bezpośrednia)",
+     "akt": "DU/2023/1285",
+     "jednostka": "załącznik pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "przedmiot zabezpieczenia lombardowego może być odkupiony przez konsumenta w terminie 30 dni od dnia upływu terminu zapłaty całkowitej kwoty do spłaty określonej w umowie za następującą cenę:",
+     "akt": "DU/2023/1285",
+     "jednostka": "załącznik pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W terminie 30 dni od dnia upływu terminu zapłaty całkowitej kwoty do spłaty, konsument ma prawo do zapłaty niezapłaconej części całkowitej kwoty do spłaty, według stanu na dzień terminu zapłaty całkowitej kwoty do spłaty, powiększonej o nie więcej niż 20 % pozostającej na dzień skorzystania z tego prawa niezapłaconej części całkowitej kwoty do spłaty.",
+     "akt": "DU/2023/1285",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Formularz informacyjny podaje kryterium trybu sprzedaży i mechanizm zapłaty po terminie niezgodnie z ustawą",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.7,
+ "koszt_usd": null,
+ "proby": 1
+}

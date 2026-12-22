@@ -1,0 +1,169 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2024/858",
+ "tytul": "Ustawa z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka - \"Aktywny rodzic\"",
+ "raport": "analizy/DU_2024_858.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2024_858.md": "9732e0dbf8f4acab569d150652df14ec291ff7351c02a0f2858dea7ee52968cf",
+  "dane/ustawy/2024/2024-0858-o-wspieraniu-rodzicow-w-aktywnosci-zawodowej-oraz-w-wychowaniu-dziecka-aktywny-r.md": "f5eb2475235d383ac4c6a76a9d2900be3652268a3a283455e0e1fe0ea6c8c1ca",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2024_858.json": "d19dee3596aa37edeb2dca5439bfa7420fe5fb5cb321ca59d635e37f665af85f"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu. Art. 21 pkt 2 wyłącza świadczenie „aktywnie w domu”, gdy „rodzic dziecka” został pozbawiony władzy rodzicielskiej, nie wiążąc tej przesłanki z osobą ubiegającą się ani pobierającą świadczenie. Tymczasem art. 19 ust. 1 przyznaje je także opiekunowi faktycznemu, a art. 17 zalicza dziecko pod opieką opiekuna faktycznego do „dziecka”. Ta sama ustawa w art. 12 pkt 1 precyzyjnie wiąże pozbawienie władzy z wnioskodawcą, co uzasadnia wnioskowanie a contrario. Żaden przepis ogólny (KPA, PPSA, KRO) nie usuwa rozbieżności; art. 35 ust. 11 dopuszcza rozstrzygnięcia w pełni zautomatyzowane, które zastosują brzmienie dosłowne. Realna strata to 500 zł miesięcznie przez okres do 24 miesięcy dla rodzin przysposabiających i rodziców samotnych, gdy drugiego rodzica pozbawiono władzy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) rodzic dziecka został pozbawiony władzy rodzicielskiej;",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 21 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) osoba ubiegająca się o świadczenie „aktywni rodzice w pracy” albo osoba pobierająca to świadczenie została pozbawiona władzy rodzicielskiej;",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 12 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Świadczenie „aktywnie w domu” przysługuje matce albo ojcu, jeżeli dziecko wspólnie zamieszkuje i pozostaje na utrzymaniu matki albo ojca, albo opiekunowi faktycznemu dziecka, z uwzględnieniem art. 20 ust. 2.",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustalić, czyje pozbawienie władzy rodzicielskiej wyłącza prawo do świadczenia „aktywnie w domu”",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka wynika z tekstu ustawy. Art. 42 ust. 1–4 uruchamia procedurę wywiadu i przekierowania świadczenia wobec każdej osoby uprawnionej do „aktywni rodzice w pracy” (art. 9 ust. 1 pkt 2 i 3 obejmują także opiekuna faktycznego, rodzinę zastępczą i osobę prowadzącą rodzinny dom dziecka) i odsyła do wypłaty „w sposób określony w art. 13 i art. 22”. Art. 13 obejmuje jednak wyłącznie matkę albo ojca, podczas gdy art. 22 przy „aktywnie w domu” obejmuje także opiekuna faktycznego — brak uzasadnienia systemowego dla tej różnicy. Ustawa o pomocy społecznej (art. 11 ust. 1) dotyczy tylko świadczeń z tej ustawy, a KPA nie reguluje formy wypłaty, więc luki nie pokrywa inne prawo. Skutek: środki przekazane OPS/CUS zostają bez podstawy do wydania w formie rzeczowej — dziecko traci realne pieniądze (1500 zł miesięcznie).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku gdy matka albo ojciec marnotrawią wypłacane im świadczenie „aktywni rodzice w pracy” albo wydatkują je niezgodnie z celem, należne świadczenie „aktywni rodzice w pracy” w całości lub w części jest im przekazywane odpowiednio przez kierownika ośrodka pomocy społecznej albo dyrektora centrum usług społecznych w formie rzeczowej lub w formie opłacania usług.",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy matka albo ojciec, albo opiekun faktyczny dziecka marnotrawią wypłacane im świadczenie „aktywnie w domu” albo wydatkują je niezgodnie z celem",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 22",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) opiekunowi faktycznemu dziecka, albo",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 9 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w celu wypłaty odpowiednio świadczenia „aktywni rodzice w pracy” albo świadczenia „aktywnie w domu” w sposób określony w art. 13 i art. 22.",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 42 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Rozszerzyć wypłatę w formie rzeczowej przy marnotrawieniu świadczenia „aktywni rodzice w pracy” na wszystkich uprawnionych",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika z tekstu ustawy. Art. 50 ust. 1a pozwala ZUS wstrzymać wypłatę już przy samych „wątpliwościach”, bez winy świadczeniobiorcy, ale ustawa nie określa dla tego wstrzymania formy (nie mieści się w katalogu decyzji z art. 35 ust. 4), terminu wyjaśnienia ani zasad wznowienia z wyrównaniem — art. 50 ust. 5 dotyczy wyłącznie wstrzymania zawinionego z ust. 4 i wyrównania wyklucza, a wyrównanie przewiduje tylko ust. 12 dla „aktywnie w żłobku”. Art. 50 ust. 6 nadaje bezczynności organu skutek materialny: prawo wygasa bez żadnego zaskarżalnego rozstrzygnięcia. KPA (stosowany na mocy art. 54 ust. 1) normuje tylko sprawy rozstrzygane decyzją (art. 1 pkt 1), a ponaglenie z art. 37 § 1 wymaga prowadzonego postępowania; PPSA uzależnia skargę na bezczynność od ponaglenia (art. 53 § 2b) i wyłącza czynności z postępowania administracyjnego (art. 3 § 2 pkt 4). Strata może wynieść do 8 miesięcy po 1500 zł bez decyzji i bez możliwości odwołania.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wypłata świadczenia „aktywni rodzice w pracy” lub świadczenia „aktywnie w domu” podlega wstrzymaniu przez Zakład Ubezpieczeń Społecznych, jeżeli występują wątpliwości dotyczące spełnienia warunków do jego otrzymywania, w szczególności zamieszkiwania na terytorium Rzeczypospolitej Polskiej, o którym mowa w art. 8 ust. 2 i w art. 18 ust. 2, przez wnioskodawcę lub dziecko, na które przysługuje świadczenie.",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 50 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli wznowienie wypłaty wstrzymanego świadczenia „aktywni rodzice w pracy” lub świadczenia „aktywnie w domu” nie nastąpi do końca okresu, na jaki przyznano prawo do danego świadczenia, prawo do odpowiednio świadczenia „aktywni rodzice w pracy” lub świadczenia „aktywnie w domu” wygasa.",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 50 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach odmowy przyznania świadczenia „aktywny rodzic”, uchylenia lub zmiany prawa do świadczenia „aktywny rodzic” oraz nienależnie pobranego świadczenia „aktywny rodzic” Zakład Ubezpieczeń Społecznych wydaje decyzję.",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 35 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Określić termin, tryb i skutki wstrzymania wypłaty z powodu „wątpliwości” ZUS",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2024/858, art. 39 ust. 1",
+   "uzasadnienie": "Wada redakcyjna wynika z tekstu: art. 33 ust. 2 nakłada na ZUS obowiązek założenia profilu każdemu wnioskodawcy składającemu wniosek o dowolne świadczenie „aktywny rodzic” przez kanały z art. 33 ust. 1 pkt 2–4, natomiast art. 34 ust. 2 przy ministrze odsyła do art. 28 ust. 1 pkt 1 (katalog danych jednego świadczenia) i pomija podmiot wskazany na podstawie art. 33 ust. 3. Częściowo łagodzi ją art. 39 ust. 1, który nakazuje tym podmiotom przetwarzanie danych w imieniu ZUS także w odniesieniu do osób z art. 29 ust. 1 i art. 30 ust. 1, ale nie stanowi wyraźnej podstawy odrębnego przekazania danych uwierzytelniających. Waga niska: usterka dotyczy ścieżki technicznej i podstawy RODO, nie prawa do świadczenia — do poprawy przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "i minister właściwy do spraw rodziny na wniosek osoby, o której mowa w art. 28 ust. 1 pkt 1, przekazują do Zakładu Ubezpieczeń Społecznych dane niezbędne do uwierzytelnienia, pozwalające na założenie profilu informacyjnego, o którym mowa w art. 33 ust. 1 pkt 1.",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 34 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osobie składającej wniosek o ustalenie prawa do świadczenia „aktywny rodzic” i załączniki do tego wniosku w sposób określony w ust. 1 pkt 2–4, która nie posiada profilu informacyjnego w systemie teleinformatycznym udostępnionym przez Zakład Ubezpieczeń Społecznych, profil ten zakłada Zakład Ubezpieczeń Społecznych.",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 33 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w imieniu Zakładu Ubezpieczeń Społecznych przetwarzają dane osobowe dotyczące osób, o których mowa w art. 28 ust. 1, art. 29 ust. 1 i art. 30 ust. 1.",
+     "akt": "DU/2024/858",
+     "jednostka": "art. 39 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Poprawić odesłanie w art. 34 ust. 2, które ogranicza przekazywanie danych uwierzytelniających do jednego z trzech świadczeń",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.9,
+ "koszt_usd": null,
+ "proby": 1
+}

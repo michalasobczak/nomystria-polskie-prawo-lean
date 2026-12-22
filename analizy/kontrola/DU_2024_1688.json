@@ -1,0 +1,181 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2024/1688",
+ "tytul": "Ustawa z dnia 18 października 2024 r. o udziale Rzeczypospolitej Polskiej w Systemie Wjazdu/Wyjazdu",
+ "raport": "analizy/DU_2024_1688.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2024_1688.md": "13d9d67ceb511f0659d02b9d217dc55a44cea73d3f3c155ba1baa700590d2cae",
+  "dane/ustawy/2024/2024-1688-o-udziale-rzeczypospolitej-polskiej-w-systemie-wjazdu-wyjazdu.md": "da202cd07f30690a3d1ba95f00cc6dd44e56af377c99ba39fd3c744a93dd8646",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2024_1688.json": "9dda317dd5eb2b3ae171e3b6be1830c375182cd51313cc0f65b046347bf5ca63"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2024/1688 art. 3 ust. 2 oraz DU/2012/161 art. 62 ust. 2 pkt 3",
+   "uzasadnienie": "Wbrew głównej tezie znaleziska krajowy adresat obowiązku istnieje: art. 3 ust. 2 nakłada na organ wprowadzający dane do EES obowiązek ich usunięcia „w razie potrzeby” zgodnie z art. 35 rozporządzenia 2017/2226, a dane wjazdu wprowadza Straż Graniczna (art. 3 ust. 1 pkt 3). Straż Graniczna ma ustawowy dostęp do rejestru centralnego nabyć obywatelstwa (art. 62 ust. 2 pkt 3 ustawy o obywatelstwie), więc jej rzekoma niewiedza nie uchyla obowiązku aktualności danych, które sama wprowadziła. Kontrast z art. 21, 22, 24 nie dowodzi luki — tam adresatem jest inny organ, bo to on pierwszy wie o zdarzeniu. Pozostaje jedynie drobna wada: brak wyraźnego terminu krajowego i automatycznego powiadomienia.",
+   "uwaga_do_kontroli": "Kontrola pominęła, że art. 3 ust. 2 nakłada obowiązek usunięcia danych na organ, który je wprowadził (Straż Graniczna), oraz że art. 62 ust. 2 ustawy o obywatelstwie daje Straży Granicznej dostęp do rejestru centralnego nabyć obywatelstwa.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2. Straż Graniczna, wojewoda, Szef Urzędu do Spraw Cudzoziemców, minister właściwy do spraw wewnętrznych, minister właściwy do spraw zagranicznych i konsul są obowiązani do zapewnienia zgodności z prawem, dokładności i aktualności danych wprowadzanych do EES oraz w razie potrzeby ich sprostowania, uzupełniania lub usunięcia zgodnie z procedurami, o których mowa w art. 35 rozporządzenia 2017/2226.",
+     "akt": "DU/2024/1688",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) utworzenia rejestru indywidualnego, jego aktualizacji oraz wprowadzania wpisu dotyczącego wjazdu/wyjazdu lub odmowy wjazdu, zgodnie z art. 14 oraz art. 16–18 rozporządzenia 2017/2226 przysługuje Straży Granicznej;",
+     "akt": "DU/2024/1688",
+     "jednostka": "art. 3 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Dane lub informacje przechowywane w rejestrach udostępnia się: 1) organom administracji publicznej, 2) Policji, 3) Straży Granicznej, 4) Agencji Bezpieczeństwa Wewnętrznego, 5) Agencji Wywiadu, 6) sądom, 7) prokuraturze, 8) Kancelarii Prezydenta Rzeczypospolitej – w zakresie niezbędnym do realizacji ich ustawowych zadań.",
+     "akt": "DU/2012/161",
+     "jednostka": "art. 62 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "13) usunięcia danych w przypadku uzyskania przez obywatela państwa trzeciego polskiego obywatelstwa lub objęcia go zakresem art. 2 ust. 3 rozporządzenia 2017/2226, zgodnie z art. 35 ust. 6 rozporządzenia 2017/2226, przysługuje Straży Granicznej, wojewodzie, Szefowi Urzędu do Spraw Cudzoziemców, ministrowi właściwemu do spraw zagranicznych, konsulowi i ministrowi właściwemu do spraw wewnętrznych;",
+     "akt": "DU/2024/1688",
+     "jednostka": "art. 3 ust. 1 pkt 13",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak adresata i terminu obowiązku usunięcia danych z EES po nabyciu obywatelstwa polskiego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Dodawany art. 248a ustawy o cudzoziemcach faktycznie liczy termin 5 dni roboczych „od wydania lub wymiany kolejnej karty pobytu”, podczas gdy równoległy art. 89n ust. 3 ustawy o ochronie (art. 21 pkt 1) liczy go „od dnia wydania lub wymiany karty pobytu” — to niespójność redakcyjna. Jednak przepis jeszcze nie obowiązuje: ustawa wchodzi w życie z decyzją Komisji Europejskiej (art. 26), a tekst ujednolicony ustawy o cudzoziemcach (stan na 2026-04-07) nie zawiera art. 248a. Wykładnia celowościowa usuwa skutek przy pierwszej karcie. Poprawić przy okazji innej nowelizacji, najlepiej przed wejściem w życie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "„Art. 248a. Organ, który wydał lub wymienił kartę pobytu, w terminie 5 dni roboczych od wydania lub wymiany kolejnej karty pobytu usuwa dane tego cudzoziemca zarejestrowane w EES, zgodnie z art. 35 ust. 6 rozporządzenia nr 2017/2226.”",
+     "akt": "DU/2024/1688",
+     "jednostka": "art. 24 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "„3. Po wydaniu karty pobytu, jej wymianie lub wydaniu kolejnej karty pobytu Szef Urzędu usuwa w terminie 5 dni roboczych od dnia wydania lub wymiany karty pobytu dane cudzoziemca zarejestrowane w Systemie Wjazdu/Wyjazdu",
+     "akt": "DU/2024/1688",
+     "jednostka": "art. 21 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 26. Ustawa wchodzi w życie z dniem określonym w decyzji Komisji Europejskiej, zgodnie z art. 66 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/2226",
+     "akt": "DU/2024/1688",
+     "jednostka": "art. 26",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin usunięcia danych z EES w art. 248a ustawy o cudzoziemcach liczony od wydania „kolejnej” karty pobytu",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Tryb zastępczy przez Krajową Jednostkę jest ustawowo otwarty tylko przy braku dostępu „spowodowanego przyczynami niezależnymi od danego organu” (art. 3 ust. 4), podczas gdy blokady z art. 6 ust. 5 i art. 14 pkt 4 następują właśnie z powodu nieprawidłowości stwierdzonych w samym organie — przyczyny zależnej od niego. W czasie blokady na organie nadal ciążą terminowe obowiązki z art. 21, 22 i 24 (np. usunięcie danych w 5 dni roboczych, dodanie danych o decyzji o powrocie), których nie może wykonać ani bezpośrednio, ani przez Krajową Jednostkę. Wykładnia nie daje tu jednego wyniku, a skutek dotyka cudzoziemców (ryzyko figurowania w wykazie osób przekraczających pobyt).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "4. W przypadku braku bezpośredniego dostępu do EES spowodowanego przyczynami niezależnymi od danego organu organ wymieniony w ust. 2 może wprowadzać dane do EES, modyfikować je i usuwać za pośrednictwem Krajowej Jednostki ds. EES.",
+     "akt": "DU/2024/1688",
+     "jednostka": "art. 3 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "5. Jeżeli zostaną stwierdzone nieprawidłowości działania KSI EES lub jego zabezpieczenia w organie mającym do niego bezpośredni dostęp, COT KSI EES blokuje temu organowi bezpośredni dostęp do KSI EES do czasu usunięcia stwierdzonych nieprawidłowości.",
+     "akt": "DU/2024/1688",
+     "jednostka": "art. 6 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) żądać zablokowania bezpośredniego dostępu do KSI EES do czasu usunięcia stwierdzonych nieprawidłowości.",
+     "akt": "DU/2024/1688",
+     "jednostka": "art. 14 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "„3. Organ, który wydał decyzję o zobowiązaniu cudzoziemca do powrotu, dodaje do ostatniego wpisu dotyczącego wjazdu/wyjazdu tego cudzoziemca, zarejestrowanego w EES dane, o których mowa w art. 19 ust. 1 i 4 rozporządzenia nr 2017/2226.”",
+     "akt": "DU/2024/1688",
+     "jednostka": "art. 24 pkt 10",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Organ z zablokowanym dostępem do KSI EES nie może wykonywać ustawowych obowiązków wprowadzania i usuwania danych",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 17 ust. 14 każe ewidencji uprawnień zawierać elementy „wymienione w ust. 7” — czyli elementy wniosku o cofnięcie upoważnienia, w tym „numer cofanego upoważnienia”, którego nie ma w chwili nadania — zamiast elementów z ust. 6 (por. poprawne odesłanie w ust. 13). Jednocześnie ewidencja uprawnień nie obejmuje zakresu (ust. 6 pkt 3) ani okresu uprawnień (ust. 6 pkt 4). To jednak wewnętrzna ewidencja Krajowej Jednostki, którą ustawa dopuszcza prowadzić łącznie z ewidencją upoważnień; wada redakcyjna bez bezpośredniego skutku dla adresatów zewnętrznych. Poprawić przy okazji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "14. Ewidencja uprawnień, o której mowa w art. 5 ust. 2 pkt 5, zawiera elementy wymienione w ust. 7 oraz spersonalizowany identyfikator użytkownika indywidualnego i datę nadania lub cofnięcia uprawnienia. Ewidencja uprawnień może być prowadzona w formie elektronicznej łącznie z ewidencją upoważnień.",
+     "akt": "DU/2024/1688",
+     "jednostka": "art. 17 ust. 14",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) numer cofanego upoważnienia.",
+     "akt": "DU/2024/1688",
+     "jednostka": "art. 17 ust. 7 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) zakres uprawnień nadanych użytkownikowi indywidualnemu; 4) okres, na który przyznaje się uprawnienia użytkownikowi indywidualnemu;",
+     "akt": "DU/2024/1688",
+     "jednostka": "art. 17 ust. 6 pkt 3–4",
+     "zgodny": true
+    },
+    {
+     "tekst": "13. Ewidencja upoważnień, o której mowa w art. 5 ust. 2 pkt 2 lit. a, zawiera elementy wymienione w ust. 6 pkt 1–5, 8 i 9 oraz datę nadania lub cofnięcia upoważnienia, numer upoważnienia i spersonalizowany identyfikator użytkownika.",
+     "akt": "DU/2024/1688",
+     "jednostka": "art. 17 ust. 13",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ewidencja uprawnień użytkowników indywidualnych z odesłaniem do elementów wniosku o cofnięcie i bez zakresu uprawnień",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.8,
+ "koszt_usd": null,
+ "proby": 1
+}

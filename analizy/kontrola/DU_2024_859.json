@@ -1,0 +1,170 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2024/859",
+ "tytul": "Ustawa z dnia 23 maja 2024 r. o bonie energetycznym oraz o zmianie niektórych ustaw w celu ograniczenia cen energii elektrycznej, gazu ziemnego i ciepła systemowego",
+ "raport": "analizy/DU_2024_859.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2024_859.md": "dd9c7cd7c478e08e278676b734e51564a8a288dac632526fea0c6de4ecf48696",
+  "dane/ustawy/2024/2024-0859-o-bonie-energetycznym-oraz-o-zmianie-niektorych-ustaw-w-celu-ograniczenia-cen-en.md": "8572f217ea38e99a068aeaa4b317e2093d37d5f43f5695e9df74b58c3429b1fe",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2024_859.json": "59d189e1fe39add6fc80f1f280c9395b58c42cae210e2475b09a671bae9d793d"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest zasadna, ale mało ważna. Art. 2 ust. 6 pkt 2 lit. b zawiera kalkę z art. 5 pkt 2 lit. b ustawy o pomocy społecznej — dopisek „w formie schronienia, posiłku, niezbędnego ubrania oraz zasiłku celowego”, który przy bonie będącym wyłącznie świadczeniem pieniężnym (art. 2 ust. 1) nie ma przedmiotu i pozwala przepis czytać na dwa sposoby. Żaden przepis tego nie usuwa: art. 411 ust. 10j POŚ definiuje gospodarstwo domowe ogólnie, a art. 7a § 1 KPA nie stosuje się do przyznawania świadczenia. Skutek jest jednak wąski: nabór wniosków zamknięto 30 września 2024 r. (art. 3 ust. 1), grupa cudzoziemców z pobytem humanitarnym/tolerowanym jest nieliczna, a spór dotyczy jednorazowej kwoty 300–600 zł tylko w sprawach w toku do 2034 r. (art. 7). Poprawić przy najbliższej nowelizacji, razem z identyczną formułą w ustawie o bonie ciepłowniczym.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Bon energetyczny jest świadczeniem pieniężnym przysługującym jednorazowo gospodarstwu domowemu jednoosobowemu",
+     "akt": "DU/2024/859",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "b) w związku z uzyskaniem w Rzeczypospolitej Polskiej zgody na pobyt ze względów humanitarnych lub zgody na pobyt tolerowany – w formie schronienia, posiłku, niezbędnego ubrania oraz zasiłku celowego;",
+     "akt": "DU/2024/859",
+     "jednostka": "art. 2 ust. 6 pkt 2 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "– w formie schronienia, posiłku, niezbędnego ubrania oraz zasiłku celowego;",
+     "akt": "DU/2004/593",
+     "jednostka": "art. 5 pkt 2 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) osoba fizyczna, o której mowa w ust. 10g, oraz osoby z nią spokrewnione lub niespokrewnione pozostające w faktycznym związku, wspólnie z nią zamieszkujące i gospodarujące (gospodarstwo domowe wieloosobowe).",
+     "akt": "DU/2001/62",
+     "jednostka": "art. 411 ust. 10j pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niejasne, czy cudzoziemców ze zgodą na pobyt humanitarny lub tolerowany zalicza się do gospodarstwa domowego: dopisek z ustawy o pomocy społecznej nie pasuje do świadczenia pieniężnego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada zasadna i wymaga rozpatrzenia. Art. 42 ust. 3 odnosi próg 90% do łącznego limitu lat 2024–2034 (1 616 000 000 zł z ust. 1 we wprowadzeniu do wyliczenia), a nie do limitu rocznego, co nie odpowiada art. 50 ust. 4 ustawy o finansach publicznych; nie wskazuje też organu wdrażającego (art. 42 ust. 2 przewiduje tylko monitorowanie, wbrew art. 50 ust. 5 u.f.p.), formy ogłoszenia ani trybu stosowania, a cel „równości” z limitem przy wykorzystaniu 90–100% jest niespójny. Tymczasem art. 2 ust. 7–8 i art. 5 ust. 1 nakazują niezwłoczną wypłatę określonej kwoty. Limity 2024–2025 (1 286 mln + 320 mln zł) stanowią 99,4% limitu łącznego, więc warunek może być już spełniony, a wypłaty zasądzone do 2034 r. (art. 7) kolidują z art. 42 ust. 3. Art. 50 u.f.p. adresuje wymogi do projektodawcy i nie wypełnia luk w samej ustawie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Maksymalny limit wydatków z budżetu państwa przeznaczonych na wypłatę bonów energetycznych, o których mowa w art. 2, w latach 2024– 2034 wynosi 1 616 000 000 zł, w tym:",
+     "akt": "DU/2024/859",
+     "jednostka": "art. 42 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw energii monitoruje wykorzystanie limitu wydatków, o którym mowa w ust. 1.",
+     "akt": "DU/2024/859",
+     "jednostka": "art. 42 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy wykorzystanie środków wyniesie więcej niż 90 % środków, o których mowa w ust. 1 we wprowadzeniu do wyliczenia, wysokość wypłacanych bonów energetycznych podlega proporcjonalnemu obniżeniu tak, aby łączna wysokość wypłacanych bonów była równa maksymalnemu limitowi środków finansowych przeznaczanych na przyznanie bonów.",
+     "akt": "DU/2024/859",
+     "jednostka": "art. 42 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Projekt ustawy, o którym mowa w ust. 1a, zawiera mechanizmy korygujące, mające zastosowanie w przypadku przekroczenia lub zagrożenia przekroczenia przyjętego na dany rok budżetowy maksymalnego limitu wydatków",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 50 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W projekcie ustawy, o której mowa w ust. 1a, określa się właściwy organ, który monitoruje wykorzystanie limitu wydatków na wykonywanie zadania publicznego przez jednostki sektora finansów publicznych oraz odpowiada za wdrożenie mechanizmów korygujących.",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 50 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Mechanizm korygujący z art. 42 ust. 3 nie może zadziałać: zły punkt odniesienia, brak organu i trybu, niespójny cel",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1960/168, art. 268a; DU/1990/95, art. 39 ust. 2 i ust. 4",
+   "uzasadnienie": "Zarzut zasadny w części — tylko wobec osób spoza urzędu gminy. Art. 4 ust. 4 upoważnia wójta do powierzenia „prowadzenia postępowań” kierownikowi OPS/CUS, kierownikowi innej jednostki gminy i „innej osobie”, pomijając — w przeciwieństwie do wzorca z art. 20 ust. 3 ustawy o świadczeniach rodzinnych — „wydawania w tych sprawach decyzji”, których wymaga art. 4 ust. 9. Dla zastępcy i pracowników urzędu gminy lukę zamykają art. 268a KPA i art. 39 ust. 2 u.s.g.; dla kierowników jednostek gmina może sięgnąć po uchwałę rady na podstawie art. 39 ust. 4 u.s.g. — to jednak obejście, nie norma art. 4 ust. 4. Przy wykładni a contrario decyzja podpisana wyłącznie na podstawie art. 4 ust. 4 grozi nieważnością z naruszeniem przepisów o właściwości (art. 156 § 1 pkt 1 KPA), a decyzje o zwrocie mogą być wydawane jeszcze przez 10 lat (art. 30 ust. 5 ustawy o świadczeniach rodzinnych, stosowany przez art. 4 ust. 12).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "a także inną osobę na wniosek kierownika ośrodka pomocy społecznej, dyrektora centrum usług społecznych lub innej jednostki organizacyjnej gminy do prowadzenia postępowań w sprawach dotyczących wypłaty bonu energetycznego.",
+     "akt": "DU/2024/859",
+     "jednostka": "art. 4 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "9. Wydania decyzji administracyjnej wymaga: 1) odmowa przyznania bonu energetycznego;",
+     "akt": "DU/2024/859",
+     "jednostka": "art. 4 ust. 9 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "do prowadzenia postępowania w sprawach, o których mowa w ust. 2, a także do wydawania w tych sprawach decyzji.",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 20 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ administracji publicznej może upoważniać, na piśmie utrwalonym w postaci papierowej lub elektronicznej, pracowników obsługujących ten organ do załatwiania spraw w jego imieniu w ustalonym zakresie, a w szczególności do wydawania decyzji administracyjnych",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 268a",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Wójt może upoważnić swoich zastępców lub innych pracowników urzędu gminy do wydawania decyzji administracyjnych, o których mowa w ust. 1, w imieniu wójta.",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 39 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "4. Do załatwiania indywidualnych spraw z zakresu administracji publicznej rada gminy może upoważnić również organ wykonawczy jednostki pomocniczej oraz organy jednostek i podmiotów, o których mowa w art. 9 ust. 1.",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 39 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) wydana została z naruszeniem przepisów o właściwości;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 156 § 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Upoważnienie kierownika OPS lub CUS i innych osób obejmuje tylko „prowadzenie postępowań”, a nie wydawanie decyzji, które ustawa wymaga",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 4.3,
+ "koszt_usd": null,
+ "proby": 1
+}

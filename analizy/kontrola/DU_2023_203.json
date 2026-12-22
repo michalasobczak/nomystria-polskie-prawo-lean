@@ -1,0 +1,164 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2023/203",
+ "tytul": "Ustawa z dnia 13 stycznia 2023 r. o Funduszu Transformacji Województwa Śląskiego Spółce Akcyjnej",
+ "raport": "analizy/DU_2023_203.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2023_203.md": "426eecd9480a9f7b2871ab3bff6582d92a68591f2abe072c1871ff23199a54db",
+  "dane/ustawy/2023/2023-0203-o-funduszu-transformacji-wojewodztwa-slaskiego-spolce-akcyjnej.md": "f0ea2dce707480601f092fa7d79ba81c5e6385244cb61f832833b6191299f747",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2023_203.json": "56c3e2f2ef717b3054b981b19dbd22c2764e39e249437c393535ae5b8d97b574"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Z1 jest zasadne. Art. 13 ust. 2 zawęża przeznaczenie środków z kredytów i obligacji objętych poręczeniem lub gwarancją Skarbu Państwa wyłącznie do przedsięwzięć inwestycyjnych, podczas gdy art. 14 ust. 1 wprost obejmuje to samo finansowanie katalogiem 15 celów, w tym nieinwestycyjnych (pkt 2, 5, 15), a art. 23a ust. 6 dopuszcza dodatkowo wsparcie nadzwyczajne. Art. 14 ust. 2 kategorycznym „przeznacza się na spłatę” koliduje literalnie z ust. 1. Art. 13 ust. 3 wyłącza art. 7 i 14 ustawy o poręczeniach, więc kolizji nie usuwa żaden inny przepis. Oba odczytania da się bronić, a spór o zgodność wydatków z przeznaczeniem może realnie wystąpić przy kontroli środków gwarantowanych przez Skarb Państwa.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Środki pochodzące z emisji obligacji lub kredytów, o których mowa w ust. 1, przeznacza się na przedsięwzięcia inwestycyjne podejmowane w ramach realizacji celu, o którym mowa w art. 2 ust. 2.",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Finansowanie uzyskane na skutek przekazania skarbowych papierów wartościowych, o których mowa w art. 12 ust. 1, lub udzielenia poręczeń lub gwarancji, o których mowa w art. 13 ust. 1, przeznacza się na:",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "szkolenia i doradztwo,",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 14 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Finansowanie, o którym mowa w ust. 1, przeznacza się na spłatę zobowiązań zaciągniętych na potrzeby realizacji przedsięwzięć, o których mowa w ust. 1.",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 14 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Finansowanie uzyskane przez Fundusz na skutek przekazania skarbowych papierów wartościowych, o których mowa w art. 12 ust. 1, lub udzielenia poręczeń lub gwarancji, o których mowa w art. 13 ust. 1, może być również przeznaczone na udzielanie wsparcia nadzwyczajnego.",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 23a ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "z wyjątkiem przepisów art. 3, art. 7, art. 12 ust. 1 oraz art. 14 tej ustawy.",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 13 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Trzy przepisy różnie określają, na co Fundusz może przeznaczyć środki z kredytów i obligacji objętych poręczeniem Skarbu Państwa",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Z2 jest formalnie zasadne, ale ma niską wagę. Art. 20 ust. 1 pkt 3 łączy stałe „trzech członków” z regułą „po jednym przedstawicielu” każdej reprezentatywnej organizacji związkowej strony pracowników WRDS, a liczba tych organizacji wynika z okresowych orzeczeń sądu (art. 25 ust. 2 ustawy o RDS) i nie jest ustawowo ustalona. Przy czterech organizacjach ustawa nie wskazuje, którą pominąć; przy dwóch jedno miejsce pozostaje puste. W praktyce reprezentatywne centrale są od lat trzy, a rada zachowuje zdolność działania już przy 6 członkach (art. 20 ust. 3) — bez miejsc związkowych ma ich 10. To usterka głównie teoretyczna, do poprawy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "trzech członków, po jednym przedstawicielu reprezentatywnej organizacji związkowej stanowiącej stronę pracowników w wojewódzkiej radzie dialogu społecznego utworzonej w województwie śląskim zgodnie z art. 41 ustawy z dnia 24 lipca 2015 r. o Radzie Dialogu Społecznego i innych instytucjach dialogu społecznego (Dz. U. z 2018 r. poz. 2232, z późn. zm.), jeżeli została utworzona.",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 20 ust. 1 pkt 3",
+     "zgodny": false
+    },
+    {
+     "tekst": "Z wnioskami, o których mowa w ust. 1, organizacje związkowe i organizacje pracodawców występują co 4 lata.",
+     "akt": "DU/2015/1240",
+     "jednostka": "art. 25 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada nadzorcza Funduszu jest zdolna do wykonywania swoich zadań i podejmowania uchwał, jeżeli liczba jej członków wynosi niemniej niż 6 osób.",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 20 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Ustawa przyznaje związkom zawodowym stałą liczbę miejsc w radzie nadzorczej, choć liczba reprezentatywnych organizacji się zmienia",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Z3 jest zasadne. Art. 20 ust. 4 nakłada obowiązek w stronie biernej („podejmuje się czynności”), bez adresata, bez zdarzenia rozpoczynającego bieg 30 dni i bez obowiązku faktycznego uzupełnienia składu; art. 20 ust. 2 uzależnia powołanie członka rady od wniosku podmiotów z ust. 1, nie wyznaczając walnemu zgromadzeniu terminu. KSH (art. 385 § 1) nie nakłada na nikogo obowiązku złożenia wniosku ani uzupełnienia składu, a kurator z art. 42 § 1 KC wchodzi w grę dopiero przy braku organu reprezentującego — a radą nadzorczą nie jest (art. 368 § 1 KSH). Gdy skład spadnie poniżej 6 osób, rada nie może działać (art. 20 ust. 3) ani powołać zarządu (art. 19 ust. 2), co grozi paraliżem spółki realizującej misję publiczną.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku gdy liczba członków rady nadzorczej Funduszu wynosi mniej niż 7 osób, w terminie 30 dni podejmuje się czynności w celu uzupełnienia składu do 7 osób.",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 20 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członków rady nadzorczej Funduszu powołuje, na wniosek podmiotów, o których mowa w ust. 1, walne zgromadzenie Funduszu.",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada nadzorcza Funduszu jest zdolna do wykonywania swoich zadań i podejmowania uchwał, jeżeli liczba jej członków wynosi niemniej niż 6 osób.",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 20 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członków zarządu Funduszu, w tym prezesa zarządu Funduszu, powołuje i odwołuje rada nadzorcza Funduszu.",
+     "akt": "DU/2023/203",
+     "jednostka": "art. 19 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada nadzorcza składa się co najmniej z trzech, a w spółkach publicznych co najmniej z pięciu członków, powoływanych i odwoływanych przez walne zgromadzenie.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 385 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli osoba prawna nie może być reprezentowana lub prowadzić swoich spraw ze względu na brak organu albo brak w składzie organu uprawnionego do jej reprezentowania, sąd ustanawia dla niej kuratora.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 42 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, kto i od kiedy ma uzupełnić skład rady nadzorczej ani w jakim terminie walne zgromadzenie powołuje członków",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.5,
+ "koszt_usd": null,
+ "proby": 1
+}

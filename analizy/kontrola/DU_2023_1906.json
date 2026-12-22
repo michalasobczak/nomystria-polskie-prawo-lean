@@ -1,0 +1,187 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2023/1906",
+ "tytul": "Ustawa z dnia 7 lipca 2023 r. o inwestycjach w zakresie budowy strzelnic realizowanych przez uczelnie",
+ "raport": "analizy/DU_2023_1906.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2023_1906.md": "505d8b3fc00787ccf8bce3569786009ab063aa5482ec6e2063c52c4bc90d7080",
+  "dane/ustawy/2023/2023-1906-o-inwestycjach-w-zakresie-budowy-strzelnic-realizowanych-przez-uczelnie.md": "4b0e6e023dea42d31086196841ae262f4124d2df80572985123e9da94537c387",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2023_1906.json": "fdeaceac2ccc3e59e0c121b5daa5cb02072ee06d63d5089bd22544f1f6a51a95"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — ustawa sama sobie przeczy. Art. 10 ust. 1 zdanie pierwsze przypisuje obwieszczeniu skutek doręczenia na dzień następny, art. 10 ust. 2 dla tego samego zawiadomienia ustanawia 14-dniową fikcję, a art. 35 ust. 2 liczy termin odwołania od dnia obwieszczenia. Art. 10 ust. 3 poucza o odwołaniu od „decyzji o ustaleniu lokalizacji inwestycji”, której ustawa nie zna (art. 3 ust. 1 przewiduje decyzję o zezwoleniu). Art. 49 § 2 KPA nie rozstrzyga kolizji między przepisami szczególnymi. Od wyniku zależy data ostateczności decyzji, a z nią wygaśnięcie użytkowania wieczystego (art. 23 ust. 3), wydanie nieruchomości (art. 24 ust. 1) i terminy z art. 13 ust. 2, art. 27 ust. 2, art. 37 ust. 1 — strona może bezpowrotnie stracić prawo odwołania.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wojewoda doręcza decyzję o zezwoleniu na realizację inwestycji wnioskodawcy oraz zawiadamia pozostałe strony o jej wydaniu, w drodze obwieszczenia we właściwym urzędzie wojewódzkim i urzędzie gminy właściwym miejscowo, ze względu na miejsce inwestycji, w Biuletynie Informacji Publicznej na stronach podmiotowych organów obsługiwanych przez te urzędy, a także w prasie o zasięgu ogólnopolskim ze skutkiem doręczenia na dzień następujący po dniu obwieszczenia we właściwym urzędzie wojewódzkim.",
+     "akt": "DU/2023/1906",
+     "jednostka": "art. 10 ust. 1 zdanie pierwsze",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zawiadomienie, o którym mowa w ust. 1 zdanie pierwsze, uważa się za dokonane po upływie 14 dni od dnia, w którym nastąpiło obwieszczenie we właściwym urzędzie wojewódzkim.",
+     "akt": "DU/2023/1906",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odwołanie od decyzji, o której mowa w ustawie, wnosi się w terminie 7 dni od dnia doręczenia decyzji stronie albo w terminie 14 dni od dnia obwieszczenia lub doręczenia zawiadomienia o wydaniu decyzji.",
+     "akt": "DU/2023/1906",
+     "jednostka": "art. 35 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obwieszczenie, o którym mowa w ust. 1, oraz zawiadomienie, o którym mowa w ust. 1, zawierają również pouczenie o rozpoczęciu biegu terminu do wniesienia odwołania od decyzji o ustaleniu lokalizacji inwestycji, w terminie 14 dni od dnia, w którym zawiadomienie, o którym mowa w ust. 1 zdanie pierwsze, uważa się za dokonane.",
+     "akt": "DU/2023/1906",
+     "jednostka": "art. 10 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustalić jedną chwilę skuteczności zawiadomienia o decyzji i jeden początek terminu do wniesienia odwołania",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — art. 12 ust. 2 wiąże organy gminy przy sporządzaniu „studium uwarunkowań i kierunków zagospodarowania przestrzennego”, aktu, którego obowiązująca ustawa o planowaniu i zagospodarowaniu przestrzennym już nie zna: w jej tekście ujednoliconym art. 9–13 są uchylone, a art. 13a ust. 1 wprowadza plan ogólny gminy. Art. 12 ust. 1 wyłącza przy tym stosowanie tej ustawy do rozdziału 2, więc luki nie wypełnia odesłanie. Wzorce ustawowe (art. 11 ust. 2 ustawy o Westerplatte, art. 25 ust. 2 ustawy o Pałacu Saskim) mówią już o planie ogólnym. Skutek jest realny: gmina nie jest związana decyzją przy planie ogólnym, choć nadal przy planie miejscowym (art. 12 ust. 2) i warunkach zabudowy (art. 12 ust. 3), co rodzi konflikt aktów prawa miejscowego.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Decyzja o zezwoleniu na realizację inwestycji wiąże właściwe organy przy sporządzaniu studium uwarunkowań i kierunków zagospodarowania przestrzennego oraz miejscowych planów zagospodarowania przestrzennego.",
+     "akt": "DU/2023/1906",
+     "jednostka": "art. 12 ust. 2 zdanie pierwsze",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do spraw określonych w niniejszym rozdziale nie stosuje się ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym, z wyjątkiem przepisów art. 57 ust. 1 i 4 tej ustawy, które mają zastosowanie do decyzji o zezwoleniu na realizację inwestycji.",
+     "akt": "DU/2023/1906",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 9–13. (uchylone)",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 9–13",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dla obszaru gminy, z wyłączeniem morskich wód wewnętrznych oraz terenów zamkniętych innych niż ustalane przez ministra właściwego do spraw transportu, rada gminy uchwala plan ogólny gminy, zwany dalej „planem ogólnym”.",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 13a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zastąpić odesłanie do zniesionego studium uwarunkowań odesłaniem do planu ogólnego gminy",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — art. 24 ust. 2 nakazuje wojewodzie wydanie decyzji stwierdzającej nabycie przez Skarb Państwa własności budynków, ale ustawa nie zawiera żadnego przepisu materialnego przenoszącego tę własność (w ustawie o Westerplatte takim przepisem jest art. 18 ust. 3, tu pominięty). Jedynym skutkiem rzeczowym jest wygaśnięcie użytkowania wieczystego gruntów Skarbu Państwa albo JST (art. 23 ust. 3). Gdy grunt należy do JST, po wygaśnięciu użytkowania wieczystego budynki jako części składowe przechodzą na mocy art. 48 KC na właściciela gruntu, czyli JST — decyzja z art. 24 ust. 2 byłaby wtedy pozbawiona podstawy. Odpowiednie stosowanie ugn na podstawie art. 34 (wynagrodzenie z art. 33 ust. 2 ugn) tej luki nie zamyka. Dla gruntów Skarbu Państwa przepis działa poprawnie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Nabycie prawa własności budynków oraz innych urządzeń trwale z gruntem związanych i lokali przez Skarb Państwa stwierdza, w drodze decyzji, wojewoda.",
+     "akt": "DU/2023/1906",
+     "jednostka": "art. 24 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli nieruchomość gruntowa stanowiąca własność Skarbu Państwa albo jednostki samorządu terytorialnego przeznaczona na inwestycję została oddana w użytkowanie wieczyste, użytkowanie to w zakresie wskazanym w decyzji o zezwoleniu na realizację inwestycji, wygasa, za odszkodowaniem, z dniem, w którym decyzja ta stała się ostateczna.",
+     "akt": "DU/2023/1906",
+     "jednostka": "art. 23 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 48. Z zastrzeżeniem wyjątków w ustawie przewidzianych, do części składowych gruntu należą w szczególności budynki i inne urządzenia trwale z gruntem związane, jak również drzewa i inne rośliny od chwili zasadzenia lub zasiania.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 48",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nieuregulowanych w niniejszej ustawie stosuje się odpowiednio przepisy ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami, przy czym ilekroć w przepisach tej ustawy mowa jest o decyzji o ustaleniu lokalizacji inwestycji celu publicznego, rozumie się przez to także decyzję o zezwoleniu na realizację inwestycji wydaną na podstawie niniejszej ustawy.",
+     "akt": "DU/2023/1906",
+     "jednostka": "art. 34",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Doprecyzować, kto nabywa budynki po wygaśnięciu użytkowania wieczystego gruntu jednostki samorządu terytorialnego",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK, ale waga niska — art. 4 ust. 3 pkt 4 nakazuje inwestorowi dołączyć do wniosku „opinie, o których mowa w ust. 5”, podczas gdy art. 4 ust. 5 nakłada na wojewodę wystąpienie o te opinie dopiero przed wydaniem decyzji, a art. 5 ust. 2 i art. 4 ust. 6 potwierdzają model zbierania opinii przez organ w toku postępowania (21 dni, wyłączone z miesięcznego terminu). Wymóg z pkt 4 jest więc niewykonalny w dosłownym brzmieniu i stanowi podstawę do wezwania z art. 64 § 2 KPA. W praktyce organy mogą jednak przyjąć przyjazną wykładnię (opinie dobrowolnie dołączone), a wzorzec spójny dla inwestora istnieje w specustawie drogowej (art. 11b ust. 1). Usterka redakcyjna do poprawy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "opinie, o których mowa w ust. 5;",
+     "akt": "DU/2023/1906",
+     "jednostka": "art. 4 ust. 3 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przed wydaniem decyzji w sprawie zezwolenia na realizację inwestycji wojewoda występuje o opinie:",
+     "akt": "DU/2023/1906",
+     "jednostka": "art. 4 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do terminu, o którym mowa w ust. 1, nie wlicza się terminów przewidzianych w przepisach prawa do dokonania określonych czynności, okresów zawieszenia postępowania oraz okresów opóźnień spowodowanych z winy strony albo z innych przyczyn niezależnych od organu.",
+     "akt": "DU/2023/1906",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściwy zarządca drogi składa wniosek o wydanie decyzji o zezwoleniu na realizację inwestycji drogowej po uzyskaniu opinii właściwych miejscowo zarządu województwa, zarządu powiatu oraz wójta (burmistrza, prezydenta miasta).",
+     "akt": "DU/2003/721",
+     "jednostka": "art. 11b ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Usunąć obowiązek dołączania do wniosku opinii, o które występuje wojewoda",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.0,
+ "koszt_usd": null,
+ "proby": 1
+}
