@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/860",
+ "tytul": "Ustawa z dnia 4 kwietnia 2019 r. o przedkładaniu niektórych dokumentów urzędowych w państwach członkowskich Unii Europejskiej",
+ "raport": "analizy/DU_2019_860.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_860.md": "15cc11c0c1a0986fad30458229803a184cc712c64262a02f84ed65f7a7b1b406",
+  "dane/ustawy/2019/2019-0860-o-przedkladaniu-niektorych-dokumentow-urzedowych-w-panstwach-czlonkowskich-unii.md": "af35e4fc028db84feb282592810657e087638b31aded74ee7ba24beb7c1c1c88",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_860.json": "67de28a8e5b7d4daa07741bd9aa6571cbba2a90897ca368d77f8430b2158bd96"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna. Art. 11 nakazuje pozostawić bez rozpoznania całą „sprawę”, a nie pominąć niepewny dokument. Skutek jest obowiązkowy, także gdy zawinił milczący organ zagraniczny. Najczęściej traci wnioskodawca: nie dostaje decyzji, od której mógłby się odwołać, ani wezwania do złożenia innego dowodu, jakie przy brakach podania daje art. 64 § 2 KPA. Pozostaje mu nowy wniosek lub skarga na bezczynność. Przepis nie pasuje też do spraw wszczętych z urzędu i spraw z kilkoma stronami, choć te przypadki będą rzadsze. Art. 80 KPA pozwoliłby ocenić całość dowodów, ale art. 11 jako przepis szczególny ustanawia inny skutek. Wykładnia celowościowa wymagałaby odejścia od wyraźnego brzmienia. Waga jest średnia, bo zwykle można złożyć wniosek ponownie. Zgodność propozycji z art. 14 rozporządzenia 2016/1191 trzeba sprawdzić przy redagowaniu zmiany.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola powołuje jako pewną treść art. 14 ust. 6 rozporządzenia 2016/1191, której nie ma w dane/, i nie wskazuje, co konkretnie traci wnioskodawca.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "pozostawia sprawę bez rozpoznania i zawiadamia o tym osobę, która przedłożyła dokument urzędowy lub jego kopię poświadczoną za zgodność z oryginałem",
+     "akt": "DU/2019/860",
+     "jednostka": "art. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "należy wezwać wnoszącego do usunięcia braków w wyznaczonym terminie, nie krótszym niż siedem dni",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 64 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ administracji publicznej ocenia na podstawie całokształtu materiału dowodowego, czy dana okoliczność została udowodniona.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 80",
+     "zgodny": true
+    },
+    {
+     "tekst": "Postępowanie administracyjne wszczyna się na żądanie strony lub z urzędu.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 61 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niepotwierdzenie autentyczności dokumentu zamyka całą sprawę, także wszczętą z urzędu albo z udziałem innych stron",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2019/860, art. 12 ust. 2, 3 i 5",
+   "uzasadnienie": "Usterka jest zasadna, ale drobna. Art. 12 ust. 1 łączy sprawy wydawania i przyjmowania dokumentów słowem „oraz”, a ust. 3 i 5 używają słowa „lub”. Ust. 3 wprost zakłada, że minister z działu, w którym dokumenty są „przyjmowane lub wydawane”, działa „jako organ centralny”. Wykładnia systemowa daje więc jeden rozsądny wynik: „oraz” wylicza dwie grupy spraw, a nie stawia warunku łącznego. Zadania koordynujące i informacyjne ma ponadto minister właściwy do spraw wewnętrznych (art. 12 ust. 2, art. 13 ust. 2). Obywatel nie traci prawa, pieniędzy ani terminu, a ewentualny spór dotyczyłby tylko podziału zadań między ministrami. Wystarczy zamienić spójnik przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, choć sama przyznała, że usuwa ją wykładnia systemowa, i nie wskazała nikogo, kto by na niej tracił.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "obejmującym sprawy wydawania dokumentów urzędowych, o których mowa w art. 2, oraz sprawy, w których może być wymagane przedstawienie dokumentów urzędowych",
+     "akt": "DU/2019/860",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "do którego właściwości należą sprawy, w których przyjmowane lub wydawane są dokumenty urzędowe objęte zakresem rozporządzenia 2016/1191",
+     "akt": "DU/2019/860",
+     "jednostka": "art. 12 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw wewnętrznych jest organem centralnym koordynującym",
+     "akt": "DU/2019/860",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kryterium „organu centralnego” w art. 12 ust. 1 jest węższe niż w art. 12 ust. 3 i 5",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna, ale tylko redakcyjna. Art. 2 pkt 30 mówi o bezskuteczności „uznania dziecka”, a KRO w art. 78–83 o bezskuteczności „uznania ojcostwa”. Nie ma wątpliwości, o jakie orzeczenie chodzi: ustalenie bezskuteczności uznania to w KRO jeden rodzaj powództwa, a unieważnienie uznania ujęto osobno w pkt 31. Orzeczeń sądu nie ma w wykazie dokumentów, do których wydaje się wielojęzyczny formularz (art. 3 ust. 1), więc zła nazwa nikomu nie odbiera formularza. Znalezisko błędnie podaje, że zwrot „uznanie dziecka” poza tą ustawą występuje tylko w przepisach wprowadzających KRO. Używają go też art. 27 pkt 5 ustawy o kosztach sądowych i art. 55 ust. 3 Prawa prywatnego międzynarodowego. Nazwę można poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Ocena niskiej wagi jest trafna, ale kontrola nie zauważyła, że zwrot „uznanie dziecka” występuje też w innych obowiązujących ustawach, wbrew twierdzeniu znaleziska.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "orzeczenie sądu o ustaleniu bezskuteczności uznania dziecka;",
+     "akt": "DU/2019/860",
+     "jednostka": "art. 2 pkt 30",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy o ustaleniu bezskuteczności uznania ojcostwa stosuje się odpowiednio do matki dziecka, która potwierdziła ojcostwo.",
+     "akt": "DU/1964/59",
+     "jednostka": "art. 79",
+     "zgodny": true
+    },
+    {
+     "tekst": "unieważnienie uznania dziecka;",
+     "akt": "DU/2005/1398",
+     "jednostka": "art. 27 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uznanie dziecka podlega prawu ojczystemu dziecka z chwili jego uznania.",
+     "akt": "DU/2011/432",
+     "jednostka": "art. 55 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Katalog dokumentów w art. 2 pkt 30 posługuje się nazwą orzeczenia nieznaną obowiązującemu KRO",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.381,
+ "proby": 1
+}

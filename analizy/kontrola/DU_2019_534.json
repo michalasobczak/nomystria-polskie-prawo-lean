@@ -1,0 +1,187 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/534",
+ "tytul": "Ustawa z dnia 21 lutego 2019 r. o Sieci Badawczej Łukasiewicz",
+ "raport": "analizy/DU_2019_534.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_534.md": "c1fba101e135498dbf059fc884592e347a576c1a52b735b514a65bc33733ae97",
+  "dane/ustawy/2019/2019-0534-o-sieci-badawczej-lukasiewicz.md": "ef3767802be380f59d91fea6dbac5412f97b2c7d2a6db9bd01423d90d238d8e8",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_534.json": "2a038d83288f77a2ad820b0b8b913735e2a937aed9beb852aca0756b3da3eb5b"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1964/93 art. 42 § 1 (kurator, ale dopiero dla istniejącej osoby prawnej)",
+   "uzasadnienie": "Zasadna. Dyrektora powołuje się po opinii rady (art. 21 ust. 1 pkt 1), członków rady spoza instytutu na wniosek dyrektora (art. 27 ust. 2), a liczbę członków określa statut uchwalany przez radę (art. 26 pkt 2, art. 27 ust. 3). Pełniącego obowiązki można wyznaczyć tylko po odwołaniu albo śmierci dyrektora (art. 25 ust. 5). Dotyczy to nowego instytutu i połączenia z art. 41 ust. 1 pkt 1. Kurator z art. 42 KC wymaga istniejącej osoby prawnej, a tę daje dopiero wpis do KRS. Bliźniacza ustawa o instytutach badawczych ma na to stałe przepisy (art. 6 ust. 3 i 5). Waga jest średnia, nie wysoka: można bronić powołania pierwszego dyrektora bez opinii nieistniejącej rady, ale pozostaje spór o ważność powołania, statutu i wniosku do KRS.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie zauważa, że art. 45 obejmuje tryb łączenia instytutów, a ustawowe widełki 9–15 członków rady (art. 27 ust. 1) osłabiają zarzut pełnego impasu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dyrektora – po zasięgnięciu opinii rady instytutu Sieci;",
+     "akt": "DU/2019/534",
+     "jednostka": "art. 21 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pozostali członkowie rady instytutu Sieci są powoływani przez Prezesa, na wniosek dyrektora",
+     "akt": "DU/2019/534",
+     "jednostka": "art. 27 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Liczbę członków rady instytutu Sieci oraz tryb wyboru do rady instytutu Sieci jego pracowników określa jego statut.",
+     "akt": "DU/2019/534",
+     "jednostka": "art. 27 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku odwołania albo śmierci dyrektora albo zastępcy dyrektora Prezes wyznacza do pełnienia obowiązków:",
+     "akt": "DU/2019/534",
+     "jednostka": "art. 25 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli osoba prawna nie może być reprezentowana lub prowadzić swoich spraw ze względu na brak organu",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 42 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do czasu powołania dyrektora w tworzonym instytucie albo w instytucie powstałym w wyniku połączenia albo podziału minister nadzorujący wyznacza, na okres niedłuższy niż 6 miesięcy, osobę pełniącą obowiązki dyrektora.",
+     "akt": "DU/2010/618",
+     "jednostka": "art. 6 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu ustanowienia pierwszych organów i pierwszego statutu nowego instytutu Sieci",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Ustawa nie wprowadza skrótu „Minister”, a art. 34i ust. 3 go używa. To pozostałość po ustawie o NCBR, gdzie skrót oznacza ministra właściwego do spraw szkolnictwa wyższego i nauki (art. 4 ust. 1), a przepis o zgodzie brzmi tak samo. Wykładnia daje jeden wynik: ten minister nadzoruje Centrum (art. 35 ust. 1) i wyraża zgodę w bliźniaczym art. 69 ust. 3. Minister właściwy do spraw gospodarki ma tu głównie kompetencje kadrowe (art. 16 i 18), a nie nadzór finansowy. Realny spór o to, kto wyraża zgodę, jest mało prawdopodobny. Wystarczy poprawić nazwę przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Wada istnieje, ale kontrola uznała ją za istotną, choć sama przyznała, że wykładnia mocno wskazuje właściwego ministra.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Umorzenie należności finansowej wynikającej z rozliczenia środków finansowych przyznanych na wykonanie projektów wymaga zgody Ministra w przypadku, o którym mowa:",
+     "akt": "DU/2019/534",
+     "jednostka": "art. 34i ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wymaga zgody ministra właściwego do spraw szkolnictwa wyższego i nauki w przypadku, o którym mowa w:",
+     "akt": "DU/2019/534",
+     "jednostka": "art. 69 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw szkolnictwa wyższego i nauki sprawuje nadzór nad działalnością Centrum Łukasiewicz pod względem legalności, rzetelności, celowości i gospodarności.",
+     "akt": "DU/2019/534",
+     "jednostka": "art. 35 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektor jest powoływany przez ministra właściwego do spraw szkolnictwa wyższego i nauki, zwanego dalej „Ministrem”.",
+     "akt": "DU/2010/616",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niezdefiniowane określenie „Minister” w art. 34i ust. 3",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 69 ust. 6 wymaga informacji rocznej, a termin liczy od zakończenia nieokreślonego kwartału. Ta sama formuła pasuje do informacji kwartalnej z art. 34i ust. 6, więc widać błąd redakcyjny. Rozsądna wykładnia prowadzi do jednego terminu: informację za rok można sporządzić dopiero po czwartym kwartale, czyli publikuje się ją do końca stycznia. Odczytanie dopuszczające publikację po dowolnym kwartale odbierałoby terminowi sens. Ustawa nie wiąże z opóźnieniem sankcji, nikt nie traci prawa ani pieniędzy, a możliwy skutek to najwyżej późniejsza publikacja w BIP. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Niespójność wskazano trafnie, ale ocena „istotne” pomija brak sankcji i to, że wykładnia prowadzi do jednego terminu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "roczną informację o umorzeniach należności finansowych wynikających z rozliczenia dotacji, o których mowa w art. 63 ust. 2 pkt 3, zawierającą wykaz instytutów Sieci wraz ze wskazaniem wysokości umorzonych kwot i przyczyn umorzenia, do końca miesiąca następującego po zakończeniu kwartału.",
+     "akt": "DU/2019/534",
+     "jednostka": "art. 69 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "kwartalną informację o umorzeniach należności finansowych wynikających z rozliczenia środków finansowych przyznanych na wykonanie projektów",
+     "akt": "DU/2019/534",
+     "jednostka": "art. 34i ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Informacja „roczna” z terminem liczonym od końca „kwartału”",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna częściowo, waga niska. Art. 15 ust. 2 pkt 1 odsyła do wymogu doktoratu bez rozróżnienia Wiceprezesów, choć art. 13 ust. 2 pkt 1 stawia go tylko Wiceprezesowi do spraw badawczych. Przy zastępcach dyrektora ustawa rozdziela te grupy (art. 25 ust. 2 i 3), więc redakcja jest niespójna. Zwykła wykładnia usuwa jednak problem: nie można „zaprzestać spełniania” wymagania, którego przepis danej osobie nie stawia. Scenariusz jest niemal teoretyczny: Wiceprezes spoza pionu badawczego musiałby mieć doktorat i go utracić. Minister i tak może odwołać osobę powołaną w każdym czasie (art. 70 § 1 KP), więc jej ochrona niewiele się zmienia. Wystarczy poprawka przy okazji.",
+   "uwaga_do_kontroli": "Kontrola uznała wadę za istotną, choć nie rozważyła, że nie można zaprzestać spełniania niestawianego wymogu, ani tego, jak rzadki jest ten przypadek.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zaprzestania spełniania wymagań, o których mowa w art. 13 ust. 1 pkt 1, 2, 6 lub 7;",
+     "akt": "DU/2019/534",
+     "jednostka": "art. 15 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "spełnia wymagania, o których mowa w ust. 1 pkt 1, 3 i 5–8;",
+     "akt": "DU/2019/534",
+     "jednostka": "art. 13 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zaprzestania spełniania wymagań, o których mowa w art. 23 ust. 1 pkt 2, 4 lub 5;",
+     "akt": "DU/2019/534",
+     "jednostka": "art. 25 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracownik zatrudniony na podstawie powołania może być w każdym czasie – niezwłocznie lub w określonym terminie – odwołany ze stanowiska przez organ, który go powołał.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 70 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązkowe odwołanie Wiceprezesa z powodu wymogu, który go nie dotyczy",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.855,
+ "proby": 1
+}

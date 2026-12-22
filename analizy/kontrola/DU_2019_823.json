@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/823",
+ "tytul": "Ustawa z dnia 4 kwietnia 2019 r. o wspieraniu działalności naukowej z Funduszu Polskiej Nauki",
+ "raport": "analizy/DU_2019_823.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_823.md": "dc0e8e946ab8960f32fb8a3d11fcb93140ea91b4e6539849900b0630a046f784",
+  "dane/ustawy/2019/2019-0823-o-wspieraniu-dzialalnosci-naukowej-z-funduszu-polskiej-nauki.md": "506dc253d26ce2fd85590f9ae1be04e6eb4c053a92b88a4458b893e2697869f5",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_823.json": "0f5d877e1fed59f1b0f9fcd2b746f9b02c474d8b02b86334b8dc2914136770a2"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 11 ustawy FPN zamyka krąg stron umowy o finansowanie zespołu w „art. 7 ust. 1 pkt 1, 3–6 i 8” PSWN. Przedział „3–6” nie obejmuje pkt 6a–6c, co potwierdza sama praktyka ustawodawcy: art. 34c ust. 1 pkt 1 ustawy o Sieci wymienia „4–6 i 6b–8” osobno. Instytuty Sieci Łukasiewicz (pkt 6b) i CMKP (pkt 6c) nie mieszczą się też w rezydualnym pkt 8 „inne podmioty”, bo są wyliczone w odrębnych punktach. Tymczasem art. 5 ust. 4 przewiduje otwarty konkurs ofert, więc zespół z liderem z instytutu Sieci może wygrać konkurs, a podmiot zarządzający nie ma z kim zawrzeć umowy z art. 11. Nie ma przepisu obejścia; KPA nie ma tu zastosowania, bo chodzi o umowę, nie decyzję. Wykluczenie dotyczy też sytuacji, gdy zarządzającym jest podmiot z art. 7 ust. 1 pkt 2, więc nie chroni przed konfliktem interesów. Wada realna: cała kategoria podmiotów (~30 instytutów Sieci) nie może być stroną umowy mimo otwartego konkursu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Podmiot zarządzający zawiera z podmiotem, o którym mowa w art. 7 ust. 1 pkt 1, 3–6 i 8 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, w którym działalność naukową prowadzi lider zespołu badawczego, umowę o finansowanie zespołu badawczego ze środków Funduszu, określającą w szczególności:",
+     "akt": "DU/2019/823",
+     "jednostka": "art. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot zarządzający wybiera zespoły badawcze wchodzące w skład wirtualnego instytutu badawczego w trybie otwartego konkursu ofert.",
+     "akt": "DU/2019/823",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "6b) instytuty działające w ramach Sieci Badawczej Łukasiewicz, zwane dalej „instytutami Sieci Łukasiewicz”;",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 7 ust. 1 pkt 6b",
+     "zgodny": true
+    },
+    {
+     "tekst": "8) inne podmioty prowadzące głównie działalność naukową w sposób samodzielny i ciągły.",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 7 ust. 1 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) podmioty, o których mowa w art. 7 ust. 1 pkt 1, 2, 4–6 i 6b–8 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce;",
+     "akt": "DU/2019/534",
+     "jednostka": "art. 34c ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Instytuty Sieci Łukasiewicz i CMKP nie mogą być stroną umowy o finansowanie zespołu badawczego, choć konkurs na zespoły jest otwarty",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "W art. 16 ust. 2 odesłanie „o których mowa w art. 2 pkt 5” stoi po wyliczeniu kredytów, pożyczek i emisji obligacji, lecz art. 2 pkt 5 dotyczy wyłącznie wpływów z obligacji, podczas gdy kredyty i pożyczki BGK są w art. 2 pkt 4, a pożyczki z budżetu państwa w art. 2 pkt 6. Właściwym przedmiotem odesłania byłaby norma kompetencyjna art. 3 ust. 1, do której konsekwentnie odsyła art. 13 ust. 1 pkt 1. Wada jest jednak redakcyjna: rozsądna wykładnia (odesłanie tylko do obligacji jako najbliższego rzeczownika) daje jednoznaczny wynik w praktyce i nie blokuje działania Funduszu, więc to drobna usterka do poprawki przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Plan finansowy Funduszu stanowi podstawę dokonywania wypłat ze środków Funduszu, a także podstawę do zaciągnięcia kredytów i pożyczek oraz przeprowadzenia emisji obligacji, o których mowa w art. 2 pkt 5.",
+     "akt": "DU/2019/823",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) środków z kredytów lub pożyczek zaciągniętych na rzecz Funduszu przez Bank Gospodarstwa Krajowego;",
+     "akt": "DU/2019/823",
+     "jednostka": "art. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "5) wpływów z obligacji emitowanych na rzecz Funduszu przez Bank Gospodarstwa Krajowego;",
+     "akt": "DU/2019/823",
+     "jednostka": "art. 2 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) pokrycia kosztów emisji i wykupu obligacji, o których mowa w art. 3 ust. 1;",
+     "akt": "DU/2019/823",
+     "jednostka": "art. 13 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie w art. 16 ust. 2 do art. 2 pkt 5 nie obejmuje kredytów i pożyczek",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.4,
+ "koszt_usd": null,
+ "proby": 1
+}

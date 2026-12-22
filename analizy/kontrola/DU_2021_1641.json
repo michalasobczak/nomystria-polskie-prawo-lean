@@ -1,0 +1,64 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2021/1641",
+ "tytul": "Ustawa z dnia 11 sierpnia 2021 r. o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego",
+ "raport": "analizy/DU_2021_1641.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2021_1641.md": "90735086108c808be2f601cbe217e98d0d923196637f258a8d2e4c6f8151c9d5",
+  "dane/ustawy/2021/2021-1641-o-otwartych-danych-i-ponownym-wykorzystywaniu-informacji-sektora-publicznego.md": "ce5afd249803a518ba2de1e9cae00ecab9e34691d7319e76f24099fe7599a90d",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2021_1641.json": "13a030556db29d381952ec9959bc5c658c6d472c61d64e2f0250082f8cef19ff"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2021/1641 art. 25 ust. 2, art. 18 ust. 2–4, art. 11 ust. 4 i art. 12 ust. 2",
+   "uzasadnienie": "Usterka jest redakcyjna. Odesłanie z art. 25 ust. 2 do rozdziału 4 jest niedopasowane, bo art. 18 ust. 1 mówi o wniosku, a art. 44 wyłącza tryb wnioskowy wobec podmiotów z art. 3 pkt 5. Podstawę opłaty daje jednak sam art. 25 ust. 2 („mogą nałożyć opłaty”). Wykładnia odmawiająca im opłaty czyniłaby przepis w tej części pustym. Opłaty poza wnioskiem przewidują też art. 11 ust. 4 i art. 12 ust. 2. Nietrafna jest teza o opłacie bez górnej granicy: limit z art. 18 ust. 4 to koszty bezpośrednie i nie wspomina on o wniosku, a sposób i formę udostępnienia określa art. 25 ust. 1 pkt 2–4. Pozostaje niejasność, które koszty wolno liczyć przy API. Dotyczy ona wąskiej grupy podmiotów i danych z wykazu, a znalezisko nie wskazuje rzeczywistych sporów. Wystarczy doprecyzowanie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola błędnie przyjęła, że art. 18 ust. 4 wymaga wniosku, choć ustala on limit kosztów bez wzmianki o wniosku, i nie rozważyła, że art. 25 ust. 2 sam daje podstawę do opłaty, przez co zawyżyła istotność usterki.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w przypadku udostępniania danych o wysokiej wartości w celu ponownego wykorzystywania, mogą nałożyć opłaty za ponowne wykorzystywanie zgodnie z przepisami rozdziału 4.",
+     "akt": "DU/2021/1641",
+     "jednostka": "art. 25 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wysokość opłaty nie może przekroczyć sumy kosztów poniesionych bezpośrednio w celu przygotowania lub przekazania informacji sektora publicznego w celu ponownego wykorzystywania w określony sposób lub w określonej formie.",
+     "akt": "DU/2021/1641",
+     "jednostka": "art. 18 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli przygotowanie lub przekazanie informacji w sposób lub w formie wskazanych we wniosku o ponowne wykorzystywanie wymaga poniesienia dodatkowych kosztów.",
+     "akt": "DU/2021/1641",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wraz z ich udostępnianiem informuje o braku warunków ponownego wykorzystywania lub opłat za ponowne wykorzystywanie albo określa te warunki lub wysokość opłat za ponowne wykorzystywanie.",
+     "akt": "DU/2021/1641",
+     "jednostka": "art. 11 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zezwolenie na opłaty za dane o wysokiej wartości odsyła do reguł opartych na wniosku, który dla części adresatów jest wyłączony",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.3,
+ "koszt_usd": 0.377,
+ "proby": 1
+}

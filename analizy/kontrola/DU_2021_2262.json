@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2021/2262",
+ "tytul": "Ustawa z dnia 17 listopada 2021 r. o przeciwdziałaniu nieuczciwemu wykorzystywaniu przewagi kontraktowej w obrocie produktami rolnymi i spożywczymi",
+ "raport": "analizy/DU_2021_2262.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2021_2262.md": "f74bd1b695ec9ee221bb8f7405d31efa3330971e572368645f418fd3651e9594",
+  "dane/ustawy/2021/2021-2262-o-przeciwdzialaniu-nieuczciwemu-wykorzystywaniu-przewagi-kontraktowej-w-obrocie.md": "588df29a3d58c6fdbcb44ae82ebacb672d34b418f68f42b1b17e5b188c37cee7",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2021_2262.json": "0db5b3b3462b03fe54ee94376e8761058a5b5509151915ebb4f385458294c225"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Kodeks cywilny (DU/1964/93), art. 455 (termin) i art. 56; ustawa DU/2021/2262, art. 5–6 (klauzula generalna)",
+   "uzasadnienie": "Zasadny jest zarzut braku sankcji, a zarzut braku terminu jest słaby. Obowiązek z art. 8 ust. 5 wynika z ustawy, a wierzycielem jest dostawca, więc termin da się wyprowadzić z art. 455 KC: niezwłocznie po wezwaniu. Zostaje luka w egzekwowaniu. Decyzja z art. 31 ust. 1 i kara z art. 42 ust. 1 wymagają naruszenia zakazu z art. 5, a katalog z art. 8 ust. 1 nie wymienia odmowy szacunku. Katalog jest otwarty („w szczególności”), więc Prezes Urzędu może działać, ale musi wykazać przesłanki z art. 6, bo art. 9 tu nie pomaga. Dostawca słabszy ekonomicznie musi pozwać kontrahenta, od którego zależy, albo płacić bez poznania podstawy wyliczenia kosztów. Pokrewna odmowa potwierdzenia warunków umowy jest w katalogu (art. 8 ust. 1 pkt 7).",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała brak bezpośredniej sankcji, ale przyjęła brak terminu bez sprawdzenia art. 455 KC.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nabywca jest obowiązany, na żądanie dostawcy, do pisemnego określenia szacunkowej wysokości stawek jednostkowych lub płatności całkowitych",
+     "akt": "DU/2021/2262",
+     "jednostka": "art. 8 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Urzędu wydaje decyzję o uznaniu praktyki za praktykę nieuczciwie wykorzystującą przewagę kontraktową, jeżeli stwierdzi naruszenie zakazu, o którym mowa w art. 5.",
+     "akt": "DU/2021/2262",
+     "jednostka": "art. 31 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wykorzystywanie przewagi kontraktowej jest nieuczciwe, jeżeli jest sprzeczne z dobrymi obyczajami i zagraża istotnemu interesowi drugiej strony albo narusza taki interes.",
+     "akt": "DU/2021/2262",
+     "jednostka": "art. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli termin spełnienia świadczenia nie jest oznaczony ani nie wynika z właściwości zobowiązania, świadczenie powinno być spełnione niezwłocznie po wezwaniu dłużnika do wykonania.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 455",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek nabywcy z art. 8 ust. 5 (pisemny szacunek opłat i kosztów) nie ma sankcji ani trybu egzekwowania",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPA (DU/1960/168), art. 104, art. 105 § 1 i art. 189f § 1 w zw. z art. 29 ust. 1 ustawy DU/2021/2262",
+   "uzasadnienie": "Niespójność jest prawdziwa, ale prawie bez skutków. Art. 39 pomija kary z art. 46, choć wzorcowy art. 75 ust. 1 pkt 2 ustawy o ochronie konkurencji i konsumentów obejmuje odpowiednik, czyli art. 108. Postępowanie jednak nie staje. Art. 29 ust. 1 odsyła do KPA, a ten pozwala zakończyć sprawę decyzją: art. 104 § 2, art. 105 § 1 albo, przy znikomej wadze naruszenia, art. 189f § 1. Możliwe jest też odpowiednie stosowanie art. 39 przez art. 40. Spór dotyczy więc tylko formy: postanowienie czy decyzja. Osoba, której nie ukarano, nie traci prawa ani pieniędzy, a od decyzji ma odwołanie (art. 37). Wystarczy dopisać art. 46 przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisała niespójność, ale uznała ją za istotną, nie wskazując nikogo, kto traci na tym, że sprawę kończy decyzja zamiast postanowienia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Prezes Urzędu umarza postępowanie, w drodze postanowienia, w przypadku nienałożenia kary pieniężnej, o której mowa w art. 43 lub art. 44.",
+     "akt": "DU/2021/2262",
+     "jednostka": "art. 39",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nieuregulowanych w ustawie do postępowania przed Prezesem Urzędu stosuje się przepisy Kodeksu postępowania administracyjnego.",
+     "akt": "DU/2021/2262",
+     "jednostka": "art. 29 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzje rozstrzygają sprawę co do jej istoty w całości lub w części albo w inny sposób kończą sprawę w danej instancji.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 104 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "nienałożenia kary pieniężnej, o której mowa w art. 106 ust. 2, art. 107 i 108;",
+     "akt": "DU/2007/331",
+     "jednostka": "art. 75 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 39 przewiduje umorzenie postępowania przy nienałożeniu kary z art. 43 i art. 44, ale nie z art. 46",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.5,
+ "koszt_usd": 0.516,
+ "proby": 1
+}

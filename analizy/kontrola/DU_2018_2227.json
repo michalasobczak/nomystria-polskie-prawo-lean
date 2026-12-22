@@ -1,0 +1,99 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2018/2227",
+ "tytul": "Ustawa z dnia 4 października 2018 r. o produktach kosmetycznych",
+ "raport": "analizy/DU_2018_2227.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2018_2227.md": "704d63394c9e72277f80a57c3dc08b80121e33dc455facd3dac33b0c1b276326",
+  "dane/ustawy/2018/2018-2227-o-produktach-kosmetycznych.md": "24da11b138652d7cba5030ce9856c1fede1770f5947498811f4ed46aa824519b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2018_2227.json": "a6ff0ca4c021114293815dcd5534ae48ecccb2ca890c8ce0fe10586b512d6da5"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada tekstowa istnieje: pierwsza alternatywa art. 43 ust. 1 literalnie obejmuje też wytwarzanie w 30-dniowym okresie, w którym art. 6 ust. 4 pozwala jeszcze złożyć wniosek. Wykładnia systemowa daje jednak jeden rozsądny wynik: „bez złożenia wniosku” czytane łącznie z art. 6 ust. 4 oznacza brak wniosku po bezskutecznym upływie terminu, a art. 7a § 1 KPA każe wątpliwości rozstrzygać na korzyść strony. Praktyczny skutek kolizji językowej jest znikomy, ale w przepisie represyjnym warto doprecyzować hipotezę przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kto wytwarza produkt kosmetyczny bez złożenia wniosku, o którym mowa w art. 6 ust. 2, albo po bezskutecznym upływie terminu określonego w art. 6 ust. 4, podlega karze pieniężnej w wysokości do 50 000 zł.",
+     "akt": "DU/2018/2227",
+     "jednostka": "art. 43 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wytwórca składa wniosek o wpis do wykazu zakładów, w postaci papierowej albo elektronicznej, w terminie 30 dni od dnia rozpoczęcia prowadzenia działalności w zakładzie wytwarzającym produkty kosmetyczne.",
+     "akt": "DU/2018/2227",
+     "jednostka": "art. 6 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli przedmiotem postępowania administracyjnego jest nałożenie na stronę obowiązku bądź ograniczenie lub odebranie stronie uprawnienia, a w sprawie pozostają wątpliwości co do treści normy prawnej, wątpliwości te są rozstrzygane na korzyść strony, chyba że sprzeciwiają się temu sporne interesy stron albo interesy osób trzecich, na które wynik postępowania ma bezpośredni wpływ.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 7a § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 43 ust. 1 przewiduje karę także za wytwarzanie w 30-dniowym okresie, w którym art. 6 ust. 4 pozwala jeszcze złożyć wniosek o wpis",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1960/168, art. 22 § 1 pkt 3 (spór o właściwość między organami administracji zespolonej w województwie rozstrzyga wojewoda – rozwiązanie ex post, nie kryterium ustawowe)",
+   "uzasadnienie": "Art. 46 ust. 1 pkt 2 wymienia PPIS albo WIIH „odpowiednio”, nie podając kryterium wyboru, podczas gdy art. 15 ust. 1 i 2 czyni oba organy właściwymi jednocześnie w zakresie art. 6 i 7 rozporządzenia nr 1223/2009, sankcjonowanych w art. 28 i art. 44. Wykładnia nie daje tu jednoznacznego wyniku: „odpowiednio” nie wskazuje żadnego organu, gdy oba są właściwe. Skutek jest realny: ryzyko równoległych postępowań o to samo naruszenie, spory o właściwość blokujące sprawę i niepewność co do organu nakładającego karę. KPA art. 22 § 1 pkt 3 łagodzi tylko ex post. Waga średnia, warto rozpatrzyć.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "art. 28, art. 36, art. 37, art. 41 i art. 44, nakłada, w drodze decyzji, odpowiednio, właściwy państwowy powiatowy inspektor sanitarny albo wojewódzki inspektor Inspekcji Handlowej.",
+     "akt": "DU/2018/2227",
+     "jednostka": "art. 46 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organami właściwymi w zakresie art. 5–7 rozporządzenia nr 1223/2009 są organy Państwowej Inspekcji Sanitarnej.",
+     "akt": "DU/2018/2227",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organami właściwymi w zakresie art. 6 i art. 7 rozporządzenia nr 1223/2009 są organy Inspekcji Handlowej w zakresie swoich kompetencji.",
+     "akt": "DU/2018/2227",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "między organami administracji zespolonej w jednym województwie niewymienionymi w pkt 2 – wojewoda;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 22 § 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak kryterium podziału właściwości między PIS a Inspekcję Handlową przy nakładaniu kar z art. 28, 36, 37, 41 i 44",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.1,
+ "koszt_usd": null,
+ "proby": 1
+}

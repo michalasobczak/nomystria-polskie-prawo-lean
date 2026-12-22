@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 849. Ocenione problemy: 2776.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2680.
+- Ustawy z wynikiem: 859. Ocenione problemy: 2798.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2702.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1432 | 52% |
-| drobna | 1220 | 44% |
+| rozpatrzyć | 1441 | 52% |
+| drobna | 1233 | 44% |
 | sprawdzić poza korpusem | 56 | 2% |
 | odrzucić | 68 | 2% |
 
@@ -16,17 +16,17 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 480 | 1682 | 794 (47%) | 823 (49%) | 28 (2%) | 37 (2%) |
+| Claude Opus 5.6 | 485 | 1695 | 798 (47%) | 832 (49%) | 28 (2%) | 37 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 352 | 1026 | 595 (58%) | 382 (37%) | 24 (2%) | 25 (2%) |
+| Mistral Large 4 | 357 | 1035 | 600 (58%) | 386 (37%) | 24 (2%) | 25 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1431 |
-| mala waga | 1039 |
-| rozwiazuje wykladnia | 183 |
+| realny skutek | 1440 |
+| mala waga | 1051 |
+| rozwiazuje wykladnia | 184 |
 | zalezy od innego aktu | 56 |
 | pokryte innym przepisem | 36 |
 | przepis wygasly | 15 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1438 |
-| powierzchowna | 1007 |
-| nietrafna | 331 |
+| trafna | 1449 |
+| powierzchowna | 1017 |
+| nietrafna | 332 |
 
-## Problemy do rozpatrzenia (1432)
+## Problemy do rozpatrzenia (1441)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -320,6 +320,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2021/2490](DU_2021_2490.md) Z1 | Prawo do odszkodowania i rekompensaty za wypadek na szkoleniu, ćwiczeniach lub zawodach zależy od wpisu do SWD PSP, którego nikt nie musi dokonać |
 | średnia | [DU/2021/2490](DU_2021_2490.md) Z2 | Wniosek o świadczenie ratownicze bez potwierdzenia wójta pozostaje bez rozpoznania, bez wezwania do uzupełnienia |
 | średnia | [DU/2021/2490](DU_2021_2490.md) Z4 | Zgoda wójta na imprezę OSP nie ma terminu, formy ani trybu odwoławczego, a wniosek składa się tylko 14 dni przed imprezą |
+| średnia | [DU/2021/2262](DU_2021_2262.md) Z1 | Obowiązek nabywcy z art. 8 ust. 5 (pisemny szacunek opłat i kosztów) nie ma sankcji ani trybu egzekwowania |
 | średnia | [DU/2021/2133](DU_2021_2133.md) Z3 | Najem, użyczenie albo zmiana sposobu użytkowania lokalu ze spółdzielczym prawem nie powodują zwrotu spłaty rodzinnej |
 | średnia | [DU/2021/2133](DU_2021_2133.md) Z4 | Niejednolite wyłączenie zbycia na rzecz drugiego z kredytobiorców w art. 8 ust. 7 pkt 2 |
 | średnia | [DU/2021/1992](DU_2021_1992.md) Z1 | Dwa tryby wywłaszczenia o tej samej hipotezie i różnym odszkodowaniu, bez reguły wyboru |
@@ -365,6 +366,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2020/424](DU_2020_424.md) Z2 | Wyznaczenie obszaru w art. 20 ust. 2 pkt 1 nie ma formy, ogłoszenia ani zakończenia, a wyłącza status nadany aktem prawa miejscowego |
 | średnia | [DU/2020/374](DU_2020_374.md) Z1 | Obowiązek usunięcia danych z kontroli kwarantanny zależy od zdarzenia, które nie nastąpi |
 | średnia | [DU/2020/374](DU_2020_374.md) Z3 | Termin na wniosek o wypłatę z Turystycznego Funduszu Pomocowego może upłynąć przed ogłoszeniem komunikatu, który uruchamia wypłaty |
+| średnia | [DU/2020/321](DU_2020_321.md) Z1 | Podział świadczenia do renty rodzinnej nie uwzględnia osób pobierających jednocześnie rentę rodzinną i własne świadczenie (renta wdowia) |
 | średnia | [DU/2019/2200](DU_2019_2200.md) Z1 | Nowa komisja doradcza po uwzględnieniu skargi na brak niezależności eksperta nie ma podmiotu ustanawiającego, terminu ani trybu zastępczego |
 | średnia | [DU/2019/2200](DU_2019_2200.md) Z3 | Art. 77 odsyła z procedury korekty zysku do przepisów tej samej procedury, więc nie wiadomo, do czego stosuje się przepisy o Konwencji Arbitrażowej |
 | średnia | [DU/2019/2197](DU_2019_2197.md) Z1 | Wykroczenie z art. 62 ust. 1 pkt 3 nie obejmuje obowiązku armatora rozpatrzenia skargi, bo odsyła do przepisu bez procedury |
@@ -398,8 +400,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2019/1123](DU_2019_1123.md) Z2 | Art. 14 ust. 3 liczy deficyt linii inaczej niż definicja legalna |
 | średnia | [DU/2019/1123](DU_2019_1123.md) Z3 | Mechanizm korygujący z art. 53 ust. 3 nie zapewnia dotrzymania limitu |
 | średnia | [DU/2019/1078](DU_2019_1078.md) Z2 | Obowiązek poinformowania o prawie do sprzeciwu nie ma adresata i pomija uczniów przyjętych lub pełnoletnich w trakcie roku szkolnego |
+| średnia | [DU/2019/860](DU_2019_860.md) Z1 | Niepotwierdzenie autentyczności dokumentu zamyka całą sprawę, także wszczętą z urzędu albo z udziałem innych stron |
 | średnia | [DU/2019/848](DU_2019_848.md) Z1 | Żądanie zapewnienia dostępności cyfrowej nie ma trybu na bezczynność podmiotu ani obowiązku powiadomienia o odmowie z art. 18 ust. 5 |
 | średnia | [DU/2019/848](DU_2019_848.md) Z2 | Przesłanki „uporczywości” z art. 19 ust. 2 są nieokreślone i zależą od losowego doboru stron do monitorowania |
+| średnia | [DU/2019/823](DU_2019_823.md) Z1 | Instytuty Sieci Łukasiewicz i CMKP nie mogą być stroną umowy o finansowanie zespołu badawczego, choć konkurs na zespoły jest otwarty |
+| średnia | [DU/2019/534](DU_2019_534.md) Z1 | Brak trybu ustanowienia pierwszych organów i pierwszego statutu nowego instytutu Sieci |
 | średnia | [DU/2019/447](DU_2019_447.md) Z2 | Ustawa nie zapewnia ciągłości kierowania Agencją po upływie kadencji, odwołaniu lub śmierci Prezesa albo po nieudanym naborze |
 | średnia | [DU/2019/447](DU_2019_447.md) Z3 | Tryb protestu nie kończy się obowiązkowym rozstrzygnięciem doręczonym wnioskodawcy |
 | średnia | [DU/2019/303](DU_2019_303.md) Z1 | Nie wiadomo, jaki skutek ma tymczasowe aresztowanie lub kara pozbawienia wolności: ustanie prawa czy wstrzymanie wypłaty |
@@ -420,11 +425,13 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2018/2270](DU_2018_2270.md) Z1 | Opinia Rady Instytutu jest warunkiem działania Instytutu, ale nie ma terminu ani skutku jej niewydania |
 | średnia | [DU/2018/2270](DU_2018_2270.md) Z2 | Nie wiadomo, czy kadencja jest kadencją członka czy Rady, a po jej upływie Rada może pozostać nieobsadzona |
 | średnia | [DU/2018/2270](DU_2018_2270.md) Z3 | Ustawa nie przewiduje pełniącego obowiązki Dyrektora po jego śmierci |
+| średnia | [DU/2018/2227](DU_2018_2227.md) Z2 | Brak kryterium podziału właściwości między PIS a Inspekcję Handlową przy nakładaniu kar z art. 28, 36, 37, 41 i 44 |
 | średnia | [DU/2018/2215](DU_2018_2215.md) Z1 | Usunięcie towarzystwa z ewidencji PPK na jego wniosek nie uruchamia przejęcia funduszy zdefiniowanej daty |
 | średnia | [DU/2018/2215](DU_2018_2215.md) Z2 | Ustawa uzależnia zaległą dopłatę roczną od przedawnienia, nie określając terminu przedawnienia |
 | średnia | [DU/2018/2215](DU_2018_2215.md) Z3 | Zwolnienie z odpowiedzialności w art. 85 ust. 5 dosłownie obejmuje własne obowiązki instytucji finansowej |
 | średnia | [DU/2018/2212](DU_2018_2212.md) Z1 | Związek kół gospodyń wiejskich nie ma podstawy do wykreślenia z rejestru ani przepisów o likwidatorach i trybie sądowym |
 | średnia | [DU/2018/2212](DU_2018_2212.md) Z2 | Nie wiadomo, kiedy koło po nieudanej zmianie statutu przechodzi z mocy prawa w stan likwidacji |
+| średnia | [DU/2018/2192](DU_2018_2192.md) Z1 | Środki przekazane z pominięciem naboru i konkursu nie mają reżimu zwrotu, nadzoru i wyodrębnionego rachunku |
 | średnia | [DU/2018/2161](DU_2018_2161.md) Z1 | Wygaśnięcie umowy o dofinansowanie zadania miejskiego lub powodziowego nie pozwala zmienić listy ani przesunąć środków na zadanie rezerwowe |
 | średnia | [DU/2018/2073](DU_2018_2073.md) Z2 | Kolizja art. 13 ust. 5 („spadkobiercy”) ze wskazaniem przez członka osoby uprawnionej do udziałów po jego śmierci |
 | średnia | [DU/2018/2024](DU_2018_2024.md) Z1 | Brak obowiązku i terminu ponowienia konkursu na dyrektora CMKP po nieudanym naborze |
@@ -458,6 +465,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2018/1000](DU_2018_1000.md) Z1 | Nikt nie przejmuje obowiązków Prezesa Urzędu, gdy jego kadencja wygaśnie, a zastępcy nie powołano |
 | średnia | [DU/2018/771](DU_2018_771.md) Z1 | Ponowne powołanie byłego asesora jest zablokowane przez 5-letni termin liczony od egzaminu |
 | średnia | [DU/2018/770](DU_2018_770.md) Z1 | Dwa sprzeczne warunki zwrotu ryczałtu za utrwalanie czynności komornika |
+| średnia | [DU/2018/730](DU_2018_730.md) Z1 | Kompetencję do podwyższenia odszkodowania funkcjonariuszowi Straży Marszałkowskiej trzeba przypisać jednemu organowi |
 | średnia | [DU/2018/729](DU_2018_729.md) Z1 | Brak terminu zatarcia kary obniżenia stopnia Straży Marszałkowskiej |
 | średnia | [DU/2018/729](DU_2018_729.md) Z2 | Zażalenie na postanowienie rzecznika trafia do obwinionego Komendanta, a zażalenie na postanowienie przełożonego nie ma organu ani terminu |
 | średnia | [DU/2018/729](DU_2018_729.md) Z3 | Ponowne nawiązanie stosunku służbowego następuje z mocy prawa przed spełnieniem warunku, od którego ustawa je uzależnia |
@@ -524,6 +532,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2017/599](DU_2017_599.md) Z1 | Osoba z uznanym dorobkiem (art. 28) i osoba skierowana na PESoz w trybie art. 47 nie mają w ustawie podstawy do złożenia wniosku o PESoz |
 | średnia | [DU/2017/599](DU_2017_599.md) Z2 | Wygaśnięcie akredytacji po 5 latach bez ponownego wpisu nie uruchamia przeniesienia szkolących się do innej jednostki |
 | średnia | [DU/2017/599](DU_2017_599.md) Z3 | Weryfikacja odmowy potwierdzenia ukończenia szkolenia (art. 27 ust. 5, art. 58 ust. 8) nie ma terminu ani określonego rozstrzygnięcia |
+| średnia | [DU/2017/60](DU_2017_60.md) Z2 | Art. 261 ust. 3 obejmuje tylko przejęcie na podstawie art. 9 ust. 5 i 6 ustawy – Prawo oświatowe i pomija przejęcie po wygaśnięciu lub rozwiązaniu umowy |
 | średnia | [DU/2017/59](DU_2017_59.md) Z1 | Wstrzymanie uchwały rady pedagogicznej nie ma terminu ani końca |
 | średnia | [DU/2017/59](DU_2017_59.md) Z2 | Przejęcie publicznej szkoły po zgonie prowadzącej ją osoby fizycznej nie ma terminu ani skutku zaniechania |
 | średnia | [DU/2017/32](DU_2017_32.md) Z1 | Kary dla importera za obowiązki, których ustawa importerowi nie nakłada |
