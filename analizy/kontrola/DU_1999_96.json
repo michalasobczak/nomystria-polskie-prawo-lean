@@ -1,0 +1,82 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1999/96",
+ "tytul": "Ustawa z dnia 8 stycznia 1999 r. - Przepisy wprowadzające reformę ustroju szkolnego.",
+ "raport": "analizy/DU_1999_96.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1999_96.md": "fc82e9d1611e3a4634bdb976abec9b17a21371f78cf307d826bf4dc532dfe5dc",
+  "dane/ustawy/1999/1999-0096-przepisy-wprowadzajace-reforme-ustroju-szkolnego.md": "260b27c25af809fc5ea3ef625363aa28a59bf9eb96123f2825c080d1c27c0761",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1999_96.json": "acdc2ccfcee8418000ea3ee44ba19b6e2fc7313b3ae51b4039aba6999bf461b9"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2017/2203 (ustawa o finansowaniu zadań oświatowych), art. 1, art. 17 ust. 3, art. 26 ust. 1, art. 41 ust. 6",
+   "uzasadnienie": "Zasadna, lecz drobna. Art. 12 ust. 1 i 1a DU/1999/96 nie mają limitu czasowego (por. ust. 3: „Do dnia 31 grudnia 2001 r.”), a ust. 1a odsyła do art. 90 ustawy o systemie oświaty, której rozdział 8 jest uchylony — rozdział 8a zaczyna się od art. 90b, więc odesłanie jest martwe. Kategorie z ust. 1 (dotychczasowe ośmioletnie szkoły podstawowe, szkoły ponadpodstawowe sprzed reformy) przestały istnieć z mocy art. 2 ust. 1 i art. 2a–2c tej ustawy. Ustawa o finansowaniu zadań oświatowych (DU/2017/2203, art. 17 ust. 3, art. 26 ust. 1, art. 41 ust. 6) kompleksowo i później reguluje dotacje, więc ewentualną kolizję rozstrzyga lex posterior, a sam art. 12 nie wyznacza nawet wysokości dotacji. Wada realna, ale czysto porządkowa — formalne uchylenie art. 12 przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1a. Do dotacji, o których mowa w ust. 1, stosuje się odpowiednio przepisy art. 90 ustawy, o której mowa w art. 1 ust. 1.",
+     "akt": "DU/1999/96",
+     "jednostka": "art. 12 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Do dnia 31 grudnia 2001 r. niepubliczne szkoły artystyczne o uprawnieniach szkół publicznych otrzymują,",
+     "akt": "DU/1999/96",
+     "jednostka": "art. 12 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) szkoły niepubliczne nie posiadające uprawnień szkół publicznych mogą otrzymywać dotacje z budżetu powiatu.",
+     "akt": "DU/1999/96",
+     "jednostka": "art. 12 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "## Rozdział 8\n\n(uchylony)\n\n## Rozdział 8a\n\n**Pomoc materialna dla uczniów**\n\nArt. 90b. 1. Uczniowi przysługuje prawo do pomocy materialnej ze środków przeznaczonych na ten cel w budżecie państwa lub budżecie właściwej jednostki samorządu terytorialnego.",
+     "akt": "DU/1991/425",
+     "jednostka": "rozdział 8 (uchylony), rozdział 8a, art. 90b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Niepubliczne przedszkole niebędące przedszkolem specjalnym niespełniające warunków, o których mowa w ust. 1, otrzymuje na każdego ucznia dotację z budżetu gminy w wysokości równej 75 % podstawowej kwoty dotacji dla przedszkoli",
+     "akt": "DU/2017/2203",
+     "jednostka": "art. 17 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Niepubliczne szkoły, w których jest realizowany obowiązek szkolny lub obowiązek nauki, otrzymują na każdego ucznia dotację z budżetu jednostki samorządu terytorialnego będącej dla tych szkół organem rejestrującym, w wysokości równej przewidzianej kwocie potrzeb oświatowych na takiego ucznia dla jednostki samorządu terytorialnego.",
+     "akt": "DU/2017/2203",
+     "jednostka": "art. 26 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "6. Niepubliczne szkoły artystyczne nieposiadające uprawnień publicznej szkoły artystycznej mogą otrzymywać dotacje z budżetu państwa.",
+     "akt": "DU/2017/2203",
+     "jednostka": "art. 41 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 12 ust. 1 i 1a: bezterminowe przepisy o dotacjach z martwym odesłaniem do art. 90 ustawy o systemie oświaty",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.3,
+ "koszt_usd": null,
+ "proby": 1
+}

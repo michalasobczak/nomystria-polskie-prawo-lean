@@ -1,0 +1,64 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2004/2662",
+ "tytul": "Ustawa z dnia 8 października 2004 r. o ustanowieniu Medalu za Zasługi dla Straży Granicznej",
+ "raport": "analizy/DU_2004_2662.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2004_2662.md": "cbd60c6fdb01e864656c78afc11bd8f745606d8106a9fc17dd89cfa423eb8a8f",
+  "dane/ustawy/2004/2004-2662-o-ustanowieniu-medalu-za-zaslugi-dla-strazy-granicznej.md": "fa4cbf295fd637b387867124c62dffa940a0a4e77eddc4586f80a71952a0615f",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2004_2662.json": "6fe592d9b55d88250aa4787325dcefcddbe70768c55f3f384fab4fd916508880"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "przepis_wygasly",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 11 ustawy o Medalu odsyła wprost do art. 27 ust. 1 ustawy z 1997 r. o ochronie danych osobowych. Art. 175 ustawy z 2018 r. (DU/2018/1000) uchylił tę ustawę, a jej przypis 10 potwierdza, że art. 23–28, w tym art. 27, utraciły moc z dniem 6 lutego 2019 r. Odesłanie prowadzi więc do nieistniejącego przepisu — to martwy przepis w obowiązującej ustawie. Nie znalazłem w dane/ aktu, który rozwiązywałby ten problem: ustawa DU/2019/125 dotyczy tylko właściwych organów w celach zwalczania przestępczości, a ustawa DU/2018/1000 nie zawiera odpowiednika art. 27 ust. 1 ani przekierowania dawnych odesłań. Wada nie paraliżuje prowadzenia ewidencji (podstawę można oprzeć na art. 9 ustawy i RODO), ale wprowadza adresatów w błąd co do podstawy przetwarzania danych o skazaniu. To usterka redakcyjna o niskiej wadze — do poprawienia przy okazji nowelizacji, np. przez uchylenie art. 11.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przechowywanie w ewidencji danych dotyczących podstawy decyzji o pozbawieniu Medalu, o których mowa w art. 27 ust. 1 ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych (Dz. U. z 2002 r. Nr 101, poz. 926 i Nr 153, poz. 1271 oraz z 2004 r. Nr 25, poz. 219 i Nr 33, poz. 285), nie wymaga zgody osoby, której dane dotyczą.",
+     "akt": "DU/2004/2662",
+     "jednostka": "art. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Traci moc ustawa z dnia 29 sierpnia 1997 r. o ochronie danych osobowych (Dz. U. z 2016 r. poz. 922 oraz z 2018 r. poz. 138 i 723) z wyjątkiem art. 1, art. 2, art. 3 ust. 1, art. 4–7, art. 14–22, art. 23–28, art. 31 oraz rozdziałów 4, 5 i 7, które zachowują moc w odniesieniu do przetwarzania danych osobowych w celu rozpoznawania, zapobiegania, wykrywania i zwalczania czynów zabronionych",
+     "akt": "DU/2018/1000",
+     "jednostka": "art. 175",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy art. 1, art. 2, art. 3 ust. 1, art. 4–7, art. 14–22, art. 23–28, art. 31 oraz rozdziały 4, 5 i 7 ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych zachowane w mocy na podstawie art. 175 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych (Dz. U. poz. 1000) utraciły moc z dniem 6 lutego 2019 r. na podstawie art. 107 ustawy z dnia 14 grudnia 2018 r. o ochronie danych osobowych przetwarzanych w związku z zapobieganiem i zwalczaniem przestępczości (Dz. U. z 2019 r. poz. 125), która weszła w życie z dniem 6 lutego 2019 r.",
+     "akt": "DU/2018/1000",
+     "jednostka": "przypis 10 do art. 175",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa określa: 1) zasady i warunki ochrony danych osobowych przetwarzanych przez właściwe organy w celu rozpoznawania, zapobiegania, wykrywania i zwalczania czynów zabronionych",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 11 odsyła do uchylonej ustawy o ochronie danych osobowych z 1997 r.",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": null,
+ "proby": 1
+}

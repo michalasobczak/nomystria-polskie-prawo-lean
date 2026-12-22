@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/1381",
+ "tytul": "Ustawa z dnia 6 września 2001 r. Prawo farmaceutyczne.",
+ "raport": "analizy/DU_2001_1381.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_1381.md": "64dd56971ae5dbd2ed4932a97ed4e1759ad86a91cf93a58e6375896b00a218d0",
+  "dane/ustawy/2001/2001-1381-prawo-farmaceutyczne.md": "762ac2708f8588ccd5f302aa477457dd6ea53f243cc27b3f916855cb0e6eef6b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_1381.json": "380e76bcc4e872203b03307ca23dcf1497b8f77297a770b7ef405a5f0e099351"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 116 ust. 2 Prawa farmaceutycznego odsyła do zadań określonych w art. 65 ust. 8, a ta jednostka jest uchylona z dniem 1 maja 2007 r. (art. 65 ust. 8 „(uchylony)”, przypis 12), więc pierwsza część wyliczenia zadań laboratoriów wskazuje nieistniejącą jednostkę. Kompetencja laboratoriów w kontroli seryjnej wstępnej wynika jednak samodzielnie z art. 65 ust. 5, a pozostałe zadania wymienia dalsza część art. 116 ust. 2, więc nikt realnie nie traci kompetencji ani prawa. To martwe odesłanie bez skutku — do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W skład wojewódzkiego inspektoratu farmaceutycznego wchodzą, z zastrzeżeniem ust. 3, laboratoria kontroli jakości leków wykonujące zadania, określone w art. 65 ust. 8[^12], badania kontrolne jakości leków recepturowych i aptecznych oraz próbek pobranych w trakcie kontroli.",
+     "akt": "DU/2001/1381",
+     "jednostka": "art. 116 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "8. (uchylony)",
+     "akt": "DU/2001/1381",
+     "jednostka": "art. 65 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "5. Kontrolę seryjną wstępną, o której mowa w ust. 4, wykonują instytuty badawcze oraz laboratoria kontroli jakości leków.",
+     "akt": "DU/2001/1381",
+     "jednostka": "art. 65 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchylony przez art. 1 pkt 67 lit. c ustawy z dnia 30 marca 2007 r. o zmianie ustawy – Prawo farmaceutyczne oraz o zmianie niektórych innych ustaw (Dz. U. poz. 492), która weszła w życie z dniem 1 maja 2007 r.",
+     "akt": "DU/2001/1381",
+     "jednostka": "przypis 12 do art. 116 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 116 ust. 2 określa zadania laboratoriów kontroli jakości leków przez odesłanie do uchylonego art. 65 ust. 8",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 83 ust. 5 i art. 107 ust. 8 Prawa farmaceutycznego opisują zakres upoważnień rozporządzeniowych przez odesłanie do art. 13 ust. 2 pkt 2 lit. a ustawy o informatyzacji, a ta litera jest uchylona z dniem 6 września 2025 r. (w tekście ustawy o informatyzacji: „a) (uchylona)”; przypis 11 do art. 83 ust. 5). Samodzielny opis zakresu („zestawienie struktur dokumentów elektronicznych, formatów danych oraz protokołów komunikacyjnych i szyfrujących”) pozostaje jednak zrozumiały bez odesłania, więc upoważnienie da się wykonać, a dotychczasowe rozporządzenia zachowują moc. Wada redakcyjna bez realnego skutku dla adresatów — do poprawienia przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola nie sięgnęła do dostępnego w dane/ tekstu ustawy o informatyzacji (tekst ujednolity z 2026-10-12), w którym art. 13 ust. 2 pkt 2 lit. a jednoznacznie widnieje jako „(uchylona)”, więc mogła rozstrzygnąć wadę zamiast poprzestać na werdykcie NIEPEWNE.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Minister właściwy do spraw zdrowia w porozumieniu z ministrem właściwym do spraw informatyzacji określi, w drodze rozporządzenia, opis systemu teleinformatycznego, o którym mowa w ust. 2, zawierający minimalną funkcjonalność systemu, zestawienie struktur dokumentów elektronicznych, formatów danych oraz protokołów komunikacyjnych i szyfrujących, o których mowa w art. 13 ust. 2 pkt 2 lit. a[^11] ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne",
+     "akt": "DU/2001/1381",
+     "jednostka": "art. 83 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "zestawienie struktur dokumentów elektronicznych, formatów danych oraz protokołów komunikacyjnych i szyfrujących, o których mowa w art. 13 ust. 2 pkt 2 lit. a11) ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne",
+     "akt": "DU/2001/1381",
+     "jednostka": "art. 107 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) udostępnia w Biuletynie Informacji Publicznej na swojej stronie podmiotowej:\n\na) (uchylona)",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 13 ust. 2 pkt 2 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchylona przez art. 1 pkt 11 lit. b tiret trzecie podwójne tiret drugie ustawy z dnia 25 lipca 2025 r. o zmianie ustawy o informatyzacji działalności podmiotów realizujących zadania publiczne oraz niektórych innych ustaw (Dz. U. poz. 1158), która weszła w życie z dniem 6 września 2025 r.",
+     "akt": "DU/2001/1381",
+     "jednostka": "przypis 11 do art. 83 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Upoważnienia z art. 83 ust. 5 i art. 107 ust. 8 odsyłają do uchylonego art. 13 ust. 2 pkt 2 lit. a ustawy o informatyzacji",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.7,
+ "koszt_usd": null,
+ "proby": 1
+}

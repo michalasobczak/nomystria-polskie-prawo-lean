@@ -1,0 +1,70 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/1085",
+ "tytul": "Ustawa z dnia 27 lipca 2001 r. o wprowadzeniu ustawy - Prawo ochrony środowiska, ustawy o odpadach oraz o zmianie niektórych ustaw.",
+ "raport": "analizy/DU_2001_1085.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_1085.md": "058cae125c9ebb4c9c9648b23d0b6f8ed525ab014613da69329ec64f335847a3",
+  "dane/ustawy/2001/2001-1085-o-wprowadzeniu-ustawy-prawo-ochrony-srodowiska-ustawy-o-odpadach-oraz-o-zmianie.md": "8debba851ae9e9b100e1c84384dc52518192b257cc18dbc2c2140c1b623a1c5e",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_1085.json": "fc8a1101dc28fbb63d5dbd0f0f2ee29b49940b80c8c330db870881b79963a6f7"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2013/21, art. 32 ust. 1 pkt 5 i ust. 5",
+   "uzasadnienie": "Wada wynika wprost z tekstu: art. 33 ust. 7 odsyła do „pozwolenia na zmianę sposobu użytkowania”, którego ust. 2 dla składowisk nie przewiduje (przewiduje je tylko art. 32 dla spalarni), a ust. 8 wiąże termin wstrzymania z decyzjami o zamknięciu z ust. 5 i 6 zamiast z decyzją o wstrzymaniu z ust. 7 — wbrew wzorcowi z art. 32 ust. 5. Jednak terminy dostosowawcze (2005, 2009) dawno upłynęły, a funkcję wstrzymania eksploatacji i obowiązek wyznaczenia terminu bezpiecznego zakończenia przejęła art. 32 ustawy o odpadach z 2012 r. (ust. 1 pkt 5, ust. 5). Art. 33 ust. 7–8 pozostaje w obowiązującym tekście jako mylące, częściowo nieadekwatne odesłanie, ale bez realnego skutku dla adresatów — stąd waga niska i korekta przy okazji nowelizacji, nie osobna interwencja.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli po dniu 31 grudnia 2009 r. istniejące składowisko odpadów będzie eksplo-atowane niezgodnie z wymaganiami określonymi w pozwoleniu na zmianę spo-sobu użytkowania obiektu budowlanego lub jego części, lub w pozwoleniu na budowę, o których mowa w ust. 2, wojewódzki inspektor ochrony środowiska wyda decyzję o wstrzymaniu korzystania ze składowiska odpadów.",
+     "akt": "DU/2001/1085",
+     "jednostka": "art. 33 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "W decyzji, o której mowa w ust. 5 i 6, określa się termin wstrzymania działalno-ści, uwzględniając potrzebę bezpiecznego dla środowiska jej zakończenia.",
+     "akt": "DU/2001/1085",
+     "jednostka": "art. 33 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) zobowiąże, w drodze decyzji, zarządzającego składowiskiem do wystąpienia z wnioskiem o wydanie pozwolenia na budowę lub jego zmianę, którego przedmiotem będzie przebudowa składowiska odpadów, określając jednocześnie termin złożenia tego wniosku.",
+     "akt": "DU/2001/1085",
+     "jednostka": "art. 33 ust. 2 pkt 2",
+     "zgodny": false
+    },
+    {
+     "tekst": "5) wymagań dotyczących eksploatacji instalacji lub urządzeń do przetwarzania odpadów, o których mowa w art. 29 ust. 2;",
+     "akt": "DU/2013/21",
+     "jednostka": "art. 32 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W decyzji o wstrzymaniu działalności określa się termin wstrzymania działalności, uwzględniając potrzebę bezpiecznego dla środowiska zaprzestania wykonywania działalności w sposób, o którym mowa w ust. 1–1b.",
+     "akt": "DU/2013/21",
+     "jednostka": "art. 32 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Art. 33 ust. 7 i 8 odsyłają do niewłaściwych jednostek: do pozwolenia, którego ust. 2 nie przewiduje, i do decyzji o zamknięciu zamiast decyzji o wstrzymaniu",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.9,
+ "koszt_usd": null,
+ "proby": 1
+}

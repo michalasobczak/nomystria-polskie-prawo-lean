@@ -1,0 +1,76 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2000/1",
+ "tytul": "Ustawa z dnia 2 grudnia 1999 r. o narodowym spisie powszechnym ludności i mieszkań w 2001 r.",
+ "raport": "analizy/DU_2000_1.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2000_1.md": "b34990f1b17de50785876f3181cec329af24d88a13a2b874f57623060106a835",
+  "dane/ustawy/2000/2000-0001-o-narodowym-spisie-powszechnym-ludnosci-i-mieszkan-w-2001-r.md": "701a9437e2d0ae1651b5513282a110abbc5494fffd2ed1a2ff65af53d1964d05",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2000_1.json": "24618ed5f6f8ea24c64f90ad22baae63591e619059478cfd2262e24efc721609"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "pokryte_innym_przepisem",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "Ustawa z dnia 29 czerwca 1995 r. o statystyce publicznej (DU/1995/439), art. 10 oraz art. 35a ust. 1 pkt 1 (rozdział 4a), sankcja: art. 54",
+   "uzasadnienie": "Wada istnieje w tekście: art. 9 ustawy o spisie każe opracowywać dane wyłącznie według art. 35 ustawy o statystyce publicznej, a ten przepis jest uchylony; art. 16 ust. 3 odsyła do ustawy z 1975 r., która utraciła moc na mocy art. 61 pkt 2 ustawy z 30 października 2002 r. Nie ma jednak realnego skutku: dane jednostkowe ze wszystkich badań statystycznych, w tym ze spisów z odrębnych ustaw, podlegają dziś bezpośrednio bezwzględnej ochronie z art. 10 ustawy o statystyce publicznej, a ich przetwarzanie reguluje rozdział 4a (art. 35a i nast.), z karą z art. 54. Roszczenia z art. 16 ust. 3 dotyczyły wypadków z 2002 r. i są dawno rozpatrzone. Pozostaje usterka czysto porządkowa — martwe odesłania w wyczerpanej ustawie — w pełni pokryta innymi przepisami.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dane te mogą być opracowywane wyłącznie z zastosowaniem zasad podanych w art. 35 powołanej ustawy.",
+     "akt": "DU/2000/1",
+     "jednostka": "art. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 35. (uchylony)",
+     "akt": "DU/1995/439",
+     "jednostka": "art. 35",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dane jednostkowe identyfikowalne zebrane w badaniach statystycznych podlegają bezwzględnej ochronie.",
+     "akt": "DU/1995/439",
+     "jednostka": "art. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) organizację i prowadzenie badań statystycznych, w tym spisów powszechnych, o których mowa w art. 18 lub odrębnych ustawach, oraz badań statystycznych, opracowań i analiz, o których mowa w art. 21 ust. 2;",
+     "akt": "DU/1995/439",
+     "jednostka": "art. 35a ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "które sporządzają dokumentację w trybie określonym ustawą z dnia 12 czerwca 1975 r. o świadczeniach z tytułu wypadków przy pracy i chorób zawodowych",
+     "akt": "DU/2000/1",
+     "jednostka": "art. 16 ust. 3",
+     "zgodny": false
+    },
+    {
+     "tekst": "2) ustawa z dnia 12 czerwca 1975 r. o świadczeniach z tytułu wypadków przy pracy i chorób zawodowych (Dz. U. z 1983 r. poz. 144, z późn. zm.);",
+     "akt": "DU/2002/1673",
+     "jednostka": "art. 61 pkt 2",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Wyczerpana ustawa epizodyczna nadal obowiązuje i odsyła do uchylonych przepisów",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.9,
+ "koszt_usd": null,
+ "proby": 2
+}

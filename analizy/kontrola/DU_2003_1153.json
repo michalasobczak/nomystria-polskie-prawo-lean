@@ -1,0 +1,117 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2003/1153",
+ "tytul": "Ustawa z dnia 22 maja 2003 r. o nadzorze ubezpieczeniowym i emerytalnym",
+ "raport": "analizy/DU_2003_1153.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2003_1153.md": "e61d4ec8c4bf1f852f7412af94f8645ab2db3b284dfe5b67e0158727e8da7e81",
+  "dane/ustawy/2003/2003-1153-o-nadzorze-ubezpieczeniowym-i-emerytalnym.md": "7452ca046490862dc185341db9ccfcc72233bdafb139bb3ee67d5b03a7fad299",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2003_1153.json": "7b672ec64c784c92f18546ca930705b6a07aa6c09e275a1bc1d8bc0100886cf7"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu: art. 2 ust. 1 pkt 2 odsyła do „przepisów o pośrednictwie ubezpieczeniowym”, podczas gdy ustawa o tym tytule utraciła moc na mocy art. 111 ustawy o dystrybucji ubezpieczeń, a ta sama ustawa w art. 17 ust. 3 posługuje się już terminologią dystrybucji. Żaden przepis nie porządkuje jednak tego odesłania, ale wykładnia systemowa jednoznacznie prowadzi do ustawy o dystrybucji ubezpieczeń (art. 3 ust. 1 pkt 14 definiuje „pośrednictwo ubezpieczeniowe”; art. 1 ust. 2 pkt 3 ustawy o nadzorze nad rynkiem finansowym wprost wskazuje tę ustawę jako podstawę nadzoru ubezpieczeniowego). Nikt realnie nie traci prawa ani pieniędzy, spór o status podmiotu nadzorowanego rozstrzyga się bez wątpliwości. Usterka czysto redakcyjna, do poprawy przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) w zakresie pośrednictwa ubezpieczeniowego, o której mowa w przepisach o pośrednictwie ubezpieczeniowym;",
+     "akt": "DU/2003/1153",
+     "jednostka": "art. 2 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 111. Traci moc ustawa z dnia 22 maja 2003 r. o pośrednictwie ubezpieczeniowym (Dz. U. z 2016 r. poz. 2077 oraz z 2017 r. poz. 60 i 2486).",
+     "akt": "DU/2017/2486",
+     "jednostka": "art. 111",
+     "zgodny": true
+    },
+    {
+     "tekst": "14) pośrednictwo ubezpieczeniowe ‒ wykonywanie dystrybucji ubezpieczeń lub dystrybucji reasekuracji przez pośredników ubezpieczeniowych;",
+     "akt": "DU/2017/2486",
+     "jednostka": "art. 3 ust. 1 pkt 14",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) udziela właściwym organom innych niż Rzeczpospolita Polska państw członkowskich Unii Europejskiej informacji w sprawach dystrybucji ubezpieczeń i dystrybucji reasekuracji",
+     "akt": "DU/2003/1153",
+     "jednostka": "art. 17 ust. 3 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakres nadzoru określony przez odesłanie do przepisów ustawy, która utraciła moc",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2018/2215 art. 51 ust. 2; DU/2006/1119 art. 2",
+   "uzasadnienie": "Niespójność wynika z tekstu: art. 2 ust. 1 pkt 5 i 6 obejmuje nadzorem PPK i OIPE, a art. 3 zawiera zamknięte wyliczenie osób chronionych, pomijające uczestników PPK i oszczędzających w OIPE — art. 34 ustawy o OIPE zmienia tylko art. 2, nie art. 3. Luka jest jednak częściowo domknięta innymi przepisami: art. 51 ust. 2 ustawy o PPK stanowi, że nadzór nad PPK sprawuje się w zakresie zgodności z prawem oraz interesem uczestników PPK, a art. 2 ustawy o nadzorze nad rynkiem finansowym nakazuje ochronę interesów uczestników rynku. Praktyczny skutek dla adresatów jest zatem znikomy; pozostaje wewnętrzna niespójność ustawy do poprawy przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "Werdykt i waga trafne, ale uzasadnienie błędnie klasyfikuje art. 51 ustawy o PPK jako przepis wyłącznie kompetencyjny — jego ust. 2 wprost wiąże nadzór nad PPK z interesem uczestników PPK, co dodatkowo uzasadnia niską wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 3. Celem nadzoru jest ochrona interesów osób ubezpieczających, ubezpieczonych, uposażonych lub uprawnionych z umów ubezpieczenia, członków funduszy emerytalnych, uczestników pracowniczych programów emerytalnych, osób otrzymujących emeryturę kapitałową lub osób przez nie uposażonych.",
+     "akt": "DU/2003/1153",
+     "jednostka": "art. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "5) w zakresie pracowniczych planów kapitałowych, o której mowa w przepisach o pracowniczych planach kapitałowych;",
+     "akt": "DU/2003/1153",
+     "jednostka": "art. 2 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "6) w zakresie ogólnoeuropejskich indywidualnych produktów emerytalnych, o której mowa w przepisach o ogólnoeuropejskim indywidualnym produkcie emerytalnym.",
+     "akt": "DU/2003/1153",
+     "jednostka": "art. 2 ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 34. W ustawie z dnia 22 maja 2003 r. o nadzorze ubezpieczeniowym i emerytalnym (Dz. U. z 2019 r. poz. 207) w art. 2 w ust. 1 w pkt 5 kropkę zastępuje się średnikiem i dodaje się pkt 6 w brzmieniu:",
+     "akt": "DU/2023/1843",
+     "jednostka": "art. 34",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Nadzór sprawowany jest w zakresie zgodności z prawem oraz interesem uczestników PPK.",
+     "akt": "DU/2018/2215",
+     "jednostka": "art. 51 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 2. Celem nadzoru nad rynkiem finansowym jest zapewnienie prawidłowego funkcjonowania tego rynku, jego stabilności, bezpieczeństwa oraz przejrzystości, zaufania do rynku finansowego, a także zapewnienie ochrony interesów uczestników tego rynku",
+     "akt": "DU/2006/1119",
+     "jednostka": "art. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Cel nadzoru (art. 3) nie obejmuje uczestników PPK ani oszczędzających w OIPE, choć zakres nadzoru (art. 2) ich obejmuje",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.6,
+ "koszt_usd": null,
+ "proby": 1
+}

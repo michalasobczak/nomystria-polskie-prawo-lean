@@ -1,0 +1,64 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2005/448",
+ "tytul": "Ustawa z dnia 3 marca 2005 r. o dopłatach do umów na budowę niektórych typów statków morskich",
+ "raport": "analizy/DU_2005_448.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2005_448.md": "9ba25ad14627927690fdec07cfad02357ad6c441ae5fe9bc32ea1b9b1425a334",
+  "dane/ustawy/2005/2005-0448-o-doplatach-do-umow-na-budowe-niektorych-typow-statkow-morskich.md": "0dceade9844a4c6ad6d7d03236e31ac86df0010fe5232966abbf208049f235f4",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2005_448.json": "6383485e5d477408bbbc6b463725f304ef822d1b133a2cdabfa31d1fc6fac0d2"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest porządkowa. Ustawa dotyczy zamkniętej grupy umów: zawartych po 24 października 2002 r., a przed utratą mocy tymczasowego mechanizmu (art. 1 ust. 2), z dostawą w ciągu trzech lat (art. 2 ust. 2 pkt 2). Nie ma przepisu o wygaśnięciu, więc po wyczerpaniu przedmiotu pozostaje w systemie jako akt martwy. Dokładnej daty końca mechanizmu nie ma w dane/, ale nie zmienia ona oceny wagi. Scenariusz ze znaleziska jest przesadzony: wniosek do nowej umowy nie spełnia art. 1 ust. 2, a minister może odmówić zgody na podstawie art. 6 ust. 5. Nikt nie traci prawa, pieniędzy ani terminu. Odesłanie w art. 8 do ustawy o finansach publicznych z 1998 r. nie ma dziś praktycznego skutku. Wystarczy uchylenie przy okazji zbiorczej ustawy porządkującej.",
+   "uwaga_do_kontroli": "Wynik i niska waga są trafne, ale kontrola podaje datę utraty mocy rozporządzenia nr 1177/2002 jako pewną, choć nie wynika ona z dane/, i nie zauważa, że scenariusz znaleziska jest przesadzony.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dopłaty mogą być udzielane do umów zawartych po dniu 24 października 2002 r.",
+     "akt": "DU/2005/448",
+     "jednostka": "art. 1 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "lecz przed dniem utraty mocy obowiązującej tymczasowego mechanizmu ochronnego dla przemysłu stoczniowego, pod warunkiem że dostarczenie statku nastąpi po dniu wejścia w życie ustawy.",
+     "akt": "DU/2005/448",
+     "jednostka": "art. 1 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "dostarczenia statku w terminie nie późniejszym niż trzy lata od dnia zawarcia umowy na budowę statku.",
+     "akt": "DU/2005/448",
+     "jednostka": "art. 2 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "niespełnienie warunków określonych w rozporządzeniu Rady.",
+     "akt": "DU/2005/448",
+     "jednostka": "art. 6 ust. 5 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa jednorazowa formalnie obowiązuje, choć jej warunki nie mogą już zostać spełnione",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.2,
+ "koszt_usd": 0.16,
+ "proby": 1
+}
