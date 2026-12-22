@@ -1,0 +1,227 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2011/654",
+ "tytul": "Ustawa z dnia 15 kwietnia 2011 r. o działalności leczniczej",
+ "raport": "analizy/DU_2011_654.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2011_654.md": "2171d5689d6d6f8d3098dcadead436b829e3154606ec409c717a1729a9830f47",
+  "dane/ustawy/2011/2011-0654-o-dzialalnosci-leczniczej.md": "373c2dbd87593af423f217c1f070d28133ae98cd49c1c5201138f54c9fb9e67c",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2011_654.json": "7b886af65be4eece18e2bead25b936386c541b2f76531c72a98ca00263d285b7"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2011/654 art. 108 ust. 1 pkt 1 (tylko prawomocny zakaz) oraz art. 108 ust. 2 pkt 1 i ust. 3 (wykreślenie po fakcie)",
+   "uzasadnienie": "Zarzut jest zasadny. Art. 108 ust. 1 pkt 3 pozwala odmówić wpisu za brak warunków z art. 17 ust. 1, 18 i 19, a pomija art. 19a i 19b. Prawo przedsiębiorców (art. 43 ust. 3) dopuszcza odmowę tylko w wymienionych przypadkach albo na podstawie przepisów odrębnych, więc luki nie wypełnia. Prawomocny zakaz działalności obejmuje art. 108 ust. 1 pkt 1, ale zawieszenia prawa wykonywania zawodu, braku lokalu czy ubezpieczenia już nie. Organ, który zna przeszkodę, musi wpisać fizjoterapeutę lub diagnostę, a potem wydać decyzję o zakazie i go wykreślić (art. 108 ust. 2 pkt 1 i ust. 3). Rozszerzenie podstaw odmowy wykładnią na niekorzyść wnioskodawcy byłoby ryzykowne. Waga jest średnia, bo wnioskodawca składa oświadczenie pod odpowiedzialnością karną, a wykreślenie jest możliwe.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wnioskodawca nie spełnia warunków, o których mowa w art. 17 ust. 1, art. 18 albo art. 19;",
+     "akt": "DU/2011/654",
+     "jednostka": "art. 108 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Fizjoterapeuta wykonujący zawód w ramach działalności leczniczej jako indywidualną praktykę fizjoterapeutyczną jest obowiązany spełniać następujące warunki:",
+     "akt": "DU/2011/654",
+     "jednostka": "art. 19a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadkach określonych w odrębnych przepisach.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 43 ust. 3 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Organ nie może odmówić wpisu fizjoterapeucie ani diagnoście laboratoryjnemu, który nie spełnia warunków ustawy",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny. Program sporządza się w 7 miesięcy od ustawowego terminu na sprawozdanie (art. 59 ust. 4), a przekazuje w 4 miesiące i 15 dni od jego sporządzenia (art. 59a ust. 1). Przy roku kalendarzowym i sprawozdaniu z 31 marca daje to 31 października i 15 sierpnia. W spółkach jest to 30 września i 15 sierpnia (art. 88a i 88b). Można bronić poglądu, że zakład z umową na świadczenia wiąże krótszy termin. Wtedy jednak termin z art. 59 ust. 4 traci znaczenie dla niemal wszystkich adresatów, a tekst o tym nie uprzedza. Kierownik, który mu zaufa, naruszy art. 59a, a program trafi później do oceny i zatwierdzenia. Waga jest średnia, bo wcześniejsze sporządzenie pozwala dochować obu terminów.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła, że art. 59a ust. 1 dotyczy tylko zakładów z umową na świadczenia i że wcześniejsze sporządzenie programu pozwala dochować obu terminów.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "sporządza w terminie 7 miesięcy od dnia upływu terminu na sporządzenie sprawozdania finansowego",
+     "akt": "DU/2011/654",
+     "jednostka": "art. 59 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "przekazuje program naprawczy, w terminie 4 miesięcy i 15 dni od dnia sporządzenia sprawozdania finansowego:",
+     "akt": "DU/2011/654",
+     "jednostka": "art. 59a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zarząd sporządza w terminie 3 miesięcy od dnia upływu terminu do zatwierdzenia sprawozdania finansowego program naprawczy",
+     "akt": "DU/2011/654",
+     "jednostka": "art. 88a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin przekazania programu naprawczego może upłynąć przed terminem jego sporządzenia",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2019/2019 art. 209 ust. 1 pkt 4 i art. 214 ust. 1 pkt 5 (tryby pilne)",
+   "uzasadnienie": "Zarzut jest zasadny. Art. 5 ust. 6 wyłącza ustawę, która utraciła moc 1 stycznia 2021 r. Przepisy wprowadzające nowe Prawo zamówień publicznych zmieniały takie odesłania pojedynczo, także w art. 26 tej ustawy, a art. 5 ust. 6 pominięto. Szpital publiczny nie ma więc pewnej podstawy, by w epidemii zawrzeć umowę z agencją zatrudnienia bez stosowania nowej ustawy. Wykładnia celowościowa jest możliwa, ale ryzykowna, bo chodzi o wyjątek wskazujący konkretną ustawę. Skutek łagodzi zamówienie z wolnej ręki w sytuacji wyjątkowej, które wymaga jednak spełnienia przesłanek. Zakres jest węższy, niż podaje znalezisko: art. 5 ust. 4 dotyczy osób z kwalifikacjami spoza Unii. Przepis jest jednak potrzebny właśnie w kryzysie, dlatego waga jest średnia.",
+   "uwaga_do_kontroli": "Kontrola pominęła pilne tryby zamówień (art. 209 ust. 1 pkt 4 i art. 214 ust. 1 pkt 5) oraz to, że art. 5 ust. 4 obejmuje tylko wąską grupę medyków.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nie stosuje się przepisów ustawy z dnia 29 stycznia 2004 r. – Prawo zamówień publicznych",
+     "akt": "DU/2011/654",
+     "jednostka": "art. 5 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Traci moc ustawa z dnia 29 stycznia 2004 r. – Prawo zamówień publicznych (Dz. U. z 2019 r. poz. 1843).",
+     "akt": "DU/2019/2020",
+     "jednostka": "art. 89",
+     "zgodny": true
+    },
+    {
+     "tekst": "ze względu na wyjątkową sytuację niewynikającą z przyczyn leżących po stronie zamawiającego, której nie mógł on przewidzieć, wymagane jest natychmiastowe wykonanie zamówienia",
+     "akt": "DU/2019/2019",
+     "jednostka": "art. 214 ust. 1 pkt 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyłączenie Prawa zamówień publicznych dla umów z agencjami zatrudnienia odsyła do uchylonej ustawy",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny w części. Kara z art. 35 ust. 1 spada na kierownika i zależy od „wynagrodzenia tej osoby”, a kierownikiem spółki kapitałowej jest zarząd (art. 2 ust. 2 pkt 1). Zarząd jako organ nie jest osobą i nie ma własnego wynagrodzenia. Nie wiadomo więc, czy karać prezesa, każdego członka, czy tylko winnego. Gdy kierujący nie pobiera wynagrodzenia, górna granica kary wynosi zero. Dział KPA o karach pieniężnych podaje kryteria wymiaru (art. 189d), ale nie wskazuje adresata ani zastępczej podstawy kwoty. Zarzut nie dotyczy typowego dyrektora SP ZOZ z wynagrodzeniem, a przy płatnym zarządzie jednoosobowym rozsądna wykładnia wystarcza. Szpitale prowadzą jednak także spółki, a niejasny adresat kary osłabia ochronę przed samowolnym zamknięciem oddziału.",
+   "uwaga_do_kontroli": "Kontrola potwierdziła zarzut w całości, choć przepis działa wobec płatnych kierowników jednoosobowych, w tym typowych dyrektorów SP ZOZ.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "na kierownika tego podmiotu karę pieniężną w wysokości do trzykrotnego miesięcznego wynagrodzenia tej osoby",
+     "akt": "DU/2011/654",
+     "jednostka": "art. 35 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "kierowniku bez bliższego określenia – rozumie się przez to także zarząd spółki kapitałowej",
+     "akt": "DU/2011/654",
+     "jednostka": "art. 2 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Stronami mogą być osoby fizyczne i osoby prawne",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 29",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kara za samowolne zaprzestanie działalności nie działa, gdy kierownikiem jest organ wieloosobowy albo osoba bez wynagrodzenia",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 6 ust. 8 zdanie drugie każe odpowiednio stosować ust. 5, uchylony przez art. 81 pkt 1 lit. b ustawy z 16 grudnia 2016 r. Odesłanie nie ma treści, więc nie tworzy żadnego obowiązku ani warunku. Samo prawo przystąpienia do spółki wynika ze zdania pierwszego, a wymagany udział Skarbu Państwa lub samorządu określa obowiązujący ust. 9, który wprost obejmuje przystąpienie z ust. 8. Nikt nie traci prawa, pieniędzy ani terminu. Zdanie warto skreślić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepis ust. 5 stosuje się odpowiednio.",
+     "akt": "DU/2011/654",
+     "jednostka": "art. 6 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "uchyla się ust. 3 i 5;",
+     "akt": "DU/2016/2260",
+     "jednostka": "art. 81 pkt 1 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "lub do której przystąpiły podmioty, o których mowa w ust. 8",
+     "akt": "DU/2011/654",
+     "jednostka": "art. 6 ust. 9",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 6 ust. 8 odsyła do uchylonego art. 6 ust. 5",
+   "waga_s003": "niska"
+  },
+  "Z6": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 23 ust. 2 zwalnia z regulaminu organizacyjnego lekarzy, pielęgniarki i fizjoterapeutów pracujących wyłącznie w cudzym zakładzie leczniczym, a pomija diagnostę z art. 19b ust. 2. Ustawa nie podaje powodu tej różnicy, a w art. 33 traktuje wszystkie cztery praktyki jednakowo. Diagnosta musi więc mieć własny regulamin. Ciężar jest jednak mały: art. 24 ust. 3 wyłącza z regulaminu praktyk większość rozbudowanych elementów, więc wystarczy krótki dokument. Sam brak regulaminu nie jest podstawą odmowy wpisu, a kontrola może co najwyżej skończyć się zaleceniem jego uzupełnienia. Nikt nie traci istotnego prawa ani pieniędzy. Brakujące odesłanie warto dopisać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Wada istnieje, ale kontrola uznała ją za istotną bez wskazania realnej straty, mimo że sama zgodziła się na niską wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisu ust. 1 nie stosuje się do praktyk zawodowych, o których mowa w art. 18 ust. 4 i 6, art. 19 ust. 4 i 6 oraz art. 19a ust. 3",
+     "akt": "DU/2011/654",
+     "jednostka": "art. 23 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do regulaminu organizacyjnego praktyk zawodowych nie stosuje się przepisów ust. 1 pkt 3, 6–8, 11 i 13.",
+     "akt": "DU/2011/654",
+     "jednostka": "art. 24 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Pominięcie praktyki diagnosty laboratoryjnego w zwolnieniu z obowiązku regulaminu organizacyjnego",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.4,
+ "koszt_usd": 1.25,
+ "proby": 1
+}

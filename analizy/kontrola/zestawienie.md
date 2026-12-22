@@ -2,26 +2,26 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 93. Ocenione problemy: 432.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 432.
+- Ustawy z wynikiem: 103. Ocenione problemy: 483.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 483.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 254 | 59% |
-| drobna | 166 | 38% |
-| sprawdzić poza korpusem | 2 | 0% |
+| rozpatrzyć | 284 | 59% |
+| drobna | 185 | 38% |
+| sprawdzić poza korpusem | 4 | 1% |
 | odrzucić | 10 | 2% |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 254 |
-| mala waga | 132 |
-| rozwiazuje wykladnia | 36 |
+| realny skutek | 284 |
+| mala waga | 148 |
+| rozwiazuje wykladnia | 39 |
+| zalezy od innego aktu | 4 |
 | pokryte innym przepisem | 4 |
 | bledne odczytanie | 2 |
-| zalezy od innego aktu | 2 |
 | przepis wygasly | 1 |
 | celowy wybor ustawodawcy | 1 |
 
@@ -29,11 +29,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 233 |
-| trafna | 134 |
-| nietrafna | 65 |
+| powierzchowna | 257 |
+| trafna | 155 |
+| nietrafna | 71 |
 
-## Problemy do rozpatrzenia (254)
+## Problemy do rozpatrzenia (284)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -138,6 +138,25 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2011/1038](DU_2011_1038.md) Z2 | Postępowanie wyjaśniające prowadzone przez Naczelnego Rzecznika nie ma terminu ani kontroli przewlekłości |
 | średnia | [DU/2011/1038](DU_2011_1038.md) Z4 | Zatarcie ukarania blokowane bezterminowo przez samo wszczęcie postępowania i brak reguły przy ponownym ukaraniu |
 | średnia | [DU/2011/1038](DU_2011_1038.md) Z6 | Brak trybu na wypadek niezwołania zjazdu przez radę |
+| średnia | [DU/2011/714](DU_2011_714.md) Z1 | Wybór uzupełniający członka Rady spośród sędziów odsyła wprost do procedury przewidzianej wyłącznie dla wyboru piętnastu członków |
+| średnia | [DU/2011/714](DU_2011_714.md) Z4 | Obowiązek zwołania posiedzenia Rady na wniosek nie ma terminu ani trybu zastępczego |
+| średnia | [DU/2011/654](DU_2011_654.md) Z1 | Organ nie może odmówić wpisu fizjoterapeucie ani diagnoście laboratoryjnemu, który nie spełnia warunków ustawy |
+| średnia | [DU/2011/654](DU_2011_654.md) Z2 | Termin przekazania programu naprawczego może upłynąć przed terminem jego sporządzenia |
+| średnia | [DU/2011/654](DU_2011_654.md) Z3 | Wyłączenie Prawa zamówień publicznych dla umów z agencjami zatrudnienia odsyła do uchylonej ustawy |
+| średnia | [DU/2011/654](DU_2011_654.md) Z4 | Kara za samowolne zaprzestanie działalności nie działa, gdy kierownikiem jest organ wieloosobowy albo osoba bez wynagrodzenia |
+| średnia | [DU/2011/529](DU_2011_529.md) Z2 | Postanowienie o zabezpieczeniu wyrobów (art. 37 ust. 1 pkt 2) nie ma środka zaskarżenia ani aktu kończącego zabezpieczenie |
+| średnia | [DU/2011/529](DU_2011_529.md) Z3 | Ustawa nie wskazuje, kto ponosi opłatę za ekspertyzę wyrobów zabezpieczonych w toku kontroli |
+| średnia | [DU/2011/112](DU_2011_112.md) Z1 | Brak organu i trybu stwierdzenia wygaśnięcia mandatu wójta z powodu braku prawa wybieralności z przyczyn innych niż orzeczenie sądu |
+| średnia | [DU/2011/112](DU_2011_112.md) Z2 | Niejasny moment pomniejszenia dotacji i subwencji przy zaskarżeniu odrzucenia sprawozdania („odrzucenie skargi” zamiast jej nieuwzględnienia) |
+| średnia | [DU/2011/112](DU_2011_112.md) Z3 | Sprzeczność między art. 151 § 3 a art. 148 co do dotacji po wyborach do Parlamentu Europejskiego przy odrzuconym sprawozdaniu |
+| średnia | [DU/2010/619](DU_2010_619.md) Z1 | Zgoda na oddanie aktywów trwałych Akademii do korzystania jest uregulowana dla „uczelni publicznej” zamiast dla Akademii |
+| średnia | [DU/2010/619](DU_2010_619.md) Z2 | Brak wyrównania wynagrodzenia pracownika zawieszonego w toku postępowania wyjaśniającego, gdy postępowanie nie zakończyło się wnioskiem dyscyplinarnym |
+| średnia | [DU/2010/619](DU_2010_619.md) Z4 | Kompetencje „rady naukowej” w sprawach pracowniczych bez odpowiednika dla pomocniczych jednostek naukowych |
+| średnia | [DU/2010/523](DU_2010_523.md) Z1 | Dwa różne kręgi członków rodziny uprawnionych do odszkodowania po śmierci funkcjonariusza i brak kwoty przy śmierci wskutek choroby |
+| średnia | [DU/2010/523](DU_2010_523.md) Z2 | Członek rodziny może żądać wznowienia postępowania dyscyplinarnego po śmierci ukaranego, ale nie może zaskarżyć orzeczenia wydanego po wznowieniu |
+| średnia | [DU/2010/523](DU_2010_523.md) Z4 | Brak przełożonego właściwego do egzekwowania kosztów studiów i brak możliwości zwolnienia z ich zwrotu |
+| średnia | [DU/2010/226](DU_2010_226.md) Z1 | Walne zgromadzenie zwołane na 7 dni nie da się pogodzić z procedurą uczestnictwa w walnym zgromadzeniu spółki publicznej |
+| średnia | [DU/2010/226](DU_2010_226.md) Z2 | Umorzenia akcji w trybie art. 9 nie da się przeprowadzić w 60 dni ani obliczyć ceny według wskazanej reguły |
 | średnia | [DU/2009/1708](DU_2009_1708.md) Z1 | Sprzeczne przepisy o tym, który sąd lekarski rozpatruje protest wyborczy |
 | średnia | [DU/2009/1708](DU_2009_1708.md) Z3 | Brak trybu na wypadek niezwołania zjazdu przez radę lekarską |
 | średnia | [DU/2009/1708](DU_2009_1708.md) Z5 | Art. 77 (tymczasowe zawieszenie): niespójny adresat środka, nieistniejący „przewodniczący” rady, „sąd” sprzeczny z definicją i brak drogi zaskarżenia postanowienia Naczelnego Sądu Lekarskiego |
@@ -149,11 +168,22 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2009/417](DU_2009_417.md) Z4 | Komisja Odwoławcza traci skład z upływem kadencji, bez reguły ciągłości |
 | średnia | [DU/2008/1570](DU_2008_1570.md) Z4 | Oświadczenie o postępowaniu cywilnym we wniosku o świadczenie kompensacyjne jest albo puste, albo surowsze niż przesłanka odmowy |
 | średnia | [DU/2008/1570](DU_2008_1570.md) Z5 | Termin zapłaty kary pieniężnej liczony od „wydania” decyzji, choć decyzja wiąże i jest wykonalna od doręczenia |
+| średnia | [DU/2008/1227](DU_2008_1227.md) Z1 | Dwa punkty „29)” w art. 72 ust. 1 czynią niejednoznacznymi odesłania w art. 82 i art. 86f oraz zakres pojęcia „zezwolenie na inwestycję” |
+| średnia | [DU/2008/1227](DU_2008_1227.md) Z2 | Postępowanie zawieszone do czasu złożenia raportu po ustaleniu jego zakresu (art. 69 ust. 4) nie ma zakończenia |
+| średnia | [DU/2008/1227](DU_2008_1227.md) Z4 | Brak skutku niedokonania w terminie uzgodnienia zakresu prognozy (art. 53 ust. 1 i 3) |
+| średnia | [DU/2006/1592](DU_2006_1592.md) Z1 | Brak terminu na przedstawienie przez biuro lustracyjne IPN stanowiska w sprawach wszczętych na wniosek osoby lustrowanej |
+| średnia | [DU/2006/1592](DU_2006_1592.md) Z2 | Osoba lustrowana nadal nie może wnieść kasacji, choć TK uznał to wyłączenie za niekonstytucyjne |
+| średnia | [DU/2006/1592](DU_2006_1592.md) Z3 | Wyłączenie jawności danych wrażliwych pomija dane wskazane przez TK i opiera się na uchylonej ustawie |
+| średnia | [DU/2006/1592](DU_2006_1592.md) Z4 | Publikacja w BIP informacji o kandydacie, który nie objął funkcji, nie ma końca |
 | średnia | [DU/2006/1200](DU_2006_1200.md) Z2 | Kara z art. 35a pkt 11 nie obejmuje producentów pojazdów i salonów sprzedaży, na których art. 9ca ust. 2 nakłada obowiązki |
 | średnia | [DU/2006/1200](DU_2006_1200.md) Z3 | Wymagania jakościowe dla peletu i brykietu z biomasy (art. 3b–3d) nie mają zakazu, sankcji ani metod badań |
 | średnia | [DU/2006/1077](DU_2006_1077.md) Z1 | Mała SCE założona przez osoby fizyczne nie może spełnić wymogu art. 11 ust. 1 pkt 1 przy zgłoszeniu do rejestru |
 | średnia | [DU/2006/1077](DU_2006_1077.md) Z3 | Tryb wyboru przedstawicieli pracowników do rady nadzorczej albo administrującej SCE odsyła do „zakładów” w rozumieniu definicji i do nieistniejących regulaminów |
 | średnia | [DU/2006/1077](DU_2006_1077.md) Z4 | Środek przeciw nadużyciom (art. 100) nie działa w SCE, w której nie powołano organu przedstawicielskiego |
+| średnia | [DU/2006/550](DU_2006_550.md) Z1 | Liczbę zatrudnionych dla progu 50 pracowników liczy się od dnia, który jeszcze nie nastąpił |
+| średnia | [DU/2006/550](DU_2006_550.md) Z2 | Wybory uzupełniające nie mają organizatora ani terminu |
+| średnia | [DU/2006/550](DU_2006_550.md) Z3 | Po złożeniu wniosku o wybory nie biegnie żaden termin |
+| średnia | [DU/2006/550](DU_2006_550.md) Z4 | Nie wiadomo, czy przekazanie informacji na piśmie wymaga akceptacji rady i co zrobić, gdy rada jej odmawia |
 | średnia | [DU/2005/1485](DU_2005_1485.md) Z1 | Kontrola podmiotu prowadzącego leczenie substytucyjne nie ma wykonawcy ani trybu, a podstawa cofnięcia zezwolenia odsyła do dokumentu, którego ten tryb nie przewiduje |
 | średnia | [DU/2005/1485](DU_2005_1485.md) Z3 | Przepadek środków posiadanych bez uprawnienia orzeka „sąd”, ale ustawa nie wskazuje sądu ani trybu postępowania |
 | średnia | [DU/2005/1485](DU_2005_1485.md) Z4 | Przedsiębiorca, którego substancję wpisano do wykazu nowych substancji psychoaktywnych, ma termin na złożenie wniosku, ale ustawa nie określa statusu jego działalności do czasu wydania zezwolenia |

@@ -1,0 +1,227 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2010/226",
+ "tytul": "Ustawa z dnia 12 lutego 2010 r. o rekapitalizacji niektórych instytucji oraz o rządowych instrumentach stabilizacji finansowej",
+ "raport": "analizy/DU_2010_226.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2010_226.md": "968268dea669f2bdeb1a00020ab918a13940ee8d1d1df5d3d6d4eed13f43707d",
+  "dane/ustawy/2010/2010-0226-o-rekapitalizacji-niektorych-instytucji-oraz-o-rzadowych-instrumentach-stabiliza.md": "f4628a9ff6061b4e957b2055bea53454a824a63a647793cb37885d08c56087e7",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2010_226.json": "8d517be501690f88bb6f817f80f01ff2cde5997783ff5d755cddf3ba8d1ebb50"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista. Art. 6 ust. 4 każe odbyć zgromadzenie w 7 dni od ogłoszenia i wyłącza tylko art. 402 § 1 KSH. Sam termin 26 dni (art. 402¹ § 2 KSH) można uznać za uchylony przez przepis szczególny. Nie da się tak usunąć kolizji z dniem rejestracji: przypada on 16 dni przed zgromadzeniem, czyli przed ogłoszeniem. Żądanie zaświadczenia można zaś zgłosić dopiero po ogłoszeniu i najpóźniej dzień powszedni po dniu rejestracji. Akcjonariusz nie ma więc kiedy go uzyskać, a depozyt nie zdąży z wykazami. Uchwała warunkuje umowę gwarancji, więc ryzyko jej zaskarżenia uderza w bank i akcjonariuszy. W przymusowej restrukturyzacji ustawodawca wyłączył art. 402¹ § 2 wprost (art. 121 ustawy o BFG). Waga średnia, bo instrument jest wyjątkowy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Walne zgromadzenie zwołuje się w terminie 7 dni od dnia ogłoszenia o zwołaniu walnego zgromadzenia.",
+     "akt": "DU/2010/226",
+     "jednostka": "art. 6 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawo uczestniczenia w walnym zgromadzeniu spółki publicznej mają tylko osoby będące akcjonariuszami spółki na szesnaście dni przed datą walnego zgromadzenia",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 406¹ § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zgłoszone nie wcześniej niż po ogłoszeniu o zwołaniu walnego zgromadzenia i nie później niż w pierwszym dniu powszednim po dniu rejestracji uczestnictwa w walnym zgromadzeniu",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 406³ § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Walne zgromadzenie zwołane na 7 dni nie da się pogodzić z procedurą uczestnictwa w walnym zgromadzeniu spółki publicznej",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista. Zarząd ma umorzyć akcje w 60 dni, ale art. 9 ust. 3 wyłącza tylko dwa zdania art. 359 KSH. Nadal potrzebna jest uchwała walnego zgromadzenia o obniżeniu kapitału (art. 360 § 1 KSH), a umorzenie następuje dopiero z chwilą obniżenia (art. 360 § 4). Wezwanie wierzycieli trwa trzy miesiące (art. 456 § 1), a w banku zmiana statutu wymaga zezwolenia KNF (art. 34 ust. 2 Prawa bankowego). Wyjątek z art. 360 § 2 pkt 2 KSH wymaga kwoty do podziału, której instytucja z niedoborem kapitału zwykle nie ma. Zastąpienie uchwały zgromadzenia uchwałą zarządu (art. 455 § 3 KSH) nie obejmuje tego trybu. Cena z art. 10 ust. 2 pkt 2 liczy się od uchwały, której tu nie ma. Środek nadzorczy jest w praktyce niewykonalny w terminie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Umorzenia akcji dokonuje zarząd instytucji w terminie 60 dni od dnia otrzymania wniosku, o którym mowa w ust. 1a.",
+     "akt": "DU/2010/226",
+     "jednostka": "art. 9 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umorzenie akcji następuje z chwilą obniżenia kapitału zakładowego.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 360 § 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "wzywając wierzycieli do zgłoszenia roszczeń wobec spółki w terminie trzech miesięcy od dnia ogłoszenia",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 456 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Umorzenia akcji w trybie art. 9 nie da się przeprowadzić w 60 dni ani obliczyć ceny według wskazanej reguły",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2005/1538 art. 8a ust. 8",
+   "uzasadnienie": "Główny zarzut odpada, zostaje usterka redakcyjna. Do rachunków zbiorczych stosuje się odpowiednio przepisy dotyczące rachunków papierów wartościowych, o ile ustawa nie stanowi inaczej (art. 8a ust. 8 ustawy o obrocie). Art. 19f ust. 2 niczego odmiennego nie stanowi, więc blokada obejmuje także te rachunki. Ustawa o BFG wymienia je osobno, ale to nie uchyla tej reguły ogólnej. Wadliwe pozostają słowa „art. 2a ust. 2 tej ustawy”, które gramatycznie wskazują ustawę o obrocie, oraz niezręczny zwrot o rachunku samego podmiotu. Sens jest jednak jasny: art. 2a ust. 2 tej samej ustawy określa podmioty objęte instrumentem, a blokuje się rachunek, „na którym są zapisane te prawa”. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola stwierdziła brak przepisu ogólnego dla rachunków zbiorczych, a jest nim art. 8a ust. 8 ustawy o obrocie instrumentami finansowymi.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "O ile ustawa nie stanowi inaczej, do rachunków zbiorczych stosuje się odpowiednio przepisy dotyczące rachunków papierów wartościowych.",
+     "akt": "DU/2005/1538",
+     "jednostka": "art. 8a ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "podmiot prowadzący rachunek papierów wartościowych podmiotu, o którym w mowa w art. 2a ust. 2 tej ustawy, na którym są zapisane te prawa",
+     "akt": "DU/2010/226",
+     "jednostka": "art. 19f ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Blokada zdematerializowanych praw udziałowych pomija rachunki zbiorcze i zawiera błędne odesłanie",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2016/2259 art. 5 ust. 1, art. 7 ust. 2 i art. 11 ust. 1",
+   "uzasadnienie": "Zarzut broni się tylko częściowo i ma małą wagę. W art. 19b instrumenty obejmuje w imieniu Skarbu Państwa minister właściwy do spraw aktywów państwowych (ust. 3b). Akcje zbywa podmiot wykonujący z nich prawa, a inne nabyte mienie może zbyć organ, który nim gospodaruje (art. 11 ust. 1 i art. 5 ust. 1 ustawy o zasadach zarządzania mieniem państwowym). Obejmuje to także obligacje. Zostaje niezręczne określenie organu. W art. 19g rzeczywiście brakuje organu dla spółki zależnej z art. 19c ust. 1 pkt 3. Obowiązek zbycia ciąży jednak z mocy ustawy na samym podmiocie przejmującym (ust. 2 zd. 1), a państwo ma nad nim kontrolę właścicielską. Brak decyzji nakazowej nikogo nie pozbawia prawa, a przypadek jest bardzo rzadki.",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 5 ust. 1 ustawy o zasadach zarządzania mieniem państwowym oraz to, że art. 19g ust. 2 zd. 1 nakłada obowiązek zbycia wprost na podmiot przejmujący, przez co zawyżyła istotność.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Podmiot przejmujący prawa udziałowe, po ustaniu okoliczności, o których mowa w art. 19a ust. 1, zbywa prawa udziałowe, jeżeli jest to uzasadnione warunkami rynkowymi i finansowymi.",
+     "akt": "DU/2010/226",
+     "jednostka": "art. 19g ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "gospodarują nabytym lub powierzonym tym organom lub jednostkom mieniem Skarbu Państwa oraz mogą zbywać jego składniki",
+     "akt": "DU/2016/2259",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Akcje lub prawa z akcji w imieniu Skarbu Państwa zbywa podmiot uprawniony do wykonywania praw z akcji należących do Skarbu Państwa",
+     "akt": "DU/2016/2259",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Adresat obowiązku zbycia instrumentów i nakazu zbycia praw udziałowych jest niewyznaczalny",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka istnieje, ale jest czysto redakcyjna. Art. 5 ust. 2 mówi o akcjach „instytucji finansowej”, choć gwarancję można zastosować tylko wobec „instytucji” (art. 2a ust. 1), a to dwa różne pojęcia z art. 2 pkt 11 i 12. Art. 10a ust. 1 mówi o zbyciu „instrumentów rekapitalizacji”, które według art. 2a ust. 1 są formami wsparcia, a nie papierami. Wykładnia daje jeden wynik. Umowa z art. 6 jest zawierana z instytucją, więc chodzi o jej akcje. Zbyć można tylko akcje lub obligacje nabyte na podstawie art. 3 ust. 5, a minister działa w imieniu Skarbu Państwa (art. 6 ust. 1a). Nikt nie traci prawa ani pieniędzy. Wystarczy poprawka przy innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Szczegółowe warunki wykonania gwarancji, w tym warunki emisji akcji instytucji finansowej oraz ich objęcia przez Skarb Państwa, określa umowa, o której mowa w art. 6 ust. 5.",
+     "akt": "DU/2010/226",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "mogą być zastosowane wyłącznie w odniesieniu do instytucji.",
+     "akt": "DU/2010/226",
+     "jednostka": "art. 2a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zbycie instrumentów rekapitalizacji nabytych lub objętych przez ministra właściwego do spraw instytucji finansowych",
+     "akt": "DU/2010/226",
+     "jednostka": "art. 10a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Terminy użyte niezgodnie z definicjami legalnymi ustawy",
+   "waga_s003": "niska"
+  },
+  "Z6": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłania są niedokładne, ale skutek jest znikomy. Art. 3 ust. 5 wiąże wszystkie trzy rodzaje instrumentów z art. 52 i 63 rozporządzenia 575/2013, choć według art. 2 pkt 9 ustawy kapitał podstawowy Tier I opiera się na art. 28, 29 i 31. Zgoda z art. 127 ust. 1 Prawa bankowego i art. 110ea ust. 1 ustawy o obrocie nie obejmuje kapitału podstawowego Tier I. Warunki dla tych instrumentów wskazuje jednak sama definicja w art. 2 pkt 9, a KNF i tak uczestniczy w całej procedurze: nakazuje zwiększenie funduszy, opiniuje umowę i nadzoruje jej wykonanie (art. 3 ust. 1, art. 6 ust. 3a, art. 7a). Trudno wskazać kogoś, kto przez tę niezręczność coś traci. Wystarczy korekta przy okazji.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisała wadę, ale uznała ją za istotną, choć sama przyznała niską wagę i nie wskazała nikogo, kto ponosi stratę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "instrumenty w kapitale podstawowym Tier I – instrumenty kapitałowe spełniające warunki określone w art. 28 ust. 1–4, art. 29 ust. 1–5 lub art. 31 ust. 1 rozporządzenia 575/2013;",
+     "akt": "DU/2010/226",
+     "jednostka": "art. 2 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "zgodnie z art. 52 i art. 63 rozporządzenia 575/2013, jako instrumenty w kapitale podstawowym Tier I",
+     "akt": "DU/2010/226",
+     "jednostka": "art. 3 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "kwalifikuje się jako instrumenty dodatkowe w Tier I, o których mowa w art. 52 rozporządzenia nr 575/2013, oraz instrumenty w Tier II, o których mowa w art. 63 rozporządzenia nr 575/2013, po uzyskaniu zgody Komisji Nadzoru Finansowego.",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 127 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłania dotyczące instrumentów w kapitale podstawowym Tier I wskazują przepisy, które ich nie obejmują",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.4,
+ "koszt_usd": 1.13,
+ "proby": 1
+}

@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2011/112",
+ "tytul": "Ustawa z dnia 5 stycznia 2011 r. - Kodeks wyborczy",
+ "raport": "analizy/DU_2011_112.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2011_112.md": "393b9c6618a50f50a4469202be19a93b1ed9ee46bbeea8f5850c99424138a0f5",
+  "dane/ustawy/2011/2011-0112-kodeks-wyborczy.md": "63a04a8d22cb39a5338aebfb94488a0958c93d12bc8dc71946964754656195fd",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2011_112.json": "5e4e7ec51970c0e5cc47c2d9ca9ab49e9f730ed0d5c1c3c8e2a20a0fd7110d4c"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest prawdziwa. Art. 492 § 2 i § 2a dzielą przyczyny wygaśnięcia mandatu między radę i komisarza, ale pomijają pkt 4. Art. 492a § 2 wiąże obwieszczenie z doręczeniem odpisu orzeczenia sądu, więc nie obejmuje utraty obywatelstwa, wieku ani limitu dwóch wyborów z art. 11 § 4. Dla radnego te same sytuacje rozstrzyga rada (art. 383 § 2) ze skargą do sądu (art. 384 § 1), co wskazuje na przeoczenie. Mandat wygasa z mocy prawa, lecz nikt nie ma podstawy, by to stwierdzić przed zarządzeniem wyborów przedterminowych. Art. 101 u.s.g. pozwala zaskarżyć uchwałę rady, ale nie daje radzie kompetencji do jej podjęcia. Odmowa rejestracji kandydata ogranicza liczbę przypadków, nie usuwa jednak późniejszej utraty prawa ani błędu. Sprawy będą rzadkie, ale spór dotyczy tego, kto kieruje gminą.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wygaśnięcie mandatu wójta z przyczyn, o których mowa w § 1 pkt 1, 2 i 5 – z wyjątkiem powodów wskazanych w art. 27 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, stwierdza rada gminy, w drodze uchwały",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 492 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "O wygaśnięciu mandatu wójta z przyczyny, o której mowa w art. 492 § 1 pkt 4, informuje komisarz wyborczy, w drodze obwieszczenia, w terminie 14 dni od dnia doręczenia odpisu, o którym mowa w § 1.",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 492a § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wygaśnięcie mandatu radnego z przyczyn, o których mowa w § 1 pkt 2 – z wyjątkiem powodów wskazanych w art. 10 § 2 i art. 11 § 2, oraz pkt 3, 5 i 7, stwierdza rada, w drodze uchwały",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 383 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak organu i trybu stwierdzenia wygaśnięcia mandatu wójta z powodu braku prawa wybieralności z przyczyn innych niż orzeczenie sądu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się co do chwili pomniejszenia. Art. 148 § 1 i 2 łączy skutek z odrzuceniem sprawozdania „lub” odrzuceniem skargi. Można to czytać tak, że wystarcza samo postanowienie PKW, albo tak, że trzeba czekać na Sąd Najwyższy. Art. 145 § 7 w sprawie przekazania postanowienia urzędowi skarbowemu wprost każe czekać, a art. 148 tego nie mówi. Terminy mogą się zbiec: 3 miesiące na sprawozdanie, 6 na badanie, a dotacja ma być wypłacona w 9 miesięcy od wyborów (art. 150 § 6). Słabszy jest zarzut o losie potrąconej kwoty: po uznaniu skargi PKW przyjmuje sprawozdanie (art. 145 § 6), więc podstawa pomniejszenia odpada i należy się pełna kwota. Brakuje jednak terminu wyrównania. Chodzi o finansowanie partii, a spór jest przewidywalny.",
+   "uwaga_do_kontroli": "Kontrola przyjęła cały zarzut braku wyrównania, choć przyjęcie sprawozdania po wygranej skardze (art. 145 § 6) usuwa podstawę pomniejszenia i brakuje tylko terminu wypłaty.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W razie odrzucenia przez Państwową Komisję Wyborczą sprawozdania finansowego lub odrzucenia skargi, o której mowa w art. 145 § 1, przysługująca partii politycznej lub komitetowi wyborczemu wyborców dotacja",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 148 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "uznającego odwołanie lub skargę pełnomocnika finansowego za niezasadne, organ, któremu przedłożono sprawozdanie finansowe, przekazuje postanowienie o jego odrzuceniu naczelnikowi urzędu skarbowego",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 145 § 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dotacja podmiotowa jest wypłacana w terminie 9 miesięcy od dnia wyborów.",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 150 § 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niejasny moment pomniejszenia dotacji i subwencji przy zaskarżeniu odrzucenia sprawozdania („odrzucenie skargi” zamiast jej nieuwzględnienia)",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Sprzeczność jest rzeczywista. Art. 148 § 1 i 3 zakłada, że po odrzuceniu sprawozdania dotacja z art. 151 nadal przysługuje, pomniejszona najwyżej o 75 %. Art. 151 § 3 daje ją tylko do wysokości wydatków ze sprawozdania przyjętego przez PKW, a przyjęcie i odrzucenie to rozłączne rozstrzygnięcia (art. 144 § 1). Przy odrzuceniu wychodzi więc zero. Pierwsza wykładnia odbiera znaczenie słowu „przyjętym”, druga odesłaniom do art. 151 w art. 148. Bliźniaczy art. 150 § 3 dla Sejmu i Senatu nie ma wymogu przyjęcia, więc nie widać powodu różnicy. Żadna reguła w Kodeksie nie wskazuje pierwszeństwa. Partia lub komitet z mandatami w Parlamencie Europejskim może stracić całą dotację albo tylko jej część, zależnie od wyboru wykładni.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dotacja podmiotowa przysługuje wyłącznie do wysokości wydatków uwidocznionej w sprawozdaniu finansowym przyjętym przez Państwową Komisję Wyborczą.",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 151 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie może przekraczać 75 % wysokości dotacji, o której mowa w art. 150 § 1 albo art. 151 § 1",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 148 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dotacja podmiotowa przysługuje wyłącznie do wysokości wydatków uwidocznionej w sprawozdaniu finansowym.",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 150 § 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Sprzeczność między art. 151 § 3 a art. 148 co do dotacji po wyborach do Parlamentu Europejskiego przy odrzuconym sprawozdaniu",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka istnieje, ale jest czysto teoretyczna. Kandydatów wskazują tylko kluby (art. 157 § 4a), z jednego klubu może wejść najwyżej 3 członków (§ 4b), a losowanie przewidziano wyłącznie dla dwóch klubów (§ 4c). Przy jednym klubie PKW miałaby najwyżej 5 z 9 członków, czyli mniej niż 2/3 pełnego składu (art. 161 § 4). Wymagałoby to jednak Sejmu, w którym działa najwyżej jeden klub. Posłowie mają silny interes w tworzeniu klubów, a Sejm miałby do 150 dni od wyborów (art. 158 § 1a) na utworzenie klubu lub zmianę ustawy. Ustawodawca uregulował najmniejszy układ, jaki realnie zakładał. Brak zgłoszenia kandydata przez istniejący klub to kwestia niewykonania przepisu, a nie braku trybu. Warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wykazała lukę i zawyżoną wagę, ale mimo to uznała sprawę za istotną, nie oceniając, że Sejm z najwyżej jednym klubem to przypadek czysto teoretyczny.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku gdy w danej kadencji Sejmu są dwa kluby parlamentarne lub poselskie, pozostałego kandydata do części Państwowej Komisji Wyborczej, o której mowa w § 2 pkt 3, wyłania się w drodze losowania",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 157 § 4c",
+     "zgodny": true
+    },
+    {
+     "tekst": "spośród wskazanych przez jeden klub parlamentarny lub poselski, nie może być większa niż 3, z zastrzeżeniem § 4c.",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 157 § 4b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członkostwo osób powołanych w myśl art. 157 § 2 pkt 3 wygasa z mocy prawa po upływie 150 dni od dnia wyborów do Sejmu.",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 158 § 1a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu obsady miejsc w PKW wskazywanych przez Sejm, gdy w Sejmie działa mniej niż dwa kluby",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.685,
+ "proby": 1
+}

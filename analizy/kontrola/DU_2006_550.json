@@ -1,0 +1,192 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2006/550",
+ "tytul": "Ustawa z dnia 7 kwietnia 2006 r. o informowaniu pracowników i przeprowadzaniu z nimi konsultacji",
+ "raport": "analizy/DU_2006_550.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2006_550.md": "aba4e0008899778ffdf8cdac8067cdb1f62309cba09337683466a2e148a025b8",
+  "dane/ustawy/2006/2006-0550-o-informowaniu-pracownikow-i-przeprowadzaniu-z-nimi-konsultacji.md": "d0add85768b71f3bc8b0f7ab5cfea08725f2d839965899e321e315b941ab89d3",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2006_550.json": "f7768389f1505f2b35e2fb8861f010ceaab46ae309910a4b98f3056b00b2161b"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna co do progu 50 pracowników. Jedyna reguła liczenia (art. 7 ust. 1) cofa się od dnia powiadomienia o wyborach. Obowiązek z art. 7 ust. 5 powstaje wcześniej, a wyborów może w ogóle nie być, bo zależą od wniosku (art. 8 ust. 1). Możliwe są dwa rozsądne odczytania: bieżący stan zatrudnienia albo średnia z ostatnich 6 miesięcy. U rosnącego pracodawcy daje to różnicę kilku miesięcy, a za brak informacji grozi kara (art. 19 ust. 1 pkt 2). Nie broni się zarzut dotyczący 10% z art. 8 ust. 1: poparcie wniosku naturalnie ocenia się według stanu z dnia jego złożenia. Skutek łagodzi to, że pracownicy mogą złożyć wniosek także bez informacji pracodawcy.",
+   "uwaga_do_kontroli": "Kontrola potwierdziła całość, choć zarzut dotyczący progu 10% z art. 8 ust. 1 rozwiązuje zwykła wykładnia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w okresie ostatnich 6 miesięcy przed dniem powiadomienia o wyborach członków rady pracowników",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po osiągnięciu wielkości zatrudnienia, o której mowa w art. 1 ust. 2, pracodawca niezwłocznie podaje tę informację do wiadomości pracowników",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 7 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie podaje informacji, o której mowa w art. 7 ust. 5",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 19 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Liczbę zatrudnionych dla progu 50 pracowników liczy się od dnia, który jeszcze nie nastąpił",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2007/589 art. 11 ust. 1 pkt 8 (wystąpienie lub polecenie inspekcji pracy; nie ustala terminu wyborów)",
+   "uzasadnienie": "Zasadna. Art. 12 ust. 2 odsyła tylko do art. 9 i 10, a pomija art. 8, czyli wniosek i powiadomienie. Organizatora da się ustalić z wykładni: jest nim pracodawca (art. 6, art. 10 ust. 2, art. 19 ust. 1 pkt 3). Nie wiadomo jednak, czy potrzebny jest wniosek 10% pracowników ani kiedy wybory mają się odbyć. Termin z art. 10 ust. 3 biegnie od ustalenia regulaminu, a nie od powstania wakatu. Odejście członka z pracy w czteroletniej kadencji jest częste, a w radzie 3-osobowej każdy wakat obniża skład poniżej ustawowej liczby. Inspekcja pracy może skierować wystąpienie lub wydać polecenie, ale nie usuwa to luki co do terminu i wniosku.",
+   "uwaga_do_kontroli": "Kontrola nie zauważyła, że wbrew znalezisku ustawa o samorządzie załogi reguluje w art. 19, kto może zainicjować wybory uzupełniające, i pominęła środki inspekcji pracy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przeprowadza się wybory uzupełniające na zasadach określonych w art. 9 i 10",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie później niż w terminie 30 dni od dnia jego ustalenia",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 10 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "w celu przeprowadzenia wyborów uzupełniających – rada pracownicza może inicjować powołanie komisji wyborczej",
+     "akt": "DU/1981/123",
+     "jednostka": "art. 19",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wybory uzupełniające nie mają organizatora ani terminu",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2007/589 art. 11 ust. 1 pkt 8 (wystąpienie lub polecenie inspekcji pracy; nie ustala terminu wyborów)",
+   "uzasadnienie": "Zasadna. Po złożeniu wniosku z art. 8 ust. 1 nie biegnie żaden termin. Art. 8 ust. 2 liczy 30 dni wstecz od wyborów, a terminy z art. 10 ust. 2 i 3 zależą od przekazania i ustalenia regulaminu, czyli od działania samego pracodawcy. Może on więc odwlekać powstanie rady, a pracownicy tracą w tym czasie prawo do informacji i konsultacji. Droga sądowa z art. 16 ust. 3 nie obejmuje wyborów. Skrajną zwłokę można karać na podstawie art. 19 ust. 1 pkt 3, a inspekcja pracy może skierować wystąpienie lub wydać polecenie. Bez terminu trudno jednak wskazać dzień naruszenia. Brak górnej granicy w art. 10 ust. 6 to problem poboczny.",
+   "uwaga_do_kontroli": "Kontrola nie skorygowała twierdzenia, że jedynym środkiem jest odpowiedzialność za wykroczenie, choć inspekcja pracy może też skierować wystąpienie lub wydać polecenie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wybory członków rady pracowników organizuje pracodawca na pisemny wniosek grupy co najmniej 10% pracowników",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku nieuzgodnienia regulaminu w terminie 30 dni od dnia jego przekazania regulamin ustala pracodawca",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "skierowania wystąpienia lub wydania polecenia w razie stwierdzenia innych naruszeń niż wymienione w pkt 1–7",
+     "akt": "DU/2007/589",
+     "jednostka": "art. 11 ust. 1 pkt 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Po złożeniu wniosku o wybory nie biegnie żaden termin",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 13 ust. 3 wymienia trzy formy obok siebie, a zgody rady wymaga „wybór formy”, bez wyjątku dla pisma. Gdy strony nie ustalą formy (art. 5 ust. 1 pkt 1b), art. 5 ust. 4 odsyła do ustawy, czyli znów do wymogu zgody. Odczytanie, że pismo jest formą domyślną, jest rozsądne, ale nie wynika z tekstu. Odmowa każdej formy to przypadek skrajny. Realny jest za to spór, w którym pracodawca chce przekazać papier, a rada żąda plików, albo rada milczy. Pracodawca nie wie wtedy, czy skutecznie poinformował radę, a za brak informacji grozi kara (art. 19 ust. 1 pkt 4). Opóźniają się też konsultacje. Wystarczy wskazać formę rezerwową.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Pracodawca przekazuje informacje na piśmie lub w formie dokumentowej lub elektronicznej",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 13 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wybór formy wymaga uprzedniej akceptacji rady pracowników.",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 13 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niedokonania ustaleń, o których mowa w ust. 1 i 2, stosuje się przepisy ustawy.",
+     "akt": "DU/2006/550",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, czy przekazanie informacji na piśmie wymaga akceptacji rady i co zrobić, gdy rada jej odmawia",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale błaha. Objaśnienie do pkt 4 wzoru wymienia tylko art. 3 ust. 1 pkt 1, 2 lub 3, choć liczbę członków rady można też ustalić z pracodawcą (art. 5 ust. 2 pkt 1). Nikt przez to nie traci prawa ani pieniędzy. Informacja z art. 18 służy ministrowi, a art. 19 nie przewiduje kary za jej błędne wypełnienie. Odstępstwo i tak można opisać w pkt 6 wzoru, który pyta o ustalenia na podstawie art. 5 ust. 1 i 2. Objaśnienie warto uzupełnić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Ad 4 - wskazać podstawę prawną, tj. art. 3 ust. 1 pkt 1, 2 lub 3.",
+     "akt": "DU/2006/550",
+     "jednostka": "załącznik, objaśnienie",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zakres ustaleń przyjętych przez radę pracowników z pracodawcą na podstawie art. 5 ust. 1 i 2",
+     "akt": "DU/2006/550",
+     "jednostka": "załącznik, pkt 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Objaśnienie do wzoru informacji pomija liczbę członków rady ustaloną z pracodawcą",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.503,
+ "proby": 1
+}

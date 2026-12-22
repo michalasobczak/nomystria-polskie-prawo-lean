@@ -1,0 +1,221 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2011/714",
+ "tytul": "Ustawa z dnia 12 maja 2011 r. o Krajowej Radzie Sądownictwa",
+ "raport": "analizy/DU_2011_714.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2011_714.md": "6781771896bd6672b45fe9c2bd8c6066108467443c4013523cce9f34aebf036a",
+  "dane/ustawy/2011/2011-0714-o-krajowej-radzie-sadownictwa.md": "cbbede9da922da79a8be1abb1fdca10443f8c14e18ace195dde92437f3b78a0f",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2011_714.json": "593d977b2eb5b71adeaed23dd1a6180f502e2e472e61d6dca4b5228c59cebf8f"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2011/714 art. 11e ust. 3 (rozstrzyga tylko długość kadencji)",
+   "uzasadnienie": "Zarzut broni się co do ustalania listy kandydatów. Art. 11e ust. 2 każe przy wyborze uzupełniającym stosować cały art. 11d, a ten zakłada piętnaście miejsc. Liczbę kandydatów da się rozsądnie dopasować do liczby wolnych mandatów, więc wybór piętnastu osób na jedno miejsce nie grozi. Kolizji kadencji też nie ma, bo art. 11e ust. 3 jest przepisem szczególnym. Wykładnia nie rozstrzyga jednak, co zrobić z gwarancją co najmniej jednego kandydata każdego klubu (art. 11d ust. 4), gdy mandat jest jeden, a klubów kilka. Komisja musi wtedy pominąć gwarancję albo ułożyć listę dłuższą niż liczba miejsc. Kluby tracą pewność swojego prawa, a wybór członka organu konstytucyjnego można podważać. Opróżnienie mandatu w toku kadencji jest zdarzeniem przewidywalnym.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola uznała za wadę także kolizję kadencji, którą usuwa art. 11e ust. 3 jako przepis szczególny.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "do wyboru członka Rady stosuje się przepisy art. 9a ust. 1 i 2 oraz art. 11d.",
+     "akt": "DU/2011/714",
+     "jednostka": "art. 11e ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "na liście uwzględnia się co najmniej jednego kandydata wskazanego przez każdy klub poselski",
+     "akt": "DU/2011/714",
+     "jednostka": "art. 11d ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kadencja członka Rady wybranego w związku z potrzebą ponownego obsadzenia mandatu upływa z dniem zakończenia kadencji członków Rady wybranych spośród sędziów.",
+     "akt": "DU/2011/714",
+     "jednostka": "art. 11e ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wybór uzupełniający członka Rady spośród sędziów odsyła wprost do procedury przewidzianej wyłącznie dla wyboru piętnastu członków",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2011/714 art. 5 ust. 1 pkt 3 i art. 22 ust. 1",
+   "uzasadnienie": "Przepis jest niedopracowany, ale daje się stosować. Art. 37a ust. 1 odsyła do trybu z art. 5 ust. 1 pkt 3, w którym lustrację zarządza Rada. Naturalny wniosek jest taki, że Rada organizuje też losowanie, a termin biegnie od wyznaczenia wizytatorów. Szczegóły może określić regulamin (art. 22 ust. 1). Obowiązek wizytatorów wynika wprost z ustawy, bo to oni „dokonują” lustracji. Art. 37a jest przepisem szczególnym wobec art. 5 ust. 3, więc kolizji nie ma. Brak skutku przekroczenia sześćdziesięciu dni oznacza zwykły termin porządkowy: lustrację nadal trzeba przeprowadzić, a asesor zachowuje gwarancję. Trwałe zablokowanie konkursu wymagałoby odmowy wykonania ustawowego obowiązku. Wskazanie organu losującego, jak w art. 106xa § 3 Prawa o ustroju sądów powszechnych, warto dodać przy okazji.",
+   "uwaga_do_kontroli": "Kontrola pominęła, że art. 37a jest przepisem szczególnym wobec art. 5 ust. 3, a lustrację w trybie art. 5 ust. 1 zarządza Rada, więc wagę luki zawyżyła.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W takim przypadku lustracji pracy asesora sądowego dokonuje trzech sędziów wizytatorów wyznaczonych w drodze losowania",
+     "akt": "DU/2011/714",
+     "jednostka": "art. 37a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada może zarządzić przeprowadzenie:",
+     "akt": "DU/2011/714",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada określa w regulaminie szczegółowy tryb swojego działania",
+     "akt": "DU/2011/714",
+     "jednostka": "art. 22 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Lustracja pracy asesora z art. 37a: nie wiadomo, kto losuje wizytatorów, od kiedy biegnie termin i co się dzieje, gdy go przekroczono",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2002/1269 art. 29 § 1 pkt 4; DU/2009/157 art. 33a ust. 11, 14 i 15",
+   "uzasadnienie": "Niespójność słów istnieje, ale opisany scenariusz jest uregulowany. Do powołania asesora w sądzie administracyjnym stosuje się odpowiednio przepisy o powołaniu sędziego sądu powszechnego (art. 29 § 1 pkt 4 Prawa o ustroju sądów administracyjnych), a więc także art. 43 ust. 2, art. 45a i art. 45b. Asesor w sądzie powszechnym nie przechodzi przed Radą konkursu kilku osób na jedno miejsce. Aplikanci wybierają stanowiska z listy, a Rada może tylko zgłosić sprzeciw (art. 33a ustawy o Krajowej Szkole Sądownictwa i Prokuratury). Częściowa prawomocność i umorzenie odwołań konkurentów nie są tam więc potrzebne. Zostaje pominięcie mianowania w art. 45 ust. 2 i słowo „powołania” w art. 45a. Rada może jednak ponownie rozpatrzyć sprawę z urzędu (art. 45 ust. 1), więc skutek jest niewielki.",
+   "uwaga_do_kontroli": "Kontrola uznała wadę za istotną, choć odesłanie z art. 29 § 1 pkt 4 Prawa o ustroju sądów administracyjnych obejmuje cały scenariusz, a trybu sprzeciwu z art. 33a ustawy o Krajowej Szkole w ogóle nie sprawdziła.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "do postępowania w przedmiocie powołania do pełnienia urzędu na stanowisku asesora sądowego stosuje się odpowiednio przepisy o postępowaniu w przedmiocie powołania do pełnienia urzędu na stanowisku sędziego sądu",
+     "akt": "DU/2002/1269",
+     "jednostka": "art. 29 § 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "może zgłosić sprzeciw wobec mianowania egzaminowanego aplikanta aplikacji sędziowskiej na asesora sądowego.",
+     "akt": "DU/2009/157",
+     "jednostka": "art. 33a ust. 14",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku ujawnienia nowych okoliczności Rada może z urzędu lub na wniosek uczestnika postępowania ponownie rozpatrzyć sprawę.",
+     "akt": "DU/2011/714",
+     "jednostka": "art. 45 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepisy o skutkach powołania i o ponownym rozpatrzeniu sprawy niekonsekwentnie obejmują trzy tryby obsadzania stanowisk: sędziego, asesora w sądzie administracyjnym i asesora w sądzie powszechnym",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny. Art. 20 ust. 2 nakazuje zwołać posiedzenie na wniosek jednej trzeciej członków lub Ministra Sprawiedliwości, ale nie podaje terminu ani osoby, która zrobi to za bezczynnego Przewodniczącego. Wiceprzewodniczący zastępują go tylko w czasie nieobecności albo z jego upoważnienia (art. 17 ust. 2). Tryb zastępczy z art. 20 ust. 3–5 dotyczy wyłącznie zwolnienia stanowiska. Wykładnia daje obowiązek niezwłocznego działania, lecz nie daje środka, gdy obecny Przewodniczący odmawia. Regulamin może ustalić termin, ale ustawową kompetencję do zwoływania ma Przewodniczący. Wnioskodawcy tracą wtedy realną możliwość zwołania obrad, a Rada może nie podejmować uchwał, także w sprawach kandydatów. Zdarzy się to rzadko, ale w sporze wewnątrz Rady jest do przewidzenia. Prezydium nie załatwi spraw indywidualnych (art. 16 ust. 4).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Ponadto posiedzenia plenarne Rady zwołuje się na wniosek co najmniej jednej trzeciej jej członków oraz na wniosek Ministra Sprawiedliwości.",
+     "akt": "DU/2011/714",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w czasie nieobecności Przewodniczącego wykonują w jego zastępstwie czynności wymienione w ust. 1",
+     "akt": "DU/2011/714",
+     "jednostka": "art. 17 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "z wyjątkiem załatwiania spraw indywidualnych",
+     "akt": "DU/2011/714",
+     "jednostka": "art. 16 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek zwołania posiedzenia Rady na wniosek nie ma terminu ani trybu zastępczego",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka istnieje, ale jej skutek jest znikomy. Art. 14 ust. 2 nakazuje zawiadomić organ wybierający tylko o zrzeczeniu się mandatu, bo oświadczenie trafia wyłącznie do Przewodniczącego. Pozostałe zdarzenia są urzędowo znane albo jawne. Nic nie zabrania Przewodniczącemu zawiadomić Marszałka Sejmu, a jako organizator pracy Rady ma do tego podstawę (art. 17 ust. 1). Argument o terminach biegnących bez wiedzy organu jest chybiony: dwa miesiące z art. 14 ust. 3 dotyczą tylko posłów i senatorów, a o wygaśnięciu ich mandatów Sejm i Senat wiedzą same. Przy sędziach Marszałek ma działać „niezwłocznie” (art. 11e ust. 1), więc żaden sztywny termin nie przepada. Obowiązek zawiadomienia warto dopisać przy okazji innej zmiany.",
+   "uwaga_do_kontroli": "Kontrola powiązała lukę z terminem z art. 14 ust. 3, choć dotyczy on tylko posłów i senatorów, i mimo niskiej wagi uznała sprawę za istotną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przewodniczący powiadamia niezwłocznie organ, który dokonał wyboru członka.",
+     "akt": "DU/2011/714",
+     "jednostka": "art. 14 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wybór nowego członka Rady spośród posłów lub senatorów powinien być dokonany w terminie dwóch miesięcy od dnia wygaśnięcia mandatu.",
+     "akt": "DU/2011/714",
+     "jednostka": "art. 14 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak obowiązku zawiadomienia organu wybierającego o wygaśnięciu mandatu z przyczyn innych niż zrzeczenie się",
+   "waga_s003": "niska"
+  },
+  "Z6": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale tylko redakcyjna. Art. 36 ust. 1 wymienia „starszego radcę” Prokuratorii Generalnej Rzeczypospolitej Polskiej. Ustawa o tej Prokuratorii zna radców i referendarzy, a starszego radcę wspomina jedynie w przepisach przejściowych, jako stanowisko w dawnej Prokuratorii Generalnej Skarbu Państwa (np. art. 128 ust. 1). Zbędny element wyliczenia nikomu nie odbiera prawa ani nie utrudnia postępowania. Radcowie i wiceprezesi są wymienieni osobno, więc obowiązek zawiadomienia Prezesa Prokuratorii działa bez przeszkód. Wystarczy skreślić te wyrazy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zajmujące stanowisko prokuratora, radcy, starszego radcy lub wiceprezesa Prokuratorii Generalnej Rzeczypospolitej Polskiej",
+     "akt": "DU/2011/714",
+     "jednostka": "art. 36 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "okres zatrudnienia w Prokuratorii Generalnej Skarbu Państwa na stanowisku radcy lub starszego radcy, wiceprezesa i Prezesa",
+     "akt": "DU/2016/2261",
+     "jednostka": "art. 128 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa wymienia nieistniejące stanowisko „starszego radcy” Prokuratorii Generalnej Rzeczypospolitej Polskiej",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": 1.141,
+ "proby": 1
+}

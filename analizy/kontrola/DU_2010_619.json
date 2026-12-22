@@ -1,0 +1,204 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2010/619",
+ "tytul": "Ustawa z dnia 30 kwietnia 2010 r. o Polskiej Akademii Nauk",
+ "raport": "analizy/DU_2010_619.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2010_619.md": "d199383f1fa496ef1bee3f9cc6c62f8a98a0b59f2c8fa35a43f1b7003afcab39",
+  "dane/ustawy/2010/2010-0619-o-polskiej-akademii-nauk.md": "8aa50b3954393fae16d7b57233c007a4a8e0879cb26d566567ec9b51c3006f90",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2010_619.json": "41f93c859eef38105934e6167bea2ee524dd28152e03b26a9874cdc6aa9db206"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna. Art. 24 ust. 3 ustala próg 1 000 000 zł dla rozporządzania aktywami Akademii, ale przy oddaniu ich do korzystania wymienia „uczelnię publiczną”. Ten sam błąd jest w ustawie nowelizującej (art. 78 pkt 1 lit. b), więc nie powstał przy konwersji. Dosłownie najem mienia Akademii podlega ogólnemu progowi 200 000 zł z art. 38 ust. 2 ustawy o zasadach zarządzania mieniem państwowym. Umowa bez wymaganej zgody jest nieważna (art. 38 ust. 4). Wykładnia poprawiająca omyłkę jest rozsądna, ale nie jest bezpieczna: strona, która chce podważyć umowę, może powołać się na jasny tekst i przepis ogólny. Spór dotyczy umów wartych od 200 000 do 1 000 000 zł, a więc zwykłych wieloletnich najmów. Naprawa wymaga zamiany dwóch wyrazów.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dokonanie przez Akademię czynności prawnej w zakresie rozporządzenia składnikami aktywów trwałych oraz dokonanie przez uczelnię publiczną czynności prawnej w zakresie oddania tych składników do korzystania innemu podmiotowi",
+     "akt": "DU/2010/619",
+     "jednostka": "art. 24 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dokonanie przez państwową osobę prawną czynności prawnej w zakresie oddania składników, o których mowa w ust. 1, do korzystania innemu podmiotowi, na okres dłuższy niż 180 dni w roku kalendarzowym, wymaga zgody, jeżeli wartość rynkowa przedmiotu czynności prawnej przekracza 200 000 złotych",
+     "akt": "DU/2016/2259",
+     "jednostka": "art. 38 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Czynność prawna dokonana z naruszeniem obowiązku określonego w ust. 1 lub 2 jest nieważna.",
+     "akt": "DU/2016/2259",
+     "jednostka": "art. 38 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zgoda na oddanie aktywów trwałych Akademii do korzystania jest uregulowana dla „uczelni publicznej” zamiast dla Akademii",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka jest realna. Art. 115 ust. 1 pozwala zawiesić pracownika już w toku postępowania wyjaśniającego, a art. 116 ust. 1 pozwala wtedy obniżyć mu pensję. Wyrównanie z art. 116 ust. 2 obejmuje jednak tylko zakończenie postępowania dyscyplinarnego lub karnego. Art. 115 ust. 1 wymienia te postępowania osobno, więc trudno uznać je za jedno. Kodeks pracy nie daje pewnej podstawy: art. 80 wymaga wyraźnego przepisu, by płacić za czas bez pracy, a zastosowanie art. 81 § 1 jest sporne. Wnioskowanie z większego na mniejsze przemawia za pracownikiem, bo skoro płaci się uniewinnionemu, to tym bardziej temu, komu nie postawiono zarzutów. Pracownik musiałby jednak przekonać do tego sąd. Może stracić część pensji nawet za kilka miesięcy (art. 115 ust. 3).",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła najsilniejszy kontrargument, czyli wnioskowanie z większego na mniejsze z art. 116 ust. 2, oraz art. 80 Kodeksu pracy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przeciwko któremu wszczęto postępowanie karne lub dyscyplinarne, a także w toku postępowania wyjaśniającego",
+     "akt": "DU/2010/619",
+     "jednostka": "art. 115 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli postępowanie dyscyplinarne lub karne zakończy się umorzeniem z braku dowodów winy albo wydaniem orzeczenia lub wyroku uniewinniającego, pracownikowi naukowemu lub badawczo-technicznemu należy wypłacić pozostałą część pełnego wynagrodzenia.",
+     "akt": "DU/2010/619",
+     "jednostka": "art. 116 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Za czas niewykonywania pracy pracownik zachowuje prawo do wynagrodzenia tylko wówczas, gdy przepisy prawa pracy tak stanowią.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 80",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak wyrównania wynagrodzenia pracownika zawieszonego w toku postępowania wyjaśniającego, gdy postępowanie nie zakończyło się wnioskiem dyscyplinarnym",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik zależy od rozporządzeń. Ustawa rzeczywiście wymienia likwidatora tylko w art. 49 ust. 2 pkt 3 i nie mówi, kto go wyznacza. Art. 69 każe jednak określić w rozporządzeniu szczegółowy tryb likwidacji, a art. 49 ust. 5 pkt 5 warunki wykreślenia z rejestru. Jeżeli te akty wskazują, kto powołuje likwidatora, wniosek o wykreślenie ma kto złożyć i zostaje głównie wątpliwość, czy taka regulacja nie powinna być w ustawie. Jeżeli milczą, końcowy etap likwidacji nie ma jasno wskazanego wykonawcy. Zarzut jest też za szeroki. Instytut nie traci reprezentacji, bo oświadczenia woli nadal składa dyrektor (art. 46 ust. 2). Przepis o wniosku likwidatora dotyczy rejestru instytutów, a nie pomocniczych jednostek naukowych.",
+   "uwaga_do_kontroli": "Kontrola z góry uznała, że rozporządzenie nie może usunąć luki, choć nie znała jego treści, a delegacja z art. 69 obejmuje szczegółowy tryb likwidacji.",
+   "do_sprawdzenia": "Rozporządzenia wydane na podstawie art. 69 oraz art. 49 ust. 5 ustawy o Polskiej Akademii Nauk: czy określają, kto powołuje likwidatora instytutu, jakie ma zadania i kto składa wniosek o wykreślenie z rejestru.",
+   "cytaty": [
+    {
+     "tekst": "likwidator instytutu – o wykreślenie instytutu.",
+     "akt": "DU/2010/619",
+     "jednostka": "art. 49 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "szczegółowy tryb tworzenia, łączenia, podziału, reorganizacji i likwidacji instytutu",
+     "akt": "DU/2010/619",
+     "jednostka": "art. 69",
+     "zgodny": true
+    },
+    {
+     "tekst": "W imieniu instytutu oświadczenia woli składa dyrektor lub upoważniona przez niego osoba.",
+     "akt": "DU/2010/619",
+     "jednostka": "art. 46 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa przewiduje „likwidatora instytutu”, ale nie określa, kto go wyznacza i jakie ma kompetencje",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2010/619 art. 68 ust. 4",
+   "uzasadnienie": "Zarzut broni się co do art. 96 ust. 1 i art. 101 ust. 4. Pomocnicze jednostki mogą zatrudniać pracowników naukowych (art. 87 pkt 1), których trzeba oceniać co najmniej raz na 4 lata. Ocenia rada naukowa, a regulamin ustala „rada naukowa instytutu”. Zgodę na zwolnienie mianowanego pracownika z innych ważnych przyczyn też daje rada instytutu. W art. 91 ust. 5 i art. 113 ust. 1 ustawodawca wskazał dla tych jednostek dyrektora, a tutaj nie. Statut może utworzyć radę (art. 68 ust. 4), co wystarcza przy opinii z art. 91 ust. 3, ale nie musi tego robić i nie czyni jej radą instytutu. Skutek to spór o ważność oceny albo zwolnienia, dotyczący niewielkiej grupy osób.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Szczegółowy tryb i częstotliwość dokonywania ocen określa rada naukowa instytutu w regulaminie zatwierdzonym przez wiceprezesa Akademii nadzorującego prace wydziału.",
+     "akt": "DU/2010/619",
+     "jednostka": "art. 96 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Stosunek pracy z mianowanym pracownikiem naukowym może być rozwiązany również z innych ważnych przyczyn, po uzyskaniu zgody rady naukowej instytutu.",
+     "akt": "DU/2010/619",
+     "jednostka": "art. 101 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sposób i tryb przeprowadzania konkursów na poszczególne stanowiska naukowe ustala rada naukowa instytutu lub dyrektor pomocniczej jednostki naukowej.",
+     "akt": "DU/2010/619",
+     "jednostka": "art. 91 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "nadaje pomocniczej jednostce naukowej statut, który określa jej zadania i organizację",
+     "akt": "DU/2010/619",
+     "jednostka": "art. 68 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kompetencje „rady naukowej” w sprawach pracowniczych bez odpowiednika dla pomocniczych jednostek naukowych",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Oba odesłania są błędne, ale skutek jest znikomy. Art. 53 ust. 5 odsyła do art. 89 ust. 8, a art. 89 kończy się na ust. 7. Odsyła też do ust. 5, który dotyczy stanowisk badawczo-technicznych. Wymagania dla stanowisk naukowych i tak wynikają z art. 89 ust. 1–3 i 6, a dyrektor musi mieć co najmniej stopień doktora (art. 53 ust. 3). Art. 112 ust. 2 zastrzega ust. 3, choć wyjątek od przedawnienia jest w ust. 5. Ust. 5 działa jednak samodzielnie i wprost wyłącza przedawnienie wszczęcia postępowania za czyny z ust. 3 pkt 1–5, więc obrona nie zyska na błędnym zastrzeżeniu. Poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "stosunek pracy na stanowisku pracownika naukowego zgodnie z art. 89 ust. 1–3, 5–6 i 8.",
+     "akt": "DU/2010/619",
+     "jednostka": "art. 53 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "okres ten nie może być krótszy od okresu przedawnienia ścigania tego przestępstwa, z zastrzeżeniem ust. 3.",
+     "akt": "DU/2010/619",
+     "jednostka": "art. 112 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie stosuje się przedawnienia w odniesieniu do wszczęcia postępowania dyscyplinarnego wobec pracownika naukowego lub badawczo-technicznego, któremu zarzuca się popełnienie czynu, o którym mowa w ust. 3 pkt 1–5.",
+     "akt": "DU/2010/619",
+     "jednostka": "art. 112 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłania wewnętrzne do nieistniejącej lub niewłaściwej jednostki redakcyjnej",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.941,
+ "proby": 1
+}

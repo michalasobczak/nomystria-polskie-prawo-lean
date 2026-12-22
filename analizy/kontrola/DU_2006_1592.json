@@ -1,0 +1,169 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2006/1592",
+ "tytul": "Ustawa z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944-1990 oraz treści tych dokumentów",
+ "raport": "analizy/DU_2006_1592.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2006_1592.md": "08bf9b9dfb335010e44733fabc643b393b90c854b524ea73b90e98b6a6a126fd",
+  "dane/ustawy/2006/2006-1592-o-ujawnianiu-informacji-o-dokumentach-organow-bezpieczenstwa-panstwa-z-lat-1944.md": "cda9185397a79339ad0e6e623ca7894b157a5de73620b901ec572828a7577643",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2006_1592.json": "60fcec23a412cc1630648e7e3dd0b1e9fbb38fb924b96f102c69e316d395de5e"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPK (DU/1997/555) art. 15 § 2 i art. 348 w zw. z art. 19 ustawy",
+   "uzasadnienie": "Warto rozpatrzyć, choć zarzut jest przesadzony. Art. 20 ust. 5a nie podaje terminu na stanowisko biura lustracyjnego, a przypis 12 potwierdza, że TK uznał właśnie ten brak za niezgodny z Konstytucją. Termin 6 miesięcy z art. 52e ust. 4 ustawy o IPN dotyczy wniosku prokuratora, a nie sprawy wszczętej przez osobę. Nieprawdziwe jest twierdzenie, że sąd nie ma żadnego narzędzia: przez art. 19 może sięgnąć po art. 15 § 2 KPK i wyznaczyć termin instytucji państwowej, a art. 348 KPK każe prowadzić rozprawę bez nieuzasadnionej zwłoki. Zależy to jednak od decyzji sądu i nie określa skutku uchybienia. Osoba pomówiona może więc długo czekać na oczyszczenie. Takich spraw jest zapewne niewiele, ale wyrok pozostaje niewykonany w tekście ustawy.",
+   "uwaga_do_kontroli": "Kontrola ogólnie odrzuciła pomoc KPK i pominęła art. 15 § 2 KPK, który stosowany odpowiednio pozwala sądowi wyznaczyć termin.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "sąd przekazuje oświadczenie lustracyjne do Biura Lustracyjnego lub oddziałowego biura lustracyjnego Instytutu Pamięci Narodowej w celu przygotowania postępowania lustracyjnego oraz przedstawienia stanowiska w sprawie zgodności oświadczenia z prawdą.",
+     "akt": "DU/2006/1592",
+     "jednostka": "art. 20 ust. 5a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uznany za niezgodny z Konstytucją w zakresie, w jakim nie określa terminu przedstawienia stanowiska w sprawie zgodności oświadczenia z prawdą przez biuro lustracyjne Instytutu Pamięci Narodowej",
+     "akt": "DU/2006/1592",
+     "jednostka": "przypis 12 do art. 20 ust. 5a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wszystkie instytucje państwowe i samorządowe są obowiązane w zakresie swego działania do udzielania pomocy organom prowadzącym postępowanie karne w terminie wyznaczonym przez te organy.",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 15 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu na przedstawienie przez biuro lustracyjne IPN stanowiska w sprawach wszczętych na wniosek osoby lustrowanej",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "Konstytucja art. 190 ust. 1; KPK (DU/1997/555) art. 520 § 1 i art. 524 § 1 i 2 w zw. z art. 19 ustawy",
+   "uzasadnienie": "Warto rozpatrzyć. Art. 21b ust. 6 nadal mówi, że kasację wnoszą „wyłącznie” Prokurator Generalny i RPO, choć według przypisu 13 TK uznał pozbawienie tego prawa osoby lustrowanej za niekonstytucyjne. Wyrok wiąże (art. 190 ust. 1 Konstytucji), więc samą dopuszczalność kasacji można wywieść z art. 19 ustawy i art. 520 § 1 KPK. Tytuł znaleziska jest zatem zbyt kategoryczny. Pozostaje spór o termin: art. 21b ust. 8 daje 12 miesięcy bez wskazania podmiotu, a art. 524 § 1 KPK daje stronie 30 dni od doręczenia. KPK stosuje się tylko w zakresie nieuregulowanym. Kto zaufa ustawie i przyjmie 12 miesięcy, może stracić kasację w sprawie o zakaz pełnienia funkcji na 3–10 lat (art. 21a ust. 2b).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W postępowaniu lustracyjnym kasację od prawomocnego orzeczenia sądu mogą wnieść wyłącznie Prokurator Generalny oraz Rzecznik Praw Obywatelskich z urzędu lub na wniosek osoby lustrowanej.",
+     "akt": "DU/2006/1592",
+     "jednostka": "art. 21b ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uznany za niezgodny z Konstytucją w zakresie, w jakim pozbawia osobę lustrowaną prawa do wniesienia kasacji od prawomocnego orzeczenia sądu",
+     "akt": "DU/2006/1592",
+     "jednostka": "przypis 13 do art. 21b ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Termin do wniesienia kasacji wynosi 12 miesięcy od daty uprawomocnienia się orzeczenia.",
+     "akt": "DU/2006/1592",
+     "jednostka": "art. 21b ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Termin do wniesienia kasacji dla stron wynosi 30 dni od daty doręczenia orzeczenia z uzasadnieniem.",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 524 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Osoba lustrowana nadal nie może wnieść kasacji, choć TK uznał to wyłączenie za niekonstytucyjne",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Konstytucja art. 47, art. 51 ust. 2 i art. 190 ust. 1; co do jawności rozprawy ewentualnie KPK (DU/1997/555) art. 360 § 1 pkt 1 lit. d",
+   "uzasadnienie": "Warto rozpatrzyć. Art. 22 ust. 3 pkt 1 wymienia tylko część danych wrażliwych, a przypis 16 potwierdza, że TK uznał pominięcie pozostałych za niekonstytucyjne. Przepis, do którego odsyła wyrok, już nie obowiązuje, więc IPN musi odtwarzać katalog z uchylonej ustawy. RODO tej luki nie zamyka: art. 71 ustawy o IPN stosuje je w działalności Instytutu z art. 1 do prowadzenia Bazy Materiału Genetycznego, co przemawia przeciw stosowaniu go do udostępniania akt. Ryzyko dotyczy osób, których dane trafiają do BIP lub do wnioskodawców (art. 23 i 25), a ujawnienia nie da się cofnąć. Słabszy jest zarzut co do rozprawy, bo sąd może rozważyć art. 360 KPK. Lepiej wyliczyć dane wprost niż tylko odesłać do RODO.",
+   "uwaga_do_kontroli": "Kontrola przyjęła bezpośrednie stosowanie RODO, a pominęła art. 71 ustawy o IPN, który w działalności Instytutu odnosi RODO do prowadzenia Bazy Materiału Genetycznego.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "informacji ujawniających pochodzenie etniczne lub rasowe, przekonania religijne, przynależność wyznaniową oraz danych o stanie zdrowia i życiu seksualnym;",
+     "akt": "DU/2006/1592",
+     "jednostka": "art. 22 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uznany za niezgodny z Konstytucją z dniem 15 maja 2007 r. w zakresie, w jakim pomija inne dane, o których mowa w art. 27 ust. 1 ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych",
+     "akt": "DU/2006/1592",
+     "jednostka": "przypis 16 do art. 22 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W działalności Instytutu Pamięci określonej w art. 1 przepisy rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679",
+     "akt": "DU/1998/1016",
+     "jednostka": "art. 71",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyłączenie jawności danych wrażliwych pomija dane wskazane przez TK i opiera się na uchylonej ustawie",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "Konstytucja art. 47 i art. 51 ust. 2 (tylko kierunek wykładni)",
+   "uzasadnienie": "Warto rozpatrzyć. Art. 24 ust. 2 kończy publikację danych kandydata z objęciem funkcji. Gdy kandydat przegra, wycofa się albo nie zostanie powołany, to zdarzenie nie nastąpi, a ustawa nie mówi, kiedy usunąć dane z BIP. Wykładnia celowościowa i art. 47 Konstytucji przemawiają za końcem publikacji, gdy objęcie funkcji stanie się niemożliwe. Nie wskazują jednak dnia ani nie nakładają na nikogo obowiązku powiadomienia IPN, co jest istotne zwłaszcza przy powołaniach. Ustawa o dostępie do informacji publicznej w sprawdzonych art. 5 i 8 też tego nie rozstrzyga. Skutek łagodzi to, że dane i tak są dostępne na wniosek (art. 24 ust. 3). Stała publikacja w sieci ingeruje jednak w prywatność znacznie mocniej, a przegranych kandydatów przybywa po każdych wyborach.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Informacje dotyczące osób, o których mowa w art. 22 ust. 2, są udostępniane w Biuletynie Informacji Publicznej przez okres poprzedzający objęcie funkcji publicznej.",
+     "akt": "DU/2006/1592",
+     "jednostka": "art. 24 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po upływie okresów, o których mowa w ust. 1 i 2, prawo dostępu do informacji dotyczących osób, o których mowa w art. 22 ust. 1 i 2, przysługuje na zasadach określonych w art. 25–28.",
+     "akt": "DU/2006/1592",
+     "jednostka": "art. 24 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Każdy ma prawo do ochrony prawnej życia prywatnego, rodzinnego, czci i dobrego imienia oraz do decydowania o swoim życiu osobistym.",
+     "akt": "Konstytucja",
+     "jednostka": "art. 47",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Publikacja w BIP informacji o kandydacie, który nie objął funkcji, nie ma końca",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 1.097,
+ "proby": 1
+}

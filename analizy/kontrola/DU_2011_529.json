@@ -1,0 +1,204 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2011/529",
+ "tytul": "Ustawa z dnia 1 kwietnia 2011 r. Prawo probiercze",
+ "raport": "analizy/DU_2011_529.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2011_529.md": "40efd0ed12122c88570daab0483757e1635474fb3726e2897671b24a835ed062",
+  "dane/ustawy/2011/2011-0529-prawo-probiercze.md": "44ffd0f591bf3e4b4098b963ee6990d16ffce9de6e73c5206c87eed9d5608892",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2011_529.json": "da5cd814e27fbff57626917bf3530f8363ac65fbe41efb8c52a08058f7c20a2e"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka istnieje, ale zwykła wykładnia daje jeden rozsądny wynik. Art. 6 ust. 2 pkt 3 zwalnia ze znaku imiennego drobne wyroby z cechami UE, EFTA-EOG lub Turcji, a art. 18 ust. 1 pkt 2 nie powtarza tego wyjątku. Dosłowne stosowanie art. 18 odebrałoby jednak zwolnieniu praktycznie całe znaczenie, bo dotyczy ono głównie wyrobów wytworzonych za granicą. Wyjątek jest wyraźny i węższy, więc ma pierwszeństwo. Skoro nie ma obowiązku oznaczania, podmiot nie należy też do zobowiązanych z art. 18 ust. 2, więc nie musi rejestrować znaku (art. 19 ust. 1). Przy grzywnie z art. 47 trudno bronić wykładni na niekorzyść osoby, która działa zgodnie z wyraźnym zwolnieniem. Wystarczy dopisać w art. 18 zastrzeżenie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Trafnie wskazuje rozbieżność, ale zawyża jej istotność, bo pomija, że dosłowne czytanie art. 18 uczyniłoby wyraźny wyjątek z art. 6 ust. 2 pkt 3 niemal pustym, co przesądza wynik wykładni.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3) oznaczyć te wyroby znakiem imiennym, chyba że są one oznaczone cechami probierczymi, na podstawie których dopuszczono je do obrotu w państwach członkowskich Unii Europejskiej",
+     "akt": "DU/2011/529",
+     "jednostka": "art. 6 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) wyroby z metali szlachetnych, o których mowa w art. 6 ust. 1 pkt 1, wytworzone poza terytorium Rzeczypospolitej Polskiej",
+     "akt": "DU/2011/529",
+     "jednostka": "art. 18 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek znaku imiennego z art. 18 pomija wyjątek z art. 6 ust. 2 pkt 3 dla drobnych wyrobów z cechami UE/EFTA/Turcji",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPA art. 142 (tylko gdy zapadnie decyzja); PPSA art. 3 § 2 pkt 4 (droga niepewna)",
+   "uzasadnienie": "Zarzut braku środka zaskarżenia jest zasadny. Postanowienie z art. 37 ust. 1 pkt 2 pozwala zabrać przedsiębiorcy towar na okres do 30 dni (art. 41 ust. 3 pkt 2 i ust. 4), a ustawa nie daje zażalenia. KPA wymaga wyraźnej podstawy (art. 141 § 1), a zaskarżenie w odwołaniu (art. 142) odpada, gdy nie zapada decyzja. Skarga z art. 3 § 2 pkt 4 PPSA jest niepewna z powodu formy postanowienia. Sprzeciw z art. 59 ust. 1 Prawa przedsiębiorców dotyczy innych naruszeń. Słabszy jest zarzut braku aktu kończącego: zabezpieczenie ustaje najpóźniej po 30 dniach, więc obowiązek zwrotu wynika z wykładni. Porównywalna ustawa o Inspekcji Handlowej przewiduje zażalenie wprost (art. 25 ust. 4).",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie oddziela realnego braku zażalenia od słabszego zarzutu o zwrot wyrobów, który w dużej mierze rozwiązuje 30-dniowy limit z art. 41 ust. 4.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przez pobranie ich za pokwitowaniem do właściwego okręgowego urzędu probierczego.",
+     "akt": "DU/2011/529",
+     "jednostka": "art. 41 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie dłużej jednak niż na okres 30 dni, licząc od dnia dostarczenia pakietu do właściwego okręgowego urzędu probierczego albo pobrania za pokwitowaniem.",
+     "akt": "DU/2011/529",
+     "jednostka": "art. 41 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na wydane w toku postępowania postanowienia służy stronie zażalenie, gdy kodeks tak stanowi.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 141 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Postanowienie, na które nie służy zażalenie, strona może zaskarżyć tylko w odwołaniu od decyzji.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 142",
+     "zgodny": true
+    },
+    {
+     "tekst": "4. Na postanowienie, o którym mowa w ust. 1, przysługuje zażalenie.",
+     "akt": "DU/2001/25",
+     "jednostka": "art. 25 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Postanowienie o zabezpieczeniu wyrobów (art. 37 ust. 1 pkt 2) nie ma środka zaskarżenia ani aktu kończącego zabezpieczenie",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "ustawa o finansach publicznych art. 60 pkt 7, art. 61 ust. 1 pkt 1, art. 67 ust. 1 (forma decyzji i tryb, bez wskazania płatnika)",
+   "uzasadnienie": "Zasadny jest zarzut, że ustawa nie wskazuje płatnika. Art. 36 ust. 1 pkt 5 określa, kiedy należy się opłata za ekspertyzę zabezpieczonych wyrobów, ale nie mówi, kto ją płaci. Wymienia podmiot wprowadzający do obrotu, a wyroby zabezpiecza się u kontrolowanego, którym może być sklep prowadzący tylko obrót (art. 3 pkt 4 i 5). Obie wykładnie są możliwe, więc spór o koszt jest realny. Podmiot daniny powinna określać ustawa (art. 217 Konstytucji), więc rozporządzenie z art. 36 ust. 8 tego nie naprawi. Niezasadny jest zarzut braku formy ustalenia należności: opłata jest dochodem budżetu państwa, a decyzję może wydać kierownik jednostki budżetowej na podstawie art. 60 pkt 7 i art. 61 ustawy o finansach publicznych.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w tym ekspertyz wyrobów zabezpieczonych podczas czynności kontrolnych, w przypadku gdy wynik badania tych wyrobów nie potwierdzi próby deklarowanej przez podmiot wprowadzający wyrób do obrotu;",
+     "akt": "DU/2011/529",
+     "jednostka": "art. 36 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "7) dochody pobierane przez państwowe i samorządowe jednostki budżetowe na podstawie odrębnych ustaw;",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 60 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "minister, wojewoda, inni dysponenci części budżetowych oraz inni kierownicy państwowych jednostek budżetowych;",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 61 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie wskazuje, kto ponosi opłatę za ekspertyzę wyrobów zabezpieczonych w toku kontroli",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "NIEROZSTRZYGNIETE",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik zależy od rozporządzenia wydanego na podstawie art. 17. Art. 16 ust. 2 rzeczywiście nakazuje kasować niezgodne oznaczenia liczbowe tylko przy ponownym badaniu, a art. 13 ust. 1 i 3 milczy o nich przy pierwszym. Wyrób z napisem „585” i cechą 0,375 mógłby więc wprowadzać kupującego w błąd. Art. 17 pkt 1 pozwala jednak określić w rozporządzeniu szczegółowe wymagania dla zgłaszanych wyrobów. Wymóg zgodności oznaczenia z próbą mieściłby się w tym upoważnieniu, a wyrób można by zwrócić do poprawy bez ingerencji organu w cudzą rzecz. Jeśli rozporządzenie zawiera taki wymóg, problem jest co najwyżej drobny. Jeśli go nie zawiera, luka zasługuje na rozpatrzenie.",
+   "uwaga_do_kontroli": "Kontrola ocenia tylko upoważnienie z art. 17 pkt 4, a pomija art. 17 pkt 1, który pozwala wymagać zgodności oznaczeń już przy zgłoszeniu wyrobu.",
+   "do_sprawdzenia": "Obowiązujące rozporządzenie wydane na podstawie art. 17 Prawa probierczego: czy wymaga, aby oznaczenia liczbowe na wyrobach zgłaszanych po raz pierwszy były zgodne z rzeczywistą próbą, i co przewiduje, gdy badanie wykaże niezgodność (zwrot, usunięcie, skasowanie).",
+   "cytaty": [
+    {
+     "tekst": "2. Jeżeli cechy probiercze lub oznaczenia liczbowe umieszczone na wyrobach z metali szlachetnych zgłoszonych do ponownego badania i oznaczenia cechami probierczymi nie są zgodne z uzyskanymi wynikami badań, podlegają one usunięciu lub skasowaniu przy użyciu kasownika.",
+     "akt": "DU/2011/529",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) szczegółowe wymagania dla wyrobów z metali szlachetnych zgłaszanych do badania i oznaczania cechami probierczymi, tryb zgłaszania oraz metody badania tych wyrobów",
+     "akt": "DU/2011/529",
+     "jednostka": "art. 17 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niezgodne z wynikiem badania oznaczenia liczbowe usuwa się tylko przy ponownym badaniu, a nie przy pierwszym",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest redakcyjna, a wynik wykładni oczywisty. Dosłownie art. 37 ust. 1 pkt 1 obejmuje wyrób z cechą, ale bez świadectwa, oraz wyroby zwolnione z art. 4. Wycofanie służy jednak nadzorowi nad wykonywaniem ustawy, a ta wymaga spełnienia tylko jednego z warunków (art. 4) i wyłącza stosowanie art. 4 do wyrobów z art. 6 ust. 1. Organ nie ma więc czego egzekwować wobec wyrobu w legalnym obrocie. Przepis każe też dostarczyć wyrób w celu oznaczenia albo wydania świadectwa, co przy wyrobie już ocechowanym nie ma sensu. Wątpliwości przy nakładaniu obowiązku rozstrzyga się co do zasady na korzyść strony (art. 7a § 1 KPA), a od decyzji służy odwołanie. Samo znalezisko przyznaje, że kontrargument jest trafny.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdza wadę i niską wagę, ale niekonsekwentnie uznaje ją za istotną, choć sama przyznaje, że wykładnia systemowa i art. 7a KPA ograniczają ryzyko.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) wycofanie z obrotu, w drodze decyzji administracyjnej, wyrobów z metali szlachetnych nieoznaczonych cechami probierczymi albo nieposiadających świadectwa badania",
+     "akt": "DU/2011/529",
+     "jednostka": "art. 37 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli spełniają co najmniej 1 z następujących warunków:",
+     "akt": "DU/2011/529",
+     "jednostka": "art. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Przepisu art. 4 nie stosuje się do następujących wyrobów z metali szlachetnych:",
+     "akt": "DU/2011/529",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wątpliwości te są rozstrzygane na korzyść strony",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 7a § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przesłanka wycofania z obrotu (art. 37 ust. 1 pkt 1) nie odpowiada warunkom z art. 4",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.799,
+ "proby": 1
+}
