@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/1715",
+ "tytul": "Ustawa z dnia 5 sierpnia 2022 r. o transporcie materiałów niebezpiecznych drogą powietrzną",
+ "raport": "analizy/DU_2022_1715.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_1715.md": "6004a0959199a21aeec51cd3788e8c32cceb021073709f342f612206a5e293a4",
+  "dane/ustawy/2022/2022-1715-o-transporcie-materialow-niebezpiecznych-droga-powietrzna.md": "7f8714261b5f61090d44b069e1aeb4d010eb9853f501882d59ebf8bc3e1f1ca5",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_1715.json": "56bcea295086e89339ae8cc31b11998341828bd282c8ea6a24aa3a33eb08548d"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista. Zatwierdzenie wygasa z końcem ważności szkolenia dołączonego do wniosku (art. 23 ust. 1). Instruktor musi dostarczyć dokument szkolenia odnawiającego (art. 25 ust. 1), ale ustawa nie mówi, że to przedłuża zatwierdzenie. Wykładnia celowościowa przemawia za przedłużeniem, bo inaczej art. 25 traci sens. Równie poważnie można jednak żądać nowego wniosku i opłaty 600 zł „każdorazowo” (art. 42 ust. 6). Spór wraca co około 24 miesiące u każdego instruktora i dotyczy ważności prowadzonych szkoleń oraz kary z lp. 25. Słabsza, lecz też zasadna, jest druga część: utratę zatwierdzenia przy skreśleniu przewiduje wprost tylko art. 26 ust. 2, a art. 25 ust. 2 i art. 27 ust. 2 o niej milczą. Obejściem jest nowy wniosek, dlatego waga jest średnia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie rozważyła najmocniejszego kontrargumentu, że art. 25 razem z terminem ważności uprawnień w wykazie (art. 24 ust. 2) może oznaczać dorozumiane przedłużenie zatwierdzenia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "na okres ważności szkolenia wynikający z dokumentu, o którym mowa w art. 22 ust. 4 pkt 1",
+     "akt": "DU/2022/1715",
+     "jednostka": "art. 23 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Instruktor jest obowiązany dostarczyć Prezesowi Urzędu dokument potwierdzający ukończenie z wynikiem pozytywnym szkolenia odnawiającego przed upływem terminu ważności poprzedniego szkolenia.",
+     "akt": "DU/2022/1715",
+     "jednostka": "art. 25 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "skutkuje utratą ważności zatwierdzenia, o którym mowa w art. 22 ust. 1, oraz skreśleniem instruktora z wykazu instruktorów",
+     "akt": "DU/2022/1715",
+     "jednostka": "art. 26 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nieskoordynowane skutki szkolenia odnawiającego i skreślenia z wykazu dla zatwierdzenia instruktora",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2022/1715 art. 17 ust. 1 i art. 18 ust. 4 w związku z art. 21 ust. 1",
+   "uzasadnienie": "Zarzut braku trybu broni się tylko w części. Art. 17 ust. 1 każe przekazać kopię dokumentu ukończenia szkolenia wraz ze zgłoszeniem i nie ogranicza tego do pierwszego szkolenia. Art. 21 ust. 1 zalicza do szkolenia także szkolenie odnawiające. Nadawca może więc po odnowieniu złożyć zgłoszenie z nowym dokumentem, a Prezes Urzędu ma 14 dni na wpis (art. 18 ust. 4). Organ zna wtedy nowy termin ważności i nie ma podstaw do skreślenia z art. 18 ust. 5. Niejasne pozostaje, czy osoba już wpisana płaci ponownie 350 zł i czy zachowuje numer w wykazie. To niewielka kwota i kwestia porządkowa. Nadawca, który złoży zgłoszenie w terminie, nie traci prawa do wysyłki. Wystarczy doprecyzowanie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała brak trybu za oczywisty, choć art. 17 ust. 1 w związku z art. 21 ust. 1 obejmuje także dokument szkolenia odnawiającego, a sporna jest głównie opłata 350 zł.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kopię dokumentu potwierdzającego ukończenie szkolenia z wynikiem pozytywnym nadawca przekazuje Prezesowi Urzędu w terminie 7 dni od dnia jego otrzymania wraz ze zgłoszeniem o wpis do wykazu nadawców.",
+     "akt": "DU/2022/1715",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest obowiązana odbyć szkolenie z zakresu bezpiecznego transportu materiałów niebezpiecznych drogą powietrzną, w tym szkolenie odnawiające",
+     "akt": "DU/2022/1715",
+     "jednostka": "art. 21 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Urzędu wpisuje nadawcę do wykazu nadawców na podstawie zgłoszenia o wpis do wykazu nadawców i kopii dokumentu potwierdzającego ukończenie szkolenia z wynikiem pozytywnym w terminie 14 dni od dnia ich otrzymania.",
+     "akt": "DU/2022/1715",
+     "jednostka": "art. 18 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu utrzymania wpisu nadawcy po szkoleniu odnawiającym",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1960/168 art. 58 § 1",
+   "uzasadnienie": "Wada wynika wprost z tekstu. Strona dowiaduje się, jakie dowody ma przedstawić, dopiero z pisma Prezesa Urzędu, ale najwyżej 14 dni liczy się od złożenia wniosku (art. 48 ust. 3). Każdy dzień pracy organu i doręczenia skraca jej czas, a po 14 dniach nie da się już wyznaczyć terminu zgodnego z ustawą. Skutek uchybienia jest bezwzględny: wniosek nie zostaje uwzględniony (art. 48 ust. 4). Strona traci wtedy obowiązkowe odstąpienie od kary, która może sięgać 100 000 zł. Przywrócenie terminu (art. 58 § 1 KPA) łagodzi skutki tylko częściowo: wymaga prośby i uprawdopodobnienia braku winy, a nie wydłuża terminu zbyt krótkiego. Strona może dołączyć dowody od razu, lecz nie zna jeszcze wymaganego zakresu. Wniosków jest zapewne niewiele, stąd waga średnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "jakie należy przedstawić w terminie nie dłuższym niż 14 dni od dnia złożenia wniosku",
+     "akt": "DU/2022/1715",
+     "jednostka": "art. 48 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "w wyznaczonym terminie skutkuje nieuwzględnieniem wniosku o odstąpienie od nałożenia kary pieniężnej",
+     "akt": "DU/2022/1715",
+     "jednostka": "art. 48 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie uchybienia terminu należy przywrócić termin na prośbę zainteresowanego, jeżeli uprawdopodobni, że uchybienie nastąpiło bez jego winy.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 58 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na dowody nieumyślnego działania liczony od złożenia wniosku, a nie od wezwania organu",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2002/1112 art. 135a ust. 8",
+   "uzasadnienie": "Wada jest rzeczywista. Art. 48 ust. 1 wymaga, aby zgłoszone zdarzenie było związane z niezastosowaniem się do art. 29 i art. 30. Te przepisy regulują jednak samo zgłaszanie, które następuje po zdarzeniu. Cel przepisu i wymóg nieumyślnego spowodowania zdarzenia wskazują na karę za naruszenie materialne, nawet 100 000 zł. Literalne odesłanie wskazuje na kary za wadliwe zgłoszenie, np. 700 zł za spóźnienie (lp. 21). Żadna wykładnia nie nadaje sensu wszystkim słowom przepisu, więc podmiot nie wie, czy zgłoszenie uchroni go przed karą. Art. 135a ust. 8 Prawa lotniczego może pomóc tylko przy zgłoszeniach z jego ust. 1 i 2, gdy organ wie o naruszeniu wyłącznie z nich. Nie wyjaśnia zakresu art. 48. Ogólnego odstąpienia z KPA nie stosuje się, gdy odstąpienie regulują przepisy odrębne (art. 189a § 2 pkt 2 KPA).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "są związane z niezastosowaniem się do wymagań określonych w art. 29 i art. 30, na wniosek tego podmiotu",
+     "akt": "DU/2022/1715",
+     "jednostka": "art. 48 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wypadki, incydenty oraz zdarzenia podlegają zgłoszeniu niezwłocznie, jednak nie później niż w terminie 72 godzin od momentu ich ujawnienia.",
+     "akt": "DU/2022/1715",
+     "jednostka": "art. 30",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie wszczyna się postępowania w odniesieniu do naruszeń prawa popełnionych z winy nieumyślnej, z wyjątkiem przypadków rażącego niedbalstwa, o którym dowiedziano się tylko na podstawie zgłoszenia, o którym mowa w ust. 1 albo 2",
+     "akt": "DU/2002/1112",
+     "jednostka": "art. 135a ust. 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niejasny zakres kar objętych odstąpieniem z art. 48 ust. 1",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.792,
+ "proby": 1
+}

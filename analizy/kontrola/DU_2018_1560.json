@@ -1,0 +1,291 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2018/1560",
+ "tytul": "Ustawa z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa",
+ "raport": "analizy/DU_2018_1560.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2018_1560.md": "c8729233424cb45c9489d821e76015255f50a7132fa67d7934b7264506afbec2",
+  "dane/ustawy/2018/2018-1560-o-krajowym-systemie-cyberbezpieczenstwa.md": "3b70cef14bca67db622cc9ca8afc53d070af750efe71b050181d38f5fbfd28eb",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2018_1560.json": "e65e6327b12ac426c66b7b3de90f4a66107c06b4cdb930ee6c5c29b8b02b8845"
+ },
+ "znaleziska": 8,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2018/1560 art. 53c ust. 1 i 2 (ogólne żądanie informacji w nadzorze)",
+   "uzasadnienie": "Wada jest rzeczywista. Art. 67h odsyła do art. 67c ust. 2–5, czyli do wycofywania produktów i zakazu ich nabywania. Pasuje art. 67d ust. 2–5, który określa treść wniosku i termin co najmniej 7 dni. Za brak informacji z art. 67h grozi kara (art. 73 ust. 1 pkt 22), nie niższa niż 15 000 zł dla podmiotu ważnego i 20 000 zł dla kluczowego. Częściowo pomaga art. 53c: żądanie informacji w ramach nadzoru też wymaga co najmniej 7 dni i pouczenia o karze. Art. 67h jest jednak odrębną podstawą z odrębną karą i nie odsyła do art. 53c, więc organ może twierdzić, że te wymogi go nie wiążą. Spór o ważność wniosku i karę jest realny. Poprawka jest prosta.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola twierdzi, że żaden inny przepis ustawy nie pomaga, i pomija art. 53c, który określa treść żądania informacji i termin co najmniej 7 dni.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "o wykonywaniu polecenia zabezpieczającego. Przepisy art. 67c ust. 2–5 stosuje się.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 67h",
+     "zgodny": true
+    },
+    {
+     "tekst": "wskazanie terminu przekazania informacji adekwatnego do zakresu tego żądania, niekrótszego niż 7 dni;",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 67d ust. 3 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "wskazanie terminu przekazania danych, informacji lub dokumentów adekwatnego do zakresu tego żądania, niekrótszego niż 7 dni;",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 53c ust. 2 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie przekazuje informacji, o których mowa w art. 67h.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 73 ust. 1 pkt 22",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 67h odsyła do przepisów o wycofywaniu sprzętu zamiast do przepisów o wniosku informacyjnym",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2018/1560 art. 67g ust. 15 i art. 46 ust. 1 pkt 8",
+   "uzasadnienie": "Odesłanie jest błędne, ale skutek jest znikomy. Art. 67f nie ma ustępów i nie jest podstawą decyzji. Najpewniej chodzi o polecenie zabezpieczające z art. 67g ust. 1. NBP nie traci jednak dostępu do informacji. Komunikat o poleceniu, z jego treścią w załączniku, minister ogłasza w dzienniku urzędowym i na stronie internetowej (art. 67g ust. 15). Polecenie nie wiąże NBP (art. 67j ust. 1), więc brak osobnego pisma nie powoduje utraty prawa ani terminu. Art. 46 ust. 1 pkt 8 obejmuje też polecenia systemem wymiany informacji, choć nie wskazuje wprost NBP jako odbiorcy. Minister może ponadto sam poinformować NBP. Do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazuje błąd, ale uznaje go za istotny, choć pełna treść polecenia jest publikowana, a samo polecenie nie wiąże NBP.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "informacje o decyzjach wydanych na podstawie art. 67b ust. 15 oraz art. 67f ust. 1.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 67j ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw informatyzacji ogłasza komunikat o wydaniu polecenia zabezpieczającego, w swoim dzienniku urzędowym oraz na stronie internetowej urzędu obsługującego ministra. Załącznikiem do komunikatu jest wydane polecenie zabezpieczające.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 67g ust. 15",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 67j ust. 2 odsyła do nieistniejącego art. 67f ust. 1",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2018/1560 art. 44 ust. 4 i art. 44 ust. 1c",
+   "uzasadnienie": "Numer ustępu jest błędny, ale nikt przez to realnie nie traci. Art. 44b ust. 3 mówi o komunikacie o decyzji, a jedyne porozumienie w tym artykule przewiduje ust. 4. Art. 44e mówi wprost o „porozumieniu”, więc zamiar ustawodawcy jest czytelny. Sytuacja z ust. 4 jest rzadka: wymaga zmiany właściwości ministrów i wcześniejszego wspólnego CSIRT sektorowego. Podmioty dowiadują się o CSIRT od organu (art. 44 ust. 4), a zgłoszenie wysłane do niewłaściwego CSIRT sektorowego jest przekazywane dalej (art. 44 ust. 1c). Do czasu zawarcia porozumienia obowiązuje dotychczasowa decyzja (art. 44b ust. 4). Do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola przyznaje niską wagę, a mimo to uznaje usterkę za istotną i pomija art. 44 ust. 1c, który usuwa główne ryzyko opisane w scenariuszu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Komunikat o zawarciu porozumienia, o którym mowa w art. 44a ust. 3, art. 44b ust. 3 lub art. 44c ust. 2, ogłasza się w dzienniku urzędowym",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 44e ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zawierają porozumienie, w którym wyznaczą jednostkę, która przejmie zadania CSIRT sektorowego dla poszczególnych sektorów lub podsektorów.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 44b ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "CSIRT sektorowy, który otrzymał zgłoszenie incydentu, a nie jest właściwy do jego przyjęcia, przekazuje niezwłocznie to zgłoszenie do właściwego CSIRT wraz z otrzymanymi informacjami.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 44 ust. 1c",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 44e odsyła do „porozumienia z art. 44b ust. 3”, a porozumienie przewiduje art. 44b ust. 4",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika z tekstu. Art. 73 ust. 3 podaje dwie granice kary i mówi, że stosuje się kwotę wyższą. Art. 73 ust. 4 ma tę samą budowę, ale tej reguły nie zawiera. Odesłanie w ust. 4 obejmuje tylko ust. 3a, a przepisy o wymiarze kary (art. 76a) nie wskazują, którą granicę wybrać. Spór dotyczy podmiotów ważnych, u których 1,4 % przychodów przekracza 7 mln euro, czyli przy przychodach ponad 500 mln euro. Przy mniejszych przychodach powstaje pytanie odwrotne: czy granicą jest niższy procent, czy 7 mln euro. Strona powoła się na art. 7a § 1 KPA, a organ na wyjątek z § 2 pkt 1. Obie wykładnie da się poważnie bronić, a chodzi o duże kwoty.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pomija wyjątek z art. 7a § 2 pkt 1 KPA (bezpieczeństwo państwa), na który organ może się tu powołać.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w roku obrotowym poprzedzającym wymierzenie kary, przy czym zastosowanie ma kwota wyższa. Kara ta nie może być jednak niższa niż 20 000 zł.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 73 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "lub 1,4 % przychodów osiągniętych przez podmiot ważny z działalności gospodarczej w roku obrotowym poprzedzającym wymierzenie kary. Kara ta nie może być jednak niższa niż 15 000 zł.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 73 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "wątpliwości te są rozstrzygane na korzyść strony",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 7a § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Górna granica kary dla podmiotu ważnego nie rozstrzyga, czy stosuje się kwotę wyższą",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2018/1560 art. 73 ust. 1a pkt 2 i art. 76a ust. 9",
+   "uzasadnienie": "Przepis o karze nie zgadza się z obowiązkiem. Art. 9 ust. 3 pozwala podmiotowi ważnemu, który jest podmiotem publicznym, wyznaczyć jedną osobę. Art. 73a ust. 1 pkt 6 przewiduje karę za brak dwóch osób, a wyjątek robi tylko dla mikro- i małych przedsiębiorców. Kierownik np. samorządowej jednostki budżetowej (art. 5 ust. 2 pkt 8) może więc działać zgodnie z ustawą i literalnie podlegać karze do 100 % wynagrodzenia. Zamieniono też kręgi kontaktów: z podmiotami systemu albo tylko z podmiotami kluczowymi i ważnymi. Organ lub sąd zapewne nie ukarze za zachowanie zgodne z art. 9 ust. 3, a kara jest fakultatywna. Ochrona zależy jednak od wykładni, a takich podmiotów jest wiele.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Podmiot ważny będący podmiotem publicznym wyznacza co najmniej jedną osobę odpowiedzialną za utrzymywanie kontaktów z innymi podmiotami kluczowymi lub podmiotami ważnymi.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 9 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie wyznaczył co najmniej dwóch osób do kontaktu z podmiotami kluczowymi lub podmiotami ważnymi, albo w przypadku kierowania mikro- lub małym przedsiębiorcą",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 73a ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "w kwocie nie większej niż 100 % otrzymywanego przez ukaranego wynagrodzenia",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 73a ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepis karny dla kierownika (art. 73a ust. 1 pkt 6) nie odpowiada obowiązkowi z art. 9",
+   "waga_s003": "średnia"
+  },
+  "Z6": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2018/1560 art. 73b ust. 1 pkt 5 w zw. z art. 74 ust. 1",
+   "uzasadnienie": "Zarzut broni się w części. Kara za niewyznaczenie przedstawiciela ma podstawę: art. 73b ust. 1 pkt 5 opisuje czyn, a art. 74 ust. 1 wskazuje organ. Odczytanie art. 5a ust. 9 jako przeszkody uczyniłoby te przepisy martwymi. Luka dotyczy pozostałych obowiązków i nadzoru. Dostawca spoza UE, bez jednostki i przedstawiciela w UE, zwykle nie ma „głównego miejsca” w Polsce (art. 5a ust. 3–6), a ust. 9 daje właściwość tylko po wyznaczeniu przedstawiciela. Ogólny art. 5a ust. 1 ustępuje szczególnemu ust. 3. Polski organ nie ma więc jasnej podstawy, by żądać np. zgłaszania incydentów. Podmiot, który nie wyznaczył przedstawiciela, unika nadzoru, któremu podlega ten, kto go wyznaczył.",
+   "uwaga_do_kontroli": "Kontrola potwierdza zarzut w całości, choć w części o karze za niewyznaczenie przedstawiciela kompetencję organu przesądza art. 74 ust. 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "podlega obowiązkom wynikającym z ustawy, jeżeli Rzeczpospolita Polska jest głównym miejscem prowadzenia działalności przez ten podmiot.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 5a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "podlega właściwości polskiego organu właściwego do spraw cyberbezpieczeństwa, jeżeli wyznaczył przedstawiciela posiadającego jednostkę organizacyjną na terytorium Rzeczypospolitej Polskiej.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 5a ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Karę pieniężną, o której mowa w art. 73, art. 73a i art. 73b ust. 1 pkt 4 i 5, nakłada, w drodze decyzji, organ właściwy do spraw cyberbezpieczeństwa.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 74 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak właściwości wobec podmiotu spoza UE, który nie wyznaczył przedstawiciela, choć ustawa karze za niewyznaczenie",
+   "waga_s003": "średnia"
+  },
+  "Z7": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Rozbieżność nazw istnieje, ale jest czysto redakcyjna. Art. 2 pkt 4f definiuje „dostawcę platformy sieci usług społecznościowych”, a art. 5a ust. 3 i art. 73b ust. 1 pkt 5 mówią o „platformie usług sieci społecznościowych”. Podobnie art. 8b ust. 1 używa słów „dostawcy usług chmurowych”. Chodzi o te same słowa w innym szyku albo o oczywisty synonim, zawsze w takim samym wyliczeniu rodzajów podmiotów. Ustawa nie zna drugiej kategorii, z którą można by je pomylić. Zarzut ukaranego dostawcy, że nie jest adresatem przepisu, nie miałby poważnych szans. Nikt nie traci prawa ani pieniędzy. Do ujednolicenia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dostawca platformy sieci usług społecznościowych – osobę fizyczną, osobę prawną albo jednostkę organizacyjną nieposiadającą osobowości prawnej",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 2 pkt 4f",
+     "zgodny": true
+    },
+    {
+     "tekst": "dostawca platformy usług sieci społecznościowych świadczący usługi na terytorium Rzeczypospolitej Polskiej, który nie wyznaczył przedstawiciela zgodnie z art. 5a ust. 7.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 73b ust. 1 pkt 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nazwy rodzajów podmiotów w przepisach materialnych i karnych różnią się od definicji legalnych",
+   "waga_s003": "niska"
+  },
+  "Z8": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Terminy są źle zgrane, ale skutek jest mały. Sąd ma miesiąc od wniesienia skargi (art. 53 ust. 11), a skargę wnosi się przez organ, który ma do 30 dni na jej przekazanie (art. 54 § 1 i 2 PPSA). Ustawa nie wiąże jednak z przekroczeniem terminu przez sąd żadnego skutku: sprawa toczy się dalej, a środki z ust. 9 pozostają wstrzymane do rozstrzygnięcia. Podmiot jest więc chroniony. Na zwłoce traci głównie nadzór, ale to sam organ nadzoru decyduje, jak szybko przekaże akta, bo 30 dni to termin maksymalny. Opóźnienia może więc uniknąć bez zmiany ustawy. Poprawka jest pożyteczna, ale nie wymaga osobnej inicjatywy.",
+   "uwaga_do_kontroli": "Kontrola uznaje wadę za istotną, ale pomija, że o tempie przekazania akt decyduje sam organ nadzoru, a podmiot jest do wyroku chroniony wstrzymaniem środków.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nie stosuje się do czasu rozstrzygnięcia sprawy przez ten sąd. Sąd rozstrzyga sprawę w terminie miesiąca od dnia wniesienia skargi.",
+     "akt": "DU/2018/1560",
+     "jednostka": "art. 53 ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie trzydziestu dni od dnia jej otrzymania.",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 54 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin dla sądu w art. 53 ust. 11 biegnie od wniesienia skargi, a organ ma 30 dni na jej przekazanie",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.5,
+ "koszt_usd": 0.992,
+ "proby": 1
+}

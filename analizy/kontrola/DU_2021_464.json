@@ -1,0 +1,233 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2021/464",
+ "tytul": "Ustawa z dnia 21 stycznia 2021 r. o służbie zagranicznej",
+ "raport": "analizy/DU_2021_464.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2021_464.md": "542f1abf6b109814e604deec202aee4834422f60074ff67a6a76ba61d125f985",
+  "dane/ustawy/2021/2021-0464-o-sluzbie-zagranicznej.md": "c72f0c14cb1cbea7bc7a78c70e1fe9ae7d9cbecf4371a8615df8a0ccdc4e3f38",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2021_464.json": "26f5ffba4defd14f502f8577617fe81215d4115401e5748a895fd89632c725ec"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Zgodę można wydać tylko po otrzymaniu pozytywnej opinii Szefa ABW (art. 5a ust. 4), a termin na zgodę albo odmowę biegnie dopiero od otrzymania opinii (ust. 5). Gdy ABW przekroczy 30 dni, ustawa nie wskazuje, jak zakończyć sprawę. Kandydat nie może zostać zatrudniony i nie wie, kiedy dostanie odpowiedź. Ustawa nie określa formy zgody ani środka zaskarżenia, więc stosowanie KPA i ponaglenia jest co najmniej sporne. Drogę do sądu administracyjnego utrudnia art. 5 pkt 3 PPSA. Wykładnia nie daje jednego wyniku: milczenia nie można uznać za zgodę, a odmowa bez opinii nie ma wyraźnej podstawy. Grupa osób jest wąska, ale chodzi o dostęp do służby publicznej, dlatego waga jest średnia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola przyjęła za pewne, że zgoda nie jest decyzją administracyjną, choć ustawa tego nie rozstrzyga, i pominęła art. 5 pkt 3 PPSA.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Szef Służby Zagranicznej wydaje zgodę, o której mowa w ust. 1, albo odmawia jej wydania w terminie 30 dni od dnia otrzymania opinii Szefa Agencji Bezpieczeństwa Wewnętrznego.",
+     "akt": "DU/2021/464",
+     "jednostka": "art. 5a ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku otrzymania opinii Szefa Agencji Bezpieczeństwa Wewnętrznego potwierdzającej brak przeciwwskazań do podjęcia pracy w służbie zagranicznej",
+     "akt": "DU/2021/464",
+     "jednostka": "art. 5a ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "odmowy mianowania na stanowiska lub powołania do pełnienia funkcji w organach administracji publicznej, chyba że obowiązek mianowania lub powołania wynika z przepisów prawa",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 5 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak skutku niewydania opinii Szefa ABW w procedurze zgody z art. 5a",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2010/1395 art. 19 i art. 20 ust. 1–3 (tylko Stały Przedstawiciel RP przy UE)",
+   "uzasadnienie": "Zasadna tylko w części i mało istotna. Dla Stałego Przedstawiciela przy UE inna ustawa wskazuje, kto przedkłada kandydaturę, daje 21 dni na opinię i pozwala działać po upływie tego terminu (art. 20 ust. 1–3 ustawy z 2010 r.). Dla pozostałych ambasadorów takiej reguły brak. Zwykła wykładnia daje jednak rozsądny wynik: o opinię występuje minister, bo to on składa wniosek (art. 39 ust. 1). „Zasięgnięcie opinii” oznacza zwrócenie się o nią i danie realnego czasu na odpowiedź, a nie uzyskanie zgody. Tryb wykonywania obowiązków wobec Sejmu może określić jego regulamin (art. 112 Konstytucji). W czasie zwłoki placówką kieruje kierownik przedstawicielstwa (art. 35 ust. 1). Termin warto dopisać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola zawyżyła wagę, pominęła art. 19 i 20 ustawy z 2010 r. o współpracy Rady Ministrów z Prezydentem i Sejmem oraz błędnie odczytała art. 112 Konstytucji, który pozwala regulaminowi określać sposób wykonywania obowiązków organów państwowych wobec Sejmu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Mianowanie ambasadora lub Stałego Przedstawiciela Rzeczypospolitej Polskiej przy Unii Europejskiej następuje po zasięgnięciu opinii organu właściwego na podstawie regulaminu Sejmu.",
+     "akt": "DU/2021/464",
+     "jednostka": "art. 39 ust. 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ właściwy na podstawie regulaminu Sejmu może wyrazić opinię w terminie 21 dni od dnia przedłożenia przez Radę Ministrów propozycji kandydatur.",
+     "akt": "DU/2010/1395",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "jak też sposób wykonywania konstytucyjnych i ustawowych obowiązków organów państwowych wobec Sejmu określa regulamin Sejmu uchwalony przez Sejm",
+     "akt": "Konstytucja",
+     "jednostka": "art. 112",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Opinia organu Sejmu przed mianowaniem ambasadora: brak adresata obowiązku, terminu i skutku milczenia",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka istnieje, ale ma małe znaczenie. Ustawa nie określa kworum, większości ani skutku remisu w Konwencie. Konwent wydaje jednak tylko opinię w celu oceny kandydatów (art. 39 ust. 4 i 5), a żaden przepis nie wiąże nią ministra. Posiedzenie zwołuje sam minister (ust. 8), a protokół podpisują „obecni” członkowie (ust. 9), więc ustawa zakłada, że ktoś może być nieobecny. Uchwałę ciała kolegialnego naturalnie rozumie się jako stanowisko większości głosujących. Przy remisie minister zna podzielone stanowiska i może złożyć wniosek albo zwołać kolejne posiedzenie. Kandydat nie traci żadnego prawa, a postępowanie nie musi stanąć. Krótką regułę głosowania można dodać przy innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi lukę, ale uznaje ją za istotną bez wskazania, kto realnie traci na braku reguł głosowania nad niewiążącą opinią.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Członkowie Konwentu, w drodze uchwały, wyrażają opinię oraz zamieszczają jej treść w protokole.",
+     "akt": "DU/2021/464",
+     "jednostka": "art. 39 ust. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z posiedzenia Konwentu sporządza się protokół, który jest podpisywany przez obecnych członków Konwentu.",
+     "akt": "DU/2021/464",
+     "jednostka": "art. 39 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw zagranicznych przed skierowaniem wniosku, o którym mowa w ust. 1, zasięga opinii Konwentu.",
+     "akt": "DU/2021/464",
+     "jednostka": "art. 39 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Konwent Służby Zagranicznej bez reguł podejmowania uchwał (kworum, większość, równość głosów)",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 49 ust. 2 ma własny katalog kar dla wszystkich członków służby zagranicznej, także ambasadorów (art. 3 ust. 1 pkt 2). Ust. 4 wyłącza wobec ambasadorów spoza służby kary z innego katalogu, przewidzianego dla urzędników służby cywilnej (art. 114 ust. 1 ustawy o służbie cywilnej). Wyłączenie niczego więc w praktyce nie wyłącza. Nie wiadomo, czy takiego ambasadora można ukarać wydaleniem z pracy (art. 49 ust. 2 pkt 6). Literalnie można, ale cel ust. 4 wskazuje na wyłączenie najsurowszych kar, a stosunek pracy ma trwać przez czas pełnienia funkcji i wygasać z odwołaniem przez Prezydenta (art. 41). Przypadki będą rzadkie, lecz niepewność dotyczy dopuszczalności najsurowszej kary i relacji do kompetencji Prezydenta.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do ambasadorów, o których mowa w art. 41 ust. 1, nie stosuje się przepisów art. 114 ust. 1 pkt 5 i 6 ustawy z dnia 21 listopada 2008 r. o służbie cywilnej.",
+     "akt": "DU/2021/464",
+     "jednostka": "art. 49 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Karami dyscyplinarnymi stosowanymi wobec członków służby zagranicznej są:",
+     "akt": "DU/2021/464",
+     "jednostka": "art. 49 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Karami dyscyplinarnymi stosowanymi wobec urzędników służby cywilnej są:",
+     "akt": "DU/2008/1505",
+     "jednostka": "art. 114 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Stosunek pracy ambasadora wygasa z dniem odwołania.",
+     "akt": "DU/2021/464",
+     "jednostka": "art. 41 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 49 ust. 4 wyłącza wobec ambasadorów kary, które ich nie dotyczą, a kary z własnego katalogu ustawy (w tym wydalenie) zostawia",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna jako usterka redakcyjna. Ust. 4 mówi o zastępcy dyrektora „w komórce organizacyjnej” bez ograniczenia, więc literalnie obejmuje też stanowiska z ust. 2, gdzie wymaga się dwóch języków. Układ artykułu pozwala to rozwiązać: ust. 1 i 2 zawierają regułę ogólną, a ust. 3 i 4 mają te same łagodniejsze wymagania i dotyczą biur oraz sekretariatów. Inne odczytanie czyniłoby ust. 2 zbędnym, a tego należy unikać. Skutek jest ograniczony: nikt nie traci prawa, a wymóg językowy może wynikać także z opisu stanowiska (art. 53 ust. 1 pkt 6 ustawy o służbie cywilnej). Wystarczy dodać w ust. 4 odesłanie do ust. 3 przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisuje nakładanie się przepisów, ale pomija wykładnię systemową, która ogranicza ust. 4 do komórek z ust. 3, i niesłusznie uznaje usterkę za istotną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Na stanowisko zastępcy dyrektora w komórce organizacyjnej w urzędzie obsługującym ministra właściwego do spraw zagranicznych może zostać powołany także członek personelu pomocniczego lub inna osoba spełniająca wymagania określone w art. 31 ust. 1 pkt 5–7",
+     "akt": "DU/2021/464",
+     "jednostka": "art. 47 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na stanowisko zastępcy dyrektora w urzędzie obsługującym ministra właściwego do spraw zagranicznych, będące wyższym stanowiskiem w służbie cywilnej, może zostać powołany także członek personelu pomocniczego lub inna osoba spełniająca wymagania określone w art. 31 ust. 1 pkt 4–7",
+     "akt": "DU/2021/464",
+     "jednostka": "art. 47 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "spełnia wymagania określone w opisie stanowiska pracy oraz w przepisach odrębnych",
+     "akt": "DU/2008/1505",
+     "jednostka": "art. 53 ust. 1 pkt 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 47 ust. 4 obejmuje te same stanowiska co ust. 2, ale z łagodniejszymi wymaganiami, przez co ust. 2 nie ma zastosowania",
+   "waga_s003": "niska"
+  },
+  "Z6": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale mało istotna. Prawo do stopnia „w stanie spoczynku” przysługuje tylko w przypadku z art. 4 ust. 1, czyli gdy stosunek pracy wygasł z ukończeniem 65 lat. Gdy dyplomata pracuje dalej na podstawie ust. 2, jego stosunek pracy wtedy nie wygasa, więc późniejsze odejście literalnie nie daje tego prawa. To niespójne, bo dłużej służący dyplomata ma gorszą pozycję niż ten, któremu odmówiono dalszej pracy. Ustawa nie wiąże jednak z tym określeniem żadnego świadczenia ani uprawnienia zawodowego. Strata jest wyłącznie honorowa, a wykładnia celowościowa pozwala bronić prawa do tytułu. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola poprawnie odczytała przepis, ale uznała usterkę za istotną, choć chodzi wyłącznie o tytuł honorowy bez skutków majątkowych.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 1, dyplomata zawodowy po wygaśnięciu stosunku pracy w służbie zagranicznej zachowuje prawo do posługiwania się ostatnim nadanym mu stopniem dyplomatycznym",
+     "akt": "DU/2021/464",
+     "jednostka": "art. 4 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "jej stosunek pracy nie wygasa, chyba że dyrektor generalny służby zagranicznej, uwzględniając potrzeby służby zagranicznej, odmówi zgody na jej dalsze zatrudnienie",
+     "akt": "DU/2021/464",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Prawo do stopnia „w stanie spoczynku” pomija dyplomatę, który na podstawie art. 4 ust. 2 pracował dłużej",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": 1.043,
+ "proby": 1
+}

@@ -1,0 +1,234 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/974",
+ "tytul": "Ustawa z dnia 7 kwietnia 2022 r. o wyrobach medycznych",
+ "raport": "analizy/DU_2022_974.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_974.md": "e87da07f593b75cd2f16377c481f8d48d187ab00a43d9151e046df2c02f3ec4f",
+  "dane/ustawy/2022/2022-0974-o-wyrobach-medycznych.md": "9dd38a4868b42bc6523072675d7d135a8b9bf77a4f13248705a717dc54a06a97",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_974.json": "8dcdb5230c9da7117da926d2280c7db133fe542544f1408c135ff78eda9e63bc"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1966/151, art. 3 § 1, art. 119 § 1 i art. 121 § 1 i 2",
+   "uzasadnienie": "Luka istnieje, ale ma małe znaczenie. Art. 7 ust. 3 nakłada obowiązek na przedsiębiorców komunikacji elektronicznej, a art. 95 ust. 1 i 2 karze tylko „usługodawcę”. Zarzut jest jednak za szeroki: wyłączenie z ustawy o świadczeniu usług drogą elektroniczną dotyczy przedsiębiorcy telekomunikacyjnego, więc dostawca komunikatora internetowego może być usługodawcą i podlegać karze. Wobec operatora obowiązek wynika wprost z ustawy, więc można go egzekwować grzywną w celu przymuszenia: do 50 000 zł dla osoby prawnej, nakładaną kilkakrotnie. To więcej niż pierwsza kara z art. 95 ust. 1. Prezes Urzędu nie jest więc bezradny. Nowelizacja z 2024 r. tylko podmieniła nazwę podmiotu w art. 7 ust. 3. Różnica istniała już wcześniej i może być świadoma. Wystarczy poprawka przy okazji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała brak kary, ale zbyła egzekucję administracyjną, choć grzywna do 50 000 zł realnie wymusza obowiązek, i nie zauważyła, że część dostawców komunikatorów może być usługodawcami.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisy ust. 1 i 2 stosuje się odpowiednio do przedsiębiorców komunikacji elektronicznej",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Usługodawca, który, wbrew obowiązkowi określonemu w art. 7, nie udostępnia danych, o których mowa w art. 7",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 95 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "bezpośrednio z przepisu prawa, chyba że przepis szczególny zastrzega dla tych obowiązków tryb egzekucji sądowej",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 3 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Grzywna w celu przymuszenia może być nakładana kilkakrotnie w tej samej lub wyższej kwocie",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 121 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "każdorazowo nałożona grzywna nie może przekraczać kwoty 10 000 zł, a w stosunku do osób prawnych i jednostek organizacyjnych nieposiadających osobowości prawnej kwoty 50 000 zł",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 121 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przedsiębiorca komunikacji elektronicznej nie podlega karze za nieudostępnienie danych Prezesowi Urzędu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista. Art. 23 ust. 4 każe dołączyć dokumenty z art. 19 ust. 7 do każdego wniosku z art. 23 ust. 1, także wniosku krajowego producenta. Dokumenty te ułożono dla producenta spoza państw członkowskich: zalegalizowany odpis z rejestru i wyznaczenie upoważnionego przedstawiciela. Art. 19 wymaga ich tylko od takiego producenta, a krajowemu wystarczają dane z KRS lub CEIDG. W art. 23 tego rozróżnienia brak. Wykładnia celowościowa pozwala pominąć niemożliwe załączniki, ale wbrew brzmieniu przepisu, a za niewykonanie obowiązku z art. 23 ust. 1 grozi do 200 000 zł. Dotyczy to zwykłych pracowni, np. protetycznych i ortopedycznych. Skalę zmniejsza art. 141 ust. 2, który zwalnia większość producentów zgłoszonych według poprzedniej ustawy. Problem pozostaje dla nowych podmiotów.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 141 ust. 2, który zwalnia z obowiązku większość producentów zgłoszonych przed zmianą prawa i zmniejsza skalę problemu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do wniosku, o którym mowa w ust. 1, dołącza się dokumenty, o których mowa w art. 19 ust. 7.",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 23 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wniosku, o którym mowa w ust. 2, dołącza się następujące dokumenty:",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 19 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Producent niemający miejsca zamieszkania lub siedziby w państwie członkowskim",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 19 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisów art. 23 ust. 1 nie stosuje się do producentów i upoważnionych przedstawicieli, którzy na podstawie art. 58 ust. 1 ustawy uchylanej w art. 147 dokonali zgłoszenia wyrobu wykonanego na zamówienie",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 141 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Krajowy producent wyrobu na zamówienie musi dołączyć dokumenty, których nie może uzyskać",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "NIEROZSTRZYGNIETE",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2002/1270, art. 3 § 2 pkt 4 i 8 (jeżeli opinia komisji jest aktem z zakresu administracji publicznej)",
+   "uzasadnienie": "Wynik zależy od orzecznictwa. Bez pozytywnej opinii komisji nie ma pozwolenia (art. 34 ust. 8, art. 42 ust. 7), a ustawa nie mówi, co się dzieje po upływie 45 dni. Odwołanie przysługuje od wydanej opinii, nie od milczenia. Opinia nie jest decyzją, więc ponaglenie z KPA wprost nie działa. Art. 29 ustawy o zawodach lekarza też nie daje środka na bezczynność. Pozostaje skarga do sądu administracyjnego, dopuszczalna tylko wtedy, gdy opinia jest aktem z art. 3 § 2 pkt 4 PPSA. Jeżeli sądy ją dopuszczają, sponsor ma zwykłą ochronę przed bezczynnością i zarzut w dużej mierze upada. Jeżeli ją odrzucają, sponsor nie ma żadnego środka i sprawa zasługuje na rozpatrzenie. Tekst ustaw tego nie rozstrzyga.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "Orzecznictwo NSA i WSA: czy uchwała (opinia) komisji bioetycznej jest aktem z art. 3 § 2 pkt 4 PPSA i czy dopuszczalna jest skarga na bezczynność komisji. Dodatkowo rozporządzenie wydane na podstawie art. 29 ust. 26 ustawy o zawodach lekarza i lekarza dentysty: czy reguluje skutki przekroczenia terminu na opinię.",
+   "cytaty": [
+    {
+     "tekst": "wyłącznie po uprzednim wydaniu pozytywnej opinii przez komisję bioetyczną albo Odwoławczą Komisję Bioetyczną",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 34 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od opinii komisji bioetycznej przysługuje odwołanie do Odwoławczej Komisji Bioetycznej.",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 31 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Opinia ta nie stanowi decyzji administracyjnej.",
+     "akt": "DU/1997/152",
+     "jednostka": "art. 29 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "bezczynność lub przewlekłe prowadzenie postępowania w przypadkach określonych w pkt 1–4",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak środka na bezczynność komisji bioetycznej, choć jej opinia warunkuje pozwolenie na badanie",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista, najwyraźniej w art. 22. Szpital lub gabinet, który sprowadził wyrób, ma wystąpić o kod i wpisać dane, ale ani art. 22 ust. 2, ani ust. 4 nie podaje terminu. Za niewykonanie wpisu grozi do 200 000 zł (art. 100 ust. 1). W art. 21 termin 7 dni biegnie tylko od sprowadzenia wyrobu do Polski, więc dystrybutor kupujący w kraju nie wie, kiedy ma dokonać wpisu. Można przyjąć „niezwłocznie”, ale sąsiednie obowiązki mają wyraźne 7 dni (art. 21 ust. 5, art. 23 ust. 5, art. 25 ust. 1). Od daty naruszenia zależą ocena czasu jego trwania i pięcioletni termin z art. 189g § 1 KPA. Odstąpienie od kary (art. 104 ust. 2) łagodzi skutki, ale jest fakultatywne i nie wyznacza terminu.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie rozważyła wykładni „niezwłocznie” ani możliwości odstąpienia od kary z art. 104 ust. 2, które osłabiają zarzut, choć go nie usuwają.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Po uzyskaniu kodu dostępu i hasła dostępu do systemu informatycznego, o którym mowa w ust. 1, podmiot i osoba, o których mowa w ust. 2, wpisują do tego systemu informacje",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 22 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie 7 dni od dnia sprowadzenia pierwszego wyrobu na terytorium Rzeczypospolitej Polskiej",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 21 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie wywiązuje się z obowiązku określonego w art. 21 ust. 4 i 5, art. 22 ust. 4 lub art. 23 ust. 1 i 5, podlega karze pieniężnej w wysokości do 200 000 zł",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 100 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Administracyjna kara pieniężna nie może zostać nałożona, jeżeli upłynęło pięć lat od dnia naruszenia prawa albo wystąpienia skutków naruszenia prawa.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 189g § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązki wpisu z art. 21 ust. 4 i art. 22 ust. 4 są zagrożone karą, ale nie mają terminu",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale redakcyjna. Art. 31 ust. 3 i art. 39 ust. 3 mówią o miejscu prowadzenia badania przez koordynatora, a ust. 5 obu artykułów o jego „siedzibie”. W art. 39 ust. 4 brakuje też wzmianki o koordynatorze, którą ma art. 31 ust. 4. Wykładnia daje jeden rozsądny wynik: chodzi o komisję, do której sponsor złożył wniosek według ust. 3, bo ona dostaje wniosek i dokumentację z listą ośrodków. Termin 14 dni na zastrzeżenia biegnie od uzyskania informacji przez daną komisję, więc początek terminu da się ustalić bez względu na to, która komisja ją wysłała. Nikt nie traci prawa ani terminu. Wystarczy ujednolicić słowa przy innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "do komisji bioetycznej właściwej ze względu na miejsce prowadzenia badania przez koordynatora badania klinicznego",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 31 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "komisja bioetyczna właściwa ze względu na siedzibę koordynatora badania klinicznego informuje wszystkie komisje bioetyczne",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 31 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Opinia komisji bioetycznej właściwej ze względu na miejsce prowadzenia badania działania dotyczy wszystkich ośrodków",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 39 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komisje te mogą w terminie 14 dni od dnia uzyskania tej informacji zgłosić zastrzeżenia",
+     "akt": "DU/2022/974",
+     "jednostka": "art. 39 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Różne kryteria właściwości komisji bioetycznej w badaniu wieloośrodkowym",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.4,
+ "koszt_usd": 1.086,
+ "proby": 1
+}

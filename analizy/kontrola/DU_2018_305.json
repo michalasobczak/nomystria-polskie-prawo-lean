@@ -1,0 +1,175 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2018/305",
+ "tytul": "Ustawa z dnia 10 stycznia 2018 r. o ograniczeniu handlu w niedziele i święta oraz w niektóre inne dni",
+ "raport": "analizy/DU_2018_305.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2018_305.md": "e2beec783d52bdfc36c636cb7dad6d82002ff7ebc58cc479106df9b6e1515f57",
+  "dane/ustawy/2018/2018-0305-o-ograniczeniu-handlu-w-niedziele-i-swieta-oraz-w-niektore-inne-dni.md": "f3a8eb99233180a6a74f0481427f78b8edefca12100c0d32c06c26df1e45dbb3",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2018_305.json": "4d9305642f1d3478694e04a59ce97da4cf03f47d29076653ea23233eb3d92eb2"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "Kodeks pracy (DU/1974/141), art. 281 § 1 pkt 5 w zw. z art. 151[9b] – tylko wobec pracowników",
+   "uzasadnienie": "Zarzut broni się w części dotyczącej zatrudnionych na umowach cywilnoprawnych. W trzy niedziele przed Wigilią zakaz z art. 5 nie obowiązuje (art. 7 ust. 1 pkt 1), więc powierzenie pracy w trzecią niedzielę nie jest działaniem „wbrew zakazowi handlu” z art. 10 ust. 1. Art. 10 ust. 2 nie wymienia art. 7 ust. 1b, a wykładnia nie może tworzyć wykroczenia. Wobec pracowników lukę w dużej mierze zamyka Kodeks pracy: art. 151[9b] włącza ustawę do przepisów o czasie pracy, a art. 281 § 1 pkt 5 karze ich naruszenie. Zleceniobiorcy tej ochrony nie mają. Pozostaje wystąpienie inspektora pracy, które nie jest karą. Sytuacja może powtarzać się co roku w grudniu, w branży często korzystającej ze zleceń.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 1 pkt 1, pracownik lub zatrudniony może wykonywać pracę w handlu oraz wykonywać czynności związane z handlem nie więcej niż w dwie niedziele.",
+     "akt": "DU/2018/305",
+     "jednostka": "art. 7 ust. 1b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto, wbrew zakazowi handlu oraz wykonywania czynności związanych z handlem w niedziele lub święta, powierza wykonywanie pracy w handlu lub wykonywanie czynności związanych z handlem pracownikowi lub zatrudnionemu, podlega karze grzywny w wysokości od 1000 do 100 000 zł.",
+     "akt": "DU/2018/305",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "narusza przepisy o czasie pracy lub przepisy o uprawnieniach pracowników związanych z rodzicielstwem i zatrudnianiu młodocianych,",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 281 § 1 pkt 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Limit dwóch niedziel przed Wigilią nie ma adresata ani sankcji",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Kodeks pracy (DU/1974/141), art. 282 § 1 pkt 1; ustawa o minimalnym wynagrodzeniu za pracę (DU/2002/1679), art. 8a ust. 1, 2 i 4 oraz art. 8e",
+   "uzasadnienie": "Zarzut jest zasadny, ale luka jest węższa, niż podano. Pracownika chroni art. 282 § 1 pkt 1 KP. Zleceniobiorca ma co do zasady roszczenie o stawkę minimalną, którego nie może się zrzec (art. 8a ust. 2 i 4 ustawy o minimalnym wynagrodzeniu). Przepis karny (art. 8e) mówi jednak o tym, kto „wypłaca” za mało, więc przy całkowitym braku zapłaty jego zastosowanie jest sporne. Bez kary pozostaje angażowanie nieodpłatnych praktykantów, znajomych lub osób bez umowy tam, gdzie zakaz handlu nie działa. Osób bez umowy art. 10 nie obejmuje nawet w niedziele niehandlowe, bo mówi tylko o pracowniku lub zatrudnionym. Art. 4 ma zapobiegać właśnie takiemu obchodzeniu ustawy, a jako jedyny zakaz w niej nie ma własnej sankcji.",
+   "uwaga_do_kontroli": "Kontrola zbyt łatwo pominęła art. 8a ustawy o minimalnym wynagrodzeniu, który co do zasady daje zleceniobiorcy niezbywalne prawo do stawki minimalnej i wyraźnie zwęża lukę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Powierzanie wykonywania pracy w handlu lub wykonywania czynności związanych z handlem nieodpłatnie w placówkach handlowych w niedziele i święta, a także w sobotę bezpośrednio poprzedzającą pierwszy dzień Wielkiej Nocy – jest zakazane.",
+     "akt": "DU/2018/305",
+     "jednostka": "art. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przyjmujący zlecenie lub świadczący usługi nie może zrzec się prawa do wynagrodzenia w wysokości wynikającej z wysokości minimalnej stawki godzinowej albo przenieść prawa do tego wynagrodzenia na inną osobę.",
+     "akt": "DU/2002/1679",
+     "jednostka": "art. 8a ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "wypłaca przyjmującemu zlecenie lub świadczącemu usługi wynagrodzenie za każdą godzinę wykonania zlecenia lub świadczenia usług w wysokości niższej niż obowiązująca wysokość minimalnej stawki godzinowej",
+     "akt": "DU/2002/1679",
+     "jednostka": "art. 8e",
+     "zgodny": true
+    },
+    {
+     "tekst": "Praktyka może być odbywana odpłatnie lub nieodpłatnie.",
+     "akt": "DU/2009/1052",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz nieodpłatnego powierzania pracy (art. 4) nie ma sankcji",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista. Art. 6 ust. 2 każe odnieść usługi pocztowe do przychodu ze sprzedaży detalicznej, a ta obejmuje tylko zbywanie towarów, czyli rzeczy ruchomych. Możliwe są trzy odczytania: usługi nigdy nie wchodzą do tego przychodu i wyłączenie jest martwe; mają stanowić 40 % łącznego przychodu; albo ich kwota ma sięgać 40 % kwoty sprzedaży towarów. Dają one różne wyniki. Art. 6 ust. 3 wspiera porównanie z całym przychodem, ale dotyczy tylko ewidencji. Skutek jest węższy, niż sugeruje scenariusz: samo świadczenie usług pocztowych nie jest handlem (art. 3 pkt 2), więc spór dotyczy sprzedaży towarów w placówce. Od wyniku zależy jednak grzywna do 100 000 zł, a problem dotyka zwłaszcza sklepów z usługami pocztowymi.",
+   "uwaga_do_kontroli": "Kontrola uznała warunek za niewykonalny, ale pominęła inne możliwe odczytania progu oraz to, że samo świadczenie usług pocztowych nie jest handlem objętym zakazem.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "stanowi co najmniej 40 % miesięcznego przychodu ze sprzedaży detalicznej w rozumieniu ustawy z dnia 6 lipca 2016 r. o podatku od sprzedaży detalicznej",
+     "akt": "DU/2018/305",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "odpłatnego zbywania towarów konsumentom na podstawie umowy zawartej:",
+     "akt": "DU/2016/1155",
+     "jednostka": "art. 3 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "towarze – rozumie się przez to rzeczy ruchome lub ich części.",
+     "akt": "DU/2016/1155",
+     "jednostka": "art. 3 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "handlu – należy przez to rozumieć proces sprzedaży polegający na wymianie towaru lub wyrobu na środki pieniężne;",
+     "akt": "DU/2018/305",
+     "jednostka": "art. 3 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Test „40 % przychodu ze sprzedaży detalicznej” nie działa dla placówek pocztowych",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "Ustawa o statystyce publicznej (DU/1995/439), art. 42 ust. 3a pkt 1 i ust. 11 oraz art. 42a ust. 1 pkt 1",
+   "uzasadnienie": "Usterka jest prawdziwa, ale redakcyjna. Spółki z KRS zgłaszają do REGON tylko dane uzupełniające (art. 42 ust. 6a ustawy o statystyce publicznej), więc nie wskazują przeważającej działalności we „wniosku o wpis” do REGON. Informacja ta jednak istnieje: spółka podaje ją do KRS, skąd automatycznie trafia do REGON, a rejestr jest na tej podstawie aktualizowany (art. 42 ust. 11, art. 42a ust. 1 pkt 1). Rozsądna wykładnia prowadzi do jednego wyniku: liczy się działalność zgłoszona przez przedsiębiorcę i aktualnie ujawniona w rejestrze. Inspekcja pracy ma dostęp do REGON i KRS (art. 14 ust. 2 ustawy o PIP). Odczytanie pozbawiające wszystkie spółki wyłączeń byłoby sprzeczne z art. 6 ust. 1 pkt 30, który wprost dotyczy spółek. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "oznacza rodzaj przeważającej działalności wskazany we wniosku o wpis do krajowego rejestru urzędowego podmiotów gospodarki narodowej",
+     "akt": "DU/2018/305",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "danych objętych treścią wpisu w Krajowym Rejestrze Sądowym oraz danych uzupełniających, o których mowa w art. 42 ust. 3a pkt 2, przekazywanych odpowiednio z Krajowego Rejestru Sądowego oraz z Centralnego Rejestru Podmiotów – Krajowej Ewidencji Podatników",
+     "akt": "DU/1995/439",
+     "jednostka": "art. 42a ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "następują bezpośrednio po automatycznym zamieszczeniu za pośrednictwem systemu teleinformatycznego danych przekazanych z Krajowego Rejestru Sądowego.",
+     "akt": "DU/1995/439",
+     "jednostka": "art. 42 ust. 11",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do „wniosku o wpis” do REGON nie pasuje do podmiotów wpisanych do KRS",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.755,
+ "proby": 1
+}
