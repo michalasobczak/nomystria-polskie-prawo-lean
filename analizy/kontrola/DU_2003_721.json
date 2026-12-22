@@ -1,0 +1,210 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2003/721",
+ "tytul": "Ustawa z dnia 10 kwietnia 2003 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych",
+ "raport": "analizy/DU_2003_721.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2003_721.md": "57404237085f341fadb6f46533681ec949e0d540c5709376f4c16ddd0a059d37",
+  "dane/ustawy/2003/2003-0721-o-szczegolnych-zasadach-przygotowania-i-realizacji-inwestycji-w-zakresie-drog-pu.md": "1cedd9087a2b8a8b9301b246f29baa37a170e24124cec1e68f1f5eefd4a6e546",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2003_721.json": "955411dda63b77aa37a373dc204e2b35afd2512013aaab385dc9445c31e48a92"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2003/721 art. 23 (w rozumieniu wymaganym przez wyrok TK opisany w przypisie 4) w zw. z DU/1997/741 art. 136 ust. 3 i art. 137 ust. 1",
+   "uzasadnienie": "Usterka jest głównie redakcyjna. Art. 23 już odsyła do całej ustawy o gospodarce nieruchomościami w sprawach nieuregulowanych. Według przypisu 4 niekonstytucyjne jest tylko takie rozumienie art. 23, które pomija przepisy o zwrocie. Organ ma więc podstawę do rozpoznania wniosku i nie może jej odrzucić przez zawężającą wykładnię. Dostosowanie pojęć jest proste: decyzji o wywłaszczeniu odpowiada decyzja o zezwoleniu na realizację inwestycji drogowej, bo to ona przenosi własność, gdy staje się ostateczna (art. 12 ust. 4). Od tego dnia liczy się 7 i 10 lat z art. 137 ust. 1 ugn. Organ i warunek zwrotu odszkodowania wskazuje art. 136 ust. 3 ugn. Były właściciel nie traci prawa. Warto dopisać skutek wyroku do tekstu przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola sama przyznaje, że wyrok pozwala stosować przepisy o zwrocie, a mimo to uznaje usterkę za istotną, choć terminy i organ da się ustalić przez odpowiednie stosowanie art. 136 i 137 ugn.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W sprawach nieuregulowanych w niniejszym rozdziale stosuje się przepisy ustawy o gospodarce nieruchomościami.",
+     "akt": "DU/2003/721",
+     "jednostka": "art. 23",
+     "zgodny": true
+    },
+    {
+     "tekst": "rozumiany w ten sposób, że nie stanowi o nakazie odpowiedniego stosowania przepisów rozdziału 6, działu III ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami",
+     "akt": "DU/2003/721",
+     "jednostka": "przypis 4 do art. 23",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z wnioskiem o zwrot występuje się do starosty, wykonującego zadanie z zakresu administracji rządowej",
+     "akt": "DU/1997/741",
+     "jednostka": "art. 136 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "pomimo upływu 7 lat od dnia, w którym decyzja o wywłaszczeniu stała się ostateczna, nie rozpoczęto prac związanych z realizacją tego celu albo",
+     "akt": "DU/1997/741",
+     "jednostka": "art. 137 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 23 nie odsyła do przepisów o zwrocie nieruchomości mimo wyroku TK",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Brak terminu końcowego jest prawdziwy, ale skutek usuwa zwykła wykładnia. Art. 11d ust. 9 wiąże zakaz z zawiadomieniem o wszczęciu postępowania i z objęciem działki wnioskiem. Zakaz ma chronić toczące się postępowanie. Po ostatecznej odmowie, umorzeniu albo wydaniu decyzji bez danej działki wniosek jest już rozpatrzony i nie ma czego zabezpieczać. Działka usunięta z wniosku przestaje być nim objęta. Bezterminowy zakaz obrotu gruntem publicznym, z którym nie wiąże się żadna inwestycja, byłby wynikiem nierozsądnym. Notariusz może żądać wykazania, że postępowanie się zakończyło, ale to niewielka uciążliwość. Nowsze ustawy zapisują koniec zakazu wprost, np. art. 5 ust. 4 DU/2023/1722, więc warto ujednolicić tekst przy okazji.",
+   "uwaga_do_kontroli": "Brak terminu ustalono poprawnie, ale wagę zawyżono, bo cel zakazu i warunek objęcia wnioskiem prowadzą do jednego rozsądnego wyniku.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "objęte wnioskiem o wydanie decyzji o zezwoleniu na realizację inwestycji drogowej, nie mogą być przedmiotem obrotu w rozumieniu przepisów o gospodarce nieruchomościami.",
+     "akt": "DU/2003/721",
+     "jednostka": "art. 11d ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Czynność prawna dokonana z naruszeniem zakazu, o którym mowa w ust. 9, jest nieważna.",
+     "akt": "DU/2003/721",
+     "jednostka": "art. 11d ust. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "do dnia, w którym decyzja w sprawie tego wniosku stała się ostateczna.",
+     "akt": "DU/2023/1722",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz obrotu z art. 11d ust. 9 nie ma terminu końcowego",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2003/721 art. 19 ust. 2 (tylko straty z rozwiązania umowy dzierżawy, najmu lub użyczenia gruntu publicznego) oraz art. 12 ust. 4f (tylko prawa rzeczowe)",
+   "uzasadnienie": "Luka jest realna wobec działkowców. Art. 11j wyłącza odszkodowania z ustawy o ogrodach działkowych, a art. 33d ust. 1 wyłącza także zastępcze odszkodowania z art. 18 ust. 1g i 1h. Nasadzenia i altany są własnością działkowca (art. 30 ust. 2 tamtej ustawy), ale ma on tylko dzierżawę działkową, więc nie obejmuje go art. 12 ust. 4f ani art. 128 ust. 1 ugn. Zarzut jest za szeroki wobec stowarzyszenia: jako użytkownik wieczysty korzysta z art. 12 ust. 4f, a jako dzierżawca gruntu publicznego z art. 19 ust. 2. Działkowiec zawiera umowę ze stowarzyszeniem, więc art. 19 ust. 2 wprost go nie chroni. Przypadki będą rzadkie, lecz skutkiem jest utrata własności bez jasnej podstawy do odszkodowania. Pośpiech inwestycji tego nie uzasadnia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola zbyt szybko pominęła art. 19 ust. 2 i art. 12 ust. 4f, które mogą częściowo chronić stowarzyszenie ogrodowe.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do inwestycji drogowo-obronnej nie stosuje się przepisów art. 11b, art. 11d ust. 1 pkt 8 i 9 oraz art. 18 ust. 1g i 1h.",
+     "akt": "DU/2003/721",
+     "jednostka": "art. 33d ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie stosuje się przepisów art. 18–24 ustawy z dnia 13 grudnia 2013 r. o rodzinnych ogrodach działkowych",
+     "akt": "DU/2003/721",
+     "jednostka": "art. 11j",
+     "zgodny": true
+    },
+    {
+     "tekst": "Za straty poniesione na skutek rozwiązania umowy przysługuje odszkodowanie.",
+     "akt": "DU/2003/721",
+     "jednostka": "art. 19 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nasadzenia, urządzenia i obiekty znajdujące się na działce, wykonane lub nabyte ze środków finansowych działkowca, stanowią jego własność.",
+     "akt": "DU/2014/40",
+     "jednostka": "art. 30 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Działkowcy ROD nie mają podstawy do odszkodowania przy inwestycji drogowo-obronnej",
+   "waga_s003": "wysoka"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność istnieje, ale jej skutki są małe. Art. 33c ust. 5 skraca do 60 dni termin z art. 11h ust. 1, a nie zmienia 90 dni z art. 11a ust. 3. Sama kara nie budzi jednak wątpliwości: przepis szczególny wprost każe liczyć ją po 60 dniach. Kara obciąża organ, a nie obywatela, i trafia do budżetu państwa. Niejasny pozostaje moment ponaglenia za bezczynność. Dotyczy to głównie zarządcy drogi, który i tak może wcześniej zarzucić przewlekłość na podstawie art. 37 § 1 pkt 2 KPA. Problem obejmuje tylko wąską grupę inwestycji drogowo-obronnych. Wystarczy przy okazji innej nowelizacji dopisać art. 11a ust. 3 do art. 33c ust. 5.",
+   "uwaga_do_kontroli": "Niespójność opisano poprawnie, ale kontrola nie zauważyła, że próg kary jest jednoznaczny, obciąża tylko organ, a strona ma ponaglenie na przewlekłość.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku inwestycji drogowo-obronnej termin, o którym mowa w art. 11h ust. 1, wynosi 60 dni od dnia złożenia wniosku",
+     "akt": "DU/2003/721",
+     "jednostka": "art. 33c ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzję o zezwoleniu na realizację inwestycji drogowej wydaje się w terminie 90 dni od dnia złożenia wniosku, o którym mowa w ust. 1.",
+     "akt": "DU/2003/721",
+     "jednostka": "art. 11a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wpływy z kar stanowią dochód budżetu państwa.",
+     "akt": "DU/2003/721",
+     "jednostka": "art. 11h ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "postępowanie jest prowadzone dłużej niż jest to niezbędne do załatwienia sprawy (przewlekłość).",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 37 § 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kara „za zwłokę” przy inwestycji drogowo-obronnej należy się przed upływem ustawowego terminu na wydanie decyzji",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale tylko porządkowa. Art. 44 wyłącza stosowanie art. 21–37 ustawy o autostradach płatnych, a tych przepisów już nie ma. Po art. 4 są tam tylko uchylone rozdziały, a następnym przepisem jest art. 37a. Wyłączenie nieistniejących przepisów niczego nie zmienia: nieruchomości pod autostrady nabywa się na zasadach omawianej ustawy. Nikt nie traci prawa, pieniędzy ani terminu. Art. 44 można uchylić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W okresie obowiązywania niniejszej ustawy do lokalizacji autostrad oraz do nabywania nieruchomości pod autostrady nie stosuje się art. 21–37 ustawy z dnia 27 października 1994 r. o autostradach płatnych oraz o Krajowym Funduszu Drogowym",
+     "akt": "DU/2003/721",
+     "jednostka": "art. 44",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 37a. 1. Za przejazd autostradą są pobierane opłaty.",
+     "akt": "DU/1994/627",
+     "jednostka": "art. 37a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 44 odsyła do uchylonych przepisów ustawy o autostradach płatnych",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": 1.103,
+ "proby": 1
+}

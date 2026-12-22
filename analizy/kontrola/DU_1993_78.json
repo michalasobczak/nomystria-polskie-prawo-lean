@@ -1,0 +1,181 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1993/78",
+ "tytul": "Ustawa z dnia 7 stycznia 1993 r. o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży.",
+ "raport": "analizy/DU_1993_78.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1993_78.md": "0d95e54985a069d7047f95a8c8eaeabbb0ec5d1fc3811888e906f2a1baf493b3",
+  "dane/ustawy/1993/1993-0078-o-planowaniu-rodziny-ochronie-plodu-ludzkiego-i-warunkach-dopuszczalnosci-przery.md": "b50a2aeec158e9c1c18c5d131c90c9ff761d9aae1fa9c0e0bc1a7e474027ba91",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1993_78.json": "0d3ee63f9b31ded4ea42c713e9363476013704cfb25c3c9fe8a93f94f0b905f2"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1997/555 art. 302 § 2 i 3, art. 306 § 1; DU/2004/1843 art. 2 ust. 1a, art. 11, art. 12 ust. 3",
+   "uzasadnienie": "Usterka jest zasadna i istotna. Art. 4a ust. 5 mówi tylko, że okoliczność „stwierdza prokurator”. Nie podaje formy, terminu ani środka zaskarżenia, a ust. 2 daje na zabieg 12 tygodni od początku ciąży. Istniejące środki nie działają na czas. Zażalenie na czynność (art. 302 § 2 i 3 KPK) rozpoznaje prokurator przełożony, a przepis nie wyznacza mu terminu. Skarga na przewlekłość obejmuje bezczynność prokuratora, ale sąd ma na orzeczenie dwa miesiące, a zalecenia nie mogą wkraczać w ocenę faktyczną i prawną sprawy. Zażalenie na odmowę wszczęcia śledztwa (art. 306 KPK) dotyczy innego rozstrzygnięcia. Kobieta może więc bezpowrotnie stracić uprawnienie, a lekarz bez stwierdzenia ryzykuje odpowiedzialność z art. 152 § 1 KK. Rozporządzenie o urzędowaniu prokuratury może opisywać tryb, ale nie zastąpi ustawowej drogi sądowej.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła skargę na przewlekłość postępowania przygotowawczego (DU/2004/1843), która obejmuje bezczynność prokuratora, choć nie działa w czasie zgodnym z limitem 12 tygodni.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Okoliczność, o której mowa w ust. 1 pkt 3, stwierdza prokurator.",
+     "akt": "DU/1993/78",
+     "jednostka": "art. 4a ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku określonym w ust. 1 pkt 3 lub 4, jeżeli od początku ciąży nie upłynęło więcej niż 12 tygodni.",
+     "akt": "DU/1993/78",
+     "jednostka": "art. 4a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "rozpoznaje prokurator bezpośrednio przełożony.",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 302 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd wydaje orzeczenie w terminie dwóch miesięcy, licząc od daty złożenia skargi.",
+     "akt": "DU/2004/1843",
+     "jednostka": "art. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zalecenia nie mogą wkraczać w zakres oceny faktycznej i prawnej sprawy.",
+     "akt": "DU/2004/1843",
+     "jednostka": "art. 12 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Stwierdzenie przez prokuratora okoliczności z art. 4a ust. 1 pkt 3 nie ma formy, terminu ani środka zaskarżenia, choć biegnie termin 12 tygodni",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Wyrażenia „powyżej 13 roku życia” i „poniżej 13 roku życia” są nieprecyzyjne i odbiegają od zwrotu „ukończyli lat trzynaście” z Kodeksu cywilnego. Wykładnia daje jednak jeden rozsądny wynik: progiem jest ukończenie 13 lat, tak jak w art. 12 i 15 KC. Oba zdania mają objąć wszystkie małoletnie, więc odczytanie, w którym dwunastolatka nie należy do żadnej grupy, jest sprzeczne z celem przepisu. Osłabiałoby ono ochronę młodszego dziecka, bo znikałaby zgoda sądu opiekuńczego. Sytuacja, w której dosłowne odczytanie miałoby znaczenie, dotyczy pacjentek między 12. a 13. urodzinami, czyli przypadków skrajnie rzadkich. Tekst warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie uznała wagę za zawyżoną, ale niekonsekwentnie oceniła usterkę jako istotną, choć sama przyznała, że wykładnia niemal eliminuje ryzyko sporów.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku małoletniej powyżej 13 roku życia wymagana jest również pisemna zgoda tej osoby. W przypadku małoletniej poniżej 13 roku życia wymagana jest zgoda sądu opiekuńczego",
+     "akt": "DU/1993/78",
+     "jednostka": "art. 4a ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie mają zdolności do czynności prawnych osoby, które nie ukończyły lat trzynastu",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ograniczoną zdolność do czynności prawnych mają małoletni, którzy ukończyli lat trzynaście",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 15",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Progi wieku „powyżej 13 roku życia” i „poniżej 13 roku życia” nie pokrywają się i są niezgodne z miarą wieku stosowaną w Kodeksie cywilnym",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2004/2135 art. 2 ust. 1; DU/2011/654 art. 218 ust. 1 i 2",
+   "uzasadnienie": "Broni się tylko zarzut przestarzałych nazw. Krąg uprawnionych da się ustalić: art. 4b obejmuje także osoby uprawnione „na podstawie odrębnych przepisów do bezpłatnej opieki leczniczej”. Mieszczą się tu świadczeniobiorcy z art. 2 ust. 1 ustawy o świadczeniach, w tym zgłoszeni członkowie rodziny i wskazane w pkt 4 osoby w okresie ciąży. Scenariusz z członkiem rodziny jest więc nietrafny. Zakład opieki zdrowotnej przekłada art. 218 ustawy o działalności leczniczej, a samodzielne publiczne zakłady opieki zdrowotnej nadal istnieją. Niejasne pozostaje, czy „publicznym” zakładem jest szpital prowadzony przez spółkę samorządową. To wątpliwość na obrzeżu: prawo do bezpłatnego świadczenia nie znika, a znalezisko nie wskazuje realnej straty pacjentki. Wystarczy aktualizacja nazw przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola utrzymała wagę średnią, choć sama wskazała wykładnię obejmującą uprawnionych, i błędnie podała, że art. 218 ust. 2 odsyła do „zakładu leczniczego”, podczas gdy tekst w dane/ mówi o „przedsiębiorstwie podmiotu leczniczego”.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Osobom objętym ubezpieczeniem społecznym i osobom uprawnionym na podstawie odrębnych przepisów do bezpłatnej opieki leczniczej przysługuje prawo do bezpłatnego przerwania ciąży w publicznym zakładzie opieki zdrowotnej.",
+     "akt": "DU/1993/78",
+     "jednostka": "art. 4b",
+     "zgodny": true
+    },
+    {
+     "tekst": "osoby objęte powszechnym – obowiązkowym i dobrowolnym ubezpieczeniem zdrowotnym, zwane dalej „ubezpieczonymi”",
+     "akt": "DU/2004/2135",
+     "jednostka": "art. 2 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "które są w okresie ciąży, porodu lub połogu",
+     "akt": "DU/2004/2135",
+     "jednostka": "art. 2 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ilekroć w przepisach odrębnych jest mowa o zakładzie opieki zdrowotnej, rozumie się przez to przedsiębiorstwo podmiotu leczniczego.",
+     "akt": "DU/2011/654",
+     "jednostka": "art. 218 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 4b posługuje się pojęciami, które nie wyznaczają już kręgu uprawnionych ani miejsca wykonania świadczenia",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale porządkowa. Punkty 2 i 4 w art. 4a ust. 1 utraciły moc, a odesłania do nich zostały w ust. 2, 3, 5 i 6. Ust. 7 i 10 dotyczą konsultacji z ust. 6, która nie ma już zastosowania. Nikt przez to nie traci prawa ani terminu: odesłanie do punktu bez mocy jest bezprzedmiotowe, a wymogi dla pkt 1 i 3 dają się odczytać wprost. Tekst jednolity oznacza oba punkty jako „utracił moc” i wyjaśnia to w przypisach. Upoważnienie z ust. 10 nie ma dziś przedmiotu, więc brak rozporządzenia nikomu nie szkodzi. Przepisy można oczyścić przy okazji innej nowelizacji art. 4a.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadkach, o których mowa w ust. 1 pkt 1 i 2, przerwania ciąży dokonuje lekarz w szpitalu.",
+     "akt": "DU/1993/78",
+     "jednostka": "art. 4a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 1 pkt 4, kobieta składa pisemne oświadczenie",
+     "akt": "DU/1993/78",
+     "jednostka": "art. 4a ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z dniem 27 stycznia 2021 r. na podstawie wyroku Trybunału Konstytucyjnego z dnia 22 października 2020 r. sygn. akt K 1/20",
+     "akt": "DU/1993/78",
+     "jednostka": "przypis 2 do art. 4a ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłania do art. 4a ust. 1 pkt 2 i 4, które utraciły moc, pozostały w ust. 2, 3, 5, 6, 7 i 10",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.698,
+ "proby": 1
+}

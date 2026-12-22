@@ -1,0 +1,164 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/266",
+ "tytul": "Ustawa z dnia 15 stycznia 2015 r. o ochronie zwierząt wykorzystywanych do celów naukowych lub edukacyjnych",
+ "raport": "analizy/DU_2015_266.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_266.md": "646245f95c6a168423dcf1256f4559cfecfdacc2c057834bfaea2b928464b77e",
+  "dane/ustawy/2015/2015-0266-o-ochronie-zwierzat-wykorzystywanych-do-celow-naukowych-lub-edukacyjnych.md": "72f72aa3c613dcbbd451abd46f6f5c744b20159af1bd744f2eb6478f0e97c88e",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_266.json": "1040e0d38e6c5bb3e770e23a1b6d1fac888a62c10de483a6a068062bbbe1f6ba"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest realna. Kadencja Komisji trwa 4 lata (art. 34 ust. 3), a art. 37 ust. 2 stosuje to odpowiednio do członków lokalnych komisji. Ustawa nie mówi, kto działa po upływie kadencji, gdy następców jeszcze nie powołano. Ciągłość zapewniono tylko jednorazowo (art. 80 ust. 1), a art. 35 ust. 5 dotyczy uzupełnienia składu w trakcie kadencji. Inne ustawy regulują to wprost, np. art. 7 ust. 4 ustawy o radiofonii i telewizji. Przy opóźnionym naborze użytkownik nie uzyska zgody wymaganej przez art. 42 albo nie doczeka się rozpatrzenia odwołania, a uchwały podjęte po upływie kadencji można podważać. Waga jest średnia, nie wysoka: wystarczy terminowe powołanie składu, wydane zgody obowiązują dalej, a brak Komisji nie przerywa trwających kadencji lokalnych komisji.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola przyjęła wagę wysoką bez uwzględnienia, że przerwie zapobiega terminowe powołanie składu, a wydane zgody pozostają w mocy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kadencja Komisji trwa 4 lata.",
+     "akt": "DU/2015/266",
+     "jednostka": "art. 34 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do członków lokalnej komisji stosuje się odpowiednio przepisy art. 34 ust. 2–4 i 7 oraz art. 35.",
+     "akt": "DU/2015/266",
+     "jednostka": "art. 37 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wykonują zadania Komisji i lokalnych komisji do czasu powołania członków tych komisji na podstawie przepisów niniejszej ustawy.",
+     "akt": "DU/2015/266",
+     "jednostka": "art. 80 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Doświadczenia przeprowadza się po uzyskaniu zgody lokalnej komisji wydawanej na wniosek użytkownika.",
+     "akt": "DU/2015/266",
+     "jednostka": "art. 42",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członkowie Krajowej Rady pełnią swe funkcje do czasu powołania następców.",
+     "akt": "DU/1993/34",
+     "jednostka": "art. 7 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Po upływie kadencji Komisja i lokalne komisje mogą zostać bez składu",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1997/555 art. 90 § 1 (tylko postępowanie sądowe, bez praw pokrzywdzonego)",
+   "uzasadnienie": "Usterka jest zasadna. Art. 68 daje organizacji prawa pokrzywdzonego w sprawach z art. 66 ust. 1 pkt 1, a pomija surowszy typ ze skutkiem śmierci (art. 66 ust. 2). Można bronić szerszego odczytania, bo ust. 2 odsyła do przypadków z ust. 1. Nie jest ono jednak pewne: bliźniaczy art. 39 ustawy o ochronie zwierząt wymienia typ kwalifikowany wprost. Trudno też uznać lukę za celową, skoro uprawnienie znika przy cięższym skutku. Organizacja może stracić zażalenie na umorzenie śledztwa, które przysługuje stronom (art. 306 § 1a KPK), i drogę do własnego aktu oskarżenia (art. 55 § 1 KPK). Art. 90 KPK działa dopiero w sądzie. Takich spraw będzie zapewne niewiele, ale zwierzę nie ma innego reprezentanta poza prokuratorem.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola zbyt kategorycznie odrzuciła szerszą wykładnię art. 68, która jest możliwa, choć niepewna, bo art. 66 ust. 2 odsyła do przypadków z ust. 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W sprawach o przestępstwa określone w art. 66 ust. 1 pkt 1, prawa pokrzywdzonego może wykonywać organizacja społeczna, której statutowym celem działania jest ochrona zwierząt.",
+     "akt": "DU/2015/266",
+     "jednostka": "art. 68",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto w przypadkach, o których mowa w ust. 1, powoduje śmierć zwierzęcia podlega karze pozbawienia wolności do lat 3.",
+     "akt": "DU/2015/266",
+     "jednostka": "art. 66 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach o przestępstwa określone w art. 35 ust. 1, 1a lub 2 oraz wykroczenia określone w art. 37",
+     "akt": "DU/1997/724",
+     "jednostka": "art. 39",
+     "zgodny": true
+    },
+    {
+     "tekst": "W postępowaniu sądowym udział w postępowaniu może zgłosić organizacja społeczna",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 90 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na postanowienie o umorzeniu śledztwa przysługuje zażalenie:",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 306 § 1a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Organizacja ochrony zwierząt traci prawa pokrzywdzonego, gdy czyn skutkuje śmiercią zwierzęcia",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1960/168 art. 104 § 1; DU/2002/1270 art. 3 § 2 pkt 1 i 4; DU/1997/553 art. 244",
+   "uzasadnienie": "Usterka jest zasadna tylko częściowo i mało ważna. Art. 28a wprost zakazuje ponownego wpisu przed upływem roku i jako przepis szczególny wyprzedza art. 28 ust. 1 pkt 1, więc minister nie musi dokonać wpisu. Brakuje jedynie wskazania formy odmowy. Odmowa rozstrzyga o uprawnieniu konkretnego podmiotu, a KPA przewiduje decyzję jako zwykły sposób załatwienia sprawy (art. 104 § 1). Nawet przy uznaniu jej za czynność pozostaje skarga do sądu (art. 3 § 2 pkt 4 PPSA). Dla trwającego zakazu sądowego rzeczywiście brak wyraźnej przeszkody wpisu, ale wpis nie uchyla zakazu, jego złamanie jest przestępstwem (art. 244 KK), a minister wykreśla podmiot z urzędu. Oba przypadki będą zapewne rzadkie. Doprecyzować przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, choć art. 28a jako przepis szczególny rozstrzyga o braku wpisu, a odmowa w każdej formie podlega kontroli sądu, więc zostaje drobna luka co do formy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "może uzyskać ponowny wpis do rejestru nie wcześniej niż po upływie roku od dnia, w którym decyzja, o której mowa w art. 60a ust. 1, stała się ostateczna i prawomocna.",
+     "akt": "DU/2015/266",
+     "jednostka": "art. 28a",
+     "zgodny": true
+    },
+    {
+     "tekst": "dokonuje wpisu hodowcy, dostawcy lub użytkownika do rejestru, w terminie 14 dni",
+     "akt": "DU/2015/266",
+     "jednostka": "art. 28 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ administracji publicznej załatwia sprawę przez wydanie decyzji, chyba że przepisy kodeksu stanowią inaczej.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 104 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "inne niż określone w pkt 1–3 akty lub czynności z zakresu administracji publicznej dotyczące uprawnień lub obowiązków wynikających z przepisów prawa",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto nie stosuje się do orzeczonego przez sąd zakazu zajmowania stanowiska, wykonywania zawodu, prowadzenia działalności",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 244",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak podstawy i formy odmowy wpisu do rejestru w okresie karencji z art. 28a i w czasie trwania sądowego zakazu",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 1.014,
+ "proby": 1
+}

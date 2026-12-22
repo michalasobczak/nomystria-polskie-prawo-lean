@@ -1,0 +1,187 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/938",
+ "tytul": "Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Polskim.",
+ "raport": "analizy/DU_1997_938.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_938.md": "587f52e67cc2a506952aa9acf820476557ef848e4971fdd83496791fb8a6f6aa",
+  "dane/ustawy/1997/1997-0938-o-narodowym-banku-polskim.md": "f51fea85521c41d885758c6bf22d586e71de4cedd0972488ecb267d87963e8a6",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_938.json": "e8168e8b6660624dc5cb4d8ec9f2b8d53a93358df5c6b5297d1a4a6d380c0410"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1997/679, art. 2 pkt 6d, art. 4 i art. 9 (tylko Zarząd NBP i tylko funkcje w spółkach, spółdzielniach i fundacjach oraz działalność gospodarcza)",
+   "uzasadnienie": "Usterka jest zasadna. Art. 13 ust. 5 pozwala odwołać członka RPP „wyłącznie” z wymienionych przyczyn, a pkt 4 odsyła tylko do art. 14 ust. 2. Złamanie zakazu z art. 14 ust. 1 (inne stanowisko, zarobkowanie, działalność publiczna) nie daje więc podstawy do odwołania. To samo dotyczy Zarządu NBP (art. 17 ust. 2b, art. 18). Wykładnia tego nie naprawi, bo katalog jest zamknięty, a rygor zapisano tylko w art. 14 ust. 2. Zarząd częściowo obejmuje DU/1997/679: wybór do władz spółki wbrew zakazowi jest nieważny (art. 9), ale art. 5 nie przewiduje odwołania osób z art. 2 pkt 6d. RPP ta ustawa nie wymienia. Zamknięty katalog chroni niezależność banku, więc nową przesłankę trzeba ująć wąsko. Skutek: konflikt interesów może trwać do końca kadencji.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 9 DU/1997/679, który unieważnia wybór członka Zarządu NBP do władz spółki, więc w tej części zakaz ma skutek prawny.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Organy uprawnione do powołania członka Rady odwołują go wyłącznie w przypadku:",
+     "akt": "DU/1997/938",
+     "jednostka": "art. 13 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "przyczyn, o których mowa w art. 14 ust. 2.",
+     "akt": "DU/1997/938",
+     "jednostka": "art. 13 ust. 5 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W okresie kadencji członek Rady nie może zajmować żadnych innych stanowisk i podejmować działalności zarobkowej lub publicznej poza pracą naukową, dydaktyczną lub twórczością autorską",
+     "akt": "DU/1997/938",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wybór lub powołanie do władz spółki, spółdzielni lub fundacji z naruszeniem zakazów określonych w art. 4 i 7 są z mocy prawa nieważne i nie podlegają wpisaniu do właściwego rejestru.",
+     "akt": "DU/1997/679",
+     "jednostka": "art. 9",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz łączenia funkcji przez członków RPP i Zarządu NBP nie ma sankcji",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1997/938, art. 9a ust. 2 w zw. z art. 11 ust. 2 (wakat, wykładnia sporna); art. 2 ust. 5 i art. 11 ust. 2a (udział zdalny w szczególnych okolicznościach zewnętrznych)",
+   "uzasadnienie": "Zarzut broni się w głównej części. Art. 16 ust. 1a pozwala obradować bez Przewodniczącego, ale ust. 3 wymaga jego obecności przy każdej uchwale. Przy długiej chorobie Prezesa NBP Rada może więc nie móc zmienić stóp ani uchwalić założeń polityki pieniężnej. Zastępstwo z art. 10 ust. 1 nie daje jasnego wyjścia, bo wiceprezesi nie głosują w Radzie (art. 15). Przy wakacie zarzut jest słabszy: pierwszy zastępca pełni obowiązki Prezesa (art. 9a ust. 2), a do nich należy przewodniczenie Radzie (art. 11 ust. 2). Jest to jednak sporne wobec art. 227 ust. 5 Konstytucji. Brak terminu zwołania posiedzenia na wniosek 3 członków to sprawa uboczna. Waga jest średnia: skutek byłby poważny, lecz sytuacja jest rzadka, a długotrwała choroba pozwala odwołać Prezesa (art. 9 ust. 5 pkt 1).",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała blokadę, ale przyjęła wysoką wagę bez oceny rzadkości sytuacji, możliwości odwołania Prezesa (art. 9 ust. 5 pkt 1) i trybu zdalnego (art. 2 ust. 5, art. 11 ust. 2a).",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Ustalenia Rady podejmowane są w formie uchwał większością głosów przy obecności co najmniej 5 członków, w tym Przewodniczącego Rady.",
+     "akt": "DU/1997/938",
+     "jednostka": "art. 16 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W czasie nieobecności Przewodniczącego posiedzeniu przewodniczy jeden z członków Rady.",
+     "akt": "DU/1997/938",
+     "jednostka": "art. 16 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "W posiedzeniach Rady uczestniczą wiceprezesi NBP bez prawa udziału w głosowaniu.",
+     "akt": "DU/1997/938",
+     "jednostka": "art. 15",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes NBP przewodniczy Radzie Polityki Pieniężnej, Zarządowi NBP oraz reprezentuje NBP na zewnątrz.",
+     "akt": "DU/1997/938",
+     "jednostka": "art. 11 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "RPP nie może podjąć żadnej uchwały pod nieobecność lub w razie braku Prezesa NBP",
+   "waga_s003": "wysoka"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1997/938, art. 17 ust. 2a i 2b w zw. z art. 13 ust. 3 i 7, art. 19, art. 56 ust. 1 pkt 2",
+   "uzasadnienie": "Luka istnieje, ale ma małą wagę. Ustawa nie wskazuje dalszego zastępcy, gdy brakuje i Prezesa NBP, i jego pierwszego zastępcy. Wymaga to jednak zbiegu dwóch rzadkich zdarzeń. Ustawa ogranicza to ryzyko: następca członka Zarządu powinien być powołany do końca kadencji poprzednika, a miejsce opróżnione wcześniej uzupełnia się w 3 miesiące (art. 17 ust. 2b w zw. z art. 13 ust. 3 i 7). Zarząd podejmuje uchwały większością głosów (art. 19), a oświadczenia majątkowe mogą składać dwie osoby (art. 56 ust. 1 pkt 2). Pierwszego zastępcę można wskazać w akcie powołania (art. 17 ust. 2a). Śmierć lub rezygnację Prezesa pełniącego obowiązki po kadencji rozsądnie obejmuje art. 9a ust. 2 stosowany przez analogię. Regułę dalszego zastępstwa warto dopisać przy okazji innej nowelizacji, np. art. 16.",
+   "uwaga_do_kontroli": "Kontrola potwierdziła lukę, ale pominęła terminy z art. 13 ust. 3 i 7 stosowane do Zarządu przez art. 17 ust. 2b oraz to, że szkoda wymaga zbiegu dwóch rzadkich zdarzeń.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Prezesa NBP w czasie jego nieobecności zastępuje wiceprezes NBP – pierwszy zastępca Prezesa NBP.",
+     "akt": "DU/1997/938",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członkowie Zarządu NBP są powoływani na okres 6 lat. Przepisy art. 9 ust. 2, art. 13 ust. 3 i ust. 5–7 stosuje się odpowiednio.",
+     "akt": "DU/1997/938",
+     "jednostka": "art. 17 ust. 2b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Powołanie nowych członków Rady powinno nastąpić najpóźniej do dnia wygaśnięcia kadencji poprzednich.",
+     "akt": "DU/1997/938",
+     "jednostka": "art. 13 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchwały Zarządu NBP zapadają większością bezwzględną głosów, a w przypadku równej liczby głosów rozstrzyga głos Prezesa NBP.",
+     "akt": "DU/1997/938",
+     "jednostka": "art. 19",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak zastępstwa, gdy nie ma pierwszego zastępcy Prezesa NBP, i niepełna reguła z art. 9a",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1997/938, art. 23 ust. 7 i art. 55; DU/1997/553 (KK), art. 266 § 1; DU/2001/1198, art. 5 ust. 2",
+   "uzasadnienie": "Niespójność jest prawdziwa, ale drobna. Art. 23 ust. 5 pomija dane z ust. 3a, choć ust. 6, 7 i 8a je wymieniają. Dane te nie są jednak bez ochrony. Ust. 7 określa, komu NBP je udostępnia, a innym podmiotom tylko na podstawie odrębnych przepisów. Art. 55 zakazuje pracownikom NBP i członkom Rady ujawniania informacji osobom nieupoważnionym, a za ujawnienie wbrew ustawie grozi kara (art. 266 § 1 KK). Dostęp do informacji publicznej ogranicza też tajemnica przedsiębiorcy (art. 5 ust. 2 DU/2001/1198). Cel użycia danych wskazuje sam ust. 3a. Pominięcie ust. 8a w zastrzeżeniu nie szkodzi, bo ust. 8a jest przepisem szczególnym i wprost nakazuje przekazać dane Komitetowi. Wystarczy uzupełnić odesłania przy innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie przyjęła niską wagę, ale mimo to uznała sprawę za istotną i pominęła, że art. 23 ust. 7 sam określa odbiorców danych z ust. 3a.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dane jednostkowe, o których mowa w ust. 2, 2a i 3, mogą być wykorzystywane wyłącznie do sporządzania zestawień statystycznych, opracowań, ocen i bilansów oraz międzynarodowej pozycji inwestycyjnej",
+     "akt": "DU/1997/938",
+     "jednostka": "art. 23 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "innym podmiotom, niż wymienione w pkt 1 i 2 – na podstawie odrębnych przepisów.",
+     "akt": "DU/1997/938",
+     "jednostka": "art. 23 ust. 7 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "są obowiązani do nieujawniania osobom nieupoważnionym informacji, z którymi zapoznali się w trakcie wykonywania swoich obowiązków",
+     "akt": "DU/1997/938",
+     "jednostka": "art. 55",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawo do informacji publicznej podlega ograniczeniu ze względu na prywatność osoby fizycznej lub tajemnicę przedsiębiorcy.",
+     "akt": "DU/2001/1198",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 23 ust. 5 nie objął danych z ust. 3a i wyjątku z ust. 8a",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.955,
+ "proby": 1
+}

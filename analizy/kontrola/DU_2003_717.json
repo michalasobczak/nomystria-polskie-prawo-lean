@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2003/717",
+ "tytul": "Ustawa z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym",
+ "raport": "analizy/DU_2003_717.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2003_717.md": "0355457fa0a9932dd997c3192738614b1d5f941ea826fcdf6b362b5c1348d92c",
+  "dane/ustawy/2003/2003-0717-o-planowaniu-i-zagospodarowaniu-przestrzennym.md": "eafef9033995a05d0fc8e2ff0f34b86a2e984dd3bc34109d7973c1468fe0b890",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2003_717.json": "24313a4fffb1aee290c2c6169433831219d059afc0f7f59af7ae2119be2d8928"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa i ważna. Trybunał zakwestionował art. 37a ust. 9 w zakresie, w jakim każe dostosować legalnie wzniesione reklamy bez ustawowej podstawy i trybu odszkodowania. Tekst ustawy tego nie naprawia. Art. 36 ust. 1 dotyczy tylko skutków planu miejscowego. Zwolnienia z art. 37a ust. 10 obejmują małą architekturę i ogrodzenia, nie reklamy. Art. 417[1] § 1 KC wymaga wcześniejszego stwierdzenia niezgodności aktu z prawem, więc nie daje odszkodowania za legalne ograniczenie własności. Właściciel nośnika może powoływać się na wyrok, ale art. 37d nadal grozi dzienną karą i natychmiast wykonalnym nakazem usunięcia, bez wyjątku dla legalnych nośników. Gmina nie wie, czy może objąć je uchwałą. Sam wyrok nie tworzy trybu odszkodowania, potrzebna jest ustawa.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "bez zapewnienia ustawowych podstaw i trybu dochodzenia odszkodowania przez podmioty, które są zobowiązane do ich usunięcia",
+     "akt": "DU/2003/717",
+     "jednostka": "przypis 3 do art. 37a ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli w związku z uchwaleniem planu miejscowego albo jego zmianą korzystanie z nieruchomości lub jej części w dotychczasowy sposób",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 36 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot, który umieścił tablicę reklamową lub urządzenie reklamowe niezgodne z przepisami uchwały, o której mowa w art. 37a ust. 1, podlega karze pieniężnej.",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 37d ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jej naprawienia można żądać po stwierdzeniu we właściwym postępowaniu niezgodności tego aktu z Konstytucją, ratyfikowaną umową międzynarodową lub ustawą.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 417[1] § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak ustawowej podstawy odszkodowania za dostosowanie lub usunięcie legalnie wzniesionych reklam po wyroku TK P 20/19",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2003/717 art. 27 (tylko zmiana planu miejscowego); DU/2003/721 art. 11i ust. 2 (tylko inwestycje drogowe realizowane w trybie tej ustawy)",
+   "uzasadnienie": "Broni się zarzut braku trybu, a zarzut kolizji z planem ogólnym jest słaby. Art. 13k ust. 2 każe wojewodzie sporządzić plan, ale nie mówi, czy musi zebrać opinie, uzgodnienia i przeprowadzić konsultacje. Art. 17 adresuje te czynności do wójta, a odesłania takiego jak w art. 37na ust. 8 brak. Właściciel gruntu nie wie więc, czy ma prawo udziału, a sąd nie ma jasnego wzorca kontroli. Kolizję usuwa wykładnia: przepis działa właśnie wtedy, gdy plan ogólny blokuje inwestycję, i pozwala na odstępstwo „w zakresie koniecznym”. Przykład z drogą wojewódzką jest nietrafiony, jeśli inwestor skorzysta ze specustawy drogowej (art. 11i ust. 2). Problem pozostaje przy inwestycjach bez takiego trybu, zwłaszcza gdy blokuje je także plan miejscowy.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła, że scenariusz drogowy omija specustawa drogowa (art. 11i ust. 2), a zmianę planu miejscowego częściowo obejmuje art. 27.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w zakresie koniecznym dla możliwości realizacji inwestycji celu publicznego oraz wydaje w tej sprawie zarządzenie zastępcze.",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 13k ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "stosuje się odpowiednio przepisy o planach miejscowych uchwalanych przez radę gminy.",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 37na ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wójt, burmistrz albo prezydent miasta po podjęciu przez radę gminy uchwały o przystąpieniu do sporządzania planu miejscowego kolejno:",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 17",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach dotyczących zezwolenia na realizację inwestycji drogowej nie stosuje się przepisów o planowaniu i zagospodarowaniu przestrzennym",
+     "akt": "DU/2003/721",
+     "jednostka": "art. 11i ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zarządzenie zastępcze wojewody z art. 13k ust. 2 nie ma trybu i stoi w kolizji z wymogiem zgodności z planem ogólnym",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2008/1227 art. 54 ust. 2 w zw. z art. 39 i 42",
+   "uzasadnienie": "Jest tu niezręczność redakcyjna, ale bez poważnego skutku. Art. 41 ust. 1 wylicza czynności marszałka „kolejno” i nie wymienia konsultacji ani raportu, choć art. 38b ust. 2 wymienia konsultacje przy audycie krajobrazowym. Wskazuje to na świadomą różnicę. Wykaz wniosków ma sens także bez konsultacji, bo wnioski zbiera się na podstawie art. 41 ust. 1 pkt 1. Art. 67h ust. 3 wymaga raportu tylko wtedy, gdy jego sporządzenie jest wymagane, a znalezisko urwało cytat przed tym zastrzeżeniem. Udział społeczeństwa zapewnia ocena strategiczna: art. 54 ust. 2, art. 39 i art. 42 ustawy środowiskowej. Przy okazji warto wyjaśnić relację art. 8m do art. 41 i dopisać sejmik w art. 8k ust. 2.",
+   "uwaga_do_kontroli": "Kontrola słusznie uznała skutek za znikomy, ale odrzuciła całość mimo przyznanej niezręczności redakcyjnej i błędnie powołała art. 54 ust. 3 ustawy środowiskowej, który nie obejmuje planu województwa.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przedstawia sejmikowi województwa projekt planu wraz z wykazem wniosków, o którym mowa w art. 8k ust. 1.",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 41 ust. 1 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "oraz prognozą oddziaływania na środowisko, o ile ich sporządzenie jest wymagane",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 67h ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "określając sposoby i miejsce składania wniosków do projektu planu oraz termin ich składania",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 41 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ opracowujący projekt zapewnia możliwość udziału społeczeństwa, zgodnie z przepisami działu III rozdziałów 1 i 3, w strategicznej ocenie oddziaływania na środowisko.",
+     "akt": "DU/2008/1227",
+     "jednostka": "art. 54 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Procedura planu zagospodarowania przestrzennego województwa odsyła do wykazu wniosków „przed konsultacjami”, choć sama nie przewiduje konsultacji społecznych ani raportu",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 1.009,
+ "proby": 1
+}

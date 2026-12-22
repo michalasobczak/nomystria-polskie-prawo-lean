@@ -2,22 +2,22 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 13. Ocenione problemy: 66.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 66.
+- Ustawy z wynikiem: 23. Ocenione problemy: 108.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 108.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 44 | 67% |
-| drobna | 18 | 27% |
-| sprawdzić poza korpusem | 1 | 2% |
-| odrzucić | 3 | 5% |
+| rozpatrzyć | 68 | 63% |
+| drobna | 36 | 33% |
+| sprawdzić poza korpusem | 1 | 1% |
+| odrzucić | 3 | 3% |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 44 |
-| mala waga | 14 |
+| realny skutek | 68 |
+| mala waga | 32 |
 | rozwiazuje wykladnia | 4 |
 | pokryte innym przepisem | 2 |
 | zalezy od innego aktu | 1 |
@@ -27,22 +27,30 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 33 |
-| trafna | 27 |
-| nietrafna | 6 |
+| powierzchowna | 55 |
+| trafna | 40 |
+| nietrafna | 13 |
 
-## Problemy do rozpatrzenia (44)
+## Problemy do rozpatrzenia (68)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
 | wysoka | [DU/2016/961](DU_2016_961.md) Z1 | Mechanizm prosumenta wirtualnego z art. 6g nie działa dla elektrowni przyłączonej do sieci przesyłowej |
+| wysoka | [DU/2016/862](DU_2016_862.md) Z1 | Dane nieletnich, wobec których środek wychowawczy ustał z mocy prawa po 18. roku życia, nigdy nie są usuwane z Rejestru |
 | wysoka | [DU/2011/1038](DU_2011_1038.md) Z1 | Brak środka zaskarżenia od orzeczeń Naczelnego Sądu wydanych w pierwszej instancji |
 | wysoka | [DU/2008/1570](DU_2008_1570.md) Z3 | Przymusowa hospitalizacja, izolacja lub kwarantanna na podstawie art. 35 bez decyzji, bez limitu czasu i bez kontroli sądowej |
 | wysoka | [DU/2003/1568](DU_2003_1568.md) Z1 | Gminna ewidencja zabytków nie ma procedury chroniącej właściciela, choć wymaga tego wyrok TK P 12/18 |
+| wysoka | [DU/2003/721](DU_2003_721.md) Z3 | Działkowcy ROD nie mają podstawy do odszkodowania przy inwestycji drogowo-obronnej |
+| wysoka | [DU/2003/717](DU_2003_717.md) Z1 | Brak ustawowej podstawy odszkodowania za dostosowanie lub usunięcie legalnie wzniesionych reklam po wyroku TK P 20/19 |
 | wysoka | [DU/1998/578](DU_1998_578.md) Z5 | Brak trybu zastępczego, gdy przewodniczący rady nie zwołuje sesji mimo obowiązku |
+| wysoka | [DU/1993/78](DU_1993_78.md) Z1 | Stwierdzenie przez prokuratora okoliczności z art. 4a ust. 1 pkt 3 nie ma formy, terminu ani środka zaskarżenia, choć biegnie termin 12 tygodni |
 | wysoka | [DU/1982/84](DU_1982_84.md) Z1 | Brak większości, jaką Sejm pociąga Prezesa NBP do odpowiedzialności przed Trybunałem Stanu |
 | średnia | [DU/2025/1540](DU_2025_1540.md) Z2 | Ustawa wymaga dokumentu o zakończeniu działalności, a jednocześnie przyznaje wsparcie tylko temu, kto jest przedsiębiorcą |
 | średnia | [DU/2025/1540](DU_2025_1540.md) Z3 | Niewykonanie zobowiązania do złomowania nie rodzi obowiązku zwrotu wsparcia |
+| średnia | [DU/2025/779](DU_2025_779.md) Z1 | Procedura planu naprawczego nie kończy się, gdy ośrodek nie przekaże planu albo Rada nie wyda opinii |
+| średnia | [DU/2025/779](DU_2025_779.md) Z2 | Warunkowa kwalifikacja do KSK nie ma formy, terminu rozstrzygnięcia ani środka zaskarżenia |
+| średnia | [DU/2025/779](DU_2025_779.md) Z3 | Ośrodki przejmujące pacjentów wskazuje się tylko po wykreśleniu z powodu jakości, a nie po innych wykreśleniach lub obniżeniu poziomu |
+| średnia | [DU/2025/779](DU_2025_779.md) Z4 | Przepisy o konflikcie interesów członków Rady nie obejmują opinii o kwalifikacji konkretnego podmiotu i o wskazaniu ośrodków przejmujących |
 | średnia | [DU/2023/1972](DU_2023_1972.md) Z3 | Wykreślenie z rejestru z powodu „niezgodnego ze stanem faktycznym wpisu” następuje bez decyzji, choć odbiera prawo wykonywania zawodu |
 | średnia | [DU/2023/1030](DU_2023_1030.md) Z1 | Grzywna do 50 000 zł nakładana przez Komisję nie ma pewnej drogi sądowej |
 | średnia | [DU/2023/1030](DU_2023_1030.md) Z2 | Komisja nie może rozstrzygać bez przewodniczącego, a ustawa nie przewiduje zastępstwa |
@@ -53,6 +61,9 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2023/650](DU_2023_650.md) Z3 | Przepisy o wyłączeniu członka Rady z powodu konfliktu interesów pomijają opinię o planie naprawczym i przedłużenie terminu planu |
 | średnia | [DU/2023/650](DU_2023_650.md) Z4 | Wykaz sieci przestaje obowiązywać, zanim zgodnie z ustawą może zostać ogłoszony nowy |
 | średnia | [DU/2023/650](DU_2023_650.md) Z5 | Wniosek o warunkową kwalifikację: brak terminu, brak formy odmowy i niejasna droga protestu |
+| średnia | [DU/2021/2490](DU_2021_2490.md) Z1 | Prawo do odszkodowania i rekompensaty za wypadek na szkoleniu, ćwiczeniach lub zawodach zależy od wpisu do SWD PSP, którego nikt nie musi dokonać |
+| średnia | [DU/2021/2490](DU_2021_2490.md) Z2 | Wniosek o świadczenie ratownicze bez potwierdzenia wójta pozostaje bez rozpoznania, bez wezwania do uzupełnienia |
+| średnia | [DU/2021/2490](DU_2021_2490.md) Z4 | Zgoda wójta na imprezę OSP nie ma terminu, formy ani trybu odwoławczego, a wniosek składa się tylko 14 dni przed imprezą |
 | średnia | [DU/2021/1666](DU_2021_1666.md) Z1 | Zarząd może zablokować zwołanie walnego zebrania, także tego, które ma go odwołać |
 | średnia | [DU/2021/1666](DU_2021_1666.md) Z2 | Likwidacja KZP nie ma określonego zakończenia, a termin z art. 48 działa tylko przy likwidacji pracodawcy |
 | średnia | [DU/2021/1666](DU_2021_1666.md) Z3 | Nie wiadomo, od kiedy KZP jest w stanie likwidacji, a art. 20 ust. 7 odracza skuteczność uchwały o likwidacji |
@@ -62,19 +73,32 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2016/961](DU_2016_961.md) Z3 | Brak sankcji za powierzenie serwisu podmiotowi spoza rejestru (art. 8b ust. 2) |
 | średnia | [DU/2016/961](DU_2016_961.md) Z4 | Wymogi niekaralności i wyposażenia serwisu nie są podstawą odmowy wpisu ani wykreślenia |
 | średnia | [DU/2016/961](DU_2016_961.md) Z5 | Obowiązki inwestora z art. 6g nie mają organu kontroli ani sankcji |
+| średnia | [DU/2016/862](DU_2016_862.md) Z2 | Zakaz wzywania na wysłuchanie „osób, o których mowa w art. 180 KPK” wyklucza praktycznie wszystkich profesjonalistów, których działania analiza ma ocenić |
+| średnia | [DU/2016/862](DU_2016_862.md) Z3 | Nie wiadomo, czy osoby wpisane do Rejestru przez Państwową Komisję mają karnie sankcjonowany obowiązek zgłaszania adresu pobytu |
+| średnia | [DU/2016/862](DU_2016_862.md) Z4 | Kontrola z art. 22x nie obejmuje wyraźnie obowiązków z art. 22c, w tym obowiązku hoteli i podmiotów turystycznych |
+| średnia | [DU/2015/266](DU_2015_266.md) Z1 | Po upływie kadencji Komisja i lokalne komisje mogą zostać bez składu |
+| średnia | [DU/2015/266](DU_2015_266.md) Z2 | Organizacja ochrony zwierząt traci prawa pokrzywdzonego, gdy czyn skutkuje śmiercią zwierzęcia |
 | średnia | [DU/2011/1038](DU_2011_1038.md) Z2 | Postępowanie wyjaśniające prowadzone przez Naczelnego Rzecznika nie ma terminu ani kontroli przewlekłości |
 | średnia | [DU/2011/1038](DU_2011_1038.md) Z4 | Zatarcie ukarania blokowane bezterminowo przez samo wszczęcie postępowania i brak reguły przy ponownym ukaraniu |
 | średnia | [DU/2011/1038](DU_2011_1038.md) Z6 | Brak trybu na wypadek niezwołania zjazdu przez radę |
 | średnia | [DU/2008/1570](DU_2008_1570.md) Z4 | Oświadczenie o postępowaniu cywilnym we wniosku o świadczenie kompensacyjne jest albo puste, albo surowsze niż przesłanka odmowy |
 | średnia | [DU/2008/1570](DU_2008_1570.md) Z5 | Termin zapłaty kary pieniężnej liczony od „wydania” decyzji, choć decyzja wiąże i jest wykonalna od doręczenia |
+| średnia | [DU/2004/880](DU_2004_880.md) Z1 | Park narodowy może zostać bez organu: zastępstwo dyrektora działa tylko po odwołaniu i najwyżej przez 6 miesięcy |
+| średnia | [DU/2004/880](DU_2004_880.md) Z2 | Brak skutku nieprzeprowadzenia oględzin w procedurze zgłoszenia usunięcia drzewa |
+| średnia | [DU/2004/880](DU_2004_880.md) Z3 | Nieoznaczony mechanizm waloryzacji maksymalnej opłaty za wstęp do parku narodowego i rezerwatu |
 | średnia | [DU/2003/1568](DU_2003_1568.md) Z2 | Obowiązek powiadomienia o powrocie zabytku odsyła do pozwolenia na stały wywóz, a pomija jednorazowe pozwolenie na czasowy wywóz |
 | średnia | [DU/2003/1568](DU_2003_1568.md) Z3 | Nowe pozwolenie na wydobycie wielkogabarytowego zabytku ruchomego (art. 36 ust. 1 pkt 13) nie ma uprawnionego wnioskodawcy ani środków reakcji na działanie bez pozwolenia |
 | średnia | [DU/2003/1568](DU_2003_1568.md) Z4 | Organ odwoławczy dla nowego pozwolenia dyrektora urzędu morskiego na poszukiwania (art. 36 ust. 1b) nie jest wskazany w art. 93 ust. 2 |
+| średnia | [DU/2003/717](DU_2003_717.md) Z2 | Zarządzenie zastępcze wojewody z art. 13k ust. 2 nie ma trybu i stoi w kolizji z wymogiem zgodności z planem ogólnym |
 | średnia | [DU/1998/578](DU_1998_578.md) Z1 | Radny, który uzyskał mandat w trakcie kadencji, nie może dotrzymać terminu na wniosek o urlop bezpłatny, a jego niedotrzymanie oznacza zrzeczenie się mandatu |
 | średnia | [DU/1998/578](DU_1998_578.md) Z2 | Termin na odwołanie osoby, która nie złożyła oświadczenia majątkowego, może upłynąć, zanim minie ustawowy termin dodatkowy na jego złożenie |
 | średnia | [DU/1998/578](DU_1998_578.md) Z3 | Obowiązek odwołania osoby, która nie złożyła oświadczenia majątkowego, nie ma środka nadzorczego wymuszającego jego wykonanie |
+| średnia | [DU/1997/938](DU_1997_938.md) Z1 | Zakaz łączenia funkcji przez członków RPP i Zarządu NBP nie ma sankcji |
+| średnia | [DU/1997/938](DU_1997_938.md) Z2 | RPP nie może podjąć żadnej uchwały pod nieobecność lub w razie braku Prezesa NBP |
 | średnia | [DU/1995/59](DU_1995_59.md) Z1 | Brak zastępstwa Prezesa NIK po wygaśnięciu kadencji przed jej upływem |
 | średnia | [DU/1995/59](DU_1995_59.md) Z2 | Członkowie Kolegium spoza NIK nie są związani tajemnicą kontrolerską poza sprawami zastrzeżeń |
+| średnia | [DU/1991/91](DU_1991_91.md) Z1 | Po śmierci notariusza nikt nie ma ustawowego umocowania do wydania depozytów i wypisów ani do przekazania akt |
+| średnia | [DU/1991/91](DU_1991_91.md) Z2 | Minister Sprawiedliwości i Rzecznik Praw Obywatelskich mają terminy liczone od doręczenia, którego ustawa nie przewiduje |
 | średnia | [DU/1982/84](DU_1982_84.md) Z2 | Wstępny wniosek komisji śledczej (oraz wnioski z art. 6 ust. 1 i 4) nie przerywa przedawnienia |
 | średnia | [DU/1982/84](DU_1982_84.md) Z3 | Termin wyboru oskarżyciela przez Sejm nie ma skutku, a zawieszenie w czynnościach trwa bez końca |
 | średnia | [DU/1936/241](DU_1936_241.md) Z1 | Wybór i działanie organów Związku są przypisane do miejscowości poza terytorium RP |

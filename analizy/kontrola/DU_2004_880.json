@@ -1,0 +1,192 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2004/880",
+ "tytul": "Ustawa z dnia 16 kwietnia 2004 r. o ochronie przyrody",
+ "raport": "analizy/DU_2004_880.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2004_880.md": "179608cddd78db18194bd92c67d08bd1c2e99227e34e63bf83da8d98445fac94",
+  "dane/ustawy/2004/2004-0880-o-ochronie-przyrody.md": "c34e6be13ae2d764b9a334c8150687bfdf51a262b72730d5b1ba4d7a694f4083",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2004_880.json": "7b37311258c7159f5e04773e8982d331eed95a6411ee81c7d60ce3bf1d8ff2fd"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168 art. 268a (upoważnienie pracowników do załatwiania spraw w imieniu organu); DU/1964/93 art. 42 (kurator, tylko sfera cywilnoprawna)",
+   "uzasadnienie": "Zasadna. Art. 8c ust. 2 pozwala powierzyć obowiązki dyrektora tylko po odwołaniu, tylko zastępcy i najwyżej na 6 miesięcy. Nie obejmuje śmierci dyrektora, jego długiej niezdolności do pracy ani przedłużającego się naboru. Dyrektora można powołać wyłącznie po naborze, więc minister nie obsadzi stanowiska od ręki. Statut z art. 8f może uregulować tryb działania organu, ale nie wydłuży ustawowego limitu. Skutek łagodzi art. 268a KPA: pracownicy upoważnieni wcześniej mogą załatwiać sprawy w imieniu organu. Upoważnienie nie obejmuje jednak wszystkich zadań dyrektora, nie zawsze istnieje, a jego moc przy nieobsadzonym stanowisku może być sporna. Dlatego waga jest średnia, nie wysoka. Najbardziej realny jest przypadek naboru trwającego ponad 6 miesięcy: powstaje wtedy spór o ważność decyzji i reprezentację parku.",
+   "uwaga_do_kontroli": "Kontrola pominęła upoważnienia pracowników z art. 268a KPA, które łagodzą skutek, i bez zastrzeżeń przyjęła wagę wysoką.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku odwołania dyrektora parku narodowego minister właściwy do spraw środowiska z dniem odwołania może powierzyć pełnienie jego obowiązków zastępcy dyrektora parku narodowego do czasu powołania dyrektora parku narodowego",
+     "akt": "DU/2004/880",
+     "jednostka": "art. 8c ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zadania regionalnego dyrektora ochrony środowiska w zakresie ochrony przyrody na terenie parku narodowego wykonuje dyrektor tego parku.",
+     "akt": "DU/2004/880",
+     "jednostka": "art. 94 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "pracowników obsługujących ten organ do załatwiania spraw w jego imieniu w ustalonym zakresie",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 268a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Park narodowy może zostać bez organu: zastępstwo dyrektora działa tylko po odwołaniu i najwyżej przez 6 miesięcy",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1960/168 art. 37 § 1 pkt 1 (ponaglenie); DU/2002/1270 art. 149 § 1 pkt 1 (sąd zobowiązuje organ do czynności)",
+   "uzasadnienie": "Zasadna. Termin 14 dni na sprzeciw biegnie od dnia oględzin (art. 83f ust. 8). Ustawa nie mówi, co się dzieje, gdy organ nie przeprowadzi oględzin w 21 dni (ust. 6). Właściciel nie może wtedy bezpiecznie usunąć drzewa, bo art. 88 ust. 1 pkt 6 przewiduje karę za usunięcie przed upływem terminu z ust. 8. Milczące załatwienie z KPA nie pomaga, bo przepis szczególny liczy termin od oględzin. Zaświadczenie z ust. 12 zależy od tego samego bezczynnego organu. Ponaglenie i skarga na bezczynność mogą zmusić organ do działania, ale kosztują czas i nie uruchamiają terminu. Obejście więc istnieje, dlatego waga jest średnia. Wykładnia „21 + 14 dni” jest sprzeczna z brzmieniem ust. 8, a ryzyko kary ponosi obywatel.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w terminie 14 dni od dnia oględzin może, w drodze decyzji administracyjnej, wnieść sprzeciw. Usunięcie drzewa może nastąpić, jeżeli organ nie wniósł sprzeciwu w tym terminie.",
+     "akt": "DU/2004/880",
+     "jednostka": "art. 83f ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie 21 dni od dnia doręczenia zgłoszenia dokonuje oględzin w celu ustalenia, odpowiednio:",
+     "akt": "DU/2004/880",
+     "jednostka": "art. 83f ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "usunięcie drzewa bez dokonania zgłoszenia, o którym mowa w art. 83f ust. 4, lub przed upływem terminu, o którym mowa w art. 83f ust. 8.",
+     "akt": "DU/2004/880",
+     "jednostka": "art. 88 ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "zobowiązuje organ do wydania w określonym terminie aktu, interpretacji albo do dokonania czynności;",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 149 § 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak skutku nieprzeprowadzenia oględzin w procedurze zgłoszenia usunięcia drzewa",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 12 ust. 5 i art. 13 ust. 5 ograniczają opłatę do 6 zł waloryzowanych o wskaźnik z ustawy budżetowej. Nie mówią, od którego roku liczyć waloryzację ani czy wskaźniki kolejnych lat się sumują. Nikt też nie ogłasza aktualnej kwoty. Cel waloryzacji przemawia za liczeniem narastającym, ale tekst mówi o jednym wskaźniku z jednej ustawy budżetowej, więc obie wykładnie są możliwe. Nawet przy narastającej nie wiadomo, który rok jest bazowy. Różnica dla jednej osoby to kilka złotych, lecz opłata dotyczy bardzo wielu zwiedzających i jest przychodem parków. Limit wiąże dyrektorów parków i RDOŚ, którzy sami muszą go wyliczyć i mogą dojść do różnych kwot. Data wprowadzenia kwoty 6 zł przyda się do projektu, ale nie usuwa niejasności.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Opłata za jednorazowy wstęp do parku nie może przekraczać kwoty 6 zł waloryzowanej o prognozowany średnioroczny wskaźnik cen towarów i usług konsumpcyjnych ogółem, przyjęty w ustawie budżetowej.",
+     "akt": "DU/2004/880",
+     "jednostka": "art. 12 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "opłata za jednorazowy wstęp do rezerwatu nie może przekraczać kwoty 6 zł waloryzowanej o prognozowany średnioroczny wskaźnik cen",
+     "akt": "DU/2004/880",
+     "jednostka": "art. 13 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nieoznaczony mechanizm waloryzacji maksymalnej opłaty za wstęp do parku narodowego i rezerwatu",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1960/168 art. 75 § 2 w zw. z art. 83 § 3 (ta sama formuła i obowiązek uprzedzenia); DU/1960/168 art. 64 § 2 (wezwanie do usunięcia braków)",
+   "uzasadnienie": "Zasadna tylko co do braku klauzuli zastępującej pouczenie. Zarzut do słowa „zeznań” jest chybiony: tak samo mówi art. 75 § 2 KPA, a art. 233 § 6 KK obejmuje oświadczenia składane pod rygorem odpowiedzialności karnej. Brak klauzuli może utrudnić ukaranie, bo art. 233 § 2 KK wymaga uprzedzenia. Organ łatwo temu zaradzi: umieści pouczenie we wzorze wniosku albo pouczy wnioskodawcę i odbierze oświadczenie ponownie. Problem dotyczy więc głównie wniosków papierowych pisanych bez wzoru, gdy organ nie zareaguje. Uczciwy wnioskodawca nic nie traci, a postępowanie się nie zatrzymuje. Właściciela chroni też odrębny wymóg jego zgody (art. 83 ust. 1 pkt 1). Klauzulę warto dodać przy okazji innej nowelizacji, wzorem art. 76a ust. 4.",
+   "uwaga_do_kontroli": "Kontrola zawyżyła wagę: przyjęła, że organ nie może pouczyć wnioskodawcy, choć może to zrobić we wzorze wniosku albo po jego wpływie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Oświadczenia, o których mowa w ust. 1 pkt 2 i 3, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań.",
+     "akt": "DU/2004/880",
+     "jednostka": "art. 83b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "oświadczenie złożone pod rygorem odpowiedzialności za fałszywe zeznania. Przepis art. 83 § 3 stosuje się odpowiednio.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 75 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "uprzedził zeznającego o odpowiedzialności karnej za fałszywe zeznanie lub odebrał od niego przyrzeczenie.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 233 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Oświadczenia we wniosku o usunięcie drzewa składa się pod rygorem „fałszywych zeznań”, bez klauzuli zastępującej pouczenie",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 15 ust. 4b obejmuje także opinię RDOŚ w sprawie rezerwatu (ust. 4), a każe oceniać tylko wpływ na przyrodę parku narodowego. To oczywiste przeoczenie redakcyjne. Wykładnia daje jeden rozsądny wynik: w sprawie rezerwatu ocenia się przyrodę rezerwatu. Potwierdza to ust. 7 pkt 7, który wymaga od wnioskodawcy opisu działań dotyczących parku narodowego lub rezerwatu. Brak skutku spóźnionej opinii też ma małe znaczenie. Opinia nie wiąże organu, ma być wydana w 30 dni, a zezwolenie wydaje GDOŚ lub minister w decyzji, więc strona może wnieść ponaglenie. Nikt nie traci prawa ani pieniędzy. Wystarczy dopisać rezerwat przy okazji innej zmiany art. 15.",
+   "uwaga_do_kontroli": "Kontrola słusznie przyjęła niską wagę, ale niekonsekwentnie uznała sprawę za istotną i przeceniła skutek spóźnienia niewiążącej opinii.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Opinia jest wydawana w formie pisemnego stanowiska organu zawierającego ocenę planowanych czynności w odniesieniu do wpływu przedsięwzięcia na przyrodę parku narodowego.",
+     "akt": "DU/2004/880",
+     "jednostka": "art. 15 ust. 4b",
+     "zgodny": true
+    },
+    {
+     "tekst": "opis przewidywanych działań mających na celu zapobieganie, ograniczanie lub kompensację przyrodniczą negatywnych oddziaływań na przyrodę parku narodowego lub rezerwatu przyrody.",
+     "akt": "DU/2004/880",
+     "jednostka": "art. 15 ust. 7 pkt 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Opinia RDOŚ w sprawie odstępstwa w rezerwacie ma oceniać wpływ na „przyrodę parku narodowego”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.765,
+ "proby": 1
+}

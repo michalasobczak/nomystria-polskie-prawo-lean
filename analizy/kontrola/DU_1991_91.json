@@ -1,0 +1,187 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1991/91",
+ "tytul": "Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.",
+ "raport": "analizy/DU_1991_91.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1991_91.md": "3576d7b4f991a4099c52b986cf5dbf95762653ec53a888a66722d756d258305b",
+  "dane/ustawy/1991/1991-0091-prawo-o-notariacie.md": "9bcf0808e66354fe7fff26914b34fcc0277e92e27a6a27933b4e0bf236eedca5",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1991_91.json": "f475c5fb4371b11357c232e2a448e6f42bc028e13901bdda78a5a7dee28e6465"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka jest realna. Art. 22 wprost wyłącza śmierć notariusza, a art. 21 § 3 dotyczy zastępstwa „na czas swej nieobecności”, czyli przeszkody przemijającej. Obowiązek przekazania akt (art. 90 § 1, art. 90a § 1) ciąży na samym notariuszu. Spadkobiercy nie mogą wydawać wypisów, bo czynności notarialnych dokonują tylko osoby wskazane w ustawie (art. 1 § 2). Art. 59 ust. 6 Prawa bankowego wyłącza ze spadku pieniądze z rachunku powierniczego, ale nie wskazuje, kto ma je wypłacić. Śmierć czynnego notariusza to zdarzenie przewidywalne, a strony mogą wtedy czekać na cenę z depozytu lub na wypis. Waga jest średnia, a nie wysoka: pieniądze nie przepadają, a stronie pozostaje droga sądowa. Rozporządzenie z art. 90 § 2 może określić warunki przekazania akt, ale nie zastąpi ustawowego umocowania do czynności notarialnych.",
+   "uwaga_do_kontroli": "Wynik jest trafny, ale kontrola przyjęła wagę wysoką, nie rozważając drogi sądowej ani skutku art. 59 ust. 6 Prawa bankowego dla pieniędzy z depozytu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W wypadku zaprzestania prowadzenia kancelarii przez notariusza z innych powodów niż jego śmierć lub zawieszenia go w czynnościach",
+     "akt": "DU/1991/91",
+     "jednostka": "art. 22",
+     "zgodny": true
+    },
+    {
+     "tekst": "W wypadkach określonych w ustawie czynności notarialnych mogą dokonywać również zastępca notarialny lub aplikant notarialny.",
+     "akt": "DU/1991/91",
+     "jednostka": "art. 1 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "notariusz nie wyznaczył w kancelarii zastępstwa na czas swej nieobecności, zastępstwo wyznacza prezes rady właściwej izby notarialnej",
+     "akt": "DU/1991/91",
+     "jednostka": "art. 21 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku śmierci posiadacza rachunku powierniczego zgromadzone na tym rachunku kwoty nie wchodzą do spadku po posiadaczu rachunku.",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 59 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Po śmierci notariusza nikt nie ma ustawowego umocowania do wydania depozytów i wypisów ani do przekazania akt",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika z tekstu. Termin odwołania Ministra biegnie od otrzymania orzeczenia z uzasadnieniem (art. 63 § 1), ale art. 62 § 2 nie każe mu go doręczyć, a art. 64 przewiduje odpis dopiero po uprawomocnieniu. Art. 57a pozwala żądać akt, lecz nie wyznacza początku terminu. KPK luki nie zamyka, bo art. 100 § 3 wymaga podstawy w ustawie. Prawo o adwokaturze nakazuje doręczenie Ministrowi już w pierwszej instancji (art. 88a ust. 1), więc trudno uznać to pominięcie za celowe. Rzecznika Praw Obywatelskich nie wymienia art. 63 § 2, a niewykonalność orzeczenia trwa do upływu terminu kasacji (art. 63a § 2). W adwokaturze orzeczenie drugiej instancji jest wykonalne z chwilą ogłoszenia, więc tam brak doręczenia Rzecznikowi nie blokuje wykonania. Skutek: obwiniony i izba nie mają pewności co do prawomocności i wykonalności kary.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Orzeczenie wraz z uzasadnieniem doręcza się rzecznikowi dyscyplinarnemu i obwinionemu.",
+     "akt": "DU/1991/91",
+     "jednostka": "art. 62 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "odwołanie do Wyższego Sądu Dyscyplinarnego w terminie 14 dni od dnia otrzymania orzeczenia wraz z uzasadnieniem",
+     "akt": "DU/1991/91",
+     "jednostka": "art. 63 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie podlega wykonaniu do czasu wniesienia kasacji lub bezskutecznego upływu terminu do jej wniesienia",
+     "akt": "DU/1991/91",
+     "jednostka": "art. 63a § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Orzeczenia i postanowienia kończące postępowanie dyscyplinarne z urzędu doręcza się wraz z uzasadnieniem stronom oraz Ministrowi Sprawiedliwości.",
+     "akt": "DU/1982/124",
+     "jednostka": "art. 88a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wyrok doręcza się podmiotom uprawnionym do wniesienia środka zaskarżenia, jeżeli ustawa tak stanowi.",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 100 § 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Minister Sprawiedliwości i Rzecznik Praw Obywatelskich mają terminy liczone od doręczenia, którego ustawa nie przewiduje",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1991/91 art. 68 § 1 w zw. z art. 78 (zawieszenie zastępcy) oraz art. 78 pkt 2 lit. d (skreślenie dyscyplinarne)",
+   "uzasadnienie": "Luka istnieje, ale jej skutek jest znikomy. Art. 76 § 4 nie przewiduje skreślenia zastępcy po ubezwłasnowolnieniu, utracie praw publicznych ani zakazie wykonywania zawodu, choć art. 16 § 1 pkt 5 i 6 oraz art. 78a § 1 pkt 4 regulują podobne sytuacje notariusza i aplikanta. Ryzyko ograniczają jednak inne przepisy. Zastępca nie działa samodzielnie: musi go wyznaczyć notariusz, prezes lub rada albo upoważnić notariusz (art. 21, 22, 76a § 2). Przez art. 78 można go zawiesić już po wszczęciu sprawy karnej lub o ubezwłasnowolnienie (art. 68 § 1), a lista z art. 41a pokazuje zawieszenie. Czyn skutkujący zakazem zawodu lub utratą praw publicznych zwykle uzasadni też karę skreślenia. Pozostaje głównie rzadki przypadek ubezwłasnowolnienia i nieaktualny wpis. Warto to uzupełnić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła lukę, ale zawyżyła jej znaczenie: pominęła, że zastępca działa tylko po wyznaczeniu lub upoważnieniu, a zawieszenie z art. 68 § 1 widać na liście z art. 41a.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Rada skreśla zastępcę notarialnego z wykazu, o którym mowa w § 3:",
+     "akt": "DU/1991/91",
+     "jednostka": "art. 76 § 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd dyscyplinarny może zawiesić w czynnościach zawodowych notariusza, przeciwko któremu wszczęto postępowanie karne, dyscyplinarne lub o ubezwłasnowolnienie.",
+     "akt": "DU/1991/91",
+     "jednostka": "art. 68 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do aplikantów notarialnych i zastępców notarialnych stosuje się przepisy art. 18 i art. 19 oraz przepisy o odpowiedzialności dyscyplinarnej notariuszy",
+     "akt": "DU/1991/91",
+     "jednostka": "art. 78",
+     "zgodny": true
+    },
+    {
+     "tekst": "Notariusz może upoważnić zastępcę notarialnego zatrudnionego w swojej kancelarii do wykonywania czynności notarialnych",
+     "akt": "DU/1991/91",
+     "jednostka": "art. 76a § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie ma podstawy do skreślenia z wykazu zastępcy notarialnego, który utracił zdolność do czynności prawnych lub prawa publiczne",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1991/91 art. 74a § 5 (odpowiednie stosowanie art. 71d § 4–9)",
+   "uzasadnienie": "Usterka jest tylko redakcyjna. Zwrot „w terminie 30 dni od dnia złożenia tego wniosku” ma jeden rozsądny sens: w tym czasie należy zwrócić opłatę. Terminu na złożenie wniosku nie da się liczyć od jego złożenia, więc zarzut błędnego koła upada w zwykłej wykładni. Ustawa po prostu nie ogranicza czasu na złożenie wniosku, więc odmowa z powodu „spóźnienia” nie miałaby podstawy. Szyk zdania w art. 71e § 1a i art. 74b § 1a jest jednak wadliwy. Zasadna jest też uwaga o słowach „kandydat” i „zgłoszenie” w art. 74b, bo dla egzaminu notarialnego ustawa używa słów „zdający” i „wniosek”. Sens przepisu jest mimo to czytelny, także dzięki odesłaniu z art. 74a § 5 do art. 71d § 4–9. Nikt nie traci prawa do zwrotu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dwie trzecie uiszczonej opłaty podlega zwrotowi na pisemny wniosek kandydata złożony przewodniczącemu komisji w terminie 30 dni od dnia złożenia tego wniosku",
+     "akt": "DU/1991/91",
+     "jednostka": "art. 74b § 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy art. 71d § 4–9 stosuje się odpowiednio.",
+     "akt": "DU/1991/91",
+     "jednostka": "art. 74a § 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kandydat uiszcza opłatę za egzamin notarialny, która stanowi dochód budżetu państwa.",
+     "akt": "DU/1991/91",
+     "jednostka": "art. 74b § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin zwrotu opłat egzaminacyjnych liczony od złożenia tego samego wniosku oraz terminy nieprzystające do egzaminu notarialnego",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 1.37,
+ "proby": 1
+}

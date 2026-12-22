@@ -1,0 +1,175 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2025/779",
+ "tytul": "Ustawa z dnia 4 czerwca 2025 r. o Krajowej Sieci Kardiologicznej",
+ "raport": "analizy/DU_2025_779.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2025_779.md": "03c9a3b83bb25a689275e21838186e16d272aab655746241a96a0bd50c01f3e4",
+  "dane/ustawy/2025/2025-0779-o-krajowej-sieci-kardiologicznej.md": "afff12a933d125a9f6e94cba51020365f7f7c35c6a588b8fe972842b58ddea4e",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2025_779.json": "d5a50c722eb9222144f4d19e1f011b25b5d0c8add9a548e2c28575adba6779ed"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny co do nieprzekazania planu. Art. 20 ust. 3 nakłada obowiązek z terminem 30 dni, ale ani art. 15 ust. 1, ani art. 20 ust. 6 i 11 nie przewidują skutku jego naruszenia. Wykreślenie wymaga negatywnej opinii o planie albo nieosiągnięcia wskaźników „wskazanych w planie”. Ośrodek bierny zostaje więc w wykazie, a ośrodek ze słabym planem z niego wypada. Podstawy wykreślenia nie da się domniemywać. Ustawa o KSO w art. 11 ust. 1 pkt 3 i art. 18 ust. 10 wprost przewiduje usunięcie za brak planu. Słabsza jest część o Radzie: termin z art. 20 ust. 5 nie wygasza jej kompetencji, więc spóźniona opinia nadal zamyka etap. Waga jest średnia, bo wskaźniki są ponownie badane co 2 lata, a nikt nie traci bezpośrednio istotnego prawa.",
+   "uwaga_do_kontroli": "Kontrola zrównała brak planu ze spóźnioną opinią Rady, choć opinia wydana po terminie nadal pozwala zakończyć etap, i bez uzasadnienia utrzymała wagę wysoką.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "ośrodek kardiologiczny jest obowiązany przekazać do Funduszu plan naprawczy dotyczący poprawy tego wskaźnika, w terminie 30 dni od dnia otrzymania od Funduszu informacji, o której mowa w ust. 2.",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 20 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "stwierdzenia nieosiągnięcia przez ośrodek kardiologiczny wartości minimalnej wskaźników jakości opieki kardiologicznej wskazanych w planie naprawczym KSK",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 15 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "albo nie opracował planu naprawczego Krajowej Sieci Onkologicznej w terminie, o którym mowa w ust. 3",
+     "akt": "DU/2023/650",
+     "jednostka": "art. 18 ust. 10",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Procedura planu naprawczego nie kończy się, gdy ośrodek nie przekaże planu albo Rada nie wyda opinii",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 35 § 3, art. 37 § 1, art. 104 § 1 i art. 106 § 3 i 6, jeżeli sprawę uznać za załatwianą decyzją; w przeciwnym razie PPSA (DU/2002/1270) art. 3 § 2 pkt 4 i 8",
+   "uzasadnienie": "Zarzut jest zasadny co do niepewnej formy rozstrzygnięcia i drogi zaskarżenia, ale przesadzony co do braku jakiejkolwiek ochrony. Ustawa o KSK nie wyłącza KPA, inaczej niż art. 12 ustawy o KSO. Można więc bronić formy decyzji, terminów z art. 35 i ponaglenia z art. 37 KPA. Przeciw temu przemawia art. 18 ust. 5 („może dokonać”), bo art. 14 ust. 3 i art. 15 ust. 1 wprost mówią o decyzji. Jeśli to nie decyzja, pozostaje skarga z art. 3 § 2 pkt 4 PPSA, sporna przy uznaniowej kwalifikacji. Szpital nie wie zatem, czy odwołać się do ministra, czy iść do sądu, i może stracić termin. Stawką jest dostęp do świadczeń zastrzeżonych w art. 10. Ustawa o KSO rozstrzyga tryb w art. 15 ust. 2.",
+   "uwaga_do_kontroli": "Kontrola pominęła, że ustawa o KSK, inaczej niż ustawa o KSO, nie wyłącza KPA, co wzmacnia tezę o formie decyzji i o terminach z KPA.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Prezes Funduszu po zapoznaniu się z opinią Rady, o której mowa w ust. 3, może dokonać w przypadku, o którym mowa w:",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 18 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Funduszu wydaje, w terminie 21 dni od dnia otrzymania protestu, decyzję o:",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 14 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do warunkowej kwalifikacji, o której mowa w ust. 1, stosuje się odpowiednio art. 9 ust. 1–4, art. 10 oraz art. 12.",
+     "akt": "DU/2023/650",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ administracji publicznej załatwia sprawę przez wydanie decyzji, chyba że przepisy kodeksu stanowią inaczej.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 104 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Warunkowa kwalifikacja do KSK nie ma formy, terminu rozstrzygnięcia ani środka zaskarżenia",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "ustawa o świadczeniach opieki zdrowotnej (DU/2004/2135) art. 20 ust. 10a–10d; ustawa o KSK (DU/2025/779) art. 12 i art. 39 ust. 1",
+   "uzasadnienie": "Zarzut broni się głównie przy wykreśleniu lub obniżeniu poziomu z powodu niespełniania kryteriów. Art. 21 działa tylko po wykreśleniu z art. 20 ust. 6 lub 11. Tymczasem ośrodek usunięty na podstawie art. 15 ust. 1 pkt 1 albo obniżony na I poziom tak samo traci uprawnienia z art. 10, gdy ten przepis zacznie obowiązywać. Jego pacjenci nie mają wskazanego następcy. Scenariusz utraty umowy jest słabszy: art. 20 ust. 10a–10d ustawy o świadczeniach pozwala przejść na inną listę z uwzględnieniem dawnej daty zgłoszenia i nakazuje Funduszowi informować pacjentów. Nie wskazuje jednak ośrodka przejmującego i dotyczy zakończenia umowy, a nie utraty poziomu. Wykreślony ośrodek z umową może nadal leczyć jako współpracujący (art. 12), ale bez świadczeń zastrzeżonych w art. 10.",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 20 ust. 10a i 10d ustawy o świadczeniach (przejście na inną listę i obowiązek informacyjny Funduszu), które osłabiają właśnie scenariusz utraty umowy, a zaświadczenie z ust. 10c błędnie przypisała ust. 10b.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w ośrodku, który zgodnie z art. 20 ust. 6 lub 11 został wykreślony z wykazu, o którym mowa w art. 13 ust. 3",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 21",
+     "zgodny": true
+    },
+    {
+     "tekst": "wykreśla ośrodek kardiologiczny z wykazu, o którym mowa w art. 13 ust. 3, albo kwalifikuje go na inny poziom zabezpieczenia opieki kardiologicznej KSK;",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 15 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku zakończenia wykonywania umowy o udzielanie świadczeń opieki zdrowotnej, świadczeniobiorca wpisany na listę oczekujących u świadczeniodawcy, który wykonywał tę umowę, może wpisać się na listę oczekujących prowadzoną przez innego świadczeniodawcę",
+     "akt": "DU/2004/2135",
+     "jednostka": "art. 20 ust. 10a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ośrodki przejmujące pacjentów wskazuje się tylko po wykreśleniu z powodu jakości, a nie po innych wykreśleniach lub obniżeniu poziomu",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny. Art. 31 ust. 2 i 3 wyłącza członka Rady tylko w zakresie art. 28 pkt 5–7, a opinii z art. 13 ust. 2 i art. 21 tam nie ma. Oświadczenie z art. 31 ust. 1 dotyczy okoliczności z ust. 2, więc też ich nie obejmuje. Członek kierujący kliniką w ocenianym szpitalu może opiniować, czy ten szpital spełnia kryteria. Art. 24 i 27 KPA nie pomagają: Rada tylko opiniuje i nie jest organem rozstrzygającym sprawę. Opinia nie wiąże, ale opinia z art. 18 ust. 3 też nie wiąże, a wyłączeniem ją objęto. Ustawa o KSO obejmuje wyłączeniem odpowiednik art. 13 ust. 2 (art. 29 pkt 6 i art. 31 ust. 2). Najważniejszy jest art. 13 ust. 2, bo od poziomu zależą uprawnienia z art. 10; art. 21 ma mniejsze znaczenie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Z udziału w pracach Rady, w zakresie, o którym mowa w art. 28 pkt 5–7, jest wyłączona osoba",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 31 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Funduszu może wystąpić do Rady z wnioskiem o wydanie opinii.",
+     "akt": "DU/2025/779",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "opiniowanie, na wniosek Prezesa Funduszu, o którym mowa w art. 9 ust. 2, spełniania przez podmiot leczniczy kryteriów",
+     "akt": "DU/2023/650",
+     "jednostka": "art. 29 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z udziału w pracach Rady, w zakresie, o którym mowa w art. 29 pkt 6 i 11, jest wyłączona osoba",
+     "akt": "DU/2023/650",
+     "jednostka": "art. 31 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepisy o konflikcie interesów członków Rady nie obejmują opinii o kwalifikacji konkretnego podmiotu i o wskazaniu ośrodków przejmujących",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.958,
+ "proby": 1
+}

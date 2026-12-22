@@ -1,0 +1,216 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2021/2490",
+ "tytul": "Ustawa z dnia 17 grudnia 2021 r. o ochotniczych strażach pożarnych",
+ "raport": "analizy/DU_2021_2490.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2021_2490.md": "72610ee285fe42d71714ab6e06344e5ad9d6b5b17989636b784e89b563f4cf8d",
+  "dane/ustawy/2021/2021-2490-o-ochotniczych-strazach-pozarnych.md": "153637f943e22267c3f344500e3e17d74b7b1699008e742181d9902e7746c598",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2021_2490.json": "f56b447b7cab70cf0943ea521ecc9234c11da5a008a23d1b9bd9eff9f3916615"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2021/2490 art. 16 ust. 4 (obowiązkowa ewidencja szkoleń i ćwiczeń, ale nie w SWD PSP i bez zawodów); art. 10 ust. 1 pkt 2 (ubezpieczenie NNW, tylko ratownicy, kandydaci i drużyny)",
+   "uzasadnienie": "Zarzut główny jest zasadny. Art. 13 ust. 1 daje odszkodowanie i rentę tylko za zdarzenie zaewidencjonowane w SWD PSP. Żaden przepis w dane/ nie nakazuje wpisywać tam szkoleń, ćwiczeń ani zawodów. Ewidencja z art. 16 ust. 4 jest obowiązkowa, ale w SWD tylko „może” być prowadzona (ust. 5) i pomija zawody. Poszkodowany może więc stracić świadczenie przez brak wpisu, na który nie ma wpływu. Zarzut idzie za daleko w jednym punkcie: art. 13 ust. 9 i art. 14 ust. 1 w ogóle nie wymieniają zawodów, więc tam o odmowie nie decyduje brak wpisu. Waga jest średnia, bo komendant może użyć SWD do ewidencji szkoleń i ćwiczeń, a część strażaków ma ubezpieczenie NNW. Rozporządzenie z art. 14g ust. 3 dotyczy funkcjonalności systemu i dostępu do niego, więc nie przesądza wyniku.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie wytknęła, że scenariusz z zawodami błędnie rozciągnięto na art. 14 i art. 13 ust. 9, i pominęła ubezpieczenie z art. 10 ust. 1 pkt 2.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "działaniu ratowniczym, akcji ratowniczej, szkoleniu, zawodach lub ćwiczeniu i doznał uszczerbku na zdrowiu lub poniósł szkodę w mieniu, przysługuje:",
+     "akt": "DU/2021/2490",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ewidencja udziału strażaków OSP w działaniach ratowniczych, akcjach ratowniczych, szkoleniach lub ćwiczeniach może być prowadzona z wykorzystaniem Systemu Wspomagania Decyzji Państwowej Straży Pożarnej",
+     "akt": "DU/2021/2490",
+     "jednostka": "art. 16 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "wykonywanie zadań krajowego systemu ratowniczo-gaśniczego przez jednostki organizacyjne Państwowej Straży Pożarnej;",
+     "akt": "DU/1991/351",
+     "jednostka": "art. 14g ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Prawo do odszkodowania i rekompensaty za wypadek na szkoleniu, ćwiczeniach lub zawodach zależy od wpisu do SWD PSP, którego nikt nie musi dokonać",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168 art. 64 § 2 i art. 220 § 1; DU/2021/2490 art. 50 ust. 3 pkt 1",
+   "uzasadnienie": "Zasadny jest zarzut braku wezwania do uzupełnienia wniosku. Art. 17 ust. 3 każe pozostawić niekompletny wniosek bez rozpoznania i tylko o tym poinformować. KPA ma tu zastosowanie, a art. 64 § 2 wymaga wezwania, ale ust. 3 można czytać jako przepis szczególny, który je wyłącza. Spór jest realny. Świadczenie przyznaje się od miesiąca złożenia wniosku (art. 17 ust. 5), więc ponowny wniosek oznacza utratę świadczenia za wcześniejsze miesiące. Słabszy jest zarzut dotyczący potwierdzenia wójta. Art. 50 ust. 3 pkt 1 nazywa potwierdzeniem także dokumentację PSP, a art. 220 § 1 KPA zabrania żądać zaświadczenia o faktach, które organ zna lub ma w swojej ewidencji. Kwota miesięczna jest niewielka, ale sytuacja typowa, a wnioskodawcami są osoby starsze.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie zauważyła, że art. 50 ust. 3 pkt 1 traktuje dokumentację PSP jako potwierdzenie, co osłabia zarzut sprzeczności ust. 1 pkt 2 z ust. 2 pkt 4.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Niekompletny wniosek o przyznanie świadczenia ratowniczego organ przyznający pozostawia bez rozpoznania, o czym informuje osobę składającą wniosek.",
+     "akt": "DU/2021/2490",
+     "jednostka": "art. 17 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Świadczenie ratownicze organ przyznający przyznaje od miesiąca złożenia wniosku.",
+     "akt": "DU/2021/2490",
+     "jednostka": "art. 17 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "należy wezwać wnoszącego do usunięcia braków w wyznaczonym terminie, nie krótszym niż siedem dni",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 64 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "od 1 stycznia 2022 r. – dokumentacja prowadzona przez Państwową Straż Pożarną;",
+     "akt": "DU/2021/2490",
+     "jednostka": "art. 50 ust. 3 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wniosek o świadczenie ratownicze bez potwierdzenia wójta pozostaje bez rozpoznania, bez wezwania do uzupełnienia",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2021/2490 art. 17 ust. 5 (prawo do świadczenia od miesiąca złożenia wniosku)",
+   "uzasadnienie": "Terminy rzeczywiście się nie zgadzają, ale skutek jest mały. Art. 18 ust. 2 każe płacić do 15. dnia miesiąca, w którym przyznano świadczenie, a zestawienie trafia do organu wypłacającego dopiero do 7 dni po końcu tego miesiąca (ust. 3). Pierwszej wypłaty nie da się więc zrobić w terminie. Nikt jednak nie traci prawa. Decyzja przyznaje świadczenie od miesiąca złożenia wniosku (art. 17 ust. 5), więc zaległe miesiące są należne i trzeba je wypłacić. Art. 52 regulował tylko pierwsze wypłaty po wejściu ustawy w życie i nie dowodzi, że później wyrównanie nie przysługuje. Zostaje krótkie opóźnienie pierwszej wypłaty i ewentualny spór o odsetki od kwoty rzędu kilkuset złotych. Warto to poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisała kolizję terminów, ale zawyżyła wagę, bo nie oceniła skutku: prawo do zaległych miesięcy wynika z art. 17 ust. 5, a stratą jest tylko krótkie opóźnienie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Świadczenie ratownicze wypłaca się miesięcznie, do 15. dnia każdego miesiąca kalendarzowego, począwszy od miesiąca, w którym przyznano świadczenie ratownicze.",
+     "akt": "DU/2021/2490",
+     "jednostka": "art. 18 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie 7 dni po upływie miesiąca, w którym zostały przyznane świadczenia ratownicze.",
+     "akt": "DU/2021/2490",
+     "jednostka": "art. 18 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Świadczenie ratownicze organ przyznający przyznaje od miesiąca złożenia wniosku.",
+     "akt": "DU/2021/2490",
+     "jednostka": "art. 17 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin wypłaty świadczenia ratowniczego nie da się dotrzymać, a ustawa nie reguluje wypłaty za okres od złożenia wniosku",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168 art. 104 § 1 (forma decyzji) oraz art. 35 § 1–3 (ogólne terminy)",
+   "uzasadnienie": "Zasadny jest zarzut braku terminu dla wójta. Wniosek można złożyć 14 dni przed imprezą (art. 34 ust. 3), a ogólny termin z art. 35 § 3 KPA to miesiąc, tyle samo na odwołanie. OSP, która dochowa ustawowego terminu, może dostać odpowiedź albo wynik odwołania już po dacie imprezy. Dla imprez masowych ustawodawca ustalił krótkie terminy: decyzja co najmniej 7 dni wcześniej, odwołanie w 4 dni. Tu ich nie ma. Słabszy jest zarzut braku formy i odwołania: zgoda organu w indywidualnej sprawie jest według zwykłej wykładni decyzją, więc przysługuje odwołanie na zasadach KPA. Waga jest średnia, a nie wysoka, bo 14 dni to minimum i wniosek można złożyć wcześniej, a proste sprawy załatwia się niezwłocznie (art. 35 § 2 KPA).",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola uznała za lukę także formę i odwołanie, które daje KPA, i pominęła, że 14 dni to tylko termin minimalny.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wydaje się na wniosek ochotniczej straży pożarnej, złożony co najmniej 14 dni przed planowanym terminem rozpoczęcia imprezy.",
+     "akt": "DU/2021/2490",
+     "jednostka": "art. 34 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Załatwienie sprawy wymagającej postępowania wyjaśniającego powinno nastąpić nie później niż w ciągu miesiąca",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 35 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ administracji publicznej załatwia sprawę przez wydanie decyzji, chyba że przepisy kodeksu stanowią inaczej.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 104 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ wydaje zezwolenie albo odmawia jego wydania w terminie co najmniej 7 dni przed planowanym terminem przeprowadzenia imprezy masowej.",
+     "akt": "DU/2009/504",
+     "jednostka": "art. 29 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zgoda wójta na imprezę OSP nie ma terminu, formy ani trybu odwoławczego, a wniosek składa się tylko 14 dni przed imprezą",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "To zasadna, ale redakcyjna usterka. Świadczenie przysługuje „strażakowi OSP” (art. 16 ust. 1), a wniosek według art. 17 ust. 1 składa „strażak ratownik OSP”, czyli co do zasady osoba przed ukończeniem 65 lat (art. 8 pkt 1). Mężczyzna nabywa prawo dopiero w wieku 65 lat, więc zwykle nie spełnia już tej definicji. Wykładnia daje jednak jeden rozsądny wynik: wniosek składa osoba uprawniona z art. 16, a organ ustala się według siedziby jej OSP. Inne odczytanie pozbawiłoby świadczenia prawie wszystkich mężczyzn, dla których je ustanowiono. Art. 17 ust. 1 pkt 3 sam wymaga od wnioskodawcy osiągnięcia wieku uprawniającego do świadczenia. Realnej straty nie widać. Wystarczy poprawić nazwę przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Strażakowi OSP przysługuje świadczenie ratownicze z tytułu wysługi lat w ochotniczej straży pożarnej w wysokości 200 zł.",
+     "akt": "DU/2021/2490",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "na wniosek tego strażaka ratownika OSP lub jego przedstawiciela ustawowego, pełnomocnika albo opiekuna prawnego przyznaje, w formie decyzji, świadczenie ratownicze",
+     "akt": "DU/2021/2490",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "ukończył 18 lat, a nie ukończył 65 lat,",
+     "akt": "DU/2021/2490",
+     "jednostka": "art. 8 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "osiągnięciu przez wnioskodawcę wieku uprawniającego do przyznania świadczenia ratowniczego.",
+     "akt": "DU/2021/2490",
+     "jednostka": "art. 17 ust. 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wniosek o świadczenie ratownicze składa „strażak ratownik OSP”, choć świadczenie przysługuje strażakowi OSP w wieku, w którym przestaje on być ratownikiem",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 1.011,
+ "proby": 1
+}
