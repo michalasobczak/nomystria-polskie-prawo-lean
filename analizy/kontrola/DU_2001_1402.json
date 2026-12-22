@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/1402",
+ "tytul": "Ustawa z dnia 27 lipca 2001 r. o ochronie baz danych.",
+ "raport": "analizy/DU_2001_1402.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_1402.md": "2c9e8c1ccbbde47e4b35b7a3d971afd8910fc6db27f3b00b1dcf5150da32acc5",
+  "dane/ustawy/2001/2001-1402-o-ochronie-baz-danych.md": "b59a29ce9a126e7f94c1a5b5d7b89b3aca891cd0412caed9b7515f67595f7161",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_1402.json": "cdd77b5211a06ccd688ede3e88b36fd3fac31bdf8e933282c128480de62b7896"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "NIEROZSTRZYGNIETE",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Fakt tekstowy jest potwierdzony: art. 11 ust. 1 pkt 3 lit. b nadal przewiduje trzykrotność przy zawinionym naruszeniu. Czy jednak stanowi to wadę konstytucyjną, zależy od wyroku TK SK 32/14 i jego rozciągnięcia na ten przepis — a ani pełnego orzeczenia TK, ani art. 190 Konstytucji, ani bliźniaczego art. 79 ustawy o prawie autorskim (w korpusie akt kończy się na art. 35c) nie ma w dane/. Zależy też od prawa UE (dyrektywa 2004/48/WE, dyrektywa 96/9/WE, TSUE C-367/15). Bez tych aktów nie można rozstrzygnąć, czy ustawodawca powinien usunąć trzykrotność.",
+   "uwaga_do_kontroli": "Kontrola traktuje „wtórną niekonstytucyjność” art. 11 jako rozstrzygniętą, choć opiera się na wyroku TK i art. 190 Konstytucji, których nie ma w korpusie, i nie weryfikuje, czy rozumowanie TK obejmuje ten przepis.",
+   "do_sprawdzenia": "Pełne uzasadnienie wyroku TK sygn. SK 32/14 (Dz. U. z 2015 r. poz. 932) — czy jego rozumowanie obejmuje art. 11 ustawy o ochronie baz danych; art. 79 ustawy o prawie autorskim w aktualnym brzmieniu (poza dane/); art. 13 dyrektywy 2004/48/WE, art. 14 dyrektywy 96/9/WE oraz wyrok TSUE C-367/15; orzecznictwo SN i sądów powszechnych o art. 11 ustawy o ochronie baz danych.",
+   "cytaty": [
+    {
+     "tekst": "dwukrotności, a w przypadku gdy naruszenie jest zawinione – trzykrotności stosownego wynagrodzenia, które w chwili jego dochodzenia byłoby należne tytułem udzielenia przez uprawnionego zgody na korzystanie",
+     "akt": "DU/2001/1402",
+     "jednostka": "art. 11 ust. 1 pkt 3 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Własność, inne prawa majątkowe oraz prawo dziedziczenia podlegają równej dla wszystkich ochronie prawnej.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 64 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Utrzymanie „trzykrotności” stosownego wynagrodzenia, którą TK wyeliminował z bliźniaczego przepisu prawa autorskiego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 5 pkt 5 wprost odsyła do ustawy z 1999 r. – Prawo działalności gospodarczej, która zgodnie z przypisem 3 utraciła moc 21 sierpnia 2004 r., oraz do „pkt 1–4”, mimo że pkt 1 utracił moc. W korpusie nie ma przepisu przejmującego to odesłanie; Prawo przedsiębiorców (art. 4 ust. 1) definiuje przedsiębiorcę, ale art. 1 tej ustawy ogranicza jej zakres do działalności na terytorium RP, co rodzi realny spór o legitymację producentów spoza EOG. Przepis wyznacza zakres prawa wyłącznego, którego naruszenie jest wykroczeniem (art. 12), więc wymaga jasności tekstu, a nie spornej wykładni dynamicznej.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "5) producent jest podmiotem niewymienionym w pkt 1–4 i jest przedsiębiorcą w rozumieniu ustawy z dnia 19 listopada 1999 r. – Prawo działalności gospodarczej (Dz. U. poz. 1178, z późn. zm.[^2])[^3].",
+     "akt": "DU/2001/1402",
+     "jednostka": "art. 5 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa utraciła moc na podstawie art. 66 ustawy z dnia 2 lipca 2004 r. – Przepisy wprowadzające ustawę o swobodzie działalności gospodarczej (Dz. U. poz. 1808, z 2006 r. poz. 1636, z 2008 r. poz. 888, z 2009 r. poz. 97 oraz z 2011 r. poz. 764), która weszła w życie z dniem 21 sierpnia 2004 r.",
+     "akt": "DU/2001/1402",
+     "jednostka": "przypis 3 do art. 5 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) (utracił moc)",
+     "akt": "DU/2001/1402",
+     "jednostka": "art. 5 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedsiębiorcą jest osoba fizyczna, osoba prawna lub jednostka organizacyjna niebędąca osobą prawną, której odrębna ustawa przyznaje zdolność prawną, wykonująca działalność gospodarczą.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Martwe odesłanie do uchylonej ustawy – Prawo działalności gospodarczej w przepisie o zakresie podmiotowym ochrony",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest potwierdzona tekstowo: w art. 5 pkt 2 i 3 ta sama jednostka używa obok siebie „państwa członkowskiego Unii Europejskiej” i nieistniejącego już „terytorium Wspólnoty Europejskiej”. Nie ma jednak realnego skutku prawnego — w kontekście przepisu jedynym rozsądnym odczytaniem „Wspólnoty Europejskiej” jest obszar Unii Europejskiej, a sama ustawa w pozostałych miejscach (art. 8 ust. 1b, art. 9 ust. 2) używa nazwy aktualnej. To usterka czysto redakcyjna, do poprawienia przy okazji nowelizacji (np. razem z Z2).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) producent jest obywatelem państwa członkowskiego Unii Europejskiej lub państw członkowskich Europejskiego Porozumienia o Wolnym Handlu (EFTA)",
+     "akt": "DU/2001/1402",
+     "jednostka": "art. 5 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "– stron umowy o Europejskim Obszarze Gospodarczym lub ma miejsce stałego pobytu na terytorium Wspólnoty Europejskiej lub państw członkowskich Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stron umowy o Europejskim Obszarze Gospodarczym;",
+     "akt": "DU/2001/1402",
+     "jednostka": "art. 5 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nieaktualne pojęcie „terytorium Wspólnoty Europejskiej” obok „Unii Europejskiej” w tej samej jednostce",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 8b ust. 3 został przeniesiony dosłownie z art. 26² ust. 3 prawa autorskiego i mówi o bazach „w których utwory są przechowywane”, podczas gdy art. 8b ust. 1 przyznaje wyjątek badawczy wobec „baz danych”, a art. 1 i art. 2 ust. 1 pkt 1 nie wymagają, by baza zawierała utwory. Dosłownie więc ograniczenie „środków niezbędnych” nie obejmuje baz czysto faktograficznych. Skutek jest jednak wąski i dający się przewidzieć: wykładnia celowościowa w kontekście art. 8b ust. 1–2 pozwala objąć nim wszystkie bazy objęte wyjątkiem, więc wada ma charakter głównie redakcyjny — do poprawienia jednym wyrazem przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3. Uprawniony, w celu zapewnienia bezpieczeństwa i integralności sieci i baz danych, w których utwory są przechowywane, może stosować wyłącznie środki niezbędne do osiągnięcia tego celu.",
+     "akt": "DU/2001/1402",
+     "jednostka": "art. 8b ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "mogą zwielokrotniać bazy danych w celu eksploracji tekstów i danych do celów badań naukowych, jeżeli czynności te nie są dokonywane w celu osiągnięcia bezpośredniej lub pośredniej korzyści majątkowej.",
+     "akt": "DU/2001/1402",
+     "jednostka": "art. 8b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) baza danych oznacza zbiór danych lub jakichkolwiek innych materiałów i elementów zgromadzonych według określonej systematyki lub metody, indywidualnie dostępnych w jakikolwiek sposób, w tym środkami elektronicznymi, wymagający istotnego, co do jakości lub ilości, nakładu inwestycyjnego w celu sporządzenia, weryfikacji lub prezentacji jego zawartości;",
+     "akt": "DU/2001/1402",
+     "jednostka": "art. 2 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Uprawniony, w celu zapewnienia bezpieczeństwa i integralności sieci i baz danych, w których utwory są przechowywane, może stosować wyłącznie środki niezbędne do osiągnięcia tego celu.",
+     "akt": "DU/1994/83",
+     "jednostka": "art. 26² ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 8b ust. 3 mówi o „utworach”, choć ustawa chroni bazy danych niezależnie od tego, czy zawierają utwory",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.9,
+ "koszt_usd": null,
+ "proby": 1
+}

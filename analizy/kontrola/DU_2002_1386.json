@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2002/1386",
+ "tytul": "Ustawa z dnia 12 września 2002 r. o normalizacji.",
+ "raport": "analizy/DU_2002_1386.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2002_1386.md": "e14bb2864ca028be9708cabf6968922ea66d4a8320e5a6a967626c3de17022ee",
+  "dane/ustawy/2002/2002-1386-o-normalizacji.md": "14cf16238064680e2eeb9b0857672416ea99a6b258cf1695203cd1b612aaefa2",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2002_1386.json": "dc86318fee9edd2162ff44764b4042b5b9c305b96b25b1d2c795a909bcb876ec"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "NIEROZSTRZYGNIETE",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2002/1386 art. 9 ust. 4 (odesłanie do statutu nadawanego zarządzeniem Prezesa Rady Ministrów)",
+   "uzasadnienie": "Wynik zależy od statutu PKN, którego nie ma w dane/. Ustawa rzeczywiście nie mówi, kto działa przy wakacie na stanowisku Prezesa, a art. 25 ust. 2 był przejściowy. Jednak art. 9 ust. 4 przekazuje do statutu organizację i sposób działania PKN, a to naturalne miejsce na regułę zastępstwa. Zarzut z art. 93 Konstytucji nie przesądza sprawy: zatwierdzanie norm jest zadaniem PKN (art. 11 pkt 3), a Prezes robi to „w imieniu PKN” (art. 15 ust. 2 pkt 2). Wskazanie zastępcy byłoby więc sprawą wewnętrznej organizacji jednostki. Jest dwóch zastępców (art. 16 ust. 2), a przy planowanym odwołaniu nabór można przeprowadzić wcześniej. Jeśli statut obejmuje wakat, usterka jest co najwyżej drobna. Jeśli milczy, śmierć lub nagłe odwołanie Prezesa może wstrzymać zatwierdzanie norm i rozstrzyganie sporów z art. 7 ust. 8.",
+   "uwaga_do_kontroli": "Kontrola przesądziła, że statut nie może zamknąć luki, choć nie znała jego treści i pominęła, że Prezes zatwierdza normy w imieniu PKN, a nie jako odrębny organ.",
+   "do_sprawdzenia": "Obowiązujący statut Polskiego Komitetu Normalizacyjnego nadany zarządzeniem Prezesa Rady Ministrów na podstawie art. 9 ust. 4 ustawy o normalizacji: czy wskazuje osobę zastępującą Prezesa i czy obejmuje także wakat, a nie tylko nieobecność.",
+   "cytaty": [
+    {
+     "tekst": "Organizację, zakres i sposób działania PKN określa statut nadany przez Prezesa Rady Ministrów w drodze zarządzenia.",
+     "akt": "DU/2002/1386",
+     "jednostka": "art. 9 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "zatwierdzanie i wycofywanie, w imieniu PKN, Polskich Norm i innych dokumentów normalizacyjnych na wniosek komitetów technicznych",
+     "akt": "DU/2002/1386",
+     "jednostka": "art. 15 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Rady Ministrów powołuje 2 zastępców Prezesa, spośród osób wyłonionych w drodze otwartego i konkurencyjnego naboru, na wniosek Prezesa.",
+     "akt": "DU/2002/1386",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do czasu powołania Prezesa obowiązki pełni dotychczasowy Prezes „Polskiego Komitetu Normalizacyjnego”.",
+     "akt": "DU/2002/1386",
+     "jednostka": "art. 25 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak zastępstwa Prezesa PKN, gdy stanowisko jest nieobsadzone",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka istnieje, ale jej skutek jest niewielki. Art. 18 ust. 2 nie wskazuje początku kadencji ani nie przedłuża działania Rady do ukonstytuowania się następnej, choć inne ustawy to robią (np. art. 14 ust. 1 ustawy o izbach lekarskich). Początek kadencji daje się jednak rozsądnie ustalić: Rada konstytuuje się na pierwszym posiedzeniu (art. 21 ust. 2). Przerwie można zapobiec, bo dwa miesiące z art. 20 ust. 1 to minimum i wybory wolno ogłosić wcześniej. Rada głównie opiniuje i akceptuje sprawozdania. Jej brak opóźnia tylko powołanie lub odwołanie komitetu technicznego (art. 23 ust. 3). Istniejące komitety pracują dalej, a Prezes nadal zatwierdza normy na ich wniosek. Nikt nie traci prawa, pieniędzy ani terminu. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie potwierdziła brak przepisu i zawyżoną wagę, ale mimo to uznała sprawę za istotną, nie wskazując, kto realnie coś traci.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kadencja Rady trwa 4 lata.",
+     "akt": "DU/2002/1386",
+     "jednostka": "art. 18 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Co najmniej na dwa miesiące przed upływem kadencji Rady Prezes PKN ogłasza wybory do Rady Normalizacyjnej, które przeprowadza komisja wyborcza.",
+     "akt": "DU/2002/1386",
+     "jednostka": "art. 20 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada konstytuuje się na pierwszym posiedzeniu.",
+     "akt": "DU/2002/1386",
+     "jednostka": "art. 21 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Komitety techniczne powołuje i odwołuje Prezes po zasięgnięciu opinii Rady.",
+     "akt": "DU/2002/1386",
+     "jednostka": "art. 23 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organy te działają do czasu pierwszego posiedzenia nowo wybranych organów.",
+     "akt": "DU/2009/1708",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kadencja Rady Normalizacyjnej bez początku i bez reguły ciągłości blokuje powoływanie komitetów technicznych",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.423,
+ "proby": 1
+}

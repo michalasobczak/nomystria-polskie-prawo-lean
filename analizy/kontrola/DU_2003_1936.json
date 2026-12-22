@@ -1,0 +1,187 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2003/1936",
+ "tytul": "Ustawa z dnia 17 października 2003 r. o wykonywaniu prac podwodnych",
+ "raport": "analizy/DU_2003_1936.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2003_1936.md": "62009e4965972aa0ad42a7ceccc0fde88fc03697a5b95f2f59996bcf83e57f4f",
+  "dane/ustawy/2003/2003-1936-o-wykonywaniu-prac-podwodnych.md": "20f473a617d491e7fcb9105b53db949dc28d0294419bc98e8657c2e15d7b7a8f",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2003_1936.json": "b3e8f6b679c5142f5701acc7a30980672378f5d3cfdcf150336a60cdb7c3fb26"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1974/141 (Kodeks pracy), art. 283 § 1",
+   "uzasadnienie": "Zasadna w części: nie wiadomo, czy karalne jest organizowanie prac z certyfikatem BHP, ale z użyciem obiektu zanurzalnego bez certyfikatu z art. 10 ust. 1. Art. 30 ust. 1 pkt 1 i 4 mówi o „certyfikacie” z obu przepisów naraz, więc obrona może twierdzić, że karany jest tylko brak obu. Art. 33 wskazuje, że ustawodawca widział tu dwa odrębne zakresy, ale to wniosek z przepisu przejściowego i na niekorzyść obwinionego. Art. 283 § 1 Kodeksu pracy może objąć organizatora odpowiedzialnego za BHP (art. 8 ust. 1), lecz nie zleceniodawcę z pkt 4. Przesadzona jest obawa o karanie organizatorów, którzy obiektu nie używają: art. 10 dotyczy tylko obiektu, więc takie odczytanie odpada w wykładni. Przypadek jest rzadki, ale chodzi o granice kary i bezpieczeństwo ludzi pod wodą.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 283 § 1 Kodeksu pracy i potraktowała jako realne odczytanie, które obciąża organizatorów nieużywających obiektu zanurzalnego.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "organizuje prace podwodne, nie posiadając certyfikatu, o którym mowa w art. 4 ust. 1 i art. 10 ust. 1",
+     "akt": "DU/2003/1936",
+     "jednostka": "art. 30 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zleca prace podwodne organizatorowi prac podwodnych nieposiadającemu certyfikatu, o którym mowa w art. 4 ust. 1 i w art. 10 ust. 1",
+     "akt": "DU/2003/1936",
+     "jednostka": "art. 30 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "art. 30 ust. 1 pkt 1 w zakresie dotyczącym certyfikatu potwierdzającego spełnianie wymagań systemu zarządzania bezpieczeństwem i higieną pracy",
+     "akt": "DU/2003/1936",
+     "jednostka": "art. 33",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto, będąc odpowiedzialnym za stan bezpieczeństwa i higieny pracy albo kierując pracownikami lub innymi osobami fizycznymi, nie przestrzega przepisów lub zasad bezpieczeństwa i higieny pracy, podlega karze grzywny",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 283 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepis karny łączy dwa różne certyfikaty spójnikiem „i”, więc nie wiadomo, czyj brak jest karalny",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, przede wszystkim co do dyplomów nurka. Art. 22 ust. 3 i 4 nie mówi, na jak długo przedłuża się dyplom, a praktykę każe liczyć „w okresie 5 lat od dnia wydania dyplomu”. Przy drugim przedłużeniu ten okres dawno minął. Dosłownie bieżąca praktyka się nie liczy, a stara z pierwszych 5 lat wystarcza bez końca, co przeczy celowi przepisu. Rozsądna wykładnia (kolejne 5 lat, praktyka z ostatniego okresu) wymaga odejścia od jasnego brzmienia. Problem dotyczy każdego nurka z dłuższym stażem, a stawką jest prawo do pracy albo szkolenie uzupełniające z art. 22 ust. 5a. Art. 29 odsyła do KPA, które nie określa okresu ważności uprawnień, a art. 22 ust. 8 pozwala uregulować tylko tryb i wzory. Przy certyfikacie z art. 10 ust. 3 luka jest słabsza: naturalny jest okres kolejnych 12 miesięcy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zachowują ważność przez okres 5 lat od dnia ich wydania",
+     "akt": "DU/2003/1936",
+     "jednostka": "art. 22 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "pod warunkiem udokumentowania okresu co najmniej 250-godzinnej praktyki w zakresie wykonywania prac podwodnych, uzyskanej w okresie 5 lat od dnia wydania dyplomu",
+     "akt": "DU/2003/1936",
+     "jednostka": "art. 22 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku utraty ważności dyplomu możliwe jest jego odnowienie pod warunkiem ukończenia szkolenia uzupełniającego dotyczącego odnowienia dyplomu",
+     "akt": "DU/2003/1936",
+     "jednostka": "art. 22 ust. 5a",
+     "zgodny": true
+    },
+    {
+     "tekst": "traci ważność po upływie 12 miesięcy od dnia wystawienia, a przedłużenie jego ważności następuje na wniosek organizatora prac podwodnych",
+     "akt": "DU/2003/1936",
+     "jednostka": "art. 10 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przedłużenie ważności dyplomu nurka i certyfikatu obiektu zanurzalnego bez określonego okresu, a przy kolejnym przedłużeniu dyplomu z warunkiem praktyki liczonym od pierwotnego wydania",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 22 ust. 7 każe pobrać opłatę za przedłużenie ważności dyplomu „w wysokości określonej w załączniku”, a załącznik takiej stawki nie zawiera. Część 2 obejmuje dyplomy, świadectwo i książeczkę, a część 3 duplikaty. Przy certyfikacie obiektu zanurzalnego przedłużenie ma osobną pozycję 1.2, więc stawki za sam dyplom nie da się bezpiecznie przenieść na przedłużenie: art. 217 Konstytucji wymaga określenia daniny w ustawie. Skutek jest jednak niewielki. Chodzi najwyżej o opłatę rzędu 30–50 jednostek taryfowych (jednostka to 0,2 SDR), płaconą raz na kilka lat przez wąską grupę osób. Brak stawki nie blokuje przedłużenia dyplomu. Wystarczy poprawić to przy okazji zmiany art. 22 ust. 4.",
+   "uwaga_do_kontroli": "Kontrola trafnie stwierdziła brak stawki, ale uznała sprawę za istotną bez oceny znikomej kwoty i tego, że brak stawki nie blokuje przedłużenia dyplomu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Za wydanie dokumentów, o których mowa w ust. 1, przedłużenie ważności dyplomów i wydanie duplikatów pobiera się opłaty w wysokości określonej w załączniku",
+     "akt": "DU/2003/1936",
+     "jednostka": "art. 22 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Za przedłużenie ważności certyfikatu bezpieczeństwa konstrukcji i wyposażenia obiektu zanurzalnego 50 j.t.",
+     "akt": "DU/2003/1936",
+     "jednostka": "załącznik, poz. 1.2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyplom nurka III i II klasy 30 j.t.",
+     "akt": "DU/2003/1936",
+     "jednostka": "załącznik, poz. 2.1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wartość złotową jednostki taryfowej stanowi równowartość 0,2 SDR",
+     "akt": "DU/2003/1936",
+     "jednostka": "załącznik, Jednostka taryfowa (j.t.)",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 22 ust. 7 każe pobierać opłatę za przedłużenie ważności dyplomu, ale załącznik nie określa jej wysokości",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2007/589 (ustawa o PIP), art. 12 i art. 17 pkt 3; DU/1960/168 (KPA), art. 21 § 1 pkt 3",
+   "uzasadnienie": "Zasadna tylko w części i drobna. „Państwowy inspektor pracy” to dawna nazwa inspektora pracy, który jest organem PIP (art. 17 pkt 3 ustawy o PIP), więc instytucja jest pewna. Właściwość miejscową można ustalić bez nowego przepisu: art. 12 ustawy o PIP odsyła do KPA, a art. 21 § 1 pkt 3 KPA wskazuje siedzibę strony, czyli organizatora. Ruchomość obiektu nie ma wtedy znaczenia. Zostaje brak wyraźnego terminu na opinię. Organizator sam dołącza ją do wniosku (art. 10 ust. 4 pkt 2), więc dwutygodniowy termin z art. 106 § 3 KPA nie działa wprost. To realne, ale wąskie niedociągnięcie: obiektów zanurzalnych jest z natury niewiele, a znalezisko nie wskazuje żadnego przypadku odmowy lub zwłoki. Nazwę i termin można poprawić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola sama wskazała art. 21 § 1 KPA jako podstawę właściwości, a mimo to uznała brak łącznika za rzeczywistą lukę i całość za istotną, choć zostaje tylko brak terminu i stara nazwa.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "opinię właściwego państwowego inspektora pracy o dopuszczeniu obiektu zanurzalnego do eksploatacji pod względem wymagań bezpieczeństwa i higieny pracy",
+     "akt": "DU/2003/1936",
+     "jednostka": "art. 10 ust. 4 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "inspektorzy pracy, działający w ramach właściwości terytorialnej okręgowych inspektoratów pracy",
+     "akt": "DU/2007/589",
+     "jednostka": "art. 17 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W postępowaniu przed organami Państwowej Inspekcji Pracy w sprawach nieuregulowanych w ustawie bądź przepisach wydanych na jej podstawie albo w przepisach szczególnych stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego",
+     "akt": "DU/2007/589",
+     "jednostka": "art. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "w innych sprawach – według miejsca zamieszkania (siedziby) w kraju",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 21 § 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Opinię o dopuszczeniu obiektu zanurzalnego ma wydać „właściwy państwowy inspektor pracy”, czyli organ, którego nie zna ustawa o PIP, bez reguły właściwości i bez terminu",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.606,
+ "proby": 1
+}

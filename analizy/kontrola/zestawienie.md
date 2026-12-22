@@ -2,34 +2,34 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 430. Ocenione problemy: 1730.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1678.
+- Ustawy z wynikiem: 440. Ocenione problemy: 1759.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1704.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 992 | 57% |
-| drobna | 676 | 39% |
-| sprawdzić poza korpusem | 23 | 1% |
-| odrzucić | 39 | 2% |
+| rozpatrzyć | 1007 | 57% |
+| drobna | 686 | 39% |
+| sprawdzić poza korpusem | 25 | 1% |
+| odrzucić | 41 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 287 | 1226 | 658 (54%) | 526 (43%) | 13 (1%) | 29 (2%) |
+| Claude Opus 5.6 | 292 | 1240 | 664 (54%) | 532 (43%) | 14 (1%) | 30 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 126 | 436 | 291 (67%) | 135 (31%) | 6 (1%) | 4 (1%) |
+| Mistral Large 4 | 131 | 451 | 300 (67%) | 139 (31%) | 7 (2%) | 5 (1%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 991 |
-| mala waga | 544 |
-| rozwiazuje wykladnia | 136 |
-| zalezy od innego aktu | 23 |
+| realny skutek | 1006 |
+| mala waga | 554 |
+| rozwiazuje wykladnia | 137 |
+| zalezy od innego aktu | 25 |
 | pokryte innym przepisem | 18 |
-| bledne odczytanie | 7 |
+| bledne odczytanie | 8 |
 | przepis wygasly | 6 |
 | celowy wybor ustawodawcy | 4 |
 | blad konwersji | 1 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 798 |
-| powierzchowna | 699 |
-| nietrafna | 233 |
+| trafna | 813 |
+| powierzchowna | 711 |
+| nietrafna | 235 |
 
-## Problemy do rozpatrzenia (992)
+## Problemy do rozpatrzenia (1007)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -639,6 +639,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2004/2702](DU_2004_2702.md) Z1 | Art. 27 odsyła do kary zawieszenia zamiast do kary pozbawienia prawa wykonywania zawodu i nie obejmuje pozostałych kar |
 | średnia | [DU/2004/2702](DU_2004_2702.md) Z2 | Ustawa nie określa terminu ani trybu wniesienia odwołania od orzeczenia Komisji Odpowiedzialności Zawodowej |
 | średnia | [DU/2004/2702](DU_2004_2702.md) Z3 | Obowiązki tłumacza wobec kontroli wojewody nie są objęte odpowiedzialnością zawodową |
+| średnia | [DU/2004/1207](DU_2004_1207.md) Z1 | Brak trybu likwidacji programu po śmierci pracodawcy będącego osobą fizyczną, gdy nie ma zarządu sukcesyjnego |
 | średnia | [DU/2004/1205](DU_2004_1205.md) Z2 | Połączenie funduszy, w którym fundusz przejmujący nie prowadzi IKE/IKZE: powiadomienie zapowiada termin i skutki, których ustawa dla tego przypadku nie określa |
 | średnia | [DU/2004/881](DU_2004_881.md) Z1 | Najsurowsze kary pieniężne (art. 36a i 36b) nie mają terminu na wszczęcie postępowania |
 | średnia | [DU/2004/881](DU_2004_881.md) Z2 | Przy próbkach pobranych na budowie nie wiadomo, kto przechowuje próbkę kontrolną i kto płaci za badania |
@@ -654,6 +655,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2004/95](DU_2004_95.md) Z3 | Wymóg wpisu do CEIDG albo KRS wyklucza z ewidencji część podmiotów, które ustawa dopuszcza do prowadzenia zakładu |
 | średnia | [DU/2004/76](DU_2004_76.md) Z1 | Ustawa przewiduje sprawy o „wykreślenie z ewidencji producentów”, ale nie określa przesłanek, trybu ani inicjatora wykreślenia |
 | średnia | [DU/2004/76](DU_2004_76.md) Z2 | Termin przechowywania z art. 10 jest liczony od rejestracji „wniosku”, choć obejmuje wszystkie dane systemu, także niezwiązane z żadnym wnioskiem |
+| średnia | [DU/2003/1936](DU_2003_1936.md) Z1 | Przepis karny łączy dwa różne certyfikaty spójnikiem „i”, więc nie wiadomo, czyj brak jest karalny |
+| średnia | [DU/2003/1936](DU_2003_1936.md) Z2 | Przedłużenie ważności dyplomu nurka i certyfikatu obiektu zanurzalnego bez określonego okresu, a przy kolejnym przedłużeniu dyplomu z warunkiem praktyki liczonym od pierwotnego wydania |
+| średnia | [DU/2003/1608](DU_2003_1608.md) Z1 | Łączne limity okresu pracy tymczasowej (umowa o pracę + umowa cywilnoprawna) i 36-miesięczna przerwa po zastępstwie nie mają sankcji |
+| średnia | [DU/2003/1608](DU_2003_1608.md) Z2 | Wyłączenie limitów przy przedłużeniu umowy do dnia porodu pomija limity łączne |
 | średnia | [DU/2003/1568](DU_2003_1568.md) Z2 | Obowiązek powiadomienia o powrocie zabytku odsyła do pozwolenia na stały wywóz, a pomija jednorazowe pozwolenie na czasowy wywóz |
 | średnia | [DU/2003/1568](DU_2003_1568.md) Z3 | Nowe pozwolenie na wydobycie wielkogabarytowego zabytku ruchomego (art. 36 ust. 1 pkt 13) nie ma uprawnionego wnioskodawcy ani środków reakcji na działanie bez pozwolenia |
 | średnia | [DU/2003/1568](DU_2003_1568.md) Z4 | Organ odwoławczy dla nowego pozwolenia dyrektora urzędu morskiego na poszukiwania (art. 36 ust. 1b) nie jest wskazany w art. 93 ust. 2 |
@@ -664,6 +669,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2003/1143](DU_2003_1143.md) Z1 | Niepomyślny okres próbny nie ma skutku prawnego, formy rozstrzygnięcia ani środka zaskarżenia |
 | średnia | [DU/2003/1143](DU_2003_1143.md) Z2 | Status Centrum może wygasnąć w toku postępowania o jego przedłużenie |
 | średnia | [DU/2003/1143](DU_2003_1143.md) Z4 | Wzór dotacji gminnej obejmuje dotacje wszystkich jednostek samorządu, ale odsyła tylko do uchwały rady gminy |
+| średnia | [DU/2003/844](DU_2003_844.md) Z1 | Nie wiadomo, jak rygor zgłoszenia porozumienia do KEUZP wpływa na terminy i tryb zwolnienia grupowego |
 | średnia | [DU/2003/789](DU_2003_789.md) Z1 | Brak ustawowego okresu przechowywania danych maszynistów i prowadzących pojazdy kolejowe w krajowym rejestrze |
 | średnia | [DU/2003/789](DU_2003_789.md) Z2 | Utrata ważności licencji maszynisty z mocy prawa (art. 22 ust. 2c) koliduje z trybem zawieszania i przywracania licencji (ust. 6 i 6a) |
 | średnia | [DU/2003/789](DU_2003_789.md) Z4 | Niejasny zakres kary za zwłokę w wykonaniu „wyroków sądowych w sprawach, o których mowa w ust. 2 i 3 oraz w art. 29 ust. 1” |
@@ -677,7 +683,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2002/1301](DU_2002_1301.md) Z1 | Brak organu właściwego wobec przedsiębiorców niebędących spółkami ani przedsiębiorstwami państwowymi i martwe odesłanie do uchylonego pkt 4 |
 | średnia | [DU/2002/1301](DU_2002_1301.md) Z2 | Przepis karny nie obejmuje reglamentacji towarów konsumpcyjnych innych niż żywność |
 | średnia | [DU/2002/1301](DU_2002_1301.md) Z3 | Ustawa nie określa chwili ani skutków ustania stanu wojennego po uchyleniu rozporządzenia przez Sejm |
+| średnia | [DU/2002/1204](DU_2002_1204.md) Z1 | Art. 3b posługuje się terminem „właściwy organ”, który po nowelizacji oznacza wyłącznie organ nadzorujący akt o usługach cyfrowych |
+| średnia | [DU/2002/1204](DU_2002_1204.md) Z2 | Prezes UOKiK i Przewodniczący KRRiT mają nakładające się kompetencje wobec platform udostępniania wideo, a art. 15a ust. 2 rozstrzyga spory tylko między UOKiK a UKE |
 | średnia | [DU/2002/1178](DU_2002_1178.md) Z2 | Brak dnia, od którego biegnie 3-letnia karencja dla przedsiębiorcy prowadzącego kantor bez wpisu |
+| średnia | [DU/2002/1069](DU_2002_1069.md) Z1 | Brak reguły wskazującej samorząd i sąd dyscyplinarny właściwy dla prawnika świadczącego usługi transgraniczne |
+| średnia | [DU/2002/1069](DU_2002_1069.md) Z2 | Załącznik nr 1 wymienia tytuły zawodowe ze Zjednoczonego Królestwa jako tytuły „uzyskane w państwach członkowskich Unii Europejskiej” |
 | średnia | [DU/2002/985](DU_2002_985.md) Z1 | Skarga na odosobnienie może trafić do sądu dopiero po 30 dniach, więc 7-dniowy termin rozprawy nie przyspiesza kontroli |
 | średnia | [DU/2002/558](DU_2002_558.md) Z2 | Brak organu odwoławczego od decyzji pełnomocników wójta i starosty |
 | średnia | [DU/2002/556](DU_2002_556.md) Z1 | Polscy członkowie zespołów i rad działających według prawa innego państwa nie są wyraźnie objęci ochroną z art. 37 |
@@ -687,6 +697,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2002/110](DU_2002_110.md) Z1 | Ustawa nakłada obowiązek okresowych badań detektywa, ale nie mówi, komu przedstawia się orzeczenie i co grozi za uchylenie się od badań |
 | średnia | [DU/2002/110](DU_2002_110.md) Z2 | Trzyletni zakaz wpisu dla przedsiębiorcy działającego bez wpisu nie ma daty początkowej |
 | średnia | [DU/2002/110](DU_2002_110.md) Z3 | Organy ścigania nie mają adresata zawiadomienia o postępowaniu przeciwko detektywowi bez miejsca zamieszkania w Polsce i nie zawiadamiają o zakończeniu postępowania |
+| średnia | [DU/2001/1402](DU_2001_1402.md) Z2 | Martwe odesłanie do uchylonej ustawy – Prawo działalności gospodarczej w przepisie o zakresie podmiotowym ochrony |
 | średnia | [DU/2001/1371](DU_2001_1371.md) Z1 | Właściwość organów do wydawania zezwoleń na przewozy regularne wynika z odesłania do uchylonego przepisu |
 | średnia | [DU/2001/1371](DU_2001_1371.md) Z2 | Sprawy wypisów z licencji wspólnotowej są rozdzielone między GITD a organ wydający zezwolenie |
 | średnia | [DU/2001/1371](DU_2001_1371.md) Z3 | Licencja na przewóz taksówką wygasa ze śmiercią posiadacza, choć art. 16 ust. 5 i 6 przewidują dalsze wykonywanie licencji po śmierci |
@@ -711,6 +722,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2001/747](DU_2001_747.md) Z1 | Obowiązek przechowywania oceny ryzyka objęty karą zawiera odesłanie do samego siebie |
 | średnia | [DU/2001/747](DU_2001_747.md) Z2 | Uprawnienie do nałożenia dodatkowego monitoringu substancji nienormowanych zależy od warunku sprzecznego wewnętrznie |
 | średnia | [DU/2001/747](DU_2001_747.md) Z3 | Właściwość wojskowego inspektora sanitarnego dla budynków zależy od statusu dostawcy wody, a nie właściciela budynku |
+| średnia | [DU/2001/734](DU_2001_734.md) Z1 | Obowiązki zwrotu dodatku nie mają aktu ustalającego kwotę ani określonych odsetek |
+| średnia | [DU/2001/734](DU_2001_734.md) Z2 | Obowiązek zarządcy potwierdzenia wniosku nie ma terminu, sankcji ani drogi zastępczej |
 | średnia | [DU/2001/639](DU_2001_639.md) Z1 | Definicja „przedsiębiorcy” nie obejmuje adresatów opłaty za kubki i pojemniki ani innych podmiotów, do których ustawa stosuje to słowo |
 | średnia | [DU/2001/639](DU_2001_639.md) Z2 | Prowadzący portowe urządzenia nie ponosi konsekwencji za niewystawienie zaświadczenia o zebranych narzędziach połowowych |
 | średnia | [DU/2001/639](DU_2001_639.md) Z3 | Brak reguły przypisania zebranej masy narzędzi połowowych konkretnemu wprowadzającemu pozwala wykazać tę samą masę kilka razy |
@@ -763,6 +776,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1999/999](DU_1999_999.md) Z3 | Unieważnienie egzaminu przez przewodniczącego komisji egzaminacyjnej nie podlega żadnej kontroli |
 | średnia | [DU/1999/930](DU_1999_930.md) Z1 | CBA nie ma określonego organu nadrzędnego i nie musi zawiadamiać finansowego organu postępowania przygotowawczego |
 | średnia | [DU/1999/930](DU_1999_930.md) Z2 | Przekazanie sprawy w celu uniknięcia przedawnienia odsyła tylko do podstawowych terminów, a nie do terminów biegnących po wszczęciu postępowania |
+| średnia | [DU/1999/689](DU_1999_689.md) Z1 | Brak reguły ciągłości i uzupełniania składu Rady POT, od której zależą czynności niezbędne do działania POT |
+| średnia | [DU/1999/689](DU_1999_689.md) Z2 | Brak terminów i trybu zastępczego dla czynności Rady POT warunkujących plan finansowy, badanie sprawozdania i powołanie Prezesa |
 | średnia | [DU/1999/688](DU_1999_688.md) Z2 | Zakaz finansowania z art. 16 nie ma żadnej konsekwencji naruszenia |
 | średnia | [DU/1999/688](DU_1999_688.md) Z3 | Wniesienie projektu po terminie nie kończy się żadnym rozstrzygnięciem podlegającym kontroli |
 | średnia | [DU/1999/636](DU_1999_636.md) Z1 | Kopia decyzji o braku prawa do zasiłku nie trafia do płatnika składek, który nie jest pracodawcą |

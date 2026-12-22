@@ -1,0 +1,141 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1999/689",
+ "tytul": "Ustawa z dnia 25 czerwca 1999 r. o Polskiej Organizacji Turystycznej.",
+ "raport": "analizy/DU_1999_689.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1999_689.md": "a929d061c83a0a3aef392a47b301d6c08f8775dcea6d619fff35109ae59941c0",
+  "dane/ustawy/1999/1999-0689-o-polskiej-organizacji-turystycznej.md": "f5ba324d047d165887b81401406a3f01f9e450526ceff1fbf0266d5fb5c08df0",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1999_689.json": "4453da6bd6f8a62bd3f16b42d1ec133d4a19e0e515f7fc6321662464730e7b5e"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka potwierdzona. Ustawa o POT przewiduje 3-letnią kadencję Rady (art. 7 ust. 2) i skład 12–18 członków w równych proporcjach (art. 7 ust. 1), ale nie określa, czy członkowie pełnią funkcję po jej upływie, jak uzupełnia się wakat w trakcie kadencji (art. 7 ust. 5–6) ani czy Rada może działać poniżej ustawowego minimum. Bez Rady blokowane są ustawowe czynności: przyjęcie planu finansowego (art. 15 ust. 2), wybór audytora (art. 18 ust. 2), opinia przy powołaniu Prezesa (art. 9 ust. 1). Żaden przepis ogólny tego nie zamyka: KC art. 42 § 1 przewiduje kuratora tylko przy braku organu reprezentującego (POT reprezentuje Prezes, art. 8), KPA art. 1 pkt 1 nie obejmuje powołań członków Rady, UFP art. 30 ust. 3 odsyła z powrotem do ustawy o POT, a statut jako rozporządzenie (art. 12) nie może zmienić ustawowej kadencji ani składu. Inne ustawy rozstrzygają te kwestie wprost (art. 21 ust. 2 ustawy o służbie cywilnej; art. 10 ust. 4 ustawy o Agencji Badań Medycznych), co potwierdza, że nie wynikają one z reguł ogólnych.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kadencja Rady Polskiej Organizacji Turystycznej trwa 3 lata.",
+     "akt": "DU/1999/689",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmioty wymienione w pkt 1–3 są reprezentowane w Radzie Polskiej Organizacji Turystycznej w równych proporcjach.",
+     "akt": "DU/1999/689",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Projekt rocznego planu finansowego Polskiej Organizacji Turystycznej, po przyjęciu przez Radę Polskiej Organizacji Turystycznej i zatwierdzeniu przez właściwego ministra, jest przekazywany ministrowi właściwemu do spraw finansów publicznych w trybie określonym w przepisach dotyczących prac nad projektem ustawy budżetowej.",
+     "akt": "DU/1999/689",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wyboru firmy audytorskiej do badania rocznego sprawozdania finansowego Polskiej Organizacji Turystycznej dokonuje Rada Polskiej Organizacji Turystycznej.",
+     "akt": "DU/1999/689",
+     "jednostka": "art. 18 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli osoba prawna nie może być reprezentowana lub prowadzić swoich spraw ze względu na brak organu albo brak w składzie organu uprawnionego do jej reprezentowania, sąd ustanawia dla niej kuratora.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 42 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członkowie Rady pełnią swoje funkcje do czasu powołania ich następców.",
+     "akt": "DU/2008/1505",
+     "jednostka": "art. 21 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku odwołania lub śmierci członka Rady przed upływem kadencji minister właściwy do spraw zdrowia niezwłocznie powołuje na jego miejsce inną osobę na okres do końca kadencji Rady, z uwzględnieniem art. 9 ust. 1.",
+     "akt": "DU/2019/447",
+     "jednostka": "art. 10 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak reguły ciągłości i uzupełniania składu Rady POT, od której zależą czynności niezbędne do działania POT",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Częściowo potwierdzone. Brak terminów i mechanizmu zastępczego jest realny dla kompetencji stanowiących Rady: przyjęcie projektu planu finansowego (art. 15 ust. 2) warunkuje jego przekazanie do prac nad projektem ustawy budżetowej (por. art. 222 Konstytucji), a wybór firmy audytorskiej (art. 18 ust. 2) warunkuje obowiązkowe coroczne badanie sprawozdania. Ustawa o rachunkowości tego nie ratuje — art. 66 ust. 4 ustępuje, bo art. 18 ust. 2 ustawy o POT stanowi inaczej; UFP art. 30 ust. 3 odsyła do ustawy o utworzeniu, a KPA art. 1 pkt 1 nie obejmuje uchwał Rady. Natomiast część opiniowa (art. 9 ust. 1, art. 10 ust. 1) nie uzasadnia ingerencji ustawodawcy: „zasięgnięcie opinii” nie blokuje aktu przy bezczynności organu opiniującego, co potwierdza wzorzec fikcji rezygnacji z opinii w art. 35 ust. 4 ustawy o działalności pożytku publicznego. Luka do rozpatrzenia dotyczy więc przyjęcia planu finansowego i wyboru audytora.",
+   "uwaga_do_kontroli": "Werdykt dobry, ale uzasadnienie nie rozróżnia części opiniowej, którą rozwiązuje sama wykładnia „zasięgnięcia opinii”, od kompetencji stanowiących Rady, gdzie luka proceduralna jest realna.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Projekt rocznego planu finansowego Polskiej Organizacji Turystycznej, po przyjęciu przez Radę Polskiej Organizacji Turystycznej i zatwierdzeniu przez właściwego ministra, jest przekazywany ministrowi właściwemu do spraw finansów publicznych w trybie określonym w przepisach dotyczących prac nad projektem ustawy budżetowej.",
+     "akt": "DU/1999/689",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wyboru firmy audytorskiej do badania rocznego sprawozdania finansowego Polskiej Organizacji Turystycznej dokonuje Rada Polskiej Organizacji Turystycznej.",
+     "akt": "DU/1999/689",
+     "jednostka": "art. 18 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wyboru firmy audytorskiej do przeprowadzenia badania sprawozdania finansowego oraz wyboru firmy audytorskiej do atestacji sprawozdawczości zrównoważonego rozwoju dokonuje organ zatwierdzający sprawozdanie finansowe jednostki, chyba że statut, umowa lub inne wiążące jednostkę przepisy prawa stanowią inaczej.",
+     "akt": "DU/1994/591",
+     "jednostka": "art. 66 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sporządzanie planów finansowych państwowych i samorządowych osób prawnych oraz dokonywanie zmian w tych planach odbywa się zgodnie z ustawami o ich utworzeniu, z uwzględnieniem odpowiednio przepisów niniejszej ustawy.",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 30 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "postępowanie przed organami administracji publicznej w należących do właściwości tych organów sprawach indywidualnych rozstrzyganych w drodze decyzji administracyjnych albo załatwianych milcząco;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nieprzedstawienie opinii w terminie oznacza rezygnację z prawa do jej wyrażenia.",
+     "akt": "DU/2003/873",
+     "jednostka": "art. 35 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada Ministrów przedkłada Sejmowi najpóźniej na 3 miesiące przed rozpoczęciem roku budżetowego projekt ustawy budżetowej na rok następny.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 222",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminów i trybu zastępczego dla czynności Rady POT warunkujących plan finansowy, badanie sprawozdania i powołanie Prezesa",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 4.2,
+ "koszt_usd": null,
+ "proby": 1
+}

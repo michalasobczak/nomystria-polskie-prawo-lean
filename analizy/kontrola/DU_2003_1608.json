@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2003/1608",
+ "tytul": "Ustawa z dnia 9 lipca 2003 r. o zatrudnianiu pracowników tymczasowych",
+ "raport": "analizy/DU_2003_1608.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2003_1608.md": "1b94d3ba40ee77c785fbcdc30fb98f1181ad8db66e80b590bfd4293252d58cde",
+  "dane/ustawy/2003/2003-1608-o-zatrudnianiu-pracownikow-tymczasowych.md": "160b4f2a42a2d398fd2d52da4b2e9f31e0daebf1ccb557e695804c9a2a953b5f",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2003_1608.json": "e461128f42b5e5f3cf0781852cd2b020323e074197cce021d46b6f4fd83aa69d"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2003/1608 art. 27a pkt 5 i art. 27b ust. 2 pkt 1 (tylko okresy pracownika tymczasowego); DU/2007/589 art. 11 ust. 1 pkt 8 (wystąpienie lub polecenie)",
+   "uzasadnienie": "Zarzut główny jest trafny. Art. 20 ust. 2 i 4 ograniczają łączny czas pracy na umowie o pracę i umowie cywilnej, ale art. 27a pkt 5 i art. 27b ust. 2 pkt 1 mówią tylko o pracowniku tymczasowym, czyli zatrudnionym na umowie o pracę (art. 2 pkt 2). Przeplatanie umów pozwala więc przekroczyć limit bez pewnej kary. Art. 21 ust. 1 wyłącza przekształcenie umowy w bezterminową, a PIP zostaje wystąpienie lub polecenie. Traci osoba utrzymywana w pracy tymczasowej ponad limit. Przesadzony jest drugi scenariusz: ponowne skierowanie pracownika trzy miesiące po 36-miesięcznym zastępstwie może wypełniać art. 27a pkt 5, bo w ciągu 36 miesięcy przekroczono 18. Bez własnej sankcji pozostaje sama przerwa z ust. 6 i 8, zwłaszcza po dłuższym odstępie.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie zauważyła, że szybkie ponowne skierowanie pracownika po zastępstwie może podpadać pod art. 27a pkt 5 i art. 27b ust. 2 pkt 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Agencja pracy tymczasowej może skierować daną osobę do wykonywania pracy tymczasowej na podstawie umowy o pracę oraz umowy prawa cywilnego na rzecz jednego pracodawcy użytkownika przez okres nieprzekraczający łącznie 18 miesięcy w okresie obejmującym 36 kolejnych miesięcy.",
+     "akt": "DU/2003/1608",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "korzysta z pracy tymczasowej tego samego pracownika tymczasowego przez okres przekraczający łącznie 18 miesięcy w okresie obejmującym 36 kolejnych miesięcy;",
+     "akt": "DU/2003/1608",
+     "jednostka": "art. 27b ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "pracownik tymczasowy – pracownika zatrudnionego przez agencję pracy tymczasowej wyłącznie w celu wykonywania pracy tymczasowej na rzecz i pod kierownictwem pracodawcy użytkownika;",
+     "akt": "DU/2003/1608",
+     "jednostka": "art. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "skierowania wystąpienia lub wydania polecenia w razie stwierdzenia innych naruszeń niż wymienione w pkt 1–7, a także wyciągnięcia konsekwencji w stosunku do osób odpowiedzialnych.",
+     "akt": "DU/2007/589",
+     "jednostka": "art. 11 ust. 1 pkt 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Łączne limity okresu pracy tymczasowej (umowa o pracę + umowa cywilnoprawna) i 36-miesięczna przerwa po zastępstwie nie mają sankcji",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1974/141 art. 81 § 1 (wynagrodzenie za gotowość do pracy; nie usuwa zakazu dalszego kierowania)",
+   "uzasadnienie": "Wada wynika wprost z tekstu. Art. 20 ust. 9 przy przedłużeniu umowy do porodu wyłącza ust. 1, 3 i 5, a pomija limity łączne z ust. 2, 4 i 7. Gdy pracownica miała wcześniej umowę cywilną u tego samego użytkownika, umowa o pracę trwa z mocy prawa, lecz dalsze kierowanie i korzystanie z jej pracy narusza ust. 2 i 4. Wykładnia celowościowa jest możliwa, ale osłabia ją zamknięte wyliczenie w ust. 9. Pracownica zachowuje zatrudnienie i zwykle wynagrodzenie za gotowość (art. 81 § 1 KP), a naruszenie samych limitów łącznych nie ma wyraźnej sankcji. Koszt przestoju ponosi jednak agencja, a strony działające zgodnie z prawem muszą przerwać pracę. Przypadek jest rzadki, lecz przewidywalny, a poprawka prosta. Najsłabszy jest wątek ust. 7, bo przy zastępstwie może działać art. 177 § 3¹ KP.",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 81 § 1 KP i brak wyraźnej sankcji za naruszenie limitów łącznych, a zbyt kategorycznie uznała, że art. 177 § 3¹ KP nie dotyczy pracy tymczasowej, choć może ona polegać na zastępstwie (art. 2 pkt 3 lit. c).",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisów ust. 1, 3 i 5 nie stosuje się w przypadku przedłużenia umowy o pracę do dnia porodu, zgodnie z art. 177 § 3 Kodeksu pracy.",
+     "akt": "DU/2003/1608",
+     "jednostka": "art. 20 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracodawca użytkownik może korzystać z pracy tej samej osoby wykonującej pracę tymczasową na podstawie umowy o pracę oraz umowy prawa cywilnego przez okres nieprzekraczający łącznie 18 miesięcy w okresie obejmującym 36 kolejnych miesięcy.",
+     "akt": "DU/2003/1608",
+     "jednostka": "art. 20 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umowa o pracę zawarta na czas określony albo na okres próbny przekraczający jeden miesiąc, która uległaby rozwiązaniu po upływie trzeciego miesiąca ciąży, ulega przedłużeniu do dnia porodu.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 177 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracownikowi za czas niewykonywania pracy, jeżeli był gotów do jej wykonywania, a doznał przeszkód z przyczyn dotyczących pracodawcy, przysługuje wynagrodzenie",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 81 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyłączenie limitów przy przedłużeniu umowy do dnia porodu pomija limity łączne",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1974/141 art. 283 § 1; DU/2003/1608 art. 27 ust. 1",
+   "uzasadnienie": "Niespójność jest prawdziwa, ale ma mały skutek. Art. 9 ust. 2a nakłada obowiązki BHP wprost na użytkownika, a art. 9 ust. 3 pkt 2 wyłącza je z uzgodnień. Mimo to art. 27 ust. 2 nadal opisuje je jako uzgodnione na piśmie. Obwiniony może więc kwestionować ten konkretny przepis. Bezkarności to jednak zasadniczo nie daje. Użytkownik odpowiada za bezpieczne warunki pracy (art. 14 ust. 2 pkt 1), a art. 27 ust. 1 karze ich niezapewnienie. Nieprzestrzeganie przepisów BHP przez osobę odpowiedzialną za stan BHP karze też art. 283 § 1 KP, i to surowszą grzywną. Inspektor może ponadto nakazać usunięcie uchybień BHP (art. 11 ust. 1 pkt 1 ustawy o PIP). Wystarczy poprawić przepis przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Wada i niska waga są ocenione trafnie, ale oznaczenie jej jako istotnej nie uwzględnia, że te same zachowania w praktyce karze surowiej art. 283 § 1 KP.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nie wypełnia uzgodnionych na piśmie z agencją pracy tymczasowej obowiązków pracodawcy, w tym:",
+     "akt": "DU/2003/1608",
+     "jednostka": "art. 27 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "zakres przejęcia przez pracodawcę użytkownika obowiązków pracodawcy dotyczących bezpieczeństwa i higieny pracy innych niż określone w ust. 2a;",
+     "akt": "DU/2003/1608",
+     "jednostka": "art. 9 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest obowiązany zapewnić pracownikowi tymczasowemu bezpieczne i higieniczne warunki pracy w miejscu wyznaczonym do wykonywania pracy tymczasowej;",
+     "akt": "DU/2003/1608",
+     "jednostka": "art. 14 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto, będąc odpowiedzialnym za stan bezpieczeństwa i higieny pracy albo kierując pracownikami lub innymi osobami fizycznymi, nie przestrzega przepisów lub zasad bezpieczeństwa i higieny pracy, podlega karze grzywny od 2000 zł do 60 000 zł.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 283 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepis karny wymaga „uzgodnienia na piśmie” obowiązków BHP, które ustawa nałożyła na użytkownika bezpośrednio i wyłączyła z uzgodnień",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.712,
+ "proby": 1
+}

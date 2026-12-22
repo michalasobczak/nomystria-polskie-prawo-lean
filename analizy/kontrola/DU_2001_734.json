@@ -1,0 +1,152 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/734",
+ "tytul": "Ustawa z dnia 21 czerwca 2001 r. o dodatkach mieszkaniowych.",
+ "raport": "analizy/DU_2001_734.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_734.md": "8f462ebf570628a9d09641abdc76a3acfc128cecd0bf12f29970be92abb5dc22",
+  "dane/ustawy/2001/2001-0734-o-dodatkach-mieszkaniowych.md": "3e41d29096f2a02cf7dcb52fd8f2c8a6ab7cb2c0e330cfdbe4da5d868068301c",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_734.json": "32ecffd990ed98acff5ed10a426af2058f1fbf3275b097d79cee8c1992564579"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1966/151 art. 3 § 1; DU/2009/1240 art. 61 ust. 1 pkt 4 i art. 67 ust. 1",
+   "uzasadnienie": "Z częściowym potwierdzeniem. Tekst art. 7 ust. 9 nakłada zwrot w podwójnej wysokości «wraz z odsetkami», nie określając formy ustalenia kwoty, terminu zwrotu ani rodzaju odsetek; art. 8 ust. 4 przewiduje tylko dwumiesięczny termin zwrotu przez zarządcę. Lukę częściowo łata prawo ogólne: art. 3 § 1 u.p.e.a. pozwala egzekwować bezpośrednio z przepisu bez decyzji, a art. 67 ust. 1 u.f.p. kieruje do działu III Ordynacji podatkowej (odsetki za zwłokę), o ile należność mieści się w otwartym katalogu art. 60 u.f.p. Reszta — brak decyzji ustalającej kwotę, którą zobowiązany mógłby zaskarżyć do SKO przed egzekucją, i nieokreślone «odsetki» — pozostaje realną niejasnością działającą na niekorzyść zobowiązanego. Waga średnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli w wyniku wznowienia postępowania stwierdzono, że dodatek mieszkaniowy przyznano na podstawie nieprawdziwych danych zawartych w deklaracji lub wniosku, o których mowa w ust. 1, osoba otrzymująca dodatek mieszkaniowy jest obowiązana do zwrotu nienależnie pobranych kwot w podwójnej wysokości.",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 7 ust. 9 zdanie pierwsze",
+     "zgodny": true
+    },
+    {
+     "tekst": "Należności te wraz z odsetkami i kosztami egzekucyjnymi podlegają przymusowemu ściągnięciu w trybie postępowania egzekucyjnego w administracji.",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 7 ust. 9 zdanie drugie",
+     "zgodny": true
+    },
+    {
+     "tekst": "Egzekucję administracyjną stosuje się do obowiązków określonych w art. 2, gdy wynikają one z decyzji lub postanowień właściwych organów, albo – w zakresie administracji rządowej i jednostek samorządu terytorialnego – bezpośrednio z przepisu prawa, chyba że przepis szczególny zastrzega dla tych obowiązków tryb egzekucji sądowej.",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 3 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do spraw dotyczących należności, o których mowa w art. 60, nieuregulowanych niniejszą ustawą stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691) i odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, z późn. zm.).",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 67 ust. 1",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Obowiązki zwrotu dodatku nie mają aktu ustalającego kwotę ani określonych odsetek",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Potwierdzone. Art. 7 ust. 1c pkt 10 czyni potwierdzenie zarządcy obowiązkowym elementem wniosku, lecz art. 7 ust. 1b nie wyznacza terminu jego wykonania ani sankcji (kara z art. 8a ust. 1 obejmuje wyłącznie obowiązek z art. 8 ust. 4), a droga zastępcza w postaci oświadczenia z art. 7 ust. 2 przysługuje tylko właścicielowi domu jednorodzinnego. Przy literalnym zastosowaniu art. 64 § 2 KPA organ pozostawia wniosek bez rozpoznania, a art. 7 ust. 5 każe liczyć dodatek od miesiąca następującego po złożeniu wniosku — odmowa lub zwłoka zarządcy kosztuje wnioskodawcę realne miesiące świadczenia. Art. 75 § 2 KPA dotyczy tylko postępowania dowodowego i nie zastępuje wymogu formalnego wniosku. Waga średnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Na żądanie wnioskodawcy zarządca budynku albo inna osoba uprawniona do pobierania należności za lokal mieszkalny potwierdza podpisem prawdziwość informacji we wniosku o przyznanie dodatku mieszkaniowego, o których mowa w ust. 1c pkt 2–5 oraz 7 i 9.",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 7 ust. 1b",
+     "zgodny": true
+    },
+    {
+     "tekst": "potwierdzenie informacji, o których mowa w pkt 2–5 oraz 7 i 9, przez zarządcę budynku albo inną osobę uprawnioną do pobierania należności za lokal mieszkalny.",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 7 ust. 1c pkt 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściciel domu jednorodzinnego jest obowiązany dołączyć do wniosku, o którym mowa w ust. 1, dokumenty albo oświadczenie o wielkości powierzchni użytkowej, w tym łącznej powierzchni pokoi i kuchni, oraz o wyposażeniu technicznym domu.",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dodatek mieszkaniowy przyznaje się na okres 6 miesięcy, licząc od pierwszego dnia miesiąca następującego po dniu złożenia wniosku.",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 7 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli podanie nie spełnia innych wymagań ustalonych w przepisach prawa, należy wezwać wnoszącego do usunięcia braków w wyznaczonym terminie, nie krótszym niż siedem dni, z pouczeniem, że nieusunięcie tych braków spowoduje pozostawienie podania bez rozpoznania.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 64 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek zarządcy potwierdzenia wniosku nie ma terminu, sankcji ani drogi zastępczej",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Potwierdzone jako wada redakcyjna niskiej wagi. Dosłowne złożenie art. 6 ust. 4 pkt 7 i art. 6a ust. 2 dwukrotnie wlicza podstawę ryczałtu do mianownika wskaźnika procentowego. Wykładnia celowościowa daje jednak jeden rozsądny wynik, którego nikt poważny nie zakwestionuje: art. 6 ust. 3 mówi o wydatkach «poniesionych», a podstawa ryczałtu z art. 6a ust. 1 jest wielkością hipotetyczną, której nikt faktycznie nie ponosi. Łączna kwota dodatku się nie zmienia (art. 6a ust. 3), zmienia się tylko podział między ryczałt wypłacany wnioskodawcy a część zaliczana na poczet należności za lokal — stąd waga niska i decyzja DROBNA, do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wydatek stanowiący podstawę obliczania ryczałtu na zakup opału.",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 6 ust. 4 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wydatkami poniesionymi przez osobę ubiegającą się o dodatek mieszkaniowy są świadczenia okresowe ponoszone przez gospodarstwo domowe w związku z zajmowaniem lokalu mieszkalnego.",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 6 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W celu ustalenia wysokości ryczałtu na zakup opału wydatki wnioskodawcy, o których mowa w art. 6 ust. 3, sumuje się z wydatkami, o których mowa w ust. 1, a następnie oblicza się wskaźnik procentowy odpowiadający udziałowi wydatków, o których mowa w ust. 1, w łącznej kwocie wydatków.",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 6a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kwota ryczałtu na zakup opału będąca częścią dodatku mieszkaniowego, która jest wypłacana wnioskodawcy, stanowi iloczyn dodatku mieszkaniowego i wskaźnika procentowego, o którym mowa w ust. 2.",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 6a ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wzór na ryczałt na zakup opału dwukrotnie wlicza podstawę ryczałtu",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.3,
+ "koszt_usd": null,
+ "proby": 1
+}

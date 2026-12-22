@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2002/1204",
+ "tytul": "Ustawa z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną.",
+ "raport": "analizy/DU_2002_1204.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2002_1204.md": "27edce4dc9aa35949b99b9b20752c078ff32d78b1c8e1534b2acf9bdabfdb574",
+  "dane/ustawy/2002/2002-1204-o-swiadczeniu-uslug-droga-elektroniczna.md": "35e0adb828a39b5facbcf2570d5201e700c558717d951ae2eeadbabed200baba",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2002_1204.json": "3a80e2747557ee7c33b46c0aa3e02da1640b8043a1d177abd735314616082287"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — kolizja definicji z art. 3b jest realna. Art. 2 pkt 9 (wchodzący w życie 6.11.2026 r.) wiąże w całej ustawie termin „właściwy organ” jako organ z art. 49 ust. 1 rozporządzenia 2022/2065, czyli organy z art. 15a ust. 1. Tymczasem art. 3b ust. 2–4 nakłada na „właściwy organ” procedurę notyfikacji Komisji Europejskiej i państwa siedziby w trybie odstępstwa od zasady państwa pochodzenia, choć samo ograniczenie może wynikać wyłącznie z przepisów odrębnych (art. 3b ust. 1), a organy z art. 15a nie mają kompetencji merytorycznych w tym zakresie. Wykładnia celowościowa może prowadzić do organu sektorowego, ale wymaga odejścia od definicji legalnej — to realne ryzyko podważania legalności ograniczenia i procedury notyfikacyjnej.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "9) właściwy organ – właściwy organ, o którym mowa w art. 49 ust. 1 rozporządzenia 2022/2065;",
+     "akt": "DU/2002/1204",
+     "jednostka": "art. 2 pkt 9",
+     "zgodny": false
+    },
+    {
+     "tekst": "2. Właściwy organ dokonuje ograniczenia swobody świadczenia usług drogą elektroniczną:",
+     "akt": "DU/2002/1204",
+     "jednostka": "art. 3b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na zasadach określonych w ustawie i w przepisach odrębnych swoboda świadczenia usług drogą elektroniczną może zostać ograniczona",
+     "akt": "DU/2002/1204",
+     "jednostka": "art. 3b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) Prezes Urzędu Komunikacji Elektronicznej, zwany dalej „Prezesem UKE”, w zakresie spraw innych niż wskazane w pkt 1 i 2.",
+     "akt": "DU/2002/1204",
+     "jednostka": "art. 15a ust. 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Art. 3b posługuje się terminem „właściwy organ”, który po nowelizacji oznacza wyłącznie organ nadzorujący akt o usługach cyfrowych",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "KPA (DU/1960/0168) art. 22 § 1 pkt 9 w zw. z art. 5 § 2 pkt 4 — forum sporu o właściwość z udziałem Przewodniczącego KRRiT stanowi Prezes Rady Ministrów",
+   "uzasadnienie": "TAK — zbieg kompetencji wynika z tekstu. Naruszenie przez platformę udostępniania wideo obowiązku spoza rozdziału III sekcji 4 rozporządzenia 2022/2065, godzące w interesy konsumentów, mieści się zarówno w art. 15a ust. 1 pkt 1 lit. b (Prezes UOKiK), jak i w pkt 2 (Przewodniczący KRRiT); klauzula wyłączająca w pkt 2 obejmuje tylko sekcję 4, a reguła lex specialis nie rozstrzyga krzyżujących się zakresów. Art. 15a ust. 2 obejmuje spory tylko między organami z pkt 1 i 3; forum sporu z udziałem KRRiT zapewnia częściowo KPA (art. 22 § 1 pkt 9 w zw. z art. 5 § 2 pkt 4), ale nie usuwa toku nakładania się kompetencji ani ryzyka równoległych postępowań i podwójnych kar do 6% światowego obrotu (art. 22zzn ust. 5).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "b) innych naruszeń przepisów rozporządzenia 2022/2065 skutkujących naruszeniem interesów konsumentów w rozumieniu art. 22[1] ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795);",
+     "akt": "DU/2002/1204",
+     "jednostka": "art. 15a ust. 1 pkt 1 lit. b",
+     "zgodny": false
+    },
+    {
+     "tekst": "2) Przewodniczący Krajowej Rady Radiofonii i Telewizji, zwany dalej „Przewodniczącym KRRiT”, w zakresie spraw dotyczących platform udostępniania wideo, o których mowa w art. 4 pkt 22a ustawy z dnia 29 grudnia 1992 r. o radiofonii i telewizji, z wyłączeniem spraw, o których mowa w rozdziale III w sekcji 4 rozporządzenia 2022/2065;",
+     "akt": "DU/2002/1204",
+     "jednostka": "art. 15a ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Spory o właściwość między właściwymi organami, o których mowa w ust. 1 pkt 1 i 3, rozstrzyga Prezes Rady Ministrów.",
+     "akt": "DU/2002/1204",
+     "jednostka": "art. 15a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "9) między organami administracji publicznej, gdy jednym z nich jest minister – Prezes Rady Ministrów.",
+     "akt": "DU/1960/0168",
+     "jednostka": "art. 22 § 1 pkt 9",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Prezes UOKiK i Przewodniczący KRRiT mają nakładające się kompetencje wobec platform udostępniania wideo, a art. 15a ust. 2 rozstrzyga spory tylko między UOKiK a UKE",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — niespójność terminologiczna wynika wprost z tekstu. Art. 3 ust. 1 pkt 3 wyłącza spod ustawy świadczenie przez przedsiębiorcę telekomunikacyjnego „usług komunikacji elektronicznej”, podczas gdy ust. 2 przywraca rozdziały 4a–4f tylko dla węższych „usług telekomunikacyjnych”; zgodnie z Prawem komunikacji elektronicznej (art. 2 pkt 68, 76, 78 i 80) pierwsze pojęcie obejmuje także usługi komunikacji interpersonalnej niewykorzystującej numerów. Nie przesądza to jednak praktycznego skutku: czy taka usługa może być usługą pośrednią w rozumieniu rozporządzenia 2022/2065, zależy od prawa UE spoza korpusu, a same obowiązki rozporządzenia stosują się bezpośrednio. Waga niska — usterka redakcyjna do poprawy przy najbliższej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "3) świadczenia przez przedsiębiorcę telekomunikacyjnego usług komunikacji elektronicznej, chyba że ustawa stanowi inaczej;",
+     "akt": "DU/2002/1204",
+     "jednostka": "art. 3 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Przepisy rozdziałów 4a–4f stosuje się do świadczenia przez przedsiębiorcę telekomunikacyjnego usług telekomunikacyjnych.",
+     "akt": "DU/2002/1204",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "68) świadczenie usług komunikacji elektronicznej – świadczenie usług telekomunikacyjnych lub usług komunikacji interpersonalnej niewykorzystujących numerów;",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 2 pkt 68",
+     "zgodny": true
+    },
+    {
+     "tekst": "80) usługa telekomunikacyjna – usługę komunikacji elektronicznej, o której mowa w pkt 76 lit. a lub c lub pkt 78 lit. a;",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 2 pkt 80",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 3 ust. 2 przywraca rozdziały 4a–4f tylko dla „usług telekomunikacyjnych”, choć ust. 1 pkt 3 wyłącza szerszą kategorię „usług komunikacji elektronicznej”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.2,
+ "koszt_usd": null,
+ "proby": 1
+}

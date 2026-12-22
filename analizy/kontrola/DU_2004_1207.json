@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2004/1207",
+ "tytul": "Ustawa z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych",
+ "raport": "analizy/DU_2004_1207.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2004_1207.md": "1755d4ef7074fd2627e35adfbe6f3679c912b5247427561f4bd0230940974bf0",
+  "dane/ustawy/2004/2004-1207-o-pracowniczych-programach-emerytalnych.md": "3c5f9982a4529dc4fbfef81acbabb5559830bfed37f86011a045bf76315a6872",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2004_1207.json": "f561b66ac1cef0b44bbbd74aa34814f3f78164265ed27be8d4a23ab30e11a7df"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2018/1629 art. 31 ust. 2 w zw. z art. 14",
+   "uzasadnienie": "Luka jest realna. Art. 40a ust. 1 zakłada, że bez zarządu sukcesyjnego program ulega likwidacji, ale art. 40 nie wymienia śmierci pracodawcy. Art. 41 ust. 3 zna tylko wniosek pracodawcy lub jego likwidatora, a art. 41a działa dopiero po likwidacji albo upadłości. Częściowo pomaga art. 31 ust. 2 ustawy o zarządzie sukcesyjnym: przy braku zarządcy obowiązki pracodawcy wykonują małżonek lub spadkobiercy z art. 14. Mogą więc przyjmować oświadczenia uczestników. Przepis nie rozstrzyga jednak, co dzieje się po wygaśnięciu prawa do powołania zarządcy ani gdy osoby te są bierne lub nieznane. Organ nie ma wtedy wyraźnej podstawy do wykreślenia z urzędu, a uczestnik nie ma pewnego adresata dyspozycji. Środki pozostają na rachunku, a wypłata po 60. roku życia zależy od wieku, dlatego waga jest średnia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola ogólnie stwierdziła, że ustawa o zarządzie sukcesyjnym nie zamyka luki, i pominęła jej art. 31 ust. 2, który częściowo wskazuje, kto działa za zmarłego pracodawcę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku śmierci pracodawcy program nie ulega likwidacji, jeżeli z chwilą śmierci pracodawcy został ustanowiony zarząd sukcesyjny",
+     "akt": "DU/2004/1207",
+     "jednostka": "art. 40a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "pracodawca lub likwidator pracodawcy składa do organu nadzoru wniosek o wykreślenie programu z rejestru programów",
+     "akt": "DU/2004/1207",
+     "jednostka": "art. 41 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "zakończono postępowanie likwidacyjne pracodawcy albo zakończono postępowanie upadłościowe pracodawcy",
+     "akt": "DU/2004/1207",
+     "jednostka": "art. 41a ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "uprawnienia i obowiązki pracodawcy wykonuje zarządca sukcesyjny, a w przypadku jego braku – osoby, o których mowa w art. 14.",
+     "akt": "DU/2018/1629",
+     "jednostka": "art. 31 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu likwidacji programu po śmierci pracodawcy będącego osobą fizyczną, gdy nie ma zarządu sukcesyjnego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "NIE",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Sprzeczności nie ma. Art. 2 ust. 1 pkt 20 wiąże zwrot z likwidacją programu, a art. 44 ust. 1 wymaga bezskutecznego upływu terminu z art. 41 ust. 6, który biegnie od informacji o likwidacji. Art. 47 ust. 2 mówi tylko, jak długo środki pozostają na rachunku po wypowiedzeniu. Zwrot nastąpi więc wtedy, gdy program zostanie później zlikwidowany. Odesłanie z art. 47 ust. 1 do art. 43–45 stosuje się „odpowiednio” i nie tworzy nowej przesłanki zwrotu. Pouczenie z art. 22a ust. 2 pkt 4 też nie daje prawa do zwrotu, a pkt 3 tego przepisu wprost obejmuje likwidację. Ograniczenie zgadza się z celem programu z art. 3. Uczestnik po odejściu z pracy zachowuje środki i może zlecić wypłatę transferową, np. na IKE.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zwrot – wycofanie środków zgromadzonych w ramach programu w przypadku jego likwidacji, jeżeli nie zachodzą przesłanki do wypłaty bądź wypłaty transferowej;",
+     "akt": "DU/2004/1207",
+     "jednostka": "art. 2 ust. 1 pkt 20",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zwrot następuje w przypadku, jeżeli w terminie, o którym mowa w art. 41 ust. 6, nie zostanie wskazany rachunek do dokonania wypłaty transferowej.",
+     "akt": "DU/2004/1207",
+     "jednostka": "art. 44 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "środki dotychczas zgromadzone na rachunku pozostają na tym rachunku do czasu ich wypłaty, wypłaty transferowej lub zwrotu",
+     "akt": "DU/2004/1207",
+     "jednostka": "art. 47 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Definicja „zwrotu” ograniczona do likwidacji programu, choć ustawa przewiduje zwrot także po wypowiedzeniu udziału",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2004/1207 art. 41a ust. 1 i art. 20 ust. 6; DU/2003/535 art. 185 ust. 2",
+   "uzasadnienie": "Niespójność jest prawdziwa, ale drobna. Art. 41 ust. 3 pomija syndyka, choć art. 41 ust. 4 i 7 oraz art. 44 ust. 2 wymieniają go wprost. Postępowanie jednak nie staje. Upadły pozostaje pracodawcą i zachowuje zdolność do czynności prawnych (art. 185 ust. 2 Prawa upadłościowego), więc może złożyć wniosek sam. Gdy nikt tego nie zrobi, organ wykreśla program z urzędu po zakończeniu upadłości (art. 41a ust. 1). W toku upadłości uczestnik składa oświadczenia bezpośrednio zarządzającemu (art. 20 ust. 6), a po ustaniu zatrudnienia może żądać wypłaty transferowej bez czekania na wykreślenie. Opóźnia się głównie zwrot. Wystarczy dopisać syndyka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie potwierdziła niespójność i niską wagę, ale uznała ją za istotną, pomijając art. 185 ust. 2 Prawa upadłościowego oraz bezpośredni kontakt uczestnika z zarządzającym z art. 20 ust. 6.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "pracodawca lub likwidator pracodawcy składa do organu nadzoru wniosek o wykreślenie programu z rejestru programów",
+     "akt": "DU/2004/1207",
+     "jednostka": "art. 41 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "odpowiednio pracodawca, syndyk lub likwidator pracodawcy przekazuje uczestnikom",
+     "akt": "DU/2004/1207",
+     "jednostka": "art. 41 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku upadłości pracodawcy uczestnik składa oświadczenia woli bezpośrednio zarządzającemu.",
+     "akt": "DU/2004/1207",
+     "jednostka": "art. 20 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ogłoszenie upadłości nie ma wpływu na zdolność prawną oraz zdolność do czynności prawnych upadłego.",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 185 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Syndyk pominięty wśród podmiotów składających wniosek o wykreślenie programu, choć ustawa nakłada na niego dalsze obowiązki likwidacyjne",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.857,
+ "proby": 1
+}

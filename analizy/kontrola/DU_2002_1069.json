@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2002/1069",
+ "tytul": "Ustawa z dnia 5 lipca 2002 r. o świadczeniu przez prawników zagranicznych pomocy prawnej w Rzeczypospolitej Polskiej.",
+ "raport": "analizy/DU_2002_1069.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2002_1069.md": "80d3ae2760c070966fee435abb95f281d669fe45793fc99d2836cb159f33e1f3",
+  "dane/ustawy/2002/2002-1069-o-swiadczeniu-przez-prawnikow-zagranicznych-pomocy-prawnej-w-rzeczypospolitej-po.md": "586e3097b11b770c772c7fa0a53b0903f8675b7fa3947353d463459703d93e43",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2002_1069.json": "bfc9c71d854464f2e709e6c58ba86e0ce351dccc257e7ad0d8bffc0add97aadd"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka wynika wprost z tekstu ustawy. Art. 41 ust. 1 poddaje prawnika z UE świadczącego usługi transgraniczne reżimowi adwokatów „albo” radców bez żadnego kryterium wyboru, a jedyne przepisy o właściwości (art. 10 ust. 1) opierają się na wpisie na listę, którego przy usługach transgranicznych nie ma — członkostwo w izbie daje tylko wpis (art. 16 ust. 1). Przy usługach z art. 37 nie ma też obowiązku zawiadomienia dziekana (art. 40 ust. 1 dotyczy tylko postępowania sądowego) ani umowy o współdziałaniu (art. 38). Przez art. 43 to samo dotyczy prawnika spoza UE z art. 42. W ustawie nie ma przepisu ogólnego o właściwości; KPA i PPSA nie mają tu zastosowania do postępowania dyscyplinarnego. Realny skutek: oba samorządy mogą uznać się za niewłaściwe albo wszcząć dwa równoległe postępowania o ten sam czyn.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Za zawinione naruszenie obowiązku przestrzegania warunków wykonywania zawodu i zasad etyki zawodowej, o których mowa w art. 36 i 37, prawnik z Unii Europejskiej podlega odpowiedzialności dyscyplinarnej według przepisów o odpowiedzialności dyscyplinarnej adwokatów albo przepisów o odpowiedzialności dyscyplinarnej radców prawnych.",
+     "akt": "DU/2002/1069",
+     "jednostka": "art. 41 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawnik zagraniczny, w zależności od tego, na którą listę jest wpisany, podlega odpowiedzialności dyscyplinarnej według przepisów o odpowiedzialności dyscyplinarnej adwokatów lub odpowiedzialności dyscyplinarnej radców prawnych.",
+     "akt": "DU/2002/1069",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z chwilą wpisu na listę prawnik z Unii Europejskiej staje się członkiem właściwej izby adwokackiej lub właściwej izby radców prawnych.",
+     "akt": "DU/2002/1069",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawnik z Unii Europejskiej obowiązany jest przy pierwszej czynności w postępowaniu sądowym dołączyć do akt sprawy dokument stwierdzający, że jest on zarejestrowany w państwie macierzystym jako osoba uprawniona do wykonywania zawodu przy użyciu jednego z tytułów zawodowych, o których mowa w art. 2 pkt 2, oraz poinformować dziekana okręgowej rady adwokackiej lub dziekana rady okręgowej izby radców prawnych, właściwej ze względu na siedzibę sądu, o podjęciu świadczenia usługi transgranicznej.",
+     "akt": "DU/2002/1069",
+     "jednostka": "art. 40 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak reguły wskazującej samorząd i sąd dyscyplinarny właściwy dla prawnika świadczącego usługi transgraniczne",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Załącznik nr 1, będący częścią ustawy, pod tytułem „WYKAZ TYTUŁÓW ZAWODOWYCH UZYSKANYCH W PAŃSTWACH CZŁONKOWSKICH UNII EUROPEJSKIEJ” nadal wymienia Zjednoczone Królestwo, mimo że ustawa z 2019 r. (DU/2019/1516 art. 1) zrównała UK z państwem członkowskim tylko „w okresie przejściowym”, który upłynął 31 grudnia 2020 r. Wykaz stanowi trzon definicji prawnika z UE (art. 2 pkt 2) i pierwszy człon definicji prawnika spoza UE (art. 2 pkt 3), a art. 34a ust. 1 pkt 1 odsyła do niego bez zastrzeżenia co do państwa członkowskiego. Od tego zależy, czy posiadacz tytułu brytyjskiego może świadczyć pełny zakres usług (art. 35 ust. 2), czy tylko porady z prawa obcego (art. 18), oraz czy podlega ocenie odpowiedniości z art. 7 ust. 4 — realna niepewność dla rad okręgowych i wnioskodawców.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "WYKAZ TYTUŁÓW ZAWODOWYCH UZYSKANYCH W PAŃSTWACH CZŁONKOWSKICH UNII EUROPEJSKIEJ ODPOWIADAJĄCYCH ZAWODOWI ADWOKATA LUB RADCY PRAWNEGO",
+     "akt": "DU/2002/1069",
+     "jednostka": "załącznik nr 1, tytuł",
+     "zgodny": true
+    },
+    {
+     "tekst": "– w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej – Advocate/Barrister/Solicitor,",
+     "akt": "DU/2002/1069",
+     "jednostka": "załącznik nr 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "prawnik z Unii Europejskiej – osobę będącą obywatelem państwa członkowskiego Unii Europejskiej, uprawnioną do wykonywania zawodu przy użyciu jednego z tytułów zawodowych uzyskanych w państwie członkowskim Unii Europejskiej, określonych w wykazie stanowiącym załącznik nr 1 do ustawy",
+     "akt": "DU/2002/1069",
+     "jednostka": "art. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ilekroć w przepisach odrębnych jest mowa o państwie członkowskim Unii Europejskiej lub Europejskiej Wspólnoty Energii Atomowej, w okresie przejściowym, o którym mowa w art. 126 Umowy o wystąpieniu Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii Północnej z Unii Europejskiej i Europejskiej Wspólnoty Energii Atomowej (Dz. Urz. UE C 144 I z 25.04.2019, str. 1), rozumie się przez to również Zjednoczone Królestwo Wielkiej Brytanii i Irlandii Północnej.",
+     "akt": "DU/2019/1516",
+     "jednostka": "art. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Załącznik nr 1 wymienia tytuły zawodowe ze Zjednoczonego Królestwa jako tytuły „uzyskane w państwach członkowskich Unii Europejskiej”",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "NIE",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "bledne_odczytanie",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 26 ust. 1 nie zawiera wskazań wykluczających się: precyzyjne odesłanie do art. 331 ustawy o radcach prawnych jednoznacznie wskazuje organ, którego pełna nazwa ustawowa brzmi „komisje egzaminacyjne do spraw aplikacji radcowskiej przy Ministrze Sprawiedliwości”, a „komisje kwalifikacyjne” to tylko skrót wewnątrztekstowy tej samej jednostki — nazwa „komisje egzaminacyjne” użyte w art. 26 ust. 1 jest więc zgodna z nazwą ustawową, nie z definicją egzaminu zawodowego. Analogiczna konstrukcja obowiązuje w art. 75a Prawa o adwokaturze (poza korpusem). Argument z treści testu (art. 25, art. 28 ust. 3) to postulat de lege ferenda, nie sprzeczność normatywna. Brak podstawy do podważenia wyniku testu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Test umiejętności dla kandydatów, którzy ubiegają się o wpis na listę adwokatów, przeprowadzają komisje egzaminacyjne, o których mowa w art. 75a ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze, a dla kandydatów, którzy ubiegają się o wpis na listę radców prawnych – komisje egzaminacyjne, o których mowa w art. 331 ustawy z dnia 6 lipca 1982 r. o radcach prawnych.",
+     "akt": "DU/2002/1069",
+     "jednostka": "art. 26 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Egzamin wstępny przeprowadzają komisje egzaminacyjne do spraw aplikacji radcowskiej przy Ministrze Sprawiedliwości, powołane w drodze zarządzenia, zwane dalej „komisjami kwalifikacyjnymi”.",
+     "akt": "DU/1982/145",
+     "jednostka": "art. 331 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 26 ust. 1 nazywa „komisjami egzaminacyjnymi” organy, które ustawy korporacyjne nazywają „komisjami kwalifikacyjnymi”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.5,
+ "koszt_usd": null,
+ "proby": 1
+}
