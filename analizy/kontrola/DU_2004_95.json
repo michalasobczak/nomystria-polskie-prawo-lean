@@ -1,0 +1,198 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2004/95",
+ "tytul": "Ustawa z dnia 18 grudnia 2003 r. o zakładach leczniczych dla zwierząt",
+ "raport": "analizy/DU_2004_95.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2004_95.md": "fc6a33cb40d9a322fd19bf02e11d2e99184126213e1aff51a54c6976b1ef8513",
+  "dane/ustawy/2004/2004-0095-o-zakladach-leczniczych-dla-zwierzat.md": "976af89f1f131ffdcf22819fc1199896638fd2d03462bc54014a6264b71503f9",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2004_95.json": "30c8be42d1c5d661199ea1f75b35ff01f623509146d97366878f0388dc468b65"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 20 ust. 1 pkt 4 każe skreślić zakład przy każdym skreśleniu lekarza z rejestru izby z przyczyn innych niż pkt 1 i 3. Jedną z nich jest przeniesienie miejsca wykonywania zawodu do innej izby (art. 18 ust. 1 pkt 4 ustawy o zawodzie). Lekarz zachowuje wtedy prawo wykonywania zawodu, a gabinet może nadal spełniać wymogi. Właściciel niebędący lekarzem takiego ryzyka nie ponosi (art. 5 ust. 1). Skutek to utrata wpisu, ponowna procedura i opłata oraz ryzyko przerwy w działalności. Lekarz pracujący na terenie obu izb może pozostać w dotychczasowej (art. 17 ust. 4 ustawy o zawodzie). Nie pomaga to temu, kto przenosi pracę w całości, a gabinet zostawia pod innym kierownikiem. Wykładnia celowościowa jest możliwa, ale sprzeczna z brzmieniem „skreśla”.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie zauważa, że lekarz pracujący na terenie obu izb może pozostać członkiem dotychczasowej, więc problem dotyczy głównie pełnego przeniesienia pracy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "skreślenia lekarza weterynarii z rejestru członków okręgowej izby lekarsko-weterynaryjnej z przyczyn innych niż wymienione w pkt 1 i 3.",
+     "akt": "DU/2004/95",
+     "jednostka": "art. 20 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "przeniesienia miejsca wykonywania zawodu na teren innej izby",
+     "akt": "DU/1991/27",
+     "jednostka": "art. 18 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "lekarz weterynarii podlega wpisowi do rejestru członków wybranej przez siebie izby.",
+     "akt": "DU/1991/27",
+     "jednostka": "art. 17 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przeniesienie członkostwa lekarza do innej izby obowiązkowo kończy byt prowadzonego przez niego zakładu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2018/1629 art. 45 ust. 1–6",
+   "uzasadnienie": "Zasadna. Śmierć lekarza powoduje skreślenie z rejestru izby (art. 18 ust. 1 pkt 6 ustawy o zawodzie), a to według art. 20 ust. 1 pkt 4 skreślenie zakładu. Art. 45 ust. 3 ustawy o zarządzie sukcesyjnym chroni wpis, jeżeli zarządca złoży wniosek i oświadczenie. Przepis ten ustępuje jednak, gdy odrębne przepisy stanowią inaczej. Nie wiadomo, czy art. 20 ust. 1 pkt 4 jest takim przepisem, bo śmierć obejmuje tylko pośrednio. Wyłączenie dla rejestrów dostępnych wyłącznie osobom fizycznym nie działa, bo zakład może prowadzić także osoba prawna (art. 5 ust. 1). Obie wykładnie są poważne. Stawką jest dalsze działanie zakładu, miejsca pracy i wartość przedsiębiorstwa w spadku. Śmierć lekarza prowadzącego własną praktykę to sytuacja przewidywalna.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wpis przedsiębiorcy do rejestru nie podlega wykreśleniu z chwilą jego śmierci, jeżeli zarządca sukcesyjny złoży:",
+     "akt": "DU/2018/1629",
+     "jednostka": "art. 45 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli odrębne przepisy nie stanowią inaczej",
+     "akt": "DU/2018/1629",
+     "jednostka": "art. 45 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Okręgowa rada lekarsko-weterynaryjna skreśla z ewidencji zakład leczniczy dla zwierząt utworzony i prowadzony przez osobę fizyczną będącą lekarzem weterynarii w przypadku:",
+     "akt": "DU/2004/95",
+     "jednostka": "art. 20 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kolizja obowiązkowego skreślenia zakładu po śmierci lekarza z zarządem sukcesyjnym",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 17 ust. 1 wymaga od każdego wnioskodawcy wpisu do CEIDG albo KRS, choć art. 5 ust. 1 dopuszcza wszystkie osoby prawne i jednostki organizacyjne. Inne ustawy zakładają prowadzenie zakładów przez podmioty, które nie są przedsiębiorcami. Uczelnia publiczna może uczestniczyć w opiece weterynaryjnej (art. 11 ust. 4 Prawa o szkolnictwie wyższym i nauce), a jej zadania nie są działalnością gospodarczą (art. 425). Wojskowe gabinety weterynaryjne są wprost zakładami leczniczymi dla zwierząt (art. 261 ust. 1 ustawy o obronie Ojczyzny). Literalnie takie podmioty nie dostaną wpisu, a bez niego zakład nie może świadczyć usług (art. 16 ust. 2). Wykładnia celowościowa może to złagodzić, ale wymaga pominięcia wyraźnego warunku i zależy od okręgowej rady. Dlatego waga jest średnia, a nie wysoka.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pomija najmocniejsze dowody kolizji: art. 261 ust. 1 ustawy o obronie Ojczyzny i art. 11 ust. 4 Prawa o szkolnictwie wyższym i nauce.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "a także posiada wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej albo Krajowego Rejestru Sądowego.",
+     "akt": "DU/2004/95",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w ramach usług realizowanych w wojskowych gabinetach weterynaryjnych będących zakładami leczniczymi dla zwierząt",
+     "akt": "DU/2022/655",
+     "jednostka": "art. 261 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "może być także uczestniczenie w sprawowaniu opieki medycznej albo weterynaryjnej w zakresie i formach określonych w przepisach o działalności leczniczej albo przepisach o zakładach leczniczych dla zwierząt.",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 11 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wymóg wpisu do CEIDG albo KRS wyklucza z ewidencji część podmiotów, które ustawa dopuszcza do prowadzenia zakładu",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2004/95 art. 15 ust. 3, art. 18 ust. 1, art. 19 ust. 1, art. 23 ust. 1 i 2",
+   "uzasadnienie": "Zasadna częściowo, o małej wadze. Art. 16 ust. 4 rzeczywiście nie wymienia rodzaju zakładu, więc sama zmiana rodzaju nie wymaga zmiany wpisu. Rada nie zostaje jednak bez wiedzy. Regulamin określa nazwę, cel oraz rodzaj i zakres usług, a o jego zmianie trzeba ją powiadomić w 30 dni (art. 15 ust. 2 i 3). Zmiana nazwy lub kierownika wymaga zgłoszenia (art. 18 ust. 1). W scenariuszu znaleziska gabinet zmienia nazwę na lecznicę, więc zmiana wpisu jest konieczna. Rada może skontrolować zakład i wyznaczyć termin usunięcia uchybień (art. 23, art. 19 ust. 1). Także pierwszy wpis opiera się na sprawdzeniu dokumentów i oświadczenia (art. 17 ust. 6). Nikt nie traci prawa ani pieniędzy. Rodzaj zakładu warto dopisać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola sama zauważa, że scenariusz autora wymaga zgłoszenia zmiany nazwy, a mimo to uznaje usterkę za istotną i pomija powiadomienie z art. 15 ust. 3 oraz nadzór z art. 23.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "O zmianach w regulaminie zakładu leczniczego dla zwierząt podmiot prowadzący zakład leczniczy dla zwierząt jest obowiązany każdorazowo w terminie 30 dni od dnia ich wprowadzenia powiadomić okręgową radę lekarsko-weterynaryjną.",
+     "akt": "DU/2004/95",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "nazwę zakładu leczniczego dla zwierząt oraz jego adres i numer telefonu;",
+     "akt": "DU/2004/95",
+     "jednostka": "art. 16 ust. 4 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "przeprowadzania kontroli zakładów leczniczych dla zwierząt poprzez:",
+     "akt": "DU/2004/95",
+     "jednostka": "art. 23 ust. 2 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ewidencja nie ujawnia rodzaju zakładu, więc zmiana rodzaju nie wymaga zmiany wpisu",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2004/95 art. 21 ust. 1; DU/1991/27 art. 29 pkt 1 w zw. z art. 10 ust. 2 pkt 2a",
+   "uzasadnienie": "Zasadna, ale tylko redakcyjna. Art. 19 ust. 1 mówi o „okręgowej izbie”, a sąsiednie przepisy o „okręgowej radzie”. Właściwy organ da się ustalić bez poważnych wątpliwości. Skreślenie następuje uchwałą okręgowej rady (art. 21 ust. 1), rada prowadzi ewidencję (art. 16 ust. 3) i sprawuje nadzór (art. 23 ust. 1). Rada wykonuje też zadania samorządu z art. 10 ustawy o zawodzie, w tym prowadzenie ewidencji (art. 29 pkt 1 tej ustawy). Art. 19 ust. 4 pozwala radzie skreślić zakład bez uprzedniego wyznaczenia terminu, co potwierdza, że zwykle to ona go wyznacza. Realnej straty nie widać. Nazwę można poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "okręgowa izba lekarsko-weterynaryjna wyznacza termin do usunięcia uchybień, a po jego bezskutecznym upływie może podjąć uchwałę o skreśleniu zakładu z ewidencji.",
+     "akt": "DU/2004/95",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wpis, odmowa wpisu, zmiana wpisu, skreślenie z ewidencji następuje w drodze uchwały właściwej okręgowej rady lekarsko-weterynaryjnej.",
+     "akt": "DU/2004/95",
+     "jednostka": "art. 21 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wykonuje zadania i czynności określone w art. 10, z wyjątkiem ustanawiania zasad etyki i deontologii weterynaryjnej oraz sprawowania sądownictwa lekarsko-weterynaryjnego;",
+     "akt": "DU/1991/27",
+     "jednostka": "art. 29 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Organ wyznaczający termin do usunięcia uchybień nazwany inaczej niż organ prowadzący ewidencję",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.982,
+ "proby": 1
+}

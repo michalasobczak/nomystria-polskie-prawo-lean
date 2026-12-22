@@ -1,0 +1,193 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2006/1200",
+ "tytul": "Ustawa z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania jakości paliw",
+ "raport": "analizy/DU_2006_1200.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2006_1200.md": "7af15d4aef4da528ac1d1450f244e2e3dbace63106d86a2177cb6643db2cd2f4",
+  "dane/ustawy/2006/2006-1200-o-systemie-monitorowania-i-kontrolowania-jakosci-paliw.md": "e732c8725cb2a239348762dda165086201f8e0ade221b3e639dfeb476019b8e0",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2006_1200.json": "1913c3cf88d1121853df942c64a129d8e74c1801ba00493dc822b7bc80d0d4c8"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2001/25, art. 3 ust. 1 pkt 1, art. 32 i art. 38",
+   "uzasadnienie": "Wada jest prawdziwa, ale mało ważna. Oznakowanie dystrybutora obciąża stosującego biopaliwo we flocie (art. 8 ust. 2 pkt 4), a karę z art. 35a pkt 2 ustawa kieruje do wytwórcy, magazynującego lub wprowadzającego do obrotu. Zwykły właściciel floty tym podmiotem nie jest, więc kary 5000 zł nie można mu wymierzyć. Skutek jest jednak ograniczony. Chodzi o własny dystrybutor, z którego flota tankuje własne pojazdy, bez sprzedaży na zewnątrz. Nikt nie traci prawa ani pieniędzy, a przypadków jest z natury mało. Wobec floty będącej przedsiębiorcą Inspekcja może skontrolować legalność działania i wydać zarządzenie pokontrolne (art. 3 ust. 1 pkt 1 i art. 32 ustawy o Inspekcji Handlowej), a za jego niewykonanie grozi grzywna (art. 38). Adresata kary warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Trafnie wskazuje niezgodność adresatów, ale pomija zarządzenie pokontrolne zagrożone grzywną (art. 32 i 38 ustawy o Inspekcji Handlowej) i zawyża znaczenie wady o wąskim zasięgu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "oznakowania dystrybutora zaopatrującego wybrane floty w biopaliwa ciekłe, w sposób umożliwiający identyfikację rodzaju biopaliwa ciekłego",
+     "akt": "DU/2006/1200",
+     "jednostka": "art. 8 ust. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "który zaopatruje tę flotę w to biopaliwo z dystrybutora nieoznakowanego w sposób określony w art. 8 ust. 2 pkt 4;",
+     "akt": "DU/2006/1200",
+     "jednostka": "art. 35a pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli jest to niezbędne dla usunięcia stwierdzonych nieprawidłowości, wojewódzki inspektor wyda, w drodze decyzji, zarządzenie pokontrolne.",
+     "akt": "DU/2001/25",
+     "jednostka": "art. 32",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto wbrew obowiązkowi nie wykonuje decyzji, o których mowa w art. 18 i art. 32",
+     "akt": "DU/2001/25",
+     "jednostka": "art. 38",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kara za nieoznakowany dystrybutor floty dotyczy innego podmiotu niż ten, który ma obowiązek oznakowania",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest zasadna. Definicja z art. 2 ust. 1 pkt 1 obejmuje tylko przedsiębiorców z branży paliwowej. Art. 9ca ust. 2 nakłada obowiązki na producentów i sprzedawców pojazdów, a art. 35a pkt 11 karze „przedsiębiorcę” za naruszenie ust. 1–3. Za objęciem salonów karą przemawia cel przepisu, odesłanie do ust. 2 i szersze użycie słowa „przedsiębiorca” w art. 9ca ust. 2 pkt 3. Wymaga to jednak odejścia od definicji ustawowej na niekorzyść karanego, wbrew art. 7a § 1 KPA. Spór o karę 5000 zł jest więc realny i może dotyczyć każdego salonu. Bliźniaczy art. 45 ust. 1 pkt 10 ustawy o elektromobilności nie usuwa luki, bo dotyczy tylko informacji o paliwach alternatywnych. Podobną wątpliwość budzi art. 16 ust. 3.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wytwarzania, transportowania, magazynowania lub wprowadzania do obrotu paliw albo",
+     "akt": "DU/2006/1200",
+     "jednostka": "art. 2 ust. 1 pkt 1 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "na terenie placówki handlowej prowadzącej sprzedaż pojazdów silnikowych – przez przedsiębiorcę wykonującego działalność gospodarczą w tym zakresie.",
+     "akt": "DU/2006/1200",
+     "jednostka": "art. 9ca ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "przedsiębiorca, który nie przestrzega obowiązków, o których mowa w art. 9ca ust. 1–3;",
+     "akt": "DU/2006/1200",
+     "jednostka": "art. 35a pkt 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "wątpliwości te są rozstrzygane na korzyść strony",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 7a § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kara z art. 35a pkt 11 nie obejmuje producentów pojazdów i salonów sprzedaży, na których art. 9ca ust. 2 nakłada obowiązki",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2001/25, art. 18 ust. 1 pkt 1, art. 27 ust. 2, art. 30 ust. 1, art. 32 i art. 38 w związku z art. 15 ust. 1 DU/2006/1200",
+   "uzasadnienie": "Zarzut broni się co do zakazu i sankcji. Pelet i brykiet drzewny „musi spełniać” wymagania (art. 3b ust. 1), ale zakazy z art. 7 ust. 7a pkt 3 i ust. 8 pkt 3 oraz kara z art. 34a dotyczą tylko wymagań z art. 3a ust. 2, czyli węgla. Sprzedawca złego peletu nie ponosi kary za samą sprzedaż, a ustawa nie zakazuje wprost dopuszczenia takiego towara przy imporcie. Traci kupujący i jakość powietrza. Nie broni się teza o braku jakichkolwiek narzędzi. Przez art. 15 ust. 1 stosuje się ustawę o Inspekcji Handlowej: pobieranie i badanie próbek (art. 27), koszty badań (art. 30), wstrzymanie obrotu (art. 18) i grzywnę za niewykonanie decyzji (art. 38). Dla art. 3c i 3d problem powstaje dopiero po wydaniu fakultatywnych rozporządzeń.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola ogranicza się do art. 32 ustawy o Inspekcji Handlowej i pomija jej art. 18, 27, 30 i 38, które dają podstawę do badań, zwrotu kosztów, wstrzymania obrotu i grzywny.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "musi spełniać wymagania jakościowe określone dla tego rodzaju paliwa ze względu na ochronę środowiska, wpływ na zdrowie ludzi oraz interesy konsumentów.",
+     "akt": "DU/2006/1200",
+     "jednostka": "art. 3b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "niespełniających wymagań jakościowych określonych w przepisach wydanych na podstawie art. 3a ust. 2;",
+     "akt": "DU/2006/1200",
+     "jednostka": "art. 7 ust. 7a pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto wprowadza do obrotu paliwa stałe niezgodnie z art. 7 ust. 7a pkt 1–4",
+     "akt": "DU/2006/1200",
+     "jednostka": "art. 34a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zarządzić w toku kontroli ograniczenie wprowadzania do obrotu, wstrzymanie wprowadzania do obrotu lub wycofanie z obrotu produktów",
+     "akt": "DU/2001/25",
+     "jednostka": "art. 18 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "a w razie braku takiego określenia – w ilościach niezbędnych do przeprowadzenia badań.",
+     "akt": "DU/2001/25",
+     "jednostka": "art. 27 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wymagania jakościowe dla peletu i brykietu z biomasy (art. 3b–3d) nie mają zakazu, sankcji ani metod badań",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1960/168, art. 64 § 2, art. 122a § 2 pkt 2 i art. 122c § 2",
+   "uzasadnienie": "Zarzut broni się tylko redakcyjnie: ustawa nie wylicza przesłanek sprzeciwu. Skutek nieuzupełnienia zgłoszenia wynika z KPA. Brak sprzeciwu w 30 dni to milcząca zgoda (art. 122a § 2 pkt 2 KPA), a przy brakach podania art. 122c § 2 KPA odsyła do art. 64. Po bezskutecznym wezwaniu zgłoszenie pozostawia się więc bez rozpoznania. Art. 9 ust. 2a i 2b ustawy nie wyłącza tego skutku, a bieg terminu od uzupełnienia reguluje tak samo jak KPA. Podstawy sprzeciwu dają się odczytać z ustawy: grupa pojazdów nie jest wybraną flotą (art. 2 ust. 1 pkt 23), biopaliwo nie spełnia wymagań z art. 4 ust. 2 albo zgłoszenie narusza art. 8 lub 9. Sprzeciw jest decyzją, którą można zaskarżyć. Doprecyzowanie przesłanek wystarczy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola powołuje art. 122a i n. KPA, ale pomija art. 122c § 2, który przy milczącej zgodzie wprost odsyła do art. 64, więc teza o sprawie bez zakończenia jest błędna.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli podanie nie spełnia wymagań wskazanych w przepisach lub jest konieczne doprecyzowanie treści żądania, stosuje się przepis art. 64.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 122c § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie wniesie sprzeciwu w drodze decyzji (milcząca zgoda).",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 122a § 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "z pouczeniem, że nieusunięcie tych braków spowoduje pozostawienie podania bez rozpoznania.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 64 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Stosowanie w wybranych flotach biopaliw ciekłych, spełniających wymagania jakościowe określone w przepisach wydanych na podstawie art. 4 ust. 2 wymaga zgłoszenia do Prezesa Urzędu Ochrony Konkurencji i Konsumentów.",
+     "akt": "DU/2006/1200",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Prezes UOKiK może wnieść sprzeciw wobec zgłoszenia floty, ale ustawa nie podaje przesłanek ani skutku nieuzupełnienia zgłoszenia",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 1.258,
+ "proby": 1
+}

@@ -1,0 +1,221 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2005/1399",
+ "tytul": "Ustawa z dnia 28 lipca 2005 r. o lecznictwie uzdrowiskowym, uzdrowiskach i obszarach ochrony uzdrowiskowej oraz o gminach uzdrowiskowych",
+ "raport": "analizy/DU_2005_1399.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2005_1399.md": "bf9aa5c1105adb880c475daecef180b7b434e637ba476d7d25c3c93de54968e4",
+  "dane/ustawy/2005/2005-1399-o-lecznictwie-uzdrowiskowym-uzdrowiskach-i-obszarach-ochrony-uzdrowiskowej-oraz.md": "344dca19647c92f034a570d03080c226e4949e6564e37fe13bdeda7bcf73310f",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2005_1399.json": "6f7e686203b2fe012d901c3836a5c3bb606df7126ebe327790758591d718f949"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2005/1399 art. 19 ust. 1 pkt 5, art. 40 ust. 1 i 2, art. 41 ust. 1",
+   "uzasadnienie": "Odesłanie jest błędne, ale nieszkodliwe. Art. 36 ust. 2 dotyczy badania surowców i klimatu przez jednostki uprawnione, a nie warunków, które ma spełniać obszar. Sam art. 42 ust. 1 wymaga jednak potwierdzenia „spełnienia przez obszar warunków niezbędnych do uzyskania statusu”. Te warunki wylicza art. 34, a potwierdza je minister na podstawie operatu (art. 19 ust. 1 pkt 5, art. 40 ust. 1 i 2). Gmina z samym świadectwem i odmowną decyzją ministra nie wykaże więc, że przesłanka jest spełniona. Ponadto status „może być nadany”, więc gmina nie ma roszczenia o jego nadanie. Nikt nie traci prawa ani terminu. Odesłanie warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie obniżyła wagę do niskiej, ale mimo jednoznacznej wykładni uznała usterkę za istotną i nie wskazała nikogo, kto by na niej tracił.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "po potwierdzeniu, zgodnie z art. 36 ust. 2, spełnienia przez obszar warunków niezbędnych do uzyskania statusu uzdrowiska albo statusu obszaru ochrony uzdrowiskowej",
+     "akt": "DU/2005/1399",
+     "jednostka": "art. 42 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Gmina przesyła operat uzdrowiskowy ministrowi właściwemu do spraw zdrowia w celu potwierdzenia spełnienia warunków koniecznych do nadania statusu uzdrowiska albo statusu obszaru ochrony uzdrowiskowej",
+     "akt": "DU/2005/1399",
+     "jednostka": "art. 40 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wniosek o nadanie statusu jest uzależniony od niewłaściwego etapu procedury, bo art. 42 ust. 1 odsyła do art. 36 ust. 2 zamiast do decyzji z art. 40 ust. 2",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2005/1399 art. 19 ust. 1 pkt 3 i art. 44 ust. 1 i 2",
+   "uzasadnienie": "Luka jest realna. Gmina ma składać operat co najmniej raz na 10 lat, ale tryb naprawczy z art. 43 ust. 2–4 rusza dopiero „na podstawie złożonego operatu”. Gmina, która operatu nie złoży, jest więc w lepszej sytuacji niż ta, która złoży go z brakami. Zachowuje status, opłatę uzdrowiskową (art. 48) i dotację z budżetu (art. 49) bez sprawdzenia warunków. Art. 44 pomaga tylko częściowo: minister monitoruje warunki, lecz musi ustalić, że one ustały, a samo niezłożenie operatu tego nie dowodzi. Środki nadzoru z ustawy o samorządzie gminnym (art. 96 i 97) są nadzwyczajne. Dla obowiązku przejściowego ustawodawca przewidział skutek w art. 59 ust. 5, więc brak skutku w art. 43 wygląda na przeoczenie. Obowiązek dotyczy wszystkich uzdrowisk i powtarza się cyklicznie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "jest obowiązana do sporządzenia i przedstawienia, nie rzadziej niż raz na 10 lat, ministrowi właściwemu do spraw zdrowia operatu uzdrowiskowego",
+     "akt": "DU/2005/1399",
+     "jednostka": "art. 43 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli na podstawie złożonego operatu uzdrowiskowego minister właściwy do spraw zdrowia stwierdzi nieprawidłowości, wyznacza okres dostosowawczy w celu ich usunięcia.",
+     "akt": "DU/2005/1399",
+     "jednostka": "art. 43 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niespełnienia przez gminę wymagań określonych w ust. 2 lub 3 stosuje się odpowiednio przepisy art. 44 ust. 2 i 3.",
+     "akt": "DU/2005/1399",
+     "jednostka": "art. 59 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niezłożenie okresowego operatu uzdrowiskowego nie wywołuje żadnego skutku",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1990/95 art. 96 ust. 1, art. 97 ust. 1, art. 101a",
+   "uzasadnienie": "Brak skutku uchybienia terminowi jest prawdziwy, ale ryzyko jest głównie teoretyczne. Strefy określa statut (art. 2 pkt 6), a art. 41 ust. 3 nie mówi, co się dzieje po 30 dniach. Dotyczy to jednak tylko nowych uzdrowisk i obszarów ochrony. Gmina sama zabiega o status, a projekt stref ma już w operacie (art. 39 ust. 4 pkt 4). Ma też interes w uchwaleniu statutu, bo lecznictwo prowadzi się w zakładach położonych w strefie „A” (art. 4 ust. 2). Przekroczenie terminu nie odbiera radzie kompetencji, więc statut można uchwalić później. Przy trwałej obstrukcji pozostają środki nadzoru z art. 96 i 97 ustawy o samorządzie gminnym, choć są one nadzwyczajne. Zarządzenie zastępcze wojewody byłoby rozwiązaniem nieproporcjonalnym do tak rzadkiego przypadku.",
+   "uwaga_do_kontroli": "Kontrola dobrze opisała lukę, ale nie oceniła, jak rzadko może wystąpić, ani tego, że gmina sama zabiega o status i ma interes w uchwaleniu statutu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Rada gminy uchwala statut uzdrowiska lub statut obszaru ochrony uzdrowiskowej w terminie 30 dni od dnia wejścia w życie rozporządzenia, o którym mowa w art. 42 ust. 2.",
+     "akt": "DU/2005/1399",
+     "jednostka": "art. 41 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W uzdrowiskach lecznictwo uzdrowiskowe jest prowadzone w zakładach lecznictwa uzdrowiskowego zlokalizowanych w strefie „A” ochrony uzdrowiskowej.",
+     "akt": "DU/2005/1399",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie powtarzającego się naruszenia przez radę gminy Konstytucji lub ustaw, Sejm, na wniosek Prezesa Rady Ministrów, może w drodze uchwały rozwiązać radę gminy.",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 96 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nieuchwalenie statutu uzdrowiska w terminie nie wywołuje skutku, a bez statutu nie istnieją strefy ochrony uzdrowiskowej",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna, bo od odesłania zależy prawo do zabudowy własnej działki. Art. 61 ust. 1 wyłącza zakaz z „art. 38 ust. 1 pkt 1 lit. b”, a obecny art. 38 nie ma ustępów ani zakazów. Zakaz budowy domów jednorodzinnych jest dziś w art. 38a ust. 1 pkt 1 lit. b, który o wyjątku nie wspomina. Opis zakazu w art. 61 ust. 1 przemawia za utrzymaniem ochrony i to jest lepsza wykładnia. Organ może jednak twierdzić, że art. 38a to nowy zakaz, a wyjątki interpretuje się ściśle. Właściciel, który nabył prawo przed 2 października 2005 r., ryzykuje wtedy odmowę pozwolenia na budowę i proces. Wyjątek nie ma daty końcowej. Historia zmian może wyjaśnić przyczynę wady, ale nie naprawi tekstu.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła, że art. 61 ust. 1 sam opisuje treść zakazu, co mocno wspiera wykładnię korzystną dla właściciela.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepis art. 38 ust. 1 pkt 1 lit. b odnoszący się do zakazu lokalizacji budownictwa jednorodzinnego w strefie ochronnej „A” nie dotyczy osób, które uzyskały prawo do nieruchomości przed dniem wejścia w życie ustawy.",
+     "akt": "DU/2005/1399",
+     "jednostka": "art. 61 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "budynków mieszkalnych jednorodzinnych i wielorodzinnych",
+     "akt": "DU/2005/1399",
+     "jednostka": "art. 38a ust. 1 pkt 1 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na obszarze uzdrowiska lub obszarze ochrony uzdrowiskowej wydziela się trzy rodzaje stref ochrony uzdrowiskowej",
+     "akt": "DU/2005/1399",
+     "jednostka": "art. 38",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepis chroniący prawa nabyte odsyła do nieistniejącej jednostki „art. 38 ust. 1 pkt 1 lit. b”",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2005/1399 art. 50 pkt 3 oraz art. 20 ust. 1 pkt 3 w zw. z ust. 6",
+   "uzasadnienie": "Rozbieżność istnieje, ale ma małe znaczenie. Art. 50 pkt 4 karze tylko brak informacji dla ministra właściwego do spraw zdrowia i tylko przy zaleceniach pokontrolnych. Obowiązek z art. 20 ust. 5 działa także wobec wojewody (art. 20 ust. 6), MON i MSWiA (art. 31) oraz przy decyzjach. Znamion wykroczenia nie wolno rozszerzać przez odpowiednie stosowanie przepisów. Najważniejsze zachowanie, czyli nieusunięcie nieprawidłowości, jest jednak karane bez względu na organ (art. 50 pkt 3). Wojewoda może też sam zażądać informacji i przeprowadzić kontrolę (art. 20 ust. 1 pkt 3 i 4 w związku z ust. 6). Brak kary za samo niepoinformowanie nie blokuje więc nadzoru i nikomu nie odbiera prawa.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisała zakres znamion, ale uznała usterkę za istotną, pomijając, że wojewoda może sam zażądać informacji i ponowić kontrolę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "będąc do tego obowiązany nie informuje pisemnie ministra właściwego do spraw zdrowia o sposobie usunięcia nieprawidłowości stwierdzonych w zaleceniach pokontrolnych, o których mowa w art. 20 ust. 3 pkt 1",
+     "akt": "DU/2005/1399",
+     "jednostka": "art. 50 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie usuwa stwierdzonych w toku kontroli nieprawidłowości",
+     "akt": "DU/2005/1399",
+     "jednostka": "art. 50 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy ust. 1 pkt 2–4 i ust. 2–5 stosuje się odpowiednio do wojewody.",
+     "akt": "DU/2005/1399",
+     "jednostka": "art. 20 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wykroczenie z art. 50 pkt 4 obejmuje tylko informowanie ministra o usunięciu nieprawidłowości z zaleceń, a pomija wojewodę, MON, MSWiA i decyzje",
+   "waga_s003": "niska"
+  },
+  "Z6": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2005/1399 art. 42 ust. 1 i 2, art. 43 ust. 3, art. 44 ust. 2",
+   "uzasadnienie": "Niespójność jest prawdziwa, ale czysto redakcyjna. Art. 19 ust. 1 pkt 7 każe występować do Prezesa Rady Ministrów, a art. 42 ust. 1 i art. 43 ust. 3 do Rady Ministrów. Przepisy szczegółowe jasno wskazują, że status nadaje i odbiera Rada Ministrów w drodze rozporządzenia (art. 42 ust. 2, art. 44 ust. 2). Minister nie może więc odczytać słowa „pozbawianie” jako własnej kompetencji. Prezes Rady Ministrów kieruje pracami Rady Ministrów, więc skierowanie wniosku do niego nie zamyka drogi do rozporządzenia. Gmina ani pacjent niczego nie tracą. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "występowanie do Prezesa Rady Ministrów o nadanie danemu obszarowi statusu uzdrowiska albo statusu obszaru ochrony uzdrowiskowej lub pozbawianie danego obszaru takiego statusu",
+     "akt": "DU/2005/1399",
+     "jednostka": "art. 19 ust. 1 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada Ministrów, na wniosek ministra właściwego do spraw zdrowia, w drodze rozporządzenia, pozbawia dany obszar takiego statusu.",
+     "akt": "DU/2005/1399",
+     "jednostka": "art. 44 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 19 ust. 1 pkt 7 wskazuje Prezesa Rady Ministrów, a przepisy proceduralne wskazują Radę Ministrów",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.796,
+ "proby": 1
+}

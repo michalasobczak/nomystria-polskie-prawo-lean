@@ -1,0 +1,169 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2006/1077",
+ "tytul": "Ustawa z dnia 22 lipca 2006 r. o spółdzielni europejskiej",
+ "raport": "analizy/DU_2006_1077.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2006_1077.md": "b7b1172cb355b1c09b1500d77256186b3d45ad8af7d8cf8e46e86251b26ec4c6",
+  "dane/ustawy/2006/2006-1077-o-spoldzielni-europejskiej.md": "666004b3d83543adae921e6d4c02bc58c33e8f199327dc4cb353a04fe5ab559b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2006_1077.json": "4662a2e395190a3e98b27cec87e7544d435b566c5f8f7cd506d9d6421cd508e4"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista. Art. 11 ust. 1 pkt 1 wymaga porozumienia albo uchwały zespołu „niezależnie od sposobu utworzenia”. Jedyny wyjątek zależy od upływu okresu z art. 53, liczonego od powołania zespołu. Art. 89 ust. 1 wyłącza dla małej SCE cały dział 2, więc nie ma ani zespołu, ani dokumentów, ani biegu okresu. Ustawa nie zawiera zwolnienia. Sąd rejestrowy bada dołączone dokumenty (art. 23 ust. 1 ustawy o KRS), więc wezwanie do uzupełnienia niemożliwego braku jest realne. Wykładnia systemowa z art. 89 powinna pomóc założycielom, ale przeczy słowom „niezależnie od sposobu utworzenia”. Problem dotyczy każdej SCE z art. 89 ust. 1, a stawką jest opóźnienie lub odmowa wpisu. Przed redakcją zmiany trzeba porównać ją z rozporządzeniem 1435/2003, lecz wada polskiego tekstu istnieje niezależnie od tego.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola stanowczo powołuje się na treść rozporządzenia 1435/2003, którego nie ma w dane/, i nie rozważa wykładni systemowej z art. 89.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "niezależnie od sposobu utworzenia – porozumienie o zaangażowaniu pracowników, zawarte stosownie do przepisów tytułu III ustawy, albo uchwałę specjalnego zespołu negocjacyjnego o niepodejmowaniu negocjacji albo o ich zakończeniu, podjętą zgodnie z art. 57",
+     "akt": "DU/2006/1077",
+     "jednostka": "art. 11 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "które łącznie zatrudniają mniej niż 50 pracowników lub zatrudniają 50 lub więcej pracowników tylko w jednym państwie członkowskim, nie stosuje się przepisów działu 2 niniejszego tytułu.",
+     "akt": "DU/2006/1077",
+     "jednostka": "art. 89 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd rejestrowy bada, czy dołączone do wniosku dokumenty są zgodne pod względem formy i treści z przepisami prawa.",
+     "akt": "DU/1997/769",
+     "jednostka": "art. 23 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Mała SCE założona przez osoby fizyczne nie może spełnić wymogu art. 11 ust. 1 pkt 1 przy zgłoszeniu do rejestru",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka istnieje, ale ma małą wagę. Termin z art. 62 ust. 3 biegnie od rejestracji SCE, a organ może ukonstytuować się później (art. 66 ust. 2, art. 67–68). Ustawa nie wiąże jednak z jego upływem utraty kompetencji, więc zwykła wykładnia pozwala wybrać formę także po 30 dniach. Zostaje brak reguły na wypadek trwałego pata. Wymaga on zbiegu kilku zdarzeń: stosowania zasad standardowych uczestnictwa (art. 61), co najmniej dwóch form uczestnictwa u założycieli, braku decyzji zespołu i braku bezwzględnej większości w organie (art. 70). Pat powstaje wtedy po stronie samych przedstawicieli pracowników, którzy w każdej chwili mogą go zakończyć uchwałą. Początek terminu i regułę domyślną można poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisuje zbieg terminów, ale pomija, że upływ 30 dni nie odbiera organowi kompetencji, oraz to, jak rzadki jest zbieg warunków potrzebny do pata.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "o wyborze formy uczestnictwa decyduje organ przedstawicielski w ciągu 30 dni od dnia rejestracji SCE.",
+     "akt": "DU/2006/1077",
+     "jednostka": "art. 62 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Czynności prowadzące do wyboru członków organu przedstawicielskiego podejmuje się w ciągu miesiąca od dnia wystąpienia okoliczności, o których mowa w art. 60.",
+     "akt": "DU/2006/1077",
+     "jednostka": "art. 66 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ przedstawicielski podejmuje decyzje w drodze uchwały, bezwzględną większością głosów",
+     "akt": "DU/2006/1077",
+     "jednostka": "art. 70",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wybór formy uczestnictwa przez organ przedstawicielski: termin może upłynąć przed ukonstytuowaniem organu i nie ma skutku bezczynności",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika z tekstu. Art. 84 ust. 3 dzieli miejsca w radzie między pracowników SCE, spółek zależnych i zakładów. Art. 86 każe wybierać tylko przez zebrania załóg „zakładów”, a zakład w tytule III to jednostka bez osobowości prawnej (art. 34 pkt 2). Dosłownie pracownicy polskiej spółki zależnej mają więc miejsce, ale nie mają trybu wyboru. Ustawa nie mówi też, kto uchwala regulaminy i kto organizuje wybory. Art. 66 ust. 1 odsyła do gotowego trybu z art. 42–44, a art. 86 tego nie robi. Czytanie „zakładu” jako zakładu pracy jest rozsądne, ale odchodzi od definicji i nie usuwa braku organizatora ani regulaminu. SCE z uczestnictwem pracowników są zapewne rzadkie, lecz wada dotyczy każdych polskich wyborów z art. 86 i naraża skład rady na spór.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "są wybierane w wyborach bezpośrednich i tajnych przez zebrania ogólne załóg zakładów, zgodnie z przyjętymi w tych zakładach regulaminami.",
+     "akt": "DU/2006/1077",
+     "jednostka": "art. 86",
+     "zgodny": true
+    },
+    {
+     "tekst": "zakład – jednostkę organizacyjną nieposiadającą osobowości prawnej, wykonującą działalność gospodarczą w oparciu o wydzielony zespół ludzi i środków materialnych;",
+     "akt": "DU/2006/1077",
+     "jednostka": "art. 34 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "między pracowników zatrudnionych u poszczególnych pracodawców SCE, spółek zależnych i zakładów dokonuje organ przedstawicielski, proporcjonalnie do liczby zatrudnionych pracowników.",
+     "akt": "DU/2006/1077",
+     "jednostka": "art. 84 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Tryb wyboru przedstawicieli pracowników do rady nadzorczej albo administrującej SCE odsyła do „zakładów” w rozumieniu definicji i do nieistniejących regulaminów",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2006/1077 art. 58 ust. 1 pkt 8",
+   "uzasadnienie": "Luka jest rzeczywista. Porozumienie może zastąpić organ przedstawicielski innymi przedstawicielami pracowników (art. 58 ust. 1 pkt 6). Ustawa daje im równoległe prawa w art. 93 ust. 2 i art. 99, ale żądanie negocjacji przeciw nadużyciom zastrzega dla organu przedstawicielskiego (art. 100 ust. 2 i 3). W takiej SCE nie ma więc podmiotu, który uruchomi ustawową ochronę, a pracodawca może podważyć żądanie innych przedstawicieli. Pokrycie jest częściowe: porozumienie określa przypadki i procedury ponownych negocjacji (art. 58 ust. 1 pkt 8), lecz ich treść zależy od stron i może nie objąć późniejszej restrukturyzacji. Świadomy wybór ustawodawcy jest mało prawdopodobny, bo pominięcie nie pasuje do art. 93 i 99. Pracownicy tracą realny środek obrony, a poprawka jest prosta.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Z żądaniem podjęcia negocjacji występuje organ przedstawicielski.",
+     "akt": "DU/2006/1077",
+     "jednostka": "art. 100 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "zamiast powoływania organu przedstawicielskiego – tryb wyłaniania przedstawicieli pracowników w celu stosowania tych sposobów informacji i konsultacji oraz środki ich wdrożenia;",
+     "akt": "DU/2006/1077",
+     "jednostka": "art. 58 ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy art. 96–98 stosuje się odpowiednio do przedstawicieli pracowników ustanowionych w trybie, o którym mowa w art. 58 ust. 1 pkt 6, innych niż członkowie organu przedstawicielskiego.",
+     "akt": "DU/2006/1077",
+     "jednostka": "art. 99",
+     "zgodny": true
+    },
+    {
+     "tekst": "przypadki, kiedy porozumienie może być ponownie negocjowane, i procedury negocjacji.",
+     "akt": "DU/2006/1077",
+     "jednostka": "art. 58 ust. 1 pkt 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Środek przeciw nadużyciom (art. 100) nie działa w SCE, w której nie powołano organu przedstawicielskiego",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.682,
+ "proby": 1
+}

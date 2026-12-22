@@ -1,0 +1,181 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2002/1301",
+ "tytul": "Ustawa z dnia 29 sierpnia 2002 r. o stanie wojennym oraz o kompetencjach Naczelnego Dowódcy Sił Zbrojnych i zasadach jego podległości konstytucyjnym organom Rzeczypospolitej Polskiej.",
+ "raport": "analizy/DU_2002_1301.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2002_1301.md": "9b865bd2cb6608d3f9edf6138a35303c5cc100c4120607e5627a7bd8a43be94a",
+  "dane/ustawy/2002/2002-1301-o-stanie-wojennym-oraz-o-kompetencjach-naczelnego-dowodcy-sil-zbrojnych-i-zasada.md": "343c7c030adfcc500a18487d813da9f7f3b826412798c5c4c5fa632ae54c7e65",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2002_1301.json": "e18bea1f151d1efec1239c7abbe723040934bfdd9f437c247ac4a243f7cb142c"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2002/1301 art. 13 ust. 2 pkt 2 (kompetencja uzupełniająca wojewody, sporna); DU/2022/655 art. 648 ust. 2 i 7 (zadania na rzecz Sił Zbrojnych)",
+   "uzasadnienie": "Luka jest realna przy dodatkowych zadaniach. Art. 25 ust. 1 pkt 1 obejmuje wszystkich przedsiębiorców, a art. 25 ust. 2 pkt 2 odsyła do organów z art. 25a ust. 2, który zna tylko przedsiębiorstwa państwowe i spółki. Dla spółdzielni i osób fizycznych organu nie wskazano. Można bronić właściwości wojewody z art. 13 ust. 2 pkt 2, ale przepis szczególny osłabia ten argument, a od ważności decyzji zależy kara z art. 33 ust. 1 pkt 15. Ustawa o obronie Ojczyzny (art. 648) pozwala nakładać na przedsiębiorców zadania dla wojska, lecz nie dotyczy zaopatrzenia ludności. Słabszy jest zarzut o zarządzie komisarycznym osób fizycznych: art. 25a ust. 5–7 zakłada, że przedsiębiorca ma organy. Odesłanie do uchylonego pkt 4 to drobiazg redakcyjny.",
+   "uwaga_do_kontroli": "Kontrola trafnie rozważyła art. 13 ust. 2 pkt 2, ale pominęła art. 648 ustawy o obronie Ojczyzny oraz to, że art. 25a ust. 5–7 zakłada przedsiębiorcę mającego organy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "decyzji organów administracji rządowej, o których mowa w art. 25a ust. 2 – w przypadku ograniczeń określonych w ust. 1 pkt 1 i 2.",
+     "akt": "DU/2002/1301",
+     "jednostka": "art. 25 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "dla pozostałych spółek – właściwy terytorialnie wojewoda, z zastrzeżeniem pkt 4.",
+     "akt": "DU/2002/1301",
+     "jednostka": "art. 25a ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wprowadza, w zakresie nienależącym do właściwości innych organów, ograniczenia wolności i praw człowieka i obywatela oraz łagodzi i uchyla te ograniczenia;",
+     "akt": "DU/2002/1301",
+     "jednostka": "art. 13 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "są nakładane na przedsiębiorcę w drodze decyzji administracyjnej, wydawanej przez Ministra Obrony Narodowej.",
+     "akt": "DU/2022/655",
+     "jednostka": "art. 648 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak organu właściwego wobec przedsiębiorców niebędących spółkami ani przedsiębiorstwami państwowymi i martwe odesłanie do uchylonego pkt 4",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2007/343 art. 40 ust. 1, art. 41 ust. 1 pkt 1 i 2 oraz art. 63 ust. 1 pkt 9 i 10 (tylko paliwa, przy ograniczeniach wprowadzonych na podstawie tej ustawy)",
+   "uzasadnienie": "Wada wynika wprost z tekstu. Art. 24 ust. 1 pkt 1 pozwala reglamentować wszystkie towary konsumpcyjne, a art. 33 ust. 1 pkt 8 karze tylko za naruszenie reglamentacji żywności. Kary nie wolno rozszerzyć wykładnią (art. 42 ust. 1 Konstytucji). Bliźniacza ustawa o stanie wyjątkowym karze za naruszenie reglamentacji całego zaopatrzenia ludności (art. 23 ust. 1 pkt 11, a nie art. 22, jak podano w znalezisku). Przykład z paliwami jest źle dobrany: ustawa o zapasach ropy przewiduje własne limity sprzedaży i kary pieniężne, choć tylko dla ograniczeń wprowadzonych na jej podstawie. Dla opału, środków higieny czy odzieży podobnej sankcji nie znalazłem. Państwo traci więc środek wymuszenia przydziałów, a uczciwi nabywcy dostęp do towaru.",
+   "uwaga_do_kontroli": "Kontrola powtórzyła przykład paliw bez sprawdzenia ustawy o zapasach ropy naftowej, która przewiduje limity ich sprzedaży i kary pieniężne.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dostępu do towarów konsumpcyjnych, poprzez całkowitą lub częściową reglamentację zaopatrzenia ludności;",
+     "akt": "DU/2002/1301",
+     "jednostka": "art. 24 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wbrew nakazowi określonemu w art. 24 ust. 1 pkt 1 narusza zasady reglamentacji żywności,",
+     "akt": "DU/2002/1301",
+     "jednostka": "art. 33 ust. 1 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "wbrew nakazowi określonemu w art. 21 pkt 1 narusza zasady reglamentacji zaopatrzenia ludności,",
+     "akt": "DU/2002/985",
+     "jednostka": "art. 23 ust. 1 pkt 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie przestrzega ograniczeń w sprzedaży paliw, o których mowa w art. 41 ust. 1 pkt 1 lub 2;",
+     "akt": "DU/2007/343",
+     "jednostka": "art. 63 ust. 1 pkt 10",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepis karny nie obejmuje reglamentacji towarów konsumpcyjnych innych niż żywność",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Broni się zarzut braku chwili ustania stanu wojennego. Art. 4 ust. 2 każe tylko niezwłocznie ogłosić uchwałę Sejmu. Nie mówi, czy stan ustaje z jej podjęciem, czy z ogłoszeniem, a art. 231 Konstytucji też tego nie rozstrzyga. Dla wprowadzenia i zniesienia stanu ustawa datę podaje (art. 4 ust. 1, art. 8 ust. 2). Między podjęciem a ogłoszeniem uchwały niepewne są kary z art. 33 oraz kompetencje komisarzy i cenzury. Słabszy jest zarzut o słowie „zniesienie”: po uchyleniu rozporządzenia nie da się rozsądnie twierdzić, że zawieszenie organów gminy trwa dalej, więc wystarcza wykładnia celowościowa. Obwieszczenie wojewody obejmuje „inne akty prawne dotyczące tego stanu” (art. 4 ust. 3), czyli także uchwałę.",
+   "uwaga_do_kontroli": "Kontrola błędnie podała, że art. 34 ust. 1 i 2 wiąże skutki wyłącznie ze zniesieniem stanu wojennego, bo wymienia on także uchylenie odpowiednich ograniczeń, i nie oddzieliła realnego sporu o datę od słabszego sporu o słowo „zniesienie”.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku uchylenia rozporządzenia, o którym mowa w art. 3 ust. 1, przez Sejm Rzeczypospolitej Polskiej uchwałę Sejmu w tej sprawie niezwłocznie ogłasza się w Dzienniku Ustaw Rzeczypospolitej Polskiej.",
+     "akt": "DU/2002/1301",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy art. 4 ust. 1 i 3 stosuje się odpowiednio do rozporządzenia, o którym mowa w ust. 1.",
+     "akt": "DU/2002/1301",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sejm może je uchylić bezwzględną większością głosów w obecności co najmniej połowy ustawowej liczby posłów.",
+     "akt": "Konstytucja",
+     "jednostka": "art. 231",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie określa chwili ani skutków ustania stanu wojennego po uchyleniu rozporządzenia przez Sejm",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1996/492 art. 2 ust. 2 i art. 5 pkt 3 (tryb obiegowy Rady Ministrów)",
+   "uzasadnienie": "Nieścisłość istnieje, ale skutek jest prawie teoretyczny. Art. 11 ust. 2 mówi tylko o kompetencjach „konstytucyjnych”, a wnioski z art. 8 ust. 1 i art. 10 ust. 2 pkt 1–3 opisuje ustawa. Rada Ministrów nie musi się jednak zbierać, żeby złożyć wniosek: może rozstrzygać sprawy obiegowo, a tryb ten zarządza Prezes Rady Ministrów. Scenariusz rozproszonych ministrów więc odpada. Zniesienie stanu wymaga też przywrócenia normalnego funkcjonowania państwa (art. 8 ust. 1), co trudno pogodzić z rządem niezdolnym do działania. Zostaje przypadek całkowitego braku łączności lub utraty składu rządu. Przy wnioskach obronnych można wtedy powołać się na konstytucyjne kierownictwo Rady Ministrów w dziedzinie obronności (art. 146 ust. 4 pkt 11 Konstytucji). Doprecyzować przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola powołała się na ustawę o Radzie Ministrów, ale pominęła jej art. 2 ust. 2 o trybie obiegowym, który usuwa opisany scenariusz, przez co zawyżyła wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli w czasie stanu wojennego Rada Ministrów nie może zebrać się na posiedzenie, konstytucyjne kompetencje Rady Ministrów wykonuje Prezes Rady Ministrów.",
+     "akt": "DU/2002/1301",
+     "jednostka": "art. 11 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada Ministrów może również rozstrzygać poszczególne sprawy w drodze korespondencyjnego uzgodnienia stanowisk (drogą obiegową).",
+     "akt": "DU/1996/492",
+     "jednostka": "art. 2 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "zarządzić przeprowadzenie korespondencyjnego uzgodnienia stanowisk członków Rady Ministrów;",
+     "akt": "DU/1996/492",
+     "jednostka": "art. 5 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli ustaną przyczyny, dla których stan wojenny został wprowadzony, oraz zostanie przywrócone normalne funkcjonowanie państwa.",
+     "akt": "DU/2002/1301",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Gdy Rada Ministrów nie może się zebrać, nikt nie może złożyć wniosku o zniesienie stanu wojennego ani wniosków z art. 10 ust. 2",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.5,
+ "koszt_usd": 1.354,
+ "proby": 1
+}

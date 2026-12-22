@@ -1,0 +1,198 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2003/1300",
+ "tytul": "Ustawa z dnia 26 czerwca 2003 r. o ochronie prawnej odmian roślin",
+ "raport": "analizy/DU_2003_1300.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2003_1300.md": "99d2616ae671780a258d4c1b65bc6337b48360c4702110e9e10df1356f5fde5c",
+  "dane/ustawy/2003/2003-1300-o-ochronie-prawnej-odmian-roslin.md": "59b8ced9c37075ecc2b1c735df0dec0e3509f2c351ab52fb23e84f1d5bbad706",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2003_1300.json": "4a8d74336394213c2ace70e4d7965480db4236aa65959fdf7b4cdfa05d782ad8"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna. Art. 35 ust. 1 pkt 1 nakazuje cofnąć licencję, gdy licencjobiorca nie wprowadził materiału do obrotu w najbliższym sezonie po otrzymaniu licencji. Termin nie zależy od wydania materiału przez hodowcę (art. 34 ust. 3). Hodowca może więc własnym zaniechaniem doprowadzić do upadku licencji. W ust. 1 pkt 2 i w ust. 3 ustawodawca użył słowa „może”, a w pkt 1 „cofa”, więc minister nie ma luzu decyzyjnego. Siłę wyższą uwzględniono tylko po stronie hodowcy (art. 31 ust. 1). Grzywna z art. 37a pkt 3 nie ratuje licencji, a KPA nie pozwala pominąć tego nakazu. Wykładnia celowościowa jest możliwa, ale sporna. Waga jest średnia, nie wysoka: licencje przymusowe są z natury wyjątkowe, a o nową można wystąpić ponownie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "cofa licencję przymusową, jeżeli licencjobiorca nie wprowadził do obrotu materiału siewnego odmiany objętej licencją przymusową w najbliższym sezonie wegetacyjnym po otrzymaniu licencji;",
+     "akt": "DU/2003/1300",
+     "jednostka": "art. 35 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest obowiązany, w terminie 30 dni od dnia otrzymania pisemnej informacji o wydaniu decyzji w sprawie udzielenia licencji przymusowej, przekazać licencjobiorcy materiał siewny",
+     "akt": "DU/2003/1300",
+     "jednostka": "art. 34 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązkowe cofnięcie licencji przymusowej także wtedy, gdy licencjobiorca nie dostał materiału siewnego od hodowcy",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2003/1300 art. 14 ust. 1 i 2 w zw. z art. 29 ust. 1 pkt 1; DU/1960/168 art. 105 § 1 i 2",
+   "uzasadnienie": "Luka istnieje, ale jest drobna. Art. 14 ust. 3 nie wymienia wycofania wniosku ani umorzenia postępowania. Co do istoty wynik jest jednak oczywisty. Ochrona tymczasowa przysługuje hodowcy, który złożył wniosek, i trwa tylko do rozstrzygnięcia o prawie. Po zakończeniu sprawy bez przyznania prawa nie może trwać dalej, skoro kończy ją nawet odmowa. Scenariusz, w którym hodowca po umorzeniu nadal skutecznie dochodzi opłat, jest mało prawdopodobny. Wątpliwa pozostaje tylko dokładna data: wpływ oświadczenia o wycofaniu albo ostateczność decyzji umarzającej (art. 105 KPA). Dotyczy to zwykle krótkiego okresu i wpisu w spisie (art. 36 ust. 8 pkt 3). Warto dopisać te zdarzenia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisała lukę, ale zawyżyła jej wagę: ustanie prawa wynika z wykładni, a sporna jest tylko dokładna data.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Tymczasowe wyłączne prawo wygasa z dniem uprawomocnienia się decyzji o przyznaniu lub odmowie przyznania wyłącznego prawa.",
+     "akt": "DU/2003/1300",
+     "jednostka": "art. 14 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Hodowca, który złożył wniosek o przyznanie wyłącznego prawa, wykonuje tymczasowe wyłączne prawo od dnia opublikowania w diariuszu informacji dotyczących złożonego wniosku.",
+     "akt": "DU/2003/1300",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Gdy postępowanie z jakiejkolwiek przyczyny stało się bezprzedmiotowe w całości albo w części, organ administracji publicznej wydaje decyzję o umorzeniu postępowania",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 105 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak chwili wygaśnięcia tymczasowego wyłącznego prawa po wycofaniu wniosku lub umorzeniu postępowania",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168 art. 145 § 1, art. 146 § 1, art. 151 § 1 pkt 2, art. 156 § 1 i 2; DU/2003/1300 art. 29 ust. 1 pkt 2",
+   "uzasadnienie": "Zarzut broni się co do braku nowości, braku odrębności i przyznania prawa osobie nieuprawnionej. Art. 29 ust. 1 nie wymienia tych przyczyn. Brak wyrównania lub trwałości jest objęty pkt 2, więc w tej części luki nie ma. KPA działa tylko przez pewien czas: przy nowych okolicznościach 5 lat, przy fałszywych dowodach lub przestępstwie 10 lat (art. 146 § 1), a przy nieważności 10 lat (art. 156 § 2). Ochrona trwa 25 albo 30 lat (art. 27 ust. 1). Po tych terminach bezpodstawny monopol trwa dalej. Rzeczywisty hodowca nie ma w ustawie roszczenia o przeniesienie prawa, choć uprawniony do patentu je ma (art. 74 Prawa własności przemysłowej). Stabilność decyzji przemawia za ostrożnością, ale nie wyjaśnia braku ochrony uprawnionego.",
+   "uwaga_do_kontroli": "Kontrola pominęła dziesięcioletni termin wznowienia przy fałszywych dowodach lub przestępstwie (art. 146 § 1 KPA) i nie rozważyła, że art. 29 ust. 1 pkt 2 może objąć także pierwotny brak wyrównania lub trwałości.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "jeżeli odmiana nie spełnia wymagań dotyczących wyrównania lub trwałości;",
+     "akt": "DU/2003/1300",
+     "jednostka": "art. 29 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "zaś z przyczyn określonych w art. 145 § 1 pkt 3–8 oraz w art. 145a–145b, jeżeli od dnia doręczenia lub ogłoszenia decyzji upłynęło pięć lat.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 146 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie stwierdza się nieważności decyzji z przyczyn wymienionych w § 1, jeżeli od dnia jej doręczenia lub ogłoszenia upłynęło dziesięć lat",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 156 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Może również żądać udzielenia mu patentu albo przeniesienia na niego już udzielonego patentu za zwrotem kosztów zgłoszenia wynalazku lub uzyskania patentu.",
+     "akt": "DU/2001/508",
+     "jednostka": "art. 74",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu unieważnienia prawa przyznanego wbrew art. 4 albo osobie nieuprawnionej, adekwatnego do 25–30 lat ochrony",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "NIE",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2003/1300 art. 4 ust. 6, art. 4 ust. 1 i 2, art. 20 ust. 3 pkt 2; DU/1960/168 art. 104 § 1, art. 35 § 2",
+   "uzasadnienie": "Luki nie ma. Art. 4 ust. 6 sam zakazuje przyznania prawa, gdy odmiana jest zgłoszona lub chroniona w CPVO, więc jest wystarczającą podstawą decyzji odmownej. O prawo może ubiegać się tylko hodowca albo nabywca praw od niego (art. 4 ust. 1 i 2), a brak uprawnienia można podnieść w zastrzeżeniach (art. 18 ust. 1 pkt 2). Ustawa nie wymaga badań OWT przed każdą odmową. Art. 15 ust. 1 wymaga ich przed przyznaniem prawa, a art. 20 ust. 3 pkt 2 nakazuje odmowę, gdy nie dostarczono materiału lub nie opłacono badań, czyli także bez ich przeprowadzenia. Organ może więc zakończyć sprawę decyzją od razu po ustaleniu przeszkody (art. 104 § 1 i art. 35 § 2 KPA).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wyłącznego prawa nie przyznaje się, jeżeli odmiana została zgłoszona do ochrony albo jest chroniona przez Wspólnotowy Urząd Ochrony Odmian Roślin (CPVO).",
+     "akt": "DU/2003/1300",
+     "jednostka": "art. 4 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przed przyznaniem wyłącznego prawa Centralny Ośrodek przeprowadza badania odrębności, wyrównania i trwałości",
+     "akt": "DU/2003/1300",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie uiścił należnych opłat za badania OWT.",
+     "akt": "DU/2003/1300",
+     "jednostka": "art. 20 ust. 3 pkt 2 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ administracji publicznej załatwia sprawę przez wydanie decyzji, chyba że przepisy kodeksu stanowią inaczej.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 104 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Katalog podstaw odmowy pomija art. 4 ust. 6 i brak uprawnienia wnioskodawcy, a decyzja jest powiązana z zakończeniem badań OWT",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "NIEROZSTRZYGNIETE",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik zależy od Konwencji UPOV. Napięcie w tekście jest rzeczywiste. Art. 9 ust. 3 dopuszcza w Polsce tylko nazwę używaną w innym państwie stowarzyszonym. Gdy ta nazwa narusza art. 9 ust. 1, wezwanie do podania innej (ust. 2) nie pomaga, a po przyznaniu prawa grozi jego utrata (art. 29 ust. 1 pkt 3 lit. f). Nie wiadomo jednak, czy to błąd, czy świadoma zasada jednej nazwy we wszystkich państwach. Jeżeli Konwencja dopuszcza inną nazwę, gdy zagraniczna jest nieodpowiednia, ustawa wadliwie pomija wyjątek i sprawą warto się zająć. Trzeba wtedy też ocenić, czy Konwencja nie działa wprost, przed ustawą. Jeżeli wyjątku nie ma, odmowa ochrony jest skutkiem zamierzonym. Tekstu Konwencji nie ma w dane/.",
+   "uwaga_do_kontroli": "Kontrola podała treść art. 20 ust. 5 Konwencji UPOV jako pewną, choć nie ma jej w dane/, i nie zbadała, czy Konwencja może być stosowana wprost przed ustawą.",
+   "do_sprawdzenia": "Międzynarodowa konwencja o ochronie nowych odmian roślin (UPOV), akt z 1991 r., art. 20, zwłaszcza ust. 5: czy przewiduje wyjątek od jednolitej nazwy, gdy jest ona nieodpowiednia na terytorium danego państwa; a także tryb ratyfikacji Konwencji przez Polskę i możliwość jej bezpośredniego stosowania (art. 91 Konstytucji).",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli odmiana jest chroniona wyłącznym prawem pod określoną nazwą w innym państwie stowarzyszonym, to w Rzeczypospolitej Polskiej może być chroniona tylko pod tą samą nazwą.",
+     "akt": "DU/2003/1300",
+     "jednostka": "art. 9 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli nazwa odmiany jest nieodpowiednia, Centralny Ośrodek wyznacza hodowcy 14-dniowy termin podania na piśmie propozycji innej nazwy.",
+     "akt": "DU/2003/1300",
+     "jednostka": "art. 9 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nakaz używania nazwy zagranicznej wyklucza zmianę nazwy, której ustawa wymaga w art. 9 ust. 2 i art. 29 ust. 1 pkt 3 lit. f",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.673,
+ "proby": 1
+}

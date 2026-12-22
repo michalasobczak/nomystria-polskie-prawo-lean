@@ -1,0 +1,239 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2003/1143",
+ "tytul": "Ustawa z dnia 13 czerwca 2003 r. o zatrudnieniu socjalnym",
+ "raport": "analizy/DU_2003_1143.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2003_1143.md": "c5c8e0b6438f9e0fab8dc5db4bb259137a06cb364e8e11a3c7b22dbd15f8b94e",
+  "dane/ustawy/2003/2003-1143-o-zatrudnieniu-socjalnym.md": "badc1371bc784eed70bd48f052afa9dcf754420d6fdedce133296490ab1f285e",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2003_1143.json": "e24b163c4620c1d93d684bad94c6f348b867d25ea756f2816b7ebfbf5c247622"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "PPSA (DU/2002/1270) art. 3 § 2 pkt 4",
+   "uzasadnienie": "Luka jest rzeczywista. Art. 15 ust. 2 reguluje tylko pomyślny koniec okresu próbnego. Niepomyślny nie należy ani do zaprzestania programu (art. 13 ust. 4), ani do jego zakończenia (art. 13 ust. 5), choć program podpisano wcześniej (art. 12 ust. 4). Uczestnik traci dalsze zajęcia i świadczenie integracyjne (art. 15 ust. 4) bez kryteriów, formy rozstrzygnięcia i wskazanej skargi. Przy usunięciu za naruszenia ma decyzję i skargę (art. 13 ust. 4a i 4b). Skarga na inną czynność (art. 3 § 2 pkt 4 PPSA) jest możliwa, ale niepewna, zwłaszcza gdy Centrum prowadzi organizacja pozarządowa. Wątek ubezpieczenia jest słabszy: powstaje ono dopiero po 30 dniach programu (art. 73 pkt 13 lit. a ustawy zdrowotnej), czyli mniej więcej wtedy, gdy kończy się próba. Niejasne pozostaje jednak, czy program nadal trwa.",
+   "uwaga_do_kontroli": "Kontrola przyjęła argument o ubezpieczeniu zdrowotnym bez zauważenia, że powstaje ono dopiero po 30 dniach realizacji programu, czyli mniej więcej z końcem okresu próbnego.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Po pomyślnym zakończeniu okresu próbnego kierownik Centrum kwalifikuje uczestnika do uczestnictwa w zajęciach w Centrum",
+     "akt": "DU/2003/1143",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadkach, o których mowa w ust. 4 pkt 1 i 2, decyzję w sprawie zaprzestania realizacji programu podejmuje kierownik Centrum.",
+     "akt": "DU/2003/1143",
+     "jednostka": "art. 13 ust. 4a",
+     "zgodny": true
+    },
+    {
+     "tekst": "inne niż określone w pkt 1–3 akty lub czynności z zakresu administracji publicznej dotyczące uprawnień lub obowiązków wynikających z przepisów prawa",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "a) powstaje po upływie 30 dni od dnia rozpoczęcia realizacji indywidualnego",
+     "akt": "DU/2004/2135",
+     "jednostka": "art. 73 pkt 13 lit. a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niepomyślny okres próbny nie ma skutku prawnego, formy rozstrzygnięcia ani środka zaskarżenia",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 130 § 4",
+   "uzasadnienie": "Zarzut broni się w części. Status trwa 5 lat (art. 5 ust. 2), a art. 5a nie podaje terminu wniosku ani skutku jego złożenia przed upływem tego okresu. Decyzja przedłużająca zgodna z wnioskiem jest wykonalna od razu (art. 130 § 4 KPA), więc nie trzeba czekać na jej ostateczność. Przerwa grozi jednak, gdy wojewoda się spóźni albo gdy odmowę uchyli dopiero organ odwoławczy. Ponaglenie nie podtrzymuje statusu. Centrum może wtedy stracić podstawę refundacji świadczeń (art. 15 ust. 8), a ustawa nie mówi, co z uczestnikami w trakcie programu. Wczesny wniosek zmniejsza ryzyko, ale go nie usuwa. Propozycja wymaga korekty: podtrzymanie statusu aż do ostateczności decyzji obejmuje też odmowy zasadne.",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 130 § 4 KPA, który pozwala od razu wykonać decyzję zgodną z wnioskiem i zawęża problem do opóźnienia wojewody oraz wadliwej odmowy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Status Centrum nadaje się na okres 5 lat.",
+     "akt": "DU/2003/1143",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wojewoda, na wniosek instytucji tworzącej, może wydać decyzję o przedłużeniu statusu Centrum na okres, o którym mowa w art. 5 ust. 2",
+     "akt": "DU/2003/1143",
+     "jednostka": "art. 5a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzja podlega wykonaniu przed upływem terminu do wniesienia odwołania, jeżeli jest zgodna z żądaniem wszystkich stron",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 130 § 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Status Centrum może wygasnąć w toku postępowania o jego przedłużenie",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka istnieje, ale jest redakcyjna. W art. 8 ust. 3 brakuje słowa „sumy”, które jest w art. 10 ust. 4 i 5. Mnożenie liczby uczestników przez liczbę pracowników dałoby kwoty absurdalne. Wykładnia systemowa i celowościowa prowadzi do jednego rozsądnego wyniku: 50 % zasiłku razy łączna liczba osób. Dotacja jest fakultatywna, opiera się na porozumieniu z marszałkiem (art. 8 ust. 1) i obejmuje tylko pierwsze 3 miesiące, więc ryzyko realnego sporu jest małe. Słowo warto dopisać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie obniżyła wagę, ale mimo to uznała usterkę za istotną, choć sama stwierdziła, że wykładnia wyklucza wynik absurdalny.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "oraz liczby uczestników zajęć reintegracji zawodowej i społecznej prowadzonych w Centrum i liczby pracowników Centrum zatrudnionych na okres nie krótszy niż rok",
+     "akt": "DU/2003/1143",
+     "jednostka": "art. 8 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "oraz sumy liczby uczestników zajęć reintegracji zawodowej i społecznej prowadzonych w Centrum i liczby pracowników Centrum, według stanu na koniec miesiąca",
+     "akt": "DU/2003/1143",
+     "jednostka": "art. 10 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wzór dotacji na pierwsze 3 miesiące mnoży liczbę uczestników przez liczbę pracowników",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "ustawa o finansach publicznych (DU/2009/1240) art. 221 ust. 1 i 2",
+   "uzasadnienie": "Niespójność jest rzeczywista. Art. 10 ust. 1 pkt 1 dopuszcza dotacje z dochodów własnych każdej jednostki samorządu. Art. 10 ust. 4 każe jednak liczyć tę dotację dla Centrum organizacji pozarządowej według kwoty z uchwały rady gminy. Powiat i województwo takiej uchwały nie podejmą, a ust. 5 mówi już neutralnie o „organie właściwym”. Możliwe są dwa odczytania: wzór dotyczy tylko gmin albo należy go stosować odpowiednio do innych rad. Art. 221 ustawy o finansach publicznych daje ogólną podstawę dotacji, ale nie rozstrzyga, czy wzór z ust. 4 wiąże powiat. Skutkiem jest niepewność co do wysokości dotacji i ryzyko jej zakwestionowania. Dotyczy to węższej grupy, bo wspieranie Centrów jest wprost zadaniem gmin.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dotacji pochodzącej z dochodów własnych jednostek samorządu terytorialnego",
+     "akt": "DU/2003/1143",
+     "jednostka": "art. 10 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest ustalana jako iloczyn kwoty określonej uchwałą rady gminy",
+     "akt": "DU/2003/1143",
+     "jednostka": "art. 10 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "i określana corocznie przez organ właściwy jednostki samorządu terytorialnego",
+     "akt": "DU/2003/1143",
+     "jednostka": "art. 10 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "mogą otrzymywać z budżetu jednostki samorządu terytorialnego dotacje celowe na cele publiczne, związane z realizacją zadań tej jednostki",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 221 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wzór dotacji gminnej obejmuje dotacje wszystkich jednostek samorządu, ale odsyła tylko do uchwały rady gminy",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale tylko nazewnicza. Ustawa o wychowaniu w trzeźwości zna dziś gminny i wojewódzki program obejmujący także przeciwdziałanie narkomanii (art. 4 ust. 1 i art. 4¹ ust. 2). Art. 7, 8, 10 i 18 używają nazwy krótszej, a art. 4 ust. 2 pkt 11 nazwy, której nie ma w żadnej innej ustawie w zbiorze. Wiadomo jednak, o jaki program chodzi, bo gmina i województwo uchwalają po jednym programie tego rodzaju. Finansowanie Centrów jest też wprost zadaniem gminy realizowanym w tym programie (art. 4¹ ust. 1 pkt 7). Art. 4 ust. 2 pkt 11 dotyczy tylko informacji we wniosku. Nikt nie traci prawa ani pieniędzy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w tym ze środków określonych w gminnym programie profilaktyki i rozwiązywania problemów uzależnień oraz przeciwdziałania wykluczeniu społecznemu",
+     "akt": "DU/2003/1143",
+     "jednostka": "art. 4 ust. 2 pkt 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest prowadzona w postaci uchwalonego przez radę gminy gminnego programu profilaktyki i rozwiązywania problemów alkoholowych oraz przeciwdziałania narkomanii",
+     "akt": "DU/1982/230",
+     "jednostka": "art. 4¹ ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wspieranie zatrudnienia socjalnego przez organizowanie i finansowanie centrów integracji społecznej i klubów integracji społecznej.",
+     "akt": "DU/1982/230",
+     "jednostka": "art. 4¹ ust. 1 pkt 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa odsyła do programów profilaktyki pod nazwami, których ustawa o wychowaniu w trzeźwości już nie używa",
+   "waga_s003": "niska"
+  },
+  "Z6": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 65 § 1",
+   "uzasadnienie": "Rozbieżność słów istnieje, ale skutek jest znikomy. Art. 4 ust. 1 mówi o „siedzibie Centrum”, a art. 5 ust. 1 o „miejscu funkcjonowania Centrum”. Organ, który wydaje decyzję, wskazuje jednoznacznie art. 5 ust. 1. Siedzibę Centrum można rozsądnie rozumieć jako miejsce jego działania, bo siedzibę instytucji tworzącej ustawa nazywa osobno (art. 4 ust. 2 pkt 1). Jeżeli wniosek trafi do niewłaściwego wojewody, ten musi go niezwłocznie przekazać (art. 65 § 1 KPA). Wnioskodawca traci najwyżej trochę czasu, i to tylko w sprawach międzywojewódzkich. Wyrażenie warto ujednolicić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną mimo niskiej wagi i nie rozważyła, że siedzibę Centrum można rozumieć jako miejsce jego funkcjonowania.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "instytucja tworząca składa do wojewody właściwego ze względu na siedzibę Centrum.",
+     "akt": "DU/2003/1143",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Status Centrum nadaje wojewoda właściwy ze względu na miejsce funkcjonowania Centrum",
+     "akt": "DU/2003/1143",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli organ administracji publicznej, do którego podanie wniesiono, jest niewłaściwy w sprawie, niezwłocznie przekazuje je do organu właściwego",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 65 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wniosek o status Centrum trafia do wojewody „siedziby”, a status nadaje wojewoda „miejsca funkcjonowania”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 0.807,
+ "proby": 1
+}

@@ -1,0 +1,175 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2004/76",
+ "tytul": "Ustawa z dnia 18 grudnia 2003 r. o krajowym systemie ewidencji producentów, ewidencji gospodarstw rolnych oraz ewidencji wniosków o przyznanie płatności",
+ "raport": "analizy/DU_2004_76.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2004_76.md": "4ffc81d037c57df96417955305079f7735b8d73185cd18ee028ffa2b725ac8cd",
+  "dane/ustawy/2004/2004-0076-o-krajowym-systemie-ewidencji-producentow-ewidencji-gospodarstw-rolnych-oraz-ewi.md": "a50bef9fe88fdb5ad3ac1e905f25b8f0dda04d603d71d55b3d0366ad6023d025",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2004_76.json": "8917398bb76c6fc572702681633d2fe79157a04131748ee327bb2c6d89223cd4"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 155 i art. 162 § 1 pkt 1",
+   "uzasadnienie": "Zasadna. Art. 10a i art. 14a ust. 1 przewidują sprawy o wykreślenie kończone decyzją, ale ustawa nie podaje przesłanek ani tego, czy organ może działać z urzędu. Art. 10a mówi o „wnioskodawcy”, co wskazuje na tryb wnioskowy, lecz nie rozstrzyga reszty. Art. 14 ust. 3 dotyczy zmiany danych, nie usunięcia podmiotu. KPA pomaga częściowo: art. 155 wymaga zgody strony, a art. 162 § 1 pkt 1 bezprzedmiotowości i oceny interesu. Przy zgodnym wniosku producenta to zwykle wystarczy. Niepewność zostaje, gdy producent zmarł, przestał istnieć albo sprzeciwia się wykreśleniu. Wpis ma znaczenie, bo od niego zależy udział w mechanizmach Agencji (art. 5 ust. 5). Producent nie wie, kiedy może go stracić, a organ nie ma jasnej podstawy odmowy lub wykreślenia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Właściwy w sprawach dotyczących wpisu do ewidencji producentów i wykreślenia z tej ewidencji jest kierownik biura powiatowego Agencji",
+     "akt": "DU/2004/76",
+     "jednostka": "art. 10a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po zakończeniu postępowań w sprawach dotyczących wpisu do ewidencji producentów oraz wykreślenia z tej ewidencji ostatecznymi decyzjami administracyjnymi",
+     "akt": "DU/2004/76",
+     "jednostka": "art. 14a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "mogą uczestniczyć podmioty wpisane do ewidencji producentów",
+     "akt": "DU/2004/76",
+     "jednostka": "art. 5 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "stała się bezprzedmiotowa, a stwierdzenie wygaśnięcia takiej decyzji nakazuje przepis prawa albo gdy leży to w interesie społecznym lub w interesie strony",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 162 § 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa przewiduje sprawy o „wykreślenie z ewidencji producentów”, ale nie określa przesłanek, trybu ani inicjatora wykreślenia",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna w części. Art. 10 obejmuje wszystkie dane systemu, a termin liczy od rejestracji bliżej nieokreślonego „wniosku”. Dla systemu identyfikacji działek i systemu monitorowania obszarów (art. 4 pkt 3a i 3b) nie wskazuje to jasnego początku terminu. Dla czynnego producenta wniosek o wpis dałby wynik absurdalny, więc tu wykładnia pomoże. Realny kłopot dotyczy zwrotu płatności: przedawnienie należności biegnie według Ordynacji podatkowej i może się przerwać (art. 29 ust. 7 ustawy o ARiMR), a art. 10 nie przedłuża przechowywania na czas sporu. Scenariusz utraty dowodów jest jednak przesadzony, bo art. 10 nie nakazuje wprost usunięcia danych i można go czytać jako okres minimalny. Pozostaje niepewność, jak długo wolno trzymać dane rolników i dowody. Prawo UE wpłynie na treść poprawki, nie na istnienie wady.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie rozważyła odczytania art. 10 jako okresu minimalnego, które osłabia scenariusz utraty dowodów.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przechowuje się przez okres 5 lat, licząc od dnia 1 stycznia roku następującego po roku, w którym wniosek został zarejestrowany w systemie",
+     "akt": "DU/2004/76",
+     "jednostka": "art. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "dokumentacji związanej z prowadzeniem ewidencji i systemów, o których mowa w pkt 1–3b",
+     "akt": "DU/2004/76",
+     "jednostka": "art. 4 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "postępowania w sprawie zwrotu nienależnie wypłaconych płatności",
+     "akt": "DU/2004/76",
+     "jednostka": "art. 5 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "bieg terminu przedawnienia tych należności ulega przerwaniu także wskutek doręczenia dłużnikowi upomnienia",
+     "akt": "DU/2008/634",
+     "jednostka": "art. 29 ust. 7 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin przechowywania z art. 10 jest liczony od rejestracji „wniosku”, choć obejmuje wszystkie dane systemu, także niezwiązane z żadnym wnioskiem",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Nowe brzmienie art. 18 ustawy o informatyzacji, które wejdzie w życie 23.02.2027 r., nie ma punktów, więc odesłanie do „art. 18 pkt 1” straci dokładny adres. Skutek jest znikomy. Nadal będzie istnieć upoważnienie w art. 18, a formaty danych znajdą się wśród spraw, które ma objąć rozporządzenie (art. 13 ust. 1 pkt 1 lit. c). Zwykła wykładnia prowadzi więc do jednego wyniku: chodzi o przepisy o formatach wydane na podstawie art. 18. Nikt nie traci prawa ani terminu, a sprawa dotyczy technicznego zapisu kopii akt. Takie samo odesłanie jest w sześciu innych ustawach, w tym w KPA, więc najlepiej poprawić je zbiorczo. Przepisy przejściowe nowelizacji mogą wadę najwyżej dodatkowo osłabić.",
+   "uwaga_do_kontroli": "Werdykt „niepewne” był zbędny, bo przyszłe brzmienie art. 13 i art. 18 jest w dane/ i wystarcza do oceny; słusznie natomiast obniżono wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w formatach danych określonych w przepisach wydanych na podstawie art. 18 pkt 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne",
+     "akt": "DU/2004/76",
+     "jednostka": "art. 14a ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada Ministrów określi, w drodze rozporządzenia, szczegółowe sposoby realizacji obowiązków, o których mowa w art. 13 ust. 1 pkt 1 i 2 oraz art. 14 ust. 1",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 18 (brzmienie od 23.02.2027 r.)",
+     "zgodny": true
+    },
+    {
+     "tekst": "określających formaty danych oraz protokoły komunikacyjne",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 13 ust. 1 pkt 1 lit. c (brzmienie od 23.02.2027 r.)",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Od 23 lutego 2027 r. odesłanie do „art. 18 pkt 1” ustawy o informatyzacji stanie się martwe",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna redakcyjnie, ale drobna. Art. 7 ust. 3 wymienia producenta, pełnomocnika i członka organizacji producentów. Pomija małżonka, współposiadacza, wspólnika spółki cywilnej i osobę uprawnioną do reprezentacji, choć przepisy o nich zastrzegają ust. 3. Zastrzeżenie przy małżonku, współposiadaczach i wspólnikach ma sens tylko wtedy, gdy ust. 3 stosuje się także do nich. Inaczej byłoby puste, a racjonalnemu ustawodawcy nie przypisuje się zbędnych słów. Wykładnia daje więc jeden rozsądny wynik: zamiast numeru PESEL wpisuje się numer paszportu lub innego dokumentu tożsamości. Organ nie ma powodu żądać numeru, którego cudzoziemiec nie posiada, ani odmawiać z tego powodu wpisu. Blokada wpisu opisana w znalezisku jest teoretyczna. Katalog warto uzupełnić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie potwierdziła niespójność i obniżyła wagę, ale uznała sprawę za istotną, choć samo zastrzeżenie „z zastrzeżeniem ust. 3” prowadzi do jednego rozsądnego wyniku.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "małżonka producenta, z zastrzeżeniem ust. 3",
+     "akt": "DU/2004/76",
+     "jednostka": "art. 7 ust. 1a pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wspólników będących osobami fizycznymi, z zastrzeżeniem ust. 3",
+     "akt": "DU/2004/76",
+     "jednostka": "art. 7 ust. 1b pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli producentem, pełnomocnikiem lub członkiem organizacji producentów jest osoba fizyczna nieposiadająca obywatelstwa polskiego",
+     "akt": "DU/2004/76",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zastrzeżenie „z zastrzeżeniem ust. 3” odsyła do przepisu, który nie obejmuje osób, których dotyczy",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.702,
+ "proby": 1
+}

@@ -1,0 +1,245 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2003/789",
+ "tytul": "Ustawa z dnia 28 marca 2003 r. o transporcie kolejowym",
+ "raport": "analizy/DU_2003_789.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2003_789.md": "2adb9fc69d07ed603c89417d1017b1976d4ae47218a3e3fe4ddd536007548548",
+  "dane/ustawy/2003/2003-0789-o-transporcie-kolejowym.md": "aeeb5f06a6547b8f049d9e9168a872381de2546328fd9e836146c67d62ac99df",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2003_789.json": "75339df6738f4a5ce4e0de3dd36d7c58ff57cd12e668f4a8814538f87ee22774"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2003/789 art. 22a ust. 11 pkt 11 i art. 22b ust. 21 pkt 6 (tylko odrębne rejestry licencji i świadectw maszynistów)",
+   "uzasadnienie": "Luka jest rzeczywista. Art. 25x ust. 1 obejmuje cztery grupy osób, a ust. 5 podaje okres przechowywania tylko dla dwóch grup kandydatów na maszynistów. Dla prowadzących pojazdy kolejowe i kandydatów na nich okresu nie ma, choć rejestr zawiera dane z orzeczeń zdrowotnych (ust. 2 pkt 1 lit. g). Dla maszynistów wynik jest niejasny. Upoważnienia do rejestru licencji i rejestru świadectw wprost obejmują okres przechowywania danych (art. 22a ust. 11 pkt 11, art. 22b ust. 21 pkt 6). Upoważnienie do rejestru krajowego (art. 25y ust. 6 pkt 1) mówi tylko o sposobie usuwania danych. Rozporządzenie nie może więc bezpiecznie uzupełnić tego braku. Usuwanie na wniosek podmiotu wprowadzającego dane (art. 25y ust. 5) nie wyznacza terminu. Skutek dotyka wszystkich osób wpisanych do rejestru spoza grup z ust. 5.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła upoważnienia z art. 22a ust. 11 pkt 11 i art. 22b ust. 21 pkt 6, które obejmują okres przechowywania danych w rejestrach źródłowych i przez porównanie potwierdzają lukę w art. 25y ust. 6.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) przez okres 2 lat od dnia ukończenia szkolenia na licencję maszynisty – w przypadku osób, o których mowa w art. 13 ust. 1a pkt 1b lit. a;",
+     "akt": "DU/2003/789",
+     "jednostka": "art. 25x ust. 5 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) sposób prowadzenia rejestru, o którym mowa w art. 25x ust. 1, oraz jego aktualizacji, w tym wprowadzania, zmiany, udostępniania i usuwania danych,",
+     "akt": "DU/2003/789",
+     "jednostka": "art. 25y ust. 6 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "11) warunki, sposób prowadzenia rejestru licencji maszynistów, zakres danych w nim ujętych oraz okres ich przechowywania",
+     "akt": "DU/2003/789",
+     "jednostka": "art. 22a ust. 11 pkt 11",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak ustawowego okresu przechowywania danych maszynistów i prowadzących pojazdy kolejowe w krajowym rejestrze",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2003/789 art. 22 ust. 2e oraz art. 22b ust. 7e",
+   "uzasadnienie": "Kolizja jest rzeczywista, ale skutki są łagodniejsze, niż podano. Czasowa niezdolność stwierdzona w badaniu okresowym oznacza nieuzyskanie orzeczenia, więc licencja traci ważność z mocy prawa (art. 22 ust. 2c). Ten sam stan nakazuje jednak zawieszenie decyzją i pozwala licencję przywrócić (ust. 6 i 6a). Można odnieść ust. 2c tylko do braku badania, ale tekst tego nie mówi. Maszynista nie wie, czy czeka go przywrócenie, czy nowy wniosek. Nie broni się teza o ponownym szkoleniu: ust. 2 pkt 6 wymaga egzaminu w 24 miesiące od szkolenia, a ten warunek dawny posiadacz już spełnił. Odesłanie w ust. 6a do ust. 5 jest poprawne. Problem ogranicza ust. 2e, a pracodawca i tak nie może dopuścić do pracy maszynisty bez orzeczenia (art. 22b ust. 7e).",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała kolizję, ale nie sprawdziła tezy o konieczności ponownego szkolenia i pominęła art. 22b ust. 7e, który osłabia zarzut braku zawiadomienia pracodawcy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku nieuzyskania orzeczenia lekarskiego licencja maszynisty traci ważność.",
+     "akt": "DU/2003/789",
+     "jednostka": "art. 22 ust. 2c",
+     "zgodny": true
+    },
+    {
+     "tekst": "6. Prezes UTK, w drodze decyzji, zawiesza licencję maszynisty osobie, która przestała czasowo spełniać warunki określone w ust. 2 pkt 4.",
+     "akt": "DU/2003/789",
+     "jednostka": "art. 22 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "6) zdała egzamin na licencję maszynisty niepóźniej niż w terminie 24 miesięcy od dnia ukończenia szkolenia, o którym mowa w pkt 5.",
+     "akt": "DU/2003/789",
+     "jednostka": "art. 22 ust. 2 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "7e. Przewoźnicy kolejowi i zarządcy nie mogą dopuścić do pracy na stanowisku maszynisty osoby bez aktualnego orzeczenia lekarskiego",
+     "akt": "DU/2003/789",
+     "jednostka": "art. 22b ust. 7e",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Utrata ważności licencji maszynisty z mocy prawa (art. 22 ust. 2c) koliduje z trybem zawieszania i przywracania licencji (ust. 6 i 6a)",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1960/168 art. 28 w zw. z DU/2003/789 art. 13a ust. 1",
+   "uzasadnienie": "Usterka jest tylko terminologiczna. Art. 23h używa nazwy zezwolenia, którą ustawa stosuje dziś do podsystemów stałych (art. 13 ust. 2 pkt 1), a pojazdy dostają zezwolenie na wprowadzenie do obrotu (art. 23b). Przepis mówi jednak o dysponencie, a ten z definicji dotyczy wyłącznie pojazdu (art. 4 pkt 6b). Wiąże też skutek z wpisem do EVR, do którego trzeba mieć ważne zezwolenie na wprowadzenie do obrotu (art. 23a ust. 2 pkt 1). Rozsądna wykładnia daje więc jeden wynik: nowy dysponent wstępuje w prawa z zezwolenia dotyczącego pojazdu. Ponadto art. 23fa ust. 8 daje środek podmiotowi „posiadającemu” zezwolenie, a nie temu, który je „uzyskał”. W postępowaniu przed Prezesem UTK nowego dysponenta chroni też art. 28 KPA. Nazwę warto poprawić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola uznała błąd nazwy za istotną lukę, choć definicja dysponenta i warunki wpisu do EVR prowadzą do jednej rozsądnej wykładni art. 23h.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 23h. W przypadku zmiany dysponenta nowy dysponent wstępuje w prawa i obowiązki podmiotu, który uzyskał zezwolenie na dopuszczenie do eksploatacji, z chwilą wpisania go do europejskiego rejestru pojazdów kolejowych (EVR) jako dysponenta.",
+     "akt": "DU/2003/789",
+     "jednostka": "art. 23h",
+     "zgodny": true
+    },
+    {
+     "tekst": "6b) dysponent – podmiot będący właścicielem pojazdu kolejowego lub posiadający prawo do korzystania z niego jako środka transportu",
+     "akt": "DU/2003/789",
+     "jednostka": "art. 4 pkt 6b",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) posiadania ważnego zezwolenia na wprowadzenie pojazdu kolejowego do obrotu;",
+     "akt": "DU/2003/789",
+     "jednostka": "art. 23a ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 28. Stroną jest każdy, czyjego interesu prawnego lub obowiązku dotyczy postępowanie albo kto żąda czynności organu ze względu na swój interes prawny lub obowiązek.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 28",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Sukcesja nowego dysponenta (art. 23h) odsyła do „zezwolenia na dopuszczenie do eksploatacji”, którego obecnie nie wydaje się dla pojazdów",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut nieokreśloności broni się w istotnej części. Art. 66 ust. 2aa pkt 2 pozwala karać do 5000 euro za dzień zwłoki w wykonaniu wyroku, ale zakres wyroków opisuje przez art. 29 ust. 1, który tylko wyjaśnia, na czym polega udostępnianie infrastruktury. Można go odczytać jako sprawy przydzielania zdolności przepustowej, lecz nie wiadomo, czy obejmuje umowy z art. 30d i cennik z art. 33 ust. 15, choć te sprawy także trafiają do sądu (art. 13b ust. 2). Odesłanie do ust. 2 i 3 jest czytelne, ale oznacza karę dzienną za niezapłacenie kary, mimo że służy temu egzekucja (art. 66 ust. 4). Zarządca lub przewoźnik nie może więc pewnie ustalić, kiedy grozi mu sankcja. Przypadki będą rzadkie, a kara jest fakultatywna, lecz może być dotkliwa.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie rozważyła, że art. 29 ust. 1 wylicza czynności udostępniania i może wskazywać część spraw, więc niejasny jest zakres odesłania, a nie całe odesłanie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) wyroków sądowych w sprawach, o których mowa w ust. 2 i 3 oraz w art. 29 ust. 1.",
+     "akt": "DU/2003/789",
+     "jednostka": "art. 66 ust. 2aa pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 29. 1. Udostępnianie infrastruktury kolejowej polega na:",
+     "akt": "DU/2003/789",
+     "jednostka": "art. 29 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "4. Kary pieniężne podlegają ściągnięciu w trybie przepisów o postępowaniu egzekucyjnym w administracji w zakresie egzekucji obowiązków o charakterze pieniężnym i stanowią dochód budżetu państwa.",
+     "akt": "DU/2003/789",
+     "jednostka": "art. 66 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niejasny zakres kary za zwłokę w wykonaniu „wyroków sądowych w sprawach, o których mowa w ust. 2 i 3 oraz w art. 29 ust. 1”",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność słów istnieje, ale prawie nic z niej nie wynika. Art. 16e ust. 6 pkt 5 nakazuje odmowę, gdy wartość sporu jest wyższa albo niższa od progów. Art. 16g pkt 4 mówi o progach, których przekroczenie „uprawnia” do odmowy. O obowiązku odmowy i o progu dolnym rozstrzyga przepis merytoryczny ustawy, a upoważnienie służy tylko do ustalenia wysokości progów. Skoro art. 16e ust. 6 pkt 5 wprost odsyła do progów z rozporządzenia, wyższych i niższych, określenie progu dolnego mieści się w upoważnieniu. Pasażer, któremu odmówiono, traci tylko dostęp do polubownego trybu. Brzmienie art. 16g pkt 4 można dostosować przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "5) wartość przedmiotu sporu pasażerskiego jest wyższa albo niższa od progów finansowych określonych w przepisach wykonawczych wydanych na podstawie art. 16g;",
+     "akt": "DU/2003/789",
+     "jednostka": "art. 16e ust. 6 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) wysokość progów finansowych wartości przedmiotu sporu, których przekroczenie uprawnia Rzecznika do odmowy rozpatrzenia sporu pasażerskiego,",
+     "akt": "DU/2003/789",
+     "jednostka": "art. 16g pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obligatoryjna odmowa rozpatrzenia sporu przez Rzecznika Praw Pasażera Kolei (art. 16e ust. 6) a delegacja, według której progi „uprawniają” do odmowy (art. 16g pkt 4)",
+   "waga_s003": "niska"
+  },
+  "Z6": {
+   "zasadna": "NIE",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "bledne_odczytanie",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Tekst nie dowodzi błędnego odesłania. Art. 47 ust. 2 mówi, że licencja jest bezterminowa, z zastrzeżeniem art. 49a ust. 3, czyli przepisu o jej cofnięciu. To ma sens: licencja trwa bez terminu, chyba że Prezes UTK ją cofnie. Zastrzeżenie nie jest pełne, bo cofnięcie przewiduje też art. 47 ust. 5, ale to nie czyni go błędnym. Licencja tymczasowa jest osobnym rodzajem licencji, co pokazuje art. 50 ust. 1, który wymienia ją obok licencji. Jej ważność do 6 miesięcy określa wprost art. 49a ust. 2 jako przepis szczególny. Przedsiębiorca nie może więc skutecznie twierdzić, że licencja tymczasowa jest bezterminowa. Nikt nie traci prawa ani pewności co do terminu.",
+   "uwaga_do_kontroli": "Kontrola uznała niepełne zastrzeżenie za błędne odesłanie i pominęła art. 50 ust. 1, który traktuje licencję tymczasową jako odrębną od licencji.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2. Licencję wydaje się na czas nieokreślony, z zastrzeżeniem art. 49a ust. 3.",
+     "akt": "DU/2003/789",
+     "jednostka": "art. 47 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Prezes UTK cofa licencję, jeżeli przedsiębiorca:",
+     "akt": "DU/2003/789",
+     "jednostka": "art. 49a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Licencja tymczasowa jest ważna niedłużej niż przez 6 miesięcy od dnia doręczenia decyzji w przedmiocie jej udzielenia.",
+     "akt": "DU/2003/789",
+     "jednostka": "art. 49a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 50. 1. Za udzielenie licencji i licencji tymczasowej pobiera się opłatę",
+     "akt": "DU/2003/789",
+     "jednostka": "art. 50 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Licencja „na czas nieokreślony, z zastrzeżeniem art. 49a ust. 3”, choć ograniczenie czasowe (licencja tymczasowa) przewiduje art. 49a ust. 2 i 4",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.5,
+ "koszt_usd": 1.143,
+ "proby": 1
+}

@@ -2,26 +2,26 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 83. Ocenione problemy: 383.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 383.
+- Ustawy z wynikiem: 93. Ocenione problemy: 432.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 432.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 228 | 60% |
-| drobna | 146 | 38% |
-| sprawdzić poza korpusem | 1 | 0% |
-| odrzucić | 8 | 2% |
+| rozpatrzyć | 254 | 59% |
+| drobna | 166 | 38% |
+| sprawdzić poza korpusem | 2 | 0% |
+| odrzucić | 10 | 2% |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 228 |
-| mala waga | 118 |
-| rozwiazuje wykladnia | 29 |
+| realny skutek | 254 |
+| mala waga | 132 |
+| rozwiazuje wykladnia | 36 |
 | pokryte innym przepisem | 4 |
-| bledne odczytanie | 1 |
-| zalezy od innego aktu | 1 |
+| bledne odczytanie | 2 |
+| zalezy od innego aktu | 2 |
 | przepis wygasly | 1 |
 | celowy wybor ustawodawcy | 1 |
 
@@ -29,11 +29,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 206 |
-| trafna | 120 |
-| nietrafna | 57 |
+| powierzchowna | 233 |
+| trafna | 134 |
+| nietrafna | 65 |
 
-## Problemy do rozpatrzenia (228)
+## Problemy do rozpatrzenia (254)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -149,17 +149,43 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2009/417](DU_2009_417.md) Z4 | Komisja Odwoławcza traci skład z upływem kadencji, bez reguły ciągłości |
 | średnia | [DU/2008/1570](DU_2008_1570.md) Z4 | Oświadczenie o postępowaniu cywilnym we wniosku o świadczenie kompensacyjne jest albo puste, albo surowsze niż przesłanka odmowy |
 | średnia | [DU/2008/1570](DU_2008_1570.md) Z5 | Termin zapłaty kary pieniężnej liczony od „wydania” decyzji, choć decyzja wiąże i jest wykonalna od doręczenia |
+| średnia | [DU/2006/1200](DU_2006_1200.md) Z2 | Kara z art. 35a pkt 11 nie obejmuje producentów pojazdów i salonów sprzedaży, na których art. 9ca ust. 2 nakłada obowiązki |
+| średnia | [DU/2006/1200](DU_2006_1200.md) Z3 | Wymagania jakościowe dla peletu i brykietu z biomasy (art. 3b–3d) nie mają zakazu, sankcji ani metod badań |
+| średnia | [DU/2006/1077](DU_2006_1077.md) Z1 | Mała SCE założona przez osoby fizyczne nie może spełnić wymogu art. 11 ust. 1 pkt 1 przy zgłoszeniu do rejestru |
+| średnia | [DU/2006/1077](DU_2006_1077.md) Z3 | Tryb wyboru przedstawicieli pracowników do rady nadzorczej albo administrującej SCE odsyła do „zakładów” w rozumieniu definicji i do nieistniejących regulaminów |
+| średnia | [DU/2006/1077](DU_2006_1077.md) Z4 | Środek przeciw nadużyciom (art. 100) nie działa w SCE, w której nie powołano organu przedstawicielskiego |
+| średnia | [DU/2005/1485](DU_2005_1485.md) Z1 | Kontrola podmiotu prowadzącego leczenie substytucyjne nie ma wykonawcy ani trybu, a podstawa cofnięcia zezwolenia odsyła do dokumentu, którego ten tryb nie przewiduje |
+| średnia | [DU/2005/1485](DU_2005_1485.md) Z3 | Przepadek środków posiadanych bez uprawnienia orzeka „sąd”, ale ustawa nie wskazuje sądu ani trybu postępowania |
+| średnia | [DU/2005/1485](DU_2005_1485.md) Z4 | Przedsiębiorca, którego substancję wpisano do wykazu nowych substancji psychoaktywnych, ma termin na złożenie wniosku, ale ustawa nie określa statusu jego działalności do czasu wydania zezwolenia |
+| średnia | [DU/2005/1399](DU_2005_1399.md) Z2 | Niezłożenie okresowego operatu uzdrowiskowego nie wywołuje żadnego skutku |
+| średnia | [DU/2005/1399](DU_2005_1399.md) Z4 | Przepis chroniący prawa nabyte odsyła do nieistniejącej jednostki „art. 38 ust. 1 pkt 1 lit. b” |
 | średnia | [DU/2004/880](DU_2004_880.md) Z1 | Park narodowy może zostać bez organu: zastępstwo dyrektora działa tylko po odwołaniu i najwyżej przez 6 miesięcy |
 | średnia | [DU/2004/880](DU_2004_880.md) Z2 | Brak skutku nieprzeprowadzenia oględzin w procedurze zgłoszenia usunięcia drzewa |
 | średnia | [DU/2004/880](DU_2004_880.md) Z3 | Nieoznaczony mechanizm waloryzacji maksymalnej opłaty za wstęp do parku narodowego i rezerwatu |
 | średnia | [DU/2004/287](DU_2004_287.md) Z1 | Zawieszenie kierownika inspektoratu nie ma górnej granicy czasu i nie wymaga wszczęcia postępowania |
 | średnia | [DU/2004/287](DU_2004_287.md) Z4 | Wpis wyrobu do diagnostyki in vitro do wykazu, odmowa wpisu i skreślenie nie mają formy prawnej ani trybu, choć od nich zależy dopuszczenie wyrobu do obrotu |
 | średnia | [DU/2004/287](DU_2004_287.md) Z5 | Obowiązek zgłoszenia „dostarczenia zwierząt, produktów lub czynników chorobotwórczych” nie ma określonego zakresu przedmiotowego ani sankcji |
+| średnia | [DU/2004/95](DU_2004_95.md) Z1 | Przeniesienie członkostwa lekarza do innej izby obowiązkowo kończy byt prowadzonego przez niego zakładu |
+| średnia | [DU/2004/95](DU_2004_95.md) Z2 | Kolizja obowiązkowego skreślenia zakładu po śmierci lekarza z zarządem sukcesyjnym |
+| średnia | [DU/2004/95](DU_2004_95.md) Z3 | Wymóg wpisu do CEIDG albo KRS wyklucza z ewidencji część podmiotów, które ustawa dopuszcza do prowadzenia zakładu |
+| średnia | [DU/2004/76](DU_2004_76.md) Z1 | Ustawa przewiduje sprawy o „wykreślenie z ewidencji producentów”, ale nie określa przesłanek, trybu ani inicjatora wykreślenia |
+| średnia | [DU/2004/76](DU_2004_76.md) Z2 | Termin przechowywania z art. 10 jest liczony od rejestracji „wniosku”, choć obejmuje wszystkie dane systemu, także niezwiązane z żadnym wnioskiem |
 | średnia | [DU/2003/1568](DU_2003_1568.md) Z2 | Obowiązek powiadomienia o powrocie zabytku odsyła do pozwolenia na stały wywóz, a pomija jednorazowe pozwolenie na czasowy wywóz |
 | średnia | [DU/2003/1568](DU_2003_1568.md) Z3 | Nowe pozwolenie na wydobycie wielkogabarytowego zabytku ruchomego (art. 36 ust. 1 pkt 13) nie ma uprawnionego wnioskodawcy ani środków reakcji na działanie bez pozwolenia |
 | średnia | [DU/2003/1568](DU_2003_1568.md) Z4 | Organ odwoławczy dla nowego pozwolenia dyrektora urzędu morskiego na poszukiwania (art. 36 ust. 1b) nie jest wskazany w art. 93 ust. 2 |
+| średnia | [DU/2003/1300](DU_2003_1300.md) Z1 | Obowiązkowe cofnięcie licencji przymusowej także wtedy, gdy licencjobiorca nie dostał materiału siewnego od hodowcy |
+| średnia | [DU/2003/1300](DU_2003_1300.md) Z3 | Brak trybu unieważnienia prawa przyznanego wbrew art. 4 albo osobie nieuprawnionej, adekwatnego do 25–30 lat ochrony |
+| średnia | [DU/2003/1143](DU_2003_1143.md) Z1 | Niepomyślny okres próbny nie ma skutku prawnego, formy rozstrzygnięcia ani środka zaskarżenia |
+| średnia | [DU/2003/1143](DU_2003_1143.md) Z2 | Status Centrum może wygasnąć w toku postępowania o jego przedłużenie |
+| średnia | [DU/2003/1143](DU_2003_1143.md) Z4 | Wzór dotacji gminnej obejmuje dotacje wszystkich jednostek samorządu, ale odsyła tylko do uchwały rady gminy |
+| średnia | [DU/2003/789](DU_2003_789.md) Z1 | Brak ustawowego okresu przechowywania danych maszynistów i prowadzących pojazdy kolejowe w krajowym rejestrze |
+| średnia | [DU/2003/789](DU_2003_789.md) Z2 | Utrata ważności licencji maszynisty z mocy prawa (art. 22 ust. 2c) koliduje z trybem zawieszania i przywracania licencji (ust. 6 i 6a) |
+| średnia | [DU/2003/789](DU_2003_789.md) Z4 | Niejasny zakres kary za zwłokę w wykonaniu „wyroków sądowych w sprawach, o których mowa w ust. 2 i 3 oraz w art. 29 ust. 1” |
 | średnia | [DU/2003/717](DU_2003_717.md) Z2 | Zarządzenie zastępcze wojewody z art. 13k ust. 2 nie ma trybu i stoi w kolizji z wymogiem zgodności z planem ogólnym |
 | średnia | [DU/2002/1673](DU_2002_1673.md) Z1 | Współpracujący z przedsiębiorcą na „uldze na start” płacą składkę wypadkową, ale ustawa nie zna ich wypadku przy pracy |
+| średnia | [DU/2002/1301](DU_2002_1301.md) Z1 | Brak organu właściwego wobec przedsiębiorców niebędących spółkami ani przedsiębiorstwami państwowymi i martwe odesłanie do uchylonego pkt 4 |
+| średnia | [DU/2002/1301](DU_2002_1301.md) Z2 | Przepis karny nie obejmuje reglamentacji towarów konsumpcyjnych innych niż żywność |
+| średnia | [DU/2002/1301](DU_2002_1301.md) Z3 | Ustawa nie określa chwili ani skutków ustania stanu wojennego po uchyleniu rozporządzenia przez Sejm |
 | średnia | [DU/2002/556](DU_2002_556.md) Z1 | Polscy członkowie zespołów i rad działających według prawa innego państwa nie są wyraźnie objęci ochroną z art. 37 |
 | średnia | [DU/2002/556](DU_2002_556.md) Z2 | Ustawa nie określa początku kadencji rady, jej działania po upływie kadencji ani trybu wyłonienia rady następnej kadencji |
 | średnia | [DU/2002/556](DU_2002_556.md) Z3 | Brak trybu uzupełniania składu rady po wygaśnięciu członkostwa w trakcie kadencji |
