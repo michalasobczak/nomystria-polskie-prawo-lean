@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/1198",
+ "tytul": "Ustawa z dnia 6 września 2001 r. o dostępie do informacji publicznej.",
+ "raport": "analizy/DU_2001_1198.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_1198.md": "162d90e36476dfe03fd501ca7b9792bc23bbae521ad4156fc3a49e2b87abc396",
+  "dane/ustawy/2001/2001-1198-o-dostepie-do-informacji-publicznej.md": "af17ad00d082bdf53ad892e82b46adf352af40fef5c2f44983e9616dae71789b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_1198.json": "0a273822b08a4df12f4fc4c0b7c451ce968cdf7ee1608e0514f42fdb54a418fa"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2009/1240 art. 60 pkt 7 i art. 61 ust. 1 (tylko należności jednostek budżetowych); DU/2002/1270 art. 3 § 2 pkt 4 (skarga na czynność)",
+   "uzasadnienie": "Zasadna w części. Nietrafna jest teza o zawieszeniu sprawy: art. 15 ust. 2 każe udostępnić informację po 14 dniach, a zapłaty nie stawia jako warunku. Przesadzona jest też teza o braku tytułu do opłaty: daje go art. 15 ust. 1, a dochody jednostek budżetowych z odrębnych ustaw obejmują art. 60 pkt 7 i art. 61 ustawy o finansach publicznych. Zostaje realna luka: brak terminu zapłaty, formy ustalenia opłaty i wyraźnego środka na jej zawyżenie. Podmioty spoza sektora budżetowego nie mają też wskazanego trybu dochodzenia opłaty. Podmiot, który czeka na wpłatę, ryzykuje skargę na bezczynność i zarzut z art. 23, a wnioskodawca może wycofać wniosek z obawy przed kosztem. Proponowane umorzenie za brak zapłaty ograniczałoby dostęp, więc wymaga odrębnej decyzji ustawodawcy.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi lukę, ale pomija art. 60 i 61 ustawy o finansach publicznych oraz to, że tekst art. 15 ust. 2 nakazuje udostępnienie bez względu na zapłatę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Udostępnienie informacji zgodnie z wnioskiem następuje po upływie 14 dni od dnia powiadomienia wnioskodawcy, chyba że wnioskodawca dokona w tym terminie zmiany wniosku w zakresie sposobu lub formy udostępnienia informacji albo wycofa wniosek.",
+     "akt": "DU/2001/1198",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "podmiot ten może pobrać od wnioskodawcy opłatę w wysokości odpowiadającej tym kosztom.",
+     "akt": "DU/2001/1198",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "dochody pobierane przez państwowe i samorządowe jednostki budżetowe na podstawie odrębnych ustaw;",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 60 pkt 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak skutku nieuiszczenia opłaty i trybu zakwestionowania jej wysokości",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "NIE",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2002/1270 art. 52 § 1 i 2",
+   "uzasadnienie": "Niezasadna. Art. 52 § 1 PPSA wymaga wyczerpania środków tylko wtedy, gdy „służyły one skarżącemu”, a § 2 wprost wymienia wśród nich ponaglenie „przewidziane w ustawie”. Ustawa o dostępie do informacji publicznej ponaglenia nie przewiduje. KPA stosuje się w niej tylko do decyzji (art. 16 ust. 2), więc art. 37 KPA nie obejmuje samego nieudostępnienia informacji. Art. 53 § 2b PPSA reguluje czas wniesienia skargi i zakłada, że ponaglenie przysługuje; nie tworzy nowego środka. Odczytanie przeciwne wymagałoby pisma, którego żaden przepis nie przewiduje, do organu, który często nie istnieje. Wykładnia systemowa daje więc jeden rozsądny wynik: skarga jest dopuszczalna bez ponaglenia. Proponowany przepis tylko by to powtórzył.",
+   "uwaga_do_kontroli": "Kontrola sama wskazuje, że art. 52 § 1 i 2 PPSA rozwiązuje problem i że praktyka jest utrwalona, a mimo to potwierdza wadę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Skargę można wnieść po wyczerpaniu środków zaskarżenia, jeżeli służyły one skarżącemu w postępowaniu przed organem właściwym w sprawie",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 52 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przez wyczerpanie środków zaskarżenia należy rozumieć sytuację, w której stronie nie przysługuje żaden środek zaskarżenia, taki jak zażalenie, odwołanie lub ponaglenie, przewidziany w ustawie.",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 52 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do decyzji, o których mowa w ust. 1, stosuje się przepisy Kodeksu postępowania administracyjnego, z tym że:",
+     "akt": "DU/2001/1198",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niejasne, czy przed skargą na bezczynność trzeba wnieść ponaglenie",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2001/1198 art. 4 ust. 1 (zdanie wstępne, „w szczególności”) i pkt 5 część pierwsza oraz art. 6 ust. 1 („w szczególności”)",
+   "uzasadnienie": "Zasadna, ale o małym skutku. Odesłania są wadliwe: ustawa o ochronie konkurencji rozumie pozycję dominującą jako siłę rynkową (art. 4 pkt 10), a KSH definiuje tylko „spółkę dominującą” (art. 4 § 1 pkt 4). Krąg zobowiązanych rzadko jednak od tego zależy. Art. 4 ust. 1 obejmuje każdy podmiot wykonujący zadania publiczne, a pkt 5 także dysponujących majątkiem publicznym. Spółka wodociągowa ze scenariusza wykonuje zadanie własne gminy (art. 7 ust. 1 pkt 3 ustawy o samorządzie gminnym), więc podlega ustawie bez badania dominacji. Lit. e należy do katalogu otwartego („w szczególności”), więc jej błąd nie wyłącza jawności danych o spółkach. Zostają nieliczne spółki czysto komercyjne, a tam wykładnia celowościowa wskazuje na kontrolę właścicielską. Do poprawienia przy okazji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi błędne odesłania, ale nie zauważa, że otwarte katalogi z art. 4 ust. 1 i art. 6 ust. 1 niemal całkiem usuwają ich skutek, więc waga jest zawyżona.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Obowiązane do udostępniania informacji publicznej są władze publiczne oraz inne podmioty wykonujące zadania publiczne, w szczególności:",
+     "akt": "DU/2001/1198",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "podmioty reprezentujące inne osoby lub jednostki organizacyjne, które wykonują zadania publiczne lub dysponują majątkiem publicznym",
+     "akt": "DU/2001/1198",
+     "jednostka": "art. 4 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Udostępnieniu podlega informacja publiczna, w szczególności o:",
+     "akt": "DU/2001/1198",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "rozumie się przez to pozycję przedsiębiorcy, która umożliwia mu zapobieganie skutecznej konkurencji na rynku właściwym",
+     "akt": "DU/2007/331",
+     "jednostka": "art. 4 pkt 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "wodociągów i zaopatrzenia w wodę, kanalizacji",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 7 ust. 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dwie różne i niedopasowane definicje „pozycji dominującej”",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.601,
+ "proby": 1
+}

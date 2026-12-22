@@ -1,0 +1,204 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2000/1099",
+ "tytul": "Ustawa z dnia 26 października 2000 r. o giełdach towarowych.",
+ "raport": "analizy/DU_2000_1099.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2000_1099.md": "03cb105c48c9262d4b93cb86c557ba4d17e9563de7b174060fba39a10a0042b2",
+  "dane/ustawy/2000/2000-1099-o-gieldach-towarowych.md": "f7e25a377140f1a30bd178718861cb5a286e8bc53d7d1b361f351af5b5284dfc",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2000_1099.json": "fbcc59eb37bb1f564b4ff4bdf7d9d49064fbe102bbb6ca04328e91c285aab7c7"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2005/1537 art. 46 w zw. z art. 32 ust. 5 i art. 26 ust. 1 pkt 1; DU/2000/1099 art. 43 ust. 1",
+   "uzasadnienie": "Usterka jest prawdziwa. Art. 61 ust. 2 karze za nieprzekazanie kopii lub wyjaśnień wbrew obowiązkowi z art. 39 ust. 2, a ten przepis wylicza tylko załączniki do wniosku. Właściwy obowiązek jest w art. 42 ust. 2. Podstawienia go w drodze wykładni zabrania art. 42 ust. 1 Konstytucji. Luka jest jednak węższa, niż podaje znalezisko. W toku formalnej kontroli osoby działające za towarowy dom maklerski odpowiadają karnie z art. 46 ustawy o nadzorze nad rynkiem kapitałowym, a samą spółkę można ukarać na podstawie art. 43. Bez sankcji osobistej pozostaje odmowa wykonania zwykłego żądania Komisji, zgłoszonego poza kontrolą. Za to samo zachowanie osoba działająca za giełdę lub izbę odpowiada. Przepis karny jest w tej części martwy, a poprawka polega na zmianie jednego odesłania.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 46 ustawy o nadzorze nad rynkiem kapitałowym, który przewiduje osobistą odpowiedzialność karną za utrudnianie kontroli i zwęża lukę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wbrew obowiązkowi, o którym mowa w art. 22 ust. 2, art. 25 w związku z art. 22 ust. 2 oraz art. 39 ust. 2, nie przekazuje niezwłocznie kopii dokumentów",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 61 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na żądanie Komisji lub jej upoważnionego przedstawiciela towarowy dom maklerski jest obowiązany do niezwłocznego sporządzenia i przekazania kopii dokumentów",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 42 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto utrudnia lub udaremnia przeprowadzanie czynności w postępowaniu kontrolnym lub administracyjnym, podlega karze grzywny do 500 000 zł",
+     "akt": "DU/2005/1537",
+     "jednostka": "art. 46 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepis karny odsyła do listy załączników zamiast do obowiązku przekazania dokumentów Komisji",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2000/1099 art. 9 ust. 2 i art. 2 pkt 3; dla spółki z art. 68a ust. 14 także DU/2005/1538 art. 68a ust. 14a",
+   "uzasadnienie": "Rozbieżność w tekście istnieje, ale ma małą wagę. Art. 9 ust. 10 odsyła tylko do ust. 3, choć ust. 2 dopuszcza szerszy krąg stron. Wykładnia daje tu jednak jeden rozsądny wynik: ustawa nie może wprost pozwalać podmiotowi być stroną transakcji i zarazem unieważniać jej tylko dlatego, że nią jest. Podmioty łączenia rynków wymienia sama definicja transakcji giełdowej (art. 2 pkt 3 lit. c), a art. 9 ust. 2 do niej odsyła. Odczytanie dosłowne pozbawiłoby oba przepisy treści. Izba, Krajowy Depozyt i giełda wchodzą w transakcję dla rozliczenia, co przepisy dopuszczają osobno. Zarzut nieważności miałby więc nikłe szanse, a znalezisko nie wskazuje żadnego rzeczywistego sporu. Odesłanie warto uzupełnić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola poprzestała na dosłownej kolizji i uznała ją za istotną, choć wyraźne dopuszczenie w art. 9 ust. 2 i art. 2 pkt 3 lit. c prowadzi do jednego rozsądnego wyniku wykładni.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "stronami transakcji giełdowych mogą być wyłącznie podmioty, o których mowa w art. 2 pkt 3, oraz giełdowa izba rozrachunkowa",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 9 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "inne podmioty uprawnione do uczestniczenia w obrocie transgranicznym w ramach łączenia rynków",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 2 pkt 3 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Transakcja giełdowa dokonana przez podmioty inne niż określone w ust. 3 lub z naruszeniem ust. 6–9 jest nieważna.",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 9 ust. 10",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Sankcja nieważności z art. 9 ust. 10 obejmuje transakcje podmiotów, które art. 9 ust. 2 dopuszcza jako strony",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168 art. 145 § 1 pkt 1 i 2 oraz art. 161 § 1; DU/2005/1537 art. 47a",
+   "uzasadnienie": "Zarzut broni się w głównej części. Art. 25 odsyła tylko do art. 22 i 23, więc izby z zezwoleniem z art. 14 nie można ukarać za naruszenia prawa ani odebrać jej zezwolenia, gdy przestanie spełniać warunki. Dla giełdy i domu maklerskiego takie środki istnieją (art. 24 i 43). Zarzut jest za szeroki co do fałszywych dokumentów: tu działa wznowienie postępowania (art. 145 § 1 KPA). Art. 161 KPA pozwala ministrowi uchylić decyzję, ale tylko przy poważnych zagrożeniach i z odszkodowaniem. Luka nie obejmuje zezwoleń podmiotów działających na podstawie art. 18 ani art. 68a ust. 14 ustawy o obrocie, więc może dotyczyć niewielu izb. Pominięcie art. 24 mogło być celowe, ale nic w tekście tego nie uzasadnia. Skutkiem byłby brak narzędzi wobec wadliwie działającej izby.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 161 KPA oraz izby działające na podstawie art. 68a ust. 14 ustawy o obrocie instrumentami finansowymi i nie skorygowała zarzutu o fałszywych dokumentach.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W zakresie nadzoru nad działalnością giełdowych izb rozrachunkowych stosuje się przepisy art. 22 i 23.",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 25",
+     "zgodny": true
+    },
+    {
+     "tekst": "może cofnąć zezwolenie na prowadzenie giełdy, w przypadku gdy spółka prowadząca giełdę",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 24 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "dowody, na których podstawie ustalono istotne dla sprawy okoliczności faktyczne, okazały się fałszywe",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 145 § 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister może uchylić lub zmienić w niezbędnym zakresie każdą decyzję ostateczną, jeżeli w inny sposób nie można usunąć stanu zagrażającego życiu lub zdrowiu ludzkiemu albo zapobiec poważnym szkodom dla gospodarki narodowej",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 161 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Spółka akcyjna prowadząca jednocześnie izbę rozliczeniową i izbę rozrachunkową, po uprzednim zawiadomieniu Komisji, może wykonywać funkcję giełdowej izby rozrachunkowej",
+     "akt": "DU/2005/1538",
+     "jednostka": "art. 68a ust. 14",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak podstawy do cofnięcia zezwolenia na prowadzenie giełdowej izby rozrachunkowej i do nałożenia na nią kary",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale wyłącznie porządkowa. Art. 15 ust. 7 odsyła do uchylonego ust. 1, art. 53 ust. 1 pkt 4 do uchylonego pkt 2a, a art. 38f ust. 3 do uchylonego art. 73a ust. 5 ustawy o obrocie instrumentami finansowymi. Pozostałe człony odesłań działają: zadania izby określa art. 15 ust. 5 i 6, a krąg osób związanych tajemnicą art. 53 ust. 1 pkt 3. Odesłanie do przepisu uchylonego jest puste, więc nikt nie traci prawa ani nie zyskuje obowiązku. Uchylenia zaznaczono już w przypisach tekstu jednolitego. Wystarczy poprawić odesłania przy najbliższej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w zakresie niezbędnym do realizacji zadań określonych w ust. 1",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 15 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "osoby pozostające z podmiotami, o których mowa w pkt 2a",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 53 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do działalności, o której mowa w ust. 2, przepisy art. 73 ust. 4–5e i 5g–6a, art. 73a ust. 5",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 38f ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłania do jednostek uchylonych: art. 15 ust. 7, art. 53 ust. 1 pkt 4, art. 38f ust. 3",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność tekstu istnieje, ale nie ma praktycznego skutku. Art. 51a ust. 1 każe przekazać zgłoszenie Prezesowi URE i Agencji, a ust. 4 pozwala informować tylko Prezesa URE. Wyjątek dla obowiązków z „innych ustaw” dosłownie nie obejmuje ust. 1. Wykładnia jest jednak oczywista: kto przekazuje zgłoszenie Agencji, wykonuje wyraźny nakaz tej samej ustawy, więc nie łamie zakazu. Zakaz ma chronić przed uprzedzeniem osób, których dotyczy podejrzenie, na co wskazuje samo wyliczenie w ust. 4. Nikt rozsądny nie ukarze podmiotu za wykonanie ust. 1. Pominięcie Agencji w ust. 3 może być zwykłym wyborem, bo dotyczy tylko potwierdzenia na żądanie krajowego organu. Ust. 4 warto uzupełnić przy okazji.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola oparła się na pierwszeństwie rozporządzenia nr 1227/2011, którego treści nie ma w danych, choć wystarcza sam nakaz z art. 51a ust. 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przekazania Prezesowi Urzędu Regulacji Energetyki i Agencji do spraw Współpracy Organów Regulacji Energetyki informacji o każdym uzasadnionym podejrzeniu manipulacji na rynku",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 51a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie może informować podmiotów innych niż Prezes Urzędu Regulacji Energetyki, w szczególności osób, na których rachunek transakcje przeprowadzono",
+     "akt": "DU/2000/1099",
+     "jednostka": "art. 51a ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz informowania innych podmiotów o zgłoszeniu pomija Agencję ACER, którą ust. 1 każe zawiadomić",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": 1.329,
+ "proby": 1
+}

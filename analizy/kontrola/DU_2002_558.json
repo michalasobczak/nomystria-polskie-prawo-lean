@@ -1,0 +1,158 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2002/558",
+ "tytul": "Ustawa z dnia 18 kwietnia 2002 r. o stanie klęski żywiołowej.",
+ "raport": "analizy/DU_2002_558.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2002_558.md": "841b644e3c61ee594c2a3ba23c1632f2e03ef82885316e1bf93560ea34e1a8a0",
+  "dane/ustawy/2002/2002-0558-o-stanie-kleski-zywiolowej.md": "257cf8b63d8a082d2f5db4783829742c66088c032c9b3647e71927736cbb71c0",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2002_558.json": "1802ec8fdf335520d00b8d067104743cc32ec97f30f7fb440ce1fab91a50cb30"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 28 rzeczywiście mówi tylko o zniesieniu stanu i uchyleniu ograniczeń, a pomija upływ czasu. Skutek jest jednak mało groźny. Art. 27 ust. 1 karze czyny popełnione „w czasie stanu klęski żywiołowej”, więc czasowość należy do znamion. Po wygaśnięciu stanu art. 27 nadal obowiązuje w tym samym brzmieniu, a art. 2 KW dotyczy zmiany ustawy. Żaden przepis nie wiąże bezkarności z upływem czasu, a odmienne traktowanie obu sposobów zakończenia stanu nie miałoby rozsądnego celu. Scenariusz jest też nietrafny: wniosek złożony po zakończeniu stanu nie podpada pod art. 28 ust. 2 nawet przy zniesieniu, bo ten obejmuje postępowania już wszczęte. Tryb zwyczajny pozostaje dostępny na podstawie KPW. Warto dopisać upływ czasu przy okazji innej nowelizacji, najlepiej także w ustawie o stanie wyjątkowym.",
+   "uwaga_do_kontroli": "Kontrola pominęła, że art. 27 sam ogranicza karalność do czynów popełnionych w czasie stanu klęski i po jego wygaśnięciu się nie zmienia, więc zawyżyła wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kto w czasie stanu klęski żywiołowej:",
+     "akt": "DU/2002/558",
+     "jednostka": "art. 27 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po zniesieniu stanu klęski żywiołowej postępowanie w sprawach o wykroczenia określone w niniejszej ustawie prowadzi się na zasadach ogólnych.",
+     "akt": "DU/2002/558",
+     "jednostka": "art. 28 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli w czasie orzekania obowiązuje ustawa inna niż w czasie popełnienia wykroczenia, stosuje się ustawę nową",
+     "akt": "DU/1971/114",
+     "jednostka": "art. 2 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Orzekanie w postępowaniu zwyczajnym następuje wówczas, gdy brak jest podstaw do rozpoznania sprawy w postępowaniu przyspieszonym albo nakazowym.",
+     "akt": "DU/2001/1148",
+     "jednostka": "art. 2 § 1a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Karalność wykroczeń po wygaśnięciu stanu klęski z upływem czasu nie jest uregulowana",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1960/168, art. 17 pkt 1 i 3, art. 65 § 1 i 2",
+   "uzasadnienie": "Wada jest realna. Pełnomocnicy wydają decyzje (art. 23 ust. 1 pkt 1 i 2), ale art. 23 ust. 4 pkt 5 wskazuje wojewodę tylko dla decyzji starosty i wójta. Sąsiedni ust. 5 wymienia pełnomocników osobno, co osłabia odczytanie, że mieszczą się w słowach „wójt” i „starosta”. Art. 17 KPA nie daje jednego wyniku: pełnomocnika wyznacza wojewoda, lecz pełnomocnik wójta w przypadkach z art. 8 pkt 2–4 podlega staroście (art. 9 ust. 4 i 5). Wojewoda jest wyborem najrozsądniejszym, ale nie bezspornym. Art. 65 KPA chroni termin strony, lecz nie wskazuje organu. Decyzje, także o rozbiórce, są natychmiast wykonalne, a rozstrzygnięcie organu niewłaściwego jest nieważne (art. 156 § 1 pkt 1 KPA). Sytuacja będzie rzadka, ale poprawka jest prosta.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "organem wyższego stopnia w sprawach decyzji wydanych przez starostę i wójta (burmistrza, prezydenta miasta) jest wojewoda.",
+     "akt": "DU/2002/558",
+     "jednostka": "art. 23 ust. 4 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wojewoda może uchylić w całości lub w części zarządzenie lub decyzję wójta (burmistrza, prezydenta miasta), starosty albo pełnomocników, o których mowa w art. 9 ust. 5 i art. 10 ust. 5.",
+     "akt": "DU/2002/558",
+     "jednostka": "art. 23 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do pełnomocnika stosuje się odpowiednio przepis ust. 4.",
+     "akt": "DU/2002/558",
+     "jednostka": "art. 9 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "w stosunku do organów administracji publicznej innych niż określone w pkt 1 i 2 – odpowiednie organy nadrzędne lub właściwi ministrowie, a w razie ich braku – organy państwowe sprawujące nadzór nad ich działalnością;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 17 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wydana została z naruszeniem przepisów o właściwości;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 156 § 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak organu odwoławczego od decyzji pełnomocników wójta i starosty",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2024/1221, art. 40 ust. 1 pkt 3 i ust. 5, art. 444 ust. 1 pkt 5 i ust. 4",
+   "uzasadnienie": "Odesłanie jest niezręczne, bo art. 25 ust. 2 sam nie nakłada obowiązku, lecz kieruje do odrębnych przepisów. Sens da się jednak ustalić. Art. 27 ust. 1 pkt 19 wprost wymienia ograniczenia radiowe i telekomunikacyjne, a takie ograniczenia może nałożyć Prezes UKE decyzją na podstawie art. 40 PKE, także w stanie nadzwyczajnym. Czyn jest więc opisany w ustawie, a jego adresat zna obowiązek z decyzji. Gdyby sąd uznał odesłanie za zbyt słabe, naruszenie nadal podlega karze pieniężnej z art. 444 PKE. Zbieg obu sankcji jest możliwy, także wobec osób kierujących przedsiębiorstwem, ale wymaga złamania decyzji Prezesa UKE w czasie stanu klęski, czyli sytuacji wyjątkowej. Wystarczy doprecyzować odesłanie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała naruszenie określoności za przesądzone, choć treść ograniczeń da się ustalić z art. 40 PKE, a praktyczny skutek usterki jest znikomy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Ograniczenia w pracy urządzeń radiowych nadawczych lub nadawczo-odbiorczych oraz w wykonywaniu usług telekomunikacyjnych określają odrębne przepisy.",
+     "akt": "DU/2002/558",
+     "jednostka": "art. 25 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wbrew obowiązkowi określonemu w art. 25 nie stosuje się do wprowadzonych ograniczeń w pracy urządzeń radiowych nadawczych lub nadawczo-odbiorczych, w wykonywaniu usług telekomunikacyjnych",
+     "akt": "DU/2002/558",
+     "jednostka": "art. 27 ust. 1 pkt 19",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes UKE w sytuacji szczególnego zagrożenia może, w drodze decyzji, nałożyć na przedsiębiorcę telekomunikacyjnego obowiązki dotyczące:",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 40 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie stosuje się do obowiązków nałożonych decyzjami, o których mowa w art. 40 ust. 1–3 i 5 oraz art. 53,",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 444 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Niezależnie od kar pieniężnych, o których mowa w ust. 1 i 2, Prezes UKE może, w drodze decyzji, nałożyć na kierującego przedsiębiorstwem telekomunikacyjnym",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 444 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 27 ust. 1 pkt 19 karze naruszenie ograniczeń telekomunikacyjnych i radiowych, których art. 25 nie wprowadza",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.756,
+ "proby": 1
+}

@@ -1,0 +1,198 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/776",
+ "tytul": "Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych.",
+ "raport": "analizy/DU_1997_776.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_776.md": "28abf6426ce655200722e529dc1a534a0926d4acd92cdd9b216ba949f879948f",
+  "dane/ustawy/1997/1997-0776-o-rehabilitacji-zawodowej-i-spolecznej-oraz-zatrudnianiu-osob-niepelnosprawnych.md": "ecf485570f519285980c7b91cb8988b8056375246d52b549e9836219622a66b6",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_776.json": "1c08fad7ea9fa07a534477de85eb0e0748bac7aff3f28b3392ce6dd54651130d"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 51 ust. 3a odsyła do trybu z ustawy uchylonej art. 70 ustawy o Narodowym Planie Rozwoju, a zachowane wyjątki dotyczyły programu wsparcia na 2004 r. Sam obowiązek uzgodnienia wynika jednak wprost z ust. 3a. Dotyczy „projektów” planów, więc logicznie poprzedza ich zatwierdzenie przez Radę Nadzorczą (art. 50 ust. 6 pkt 1), w której zasiada przedstawiciel tego samego ministra (art. 50 ust. 2 pkt 1b). Brakuje tylko szczegółowej procedury roboczej między organami publicznymi. Żaden obywatel ani pracodawca nie traci przez to prawa, pieniędzy ani terminu. Nie widać też, by brak trybu blokował uchwalenie planu. Martwe odesłanie warto usunąć przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie obniża wagę i widzi brak skutków dla obywateli, ale mimo to uznaje wadę za istotną i nie wskazuje żadnej realnej szkody.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Zarząd Funduszu uzgadnia z ministrem właściwym do spraw rozwoju regionalnego projekty planów działalności Funduszu i projekt planu finansowego, o których mowa w ust. 3 pkt 1, w trybie określonym w ustawie z dnia 12 maja 2000 r. o zasadach wspierania rozwoju regionalnego",
+     "akt": "DU/1997/776",
+     "jednostka": "art. 51 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "zatwierdzanie planów działalności i projektu planu finansowego Funduszu;",
+     "akt": "DU/1997/776",
+     "jednostka": "art. 50 ust. 6 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Traci moc ustawa z dnia 12 maja 2000 r. o zasadach wspierania rozwoju regionalnego",
+     "akt": "DU/2004/1206",
+     "jednostka": "art. 70",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Uzgodnienie planów Funduszu odsyła do trybu z ustawy uchylonej w 2004 r.",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Błąd w odesłaniu jest oczywisty, ale wykładnia usuwa go bez wątpliwości. Art. 26e ust. 7 mówi o „środkach, o których mowa w ust. 5”, a ust. 5 dotyczy tylko opinii Państwowej Inspekcji Pracy. Jedyny obowiązek zwrotu w tym artykule jest w ust. 6. Oba przepisy łączy ten sam termin 3 miesięcy od rozwiązania stosunku pracy. Bliźniaczy art. 26 ust. 8 ma niemal identyczną treść i odsyła prawidłowo do obowiązku zwrotu. Odczytanie dosłowne pozbawiłoby ust. 7 jakiejkolwiek treści, więc żaden rozsądny organ nie może go bronić. Ryzyko, że pracodawca zwróci środki mimo zatrudnienia następcy, jest teoretyczne. Poprawkę jednej cyfry warto wprowadzić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola przyznaje, że wykładnia prowadzi do ust. 6, a mimo to bez dowodu przyjmuje realne ryzyko sporów i utrzymuje wagę średnią.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Pracodawca nie zwraca środków, o których mowa w ust. 5, jeżeli zatrudni w terminie 3 miesięcy od dnia rozwiązania stosunku pracy z osobą niepełnosprawną inną osobę niepełnosprawną",
+     "akt": "DU/1997/776",
+     "jednostka": "art. 26e ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli okres zatrudnienia osoby niepełnosprawnej będzie krótszy niż 36 miesięcy, pracodawca jest obowiązany zwrócić Funduszowi za pośrednictwem starosty środki w wysokości równej 1/36 ogólnej kwoty zwrotu",
+     "akt": "DU/1997/776",
+     "jednostka": "art. 26e ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracodawca nie zwraca środków, o których mowa w ust. 7, jeżeli zatrudni w terminie 3 miesięcy od dnia rozwiązania stosunku pracy z osobą niepełnosprawną inną osobę niepełnosprawną",
+     "akt": "DU/1997/776",
+     "jednostka": "art. 26 ust. 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwolnienie z obowiązku zwrotu w art. 26e ust. 7 wskazuje niewłaściwy ustęp",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się co do art. 30 ust. 2c pkt 4. Przepis wyklucza przywrócenie statusu przy rażącym naruszeniu „art. 28 ust. 2 i 3”. Ust. 2 mówi jednak o stwierdzaniu okoliczności przez Państwową Inspekcję Pracy, a ust. 3 o zaliczaniu nakładców do wskaźnika. Warunki BHP, dostępności i opieki medycznej są w ust. 1 pkt 2 i 3. Dosłownie ich rażące naruszenie nie jest więc przeszkodą. Odmowa wymaga korekty przepisu na niekorzyść pracodawcy, co łatwo podważyć w sądzie. Stawką jest status z mocą wsteczną i związane z nim korzyści, a z drugiej strony bezpieczeństwo pracowników. Zapis „ust. 1–3” w pkt 1 i 2 jest tylko niestaranny, bo obejmuje ust. 1 z właściwymi warunkami. Przypadki będą rzadkie, ale dają się przewidzieć.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazuje skutek pkt 4, ale nie zauważa, że odesłania „ust. 1–3” w pkt 1 i 2 obejmują właściwe warunki i są tylko usterką redakcyjną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "naruszenie art. 28 ust. 2 i 3 lub art. 33 ust. 1 lub 3 pkt 1 i 2 nie było rażące.",
+     "akt": "DU/1997/776",
+     "jednostka": "art. 30 ust. 2c pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Okoliczności, o których mowa w ust. 1 pkt 2, stwierdza na wniosek pracodawcy Państwowa Inspekcja Pracy",
+     "akt": "DU/1997/776",
+     "jednostka": "art. 28 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest zapewniona specjalistyczna opieka medyczna, poradnictwo i usługi rehabilitacyjne;",
+     "akt": "DU/1997/776",
+     "jednostka": "art. 28 ust. 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przesłanki przywrócenia statusu zakładu pracy chronionej odsyłają do jednostek art. 28, które nie są warunkami",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168 art. 65 § 1 i 2 w związku z DU/1997/776 art. 45 ust. 3a",
+   "uzasadnienie": "Ustawa rzeczywiście nie mówi, kto jest „dysponentem Funduszu” w art. 68gd, a art. 45 ust. 2a wyłącza ogólną regułę z art. 29 ust. 3 ustawy o finansach publicznych. Skutek jest jednak mały. Przepis działa tylko w czasie stanu zagrożenia epidemicznego lub epidemii i 6 miesięcy po nim. Wykładnia systemowa wskazuje na Prezesa Zarządu Funduszu: przekazuje on środki Funduszu (art. 48 ust. 1) i wydaje decyzje w ich sprawach (art. 49e ust. 1a). Pracodawca, który pomyli organ, nie traci terminu, bo wniosek jest przekazywany dalej, a termin uważa się za zachowany (art. 65 § 1 i 2 KPA). Zostaje głównie teoretyczne ryzyko sporu o właściwość. Nazwę organu warto doprecyzować przy okazji.",
+   "uwaga_do_kontroli": "Kontrola twierdzi, że KPA nic tu nie daje, a pomija art. 65 KPA, który chroni termin pracodawcy przy pomyłce co do organu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Warunkiem przeznaczenia środków w sposób określony w ust. 1 jest uzyskanie zgody, w formie decyzji, dysponenta Funduszu.",
+     "akt": "DU/1997/776",
+     "jednostka": "art. 68gd ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Środki Funduszu są przekazywane przez Prezesa Zarządu tego Funduszu:",
+     "akt": "DU/1997/776",
+     "jednostka": "art. 48 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podanie wniesione do organu niewłaściwego przed upływem przepisanego terminu uważa się za wniesione z zachowaniem terminu.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 65 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "„Dysponent Funduszu” w art. 68gd to organ niewskazany w żadnym przepisie",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "To prawdziwa, ale czysto redakcyjna niespójność. Art. 38 ust. 1, art. 40 ust. 1 i art. 41a ust. 2 mówią o „kierowniku” powiatowego urzędu pracy, a art. 49f ust. 3 o „dyrektorze”. Ustawa o rynku pracy i służbach zatrudnienia zna tylko dyrektora PUP, powoływanego przez starostę (art. 19 ust. 1). Urzędem kieruje jedna osoba, więc nie ma dwóch organów, które mogłyby się spierać o właściwość. „Kierownik jednostki organizacyjnej powiatu” z art. 49f ust. 3 to szef innej jednostki i nie zmienia tego wniosku. Nikt nie traci prawa do szkolenia ani terminu. Nazwę wystarczy ujednolicić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kierownik powiatowego urzędu pracy kieruje osobę niepełnosprawną, o której mowa w art. 38, na szkolenie:",
+     "akt": "DU/1997/776",
+     "jednostka": "art. 40 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "do których zawierania został powołany dyrektor powiatowego urzędu pracy, lub kierownik jednostki organizacyjnej powiatu, decyzję w sprawie umorzenia wydaje starosta.",
+     "akt": "DU/1997/776",
+     "jednostka": "art. 49f ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Starosta powołuje dyrektora PUP.",
+     "akt": "DU/2025/620",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kierownik PUP w art. 38, 40 i 41a, a dyrektor PUP w art. 49f i ustawie o rynku pracy",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.855,
+ "proby": 1
+}

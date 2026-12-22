@@ -1,0 +1,210 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1999/549",
+ "tytul": "Ustawa z dnia 21 maja 1999 r. o broni i amunicji.",
+ "raport": "analizy/DU_1999_549.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1999_549.md": "ab330d0ff552fae301c99f91bbb80a30d0211787ad470d7cc855187d5f893322",
+  "dane/ustawy/1999/1999-0549-o-broni-i-amunicji.md": "415967b932d280c9922f196ffaa0cf7f28f4581f8c15c5f5231819cd4aaaa12a",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1999_549.json": "c767f8d8e34101acaf06c3e420a395c8c8882e547232927e25a8d00ea4e61e9b"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1999/549 art. 47 ust. 1 oraz art. 3 pkt 1",
+   "uzasadnienie": "Usterka jest prawdziwa, ale tylko terminologiczna. Ustawa nie zna „zezwolenia” na strzelnicę, zna jedynie decyzję wójta o zatwierdzeniu regulaminu (art. 47 ust. 1). To jedyny w ustawie akt organu dotyczący działania strzelnicy, więc art. 11 pkt 2 można rozsądnie odnieść tylko do niego. Inne odczytanie czyniłoby zwolnienie martwym, a w sprawie karnej (art. 263 § 2 KK) działałoby na niekorzyść sprawcy. Ryzyko skazania klienta legalnej strzelnicy jest teoretyczne. Zarzut dotyczący strzelnic służb (art. 49) jest słabszy, niż twierdzi znalezisko: broń stanowiąca uzbrojenie tych formacji jest w ogóle wyłączona z ustawy (art. 3 pkt 1). Pozostaje wąski przypadek innej broni na takiej strzelnicy. Słowo „zezwolenie” warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, choć sama przyznała, że wykładnia ratuje przepis, i pominęła wyłączenie uzbrojenia służb z ustawy (art. 3 pkt 1).",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "używania broni w celach sportowych, szkoleniowych lub rekreacyjnych na strzelnicy działającej na podstawie zezwolenia właściwego organu;",
+     "akt": "DU/1999/549",
+     "jednostka": "art. 11 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zatwierdzenie regulaminu strzelnicy następuje w drodze decyzji administracyjnej wydawanej przez właściwego wójta, burmistrza (prezydenta miasta).",
+     "akt": "DU/1999/549",
+     "jednostka": "art. 47 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "broni i amunicji stanowiących uzbrojenie Sił Zbrojnych Rzeczypospolitej Polskiej, Policji, Agencji Bezpieczeństwa Wewnętrznego",
+     "akt": "DU/1999/549",
+     "jednostka": "art. 3 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwolnienie z pozwolenia na strzelnicy odsyła do nieistniejącego „zezwolenia”",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Sprzeczność jest realna. Rejestracji broni pneumatycznej można odmówić tylko z powodu wieku, braku orzeczeń albo skazania za przestępstwo przeciwko życiu, zdrowiu lub mieniu (art. 13 ust. 7 i 8). Kartę trzeba jednak unieważnić każdemu, kto należy do osób z art. 15 ust. 1 pkt 2–6 (art. 18 ust. 3 w zw. z ust. 1 pkt 2). Zaburzenia i uzależnienia (pkt 2–4) wychwytują orzeczenia, więc luka dotyczy pkt 5 i 6: braku stałego pobytu oraz innych skazań, np. za umyślne przestępstwo skarbowe. Organ musi wtedy zarejestrować broń, a zaraz potem unieważnić kartę. Obywatel ponosi koszty badań i traci uprawnienie, które właśnie dostał, a broń przejściowo ma osoba uznana przez ustawę za zagrożenie. Wykładnia nie pozwala dopisać przesłanki odmowy.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie zauważyła, że osoby z art. 15 ust. 1 pkt 2–4 odsiewają już wymagane orzeczenia, więc luka dotyczy tylko pkt 5 i 6.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku niespełnienia wymogów, o których mowa w ust. 6 lub 7, właściwy organ wydaje decyzję administracyjną o odmowie zarejestrowania broni palnej pozbawionej cech użytkowych albo broni pneumatycznej.",
+     "akt": "DU/1999/549",
+     "jednostka": "art. 13 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osobom posiadającym zarejestrowaną broń pneumatyczną w przypadkach, o których mowa w ust. 1 pkt 2–4, unieważnia się kartę rejestracyjną broni.",
+     "akt": "DU/1999/549",
+     "jednostka": "art. 18 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "skazanym prawomocnym orzeczeniem sądu za umyślne przestępstwo lub umyślne przestępstwo skarbowe,",
+     "akt": "DU/1999/549",
+     "jednostka": "art. 15 ust. 1 pkt 6 lit. a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Rejestracji broni pneumatycznej nie można odmówić osobie, której kartę trzeba natychmiast unieważnić",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1999/549 art. 18 ust. 2, 3, 6 i 7 (dopuszczenie i broń pneumatyczna)",
+   "uzasadnienie": "Zarzut braku terminów jest zasadny. Policja odbiera broń obowiązkowo, już po wszczęciu „Niebieskiej Karty” (art. 19a ust. 1). Ustawa nie mówi, do kiedy właściciel ma się zbadać (ust. 4) ani do kiedy organ ma zwrócić broń lub wszcząć postępowanie (ust. 5). Przy podobnym odebraniu jest limit 3 lat (art. 19 ust. 1a). Terminy z art. 35 § 3 KPA biegną od wszczęcia postępowania, a tu chodzi o czas przed nim. Skarga na bezczynność może pomóc, ale bez ustawowego terminu jej wynik jest niepewny. Właściciel może więc długo nie mieć dostępu do swojej rzeczy. Słabszy jest zarzut o dopuszczeniach i broni pneumatycznej: ust. 5 odsyła do art. 18, który reguluje także cofnięcie dopuszczenia i unieważnienie karty.",
+   "uwaga_do_kontroli": "Kontrola słusznie potwierdziła brak terminów, ale przyjęła lukę dla dopuszczeń i broni pneumatycznej bez zbadania odesłania do art. 18, który obejmuje oba te przypadki.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "jest obowiązana do poddania się badaniom lekarskim i psychologicznym, o których mowa w art. 15a.",
+     "akt": "DU/1999/549",
+     "jednostka": "art. 19a ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zwrot broni, amunicji oraz dokumentów potwierdzających legalność posiadania broni następuje, jeżeli nie stwierdzono podstaw do wszczęcia postępowania w przedmiocie cofnięcia pozwolenia na broń, o którym mowa w art. 18.",
+     "akt": "DU/1999/549",
+     "jednostka": "art. 19a ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "do czasu prawomocnego zakończenia tego postępowania, na okres nie dłuższy niż 3 lata.",
+     "akt": "DU/1999/549",
+     "jednostka": "art. 19 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy ust. 1 pkt 2–4 stosuje się odpowiednio do osób dopuszczonych do posiadania broni, o których mowa w art. 30 ust. 1.",
+     "akt": "DU/1999/549",
+     "jednostka": "art. 18 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odebranie broni w związku z przemocą domową nie ma terminu ani skutku przy pozwoleniach innych niż pozwolenie na broń",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Przepis jest niedopracowany, ale skutek jest mały. Komendant wojewódzki może się odwołać w 30 dni „od dnia doręczenia orzeczenia” (art. 15h ust. 2 i 3), choć oryginał dostaje tylko osoba badana (art. 15f ust. 2, art. 15g ust. 2). Rozsądna wykładnia liczy termin organu od chwili, gdy orzeczenie do niego dotarło, bo inaczej jego prawo często wygasałoby, zanim mógłby z niego skorzystać. Przyznanie odwołania komendantowi wojewódzkiemu, a nie powiatowemu, wygląda na wybór ustawodawcy: może on działać także w sprawach broni pneumatycznej. Pominięcie Żandarmerii Wojskowej i słowo „zamieszkania” zamiast „stałego pobytu” to drobne niespójności. Nikt nie traci tu istotnego prawa, a spór o termin może wystąpić rzadko. Wystarczy poprawka przy okazji.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisała tekst, ale uznała usterkę za istotną mimo niskiej wagi, nie rozważając wykładni liczącej termin organu od otrzymania orzeczenia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Odwołanie wnosi się na piśmie w terminie 30 dni od dnia doręczenia orzeczenia",
+     "akt": "DU/1999/549",
+     "jednostka": "art. 15h ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odwołanie przysługuje osobie ubiegającej się oraz komendantowi wojewódzkiemu Policji właściwemu ze względu na miejsce zamieszkania tej osoby.",
+     "akt": "DU/1999/549",
+     "jednostka": "art. 15h ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Oryginał orzeczenia lekarskiego otrzymuje osoba ubiegająca się.",
+     "akt": "DU/1999/549",
+     "jednostka": "art. 15f ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na odwołanie komendanta od orzeczenia lekarskiego biegnie od doręczenia, które mu nie następuje",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1999/549 art. 43 ust. 13 pkt 2; DU/1966/151 art. 2 § 1 pkt 10 i art. 3 § 1",
+   "uzasadnienie": "Brak kary jest faktem, ale waga jest niska. Art. 51 ust. 2 nie wymienia obowiązku z art. 42 ust. 2d. Nie znaczy to jednak, że obowiązku nie da się wyegzekwować: obowiązki niepieniężne wynikające wprost z przepisu prawa podlegają egzekucji administracyjnej (art. 2 § 1 pkt 10 i art. 3 § 1 ustawy egzekucyjnej), choć organ musi najpierw wiedzieć o broni. Zarzut dotyczący rejestru jest przesadzony, bo rejestr obejmuje też inne informacje o przywozie broni palnej przez cudzoziemców (art. 43 ust. 13 pkt 2). Broń jest legalna i wpisana do Europejskiej karty broni palnej wydanej przez inne państwo UE (art. 42 ust. 2c). Nikt nie traci prawa ani pieniędzy, a brak kary może być wyborem ustawodawcy. Sankcję można rozważyć przy okazji.",
+   "uwaga_do_kontroli": "Kontrola zawyżyła istotność oraz pominęła art. 43 ust. 13 pkt 2 (inne informacje o przywozie broni) i egzekucję administracyjną obowiązków niepieniężnych.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w terminie 14 dni od chwili wjazdu na terytorium Rzeczypospolitej Polskiej informuje o przywozie broni palnej na podstawie Europejskiej karty broni palnej",
+     "akt": "DU/1999/549",
+     "jednostka": "art. 42 ust. 2d",
+     "zgodny": true
+    },
+    {
+     "tekst": "oraz inne informacje o przewozie przez terytorium Rzeczypospolitej Polskiej, przywozie z zagranicy i wywozie za granicę broni palnej lub amunicji przez cudzoziemców",
+     "akt": "DU/1999/549",
+     "jednostka": "art. 43 ust. 13 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "obowiązki o charakterze niepieniężnym pozostające we właściwości organów administracji rządowej i samorządu terytorialnego",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 2 § 1 pkt 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "bezpośrednio z przepisu prawa, chyba że przepis szczególny zastrzega dla tych obowiązków tryb egzekucji sądowej.",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 3 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek informacyjny cudzoziemca z UE posiadającego broń na podstawie EKBP nie ma żadnej konsekwencji",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.978,
+ "proby": 1
+}
