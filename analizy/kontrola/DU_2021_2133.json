@@ -1,0 +1,204 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2021/2133",
+ "tytul": "Ustawa z dnia 1 października 2021 r. o rodzinnym kredycie mieszkaniowym i bezpiecznym kredycie 2%",
+ "raport": "analizy/DU_2021_2133.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2021_2133.md": "cd47c3e15eb7f9bc96b99ab0fd98d0993200d123d67683a6b386041e147c9648",
+  "dane/ustawy/2021/2021-2133-o-rodzinnym-kredycie-mieszkaniowym-i-bezpiecznym-kredycie-2.md": "170023bdab3528dc5bbf4465b2df9eadf48ece7404b5e5469351ebcde504a403",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2021_2133.json": "fadc52d304e8ee3f05be44556b26d8db6c2a7b569bad6cecf05cd42eff3fe7ae"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2021/2133 art. 9b ust. 12 pkt 3 lit. a, d i e; DU/1994/414 art. 54 ust. 1 i art. 55 ust. 2",
+   "uzasadnienie": "Usterka jest, ale drobna. Zarzut nazewniczy jest słaby: „zgłoszenie zakończenia budowy” to w zwykłej wykładni zawiadomienie z art. 54 Prawa budowlanego, a wniosek z art. 55 ust. 2 składa się „zamiast” niego. Broni się tylko brak terminu granicznego, gdy budowa trwa latami albo inwestor niczego nie składa. Liczenie terminu dopiero od końca budowy jest jednak zrozumiałym wyborem, bo wcześniej w domu zwykle nie można legalnie mieszkać. Główne nadużycia zamyka art. 9b ust. 12 pkt 3: sprzedaż (lit. a), nabycie innego mieszkania (lit. d), najem i użyczenie (lit. e) kończą dopłaty bez względu na zawiadomienie. Pozostaje dom pusty albo niedokończony, na którym kredytobiorca nie zarabia. Nabór jest zamknięty (art. 3 ust. 5), więc problem dotyczy malejącej grupy umów.",
+   "uwaga_do_kontroli": "Kontrola pominęła, że sprzedaż, najem, użyczenie i nabycie innego mieszkania kończą dopłaty niezależnie od zawiadomienia, i przez to zawyżyła wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zgłoszenia zakończenia budowy domu jednorodzinnego realizowanej",
+     "akt": "DU/2021/2133",
+     "jednostka": "art. 9b ust. 12 pkt 2 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "kredytobiorca wynajął lokal mieszkalny albo dom jednorodzinny, o których",
+     "akt": "DU/2021/2133",
+     "jednostka": "art. 9b ust. 12 pkt 3 lit. e",
+     "zgodny": true
+    },
+    {
+     "tekst": "Inwestor zamiast dokonania zawiadomienia o zakończeniu budowy może wystąpić z wnioskiem o wydanie decyzji o pozwoleniu na użytkowanie.",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 55 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin 24 miesięcy na zamieszkanie w budowanym domu może nigdy nie zacząć biec",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2023/28 art. 2 ust. 1 i art. 11 ust. 1; DU/2021/2133 art. 4a ust. 8",
+   "uzasadnienie": "Niespójność redakcyjna istnieje, ale jej skutek jest mały. Art. 7 ust. 1 pkt 1 lit. c wyodrębnia lokal z kooperatywy, a art. 8 ust. 7 pkt 2 lit. a i art. 9b ust. 12 pkt 3 lit. a mówią tylko o „nabytym albo wybudowanym”. Rozsądna wykładnia obejmuje jednak także taki lokal. Inwestycja kooperatywy polega na nabyciu gruntu i wybudowaniu na nim budynku (art. 2 ust. 1 ustawy o kooperatywach), a członek uzyskuje własność przez ustanowienie odrębnej własności lokalu albo podział nieruchomości (art. 11 ust. 1). Art. 4a ust. 8 i art. 9b ust. 12 pkt 2 lit. b mówią o nabyciu prawa własności, bez wskazania sposobu. Argument a contrario prowadziłby do nieuzasadnionego przywileju. Sprawa dotyczy wąskiej grupy kredytobiorców. Wystarczy ujednolicenie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola nie zauważyła, że art. 4a ust. 8 mówi o nabyciu prawa własności bez wskazania sposobu, i nie rozważyła wykładni celowościowej, która usuwa większość problemu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "uzyskany w wyniku realizacji inwestycji mieszkaniowej kooperatywy mieszkaniowej",
+     "akt": "DU/2021/2133",
+     "jednostka": "art. 7 ust. 1 pkt 1 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "lokal mieszkalny, którego prawo własności albo spółdzielcze prawo nabyto",
+     "akt": "DU/2021/2133",
+     "jednostka": "art. 4a ust. 8 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nabyciu nieruchomości gruntowej i wybudowaniu na niej co najmniej jednego budynku mieszkalnego wielorodzinnego",
+     "akt": "DU/2023/28",
+     "jednostka": "art. 2 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Lokal z inwestycji kooperatywy mieszkaniowej objęty warunkami spłaty rodzinnej, ale nie przepisami o zwrocie i ograniczeniach",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista. Art. 8 ust. 7 pkt 2 lit. b i c wiąże zwrot z najmem, użyczeniem lub zmianą sposobu użytkowania lokalu „o którym mowa w lit. a”, czyli objętego prawem własności. Lokal ze spółdzielczym prawem opisuje osobna lit. aa, do której nie ma odesłania. W bliźniaczym art. 9b ust. 12 pkt 3 lit. c i e odesłano do „lit. a i b”, czyli do obu praw. Wykładnia rozszerzająca byłaby sporna, bo chodzi o obowiązek zwrotu pieniędzy. Skutek: przy najmie rok po spłacie 60 000 zł właściciel zwraca 48 000 zł, a posiadacz spółdzielczego prawa może skutecznie odmówić. Kredyt na takie prawo przewiduje art. 4 ust. 1 pkt 3, a kredytów można udzielać do końca 2030 r. (art. 3 ust. 4). Naprawa jest prosta.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wynajął lokal mieszkalny albo dom jednorodzinny, o którym mowa w lit. a",
+     "akt": "DU/2021/2133",
+     "jednostka": "art. 8 ust. 7 pkt 2 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "dokonał zbycia spółdzielczego prawa dotyczącego lokalu mieszkalnego",
+     "akt": "DU/2021/2133",
+     "jednostka": "art. 8 ust. 7 pkt 2 lit. aa",
+     "zgodny": true
+    },
+    {
+     "tekst": "jednorodzinnego, o których mowa w lit. a i b, lub jego części w sposób uniemożliwiający zaspokajanie potrzeb mieszkaniowych",
+     "akt": "DU/2021/2133",
+     "jednostka": "art. 9b ust. 12 pkt 3 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rodzinny kredyt mieszkaniowy może zostać udzielony do dnia 31 grudnia 2030 r.",
+     "akt": "DU/2021/2133",
+     "jednostka": "art. 3 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Najem, użyczenie albo zmiana sposobu użytkowania lokalu ze spółdzielczym prawem nie powodują zwrotu spłaty rodzinnej",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista i ważniejsza, niż podaje znalezisko. Art. 8 ust. 7 pkt 2 lit. a wyłącza ze zwrotu tylko rozszerzenie wspólności ustawowej. Lit. aa wyłącza zbycie części spółdzielczego prawa na rzecz drugiego kredytobiorcy, a art. 9b ust. 12 pkt 3 lit. a wyłącza zbycie własności na jego rzecz. Porównanie tych przepisów sugeruje, że przeniesienie udziału we własności między współkredytobiorcami rodzi zwrot. Można bronić poglądu przeciwnego, że zbycie udziału nie jest zbyciem prawa własności, więc wynik jest niepewny. Sytuacja jest przewidywalna: rodzice rozstają się w ciągu 5 lat od spłaty rodzinnej, a jedno przejmuje mieszkanie i zostaje w nim z dziećmi. Ryzykują zwrot nawet kilkudziesięciu tysięcy złotych. Kredyt jest nadal udzielany (art. 3 ust. 4).",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła wadę, ale przyjęła niską wagę, choć rozstanie współkredytobiorców jest typowe, a stawką jest zwrot nawet kilkudziesięciu tysięcy złotych.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "jednorodzinnego nabytego albo wybudowanego z wykorzystaniem środków z rodzinnego kredytu mieszkaniowego, z wyłączeniem rozszerzenia",
+     "akt": "DU/2021/2133",
+     "jednostka": "art. 8 ust. 7 pkt 2 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "prawa na rzecz drugiego z kredytobiorców",
+     "akt": "DU/2021/2133",
+     "jednostka": "art. 8 ust. 7 pkt 2 lit. aa",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kodeks rodzinny i opiekuńczy oraz zbycia na rzecz drugiego z kredytobiorców",
+     "akt": "DU/2021/2133",
+     "jednostka": "art. 9b ust. 12 pkt 3 lit. a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niejednolite wyłączenie zbycia na rzecz drugiego z kredytobiorców w art. 8 ust. 7 pkt 2",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1997/939 art. 69 ust. 1, art. 70 ust. 3 i art. 75 ust. 1; DU/2021/2133 art. 10 ust. 2 i 2a",
+   "uzasadnienie": "Zarzut jest częściowo słuszny, ale mało ważny. Ustawa rzeczywiście nie określa skutku naruszenia zakazu z art. 4a ust. 8 ani kontroli jego przestrzegania. Kredyt i gwarancja opierają się jednak na umowach, więc zakaz i skutki jego naruszenia można w nich zapisać. Kredytobiorca ma korzystać z kredytu na warunkach umowy (art. 69 ust. 1 Prawa bankowego) i umożliwić kontrolę jego wykorzystania (art. 70 ust. 3), a za niedotrzymanie warunków grozi wypowiedzenie (art. 75 ust. 1). Treść umów BGK z bankami wyliczono tylko przykładowo (art. 10 ust. 2 i 2a). Zakaz jest przejściowy, bo spłaty kapitału najpierw zmniejszają część objętą gwarancją (art. 4a ust. 6). Biuro w części mieszkania nikomu nie odbiera prawa i samo nie powoduje wypłaty z gwarancji.",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 70 ust. 3 Prawa bankowego i umowną podstawę zakazu oraz uznała usterkę za istotną, choć nie wskazała nikogo, kto na niej realnie traci.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nie może być wykorzystywany przez kredytobiorcę do prowadzenia działalności gospodarczej",
+     "akt": "DU/2021/2133",
+     "jednostka": "art. 4a ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "spłaty części kapitałowej tego kredytu zalicza się w pierwszej kolejności na poczet spłaty części tego kredytu objętej gwarancją",
+     "akt": "DU/2021/2133",
+     "jednostka": "art. 4a ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kredytobiorca jest obowiązany umożliwić podejmowanie przez bank czynności związanych z oceną sytuacji finansowej i gospodarczej oraz kontrolę wykorzystania i spłaty kredytu.",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 70 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz wykorzystywania lokalu do działalności gospodarczej bez kontroli i bez skutku naruszenia",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.813,
+ "proby": 1
+}

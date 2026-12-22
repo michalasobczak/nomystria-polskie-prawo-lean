@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/55",
+ "tytul": "Ustawa z dnia 6 grudnia 2018 r. o Krajowym Rejestrze Zadłużonych",
+ "raport": "analizy/DU_2019_55.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_55.md": "8e3b885e991a66b0e4b87ed9ed51563f0bac36e3072346669072f25be33740b4",
+  "dane/ustawy/2019/2019-0055-o-krajowym-rejestrze-zadluzonych.md": "584d994d7d42d1d96cccf1352515722a672d1f9712a422e44a256c53e9111108",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_55.json": "ba700ef3f14a2ebdcf1b834d5931a2d50d1d2e16b8b47abbd532110089b03864"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "Prawo restrukturyzacyjne (DU/2015/978), art. 178 ust. 1 i 2",
+   "uzasadnienie": "Usterka jest redakcyjna. Art. 11 ust. 3 pkt 2 jest niezręczny, bo nie ma odrębnego postanowienia o wygaśnięciu układu. Datę wskazuje jednak wprost art. 178 ust. 1 Prawa restrukturyzacyjnego: układ wygasa z dniem uprawomocnienia się postanowienia o ogłoszeniu upadłości albo oddaleniu wniosku. Wygaśnięcie się obwieszcza (art. 178 ust. 2), więc data jest uchwytna. Odczytanie o bezterminowym ujawnianiu przeczy celowi ust. 3, który wprost obejmuje wygaśnięcie i daje na nie 10 lat. Powrót do ust. 2 też odpada, bo ust. 3 jest przepisem szczególnym dla zatwierdzonego układu. Zostaje jeden rozsądny wynik: 10 lat od dnia wygaśnięcia. Nazwa z pkt 1 nie jest błędem bez odpowiednika: używa jej także art. 46 ust. 3 Prawa restrukturyzacyjnego. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, choć art. 178 ust. 1 Prawa restrukturyzacyjnego daje jedną pewną datę, i pominęła, że nazwy z pkt 1 używa też art. 46 ust. 3 tej ustawy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "10 lat od dnia uprawomocnienia się postanowienia o uchyleniu układu albo wygaśnięciu układu z mocy prawa.",
+     "akt": "DU/2019/55",
+     "jednostka": "art. 11 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "skutkuje wygaśnięciem układu z mocy prawa z dniem uprawomocnienia się postanowienia o ogłoszeniu upadłości albo oddaleniu wniosku o ogłoszenie upadłości.",
+     "akt": "DU/2015/978",
+     "jednostka": "art. 178 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "O wygaśnięciu układu z mocy prawa obwieszcza się.",
+     "akt": "DU/2015/978",
+     "jednostka": "art. 178 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pozostałą część wynagrodzenia wypłaca się po uprawomocnieniu się postanowienia o stwierdzeniu wykonania układu.",
+     "akt": "DU/2015/978",
+     "jednostka": "art. 46 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin zaprzestania ujawniania danych liczony od nieistniejącego „postanowienia o wygaśnięciu układu z mocy prawa”",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Ustawa o pomocy osobom uprawnionym do alimentów (DU/2007/1378), art. 8a ust. 1 pkt 2 i ust. 2",
+   "uzasadnienie": "Sprzeczność jest rzeczywista. Art. 2 ust. 1 pkt 4 obejmuje osoby, wobec których toczy się egzekucja, a art. 9 ust. 4 każe organowi zamieszczać dane, gdy komornik jej nie prowadzi. Dotyczy to typowych wpisów gmin, nie wyjątku. Zarzut jest jednak za szeroki: art. 8a ust. 1 pkt 2 ustawy alimentacyjnej sam określa zobowiązania, brak egzekucji komorniczej i zaległość ponad 3 miesiące, więc organ ma ustawową podstawę wpisu. Pozostaje spór, czy dłużnik spoza art. 2 może być publicznie ujawniony, skoro zakres jawności powinien być jasny (art. 51 ust. 5 Konstytucji). Niepewny jest też zakres surowszej grzywny z art. 281 § 2 i art. 282 § 3 Kodeksu pracy: odsyłają one do art. 2 ust. 1 pkt 4, a nie do samego wpisu. Warto uzgodnić zakres Rejestru z obowiązkiem zgłoszenia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola zbyt łatwo odrzuciła argument z przepisu szczególnego: art. 8a ustawy alimentacyjnej sam określa przesłanki wpisu, a do art. 8 odsyła po zakres danych.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "osobach fizycznych, wobec których toczy się egzekucja świadczeń alimentacyjnych lub egzekucja należności budżetu państwa powstałych z tytułu świadczeń wypłacanych w przypadku bezskuteczności egzekucji alimentów",
+     "akt": "DU/2019/55",
+     "jednostka": "art. 2 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "a w przypadku gdy komornik nie prowadzi postępowania egzekucyjnego, dane zamieszcza organ, który wypłacił świadczenia przyznawane w przypadku bezskuteczności egzekucji alimentów.",
+     "akt": "DU/2019/55",
+     "jednostka": "art. 9 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku gdy komornik nie prowadzi ich egzekucji, a zaległość powstała za okres dłuższy niż 3 miesiące.",
+     "akt": "DU/2007/1378",
+     "jednostka": "art. 8a ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest osobą, o której mowa w art. 2 ust. 1 pkt 4 ustawy z dnia 6 grudnia 2018 r. o Krajowym Rejestrze Zadłużonych",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 281 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dane alimentacyjne zamieszczane przez organ, gdy komornik nie prowadzi egzekucji, wychodzą poza zakres przedmiotowy Rejestru",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "Ustawa o pomocy osobom uprawnionym do alimentów (DU/2007/1378), art. 8a ust. 2; ustawa o świadczeniach rodzinnych (DU/2003/2255), art. 64 ust. 2",
+   "uzasadnienie": "Rozbieżność nazw istnieje, ale nie tworzy rzeczywistej luki. Art. 8a ust. 2 ustawy alimentacyjnej każe likwidatorowi zamieszczać informacje z art. 8 ustawy o Rejestrze, a należy do nich data spłaty całości wierzytelności (art. 8 pkt 7). Likwidator może więc zgłosić spłatę i uruchomić 7-letni termin z art. 11 ust. 7. Prowadzi też bieżące sprawy zlikwidowanego funduszu i ściąga jego wierzytelności (art. 64 ust. 2 ustawy o świadczeniach rodzinnych). Rozsądna wykładnia obejmuje go zatem pojęciem organu, który wypłacił świadczenia, także przy poprawianiu i usuwaniu danych (art. 11 ust. 8 i 9). Odczytanie, że podmiot zobowiązany do wpisu nie może go poprawić, byłoby niedorzeczne. Chodzi przy tym o wygasającą grupę należności sprzed 1 maja 2004 r. Wystarczy dopisać likwidatora przy okazji innej zmiany.",
+   "uwaga_do_kontroli": "Kontrola pominęła, że art. 8a ust. 2 ustawy alimentacyjnej obejmuje wszystkie informacje z art. 8, w tym datę spłaty, oraz że likwidator prowadzi bieżące sprawy funduszu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zamieszcza w Krajowym Rejestrze Zadłużonych informacje, o których mowa w art. 8 ustawy z dnia 6 grudnia 2018 r. o Krajowym Rejestrze Zadłużonych, w zakresie zobowiązań, o których mowa w art. 28 ust. 1 pkt 4",
+     "akt": "DU/2007/1378",
+     "jednostka": "art. 8a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "datę spłaty całości wierzytelności w przypadku ich zgłoszenia przez organ, który wypłacił świadczenia przyznawane w przypadku bezskuteczności egzekucji alimentów.",
+     "akt": "DU/2019/55",
+     "jednostka": "art. 8 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Likwidator prowadzi bieżące sprawy, ściąga wierzytelności i wykonuje zobowiązania likwidowanego funduszu oraz reprezentuje w tych sprawach Skarb Państwa.",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 64 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Likwidator funduszu alimentacyjnego zamieszcza dane w Rejestrze, ale ustawa o KRZ nie przyznaje mu kompetencji do ich korekty, usunięcia ani zgłoszenia spłaty",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.859,
+ "proby": 1
+}

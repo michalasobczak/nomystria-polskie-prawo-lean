@@ -1,0 +1,181 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2021/1177",
+ "tytul": "Ustawa z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym",
+ "raport": "analizy/DU_2021_1177.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2021_1177.md": "0dbe02bfba3bdd5068f07b17b0153eee9bb4aa930448e01d35aef866362aa2a7",
+  "dane/ustawy/2021/2021-1177-o-ochronie-praw-nabywcy-lokalu-mieszkalnego-lub-domu-jednorodzinnego-oraz-dewelo.md": "a804d1d49fa988a8bdfabfb5ce0c361945b3769f23cf64cb3623e0f951be012a",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2021_1177.json": "7e16dc1253e8e6eb9dd566f4fa5e36b7163f6b18600aaa51bc286e82d512c07c"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2021/1177 art. 27 ust. 1 pkt 1 i ust. 2 w zw. z częścią indywidualną załącznika; art. 30 ust. 2 pkt 2",
+   "uzasadnienie": "Usterka jest redakcyjna, a limit 1% działa. Art. 32 ust. 2 rzeczywiście odsyła do prospektu, którego przy umowach z art. 3 i 4 się nie doręcza. Te przepisy wprost nakazują jednak stosować cały art. 32, więc teza, że limitu nie ma, odbierałaby odesłaniu sens. Jest też punkt odniesienia. Art. 27 ust. 1 pkt 1 i ust. 2 każe przekazać przed rezerwacją informacje o lokalu z części indywidualnej wzoru prospektu, a jej pierwszą pozycją jest cena lokalu. Tę cenę musi też podawać umowa rezerwacyjna (art. 30 ust. 2 pkt 2). Ewentualny spór o to, którą z tych cen przyjąć, dotyczy tylko 1% różnicy między nimi. Opłata 5% przekracza limit przy każdej z nich. Warto doprecyzować przepis przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola przyjęła brak punktu odniesienia i wagę średnią, a pominęła, że informacje z art. 27 obejmują część indywidualną wzoru prospektu, w której podaje się cenę lokalu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wysokość opłaty rezerwacyjnej nie może przekraczać 1 % ceny lokalu mieszkalnego albo domu jednorodzinnego określonej w prospekcie informacyjnym.",
+     "akt": "DU/2021/1177",
+     "jednostka": "art. 32 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "o budynku, lokalu lub domu jednorodzinnym, o których mowa w części ogólnej w pkt III oraz części indywidualnej załącznika do ustawy",
+     "akt": "DU/2021/1177",
+     "jednostka": "art. 27 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "cenę lokalu mieszkalnego albo domu jednorodzinnego wybranego przez rezerwującego z oferty sprzedaży;",
+     "akt": "DU/2021/1177",
+     "jednostka": "art. 30 ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Limit opłaty rezerwacyjnej odsyła do prospektu, którego przy umowach z art. 3 i 4 nie ma",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2021/1177 art. 17 ust. 7 pkt 1 w zw. z ust. 4 pkt 2 lit. c i ust. 6",
+   "uzasadnienie": "Zarzut broni się w części. Nietrafny jest scenariusz braku pozwolenia na użytkowanie: ust. 6 nakazuje także kontrolę z ust. 4 pkt 2, ta obejmuje w lit. c uzyskanie pozwolenia, a jej negatywny wynik wstrzymuje wypłatę (ust. 7 pkt 1). Ust. 7 nie wymienia natomiast sprzeciwu nadzoru wobec zawiadomienia ani braku zaświadczenia o samodzielności lokalu. Przy zaległościach (lit. f, g, i, j) mówi tylko o braku oświadczeń, a nie o oświadczeniu ujawniającym dług. Lit. d też opiera się na oświadczeniu, a jest w pkt 1, co wspiera wykładnię zawężającą. Bank nie wie więc, czy ma wstrzymać wypłatę, choć za naruszenie ust. 8 grozi odpowiedzialność karna (art. 62 pkt 4). Pieniądze nabywców mogą trafić do dewelopera z jawnymi zaległościami. Propozycję należy zawęzić do tych przypadków.",
+   "uwaga_do_kontroli": "Kontrola potwierdziła całość, choć główny scenariusz (brak pozwolenia na użytkowanie) obejmuje art. 17 ust. 7 pkt 1 w zw. z ust. 4 pkt 2 lit. c, a sama wspomniała o tym tylko jako o możliwości.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "negatywnej oceny jednego z elementów określonych w ust. 4 pkt 1 lit. a, c–e oraz h lub pkt 2,",
+     "akt": "DU/2021/1177",
+     "jednostka": "art. 17 ust. 7 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "braku oświadczeń dewelopera, na podstawie których są wykonywane czynności kontrolne, o których mowa w ust. 4 pkt 1 lit. f, g, i oraz j,",
+     "akt": "DU/2021/1177",
+     "jednostka": "art. 17 ust. 7 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wyłącznie po usunięciu nieprawidłowości, o których mowa w ust. 7.",
+     "akt": "DU/2021/1177",
+     "jednostka": "art. 17 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "zaświadczenia o samodzielności lokalu – w przypadku umowy, o której mowa w art. 2 ust. 1 pkt 2 lub 3.",
+     "akt": "DU/2021/1177",
+     "jednostka": "art. 17 ust. 6 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Bank nie musi wstrzymać wypłaty mimo braku pozwolenia na użytkowanie albo oświadczenia dewelopera ujawniającego zaległości",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2021/1177 art. 43 ust. 6; DU/1964/93 art. 491 § 1",
+   "uzasadnienie": "Wada jest realna, choć wystąpi rzadko. Art. 43 ust. 1 pkt 9 odsyła tylko do obowiązku z art. 12 ust. 2, a jego 10-dniowy termin biegnie od zawarcia umowy z nowym bankiem. Gdy deweloper nie zawrze jej wcale, termin dosłownie nie rusza. Przy wypowiedzeniu rachunku pkt 7 wprost wymienia niezawarcie umowy, co wspiera wykładnię zawężającą. Art. 43 ust. 6 liczy 60 dni od ogłoszenia i przemawia za nabywcą, ale nie usuwa sporu. Ryzyko ponosi nabywca: składając oświadczenie, musi zgodzić się na wykreślenie roszczeń z księgi wieczystej (art. 45 ust. 1). Odstąpienie na podstawie art. 491 KC nie otwiera zwrotu z Funduszu, bo art. 48 ust. 1 pkt 6 wymaga podstawy z art. 43. Poprawka jest prosta, a upadek banku może dotknąć wielu nabywców naraz.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w przypadku niewykonania przez dewelopera obowiązku, o którym mowa w art. 12 ust. 2, w terminie określonym w tym przepisie;",
+     "akt": "DU/2021/1177",
+     "jednostka": "art. 43 ust. 1 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "W terminie 10 dni od dnia zawarcia umowy mieszkaniowego rachunku powierniczego z innym bankiem lub inną kasą deweloper informuje nabywcę",
+     "akt": "DU/2021/1177",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadku gdy deweloper nie zawrze umowy mieszkaniowego rachunku powierniczego z innym bankiem lub inną kasą w trybie i terminie, o których mowa w art. 10 ust. 1;",
+     "akt": "DU/2021/1177",
+     "jednostka": "art. 43 ust. 1 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest skuteczne, jeżeli zawiera zgodę na wykreślenie z księgi wieczystej odpowiednich roszczeń",
+     "akt": "DU/2021/1177",
+     "jednostka": "art. 45 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odstąpienie od umowy nie obejmuje wprost sytuacji, w której deweloper w ogóle nie otworzył nowego rachunku po upadku banku",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Błąd jest prawdziwy, ale drobny. Odnośnik 7 we wzorze prospektu powtarza treść art. 49 ust. 6 i wspomina o rozporządzeniu z art. 49 ust. 8, a powołuje art. 48 ust. 6 i 8. Art. 48 ust. 6 dotyczy kosztów obsługi Funduszu, a ust. 8 przejścia roszczeń na Ubezpieczeniowy Fundusz Gwarancyjny. Numeracji art. 48 nie zniekształciła konwersja pliku: art. 47 ust. 2 pkt 3 także odsyła do roszczeń z art. 48 ust. 8. Nikt nie traci prawa ani pieniędzy, bo stawkę i sposób liczenia składki wyznacza art. 49, a odnośnik poprawnie opisuje samą zasadę. Wystarczy poprawić numery przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Natomiast stawkę procentową określa akt wykonawczy wydany na podstawie art. 48 ust. 8 ustawy z dnia 20 maja 2021 r.",
+     "akt": "DU/2021/1177",
+     "jednostka": "załącznik, odnośnik 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wysokość składki na Fundusz jest wyliczana według stawki procentowej obowiązującej w dniu rozpoczęcia sprzedaży",
+     "akt": "DU/2021/1177",
+     "jednostka": "art. 49 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ze środków Funduszu pokrywa się również koszty jego obsługi przez Ubezpieczeniowy Fundusz Gwarancyjny",
+     "akt": "DU/2021/1177",
+     "jednostka": "art. 48 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "z roszczeń, o których mowa w art. 48 ust. 8;",
+     "akt": "DU/2021/1177",
+     "jednostka": "art. 47 ust. 2 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odnośnik 7 we wzorze prospektu odsyła do art. 48 ust. 6 i 8 zamiast do art. 49 ust. 6 i 8",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.863,
+ "proby": 1
+}

@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2020/425",
+ "tytul": "Ustawa z dnia 13 lutego 2020 r. o Państwowej Inspekcji Ochrony Roślin i Nasiennictwa",
+ "raport": "analizy/DU_2020_425.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2020_425.md": "cca4a62e646b333c5a3409d547a9cbee99895bb9558281b674f8730d6aee4f9c",
+  "dane/ustawy/2020/2020-0425-o-panstwowej-inspekcji-ochrony-roslin-i-nasiennictwa.md": "005015fe37b9ada90fd1448600e13af26a915fcddc1c04e53658a5ee1c728335",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2020_425.json": "80e6d17a1894fa98ee78b785a18905663ceb95c6b15de1fe80bd62c6e3d0abd2"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 26 ust. 8 każe poinformować o wykonaniu zaleceń, ale nie podaje terminu ani nie pozwala organowi go wyznaczyć. Art. 26 ust. 2 pkt 8 nie wymaga też terminu wykonania zaleceń. Brak informacji jest zaś wykroczeniem (art. 43 ust. 1 pkt 4). Ustawa o ochronie roślin przed agrofagami każe w wielu przypadkach wyznaczyć termin usunięcia uchybień, lecz nie termin złożenia informacji. Można bronić wykładni, że informację składa się niezwłocznie po wykonaniu zaleceń, ale przy przepisie karnym to za mało: podmiot nie wie, od kiedy grozi mu grzywna, a sąd nie ma pewnego punktu dla biegu przedawnienia z art. 45 § 1 KW. Znalezisko przesadza, że sankcja nie działa wcale. Spór jest jednak realny, a zalecenia są zwykłym elementem kontroli. Różnica słów „Inspekcja” i „organ przeprowadzający kontrolę” nie ma znaczenia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Podmiot kontrolowany jest obowiązany poinformować organ przeprowadzający kontrolę o sposobie wykonania zaleceń pokontrolnych.",
+     "akt": "DU/2020/425",
+     "jednostka": "art. 26 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie informuje Inspekcji o sposobie wykonania zaleceń pokontrolnych zgodnie z art. 26 ust. 8",
+     "akt": "DU/2020/425",
+     "jednostka": "art. 43 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Karalność wykroczenia ustaje, jeżeli od czasu jego popełnienia upłynął rok",
+     "akt": "DU/1971/114",
+     "jednostka": "art. 45 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek poinformowania o wykonaniu zaleceń pokontrolnych jest zagrożony grzywną, ale nie ma terminu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 26 ust. 4 liczy 7 dni od podpisu kontrolującego, a nie od otrzymania protokołu. Zwykle protokół zostawia się na miejscu (art. 26 ust. 1), ale ustawa dopuszcza kontrolę pod nieobecność podmiotu (art. 23 ust. 1) i kontrolę dokumentów w inspektoracie (art. 22 ust. 1). Art. 56 Prawa przedsiębiorców przewiduje też doręczenie protokołu po badaniu próbek. Termin może wtedy minąć, zanim podmiot pozna ustalenia. Brzmienie jest jednoznaczne, więc wykładnia tego łatwo nie naprawi, a ustawa nie przewiduje przywrócenia terminu. Znalezisko przesadza, że to jedyny środek obrony: jeśli sprawa skończy się decyzją, ustalenia można podważać w postępowaniu administracyjnym. Podmiot traci jednak prawo do rozpatrzenia zastrzeżeń i zmiany protokołu, także gdy są w nim tylko zalecenia. Waga jest więc średnia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie sprostowała tezy o „jedynym środku”, choć ustalenia można podważać także w późniejszym postępowaniu zakończonym decyzją.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w terminie 7 dni od dnia podpisania protokołu przez osobę wykonującą czynności kontrolne",
+     "akt": "DU/2020/425",
+     "jednostka": "art. 26 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku nieobecności podmiotu kontrolowanego lub osoby przez niego upoważnionej czynności kontrolne mogą być wykonywane w obecności innego pracownika podmiotu kontrolowanego",
+     "akt": "DU/2020/425",
+     "jednostka": "art. 23 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "doręczenie przedsiębiorcy protokołu kontroli nie wymaga ponownego wszczęcia kontroli",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 56 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na zastrzeżenia do protokołu kontroli może upłynąć, zanim podmiot kontrolowany otrzyma protokół",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 10 ust. 1 nie uzależnia zwrotu kosztów ani odszkodowania od decyzji wojewódzkiego inspektora, ale ust. 3 pozwala złożyć wniosek tylko przez inspektora, „który wydał decyzję”. Obowiązki zwalczania zwykle nakłada decyzja (art. 11 ust. 1 ustawy o ochronie roślin przed agrofagami), lecz mogą też wynikać wprost z rozporządzenia ministra: z art. 9 ust. 5 i z art. 11 ust. 11, który dotyczy także agrofagów kwarantannowych. Podmiot, który poniósł koszty na podstawie rozporządzenia, nie wie, gdzie złożyć wniosek. Organ może też uznać, że bez decyzji nic mu się nie należy. Można bronić złożenia wniosku wprost do Głównego Inspektora, ale nie jest to wynik oczywisty i pomija wymaganą opinię. Świadczenie jest uznaniowe i ograniczone budżetem, dlatego waga jest średnia, nie wysoka.",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 11 ustawy o ochronie roślin przed agrofagami: ust. 1 i 10 pokazują, że decyzja jest typową drogą, a ust. 11 rozszerza lukę na agrofagi kwarantannowe.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "składa się za pośrednictwem wojewódzkiego inspektora, który wydał decyzję dotyczącą zwalczania lub zapobiegania rozprzestrzenianiu się agrofaga",
+     "akt": "DU/2020/425",
+     "jednostka": "art. 10 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "minister właściwy do spraw rolnictwa może wprowadzić, w drodze rozporządzenia, środki, o których mowa w art. 10 akapit trzeci lub art. 17 ust. 1 akapit pierwszy rozporządzenia 2016/2031",
+     "akt": "DU/2020/424",
+     "jednostka": "art. 11 ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw rolnictwa, w przypadku określonym w ust. 3, określa, w drodze rozporządzenia, obowiązki, nakazy lub zakazy, o których mowa w ust. 3",
+     "akt": "DU/2020/424",
+     "jednostka": "art. 9 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak drogi złożenia wniosku o pokrycie kosztów zwalczania agrofaga, gdy wojewódzki inspektor nie wydał decyzji",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna tylko jako usterka redakcyjna. Art. 17 ust. 2 pkt 2 wymaga, żeby urzędowy inspektor „odbył” służbę przygotowawczą, a art. 36 ust. 6, 6a i 7 ustawy o służbie cywilnej zna osoby z niej zwolnione lub na nią niekierowane. Dosłownie te osoby odpadają. Celem tej służby jest jednak przygotowanie do pracy, a zwolnienie z ust. 7 zakłada, że pracownik ma już potrzebną wiedzę lub umiejętności, więc rozsądna wykładnia pozwala go zrównać z osobą po służbie. Fachową wiedzę sprawdza osobny egzamin z art. 17 ust. 2 pkt 3. Problem dotyczy wąskiej grupy. Sprawy może załatwiać inny urzędowy inspektor, a czynności kontrolne także osoba upoważniona na podstawie art. 17 ust. 5. Podważanie decyzji z tego powodu jest mało prawdopodobne. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola oparła się na samym brzmieniu i uznała sprawę za istotną, choć pominęła wykładnię celowościową i obejście z art. 17 ust. 5.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "odbyła służbę przygotowawczą;",
+     "akt": "DU/2020/425",
+     "jednostka": "art. 17 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "dyrektor generalny urzędu może zwolnić z obowiązku odbywania służby przygotowawczej pracownika, którego wiedza lub umiejętności umożliwiają należyte wykonywanie obowiązków służbowych",
+     "akt": "DU/2008/1505",
+     "jednostka": "art. 36 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "mogą upoważniać na piśmie do wykonywania czynności kontrolnych lub innych czynności urzędowych także pracowników Inspekcji niebędących urzędowymi inspektorami",
+     "akt": "DU/2020/425",
+     "jednostka": "art. 17 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wymóg „odbyła służbę przygotowawczą” wyklucza osoby, które z mocy ustawy o służbie cywilnej tej służby nie odbywają",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.989,
+ "proby": 1
+}

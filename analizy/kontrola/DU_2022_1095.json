@@ -1,0 +1,169 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/1095",
+ "tytul": "Ustawa z dnia 12 maja 2022 r. o Zespole Pomocy Humanitarno-Medycznej",
+ "raport": "analizy/DU_2022_1095.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_1095.md": "3a09923759c82aad5c5d9439422860efce04480ff21d3b7be7f45353d2caef99",
+  "dane/ustawy/2022/2022-1095-o-zespole-pomocy-humanitarno-medycznej.md": "168f96f97983a94c77fa4969d53c637dc60e84575a4a964aa50741ed765a8673",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_1095.json": "c6cf12b6a821a6ec123d8200d354e39320c112e5c0cf800cc53ad20f9ef6e379"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2022/1095 art. 6 ust. 1 w zw. z art. 5 ust. 2 pkt 2 i art. 11 ust. 1",
+   "uzasadnienie": "Usterka drobna. Ustawa rzeczywiście nie mówi, kto zastępuje Szefa ZPHM przy wakacie lub nagłej niezdolności. Istnieje jednak proste obejście. Szefa swobodnie powołuje i odwołuje minister (art. 6 ust. 1), bez konkursu, kadencji i terminu. Ten sam minister dysponuje zespołem (art. 11 ust. 1), więc może powołać nowego Szefa równocześnie z decyzją o wyjeździe, na przykład jednego z zastępców, bo oni już spełniają wymagania z art. 5. Poświadczenie bezpieczeństwa nie blokuje powołania, bo wystarcza zgoda na postępowanie sprawdzające (art. 5 ust. 2 pkt 2). Przy planowanej nieobecności Szef sam wyznacza zastępcę do kierowania działaniami (art. 11 ust. 2). Pozostaje niewygoda przy krótkiej niezdolności: trzeba zmienić Szefa zamiast skorzystać z zastępstwa. Warto to dopisać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola zawyżyła wagę: pominęła, że minister dysponujący zespołem może tego samego dnia powołać nowego Szefa, także spośród zastępców, a brak poświadczenia bezpieczeństwa tego nie blokuje.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "ZPHM kieruje Szef ZPHM powoływany i odwoływany przez ministra właściwego do spraw zdrowia spośród osób spełniających wymagania określone w art. 5.",
+     "akt": "DU/2022/1095",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "albo wyraża zgodę na poddanie się postępowaniu sprawdzającemu",
+     "akt": "DU/2022/1095",
+     "jednostka": "art. 5 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw zdrowia dysponuje ZPHM do realizowania zadań, o których mowa w art. 3 ust. 1.",
+     "akt": "DU/2022/1095",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak zastępstwa Szefa ZPHM, gdy stanowisko jest nieobsadzone albo Szef nie może działać",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna w części dotyczącej terminu. Art. 15 ust. 14 pkt 1 daje GIF 24 godziny na sprzeciw, a pkt 2 wymaga zgody i nie podaje żadnego terminu. Bez zgody leków opioidowych nie wolno wywieźć, choć pomoc ma być natychmiastowa (art. 3 ust. 1 pkt 1). Nawet gdyby stosować KPA, jego terminy (art. 35) nie zapewniają odpowiedzi w ciągu godzin. Art. 37 ust. 11a ustawy o przeciwdziałaniu narkomanii zwalnia członków ZPHM tylko z pozwolenia z tamtej ustawy, więc relacja obu przepisów też jest niejasna. Brak milczącej zgody można uznać za świadomy wybór, ale nie tłumaczy on braku terminu. Zarzuty o formę i uzasadnienie odmowy są słabsze, bo chodzi o relację wewnątrz administracji rządowej. Wystarczy krótki termin na zgodę albo odmowę.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "może nastąpić po zgłoszeniu przez Szefa ZPHM takiego zamiaru do Głównego Inspektora Farmaceutycznego i uzyskaniu zgody tego organu na dokonanie wywozu.",
+     "akt": "DU/2022/1095",
+     "jednostka": "art. 15 ust. 14 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "przy braku sprzeciwu tego organu zgłoszonego w terminie 24 godzin od momentu otrzymania zgłoszenia",
+     "akt": "DU/2022/1095",
+     "jednostka": "art. 15 ust. 14 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie wymaga uzyskania pozwolenia, o którym mowa w ust. 3 lub 4, przemieszczenie przez granicę państwową produktu leczniczego",
+     "akt": "DU/2005/1485",
+     "jednostka": "art. 37 ust. 11a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zgoda GIF na wywóz leków zawierających środki odurzające nie ma terminu, formy ani trybu odmowy",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2009/417 art. 14 ust. 3; DU/1964/296 art. 248 § 1",
+   "uzasadnienie": "Zasadna co do dostępu po śmierci poszkodowanego. Dokumentacja może zawierać przyczynę i czas zgonu (art. 14 ust. 2 pkt 7), ale kopię dostaje tylko poszkodowany, jego przedstawiciel ustawowy lub podmiot leczniczy (art. 14 ust. 3). Art. 26 ust. 2 ustawy o prawach pacjenta daje dostęp osobie bliskiej, lecz art. 26 ust. 1 nakłada obowiązek na podmiot wykonujący działalność leczniczą, a ZPHM nim z ustawy nie jest. Istnieją środki częściowe: osoba bliska może zwolnić medyków z tajemnicy (art. 14 ust. 3 tej ustawy), a sąd cywilny może zażądać dokumentu (art. 248 § 1 KPC). Nie dają one jednak prawa do kopii przed procesem, na przykład dla ubezpieczyciela. Zarzut o osobę upoważnioną jest słabszy, bo żyjący i świadomy poszkodowany może sam uzyskać kopię i ją przekazać.",
+   "uwaga_do_kontroli": "Kontrola przyjęła bez zastrzeżeń słabszy zarzut o osobę upoważnioną i pominęła częściowe środki z art. 14 ust. 3 ustawy o prawach pacjenta oraz art. 248 § 1 KPC.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kopię dokumentacji zawierającą dane, o których mowa w ust. 2, wydaje się osobie poszkodowanej lub jej przedstawicielowi ustawowemu, a w przypadku przekazania osoby poszkodowanej do podmiotu leczniczego – temu podmiotowi leczniczemu.",
+     "akt": "DU/2022/1095",
+     "jednostka": "art. 14 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dokumentacja medyczna jest udostępniana także osobie bliskiej, chyba że udostępnieniu sprzeciwi się inna osoba bliska lub sprzeciwił się temu pacjent za życia",
+     "akt": "DU/2009/417",
+     "jednostka": "art. 26 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "podmiot udzielający świadczeń zdrowotnych – podmiot wykonujący działalność leczniczą",
+     "akt": "DU/2009/417",
+     "jednostka": "art. 3 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "są związane tajemnicą również po śmierci pacjenta, chyba że zgodę na ujawnienie tajemnicy wyrazi osoba bliska.",
+     "akt": "DU/2009/417",
+     "jednostka": "art. 14 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak zasad udostępniania dokumentacji ZPHM po śmierci osoby poszkodowanej oraz osobie przez nią upoważnionej",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "NIE",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niezasadna, bo zwykła wykładnia daje jeden rozsądny wynik. Rejestr „prowadzi” Szef ZPHM (art. 15 ust. 2), czyli sam wpisuje dane na bieżąco. Rejestr obejmuje też dane znane dopiero po akcji, jak liczba osób, wobec których użyto leków (art. 15 ust. 3 pkt 5), więc nie da się ich wcześniej uzgodnić ani zatwierdzić. Art. 13 ust. 6 wylicza treść planu i rejestru w niej nie wymienia. Uzgodnienia dotyczą tylko wykorzystania zasobów innych podmiotów (art. 13 ust. 2 i 7), a nie numerów serii czy terminów ważności. Tryb z art. 13 ust. 11 odnosi się do projektów zmian planu, a wpis w rejestrze takim projektem nie jest. Znalezisko nie wskazuje nikogo, kto traci prawo, pieniądze lub termin.",
+   "uwaga_do_kontroli": "Kontrola sama dopuściła wykładnię funkcjonalną, a mimo to potwierdziła wadę na podstawie odczytania prowadzącego do absurdu i hipotetycznego zarzutu GIF.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Szef ZPHM prowadzi rejestr produktów leczniczych lub wyrobów medycznych wykorzystywanych przez ZPHM do realizowania zadań",
+     "akt": "DU/2022/1095",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "informacje o liczbie osób, wobec których produkty lecznicze lub wyroby medyczne zostały użyte po ich wywozie przez ZPHM.",
+     "akt": "DU/2022/1095",
+     "jednostka": "art. 15 ust. 3 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do projektów zmian planu organizacji i działania ZPHM stosuje się przepisy ust. 2 i 6–9.",
+     "akt": "DU/2022/1095",
+     "jednostka": "art. 13 ust. 11",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Rejestr produktów leczniczych jako załącznik do planu: każda aktualizacja rejestru staje się zmianą planu",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.887,
+ "proby": 1
+}

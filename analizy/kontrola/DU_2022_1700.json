@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/1700",
+ "tytul": "Ustawa z dnia 9 czerwca 2022 r. o wspieraniu i resocjalizacji nieletnich",
+ "raport": "analizy/DU_2022_1700.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_1700.md": "ad5cad0b08b148e0cd73708f9ef4e4a269217c6d4b77c9a66b07f66f7785490a",
+  "dane/ustawy/2022/2022-1700-o-wspieraniu-i-resocjalizacji-nieletnich.md": "10ad65d2361b4701ce81cdbe3923db2cadf5b94d182761f3c82b5ded171cc85c",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_1700.json": "a1d85db487c413da0c8f46cd021997de7572d1912712bcbd55060b265c9fa975"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Konstytucja, art. 41 ust. 3; DU/2022/1700, art. 48 ust. 9 pkt 1 i 2 oraz art. 85",
+   "uzasadnienie": "Zasadna. Art. 59 ust. 1 odsyła do art. 48 ust. 9 pkt 1–3, a pomija pkt 4 i ust. 10. Ustawa nie mówi więc, kiedy zwolnić nieletniego po terminowym przekazaniu materiałów sądowi. Przy samej demoralizacji nie pasuje nawet pkt 3, bo dotyczy tylko czynów z art. 1 ust. 2 pkt 2 lit. a. Można twierdzić, że po przekazaniu materiałów ustaje przyczyna zatrzymania (pkt 1), ale odesłanie do pkt 3 osłabia ten wniosek. Skutek łagodzą art. 41 ust. 3 Konstytucji, zażalenie z art. 85 i możliwość zatrzymania na podstawie art. 48, gdy spełnione są jego przesłanki. Konstytucja mówi jednak o tymczasowym aresztowaniu, a ust. 1 wymaga trybu ustawowego. Chodzi o wolność dziecka, więc granica powinna wynikać z ustawy. Poprawka musi objąć też zatrzymanie z powodu demoralizacji.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola uznała propozycję za poprawną i pominęła, że art. 48 ust. 9 pkt 3 i 4 dotyczą tylko czynów z art. 1 ust. 2 pkt 2 lit. a, więc nie obejmą zatrzymania z powodu samej demoralizacji.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do zatrzymania nieletniego przepisy art. 48 ust. 3–8 i ust. 9 pkt 1–3 stosuje się.",
+     "akt": "DU/2022/1700",
+     "jednostka": "art. 59 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w ciągu 24 godzin od chwili zatrzymania nieletniego Policja nie przekazała sądowi rodzinnemu całości zgromadzonych materiałów uzasadniających przypuszczenie, że nieletni dopuścił się czynu karalnego, o którym mowa w art. 1 ust. 2 pkt 2 lit. a;",
+     "akt": "DU/2022/1700",
+     "jednostka": "art. 48 ust. 9 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zatrzymanego należy zwolnić, jeżeli w ciągu 24 godzin od przekazania do dyspozycji sądu nie zostanie mu doręczone postanowienie sądu o tymczasowym aresztowaniu wraz z przedstawionymi zarzutami.",
+     "akt": "Konstytucja",
+     "jednostka": "art. 41 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zatrzymanie nieletniego na podstawie art. 59 nie ma granicy czasowej po przekazaniu materiałów sądowi",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2022/1700, art. 47 ust. 1 zdanie pierwsze i art. 47 ust. 3",
+   "uzasadnienie": "Zasadna tylko redakcyjnie. Art. 47 ust. 1 wskazuje jako początek okresu chwilę zatrzymania, choć środek można wykonać bez zatrzymania (art. 218 ust. 2 w związku z art. 291). Wykładnia daje jednak rozsądny wynik. Sąd oznacza „okres pobytu”, a art. 47 ust. 3 liczy „łączny pobyt” i wyłącza dłuższy nieusprawiedliwiony pobyt poza placówką. Bez zatrzymania okres biegnie więc od przyjęcia nieletniego, a nie od daty postanowienia. Reguła o zatrzymaniu służy temu, by wliczyć pozbawienie wolności poprzedzające pobyt. Dawne zatrzymanie, zakończone zwolnieniem, nie może rozpoczynać okresu. Inaczej okres mógłby upłynąć przed wydaniem postanowienia, co byłoby absurdem. Zastosowanie, przedłużenie i zmianę środka można zaskarżyć (art. 83 ust. 1 pkt 7–9). Przepis warto doprecyzować przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola zawyżyła wagę: uznała bieg od przyjęcia i od daty postanowienia za równorzędne, choć art. 47 ust. 1 i 3 mówią o okresie pobytu, co przemawia za chwilą przyjęcia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "sąd rodzinny oznacza okres pobytu niedłuższy niż 3 miesiące. Okres ten liczy się od chwili zatrzymania nieletniego. O ile to możliwe, datę zatrzymania wskazuje się w tym postanowieniu.",
+     "akt": "DU/2022/1700",
+     "jednostka": "art. 47 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do tego okresu nie wlicza się nieusprawiedliwionego pobytu nieletniego poza rodziną zastępczą zawodową, ośrodkiem, zakładem albo schroniskiem dla nieletnich, trwającego dłużej niż 3 dni.",
+     "akt": "DU/2022/1700",
+     "jednostka": "art. 47 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sędzia rodzinny może zezwolić rodzicom albo opiekunowi nieletniego na jego doprowadzenie do określonego zakładu leczniczego.",
+     "akt": "DU/2022/1700",
+     "jednostka": "art. 218 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Okres środka tymczasowego liczy się od zatrzymania, którego może w ogóle nie być albo które nastąpiło dużo wcześniej",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Postanowienie o wykonywaniu środka poprawczego po 21. roku życia jest wykonalne dopiero po uprawomocnieniu (art. 104 ust. 2 pkt 2). Bez niego wykonywanie ustaje w dniu 21. urodzin (art. 93 ust. 3). Art. 238 ust. 2 wyznacza tylko najpóźniejszy termin rozprawy, a obowiązek niezwłocznego rozpoznania z art. 105 ust. 3 dotyczy zażaleń, nie tej apelacji. Sąd może wyznaczyć rozprawę wcześniej, ale nie musi. Po apelacji nieletniego przekroczenie 21. urodzin jest więc realne. Ustawa nie rozstrzyga, czy późniejsze uprawomocnienie pozwala ponownie umieścić zwolnionego w zakładzie. Spraw będzie mało, lecz dotyczą sprawców najcięższych czynów (art. 15 ust. 2 i 6). Stawką jest pozbawienie wolności albo utrata orzeczonego środka. Same terminy instrukcyjne nie wystarczą, trzeba też określić skutek spóźnionego uprawomocnienia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Sąd rodzinny wyznacza rozprawę najpóźniej na 6 miesięcy przed ukończeniem przez nieletniego 21 lat.",
+     "akt": "DU/2022/1700",
+     "jednostka": "art. 238 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "stają się skuteczne lub wykonalne po uprawomocnieniu się.",
+     "akt": "DU/2022/1700",
+     "jednostka": "art. 104 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "oraz środka poprawczego ustaje z mocy prawa z chwilą ukończenia przez nieletniego 21 lat.",
+     "akt": "DU/2022/1700",
+     "jednostka": "art. 93 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wykonywanie środka poprawczego po ukończeniu przez nieletniego 21 lat ustaje z mocy prawa z chwilą ukończenia przez nieletniego wieku, do którego sąd rodzinny orzekł o wykonywaniu tego środka.",
+     "akt": "DU/2022/1700",
+     "jednostka": "art. 93 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Postanowienie o wykonywaniu środka poprawczego po 21. roku życia może nie uprawomocnić się przed 21. urodzinami, a ustawa tego nie rozstrzyga",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.688,
+ "proby": 1
+}

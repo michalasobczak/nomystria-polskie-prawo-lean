@@ -1,0 +1,193 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2020/1298",
+ "tytul": "Ustawa z dnia 16 lipca 2020 r. o udzielaniu pomocy publicznej w celu ratowania lub restrukturyzacji przedsiębiorców",
+ "raport": "analizy/DU_2020_1298.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2020_1298.md": "6e1b49e071e509f04b3e0a979a1ee65c153ec49894242f8dad02fb8610da2a83",
+  "dane/ustawy/2020/2020-1298-o-udzielaniu-pomocy-publicznej-w-celu-ratowania-lub-restrukturyzacji-przedsiebio.md": "da8d69146926859a32174f699d80f0af0db594480d7a2bcf8bdc026039b9b743",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2020_1298.json": "3288d80b826a07d4423d182834614dbb086b3c380309d0c5dc5260a6a7a59761"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa i warto ją usunąć. Art. 6 ust. 1 pozwala liczyć 10 lat od „jednego z” trzech zdarzeń, a art. 5 ust. 2 i art. 7 ust. 2 od „najpóźniejszego”. Dosłownie nabywca aktywów kontynuujący działalność zbywcy może więc liczyć okres od otrzymania pomocy, choć plan restrukturyzacji zbywcy skończył się niedawno. Wyjątek z art. 6 ust. 2 i 3 tego nie rozwiązuje, bo dotyczy tylko braku kontynuacji. Art. 143 ust. 5 Prawa restrukturyzacyjnego dla takiego samego nabywcy wskazuje zdarzenie najpóźniejsze, ale dotyczy pomocy z tamtej ustawy. Wykładnia systemowa jest możliwa, lecz działa wbrew brzmieniu i na niekorzyść wnioskodawcy. Przypadki będą rzadkie, ale chodzi o warunek dostępu do dużych kwot i o ryzyko zwrotu pomocy. Poprawka jest prosta.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "jeżeli upłynęło co najmniej 10 lat od dnia wystąpienia jednego z następujących zdarzeń:",
+     "akt": "DU/2020/1298",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "liczy się od dnia wystąpienia najpóźniejszego z następujących zdarzeń:",
+     "akt": "DU/2020/1298",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli upłynęło co najmniej 10 lat od dnia wystąpienia najpóźniejszego z następujących zdarzeń:",
+     "akt": "DU/2020/1298",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "upłynęło co najmniej dziesięć lat, licząc od dnia wystąpienia najpóźniejszego z tych zdarzeń.",
+     "akt": "DU/2015/978",
+     "jednostka": "art. 143 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Okres karencji dla nabywcy aktywów liczony od „jednego z” zdarzeń zamiast od najpóźniejszego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "NIE",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "pokryte_innym_przepisem",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "KPA art. 35 § 4 i 5, art. 36; ustawa z dnia 30 kwietnia 2004 r. (DU/2004/1291) art. 13 ust. 2, 3 i 3a",
+   "uzasadnienie": "Zarzut niewykonalnego terminu upada. Sprawę załatwia się decyzją (art. 20 ust. 7), więc działa KPA. Art. 35 § 4 KPA dopuszcza terminy szczególne, a § 5 nie wlicza do terminów opóźnień z przyczyn niezależnych od organu. Oczekiwanie na opinię Prezesa UOKiK i decyzję Komisji jest taką przyczyną, bo art. 23 ust. 2 zakazuje wcześniejszego udzielenia pomocy. Organ zawiadamia stronę i wskazuje nowy termin (art. 36 KPA). Nie musi więc ani wydać decyzji przedwcześnie, ani odmówić. Etap przygotowawczy też jest uregulowany: art. 13 ust. 2, 3 i 3a ustawy z 2004 r. przewiduje projekt decyzji, plan i obowiązkową opinię podmiotu udzielającego pomocy. Brak osobnego przepisu o zawieszeniu nie odbiera nikomu prawa ani nie blokuje sprawy.",
+   "uwaga_do_kontroli": "Kontrola zbyt łatwo odrzuciła art. 35 § 5 KPA i pominęła art. 13 ust. 3 i 3a ustawy z 2004 r., który przewiduje opinię podmiotu udzielającego pomocy przed notyfikacją restrukturyzacji.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisy szczególne mogą określać inne terminy niż określone w § 3 i 3a.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 35 § 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "okresów zawieszenia postępowania, okresu trwania mediacji oraz okresów opóźnień spowodowanych z winy strony albo przyczyn niezależnych od organu.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 35 § 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmioty udzielające pomocy są zobowiązane do wydania opinii w sprawie możliwości udzielenia pomocy, o której mowa w ust. 3.",
+     "akt": "DU/2004/1291",
+     "jednostka": "art. 13 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zatwierdzenie przez Komisję Europejską następuje przed udzieleniem pomocy na ratowanie",
+     "akt": "DU/2020/1298",
+     "jednostka": "art. 23 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin 30 (45) dni na rozpatrzenie wniosku nie uwzględnia obowiązkowej notyfikacji Komisji Europejskiej",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "KPA art. 104; ustawa o postępowaniu egzekucyjnym w administracji art. 2 § 1 pkt 3 i art. 3 § 1; ustawa z dnia 30 kwietnia 2004 r. (DU/2004/1291) art. 28",
+   "uzasadnienie": "Przepis jest niepełny, ale zwrot da się orzec i wyegzekwować. Art. 22 pkt 3 każe ministrowi stwierdzić naruszenie i wiąże z tym obowiązek zapłaty konkretnego przedsiębiorcy. To władcze rozstrzygnięcie sprawy indywidualnej, a taką sprawę załatwia się decyzją (art. 104 KPA). Należność z decyzji podlega egzekucji administracyjnej (art. 2 § 1 pkt 3 i art. 3 § 1 ustawy egzekucyjnej), więc brak wzmianki w art. 25 ust. 3 jej nie zamyka. Tryb przymusowego ściągnięcia pomocy wskazuje też art. 28 ustawy z 2004 r. Zasady odsetek określa odesłanie w samym art. 22 pkt 3. Brakuje wyraźnej formy decyzji, terminu zwrotu i rachunku. Organ może je wskazać w decyzji, dlatego wystarczy doprecyzowanie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola zawyżyła wagę: jeśli stwierdzenie następuje decyzją, podstawę egzekucji daje art. 2 § 1 pkt 3 w związku z art. 3 § 1 ustawy egzekucyjnej, a brak ustawowego terminu organ może uzupełnić w decyzji.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w przypadku stwierdzenia przez ministra właściwego do spraw gospodarki, że:",
+     "akt": "DU/2020/1298",
+     "jednostka": "art. 22 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ administracji publicznej załatwia sprawę przez wydanie decyzji, chyba że przepisy kodeksu stanowią inaczej.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 104 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "należności pieniężne, inne niż wymienione w pkt 1 i 2, jeżeli pozostają we właściwości rzeczowej organów administracji publicznej;",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 2 § 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Egzekucję administracyjną stosuje się do obowiązków określonych w art. 2, gdy wynikają one z decyzji lub postanowień właściwych organów",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 3 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przymusowe ściągnięcie kwoty stanowiącej równowartość udzielonej pomocy wraz z odsetkami następuje odpowiednio w trybie przepisów o postępowaniu egzekucyjnym w administracji",
+     "akt": "DU/2004/1291",
+     "jednostka": "art. 28",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek zwrotu pomocy (art. 22 pkt 3) bez formy stwierdzenia, terminu zwrotu i podstawy egzekucji",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Błędy w odesłaniach są prawdziwe, ale nie szkodzą. Art. 24 ust. 1 pkt 1 lit. a odsyła do uproszczonego planu z art. 29 ust. 6, przeznaczonego dla mniejszych firm. Art. 30 ust. 3 pkt 1 lit. a odsyła do art. 42 ust. 2, który mówi o grupie kapitałowej. W art. 42 ust. 1 pkt 12 „ust. 2” powinien oznaczać art. 37 ust. 2. Właściwy sens jest jednak oczywisty: oba przepisy o planie mówią o „planie restrukturyzacji” osoby ubiegającej się o pomoc na restrukturyzację, a taki plan i jego treść określają art. 42 ust. 6 i art. 43 ust. 2. Pkt 12 sam przywołuje art. 37 ust. 3 i 4, czyli przepisy o wkładzie własnym. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła błędne odesłania, ale oznaczyła je jako istotne, choć sama przyznała, że koryguje je wykładnia systemowa.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "plan restrukturyzacji, o którym mowa w art. 29 ust. 6, jeżeli ubiega się o pomoc na restrukturyzację albo",
+     "akt": "DU/2020/1298",
+     "jednostka": "art. 24 ust. 1 pkt 1 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "plan restrukturyzacji, o którym mowa w art. 42 ust. 2, jeżeli ubiega się o pomoc na restrukturyzację albo",
+     "akt": "DU/2020/1298",
+     "jednostka": "art. 30 ust. 3 pkt 1 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wniosku o pomoc na restrukturyzację załącza się plan restrukturyzacji.",
+     "akt": "DU/2020/1298",
+     "jednostka": "art. 42 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Plan restrukturyzacji, o którym mowa w art. 42 ust. 6, obejmuje:",
+     "akt": "DU/2020/1298",
+     "jednostka": "art. 43 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Błędne odesłania do „planu restrukturyzacji” w art. 24 ust. 1 i art. 30 ust. 3 oraz niejasne „ust. 2” w art. 42 ust. 1 pkt 12",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 1.135,
+ "proby": 1
+}
