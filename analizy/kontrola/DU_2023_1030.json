@@ -1,0 +1,215 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2023/1030",
+ "tytul": "Ustawa z dnia 14 kwietnia 2023 r. o Państwowej Komisji do spraw badania wpływów rosyjskich na bezpieczeństwo wewnętrzne Rzeczypospolitej Polskiej w latach 2007-2022",
+ "raport": "analizy/DU_2023_1030.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2023_1030.md": "ff52d6a4fcc3bd0d99b62c537e8b91529cc5fc9b2610811bc6359b16b2551e79",
+  "dane/ustawy/2023/2023-1030-o-panstwowej-komisji-do-spraw-badania-wplywow-rosyjskich-na-bezpieczenstwo-wewne.md": "f8af21d5dc44dd71dd5429719446d1afa68f300dec388cc69d4196f755226c22",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2023_1030.json": "e7faae349ca1d7a47c2ff87d887ce83890224d1e491165e8b8e89f72ea239f3f"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "PPSA (DU/2002/1270) art. 3 § 2 pkt 2 – tylko przy szerokiej wykładni zwrotu „rozstrzygające sprawę co do istoty”",
+   "uzasadnienie": "Zasadna. Ustawa pozwala ukarać grzywną do 50 000 zł (art. 25, art. 26 ust. 3), a wyłącza zażalenie z art. 88 § 1 i 2 KPA oraz art. 127–144 KPA (art. 27 ust. 1, art. 40 ust. 1). Nie wskazuje w zamian żadnego sądu. Art. 3 § 2 pkt 2 PPSA łączy skargę z zażaleniem, z zakończeniem postępowania albo z rozstrzygnięciem istoty sprawy, a pkt 4 wyłącza akty podjęte w ramach KPA. Ukaranemu pozostaje wniosek do tej samej Komisji. Brak drugiej instancji może być celowy, ale niepewność co do sądu już nie, bo art. 77 ust. 2 Konstytucji zakazuje zamykania drogi sądowej. Waga średnia, a nie wysoka: wykładnia zgodna z Konstytucją może otworzyć skargę do WSA, lecz ukarany nie ma tej pewności.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisów art. 88 § 1 i 2 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2023 r. poz. 775 i 803) nie stosuje się.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 27 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "postanowienia wydane w postępowaniu administracyjnym, na które służy zażalenie albo kończące postępowanie, a także na postanowienia rozstrzygające sprawę co do istoty;",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa nie może nikomu zamykać drogi sądowej dochodzenia naruszonych wolności lub praw.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 77 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Grzywna do 50 000 zł nakładana przez Komisję nie ma pewnej drogi sądowej",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2023/1030 art. 11 ust. 1 – wybór nowego przewodniczącego, pomaga tylko przy wakacie",
+   "uzasadnienie": "Zasadna. Art. 15 ust. 1 wymaga obecności przewodniczącego przy każdej decyzji, postanowieniu i uchwale, a art. 15 ust. 3 także jego podpisu. Zastępca ma własne uprawnienie tylko do udzielania pełnomocnictw (art. 11 ust. 5). Upoważnienie do „niektórych czynności” (art. 11 ust. 4) nie zastąpi obecności wymaganej do kworum. Gdy przewodniczący podlega wyłączeniu w danej sprawie (art. 27 § 1 KPA), Komisja nie może jej rozstrzygnąć. Art. 27 § 2 KPA odsyła do art. 26 § 2, a ten do wyłączonego art. 25 i do organu wyższego stopnia, którego ustawa nie wskazuje. Przy śmierci, rezygnacji lub odwołaniu wystarczy nowy wybór bez udziału przewodniczącego (art. 11 ust. 1), dlatego waga jest średnia. Luka dotyczy choroby i wyłączenia.",
+   "uwaga_do_kontroli": "Pomija, że przy wakacie art. 11 ust. 1 pozwala wybrać nowego przewodniczącego bez udziału dotychczasowego, więc luka obejmuje tylko przeszkodę czasową i wyłączenie w sprawie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Komisja wydaje decyzje administracyjne, postanowienia i uchwały większością głosów, w głosowaniu jawnym, w obecności co najmniej 5 członków Komisji, w tym przewodniczącego Komisji.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przewodniczący Komisji może upoważnić członka Komisji do wykonywania niektórych czynności przewodniczącego Komisji.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 11 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli wskutek wyłączenia członków organu kolegialnego organ ten stał się niezdolny do podjęcia uchwały z braku wymaganego quorum, stosuje się odpowiednio przepisy art. 26 § 2.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 27 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Komisja nie może rozstrzygać bez przewodniczącego, a ustawa nie przewiduje zastępstwa",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 38 ust. 1 pkt 2 każe uchylić decyzję w części i umorzyć postępowanie „w pozostałym zakresie”, ale nie przekazuje uchylonej części żadnemu organowi. Art. 38 ust. 2 wymaga jednak wskazań do „ponownego rozpatrzenia sprawy” także przy pkt 2, a wiąże nimi organ, „któremu przekazano sprawę”. Można bronić tezy, że umorzenie dotyczy postępowania przed Komisją, a uchylona część wraca do organu. Przepis tego jednak nie mówi, a pkt 1 przewiduje przekazanie tylko przy uchyleniu w całości. Art. 138 KPA nie pomoże, bo wyłącza go art. 40 ust. 1. Adresat i organ nie wiedzą, czy sprawa w uchylonej części jest otwarta i co stało się z resztą decyzji. Spór powstałby przy każdym użyciu pkt 2.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "uchyla decyzję administracyjną, która została wydana pod wpływem rosyjskim na szkodę interesów Rzeczypospolitej Polskiej, w części i umarza postępowanie w pozostałym zakresie, albo",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 38 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wydając decyzję administracyjną, o której mowa w ust. 1 pkt 1 albo 2, Komisja wskazuje okoliczności, które należy wziąć pod uwagę przy ponownym rozpatrzeniu sprawy.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 38 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Częściowe uchylenie decyzji (art. 38 ust. 1 pkt 2) zostawia uchyloną część bez rozstrzygnięcia i jest sprzeczne z art. 38 ust. 2",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 28 w zw. z art. 40 ust. 1 ustawy – tylko przy uznaniu, że art. 21 ust. 2 nie zamyka kręgu stron",
+   "uzasadnienie": "Zasadna. Art. 21 ust. 2 mówi, że stronami są osoby z art. 4 ust. 1, czyli badani funkcjonariusze i członkowie kadry kierowniczej. Decyzja z art. 38 ust. 1 może jednak uchylić decyzję, z której prawa czerpie ktoś inny, np. przedsiębiorca lub właściciel nieruchomości. Ustawa nie każe go zawiadomić ani wysłuchać (art. 35). Rozsądna wykładnia pozwala uznać go za stronę na podstawie art. 28 KPA, ale KPA działa tylko w sprawach nieuregulowanych (art. 40 ust. 1), a krąg stron ustawa określa. Komisja stosująca art. 21 ust. 2 dosłownie pominie adresata. Skarga do sądu lub żądanie wznowienia (art. 145 § 1 pkt 4 KPA) przychodzą dopiero po odebraniu prawa ostateczną decyzją. Stawką są prawa nabyte, więc spór jest realny.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "O wszczęciu postępowania Komisja zawiadamia strony postępowania, którymi są osoby, o których mowa w art. 4 ust. 1.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 21 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Stroną jest każdy, czyjego interesu prawnego lub obowiązku dotyczy postępowanie albo kto żąda czynności organu ze względu na swój interes prawny lub obowiązek.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 28",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Adresat decyzji uchylanej na podstawie art. 38 nie jest stroną postępowania przed Komisją",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "PPSA (DU/2002/1270) art. 61 § 2 i 3; KPA (DU/1960/168) art. 145 § 1 pkt 8",
+   "uzasadnienie": "Zasadna w części. Decyzje z art. 36 pkt 1 i art. 38 opierają się na tym samym ustaleniu, ale pierwszą kontroluje sąd apelacyjny, a wniesienie apelacji zawiesza jej skutki (art. 39a). Druga pozostaje skuteczna. Sam brak automatycznego wstrzymania nie jest wadą: to zwykła reguła, a wstrzymanie można uzyskać na podstawie art. 61 § 2 i 3 PPSA. Broni się natomiast zarzut braku powiązania po wyroku. Gdy sąd apelacyjny uzna, że wpływu rosyjskiego nie było, decyzja z art. 38 nadal obowiązuje. Wznowienie z art. 145 § 1 pkt 8 KPA jest sporne, bo art. 38 wymaga własnego stwierdzenia Komisji i nie wskazuje decyzji z art. 36 jako podstawy. Adresat uchylonej decyzji może więc trwale stracić prawo mimo podważenia ustalenia.",
+   "uwaga_do_kontroli": "Powołuje tylko art. 61 § 1 PPSA, a pomija § 2 i 3, które pozwalają wstrzymać wykonanie decyzji z art. 38 i osłabiają część zarzutu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wniesienie apelacji powoduje, że decyzja administracyjna, o której mowa w art. 36 pkt 1, nie wywołuje skutków do czasu rozstrzygnięcia o apelacji przez sąd apelacyjny.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 39a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "decyzja została wydana w oparciu o inną decyzję lub orzeczenie sądu, które zostało następnie uchylone lub zmienione.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 145 § 1 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po przekazaniu sądowi skargi sąd może na wniosek skarżącego wydać postanowienie o wstrzymaniu wykonania w całości lub w części aktu lub czynności",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 61 § 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Decyzja z art. 38 działa mimo zawieszenia skutków decyzji z art. 36 pkt 1, na której ustaleniu się opiera",
+   "waga_s003": "średnia"
+  },
+  "Z6": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2023/1030 art. 11 ust. 1",
+   "uzasadnienie": "Zasadna redakcyjnie, ale błaha. Art. 50 ust. 1 wiąże 14-dniowy termin tylko z powołaniem członka „zgodnie z art. 49a”, więc nie obejmuje obsadzenia składu w trybie art. 49. To jednak przepis dostosowujący, dotyczący pierwszego ukonstytuowania Komisji. Termin zgłoszeń z art. 49 ust. 1 minął w czerwcu 2023 r. Jeśli kandydatów wtedy nie zgłoszono, działa art. 49a i termin z art. 50 biegnie. Jeśli Komisja już wybrała przewodniczącego, art. 50 spełnił swoją rolę. W pozostałych przypadkach członkowie mogą wybrać przewodniczącego w każdej chwili na podstawie art. 11 ust. 1. Brakuje wtedy tylko terminu i wyboru zastępczego przez Prezesa Rady Ministrów. Problem wymaga zbiegu nietypowego trybu obsadzenia i bezczynności samych członków.",
+   "uwaga_do_kontroli": "Trafnie opisuje lukę, ale uznaje ją za istotną, choć dotyczy jednorazowego przepisu dostosowującego, a wybór na podstawie art. 11 ust. 1 pozostaje możliwy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Członkowie Komisji wybierają spośród siebie przewodniczącego Komisji w terminie 14 dni od dnia powołania członka na ostatni wakat w Komisji, zgodnie z art. 49a.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 50 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członkowie Komisji wybierają spośród siebie przewodniczącego Komisji. Uchwałę w tej sprawie Komisja podejmuje większością głosów, w głosowaniu jawnym, w obecności co najmniej 5 członków Komisji.",
+     "akt": "DU/2023/1030",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin wyboru pierwszego przewodniczącego (art. 50) liczy się od zdarzenia, które może nie nastąpić",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.723,
+ "proby": 1
+}

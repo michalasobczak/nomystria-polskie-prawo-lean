@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1936/241",
+ "tytul": "Ustawa z dnia 21 kwietnia 1936 r. o stosunku Państwa do Karaimskiego Związku Religijnego w Rzeczypospolitej Polskiej.",
+ "raport": "analizy/DU_1936_241.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1936_241.md": "1741d72d90af17c2f892535737ccdce5ed46be7035d835ef801399b7083ede78",
+  "dane/ustawy/1936/1936-0241-o-stosunku-panstwa-do-karaimskiego-zwiazku-religijnego-w-rzeczypospolitej-polski.md": "0574c1f4e3cd196211510cf08d631b35cf0b604e2e3067381b55f853ff0cd0d2",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1936_241.json": "5ddaaf3b8c3b1bed85a49aaa11973c1bbe47c1a35a48cab2addd6430a7a46ad5"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa i warta zmiany. Art. 6 każe wybierać Hachana na Zjeździe w Nowych Trokach, a art. 5 czyni ostatnim zastępcą Hazzana tej miejscowości. Leży ona dziś poza Polską. Art. 2 pozwala Statutowi działać tylko „w ramach praw obowiązujących”, więc Statut nie zmieni ustawy. Wykładnia celowościowa może uzasadnić Zjazd w Polsce, ale protokół musi stwierdzić prawidłowość wyboru (art. 8 ust. 1 pkt 4), więc spór o ważność jest możliwy. Gdy nie ma Ułłu-Hazzana, wykładnia nie wskaże zastępcy, a to Hachan reprezentuje Związek (art. 4). Same siedziby z art. 3 i 11 mają mniejsze znaczenie. Waga jest średnia, nie wysoka: część problemu łagodzi wykładnia, a sprawa dotyczy jednego związku i rzadkiego zdarzenia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola przyjęła, że wybór jest niemożliwy, bez rozważenia wykładni celowościowej, i nie odróżniła istotnej luki w zastępstwie od mniej ważnych przepisów o siedzibach.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wybór Hachana jest dokonywany na Zjeździe w m. Nowe Troki w obecności przedstawiciela Ministra Wyznań Religijnych i Oświecenia Publicznego",
+     "akt": "DU/1936/241",
+     "jednostka": "art. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "a w razie braku Ułłu-Hazzana lub niemożności pełnienia przezeń funkcyj – Hazzan m. Nowe Troki.",
+     "akt": "DU/1936/241",
+     "jednostka": "art. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "zostaje stwierdzona przez Zjazd prawidłowość dokonanego aktu wyborczego.",
+     "akt": "DU/1936/241",
+     "jednostka": "art. 8 ust. 1 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wybór i działanie organów Związku są przypisane do miejscowości poza terytorium RP",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2009/206 art. 3 ust. 1 pkt 5; DU/1960/168 art. 21 § 1 pkt 1 i art. 22 § 1 pkt 6",
+   "uzasadnienie": "Usterka jest zasadna, choć obejście istnieje. Art. 28 ust. 3 uzależnia zbycie i obciążenie nieruchomości od zgody wojewody wileńskiego, którego nie ma. Można bronić właściwości wojewody miejsca położenia nieruchomości: ma on ogólną kompetencję w sprawach rządowych w województwie (art. 3 ust. 1 pkt 5 ustawy o wojewodzie), miejsce wskazuje art. 21 § 1 pkt 1 KPA, a spór między wojewodami rozstrzyga minister (art. 22 § 1 pkt 6 KPA). Żaden przepis nie mówi jednak wprost, kto przejął tę zgodę. Związek, kupujący i notariusz ponoszą więc ryzyko sporu o ważność umowy. Bliźniacza ustawa o Muzułmańskim Związku Religijnym ma gotowy wzór w art. 37. Opinia z art. 8 ust. 3 to wątek poboczny, do poprawienia razem.",
+   "uwaga_do_kontroli": "Kontrola pominęła ogólną kompetencję wojewody z art. 3 ust. 1 pkt 5 ustawy o wojewodzie, rozstrzyganie sporów z art. 22 § 1 pkt 6 KPA oraz wzór z art. 37 ustawy o Muzułmańskim Związku Religijnym, a przez to zawyżyła wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Pozbycie, obciążenie, zamiana lub zmiana przeznaczenia nieruchomego majątku Karaimskiego Związku Religijnego wymaga zgody wojewody wileńskiego.",
+     "akt": "DU/1936/241",
+     "jednostka": "art. 28 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pozbycie, obciążenie, zamiana lub zmiana przeznaczenia nieruchomego majątku wymaga zgody wojewody, właściwego ze względu na położenie majątku.",
+     "akt": "DU/1936/240",
+     "jednostka": "art. 37",
+     "zgodny": true
+    },
+    {
+     "tekst": "do którego właściwości należą wszystkie sprawy z zakresu administracji rządowej w województwie niezastrzeżone w odrębnych ustawach do właściwości innych organów tej administracji",
+     "akt": "DU/2009/206",
+     "jednostka": "art. 3 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "w sprawach dotyczących nieruchomości – według miejsca jej położenia",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 21 § 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zgoda na rozporządzanie nieruchomościami Związku i opinia o wyborze należą do nieistniejącego „wojewody wileńskiego”",
+   "waga_s003": "wysoka"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1936/241 art. 5 i art. 7 ust. 1; DU/1960/168 art. 35 i 37 (jeżeli zgoda ministra jest decyzją)",
+   "uzasadnienie": "Zarzut broni się tylko w części i ma małą wagę. Art. 7 i 9 rzeczywiście nie dają terminów ministrowi ani Prezydentowi. Związek nie zostaje jednak bez kierownictwa, bo zastępca działa „we wszystkich” uprawnieniach Hachana (art. 5). Kłopot z ostatnim szczeblem zastępstwa ocenia Z1. Po odmowie zatwierdzenia stanowisko nadal jest opróżnione, więc rozsądna wykładnia prowadzi do ponowienia procedury z art. 7. Brak terminu dla Prezydenta można uznać za świadomy wybór przy akcie wymagającym kontrasygnaty (art. 144 ust. 2 Konstytucji). Jeżeli zgoda ministra na kandydatów jest decyzją, działają terminy i ponaglenie z KPA, ale ta kwalifikacja jest sporna. Termin dla ministra można dodać przy okazji zmian z Z1 i Z2.",
+   "uwaga_do_kontroli": "Kontrola uznała lukę za istotną, choć pominęła pełne uprawnienia zastępcy z art. 5 i możliwość ponowienia procedury z art. 7 po odmowie zatwierdzenia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zastępuje go we wszystkich jego uprawnieniach Hazzan",
+     "akt": "DU/1936/241",
+     "jednostka": "art. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie opróżnienia stanowiska Hachana, zastępca Hachana za pośrednictwem właściwego wojewody przedstawia najdalej w ciągu trzydziestu dni Ministrowi Wyznań Religijnych i Oświecenia Publicznego spis kandydatów celem uzyskania zgody.",
+     "akt": "DU/1936/241",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wybór Hachana podlega zatwierdzeniu Prezydenta Rzeczypospolitej na przedstawienie Ministra Wyznań Religijnych i Oświecenia Publicznego.",
+     "akt": "DU/1936/241",
+     "jednostka": "art. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Akty urzędowe Prezydenta Rzeczypospolitej wymagają dla swojej ważności podpisu Prezesa Rady Ministrów",
+     "akt": "Konstytucja",
+     "jednostka": "art. 144 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Procedura zatwierdzenia wyboru Hachana nie ma terminów dla ministra i Prezydenta",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.597,
+ "proby": 1
+}

@@ -1,0 +1,245 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2021/1666",
+ "tytul": "Ustawa z dnia 11 sierpnia 2021 r. o kasach zapomogowo-pożyczkowych",
+ "raport": "analizy/DU_2021_1666.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2021_1666.md": "81206a3e7a31aa44af3ce5303d3337ea9b67d1f7cbec10b2fd395af890714803",
+  "dane/ustawy/2021/2021-1666-o-kasach-zapomogowo-pozyczkowych.md": "3cf44b3143ec2d59f59cf1755a6e9b098fd1b9867d04592529e54188072a9297",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2021_1666.json": "780e3b3d13ec6776a69c93bbd24f66b243d26a2308ce781ab6aea4450572fe23"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2021/1666 art. 15 ust. 1 pkt 4 i 5 (statut może uregulować zasady zwoływania zebrań, ale nie musi przewidzieć zwołania zastępczego)",
+   "uzasadnienie": "Usterka jest zasadna. Walne zebranie zwołuje tylko zarząd (art. 20 ust. 2 i 3, art. 24 pkt 10), także na żądanie komisji rewizyjnej złożone po to, by zarząd odwołać (art. 29). Ustawa nie mówi, co dalej, gdy zarząd nie dotrzyma miesiąca z art. 20 ust. 4. Zarząd działa do czasu wyboru następców (art. 18 ust. 3), więc bezczynność go chroni. Kurator z art. 42 KC wchodzi w grę tylko przy braku organu lub braku w jego składzie. Członkowie tracą realną kontrolę nad swoimi wkładami. Waga jest średnia, a nie wysoka: statut określa zasady zwoływania zebrań (art. 15 ust. 1 pkt 5) i może łagodzić problem, a otwarty opór zarządu będzie rzadki. Statut nie daje jednak pewności, bo ustawa przypisuje zwoływanie zarządowi.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola przyjęła wagę wysoką bez rozważenia, że statut może złagodzić problem, a sytuacja będzie rzadka.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Nadzwyczajne walne zebranie członków zwołuje zarząd w razie potrzeby lub na wniosek:",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 20 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zarząd i komisja rewizyjna działają do dnia pierwszego posiedzenia nowo wybranego zarządu i komisji rewizyjnej.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 18 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "zasady zwoływania walnych zebrań członków i obradowania na nich;",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 15 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli osoba prawna nie może być reprezentowana lub prowadzić swoich spraw ze względu na brak organu albo brak w składzie organu uprawnionego do jej reprezentowania, sąd ustanawia dla niej kuratora.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 42 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zarząd może zablokować zwołanie walnego zebrania, także tego, które ma go odwołać",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1994/591 art. 76 ust. 1 pkt 2 (przechowywanie zbiorów rachunkowych zlikwidowanej jednostki)",
+   "uzasadnienie": "Usterka jest zasadna w głównej części. Ustawa mówi o „dniu zakończenia likwidacji” (art. 47 ust. 3), ale nie wskazuje, jaki akt go wyznacza ani kiedy KZP przestaje istnieć. Termin z art. 48 nie działa, gdy pracodawca istnieje nadal, np. po spadku liczby członków poniżej 10. Skutki: niepewna data zamknięcia ksiąg i skreślenia z REGON, brak granicy dla rat oraz brak administratora danych przechowywanych do 10 lat (art. 43 ust. 5 i 7). Słabsze są dwa zarzuty. Przechowanie ksiąg reguluje art. 76 ust. 1 pkt 2 ustawy o rachunkowości. Pominięcie byłych członków w art. 46 nie odbiera im roszczeń, bo ustawa nie przewiduje ich wygaśnięcia po trzech miesiącach. Sam brak sztywnego terminu likwidacji też nie byłby wadą.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała art. 76 ustawy o rachunkowości, ale potwierdziła całość, choć pominięcie byłych członków w art. 46 nie pozbawia ich roszczeń.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Likwidacja KZP powinna być zakończona nie później niż do upływu okresu likwidacji pracodawcy.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 48",
+     "zgodny": true
+    },
+    {
+     "tekst": "z zastrzeżeniem że jej całkowita spłata nastąpi przed dniem zakończenia likwidacji KZP.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 47 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Administratorem danych osobowych jest KZP.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 43 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "zostały zlikwidowane – przechowuje wyznaczona osoba lub jednostka;",
+     "akt": "DU/1994/591",
+     "jednostka": "art. 76 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Likwidacja KZP nie ma określonego zakończenia, a termin z art. 48 działa tylko przy likwidacji pracodawcy",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna. Uchwała walnego zebrania staje się skuteczna dopiero po upływie miesiąca na zaskarżenie albo po prawomocnym oddaleniu powództwa (art. 20 ust. 7). Wyjątku dla likwidacji nie ma. Art. 44 ust. 7 wiąże z dniem podjęcia uchwały tylko wstrzymanie przyjęć, wkładów i wypłat. Wymagalność wszystkich pożyczek zależy od „przejścia KZP w stan likwidacji” (art. 47 ust. 2), którego ustawa nie definiuje. Nie wiadomo też, od kiedy komisja likwidacyjna zastępuje zarząd (art. 45). Obie wykładnie, od dnia uchwały i od dnia jej skuteczności, dają się obronić. Niepewność dotyczy każdej likwidacji uchwalonej przez walne zebranie przez co najmniej miesiąc, a przy sporze sądowym dłużej. Dotyka pożyczkobiorców, poręczycieli i ważności czynności organów.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Uchwała walnego zebrania staje się skuteczna z dniem:",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 20 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z dniem podjęcia uchwały o likwidacji KZP nie są przyjmowani nowi członkowie ani miesięczne wkłady członkowskie, a także nie są wypłacane pożyczki ani zapomogi.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 44 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z dniem przejścia KZP w stan likwidacji niespłacona część pożyczki staje się natychmiast wymagalna.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 47 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, od kiedy KZP jest w stanie likwidacji, a art. 20 ust. 7 odracza skuteczność uchwały o likwidacji",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1964/93 art. 58 § 1; DU/1964/296 art. 189 (nieważność i ustalenie nieistnienia, bez podstaw i terminów dla uchwał KZP)",
+   "uzasadnienie": "Usterka jest zasadna w części. Art. 20 ust. 8 zna trzy orzeczenia: ustalenie nieistnienia, ustalenie nieważności i uchylenie. Ust. 6 daje jedno zaskarżenie w ciągu miesiąca, a ust. 7 pkt 1 uznaje potem uchwałę za skuteczną. Nie wiadomo więc, czy po miesiącu można podważyć uchwałę sprzeczną z ustawą. Członek, który dowie się o niej później, może stracić drogę sądową, bo termin biegnie od uchwalenia, a nie od powzięcia wiadomości. Art. 58 KC i art. 189 KPC pozwalają bronić powództwa bez terminu, ale nie usuwają sporu z ust. 7. Brak podstaw uchylenia także jest realny. Słabszy jest zarzut dotyczący odrzucenia pozwu i umorzenia: wykładnia celowościowa pozwala uznać wtedy uchwałę za skuteczną.",
+   "uwaga_do_kontroli": "Kontrola nie zauważyła, że termin biegnie od uchwalenia, a nie od powzięcia wiadomości, i przeceniła zarzut dotyczący odrzucenia pozwu oraz umorzenia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Członek KZP ma prawo zaskarżyć do sądu uchwałę walnego zebrania w terminie miesiąca od dnia jej uchwalenia.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 20 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Orzeczenie sądu ustalające nieistnienie albo nieważność uchwały walnego zebrania albo uchylające tę uchwałę ma moc prawną względem wszystkich członków KZP oraz wszystkich jej organów.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 20 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Powód może żądać ustalenia przez sąd istnienia lub nieistnienia stosunku prawnego lub prawa, gdy ma w tym interes prawny.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 189",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 20 ust. 6 daje jedno powództwo bez podstaw, a ust. 8 zakłada trzy rodzaje orzeczeń",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna w głównej części: brakuje trybu połączenia dwóch KZP, gdy po fuzji pracodawców zostaje jeden. Spółka przejmowana znika bez likwidacji (art. 493 § 1 KSH), a stosunki pracy trwają (art. 23¹ KP), więc kasa działa nadal obok drugiej, wbrew art. 7 ust. 3. Przekształcenie w kasę międzyzakładową wymaga co najmniej dwóch pracodawców (art. 8 ust. 1). Art. 21 pkt 9 mówi o strukturze jednej KZP i nie przenosi wkładów ani pożyczek. Zostaje likwidacja z natychmiastową wymagalnością pożyczek (art. 47 ust. 2), łagodzona tylko ratami (art. 47 ust. 3). Połączenia pracodawców są przewidywalne i dotykają wielu członków. Słabszy jest zarzut dotyczący siedziby, gdy kasa jest jedna: wykładnia pozwala przyjąć siedzibę następcy, a statut można zmienić.",
+   "uwaga_do_kontroli": "Kontrola nie oddzieliła realnego problemu dwóch kas od sprawy siedziby jednej kasy, którą rozwiązuje wykładnia, i pominęła raty z art. 47 ust. 3.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "U jednego pracodawcy może działać jedna KZP. Siedzibą i adresem KZP są siedziba i adres pracodawcy, u którego została ona utworzona.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dopuszcza się utworzenie międzyzakładowej KZP obejmującej zakresem swojego działania co najmniej dwóch pracodawców.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "podjęcie uchwały o dostosowaniu struktury organizacyjnej KZP w związku ze zmianą struktury organizacyjnej pracodawcy;",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 21 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "zostają rozwiązane, bez przeprowadzenia postępowania likwidacyjnego, w dniu wykreślenia z rejestru.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 493 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie reguluje losu KZP przy przejściu zakładu pracy i połączeniu pracodawców, choć art. 7 ust. 3 dopuszcza tylko jedną KZP u pracodawcy",
+   "waga_s003": "średnia"
+  },
+  "Z6": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna, ale drobna. Odesłanie w art. 9 ust. 1 do „wszystkich osób, o których mowa w art. 7 ust. 1” jest niezręczne, bo dosłownie obejmuje całą załogę. Art. 7 ust. 2 pokazuje jednak, o kogo chodzi: o osoby, które tworzą KZP, uchwalają statut i potwierdzają to podpisem. Wymóg podpisów całej załogi przekreślałby próg 10 osób z art. 7 ust. 1, więc nikt poważny go nie przyjmie. Kto zadeklarował gotowość, ale statutu nie podpisał, po prostu nie jest założycielem. Spór o zdolność prawną kasy z tego powodu jest mało prawdopodobny. Kasy istniejące przed ustawą stały się KZP z mocy prawa (art. 62), więc ich ten problem nie dotyczy. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną mimo niskiej wagi i przeceniła wątpliwość, którą w praktyce usuwa art. 7 ust. 2.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "od dnia złożenia pod statutem KZP podpisów przez wszystkie osoby, o których mowa w art. 7 ust. 1.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoby, o których mowa w ust. 1, tworzą KZP, uchwalając statut KZP, potwierdzając jego przyjęcie przez złożenie pod nim swoich podpisów i dokonując wyboru organów przewidzianych w tym statucie.",
+     "akt": "DU/2021/1666",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zdolność prawna KZP zależy od podpisów „wszystkich osób, o których mowa w art. 7 ust. 1”, czyli według brzmienia wszystkich osób zatrudnionych u pracodawcy",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.742,
+ "proby": 1
+}

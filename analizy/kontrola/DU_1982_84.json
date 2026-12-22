@@ -1,0 +1,192 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1982/84",
+ "tytul": "Ustawa z dnia 26 marca 1982 r. o Trybunale Stanu.",
+ "raport": "analizy/DU_1982_84.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1982_84.md": "c63ee0d74a3216fdef4dd5ed4fdac45006d4dfaba9d245879e9d92375eee06fb",
+  "dane/ustawy/1982/1982-0084-o-trybunale-stanu.md": "7b8449ea04d8adb86e672247c32d45fb686594c4397cffda8cee7a83a5b30bc1",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1982_84.json": "a5efb40e6905acf3d175ccf01b84527d77150af2aac1c4f5faf3ef85ea03d064"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "Konstytucja RP, art. 120 zdanie drugie",
+   "uzasadnienie": "Zasadna. Po wyroku K 23/23 art. 13 ust. 1a nie obejmuje już Prezesa NBP (przypis 2), a ust. 1b nadal wymienia tylko art. 1 ust. 1 pkt 2. Prezes NBP wciąż podlega Trybunałowi Stanu (art. 1 ust. 1 pkt 3, art. 198 ust. 1 Konstytucji), a Sejm ma nad jego sprawą głosować (art. 13 ust. 3a). Formalnie lukę wypełnia art. 120 Konstytucji, ale daje zwykłą większość, czyli próg niższy niż ten, który zakwestionowano. Próg 3/5 wynika najwyżej z kierunku wyroku, nie z tekstu ustawy. Każdą uchwałę można więc podważyć, a art. 13 ust. 3 wiąże umorzenie z trybem, którego dla Prezesa NBP nie ma. Sporny jest też skutek w postaci zawieszenia (przypis 1). Spór usunie tylko ustawodawca.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Utracił moc z dniem 26 stycznia 2024 r., w części, w jakiej odsyła do art. 1 ust. 1 pkt 3 ustawy z dnia 26 marca 1982 r. o Trybunale Stanu",
+     "akt": "DU/1982/84",
+     "jednostka": "przypis 2 do art. 13 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Utracił moc z dniem 26 stycznia 2024 r., wskutek pominięcia odesłania do art. 1 ust. 1 pkt 3 ustawy z dnia 26 marca 1982 r. o Trybunale Stanu",
+     "akt": "DU/1982/84",
+     "jednostka": "przypis 3 do art. 13 ust. 1b",
+     "zgodny": true
+    },
+    {
+     "tekst": "W tym samym trybie Sejm podejmuje uchwały, jeżeli ustawa lub uchwała Sejmu nie stanowi inaczej.",
+     "akt": "Konstytucja RP",
+     "jednostka": "art. 120",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak większości, jaką Sejm pociąga Prezesa NBP do odpowiedzialności przed Trybunałem Stanu",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 23 ust. 3 przerywa przedawnienie tylko przy wniosku z art. 6 ust. 2. Komisja śledcza składa wniosek na podstawie art. 6 ust. 3, wobec osób z pkt 3–7, które obejmuje także ust. 2. Ten sam zarzut przedawnia się więc różnie, zależnie od wnioskodawcy. Wykładnia tego pewnie nie naprawi: odesłanie jest dokładne, a jego rozszerzenie szkodziłoby osobie ściganej. Art. 101 i 102 Kodeksu karnego dotyczą karalności przestępstw, nie czystego deliktu konstytucyjnego. Skutek jest realny, bo komisje śledcze badają sprawy sprzed lat, a upływ 10 lat prowadzi do umorzenia (art. 13 ust. 4). Wagę obniża obejście: równoległy wniosek może złożyć Prezydent lub 115 posłów. Główny problem to art. 6 ust. 3; objęcie ust. 1 i 4 wymaga osobnej decyzji ustawodawcy.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pomija obejście przez równoległy wniosek z art. 6 ust. 2 i nie odróżnia wniosku komisji śledczej od mniej istotnych przypadków z ust. 1 i 4.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Złożenie wstępnego wniosku, o którym mowa w art. 6 ust. 2, przerywa bieg przedawnienia.",
+     "akt": "DU/1982/84",
+     "jednostka": "art. 23 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "może być złożony Marszałkowi Sejmu również przez komisję śledczą powołaną na podstawie art. 111 Konstytucji.",
+     "akt": "DU/1982/84",
+     "jednostka": "art. 6 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ściganie przed Trybunałem Stanu jest dopuszczalne w okresie 10 lat od popełnienia czynu",
+     "akt": "DU/1982/84",
+     "jednostka": "art. 23 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wstępny wniosek komisji śledczej (oraz wnioski z art. 6 ust. 1 i 4) nie przerywa przedawnienia",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Uchwała Sejmu od razu zawiesza osobę w czynnościach (art. 11 ust. 1), ale sprawa trafia do Trybunału Stanu dopiero po wyborze oskarżyciela (art. 11 ust. 3). Na wybór są 3 miesiące, lecz ustawa nie mówi, co dzieje się po ich upływie. Marszałek Sejmu zastępuje tylko oskarżyciela, który utracił uprawnienia, a nie takiego, którego nie wybrano. Art. 18 ust. 2 odsyła do KPK w postępowaniu przed Trybunałem i Komisją, nie na etapie wyboru przez Sejm. Osoba zawieszona, np. członek KRRiT, może więc długo czekać na sąd bez środka, który ruszyłby sprawę. Wagę obniża to, że Sejm może dokonać wyboru także po terminie, a zawieszenie nie dotyczy mandatu poselskiego (ust. 1a).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Uchwała Sejmu o pociągnięciu do odpowiedzialności przed Trybunałem Stanu powoduje zawieszenie w czynnościach osoby, której dotyczy.",
+     "akt": "DU/1982/84",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sejm wybiera spośród posłów, w terminie 3 miesięcy, oskarżyciela, który posiada kwalifikacje wymagane do zajmowania stanowiska sędziego.",
+     "akt": "DU/1982/84",
+     "jednostka": "art. 11 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po wyborze oskarżyciela, o którym mowa w ust. 2, Marszałek Sejmu przesyła",
+     "akt": "DU/1982/84",
+     "jednostka": "art. 11 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin wyboru oskarżyciela przez Sejm nie ma skutku, a zawieszenie w czynnościach trwa bez końca",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 10 nie mówi, kto zastępuje oskarżyciela wybranego przez Zgromadzenie Narodowe, a art. 11 ust. 2 dotyczy oskarżyciela sejmowego. Skutek jest jednak mało prawdopodobny. Oskarżycieli jest dwóch, więc utrata jednego nie pozbawia sprawy oskarżenia. Art. 10 ust. 2 wymaga wyboru spośród członków Zgromadzenia, ale nie przewiduje, że koniec mandatu odbiera funkcję. Gdyby zabrakło obu, rozsądna wykładnia pozwala uzupełnić skład organowi, który ich wybrał, a art. 11 ust. 2 daje wzór do analogii. Problem wymaga zbiegu kilku rzadkich zdarzeń: postawienia Prezydenta w stan oskarżenia większością 2/3 i utraty obu oskarżycieli w toku sprawy. Przepis warto uzupełnić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi brak przepisu, ale zawyża wagę: nie ocenia, jak rzadki jest ten przypadek i że oskarżycieli jest dwóch.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Zgromadzenie Narodowe wybiera spośród członków Zgromadzenia dwóch oskarżycieli, z których każdy powinien spełniać warunki wymagane przez ustawę do powołania na stanowisko sędziego.",
+     "akt": "DU/1982/84",
+     "jednostka": "art. 10 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie utraty uprawnień przez oskarżyciela jego obowiązki do czasu wyboru nowego oskarżyciela wykonuje Marszałek Sejmu.",
+     "akt": "DU/1982/84",
+     "jednostka": "art. 11 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu zastąpienia oskarżycieli wybranych przez Zgromadzenie Narodowe",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1982/84, art. 2 ust. 3 w zw. z ust. 1; art. 25 ust. 3",
+   "uzasadnienie": "Częściowo zasadna, ale drobna. Ustawa nie wskazuje wprost, kto i jaką większością stawia przed Trybunałem Marszałka wykonującego obowiązki Prezydenta. Art. 2 ust. 3 każe jednak stosować do niego odpowiednio ust. 1, czyli zasadę, że Prezydent może być pociągnięty do odpowiedzialności. Najbardziej naturalny jest więc tryb prezydencki: Zgromadzenie Narodowe i większość 2/3. Art. 5 nie daje tu kompetencji Sejmowi, bo obejmuje tylko osoby z art. 1 ust. 1 pkt 2–7. Zarzut co do kary jest słabszy: art. 25 ust. 3 przewiduje dla pozostałych osób utratę stanowiska, z którym wiąże się odpowiedzialność. Zastępstwo jest tymczasowe i rzadkie, a oskarżenie za czyny z tego okresu to przypadek niemal teoretyczny. Wystarczy doprecyzować przepis przy innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi niepełne odesłanie, ale zawyża wagę niemal teoretycznego przypadku i pomija, że art. 25 ust. 3 określa karę także dla pozostałych osób.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisy ust. 1 i 2 stosuje się odpowiednio do Marszałka Sejmu i Marszałka Senatu, którzy tymczasowo wykonują obowiązki Prezydenta.",
+     "akt": "DU/1982/84",
+     "jednostka": "art. 2 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezydent może być pociągnięty do odpowiedzialności przed Trybunałem Stanu za naruszenie Konstytucji, ustawy, za popełnienie przestępstwa lub przestępstwa skarbowego.",
+     "akt": "DU/1982/84",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "utratę zajmowanego stanowiska, z którego pełnieniem związana jest odpowiedzialność przed Trybunałem Stanu.",
+     "akt": "DU/1982/84",
+     "jednostka": "art. 25 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu pociągnięcia do odpowiedzialności Marszałka wykonującego obowiązki Prezydenta",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.575,
+ "proby": 1
+}
