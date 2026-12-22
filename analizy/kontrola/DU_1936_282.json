@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1936/282",
+ "tytul": "Ustawa z dnia 28 kwietnia 1936 r. - Prawo wekslowe.",
+ "raport": "analizy/DU_1936_282.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1936_282.md": "1077eca3eb4ba0c43d776e70fbb68c104ad905c9e6a137847b6b613729f077ea",
+  "dane/ustawy/1936/1936-0282-prawo-wekslowe.md": "98b9c5a84e22d8c6619da0b820505a89cf462c3f26d5e820619f5bfaffe8172b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1936_282.json": "9442a0453e6f61b566c9a9365e03d34cd63b88b902a5dfa8b9196aa3ef50ef62"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 48 ust. 2 każe obliczać dyskonto przy zwrotnym poszukiwaniu przed płatnością według stopy dyskontowej Banku Polskiego — instytucji nieistniejącej od 1945 r. Konstytucja (art. 227 ust. 1) wskazuje NBP jako centralny bank państwa, ale żaden przepis w korpusie nie zawiera reguły zastępowania tego odesłania ani nie wskazuje, którą z kilku stóp NBP przyjąć. Art. 103 ust. 1 przenosi wadę na weksel własny. Przy zwrotnym poszukiwaniu przed terminem w razie upadłości trasata (art. 43 ust. 1 pkt 2) spór o parametr kwoty pieniężnej w abstrakcyjnym papierze wartościowym to realna niepewność, którą usuwa dopiero spór sądowy. Waga średnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku zwrotnego poszukiwania przed płatnością będzie potrącone dyskonto od sumy wekslowej. Dyskonto oblicza się według stopy dyskontowej Banku Polskiego w dniu zwrotnego poszukiwania w miejscu zamieszkania posiadacza.",
+     "akt": "DU/1936/282",
+     "jednostka": "art. 48 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "zwrotnego poszukiwania spowodu niezapłacenia (art. 43–50, 52–54);",
+     "akt": "DU/1936/282",
+     "jednostka": "art. 103 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Centralnym bankiem państwa jest Narodowy Bank Polski. Przysługuje mu wyłączne prawo emisji pieniądza oraz ustalania i realizowania polityki pieniężnej.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 227 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dyskonto liczone według stopy nieistniejącego Banku Polskiego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 75 ust. 1 uzależnia ważność podpisu złożonego za osobę niemogącą pisać od uwierzytelnienia przez „władzę gminną” — pojęcia nieznanego ustawie o samorządzie gminnym, która zna tylko radę gminy i wójta (art. 11a ust. 1). Art. 79 KC w tej samej funkcji dopuszcza też starostę i marszałka województwa, co wobec lex specialis z art. 75 pogłębia rozbieżność, a nie ją usuwa. Przy formalizmie art. 7 ryzyko nieważności zobowiązania osoby z niepełnosprawnością jest realne, choć notariusz pozostaje bezpieczną alternatywą. Art. 103 ust. 1 rozciąga przepis na weksel własny. Waga średnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Za niepiśmiennych lub niemogących pisać może podpisać się na wekslu inna osoba, której podpis winien być uwierzytelniony przez notarjusza lub władzę gminną z zaznaczeniem, że osoba ta podpisała się na życzenie niepiśmiennego lub niemogącego pisać.",
+     "akt": "DU/1936/282",
+     "jednostka": "art. 75 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 11a. 1. Organami gminy są:",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 11a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) wójt (burmistrz, prezydent miasta).",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 11a ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "a jej podpis będzie poświadczony przez notariusza, wójta (burmistrza, prezydenta miasta), starostę lub marszałka województwa z zaznaczeniem, że został złożony na życzenie osoby niemogącej pisać.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 79",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "„Władza gminna” jako organ uwierzytelniający podpis za osobę niepiśmienną: organ nieznany obecnemu ustrojowi, lista rozbieżna z art. 79 KC",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 38 ust. 2 wiąże zachowanie terminu przedstawienia weksla z przedstawieniem w „izbie rozrachunkowej”, kategorii ustalanej rozporządzeniem nieistniejącego Ministra Skarbu (art. 107) bez wytycznych wymaganych przez art. 92 ust. 1 Konstytucji — delegacja jest niewykonalna. Identyczną wadę ma Prawo czekowe (art. 31 i 84). Jednak przedstawienie weksla bezpośrednio dłużnikowi zgodnie z art. 38 ust. 1 zawsze pozostaje możliwe, a rozliczenia wekslowe przez izby rozrachunkowe zanikły w praktyce, więc skutek jest czysto teoretyczny. Wada zasadna, ale warta jedynie poprawki przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przedstawienie wekslu w izbie rozrachunkowej jest równoznaczne z przedstawieniem do zapłaty.",
+     "akt": "DU/1936/282",
+     "jednostka": "art. 38 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 107. Rozporządzenie Ministra Skarbu, wydane w porozumieniu z Ministrem Sprawiedliwości, ustali, które instytucje są izbami rozrachunkowemi.",
+     "akt": "DU/1936/282",
+     "jednostka": "art. 107",
+     "zgodny": true
+    },
+    {
+     "tekst": "Upoważnienie powinno określać organ właściwy do wydania rozporządzenia i zakres spraw przekazanych do uregulowania oraz wytyczne dotyczące treści aktu.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 92 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 84. Rozporządzenie Ministra Skarbu, wydane w porozumieniu z Ministrem Sprawiedliwości, ustali, które instytucje są izbami rozrachunkowemi.",
+     "akt": "DU/1936/283",
+     "jednostka": "art. 84",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Delegacja dla nieistniejącego Ministra Skarbu do wskazania izb rozrachunkowych, bez wytycznych",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.2,
+ "koszt_usd": null,
+ "proby": 1
+}

@@ -1,0 +1,117 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1951/28",
+ "tytul": "Ustawa z dnia 18 stycznia 1951 r. o dniach wolnych od pracy.",
+ "raport": "analizy/DU_1951_28.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1951_28.md": "f2ce746afc4d9286b07d53f557e15d44e0d1d18edecfbc5566fcebed097d1d16",
+  "dane/ustawy/1951/1951-0028-o-dniach-wolnych-od-pracy.md": "22de383da414f53e4626b71655ddf02cc0cf9b00bdcb146c501f64e670f244ae",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1951_28.json": "00cb67039d53562d9670359c8c071d58ba1e8b7a442a4d0eb4f150ab545b5d45"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadność częściowa: realna wątpliwość dotyczy tylko Kodeksu pracy. Art. 151[9] § 1 i art. 130 § 2 KP wiążą skutki z „świętami”, podczas gdy ustawa z 1951 r. nazywa tylko „dni” (art. 1 pkt 1) oraz „dzień” wyznaczony rozporządzeniem (art. 1a); ustawodawca w innych ustawach sam rozróżnia te kategorie (art. 3 pkt 6 ustawy o ograniczeniu handlu obejmuje tylko art. 1 pkt 1, art. 2 pkt 7[3] Prawa farmaceutycznego obejmuje też art. 1a). Co do terminów wątpliwości nie ma: art. 57 § 4 KPA i art. 115 KC mówią o dniu „uznanym ustawowo za wolny od pracy”, a art. 1a jest właśnie ustawą uznającą dzień za wolny. W części dotyczącej KP pracownicy w czasie epidemii nie wiedzą, czy wyznaczony dzień obniża wymiar czasu pracy i czy przysługuje za pracę dodatek — to realny spór o pieniądze w przewidywalnej sytuacji, warto rozpatrzyć nowelizację.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1. W przypadku ogłoszenia stanu zagrożenia epidemicznego lub stanu epidemii, dniem wolnym od pracy jest także dzień określony przez Prezesa Rady Ministrów, w drodze rozporządzenia.",
+     "akt": "DU/1951/28",
+     "jednostka": "art. 1a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 1. Dniami wolnymi od pracy są niedziele i święta określone w przepisach o dniach wolnych od pracy.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 151[9] § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 2. Każde święto występujące w okresie rozliczeniowym i przypadające w innym dniu niż niedziela obniża wymiar czasu pracy o 8 godzin.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 130 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "6) święcie – należy przez to rozumieć dni wymienione w art. 1 pkt 1 ustawy z dnia 18 stycznia 1951 r. o dniach wolnych od pracy (Dz. U. z 2020 r. poz. 1920 oraz z 2024 r. poz. 1965);",
+     "akt": "DU/2018/305",
+     "jednostka": "art. 3 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "7[3]) dyżurem w dzień wolny od pracy – jest dyżur pełniony przez aptekę ogólnodostępną w dniach, o których mowa w art. 1 lub art. 1a ust. 1 ustawy z dnia 18 stycznia 1951 r. o dniach wolnych od pracy (Dz. U. z 2025 r. poz. 296), bez przerwy przez kolejne 4 godziny zegarowe w przedziale czasowym między godzinami 10.00 a 18.00;",
+     "akt": "DU/2001/1381",
+     "jednostka": "art. 2 pkt 7[3]",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 4. Jeżeli koniec terminu do wykonania czynności przypada na dzień uznany ustawowo za wolny od pracy lub na sobotę, termin upływa następnego dnia, który nie jest dniem wolnym od pracy ani sobotą.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 57 § 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niejasny status dnia wolnego z art. 1a wobec przepisów Kodeksu pracy o świętach",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna jako luka precyzji legislacyjnej, ale o niskiej wadze. Art. 1a ust. 1–2 faktycznie nie określa zasięgu terytorialnego dnia wolnego ani jego związku czasowego ze stanem epidemii, choć art. 46 ust. 1 ustawy o zakażeniach dopuszcza stan ogłoszony tylko na części województwa, a art. 92 ust. 1 Konstytucji wymaga wytycznych co do treści aktu. Jednak ust. 2 zawiera wytyczną (bezpieczeństwo zdrowotne na terytorium RP), a wykładnia celowościowa zawęża sensowne działanie Prezesa Rady Ministrów do okresu trwania stanu i obszaru nim objętego albo całego kraju — nikt poważny nie zakwestionuje tak wydanego rozporządzenia. Brak realnej, przewidywalnej straty dla obywateli; poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Wynik dobry, ale uzasadnienie pomija, że art. 1a ust. 2 stanowi już wytyczną, a wykładnia celowościowa wypełnia większość luk — stąd moja niższa ocena wagi.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1. W przypadku ogłoszenia stanu zagrożenia epidemicznego lub stanu epidemii, dniem wolnym od pracy jest także dzień określony przez Prezesa Rady Ministrów, w drodze rozporządzenia.",
+     "akt": "DU/1951/28",
+     "jednostka": "art. 1a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. Wydając rozporządzenie, o którym mowa w ust. 1, Prezes Rady Ministrów uwzględnia zapewnienie bezpieczeństwa zdrowotnego na terytorium Rzeczypospolitej Polskiej.",
+     "akt": "DU/1951/28",
+     "jednostka": "art. 1a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Stan zagrożenia epidemicznego lub stan epidemii na obszarze województwa lub jego części ogłasza i odwołuje wojewoda, w drodze rozporządzenia, na wniosek państwowego wojewódzkiego inspektora sanitarnego.",
+     "akt": "DU/2008/1570",
+     "jednostka": "art. 46 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Rozporządzenia są wydawane przez organy wskazane w Konstytucji, na podstawie szczegółowego upoważnienia zawartego w ustawie i w celu jej wykonania. Upoważnienie powinno określać organ właściwy do wydania rozporządzenia i zakres spraw przekazanych do uregulowania oraz wytyczne dotyczące treści aktu.",
+     "akt": "Konstytucja RP",
+     "jednostka": "art. 92 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Upoważnienie z art. 1a nie określa zasięgu terytorialnego ani ram czasowych dnia wolnego",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 3.3,
+ "koszt_usd": null,
+ "proby": 1
+}

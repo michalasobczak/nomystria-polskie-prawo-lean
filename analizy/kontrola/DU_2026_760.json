@@ -1,0 +1,204 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2026/760",
+ "tytul": "Ustawa z dnia 15 maja 2026 r. o udziale Rzeczypospolitej Polskiej w systemie Eurodac",
+ "raport": "analizy/DU_2026_760.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2026_760.md": "ef25b9f3b02c1d5335658e38f04e59cda82d75c4ee8baa2cbb7b04283c897c32",
+  "dane/ustawy/2026/2026-0760-o-udziale-rzeczypospolitej-polskiej-w-systemie-eurodac.md": "e1ea38b233dffe00890bc5b8acd1f095c33eeba1536ec7c4f212e4b1f6257c50",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2026_760.json": "8b299fa28b8bb28063da25fa3c8f8a8905eec81682ad3d8ccb1104dc2f249ffc"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: zasadna. Art. 30 ust. 1 nakłada obowiązek prowadzenia rejestru operacji porównań tylko organom z art. 5 ust. 1 pkt 1–3 i 5–8, pomijając ABW (pkt 4) i SKW (pkt 9), mimo że oba mają uprawnienie do takich porównań. Nie ma kryterium różnicującego: CBA (pkt 3) i AW (pkt 5) — równie służby specjalne w świetle art. 11 ustawy o ABW oraz AW i art. 6 pkt 2 ustawy o ochronie danych osobowych — są obowiązkiem objęte. Prezes UODO monitoruje całość przetwarzania na potrzeby ochrony porządku publicznego (art. 27 ust. 1 pkt 2), ale krajowy dostęp do rejestru przewiduje tylko art. 30 ust. 2. Powstaje realna luka w krajowym mechanizmie kontroli nad ABW i SKW.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Organy, o których mowa w art. 5 ust. 1 pkt 1–3 i 5–8, prowadzą rejestr lub dokumentację operacji przetwarzania danych wynikających z wniosków o porównanie danych biometrycznych lub alfanumerycznych z danymi Eurodac na potrzeby ochrony porządku publicznego",
+     "akt": "DU/2026/760",
+     "jednostka": "art. 30 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) Agencji Bezpieczeństwa Wewnętrznego;",
+     "akt": "DU/2026/760",
+     "jednostka": "art. 5 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "9) Służbie Kontrwywiadu Wojskowego.",
+     "akt": "DU/2026/760",
+     "jednostka": "art. 5 ust. 1 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Urzędu Ochrony Danych Osobowych uzyskuje dostęp do rejestru lub dokumentacji zgodnie z art. 51 ust. 3 akapit drugi rozporządzenia 2024/1358.",
+     "akt": "DU/2026/760",
+     "jednostka": "art. 30 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek rejestrowania operacji porównań na potrzeby ochrony porządku publicznego pomija ABW i SKW, choć obie służby mają prawo do takich porównań",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: zasadna, ale niska waga. Art. 17 ust. 3 jednoznacznie stanowi, że numer referencyjny nadaje Centralne Laboratorium Kryminalistyczne Policji przez dodanie numeru rejestracji biometrycznej ze zbioru Policji, natomiast ust. 5 nakazuje organowi z art. 4 ust. 1 samemu nadać oddzielny numer referencyjny — bezpośrednia sprzeczność kompetencyjna. Ponadto wyliczenie w ust. 5 nie kończy się wyrazami „rozporządzenia 2024/1358”, więc formalnie odsyła do nieistniejących art. 15 ust. 1 i art. 23 ust. 1 tej ustawy (oba artykuły nie dzielą się na ustępy). Wykładnia systemowa oparta na ust. 2–4 jednoznacznie wskazuje CLKP jako nadawcę numeru, a przypadek jednoczesnej rejestracji z różnych podstaw jest rzadki, więc wada ma głównie charakter redakcyjny.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Numer referencyjny, o którym mowa w art. 37 ust. 3 rozporządzenia 2024/1358, nadaje Centralne Laboratorium Kryminalistyczne Policji poprzez dodanie do numeru identyfikacyjnego unikalnego numeru rejestracji biometrycznej",
+     "akt": "DU/2026/760",
+     "jednostka": "art. 17 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "organ, o którym mowa w art. 4 ust. 1, nadaje oddzielny numer referencyjny, o którym mowa w art. 37 ust. 3 rozporządzenia 2024/1358, dla każdej z kategorii, o których mowa w art. 37 ust. 4 rozporządzenia 2024/1358, w których jest dokonywana rejestracja tej osoby",
+     "akt": "DU/2026/760",
+     "jednostka": "art. 17 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 15. Straż Graniczna lub Szef Urzędu do Spraw Cudzoziemców pobiera dane biometryczne od osoby, o której mowa w art. 26 ust. 1 rozporządzenia 2024/1358",
+     "akt": "DU/2026/760",
+     "jednostka": "art. 15",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Sprzeczne wskazanie podmiotu nadającego numer referencyjny przy jednoczesnej rejestracji z różnych podstaw oraz odesłanie bez wskazania rozporządzenia",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: zasadna. Art. 20 ust. 1 nakazuje Szefowi Urzędu do Spraw Cudzoziemców usunięcie danych z Eurodac po nabyciu obywatelstwa polskiego, ale nie wskazuje zdarzenia uruchamiającego ani terminu — w przeciwieństwie do ust. 2 („Po uzyskaniu informacji…”). W aktach dostępnych w dane/ żaden przepis nie zobowiązuje organu nadającego obywatelstwo do poinformowania Szefa Urzędu: ustawa o cudzoziemcach definiuje cudzoziemca jako każdego, kto nie posiada obywatelstwa polskiego, a ustawa o udzielaniu ochrony przewiduje tylko wygaśnięcie decyzji z mocy prawa (art. 22a). Ustawa o obywatelstwie polskim nie znajduje się w dane/, więc jej ewentualnych obowiązków informacyjnych nie zweryfikowano, ale sama asymetria ust. 1 i ust. 2 pozostawia obowiązek niewykonalnym z urzędu — dane nowego obywatela mogą dalej figurować w Eurodac.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku nabycia przez osobę, której dane zostały przesłane do systemu Eurodac na podstawie art. 9–15, obywatelstwa polskiego zgodnie z przepisami ustawy z dnia 2 kwietnia 2009 r. o obywatelstwie polskim (Dz. U. z 2025 r. poz. 1611) Szef Urzędu do Spraw Cudzoziemców usuwa dane tej osoby z systemu Eurodac zgodnie z art. 30 ust. 1 akapit pierwszy rozporządzenia 2024/1358.",
+     "akt": "DU/2026/760",
+     "jednostka": "art. 20 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po uzyskaniu informacji o nabyciu przez osobę, której dane zostały przesłane do systemu Eurodac na podstawie art. 9–15, obywatelstwa innego państwa członkowskiego Unii Europejskiej Szef Urzędu do Spraw Cudzoziemców usuwa te dane z systemu Eurodac",
+     "akt": "DU/2026/760",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzja o nadaniu cudzoziemcowi statusu uchodźcy albo udzieleniu ochrony uzupełniającej wygasa z mocy prawa z dniem nabycia przez cudzoziemca obywatelstwa polskiego.",
+     "akt": "DU/2003/1176",
+     "jednostka": "art. 22a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek usunięcia danych po nabyciu obywatelstwa polskiego bez mechanizmu informowania Szefa Urzędu do Spraw Cudzoziemców",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "art. 1 pkt 1 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (DU/1960/168)",
+   "uzasadnienie": "Wynik: zasadna, ale niska waga. Art. 26 ust. 6 wyłącza KPA tylko dla „wniosków obywateli państw trzecich”, podczas gdy art. 2 pkt 2 ustawy wyraźnie rozróżnia „obywateli państw trzecich oraz bezpaństwowców”, a prawo z art. 26 ust. 1–2 przysługuje każdej osobie, której dane dotyczą — bezpaństwowiec literalnie nie mieści się w wyłączeniu. Jednak wnioski te nie są rozstrzygane decyzją administracyjną ani załatwiane milcząco (organ wyjaśnia pisemnie na podstawie art. 26 ust. 3 pkt 3), więc na podstawie art. 1 pkt 1 KPA kodeks i tak się do nich nie stosuje. Skutek praktyczny znikomy; pozostaje wada redakcyjna sprzyjająca wnioskowaniu a contrario.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do rozpatrywania wniosków obywateli państw trzecich dotyczących praw, o których mowa w art. 15–18 rozporządzenia 2016/679, nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).",
+     "akt": "DU/2026/760",
+     "jednostka": "art. 26 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "oraz w celu identyfikowania nielegalnie przebywających obywateli państw trzecich oraz bezpaństwowców",
+     "akt": "DU/2026/760",
+     "jednostka": "art. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "postępowanie przed organami administracji publicznej w należących do właściwości tych organów sprawach indywidualnych rozstrzyganych w drodze decyzji administracyjnych albo załatwianych milcząco;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyłączenie KPA dla wniosków dotyczących danych obejmuje tylko „obywateli państw trzecich”, a system Eurodac obejmuje także bezpaństwowców",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "art. 33 ust. 1 ustawy DU/2026/760",
+   "uzasadnienie": "Wynik: zasadna, ale niska waga. Sprawozdanie z art. 32 ust. 3 dotyczy skuteczności porównań na potrzeby ochrony porządku publicznego, z których korzystają organy z art. 5 ust. 1 (CBA, ABW, AW, ŻW, SOP, KAS, SKW), jednak art. 32 ust. 4 nakłada wyraźny obowiązek przekazywania informacji tylko organom z art. 4 ust. 1 — w tym Szefowi Urzędu, który takich porównań nie wykonuje. Lukę podmiotową częściowo łagodzi ogólny obowiązek współpracy z art. 33 ust. 1, który obejmuje oba katalogi („art. 4 ust. 1 oraz art. 5 ust. 1”) i nakazuje „przekazują dokumenty” oraz „udzielają informacji”, więc Komendant Główny Policji ma jednak podstawę do pozyskania danych do sprawozdania. Niespójność przepisu szczególnego pozostaje, stąd waga niska.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Komendant Główny Policji przygotowuje co 2 lata sprawozdanie dotyczące skuteczności porównywania danych biometrycznych z danymi Eurodac na potrzeby ochrony porządku publicznego",
+     "akt": "DU/2026/760",
+     "jednostka": "art. 32 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organy, o których mowa w art. 4 ust. 1, przekazują Komendantowi Głównemu Policji informacje, o których mowa w ust. 1–3, w zakresie korzystania przez nie z systemu Eurodac.",
+     "akt": "DU/2026/760",
+     "jednostka": "art. 32 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "organy, o których mowa w art. 4 ust. 1 oraz art. 5 ust. 1, w zakresie swojej właściwości, współpracują z Komendantem Głównym Policji, w tym:",
+     "akt": "DU/2026/760",
+     "jednostka": "art. 33 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek dostarczenia danych do sprawozdania o porównaniach na potrzeby ochrony porządku publicznego nałożono na organy, które takich porównań nie wykonują, z pominięciem tych, które je wykonują",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.8,
+ "koszt_usd": null,
+ "proby": 1
+}

@@ -1,0 +1,93 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1950/336",
+ "tytul": "Ustawa z dnia 20 lipca 1950 r. o zawodzie felczera.",
+ "raport": "analizy/DU_1950_336.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1950_336.md": "64a9419bf77f60b5126e252e02cf4f71b5cef75bb51fb80a67e2cfca6939fb6b",
+  "dane/ustawy/1950/1950-0336-o-zawodzie-felczera.md": "b8f8e0e0568ee31422b3beb136770fee94969b1f3ff8e6ce0da01523b011d368",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1950_336.json": "8dd5572335121e2005428bed43c5c67630b37e90d40cdf4949732fea0ae1f7da"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 2c ust. 1, 6 i 7 powierzają postępowanie Naczelnej Radzie Lekarskiej, tymczasem ust. 2 nakłada obowiązek zawiadomienia felczera ministrowi właściwemu do spraw zdrowia, który komisji nie powołuje ani nie rozstrzyga. Bliźniaczy art. 2b ust. 2 przewiduje zawiadomienie przez NRL. Od doręczenia zawiadomienia zależy 14-dniowy termin (art. 2c ust. 2), a od niego uznanie niestawiennictwa za nieusprawiedliwione i zawieszenie prawa wykonywania zawodu (ust. 6). KPA (art. 2e ust. 1) tego nie naprawia, a ustawa o izbach lekarskich nie zawiera regulacji felczerskich. Wada realnie zagraża uchyleniu zawieszenia z powodu wadliwego zawiadomienia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "O powołaniu komisji minister właściwy do spraw zdrowia powiadamia niezwłocznie felczera, którego postępowanie dotyczy.",
+     "akt": "DU/1950/336",
+     "jednostka": "art. 2c ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "O powołaniu komisji Naczelna Rada Lekarska powiadamia niezwłocznie felczera, którego postępowanie dotyczy.",
+     "akt": "DU/1950/336",
+     "jednostka": "art. 2b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie nieusprawiedliwionego niestawienia się felczera przed komisją, o której mowa w ust. 1, Naczelna Rada Lekarska zawiesza prawo wykonywania zawodu do czasu zakończenia postępowania przed komisją.",
+     "akt": "DU/1950/336",
+     "jednostka": "art. 2c ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Felczera zawiadamia o komisji organ, który jej nie powołuje",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2002/1270, art. 3 § 2 pkt 4",
+   "uzasadnienie": "Zasadna. Art. 2a ust. 2 przewiduje utratę prawa wykonywania zawodu i wykreślenie z rejestru po 5 latach niewykonywania zawodu, nie wskazując organu stwierdzającego utratę, formy rozstrzygnięcia ani początku biegu 5 lat. Art. 2e ust. 1 poddaje przepisom KPA tylko ust. 1 art. 2a (ubezwłasnowolnienie), pomijając ust. 2, mimo że ten wymaga ustaleń faktycznych. Felczerowi pozostaje niepewna droga skargi na podstawie art. 3 § 2 pkt 4 PPSA, bez udziału w postępowaniu i bez wniosku o ponowne rozpatrzenie sprawy (art. 2e ust. 2). PPSA częściowo łagodzi lukę, ale jej nie usuwa.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Felczer albo starszy felczer posiadający prawo wykonywania zawodu i niewykonujący zawodu przez 5 lat tracą prawo do wykonywania zawodu i podlegają wykreśleniu z Centralnego Rejestru Felczerów.",
+     "akt": "DU/1950/336",
+     "jednostka": "art. 2a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w sprawach, o których mowa w art. 2a ust. 1, art. 2b ust. 1–3 i 7 oraz w art. 2c ust. 1, 6 i 7, stosuje się przepisy ustawy z dnia 14 czerwca 1960 r.",
+     "akt": "DU/1950/336",
+     "jednostka": "art. 2e ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "inne niż określone w pkt 1–3 akty lub czynności z zakresu administracji publicznej dotyczące uprawnień lub obowiązków wynikających z przepisów prawa",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Utrata prawa wykonywania zawodu po 5 latach niewykonywania go nie ma organu ani trybu stwierdzenia",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": null,
+ "proby": 1
+}

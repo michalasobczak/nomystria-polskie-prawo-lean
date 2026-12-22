@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1936/283",
+ "tytul": "Ustawa z dnia 28 kwietnia 1936 r. - Prawo czekowe.",
+ "raport": "analizy/DU_1936_283.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1936_283.md": "37f6890e6de19dcebae3a986ca57af5d622d8ed74c269c7a20dfee941ca6cd2b",
+  "dane/ustawy/1936/1936-0283-prawo-czekowe.md": "04e5683e6c1df17be802d49f54b9fb4948b25483fc0fa339a7a26f1b7c31de66",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1936_283.json": "995ddd5ccca599b6a7ef73e2886384303381797fddb12024bd7d37310afb7555"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: wada jest rzeczywista. Art. 54 prawa czekowego definiuje „bankiera” wyłącznie przez kategorie z 1936 r., których dzisiejsze ustawy nie znają, a żaden akt w korpusie nie przekłada tego pojęcia na obecne kategorie — Prawo bankowe art. 2 definiuje „bank”, ustawa o SKOK nie reguluje czeków, a art. 63d Prawa bankowego odróżnia SKOK od banku. Od „bankiera” zależy sankcja nieważności czeku płatnego w Polsce (art. 3 ust. 2) oraz domicyliacja i zakreślenia (art. 8, 37–38). Wykładnia dynamiczna obejmuje banki krajowe, lecz nie rozstrzyga statusu SKOK (lit. a wymaga „państwowych i samorządowych” kas) ani oddziałów instytucji kredytowych. Przy niszowym dziś obrocie czekowym waga średnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 54. Wyraz „bankier” w rozumieniu prawa niniejszego oznacza: a) państwowe i samorządowe zakłady kredytowe i kasy oszczędności; b) przedsiębiorstwa bankowe z wyjątkiem kantorów wymiany i zakładów zastawniczych.",
+     "akt": "DU/1936/283",
+     "jednostka": "art. 54",
+     "zgodny": true
+    },
+    {
+     "tekst": "W czekach, wystawionych i płatnych w Polsce, można jako trasata wskazać jedynie bankiera. Polecenie zapłaty, które nie odpowiada temu przepisowi, jest jako czek nieważne.",
+     "akt": "DU/1936/283",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Bank jest osobą prawną utworzoną zgodnie z przepisami ustaw, działającą na podstawie zezwoleń uprawniających do wykonywania czynności bankowych obciążających ryzykiem środki powierzone pod jakimkolwiek tytułem zwrotnym.",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Polecenie zapłaty stanowi udzieloną bankowi lub spółdzielczej kasie oszczędnościowo-kredytowej dyspozycję wierzyciela",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 63d ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Definicja „bankiera”, od której zależy ważność czeku, nie przystaje do obecnych kategorii podmiotów rynku finansowego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: wada jest rzeczywista. Art. 84 powierza wskazanie izb rozrachunkowych rozporządzeniu Ministra Skarbu — organu nieistniejącego w obecnym prawie — i nie zawiera wytycznych wymaganych przez art. 92 ust. 1 Konstytucji, więc delegacji nie da się dziś wykonać zgodnie z Konstytucją. Tymczasem status izby rodzi skutki prawne w art. 31, art. 38 ust. 3 i art. 40 pkt 3. Żaden akt w korpusie (art. 67 Prawa bankowego, art. 1 pkt 8 ustawy o ostateczności rozrachunku) nie łączy „izby rozliczeniowej” z „izbą rozrachunkową” prawa czekowego. Posiadacz zachowuje alternatywę protestu lub oświadczenia trasata (art. 40 pkt 1–2), więc waga średnia, ale najczęściej używany tryb międzybankowy pozostaje niepewny.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Rozporządzenie Ministra Skarbu, wydane w porozumieniu z Ministrem Sprawiedliwości, ustali, które instytucje są izbami rozrachunkowemi.",
+     "akt": "DU/1936/283",
+     "jednostka": "art. 84",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedstawienie w izbie rozrachunkowej jest równoznaczne z przedstawieniem do zapłaty.",
+     "akt": "DU/1936/283",
+     "jednostka": "art. 31",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) albo oświadczeniem izby rozrachunkowej, datowanem i stwierdzającem, że czek został we właściwym czasie złożony do rozrachunku i że go nie wykupiono.",
+     "akt": "DU/1936/283",
+     "jednostka": "art. 40 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Upoważnienie powinno określać organ właściwy do wydania rozporządzenia i zakres spraw przekazanych do uregulowania oraz wytyczne dotyczące treści aktu.",
+     "akt": "Konstytucja RP",
+     "jednostka": "art. 92 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skarb Państwa lub banki wspólnie z bankowymi izbami gospodarczymi mogą tworzyć izby rozliczeniowe w formie spółek handlowych w celu wymiany zleceń płatniczych oraz ustalania wzajemnych wierzytelności wynikających z tych zleceń.",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 67",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Delegacja dla nieistniejącego Ministra Skarbu, bez wytycznych, decyduje o skutkach prawnych z art. 31, 38 i 40",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.8,
+ "koszt_usd": null,
+ "proby": 1
+}

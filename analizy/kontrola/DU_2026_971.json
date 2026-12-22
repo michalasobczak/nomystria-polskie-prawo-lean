@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2026/971",
+ "tytul": "Ustawa z dnia 29 maja 2026 r. o szczególnych rozwiązaniach związanych z wynikami ewaluacji jakości działalności naukowej za lata 2022-2025",
+ "raport": "analizy/DU_2026_971.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2026_971.md": "14a73fdc97bf2cc87d5bd346b07e8746128da6226476e6e1d957b5ffc4a8622e",
+  "dane/ustawy/2026/2026-0971-o-szczegolnych-rozwiazaniach-zwiazanych-z-wynikami-ewaluacji-jakosci-dzialalnosc.md": "38bd2ba7b2c932bd953b68b2baa00f84e3e8b851f495599ca187971ad64b9d13",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2026_971.json": "452690b273e21566bdd7da171ef5bb678a47e3ffcb2b858cb9785d80d0985dbd"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — luka wynika z tekstu. Wszystkie terminy końcowe reżimu szczególnego (art. 2 ust. 1, art. 2 ust. 4 i art. 3 ust. 1 ustawy) biegną od zdarzenia „uzyskania kategorii naukowej w wyniku trzeciej ewaluacji”, które nigdy nie nastąpi, gdy podmiot nie zostanie objęty ewaluacją w danej dyscyplinie (art. 265 ust. 3 oraz ust. 4 i 14 PSWiN — brak wniosku instytutu badawczego albo mniej niż 12 pracowników). Art. 269 ust. 2 zdanie drugie PSWiN odbiera wprawdzie kategorię z końcem roku rozpoczęcia ewaluacji, ale nie jest zdarzeniem wskazanym w przepisach szczególnych, które wiążą reżim z samym przyznaniem kategorii B w drugiej ewaluacji. Wzór art. 206 ust. 3 PSWiN („nie zostanie objęty tą ewaluacją”) pokazuje, że ustawodawca ten przypadek reguluje wprost, gdy chce. Skutek: niepewność doktorantów i osób w postępowaniach oraz zachęta do unikania ewaluacji; sytuacja rzadka, więc waga średnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "postępowania w sprawie nadania stopnia doktora wszczęte przed dniem przyznania tej kategorii naukowej mogą być kontynuowane, jednak niedłużej niż do dnia uzyskania przez ten podmiot kategorii naukowej w wyniku kolejnej ewaluacji jakości działalności naukowej, zwanej dalej „trzecią ewaluacją”.",
+     "akt": "DU/2026/971",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy podmiot nie jest objęty kolejną ewaluacją w danej dyscyplinie, traci kategorię naukową z końcem roku, w którym rozpoczęła się ta ewaluacja.",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 269 ust. 2 zdanie drugie",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ewaluację w stosunku do podmiotów, o których mowa w ust. 1 pkt 2, przeprowadza się na wniosek.",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 265 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "albo nie zostanie objęty tą ewaluacją w tej dyscyplinie albo w żadnej z tych dyscyplin",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 206 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Szczególny reżim nie ma końca, gdy podmiot nie zostanie objęty trzecią ewaluacją w danej dyscyplinie",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK co do brzmienia, ale waga niska. Art. 2 ust. 3 nie wskazuje ani dyscypliny, ani terminu końcowego zakazu, w przeciwieństwie do ust. 1 i 4 tego artykułu oraz do art. 269 ust. 2c pkt 1 PSWiN. Jednak wykładnia systemowa i celowościowa (art. 185 ust. 1 PSWiN, art. 2 ust. 1 i 4) jednoznacznie zawęża zakaz do dyscypliny z kategorią B i okresu do trzeciej ewaluacji: zakaz w dyscyplinie z kategorią A byłby absurdalny, a po uzyskaniu kategorii co najmniej B+ uprawnienie wynika wprost z art. 185 ust. 1 PSWiN. Argument a contrario z art. 3 ust. 3 jest słaby, bo przepis ten uzupełnia reżim ogólny art. 199 pkt 1 lit. a PSWiN. Usterka redakcyjna bez dającego się przewidzieć realnego sporu; do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W podmiocie, o którym mowa w ust. 1, nie wszczyna się postępowań w sprawie nadania stopnia doktora.",
+     "akt": "DU/2026/971",
+     "jednostka": "art. 2 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uprawnienie do nadawania stopnia doktora posiadają uczelnia, instytut PAN, instytut badawczy, instytut międzynarodowy albo CMKP, które w danej dyscyplinie posiadają:",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 185 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) kategorię naukową A+, A albo B+ albo",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 185 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz wszczynania postępowań w art. 2 ust. 3 nie jest ograniczony ani do dyscypliny, ani w czasie",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "CZESCIOWO — wątpliwość co do zakresu art. 3 ust. 4 się broni. Podmiot z kategorią B w drugiej ewaluacji nie może wszczynać postępowań w sprawie nadania stopnia (art. 2 ust. 3), więc absolwenci prowadzonej przezeń szkoły doktorskiej muszą ubiegać się o stopień w innym podmiocie, a art. 3 ust. 4 uzależnia pokrycie opłaty od „utraty uprawnienia”, którą art. 2 ust. 4 wiąże dopiero z kategorią B albo C w trzeciej ewaluacji — co wskazuje, że do tego czasu podmiot uprawnienie zachowuje (inaczej art. 2 ust. 3 i 4 byłyby zbędne). Art. 206 ust. 2 PSWiN nie pokrywa sprawy, bo kształcenie nie zostało zaprzestane (art. 3 ust. 1 pkt 1 ustawy). Skutek: realny spór o opłatę między absolwentem a podmiotem kształcącym; waga średnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku osoby, która ukończyła kształcenie w szkole doktorskiej prowadzonej przez podmiot, który utracił uprawnienie do nadawania stopnia doktora w danej dyscyplinie, opłatę za postępowanie w sprawie nadania tej osobie stopnia doktora przeprowadzane w innym podmiocie na podstawie rozprawy doktorskiej przygotowanej w ramach kształcenia w szkole doktorskiej pokrywa podmiot, który prowadził kształcenie doktoranta.",
+     "akt": "DU/2026/971",
+     "jednostka": "art. 3 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli w wyniku trzeciej ewaluacji podmiotowi, o którym mowa w ust. 1, zostanie przyznana w danej dyscyplinie kategoria naukowa B albo C, traci on uprawnienie do nadawania stopnia doktora w tej dyscyplinie.",
+     "akt": "DU/2026/971",
+     "jednostka": "art. 2 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W podmiocie, o którym mowa w ust. 1, nie wszczyna się postępowań w sprawie nadania stopnia doktora.",
+     "akt": "DU/2026/971",
+     "jednostka": "art. 2 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "podmiot prowadzący szkołę doktorską, w której zaprzestano kształcenia, pokrywa temu doktorantowi koszty postępowania w sprawie nadania stopnia doktora w trybie eksternistycznym.",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 206 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwrot opłaty dla absolwentów szkoły doktorskiej (art. 3 ust. 4) zależy od „utraty uprawnienia”, której podmiot z kategorią B formalnie nie doznaje aż do trzeciej ewaluacji",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 3.9,
+ "koszt_usd": null,
+ "proby": 1
+}

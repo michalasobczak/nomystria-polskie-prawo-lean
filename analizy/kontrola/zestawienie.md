@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 350. Ocenione problemy: 1478.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1440.
+- Ustawy z wynikiem: 360. Ocenione problemy: 1508.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1468.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 865 | 59% |
-| drobna | 560 | 38% |
+| rozpatrzyć | 885 | 59% |
+| drobna | 570 | 38% |
 | sprawdzić poza korpusem | 19 | 1% |
 | odrzucić | 34 | 2% |
 
@@ -18,15 +18,15 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Claude Opus 5.6 | 262 | 1143 | 629 (55%) | 477 (42%) | 12 (1%) | 25 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 71 | 267 | 193 (72%) | 68 (25%) | 3 (1%) | 3 (1%) |
+| Mistral Large 4 | 81 | 297 | 213 (72%) | 78 (26%) | 3 (1%) | 3 (1%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 864 |
-| mala waga | 444 |
-| rozwiazuje wykladnia | 121 |
+| realny skutek | 884 |
+| mala waga | 453 |
+| rozwiazuje wykladnia | 122 |
 | zalezy od innego aktu | 19 |
 | pokryte innym przepisem | 15 |
 | bledne odczytanie | 6 |
@@ -38,15 +38,17 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 647 |
-| trafna | 612 |
-| nietrafna | 219 |
+| powierzchowna | 649 |
+| trafna | 639 |
+| nietrafna | 220 |
 
-## Problemy do rozpatrzenia (865)
+## Problemy do rozpatrzenia (885)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
+| wysoka | [DU/2026/912](DU_2026_912.md) Z1 | Ustawa przekazuje komunikację miejską z mocy prawa, ale odsyła do statusu organizatora opartego na porozumieniu i nie mówi, co się dzieje bez porozumienia |
 | wysoka | [DU/2025/1661](DU_2025_1661.md) Z1 | Skuteczność czynności stron zależy od zgłoszenia, którego dokonuje tylko pracodawca i dla którego nie ma terminu |
+| wysoka | [DU/2025/620](DU_2025_620.md) Z1 | Niespójny i nieproporcjonalny zakaz ponownego wpisu po wykreśleniu z rejestru agencji zatrudnienia |
 | wysoka | [DU/2023/1906](DU_2023_1906.md) Z1 | Ustalić jedną chwilę skuteczności zawiadomienia o decyzji i jeden początek terminu do wniesienia odwołania |
 | wysoka | [DU/2023/1843](DU_2023_1843.md) Z1 | Przymusowe przeniesienie rachunków firmy inwestycyjnej: brak wypłaty transferowej w obowiązkach oszczędzającego, brak reguły dla firmy niebędącej dostawcą i dwa równoległe tryby |
 | wysoka | [DU/2023/1692](DU_2023_1692.md) Z1 | Po autoryzacji warunkowej brak rozstrzygnięcia na podstawie wizyty autoryzacyjnej |
@@ -76,11 +78,18 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2026/1343](DU_2026_1343.md) Z1 | Organizator ma obowiązek pozyskać informację z KRK, ale ustawa o KRK nie daje mu do tego prawa |
 | średnia | [DU/2026/1343](DU_2026_1343.md) Z2 | Ustawa nie mówi, co zrobić z wolontariuszem z państwa, które nie prowadzi rejestru karnego albo nie wydaje z niego informacji |
 | średnia | [DU/2026/1343](DU_2026_1343.md) Z3 | Nikt nie kontroluje obowiązków z art. 15 i art. 16, a dopuszczenie wolontariusza bez informacji z KRK nie ma sankcji |
+| średnia | [DU/2026/1287](DU_2026_1287.md) Z2 | Termin zeznania przy zaprzestaniu działalności może upłynąć przed wejściem ustawy w życie i nie jest powiązany z terminem zapłaty |
 | średnia | [DU/2026/1098](DU_2026_1098.md) Z2 | Brak reguły wyceny OKI maklerskiego, na którym są jednocześnie obligacje oszczędnościowe i papiery notowane |
 | średnia | [DU/2026/1003](DU_2026_1003.md) Z1 | Brak podstawy do ograniczenia stronie wglądu do materiału zawierającego tajemnicę przedsiębiorstwa, choć KPC zakłada istnienie takiego postanowienia Komisji |
 | średnia | [DU/2026/1003](DU_2026_1003.md) Z2 | Termin na wydanie opinii indywidualnej biegnie mimo braków wniosku, a jego upływ daje milczącą opinię zgodną ze stanowiskiem wnioskodawcy |
 | średnia | [DU/2026/1003](DU_2026_1003.md) Z4 | Wyłączenie z piaskownicy regulacyjnej „uchwałą”: niejasna forma, los decyzji o udziale i droga zaskarżenia |
 | średnia | [DU/2026/1003](DU_2026_1003.md) Z5 | Skład Komisji zależy od członków wskazywanych bez terminu, kadencji i zastępstwa, a pierwszy nabór Zastępców wymaga przedstawiciela nieistniejącej jeszcze Rady |
+| średnia | [DU/2026/971](DU_2026_971.md) Z1 | Szczególny reżim nie ma końca, gdy podmiot nie zostanie objęty trzecią ewaluacją w danej dyscyplinie |
+| średnia | [DU/2026/971](DU_2026_971.md) Z3 | Zwrot opłaty dla absolwentów szkoły doktorskiej (art. 3 ust. 4) zależy od „utraty uprawnienia”, której podmiot z kategorią B formalnie nie doznaje aż do trzeciej ewaluacji |
+| średnia | [DU/2026/912](DU_2026_912.md) Z2 | Kadencja zarządu kończy się po 5 latach, ale ustawa nie mówi, kto działa po jej upływie ani w jakim terminie wybrać nowy zarząd |
+| średnia | [DU/2026/912](DU_2026_912.md) Z3 | Przepis przejściowy o części stałej składki na lata 2027–2029 nie mówi, od jakiej kwoty liczyć proporcję |
+| średnia | [DU/2026/760](DU_2026_760.md) Z1 | Obowiązek rejestrowania operacji porównań na potrzeby ochrony porządku publicznego pomija ABW i SKW, choć obie służby mają prawo do takich porównań |
+| średnia | [DU/2026/760](DU_2026_760.md) Z3 | Obowiązek usunięcia danych po nabyciu obywatelstwa polskiego bez mechanizmu informowania Szefa Urzędu do Spraw Cudzoziemców |
 | średnia | [DU/2026/465](DU_2026_465.md) Z1 | Art. 19 ust. 3 zwalnia z obowiązku zmiany zezwolenia przy zmianie zakresu i okresu ważności, czemu przeczą art. 19 ust. 4 i 5 |
 | średnia | [DU/2026/465](DU_2026_465.md) Z2 | Przeniesienie zezwolenia na podmiot zagraniczny (art. 23) jest niewykonalne, bo wniosek, zezwolenie i Rejestr wymagają siedziby w Polsce |
 | średnia | [DU/2026/465](DU_2026_465.md) Z3 | Art. 70 wyłącza procedurę dotyczącą znalezionych śmieci kosmicznych (rozdział 8) i przepis karny art. 66 dla obiektów wyniesionych przed 18 kwietnia 2026 r. |
@@ -104,6 +113,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2025/1661](DU_2025_1661.md) Z3 | Niejasne skutki upływu 2-miesięcznego terminu z art. 22 ust. 10 |
 | średnia | [DU/2025/1540](DU_2025_1540.md) Z2 | Ustawa wymaga dokumentu o zakończeniu działalności, a jednocześnie przyznaje wsparcie tylko temu, kto jest przedsiębiorcą |
 | średnia | [DU/2025/1540](DU_2025_1540.md) Z3 | Niewykonanie zobowiązania do złomowania nie rodzi obowiązku zwrotu wsparcia |
+| średnia | [DU/2025/1302](DU_2025_1302.md) Z1 | Brak trybu finansowania i rozliczania bonów przyznanych po upływie terminów z art. 5 ust. 4a i 5a |
+| średnia | [DU/2025/1302](DU_2025_1302.md) Z2 | Mechanizm korygujący z art. 19 ust. 3 nie ma wykonawcy, trybu ani spójnego warunku uruchomienia |
 | średnia | [DU/2025/1235](DU_2025_1235.md) Z1 | Wniosek złożony do podmiotu, który nie zawarł umowy, na stałe blokuje wniosek do innego podmiotu certyfikującego |
 | średnia | [DU/2025/1235](DU_2025_1235.md) Z2 | Zastrzeżenia do wyniku aktualizacji są rozpatrywane, gdy certyfikacja już straciła ważność, a ustawa nie określa skutku ich uwzględnienia |
 | średnia | [DU/2025/1235](DU_2025_1235.md) Z3 | Po cofnięciu akredytacji podmiotowi certyfikującemu certyfikacja zostaje bez nadzoru, a ustawa nie określa jej losu |
@@ -120,6 +131,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2025/621](DU_2025_621.md) Z1 | Powiadomienie o wcześniejszym zakończeniu pracy na podstawie oświadczenia nie ma terminu ani sankcji |
 | średnia | [DU/2025/621](DU_2025_621.md) Z2 | Przy wpisie oświadczenia nie ocenia się karalności osób działających w imieniu pracodawcy niebędącego osobą fizyczną |
 | średnia | [DU/2025/621](DU_2025_621.md) Z3 | Wyłączenie ponaglenia bez wskazania, czy przysługuje skarga na bezczynność |
+| średnia | [DU/2025/620](DU_2025_620.md) Z2 | Wyłączenie ponaglenia w sprawach koordynacji bez wskazania środka na bezczynność |
+| średnia | [DU/2025/620](DU_2025_620.md) Z3 | Koniunkcja zamiast alternatywy w podstawie pozbawienia statusu bezrobotnego |
 | średnia | [DU/2025/146](DU_2025_146.md) Z1 | Wykreślenie zagranicznego podmiotu obsługującego kredyty z rejestru nie ma określonego skutku dla prowadzenia działalności w Polsce |
 | średnia | [DU/2025/146](DU_2025_146.md) Z2 | Dobrowolne wyznaczenie podmiotu obsługującego dla kredytów MŚP przez nabywcę z UE nie podlega reżimowi umowy o obsługę kredytów |
 | średnia | [DU/2025/146](DU_2025_146.md) Z3 | Brak sankcji za niezawiadomienie Komisji o umowie o obsługę kredytów i o zmianie banku obsługującego |
@@ -906,7 +919,14 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1959/62](DU_1959_62.md) Z2 | Art. 11 ust. 6 wymaga adnotacji o zarejestrowaniu zgonu, choć inne przepisy dopuszczają pochówek na podstawie adnotacji o jego zgłoszeniu |
 | średnia | [DU/1959/62](DU_1959_62.md) Z3 | Ustawa nie określa, jakie dokumenty są potrzebne do pochowania zwłok osoby zmarłej za granicą |
 | średnia | [DU/1959/62](DU_1959_62.md) Z5 | Art. 10 ust. 7 nakłada koszty transportu zwłok tylko na uczelnię, choć zwłoki można przekazać także federacji |
+| średnia | [DU/1951/28](DU_1951_28.md) Z1 | Niejasny status dnia wolnego z art. 1a wobec przepisów Kodeksu pracy o świętach |
+| średnia | [DU/1950/336](DU_1950_336.md) Z1 | Felczera zawiadamia o komisji organ, który jej nie powołuje |
+| średnia | [DU/1950/336](DU_1950_336.md) Z2 | Utrata prawa wykonywania zawodu po 5 latach niewykonywania go nie ma organu ani trybu stwierdzenia |
 | średnia | [DU/1939/210](DU_1939_210.md) Z2 | Katalog podmiotów uprawnionych do zawodowego obrotu obligacjami premiowymi wymienia nieistniejące instytucje i akt z 1928 r. |
+| średnia | [DU/1936/283](DU_1936_283.md) Z1 | Definicja „bankiera”, od której zależy ważność czeku, nie przystaje do obecnych kategorii podmiotów rynku finansowego |
+| średnia | [DU/1936/283](DU_1936_283.md) Z2 | Delegacja dla nieistniejącego Ministra Skarbu, bez wytycznych, decyduje o skutkach prawnych z art. 31, 38 i 40 |
+| średnia | [DU/1936/282](DU_1936_282.md) Z1 | Dyskonto liczone według stopy nieistniejącego Banku Polskiego |
+| średnia | [DU/1936/282](DU_1936_282.md) Z2 | „Władza gminna” jako organ uwierzytelniający podpis za osobę niepiśmienną: organ nieznany obecnemu ustrojowi, lista rozbieżna z art. 79 KC |
 | średnia | [DU/1936/241](DU_1936_241.md) Z1 | Wybór i działanie organów Związku są przypisane do miejscowości poza terytorium RP |
 | średnia | [DU/1936/241](DU_1936_241.md) Z2 | Zgoda na rozporządzanie nieruchomościami Związku i opinia o wyborze należą do nieistniejącego „wojewody wileńskiego” |
 | średnia | [DU/1936/240](DU_1936_240.md) Z1 | Siedziba w Wilnie i pośrednictwo nieistniejącego Wojewody Wileńskiego blokują literalne wykonanie procedury wyboru Muftiego |
