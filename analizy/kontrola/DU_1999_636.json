@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1999/636",
+ "tytul": "Ustawa z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa.",
+ "raport": "analizy/DU_1999_636.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1999_636.md": "5339e438cf94f69d0b76150c9f4e9cefa2c37611e98b6ea5f25096b4491cc60f",
+  "dane/ustawy/1999/1999-0636-o-swiadczeniach-pienieznych-z-ubezpieczenia-spolecznego-w-razie-choroby-i-macier.md": "348f50b5e83ace0b80ec7fb3c4a0ecf7685b5985de8e3830a143b4c14388d84a",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1999_636.json": "a626fbba6edf925bdb5344b827929f026e6054cea25ca2301526d09707fa873b"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna. Zasiłki wypłacają płatnicy zgłaszający powyżej 20 ubezpieczonych (art. 61 ust. 1 pkt 1), także zleceniodawcy. Kopię decyzji o braku prawa do zasiłku ZUS ma jednak przesłać tylko „pracodawcy ubezpieczonego” (art. 59 ust. 11), a zleceniobiorca pracodawcy w rozumieniu art. 3 KP nie ma. Gdy orzecznik skróci zwolnienie, płatnik dostaje zaświadczenie (art. 59 ust. 9c). Gdy ubezpieczony nie stawi się na badanie (ust. 6), nie ma zaświadczenia ani innego przepisu nakazującego zawiadomić płatnika. Może on więc wypłacić zasiłek, który ubezpieczony musi potem oddać (art. 66 ust. 2). Wykładnia celowościowa przemawia za płatnikiem, ale ten sam artykuł odróżnia oba pojęcia, więc obowiązek ZUS pozostaje sporny. Waga jest średnia: pieniądze można odzyskać, a ZUS może zawiadomić płatnika z własnej inicjatywy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kopię decyzji, o której mowa w ust. 10, Zakład Ubezpieczeń Społecznych przesyła pracodawcy ubezpieczonego, którego ta decyzja dotyczy.",
+     "akt": "DU/1999/636",
+     "jednostka": "art. 59 ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "płatnicy składek na ubezpieczenie chorobowe, którzy zgłaszają do ubezpieczenia chorobowego powyżej 20 ubezpieczonych",
+     "akt": "DU/1999/636",
+     "jednostka": "art. 61 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zaświadczenie, o którym mowa w ust. 8, jest udostępniane płatnikowi składek na zasadach określonych dla zaświadczenia lekarskiego.",
+     "akt": "DU/1999/636",
+     "jednostka": "art. 59 ust. 9c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracodawcą jest jednostka organizacyjna, choćby nie posiadała osobowości prawnej, a także osoba fizyczna, jeżeli zatrudniają one pracowników.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kopia decyzji o braku prawa do zasiłku nie trafia do płatnika składek, który nie jest pracodawcą",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "NIE",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "pokryte_innym_przepisem",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "art. 66 ust. 5 ustawy o systemie ubezpieczeń społecznych (DU/1998/887) w zw. z art. 127 § 1 i 2 KPA (DU/1960/168) i art. 60 ust. 5 ustawy",
+   "uzasadnienie": "Usterka jest niezasadna, bo droga odwoławcza istnieje. Art. 60 ust. 5 wprost poddaje decyzje z art. 54 przepisom KPA. Według art. 127 § 1 i 2 KPA od decyzji pierwszej instancji służy odwołanie do organu wyższego stopnia. Znalezisko twierdzi, że ZUS takiego organu nie ma, ale pomija art. 66 ust. 5 ustawy o systemie ubezpieczeń społecznych: wobec terenowych jednostek ZUS jest nim Prezes Zakładu. Brak nadzoru ministra (art. 66 ust. 2) nie ma więc znaczenia. Art. 60 ust. 5 jest przepisem szczególnym wobec ogólnego odwołania do sądu z art. 83 ust. 2 tamtej ustawy. Lekarz trafia zatem do Prezesa ZUS, tak jak przy cofnięciu upoważnienia. Przed skutkami błędnego pouczenia chroni go art. 112 KPA. Wyraźny zapis byłby tylko ułatwieniem.",
+   "uwaga_do_kontroli": "Kontrola powołała art. 66 ust. 2 ustawy o systemie ubezpieczeń społecznych, ale pominęła ust. 5 tego samego artykułu, który wskazuje Prezesa Zakładu jako organ wyższego stopnia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W postępowaniu administracyjnym organem wyższego stopnia w stosunku do terenowych jednostek organizacyjnych Zakładu jest Prezes Zakładu.",
+     "akt": "DU/1998/887",
+     "jednostka": "art. 66 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do decyzji, o których mowa w ust. 1–2a i art. 54, stosuje się przepisy Kodeksu postępowania administracyjnego.",
+     "akt": "DU/1999/636",
+     "jednostka": "art. 60 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właściwy do rozpatrzenia odwołania jest organ administracji publicznej wyższego stopnia, chyba że ustawa przewiduje inny organ odwoławczy.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 127 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Błędne pouczenie w decyzji co do prawa odwołania lub skutków zrzeczenia się odwołania albo wniesienia powództwa do sądu powszechnego lub skargi do sądu administracyjnego nie może szkodzić stronie, która zastosowała się do tego pouczenia.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 112",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie przesądza, jak zaskarżyć decyzję w sprawie upoważnienia do wystawiania zaświadczeń lekarskich (art. 54)",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.774,
+ "proby": 1
+}

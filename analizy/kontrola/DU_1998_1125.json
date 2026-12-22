@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1998/1125",
+ "tytul": "Ustawa z dnia 18 grudnia 1998 r. o pracownikach sądów i prokuratury.",
+ "raport": "analizy/DU_1998_1125.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1998_1125.md": "e891d9c9efda402013826f31b577577764b1a79e323d947fbfe7cd013bd2393d",
+  "dane/ustawy/1998/1998-1125-o-pracownikach-sadow-i-prokuratury.md": "2a4c54c42e66ac84ea81d5e3cd1c296d8e71a7ae2d3be1b063e0d82f250b57fa",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1998_1125.json": "c5d13b64ba82b353fa88cdb96d378aae41a69167f690ad5ce38cdddfe99dc721"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1974/141 art. 3[1] § 1 (przez art. 18 ustawy); DU/2016/177 art. 18 § 1",
+   "uzasadnienie": "Usterka jest prawdziwa, ale redakcyjna. Art. 3a ust. 2 odsyła do art. 5 pkt 5–8, choć pkt 5 i 8 są uchylone, a Prokurator Krajowy figuruje w pkt 4a. Wykładnia daje jednak jeden rozsądny wynik. Ustawa obejmuje wszystkie powszechne jednostki prokuratury (art. 1 pkt 2), a w Prokuraturze Krajowej stosunek pracy nawiązuje i rozwiązuje Prokurator Krajowy (art. 5 pkt 4a). On też kieruje tą jednostką, więc działa za pracodawcę (art. 3[1] § 1 KP przez art. 18). Nie ma innego organu, który mógłby rościć sobie te kompetencje. Obowiązek zawieszenia i obniżenie wynagrodzenia po 3 miesiącach wynikają z samej ustawy (art. 12b ust. 1 i 5), więc spór o wynagrzodzenie z powodu wadliwego skrótu jest mało prawdopodobny. Odesłanie warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie dostrzegła błędne odesłanie, ale zawyżyła wagę, bo wykładnia systemowa wskazuje Prokuratora Krajowego jako jedyny możliwy organ.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Właściwy dyrektor sądu lub właściwy prokurator, o którym mowa w art. 5 pkt 5–8, zwany dalej „prokuratorem”",
+     "akt": "DU/1998/1125",
+     "jednostka": "art. 3a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "4a) Prokuraturze Krajowej – Prokurator Krajowy;",
+     "akt": "DU/1998/1125",
+     "jednostka": "art. 5 pkt 4a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Za pracodawcę będącego jednostką organizacyjną czynności w sprawach z zakresu prawa pracy dokonuje osoba lub organ zarządzający tą jednostką albo inna wyznaczona do tego osoba.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 3[1] § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prokuraturą Krajową kieruje Prokurator Krajowy.",
+     "akt": "DU/2016/177",
+     "jednostka": "art. 18 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Skrót „prokurator” odsyła do uchylonych punktów art. 5 i pomija Prokuratora Krajowego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest zasadna i warta poprawienia. Art. 11b ust. 9 przyznaje dodatek także przy delegowaniu do Krajowej Szkoły, a ust. 12 pozwala określić jego wysokość tylko dla trzech innych miejsc. Ustawa nie podaje kwoty ani sposobu jej ustalenia. Ogólne upoważnienie do określenia zasad wynagradzania (art. 14 ust. 1 pkt 2) nie usuwa problemu, bo wysokość tego dodatku reguluje odrębnie ust. 12. Urzędnik ma więc prawo do świadczenia o nieokreślonej wysokości, a stawka ustalona w rozporządzeniu byłaby podatna na zarzut z art. 92 ust. 1 Konstytucji. Nie wygląda to na świadomy wybór: upoważnienie dla urzędników sądów jest ogólne (art. 11a ust. 12), a dla prokuratorów wprost wymienia Krajową Szkołę (art. 124 § 12 pkt 2 Prawa o prokuraturze). Grupa jest nieliczna, ale strata dotyczy pieniędzy.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła ogólne upoważnienie z art. 14 ust. 1 pkt 2 oraz wzorcowy przepis dla prokuratorów, który wprost wymienia Krajową Szkołę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W okresie delegowania do Prokuratury Krajowej, Ministerstwa Sprawiedliwości, Krajowej Szkoły Sądownictwa i Prokuratury lub biura delegowanego prokuratora europejskiego urzędnik otrzymuje dodatek funkcyjny z tytułu delegowania.",
+     "akt": "DU/1998/1125",
+     "jednostka": "art. 11b ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "wysokość dodatku funkcyjnego z tytułu delegowania do Prokuratury Krajowej, Ministerstwa Sprawiedliwości lub biura delegowanego prokuratora europejskiego",
+     "akt": "DU/1998/1125",
+     "jednostka": "art. 11b ust. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "wysokość dodatku funkcyjnego dla prokuratorów delegowanych do Prokuratury Krajowej, Ministerstwa Sprawiedliwości lub Krajowej Szkoły Sądownictwa i Prokuratury",
+     "akt": "DU/2016/177",
+     "jednostka": "art. 124 § 12 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Upoważnienie do określenia wysokości dodatku za delegowanie pomija Krajową Szkołę Sądownictwa i Prokuratury",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka istnieje, ale ma małe znaczenie. Ust. 11 w art. 11a i 11b nie wskazuje płatnika, gdy urzędnika delegowano do Krajowej Szkoły lub innej jednostki nadzorowanej. Prawo urzędnika do świadczeń wynika jednak wprost z ust. 8–10, a delegowanie nie kończy stosunku pracy z macierzystym sądem lub prokuraturą. Urzędnik może więc kierować roszczenie do swojego pracodawcy. Pozostaje pytanie, czy koszt ma ostatecznie ponieść pracodawca, czy jednostka przyjmująca. To spór rozliczeniowy między podmiotami finansowanymi z budżetu państwa, a działalność Krajowej Szkoły jest finansowana z dotacji z części, którą dysponuje Minister Sprawiedliwości (art. 55a ustawy o Krajowej Szkole). Delegowanie do takich jednostek wymaga zgody urzędnika, więc rozliczenie można uzgodnić wcześniej. Przepis warto uzupełnić razem ze zmianą art. 11b ust. 12.",
+   "uwaga_do_kontroli": "Kontrola trafnie przyjęła wagę niską, ale uznała sprawę za istotną, nie zauważając, że urzędnik zachowuje roszczenie wobec macierzystego pracodawcy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Świadczenia związane z delegowaniem urzędnika wypłaca odpowiednio sąd, do którego urzędnik został delegowany, albo Ministerstwo Sprawiedliwości.",
+     "akt": "DU/1998/1125",
+     "jednostka": "art. 11a ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Świadczenia związane z delegowaniem urzędnika wypłaca odpowiednio jednostka organizacyjna prokuratury, do której urzędnik został delegowany, albo Ministerstwo Sprawiedliwości.",
+     "akt": "DU/1998/1125",
+     "jednostka": "art. 11b ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dotacja podmiotowa obejmuje wydatki budżetowe w części budżetu państwa, której dysponentem jest Minister Sprawiedliwości.",
+     "akt": "DU/2009/157",
+     "jednostka": "art. 55a ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie wskazuje, kto wypłaca świadczenia przy delegowaniu urzędnika do jednostki innej niż sąd, prokuratura lub Ministerstwo",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.522,
+ "proby": 1
+}

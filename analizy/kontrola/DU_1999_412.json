@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1999/412",
+ "tytul": "Ustawa z dnia 7 maja 1999 r. o ochronie terenów byłych hitlerowskich obozów zagłady.",
+ "raport": "analizy/DU_1999_412.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1999_412.md": "f5d5a0cf25ee458a7e41dbb5b4449719ce5894187dfc33d42f137823202de12b",
+  "dane/ustawy/1999/1999-0412-o-ochronie-terenow-bylych-hitlerowskich-obozow-zaglady.md": "384447f12c046c61aa907bfde863cc88c9ac049fa155aa95637125f27323d817",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1999_412.json": "07e27966ad0886e7c49c1559534f279aa5fbbab4131f8564e1c6a291d479593c"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna. Bez decyzji wojewody zgromadzenie nie może się odbyć (art. 7 ust. 1), a termin 14 dni dotyczy tylko odmowy (ust. 5). Dla zgody i odwołania od odmowy ustawa nie ma terminu. KPA daje organowi miesiąc w każdej instancji i 7 dni na przekazanie akt (art. 35 § 3, art. 133), więc nawet szybkie odwołanie od odmowy nie gwarantuje rozstrzygnięcia przed datą zgromadzenia. Sądowego trybu z art. 14–16 Prawa o zgromadzeniach nie da się wprost zastosować: dotyczy zakazu organu gminy, a tu odwołanie rozpoznaje minister (art. 16). Organizator może złożyć wniosek wcześniej, bo ustawa nie ogranicza tego w czasie. To łagodzi skutek, ale ustawa sama uznaje 30 dni za wystarczające. Organizator może stracić możliwość odbycia zgromadzenia w wybranym dniu. Spraw jest zapewne niewiele, stąd waga średnia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła główny kontrargument: ustawa nie ogranicza, jak wcześnie można złożyć wniosek, co łagodzi skutek wady.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Odbycie zgromadzenia na obszarze Pomnika Zagłady lub jego strefy ochronnej wymaga zgody wojewody, wydanej w drodze decyzji.",
+     "akt": "DU/1999/412",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wniosek o udzielenie zgody, o której mowa w ust. 1, składa się nie później niż na 30 dni przed datą zgromadzenia.",
+     "akt": "DU/1999/412",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzja o odmowie udzielenia zgody na odbycie zgromadzenia powinna być doręczona organizatorowi w terminie 14 dni od dnia wpłynięcia wniosku, o którym mowa w ust. 2.",
+     "akt": "DU/1999/412",
+     "jednostka": "art. 7 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "zaś w postępowaniu odwoławczym – w ciągu miesiąca od dnia otrzymania odwołania",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 35 § 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Postępowanie o zgodę na zgromadzenie może się skończyć dopiero po dacie zgromadzenia",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2003/717 art. 37 ust. 9, 10 i 11; art. 36 ust. 2",
+   "uzasadnienie": "Odesłania są martwe, ale skutek jest mały. Art. 36 ustawy o planowaniu nie ma ust. 9–11 ani ust. 1 pkt 3. Prawo do roszczeń i dłużnik są jednak jasne: art. 5 ust. 3 każe stosować art. 36 i wskazuje Skarb Państwa reprezentowany przez wojewodę. Termin 6 miesięcy, odsetki i droga sądowa wynikają z art. 37 ust. 9 i 10, które obejmują roszczenia z art. 36 ust. 1–3 i nie ograniczają ich do gminy. Podobnie ogólnie brzmią zasady wyceny w art. 37 ust. 11. Teza, że art. 37 mówi tu tylko o obowiązkach gminy, jest więc błędna. Niejasne pozostaje, co wyłącza zdanie trzecie. Jeśli chodziło o nieruchomość zamienną, właściciel niewiele traci, bo zamiana wymaga umowy (art. 36 ust. 2). Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie stwierdziła puste odesłania, ale zawyżyła wagę: art. 37 ust. 9–11 ustawy o planowaniu dotyczy roszczeń z art. 36 bez ograniczenia do gminy, więc termin, odsetki i wycenę da się ustalić wykładnią.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Organem właściwym w sprawach, o których mowa w ust. 3 i 9–11 tego przepisu, jest wojewoda. Przepisu art. 36 ust. 1 pkt 3 nie stosuje się.",
+     "akt": "DU/1999/412",
+     "jednostka": "art. 5 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "można żądać od Skarbu Państwa reprezentowanego przez wojewodę",
+     "akt": "DU/1999/412",
+     "jednostka": "art. 5 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wykonanie obowiązku wynikającego z roszczeń, o których mowa w art. 36 ust. 1–3, następuje w terminie 6 miesięcy od dnia złożenia wniosku, chyba że strony postanowią inaczej.",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 37 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Spory w sprawach, o których mowa w art. 36 ust. 1–3 i ust. 5, rozstrzygają sądy powszechne.",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 37 ust. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z dniem zawarcia umowy zamiany roszczenia wygasają.",
+     "akt": "DU/2003/717",
+     "jednostka": "art. 36 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 5 ust. 3 odsyła do nieistniejących jednostek art. 36 ustawy o planowaniu i zagospodarowaniu przestrzennym",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.545,
+ "proby": 1
+}

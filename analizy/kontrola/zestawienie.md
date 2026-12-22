@@ -2,33 +2,33 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 400. Ocenione problemy: 1642.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1590.
+- Ustawy z wynikiem: 410. Ocenione problemy: 1670.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1618.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 949 | 58% |
-| drobna | 637 | 39% |
-| sprawdzić poza korpusem | 20 | 1% |
-| odrzucić | 36 | 2% |
+| rozpatrzyć | 962 | 58% |
+| drobna | 649 | 39% |
+| sprawdzić poza korpusem | 21 | 1% |
+| odrzucić | 38 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 275 | 1187 | 646 (54%) | 502 (42%) | 12 (1%) | 27 (2%) |
+| Claude Opus 5.6 | 280 | 1201 | 651 (54%) | 510 (42%) | 12 (1%) | 28 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 108 | 387 | 260 (67%) | 120 (31%) | 4 (1%) | 3 (1%) |
+| Mistral Large 4 | 113 | 401 | 268 (67%) | 124 (31%) | 5 (1%) | 4 (1%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 948 |
-| mala waga | 509 |
-| rozwiazuje wykladnia | 133 |
-| zalezy od innego aktu | 20 |
-| pokryte innym przepisem | 15 |
+| realny skutek | 961 |
+| mala waga | 519 |
+| rozwiazuje wykladnia | 135 |
+| zalezy od innego aktu | 21 |
+| pokryte innym przepisem | 17 |
 | bledne odczytanie | 7 |
 | przepis wygasly | 5 |
 | celowy wybor ustawodawcy | 4 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 743 |
-| powierzchowna | 674 |
-| nietrafna | 225 |
+| trafna | 758 |
+| powierzchowna | 682 |
+| nietrafna | 230 |
 
-## Problemy do rozpatrzenia (949)
+## Problemy do rozpatrzenia (962)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -747,8 +747,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1999/999](DU_1999_999.md) Z3 | Unieważnienie egzaminu przez przewodniczącego komisji egzaminacyjnej nie podlega żadnej kontroli |
 | średnia | [DU/1999/688](DU_1999_688.md) Z2 | Zakaz finansowania z art. 16 nie ma żadnej konsekwencji naruszenia |
 | średnia | [DU/1999/688](DU_1999_688.md) Z3 | Wniesienie projektu po terminie nie kończy się żadnym rozstrzygnięciem podlegającym kontroli |
+| średnia | [DU/1999/636](DU_1999_636.md) Z1 | Kopia decyzji o braku prawa do zasiłku nie trafia do płatnika składek, który nie jest pracodawcą |
 | średnia | [DU/1999/549](DU_1999_549.md) Z2 | Rejestracji broni pneumatycznej nie można odmówić osobie, której kartę trzeba natychmiast unieważnić |
 | średnia | [DU/1999/549](DU_1999_549.md) Z3 | Odebranie broni w związku z przemocą domową nie ma terminu ani skutku przy pozwoleniach innych niż pozwolenie na broń |
+| średnia | [DU/1999/412](DU_1999_412.md) Z1 | Postępowanie o zgodę na zgromadzenie może się skończyć dopiero po dacie zgromadzenia |
+| średnia | [DU/1998/1125](DU_1998_1125.md) Z2 | Upoważnienie do określenia wysokości dodatku za delegowanie pomija Krajową Szkołę Sądownictwa i Prokuratury |
 | średnia | [DU/1998/1016](DU_1998_1016.md) Z2 | Brak ciągłości Kolegium IPN po upływie kadencji i brak terminu powołania nowego składu |
 | średnia | [DU/1998/1016](DU_1998_1016.md) Z3 | Martwe odesłanie do uchylonej ustawy o jednostkach badawczo-rozwojowych |
 | średnia | [DU/1998/887](DU_1998_887.md) Z6 | Termin na zakwestionowanie zmiany danych dokonanej przez Zakład może upłynąć, zanim Zakład o zmianie zawiadomi |
@@ -762,13 +765,17 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1997/943](DU_1997_943.md) Z2 | Ta sama sprawa należy do działu budownictwo i do działu klimat bez reguły kolizyjnej |
 | średnia | [DU/1997/938](DU_1997_938.md) Z1 | Zakaz łączenia funkcji przez członków RPP i Zarządu NBP nie ma sankcji |
 | średnia | [DU/1997/938](DU_1997_938.md) Z2 | RPP nie może podjąć żadnej uchwały pod nieobecność lub w razie braku Prezesa NBP |
+| średnia | [DU/1997/934](DU_1997_934.md) Z1 | Dobrowolny fundusz (IKE/IKZE) po cofnięciu zezwolenia towarzystwu nie ma ani przymusowego przejęcia, ani likwidacji |
 | średnia | [DU/1997/884](DU_1997_884.md) Z1 | Różne organy odwoławcze w sprawach tego samego rodzaju (art. 2b pomija art. 24a i art. 28 ust. 2) |
 | średnia | [DU/1997/884](DU_1997_884.md) Z2 | Brak podstawy do wydania decyzji, od której biegnie trzyletni zakaz wpisu, i nieokreślony organ wykreślenia z rejestru organizatorów szkoleń |
 | średnia | [DU/1997/884](DU_1997_884.md) Z3 | Praktyka instruktora przy wpisie „na stałe” liczona od daty wniosku, a nie od szkolenia |
+| średnia | [DU/1997/779](DU_1997_779.md) Z1 | Na ujęcie osoby przez strażnika nie przysługuje zażalenie do sądu |
 | średnia | [DU/1997/777](DU_1997_777.md) Z2 | Nieokreślony zakres zwolnienia z „niepodatkowych należności budżetowych” obejmuje także wpłaty na Fundusz Aktywizacji |
 | średnia | [DU/1997/776](DU_1997_776.md) Z3 | Przesłanki przywrócenia statusu zakładu pracy chronionej odsyłają do jednostek art. 28, które nie są warunkami |
 | średnia | [DU/1997/753](DU_1997_753.md) Z1 | Kara pieniężna liczona od składników wynagrodzenia, których sędzia sądu wojskowego nie otrzymuje |
 | średnia | [DU/1997/753](DU_1997_753.md) Z3 | Brak terminu na rozpatrzenie zastrzeżenia sędziego do uwagi z art. 15 § 3 |
+| średnia | [DU/1997/740](DU_1997_740.md) Z1 | Uzgodnienie planu ochrony transportu nie ma terminu dla organu ani skutku jego milczenia |
+| średnia | [DU/1997/740](DU_1997_740.md) Z2 | Okresowe badania kwalifikowanych pracowników ochrony fizycznej nie mają adresata ani obowiązku przekazania orzeczeń organowi prowadzącemu listę |
 | średnia | [DU/1997/738](DU_1997_738.md) Z2 | Art. 21 ust. 3 odsyła do postanowienia, którego art. 21 ust. 1 nie przewiduje; brak organu ustalającego kwotę i wierzyciela zwrotu pomocy |
 | średnia | [DU/1997/724](DU_1997_724.md) Z1 | Zakaz z art. 12 ust. 4d odsyła do uchylonego przepisu ustawy, której tytuł zmieniono |
 | średnia | [DU/1997/724](DU_1997_724.md) Z2 | Dwie nowelizacje z 2026 r. obsadzają ten sam art. 4 pkt 26, przez co od 28.07.2027 r. zniknie definicja „domu tymczasowego” |
@@ -781,11 +788,14 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1997/604](DU_1997_604.md) Z2 | Kara pieniężna z art. 27c nie ma organu, trybu, środka zaskarżenia ani jednoznacznego adresata |
 | średnia | [DU/1997/604](DU_1997_604.md) Z3 | Utrata subwencji po odrzuceniu informacji (art. 34c) nie uwzględnia wyniku skargi do Sądu Najwyższego, inaczej niż art. 38d |
 | średnia | [DU/1997/555](DU_1997_555.md) Z2 | Brak zażalenia na zarządzenie prezesa sądu, że interesy kilku podejrzanych bronionych przez jednego obrońcę nie pozostają w sprzeczności |
+| średnia | [DU/1997/553](DU_1997_553.md) Z1 | Obowiązek zgłaszania się do Policji przy zakazie orzeczonym na wniosek pokrzywdzonego nie ma ustawowych granic czasu |
 | średnia | [DU/1997/539](DU_1997_539.md) Z2 | Nieokreślona forma, tryb i terminy zgody ministra oraz opinii przy łączeniu biblioteki publicznej z inną instytucją kultury |
 | średnia | [DU/1997/348](DU_1997_348.md) Z1 | Wykreślenie społeczności z wykazu z urzędu odsyła do przesłanek odmowy wpisu zamiast do przesłanek wykreślenia |
 | średnia | [DU/1997/348](DU_1997_348.md) Z3 | Art. 11zi ust. 3 przyznaje uprawnienia decyzyjne podmiotom, które definicja z art. 3 pkt 13f lit. a wyklucza |
 | średnia | [DU/1997/163](DU_1997_163.md) Z1 | Art. 17 wyłącza nieistniejące uprawnienia wojewody i zostawia otwarty zbieg nadzoru Prezesa Rady Ministrów z uprawnieniami ministra i starosty |
 | średnia | [DU/1997/163](DU_1997_163.md) Z2 | Środki nadzoru z art. 15 (zawieszenie Dyrektora, zarządca tymczasowy, powołanie Dyrektora przez Prezesa Rady Ministrów) nie mają formy, trybu zaskarżenia ani określonego końca |
+| średnia | [DU/1997/152](DU_1997_152.md) Z1 | Cofnięcie zgody ministra (art. 7 ust. 22) nie powoduje wygaśnięcia prawa wykonywania zawodu przyznanego na podstawie art. 7 ust. 2e |
+| średnia | [DU/1997/152](DU_1997_152.md) Z2 | Zawieszenie prawa wykonywania zawodu za niestawiennictwo przed komisją trwa „do czasu zakończenia przeszkolenia”, które nie zostało nałożone |
 | średnia | [DU/1997/44](DU_1997_44.md) Z1 | Dwa przepisy wskazują różnych uprawnionych do pierwokupu w porcie bez podmiotu zarządzającego |
 | średnia | [DU/1997/44](DU_1997_44.md) Z2 | Brak terminu na wykonanie pierwokupu i pierwszeństwa w egzekucji sądowej z nieruchomości portowej |
 | średnia | [DU/1997/44](DU_1997_44.md) Z3 | Prawo Skarbu Państwa zależy od „nieskorzystania” przez podmiot zarządzający, ale musi być wykonane w tym samym terminie |
@@ -806,6 +816,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1996/475](DU_1996_475.md) Z1 | Zakaz z art. 32 nie obejmuje doradców, którzy odchodzą z administracji podatkowej po wpisie na listę |
 | średnia | [DU/1996/475](DU_1996_475.md) Z2 | Brak formy i trybu zgody KRDP na dopuszczenie cudzoziemca do egzaminu |
 | średnia | [DU/1996/475](DU_1996_475.md) Z3 | Nie wiadomo, kto rozpatruje wniosek o zatarcie kary pozbawienia prawa wykonywania zawodu |
+| średnia | [DU/1996/406](DU_1996_406.md) Z1 | Nie da się ustalić, kiedy powstaje odpowiedzialność banków grupy za zobowiązania banku z grupy |
 | średnia | [DU/1996/350](DU_1996_350.md) Z1 | Terminy liczone od pierwszego posiedzenia izby nie działają wobec posłów i senatorów, którzy uzyskali mandat w trakcie kadencji |
 | średnia | [DU/1996/32](DU_1996_32.md) Z1 | Termin na uzupełnienie dokumentów liczony od złożenia wniosku zamiast od wezwania |
 | średnia | [DU/1996/3](DU_1996_3.md) Z1 | Minister nadzoruje Krajową Radę Izb Rolniczych, ale nie ma żadnych środków nadzoru |
@@ -879,6 +890,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1991/335](DU_1991_335.md) Z3 | Brak maksymalnego okresu między kontrolami instalacji IED o pośrednim poziomie zagrożenia i nakładanie się kategorii w art. 5a ust. 4 |
 | średnia | [DU/1991/287](DU_1991_287.md) Z1 | Tryb postępowania regulacyjnego oparty na zarządzeniu i niezdefiniowany „zespół orzekający” |
 | średnia | [DU/1991/287](DU_1991_287.md) Z2 | Postępowanie regulacyjne bez terminu i bez wyjścia na wypadek bezczynności Komisji |
+| średnia | [DU/1991/235](DU_1991_235.md) Z1 | Postępowanie w sprawie zastrzeżeń sądu do zmiany statutu nie ma rozstrzygnięcia ani skutku |
+| średnia | [DU/1991/235](DU_1991_235.md) Z2 | Likwidacja związku przewidziana po jego skreśleniu z KRS, bez likwidatora i bez skutku niewykonania |
 | średnia | [DU/1991/234](DU_1991_234.md) Z1 | Sąd ma ustalić liczbę członków na datę niezgodną z datą informacji z art. 25¹ ust. 3 |
 | średnia | [DU/1991/234](DU_1991_234.md) Z2 | Termin na zgodę organu związkowego i skutek jego milczenia nie obejmują komitetu założycielskiego ani organu z art. 32 ust. 9 |
 | średnia | [DU/1991/179](DU_1991_179.md) Z4 | Przepis o odszkodowaniu za niesłuszne ukaranie odsyła do nieistniejącej rewizji nadzwyczajnej i nie wskazuje izby zobowiązanej ani adresata wniosku |

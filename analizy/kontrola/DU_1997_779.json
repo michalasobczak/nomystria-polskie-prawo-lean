@@ -1,0 +1,151 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/779",
+ "tytul": "Ustawa z dnia 29 sierpnia 1997 r. o strażach gminnych.",
+ "raport": "analizy/DU_1997_779.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_779.md": "16592c256285b06aac502c1736795ee99b8a3dd3bfbc9174d3135facd5715aaf",
+  "dane/ustawy/1997/1997-0779-o-strazach-gminnych.md": "9c3a8e669201a7422872b03be946fc2ba1975b0d2c22d844181745d2e3fb32e8",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_779.json": "c74b253d906ad0807a833b8b7ca893a57217a635e66a290acfdcb3968b9fcb61"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1997/483 art. 41 ust. 2 i art. 77 ust. 2 (prawo do sądu bez wskazania trybu); DU/1997/555 art. 246 § 1 (tylko gdy Policja następnie zatrzyma osobę)",
+   "uzasadnienie": "Wada jest rzeczywista. Strażnik może ująć osobę i przymusowo doprowadzić ją do Policji (art. 12 ust. 1 pkt 3), a art. 20 daje tylko zażalenie do prokuratora. Art. 246 § 1 KPK dotyczy zatrzymanego, więc nie pomaga wprost, gdy Policja od razu zwolni ujętego. Konstytucja (art. 41 ust. 2) gwarantuje sąd, ale nie wskazuje trybu ani terminu. Nie wygląda to na świadomy, spójny wybór: przy takim samym ujęciu i przekazaniu Policji ustawa o Straży Marszałkowskiej (art. 14 ust. 2) i ustawa o SOP (art. 28 ust. 2) dają ujętemu uprawnienia zatrzymanego z KPK. Traci osoba bezpodstawnie ujęta: nie ma jasnej drogi do sądowej oceny legalności. Waga jest średnia, bo ujęcie trwa krótko, a pozostają kontrola prokuratora i roszczenie odszkodowawcze.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła najmocniejszy argument: ustawy o SOP i o Straży Marszałkowskiej wprost dają osobie ujętej uprawnienia zatrzymanego z KPK.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Na zastosowanie i sposób przeprowadzenia czynności, o których mowa w art. 12 ust. 1 pkt 1–3 i 4–9 oraz art. 14, przysługuje zażalenie do prokuratora.",
+     "akt": "DU/1997/779",
+     "jednostka": "art. 20",
+     "zgodny": true
+    },
+    {
+     "tekst": "Każdy pozbawiony wolności nie na podstawie wyroku sądowego ma prawo odwołania się do sądu w celu niezwłocznego ustalenia legalności tego pozbawienia.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 41 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osobie ujętej na podstawie art. 21 pkt 5 przysługują uprawnienia przewidziane w Kodeksie postępowania karnego dla osoby zatrzymanej.",
+     "akt": "DU/2018/138",
+     "jednostka": "art. 28 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Na ujęcie osoby przez strażnika nie przysługuje zażalenie do sądu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2001/1371 art. 89 ust. 1 pkt 8 w zw. z art. 87 ust. 1 pkt 2 lit. f; DU/2011/13 art. 45 ust. 1 pkt 1 i ust. 2",
+   "uzasadnienie": "Przepisy są niespójne, ale błędnego koła nie ma. Uprawnienie strażnika wynika wprost z art. 89 ust. 1 pkt 8 ustawy o transporcie drogowym: wymienia on strażników wśród uprawnionych do kontroli dokumentów z art. 87, a tam są „dokumenty wymagane w publicznym transporcie zbiorowym” (ust. 1 pkt 2 lit. f). Odesłanie do art. 45 ust. 1 ustawy o publicznym transporcie zbiorowym wyznacza przedmiot kontroli: zaświadczenie i warunki przewozów. Odczytanie, że strażnik nie może nic kontrolować, czyniłoby martwymi dwa przepisy naraz. Ponadto organizator może upoważnić strażnika na podstawie art. 45 ust. 1 pkt 1. Zasadne pozostaje tylko to, że art. 45 ust. 1 pkt 2 nie wymienia pkt 8. Warto to uzupełnić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała lukę kompetencyjną, choć art. 89 ust. 1 pkt 8 w zw. z art. 87 ust. 1 pkt 2 lit. f ustawy o transporcie drogowym sam daje strażnikom uprawnienie do kontroli.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "strażnicy straży gminnych – w odniesieniu do publicznego transportu zbiorowego w zakresie określonym ustawą z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym.",
+     "akt": "DU/2001/1371",
+     "jednostka": "art. 89 ust. 1 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "dokumenty wymagane w publicznym transporcie zbiorowym,",
+     "akt": "DU/2001/1371",
+     "jednostka": "art. 87 ust. 1 pkt 2 lit. f",
+     "zgodny": true
+    },
+    {
+     "tekst": "organizator właściwy ze względu na miejsce kontroli lub osoba przez niego upoważniona;",
+     "akt": "DU/2011/13",
+     "jednostka": "art. 45 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakres kontroli transportu zbiorowego przez straż wyznacza błędne koło odesłań",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1974/141 art. 113 § 1 w zw. z DU/2008/1458 art. 43 ust. 1 i DU/1997/779 art. 32",
+   "uzasadnienie": "Usterka istnieje, ale jest tylko terminologiczna. Art. 29 ust. 2 mówi o „karze dyscyplinarnej”, a ustawa takiej kary nie przewiduje (art. 28 jest uchylony). Przez art. 32 stosuje się ustawę o pracownikach samorządowych, a przez jej art. 43 ust. 1 Kodeks pracy, który zna kary porządkowe z art. 108. Nikt na tym nie traci: art. 113 § 1 KP pozwala pracodawcy z własnej inicjatywy uznać karę za niebyłą przed upływem roku. Komendant osiągnie więc ten sam skutek bez art. 29 ust. 2. Wystarczy poprawić nazwę albo uchylić przepis przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Strażnik, o którym mowa w ust. 1, może również uzyskać usunięcie z akt osobowych zapisu o uprzednio wymierzonej karze dyscyplinarnej.",
+     "akt": "DU/1997/779",
+     "jednostka": "art. 29 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracodawca może, z własnej inicjatywy lub na wniosek reprezentującej pracownika zakładowej organizacji związkowej, uznać karę za niebyłą przed upływem tego terminu.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 113 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa przewiduje usunięcie z akt „kary dyscyplinarnej”, której strażnikom nie można wymierzyć",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłanie jest niezręczne, ale nie odbiera nikomu prawa. Art. 27 wylicza obowiązki strażnika, a zadania straży określają art. 10 i 11. Prawo do 100% wynagrodzenia wynika jednak z art. 29b ust. 1 i 2, które mówią o „wykonywaniu zadań służbowych” bez odesłania do art. 27. Ust. 3 wskazuje tylko, kto to stwierdza na piśmie. Art. 27 pkt 1 obejmuje też wykonywanie poleceń przełożonych, a pkt 4 podejmowanie interwencji, więc zwykła służba, także kontrola drogowa, mieści się w odesłaniu. Odmowa oparta wyłącznie na numerze artykułu byłaby oczywiście sprzeczna z celem przepisu. Przepis działa ponadto tylko w stanie zagrożenia epidemicznego lub epidemii. Poprawka na „ust. 1 i 2” jest słuszna, ale przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, choć art. 27 pkt 1 i 4 obejmuje zwykłe czynności służbowe, a samo prawo do wynagrodzenia wynika z art. 29b ust. 1 i 2.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wykonywanie zadań służbowych, o których mowa w art. 27, stwierdza pisemnie przełożony lub upoważniona przez niego osoba.",
+     "akt": "DU/1997/779",
+     "jednostka": "art. 29b ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "przestrzeganie prawa, rzetelne, bezstronne i terminowe wykonywanie poleceń przełożonych;",
+     "akt": "DU/1997/779",
+     "jednostka": "art. 27 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 29b ust. 3 odsyła do „zadań służbowych” w art. 27, który zadań nie określa",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.841,
+ "proby": 1
+}
