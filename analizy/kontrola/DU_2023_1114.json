@@ -1,0 +1,169 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2023/1114",
+ "tytul": "Ustawa z dnia 26 maja 2023 r. o pomocy państwa w oszczędzaniu na cele mieszkaniowe",
+ "raport": "analizy/DU_2023_1114.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2023_1114.md": "a10ead265137edfd139ea6cde8c9bc1ce69b95f1b06afa142c83567e5162bd12",
+  "dane/ustawy/2023/2023-1114-o-pomocy-panstwa-w-oszczedzaniu-na-cele-mieszkaniowe.md": "db7038a0492b19a116d8b357bbb98f8aec7a950ddd80058169654edc512c95e3",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2023_1114.json": "559320d773766fa3579b5929203b68d6f4904b7502bbb61afd3178710c5add5f"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna. Premia przysługuje na remont lub przebudowę (art. 13 ust. 1 pkt 8 i 9), ale przy prawie własności art. 17 ust. 2 pkt 1 każe ją zwrócić tylko po nabyciu, wybudowaniu lub remoncie. Sąsiedni pkt 2, o spółdzielczym prawie, wymienia także przebudowę. Prawo budowlane odróżnia oba pojęcia (art. 3 pkt 7a i 8), więc trudno uznać przebudowę za remont, zwłaszcza przy obowiązku zapłaty. Art. 17 ust. 1 pkt 2 lit. a nie pomaga, bo dotyczy tylko nierozpoczęcia robót. Właściciel, który przebuduje odziedziczony dom i po roku go sprzeda lub wynajmie, zachowa całą premię, a posiadacz spółdzielczego prawa zwróci jej część. Traci Rządowy Fundusz Mieszkaniowy, a spór o zwrot jest łatwy do przewidzenia. Grupa jest wąska, ale obejmuje też spadkobierców, a poprawka jest prosta.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zbył prawo własności lokalu mieszkalnego albo domu jednorodzinnego, w związku z nabyciem, wybudowaniem lub remontem którego wypłacono premię mieszkaniową",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 17 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "albo zbył takie prawo, a premię mieszkaniową wypłacono w związku z remontem lub przebudową lokalu mieszkalnego albo domu jednorodzinnego objętego tym prawem",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 17 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "przebudowie – należy przez to rozumieć wykonywanie robót budowlanych, w wyniku których następuje zmiana parametrów użytkowych lub technicznych istniejącego obiektu budowlanego",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 3 pkt 7a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek zwrotu premii nie obejmuje przebudowy lokalu lub domu stanowiącego własność",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2023/1114 art. 6 ust. 5, art. 7 ust. 8, art. 16 ust. 3",
+   "uzasadnienie": "Usterka istnieje, ale jej skutki są małe. Odziedziczenie drugiego lokalu może naruszyć warunek z art. 3 ust. 1, a art. 4 ust. 4 zwalnia z informowania o każdym dziedziczeniu. Mechanizm z art. 8 ust. 1 pkt 1 wtedy się nie uruchamia i konto działa dalej. Interes publiczny jest jednak w dużej mierze chroniony. Premia wymaga oświadczenia o nienaruszeniu warunków (art. 16 ust. 3), którego taka osoba nie może zgodnie z prawdą złożyć. Przy zwykłej wypłacie bank i tak potrąca niepobrany podatek (art. 6 ust. 5, art. 7 ust. 8). Czas prowadzenia konta i lokaty jest ograniczony. Zostaje głównie opóźnienie poboru podatku i zamknięcia konta, w rzadkim układzie z co najmniej dwoma lokalami. Wystarczy poprawić to przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała sprawę za istotną, choć pominęła, że podatek zostanie potrącony przy zwykłej wypłacie (art. 6 ust. 5, art. 7 ust. 8), a premię blokuje oświadczenie z art. 16 ust. 3.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "chyba że nabycie tego prawa nastąpiło w drodze dziedziczenia",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 4 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wypłaty zgromadzonych na koncie środków pieniężnych dokonuje się do kwoty tych środków pomniejszonej o kwotę podatku dochodowego niepobranego w okresie prowadzenia konta",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 6 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "składa jednocześnie oświadczenie o nienaruszeniu warunków, o których mowa w art. 3 ust. 1, w okresie prowadzenia konta albo lokaty",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 16 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Bank nie ma podstawy do zakończenia umowy, gdy warunek art. 3 ust. 1 naruszono przez dziedziczenie",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Główny zarzut się broni. Przy zakupie spółdzielczego prawa bank żąda umowy o jego nabyciu (art. 16 ust. 2 pkt 4), a przy wkładzie budowlanym umowy, z którą powstaje ekspektatywa, czyli także „spółdzielcze prawo” (art. 2 ust. 1 pkt 7). Oszczędzający ma więc już prawo, a pod groźbą kary oświadcza, że warunków nie naruszył (art. 16 ust. 3). Wykładnia celowościowa ratuje typową wypłatę, ale wbrew brzmieniu przepisu. Nie wyjaśnia też, do kiedy zakup jest dozwolony, skoro art. 8 ust. 1 pkt 1 i ust. 3 każą zamknąć konto bez wyjątku. Kłopot jest realny np. przy wkładzie płaconym w częściach. Zarzut jest przesadzony co do zwykłej własności, bo wystarcza umowa zobowiązująca (art. 16 ust. 2 pkt 3), i co do utraty premii, bo szybka dyspozycja zwykle zdąży.",
+   "uwaga_do_kontroli": "Kontrola pominęła, że przy zwykłej własności wystarcza umowa zobowiązująca (art. 16 ust. 2 pkt 3), a przy szybkiej dyspozycji wypłata zwykle wyprzedzi zamknięcie konta.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "rachunek bankowy zbywającego spółdzielcze prawo do lokalu mieszkalnego albo domu jednorodzinnego, po dołączeniu przez oszczędzającego poświadczonej za zgodność z oryginałem przez notariusza lub sprzedającego kopii umowy o nabyciu tego prawa",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 16 ust. 2 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "składa jednocześnie oświadczenie o nienaruszeniu warunków, o których mowa w art. 3 ust. 1, w okresie prowadzenia konta albo lokaty",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 16 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z chwilą zawarcia umowy, o której mowa w art. 18 ust. 1, powstaje ekspektatywa własności.",
+     "akt": "DU/2001/27",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "albo umowy określającej zobowiązanie do ustanowienia lub przeniesienia własności tego lokalu albo domu",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 16 ust. 2 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wypłata premii wymaga dokumentu nabycia prawa, którego posiadanie wyklucza złożenie wymaganego oświadczenia",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna. Art. 3 ust. 1 pkt 3 lit. b wyklucza osobę, która miała wcześniej konto lub lokatę, ale 24 miesiące liczy tylko od zakończenia prowadzenia konta. Nie wiadomo, czy po przekształceniu w lokatę termin biegnie od przekształcenia, czy od końca lokaty. Za pierwszym przemawia art. 7 ust. 1 pkt 1, według którego okres prowadzenia konta kończy się przed powstaniem lokaty. Za drugim przemawia to, że umowa trwa dalej, a zmieniają się tylko jej warunki (art. 7 ust. 2). Stałe wykluczenie jest odczytaniem najsłabszym. Od wyboru zależy, czy nowe konto można założyć od razu, czy po dwóch latach. Warunek potwierdza się pod groźbą kary (art. 4 ust. 3), więc niepewność obciąża oszczędzającego. Inny przepis tego nie rozstrzyga.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "że od dnia zakończenia prowadzenia konta upłynęły 24 miesiące i nie",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 3 ust. 1 pkt 3 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "z dniem następującym po dniu, w którym upłynął okres prowadzenia konta",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 7 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przekształcenie konta w lokatę następuje w drodze jednostronnej zmiany warunków umowy, o której mowa w art. 4 ust. 2, przez bank prowadzący konto",
+     "akt": "DU/2023/1114",
+     "jednostka": "art. 7 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niejasne, od kiedy liczy się 24-miesięczny okres karencji, gdy wcześniejsze konto przekształcono w lokatę",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.683,
+ "proby": 1
+}

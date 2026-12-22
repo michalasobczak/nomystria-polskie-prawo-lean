@@ -2,33 +2,33 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 316. Ocenione problemy: 1355.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1330.
+- Ustawy z wynikiem: 326. Ocenione problemy: 1393.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1362.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 779 | 57% |
-| drobna | 527 | 39% |
+| rozpatrzyć | 803 | 58% |
+| drobna | 540 | 39% |
 | sprawdzić poza korpusem | 18 | 1% |
-| odrzucić | 31 | 2% |
+| odrzucić | 32 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 257 | 1124 | 618 (55%) | 470 (42%) | 12 (1%) | 24 (2%) |
+| Claude Opus 5.6 | 262 | 1143 | 629 (55%) | 477 (42%) | 12 (1%) | 25 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 42 | 163 | 118 (72%) | 42 (26%) | 2 (1%) | 1 (1%) |
+| Mistral Large 4 | 47 | 182 | 131 (72%) | 48 (26%) | 2 (1%) | 1 (1%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 778 |
-| mala waga | 417 |
-| rozwiazuje wykladnia | 115 |
+| realny skutek | 802 |
+| mala waga | 427 |
+| rozwiazuje wykladnia | 118 |
 | zalezy od innego aktu | 18 |
-| pokryte innym przepisem | 13 |
+| pokryte innym przepisem | 14 |
 | bledne odczytanie | 5 |
 | przepis wygasly | 4 |
 | celowy wybor ustawodawcy | 4 |
@@ -38,14 +38,16 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 629 |
-| trafna | 510 |
-| nietrafna | 216 |
+| powierzchowna | 645 |
+| trafna | 530 |
+| nietrafna | 218 |
 
-## Problemy do rozpatrzenia (779)
+## Problemy do rozpatrzenia (803)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
+| wysoka | [DU/2022/2705](DU_2022_2705.md) Z2 | Brak drugiej instancji w sprawach rozpoznawanych w pierwszej instancji przez Wyższy Sąd Dyscyplinarny |
+| wysoka | [DU/2022/1250](DU_2022_1250.md) Z1 | Kary za niepoinformowanie o odpadach i za ich niezdanie odsyłają do niewłaściwych ustępów art. 10 ustawy o zapobieganiu zanieczyszczaniu morza przez statki |
 | wysoka | [DU/2018/5](DU_2018_5.md) Z1 | Brak terminu i trybu zastępczego przy wyznaczaniu sędziów Izby Odpowiedzialności Zawodowej, co zostawia okres bez sądu |
 | wysoka | [DU/2016/2073](DU_2016_2073.md) Z1 | Brak terminu i trybu zastępczego dla ślubowania sędziego Trybunału |
 | wysoka | [DU/2016/961](DU_2016_961.md) Z1 | Mechanizm prosumenta wirtualnego z art. 6g nie działa dla elektrowni przyłączonej do sieci przesyłowej |
@@ -121,6 +123,9 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2023/1429](DU_2023_1429.md) Z4 | Termin na skorzystanie z okresu wstecznego biegnie od wydania decyzji, choć wniosek wolno złożyć dopiero, gdy decyzja stanie się ostateczna |
 | średnia | [DU/2023/1273](DU_2023_1273.md) Z1 | Pozostawienie wniosku o wybór LSR i sprzeciwu bez rozpatrzenia nie podlega kontroli sądowej, a sprzeciwu nie można uzupełnić |
 | średnia | [DU/2023/1273](DU_2023_1273.md) Z3 | RLGD nie ma obowiązku uzasadnić rozstrzygnięcia ani pouczyć o proteście, a przepisy przejęte z ustawy wdrożeniowej zakładają takie pouczenie |
+| średnia | [DU/2023/1114](DU_2023_1114.md) Z1 | Obowiązek zwrotu premii nie obejmuje przebudowy lokalu lub domu stanowiącego własność |
+| średnia | [DU/2023/1114](DU_2023_1114.md) Z3 | Wypłata premii wymaga dokumentu nabycia prawa, którego posiadanie wyklucza złożenie wymaganego oświadczenia |
+| średnia | [DU/2023/1114](DU_2023_1114.md) Z4 | Niejasne, od kiedy liczy się 24-miesięczny okres karencji, gdy wcześniejsze konto przekształcono w lokatę |
 | średnia | [DU/2023/1030](DU_2023_1030.md) Z1 | Grzywna do 50 000 zł nakładana przez Komisję nie ma pewnej drogi sądowej |
 | średnia | [DU/2023/1030](DU_2023_1030.md) Z2 | Komisja nie może rozstrzygać bez przewodniczącego, a ustawa nie przewiduje zastępstwa |
 | średnia | [DU/2023/1030](DU_2023_1030.md) Z3 | Częściowe uchylenie decyzji (art. 38 ust. 1 pkt 2) zostawia uchyloną część bez rozstrzygnięcia i jest sprzeczne z art. 38 ust. 2 |
@@ -138,8 +143,14 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2023/326](DU_2023_326.md) Z2 | Art. 105 ust. 1 pkt 3 odsyła do postępowania przymuszającego, którego w rejestrze fundacji rodzinnych nie ma |
 | średnia | [DU/2023/326](DU_2023_326.md) Z3 | Art. 108 ust. 1 i ust. 3 pkt 1 sprzecznie rozstrzygają los fundacji testamentowej, która ma majątek, ale nie wniosła funduszu założycielskiego |
 | średnia | [DU/2023/326](DU_2023_326.md) Z4 | Brak regulacji losu mienia fundacji rodzinnej ujawnionego po jej wykreśleniu z rejestru |
+| średnia | [DU/2022/2754](DU_2022_2754.md) Z1 | Dostęp do Systemu powiązany z weryfikacją w CEIDG lub KRS wyklucza strony, które ustawa sama przewiduje |
+| średnia | [DU/2022/2754](DU_2022_2754.md) Z2 | Ograniczenie z art. 5 ust. 2h wyłącza rodzica z przepisów, które w ust. 2b i 2g są do niego skierowane |
+| średnia | [DU/2022/2754](DU_2022_2754.md) Z3 | Dwa reżimy chwili złożenia jednostronnego oświadczenia o rozwiązaniu umowy w Systemie |
 | średnia | [DU/2022/2727](DU_2022_2727.md) Z1 | Brak podmiotu wydającego UDDI, gdy zakaz z art. 39 obejmie związek prowadzący księgę koni rasy polski koń zimnokrwisty |
 | średnia | [DU/2022/2727](DU_2022_2727.md) Z2 | Brak sankcji za przekroczenie terminów zgłoszeń z art. 30 i art. 30a |
+| średnia | [DU/2022/2705](DU_2022_2705.md) Z1 | Brak katalogu dokumentów dla osób z kwalifikacjami uzyskanymi w Zjednoczonym Królestwie |
+| średnia | [DU/2022/2705](DU_2022_2705.md) Z3 | Wpis na listę podmiotów uprawnionych do prowadzenia kursu doskonalącego: brak rozstrzygnięcia odmownego i niejasny termin uzupełnienia braków |
+| średnia | [DU/2022/2463](DU_2022_2463.md) Z2 | Pełniący obowiązki Dyrektora jest przewidziany tylko po odwołaniu Dyrektora, a nie po jego śmierci, po upływie kadencji ani gdy nie ma zastępcy |
 | średnia | [DU/2022/2280](DU_2022_2280.md) Z2 | Domniemanie znajomości języka polskiego odsyła do studiów, które nie dają kwalifikacji diagnosty |
 | średnia | [DU/2022/2280](DU_2022_2280.md) Z3 | Termin na odwołanie od rozstrzygnięcia w sprawie unieważnienia PESDL biegnie od zdarzenia, które dla części uprawnionych nie następuje |
 | średnia | [DU/2022/2280](DU_2022_2280.md) Z4 | Część uchwał Krajowej Rady o zawieszeniu prawa wykonywania zawodu nie ma określonego trybu ani środka zaskarżenia |
@@ -151,12 +162,20 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2022/1459](DU_2022_1459.md) Z1 | Odwołanie od uchwały o pozbawieniu członkostwa nie ma terminu, trybu ani określonego skutku |
 | średnia | [DU/2022/1459](DU_2022_1459.md) Z3 | Brak przepisu o zastępstwie oraz odwołaniu Dyrektora Centrum i Dyrektora Biura Akademii |
 | średnia | [DU/2022/1459](DU_2022_1459.md) Z4 | Członkostwo laureata Nagrody z mocy prawa nie jest powiązane z warunkami członkostwa i granicą 80 lat |
+| średnia | [DU/2022/1370](DU_2022_1370.md) Z1 | Kara z art. 24 ust. 1 pkt 4 nie działa, gdy naruszenie zaczęło się w roku wszczęcia postępowania |
+| średnia | [DU/2022/1370](DU_2022_1370.md) Z2 | Kara za nieprzekazanie wykazów Głównemu Inspektorowi zależy od wniosku Prezesa ARiMR |
+| średnia | [DU/2022/1370](DU_2022_1370.md) Z3 | Brak obowiązku przekazania dokumentacji kontrolnej przez jednostkę, której wycofano przekazanie zadań |
+| średnia | [DU/2022/1250](DU_2022_1250.md) Z3 | Ustawa nie określa reakcji organu na zgłoszenie nieprawidłowości przez kapitana w polskim porcie |
 | średnia | [DU/2022/1095](DU_2022_1095.md) Z2 | Zgoda GIF na wywóz leków zawierających środki odurzające nie ma terminu, formy ani trybu odmowy |
 | średnia | [DU/2022/1095](DU_2022_1095.md) Z3 | Brak zasad udostępniania dokumentacji ZPHM po śmierci osoby poszkodowanej oraz osobie przez nią upoważnionej |
 | średnia | [DU/2022/974](DU_2022_974.md) Z2 | Krajowy producent wyrobu na zamówienie musi dołączyć dokumenty, których nie może uzyskać |
 | średnia | [DU/2022/974](DU_2022_974.md) Z4 | Obowiązki wpisu z art. 21 ust. 4 i art. 22 ust. 4 są zagrożone karą, ale nie mają terminu |
+| średnia | [DU/2022/835](DU_2022_835.md) Z1 | Brak podmiotu obowiązanego do zapłaty odszkodowania i terminu zapłaty przy przejęciu własności |
+| średnia | [DU/2022/835](DU_2022_835.md) Z2 | Brak trybu zakończenia zarządu po wykreśleniu z listy lub uchyleniu decyzji o wpisie |
 | średnia | [DU/2022/583](DU_2022_583.md) Z1 | Dziecko poniżej 6 lat nie może skutecznie złożyć wniosku o kartę pobytu z art. 42c i 42d |
 | średnia | [DU/2022/583](DU_2022_583.md) Z2 | Termin z art. 23b dotyczy uzyskania decyzji, a nie złożenia wniosku, więc wniosek złożony w terminie może nie zostać rozpatrzony |
+| średnia | [DU/2022/350](DU_2022_350.md) Z1 | Odciski palców pozostają w rejestrze bezterminowo, gdy postępowanie kończy się inaczej niż przyjęciem paszportu albo odmową jego wydania |
+| średnia | [DU/2022/350](DU_2022_350.md) Z2 | Wniosek sądu lub organu o odmowę wydania albo unieważnienie paszportu nie wygasa i nie ma obowiązku jego wycofania |
 | średnia | [DU/2021/2490](DU_2021_2490.md) Z1 | Prawo do odszkodowania i rekompensaty za wypadek na szkoleniu, ćwiczeniach lub zawodach zależy od wpisu do SWD PSP, którego nikt nie musi dokonać |
 | średnia | [DU/2021/2490](DU_2021_2490.md) Z2 | Wniosek o świadczenie ratownicze bez potwierdzenia wójta pozostaje bez rozpoznania, bez wezwania do uzupełnienia |
 | średnia | [DU/2021/2490](DU_2021_2490.md) Z4 | Zgoda wójta na imprezę OSP nie ma terminu, formy ani trybu odwoławczego, a wniosek składa się tylko 14 dni przed imprezą |
@@ -200,10 +219,15 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2019/1680](DU_2019_1680.md) Z1 | Sprawozdanie o marnowanej żywności trafia do innego funduszu niż opłata |
 | średnia | [DU/2019/1680](DU_2019_1680.md) Z2 | Niejasne, czy limit 20% z art. 4 ust. 3 ogranicza pomniejszenie opłaty o koszty kampanii |
 | średnia | [DU/2019/1680](DU_2019_1680.md) Z3 | Zwolnienie „od wniesienia opłaty za okres do wydania decyzji” nie pasuje do opłaty rocznej należnej podmiotowi trzeciemu |
+| średnia | [DU/2019/1572](DU_2019_1572.md) Z1 | Podstawa umorzenia wierzytelności Skarbu Państwa odsyła do przepisu, który nie dotyczy ewidencji |
+| średnia | [DU/2019/1572](DU_2019_1572.md) Z3 | Procedura przyjęcia Strategii nie ma zakończenia przy braku opinii ministra ani po nieudanym drugim głosowaniu |
 | średnia | [DU/2019/1532](DU_2019_1532.md) Z1 | Nie da się wymierzyć kary wnioskodawcy, który odmawia wglądu do ksiąg albo przedstawienia dokumentów |
 | średnia | [DU/2019/1532](DU_2019_1532.md) Z2 | Wzór zwiększenia rekompensaty w art. 7b ust. 1 nie ma dolnej ani górnej granicy |
 | średnia | [DU/2019/1532](DU_2019_1532.md) Z3 | Przy zwrocie z powodu zaprzestania produkcji (art. 13 pkt 3) nie wiadomo, czy należą się odsetki i jaka kwota podlega zwrotowi |
 | średnia | [DU/2019/1214](DU_2019_1214.md) Z4 | Obowiązek zbycia towarów po cofnięciu koncesji nie ma terminu ustawowego ani trybu postępowania z towarem niezbytym |
+| średnia | [DU/2019/1123](DU_2019_1123.md) Z1 | Kryterium zamożności dla związku uśrednia wskaźniki nieporównywalnych kategorii JST |
+| średnia | [DU/2019/1123](DU_2019_1123.md) Z2 | Art. 14 ust. 3 liczy deficyt linii inaczej niż definicja legalna |
+| średnia | [DU/2019/1123](DU_2019_1123.md) Z3 | Mechanizm korygujący z art. 53 ust. 3 nie zapewnia dotrzymania limitu |
 | średnia | [DU/2019/447](DU_2019_447.md) Z2 | Ustawa nie zapewnia ciągłości kierowania Agencją po upływie kadencji, odwołaniu lub śmierci Prezesa albo po nieudanym naborze |
 | średnia | [DU/2019/447](DU_2019_447.md) Z3 | Tryb protestu nie kończy się obowiązkowym rozstrzygnięciem doręczonym wnioskodawcy |
 | średnia | [DU/2019/55](DU_2019_55.md) Z2 | Dane alimentacyjne zamieszczane przez organ, gdy komornik nie prowadzi egzekucji, wychodzą poza zakres przedmiotowy Rejestru |

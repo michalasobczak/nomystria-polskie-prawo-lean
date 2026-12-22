@@ -1,0 +1,169 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/350",
+ "tytul": "Ustawa z dnia 27 stycznia 2022 r. o dokumentach paszportowych",
+ "raport": "analizy/DU_2022_350.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_350.md": "9ccb48d5ed7762b3d1c4a3fb4a7ca51d5836643c274626698903bae5980568e0",
+  "dane/ustawy/2022/2022-0350-o-dokumentach-paszportowych.md": "83d62e26ffd5159bac9180258d731f191971bfa88ad2f98886a71c67074c23af",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_350.json": "657caf905b7394ea77b646bc4f462fab231136a34d68867f1f354c0fe2bbbdfa"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka jest realna, ale węższa, niż twierdzi znalezisko. Art. 83 ust. 1 nie zakazuje usuwania odcisków palców, bo wprost wyłącza je z zasady nieusuwania. Brakuje natomiast końca ich przechowywania. Ust. 2 wiąże go z przyjęciem gotowego paszportu przez organ, a ust. 3 z wpisem o odmowie. Przy umorzeniu po wycofaniu wniosku (art. 105 KPA) i przy zagubieniu paszportu przed dostarczeniem (art. 70 ust. 2 pkt 10) żadne z tych zdarzeń nie następuje. Obywatel nie wie wtedy, kiedy znikną jego dane biometryczne. Ustawa o dowodach osobistych w art. 56 ust. 2 ma limit 90 dni i obejmuje pozostawienie wniosku bez rozpoznania. Słabszy jest przykład z art. 45, bo tam wniosku w ogóle się nie przyjmuje. Art. 85 pkt 2 dotyczy sposobu przetwarzania, więc rozporządzenie nie zastąpi reguły ustawowej.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi brak zdarzenia końcowego, ale nie zauważa, że art. 83 ust. 1 wyłącza odciski z zasady nieusuwania, więc ich usunięcie nie jest zakazane.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Danych przetwarzanych w Rejestrze Dokumentów Paszportowych nie usuwa się, z wyjątkiem danych biometrycznych w postaci odcisków palców.",
+     "akt": "DU/2022/350",
+     "jednostka": "art. 83 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dane biometryczne w postaci odcisków palców przechowuje się w Rejestrze Dokumentów Paszportowych do czasu przyjęcia spersonalizowanego paszportu, paszportu dyplomatycznego lub paszportu służbowego przez organ paszportowy.",
+     "akt": "DU/2022/350",
+     "jednostka": "art. 83 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "odbioru dowodu osobistego, nie dłużej jednak niż do 90 dni od daty wydania dowodu osobistego, albo",
+     "akt": "DU/2010/1131",
+     "jednostka": "art. 56 ust. 2 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odciski palców pozostają w rejestrze bezterminowo, gdy postępowanie kończy się inaczej niż przyjęciem paszportu albo odmową jego wydania",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 7 i art. 77 § 1",
+   "uzasadnienie": "Zarzut broni się co do braku obowiązku wycofania wniosku. Art. 82 ust. 1 pkt 6 lit. e każe rejestrować datę wycofania, ale żaden przepis nie mówi, kiedy sąd lub organ ma wniosek wycofać. Nie jest natomiast tak, że wniosek wiąże bezterminowo. Art. 54 ust. 1 pkt 1 mówi o sądzie „prowadzącym” postępowanie, więc po jego zakończeniu podstawa odmowy odpada, a organ ma to ustalić (art. 7 i 77 § 1 KPA). Organ widzi jednak w rejestrze wniosek bez informacji o końcu sprawy. Pomyłka oznacza odmowę paszportu bez odwołania (art. 54 ust. 3), czyli skargę do sądu administracyjnego i utrudnienie wyjazdu z kraju (art. 52 ust. 2 Konstytucji). Brak wskazanego adresata wniosku o odmowę jest uboczny. Wystarczy obowiązek niezwłocznego zawiadomienia o ustaniu przyczyny.",
+   "uwaga_do_kontroli": "Kontrola pomija, że art. 54 ust. 1 pkt 1 i 2 wymaga postępowania w toku, więc po jego zakończeniu odmowa traci podstawę prawną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "na wniosek sądu prowadzącego przeciwko osobie ubiegającej się o dokument paszportowy postępowanie w sprawie karnej",
+     "akt": "DU/2022/350",
+     "jednostka": "art. 54 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "datę wycofania wniosku przez uprawniony organ;",
+     "akt": "DU/2022/350",
+     "jednostka": "art. 82 ust. 1 pkt 6 lit. e",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od decyzji o odmowie wydania dokumentu paszportowego wydanej w przypadkach, o których mowa w ust. 1 pkt 1 i 2, nie przysługuje odwołanie.",
+     "akt": "DU/2022/350",
+     "jednostka": "art. 54 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ administracji publicznej jest obowiązany w sposób wyczerpujący zebrać i rozpatrzyć cały materiał dowodowy.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 77 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wniosek sądu lub organu o odmowę wydania albo unieważnienie paszportu nie wygasa i nie ma obowiązku jego wycofania",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Przepis jest niestaranny, ale zwykła wykładnia daje jeden rozsądny wynik. Termin z art. 47 ust. 4 wiąże Szefa ABW, więc to on ocenia, czy potrzebuje więcej czasu. Przedłużony termin nadal jest terminem na przekazanie opinii, więc skutek milczenia przesuwa się na jego koniec. Broni się tylko zarzut braku wyraźnego obowiązku zawiadomienia organu paszportowego. Skutek jest jednak mały. Chodzi wyłącznie o drugi paszport ze względów bezpieczeństwa państwa (art. 46 pkt 4), czyli o rzadkie sprawy prowadzone między dwoma organami. Szef ABW ma oczywisty interes, by zawiadomić o przedłużeniu, bo inaczej jego milczenie uchodzi za zgodę. Obywatel ryzykuje najwyżej około dwóch tygodni zwłoki. Paszport wydany z naruszeniem ustawy można wyeliminować na podstawie art. 75 ust. 1. Do doprecyzowania przy okazji.",
+   "uwaga_do_kontroli": "Kontrola sama przyznaje, że wykładnia rozwiązuje dwie z trzech wątpliwości, a mimo to uznaje sprawę za istotną, bez oceny rzadkości przypadku i bez art. 75 ust. 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Nieprzekazanie opinii w tym terminie uważa się za zgodę Szefa Agencji Bezpieczeństwa Wewnętrznego na wydanie drugiego paszportu.",
+     "akt": "DU/2022/350",
+     "jednostka": "art. 47 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W szczególnie uzasadnionych przypadkach termin, o którym mowa w ust. 4, może zostać przedłużony do 30 dni.",
+     "akt": "DU/2022/350",
+     "jednostka": "art. 47 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ paszportowy, który wydał dokument paszportowy, stwierdza nieważność dokumentu paszportowego, jeżeli został wydany z naruszeniem przepisów ustawy.",
+     "akt": "DU/2022/350",
+     "jednostka": "art. 75 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, kto przedłuża termin na opinię Szefa ABW i kiedy działa fikcja zgody",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Prawo konsularne (DU/2015/1274) art. 34 pkt 1",
+   "uzasadnienie": "Usterka istnieje, ale jest redakcyjna. Art. 73 nie wymienia przypadku z art. 70 ust. 2 pkt 3, choć art. 74 pkt 5 określa dla niego dzień unieważnienia. Znalezisko pomija jednak art. 34 pkt 1 Prawa konsularnego, według którego konsul unieważnia paszporty i paszporty tymczasowe. Przepis ten odsyła do „odrębnych przepisów”, więc nie zamyka luki całkowicie, ale potwierdza, że to zadanie konsula. Innego kandydata nie ma: konsul wydał nowy paszport, otrzymał stary i ma dostęp do rejestru (art. 80). Poza tym odbiór nowego paszportu sam jest podstawą unieważnienia starego przez organ, który wydał nowy (art. 70 ust. 2 pkt 2 i art. 73 pkt 1). Nikt nie traci prawa ani terminu. Wystarczy dopisać pkt 3 w art. 73 pkt 1 przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Ocena niskiej wagi jest dobra, ale kontrola nie zauważyła art. 34 pkt 1 Prawa konsularnego, który wymienia unieważnianie paszportów wśród zadań konsula.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "organ paszportowy, który wydał nowy dokument paszportowy w przypadkach, o których mowa w art. 70 ust. 2 pkt 2;",
+     "akt": "DU/2022/350",
+     "jednostka": "art. 73 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "otrzymania przez konsula dokumentu paszportowego w przypadku, o którym mowa w art. 59 ust. 2 pkt 1;",
+     "akt": "DU/2022/350",
+     "jednostka": "art. 70 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wydaje paszporty i paszporty tymczasowe, unieważnia je, stwierdza ich nieważność oraz odmawia ich wydania;",
+     "akt": "DU/2015/1274",
+     "jednostka": "art. 34 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak organu właściwego do unieważnienia paszportu przekazanego konsulowi przed wysyłką nowego",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.932,
+ "proby": 1
+}

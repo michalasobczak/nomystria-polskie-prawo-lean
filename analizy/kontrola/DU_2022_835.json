@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/835",
+ "tytul": "Ustawa z dnia 13 kwietnia 2022 r. o szczególnych rozwiązaniach w zakresie przeciwdziałania wspieraniu agresji na Ukrainę oraz służących ochronie bezpieczeństwa narodowego",
+ "raport": "analizy/DU_2022_835.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_835.md": "d29a6b2b33d2f88d1cb1b883b9b2140d5e3d1681b6c74dae2e9c1f29bdcb745e",
+  "dane/ustawy/2022/2022-0835-o-szczegolnych-rozwiazaniach-w-zakresie-przeciwdzialania-wspieraniu-agresji-na-u.md": "856612041d483d90050f1fbd8551a1639da96f63f4e4812551596752f8e2ae83",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_835.json": "3a45ac947d45b1ecbac646eb70cf345c7d082d24471329434204089639d9fb4b"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1964/93 art. 455 (co najwyżej termin zapłaty, przez analogię; nie wskazuje dłużnika)",
+   "uzasadnienie": "Zasadna co do dłużnika. Art. 6b ust. 9 wskazuje źródło pieniędzy tylko przy przejęciu na rzecz Skarbu Państwa. Przy przejęciu na rzecz innego podmiotu żaden przepis nie mówi, kto płaci: ust. 6 nie każe wskazać płatnika w decyzji, a ust. 6a wymaga tylko zgody. Można bronić tezy, że płaci nabywca, ale równie dobrze można twierdzić, że odpowiada państwo, które odbiera własność. Były właściciel nie wie więc, od kogo żądać pieniędzy. Słabszy jest zarzut z art. 6d: przepis dotyczy roszczeń odszkodowawczych z tytułu działań, a odszkodowanie z ust. 4 jest warunkiem przejęcia, więc rozsądna wykładnia go nie wyłącza. Brak terminu może częściowo łagodzić art. 455 KC. Przypadki będą rzadkie, lecz kwoty duże, a art. 21 ust. 2 Konstytucji wymaga słusznego odszkodowania.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 455 KC przy zarzucie braku terminu i bez przekonującego powodu uznała wagę za zaniżoną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku gdy przejęcie własności następuje na rzecz Skarbu Państwa, odszkodowanie, o którym mowa w ust. 4, jest finansowane ze środków budżetu państwa",
+     "akt": "DU/2022/835",
+     "jednostka": "art. 6b ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy przejęcie własności następuje na rzecz podmiotu innego niż Skarb Państwa, zgoda podmiotu, o którym mowa w ust. 6 pkt 4, jest wyrażana w formie pisemnej.",
+     "akt": "DU/2022/835",
+     "jednostka": "art. 6b ust. 6a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli termin spełnienia świadczenia nie jest oznaczony ani nie wynika z właściwości zobowiązania, świadczenie powinno być spełnione niezwłocznie po wezwaniu dłużnika do wykonania.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 455",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak podmiotu obowiązanego do zapłaty odszkodowania i terminu zapłaty przy przejęciu własności",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2022/835 art. 6a ust. 2 w zw. z art. 3 ust. 3, 5 i 8 (możliwa podstawa zniesienia zarządu, bez obowiązku i terminu) oraz art. 6a ust. 20",
+   "uzasadnienie": "Zasadna w głównej części. Zarząd wolno ustanowić tylko przy stosowaniu środka z art. 1 pkt 1 albo 2, ale ustawa nie mówi, co się z nim dzieje po wykreśleniu z listy. Zarządca działa do czasu zbycia całości majątku (art. 6a ust. 11), a art. 4 ust. 1 pomija art. 154, 155 i 162 KPA. Z odpowiedniego stosowania art. 3 ust. 3 i 5 można wywieść prawo ministra do zniesienia zarządu, także na wniosek, lecz bez obowiązku i terminu. Właściciel może więc długo nie odzyskać firmy, a nawet stracić ją w sprzedaży sądowej. Zarzut jest za szeroki co do uchylenia wpisu przez sąd: art. 6a ust. 20 wiąże sprzedaż z prawomocnością decyzji o wpisie, więc po jej uchyleniu warunek się nie spełni. Zarząd nadal jednak formalnie trwa.",
+   "uwaga_do_kontroli": "Kontrola nie zauważyła, że art. 6a ust. 20 chroni przed sprzedażą, gdy sąd uchyli decyzję o wpisie, więc zarzut broni się głównie dla wykreślenia z listy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku zastosowania środka, o którym mowa w art. 1 pkt 1 albo 2, może zostać ustanowiony tymczasowy zarząd przymusowy",
+     "akt": "DU/2022/835",
+     "jednostka": "art. 6a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "do czasu zbycia całości środków finansowych, funduszy lub zasobów gospodarczych objętych zarządem.",
+     "akt": "DU/2022/835",
+     "jednostka": "art. 6a ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do decyzji stosuje się odpowiednio przepisy art. 3 ust. 3–6 i 8–11 oraz art. 4",
+     "akt": "DU/2022/835",
+     "jednostka": "art. 6a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "przypadający nie wcześniej niż w dniu, w którym decyzja w sprawie wpisu na listę stała się prawomocna.",
+     "akt": "DU/2022/835",
+     "jednostka": "art. 6a ust. 20",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu zakończenia zarządu po wykreśleniu z listy lub uchyleniu decyzji o wpisie",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2022/835 art. 3 ust. 10 i 11 w zw. z art. 4 ust. 3",
+   "uzasadnienie": "Zasadna, ale drobna. Natychmiastowe wykonanie decyzji o wpisie wynika z art. 3 ust. 10, a art. 4 ust. 3 odsyła do ust. 11, który mówi o zmianie środków. To widoczna pomyłka w numerze. Wykładnia daje jeden rozsądny wynik: skoro decyzja wiąże organ dopiero od dnia po publikacji w BIP, nie może być wykonalna wcześniej. Ponadto ust. 11 każe stosować do decyzji o zmianie środków przepisy o wpisie, więc nie ma powodu, by obie decyzje działały od różnych dni. Spór mógłby dotyczyć najwyżej jednego dnia, czyli dnia publikacji. Wystarczy poprawić odesłanie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola sama wskazała wykładnię dającą dzień następny po publikacji, a mimo to uznała usterkę za istotną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Od decyzji w sprawie wpisu na listę oraz wykreślenia z niej nie służy wniosek o ponowne rozpatrzenie sprawy oraz podlega ona natychmiastowemu wykonaniu.",
+     "akt": "DU/2022/835",
+     "jednostka": "art. 3 ust. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "zaistnienie natychmiastowej wykonalności decyzji, o której mowa w art. 3 ust. 11, następuje z dniem następującym po dniu, w którym decyzja została udostępniona w Biuletynie Informacji Publicznej",
+     "akt": "DU/2022/835",
+     "jednostka": "art. 4 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie w art. 4 ust. 3 wskazuje art. 3 ust. 11 zamiast przepisu o natychmiastowej wykonalności",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna tylko jako niespójność redakcyjna. Art. 7 ust. 1 pkt 1–3 łączy rozporządzenia spójnikiem „i”, a art. 2 ust. 2 i art. 6e ust. 2 pkt 1 spójnikiem „lub”. Nie wynika z tego jednak wymóg figurowania w obu wykazach naraz. Zwrot „w wykazach określonych w” dwóch rozporządzeniach w zwykłym języku wylicza, o które wykazy chodzi. Odczytanie łączne niemal pozbawiłoby przepis treści: osoba objęta tylko sankcjami za agresję na Ukrainę mogłaby brać zamówienia, choć ustawa ma temu przeciwdziałać (art. 1). Tekst pozwala więc na wykładnię zgodną z celem bez jego rozszerzania, także przy karze z ust. 7. Ujednolicenie spójnika można zrobić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie uznała wagę za zawyżoną, ale mimo wykładni usuwającej problem oceniła usterkę jako istotną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wykonawcę oraz uczestnika konkursu wymienionego w wykazach określonych w rozporządzeniu 765/2006 i rozporządzeniu 269/2014 albo wpisanego na listę",
+     "akt": "DU/2022/835",
+     "jednostka": "art. 7 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "pracodawca jest wpisany na listę albo wymieniony w wykazach określonych w rozporządzeniu 765/2006 lub rozporządzeniu 269/2014",
+     "akt": "DU/2022/835",
+     "jednostka": "art. 6e ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W celu przeciwdziałania wspieraniu agresji Federacji Rosyjskiej na Ukrainę rozpoczętej w dniu 24 lutego 2022 r.",
+     "akt": "DU/2022/835",
+     "jednostka": "art. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Spójnik „i” w art. 7 ust. 1 zawęża wykluczenie z zamówień do podmiotów wymienionych w obu wykazach UE",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.606,
+ "proby": 1
+}

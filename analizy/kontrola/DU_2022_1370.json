@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/1370",
+ "tytul": "Ustawa z dnia 23 czerwca 2022 r. o rolnictwie ekologicznym i produkcji ekologicznej",
+ "raport": "analizy/DU_2022_1370.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_1370.md": "0ce51187a48c008f6b721ffecd8e164bbd77db07ddbafca08bba4da3be006ac4",
+  "dane/ustawy/2022/2022-1370-o-rolnictwie-ekologicznym-i-produkcji-ekologicznej.md": "b8c98a85d7e0d94b6f4ed7d5893a2b2c85e2d421a3b13004b5fdad3ef091a03d",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_1370.json": "2a6f65093d0b36a7425b0b2a28c723bfbb65fc07117ccf6b6ea530e74ffcdba9"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 24 ust. 1 pkt 4 ustanawia karę wyłącznie do 200% korzyści „za rok poprzedzający rok wszczęcia postępowania” i nie przewiduje kwoty minimalnej, podczas gdy bliźniacze przepisy o karach od korzyści (pkt 6, 8, 10–12) nie mają ograniczenia rocznego i zawierają minimum (np. 1000 zł w pkt 6). Jeśli naruszenie zaczęło się w roku wszczęcia postępowania, korzyść za rok poprzedni wynosi zero, więc ustawowe maksimum kary wynosi zero — organ nie może ukarać czynu, który ustawa sankcjonuje. Art. 25 ust. 1 nakazuje jedynie uwzględnić korzyść przy wymiarze kary, nie może podnieść ustawowego maksimum, a art. 25 ust. 5 odsyła do Ordynacji podatkowej w kwestiach wykonania, nie wymiaru. Żaden przepis w dane/ luki nie zamyka.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "podlega karze pieniężnej w wysokości do 200% korzyści majątkowej, którą uzyskała lub którą mogłaby uzyskać za wprowadzony do obrotu środek, produkt lub substancję za rok poprzedzający rok wszczęcia postępowania w sprawie nałożenia kary;",
+     "akt": "DU/2022/1370",
+     "jednostka": "art. 24 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "podlega karze pieniężnej w wysokości do 200% korzyści majątkowej, którą uzyskała lub którą mogłaby uzyskać za wprowadzone do obrotu produkty, nie niższej jednak niż 1000 zł;",
+     "akt": "DU/2022/1370",
+     "jednostka": "art. 24 ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kary pieniężne, o których mowa w art. 23 ust. 1–3 i art. 24 ust. 1–3, wymierza się z uwzględnieniem stopnia szkodliwości czynu, zakresu naruszenia, dotychczasowej działalności podmiotu dokonującego naruszenia i wielkości korzyści majątkowej, którą podmiot ten uzyskał lub którą mógłby uzyskać w związku z naruszeniem, w przypadku gdy korzyść majątkowa ma zastosowanie.",
+     "akt": "DU/2022/1370",
+     "jednostka": "art. 25 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kara z art. 24 ust. 1 pkt 4 nie działa, gdy naruszenie zaczęło się w roku wszczęcia postępowania",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 6 ust. 1 nakłada na jednostkę certyfikującą obowiązek przekazania wykazów zarówno Głównemu Inspektorowi, jak i Prezesowi ARiMR, a art. 23 ust. 3 sankcjonuje nieprzekazanie któremukolwiek z tych organów. Tymczasem art. 23 ust. 7 przewiduje wszczęcie postępowania o karę z ust. 3 wyłącznie „na wniosek Prezesa Agencji Restrukturyzacji i Modernizacji Rolnictwa”, podczas gdy kary z ust. 1 i 2 mogą być wszczynane z urzędu na podstawie art. 61 § 1 KPA. Prezes ARiMR nie ma interesu we wnioskowaniu, gdy jego wykaz dotarł, więc sankcja za naruszenie obowiązku wobec Głównego Inspektora — którego wykazy są potrzebne m.in. do realizacji art. 5 ust. 7 pkt 2 — pozostaje w praktyce niewykonalna. Wykładnia rozszerzająca art. 23 ust. 7 wymagałaby pominięcia wniosku a contrario, dlatego warto ustawowo rozwiać wątpliwość.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jednostka certyfikująca, która nie przekazuje Głównemu Inspektorowi lub Prezesowi Agencji Restrukturyzacji i Modernizacji Rolnictwa wykazów, o których mowa w art. 6 ust. 1, w terminie lub przekazuje te wykazy niezgodnie z określoną formą lub określonym sposobem, lub przekazuje te wykazy zawierające nieprawdziwe lub niekompletne dane lub informacje, podlega karze pieniężnej w wysokości do czterdziestokrotności przeciętnego wynagrodzenia za rok poprzedzający rok wszczęcia postępowania w sprawie nałożenia kary.",
+     "akt": "DU/2022/1370",
+     "jednostka": "art. 23 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Postępowanie w sprawie wymierzenia kary pieniężnej, o której mowa w ust. 3, Główny Inspektor wszczyna na wniosek Prezesa Agencji Restrukturyzacji i Modernizacji Rolnictwa.",
+     "akt": "DU/2022/1370",
+     "jednostka": "art. 23 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Postępowanie administracyjne wszczyna się na żądanie strony lub z urzędu.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 61 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kara za nieprzekazanie wykazów Głównemu Inspektorowi zależy od wniosku Prezesa ARiMR",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Po ostatecznym wycofaniu przekazania zadań Główny Inspektor wykonuje zadania dotychczasowej jednostki przez maksymalnie 90 dni (art. 3 ust. 9) i przekazuje nowej jednostce dokumentację „znajdującą się w ich posiadaniu” (art. 5 ust. 7). Ustawa nie nakłada jednak na podmiot, któremu wycofano zadania, obowiązku wydania tej dokumentacji ani nie przewiduje za to sankcji: po całkowitym wycofaniu podmiot traci status jednostki certyfikującej (art. 2 ust. 1 pkt 5), więc nie obejmują go art. 4 ust. 2 pkt 5 ani sankcja z art. 23 ust. 1 pkt 6. Ciąg przekazania dokumentacji kontrolnej jest przerwany w pierwszym ogniwie, a ciągłość nadzoru zależy od dobrej woli podmiotu. Ewentualny obowiązek z prawa UE nie dałby się wyegzekwować krajową karą pieniężną, więc luka w ustawie pozostaje realna. Wzorzec ustawowy istnieje: art. 8 ust. 2 ustawy DU/2003/1611 nakazuje agencji płatniczej z cofniętą akredytacją niezwłoczne przekazanie pełnej dokumentacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Od dnia, w którym decyzja o wycofaniu, o którym mowa w art. 33 lit. b rozporządzenia 2017/625, stała się ostateczna, do dnia objęcia producenta ekologicznego systemem kontroli urzędowej przez inną jednostkę certyfikującą zadania wykonywane dotychczas przez jednostkę certyfikującą, w odniesieniu do której wydano taką decyzję, wykonuje Główny Inspektor, nie dłużej niż przez 90 dni.",
+     "akt": "DU/2022/1370",
+     "jednostka": "art. 3 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "przekazują jednostce certyfikującej, która objęła producenta ekologicznego kontrolą urzędową, znajdujące się w ich posiadaniu: 1) dokumentację kontrolną, o której mowa w art. 39 ust. 1 lit. d ppkt iii tiret drugie rozporządzenia 2018/848, oraz",
+     "akt": "DU/2022/1370",
+     "jednostka": "art. 5 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Agencja płatnicza, której została cofnięta akredytacja, niezwłocznie przekazuje pełną dokumentację i bazy danych w zakresie udzielonej akredytacji agencji płatniczej wskazanej przez ministra właściwego do spraw finansów publicznych.",
+     "akt": "DU/2003/1611",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Brak obowiązku przekazania dokumentacji kontrolnej przez jednostkę, której wycofano przekazanie zadań",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 17 ust. 3 nakazuje jednostce certyfikującej przekazanie zgłoszenia działalności wojewódzkiemu inspektorowi, ale nie wyznacza terminu, także po wezwaniu do uzupełnienia z art. 17 ust. 2. Art. 23 ust. 2 pkt 6 karze wyłącznie „nie przekazuje” zgłoszenia, bez znamienia przekroczenia terminu, inaczej niż art. 23 ust. 1 pkt 2, 3, 6 i 7, gdzie ustawodawca osobno penalizuje wykonanie obowiązku po terminie. Bez ustawowego terminu nie da się jednoznacznie ustalić, kiedy zwłoka staje się „nieprzekazaniem”, co utrudnia wymierzenie kary za opóźnienie i opóźnia realizację obowiązku informacyjnego z art. 17 ust. 4. KPA nie ma tu zastosowania, bo przekazanie zgłoszenia przez podmiot prywatny nie jest sprawą indywidualną rozstrzyganą decyzją (art. 1 pkt 1 KPA). Wada jest jednak redakcyjna i ma wąski skutek, więc wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jednostka certyfikująca przekazuje zgłoszenie działalności, o którym mowa w art. 34 ust. 1 rozporządzenia 2018/848, do wojewódzkiego inspektora jakości handlowej artykułów rolno-spożywczych.",
+     "akt": "DU/2022/1370",
+     "jednostka": "art. 17 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "6) nie przekazuje zgłoszenia działalności, o którym mowa w art. 34 ust. 1 rozporządzenia 2018/848, do wojewódzkiego inspektora jakości handlowej artykułów rolno-spożywczych,",
+     "akt": "DU/2022/1370",
+     "jednostka": "art. 23 ust. 2 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "postępowanie przed organami administracji publicznej w należących do właściwości tych organów sprawach indywidualnych rozstrzyganych w drodze decyzji administracyjnych albo załatwianych milcząco;",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu na przekazanie zgłoszenia działalności wojewódzkiemu inspektorowi",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.9,
+ "koszt_usd": null,
+ "proby": 1
+}
