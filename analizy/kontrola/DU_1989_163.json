@@ -1,0 +1,198 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1989/163",
+ "tytul": "Ustawa z dnia 17 maja 1989 r. Prawo geodezyjne i kartograficzne.",
+ "raport": "analizy/DU_1989_163.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1989_163.md": "57e1cd965ee19c87614dc862abf8b3eb90cc80e3a382f4a41888b7de075ac5c8",
+  "dane/ustawy/1989/1989-0163-prawo-geodezyjne-i-kartograficzne.md": "913f80ae3a4b9d650f30dcd50f9d307863637ba613f1b873a27245bef73345d1",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1989_163.json": "acbd1add78c2a90bbc4516e6e68b8b141185c1cb6e7e44fcc35f62edbd89bb49"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny. Art. 46c ust. 2 wydłuża „przedawnienie dyscyplinarne” do terminu z Kodeksu karnego, a ust. 4 bez zastrzeżeń kończy karalność po 5 latach. Za szerokim działaniem ust. 2 przemawia to, że przy bezwzględnej granicy 5 lat terminy z art. 101 § 1 KK (co najmniej 5 lat) nigdy nie mogłyby jej przedłużyć. Obwiniony może jednak bronić się dosłownym brzmieniem ust. 4 i zakazem wykładni rozszerzającej w sprawach represyjnych. Art. 46w nie pomaga, bo przedawnienie jest uregulowane w samej ustawie. Od wyniku zależy, czy po 5 latach można jeszcze odebrać uprawnienia zawodowe za czyn będący przestępstwem, np. poświadczenie nieprawdy. Takie sprawy są nieliczne, ale przewidywalne, bo wady dokumentacji wychodzą na jaw po latach.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła najsilniejszy kontrargument: przy bezwzględnej granicy 5 lat odesłanie do terminów z art. 101 § 1 KK traci większość sensu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli jednak czyn zawiera znamiona przestępstwa, przedawnienie dyscyplinarne nie następuje wcześniej niż przedawnienie przewidziane w przepisach ustawy z dnia 6 czerwca 1997 r. – Kodeks karny",
+     "akt": "DU/1989/163",
+     "jednostka": "art. 46c ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Karalność przewinienia dyscyplinarnego ustaje, jeżeli od czasu jego popełnienia upłynęło pięć lat.",
+     "akt": "DU/1989/163",
+     "jednostka": "art. 46c ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "10 – gdy czyn stanowi występek zagrożony karą pozbawienia wolności przekraczającą 3 lata;",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 101 § 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, czy przy czynie będącym przestępstwem obowiązuje 5-letnia granica karalności przewinienia dyscyplinarnego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168, art. 35 § 3 (termin załatwienia sprawy kończącej się decyzją z art. 12b ust. 8)",
+   "uzasadnienie": "Zarzut broni się co do fikcji zaniechania. Art. 12b ust. 7b liczy 3 miesiące od otrzymania protokołu i nie robi wyjątku dla wykonawcy, który złożył stanowisko z ust. 7. Można czytać go łącznie z ust. 7a, ale tekst tego nie przesądza. Gdy spór, zwłaszcza z odwołaniem od decyzji z ust. 8, trwa dłużej, wykonawca ryzykuje nowe zgłoszenie i ponowną opłatę, bo pierwsza nie podlega zwrotowi (art. 40d ust. 6). Przywrócenie terminu z ust. 7c dotyczy tylko poprawionych wyników i zależy od uznania organu. Słabsze są pozostałe zarzuty. Termin wydania decyzji odmownej wynika z art. 35 § 3 KPA, a skutek uwzględnienia stanowiska da się wyprowadzić z ust. 4: organ koryguje wynik weryfikacji na pozytywny i przyjmuje prace.",
+   "uwaga_do_kontroli": "Kontrola potwierdziła zarzut w całości, choć termin wydania decyzji z ust. 8 wynika z art. 35 § 3 KPA, i nie rozważyła łącznego odczytania ust. 7a i 7b.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli w terminie 3 miesięcy od dnia otrzymania przez wykonawcę prac geodezyjnych protokołu, o którym mowa w ust. 6, organ Służby Geodezyjnej i Kartograficznej nie otrzyma poprawionych wyników zgłoszonych prac geodezyjnych, uznaje się, że prace te zostały zaniechane.",
+     "akt": "DU/1989/163",
+     "jednostka": "art. 12b ust. 7b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli organ Służby Geodezyjnej i Kartograficznej nie uwzględni stanowiska wykonawcy prac geodezyjnych, wydaje decyzję administracyjną o odmowie przyjęcia do państwowego zasobu geodezyjnego i kartograficznego wyników zgłoszonych prac geodezyjnych.",
+     "akt": "DU/1989/163",
+     "jednostka": "art. 12b ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Załatwienie sprawy wymagającej postępowania wyjaśniającego powinno nastąpić nie później niż w ciągu miesiąca",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 35 § 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Fikcja zaniechania prac biegnie także wtedy, gdy wykonawca kwestionuje negatywny wynik weryfikacji, a ustawa nie określa skutku uwzględnienia jego stanowiska",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny. Art. 12c ust. 1 pkt 2 wyznacza zakres zwolnienia ze zgłoszenia prac przez odesłanie do art. 2 ust. 1 i 2 ustawy o informatyzacji, a ust. 2 jest uchylony. Nie wiadomo więc, czy wykonawca zobrazowań lotniczych lub ortofotomapy dla prywatnego podmiotu z powierzonym zadaniem publicznym musi zgłosić prace Głównemu Geodecie Kraju (art. 12 ust. 1 pkt 1 lit. b). Za brak zgłoszenia grozi grzywna (art. 48 ust. 1 pkt 1), więc odczytywanie odesłania jako kierującego do ust. 1a byłoby ryzykowne. Art. 12a ust. 2 osobno reguluje przekazanie wyników prac finansowanych ze środków publicznych, ale nie obowiązek zgłoszenia. Krąg spraw jest wąski, lecz skutek realny, a poprawka prosta. Dawne brzmienie ust. 2 ma znaczenie dla treści poprawki, nie dla istnienia wady.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie zauważyła, że art. 12a ust. 2 osobno reguluje przekazanie wyników prac finansowanych publicznie, co zawęża skutek wady głównie do obowiązku zgłoszenia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wykonywanych na zamówienie innych podmiotów niż podmioty, o których mowa w art. 2 ust. 1 i 2",
+     "akt": "DU/1989/163",
+     "jednostka": "art. 12c ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2. (uchylony)",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 2 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wbrew przepisom art. 12 ust. 1 nie zgłasza prac geodezyjnych do organu Służby Geodezyjnej i Kartograficznej",
+     "akt": "DU/1989/163",
+     "jednostka": "art. 48 ust. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 12c ust. 1 pkt 2 odsyła do uchylonego art. 2 ust. 2 ustawy o informatyzacji",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1989/163, art. 15 ust. 3 pkt 1, art. 16 ust. 2 i art. 48 ust. 1 pkt 3",
+   "uzasadnienie": "Luka istnieje, ale ma małe znaczenie. Art. 15 ust. 2 nie wskazuje organu, formy wydzielenia obszaru ani trybu ustalenia odszkodowania. Znak jest jednak chroniony bez wydzielania obszaru: właścicielowi i władającemu nie wolno dokonywać czynności powodujących jego zniszczenie, uszkodzenie lub przemieszczenie (art. 15 ust. 3 pkt 1), a za naruszenie grozi grzywna (art. 48 ust. 1 pkt 3). Za ograniczenie korzystania z nieruchomości przy umieszczaniu znaku przysługuje wynagrodzenie (art. 16 ust. 2). Skoro brak kompetencji do władczego wydzielenia, właściciel nie traci prawa, dopóki obszaru nie wydzielono, a wydzielenie umowne pozostaje możliwe. Scenariusz szkody jest w dużej mierze teoretyczny, a samo znalezisko przyznaje, że instytucji używa się sporadycznie. Tryb warto dopisać albo przepis usunąć przy innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisała lukę, ale zawyżyła jej wagę, bo pominęła ustawowy zakaz z art. 15 ust. 3 i sankcję z art. 48 ust. 1 pkt 3, które chronią znak bez wydzielania obszaru.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W miarę potrzeby może być wydzielony na gruncie, za odszkodowaniem, obszar niezbędny do ochrony znaku geodezyjnego oraz budowli triangulacyjnej.",
+     "akt": "DU/1989/163",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie dokonywać czynności powodujących ich zniszczenie, uszkodzenie lub przemieszczenie;",
+     "akt": "DU/1989/163",
+     "jednostka": "art. 15 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie ograniczenia korzystania z nieruchomości przy wykonywaniu czynności określonych w art. 13 ust. 1 pkt 3 i 4, właścicielowi lub innej osobie władającej nieruchomością przysługuje wynagrodzenie.",
+     "akt": "DU/1989/163",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 15 ust. 2 przewiduje wydzielenie obszaru ochrony znaku geodezyjnego „za odszkodowaniem” bez organu, formy i trybu",
+   "waga_s003": "średnia"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny, ale wyłącznie porządkowy. Art. 53b ust. 1 wyczerpał się 31 grudnia 2013 r., a okres późniejszy, do końca 2027 r., reguluje ust. 2. Odesłanie do uchylonego art. 4 ust. 1b niczego więc dziś nie zmienia. Art. 54 pkt 1–3, 5 i 6 dotyczy aktów, które utraciły moc, co potwierdzają przypisy do ustawy. Relację do obecnego Prawa budowlanego, wodnego oraz geologicznego i górniczego rozstrzygają zwykłe reguły kolizyjne. Nikt nie traci prawa, pieniędzy ani terminu. Przepisy można usunąć przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "niedłużej jednak niż do dnia 31 grudnia 2013 r.",
+     "akt": "DU/1989/163",
+     "jednostka": "art. 53b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W okresie od dnia 1 stycznia 2014 r. do dnia 31 grudnia 2027 r.",
+     "akt": "DU/1989/163",
+     "jednostka": "art. 53b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa utraciła moc z dniem 1 stycznia 1995 r. na podstawie art. 107 ust. 1 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. poz. 414).",
+     "akt": "DU/1989/163",
+     "jednostka": "przypis 11 do art. 54 pkt 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepisy końcowe odsyłają do uchylonych aktów i jednostek (art. 53b ust. 1, art. 54)",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 0.828,
+ "proby": 1
+}

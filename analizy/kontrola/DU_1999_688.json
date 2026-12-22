@@ -1,0 +1,151 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1999/688",
+ "tytul": "Ustawa z dnia 24 czerwca 1999 r. o wykonywaniu inicjatywy ustawodawczej przez obywateli.",
+ "raport": "analizy/DU_1999_688.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1999_688.md": "04125625e270132ce48ee6c2008862a060dc528703e1199f501cf8ae2a5fa749",
+  "dane/ustawy/1999/1999-0688-o-wykonywaniu-inicjatywy-ustawodawczej-przez-obywateli.md": "3df3649a5a529a3490a44995e70b6a38e9710cc4b0ee4284874d8ea3a85c2008",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1999_688.json": "e9687ed7d0b5db8ab28afad5698908c6a4ba7cbd2b1fe8382b01a8b9f658a09f"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka redakcyjna. Art. 20 pkt 1 karze za brak „opublikowania” sprawozdania, a odsyła do art. 17 ust. 2, który mówi o złożeniu go ministrowi. Publikację nakazuje art. 17 ust. 4. Rozsądny wynik jest jeden: odesłanie wskazuje, o które sprawozdanie chodzi, a karalny jest brak publikacji oraz podanie nieprawdy. Słowa „opublikowanie” nie da się rozciągnąć na złożenie ministrowi, więc sprawca nie jest zaskoczony zakresem kary. Niezłożenie sprawozdania ministrowi rzeczywiście nie jest zagrożone karą, ale skutek jest niewielki: to samo sprawozdanie musi ukazać się w dzienniku ogólnokrajowym w tym samym terminie, pod groźbą kary. Jawność jest więc chroniona. Odesłanie warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie dostrzegła błędne odesłanie, ale zawyżyła wagę: pominęła, że karalny obowiązek publikacji obejmuje to samo sprawozdanie i ten sam termin, więc jawność pozostaje chroniona.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "nie dopełnia obowiązku opublikowania sprawozdania finansowego, o którym mowa w art. 17 ust. 2, albo podaje w nim nieprawdziwe dane",
+     "akt": "DU/1999/688",
+     "jednostka": "art. 20 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sprawozdanie finansowe pełnomocnik komitetu podaje do publicznej wiadomości w dzienniku o zasięgu ogólnokrajowym w terminie, o którym mowa w ust. 2.",
+     "akt": "DU/1999/688",
+     "jednostka": "art. 17 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepis karny odsyła do niewłaściwego obowiązku sprawozdawczego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Kodeks cywilny (DU/1964/93), art. 58 § 1, art. 410 § 2 i art. 412",
+   "uzasadnienie": "Zarzut jest zasadny. Art. 16 zakazuje finansowania komitetu ze środków publicznych i zagranicznych, ale ustawa nie przewiduje zwrotu, przepadku ani kary. Art. 20 obejmuje tylko obowiązki z art. 17. Prawo cywilne pomaga częściowo. Umowa sprzeczna z zakazem jest nieważna (art. 58 § 1 KC), lecz zwrotu może żądać darczyńca, który sam zakaz naruszył. Przepadek z art. 412 KC jest fakultatywny i wymaga świadomego świadczenia w zamian za czyn zabroniony lub w celu niegodziwym, a samo naruszenie art. 16 tego nie przesądza. Komitet może więc jawnie wykazać zakazane środki i je zachować. Traci na tym ochrona inicjatywy przed wpływem państwa i podmiotów zagranicznych. Kodeks wyborczy przy podobnym zakazie przewiduje przepadek (art. 149 § 1) i karę (art. 506 pkt 6).",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 412 KC, czyli jedyny ogólny przepis pozwalający orzec przepadek świadczenia na rzecz Skarbu Państwa.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Komitetowi nie mogą być przekazywane na cele, o których mowa w art. 15 ust. 1, środki finansowe pochodzące:",
+     "akt": "DU/1999/688",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd może orzec przepadek świadczenia na rzecz Skarbu Państwa, jeżeli świadczenie to zostało świadomie spełnione w zamian za dokonanie czynu zabronionego przez ustawę lub w celu niegodziwym.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 412",
+     "zgodny": true
+    },
+    {
+     "tekst": "Korzyści majątkowe przyjęte przez komitet wyborczy z naruszeniem przepisów kodeksu podlegają przepadkowi na rzecz Skarbu Państwa.",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 149 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakaz finansowania z art. 16 nie ma żadnej konsekwencji naruszenia",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny. Art. 10 ust. 3 uzależnia nadanie biegu projektowi od niezmienionej treści, prawidłowych podpisów i terminu. Odmowę z dwóch pierwszych powodów można zaskarżyć do Sądu Najwyższego (art. 11 ust. 2, art. 12 ust. 3). Przy zarzucie spóźnienia ustawa nie przewiduje postanowienia, terminu ani skargi. KPA i PPSA nie wypełniają luki, bo dotyczą administracji publicznej, a Regulamin Sejmu nie może sam przyznać skargi do Sądu Najwyższego. Spór o termin rzadko się zdarzy, ale jest możliwy, na przykład co do zawieszenia z art. 31zaa ustawy z 2 marca 2020 r. Komitet może wtedy stracić efekt zebrania 100 000 podpisów i ulec rozwiązaniu (art. 18 ust. 1 pkt 3) bez kontroli sądu. Art. 13 pomija też wygraną skargę z art. 11.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli projekt ustawy został wniesiony zgodnie z postanowieniami art. 7 ust. 2, art. 9 ust. 2 oraz art. 10 ust. 2, Marszałek Sejmu kieruje projekt ustawy do pierwszego czytania w Sejmie i zawiadamia o tym pełnomocnika komitetu.",
+     "akt": "DU/1999/688",
+     "jednostka": "art. 10 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "bezskutecznego upływu terminu, o którym mowa w art. 10 ust. 2.",
+     "akt": "DU/1999/688",
+     "jednostka": "art. 18 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sądy administracyjne sprawują kontrolę działalności administracji publicznej i stosują środki określone w ustawie.",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wniesienie projektu po terminie nie kończy się żadnym rozstrzygnięciem podlegającym kontroli",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "Kodeks cywilny (DU/1964/93), art. 42 § 1–3 i art. 42[1]",
+   "uzasadnienie": "Luka istnieje, ale ma małe znaczenie. Ustawa nie mówi, jak zmienić pełnomocnika. Przewiduje jednak zastępcę, który działa samodzielnie (art. 5 ust. 3), więc komitet zostaje bez reprezentacji dopiero wtedy, gdy zabraknie obu osób. To rzadki przypadek. Komitet ma osobowość prawną (art. 5 ust. 4), zatem sąd może wtedy ustanowić kuratora, który go reprezentuje i prowadzi jego sprawy (art. 42 § 1 i 2 KC). Wątpliwe pozostaje tylko, czy kurator może występować w Sejmie na podstawie art. 14 ust. 1 i jak trwale odtworzyć reprezentację. Brak przedstawiciela nie zatrzymuje wniesionego projektu, bo ustawa nie wiąże z tym takiego skutku, a kolejny Sejm rozpatruje go bez ponownego wniesienia (art. 4 ust. 3). Tryb zmiany warto dodać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola zawyżyła wagę: pominęła, że potrzebny jest jednoczesny brak dwóch osób, że kurator reprezentuje komitet na podstawie art. 42 § 2 KC i że wniesiony projekt toczy się dalej.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W imieniu i na rzecz komitetu występuje pełnomocnik komitetu lub jego zastępca, wskazani w pisemnym oświadczeniu pierwszych 15 osób tworzących komitet.",
+     "akt": "DU/1999/688",
+     "jednostka": "art. 5 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli osoba prawna nie może być reprezentowana lub prowadzić swoich spraw ze względu na brak organu albo brak w składzie organu uprawnionego do jej reprezentowania, sąd ustanawia dla niej kuratora.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 42 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie przewiduje zmiany pełnomocnika komitetu ani jego zastępcy",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.509,
+ "proby": 1
+}

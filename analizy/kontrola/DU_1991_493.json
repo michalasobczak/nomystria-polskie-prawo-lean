@@ -1,0 +1,169 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1991/493",
+ "tytul": "Ustawa z dnia 25 października 1991 r. o organizowaniu i prowadzeniu działalności kulturalnej.",
+ "raport": "analizy/DU_1991_493.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1991_493.md": "a8685e84eb2d0db19c2a3441800eba5778ce06fade7d42270033ccf888d9ace5",
+  "dane/ustawy/1991/1991-0493-o-organizowaniu-i-prowadzeniu-dzialalnosci-kulturalnej.md": "e67cc3e6cef1c4788f0470ba685bda7686a9259a20caba3f6c820308670834a5",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1991_493.json": "cdfac5a463bd951cfe818451d9a2964ef3c6f4ab182ba003d6a645a9543940bc"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłanie jest wadliwe, ale skutek praktyczny jest mały. Art. 14 ust. 4 dotyczy rejestru instytucji kultury, a nie obiektów. Rejestr zawiera wprawdzie dane o mieniu instytucji (art. 14 ust. 1a pkt 3), lecz samych obiektów się do niego nie wpisuje, więc zakres wyłączenia jest niejasny. Zwolnienie z obowiązku zwrotu jest jednak uznaniowe: organ lub samorząd, któremu mienie ma wrócić, „może” go udzielić, ale nie musi. Jeżeli chce odzyskać budynek teatru, po prostu odmawia. Nikt nie traci więc mienia wbrew swojej woli. Sytuacja jest też rzadka: wymaga przekazania instytucji w trybie art. 21a, a potem jej likwidacji. Wskazanie „jednostki samorządu” zamiast jej organu to usterka redakcyjna. Odesłanie warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała błędne odesłanie, ale pominęła, że zwolnienie jest uznaniowe i decyduje o nim podmiot, któremu mienie ma wrócić, więc zawyżyła wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "może zwolnić jednostkę samorządu terytorialnego od tego obowiązku w części lub w całości; zwolnienie nie dotyczy obiektów wpisanych do rejestru, o którym mowa w art. 14 ust. 4.",
+     "akt": "DU/1991/493",
+     "jednostka": "art. 21b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "sposób prowadzenia i udostępniania rejestru instytucji kultury",
+     "akt": "DU/1991/493",
+     "jednostka": "art. 14 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "dotyczące mienia instytucji kultury",
+     "akt": "DU/1991/493",
+     "jednostka": "art. 14 ust. 1a pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyłączenie w art. 21b ust. 2 odsyła do rejestru, w którym nie wpisuje się obiektów",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się w części dotyczącej terminów organu. Dwie rzekomo sprzeczne wykładnie art. 34 ust. 6 znaczą to samo: między doręczeniem zaświadczenia a imprezą ma minąć co najmniej 30 dni. Zostają jednak realne luki. Organ nie ma terminu na żądanie zaświadczenia (art. 34 ust. 4), więc późnym żądaniem może podważyć datę imprezy zgłoszonej w terminie. Ustawa nie mówi, co grozi za brak lub spóźnienie zaświadczenia. Termin 14 dni na doręczenie zakazu biegnie nadal od złożenia zawiadomienia (art. 36 ust. 1), może więc upłynąć, zanim organ pozna zaświadczenie. Organizator ryzykuje przesunięcie imprezy i koszty, a gmina spór o spóźniony zakaz. Art. 57 § 1 KPA określa tylko sposób liczenia dni i tych luk nie usuwa.",
+   "uwaga_do_kontroli": "Kontrola przyjęła „nieusuwalną niejednoznaczność” art. 34 ust. 6, choć obie wykładnie dają ten sam wynik; prawdziwa wada to brak terminu na żądanie, brak skutku i niepowiązanie z art. 36 ust. 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Organ samorządu terytorialnego może zażądać załączenia do zawiadomienia zaświadczenia właściwego organu o spełnieniu wymagań, o których mowa w ust. 3.",
+     "akt": "DU/1991/493",
+     "jednostka": "art. 34 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku, o którym mowa w ust. 4, termin określony w ust. 5 liczy się od dnia doręczenia zaświadczenia.",
+     "akt": "DU/1991/493",
+     "jednostka": "art. 34 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie 14 dni od dnia złożenia zawiadomienia",
+     "akt": "DU/1991/493",
+     "jednostka": "art. 36 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Żądanie zaświadczenia o spełnieniu wymagań nie ma terminu ani skutku i jest oderwane od terminu na zakaz imprezy",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "NIE",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "bledne_odczytanie",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1991/493, art. 34 ust. 5 w zw. z art. 36 ust. 1",
+   "uzasadnienie": "Zarzut pomija art. 34 ust. 5 i pierwszą granicę z art. 36 ust. 1. Zawiadomienie składa się najpóźniej 30 dni przed imprezą, a zakaz doręcza się w ciągu 14 dni od jego złożenia, czyli najpóźniej 16 dni przed imprezą. Odwołanie wpływa wtedy do 13. dnia przed imprezą, rozstrzygnięcie zapada do 6. dnia, a doręczenie następuje do 3. dnia przed imprezą. Terminy zamykają się więc przed imprezą. Granica 10 dni ma znaczenie dopiero wtedy, gdy zawiadomienie złożono później niż 24 dni przed imprezą, a więc z naruszeniem ustawy. Skutki takiego spóźnienia obciążają organizatora. Przy zachowaniu terminów fikcja zgody z art. 36 ust. 3 także działa przed imprezą. Problem późnego zaświadczenia należy do Z2.",
+   "uwaga_do_kontroli": "Kontrola liczyła terminy tylko od granicy 10 dni i nie zauważyła, że przy zawiadomieniu złożonym zgodnie z art. 34 ust. 5 zakaz musi być doręczony najpóźniej 16 dni przed imprezą.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Zawiadomienie o imprezie powinno być złożone niepóźniej niż 30 dni przed planowanym terminem jej rozpoczęcia.",
+     "akt": "DU/1991/493",
+     "jednostka": "art. 34 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie 14 dni od dnia złożenia zawiadomienia, niepóźniej jednak niż 10 dni przed planowanym terminem rozpoczęcia imprezy",
+     "akt": "DU/1991/493",
+     "jednostka": "art. 36 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odwołanie od decyzji podlega rozpoznaniu w terminie 7 dni od dnia wniesienia odwołania. Niewydanie decyzji w tym terminie oznacza zgodę na odbycie imprezy.",
+     "akt": "DU/1991/493",
+     "jednostka": "art. 36 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Terminy odwołania od zakazu imprezy pozwalają rozstrzygnąć sprawę dopiero po jej rozpoczęciu",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1966/151, art. 2 § 1 pkt 10; DU/1960/168, art. 108 § 1; DU/2009/504, art. 58 ust. 1",
+   "uzasadnienie": "Sankcji za brak zawiadomienia rzeczywiście nie ma, ale gmina nie jest bezradna. Art. 35 pozwala zakazać niebezpiecznej imprezy i nie uzależnia tego od zawiadomienia. Zakazowi można nadać rygor natychmiastowej wykonalności (art. 108 § 1 KPA), a potem go egzekwować (art. 2 § 1 pkt 10 ustawy egzekucyjnej). Organizowanie największych imprez, czyli masowych, bez zezwolenia lub wbrew zakazowi jest przestępstwem (art. 58 ust. 1 ustawy o bezpieczeństwie imprez masowych). Pozostaje brak kary za samo pominięcie zawiadomienia o mniejszej imprezie. To słabość obowiązku, ale nikt nie traci przez nią prawa, a żadne postępowanie nie staje. Wprowadzenie nowego wykroczenia jest wyborem polityki karnej, a nie naprawą błędu. Można to rozważyć przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie stwierdziła brak sankcji, ale nie uwzględniła, że zakaz z art. 35 nie wymaga zawiadomienia i może być natychmiast wykonalny, a nowe wykroczenie to wybór polityki karnej.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Organ gminy wydaje decyzję o zakazie odbycia imprezy artystycznej lub rozrywkowej, jeżeli zagraża ona życiu lub zdrowiu ludzi",
+     "akt": "DU/1991/493",
+     "jednostka": "art. 35",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzji, od której służy odwołanie, może być nadany rygor natychmiastowej wykonalności, gdy jest to niezbędne ze względu na ochronę zdrowia lub życia ludzkiego",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 108 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "obowiązki o charakterze niepieniężnym pozostające we właściwości organów administracji rządowej i samorządu terytorialnego",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 2 § 1 pkt 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto organizuje imprezę masową bez wymaganego zezwolenia",
+     "akt": "DU/2009/504",
+     "jednostka": "art. 58 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek zawiadomienia o imprezie nie ma żadnej konsekwencji niewykonania",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 0.868,
+ "proby": 1
+}

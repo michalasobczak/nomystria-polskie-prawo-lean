@@ -2,24 +2,25 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 63. Ocenione problemy: 287.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 287.
+- Ustawy z wynikiem: 73. Ocenione problemy: 336.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 336.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 173 | 60% |
-| drobna | 107 | 37% |
+| rozpatrzyć | 200 | 60% |
+| drobna | 127 | 38% |
 | sprawdzić poza korpusem | 1 | 0% |
-| odrzucić | 6 | 2% |
+| odrzucić | 8 | 2% |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 173 |
-| mala waga | 84 |
-| rozwiazuje wykladnia | 24 |
+| realny skutek | 200 |
+| mala waga | 102 |
+| rozwiazuje wykladnia | 27 |
 | pokryte innym przepisem | 3 |
+| bledne odczytanie | 1 |
 | zalezy od innego aktu | 1 |
 | przepis wygasly | 1 |
 | celowy wybor ustawodawcy | 1 |
@@ -28,11 +29,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 147 |
-| trafna | 99 |
-| nietrafna | 41 |
+| powierzchowna | 177 |
+| trafna | 109 |
+| nietrafna | 50 |
 
-## Problemy do rozpatrzenia (173)
+## Problemy do rozpatrzenia (200)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -163,6 +164,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2001/86](DU_2001_86.md) Z2 | Art. 19 przewiduje odwołanie od decyzji o zakazie działalności, której nic nie przewiduje; organizatora nie da się wykreślić z rejestru |
 | średnia | [DU/2001/86](DU_2001_86.md) Z4 | Opłata 2% od zakładów wzajemnych bez mechanizmu ustalenia podstawy i wysokości |
 | średnia | [DU/2001/86](DU_2001_86.md) Z6 | Kara zawieszenia pozwolenia na kierowanie stajnią bez górnej granicy i bez przeszkody do uzyskania nowego pozwolenia |
+| średnia | [DU/1999/688](DU_1999_688.md) Z2 | Zakaz finansowania z art. 16 nie ma żadnej konsekwencji naruszenia |
+| średnia | [DU/1999/688](DU_1999_688.md) Z3 | Wniesienie projektu po terminie nie kończy się żadnym rozstrzygnięciem podlegającym kontroli |
 | średnia | [DU/1998/1016](DU_1998_1016.md) Z2 | Brak ciągłości Kolegium IPN po upływie kadencji i brak terminu powołania nowego składu |
 | średnia | [DU/1998/1016](DU_1998_1016.md) Z3 | Martwe odesłanie do uchylonej ustawy o jednostkach badawczo-rozwojowych |
 | średnia | [DU/1998/578](DU_1998_578.md) Z1 | Radny, który uzyskał mandat w trakcie kadencji, nie może dotrzymać terminu na wniosek o urlop bezpłatny, a jego niedotrzymanie oznacza zrzeczenie się mandatu |
@@ -171,23 +174,48 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1997/938](DU_1997_938.md) Z1 | Zakaz łączenia funkcji przez członków RPP i Zarządu NBP nie ma sankcji |
 | średnia | [DU/1997/938](DU_1997_938.md) Z2 | RPP nie może podjąć żadnej uchwały pod nieobecność lub w razie braku Prezesa NBP |
 | średnia | [DU/1996/492](DU_1996_492.md) Z1 | Brak zastępstwa Prezesa Rady Ministrów, jeżeli nie wyznaczył zastępcy i nie może tego zrobić |
+| średnia | [DU/1996/3](DU_1996_3.md) Z1 | Minister nadzoruje Krajową Radę Izb Rolniczych, ale nie ma żadnych środków nadzoru |
+| średnia | [DU/1996/3](DU_1996_3.md) Z2 | Po rozwiązaniu walnego zgromadzenia z mocy prawa ustawa nie wyznacza terminu nowych wyborów |
+| średnia | [DU/1996/3](DU_1996_3.md) Z3 | Brak trybu uzupełnienia składu walnego zgromadzenia i niejasne wygaśnięcie mandatu członka rady powiatowej |
+| średnia | [DU/1996/3](DU_1996_3.md) Z4 | Zarząd może bez konsekwencji nie zwołać walnego zgromadzenia na wniosek komisji rewizyjnej lub 1/3 członków |
+| średnia | [DU/1995/713](DU_1995_713.md) Z1 | Zakaz przedwczesnego wprowadzenia do środowiska i przepis karny odsyłają do niewłaściwego terminu |
+| średnia | [DU/1995/713](DU_1995_713.md) Z2 | Zatwierdzanie planów łowieckich nie ma skutku bezczynności ani reguły ciągłości |
+| średnia | [DU/1995/713](DU_1995_713.md) Z3 | Termin odwołania od protokołu szkody biegnie od podpisania, którego nieobecny członek zespołu nie dokonuje |
 | średnia | [DU/1995/60](DU_1995_60.md) Z1 | Sprzeczne granice oprocentowania dla kredytobiorcy wykluczają dopłatę przy niskiej stopie redyskontowej |
 | średnia | [DU/1995/59](DU_1995_59.md) Z1 | Brak zastępstwa Prezesa NIK po wygaśnięciu kadencji przed jej upływem |
 | średnia | [DU/1995/59](DU_1995_59.md) Z2 | Członkowie Kolegium spoza NIK nie są związani tajemnicą kontrolerską poza sprawami zastrzeżeń |
+| średnia | [DU/1994/593](DU_1994_593.md) Z1 | Brak zastępstwa prezesa kolegium i trybu obsadzenia stanowiska po jego opróżnieniu z przyczyn innych niż upływ kadencji i odwołanie |
+| średnia | [DU/1994/593](DU_1994_593.md) Z2 | Brak skutku naruszenia zakazu łączenia członkostwa w kolegium z zatrudnieniem w urzędzie jednostki samorządu albo w administracji państwowej |
+| średnia | [DU/1994/593](DU_1994_593.md) Z3 | Postępowanie dyscyplinarne wobec prezesa kolegium można wszcząć tylko na jego własny wniosek |
+| średnia | [DU/1994/593](DU_1994_593.md) Z5 | Świadczenia wypadkowe pozaetatowych członków kolegium nie mają zasad ustalania ani trybu przyznawania |
+| średnia | [DU/1994/535](DU_1994_535.md) Z1 | Dwa sprzeczne katalogi środków przymusu w sytuacji interwencji zespołu ratownictwa medycznego |
+| średnia | [DU/1994/535](DU_1994_535.md) Z2 | Brak początku biegu 14-dniowego terminu rozprawy po zawiadomieniach z art. 22 ust. 2b i ust. 6 |
+| średnia | [DU/1994/535](DU_1994_535.md) Z3 | Ocena zasadności przymusu zleconego przez pielęgniarkę w podmiocie leczniczym, gdy lekarz go nie zatwierdził |
+| średnia | [DU/1991/493](DU_1991_493.md) Z2 | Żądanie zaświadczenia o spełnieniu wymagań nie ma terminu ani skutku i jest oderwane od terminu na zakaz imprezy |
 | średnia | [DU/1991/351](DU_1991_351.md) Z3 | Termin na unieważnienie uzgodnienia projektu nie działa dla obiektów oddawanych do użytkowania na podstawie zawiadomienia |
 | średnia | [DU/1991/351](DU_1991_351.md) Z4 | Brak trybu zakończenia zawieszenia prawa do wykonywania zawodu rzeczoznawcy |
 | średnia | [DU/1991/351](DU_1991_351.md) Z5 | Art. 44 nakłada na właściciela budynku wszystkie koszty utrzymania jednostek, sprzecznie z art. 32 ust. 1 i z ustawą o OSP |
 | średnia | [DU/1991/351](DU_1991_351.md) Z6 | Podstawa wpłat z art. 38 nazwana ubezpieczeniem, którego nie ma, i brak terminu przekazania |
+| średnia | [DU/1991/179](DU_1991_179.md) Z4 | Przepis o odszkodowaniu za niesłuszne ukaranie odsyła do nieistniejącej rewizji nadzwyczajnej i nie wskazuje izby zobowiązanej ani adresata wniosku |
 | średnia | [DU/1991/91](DU_1991_91.md) Z1 | Po śmierci notariusza nikt nie ma ustawowego umocowania do wydania depozytów i wypisów ani do przekazania akt |
 | średnia | [DU/1991/91](DU_1991_91.md) Z2 | Minister Sprawiedliwości i Rzecznik Praw Obywatelskich mają terminy liczone od doręczenia, którego ustawa nie przewiduje |
 | średnia | [DU/1991/27](DU_1991_27.md) Z2 | Skarga ministra do Sądu Najwyższego na uchwały samorządu nie ma terminu, trybu ani narzędzia pozyskania uchwały |
 | średnia | [DU/1991/27](DU_1991_27.md) Z4 | Skutek nieodbycia przeszkolenia uzupełniającego (art. 5) jest nazwany na trzy sposoby i nie ma ustawowego trybu |
 | średnia | [DU/1991/27](DU_1991_27.md) Z5 | Wymóg zaświadczenia o prawie wykonywania zawodu w państwie członkowskim (art. 2 ust. 2 pkt 1) obejmuje osoby, które nie mogą go uzyskać |
+| średnia | [DU/1990/461](DU_1990_461.md) Z2 | Nieokreślona stopa i początek biegu odsetek od nienależnej rekompensaty |
+| średnia | [DU/1990/461](DU_1990_461.md) Z4 | Obowiązek znoszenia czynności Straży Granicznej obciąża użytkowników, ale odszkodowanie przysługuje tylko właścicielowi |
 | średnia | [DU/1990/95](DU_1990_95.md) Z1 | Wojewoda nie może wyegzekwować odwołania osób, które nie złożyły oświadczenia majątkowego |
 | średnia | [DU/1990/95](DU_1990_95.md) Z2 | Termin na odwołanie urzędnika, który nie złożył oświadczenia majątkowego, może upłynąć przed końcem terminu dodatkowego |
 | średnia | [DU/1990/95](DU_1990_95.md) Z3 | Brak trybu na wypadek, gdy przewodniczący nie zwołuje sesji na wniosek wójta albo 1/4 radnych |
 | średnia | [DU/1990/95](DU_1990_95.md) Z5 | Brak organu, który przyjmuje strategię ponadlokalną opracowaną przez związek powiatowo-gminny |
+| średnia | [DU/1989/163](DU_1989_163.md) Z1 | Nie wiadomo, czy przy czynie będącym przestępstwem obowiązuje 5-letnia granica karalności przewinienia dyscyplinarnego |
+| średnia | [DU/1989/163](DU_1989_163.md) Z2 | Fikcja zaniechania prac biegnie także wtedy, gdy wykonawca kwestionuje negatywny wynik weryfikacji, a ustawa nie określa skutku uwzględnienia jego stanowiska |
+| średnia | [DU/1989/163](DU_1989_163.md) Z3 | Art. 12c ust. 1 pkt 2 odsyła do uchylonego art. 2 ust. 2 ustawy o informatyzacji |
 | średnia | [DU/1989/106](DU_1989_106.md) Z2 | Związek skreślony z rejestru ma się zlikwidować dopiero po skreśleniu, choć majątek przechodzi wtedy na Skarb Państwa |
+| średnia | [DU/1985/91](DU_1985_91.md) Z1 | Prawo pierwszeństwa pozwala obejść sądowy zakaz ubiegania się o obwód rybacki |
+| średnia | [DU/1985/91](DU_1985_91.md) Z2 | Zawieszenie uprawnienia do gospodarki rybackiej z mocy prawa nie ma określonego końca |
+| średnia | [DU/1985/91](DU_1985_91.md) Z3 | Warunki przejęcia umowy przez następcę prawnego odsyłają do nieistniejących przepisów wykonawczych i do „skazania” za wykroczenie |
+| średnia | [DU/1985/91](DU_1985_91.md) Z4 | Przepis karny o przegradzaniu łożyska nie pasuje do zezwoleń z art. 17a, a ustawianie sieci na szlaku żeglownym bez zezwolenia nie ma sankcji |
 | średnia | [DU/1985/60](DU_1985_60.md) Z1 | Termin w art. 24n ust. 2a działa odwrotnie: czytany dosłownie, wyklucza świeże szkolenie audytora |
 | średnia | [DU/1985/60](DU_1985_60.md) Z3 | W jednym artykule występują dwa terminy: „obszar zabudowany” i niezdefiniowany „teren zabudowy” |
 | średnia | [DU/1985/60](DU_1985_60.md) Z4 | Sprzeciw na usunięcie danych z rejestru opłaty elektronicznej nie ma terminu rozpatrzenia ani formy rozstrzygnięcia |
