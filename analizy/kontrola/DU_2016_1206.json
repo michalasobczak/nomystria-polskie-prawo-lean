@@ -1,0 +1,158 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2016/1206",
+ "tytul": "Ustawa z dnia 6 lipca 2016 r. o aktywizacji przemysłu okrętowego i przemysłów komplementarnych",
+ "raport": "analizy/DU_2016_1206.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2016_1206.md": "2a17c2cc245e4bc939dc284a1e028bce7eec6440c95d43e112324cb9c1905684",
+  "dane/ustawy/2016/2016-1206-o-aktywizacji-przemyslu-okretowego-i-przemyslow-komplementarnych.md": "ba5c659d35c238a06c6d4583ebdadb3db68203c279d71f0650bea00961990752",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2016_1206.json": "e4e02d36738ac8a2665b1a673ed42295a7f96a8ba68ff6422203ae987a084448"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest w tekście, ale jej skutek zależy od decyzji Komisji. Art. 4 ust. 1 pkt 2 obejmuje statki wyłącznie śródlądowe, a art. 4 ust. 3 pkt 2 wymaga dokumentów wydanych na podstawie ustawy o bezpieczeństwie morskim, która według art. 3 takich statków nie obejmuje. Zarzut co do definicji z art. 2 ust. 1 pkt 5 jest słabszy: uznana organizacja to określony podmiot i może nadzorować także barkę. Pominięcie statków bez takiego nadzoru może być celowe. Wykładnia celowościowa pozwala przyjąć świadectwo klasy barki, ale organ może trzymać się słów „wydane na podstawie”. Certyfikat służy ryczałtowi, a ten można wybrać tylko w okresie obowiązywania pozytywnej decyzji Komisji (art. 15). Bez niej usterka jest martwa i drobna, a z nią warta rozpatrzenia.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała sprzeczność z art. 4 ust. 3 pkt 2, ale pominęła, że bez pozytywnej decyzji Komisji (art. 15) ryczałtu nie można wybrać, i nie oddzieliła słabszego zarzutu co do definicji statku.",
+   "do_sprawdzenia": "Decyzja Komisji Europejskiej w sprawie zgodności zryczałtowanego podatku z ustawy z 6 lipca 2016 r. z rynkiem wewnętrznym: czy jest pozytywna, czy obowiązuje i czy obejmuje statki wyłącznie śródlądowe. Pomocniczo rozporządzenie z art. 4 ust. 8 pkt 2 (wzór certyfikatu dla statków śródlądowych).",
+   "cytaty": [
+    {
+     "tekst": "w przypadku statku przeznaczonego wyłącznie do żeglugi śródlądowej",
+     "akt": "DU/2016/1206",
+     "jednostka": "art. 4 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "dokumenty uznanej organizacji wydane na podstawie ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim",
+     "akt": "DU/2016/1206",
+     "jednostka": "art. 4 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do statków żeglugi śródlądowej uprawiających żeglugę na wodach morskich",
+     "akt": "DU/2011/1368",
+     "jednostka": "art. 3 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wyboru opodatkowania zryczałtowanym podatkiem można dokonać w okresie obowiązywania pozytywnej decyzji Komisji Europejskiej o zgodności zryczałtowanego podatku z rynkiem wewnętrznym.",
+     "akt": "DU/2016/1206",
+     "jednostka": "art. 15",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Statek wyłącznie śródlądowy nie może spełnić wymogów definicji ani warunku wydania certyfikatu zakończenia budowy",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168 art. 219 (forma odmowy wydania certyfikatu); DU/1997/926 art. 2a (wątpliwości na korzyść podatnika)",
+   "uzasadnienie": "Luka jest rzeczywista, ale jej znaczenie zależy od decyzji Komisji. Art. 5 ust. 4 i 5 wiążą powrót do PIT lub CIT i koniec ochrony przed zaległością z „nieuzyskaniem certyfikatu”. Ustawa nie mówi, o który certyfikat chodzi, do kiedy trzeba złożyć wniosek ani co się dzieje, gdy wniosku nie ma. Art. 219 KPA reguluje tylko formę odmowy. Art. 2a Ordynacji nakazuje rozstrzygać wątpliwości na korzyść podatnika, ale nie wyznacza daty. Nie broni się zarzut różnego początku okresu: oświadczenie składa się w pierwszym miesiącu roku podatkowego (art. 7 ust. 3), więc oba przepisy wskazują zwykle ten sam miesiąc. Spór powstanie tylko wtedy, gdy ryczałt można było wybrać (art. 15). Bez pozytywnej decyzji Komisji usterka jest martwa.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła lukę, ale pominęła warunek z art. 15 i art. 2a Ordynacji podatkowej oraz niesłusznie uznała za istotną różnicę w opisie początku okresu.",
+   "do_sprawdzenia": "Decyzja Komisji Europejskiej w sprawie zgodności zryczałtowanego podatku z ustawy z 6 lipca 2016 r. z rynkiem wewnętrznym: czy jest pozytywna i od kiedy, a więc czy ktokolwiek mógł wybrać ryczałt. Jeśli tak, także interpretacje podatkowe i orzeczenia sądów administracyjnych do art. 5 ust. 4 i 5.",
+   "cytaty": [
+    {
+     "tekst": "W przypadku nieuzyskania certyfikatu, o którym mowa w art. 4 ust. 1, przychód należny, o którym mowa w ust. 1, podlega opodatkowaniu zgodnie z przepisami o podatku dochodowym od osób fizycznych albo podatku dochodowym od osób prawnych",
+     "akt": "DU/2016/1206",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Oświadczenie składa się w terminie do 20. dnia pierwszego miesiąca pierwszego roku podatkowego",
+     "akt": "DU/2016/1206",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odmowa wydania zaświadczenia bądź zaświadczenia o treści żądanej przez osobę ubiegającą się o nie następuje w drodze postanowienia, na które służy zażalenie.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 219",
+     "zgodny": true
+    },
+    {
+     "tekst": "Niedające się usunąć wątpliwości co do treści przepisów prawa podatkowego rozstrzyga się na korzyść podatnika.",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wyboru opodatkowania zryczałtowanym podatkiem można dokonać w okresie obowiązywania pozytywnej decyzji Komisji Europejskiej",
+     "akt": "DU/2016/1206",
+     "jednostka": "art. 15",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, kiedy następuje „nieuzyskanie certyfikatu”, od którego zależą skutki z art. 5 ust. 4 i 5",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "NIEROZSTRZYGNIETE",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2004/1291 art. 6 ust. 2 (pomoc z mocy samej ustawy tylko w ramach programu zatwierdzonego przez Komisję)",
+   "uzasadnienie": "Bez treści decyzji Komisji nie da się tego rozstrzygnąć. Art. 15 ogranicza w czasie tylko wybór ryczałtu, a art. 8 ust. 1 daje sztywne 3 lata, więc okres może przekroczyć ważność decyzji. Podatek tonażowy ma tu wyraźny limit (art. 10 ust. 1 tamtej ustawy). Ryzyko wzmacnia art. 2 pkt 11 ustawy o pomocy publicznej: przy uldze podatkowej bez decyzji dzień udzielenia pomocy wiąże się co do zasady z terminem deklaracji lub zeznania, a nie z wyborem formy. Decyzja Komisji może jednak obejmować cały okres 3 lat. Zarzut braku ogłoszenia jest sam w sobie drobny: podatnik może ustalić stan decyzji u organu lub w źródłach unijnych, choć art. 38 ust. 3 wyłącza przy takich ulgach obowiązek pisemnej informacji.",
+   "uwaga_do_kontroli": "Werdykt „niepewne” jest słuszny, ale kontrola pominęła krajową ustawę o pomocy publicznej (art. 2 pkt 11, art. 6 ust. 2 i art. 38 ust. 3), która wpływa na ocenę obu części zarzutu.",
+   "do_sprawdzenia": "Decyzja Komisji Europejskiej w sprawie zgodności zryczałtowanego podatku z ustawy z 6 lipca 2016 r. z rynkiem wewnętrznym (rejestr pomocy państwa Komisji, Dz. Urz. UE): czy jest pozytywna, na jaki okres i czy obejmuje lata podatkowe po jej wygaśnięciu, jeśli wyboru dokonano wcześniej. Także rozporządzenie Rady (UE) 2015/1589 w zakresie zwrotu pomocy i publikacji decyzji.",
+   "cytaty": [
+    {
+     "tekst": "Okres opodatkowania przedsiębiorcy okrętowego zryczałtowanym podatkiem wynosi 3 kolejne lata podatkowe.",
+     "akt": "DU/2016/1206",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wyboru opodatkowania zryczałtowanym podatkiem można dokonać w okresie obowiązywania pozytywnej decyzji Komisji Europejskiej o zgodności zryczałtowanego podatku z rynkiem wewnętrznym.",
+     "akt": "DU/2016/1206",
+     "jednostka": "art. 15",
+     "zgodny": true
+    },
+    {
+     "tekst": "niedłuższy niż okres obowiązywania pozytywnej decyzji Komisji Europejskiej o zgodności podatku tonażowego z rynkiem wewnętrznym",
+     "akt": "DU/2006/1353",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "może być udzielana, jeżeli akt normatywny jest programem pomocowym zatwierdzonym przez Komisję zgodnie z art. 108 TFUE",
+     "akt": "DU/2004/1291",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisów ust. 1 i 2 nie stosuje się w przypadku pomocy w formie ulgi podatkowej",
+     "akt": "DU/2004/1291",
+     "jednostka": "art. 38 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Okres opodatkowania może trwać dłużej niż decyzja Komisji Europejskiej, a jej wydanie i okres obowiązywania nie są nigdzie ogłaszane",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.895,
+ "proby": 1
+}

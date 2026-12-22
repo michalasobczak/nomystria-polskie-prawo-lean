@@ -1,0 +1,169 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/478",
+ "tytul": "Ustawa z dnia 20 lutego 2015 r. o odnawialnych źródłach energii",
+ "raport": "analizy/DU_2015_478.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_478.md": "09d9c8f18198764ceeec4eb88cf919dea0f829982453bf0b1a8fc460a087f96a",
+  "dane/ustawy/2015/2015-0478-o-odnawialnych-zrodlach-energii.md": "ee78ab028fb763898564ccb7dde5da36532d0dee575c675f27ba1b321d603513",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_478.json": "6d063641cec77787e187e364737cac2d1430c5f83d1b8a793b893fc3947003c3"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 35 § 5, art. 36 i art. 37 § 1 pkt 2",
+   "uzasadnienie": "Usterka jest, ale skutek jest mały. Art. 160n ust. 11 liczy 6 miesięcy od wniesienia sprzeciwu, a postępowanie wszczyna dopiero wniosek inwestora (art. 73 ust. 1 ustawy ooś). Późny wniosek może więc zastać termin w dużej części zużyty. Przekroczenie terminu nie odbiera jednak organowi kompetencji ani inwestorowi prawa do decyzji. Przed złożeniem wniosku nie ma sprawy, w której organ mógłby być bezczynny. Czekanie na wniosek to przyczyna niezależna od organu (art. 35 § 5 KPA), a termin można przedłużyć o kolejne 6 miesięcy (ust. 12). Inwestora chroni też ponaglenie na przewlekłość (art. 37 § 1 pkt 2 KPA). Inwestor, który złoży wniosek szybko, dostaje termin działający zgodnie z celem przepisu. Początek terminu warto doprecyzować przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisała rozbieżność, ale zawyżyła wagę: zbyt łatwo odrzuciła art. 35 § 5 KPA i nie wskazała, co ktokolwiek traci po upływie terminu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Decyzję o środowiskowych uwarunkowaniach, o której mowa w ust. 10, wydaje się w terminie 6 miesięcy od dnia wniesienia sprzeciwu, o którym mowa w ust. 9 pkt 2.",
+     "akt": "DU/2015/478",
+     "jednostka": "art. 160n ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "W szczególnie uzasadnionych przypadkach termin, o którym mowa w ust. 11, może być przedłużony o okres nie dłuższy niż kolejne 6 miesięcy.",
+     "akt": "DU/2015/478",
+     "jednostka": "art. 160n ust. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "Postępowanie w sprawie wydania decyzji o środowiskowych uwarunkowaniach wszczyna się na wniosek podmiotu planującego podjęcie realizacji przedsięwzięcia.",
+     "akt": "DU/2008/1227",
+     "jednostka": "art. 73 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "okresów opóźnień spowodowanych z winy strony albo przyczyn niezależnych od organu",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 35 § 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na wydanie decyzji o środowiskowych uwarunkowaniach po sprzeciwie RDOŚ biegnie, zanim można wszcząć postępowanie",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "PPSA (DU/2002/1270) art. 53 § 1",
+   "uzasadnienie": "Błąd redakcyjny jest oczywisty, ale wykładnia daje jeden rozsądny wynik. Art. 156 ust. 3 dotyczy sprawy, w której Komitet uwzględnił odwołanie, a mimo to liczy termin od zawiadomienia o jego oddaleniu. Końcówkę wyraźnie powtórzono za ust. 2. Przepis wprost przyznaje skargę na podtrzymanie odmowy lub cofnięcia i daje na nią 30 dni. Jedynym doręczeniem, od którego termin może sensownie biec, jest zawiadomienie Prezesa UDT o podtrzymaniu. Tak samo stanowi reguła ogólna: 30 dni od doręczenia rozstrzygnięcia (art. 53 § 1 PPSA). Odczytanie dosłowne nie skraca terminu, bo wskazane w nim zdarzenie w tej ścieżce nie występuje. Kto wniesie skargę w 30 dni od zawiadomienia, nie ryzykuje jej odrzucenia. Do poprawienia przy okazji.",
+   "uwaga_do_kontroli": "Kontrola słusznie dostrzegła błąd, ale uznała go za istotny, choć sama wskazała wykładnię, która usuwa ryzyko dla strony działającej w 30 dni od zawiadomienia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "osobie lub podmiotowi przysługuje skarga do sądu administracyjnego, którą wnosi się za pośrednictwem Prezesa UDT, w terminie 30 dni od dnia doręczenia zawiadomienia o oddaleniu odwołania",
+     "akt": "DU/2015/478",
+     "jednostka": "art. 156 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "stwierdza zasadność odwołania i przekazuje sprawę Prezesowi UDT do ponownego rozpoznania albo",
+     "akt": "DU/2015/478",
+     "jednostka": "art. 156 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skargę wnosi się w terminie trzydziestu dni od dnia doręczenia skarżącemu rozstrzygnięcia w sprawie",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 53 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin skargi na podtrzymaną po ponownym rozpoznaniu odmowę lub cofnięcie liczony od zdarzenia, które w tej ścieżce nie występuje",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna. Art. 168 pkt 6a przewiduje karę dla sprzedawcy, który nie rozlicza prosumenta według art. 4 ust. 1, a art. 169 ust. 1 pkt 1 każe ją wymierzać Prezesowi URE. Art. 170 nie podaje jednak ani kwoty, ani granic tej kary. Ust. 3 wymienia tylko pkt 6 i 8, a ustawa punkty z literą wymienia osobno (9a, 11a, 11b, 14a, 16a). Art. 174 ust. 1 i art. 189d KPA zawierają jedynie wskazówki wymiaru. Luki nie można wypełnić analogią na niekorzyść karanego. Kara jest więc łatwa do podważenia w sądzie albo martwa, a prosument traci ochronę publicznoprawną. Pozostaje mu droga cywilna, dlatego waga jest średnia. Wybór górnej granicy należy do ustawodawcy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "będąc sprzedawcą, o którym mowa w art. 40 ust. 1a, nie dokonuje rozliczenia, o którym mowa w art. 4 ust. 1;",
+     "akt": "DU/2015/478",
+     "jednostka": "art. 168 pkt 6a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wysokość kary pieniężnej wymierzonej w przypadkach określonych w art. 168 pkt 1–5, 7, 9a, 10, 11a oraz 25 nie może być wyższa niż 15 % przychodu ukaranego podmiotu",
+     "akt": "DU/2015/478",
+     "jednostka": "art. 170 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wysokość kary pieniężnej wymierzonej w przypadkach określonych w art. 168 pkt 6 i 8 nie może być wyższa niż 15 % przychodu ukaranego podmiotu",
+     "akt": "DU/2015/478",
+     "jednostka": "art. 170 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "uwzględnia zakres naruszeń, powtarzalność naruszeń lub korzyści finansowe możliwe do uzyskania z tytułu naruszenia",
+     "akt": "DU/2015/478",
+     "jednostka": "art. 174 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kara pieniężna za niedokonanie rozliczenia prosumenta (art. 168 pkt 6a) nie ma określonej wysokości",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale czysto porządkowa. Art. 76 ust. 4 i 5 odsyłają do art. 75 ust. 5 pkt 5, który jest uchylony. Sąsiednie art. 75 ust. 6 i art. 76 ust. 3a odsyłają już tylko do pkt 1 i 2. Martwa część odesłania niczego nie zmienia: ważność zaświadczenia nadal ograniczają 12 miesięcy oraz ważność dokumentów z pkt 1 i 2. U wytwórców zagranicznych (art. 76 ust. 5) działa ograniczenie wynikające z umowy z art. 73 ust. 10 pkt 1, bo dokumentów z art. 75 ust. 5 nie składają (art. 75 ust. 7). Nikt nie traci prawa ani terminu. Do poprawienia przy najbliższej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Termin nie może być dłuższy niż termin ważności dokumentów, o których mowa w art. 75 ust. 5 pkt 1, 2 i 5.",
+     "akt": "DU/2015/478",
+     "jednostka": "art. 76 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Okres ważności dokumentów, o których mowa w ust. 5 pkt 1 i 2, w dniu ich złożenia nie może być krótszy niż 6 miesięcy.",
+     "akt": "DU/2015/478",
+     "jednostka": "art. 75 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do uchylonego art. 75 ust. 5 pkt 5 przy ustalaniu ważności zaświadczenia o dopuszczeniu do aukcji",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.868,
+ "proby": 1
+}

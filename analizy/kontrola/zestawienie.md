@@ -2,47 +2,47 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 266. Ocenione problemy: 1166.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1151.
+- Ustawy z wynikiem: 276. Ocenione problemy: 1201.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1186.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 670 | 57% |
-| drobna | 456 | 39% |
-| sprawdzić poza korpusem | 14 | 1% |
-| odrzucić | 26 | 2% |
+| rozpatrzyć | 687 | 57% |
+| drobna | 468 | 39% |
+| sprawdzić poza korpusem | 18 | 1% |
+| odrzucić | 28 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 221 | 989 | 547 (55%) | 413 (42%) | 9 (1%) | 20 (2%) |
+| Claude Opus 5.6 | 230 | 1021 | 562 (55%) | 425 (42%) | 12 (1%) | 22 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 28 | 109 | 80 (73%) | 28 (26%) | 1 (1%) | 0 (0%) |
+| Mistral Large 4 | 29 | 112 | 82 (73%) | 28 (25%) | 2 (2%) | 0 (0%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 669 |
-| mala waga | 361 |
-| rozwiazuje wykladnia | 100 |
-| zalezy od innego aktu | 14 |
-| pokryte innym przepisem | 9 |
+| realny skutek | 686 |
+| mala waga | 369 |
+| rozwiazuje wykladnia | 103 |
+| zalezy od innego aktu | 18 |
+| pokryte innym przepisem | 11 |
 | bledne odczytanie | 5 |
+| przepis wygasly | 4 |
 | celowy wybor ustawodawcy | 4 |
-| przepis wygasly | 3 |
 | blad konwersji | 1 |
 
 ## Kontrola pierwszej kontroli (Gemini)
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 552 |
-| trafna | 426 |
-| nietrafna | 188 |
+| powierzchowna | 569 |
+| trafna | 436 |
+| nietrafna | 196 |
 
-## Problemy do rozpatrzenia (670)
+## Problemy do rozpatrzenia (687)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -200,6 +200,9 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2018/305](DU_2018_305.md) Z1 | Limit dwóch niedziel przed Wigilią nie ma adresata ani sankcji |
 | średnia | [DU/2018/305](DU_2018_305.md) Z2 | Zakaz nieodpłatnego powierzania pracy (art. 4) nie ma sankcji |
 | średnia | [DU/2018/305](DU_2018_305.md) Z3 | Test „40 % przychodu ze sprzedaży detalicznej” nie działa dla placówek pocztowych |
+| średnia | [DU/2017/1086](DU_2017_1086.md) Z2 | Zajęcie z art. 23 nie wygasa, gdy upadają podstawy ochrony zagranicznego dobra kultury |
+| średnia | [DU/2017/1051](DU_2017_1051.md) Z1 | Kto kieruje Agencją i Laboratorium po upływie kadencji dyrektora, gdy nie powołano następcy |
+| średnia | [DU/2017/1051](DU_2017_1051.md) Z2 | Brak reguły ciągłości Panelu Dyscyplinarnego po upływie kadencji, w tym dla spraw w toku |
 | średnia | [DU/2017/730](DU_2017_730.md) Z1 | Brak wyboru nowego zarządu prowadzi do rozwiązania zgromadzenia, którego nie da się wybrać ponownie |
 | średnia | [DU/2017/730](DU_2017_730.md) Z3 | Art. 13 po nowelizacji obejmuje „związek jednostek samorządu terytorialnego”, ale skutki przeniesienia opisuje tylko dla „związku międzygminnego” |
 | średnia | [DU/2017/718](DU_2017_718.md) Z1 | Stwierdzenie nieważności decyzji reprywatyzacyjnej nie uruchamia przywrócenia posiadania lokatorom ani przejęcia zarządu przez gminę |
@@ -223,6 +226,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2016/961](DU_2016_961.md) Z5 | Obowiązki inwestora z art. 6g nie mają organu kontroli ani sankcji |
 | średnia | [DU/2016/904](DU_2016_904.md) Z1 | Decyzja starosty nie ustanawia służebności, tylko zobowiązuje do jej ustanowienia, a ustawa nie mówi, jak tę decyzję wykonać |
 | średnia | [DU/2016/904](DU_2016_904.md) Z3 | Ustawa nie wskazuje, który „organ odpowiedzialny za bezpieczeństwo i porządek publiczny” może nałożyć obowiązek na operatora ani w jakiej formie |
+| średnia | [DU/2016/868](DU_2016_868.md) Z1 | Sankcja za naruszenie art. 25c nie obejmuje adresata tego obowiązku |
+| średnia | [DU/2016/868](DU_2016_868.md) Z2 | Art. 27 ust. 2 wiąże karę ze „stwierdzeniem przez PIP”, a nie z zachowaniem sprawcy, i wskazuje sprawcę, który po takim stwierdzeniu wypada z definicji |
 | średnia | [DU/2016/862](DU_2016_862.md) Z2 | Zakaz wzywania na wysłuchanie „osób, o których mowa w art. 180 KPK” wyklucza praktycznie wszystkich profesjonalistów, których działania analiza ma ocenić |
 | średnia | [DU/2016/862](DU_2016_862.md) Z3 | Nie wiadomo, czy osoby wpisane do Rejestru przez Państwową Komisję mają karnie sankcjonowany obowiązek zgłaszania adresu pobytu |
 | średnia | [DU/2016/862](DU_2016_862.md) Z4 | Kontrola z art. 22x nie obejmuje wyraźnie obowiązków z art. 22c, w tym obowiązku hoteli i podmiotów turystycznych |
@@ -230,10 +235,19 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2016/831](DU_2016_831.md) Z4 | Górna granica kar z art. 39 ust. 1 pkt 1–5 nie obejmuje części adresatów tych kar |
 | średnia | [DU/2016/831](DU_2016_831.md) Z5 | Oświadczenie z art. 16 ust. 5 nie odpowiada przesłankom opłaty zastępczej z art. 11 ust. 3 |
 | średnia | [DU/2016/831](DU_2016_831.md) Z6 | Kontrola oświadczenia o pomocy publicznej przeprowadzona po wydaniu świadectwa nie ma skutku |
+| średnia | [DU/2016/64](DU_2016_64.md) Z2 | Brak terminu na opinię Rady Interesariuszy w procedurze z terminem dla ministra |
+| średnia | [DU/2016/64](DU_2016_64.md) Z5 | Oświadczenie składane pod rygorem odpowiedzialności karnej dotyczy innego wniosku niż wniosek o wpis na listę |
+| średnia | [DU/2016/64](DU_2016_64.md) Z6 | Kwartalna opłata instytucji certyfikującej bez terminu płatności i bez wskazania organu |
 | średnia | [DU/2015/1925](DU_2015_1925.md) Z2 | Zwrot „nienależnego wsparcia” obejmuje całą przyznaną kwotę, choć nienależna jest tylko część wypłacona po zdarzeniu |
+| średnia | [DU/2015/1844](DU_2015_1844.md) Z1 | Brak podstawy do zablokowania aktywów i ustanowienia zarządu majątkiem krajowego zakładu reasekuracji po cofnięciu mu zezwolenia |
+| średnia | [DU/2015/1844](DU_2015_1844.md) Z2 | Obowiązek powiadomienia i ogłoszenia, obwarowany sankcją karną, odsyła do przepisów, które nie opisują „okoliczności” |
+| średnia | [DU/2015/1844](DU_2015_1844.md) Z3 | Sprzeciw kuratora może przyjść po wykonaniu uchwały, a kurator nie musi się o niej dowiedzieć |
 | średnia | [DU/2015/1688](DU_2015_1688.md) Z2 | Brak terminu i reguły kwotowej zwrotu nadwyżki zabezpieczenia (art. 33 ust. 4 i 7) |
 | średnia | [DU/2015/1688](DU_2015_1688.md) Z3 | Brak terminu wpłaty środków na kampanie edukacyjne przez wprowadzającego sprzęt (art. 15 ust. 3 pkt 2) |
 | średnia | [DU/2015/1688](DU_2015_1688.md) Z4 | Zwolnienie z art. 2 ust. 3 zależy od skorzystania ze zwolnienia z opłaty, która przy tym zwolnieniu nie powstaje |
+| średnia | [DU/2015/1569](DU_2015_1569.md) Z1 | Wykroczenia z art. 112 i art. 114 ust. 2 nie obejmują osób działających w imieniu armatora, więc wobec armatorów będących osobami prawnymi nie da się ich stosować |
+| średnia | [DU/2015/1569](DU_2015_1569.md) Z2 | Brak właściwego organu odwoławczego od świadectwa zdrowia, gdy marynarza nie skierował armator mający siedzibę w Polsce, oraz brak odwołania dla praktykantów-studentów |
+| średnia | [DU/2015/1569](DU_2015_1569.md) Z3 | Procedura protestu od odrzucenia sprzeciwu wobec kary porządkowej nie ma możliwego rozstrzygnięcia pozytywnego, terminu, który na pewno zacznie biec, ani reguły na brak związku zawodowego |
 | średnia | [DU/2015/1513](DU_2015_1513.md) Z3 | Reguły dotyczące dnia zastosowania zagranicznego wskaźnika bufora antycyklicznego obejmują tylko wskaźniki powyżej 2,5 % |
 | średnia | [DU/2015/1513](DU_2015_1513.md) Z4 | Upoważnienie w art. 64 ust. 2 zawiera wytyczne dotyczące innego instrumentu i pokrywa się z art. 63 |
 | średnia | [DU/2015/1348](DU_2015_1348.md) Z1 | Brak zastępstwa Rzecznika w razie wakatu lub niemożności pełnienia funkcji |
@@ -244,6 +258,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2015/1272](DU_2015_1272.md) Z4 | Brak określonego skutku upływu terminu na zgłoszenie sprzeciwu i brak rozstrzygnięcia „braku sprzeciwu” po pełnym postępowaniu |
 | średnia | [DU/2015/1272](DU_2015_1272.md) Z5 | Znamię „danych udostępnianych na podstawie ustawy” w przepisach karnych nie ma odpowiednika w ustawie |
 | średnia | [DU/2015/1240](DU_2015_1240.md) Z2 | Utrata reprezentatywności przez organizację nie wywołuje skutku dla członkostwa jej przedstawicieli w Radzie i w WRDS |
+| średnia | [DU/2015/478](DU_2015_478.md) Z3 | Kara pieniężna za niedokonanie rozliczenia prosumenta (art. 168 pkt 6a) nie ma określonej wysokości |
 | średnia | [DU/2015/378](DU_2015_378.md) Z1 | Pozostawienie sprzeciwu bez rozpatrzenia nie podlega kontroli sądowej i nie poprzedza go wezwanie do uzupełnienia |
 | średnia | [DU/2015/378](DU_2015_378.md) Z2 | Wstrzymanie zawierania umów (art. 22l ust. 2) nie ma zdarzenia końcowego w większości możliwych wyników protestu |
 | średnia | [DU/2015/378](DU_2015_378.md) Z3 | Brak trybu na wypadek, gdy LGD nie zweryfikuje protestu ani nie przekaże go zarządowi województwa |
@@ -376,6 +391,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2007/859](DU_2007_859.md) Z1 | Przepis karny w art. 31 ust. 2 wskazuje jako sprawcę wykroczenia jednostkę organizacyjną, której nie da się ukarać w trybie, do którego odsyła ust. 3 |
 | średnia | [DU/2007/859](DU_2007_859.md) Z2 | Przy wywozie art. 6 ust. 4 wymaga od zagranicznego odbiorcy polskich dokumentów (polskich zezwoleń, wpisu do KRS lub CEIDG), których nie może on uzyskać |
 | średnia | [DU/2007/859](DU_2007_859.md) Z3 | Kara z art. 32 ust. 1 używa terminu „odbiorca odpadów przemieszczanych nielegalnie”, który różni się od definicji legalnej z domniemaniem w art. 2 ust. 1 pkt 4 |
+| średnia | [DU/2007/849](DU_2007_849.md) Z1 | Inne ustawy wymagają zaświadczenia lub badania lekarza sądowego poza zakresem ustawy o lekarzu sądowym |
+| średnia | [DU/2007/849](DU_2007_849.md) Z2 | Brak trybu zastępczego, gdy na danym obszarze nie ma dostępnego lekarza sądowego albo uczestnik przebywa za granicą |
 | średnia | [DU/2007/590](DU_2007_590.md) Z1 | Brak trybu wykreślenia i aktualizacji wpisu w wykazie infrastruktury krytycznej |
 | średnia | [DU/2007/590](DU_2007_590.md) Z2 | Obowiązek dostawcy krytycznego bez terminu, formy i mechanizmu powiadomienia o statusie |
 | średnia | [DU/2007/493](DU_2007_493.md) Z1 | Wyłączenie ze szkody w wodach odsyła do uchylonego Prawa wodnego z 2001 r. |

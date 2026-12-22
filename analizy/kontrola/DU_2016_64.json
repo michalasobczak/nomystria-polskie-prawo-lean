@@ -1,0 +1,257 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2016/64",
+ "tytul": "Ustawa z dnia 22 grudnia 2015 r. o Zintegrowanym Systemie Kwalifikacji",
+ "raport": "analizy/DU_2016_64.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2016_64.md": "01a5393bc2af1bc7ee634064ee34dd7216b16878dfa1a3ec96706a7335f0d933",
+  "dane/ustawy/2016/2016-0064-o-zintegrowanym-systemie-kwalifikacji.md": "b774b390621b7e546f84cc5e0519063cc597cd74d1e02335366bc322a4f12c9b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2016_64.json": "0a82e8bdb730fd62f195e4164f5e998d89218ba60ef0f100861732a94507d643"
+ },
+ "znaleziska": 6,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2016/64 art. 26 i art. 29 ust. 1",
+   "uzasadnienie": "Usterka redakcyjna, bez realnej blokady. Art. 41 ust. 1 pkt 1 czytany łącznie z art. 61 daje błędne koło, ale takie odczytanie pozbawiałoby sensu cały rozdział 4: żadna kwalifikacja nie mogłaby zyskać pierwszej instytucji. Art. 26 każe ogłosić możliwość składania wniosków zaraz po włączeniu kwalifikacji, więc pkt 2 obejmuje pierwszy wniosek, a pkt 1 kolejne. To jedyny rozsądny wynik wykładni. Ryzyko nadania uprawnienia dla kwalifikacji archiwalnej jest teoretyczne: art. 29 ust. 1 wygasza wszystkie uprawnienia do jej certyfikowania, więc nadanie nowego byłoby sprzeczne z celem przepisu. Nikt nie traci prawa ani terminu. Brak spójnika i zbędny pkt 1 warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała sprawę za istotną, choć art. 26 prowadzi do jednej rozsądnej wykładni, a skutek dla kwalifikacji archiwalnych jest tylko teoretyczny.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w odniesieniu do której na portalu Zintegrowanego Systemu Kwalifikacji została ogłoszona informacja, o której mowa w art. 26.",
+     "akt": "DU/2016/64",
+     "jednostka": "art. 41 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "minister właściwy publikuje na portalu Zintegrowanego Systemu Kwalifikacji informację o możliwości składania wniosków o nadanie uprawnienia do certyfikowania danej kwalifikacji wolnorynkowej lub kwalifikacji sektorowej.",
+     "akt": "DU/2016/64",
+     "jednostka": "art. 26",
+     "zgodny": true
+    },
+    {
+     "tekst": "skutkuje wygaśnięciem z mocy prawa uprawnień instytucji certyfikujących do certyfikowania tej kwalifikacji",
+     "akt": "DU/2016/64",
+     "jednostka": "art. 29 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Błędne koło między warunkiem nadania uprawnienia do certyfikowania a definicją kwalifikacji „funkcjonującej”",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Po pozytywnej opinii ekspertów minister musi przedłożyć rekomendację Radzie Interesariuszy (art. 21a ust. 1), a negatywna opinia Rady zawraca sprawę do zespołu (ust. 5 i 6). Ustawa nie daje Radzie terminu ani nie określa skutku milczenia. Termin z art. 24 wiąże tylko ministra, który nie kieruje Radą, bo działa ona przy ministrze koordynatorze (art. 90). Ponaglenie z KPA nie działa: art. 81 pomija art. 14–25, a art. 36 ust. 2 odsyła tylko do art. 24 i 25 KPA. Regulamin z art. 96 może usprawnić prace, ale nie zwolni ministra z ustawowego etapu. Wnioskodawca, który zapłacił 2000 zł, może więc czekać bez pewnego środka przyspieszenia. Waga jest średnia, bo chodzi o opóźnienie, a nie utratę prawa.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "jest pozytywna minister właściwy przedkłada rekomendację, o której mowa w art. 21 ust. 1 pkt 2, do opinii Rady Interesariuszy.",
+     "akt": "DU/2016/64",
+     "jednostka": "art. 21a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada Interesariuszy sporządza opinię i przekazuje ją ministrowi koordynatorowi Zintegrowanego Systemu Kwalifikacji.",
+     "akt": "DU/2016/64",
+     "jednostka": "art. 21a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie czterech miesięcy od dnia otrzymania poprawnego formalnie wniosku zgodnie z art. 18 ust. 6. Termin może być jednokrotnie przedłużony o cztery miesiące.",
+     "akt": "DU/2016/64",
+     "jednostka": "art. 24",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nieuregulowanych w ustawie w zakresie art. 41–45, art. 51–58, art. 74 i art. 80 stosuje się odpowiednio przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.",
+     "akt": "DU/2016/64",
+     "jednostka": "art. 81",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu na opinię Rady Interesariuszy w procedurze z terminem dla ministra",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2016/64 art. 59 ust. 1 w zw. z art. 50 ust. 1",
+   "uzasadnienie": "Obowiązek wskazania następcy istnieje, brakuje tylko wyraźnego terminu. Art. 59 ust. 1 wiąże wskazanie podmiotu ze stanem: decyzja o uprawnieniu jest ostateczna. Ten stan trwa także po wypowiedzeniu lub upływie umowy. Art. 50 ust. 1 wymaga, by certyfikowanie było objęte systemem zapewniania jakości, a jego częścią jest system zewnętrzny (art. 50 ust. 2 pkt 1). Wniosek a contrario z art. 72 ust. 2 i art. 74 ust. 3 dawałby wynik sprzeczny z tą zasadą; przepisy te same odsyłają do art. 59 ust. 1 i dodają głównie słowo „niezwłocznie”. Przy wypowiedzeniu przez podmiot minister ma trzy miesiące na znalezienie następcy (art. 60 ust. 3). Krótka przerwa nie odbiera nikomu prawa, a nadzór i kontrola ministra trwają (art. 75 i 79). Ujednolicenie terminu wystarczy zrobić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola słusznie obniżyła wagę, ale widzi w art. 59 ust. 1 w zw. z art. 50 ust. 1 tylko możliwość wskazania następcy, a nie trwający obowiązek, i mimo to uznaje sprawę za istotną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "jest ostateczna, minister właściwy wskazuje z listy podmiot zewnętrznego zapewniania jakości, któremu powierza wobec tej instytucji certyfikującej funkcję zewnętrznego zapewniania jakości",
+     "akt": "DU/2016/64",
+     "jednostka": "art. 59 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Walidacja i certyfikowanie prowadzone przez instytucję certyfikującą są objęte systemem zapewniania jakości.",
+     "akt": "DU/2016/64",
+     "jednostka": "art. 50 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "z ważnych powodów z zachowaniem trzymiesięcznego terminu wypowiedzenia.",
+     "akt": "DU/2016/64",
+     "jednostka": "art. 60 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak obowiązku wskazania nowego podmiotu zewnętrznego zapewniania jakości po rozwiązaniu umowy w trybie wypowiedzenia",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168 art. 65 § 1 w zw. z DU/2016/64 art. 81",
+   "uzasadnienie": "Niespójność jest rzeczywista, ale niegroźna. Art. 54 ust. 5 i art. 56 ust. 4 mówią o „ministrze właściwym”, a pozostałe przepisy o ministrze koordynatorze: prowadzi on listę (art. 51 ust. 2), ogłasza nabór (art. 53 ust. 1), otrzymuje poprawny wniosek (art. 56 ust. 5), powołuje komisję (art. 57 ust. 1), przedłuża wpis (art. 58 ust. 2) i skreśla z listy (art. 74 ust. 1). Organ wydający decyzję o wpisie da się więc ustalić bez poważnego sporu. Wniosek i tak składa się przez portal, a oceny formalnej dokonuje podmiot prowadzący rejestr. Jeśli wniosek z brakami trafi do innego ministra, ten przekaże go dalej na podstawie art. 65 § 1 KPA. Do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała sprzeczność i niską wagę, ale uznała sprawę za istotną, nie odnosząc się do tego, że wykładnia systemowa jednoznacznie wskazuje organ.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wniosek składa się do ministra właściwego za pośrednictwem portalu Zintegrowanego Rejestru Kwalifikacji.",
+     "akt": "DU/2016/64",
+     "jednostka": "art. 54 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Poprawny formalnie wniosek podmiot prowadzący Zintegrowany Rejestr Kwalifikacji przekazuje do ministra koordynatora Zintegrowanego Systemu Kwalifikacji.",
+     "akt": "DU/2016/64",
+     "jednostka": "art. 56 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Listę prowadzi minister koordynator Zintegrowanego Systemu Kwalifikacji.",
+     "akt": "DU/2016/64",
+     "jednostka": "art. 51 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli organ administracji publicznej, do którego podanie wniesiono, jest niewłaściwy w sprawie, niezwłocznie przekazuje je do organu właściwego",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 65 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niespójne wskazanie organu właściwego w sprawie wpisu na listę podmiotów zewnętrznego zapewniania jakości",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Do wniosku o wpis na listę podmiotów zewnętrznego zapewniania jakości ustawa każe dołączyć oświadczenie o prawdziwości danych z innego wniosku: o nadanie uprawnień do certyfikowania (art. 54 ust. 2 pkt 2 lit. c). Treść jest narzucona dosłownie i objęta rygorem karnym (art. 54 ust. 4). Art. 233 § 6 KK karze za fałszywe oświadczenie, a tu oświadczenie nie dotyczy danych faktycznie podanych. Wykładnią nie można tego naprawić na niekorzyść składającego. Pozostałe oświadczenia z pkt 2 nie obejmują kwalifikacji kadry (art. 54 ust. 1 pkt 3), czyli danych ważnych dla oceny wniosku. Wada dotyczy każdego takiego wniosku i podważa pewność co do kary. Wniosków jest zapewne niewiele, dlatego waga jest średnia, nie wysoka. Naprawa jest prosta.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisała wadę, ale przyjęła niską wagę, choć sama stwierdziła, że podanie nieprawdziwych danych o kadrze pozostaje bez sankcji karnej.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "„Oświadczam, że dane zawarte we wniosku o nadanie uprawnień do",
+     "akt": "DU/2016/64",
+     "jednostka": "art. 54 ust. 2 pkt 2 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Oświadczenia, o których mowa w ust. 2 pkt 1 i 2, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń.",
+     "akt": "DU/2016/64",
+     "jednostka": "art. 54 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "imiona i nazwiska pracowników danego podmiotu wraz z informacją o ich wykształceniu i doświadczeniu zawodowym",
+     "akt": "DU/2016/64",
+     "jednostka": "art. 54 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "stosuje się odpowiednio do osoby, która składa fałszywe oświadczenie, jeżeli przepis ustawy przewiduje możliwość odebrania oświadczenia pod rygorem odpowiedzialności karnej.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 233 § 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Oświadczenie składane pod rygorem odpowiedzialności karnej dotyczy innego wniosku niż wniosek o wpis na listę",
+   "waga_s003": "niska"
+  },
+  "Z6": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2009/1240 art. 60 pkt 7, art. 61 ust. 1 pkt 1 i art. 67 ust. 1",
+   "uzasadnienie": "Zasadna co do terminu płatności, słabsza co do organu. Art. 46 nakłada kwartalną opłatę na rzecz budżetu państwa, ale nie mówi, do kiedy ją wpłacić. Termin 20 dni roboczych z art. 65 ust. 1 dotyczy tylko przekazania informacji. Ustawa o finansach publicznych pozwala dochodzić takich należności decyzją i odsyła do działu III Ordynacji podatkowej (art. 60, 61 i 67). Przy samodzielnym obliczeniu opłaty art. 47 § 3 Ordynacji odsyła jednak do terminu z przepisów, a takiego terminu tu nie ma. Nie wiadomo więc, od kiedy powstaje zaległość i biegną odsetki. Problem wraca co kwartał u każdej instytucji certyfikującej. Organ można wywieść z art. 46 ust. 3, który wskazuje rachunek ministra koordynatora, choć warto to zapisać wprost.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała brak terminu, ale zaniżyła wagę i przeceniła spór o organ, choć art. 46 ust. 3 wskazuje na ministra koordynatora.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Instytucja certyfikująca wnosi kwartalną opłatę w wysokości 3 % przychodów z opłat za walidację i certyfikowanie",
+     "akt": "DU/2016/64",
+     "jednostka": "art. 46 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie 20 dni roboczych po zakończeniu każdego kwartału kalendarzowego jest obowiązana do przekazania podmiotowi prowadzącemu Zintegrowany Rejestr Kwalifikacji informacji o:",
+     "akt": "DU/2016/64",
+     "jednostka": "art. 65 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "za termin płatności uważa się ostatni dzień, w którym, zgodnie z przepisami prawa podatkowego, wpłata powinna nastąpić.",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 47 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "dochody pobierane przez państwowe i samorządowe jednostki budżetowe na podstawie odrębnych ustaw;",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 60 pkt 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kwartalna opłata instytucji certyfikującej bez terminu płatności i bez wskazania organu",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.3,
+ "koszt_usd": 1.338,
+ "proby": 1
+}

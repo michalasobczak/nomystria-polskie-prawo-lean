@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2016/868",
+ "tytul": "Ustawa z dnia 10 czerwca 2016 r. o delegowaniu pracowników w ramach świadczenia usług",
+ "raport": "analizy/DU_2016_868.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2016_868.md": "3a7f2139ccfb4668252e6eeb3aec0abe5ace31bb07f33dc27b980371fb360a9a",
+  "dane/ustawy/2016/2016-0868-o-delegowaniu-pracownikow-w-ramach-swiadczenia-uslug.md": "813043d7825b4d4faefd8258907492499927badfc9a9ae190396a5504155b533",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2016_868.json": "5efc91db64da766914a1ba7c8fb7cf1d553c551c0905b75d0d254c889caa5b80"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1974/141, art. 281 § 1 pkt 2a w związku z art. 29[1] § 2 i 4",
+   "uzasadnienie": "Wada jest prawdziwa: kara z art. 27 ust. 1 pkt 7 omija jedynego adresata obowiązku. Art. 25c dotyczy pracodawcy z siedzibą w Polsce (art. 3 pkt 5), a sprawcą z art. 27 ust. 1 może być tylko pracodawca z innego państwa członkowskiego (art. 3 pkt 4) lub osoba działająca w jego imieniu. Kręgu sprawców nie wolno poszerzać wykładnią na niekorzyść obwinionego (art. 42 ust. 1 Konstytucji). Kodeks pracy karze za brak informacji z art. 29[1] § 2 i 4, w tym o części świadczeń związanych z pracą za granicą. Nie obejmuje jednak wynagrodzenia należnego według prawa państwa przyjmującego ani linku do strony urzędowej. Pracownikowi zostaje odszkodowanie z art. 25f, którego musi dochodzić sam. Delegowanie z Polski ponad 4 tygodnie to sytuacja typowa, a nie wyjątkowa.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła, że art. 29[1] § 2 pkt 4 Kodeksu pracy częściowo pokrywa się z art. 25c ust. 1 pkt 2, więc luka jest węższa, niż podano.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kto, będąc pracodawcą delegującym pracownika na terytorium RP lub osobą działającą w jego imieniu:",
+     "akt": "DU/2016/868",
+     "jednostka": "art. 27 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie informuje pracownika w terminie o warunkach jego zatrudnienia, o których mowa w art. 25c, naruszając w ten sposób rażąco ten przepis,",
+     "akt": "DU/2016/868",
+     "jednostka": "art. 27 ust. 1 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracodawca delegujący pracownika z terytorium RP na okres przekraczający 4 kolejne tygodnie, przed delegowaniem takiego pracownika do pracy w innym państwie członkowskim",
+     "akt": "DU/2016/868",
+     "jednostka": "art. 25c ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie informuje pracownika w terminie o warunkach jego zatrudnienia, naruszając w sposób rażący przepisy art. 29 § 3, 3[2] i 3[3] oraz art. 29[1] § 2 i 4,",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 281 § 1 pkt 2a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Sankcja za naruszenie art. 25c nie obejmuje adresata tego obowiązku",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest prawdziwa: art. 27 ust. 2 grozi grzywną do 30 000 zł, ale nie mówi, jakie zachowanie jest karane. Warunkiem jest samo stwierdzenie PIP. Art. 42 ust. 1 Konstytucji i art. 1 § 1 Kodeksu wykroczeń wymagają czynu zabronionego przez ustawę. Zarzut dotyczący sprawcy jest słabszy, bo art. 14 ust. 2 pkt 1 nazywa „pracodawcą delegującym” także podmiot dopiero sprawdzany, więc można tak rozumieć i art. 27 ust. 2. W przepisie karnym jest to jednak sporne. Wykładnia przez „pozory delegowania” z art. 14 ust. 6 wymaga dopisania znamion. Traci pracodawca, który nie wie, za co odpowiada, na przykład gdy błędnie ocenił tymczasowość pracy. Traci też PIP, której wniosek o ukaranie można podważyć w typowej sprawie o pozorne delegowanie.",
+   "uwaga_do_kontroli": "Kontrola nie zauważyła, że art. 14 ust. 2 pkt 1 używa pojęcia „pracodawca delegujący” także wobec podmiotu dopiero sprawdzanego, co osłabia zarzut dotyczący sprawcy, a brak formuły „Kto, będąc” sam w sobie nie jest wadą.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Tej samej karze podlega pracodawca delegujący pracownika na terytorium RP lub osoba działająca w jego imieniu w przypadku stwierdzenia przez Państwową Inspekcję Pracy, że dany pracownik nie może zostać uznany za pracownika delegowanego na terytorium RP.",
+     "akt": "DU/2016/868",
+     "jednostka": "art. 27 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "czy pracodawca delegujący pracownika na terytorium RP rzeczywiście prowadzi znaczną działalność na terytorium innego państwa członkowskiego",
+     "akt": "DU/2016/868",
+     "jednostka": "art. 14 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odpowiedzialności za wykroczenie podlega ten tylko, kto popełnia czyn społecznie szkodliwy, zabroniony przez ustawę obowiązującą w czasie jego popełnienia",
+     "akt": "DU/1971/114",
+     "jednostka": "art. 1 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 27 ust. 2 wiąże karę ze „stwierdzeniem przez PIP”, a nie z zachowaniem sprawcy, i wskazuje sprawcę, który po takim stwierdzeniu wypada z definicji",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność słów jest prawdziwa, ale okres bez ochrony jest tylko pozorny. Art. 4a ust. 1 liczy 18 miesięcy od rozpoczęcia świadczenia usługi, a art. 4 i 4b od delegowania. Ustawa sama pokazuje jednak, że chodzi o delegowanie konkretnego pracownika. Art. 4c ust. 1 zalicza okres z art. 4a do „okresów delegowania”, powiadomienie wskazuje pracownika i datę upływu jego 12 miesięcy (art. 4a ust. 2), a art. 4b dodaje nowe warunki „oprócz” tych z art. 4. Ochrona ma więc rosnąć z czasem. Odczytanie, że po roku pracownik traci nawet płacę minimalną, a po pół roku dostaje pełną ochronę, byłoby niedorzeczne. Scenariusz wymaga też późniejszego dołączenia pracownika, innego zadania i złożonego powiadomienia. Wystarczy ujednolicić słowa przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała sprawę za istotną, choć sama przyznała, że wystarcza wykładnia celowościowa, i nie sprawdziła, że art. 4a ust. 2, art. 4b i art. 4c prowadzą do jednego rozsądnego wyniku.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przez okres dłuższy niż 12 miesięcy, nieprzekraczający jednak 18 miesięcy od dnia rozpoczęcia świadczenia usługi",
+     "akt": "DU/2016/868",
+     "jednostka": "art. 4a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przy obliczaniu okresów delegowania, o których mowa w art. 4 ust. 1, art. 4a ust. 1 i art. 4b ust. 1",
+     "akt": "DU/2016/868",
+     "jednostka": "art. 4c ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zapewnia takiemu pracownikowi, oprócz warunków zatrudnienia określonych w art. 4 ust. 1 i 2, także inne warunki zatrudnienia",
+     "akt": "DU/2016/868",
+     "jednostka": "art. 4b ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Okres przedłużenia z art. 4a liczony od innego zdarzenia niż okresy z art. 4 i 4b powoduje okres bez gwarancji warunków zatrudnienia",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.676,
+ "proby": 1
+}
