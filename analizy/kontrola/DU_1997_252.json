@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/252",
+ "tytul": "Ustawa z dnia 20 lutego 1997 r. o stosunku Państwa do Kościoła Katolickiego Mariawitów w Rzeczypospolitej Polskiej.",
+ "raport": "analizy/DU_1997_252.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_252.md": "79e1f50ccb9f8f9e33aac13449ef8df23f697866b5a60e65a05cdde7c2347c75",
+  "dane/ustawy/1997/1997-0252-o-stosunku-panstwa-do-kosciola-katolickiego-mariawitow-w-rzeczypospolitej-polski.md": "a88e89d455a927d08043cb66bf89de8a7a5bdecc9964252d352597208241d372",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_252.json": "3c9717e4a5cb2d9a1893191aa78d48a052b0e3c14a83f246e234b22b1c813656"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Konstytucja, art. 118 ust. 1, art. 119 ust. 1 i art. 120",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 1 ust. 3 rzeczywiście nie podaje terminu opinii ani skutku milczenia. Wymaga jednak tylko opinii, a nie zgody Rady Przełożonych. Milczenie Rady nie może więc zablokować ustawy. Prawo inicjatywy i tryb uchwalania ustaw określa Konstytucja (art. 118–120), która nie uzależnia ich od opinii kościelnej wymaganej ustawą zwykłą. Rozsądna wykładnia prowadzi do wniosku, że Radzie trzeba dać realną możliwość wypowiedzi, a po jej bezskutecznym upływie można działać dalej. Osobną gwarancją Kościoła jest umowa z art. 25 ust. 5 Konstytucji. Nikt nie traci prawa ani pieniędzy, a opisana blokada jest hipotetyczna: ustawę zmieniano już dziewięć razy. Termin można dodać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie obniżyła wagę, ale mimo przyznania, że Kościół nie ma weta, a ryzyko blokady jest niskie, uznała usterkę za istotną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wszelkie zmiany niniejszej ustawy wymagają uprzedniej opinii Rady Przełożonych Kościoła.",
+     "akt": "DU/1997/252",
+     "jednostka": "art. 1 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Inicjatywa ustawodawcza przysługuje posłom, Senatowi, Prezydentowi Rzeczypospolitej i Radzie Ministrów.",
+     "akt": "Konstytucja",
+     "jednostka": "art. 118 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sejm uchwala ustawy zwykłą większością głosów w obecności co najmniej połowy ustawowej liczby posłów, chyba że Konstytucja przewiduje inną większość.",
+     "akt": "Konstytucja",
+     "jednostka": "art. 120",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wymóg opinii Rady Przełożonych przed zmianą ustawy nie ma terminu ani skutku niewydania opinii",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2009/206, art. 3 ust. 1 pkt 5; DU/1997/943, art. 30 pkt 1",
+   "uzasadnienie": "Luka istnieje, ale jej skutek jest niewielki. Art. 5 ust. 2 wskazuje organ tylko dla kustodii, parafii i klasztorów, a ust. 6 każe powiadamiać także o organach pozostałych osób prawnych. Wybór ogranicza się do ministra właściwego do spraw wyznań (art. 30 pkt 1 ustawy o działach) i wojewody, który ma właściwość w sprawach niezastrzeżonych dla innych organów (art. 3 ust. 1 pkt 5 ustawy o wojewodzie). Scenariusz z notariuszem jest przesadzony. Według art. 5 ust. 5 potwierdzony odpis powiadomienia z ust. 3 i 4 jest dowodem osobowości prawnej, a nie umocowania osoby z ust. 6. Ustawa nie uzależnia ważności wyboru od powiadomienia ani nie przewiduje sankcji za skierowanie go do niewłaściwego organu. Wystarczy doprecyzowanie przy innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola powołała art. 3 ust. 1 pkt 7 ustawy o wojewodzie (organ wyższego stopnia w KPA) zamiast pkt 5 o właściwości ogólnej i pominęła, że art. 5 ust. 5 nie czyni powiadomienia z ust. 6 dowodem umocowania.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "O powołaniu i odwołaniu osoby sprawującej funkcje organu osoby prawnej władza kościelna powiadamia właściwy organ administracji rządowej.",
+     "akt": "DU/1997/252",
+     "jednostka": "art. 5 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odpis powiadomienia, o którym mowa w ust. 3 i 4, z umieszczonym na nim potwierdzeniem jego przyjęcia, jest dowodem uzyskania osobowości prawnej.",
+     "akt": "DU/1997/252",
+     "jednostka": "art. 5 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "organem administracji rządowej w województwie, do którego właściwości należą wszystkie sprawy z zakresu administracji rządowej w województwie niezastrzeżone w odrębnych ustawach do właściwości innych organów tej administracji;",
+     "akt": "DU/2009/206",
+     "jednostka": "art. 3 ust. 1 pkt 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak wskazania organu, który przyjmuje powiadomienie o zmianie składu organów Kościoła jako całości i zgromadzeń",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność jest prawdziwa, ale błaha. Art. 29 ust. 3 obejmuje jedną procedurą nabycie z ust. 1 i 2, a ust. 4 zwalnia z opłat tylko nabycie z ust. 1. Art. 24 ust. 4 i 6 nie pomaga, bo dotyczy czynności prawnych, spadkobrania, zapisu i zasiedzenia, a nie nabycia z mocy prawa. Stawką są jednak głównie niewielkie, jednorazowe opłaty sądowe. Wpis własności kosztuje 200 zł, a wpis udziału część tej kwoty, nie mniej niż 100 zł (art. 42 ustawy o kosztach sądowych); osobno płatne jest założenie księgi. Problem dotyczy wyłącznie cmentarzy użytkowanych wspólnie przez dwa małe Kościoły, a nabycie nastąpiło z mocy prawa już w 1997 r. Nikt nie traci prawa do nieruchomości. Poprawkę warto dołączyć do innej nowelizacji, razem z ustawą DU/1997/253.",
+   "uwaga_do_kontroli": "Kontrola trafnie odczytała przepisy i wagę, ale uznała usterkę za istotną, choć chodzi o jednorazowe, niewielkie opłaty w nielicznych sprawach.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Nabycie własności nieruchomości lub ich części na podstawie ust. 1 jest wolne od podatków i opłat związanych z tym nabyciem, a wynikające z niego wpisy do ksiąg wieczystych i ich zakładanie są wolne od opłat.",
+     "akt": "DU/1997/252",
+     "jednostka": "art. 29 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Stwierdzenie przejścia własności nieruchomości lub ich części, o których mowa w ust. 1 i 2, następuje w drodze decyzji wojewody.",
+     "akt": "DU/1997/252",
+     "jednostka": "art. 29 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli wniosek dotyczy wpisu udziału w prawie, pobiera się część opłaty stałej proporcjonalną do wysokości udziału, nie mniej jednak niż 100 złotych.",
+     "akt": "DU/2005/1398",
+     "jednostka": "art. 42 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwolnienie z podatków i opłat obejmuje nabycie z art. 29 ust. 1, ale pomija nabycie współwłasności cmentarzy z art. 29 ust. 2",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.383,
+ "proby": 1
+}

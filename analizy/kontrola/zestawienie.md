@@ -2,31 +2,31 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 670. Ocenione problemy: 2428.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2344.
+- Ustawy z wynikiem: 680. Ocenione problemy: 2444.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2359.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1325 | 55% |
-| drobna | 1006 | 41% |
+| rozpatrzyć | 1330 | 54% |
+| drobna | 1016 | 42% |
 | sprawdzić poza korpusem | 42 | 2% |
-| odrzucić | 55 | 2% |
+| odrzucić | 56 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 390 | 1516 | 757 (50%) | 702 (46%) | 22 (1%) | 35 (2%) |
+| Claude Opus 5.6 | 396 | 1526 | 759 (50%) | 709 (46%) | 22 (1%) | 36 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 263 | 844 | 525 (62%) | 289 (34%) | 16 (2%) | 14 (2%) |
+| Mistral Large 4 | 267 | 850 | 528 (62%) | 292 (34%) | 16 (2%) | 14 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1324 |
-| mala waga | 841 |
-| rozwiazuje wykladnia | 168 |
+| realny skutek | 1329 |
+| mala waga | 851 |
+| rozwiazuje wykladnia | 169 |
 | zalezy od innego aktu | 42 |
 | pokryte innym przepisem | 25 |
 | przepis wygasly | 12 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1247 |
-| powierzchowna | 887 |
-| nietrafna | 294 |
+| trafna | 1256 |
+| powierzchowna | 893 |
+| nietrafna | 295 |
 
-## Problemy do rozpatrzenia (1325)
+## Problemy do rozpatrzenia (1330)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -1099,6 +1099,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1998/576](DU_1998_576.md) Z1 | Dwie sprzeczne reguły co do podstawy skargi województwa na rozstrzygnięcie nadzorcze |
 | średnia | [DU/1998/576](DU_1998_576.md) Z2 | Brak środka nadzorczego, gdy organ województwa nie odwołuje osoby, która nie złożyła oświadczenia majątkowego |
 | średnia | [DU/1998/576](DU_1998_576.md) Z3 | Termin na odwołanie z art. 27f ust. 2 i 3 może upłynąć przed końcem dodatkowego terminu na złożenie oświadczenia |
+| średnia | [DU/1997/1080](DU_1997_1080.md) Z1 | Utrata prawa do wynagrodzenia rocznego przy rozwiązaniu stosunku pracy bez wypowiedzenia z winy pracownika nie obejmuje pracowników mianowanych |
 | średnia | [DU/1997/943](DU_1997_943.md) Z1 | Art. 23 ust. 1 pkt 4 lit. b rozgranicza sprawy z działami, które już ich nie obejmują |
 | średnia | [DU/1997/943](DU_1997_943.md) Z2 | Ta sama sprawa należy do działu budownictwo i do działu klimat bez reguły kolizyjnej |
 | średnia | [DU/1997/940](DU_1997_940.md) Z2 | Ustawa ustanawia zastępcę powiernika, ale nie określa, kiedy i w jakim zakresie wykonuje on zadania powiernika |
@@ -1125,6 +1126,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1997/679](DU_1997_679.md) Z1 | Oświadczenie majątkowe prezesa SKO trafia do nieistniejącego organu, a nazwy stanowisk w SKO są nieaktualne |
 | średnia | [DU/1997/679](DU_1997_679.md) Z2 | Przepis karny art. 15 nie obejmuje osób z art. 2 pkt 6c, choć obejmuje je zakaz z art. 7 |
 | średnia | [DU/1997/679](DU_1997_679.md) Z3 | Pierwsze zgłoszenie do Rejestru Korzyści nie ma terminu ani sankcji za niedokonanie |
+| średnia | [DU/1997/674](DU_1997_674.md) Z1 | Nakaz zatrudniania wyłącznie na czas określony koliduje z limitem umów terminowych z Kodeksu pracy |
 | średnia | [DU/1997/628](DU_1997_628.md) Z1 | Przepis karny art. 7b odsyła do nieistniejącego zakazu przywozu i karze obrót dozwolony przez art. 1 ust. 3 |
 | średnia | [DU/1997/604](DU_1997_604.md) Z1 | Wyliczenie przyczyn likwidacji w art. 45 pkt 2 odsyła do uchylonego przepisu i pomija wykreślenie z art. 38c |
 | średnia | [DU/1997/604](DU_1997_604.md) Z2 | Kara pieniężna z art. 27c nie ma organu, trybu, środka zaskarżenia ani jednoznacznego adresata |
@@ -1147,6 +1149,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1997/43](DU_1997_43.md) Z2 | Nie wiadomo, czy zbycie udziałów jednostki samorządu terytorialnego wymaga zgody organu stanowiącego, a zbycie bez niej grozi nieważnością |
 | średnia | [DU/1997/24](DU_1997_24.md) Z1 | Odesłanie do uchylonej ustawy o jednostkach badawczo-rozwojowych przy zatrudnianiu pracowników naukowych muzeów |
 | średnia | [DU/1997/24](DU_1997_24.md) Z3 | Postępowanie w sprawie objęcia ochroną prawną rzeczy wypożyczonej z zagranicy nie ma terminu na rozstrzygnięcie, a KPA jest wyłączony |
+| średnia | [DU/1996/722](DU_1996_722.md) Z1 | Kopia filmu z art. 6 nie jest „egzemplarzem obowiązkowym” w rozumieniu ustawy, nie ma terminu przekazania i częściowo powiela art. 30 ustawy o kinematografii, a od tego zależy zakres sankcji z art. 8 |
 | średnia | [DU/1996/703](DU_1996_703.md) Z1 | Nabywca przedmiotu zastawu w postępowaniu sanacyjnym nie ma dokumentu, na podstawie którego mógłby wykreślić wygasły zastaw |
 | średnia | [DU/1996/703](DU_1996_703.md) Z2 | Brak reguły wyceny instrumentów finansowych niedopuszczonych do obrotu zorganizowanego przy przejęciu ich na własność |
 | średnia | [DU/1996/622](DU_1996_622.md) Z1 | Termin na pierwszą deklarację biegnie od podjęcia uchwały, więc może upłynąć przed jej wejściem w życie |
@@ -1172,10 +1175,12 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1995/713](DU_1995_713.md) Z1 | Zakaz przedwczesnego wprowadzenia do środowiska i przepis karny odsyłają do niewłaściwego terminu |
 | średnia | [DU/1995/713](DU_1995_713.md) Z2 | Zatwierdzanie planów łowieckich nie ma skutku bezczynności ani reguły ciągłości |
 | średnia | [DU/1995/713](DU_1995_713.md) Z3 | Termin odwołania od protokołu szkody biegnie od podpisania, którego nieobecny członek zespołu nie dokonuje |
+| średnia | [DU/1995/702](DU_1995_702.md) Z1 | Brak terminu zgłoszenia identyfikacyjnego i obowiązku aktualizacji dla osób z działalnością nierejestrowaną, które prowadzą ewidencję przy użyciu kasy rejestrującej |
 | średnia | [DU/1995/654](DU_1995_654.md) Z1 | Właściciel budynku niemieszkalnego wydzierżawionego SAN nie ma ustawowego minimalnego okresu wypowiedzenia |
 | średnia | [DU/1995/480](DU_1995_480.md) Z1 | Wniosek o nadanie osobowości prawnej (art. 6) nie ma terminu, rozstrzygnięcia odmownego ani środka zaskarżenia |
 | średnia | [DU/1995/480](DU_1995_480.md) Z2 | Art. 16 ust. 2 chroni absolwentów przed „przeszkoleniem wojskowym”, którego obecne prawo nie zna |
 | średnia | [DU/1995/480](DU_1995_480.md) Z4 | Opinia władzy kościelnej przed wnioskiem o rozwiązanie organizacji baptystycznej: brak terminu, skutku milczenia i wskazania organu |
+| średnia | [DU/1995/479](DU_1995_479.md) Z1 | Ochrona absolwentów teologii przed powołaniem odsyła do instytucji („przeszkolenie wojskowe”), której nie zna obowiązujące prawo |
 | średnia | [DU/1995/439](DU_1995_439.md) Z2 | Brak ciągłości działania Rady Statystyki po upływie kadencji |
 | średnia | [DU/1995/433](DU_1995_433.md) Z2 | Tryb wezwania i decyzji o opróżnieniu lokalu obejmuje tylko obowiązek z art. 41 ust. 2, choć ust. 1 i 3 przewidują inne przypadki |
 | średnia | [DU/1995/433](DU_1995_433.md) Z4 | Ochrona przed wzrostem opłat obejmuje wdowy, ale nie wdowców po żołnierzach |

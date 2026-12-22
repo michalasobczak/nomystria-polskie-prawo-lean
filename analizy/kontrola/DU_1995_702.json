@@ -1,0 +1,141 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1995/702",
+ "tytul": "Ustawa z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników",
+ "raport": "analizy/DU_1995_702.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1995_702.md": "e6b6ff0a8cc1a2ae74b817bc5eb8e8be89781358e28da140d7bd9a497f3412f9",
+  "dane/ustawy/1995/1995-0702-o-zasadach-ewidencji-i-identyfikacji-podatnikow-i-platnikow.md": "f83f1b6da48adbc9a9e16bfa54333835c8789b61c6378cf6ab78ef6d9734b2a6",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1995_702.json": "4d62d7aa5072b87beafaec5aa8abca9c7d091e7ccb137f4716a6093c2c9794a6"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka wynika wprost z tekstu ustawy. Osoba fizyczna wykonująca działalność nierejestrowaną (art. 5 ust. 1 Prawa przedsiębiorców) i prowadząca ewidencję na kasie rejestrującej (art. 111 ust. 1 ustawy o VAT) mieści się w art. 3 ust. 1 pkt 1 lit. b, a art. 3 ust. 1a pkt 2 czyni jej identyfikatorem NIP. Art. 5 ust. 2a — dzięki zastrzeżeniu „z uwzględnieniem art. 3 ust. 1a” — nakłada na nią obowiązek zgłoszenia identyfikacyjnego. Terminu jednak brak: art. 6 ust. 1 obejmuje osoby fizyczne tylko przy zgłoszeniu rejestracyjnym VAT (którego zwolniony podmiotowo może nie składać — art. 96 ust. 3 ustawy o VAT), art. 6 ust. 1a wyłącza podatników z art. 3 ust. 1 pkt 1 bez odesłania do ust. 1a, a art. 9 ust. 1 wiąże obowiązek aktualizacji tylko z art. 6 ust. 1, 1a i 10. Ordynacja podatkowa, ustawa o ZUS i CEIDG tej kwestii nie regulują. Przy sankcji z art. 81 § 1 pkt 1 KKS i zasadzie określoności z art. 42 ust. 1 Konstytucji mamy realną niepewność co do terminu i granic odpowiedzialności. Wykładnia obronna (art. 3 ust. 1a jako wyjątek wyjmujący z art. 3 ust. 1 pkt 1) daje termin pierwszej deklaracji, który dla tej grupy (rozliczenie roczne) jest nieadekwatny, więc obie odczytania są możliwe — co samo uzasadnia nowelizację.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) prowadzi ewidencję sprzedaży przy zastosowaniu kas rejestrujących",
+     "akt": "DU/1995/702",
+     "jednostka": "art. 3 ust. 1a pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "– identyfikatorem podatkowym jest NIP.",
+     "akt": "DU/1995/702",
+     "jednostka": "art. 3 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zgłoszenia identyfikacyjnego nie dokonują podatnicy, o których mowa w art. 3 ust. 1 pkt 1, z uwzględnieniem art. 3 ust. 1a.",
+     "akt": "DU/1995/702",
+     "jednostka": "art. 5 ust. 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podatnicy, z wyłączeniem podatników, o których mowa w art. 3 ust. 1 pkt 1, oraz płatnicy podatków podlegający obowiązkowi ewidencyjnemu są obowiązani dokonać zgłoszenia identyfikacyjnego niepóźniej niż w terminie przewidzianym do złożenia pierwszej deklaracji, zeznania, informacji bądź oświadczenia albo wraz z dokonaniem pierwszej wpłaty podatku lub zaliczki na podatek.",
+     "akt": "DU/1995/702",
+     "jednostka": "art. 6 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "z tym że osoby fizyczne są obowiązane dokonać zgłoszenia identyfikacyjnego tylko w przypadku dokonywania zgłoszenia rejestracyjnego, o którym mowa w art. 96 ust. 1 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług",
+     "akt": "DU/1995/702",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmioty, o których mowa w art. 6 ust. 1, 1a i 10, oraz zarządca sukcesyjny mają obowiązek aktualizowania danych objętych zgłoszeniem identyfikacyjnym",
+     "akt": "DU/1995/702",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Podmioty wymienione w art. 15, u których sprzedaż jest zwolniona od podatku na podstawie art. 113 ust. 1 i 9 lub wykonujące wyłącznie czynności zwolnione od podatku na podstawie art. 43 ust. 1 lub przepisów wydanych na podstawie art. 82 ust. 3, mogą złożyć zgłoszenie rejestracyjne.",
+     "akt": "DU/2004/535",
+     "jednostka": "art. 96 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 111. 1. Podatnicy dokonujący sprzedaży na rzecz osób fizycznych nieprowadzących działalności gospodarczej oraz rolników ryczałtowych są obowiązani prowadzić ewidencję sprzedaży przy zastosowaniu kas rejestrujących.",
+     "akt": "DU/2004/535",
+     "jednostka": "art. 111 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie stanowi działalności gospodarczej działalność wykonywana przez osobę fizyczną, której przychód należny z tej działalności nie przekracza w żadnym kwartale 225 % kwoty minimalnego wynagrodzenia",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) nie dokonuje w terminie zgłoszenia identyfikacyjnego albo aktualizacji objętych nim danych albo też podaje w nim dane niezgodne ze stanem rzeczywistym lub niepełne,",
+     "akt": "DU/1999/930",
+     "jednostka": "art. 81 § 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odpowiedzialności karnej podlega ten tylko, kto dopuścił się czynu zabronionego pod groźbą kary przez ustawę obowiązującą w czasie jego popełnienia.",
+     "akt": "Konstytucja RP",
+     "jednostka": "art. 42 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak terminu zgłoszenia identyfikacyjnego i obowiązku aktualizacji dla osób z działalnością nierejestrowaną, które prowadzą ewidencję przy użyciu kasy rejestrującej",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada redakcyjna istnieje w tekście: w art. 3 ust. 1 pkt 1 lit. a dwie zanegowane przesłanki połączono spójnikiem „lub”, więc dosłownie PESEL przysługiwałby też przedsiębiorcy niezarejestrowanemu jako podatnik VAT, co kłóci się z art. 5a ust. 1 (przedsiębiorcy składają zgłoszenie identyfikacyjne przez wniosek CEIDG i otrzymują NIP) oraz z art. 6 ust. 1; ten sam układ powtarza art. 9 ust. 1d. Jednak wykładnia systemowa i celowościowa daje jeden rozsądny wynik — odczytanie łączne („i”) — który w praktyce nikt nie kwestionuje, a żaden przepis ustawy ani ustaw ogólnych nie rozstrzyga inaczej. Błąd nie blokuje stosowania prawa, więc to usterka porządkowa do poprawienia przy okazji nowelizacji, nie wymagająca osobnej interwencji ustawodawcy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "a) niebędącymi zarejestrowanymi podatnikami podatku od towarów i usług lub nieprowadzącymi działalności gospodarczej albo",
+     "akt": "DU/1995/702",
+     "jednostka": "art. 3 ust. 1 pkt 1 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podatnicy będący osobami fizycznymi rozpoczynający działalność gospodarczą w ramach wniosku o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej składają zgłoszenie identyfikacyjne albo aktualizacyjne.",
+     "akt": "DU/1995/702",
+     "jednostka": "art. 5a ust. 1",
+     "zgodny": false
+    },
+    {
+     "tekst": "nieprowadzącą działalności gospodarczej lub niebędącą zarejestrowanym podatnikiem podatku od towarów i usług albo",
+     "akt": "DU/1995/702",
+     "jednostka": "art. 9 ust. 1d",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Spójnik „lub” w przesłance przydziału PESEL jako identyfikatora przeczy art. 5a ust. 1 i art. 6 ust. 1",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.3,
+ "koszt_usd": null,
+ "proby": 1
+}

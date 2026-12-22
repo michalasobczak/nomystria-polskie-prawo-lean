@@ -1,0 +1,129 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1994/473",
+ "tytul": "Ustawa z dnia 26 sierpnia 1994 r. o przekształceniach własnościowych w przemyśle cukrowniczym",
+ "raport": "analizy/DU_1994_473.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1994_473.md": "b983d9d866dba8fd8983120f4f9cf197ac7705e270ef55cfcfde43feaf2c5bc8",
+  "dane/ustawy/1994/1994-0473-o-przeksztalceniach-wlasnosciowych-w-przemysle-cukrowniczym.md": "19ce7bb6a1faedfca58b8c60668d7cf17d4c9af67707f894155ff7ed122e38cc",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1994_473.json": "e754d78e57997d2829754e761cadee93a794ba122dfc16b28c0744e337fa8967"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale mało ważna. Art. 11 ustawy cukrowniczej wyłącza przepisy „działu IV rozdziału 2” ustawy o komercjalizacji, jednak art. 14 pkt 21 lit. c ustawy z 2016 r. (DU/2016/2260) uchylił oznaczenie i tytuł tego rozdziału, a w dziale IV ustawy o komercjalizacji (DU/1996/561) pozostały wyłącznie art. 36–38d. Odesłanie wskazuje więc jednostkę redakcyjną, której nie ma, i posługuje się nieaktualnym tytułem ustawy. Wykładnia systemowa jednoznacznie rekonstruuje zakres wyłączenia (dział IV = wyłącznie art. 36–38d, zawężony dopiskiem przedmiotowym), a ewentualny spór o reżim art. 38–38d dotyczyłby uprawnień, których terminy z art. 38 ust. 1 i 2 (6 miesięcy, 24 miesiące) wygasły kilkanaście lat temu. To martwe odesłanie bez realnego dziś skutku — poprawka redakcyjna przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "oraz przepisy ustawy z dnia 30 sierpnia 1996 r. o komercjalizacji i prywatyzacji przedsiębiorstw państwowych[^2], z wyjątkiem przepisów działu IV rozdziału 2 ustawy z dnia 30 sierpnia 1996 r. o komercjalizacji i prywatyzacji przedsiębiorstw państwowych[^2] w zakresie nieodpłatnego udostępniania akcji uprawnionym pracownikom i plantatorom.",
+     "akt": "DU/1994/473",
+     "jednostka": "art. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "(Rozdział 2 – uchylony)",
+     "akt": "DU/1996/561",
+     "jednostka": "dział IV",
+     "zgodny": true
+    },
+    {
+     "tekst": "c) uchyla się oznaczenie i tytuł rozdziału 2;",
+     "akt": "DU/2016/2260",
+     "jednostka": "art. 14 pkt 21 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prawo do nieodpłatnego nabycia akcji powstaje po upływie 3 miesięcy od dnia zbycia przez Skarb Państwa pierwszych akcji na zasadach ogólnych i wygasa z upływem 24 miesięcy od dnia powstania tego prawa.",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 38 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyłączenie z art. 11 odsyła do nieistniejącego „rozdziału 2 działu IV” ustawy o komercjalizacji",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2016/2259, art. 7 ust. 2 pkt 1 (wykonywanie praw z akcji Skarbu Państwa — pokrywa art. 11a i art. 11b ust. 1 ustawy cukrowniczej, nie pokrywa kompetencji prawodawczej z art. 8 ust. 8 i 9)",
+   "uzasadnienie": "Zasadna, waga niska. Art. 8 ust. 8 i 9 oraz art. 11a i art. 11b ust. 1 ustawy cukrowniczej powierzają zadania i upoważnienia do wydania rozporządzeń organom, których dziś nie ma: Minister Skarbu Państwa, Minister Rolnictwa i Gospodarki Żywnościowej, minister właściwy do spraw Skarbu Państwa. Ustawa o działach administracji rządowej zna dział „aktywa państwowe” (art. 5 pkt 1b, art. 9b DU/1997/943), art. 90 tej ustawy dotyczy wyłącznie „ministerstwa”, a art. 115 ustawy z 2016 r. (DU/2016/2260) tylko statutów i umów spółek. Częściowe pokrycie stanowi art. 7 ust. 2 pkt 1 DU/2016/2259 dla czynności z akcji, ale kompetencji prawodawczej z art. 8 ust. 8–9 nikt nie przejął, co wobec art. 92 ust. 1 Konstytucji blokuje ważne wydanie nowego rozporządzenia. Uprawnienia z art. 8 i czynności z art. 11a/11b ust. 1 zostały jednak dawno wykonane — to przestarzałe nazwy organów do uporządkowania przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "8. Minister Skarbu Państwa określi, w drodze rozporządzenia, szczegółowy tryb nabywania akcji przez uprawnionych pracowników.",
+     "akt": "DU/1994/473",
+     "jednostka": "art. 8 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "9. Minister Rolnictwa i Gospodarki Żywnościowej określi, w drodze rozporządzenia, szczegółowy tryb nabywania akcji przez uprawnionych plantatorów",
+     "akt": "DU/1994/473",
+     "jednostka": "art. 8 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "1b) aktywa państwowe;",
+     "akt": "DU/1997/943",
+     "jednostka": "art. 5 pkt 1b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dział aktywa państwowe obejmuje sprawy dotyczące gospodarowania mieniem państwowym, w tym wykonywania praw majątkowych i osobistych przysługujących Skarbowi Państwa",
+     "akt": "DU/1997/943",
+     "jednostka": "art. 9b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ilekroć w przepisach obowiązujących jest mowa o ministerstwie, należy przez to rozumieć urząd obsługujący ministra właściwego do danych spraw w rozumieniu ustawy.",
+     "akt": "DU/1997/943",
+     "jednostka": "art. 90",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) wykonuje prawa z akcji należących do Skarbu Państwa, łącznie z wynikającymi z nich prawami osobistymi albo indywidualnymi, o ile przepisy odrębne nie stanowią inaczej;",
+     "akt": "DU/2016/2259",
+     "jednostka": "art. 7 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Upoważnienie powinno określać organ właściwy do wydania rozporządzenia i zakres spraw przekazanych do uregulowania oraz wytyczne dotyczące treści aktu.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 92 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ilekroć w umowie spółki albo statucie jest mowa o ministrze właściwym do spraw Skarbu Państwa, należy przez to rozumieć organ, pełnomocnika Rządu lub państwową osobę prawną uprawnione do wykonywania praw z akcji lub udziałów należących do Skarbu Państwa w tej spółce.",
+     "akt": "DU/2016/2260",
+     "jednostka": "art. 115 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa powierza zadania organom, których nie ma w ustawie o działach administracji rządowej",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.7,
+ "koszt_usd": null,
+ "proby": 1
+}

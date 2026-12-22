@@ -1,0 +1,93 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/484",
+ "tytul": "Ustawa z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne.",
+ "raport": "analizy/DU_1997_484.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_484.md": "52e78a6184a6c5e450faecce5fddb8eb12fd2937c2ba2757ecc09ef79589be9e",
+  "dane/ustawy/1997/1997-0484-o-poreczeniach-i-gwarancjach-udzielanych-przez-skarb-panstwa-oraz-niektore-osoby.md": "a3224be1891df605242acbdbc0d07991ac45ea03ae0d4837ecb79c29fc54e76a",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_484.json": "4a4bcb9d5e891bae5774b89e4c72acde56e73331b6cb3e598f15bb8ce8bccc27"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "NIE",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luki nie ma, bo ustawa nie daje BGK umocowania do poręczeń Skarbu Państwa do 10 mln euro. Art. 3 ust. 1 wymienia trzy podmioty, a ust. 4–6 dzielą między nie kompetencje: BGK i minister działają powyżej 10 mln do 30 mln euro, Rada Ministrów powyżej 30 mln euro. Art. 1 ust. 2 pozwala obciążać Skarb Państwa tylko w zakresie określonym ustawą, więc kompetencji poniżej progu nie można domniemywać. Limit 60% i umowa z art. 3 ust. 7 obejmują zatem wszystkie gwarancje BGK z art. 3. Scenariusz z gwarancją na 8 mln euro zakłada kompetencję, której ustawa nie przyznaje. Odczytanie przeciwne prowadziłoby do niedorzeczności: łagodniejszych reguł dla mniejszych kwot. W programach rządowych BGK może poręczać na własny rachunek (art. 34a ust. 1), bez takiego progu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w zakresie określonym ustawą, mogą ustanawiać, w drodze umowy",
+     "akt": "DU/1997/484",
+     "jednostka": "art. 1 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Bank Gospodarstwa Krajowego udziela poręczenia lub gwarancji, w imieniu i na rachunek Skarbu Państwa, powyżej kwoty stanowiącej równowartość 10 000 000 euro i do równowartości 30 000 000 euro, jeżeli są spełnione następujące warunki:",
+     "akt": "DU/1997/484",
+     "jednostka": "art. 3 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Bank Gospodarstwa Krajowego może udzielać, we własnym imieniu i na własny rachunek, poręczeń lub gwarancji w ramach rządowych programów poręczeniowo-gwarancyjnych",
+     "akt": "DU/1997/484",
+     "jednostka": "art. 34a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Poręczenia i gwarancje BGK w imieniu Skarbu Państwa do 10 mln euro nie mają limitu pokrycia ani podstawy umownej",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale czysto porządkowa. Art. 42c ust. 5 odsyła do art. 38 ust. 3 i art. 39, których w ustawie nie ma, bo rozdział 9 uchylono. Art. 42b ust. 4 i art. 42d ust. 7 odsyłają do „art. 45 pkt 1”, choć art. 45 nie dzieli się na punkty. To drugie odesłanie każdy odczyta jako odesłanie do art. 45, czyli do ewidencji prowadzonej przez ministra. Przepisy są epizodyczne: poręczeń z art. 42b można było udzielać do końca 2004 r., a poręczenia z art. 42c i 42d mogły trwać najdłużej do końca 2010 r. Odzyskiwanie zapłaconych kwot regulują nadal istniejące art. 42d ust. 8 i art. 43–44b. Znalezisko nie wskazuje nikogo, kto traciłby prawo lub pieniądze. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do poręczenia, o którym mowa w ust. 1, stosuje się odpowiednio art. 2b ust. 1, art. 34, 38 ust. 3 oraz art. 39.",
+     "akt": "DU/1997/484",
+     "jednostka": "art. 42c ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw finansów publicznych prowadzi ewidencję należności i zobowiązań Skarbu Państwa z tytułu udzielonych poręczeń i gwarancji.",
+     "akt": "DU/1997/484",
+     "jednostka": "art. 45",
+     "zgodny": true
+    },
+    {
+     "tekst": "Poręczenie Skarbu Państwa, o którym mowa w ust. 1, wygasa z dniem 31 grudnia 2010 r.",
+     "akt": "DU/1997/484",
+     "jednostka": "art. 42d ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłania w przepisach szczególnych do nieistniejących jednostek (art. 38 ust. 3, art. 39, „art. 45 pkt 1”)",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.4,
+ "koszt_usd": 0.466,
+ "proby": 1
+}

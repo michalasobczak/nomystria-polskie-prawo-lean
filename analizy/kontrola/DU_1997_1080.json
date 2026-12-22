@@ -1,0 +1,70 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/1080",
+ "tytul": "Ustawa z dnia 12 grudnia 1997 r. o dodatkowym wynagrodzeniu rocznym dla pracowników jednostek sfery budżetowej.",
+ "raport": "analizy/DU_1997_1080.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_1080.md": "63105c5b7da124814e93c8f9274a02c3c1473ee82eee0f1c7797ab9cdac66b8c",
+  "dane/ustawy/1997/1997-1080-o-dodatkowym-wynagrodzeniu-rocznym-dla-pracownikow-jednostek-sfery-budzetowej.md": "ed6610ac149d58196032062b4daf17a4f424f67cb3f1f1847b6c404bd2737375",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_1080.json": "cef0de057c0100e9aceeaff2f2c1b7499ca390c9daef60c1e48d66046d341e5c"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1997/1080 art. 3 pkt 1–3 (nieusprawiedliwiona nieobecność, nietrzeźwość, kara wydalenia); DU/1974/141 art. 70 § 3 (tylko pracownicy powołani)",
+   "uzasadnienie": "Usterka jest zasadna. Art. 3 pkt 4 odbiera wynagrodzenie roczne tylko przy „rozwiązaniu umowy o pracę” z winy pracownika. Urzędnika mianowanego służby cywilnej zwalnia się z jego winy na podstawie art. 71 ust. 7 ustawy o służbie cywilnej, a mianowanego pracownika kontrolnego PIP na podstawie art. 64 ust. 3 ustawy o PIP. Żaden z nich nie ma umowy o pracę. Art. 70 § 3 KP dotyczy tylko powołanych, a art. 3 pkt 1–3 obejmuje tylko część przewinień. Wykładnia celowościowa przemawia za utratą prawa, ale brzmienie przepisu i jego charakter wyjątku na niekorzyść pracownika przemawiają przeciw. Wynik jest więc sporny. Skutek: nierówne traktowanie za to samo przewinienie i ryzyko procesu o świadczenie do 8,5 % rocznych zarobków. Przypadki są raczej rzadkie, ale przewidywalne, a poprawka jest prosta.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie zauważyła, że art. 3 pkt 1–3 zamyka część przypadków (w tym wydalenie z art. 14 ust. 1 pkt 2 ustawy o pracownikach urzędów państwowych), i pominęła wyraźny przykład z art. 64 ust. 3 ustawy o Państwowej Inspekcji Pracy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "rozwiązania umowy o pracę bez wypowiedzenia z winy pracownika.",
+     "akt": "DU/1997/1080",
+     "jednostka": "art. 3 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "wymierzenia pracownikowi kary dyscyplinarnej wydalenia z pracy lub ze służby;",
+     "akt": "DU/1997/1080",
+     "jednostka": "art. 3 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rozwiązanie stosunku pracy z urzędnikiem służby cywilnej bez wypowiedzenia z winy urzędnika może nastąpić w razie:",
+     "akt": "DU/2008/1505",
+     "jednostka": "art. 71 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Stosunek pracy z pracownikiem mianowanym wykonującym czynności kontrolne może zostać rozwiązany bez wypowiedzenia z jego winy w razie ciężkiego naruszenia podstawowych obowiązków pracowniczych albo prawomocnego skazania za przestępstwo umyślne.",
+     "akt": "DU/2007/589",
+     "jednostka": "art. 64 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odwołanie jest równoznaczne z rozwiązaniem umowy o pracę bez wypowiedzenia, jeżeli nastąpiło z przyczyn, o których mowa w art. 52 lub 53.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 70 § 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Utrata prawa do wynagrodzenia rocznego przy rozwiązaniu stosunku pracy bez wypowiedzenia z winy pracownika nie obejmuje pracowników mianowanych",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.4,
+ "koszt_usd": 0.414,
+ "proby": 1
+}

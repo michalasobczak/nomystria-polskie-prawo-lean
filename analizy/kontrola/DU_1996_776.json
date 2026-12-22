@@ -1,0 +1,64 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1996/776",
+ "tytul": "Ustawa z dnia 20 grudnia 1996 r. o zasadach realizacji przedpłat na samochody osobowe.",
+ "raport": "analizy/DU_1996_776.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1996_776.md": "8d7e90b1e59f4d78981483739c1732862fe84d2e644e20652f00c3989d872aa9",
+  "dane/ustawy/1996/1996-0776-o-zasadach-realizacji-przedplat-na-samochody-osobowe.md": "11bd83a9b58cc285ec97ce106a55ecc91b24ec436bb3abc7782462af54a705a0",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1996_776.json": "81602b6aba2497af6131071ae28d1665781f2e855f64b614e8ee349306f88d23"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1964/93 art. 455",
+   "uzasadnienie": "Zarzut jest częściowo zasadny, ale waga jest niska. Art. 3 rzeczywiście odsyła do niewskazanych „dotychczas przyjętych zasad” i nie podaje terminu. Limit środków budżetowych jest jednak czytelnym wyborem ustawodawcy, a skutki czekania łagodzi kwartalna waloryzacja (art. 1 ust. 2). Art. 1 ust. 4 nie tworzy sprzeczności: kwotę ustala się na dzień likwidacji rachunku, więc oczekiwanie przed likwidacją jej nie zamraża. Art. 3 dotyczy tylko rekompensat, nie zwrotu wkładów z oprocentowaniem. Prawo do świadczenia wynika wprost z art. 1 ust. 1, a gdy kolejność i limit środków nie wstrzymują wypłaty, działa art. 455 KC. Grupa jest zamknięta (przedpłaty z 1981 r.) i może tylko maleć. Znalezisko nie wskazuje żadnej rzeczywistej odmowy ani opóźnienia, scenariusz jest hipotetyczny. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie odczytała art. 3, ale przyjęła średnią wagę bez wskazania realnego skutku, pominęła ochronną rolę waloryzacji i błędnie dopatrzyła się napięcia z art. 1 ust. 4.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wypłata rekompensat następuje w kolejności wynikającej z dotychczas przyjętych zasad oraz w ramach środków przeznaczonych w budżecie państwa na dotacje przedmiotowe do samochodów osobowych sprzedawanych w ramach przedpłat.",
+     "akt": "DU/1996/776",
+     "jednostka": "art. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "ulegają co kwartał waloryzacji w stopniu odpowiadającym wskaźnikowi wzrostu cen towarów i usług konsumpcyjnych",
+     "akt": "DU/1996/776",
+     "jednostka": "art. 1 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rekompensatę określoną w ust. 1 wypłaca bank prowadzący rachunek przedpłaty, w wysokości obowiązującej w dniu likwidacji rachunku.",
+     "akt": "DU/1996/776",
+     "jednostka": "art. 1 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli termin spełnienia świadczenia nie jest oznaczony ani nie wynika z właściwości zobowiązania, świadczenie powinno być spełnione niezwłocznie po wezwaniu dłużnika do wykonania.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 455",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wypłata rekompensaty nie ma terminu, a jej kolejność wyznaczają niewskazane „dotychczas przyjęte zasady”",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.3,
+ "koszt_usd": 0.158,
+ "proby": 1
+}

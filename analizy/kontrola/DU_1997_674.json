@@ -1,0 +1,123 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/674",
+ "tytul": "Ustawa z dnia 26 czerwca 1997 r. o Międzynarodowym Instytucie Biologii Molekularnej i Komórkowej w Warszawie.",
+ "raport": "analizy/DU_1997_674.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_674.md": "0dea46d5a009c3045ca36bd215114ca48a9d0978e4b0c495a382093ddb4ead77",
+  "dane/ustawy/1997/1997-0674-o-miedzynarodowym-instytucie-biologii-molekularnej-i-komorkowej-w-warszawie.md": "8a91b8a8f28a7f61267501cf2fb801d0e25d05e95dff2053b0cc2faf06f5f883",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_674.json": "654c763e9956923c271a032c799ba14ab7b2f0fadc09b6ba61e01bc121813f3e"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Kodeks pracy (DU/1974/141), art. 5 i art. 25[1] § 4 pkt 4",
+   "uzasadnienie": "Usterka jest zasadna. Art. 16 ust. 1 przesądza rodzaj umowy, ale milczy o łącznym czasie i liczbie umów. Art. 19 ustawy i art. 5 KP kierują sprawy nieuregulowane do Kodeksu, a art. 25[1] § 3 KP przekształca umowę w bezterminową. Można bronić tezy, że art. 16 ust. 1 jest przepisem szczególnym, ale nie jest to wynik pewny: gdy ustawodawca chce wyłączyć limit, pisze to wprost (art. 117 ust. 4 Prawa o szkolnictwie wyższym i nauce, art. 21 ust. 1 ustawy o pracownikach tymczasowych). Wyjątek z art. 25[1] § 4 pkt 4 KP wymaga okresowego zapotrzebowania, więc nie obejmuje całej stałej kadry. Spór dotyczy trwałości zatrudnienia naukowców przy każdym zatrudnieniu ponad 33 miesiące. Samo wyłączenie limitu bez innego zabezpieczenia pracownika byłoby jednak ryzykowne.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie zauważyła, że znalezisko błędnie podaje tylko dwa wyłączenia art. 25[1] KP w korpusie; są też m.in. w ustawie o zatrudnianiu pracowników tymczasowych (art. 21 ust. 1) oraz w ustawie o zawodach pielęgniarki i położnej, co wzmacnia zarzut.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Pracownicy, o których mowa w art. 13 pkt 1–3, są zatrudniani na podstawie umowy o pracę na czas określony.",
+     "akt": "DU/1997/674",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nieuregulowanych niniejszą ustawą do pracowników Instytutu stosuje się przepisy Kodeksu pracy.",
+     "akt": "DU/1997/674",
+     "jednostka": "art. 19",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli stosunek pracy określonej kategorii pracowników regulują przepisy szczególne, przepisy kodeksu stosuje się w zakresie nieuregulowanym tymi przepisami.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie może przekraczać 33 miesięcy, a łączna liczba tych umów nie może przekraczać trzech.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 25[1] § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli ich zawarcie w danym przypadku służy zaspokojeniu rzeczywistego okresowego zapotrzebowania i jest niezbędne w tym zakresie w świetle wszystkich okoliczności zawarcia umowy.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 25[1] § 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do umów o pracę zawartych między agencją pracy tymczasowej a pracownikiem tymczasowym nie stosuje się art. 251",
+     "akt": "DU/2003/1608",
+     "jednostka": "art. 21 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nakaz zatrudniania wyłącznie na czas określony koliduje z limitem umów terminowych z Kodeksu pracy",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Prawo o szkolnictwie wyższym i nauce (DU/2018/1668), art. 325 ust. 1 w zw. z art. 7 ust. 1 pkt 6",
+   "uzasadnienie": "Usterka jest tylko redakcyjna. Nazwy w art. 17 i art. 20 są przestarzałe, ale ich sens jest oczywisty: chodzi o uczelnie oraz instytuty i inne jednostki naukowe PAN. Najważniejszą sprawę cudzoziemców, czyli pracę naukową i kształcenie bez zezwolenia, załatwia wprost art. 325 ust. 1 Prawa o szkolnictwie wyższym i nauce, bo obejmuje on instytuty międzynarodowe. Dla pracowników administracyjnych wynik też jest czytelny: zwolnienie dotyczy tylko zadań związanych z kształceniem i działalnością naukową, także na uczelni. Nietrafne jest twierdzenie, że żaden akt w korpusie nie używa już pojęcia „szkoła wyższa”; używa go na przykład ustawa o ABW oraz AW. Nikt nie traci prawa, pieniędzy ani terminu. Wystarczy poprawić nazwy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie uznała wadę za porządkową, ale pominęła fałszywe twierdzenie znaleziska, że żaden akt w korpusie nie używa już pojęcia „szkoła wyższa”.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "stosuje się odpowiednio przepisy dotyczące cudzoziemców zatrudnionych w szkołach wyższych.",
+     "akt": "DU/1997/674",
+     "jednostka": "art. 17",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nieuregulowanych niniejszą ustawą do Instytutu stosuje się odpowiednio przepisy dotyczące placówek naukowych Polskiej Akademii Nauk.",
+     "akt": "DU/1997/674",
+     "jednostka": "art. 20",
+     "zgodny": true
+    },
+    {
+     "tekst": "Powierzenie cudzoziemcowi pracy polegającej na realizacji zadań związanych z kształceniem i prowadzeniem działalności naukowej w podmiocie, o którym mowa w art. 7 ust. 1 pkt 1–7, nie wymaga uzyskania zezwolenia na pracę",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 325 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "międzynarodowe instytuty naukowe utworzone na podstawie odrębnych ustaw działające na terytorium Rzeczypospolitej Polskiej",
+     "akt": "DU/2018/1668",
+     "jednostka": "art. 7 ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podstawową jednostką naukową Akademii jest instytut naukowy, zwany dalej „instytutem”.",
+     "akt": "DU/2010/619",
+     "jednostka": "art. 42",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłania w art. 17 i art. 20 posługują się terminami nieistniejącymi w obecnym prawie nauki",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.588,
+ "proby": 1
+}
