@@ -2,35 +2,35 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 410. Ocenione problemy: 1670.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1618.
+- Ustawy z wynikiem: 420. Ocenione problemy: 1701.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1649.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 962 | 58% |
-| drobna | 649 | 39% |
+| rozpatrzyć | 978 | 57% |
+| drobna | 663 | 39% |
 | sprawdzić poza korpusem | 21 | 1% |
-| odrzucić | 38 | 2% |
+| odrzucić | 39 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 280 | 1201 | 651 (54%) | 510 (42%) | 12 (1%) | 28 (2%) |
+| Claude Opus 5.6 | 284 | 1213 | 656 (54%) | 516 (43%) | 12 (1%) | 29 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 113 | 401 | 268 (67%) | 124 (31%) | 5 (1%) | 4 (1%) |
+| Mistral Large 4 | 119 | 420 | 279 (66%) | 132 (31%) | 5 (1%) | 4 (1%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 961 |
-| mala waga | 519 |
+| realny skutek | 977 |
+| mala waga | 532 |
 | rozwiazuje wykladnia | 135 |
 | zalezy od innego aktu | 21 |
-| pokryte innym przepisem | 17 |
+| pokryte innym przepisem | 18 |
 | bledne odczytanie | 7 |
-| przepis wygasly | 5 |
+| przepis wygasly | 6 |
 | celowy wybor ustawodawcy | 4 |
 | blad konwersji | 1 |
 
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 758 |
-| powierzchowna | 682 |
-| nietrafna | 230 |
+| trafna | 781 |
+| powierzchowna | 688 |
+| nietrafna | 232 |
 
-## Problemy do rozpatrzenia (962)
+## Problemy do rozpatrzenia (978)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -690,6 +690,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2001/1371](DU_2001_1371.md) Z1 | Właściwość organów do wydawania zezwoleń na przewozy regularne wynika z odesłania do uchylonego przepisu |
 | średnia | [DU/2001/1371](DU_2001_1371.md) Z2 | Sprawy wypisów z licencji wspólnotowej są rozdzielone między GITD a organ wydający zezwolenie |
 | średnia | [DU/2001/1371](DU_2001_1371.md) Z3 | Licencja na przewóz taksówką wygasa ze śmiercią posiadacza, choć art. 16 ust. 5 i 6 przewidują dalsze wykonywanie licencji po śmierci |
+| średnia | [DU/2001/1353](DU_2001_1353.md) Z1 | Środki przeciw dronom przyznane bez przypadków, w których wolno ich użyć |
 | średnia | [DU/2001/1198](DU_2001_1198.md) Z1 | Brak skutku nieuiszczenia opłaty i trybu zakwestionowania jej wysokości |
 | średnia | [DU/2001/1189](DU_2001_1189.md) Z1 | Katalog celów zapytania w art. 33 ust. 1 jest węższy niż cele przekazania dopuszczone w art. 2 ust. 3 |
 | średnia | [DU/2001/1189](DU_2001_1189.md) Z3 | Prawo Służby Więziennej do otrzymywania informacji kryminalnych nie ma odpowiednika w ustawie o przetwarzaniu informacji kryminalnych |
@@ -733,6 +734,9 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2001/18](DU_2001_18.md) Z1 | Wezwanie do uzupełnienia powiadomienia nie wstrzymuje 30-dniowego terminu na sprzeciw |
 | średnia | [DU/2001/18](DU_2001_18.md) Z2 | Brak skutku niewydania w terminie opinii konsultanta, od której zależy zgoda na działalność medyczną |
 | średnia | [DU/2001/18](DU_2001_18.md) Z3 | Brak środków wobec działalności prowadzonej na podstawie przyjętego zgłoszenia, która przestała spełniać wymagania |
+| średnia | [DU/2000/1250](DU_2000_1250.md) Z1 | Nie wiadomo, kto stwierdza przesłankę zwolnienia z 14-dniowego terminu uprzedzenia przy krajowym zezwoleniu generalnym |
+| średnia | [DU/2000/1158](DU_2000_1158.md) Z1 | Wpis, blokada i wykreślenie z rejestru usług rozwojowych nie mają trybu, terminów ani środka zaskarżenia |
+| średnia | [DU/2000/1158](DU_2000_1158.md) Z2 | Ustawa nie wskazuje, kto pełni obowiązki Prezesa Agencji po jego śmierci lub innym ustaniu stosunku pracy bez odwołania |
 | średnia | [DU/2000/1118](DU_2000_1118.md) Z1 | Wnioskodawca z art. 16 ust. 2a musi dołączyć dokumenty, których nie może uzyskać |
 | średnia | [DU/2000/1118](DU_2000_1118.md) Z3 | Obowiązek zwrotu pomocy mieszkaniowej bez organu, trybu i terminu |
 | średnia | [DU/2000/1099](DU_2000_1099.md) Z1 | Przepis karny odsyła do listy załączników zamiast do obowiązku przekazania dokumentów Komisji |
@@ -740,6 +744,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2000/985](DU_2000_985.md) Z1 | Odesłanie w sprawie protestów referendalnych prowadzi do przepisów o pełnomocnictwie do głosowania i do jednostek uchylonych |
 | średnia | [DU/2000/985](DU_2000_985.md) Z2 | Komisarz ma zarządzić referendum po oddaleniu skargi na unieważnienie uchwały, a nie po jej uwzględnieniu |
 | średnia | [DU/2000/985](DU_2000_985.md) Z3 | Ustawa nie uwzględnia trybu „wotum zaufania”: art. 5 ust. 1c pomija art. 28aa ust. 10 USG, a art. 67 ust. 3 rozwiązuje radę po referendum zainicjowanym z powodu nieudzielenia wotum zaufania |
+| średnia | [DU/2000/959](DU_2000_959.md) Z1 | Umowa prostej spółki akcyjnej jest przedmiotem opodatkowania, ale ustawa nie określa dla niej łącznika terytorialnego, podstawy opodatkowania ani zasad dla zmian umowy |
 | średnia | [DU/2000/306](DU_2000_306.md) Z1 | Brak organu przyznającego nagrodę roczną kierownikom agencji, instytutów badawczych, fundacji i państwowych jednostek budżetowych |
 | średnia | [DU/2000/306](DU_2000_306.md) Z2 | Rozwiązanie organu nadzorczego „z mocy prawa” bez organu, który stwierdza zdarzenie i jego datę |
 | średnia | [DU/2000/306](DU_2000_306.md) Z3 | Nagrody rocznej kierownika SPZOZ nie można przyznać tam, gdzie nie ma rady społecznej ani organu wskazanego w art. 10 ust. 6 |
@@ -751,7 +756,13 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1999/549](DU_1999_549.md) Z2 | Rejestracji broni pneumatycznej nie można odmówić osobie, której kartę trzeba natychmiast unieważnić |
 | średnia | [DU/1999/549](DU_1999_549.md) Z3 | Odebranie broni w związku z przemocą domową nie ma terminu ani skutku przy pozwoleniach innych niż pozwolenie na broń |
 | średnia | [DU/1999/412](DU_1999_412.md) Z1 | Postępowanie o zgodę na zgromadzenie może się skończyć dopiero po dacie zgromadzenia |
+| średnia | [DU/1999/321](DU_1999_321.md) Z1 | Nie wiadomo, czy komisja może wnioskować o zatrzymanie i przymusowe doprowadzenie świadka |
+| średnia | [DU/1999/321](DU_1999_321.md) Z2 | Rozstrzygnięcie o zwrocie wydatków osobie wzywanej nie podlega żadnej kontroli |
 | średnia | [DU/1998/1125](DU_1998_1125.md) Z2 | Upoważnienie do określenia wysokości dodatku za delegowanie pomija Krajową Szkołę Sądownictwa i Prokuratury |
+| średnia | [DU/1998/1118](DU_1998_1118.md) Z1 | Wyłączenie z art. 87 ust. 5a pkt 1 odsyła do przepisu o innej treści (art. 85 ust. 5 zamiast ust. 6) |
+| średnia | [DU/1998/1118](DU_1998_1118.md) Z3 | Art. 143a każe stosować odpowiednio przepis o niestawieniu się na badanie lekarskie do zwrotu należności przez placówkę opiekuńczą |
+| średnia | [DU/1998/1117](DU_1998_1117.md) Z1 | Art. 7a nie ma reguły dla użycia jednostki niepodporządkowanej organizacji międzynarodowej |
+| średnia | [DU/1998/1117](DU_1998_1117.md) Z2 | Art. 7d sięga na terytorium RP mimo zakresu ustawy z art. 1 i nakłada się na art. 11a ustawy o obronie Ojczyzny |
 | średnia | [DU/1998/1016](DU_1998_1016.md) Z2 | Brak ciągłości Kolegium IPN po upływie kadencji i brak terminu powołania nowego składu |
 | średnia | [DU/1998/1016](DU_1998_1016.md) Z3 | Martwe odesłanie do uchylonej ustawy o jednostkach badawczo-rozwojowych |
 | średnia | [DU/1998/887](DU_1998_887.md) Z6 | Termin na zakwestionowanie zmiany danych dokonanej przez Zakład może upłynąć, zanim Zakład o zmianie zawiadomi |
@@ -763,6 +774,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1998/576](DU_1998_576.md) Z3 | Termin na odwołanie z art. 27f ust. 2 i 3 może upłynąć przed końcem dodatkowego terminu na złożenie oświadczenia |
 | średnia | [DU/1997/943](DU_1997_943.md) Z1 | Art. 23 ust. 1 pkt 4 lit. b rozgranicza sprawy z działami, które już ich nie obejmują |
 | średnia | [DU/1997/943](DU_1997_943.md) Z2 | Ta sama sprawa należy do działu budownictwo i do działu klimat bez reguły kolizyjnej |
+| średnia | [DU/1997/940](DU_1997_940.md) Z2 | Ustawa ustanawia zastępcę powiernika, ale nie określa, kiedy i w jakim zakresie wykonuje on zadania powiernika |
+| średnia | [DU/1997/940](DU_1997_940.md) Z3 | Po upływie 6-letniej kadencji powiernik i zastępca nie pełnią funkcji do powołania następców, a rada nadzorcza nie ma terminu na złożenie wniosku |
 | średnia | [DU/1997/938](DU_1997_938.md) Z1 | Zakaz łączenia funkcji przez członków RPP i Zarządu NBP nie ma sankcji |
 | średnia | [DU/1997/938](DU_1997_938.md) Z2 | RPP nie może podjąć żadnej uchwały pod nieobecność lub w razie braku Prezesa NBP |
 | średnia | [DU/1997/934](DU_1997_934.md) Z1 | Dobrowolny fundusz (IKE/IKZE) po cofnięciu zezwolenia towarzystwu nie ma ani przymusowego przejęcia, ani likwidacji |
@@ -774,6 +787,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1997/776](DU_1997_776.md) Z3 | Przesłanki przywrócenia statusu zakładu pracy chronionej odsyłają do jednostek art. 28, które nie są warunkami |
 | średnia | [DU/1997/753](DU_1997_753.md) Z1 | Kara pieniężna liczona od składników wynagrodzenia, których sędzia sądu wojskowego nie otrzymuje |
 | średnia | [DU/1997/753](DU_1997_753.md) Z3 | Brak terminu na rozpatrzenie zastrzeżenia sędziego do uwagi z art. 15 § 3 |
+| średnia | [DU/1997/741](DU_1997_741.md) Z2 | Art. 59 ust. 3 unieważnia czynności „z naruszeniem” przepisu, który nie zawiera zakazu |
 | średnia | [DU/1997/740](DU_1997_740.md) Z1 | Uzgodnienie planu ochrony transportu nie ma terminu dla organu ani skutku jego milczenia |
 | średnia | [DU/1997/740](DU_1997_740.md) Z2 | Okresowe badania kwalifikowanych pracowników ochrony fizycznej nie mają adresata ani obowiązku przekazania orzeczeń organowi prowadzącemu listę |
 | średnia | [DU/1997/738](DU_1997_738.md) Z2 | Art. 21 ust. 3 odsyła do postanowienia, którego art. 21 ust. 1 nie przewiduje; brak organu ustalającego kwotę i wierzyciela zwrotu pomocy |
@@ -787,6 +801,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1997/604](DU_1997_604.md) Z1 | Wyliczenie przyczyn likwidacji w art. 45 pkt 2 odsyła do uchylonego przepisu i pomija wykreślenie z art. 38c |
 | średnia | [DU/1997/604](DU_1997_604.md) Z2 | Kara pieniężna z art. 27c nie ma organu, trybu, środka zaskarżenia ani jednoznacznego adresata |
 | średnia | [DU/1997/604](DU_1997_604.md) Z3 | Utrata subwencji po odrzuceniu informacji (art. 34c) nie uwzględnia wyniku skargi do Sądu Najwyższego, inaczej niż art. 38d |
+| średnia | [DU/1997/557](DU_1997_557.md) Z1 | Przy kilku karach odbywanych kolejno sprawcy z art. 65 KK nie są wprost wyłączeni z dozoru elektronicznego |
+| średnia | [DU/1997/557](DU_1997_557.md) Z2 | Przedłużenie ograniczeń z art. 247 nie ma terminu na decyzję sędziego penitencjarnego ani określonego skutku odmowy zgody |
 | średnia | [DU/1997/555](DU_1997_555.md) Z2 | Brak zażalenia na zarządzenie prezesa sądu, że interesy kilku podejrzanych bronionych przez jednego obrońcę nie pozostają w sprzeczności |
 | średnia | [DU/1997/553](DU_1997_553.md) Z1 | Obowiązek zgłaszania się do Policji przy zakazie orzeczonym na wniosek pokrzywdzonego nie ma ustawowych granic czasu |
 | średnia | [DU/1997/539](DU_1997_539.md) Z2 | Nieokreślona forma, tryb i terminy zgody ministra oraz opinii przy łączeniu biblioteki publicznej z inną instytucją kultury |

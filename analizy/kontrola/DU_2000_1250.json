@@ -1,0 +1,175 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2000/1250",
+ "tytul": "Ustawa z dnia 29 listopada 2000 r. o obrocie z zagranicą towarami, technologiami i usługami o znaczeniu strategicznym dla bezpieczeństwa państwa, a także dla utrzymania międzynarodowego pokoju i bezpieczeństwa",
+ "raport": "analizy/DU_2000_1250.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2000_1250.md": "f9a50ffdec68b1bf2de819e02e9ed49a14d314474c0569ae76154c9f3536c262",
+  "dane/ustawy/2000/2000-1250-o-obrocie-z-zagranica-towarami-technologiami-i-uslugami-o-znaczeniu-strategiczny.md": "b3dc7d7166a702eb8be93c70a18e672c5182a6c98a446a70a1f6cc90bdeeb6a4",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2000_1250.json": "ab49a1d090a2fc2d426d3c9075a92f348d7eefb8c135bcba751e1fc9c10bdba8"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2000/1250 art. 8 ust. 5; DU/1960/168 art. 189d pkt 1 i art. 189f",
+   "uzasadnienie": "Zasadna w części. Nie jest tak, że nikt nie ocenia przesłanki: organ może uznać, że ust. 6 nie zachodzi, i odmówić przyjęcia spóźnionego oświadczenia decyzją z art. 8 ust. 5. Brakuje jednak terminu na tę reakcję i sposobu uzyskania stanowiska przed startem obrotu. Wyjaśnienie z art. 10 dotyczy tylko konieczności uzyskania zezwolenia i trwa do 3 miesięcy. Wyjątek służy sprawom pilnym, więc przedsiębiorca działa na własną ocenę interesu państwa. Ryzykuje karę do 100 000 zł (art. 37b), a przy uzbrojeniu także zarzut obrotu bez zezwolenia, bo art. 3 pkt 8j wiąże uprawnienie ze spełnieniem wymogów art. 8 ust. 3. Art. 189d i 189f KPA mogą złagodzić karę, ale nie dają pewności z góry. Waga nie jest wysoka, bo można odczekać 14 dni.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie zauważyła, że odmowa z art. 8 ust. 5 pozwala organowi ocenić przesłankę z ust. 6, i pominęła łagodzące przepisy art. 189d i 189f KPA.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Terminu, o którym mowa w ust. 3, nie stosuje się, jeżeli rozpoczęcie obrotu na podstawie krajowego zezwolenia generalnego jest uzasadnione ze względu na ważny interes publiczny",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 8 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "organ kontroli obrotu odmawia przyjęcia takiego oświadczenia. Odmowa następuje w drodze decyzji administracyjnej.",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 8 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "spełniający warunki określone w przepisach wydanych na podstawie art. 8 ust. 2, a także wymogi, o których mowa w art. 8 ust. 3, do dokonywania obrotu uzbrojeniem",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 3 pkt 8j",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiotowi, który nie wypełnia obowiązków, o których mowa w art. 8 ust. 3, art. 22 ust. 3a, art. 25 ust. 1 i art. 27a ust. 1, organ kontroli obrotu wymierza, w drodze decyzji administracyjnej, karę pieniężną w wysokości do 100 000 zł.",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 37b",
+     "zgodny": true
+    },
+    {
+     "tekst": "wagę i okoliczności naruszenia prawa, w szczególności potrzebę ochrony życia lub zdrowia, ochrony mienia w znacznych rozmiarach lub ochrony ważnego interesu publicznego",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 189d pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, kto stwierdza przesłankę zwolnienia z 14-dniowego terminu uprzedzenia przy krajowym zezwoleniu generalnym",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "NIE",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "pokryte_innym_przepisem",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1997/553 art. 8 w zw. z art. 116",
+   "uzasadnienie": "Niezasadna. Występek można popełnić nieumyślnie tylko wtedy, gdy ustawa tak stanowi (art. 8 KK), a zasada ta działa też w ustawach szczególnych (art. 116 KK). Art. 33 ust. 1 i 2 mówią o nieumyślności wprost, a ust. 3 milczy. „Dopuszczenie” jest więc karalne tylko jako umyślne. Członek zarządu, który jedynie zaniedbał nadzór, nie odpowiada z ust. 3, więc scenariusz odpada. Kto świadomie pozwala na naruszenie, jest bardziej winny niż pracownik, który się pomylił. Odpowiada w tych samych granicach co umyślny sprawca z ust. 1, który także nie korzysta z ust. 2 mimo przywrócenia stanu zgodnego z prawem. Surowsza kara ma zatem rozsądne uzasadnienie. Odesłanie do ust. 2 usuwa wątpliwość, czy ust. 3 działa, gdy bezpośredni sprawca odpowiada łagodniej.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Zbrodnię można popełnić tylko umyślnie; występek można popełnić także nieumyślnie, jeżeli ustawa tak stanowi.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy części ogólnej tego kodeksu stosuje się do innych ustaw przewidujących odpowiedzialność karną, chyba że ustawy te wyraźnie wyłączają ich zastosowanie.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 116",
+     "zgodny": true
+    },
+    {
+     "tekst": "Karze określonej w ust. 1 podlega, kto dopuszcza do popełnienia czynu określonego w ust. 1 lub 2.",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 33 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dopuszczenie do czynu uprzywilejowanego z art. 33 ust. 2 jest zagrożone karą typu podstawowego",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168 art. 39 § 1 i 2 w zw. z DU/2000/1250 art. 5",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 17b wymienia obie odmowy dotyczące uzbrojenia (art. 16 ust. 1 i 2), a przy produktach podwójnego zastosowania tylko odmowę z art. 15 ust. 1. Pomija art. 15 ust. 2 i art. 22 ust. 1b, choć wniosek mógł wpłynąć tą samą drogą. Nie widać powodu tej różnicy. Nikt jednak nie traci prawa: przez art. 5 ustawy działa art. 39 KPA, więc decyzję doręcza się na adres do doręczeń elektronicznych, a gdy to niemożliwe, za pokwitowaniem. Termin do zaskarżenia biegnie od skutecznego doręczenia. Skutkiem jest niewygoda, bo pismo przychodzi innym kanałem, niż wybrał wnioskodawca. Wystarczy uzupełnić wyliczenie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła niespójność, ale niesłusznie uznała ją za istotną, bo art. 39 KPA zapewnia skuteczne doręczenie i bieg terminu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "doręczenie decyzji administracyjnej, o której mowa w art. 12 ust. 1, art. 15 ust. 1 oraz art. 16 ust. 1 i 2, następuje za pośrednictwem systemu PIP",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 17b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ kontroli obrotu może odmówić, w drodze decyzji administracyjnej, wydania zezwolenia indywidualnego lub zezwolenia globalnego na obrót produktami podwójnego zastosowania, jeżeli:",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ administracji publicznej doręcza pisma na adres do doręczeń elektronicznych",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 39 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 17b pomija niektóre decyzje odmowne przy doręczeniu przez system PIP",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale czysto redakcyjna. Art. 16 ust. 2 pkt 3 lit. c odsyła do „ust. 1 pkt 1 lit. b”, a pkt 1 nie ma liter. Układ o nierozprzestrzenianiu broni jądrowej i konwencje wymienia art. 16 ust. 1 pkt 2 lit. b, do którego poprawnie odsyłają art. 6b i art. 23 ust. 5. Sens jest oczywisty: w ust. 1 jest tylko jedna lit. b dotycząca konwencji, a sam przepis nazywa Układ wprost. Odesłanie stoi przy tym w wyliczeniu przykładowym („w szczególności”), więc główna przesłanka odmowy działa bez niego. Strona nie podważy skutecznie decyzji samym tym błędem. Do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w szczególności nie podpisało, nie ratyfikowało lub nie wprowadziło w życie Układu o nierozprzestrzenianiu broni jądrowej i konwencji, o których mowa w ust. 1 pkt 1 lit. b;",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 16 ust. 2 pkt 3 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "wymagają tego potrzeby obronności lub bezpieczeństwa Rzeczypospolitej Polskiej;",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 16 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w tym porozumień, o których mowa w art. 16 ust. 1 pkt 2 lit. b i c.",
+     "akt": "DU/2000/1250",
+     "jednostka": "art. 6b",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 16 ust. 2 pkt 3 lit. c odsyła do nieistniejącej jednostki „ust. 1 pkt 1 lit. b”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.727,
+ "proby": 1
+}

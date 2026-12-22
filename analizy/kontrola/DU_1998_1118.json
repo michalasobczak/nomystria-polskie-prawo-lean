@@ -1,0 +1,181 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1998/1118",
+ "tytul": "Ustawa z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych.",
+ "raport": "analizy/DU_1998_1118.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1998_1118.md": "36700a0711de066ee2e7ae08d2eafda3f1a9d5c9377e930d0fd2665c20705946",
+  "dane/ustawy/1998/1998-1118-o-emeryturach-i-rentach-z-funduszu-ubezpieczen-spolecznych.md": "cd3ea1d34cc3fc8123ef2d27a6648ee720ab55d8b89a31962bb84a2cc14d50ac",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1998_1118.json": "cb0b196bab5247d62ec233a4e792740ff9bd0b9314c5347115728cbd957f6c3a"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada potwierdzona: art. 87 ust. 5a pkt 1 odsyła do „art. 85 ust. 5”, który dotyczy wyłącznie świadczeń z umów międzynarodowych, a emerytury wojskowe i policyjne uregulowano w art. 85 ust. 6. Tekst nie rozstrzyga, czy wyłączenie podwyższenia obejmuje każdą emeryturę mundurową, czy tylko obliczoną według art. 15a/15d (kryterium z art. 85 ust. 6 i art. 95 ust. 2). Obie wykładnie da się bronić, więc wynik sprawy zależy od odczytania wadliwego odesłania, a podwyższenie jest refundowane z budżetu państwa (art. 87 ust. 2). Żaden przepis w ustawie nie koryguje odesłania.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) emerytury wojskowej lub policyjnej, o której mowa w art. 85 ust. 5;",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 87 ust. 5a pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "5. Przepis ust. 4 stosuje się do świadczeń przyznanych zgodnie z postanowieniami umów międzynarodowych ubezpieczonym zamieszkałym w Polsce, w taki sposób, aby suma świadczenia przyznanego na podstawie ustawy i świadczenia zagranicznego nie była niższa od kwoty świadczeń określonych w ust. 1–3.",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 85 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "6. Emerytury przysługującej z Funduszu nie podwyższa się do kwoty najniższej emerytury, jeżeli przysługuje ona osobie, która ma ustalone prawo do emerytury wojskowej obliczonej według zasad określonych w art. 15a ustawy z dnia 10 grudnia 1993 r. o zaopatrzeniu emerytalnym żołnierzy zawodowych oraz ich rodzin",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 85 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "z wyjątkiem przypadku, gdy emerytura wojskowa lub policyjna została obliczona według zasad określonych w art. 15a albo art. 18e ustawy z dnia 10 grudnia 1993 r.",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 95 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyłączenie z art. 87 ust. 5a pkt 1 odsyła do przepisu o innej treści (art. 85 ust. 5 zamiast ust. 6)",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada potwierdzona: art. 55a ust. 2 i 3 odsyłają do wieku emerytalnego „określonego w art. 27 ust. 2 i 3”, ale art. 27 nie dzieli się na ustępy — zawiera zdanie wstępne oraz pkt 1 i 2, a wiek 60/65 lat określa wyłącznie art. 27 pkt 1. Wykładnia systemowa jednoznacznie wskazuje pkt 1, więc norma działa mimo błędnego odesłania i wada nie zmienia rozstrzygnięć. To jednak przepis ingerujący w wysokość świadczenia i ustanie prawa, więc hipoteza powinna wynikać z tekstu. Poprawka porządkowa do kolejnej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2. Jeżeli ubezpieczony pobrał emeryturę, do której miał ustalone prawo przed ustaleniem prawa do emerytury z tytułu osiągnięcia wieku emerytalnego, określonego w art. 27 ust. 2 i 3, podstawę obliczenia emerytury zgodnie z art. 26 pomniejsza się",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 55a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Prawo do emerytury ustalone przed osiągnięciem wieku emerytalnego, określonego w art. 27 ust. 2 i 3, ustaje z dniem, od którego została przyznana emerytura na podstawie art. 27, obliczona zgodnie z art. 26.",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 55a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 27. Ubezpieczonym urodzonym przed dniem 1 stycznia 1949 r. przysługuje emerytura, jeżeli spełnili łącznie następujące warunki: 1) osiągnęli wiek emerytalny wynoszący co najmniej 60 lat dla kobiet i co najmniej 65 lat dla mężczyzn;",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 27 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 55a ust. 2 i 3 odsyłają do nieistniejących jednostek art. 27 („art. 27 ust. 2 i 3”)",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "art. 405 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (DU/1964/93)",
+   "uzasadnienie": "Wada potwierdzona: art. 143a zdanie drugie każe stosować odpowiednio art. 134 ust. 1 pkt 3, czyli podstawę wstrzymania wypłaty za niepoddanie się badaniu lekarskiemu — normę nieprzystającą do zwrotu należności przez placówkę opiekuńczą. Dla analogicznej sytuacji banków art. 138a odsyła do art. 144 ust. 1 (potrącenie i egzekucja administracyjna/sądowa). Obowiązek zwrotu wynika z art. 143a zdanie pierwsze, a drogę cywilną zapewnia art. 405 KC, więc pokrycie jest tylko częściowe: organ rentowy nie ma ustawowego trybu administracyjnego i każda sprawa rodzi spór o drogę dochodzenia. Warto ujednolicić odesłanie z art. 138a.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 143a. W przypadku dokonywania potrąceń należności z tytułu odpłatności za pobyt osób uprawnionych do świadczeń w placówkach, o których mowa w art. 139 ust. 1 pkt 10, należności z tego tytułu przekazane za okres po dniu śmierci świadczeniobiorcy podlegają zwrotowi przez właściwą placówkę albo organ nadrzędny w stosunku do tej placówki. Przepis art. 134 ust. 1 pkt 3 stosuje się odpowiednio.",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 143a",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) osoba uprawniona do świadczeń nie poddała się badaniu lekarskiemu lub psychologicznemu, bez uzasadnionych przyczyn, mimo wezwania organu rentowego;",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 134 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "przepis art. 144 ust. 1 stosuje się odpowiednio.",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 138a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 405. Kto bez podstawy prawnej uzyskał korzyść majątkową kosztem innej osoby, obowiązany jest do wydania korzyści w naturze, a gdyby to nie było możliwe, do zwrotu jej wartości.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 405",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 143a każe stosować odpowiednio przepis o niestawieniu się na badanie lekarskie do zwrotu należności przez placówkę opiekuńczą",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada potwierdzona: art. 175 ust. 1 odsyła odpowiednio do uchylonego art. 123, a art. 180 ust. 7 pkt 2 do uchylonego art. 110 (obok żywego art. 111), podczas gdy art. 109 ust. 1 został już zaktualizowany i odsyła tylko do art. 111–113. Odesłanie do przepisu uchylonego jest bezskuteczne, więc pozostała część norm działa i wada nie wpływa na rozstrzygnięcia. To jednak źródło zbędnych sporów (pełnomocnik może powoływać „art. 110” jako odrębną podstawę). Usunięcie martwych odesłań to najmniejsza poprawka porządkowa do dowolnej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisy art. 115 ust. 1–3, art. 116 ust. 5, art. 117, 121, 122 ust. 1, art. 123, 124 i 125 stosuje się odpowiednio.",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 175 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) przez zmianę okresu, z którego podstawę wymiaru składki przyjmuje się jako podstawę wymiaru świadczenia, stosuje się odpowiednio art. 110 lub art. 111.",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 180 ust. 7 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 110. (uchylony)",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 110",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 123. (uchylony)",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 123",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłania do uchylonych art. 110 i art. 123",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.4,
+ "koszt_usd": null,
+ "proby": 1
+}

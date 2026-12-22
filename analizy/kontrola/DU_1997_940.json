@@ -1,0 +1,187 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/940",
+ "tytul": "Ustawa z dnia 29 sierpnia 1997 r. o listach zastawnych i bankach hipotecznych.",
+ "raport": "analizy/DU_1997_940.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_940.md": "88cb443256f527a498f205fd3b6cb4baec698666efeb1aa5165fb03dcfa787f4",
+  "dane/ustawy/1997/1997-0940-o-listach-zastawnych-i-bankach-hipotecznych.md": "9e277768d4d68e5be4c71068c8146786dfedee2ccc5347b5f82baf33801e69aa",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_940.json": "7c322752a193337e4cda9feaea6210d758f8eef15796ebdd045f50176ba0b0cc"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — odesłanie jest błędne. Art. 30 ust. 1 pkt 2 każe powiernikowi sprawdzać zgodność wyceny z regulaminem „o którym mowa w art. 22 ust. 2”, tymczasem art. 22 ust. 2 mówi wyłącznie o ekspertyzie, a regulamin zatwierdzany przez KNF siedzi w art. 22 ust. 5 — tam też prawidłowo odsyłają art. 12a ust. 3 pkt 2 lit. a i art. 34 ust. 3. W ustawie występuje tylko jeden regulamin wyceny, więc wykładnia systemowa jednoznacznie wskazuje właściwy dokument i nikt poważny nie zakwestionuje zakresu zadania powiernika. Wada ma charakter czysto porządkowy, bez realnego skutku dla adresatów. Poprawka „ust. 2” na „ust. 5” nie zmienia treści normy; warto ją wprowadzić przy najbliższej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przyjęta przez bank hipoteczny bankowo-hipoteczna wartość nieruchomości ustalona została zgodnie z regulaminem, o którym mowa w art. 22 ust. 2; do zadań powiernika nie należy sprawdzanie, czy bankowo-hipoteczna wartość nieruchomości odpowiada jej wartości rzeczywistej;",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 30 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Bankowo-hipoteczną wartość nieruchomości ustala bank hipoteczny na podstawie ekspertyzy.",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 22 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Szczegółowe zasady ustalania bankowo-hipotecznej wartości nieruchomości określa regulamin wydawany przez bank hipoteczny. Regulamin, a także każda jego zmiana, wymagają zatwierdzenia przez Komisję Nadzoru Finansowego.",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 22 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "zgodność ustalania bankowo-hipotecznej wartości nieruchomości z zasadami, o których mowa w regulaminie wydanym na podstawie art. 22 ust. 5",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 34 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 30 ust. 1 pkt 2 odsyła do „regulaminu” w art. 22 ust. 2, ale regulamin jest w art. 22 ust. 5",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — luka jest realna. Art. 27 ust. 1 bezwzględnie nakazuje powołać co najmniej jednego zastępcę, a art. 32 ust. 1a zakłada, że zastępca wykonuje „zadania”, jednak wszystkie kompetencje ustawa przyznaje wyłącznie „powiernikowi”: uprzednia pisemna zgoda na czynność rozporządzającą wierzytelnością z rejestru (art. 24 ust. 3), zgoda na wykreślenie wpisu (art. 31 ust. 3), miesięczny odpis dla KNF (art. 31 ust. 2), sprawozdanie roczne (art. 30 ust. 2). Ustawa nie określa ani przesłanek zastępstwa, ani kolejności kilku zastępców, ani tego, czy zgoda zastępcy jest „zgodą powiernika”. KC art. 63 § 1 nie pomaga, bo art. 24 ust. 3 wymaga zgody „uprzedniej”, a art. 42 § 1 KC dotyczy reprezentacji osoby prawnej, nie powiernika. Skutek: w razie urlopu lub krótkiej choroby powiernika ważność czynności rozporządzających staje pod znakiem zapytania. Wykładnia językowa („zastępca” działa przy nieobecności) jest rozsądna, ale nie rozstrzyga wszystkich wątpliwości — przy zgodzie warunkującej skuteczność wobec osób trzecich potrzebna jest norma wprost.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przy każdym banku hipotecznym powołuje się powiernika oraz co najmniej jednego zastępcę powiernika, przy czym liczbę zastępców powiernika dostosowuje się do skali działalności banku hipotecznego.",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 27 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Czynność rozporządzająca banku hipotecznego, której przedmiotem jest wierzytelność hipoteczna wpisana do rejestru zabezpieczenia listów zastawnych, wymaga uprzedniej pisemnej zgody powiernika.",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 24 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Powiernikowi i jego zastępcy, w związku z wykonywaniem ich zadań, bank hipoteczny, w zakresie określonym w ust. 1, udziela informacji stanowiących tajemnicę bankową.",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 32 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wykreślenie wpisów w rejestrze zabezpieczenia listów zastawnych może nastąpić jedynie za pisemną zgodą powiernika",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 31 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 1. Jeżeli do dokonania czynności prawnej potrzebna jest zgoda osoby trzeciej, osoba ta może wyrazić zgodę także przed złożeniem oświadczenia przez osoby dokonywające czynności albo po jego złożeniu. Zgoda wyrażona po złożeniu oświadczenia ma moc wsteczną od jego daty.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 63 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa ustanawia zastępcę powiernika, ale nie określa, kiedy i w jakim zakresie wykonuje on zadania powiernika",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — po upływie 6-letniej kadencji art. 27 ust. 2 funkcja powiernika i zastępcy wygasa z mocy ustawy, a ustawa nie przewiduje ani pełnienia funkcji do powołania następcy, ani terminu złożenia wniosku przez radę nadzorczą, ani powołania z urzędu przez KNF. W okresie wakatu bank nie może skutecznie dokonać czynności rozporządzającej wierzytelnością z rejestru (art. 24 ust. 3), wykreślić wpisów (art. 31 ust. 3) ani przekazać KNF zatwierdzonego miesięcznego odpisu (art. 31 ust. 2) — luka dotyka także zdarzeń nagłych, jak odwołanie z art. 28 ust. 1 czy śmierć. KPA (art. 35 § 3) wyznacza tylko terminy postępowania przed KNF i nie zapewnia ciągłości mandatu; art. 42 § 1 KC nie ma zastosowania, bo bank ma organy. Kontrargument o staranności rady nadzorczej nie obejmuje wniosków spóźnionych i zdarzeń losowych. Ustawa powinna wprost przewidywać pełnienie funkcji do powołania następcy oraz termin wniosku.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Powiernika i jego zastępcę powołuje na okres 6 lat, na wniosek rady nadzorczej banku hipotecznego, Komisja Nadzoru Finansowego. Ta sama osoba może być ponownie powołana na powiernika lub jego zastępcę tylko raz.",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 27 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Czynność rozporządzająca banku hipotecznego, której przedmiotem jest wierzytelność hipoteczna wpisana do rejestru zabezpieczenia listów zastawnych, wymaga uprzedniej pisemnej zgody powiernika.",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 24 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do 7 dnia każdego miesiąca powiernik przekazuje Komisji Nadzoru Finansowego zatwierdzony przez siebie, aktualny odpis wpisów w rejestrze zabezpieczenia listów zastawnych za miesiąc poprzedni.",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 31 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wykreślenie wpisów w rejestrze zabezpieczenia listów zastawnych może nastąpić jedynie za pisemną zgodą powiernika",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 31 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Po upływie 6-letniej kadencji powiernik i zastępca nie pełnią funkcji do powołania następców, a rada nadzorcza nie ma terminu na złożenie wniosku",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "przepis_wygasly",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — odesłania są martwe. Art. 32 ust. 3 i art. 34 ust. 1 wskazują „przepisy o Narodowym Banku Polskim” jako źródło uprawnień nadzorczych KNF wobec banków hipotecznych, ale w ustawie o NBP rozdział 4 „Nadzór bankowy” (art. 25–30) jest w całości uchylony, a sama ustawa o NBP nie przyznaje KNF żadnych uprawnień nadzorczych wobec banków. Pełne kompetencje KNF wynikają z Prawa bankowego oraz art. 33a–33f ustawy o listach zastawnych, więc odesłanie nie rodzi realnego skutku prawnego — wprowadza jedynie w błąd co do źródła kompetencji. To relikt redakcyjny po przeniesieniu nadzoru bankowego do KNF; skreślenie zbędnych słów warto dokonać przy okazji innej nowelizacji. Uwaga: art. 10 (odesłanie w sprawach tworzenia i organizacji banków) nie jest objęty tym zarzutem.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W celu usunięcia stwierdzonych nieprawidłowości Komisja Nadzoru Finansowego może skorzystać z uprawnień nadzorczych, określonych przepisami Prawa bankowego oraz przepisami o Narodowym Banku Polskim.",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 32 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W zakresie nieuregulowanym niniejszą ustawą nadzór nad bankami hipotecznymi wykonywany jest zgodnie z przepisami Prawa bankowego oraz przepisami o Narodowym Banku Polskim.",
+     "akt": "DU/1997/940",
+     "jednostka": "art. 34 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "## Rozdział 4\n\n**Nadzór bankowy**\n\nArt. 25. (uchylony)\n\nArt. 26. (uchylony)\n\nArt. 27. (uchylony)\n\nArt. 28. (uchylony)\n\nArt. 29. (uchylony)\n\nArt. 30. (uchylony)",
+     "akt": "DU/1997/938",
+     "jednostka": "rozdział 4, art. 25–30",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 32 ust. 3 i art. 34 ust. 1 odsyłają do uprawnień nadzorczych w ustawie o NBP, której rozdział „Nadzór bankowy” w całości uchylono",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.2,
+ "koszt_usd": null,
+ "proby": 1
+}

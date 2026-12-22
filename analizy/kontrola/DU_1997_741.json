@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/741",
+ "tytul": "Ustawa z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami.",
+ "raport": "analizy/DU_1997_741.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_741.md": "3b812fb2cd91cfe78ad6a748baf07c2ec482e1c1134a9f2596580f3201e1ff23",
+  "dane/ustawy/1997/1997-0741-o-gospodarce-nieruchomosciami.md": "3ed52d05f8c152193c92f0f7e04e439153f5645a89bc461bc62aab1ad5bbd62a",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_741.json": "23e3f8c42f845e9c5c8ce22b4988344dc2faf8ccb40780990ac22b22f0f26344"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1964/93, art. 58 § 1",
+   "uzasadnienie": "Zasadna, ale o niskiej wadze. Art. 23a ust. 1 określa wyłącznie treść wniosku o zgodę, a nie obowiązek adresowany do strony czynności prawnej, więc odesłanie w ust. 8 do „obowiązku określonego w ust. 1” jest literalnie błędne. Jednak jedyna rozsądna wykładnia celowościowa i systemowa wiąże ust. 8 z obowiązkiem uzyskania zgody wymienionej w ust. 1 (por. art. 23 ust. 1 pkt 7), a samą nieważność czynności dokonanej bez zgody zapewnia art. 58 § 1 KC. Pozostaje jedynie teoretyczna niepewność co do szczególnej legitymacji wojewody. Usterka redakcyjna do korekty przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W razie dokonania czynności prawnej z naruszeniem lub w celu obejścia obowiązku określonego w ust. 1, o nieważności czynności prawnej orzeka sąd także na żądanie wojewody.",
+     "akt": "DU/1997/741",
+     "jednostka": "art. 23a ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wniosek o wyrażenie zgody, o której mowa w art. 13 ust. 2a i 2b, art. 14 ust. 5 lub art. 23 ust. 1 pkt 7 i 7a, powinien zawierać:",
+     "akt": "DU/1997/741",
+     "jednostka": "art. 23a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zbywają oraz nabywają, za zgodą wojewody, nieruchomości wchodzące w skład zasobu, z zastrzeżeniem art. 17;",
+     "akt": "DU/1997/741",
+     "jednostka": "art. 23 ust. 1 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Czynność prawna sprzeczna z ustawą albo mająca na celu obejście ustawy jest nieważna, chyba że właściwy przepis przewiduje inny skutek, w szczególności ten, iż na miejsce nieważnych postanowień czynności prawnej wchodzą odpowiednie przepisy ustawy.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 58 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Sankcja nieważności w art. 23a ust. 8 odsyła do przepisu o treści wniosku zamiast do obowiązku uzyskania zgody wojewody",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna i warta rozpatrzenia. Art. 59 ust. 2 formułuje tylko przesłankę odwołania darowizny przez darczyńcę i nie zakazuje obdarowanemu żadnej czynności, a ust. 3 sankcjonuje bezwzględną nieważnością każdą czynność fundacji albo OPP „z naruszeniem przepisu ust. 2” — z tekstu nie wynika, które czynności są objęte sankcją. Analogiczne przepisy art. 13 ust. 2b i art. 22 ust. 2 potwierdzają, że „odwołanie” to środek darczyńcy, a ust. 2a dopuszcza następczą zmianę celu. Art. 58 § 1 KC nie uzupełnia luki, bo wymaga normy zakazującej. Niepewność obciąża kontrahentów fundacji i OPP działających w dobrej wierze, także przy darowiznach KOWR i AMW (ust. 5).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku niewykorzystania nieruchomości na cel, na który została darowana, lub wykorzystywania nieruchomości na inny cel niż cel, na który została darowana, darowizna podlega odwołaniu.",
+     "akt": "DU/1997/741",
+     "jednostka": "art. 59 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Czynność prawna dokonana przez fundację albo organizację pożytku publicznego z naruszeniem przepisu ust. 2 jest nieważna.",
+     "akt": "DU/1997/741",
+     "jednostka": "art. 59 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niewykorzystania nieruchomości na ten cel darowiznę odwołuje się. Przepisy ust. 3 i 4 stosuje się.",
+     "akt": "DU/1997/741",
+     "jednostka": "art. 59 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niewykorzystania nieruchomości na cel, na który została darowana, lub wykorzystywania nieruchomości na inny cel niż cel, na który została darowana, darowizna podlega odwołaniu, chyba że organ, który wyraził zgodę na dokonanie darowizny",
+     "akt": "DU/1997/741",
+     "jednostka": "art. 13 ust. 2b",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 59 ust. 3 unieważnia czynności „z naruszeniem” przepisu, który nie zawiera zakazu",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, waga niska. Art. 109 ust. 3 pkt 9 przytacza ustawę z dnia 8 lipca 2010 r. (DU/2010/963) z dopiskiem „oraz stacji radarów meteorologicznych”, którego nie ma w jej tytule; stacje radarów mieszczą się natomiast w definicji inwestycji z art. 1 pkt 1 lit. b tej ustawy. Art. 2 pkt 13 i art. 95 pkt 6c cytują tytuł poprawnie. Akt identyfikuje jednoznacznie data, więc treść normy się nie zmienia — to czysto redakcyjna niespójność do korekty przy najbliższej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "sprzedaż nieruchomości następuje na cele realizacji inwestycji w rozumieniu przepisów ustawy z dnia 8 lipca 2010 r. o szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych oraz stacji radarów meteorologicznych;",
+     "akt": "DU/1997/741",
+     "jednostka": "art. 109 ust. 3 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "ustawy z dnia 8 lipca 2010 r. o szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych (Dz. U. z 2026 r. poz. 104);",
+     "akt": "DU/1997/741",
+     "jednostka": "art. 2 pkt 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa z dnia 8 lipca 2010 r. o szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych",
+     "akt": "DU/2010/963",
+     "jednostka": "tytuł ustawy",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) szczególne zasady i warunki przygotowania inwestycji w zakresie: a) budowli przeciwpowodziowych, b) stacji radarów meteorologicznych – zwanej dalej „inwestycją”;",
+     "akt": "DU/2010/963",
+     "jednostka": "art. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 109 ust. 3 pkt 9 podaje tytuł ustawy z 8 lipca 2010 r. inaczej niż sama ustawa i inne przepisy",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.4,
+ "koszt_usd": null,
+ "proby": 1
+}
