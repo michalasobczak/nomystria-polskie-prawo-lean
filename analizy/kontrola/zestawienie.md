@@ -12,6 +12,12 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | sprawdzić poza korpusem | 7 | 1% |
 | odrzucić | 13 | 2% |
 
+## Kto oceniał
+
+| Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Claude Opus 5.6 | 143 | 679 | 399 (59%) | 260 (38%) | 7 (1%) | 13 (2%) |
+
 ## Główny powód decyzji
 
 | Powód | Liczba |

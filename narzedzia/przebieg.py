@@ -407,7 +407,7 @@ def przebuduj_tabele():
     kontrole = [k for k in (kontrola_koncowa(m["eli"]) for m, _ in wiersze) if k]
     if kontrole:
         razem = {d: sum(k.get(d, 0) for k in kontrole) for d in ("ROZPATRZYC", "DROBNA", "SPRAWDZIC", "ODRZUCIC")}
-        out.append("- **Kontrola końcowa** ([S018](specs/S018-kontrola-koncowa.md), Claude Opus 5.6): %d z %d ocenionych problemów "
+        out.append("- **Kontrola końcowa** ([S018](specs/S018-kontrola-koncowa.md), Claude Opus 5.6, GPT-6.3 Astra i Mistral Large 4): %d z %d ocenionych problemów "
                    "wartych rozpatrzenia, %d drobnych, %d do sprawdzenia poza korpusem, %d odrzuconych; skontrolowano %d z %d ustaw "
                    "z problemami ([zestawienie](analizy/kontrola/zestawienie.md))"
                    % (razem["ROZPATRZYC"], sum(razem.values()), razem["DROBNA"], razem["SPRAWDZIC"], razem["ODRZUCIC"],

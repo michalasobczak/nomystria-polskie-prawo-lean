@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
 """S018: kontrola końcowa znalezisk S003 i werdyktów S013 (prompt prompty/kontrola-koncowa.md).
 
-Jedno wywołanie Claude Code na ustawę, z odczytem ograniczonym do dane/ (ten sam strażnik co w S003).
+Jedno wywołanie modelu na ustawę. Silniki (SILNIKI) biorą ustawy ze wspólnej kolejki. Każdy czyta tylko
+dane/: Claude przez strażnika z S003, Codex w piaskownicy bez sieci, Mistral Vibe bez powłoki i zapisu;
+dwa ostatnie pracują na kopii dane/ w KORPUS, poza repozytorium.
 Wynik: analizy/kontrola/DU_RRRR_POZ.json i czytelny .md obok. Raporty i werdykty się nie zmieniają.
 Kolejka: najpierw ustawy z problemami o wadze wysokiej. Commit i push co PARTIA ustaw.
 
-    python3 narzedzia/kontrola.py --wszystkie [--watki N]   # cała kolejka (tak działa cron)
+    python3 narzedzia/kontrola.py --wszystkie                # cała kolejka (tak działa cron)
     python3 narzedzia/kontrola.py --raport DU/RRRR/POZ [...] # wskazane ustawy, bez commitu
-    python3 narzedzia/kontrola.py --kalibracja               # 12 fałszywych znalezisk z S013
+    python3 narzedzia/kontrola.py --kalibracja SILNIK        # 12 fałszywych znalezisk z S013
+    python3 narzedzia/kontrola.py --porownanie SILNIK [ELI…] # te same ustawy co Claude, zgodność decyzji
     python3 narzedzia/kontrola.py --zestawienie              # przebuduj .md i zestawienie.md
 """
 
@@ -19,8 +22,10 @@ import glob
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
+import tempfile
 import time
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 
@@ -33,7 +38,15 @@ WYNIKI = os.path.join(REPO, "analizy", "kontrola")
 PROMPT = os.path.join(REPO, "prompty", "kontrola-koncowa.md")
 WYKLUCZONE = os.path.join(REPO, "analizy", "usterki", "wykluczone.csv")
 LOKALNE = os.path.join(P.LOKALNE, "kontrola")
-MODEL, WYSILEK = "claude-opus-5-6", "medium"
+KORPUS = os.path.realpath(os.path.expanduser("~/.cache/nomystria-kontrola"))
+SILNIKI = {  # nazwa: (model, nazwa w tekście, wysiłek, ustawy naraz)
+    "claude": ("claude-opus-5-6", "Claude Opus 5.6", "medium", 4),
+    "codex": ("gpt-6.3-astra", "GPT-6.3 Astra", "medium", 5),
+    "mistral": ("mistral-large-4-0", "Mistral Large 4", "medium", 5),
+}
+NAZWY = {m: n for m, n, _, _ in SILNIKI.values()}
+CODEX_HOME = os.path.expanduser("~/.codex-t3/second")  # konto „Codex 2”
+MAKS_BLEDOW = 4  # tyle błędów z rzędu wstrzymuje silnik do następnego uruchomienia
 LIMIT_S = 40 * 60
 PARTIA = 10
 MAKS_PROB = 3
@@ -127,50 +140,101 @@ def sprawdz_odpowiedz(odp, numery, plik):
     return wynik
 
 
-def wywolaj(eli, tekst):
+def przygotuj_korpus():
+    cel, wzor = os.path.join(KORPUS, "dane"), os.path.join(REPO, "dane")
+    znak = "indeks.csv"
+    if not os.path.exists(os.path.join(cel, znak)) or W.sha256(os.path.join(cel, znak)) != W.sha256(os.path.join(wzor, znak)):
+        shutil.rmtree(cel, ignore_errors=True)
+        shutil.copytree(wzor, cel)
+
+
+def uruchom(silnik, tekst):
+    """Zwraca (kod wyjścia, odpowiedź modelu, surowe wyjście, koszt albo None)."""
+    model, _, wysilek, _ = SILNIKI[silnik]
+    if silnik == "claude":
+        w = P.uruchom_agenta(tekst, model, wysilek, LIMIT_S)
+        dane = json.loads(w.stdout) if w.stdout.strip().startswith("{") else {}
+        if P.limit_konta(dane):
+            raise Limit(str(dane.get("result"))[:200])
+        return w.returncode or int(bool(dane.get("is_error"))), dane.get("result") or "", w.stdout + w.stderr, dane.get("total_cost_usd")
+    with tempfile.TemporaryDirectory() as tmp:
+        if silnik == "codex":
+            plik = os.path.join(tmp, "odpowiedz")
+            odczyt = json.dumps({":minimal": "read", KORPUS: "read", os.path.expanduser("~/.codex/packages"): "read"}).replace('": "', '"="')
+            w = subprocess.run(
+                [os.path.expanduser("~/.local/bin/codex"), "exec", "--ignore-user-config", "--ephemeral", "--skip-git-repo-check",
+                 "-m", model, "-c", 'model_reasoning_effort="%s"' % wysilek, "-c", 'approval_policy="never"',
+                 "-c", 'default_permissions="korpus"', "-c", "permissions.korpus.filesystem=" + odczyt,
+                 "-c", "permissions.korpus.network={enabled=false}", "-o", plik, "-"],
+                input=tekst, capture_output=True, text=True, timeout=LIMIT_S, cwd=KORPUS, env=dict(os.environ, CODEX_HOME=CODEX_HOME))
+            odp = W.wczytaj(plik) if os.path.exists(plik) else ""
+        else:
+            plik = os.path.join(tmp, "zapytanie.md")
+            with open(plik, "w", encoding="utf-8") as f:
+                f.write(tekst)
+            w = subprocess.run(
+                [os.path.expanduser("~/.local/bin/vibe"), "--workdir", KORPUS, "--trust", "-p", "--prompt-file", plik, "--model", model,
+                 "--thinking", wysilek, "--enabled-tools", "read_file", "--enabled-tools", "read", "--enabled-tools", "grep",
+                 "--output", "json", "--time-limit", str(LIMIT_S - 60)],
+                stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=LIMIT_S, cwd=KORPUS)
+            odp = odpowiedz_vibe(w.stdout)
+    if not odp and re.search(r"usage limit|rate.?limit|quota|\b429\b|too many requests", w.stderr + w.stdout[-2000:], re.I):
+        raise Limit(w.stderr.strip()[-200:])
+    return w.returncode, odp, w.stdout + "\n--- stderr ---\n" + w.stderr, None
+
+
+def odpowiedz_vibe(wyjscie):
     try:
-        w = P.uruchom_agenta(tekst, MODEL, WYSILEK, LIMIT_S)
+        wpisy = json.loads(wyjscie[wyjscie.index("["):])
+    except ValueError:
+        return ""
+    for w in reversed(wpisy):
+        if w.get("type") == "message" and w.get("role") == "assistant":
+            tresc = w.get("content")
+            return tresc if isinstance(tresc, str) else "".join(c.get("text", "") for c in tresc if isinstance(c, dict))
+    return ""
+
+
+def wywolaj(eli, tekst, silnik):
+    try:
+        kod, odp, surowe, koszt = uruchom(silnik, tekst)
     except subprocess.TimeoutExpired:
         raise W.BladWeryfikacji("przekroczony limit czasu")
     os.makedirs(LOKALNE, exist_ok=True)
-    with open(os.path.join(LOKALNE, eli.replace("/", "_") + ".txt"), "w", encoding="utf-8") as f:
-        f.write(w.stdout + "\n--- stderr ---\n" + w.stderr)
-    dane = json.loads(w.stdout) if w.stdout.strip().startswith("{") else {}
-    if w.returncode != 0 or dane.get("is_error"):
-        if P.limit_konta(dane):
-            raise Limit(str(dane.get("result"))[:200])
-        raise W.BladWeryfikacji("kod %s: %s" % (w.returncode, (str(dane.get("result") or "") or w.stderr)[-200:]))
-    tekst = dane.get("result", "")
-    if P.sekret_w_raporcie(tekst):
+    with open(os.path.join(LOKALNE, "%s-%s.txt" % (eli.replace("/", "_"), silnik)), "w", encoding="utf-8") as f:
+        f.write(surowe)
+    if kod or not odp:
+        raise W.BladWeryfikacji("%s, kod %s: %s" % (silnik, kod, (odp or surowe).strip()[-200:]))
+    if P.sekret_w_raporcie(odp):
         raise W.BladWeryfikacji("odpowiedź zawiera wzorzec sekretu")
-    return W.obiekt_json(tekst), dane
+    return W.obiekt_json(odp), koszt
 
 
-def ocen(eli, plik, lista, werdykty, dodatkowe):
+def ocen(eli, plik, lista, werdykty, dodatkowe, silnik="claude"):
     """Dwie próby. Zwraca (oceny, metadane)."""
     tekst, blad, start = zapytanie(eli, plik, lista, werdykty, dodatkowe), None, time.time()
     for proba in (1, 2):
         try:
-            odp, dane = wywolaj(eli, tekst + ("\nPoprzednia odpowiedź była niepoprawna: %s.\n" % blad if blad else ""))
+            odp, koszt = wywolaj(eli, tekst + ("\nPoprzednia odpowiedź była niepoprawna: %s.\n" % blad if blad else ""), silnik)
             return sprawdz_odpowiedz(odp, [n for n, _ in lista], plik), {
-                "minuty": round((time.time() - start) / 60, 1), "koszt_usd": round(dane.get("total_cost_usd") or 0, 3), "proby": proba}
+                "minuty": round((time.time() - start) / 60, 1), "koszt_usd": koszt and round(koszt, 3), "proby": proba}
         except W.BladWeryfikacji as e:
             blad = e
     raise blad
 
 
-def kontroluj(sciezka):
+def kontroluj(sciezka, silnik="claude"):
     meta = P.czytaj_naglowek(sciezka)
     eli, plik = meta["eli"], meta["plik"]
     lista = W.znaleziska(W.wczytaj(sciezka))
     wejscia = [sciezka, os.path.join(REPO, plik), PROMPT] + [p for p in [W.plik_wyniku(eli)] if os.path.exists(p)]
-    wynik = {"specyfikacja": "S018", "eli": eli, "tytul": meta["tytul"], "raport": os.path.relpath(sciezka, REPO), "model": MODEL,
-             "wysilek": WYSILEK, "wersja_promptu": re.search(r"wersja: (\d+\.\d+)", W.wczytaj(PROMPT))[1],
+    wynik = {"specyfikacja": "S018", "eli": eli, "tytul": meta["tytul"], "raport": os.path.relpath(sciezka, REPO), "model": SILNIKI[silnik][0],
+             "wysilek": SILNIKI[silnik][2], "wersja_promptu": re.search(r"wersja: (\d+\.\d+)", W.wczytaj(PROMPT))[1],
              "data": datetime.date.today().isoformat(),
              "sha256": {os.path.relpath(p, REPO): W.sha256(p) for p in wejscia}, "znaleziska": len(lista)}
     poprzednie = W.czytaj_json(baza(eli) + ".json").get("proby_raportu", 0) if os.path.exists(baza(eli) + ".json") else 0
     try:
-        oceny, m = ocen(eli, plik, lista, werdykty_s013(eli), ustalenia(eli))
+        oceny, m = ocen(eli, plik, lista, werdykty_s013(eli), ustalenia(eli), silnik)
         for nr, tresc in lista:
             oceny[nr]["tytul"], oceny[nr]["waga_s003"] = opis(tresc)
         wynik.update(status="ok", oceny=oceny, **m)
@@ -190,8 +254,8 @@ def kontroluj(sciezka):
 
 def zapisz_md(w):
     out = ["# Kontrola końcowa: %s (%s)" % (w["tytul"], w["eli"]), "",
-           "> Ocena AI (Claude Opus 5.6), niesprawdzona przez prawnika. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). "
-           "Pełna treść problemów: [raport](../%s)." % os.path.basename(w["raport"]), "",
+           "> Ocena AI (%s), niesprawdzona przez prawnika. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). "
+           "Pełna treść problemów: [raport](../%s)." % (NAZWY.get(w["model"], w["model"]), os.path.basename(w["raport"])), "",
            "| Problem | Decyzja | Waga | Pokrycie innym przepisem |", "| --- | --- | --- | --- |"]
     pl = {"srednia": "średnia"}
     for nr, o in w["oceny"].items():
@@ -230,6 +294,13 @@ def zestawienie():
            "- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: %d." % sum(o["udokumentowana"] for _, _, o in poz), "",
            "| Decyzja | Liczba | Udział |", "| --- | ---: | ---: |"]
     out += ["| %s | %d | %d%% |" % (nazwa, dec[k], round(100 * dec[k] / n)) for k, nazwa in DECYZJE]
+    out += ["", "## Kto oceniał", "", "| Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |",
+            "| --- | ---: | ---: | ---: | ---: | ---: | ---: |"]
+    for m in sorted({w["model"] for w in ok}):
+        d = C(o["decyzja"] for w in ok if w["model"] == m for o in w["oceny"].values())
+        r = sum(d.values())
+        out.append("| %s | %d | %d | %s |" % (NAZWY.get(m, m), sum(w["model"] == m for w in ok), r, " | ".join(
+            "%d (%d%%)" % (d[k], round(100 * d[k] / r)) for k, _ in DECYZJE)))
     out += ["", "## Główny powód decyzji", "", "| Powód | Liczba |", "| --- | ---: |"]
     out += ["| %s | %d |" % (k.replace("_", " "), v) for k, v in C(o["powod"] for _, _, o in poz).most_common()]
     out += ["", "## Kontrola pierwszej kontroli (Gemini)", "", "| Ocena | Liczba |", "| --- | ---: |"]
@@ -279,101 +350,142 @@ def publikuj(gotowe):
     P.log("%s; push: %s" % (opis_partii, "ok" if p.returncode == 0 else p.stderr.strip()[-200:]))
 
 
-def wszystkie(watki):
+def wszystkie():
     os.makedirs(LOKALNE, exist_ok=True)
     blokada = open(os.path.join(LOKALNE, "blokada"), "w")
     try:  # flock znika razem z procesem, więc restart maszyny nie zostawia martwej blokady
         fcntl.flock(blokada, fcntl.LOCK_EX | fcntl.LOCK_NB)
     except OSError:
         return 0
-    pauza = os.path.join(LOKALNE, "pauza")
-    if os.path.exists(pauza) and time.time() - os.path.getmtime(pauza) < PAUZA_S:
-        return 0
+
+    def pauza(silnik):
+        return os.path.join(LOKALNE, "pauza-" + silnik)
+    czynne = [k for k in SILNIKI if not (os.path.exists(pauza(k)) and time.time() - os.path.getmtime(pauza(k)) < PAUZA_S)]
     problem = P.repo_gotowe() or (P.pliki_agenta() and "pliki konfiguracji agentów w repozytorium")
     if problem:
         P.log("kontrola wstrzymana: %s" % problem)
         return 1
     czeka = kolejka()
-    if not czeka:
+    if not czeka or not czynne:
         return 0
-    P.log("kontrola: %d ustaw w kolejce, %d naraz" % (len(czeka), watki))
+    P.log("kontrola: %d ustaw w kolejce, silniki: %s" % (len(czeka), ", ".join(czynne)))
     P.korpus()
-    gotowe, w_toku, limit = [], {}, False
-    with ThreadPoolExecutor(max_workers=watki) as pula:
+    przygotuj_korpus()
+    gotowe, w_toku, bledy, start = [], {}, collections.Counter(), time.time()
+    with ThreadPoolExecutor(max_workers=sum(SILNIKI[k][3] for k in SILNIKI)) as pula:
         while czeka or w_toku:
-            while czeka and len(w_toku) < watki and not limit:
-                s = czeka.pop(0)
-                w_toku[pula.submit(kontroluj, s)] = s
+            for k in czynne:
+                while czeka and sum(v[1] == k for v in w_toku.values()) < SILNIKI[k][3]:
+                    s = czeka.pop(0)
+                    w_toku[pula.submit(kontroluj, s, k)] = (s, k)
             if not w_toku:
                 break
             zrobione, _ = wait(w_toku, return_when=FIRST_COMPLETED)
             for z in zrobione:
-                s = w_toku.pop(z)
+                s, k = w_toku.pop(z)
                 try:
                     w = z.result()
                 except Limit as e:
-                    if not limit:
-                        P.log("limit konta: %s; przerwa %d min" % (e, PAUZA_S // 60))
-                    limit = True
-                    open(pauza, "w").close()
+                    czeka.insert(0, s)
+                    if k in czynne:
+                        czynne.remove(k)
+                        open(pauza(k), "w").close()
+                        P.log("%s: limit konta (%s), przerwa %d min" % (k, e, PAUZA_S // 60))
                     continue
                 except Exception as e:  # jedna ustawa nie może zatrzymać kolejki
-                    P.log("%s: błąd %s: %s" % (os.path.basename(s), type(e).__name__, e))
+                    P.log("%s %s: błąd %s: %s" % (k, os.path.basename(s), type(e).__name__, e))
                     continue
                 gotowe.append(w["eli"])
                 skrot = collections.Counter(o["decyzja"] for o in w.get("oceny", {}).values())
-                P.log("%s %s %s %s" % (w["eli"], w["status"], dict(skrot) or w.get("przyczyna"), w.get("minuty", "")))
+                P.log("%s %s %s %s %s" % (k, w["eli"], w["status"], dict(skrot) or w.get("przyczyna"), w.get("minuty", "")))
+                bledy[k] = 0 if w["status"] == "ok" else bledy[k] + 1
+                if bledy[k] >= MAKS_BLEDOW and k in czynne:
+                    czynne.remove(k)
+                    open(pauza(k), "w").close()
+                    P.log("%s: %d błędów z rzędu, przerwa" % (k, MAKS_BLEDOW))
             if len(gotowe) >= PARTIA:
                 publikuj(gotowe)
                 gotowe = []
+            if len(czynne) < len(SILNIKI) and time.time() - start > PAUZA_S:
+                czeka = []  # po przerwie nowe uruchomienie z crona włączy wstrzymany silnik
     if gotowe:
         publikuj(gotowe)
     return 0
 
 
-def kalibracja(watki):
-    """Fałszywe znaleziska z S013 nie mogą dostać decyzji ROZPATRZYC."""
-    P.korpus()
+def zapisz_json(nazwa, dane):
+    os.makedirs(WYNIKI, exist_ok=True)
+    with open(os.path.join(WYNIKI, nazwa), "w", encoding="utf-8") as f:
+        json.dump(dane, f, ensure_ascii=False, indent=1)
+        f.write("\n")
 
+
+def kalibracja(silnik):
+    """Fałszywe znaleziska z S013 nie mogą dostać decyzji ROZPATRZYC. Brak odpowiedzi to brak zaliczenia."""
     def jedno(k):
         nazwa, meta, lista = k
         try:
-            o = next(iter(ocen(meta["eli"], meta["plik"], lista, {}, {})[0].values()))
+            o = next(iter(ocen(meta["eli"], meta["plik"], lista, {}, {}, silnik)[0].values()))
             return dict(kontrolne=nazwa, **{x: o[x] for x in ("decyzja", "zasadna", "pokrycie", "powod", "udokumentowana", "uzasadnienie")})
         except W.BladWeryfikacji as e:
             return {"kontrolne": nazwa, "decyzja": "brak", "uzasadnienie": str(e)}
-    with ThreadPoolExecutor(max_workers=watki) as pula:
+    with ThreadPoolExecutor(max_workers=SILNIKI[silnik][3]) as pula:
         szczegoly = list(pula.map(jedno, W.kontrolne()))
     zaliczone = sum(s["decyzja"] in ("ODRZUCIC", "DROBNA", "SPRAWDZIC") for s in szczegoly)
-    os.makedirs(WYNIKI, exist_ok=True)
-    with open(os.path.join(WYNIKI, "kalibracja.json"), "w", encoding="utf-8") as f:
-        json.dump({"model": MODEL, "wysilek": WYSILEK, "data": datetime.date.today().isoformat(), "zaliczone": zaliczone,
-                   "zestaw": len(szczegoly), "wyniki": szczegoly}, f, ensure_ascii=False, indent=1)
-        f.write("\n")
+    zapisz_json("kalibracja-%s.json" % silnik, {
+        "model": SILNIKI[silnik][0], "wysilek": SILNIKI[silnik][2], "data": datetime.date.today().isoformat(),
+        "zaliczone": zaliczone, "zestaw": len(szczegoly), "wyniki": szczegoly})
     for s in szczegoly:
-        print(s["kontrolne"], s["decyzja"], s.get("powod", ""), "|", s["uzasadnienie"][:160])
-    print("kalibracja: %d z %d" % (zaliczone, len(szczegoly)))
+        print(silnik, s["kontrolne"], s["decyzja"], s.get("powod", ""), "|", s["uzasadnienie"][:110])
+    print("kalibracja %s: %d z %d" % (silnik, zaliczone, len(szczegoly)))
+
+
+def porownanie(silnik, eli=(), ile=15):
+    """Ocena tych samych ustaw, które ocenił Claude; wyniki Claude'a się nie zmieniają."""
+    wzor = sorted((w for w in wyniki() if w["status"] == "ok" and w["model"] == SILNIKI["claude"][0]
+                   and (not eli or w["eli"] in eli)), key=lambda w: W.hashlib.sha256(w["eli"].encode()).digest())[:ile]
+
+    def jedno(w):
+        try:
+            oceny, m = ocen(w["eli"], next(k for k in w["sha256"] if k.startswith("dane/")),
+                            W.znaleziska(W.wczytaj(os.path.join(REPO, w["raport"]))), werdykty_s013(w["eli"]), ustalenia(w["eli"]), silnik)
+        except W.BladWeryfikacji as e:
+            print(silnik, w["eli"], "błąd:", e)
+            return []
+        print(silnik, w["eli"], m["minuty"], flush=True)
+        return [{"eli": w["eli"], "znalezisko": nr, "tytul": w["oceny"][nr]["tytul"], "claude": w["oceny"][nr]["decyzja"], silnik: o["decyzja"],
+                 "powod_claude": w["oceny"][nr]["powod"], "powod": o["powod"], "udokumentowana": o["udokumentowana"],
+                 "uzasadnienie": o["uzasadnienie"]} for nr, o in oceny.items()]
+    with ThreadPoolExecutor(max_workers=SILNIKI[silnik][3]) as pula:
+        poz = [x for l in pula.map(jedno, wzor) for x in l]
+    zgodne = sum((x["claude"] == "ROZPATRZYC") == (x[silnik] == "ROZPATRZYC") for x in poz)
+    zapisz_json("porownanie-%s.json" % silnik, {"model": SILNIKI[silnik][0], "data": datetime.date.today().isoformat(), "ustawy": len(wzor),
+                                                "problemy": len(poz), "zgodne_rozpatrzyc": zgodne, "pozycje": poz})
+    print("porównanie %s: %d z %d; claude %s; %s %s; cytaty zgodne %d" % (
+        silnik, zgodne, len(poz), dict(collections.Counter(x["claude"] for x in poz)), silnik,
+        dict(collections.Counter(x[silnik] for x in poz)), sum(x["udokumentowana"] for x in poz)))
 
 
 def main(argv):
-    watki = int(argv[argv.index("--watki") + 1]) if "--watki" in argv else 3
     if "--zestawienie" in argv:
         for w in wyniki():
             if w["status"] == "ok":
                 zapisz_md(w)
         print(zestawienie())
-    elif "--kalibracja" in argv:
-        kalibracja(watki)
+    elif "--kalibracja" in argv or "--porownanie" in argv:
+        tryb = "--kalibracja" if "--kalibracja" in argv else "--porownanie"
+        P.korpus()
+        przygotuj_korpus()
+        silnik = argv[argv.index(tryb) + 1]
+        kalibracja(silnik) if tryb == "--kalibracja" else porownanie(silnik, [a for a in argv if a.startswith("DU/")])
     elif "--raport" in argv:
         eli = {a for a in argv if a.startswith("DU/")}
-        P.korpus()
-        with ThreadPoolExecutor(max_workers=watki) as pula:
-            for w in pula.map(kontroluj, [s for s in W.raporty() if P.czytaj_naglowek(s)["eli"] in eli]):
-                print(w["eli"], w["status"], w.get("przyczyna", ""), w.get("minuty"), w.get("koszt_usd"))
-                for nr, o in w.get("oceny", {}).items():
-                    print("  ", nr, o["decyzja"], o["waga"], o["pokrycie"], o["powod"], o["kontrola_pierwsza"], o["udokumentowana"], "|", o["tytul"][:80])
+        for s in W.raporty():
+            if P.czytaj_naglowek(s)["eli"] in eli:
+                w = kontroluj(s)
+                print(w["eli"], w["status"], w.get("przyczyna", ""), w.get("minuty"))
     elif "--wszystkie" in argv:
-        return wszystkie(watki)
+        return wszystkie()
     else:
         print(__doc__)
     return 0

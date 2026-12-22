@@ -1,4 +1,5 @@
 """Testy S018 bez sieci i bez modelu: spójność decyzji, ślad pierwszej kontroli, kolumna README."""
+import json
 import os
 import sys
 import unittest
@@ -58,6 +59,15 @@ class Kontrola(unittest.TestCase):
         with mock.patch.object(P, "kontrola_koncowa", return_value={}):
             self.assertEqual(P.komorka_kontroli({"znaleziska": 3, "eli": "DU/2000/1"}), "czeka")
         self.assertEqual(P.komorka_kontroli({"znaleziska": 0, "eli": "DU/2000/1"}), "–")
+
+
+class Silniki(unittest.TestCase):
+    def test_odpowiedz_vibe(self):
+        wpisy = [{"type": "message", "role": "assistant", "content": [{"type": "text", "text": "stara"}]},
+                 {"type": "message", "role": "assistant", "content": [{"type": "text", "text": "{\"a\": 1}"}]},
+                 {"type": "message", "role": "user", "content": "nie ta"}]
+        self.assertEqual(K.odpowiedz_vibe("uwaga\n" + json.dumps(wpisy)), '{"a": 1}')
+        self.assertEqual(K.odpowiedz_vibe("brak"), "")
 
 
 if __name__ == "__main__":

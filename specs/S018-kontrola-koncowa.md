@@ -6,7 +6,7 @@
 
 ## 1. TL;DR
 
-Claude Opus 5.6 ocenia ostatecznie każde z 2990 znalezisk: czy jest zasadne, czy nie pokrywa go inna ustawa (KPA, KPC, KC, KPK i inne) i czy warto się nim zająć. Ocenia też trafność pierwszej kontroli. Wynik trafia do `analizy/kontrola/` i do kolumny „Kontrola” w README.
+Claude Opus 5.6, GPT-6.3 Astra i Mistral Large 4 oceniają ostatecznie 2990 znalezisk, każdą ustawę jeden model: czy jest zasadne, czy nie pokrywa go inna ustawa (KPA, KPC, KC, KPK i inne) i czy warto się nim zająć. Oceniają też trafność pierwszej kontroli. Wynik trafia do `analizy/kontrola/` i do kolumny „Kontrola” w README.
 
 ## 2. Abstract
 
@@ -14,7 +14,7 @@ S003 dała 2990 znalezisk, a Gemini (S013) potwierdził 96% z nich. Tak wysoka z
 
 Potrzebna jest ocena, która przeszukuje cały korpus i oddziela realne problemy od drobnych i pozornych.
 
-Historia decyzji: 2026-12-22 użytkownik zlecił kontrolę znalezisk i „kontrolę kontroli” modelem Opus 5.6, z odsianiem usterek mniejszej wagi i pokrytych innym kodeksem, wynikiem w osobnym katalogu i uzupełnieniem tabeli w README.
+Historia decyzji: 2026-12-22 użytkownik zlecił kontrolę znalezisk i „kontrolę kontroli” modelem Opus 5.6, z odsianiem usterek mniejszej wagi i pokrytych innym kodeksem, wynikiem w osobnym katalogu i uzupełnieniem tabeli w README. Tego samego dnia, po pierwszych około 150 ustawach ocenionych przez Claude, zlecił podział reszty kolejki między Claude, GPT (konto „Codex 2”) i Mistrala, żeby przyspieszyć przebieg.
 
 ## 3. Objective
 
@@ -32,7 +32,8 @@ Historia decyzji: 2026-12-22 użytkownik zlecił kontrolę znalezisk i „kontro
 | `analizy/kontrola/DU_RRRR_POZ.json` | dane: decyzje, cytaty, SHA-256 wejść | w trakcie |
 | `analizy/kontrola/DU_RRRR_POZ.md` | czytelna wersja tych samych danych | w trakcie |
 | `analizy/kontrola/zestawienie.md` | liczby i lista problemów do rozpatrzenia | w trakcie |
-| `analizy/kontrola/kalibracja.json` | wynik kalibracji | utworzony |
+| `analizy/kontrola/kalibracja-{claude,codex,mistral}.json` | wynik kalibracji każdego modelu | utworzony |
+| `analizy/kontrola/porownanie-{codex,mistral}.json` | decyzje modelu obok decyzji Claude dla tych samych ustaw | utworzony |
 
 ## 5. Functional Domain Changes
 
@@ -50,8 +51,9 @@ Historia decyzji: 2026-12-22 użytkownik zlecił kontrolę znalezisk i „kontro
 - **Cytaty:** sprawdzane mechanicznie w korpusie. Niezgodny jest oznaczony w wyniku.
 - **Waga:** nadawana od nowa; waga z S003 zostaje w polu `waga_s003`.
 - **Ustalenia spoza korpusu:** wpisy z `analizy/usterki/wykluczone.csv` trafiają do zapytania.
-- **Bezpieczeństwo:** jak w S003: tylko odczyt, tylko `dane/`, bez ustawień projektu i MCP, wstrzymanie przy plikach konfiguracji agentów, kontrola wzorców sekretów.
-- **Kolejka:** najpierw ustawy z problemami o wadze wysokiej, 3 naraz, commit co 10 ustaw. Cron uruchamia skrypt co minutę, a blokada znika razem z procesem, więc restart maszyny nie zatrzymuje kolejki. Po limicie konta przerwa 15 minut.
+- **Podział:** trzy modele biorą ustawy ze wspólnej kolejki, każdy z wysiłkiem „medium” i tym samym promptem. Model jest zapisany w wyniku każdej ustawy, a `zestawienie.md` pokazuje rozkład decyzji osobno dla każdego modelu.
+- **Bezpieczeństwo:** Claude jak w S003: tylko odczyt, tylko `dane/`, bez ustawień projektu i MCP, wstrzymanie przy plikach konfiguracji agentów, kontrola wzorców sekretów. GPT działa w piaskownicy Codex bez sieci, Mistral w Vibe tylko z narzędziami do czytania i szukania; oba na kopii `dane/` poza repozytorium.
+- **Kolejka:** najpierw ustawy z problemami o wadze wysokiej, 14 naraz (Claude 4, GPT 5, Mistral 5), commit co 10 ustaw. Cron uruchamia skrypt co minutę, a blokada znika razem z procesem, więc restart maszyny nie zatrzymuje kolejki. Po limicie konta albo 4 błędach z rzędu model ma 15 minut przerwy, a pozostałe pracują dalej.
 - **README:** „Kontrola” pokazuje liczbę problemów wartych rozpatrzenia i wszystkich, z odsyłaczem do uzasadnień.
 
 ## 6. Critical Path
@@ -67,7 +69,7 @@ Warunek ukończenia: każda ustawa z problemami ma wynik.
 
 | # | Bramka | Warunek zaliczenia | Weryfikacja | Blokuje |
 | --- | --- | --- | --- | --- |
-| G1 | Kalibracja | co najmniej 11 z 12 fałszywych znalezisk S013 bez decyzji „rozpatrzyć” | `--kalibracja` | przebieg |
+| G1 | Kalibracja | co najmniej 11 z 12 fałszywych znalezisk S013 bez decyzji „rozpatrzyć”, osobno dla każdego modelu | `--kalibracja SILNIK` | przebieg |
 | G2 | Testy | `test_kontrola.py`, `test_weryfikacja.py`, `test_bezpieczenstwo.py` przechodzą | polecenie | przebieg |
 | G3 | Kompletność | 986 ustaw i 2990 znalezisk z decyzją | `zestawienie.md` | zamknięcie |
 | G4 | Dokumentacja | co najmniej 95% decyzji ma wszystkie cytaty zgodne z korpusem | `zestawienie.md` | zamknięcie |
@@ -78,12 +80,14 @@ Warunek ukończenia: każda ustawa z problemami ma wynik.
 
 - **Efekt bezpośredni:** krótsza lista problemów, każdy z uzasadnieniem, dlaczego warto się nim zająć.
 - **Efekt mierzalny:** liczba decyzji każdego rodzaju, powody odrzuceń, trafność Gemini.
-- **Skutki uboczne:** przebieg zużywa limit konta Claude.
+- **Skutki uboczne:** przebieg zużywa limity kont Claude, Codex 2 i Mistral.
 - **Wycofanie:** usunięcie wpisu crona i `analizy/kontrola/`; kolumna w README pokaże „czeka”.
 
 ## 9. Additional Information
 
 - **Ograniczenie:** to nadal ocena AI, niesprawdzona przez prawnika. Autor znalezisk (Opus 5.5) i kontroler (Opus 5.6) pochodzą od jednego dostawcy, więc mogą mieć wspólne błędy.
+- **Ograniczenie:** modele nie są jednakowo surowe. Na tych samych ustawach „rozpatrzyć” dostało u GPT 49 z 70 problemów (Claude 39), a u Mistrala 25 z 34 (Claude 19). Różnice dotyczą głównie granicy „drobna” – „rozpatrzyć”, więc liczby z ustaw ocenionych przez różne modele nie są w pełni porównywalne.
 - **Ograniczenie:** kontroler zna werdykt Gemini, więc ocena nie jest ślepa. Prompt podaje, że Gemini potwierdził 96% znalezisk, żeby nie traktować zgody jako dowodu.
 - **Odrzucone alternatywy:** ocena bez narzędzi, jak w S013 (nie sprawdzi innych kodeksów); samo filtrowanie po wadze z S003 (nie wykryje pokrycia innym przepisem).
 - **Pilot i kalibracja (2026-12-22):** G1: 12 z 12 odrzuconych, każde z przepisem, który pominięto. Pilot na DU/1998/578, DU/2023/1972 i DU/2025/1540: 14 znalezisk, 7 rozpatrzyć, 5 drobnych, 2 odrzucone, wszystkie cytaty zgodne, około minuty na ustawę.
+- **Dopuszczenie GPT i Mistrala (2026-12-22):** kalibracja 12 z 12 u obu. Zgodność z Claude w podziale „rozpatrzyć” albo nie: GPT 56 z 70 (80%, 15 ustaw), Mistral 28 z 34 (82%, 8 ustaw). Problemy ze wszystkimi cytatami zgodnymi: GPT 70 z 70, Mistral 32 z 34. Próg jak w G6: 80%; GPT spełnia go na styk.
