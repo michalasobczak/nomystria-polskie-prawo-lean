@@ -1,0 +1,210 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2010/1427",
+ "tytul": "Ustawa z dnia 24 września 2010 r. o ewidencji ludności",
+ "raport": "analizy/DU_2010_1427.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2010_1427.md": "1818a611b93f09fa12ae0b25569dfd67909173f21d87a9e4ede86909bd225c64",
+  "dane/ustawy/2010/2010-1427-o-ewidencji-ludnosci.md": "dbcb63519ccb8b813f4b1ea9af5231901686b7b98f0cdf6b53ca2d93fe76a03c",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2010_1427.json": "e327bf5f5e7dd4fda65f84d054e6071adc5fd966e3d2bd655a4e2352f65ef5e2"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna. Art. 40 ust. 3 łączy dwie przesłanki negatywne spójnikiem „lub”. Obywatel Niemiec spełnia pkt 2, a Brytyjczyk objęty umową o wystąpieniu spełnia pkt 1. Dosłownie więc każdy cudzoziemiec bez numeru PESEL musi stawić się osobiście i oba wyjątki są puste. Cel przepisu jest czytelny, bo art. 18 ust. 1a wylicza te same grupy bez „lub”. Wykładnia celowościowa pozwala więc bronić wyniku przeciwnego, ale wbrew brzmieniu przepisu, który urzędnik gminy stosuje wprost. Skutek jest konkretny: obywatel UE może stracić możliwość zameldowania przez pełnomocnika (art. 24 ust. 4) lub elektronicznie (art. 28 ust. 1 pkt 2), choć ma na to 30 dni. Dotyczy to typowej sytuacji pierwszego zameldowania. KPA nie usuwa sprzeczności. Wystarczy zmiana jednego wyrazu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) niewymieniony w art. 41 ust. 1–2a lub",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 40 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "– nieposiadający numeru PESEL, wymagane jest jego osobiste stawiennictwo.",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 40 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "1a. Jeżeli osoba, której dotyczy wniosek o nadanie numeru PESEL, określona w art. 7 ust. 2, jest cudzoziemcem niebędącym:",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 18 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obowiązku meldunkowego można dopełnić przez pełnomocnika legitymującego się pełnomocnictwem",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 24 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Spójnik „lub” w art. 40 ust. 3 obejmuje obowiązkiem osobistego stawiennictwa grupy, które przepis miał z niego wyłączyć",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2005/565 art. 20a ust. 1 pkt 1 i art. 20aa ust. 1 pkt 1 lit. c; DU/2016/1579 art. 21m; DU/2023/1234 art. 14 ust. 1",
+   "uzasadnienie": "Odesłanie do uchylonego art. 19e ust. 2a jest martwe, ale opisany skutek nie występuje. Użytkownik z certyfikatem podstawowym automatycznie dostaje profil mObywatel (art. 14 ust. 1 ustawy o aplikacji mObywatel). Profil jest środkiem identyfikacji elektronicznej wydawanym w publicznym systemie (art. 20aa ust. 1 pkt 1 lit. c ustawy o informatyzacji), a system ten przyłącza się do węzła krajowego (art. 21m ustawy o usługach zaufania). To sposób uwierzytelnienia z art. 20a ust. 1 pkt 1, dopuszczony już w art. 23e ust. 2 pkt 1 lit. a oraz odpowiednio w art. 23j, 23k i 23l. Zastrzeżenie numeru PESEL przez aplikację ma więc podstawę ustawową. Pozostaje też wniosek w gminie. Zbędne odesłania w czterech przepisach warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, bo pominęła profil mObywatel, który mieści się w sposobie uwierzytelnienia z art. 20a ust. 1 ustawy o informatyzacji.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "b) przy użyciu certyfikatu, o którym mowa w art. 19e ust. 2a[^3] ustawy z dnia",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 23e ust. 2 pkt 1 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Profil mObywatel jest wydawany użytkownikowi aplikacji mObywatel automatycznie z certyfikatem podstawowym.",
+     "akt": "DU/2023/1234",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej",
+     "akt": "DU/2005/565",
+     "jednostka": "art. 20a ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do węzła krajowego przyłącza się system teleinformatyczny zapewniający obsługę publicznego systemu identyfikacji elektronicznej",
+     "akt": "DU/2016/1579",
+     "jednostka": "art. 21m",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepisy o zastrzeganiu numeru PESEL odsyłają do uchylonego art. 19e ust. 2a ustawy o informatyzacji",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność słowna jest prawdziwa, ale skutek znikomy. Art. 48 ust. 2 mówi o „decyzji o wyrażeniu zgody”, a art. 51 ust. 1 pkt 1 przewiduje czynność materialno-techniczną. Sens da się jednak ustalić bez trudu. Art. 48 ust. 1 nazywa to samo rozstrzygnięcie „zgodą, o której mowa w art. 51 ust. 1 pkt 1”, a art. 51 ust. 1 pkt 2 pozwala tę zgodę cofnąć. Limit 300 danych dotyczy więc podmiotów bez dostępu teletransmisyjnego. Odczytanie dosłowne pozbawiłoby treści art. 47 ust. 3a. Scenariusz sporu jest sztuczny: podmiot publiczny z bieżącym dostępem do danych rzadko ma powód, by walczyć o papierowe wnioski, a danych nie traci. Wystarczy poprawić wyrazy w art. 48 ust. 2 przy innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie uznała wagę za zawyżoną i sens przepisu za łatwy do ustalenia, ale mimo to oceniła usterkę jako istotną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "które nie posiadają decyzji o wyrażeniu zgody na udostępnienie danych za pomocą urządzeń teletransmisji danych, o której mowa w art. 51 ust. 1 pkt 1",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 48 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "po złożeniu jednorazowego, uproszczonego wniosku i wyrażeniu przez właściwy organ zgody, o której mowa w art. 51 ust. 1 pkt 1",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 48 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "albo cofa zgodę na ich udostępnianie za pomocą urządzeń teletransmisji danych, jeżeli warunki te przestały być spełniane",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 51 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 48 ust. 2 opiera limit 300 danych jednostkowych na „decyzji o wyrażeniu zgody”, której ustawa już nie przewiduje",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłanie jest błędne, ale nikomu nie szkodzi. Art. 44a ust. 6 pkt 17 wymaga adnotacji o weryfikacji „o której mowa w ust. 20”, a ust. 20 wyłącza tylko odwołanie od decyzji odmownej. Weryfikację danych z rejestrem Komendanta Głównego Straży Granicznej reguluje ust. 16 i do niego poprawnie odsyła ust. 17. Innej weryfikacji w tym artykule nie ma, więc adresat bez wahania odczyta właściwy ustęp. Wniosek składa się według wzoru udostępnianego przez ministra (ust. 21 pkt 1), a podstawy odmowy z ust. 19 nie obejmują tej adnotacji. Wnioskodawca nie traci żadnego prawa. Poprawka porządkowa przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "17) adnotację o wyniku lub przyczynach braku weryfikacji, o której mowa w ust. 20;",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 44a ust. 6 pkt 17",
+     "zgodny": true
+    },
+    {
+     "tekst": "20. Od decyzji administracyjnej, o której mowa w ust. 19, nie służy odwołanie.",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 44a ust. 20",
+     "zgodny": true
+    },
+    {
+     "tekst": "w celu potwierdzenia tożsamości i autentyczności danych tej osoby podczas weryfikacji, o której mowa w ust. 16",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 44a ust. 17",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 44a ust. 6 pkt 17 odsyła do weryfikacji „o której mowa w ust. 20”, a weryfikację reguluje ust. 16",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Konstytucja art. 84 i 217",
+   "uzasadnienie": "Luka jest rzeczywista. Art. 53 dzieli odbiorców danych na zwolnionych z opłat i płacących, a kwalifikowanych dostawców usług zaufania (art. 46 ust. 2 pkt 5) nie wymienia w żadnej grupie. Dostęp do danych mają oni na równi z podmiotami z pkt 4 (art. 49 ust. 2b). Art. 84 i 217 Konstytucji przemawiają za brakiem opłaty, ale art. 56 pkt 1 każe określić opłatę za weryfikację z art. 49 ust. 1 bez wyłączenia tej grupy. Rozporządzenie nie może zastąpić ustawowego wskazania, kto płaci. Stawką są pieniądze: dostawca może płacić bez podstawy albo budżet państwa nie dostaje dochodu (art. 55). Podmiotów jest niewiele, lecz weryfikacja danych klientów to czynność powtarzalna. O odpłatności powinien rozstrzygnąć ustawodawca.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła lukę, ale zgodziła się na wagę niską i zarazem uznała usterkę za istotną, bez oceny skutku finansowego.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) dla podmiotów, o których mowa w art. 46 ust. 1, art. 46 ust. 2 pkt 4, oraz ministra właściwego do spraw wewnętrznych – nieodpłatnie;",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 53 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) dla podmiotów, o których mowa w art. 46 ust. 2 pkt 1–3 i art. 49a ust. 1 – odpłatnie.",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 53 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2b. Podmiotom, o których mowa w art. 46 ust. 2 pkt 4 i 5, udostępnia się, w sposób i na warunkach określonych w ust. 1, dane",
+     "akt": "DU/2010/1427",
+     "jednostka": "art. 49 ust. 2b",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 53 nie rozstrzyga, czy kwalifikowani dostawcy usług zaufania (art. 46 ust. 2 pkt 5) płacą za udostępnienie danych",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 0.987,
+ "proby": 1
+}

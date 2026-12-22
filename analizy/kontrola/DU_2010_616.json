@@ -1,0 +1,175 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2010/616",
+ "tytul": "Ustawa z dnia 30 kwietnia 2010 r. o Narodowym Centrum Badań i Rozwoju",
+ "raport": "analizy/DU_2010_616.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2010_616.md": "df9242915534aa5cfee826d92f2ee6da3dc17f5fbf319fdcdf0fa6a581b1797a",
+  "dane/ustawy/2010/2010-0616-o-narodowym-centrum-badan-i-rozwoju.md": "2f1868ef7f23cabf2573a6b3588c3a5ee630c8ba27eecb285db13cb8ce31af5d",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2010_616.json": "6fceec28cea528c9bb5d6d4c6c4fc5399efb167ba3939e0b072676a3fd61e478"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1964/93 (KC) art. 42 § 1 – kurator osoby prawnej, bez kompetencji do wydawania decyzji; DU/1960/168 (KPA) art. 268a – upoważnienie pracowników do załatwiania spraw, które musi pochodzić od organu",
+   "uzasadnienie": "Luka jest rzeczywista. Art. 9 ust. 3a pozwala pełnić obowiązki Dyrektora najwyżej 6 miesięcy, a art. 4 ust. 6 dopuszcza powtarzanie konkursu bez limitu czasu. Po 6 miesiącach nie wiadomo, kto wydaje decyzje (art. 40 ust. 1) i zawiera umowy (art. 41). Można bronić wskazania kolejnej osoby, ale tekst tego nie mówi. W ustawie o Polskiej Agencji Kosmicznej ustawodawca uregulował to wprost (art. 8 ust. 5). Kurator z art. 42 KC nie zastąpi organu przy decyzjach. Upoważnienia z art. 268a KPA mogą pomóc doraźnie, lecz nowych nie ma kto udzielić. Słabsza jest druga część zarzutu: odwołanie lub śmierć Dyrektora działającego po kadencji (art. 6 ust. 3) zdarza się rzadko i można tu bronić analogii do art. 9 ust. 3a.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła upoważnienia z art. 268a KPA oraz możliwą wykładnię, że Minister może wskazać kolejną osobę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przez okres nie dłuższy niż 6 miesięcy",
+     "akt": "DU/2010/616",
+     "jednostka": "art. 9 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niewyłonienia w drodze konkursu kandydata na stanowisko Dyrektora Minister przeprowadza nowy konkurs.",
+     "akt": "DU/2010/616",
+     "jednostka": "art. 4 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektor oraz jego zastępcy pełnią obowiązki do dnia powołania ich następców.",
+     "akt": "DU/2010/616",
+     "jednostka": "art. 6 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niepowołania Prezesa Agencji w terminie 6 miesięcy od dnia odwołania dotychczasowego Prezesa Agencji albo jego śmierci, minister właściwy do spraw gospodarki powierza kolejnemu wiceprezesowi albo innej osobie",
+     "akt": "DU/2014/1533",
+     "jednostka": "art. 8 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak osoby uprawnionej do pełnienia obowiązków Dyrektora po upływie 6 miesięcy oraz po odwołaniu lub śmierci Dyrektora pełniącego obowiązki po upływie kadencji",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Błąd rachunkowy jest pewny, ale skutek znikomy. Rada ma 32 członków (art. 12 ust. 1), a co 2 lata wymienia się piętnastu (art. 13 ust. 2). Liczba pochodzi z czasu, gdy Rada miała 30 osób: przewodniczącemu i czternastu członkom przedłużono kadencję, a pozostałych piętnastu powołano na 4 lata (art. 40 ust. 3 i 4 przepisów wprowadzających z 2010 r.). Po zwiększeniu składu liczby nie poprawiono. W praktyce Minister może kierować się czteroletnią kadencją i zastąpić każdego, komu ona upłynęła. Nikt nie traci przez to prawa ani pieniędzy, a Rada działa już przy obecności połowy członków (art. 14 ust. 4). Podważenie uchwał lub rozstrzygnięć odwoławczych z powodu różnicy jednej lub dwóch osób jest czysto teoretyczne. Wystarczy zapis o połowie składu przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła sprzeczność liczb, ale uznała ją za istotną bez wskazania, kto i co realnie traci.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kadencja Rady trwa 4 lata, przy czym co 2 lata następuje wymiana piętnastu członków Rady.",
+     "akt": "DU/2010/616",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "dwunastu członków wskazanych przez ministrów właściwych do spraw",
+     "akt": "DU/2010/616",
+     "jednostka": "art. 12 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Powołanie pozostałych piętnastu członków Rady Narodowego Centrum Badań i Rozwoju na czteroletnią kadencję",
+     "akt": "DU/2010/620",
+     "jednostka": "art. 40 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Liczba członków Rady wymienianych co 2 lata (15) nie odpowiada liczebności Rady (32)",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Przepis jest niedopracowany, ale wykładnia daje jasny wynik. Za brak audytu odwołuje się Dyrektora (art. 9 ust. 1 pkt 6), Dyrektor odpowiada za prawidłową realizację zadań Centrum (art. 10 ust. 1) i samodzielnie dokonuje czynności prawnych w jego imieniu (art. 10 ust. 2). Katalog czynności nadzorczych Ministra (art. 34 ust. 2) audytu nie wymienia. Gdy wybór firmy ma należeć do Ministra, ustawa mówi to wprost (art. 50 ust. 2). Audyt zleca więc Dyrektor. Zwrot „nie rzadziej niż co 4 lata” oznacza najwyżej 4 lata między audytami. Niejasny był głównie początek pierwszego okresu, a to wątpliwość jednorazowa. Ostrożny Dyrektor uniknie sporu, zlecając audyt wcześniej. Wskazanie zlecającego i odbiorcy wyników warto dopisać przy okazji.",
+   "uwaga_do_kontroli": "Kontrola sama wskazała wykładnię, która przypisuje obowiązek Dyrektorowi, a mimo to uznała usterkę za istotną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Audyt przeprowadza się nie rzadziej niż co 4 lata.",
+     "akt": "DU/2010/616",
+     "jednostka": "art. 34a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "nieprzeprowadzenia audytu zewnętrznego, o którym mowa w art. 34a.",
+     "akt": "DU/2010/616",
+     "jednostka": "art. 9 ust. 1 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektor jest odpowiedzialny za prawidłowość i sprawność realizacji zadań Centrum.",
+     "akt": "DU/2010/616",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister dokonuje wyboru firmy audytorskiej",
+     "akt": "DU/2010/616",
+     "jednostka": "art. 50 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązkowy audyt zewnętrzny Centrum bez wskazania, kto go zleca i od kiedy biegnie okres 4 lat, mimo że jego brak jest obligatoryjną podstawą odwołania Dyrektora",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest tylko redakcyjna. Art. 30b ust. 2 mówi o ministrze właściwym do spraw nauki i szkolnictwa wyższego, a art. 4 ust. 1 o ministrze właściwym do spraw szkolnictwa wyższego i nauki. Różni się wyłącznie kolejność słów. Ustawa o działach administracji rządowej zna jeden dział obejmujący obie dziedziny (art. 5 pkt 21), więc wiadomo, z kim trzeba uzgodnić rozporządzenie. Zarzut naruszenia art. 92 ust. 1 Konstytucji jest przesadzony, bo organ da się ustalić bez wątpliwości. Nikt nic nie traci. Można to poprawić przy innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w porozumieniu z ministrem właściwym do spraw nauki i szkolnictwa wyższego określi, w drodze rozporządzenia",
+     "akt": "DU/2010/616",
+     "jednostka": "art. 30b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektor jest powoływany przez ministra właściwego do spraw szkolnictwa wyższego i nauki, zwanego dalej „Ministrem”.",
+     "akt": "DU/2010/616",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "szkolnictwo wyższe i nauka;",
+     "akt": "DU/1997/943",
+     "jednostka": "art. 5 pkt 21",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Niejednolita nazwa ministra nadzorującego w upoważnieniu ustawowym z art. 30b ust. 2",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.832,
+ "proby": 1
+}

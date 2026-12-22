@@ -2,35 +2,35 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 236. Ocenione problemy: 1043.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1033.
+- Ustawy z wynikiem: 246. Ocenione problemy: 1081.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1071.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 606 | 58% |
-| drobna | 399 | 38% |
+| rozpatrzyć | 623 | 58% |
+| drobna | 419 | 39% |
 | sprawdzić poza korpusem | 14 | 1% |
-| odrzucić | 24 | 2% |
+| odrzucić | 25 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 198 | 897 | 503 (56%) | 367 (41%) | 9 (1%) | 18 (2%) |
+| Claude Opus 5.6 | 207 | 932 | 517 (55%) | 387 (42%) | 9 (1%) | 19 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 21 | 78 | 60 (77%) | 17 (22%) | 1 (1%) | 0 (0%) |
+| Mistral Large 4 | 22 | 81 | 63 (78%) | 17 (21%) | 1 (1%) | 0 (0%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 605 |
-| mala waga | 314 |
-| rozwiazuje wykladnia | 91 |
+| realny skutek | 622 |
+| mala waga | 330 |
+| rozwiazuje wykladnia | 95 |
 | zalezy od innego aktu | 14 |
 | pokryte innym przepisem | 8 |
 | bledne odczytanie | 5 |
-| celowy wybor ustawodawcy | 3 |
+| celowy wybor ustawodawcy | 4 |
 | przepis wygasly | 2 |
 | blad konwersji | 1 |
 
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 507 |
-| trafna | 364 |
-| nietrafna | 172 |
+| powierzchowna | 523 |
+| trafna | 379 |
+| nietrafna | 179 |
 
-## Problemy do rozpatrzenia (606)
+## Problemy do rozpatrzenia (623)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -289,19 +289,32 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2011/112](DU_2011_112.md) Z1 | Brak organu i trybu stwierdzenia wygaśnięcia mandatu wójta z powodu braku prawa wybieralności z przyczyn innych niż orzeczenie sądu |
 | średnia | [DU/2011/112](DU_2011_112.md) Z2 | Niejasny moment pomniejszenia dotacji i subwencji przy zaskarżeniu odrzucenia sprawozdania („odrzucenie skargi” zamiast jej nieuwzględnienia) |
 | średnia | [DU/2011/112](DU_2011_112.md) Z3 | Sprzeczność między art. 151 § 3 a art. 148 co do dotacji po wyborach do Parlamentu Europejskiego przy odrzuconym sprawozdaniu |
+| średnia | [DU/2010/1427](DU_2010_1427.md) Z1 | Spójnik „lub” w art. 40 ust. 3 obejmuje obowiązkiem osobistego stawiennictwa grupy, które przepis miał z niego wyłączyć |
+| średnia | [DU/2010/1427](DU_2010_1427.md) Z5 | Art. 53 nie rozstrzyga, czy kwalifikowani dostawcy usług zaufania (art. 46 ust. 2 pkt 5) płacą za udostępnienie danych |
+| średnia | [DU/2010/857](DU_2010_857.md) Z2 | Obowiązek ubezpieczenia NNW nie ma adresata, gdy zawodnik nie należy do klubu będącego członkiem polskiego związku sportowego |
+| średnia | [DU/2010/857](DU_2010_857.md) Z3 | Brak skutku utraty warunków członka zarządu polskiego związku sportowego w trakcie kadencji |
 | średnia | [DU/2010/619](DU_2010_619.md) Z1 | Zgoda na oddanie aktywów trwałych Akademii do korzystania jest uregulowana dla „uczelni publicznej” zamiast dla Akademii |
 | średnia | [DU/2010/619](DU_2010_619.md) Z2 | Brak wyrównania wynagrodzenia pracownika zawieszonego w toku postępowania wyjaśniającego, gdy postępowanie nie zakończyło się wnioskiem dyscyplinarnym |
 | średnia | [DU/2010/619](DU_2010_619.md) Z4 | Kompetencje „rady naukowej” w sprawach pracowniczych bez odpowiednika dla pomocniczych jednostek naukowych |
+| średnia | [DU/2010/618](DU_2010_618.md) Z3 | Ust. 4 i ust. 5 art. 55 różnie określają, które komisje dyscyplinarne wiąże opinia komisji do spraw etyki w nauce |
+| średnia | [DU/2010/617](DU_2010_617.md) Z1 | Podmiot dopuszczony do konkursu (Prezes GUM) jest pominięty w przepisach o umowie, kontroli i rozliczeniu projektu |
+| średnia | [DU/2010/617](DU_2010_617.md) Z3 | Brak osoby pełniącej obowiązki Dyrektora po jego odwołaniu albo śmierci |
+| średnia | [DU/2010/616](DU_2010_616.md) Z1 | Brak osoby uprawnionej do pełnienia obowiązków Dyrektora po upływie 6 miesięcy oraz po odwołaniu lub śmierci Dyrektora pełniącego obowiązki po upływie kadencji |
 | średnia | [DU/2010/523](DU_2010_523.md) Z1 | Dwa różne kręgi członków rodziny uprawnionych do odszkodowania po śmierci funkcjonariusza i brak kwoty przy śmierci wskutek choroby |
 | średnia | [DU/2010/523](DU_2010_523.md) Z2 | Członek rodziny może żądać wznowienia postępowania dyscyplinarnego po śmierci ukaranego, ale nie może zaskarżyć orzeczenia wydanego po wznowieniu |
 | średnia | [DU/2010/523](DU_2010_523.md) Z4 | Brak przełożonego właściwego do egzekwowania kosztów studiów i brak możliwości zwolnienia z ich zwrotu |
 | średnia | [DU/2010/226](DU_2010_226.md) Z1 | Walne zgromadzenie zwołane na 7 dni nie da się pogodzić z procedurą uczestnictwa w walnym zgromadzeniu spółki publicznej |
 | średnia | [DU/2010/226](DU_2010_226.md) Z2 | Umorzenia akcji w trybie art. 9 nie da się przeprowadzić w 60 dni ani obliczyć ceny według wskazanej reguły |
+| średnia | [DU/2010/44](DU_2010_44.md) Z1 | Członkowie grupy nie są informowani o zawieszeniu postępowania z powodu wykreślenia podmiotu upoważnionego, a upływ terminu skutkuje odrzuceniem pozwu |
+| średnia | [DU/2010/44](DU_2010_44.md) Z2 | Nie wiadomo, czy wystarczy złożyć wniosek o zmianę podmiotu upoważnionego w terminie, czy w terminie musi zapaść postanowienie sądu |
+| średnia | [DU/2010/44](DU_2010_44.md) Z3 | Termin na wystąpienie z grupy po zawarciu ugody biegnie od poinformowania, którego nikt nie musi dokonać w określonym terminie |
 | średnia | [DU/2009/1708](DU_2009_1708.md) Z1 | Sprzeczne przepisy o tym, który sąd lekarski rozpatruje protest wyborczy |
 | średnia | [DU/2009/1708](DU_2009_1708.md) Z3 | Brak trybu na wypadek niezwołania zjazdu przez radę lekarską |
 | średnia | [DU/2009/1708](DU_2009_1708.md) Z5 | Art. 77 (tymczasowe zawieszenie): niespójny adresat środka, nieistniejący „przewodniczący” rady, „sąd” sprzeczny z definicją i brak drogi zaskarżenia postanowienia Naczelnego Sądu Lekarskiego |
 | średnia | [DU/2009/1708](DU_2009_1708.md) Z6 | Wniosek o wznowienie wymaga podpisu adwokata, choć kasację może sporządzić także radca prawny |
 | średnia | [DU/2009/800](DU_2009_800.md) Z2 | Wskaźnik korygujący 19,52/12,22 dla członków OFE nakłada się na środki z subkonta wliczane do podstawy z art. 25 FUS |
+| średnia | [DU/2009/419](DU_2009_419.md) Z1 | Termin na oświadczenie kandydata biegnie od zdarzenia, które przy większości powołań nie następuje |
+| średnia | [DU/2009/419](DU_2009_419.md) Z3 | Obieg oświadczeń o konfliktach interesów: obowiązek publikacji bez adresata, brak obowiązku przekazania oświadczeń i brak informacji zwrotnej z weryfikacji CBA |
 | średnia | [DU/2009/417](DU_2009_417.md) Z1 | Pouczenie o sankcji, której ustawa nie przewiduje (informacje nieprawdziwe w postępowaniu w sprawie praktyk naruszających zbiorowe prawa pacjentów) |
 | średnia | [DU/2009/417](DU_2009_417.md) Z2 | Skład Komisji Lekarskiej niemożliwy do ustalenia, gdy opinię wydał lekarz bez specjalizacji lub z kilkoma specjalizacjami |
 | średnia | [DU/2009/417](DU_2009_417.md) Z3 | Brak określenia treści i skutku orzeczenia Komisji Lekarskiej |
@@ -313,6 +326,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2008/1227](DU_2008_1227.md) Z1 | Dwa punkty „29)” w art. 72 ust. 1 czynią niejednoznacznymi odesłania w art. 82 i art. 86f oraz zakres pojęcia „zezwolenie na inwestycję” |
 | średnia | [DU/2008/1227](DU_2008_1227.md) Z2 | Postępowanie zawieszone do czasu złożenia raportu po ustaleniu jego zakresu (art. 69 ust. 4) nie ma zakończenia |
 | średnia | [DU/2008/1227](DU_2008_1227.md) Z4 | Brak skutku niedokonania w terminie uzgodnienia zakresu prognozy (art. 53 ust. 1 i 3) |
+| średnia | [DU/2008/865](DU_2008_865.md) Z2 | Decyzja zatwierdzająca program gospodarowania odpadami wydobywczymi przechodzi na nabywcę koncesji tylko przy koncesjach ministra (art. 22 ust. 1 PGG), a nie przy koncesjach marszałka i starosty |
 | średnia | [DU/2007/1280](DU_2007_1280.md) Z1 | Ustawa przewiduje odmowę przedłużenia ważności Karty Polaka, ale nie podaje jej przesłanek |
 | średnia | [DU/2007/1280](DU_2007_1280.md) Z3 | Dziesięcioletni okres przechowywania danych nie ma początku i nie pasuje do bezterminowej Karty |
 | średnia | [DU/2007/859](DU_2007_859.md) Z1 | Przepis karny w art. 31 ust. 2 wskazuje jako sprawcę wykroczenia jednostkę organizacyjną, której nie da się ukarać w trybie, do którego odsyła ust. 3 |
@@ -346,6 +360,9 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2006/1077](DU_2006_1077.md) Z4 | Środek przeciw nadużyciom (art. 100) nie działa w SCE, w której nie powołano organu przedstawicielskiego |
 | średnia | [DU/2006/709](DU_2006_709.md) Z1 | Uprawnienia żołnierzy w zespołach zadaniowych SKW i SWW opierają się na odesłaniach do przepisów drugiej służby |
 | średnia | [DU/2006/709](DU_2006_709.md) Z3 | Wyjątek od zakazu ujawniania informacji na potrzeby lustracji przysługuje zniesionemu Rzecznikowi Interesu Publicznego |
+| średnia | [DU/2006/651](DU_2006_651.md) Z1 | Kryteria podziału majątku likwidacyjnego w art. 19 ust. 1 i 2 nachodzą na siebie i są ze sobą sprzeczne |
+| średnia | [DU/2006/651](DU_2006_651.md) Z2 | Przepisy o minimalnej liczbie członków nie obejmują czterech założycieli ani składu mieszanego |
+| średnia | [DU/2006/651](DU_2006_651.md) Z3 | Przekroczenie limitu członków spoza art. 4 ust. 1 ma w ustawie dwa różne skutki z różnymi terminami |
 | średnia | [DU/2006/550](DU_2006_550.md) Z1 | Liczbę zatrudnionych dla progu 50 pracowników liczy się od dnia, który jeszcze nie nastąpił |
 | średnia | [DU/2006/550](DU_2006_550.md) Z2 | Wybory uzupełniające nie mają organizatora ani terminu |
 | średnia | [DU/2006/550](DU_2006_550.md) Z3 | Po złożeniu wniosku o wybory nie biegnie żaden termin |

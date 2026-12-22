@@ -1,0 +1,152 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2010/617",
+ "tytul": "Ustawa z dnia 30 kwietnia 2010 r. o Narodowym Centrum Nauki",
+ "raport": "analizy/DU_2010_617.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2010_617.md": "acee85134d6cb42a087a1bbb560f5e464c36a36d89ecc909ab2ae4af00c81524",
+  "dane/ustawy/2010/2010-0617-o-narodowym-centrum-nauki.md": "d72b6e3a0551a6ccf9508610d9bb8f091a7d31b05bbf4e7efba57284420bab75",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2010_617.json": "7bd64abf1c22709be5d7d9e77530c4a05534eb5203439703c7894eb68f40c222"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna. Art. 27 ust. 1 pkt 7a dopuszcza Prezesa GUM do konkursu, ale art. 34 ust. 1, ust. 3 pkt 2 i ust. 4 oraz art. 27 ust. 3 i 4 obejmują tylko „pkt 1–7 i 9”. Prezes GUM jest organem administracji, więc nie mieści się w pkt 7 (jednostki z osobowością prawną). Projekt badawczy z definicji wymaga umowy (art. 2 pkt 2). Można bronić zawarcia umowy na podstawie art. 11 ust. 4 i wykładni celowościowej, a nadzór opisać w umowie (art. 34 ust. 2 pkt 5). Wykładnia ta jest jednak sprzeczna z wyraźnym, siedmiokrotnym odesłaniem. Osoba fizyczna nie może też wskazać GUM jako podmiotu realizującego (art. 27 ust. 3). Waga jest średnia, bo wada dotyczy jednego podmiotu. Nowelizacja powinna objąć także art. 27 ust. 3, art. 28 ust. 2 i art. 35 ust. 1 albo świadomie je pominąć.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie rozważyła art. 11 ust. 4 i art. 34 ust. 2 pkt 5 jako możliwej drogi obejścia ani nie oceniła pominięcia w propozycji art. 27 ust. 3, art. 28 ust. 2 i art. 35 ust. 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "7a) Prezes Głównego Urzędu Miar;",
+     "akt": "DU/2010/617",
+     "jednostka": "art. 27 ust. 1 pkt 7a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektor zawiera z podmiotem, o którym mowa w art. 27 ust. 1 pkt 1–7 i 9, w którym projekt badawczy ma być realizowany, i z kierownikiem projektu badawczego umowę o realizację i finansowanie tego projektu.",
+     "akt": "DU/2010/617",
+     "jednostka": "art. 34 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "realizowane na podstawie umowy o realizację i finansowanie projektu;",
+     "akt": "DU/2010/617",
+     "jednostka": "art. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Głównego Urzędu Miar, będący centralnym organem administracji rządowej;",
+     "akt": "DU/2001/636",
+     "jednostka": "przepis o organach administracji miar, pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Podmiot dopuszczony do konkursu (Prezes GUM) jest pominięty w przepisach o umowie, kontroli i rozliczeniu projektu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "To usterka redakcyjna o małym skutku. Art. 15 ust. 7 i art. 16 ust. 1 pkt 2 rzeczywiście dublują się, a art. 16 ust. 2 nie wymienia wygaśnięcia. Data utraty członkostwa jest jednak jasna: art. 15 ust. 7 wskazuje dzień powołania lub objęcia funkcji. Od tego dnia osoba nie jest członkiem Rady i nie liczy się do quorum. Późniejsze odwołanie tylko potwierdza ten stan. Minister ma obowiązek je wydać („odwołuje”), a wtedy art. 16 ust. 2 wprost pozwala powołać następcę. Skład Rady da się więc uzupełnić bez zmiany ustawy. Rada liczy 24 członków, a do uchwały wystarcza obecność połowy (art. 17 ust. 5), więc jeden wakat nie zatrzymuje jej pracy. Warto to uporządkować przy innej nowelizacji, wzorem art. 13 ust. 8 ustawy o NCBR.",
+   "uwaga_do_kontroli": "Kontrola zawyżyła wagę: datę utraty członkostwa wprost wskazuje art. 15 ust. 7, a obowiązkowe odwołanie z art. 16 ust. 1 pkt 2 otwiera drogę do powołania następcy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Członkostwo w Radzie wygasa z dniem:",
+     "akt": "DU/2010/617",
+     "jednostka": "art. 15 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "objęcia funkcji, o których mowa w art. 15 ust. 5 i 6;",
+     "akt": "DU/2010/617",
+     "jednostka": "art. 16 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku odwołania lub śmierci członka Rady przed upływem kadencji minister powołuje na jego miejsce na okres do końca kadencji Rady inną osobę",
+     "akt": "DU/2010/617",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w obecności co najmniej połowy liczby członków Rady.",
+     "akt": "DU/2010/617",
+     "jednostka": "art. 17 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wygaśnięcie członkostwa w Radzie i obowiązkowe odwołanie z tej samej przyczyny; brak trybu uzupełnienia składu po wygaśnięciu",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KC art. 42 § 1 i 2 (kurator); KPA art. 268a (upoważnienia dla pracowników)",
+   "uzasadnienie": "Luka jest realna, choć węższa, niż podano. Po śmierci Dyrektora nikt nie ma z ustawy jego kompetencji do końca konkursu. Przy odwołaniu sytuacja jest sporna: art. 7 ust. 4 nie ogranicza się literalnie do upływu kadencji, ale trudno przyjąć, że Dyrektor odwołany za działanie niezgodne z prawem nadal kieruje Centrum. Kurator (art. 42 KC) reprezentuje osobę prawną i prowadzi jej sprawy, ale przepis nie daje mu kompetencji do wydawania decyzji administracyjnych. Upoważnienia z art. 268a KPA pomagają tylko wtedy, gdy udzielono ich wcześniej i w odpowiednim zakresie. Statut może określić tryb pracy organów (art. 1 ust. 5 pkt 1), ale nie zastąpi ustawowej podstawy wykonywania kompetencji organu. Zagrożone są decyzje w terminie 6 miesięcy (art. 33 ust. 1) i umowy. Bliźniacza ustawa o NCBR reguluje to wprost w art. 9 ust. 3a.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola przyjęła bez uzasadnienia, że art. 7 ust. 4 nie działa przy odwołaniu, choć jego brzmienie nie ogranicza się do upływu kadencji.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dyrektor i jego zastępcy pełnią obowiązki do dnia powołania następców.",
+     "akt": "DU/2010/617",
+     "jednostka": "art. 7 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "niezwłocznie – w przypadku odwołania albo śmierci Dyrektora.",
+     "akt": "DU/2010/617",
+     "jednostka": "art. 4 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku odwołania Dyrektora albo jego śmierci przed upływem kadencji, do czasu powołania nowego Dyrektora obowiązki Dyrektora pełni wskazany przez Ministra zastępca Dyrektora lub inna osoba wskazana przez Ministra",
+     "akt": "DU/2010/616",
+     "jednostka": "art. 9 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "kurator reprezentuje osobę prawną oraz prowadzi jej sprawy w granicach określonych w zaświadczeniu sądu.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 42 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "pracowników obsługujących ten organ do załatwiania spraw w jego imieniu w ustalonym zakresie",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 268a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak osoby pełniącej obowiązki Dyrektora po jego odwołaniu albo śmierci",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.552,
+ "proby": 1
+}

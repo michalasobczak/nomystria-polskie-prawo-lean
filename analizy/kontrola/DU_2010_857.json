@@ -1,0 +1,169 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2010/857",
+ "tytul": "Ustawa z dnia 25 czerwca 2010 r. o sporcie",
+ "raport": "analizy/DU_2010_857.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2010_857.md": "6cf6c7f39406dc4766767f07c4dfdea95955ad2323a8105d30335ab5c1e038f6",
+  "dane/ustawy/2010/2010-0857-o-sporcie.md": "323068b44cfae416566e2862dedad5859409612ef01d5f0b2f2a1e2e1b2b1b77",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2010_857.json": "88acc8683fdeb9748743bc98d8cf6637ea32d6a6c462f044fd8b5ce41dccdfe0"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Błąd jest prawdziwy, ale drobny. Art. 45a ust. 6 odsyła do „ust. 4 pkt 4”, a ust. 4 nie ma punktów. Jedyny pkt 4 z wymogami dla arbitra jest w ust. 5: wykształcenie prawnicze i egzamin zawodowy. Tylko do niego pasuje wyjątek dla doktora habilitowanego nauk prawnych. Inne odczytanie czyni ust. 6 pustym, więc wykładnia daje jeden rozsądny wynik. Skarga o uchylenie wyroku z powodu składu sądu (art. 1206 § 1 pkt 4 KPC) jest możliwa, ale oparta wyłącznie na tej omyłce miałaby znikome szanse. Dotyczy to też wąskiej grupy: arbitrów z habilitacją i bez egzaminu, a cały Trybunał liczy 24 osoby. Cyfrę warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola sama przyznaje, że sądy niemal na pewno skorygują oczywistą omyłkę, a mimo to uznaje usterkę za istotną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "6. Wymogów, o których mowa w ust. 4 pkt 4, nie stosuje się do osoby posiadającej stopień doktora habilitowanego nauk prawnych.",
+     "akt": "DU/2010/857",
+     "jednostka": "art. 45a ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) posiada wyższe wykształcenie prawnicze i zdała egzamin sędziowski, prokuratorski, radcowski, adwokacki lub notarialny.",
+     "akt": "DU/2010/857",
+     "jednostka": "art. 45a ust. 5 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "4. W skład Trybunału wchodzi 24 arbitrów powoływanych przez Zarząd Polskiego Komitetu Olimpijskiego na okres 4-letniej kadencji.",
+     "akt": "DU/2010/857",
+     "jednostka": "art. 45a ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyjątek dla doktorów habilitowanych odsyła do nieistniejącego punktu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka jest realna. Art. 38 ust. 1 obejmuje ubezpieczeniem każdego zawodnika we współzawodnictwie organizowanym przez polski związek sportowy. Ust. 2 obciąża jednak tylko klub będący członkiem tego związku, a przy kadrze narodowej sam związek. Ustawa dopuszcza członkostwo pośrednie: członkiem może być związek sportowy zrzeszający kluby (art. 6 ust. 1, art. 8 ust. 1). Art. 8 ust. 2 nie zastrzega udziału w zawodach dla członków. Zawodnik klubu zrzeszonego pośrednio albo zawodnik bez klubu ma więc być ubezpieczony, ale nikt nie musi zawrzeć umowy. Ustawa o ubezpieczeniach obowiązkowych nie wskazuje zobowiązanego, tylko odsyła do ustaw odrębnych. Wykładnia nie powinna rozszerzać obowiązku na klub, którego przepis nie wymienia. Po wypadku zawodnik może zostać bez świadczenia i bez jasnej podstawy roszczenia za brak polisy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2. Obowiązek, o którym mowa w ust. 1, spoczywa na klubie sportowym będącym członkiem polskiego związku sportowego, a w przypadku zawodnika kadry narodowej – na polskim związku sportowym.",
+     "akt": "DU/2010/857",
+     "jednostka": "art. 38 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1. Członkiem polskiego związku sportowego może być klub sportowy, związek sportowy oraz inna osoba prawna, której statut, umowa albo akt założycielski przewiduje prowadzenie działalności w danym sporcie.",
+     "akt": "DU/2010/857",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) ubezpieczenia wynikające z przepisów odrębnych ustaw lub umów międzynarodowych ratyfikowanych przez Rzeczpospolitą Polską, nakładających na określone podmioty obowiązek zawarcia umowy ubezpieczenia.",
+     "akt": "DU/2003/1152",
+     "jednostka": "art. 4 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek ubezpieczenia NNW nie ma adresata, gdy zawodnik nie należy do klubu będącego członkiem polskiego związku sportowego",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2010/857 art. 22 ust. 1 i art. 23 ust. 1; art. 9 ust. 5b",
+   "uzasadnienie": "Zarzut broni się w części. Zakazy z art. 9 ust. 3 działają przez całą kadencję, ale termin na usunięcie konfliktu i obowiązek odwołania (ust. 4, 4a i 5) dotyczą tylko stanu „w dniu wyboru”. Dla skazania lub konfliktu powstałego później ustawa nie określa skutku, a dla arbitra Trybunału określa (art. 45a ust. 7 pkt 4). Prawo o stowarzyszeniach też go nie wskazuje. Nie jest to jednak pełna próżnia. Minister może żądać przywrócenia stanu zgodnego z prawem i wnieść do sądu o zawieszenie władz, a przy sprzeczności interesów członek zarządu wstrzymuje się od głosu (ust. 5b). Środki te są uznaniowe i nie kończą mandatu. Pozostaje spór, czy skazany nadal jest członkiem zarządu i czy może reprezentować związek.",
+   "uwaga_do_kontroli": "Kontrola pomija art. 9 ust. 5b i to, że na podstawie art. 22 ust. 1 pkt 1 minister może żądać od władz związku działań także w sprawie jednej osoby, więc luka jest węższa, niż twierdzi.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "4. Jeżeli osoba obejmująca funkcję członka zarządu polskiego związku sportowego w dniu wyboru:",
+     "akt": "DU/2010/857",
+     "jednostka": "art. 9 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "5. W przypadku niewypełnienia obowiązków, o których mowa w ust. 4 lub 4a, walne zgromadzenie członków albo delegatów polskiego związku sportowego odwołuje członka zarządu",
+     "akt": "DU/2010/857",
+     "jednostka": "art. 9 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) udzielenia władzom polskiego związku sportowego upomnienia i zażądania od nich podjęcia działań mających na celu zapewnienie stanu zgodnego z prawem;",
+     "akt": "DU/2010/857",
+     "jednostka": "art. 22 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "4) skazania prawomocnym wyrokiem za umyślne przestępstwo lub umyślne przestępstwo skarbowe;",
+     "akt": "DU/2010/857",
+     "jednostka": "art. 45a ust. 7 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak skutku utraty warunków członka zarządu polskiego związku sportowego w trakcie kadencji",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność jest prawdziwa, ale redakcyjna. Art. 32 ust. 7 pkt 2 i art. 34 ust. 4 mówią o „krotności kwoty bazowej”, a podstawą stypendium i nagrody jest minimalne wynagrodzenie (art. 32 ust. 1b, art. 34 ust. 3). Te przepisy wprost ustalają podstawę i górną granicę, a rozporządzenie nie może ich zmienić. „Kwotę bazową” trzeba więc czytać jako kwotę z tych przepisów. Art. 36 ust. 3 używa tego terminu z wyraźnym dopowiedzeniem „dla członków korpusu służby cywilnej” i tylko dla innego świadczenia. Opisany spór o wysokość stypendium jest więc teoretyczny i nikt nie traci prawa ani pieniędzy. Wyrazy warto ujednolicić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) przedział wysokości stypendium sportowego, stanowiący krotność kwoty bazowej,",
+     "akt": "DU/2010/857",
+     "jednostka": "art. 32 ust. 7 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1b. Podstawę ustalenia wysokości stypendium sportowego stanowi kwota minimalnego wynagrodzenia za pracę określonego na podstawie przepisów o minimalnym wynagrodzeniu za pracę, przy czym wysokość stypendium nie może przekroczyć 5,5-krotności tej kwoty.",
+     "akt": "DU/2010/857",
+     "jednostka": "art. 32 ust. 1b",
+     "zgodny": true
+    },
+    {
+     "tekst": "3. Świadczenie przysługujące w danym roku budżetowym ustala się na podstawie kwoty bazowej dla członków korpusu służby cywilnej",
+     "akt": "DU/2010/857",
+     "jednostka": "art. 36 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "„Kwota bazowa” w upoważnieniach do rozporządzeń nie odpowiada ustawowej podstawie stypendiów i nagród",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.763,
+ "proby": 1
+}

@@ -1,0 +1,158 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2006/651",
+ "tytul": "Ustawa z dnia 27 kwietnia 2006 r. o spółdzielniach socjalnych",
+ "raport": "analizy/DU_2006_651.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2006_651.md": "e0708825e2bcb6a542be05978d284e8d704324e2e0aaf3f16d88b9e65af92ab6",
+  "dane/ustawy/2006/2006-0651-o-spoldzielniach-socjalnych.md": "2bf171900233708b34aa7ee211704222775988fd3ea9683d7a2dcba7265f068e",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2006_651.json": "e76f6d5aa384fb3bc2331da7c7370c4eaafbeff8c9e77adfd7e7f0a1c9bfa3c9"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: zasadna. Art. 19 ust. 1 stosuje kryterium „powstanie zostało sfinansowane ze środków publicznych”, a ust. 2 – „nie korzystała ze środków Funduszu Pracy”. To różne, krzyżujące się hipotezy: spółdzielnia założona ze środków PFRON (art. 12a ust. 1 DU/1997/776, środki publiczne spoza Funduszu Pracy) mieści się w obu ustępach, a każdy nakazuje inny podział majątku likwidacyjnego (maks. 20% dla członków i co najmniej 80% na Fundusz Pracy kontra 100% dla członków). Art. 125 § 5–6 Prawa spółdzielczego nie usuwa kolizji, bo oba ustępy art. 19 są szczególne wobec Prawa spółdzielczego i mają tę samą rangę. Wykładnia harmonizująca wymagałaby przepisania brzmienia ust. 2, co przy rozstrzyganiu o prawach majątkowych członków i przychodach państwowego funduszu celowego nie powinno zależeć od sporu interpretacyjnego.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku likwidacji spółdzielni socjalnej, której powstanie zostało sfinansowane ze środków publicznych, środki pozostające po spłaceniu zobowiązań, złożeniu do depozytu stosownych sum zabezpieczających należności sporne lub niewymagalne i po wydzieleniu kwot przeznaczonych na wypłaty udziałów, dzieli się między jej członków, jednak niewięcej niż 20 % środków, w pozostałej części przekazuje się na Fundusz Pracy.",
+     "akt": "DU/2006/651",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku likwidacji spółdzielni socjalnej, która nie korzystała ze środków Funduszu Pracy, środki określone w ust. 1, dzieli się w całości pomiędzy jej członków.",
+     "akt": "DU/2006/651",
+     "jednostka": "art. 19 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoba niepełnosprawna, o której mowa w art. 11 ust. 1, może otrzymać ze środków Funduszu jednorazowo środki na podjęcie działalności gospodarczej, rolniczej albo na podjęcie działalności w formie spółdzielni socjalnej na jednego członka założyciela spółdzielni oraz na jednego członka przystępującego do spółdzielni socjalnej po jej założeniu, w wysokości określonej w umowie zawartej ze starostą:",
+     "akt": "DU/1997/776",
+     "jednostka": "art. 12a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kryteria podziału majątku likwidacyjnego w art. 19 ust. 1 i 2 nachodzą na siebie i są ze sobą sprzeczne",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: zasadna w obu częściach. (a) Art. 5 ust. 1 dopuszcza czterech założycieli osób fizycznych, lecz okres przejściowy z art. 5 ust. 1a dotyczy dosłownie tylko przypadku „trzech osób fizycznych”, a art. 18 pkt 2 wymaga „zmniejszenia się” liczby członków – spółdzielnia, która nigdy nie miała pięciu członków, formalnie tej przesłanki nie spełnia, więc brak zarówno terminu na uzupełnienie składu, jak i sankcji. (b) Ustawa sama przewiduje skład mieszany (art. 5 ust. 7, art. 5a ust. 2), ale progi w art. 5 ust. 1 i 2 oraz art. 18 pkt 2 są określone rozdzielnie „w przypadku osób fizycznych” i „w przypadku osób prawnych”, bez reguły dla składu mieszanego. Art. 18 odsyła wyłącznie do art. 113 § 1 pkt 1 i 3 Prawa spółdzielczego, więc roczny termin na uzupełnienie składu z art. 113 § 1 pkt 2 Prawa spółdzielczego nie ma zastosowania i luka nie jest wypełniona.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Liczba założycieli spółdzielni socjalnej nie może być mniejsza niż trzy, jeżeli założycielami są osoby fizyczne, i dwa, jeżeli założycielami są osoby prawne.",
+     "akt": "DU/2006/651",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy założycielami spółdzielni socjalnej są trzy osoby fizyczne, spółdzielnia socjalna jest obowiązana do przyjęcia w poczet członków oraz do zatrudnienia w spółdzielni co najmniej dwóch osób spośród osób wymienionych w art. 4 ust. 1, w terminie 12 miesięcy od dnia wpisu spółdzielni socjalnej do Krajowego Rejestru Sądowego.",
+     "akt": "DU/2006/651",
+     "jednostka": "art. 5 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Spółdzielnia socjalna liczy niemniej niż pięciu członków w przypadku osób fizycznych lub dwóch członków w przypadku osób prawnych i niewięcej niż pięćdziesięciu członków.",
+     "akt": "DU/2006/651",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) zmniejszenia się liczby członków poniżej pięciu w przypadku osób fizycznych i dwóch w przypadku osób prawnych, o ile trwa dłużej niż 3 miesiące, lub zwiększenia powyżej pięćdziesięciu, z zastrzeżeniem art. 5 ust. 3;",
+     "akt": "DU/2006/651",
+     "jednostka": "art. 18 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Członkostwo w spółdzielni socjalnej mogą nabyć organizacje pozarządowe w rozumieniu przepisów o działalności pożytku publicznego i o wolontariacie, kościelne osoby prawne lub jednostki samorządu terytorialnego.",
+     "akt": "DU/2006/651",
+     "jednostka": "art. 5 ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepisy o minimalnej liczbie członków nie obejmują czterech założycieli ani składu mieszanego",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: zasadna. Dla tego samego zdarzenia – przekroczenia limitu z art. 5 ust. 6 – ustawa przewiduje dwa sprzeczne skutki: art. 18 pkt 3 zalicza je do przypadków, w których spółdzielnia „przechodzi” w stan likwidacji z mocy prawa (tak jak art. 113 § 1 Prawa spółdzielczego), bez żadnego terminu, natomiast art. 5 ust. 6 zd. 2 uznaje przekroczenie trwające 6 miesięcy jedynie za „podstawę do postawienia” spółdzielni w stan likwidacji, czyli tryb fakultatywnej uchwały związku rewizyjnego (art. 114 § 1 Prawa spółdzielczego). W spółdzielni niezrzeszonej (zrzeszenie jest dobrowolne, art. 91 § 3 i art. 240 § 1 Prawa spółdzielczego) nikt takiej uchwały nie może podjąć, więc zarząd, wierzyciele i sąd rejestrowy dostają sprzeczne wskazania co do bytu prawnego spółdzielni. Wykładnia harmonizująca wymagałaby pominięcia słów „podstawę do postawienia”; dodatkowo odesłanie w art. 18 pkt 3 nie obejmuje ust. 6a (limit 70%).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Liczba osób, o których mowa w ust. 5, nie może być większa niż 50 % ogólnej liczby członków spółdzielni socjalnej, z zastrzeżeniem ust. 6a oraz art. 4 ust. 2 pkt 1 lit. b. Przekroczenie limitów, trwające nieprzerwanie przez okres 6 miesięcy, stanowi podstawę do postawienia spółdzielni w stan likwidacji.",
+     "akt": "DU/2006/651",
+     "jednostka": "art. 5 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Spółdzielnia socjalna przechodzi w stan likwidacji w przypadkach określonych w art. 113 § 1 pkt 1 i 3 ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze, a ponadto w przypadku:",
+     "akt": "DU/2006/651",
+     "jednostka": "art. 18",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) przekroczenia limitu, o którym mowa w art. 5 ust. 6;",
+     "akt": "DU/2006/651",
+     "jednostka": "art. 18 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Spółdzielnia przechodzi w stan likwidacji:",
+     "akt": "DU/1982/210",
+     "jednostka": "art. 113 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Związek rewizyjny, w którym spółdzielnia jest zrzeszona, może podjąć uchwałę o postawieniu spółdzielni w stan likwidacji, jeżeli:",
+     "akt": "DU/1982/210",
+     "jednostka": "art. 114 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Lustrację przeprowadzają właściwe związki rewizyjne w spółdzielniach w nich zrzeszonych. Spółdzielnie niezrzeszone zlecają odpłatne przeprowadzenie lustracji wybranemu związkowi rewizyjnemu lub Krajowej Radzie Spółdzielczej.",
+     "akt": "DU/1982/210",
+     "jednostka": "art. 91 § 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przekroczenie limitu członków spoza art. 4 ust. 1 ma w ustawie dwa różne skutki z różnymi terminami",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.6,
+ "koszt_usd": null,
+ "proby": 1
+}

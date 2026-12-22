@@ -1,0 +1,181 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2010/44",
+ "tytul": "Ustawa z dnia 17 grudnia 2009 r. o dochodzeniu roszczeń w postępowaniu grupowym",
+ "raport": "analizy/DU_2010_44.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2010_44.md": "fe04683cb43d3215498022b115023a7a90c9c64a85e8623e4328ebe6d321fc5c",
+  "dane/ustawy/2010/2010-0044-o-dochodzeniu-roszczen-w-postepowaniu-grupowym.md": "1749b37a4f2f74dd5cc15169df30c903c6ffeb579d8d34600c235334fe8e7073",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2010_44.json": "22e380b1db1423a94fe39188c1a286cb59dedaba3ffdaf1bcc46f5f1a8a0f094"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2010/44 art. 10 ust. 3 i art. 11a ust. 2 lit. c; DU/2007/331 art. 46c pkt 4",
+   "uzasadnienie": "Zarzut zasadny. Art. 10ab każe członkom grupy zmienić podmiot upoważniony w terminie, pod rygorem odrzucenia pozwu, ale nikt nie musi im o tym powiedzieć. Stroną jest podmiot upoważniony działający w imieniu własnym (art. 4 ust. 3a), więc członkowie nie dostają postanowienia. W podobnej sytuacji art. 10aa ust. 5 nakazuje poinformować każdego członka grupy. Art. 46c pkt 4 ustawy o ochronie konkurencji i konsumentów dotyczy podmiotu wpisanego do rejestru i wyników postępowania, a nie zawieszenia. Szkodę łagodzi art. 10 ust. 3: przez 12 miesięcy można wnieść własny pozew z zachowaniem skutków pozwu grupowego. Wykaz z art. 11a pokazuje jednak dopiero prawomocne zakończenie sprawy. Sąd może sam zawiadomić członków, lecz nie musi. Dlatego waga jest średnia, nie wysoka.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wyznaczając termin na zmianę podmiotu upoważnionego przez członków grupy nie krótszy niż 6 miesięcy",
+     "akt": "DU/2010/44",
+     "jednostka": "art. 10ab ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po bezskutecznym upływie terminu, o którym mowa w ust. 1, sąd odrzuca pozew.",
+     "akt": "DU/2010/44",
+     "jednostka": "art. 10ab ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przekazanie informacji członkowi grupy przez podmiot upoważniony następuje w sposób wskazany w oświadczeniu o przystąpieniu do grupy.",
+     "akt": "DU/2010/44",
+     "jednostka": "art. 10aa ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "w odniesieniu do tego roszczenia zostają zachowane skutki wytoczenia powództwa w postępowaniu grupowym",
+     "akt": "DU/2010/44",
+     "jednostka": "art. 10 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Członkowie grupy nie są informowani o zawieszeniu postępowania z powodu wykreślenia podmiotu upoważnionego, a upływ terminu skutkuje odrzuceniem pozwu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1964/296 art. 166 (przez art. 24 ust. 1 ustawy) – tylko termin z art. 10ab ust. 1",
+   "uzasadnienie": "Zarzut broni się co do art. 10aa ust. 6. Przepis każe odrzucić pozew, gdy w terminie „nie dojdzie do zmiany”, a zmiany dokonuje sąd (art. 18a). Sześć miesięcy biegnie z ustawy od wydania zarządzenia, więc sąd nie może tego terminu przedłużyć jak terminu sądowego. Członkowie, którzy złożą wniosek na czas, mogą stracić sprawę przez tempo pracy sądu. Wykładnia celowościowa chroni ich, ale wbrew brzmieniu przepisu, więc spór jest realny. Przy art. 10ab zarzut jest słabszy: termin wyznacza sąd, 6 miesięcy to minimum, przewodniczący może go przedłużyć (art. 166 KPC), a przepis mówi o zmianie „przez członków grupy”. Skutki odrzucenia łagodzi art. 10 ust. 3, ale wspólne postępowanie przepada.",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 166 KPC i nie odróżniła terminu ustawowego z art. 10aa ust. 5 od terminu sądowego z art. 10ab ust. 1, a przez to niesłusznie uznała wagę średnią za zawyżoną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku gdy nie dojdzie do zmiany podmiotu upoważnionego w terminie, o którym mowa w ust. 5, sąd odrzuca pozew.",
+     "akt": "DU/2010/44",
+     "jednostka": "art. 10aa ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie 6 miesięcy od dnia wydania tego zarządzenia",
+     "akt": "DU/2010/44",
+     "jednostka": "art. 10aa ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na wniosek co najmniej połowy członków grupy sąd może dokonać zmiany podmiotu upoważnionego.",
+     "akt": "DU/2010/44",
+     "jednostka": "art. 18a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przewodniczący może z ważnej przyczyny przedłużyć lub skrócić termin sądowy na wniosek zgłoszony przed upływem terminu",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 166",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, czy wystarczy złożyć wniosek o zmianę podmiotu upoważnionego w terminie, czy w terminie musi zapaść postanowienie sądu",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2007/331 art. 46c pkt 4; DU/2010/44 art. 19 ust. 2",
+   "uzasadnienie": "Zarzut zasadny. Dwutygodniowy termin na wystąpienie z grupy biegnie od poinformowania członka o ugodzie (art. 19a ust. 1), ale ustawa nie mówi, kto, kiedy i jak ma to zrobić. Ugoda wymaga zgody tylko ponad połowy członków (art. 19 ust. 1), więc reszta może o niej nie wiedzieć. Art. 21 ust. 2b dotyczy wyroku uwzględniającego powództwo, a nie sprawy zakończonej ugodą. Art. 46c pkt 4 ustawy o ochronie konkurencji i konsumentów każe informować o wynikach postępowania, lecz bez terminu i tylko podmiotom wpisanym do rejestru. Art. 355 KPC każe umorzyć sprawę po ugodzie i nie wymaga czekania na oświadczenia. Kontrola ugody przez sąd (art. 19 ust. 2) tego nie rozwiązuje. Pozwany nie wie, kogo ugoda wiąże, a członek może stracić realną możliwość wystąpienia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w terminie 2 tygodni od dnia poinformowania go o zawartej ugodzie",
+     "akt": "DU/2010/44",
+     "jednostka": "art. 19a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zawarcie ugody wymaga zgody więcej niż połowy członków grupy",
+     "akt": "DU/2010/44",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "informuje konsumentów objętych grupowym postępowaniem krajowym lub grupowym postępowaniem transgranicznym o wynikach tego postępowania",
+     "akt": "DU/2007/331",
+     "jednostka": "art. 46c pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd umorzy postępowanie, jeżeli powód ze skutkiem prawnym cofnął pozew, strony zawarły ugodę",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 355",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na wystąpienie z grupy po zawarciu ugody biegnie od poinformowania, którego nikt nie musi dokonać w określonym terminie",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2010/44 art. 1 ust. 2 i 2d, art. 4 ust. 1",
+   "uzasadnienie": "Usterka jest redakcyjna. Zarzut braku 10 osób nie ma szans: art. 1 ust. 2 wprost obejmuje ustawą sprawy o stwierdzenie stosowania praktyk, a ust. 2d zwalnia je z wymogu utworzenia grupy. Żądanie wskazania 10 osób odebrałoby tym przepisom sens. Broni się natomiast zarzut do art. 6 ust. 1 pkt 4. Wymaga on oświadczenia, że powód działa jako reprezentant grupy, choć w sprawach konsumenckich powodem jest wyłącznie podmiot upoważniony (art. 4 ust. 1). W praktyce wystarczy oświadczenie o działaniu jako podmiot upoważniony, a ewentualny brak formalny można uzupełnić w tygodniowym terminie (art. 130 § 1 KPC). Nikt nie traci prawa ani pieniędzy. Warto to poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 1 ust. 2, który wprost obejmuje te sprawy ustawą, i uznała usterkę za istotną, choć sama przyznała, że zwykle usuwa ją wykładnia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w tym o stwierdzenie stosowania praktyk naruszających ogólne interesy konsumentów lub o roszczenia związane z ich stosowaniem",
+     "akt": "DU/2010/44",
+     "jednostka": "art. 1 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wymogu utworzenia grupy i złożenia oświadczeń o przystąpieniu do grupy nie stosuje się do powództw wytaczanych w sprawach o stwierdzenie stosowania praktyk naruszających ogólne interesy konsumentów.",
+     "akt": "DU/2010/44",
+     "jednostka": "art. 1 ust. 2d",
+     "zgodny": true
+    },
+    {
+     "tekst": "oświadczenie powoda o tym, że działa on w charakterze reprezentanta grupy",
+     "akt": "DU/2010/44",
+     "jednostka": "art. 6 ust. 1 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepisy o definicji postępowania grupowego i o treści pozwu nie uwzględniają spraw o stwierdzenie stosowania praktyk, w których nie ma grupy",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.71,
+ "proby": 1
+}

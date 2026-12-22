@@ -1,0 +1,157 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2009/419",
+ "tytul": "Ustawa z dnia 6 listopada 2008 r. o konsultantach w ochronie zdrowia",
+ "raport": "analizy/DU_2009_419.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2009_419.md": "7cd4260b2d8fcdfcb7478464164f1bea3f8b5799b9a373754c3fdb80f10fccc6",
+  "dane/ustawy/2009/2009-0419-o-konsultantach-w-ochronie-zdrowia.md": "fa23784f77452754acfc06b4ceac2f7060133626d70c7382a0688fafa9bece92",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2009_419.json": "84abc0b1fe43de3525fcd4b4a50b857f75c73882c9a14333eb6204e908ab98d7"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna. Termin z art. 8c ust. 2 biegnie od przedstawienia kandydatury organowi powołującemu. Konsultanta wojewódzkiego powołuje wojewoda (art. 6 ust. 1), który sam przedstawia kandydata ministrowi (art. 6 ust. 4). Zdarzenia otwierającego termin więc tu nie ma. Podobnie jest przy art. 5 ust. 1 i art. 8 ust. 1. Z art. 8e ust. 1 można wywieść, że oświadczenie poprzedza powołanie, ale nie to, od kiedy liczyć 7 dni. Tymczasem spóźnienie oznacza obowiązkowe odwołanie (art. 7 ust. 2 pkt 6). Przy zwykłym trybie wojewódzkim organ nie wie, czy musi odwołać konsultanta, a konsultant nie wie, czy grozi mu utrata funkcji. KPA nie ustala początku tego terminu. Wagę ogranicza to, że organ może w praktyce sam zażądać oświadczenia przed powołaniem.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w terminie 7 dni od dnia przedstawienia jego kandydatury organowi powołującemu.",
+     "akt": "DU/2009/419",
+     "jednostka": "art. 8c ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kandydata na konsultanta wojewódzkiego przedstawiają ministrowi właściwemu do spraw zdrowia wojewoda albo właściwi wojewodowie",
+     "akt": "DU/2009/419",
+     "jednostka": "art. 6 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli nie złożył w terminie oświadczenia, o którym mowa w art. 8c ust. 1",
+     "akt": "DU/2009/419",
+     "jednostka": "art. 7 ust. 2 pkt 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na oświadczenie kandydata biegnie od zdarzenia, które przy większości powołań nie następuje",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. MON sam powołuje tylko konsultantów wojskowej służby zdrowia (art. 5 ust. 2), a ich art. 16 ust. 1 wyłącza z umów. Dosłownie MON nie ma więc z kim zawrzeć umowy. Wykładnia daje jednak rozsądny wynik. Wymienienie MON w art. 16 ust. 1 musi mieć jakiś sens, a jedynym konsultantem, którego może dotyczyć, jest ten z art. 5 ust. 1. Powołuje się go w porozumieniu z MON i finansuje ze środków MON (art. 15 ust. 2). Zwrot „każdy w zakresie swojej właściwości” wspiera to odczytanie. Problem dotyczy wąskiej grupy konsultantów od obronności i dwóch resortów, które i tak współdziałają przy powołaniu. Prawo do umowy i źródło pieniędzy są pewne. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wykazała niespójność, ale pominęła wykładnię, która nadaje sens wymienieniu MON w art. 16 ust. 1, oraz znikomy zasięg problemu, więc zawyżyła wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zawiera corocznie z powołanymi przez siebie konsultantami, z wyjątkiem konsultantów wojskowej służby zdrowia, umowę cywilnoprawną na dany rok",
+     "akt": "DU/2009/419",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "a w odniesieniu do konsultantów, o których mowa w art. 5 – ze środków pozostających w dyspozycji Ministra Obrony Narodowej.",
+     "akt": "DU/2009/419",
+     "jednostka": "art. 15 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa każe MON zawierać umowy z konsultantami, których MON nie powołuje, a umowę zawiera organ, który jej nie finansuje",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2006/708 art. 3 i art. 46 ust. 4",
+   "uzasadnienie": "Zarzut broni się co do wyniku weryfikacji CBA. Fałszywe oświadczenie nakazuje odwołać konsultanta (art. 7 ust. 2 pkt 6), ale art. 8e ust. 2 nie każe CBA powiadomić organu powołującego. Art. 46 ust. 4 ustawy o CBA przewiduje zawiadamianie właściwych organów, lecz dotyczy ustaleń kontroli i czynów zagrożonych odpowiedzialnością dyscyplinarną lub karną. Nie zapewnia więc informacji wojewodzie, zwłaszcza o niezgodności niezawinionej. Konsultant z nieujawnionym konfliktem interesów może dalej pełnić funkcję. Słabsza jest część o publikacji: BIP urzędu ministra wskazuje ministra jako publikującego, a obowiązek publikacji zakłada przekazanie mu oświadczeń. Przekazanie ich CBA ułatwia obowiązek współpracy z art. 3 ustawy o CBA. Brak terminu przekazania można uzupełnić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola potwierdziła cały zarzut, choć adresat publikacji wynika z wykładni art. 8e ust. 1, i nie omówiła częściowego pokrycia z art. 46 ust. 4 ustawy o CBA.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Oświadczenia, o których mowa w art. 8c ust. 1 i art. 8d ust. 1, weryfikuje Centralne Biuro Antykorupcyjne.",
+     "akt": "DU/2009/419",
+     "jednostka": "art. 8e ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "albo oświadczenie jest niezgodne ze stanem faktycznym;",
+     "akt": "DU/2009/419",
+     "jednostka": "art. 7 ust. 2 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku ujawnienia innych czynów niż określone w ust. 2, za które ustawowo przewidziana jest odpowiedzialność dyscyplinarna lub karna, CBA zawiadamia o tym właściwe organy.",
+     "akt": "DU/2006/708",
+     "jednostka": "art. 46 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "są obowiązane, w zakresie swojego działania, do współpracy z CBA",
+     "akt": "DU/2006/708",
+     "jednostka": "art. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obieg oświadczeń o konfliktach interesów: obowiązek publikacji bez adresata, brak obowiązku przekazania oświadczeń i brak informacji zwrotnej z weryfikacji CBA",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna, ale ma małą wagę. Art. 10 ust. 3 pkt 1 mówi o liście prowadzonej przez ministra, a listy dla lekarzy, pielęgniarek i położnych oraz farmaceutów prowadzi dyrektor CMKP na podstawie opinii zespołu ekspertów (np. art. 19f ust. 7 ustawy o zawodach lekarza i lekarza dentysty). To przestarzałe odesłanie. Nikt nie traci przez nie prawa ani terminu: akredytacja toczy się według ustaw zawodowych i nie wymaga opinii konsultanta wojewódzkiego. Ryzyko odwołania konsultanta za niewykonanie tego zadania jest czysto teoretyczne, bo art. 7 ust. 2 pkt 2 dotyczy zadań powierzonych, a wniosków do opiniowania nikt mu w tym trybie nie przekazuje. Przepis warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła niespójność i niską wagę, ale uznała ją za istotną, nie wskazując nikogo, kto ponosi przez nią stratę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "opiniowanie wniosków jednostek ubiegających się o wpisanie ich na prowadzoną przez ministra właściwego do spraw zdrowia listę jednostek organizacyjnych uprawnionych do prowadzenia specjalizacji",
+     "akt": "DU/2009/419",
+     "jednostka": "art. 10 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektor CMKP na podstawie przedstawionej opinii zespołu ekspertów dokonuje, za pomocą SMK, wpisu jednostki organizacyjnej, o której mowa w ust. 1, na prowadzoną przez siebie listę jednostek akredytowanych",
+     "akt": "DU/1997/152",
+     "jednostka": "art. 19f ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zadanie konsultanta wojewódzkiego odsyła do listy prowadzonej „przez ministra”, a ustawy zawodowe przekazały listy dyrektorowi CMKP",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.697,
+ "proby": 1
+}
