@@ -1,6 +1,6 @@
 # S003 — przebieg analiz: ustawa po ustawie, z tabelą wyników w README
 
-- **Status:** w realizacji (wznowiona 2026-12-09; przebieg uruchomiony)
+- **Status:** dostarczona (przebieg zakończony 2026-12-21)
 - **Data:** 2026-12-08
 - **Powiązane:** S002 (prompt analizy ustawy), S001 (opis danych)
 
@@ -95,6 +95,7 @@ Skrypt robi tylko to, czego model nie powinien robić sam: wybiera kolejną usta
 
 ## 9. Additional Information
 
+- **Zakończenie (2026-12-21):** przeanalizowano 1176 z 1176 ustaw, każda ze statusem `ok` w dzienniku; 2990 problemów (waga wysoka 42, średnia 1986, niska 962); cytaty zgodne 18886 z 18900. Wysiłek według metadanych: 533 raporty `high`, 642 `medium`, 1 bez zapisu (próba G6). Harmonogram wyłączony. Znaleziska nadal nie są sprawdzone przez prawnika.
 - **Decyzje użytkownika (2026-12-08):** ustawa po ustawie; tabela w README aktualizowana na bieżąco; jedna ustawa na godzinę; sortowanie od najnowszej daty.
 - **Decyzja użytkownika (2026-12-10):** tempo co 15 minut zamiast co godzinę, bez innych zmian w skrypcie.
 - **Decyzja użytkownika (2026-12-11):** cron co 5 minut (`*/5`). Analiza trwa średnio 7,6 min, więc uruchomienie w trakcie trwającej analizy trafia na blokadę i kończy się bez działania; kolejna ustawa startuje do 5 minut po zakończeniu poprzedniej (około 10 minut na ustawę).
