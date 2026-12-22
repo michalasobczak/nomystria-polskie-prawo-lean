@@ -1,0 +1,117 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/24",
+ "tytul": "Ustawa z dnia 15 grudnia 2000 r. o zasadach zbywania mieszkań będących własnością przedsiębiorstw państwowych, niektórych spółek handlowych z udziałem Skarbu Państwa, państwowych osób prawnych oraz niektórych mieszkań będących własnością Skarbu Państwa.",
+ "raport": "analizy/DU_2001_24.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_24.md": "c41a616997554438ca19874b87878be2e9c98c811bb5aa6401060926889b9876",
+  "dane/ustawy/2001/2001-0024-o-zasadach-zbywania-mieszkan-bedacych-wlasnoscia-przedsiebiorstw-panstwowych-nie.md": "e777110a3743dbec09008ba556e6040b59f2e37aa77f576e4da987ea4e2c9671",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_24.json": "e8483e71a47673b9f605b19c3bc5bc5187548342fbedde2e83a457489a2cc287"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 5 ust. 3 odsyła słowami „stosuje się”, bez „odpowiednio”, do ustawy z 1994 r., której zakres podmiotowy (art. 1 ust. 1 i ust. 2 pkt 2 oraz wyłączenie z art. 2 ust. 1) obejmuje tylko przedsiębiorstwa państwowe i spółki przekształcone z co najmniej 50% udziałem Skarbu Państwa. Nie obejmuje więc „innych państwowych osób prawnych” (art. 2 pkt 1 lit. c) ani części spółek z lit. b, a przepis nie rozstrzyga, czy przekazanie jest obowiązkiem. Jednocześnie art. 3 ust. 1 blokuje zbycie mieszkań najemcom uprawnionym poza ustawą pod rygorem nieważności, więc niepewność co do losu lokali po bezskutecznym terminie ma realny skutek dla zbywcy, gminy i notariusza. Wykładnia rozszerzająca wymaga dopisania do tekstu tego, czego w nim nie ma; ustawodawca sam wyłączył art. 5 dla jednego z zbywców (DU/1991/464 art. 42 ust. 2).",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W razie nie złożenia oświadczenia w terminie, o którym mowa w ust. 1, stosuje się przepisy dotyczące przekazania mieszkań, określone w ustawie z dnia 12 października 1994 r. o zasadach przekazywania zakładowych budynków mieszkalnych przez przedsiębiorstwa państwowe (Dz. U. z 2014 r. poz. 1381).",
+     "akt": "DU/2001/24",
+     "jednostka": "art. 5 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "c) inne państwowe osoby prawne, z wyłączeniem Agencji Mienia Wojskowego;",
+     "akt": "DU/2001/24",
+     "jednostka": "art. 2 pkt 1 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) spółek handlowych powstałych w wyniku przekształceń przedsiębiorstw państwowych, w których Skarb Państwa ma co najmniej 50% udziałów lub akcji.",
+     "akt": "DU/1994/567",
+     "jednostka": "art. 1 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Mieszkania, których najemcami są osoby uprawnione, mogą być zbywane wyłącznie, pod rygorem nieważności, na zasadach określonych w niniejszej ustawie.",
+     "akt": "DU/2001/24",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sprzedaż następuje przy zastosowaniu przepisów ustawy z dnia 15 grudnia 2000 r. o zasadach zbywania mieszkań będących własnością przedsiębiorstw państwowych, niektórych spółek handlowych z udziałem Skarbu Państwa, państwowych osób prawnych oraz niektórych mieszkań będących własnością Skarbu Państwa (Dz. U. z 2016 r. poz. 52), z wyjątkiem art. 5 tej ustawy i z zastrzeżeniem ust. 3–4.",
+     "akt": "DU/1991/464",
+     "jednostka": "art. 42 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie w art. 5 ust. 3 nie obejmuje części zbywców i nie mówi, czy przekazanie jest obowiązkiem",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "W art. 6 ust. 1 pkt 1 faktycznie nie wskazano pracodawcy, ale art. 6 ust. 2 („wlicza się również”) prowadzi do wniosku, że okresem podstawowym jest praca u zbywcy lub jego poprzednika prawnego, a ustawy o tym samym mechanizmie obniżek określają pracodawcę wprost (DU/1991/464 art. 42 ust. 3; DU/2004/880 art. 104a ust. 5). Wykładnia systemowa i celowościowa daje tu jeden rozsądny wynik. Ust. 4 przyznaje 5% każdemu emerytowi, renciście i wdowie będącemu najemcą, co czyta się jako celowe świadczenie socjalne, nie lukę. Pozostaje jedynie redakcyjna nieprecyzja „wydzielonych z przedsiębiorstw” w ust. 2 — do doprecyzowania przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Uzasadnienie pomija, że art. 6 ust. 2 („wlicza się również”) oraz ustawy równoległe (DU/1991/464 art. 42 ust. 3, DU/2004/880 art. 104a ust. 5) ustalają wykładnię systemową: podstawą obniżki jest praca u zbywcy lub jego poprzednika prawnego, więc nie ma tu realnego pola sporu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) 6% za każdy rok pracy osoby uprawnionej,",
+     "akt": "DU/2001/24",
+     "jednostka": "art. 6 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do okresu pracy, od którego zależy pomniejszenie ceny sprzedaży, wlicza się również okres pracy w podmiotach utworzonych z zakładów i jednostek organizacyjnych wydzielonych z przedsiębiorstw po dniu 1 sierpnia 1990 r. oraz okresy pracy w przedsiębiorstwie państwowym lub jednostce organizacyjnej, które wykonywały lub nadal wykonują zadania na rzecz zbywcy lub jego poprzednika prawnego.",
+     "akt": "DU/2001/24",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeśli osobą uprawnioną jest emeryt, rencista lub wdowa (wdowiec) po nim (po niej), cena nabycia mieszkania ustalana jest na 5% jego wartości.",
+     "akt": "DU/2001/24",
+     "jednostka": "art. 6 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Okresem pracy i najmu, od którego zależy pomniejszenie ceny sprzedaży, jest okres pracy i najmu w państwowych przedsiębiorstwach gospodarki rolnej lub okres pracy i najmu w zlikwidowanym zakładzie pracy, którego mienie zostało przejęte przez te przedsiębiorstwa.",
+     "akt": "DU/1991/464",
+     "jednostka": "art. 42 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Cena sprzedaży lokalu podlega łącznemu obniżeniu o 6 % za każdy rok zatrudnienia w parkach narodowych i o 3 % za każdy rok najmu tego lokalu, jednak niewięcej niż o 95 %.",
+     "akt": "DU/2004/880",
+     "jednostka": "art. 104a ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie określa, która praca uprawnia do obniżki ceny (art. 6 ust. 1 pkt 1 i ust. 4)",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.1,
+ "koszt_usd": null,
+ "proby": 1
+}

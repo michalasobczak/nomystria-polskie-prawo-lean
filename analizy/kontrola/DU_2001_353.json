@@ -1,0 +1,164 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/353",
+ "tytul": "Ustawa z dnia 2 marca 2001 r. o wyrobie alkoholu etylowego oraz wytwarzaniu wyrobów tytoniowych",
+ "raport": "analizy/DU_2001_353.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_353.md": "7c9508469cf7f03f98939d1d1dc034751cc48ec84325c483800f49c7ed3126cb",
+  "dane/ustawy/2001/2001-0353-o-wyrobie-alkoholu-etylowego-oraz-wytwarzaniu-wyrobow-tytoniowych.md": "68440a4b4ac13f6acd0394305094cb22e94b5ce99ad82ca9de0e0b4958e00a5e",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_353.json": "b3b94f4faa424cb7c4eb38780684b8ef83145d57f97a8e41cee5bdd54eb2e339"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 3 ust. 5 pkt 4 ustawy uzależnia możliwość wykonywania działalności przez SKA od niekaralności „członka zarządu”, podczas gdy zgodnie z art. 137 § 1 i art. 140 § 1 KSH SKA nie posiada zarządu — sprawy spółki prowadzą i reprezentują ją komplementariusze. Warunek odnosi się więc do zbioru pustego, a oświadczenie z art. 5 ust. 2 pkt 6 lit. a jest w tym zakresie zawsze prawdziwe. Analogiczna luka dotyczy PSA z radą dyrektorów (art. 300⁵² § 1 i art. 300⁷³ § 1 KSH). Wybór formy prawnej decyduje o dopuszczeniu osoby skazanej, co jest niezgodne z celem ustawy i art. 22 Konstytucji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "4) spółką komandytowo-akcyjną – którego członek zarządu nie był skazany prawomocnym wyrokiem sądu za przestępstwa, o których mowa w pkt 1.",
+     "akt": "DU/2001/353",
+     "jednostka": "art. 3 ust. 5 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Spółkę reprezentują komplementariusze, których z mocy statutu lub prawomocnego orzeczenia sądu nie pozbawiono prawa reprezentowania spółki.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 137 § 1 KSH",
+     "zgodny": true
+    },
+    {
+     "tekst": "Każdy komplementariusz ma prawo i obowiązek prowadzenia spraw spółki.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 140 § 1 KSH",
+     "zgodny": true
+    },
+    {
+     "tekst": "W spółce ustanawia się zarząd albo radę dyrektorów.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 300⁵² § 1 KSH",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada dyrektorów prowadzi sprawy spółki, reprezentuje spółkę oraz sprawuje nadzór nad prowadzeniem spraw spółki.",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 300⁷³ § 1 KSH",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ograniczenie wolności działalności gospodarczej jest dopuszczalne tylko w drodze ustawy i tylko ze względu na ważny interes publiczny.",
+     "akt": "DU/1997/483",
+     "jednostka": "art. 22 Konstytucji",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Warunek niekaralności nie obejmuje osób kierujących spółką komandytowo-akcyjną (oraz PSA z radą dyrektorów)",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 7b ust. 1 liczy trzyletni zakaz ponownego wpisu od dnia wydania decyzji z art. 7 ust. 1, którą można wydać wyłącznie wobec przedsiębiorcy już wpisanego. Art. 7b ust. 2 każe stosować tę regułę „odpowiednio” do osoby działającej bez wpisu, ale nie wskazuje zdarzenia początkowego biegu terminu ani trybu stwierdzenia działalności bez wpisu. Art. 5 ust. 7 zobowiązuje KOWR do wpisu przy braku przesłanek z art. 43 ust. 3 pkt 1 i 2 PP, pomijając pkt 3 („odrębne przepisy”), co tworzy kolizję utrudniającą odmowę wpisu. Wynik zależy od niedookreślonej wykładni, a nie od tekstu ustawy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przedsiębiorca, wobec którego wydano decyzję o zakazie wykonywania działalności, o której mowa w art. 7 ust. 1, może uzyskać wpis do rejestru w tym samym zakresie działalności gospodarczej nie wcześniej niż po upływie 3 lat od dnia wydania decyzji.",
+     "akt": "DU/2001/353",
+     "jednostka": "art. 7b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepis ust. 1 stosuje się odpowiednio do przedsiębiorcy, który wykonywał działalność gospodarczą bez wpisu do rejestru działalności regulowanej. Nie dotyczy to sytuacji określonej w art. 6a ust. 2.",
+     "akt": "DU/2001/353",
+     "jednostka": "art. 7b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli wniosek o wpis do rejestru, o którym mowa w art. 3 ust. 1, albo rejestru, o którym mowa w art. 3 ust. 2, spełnia wymagania określone w ust. 1–2 i 6 oraz nie zachodzą przesłanki odmowy wpisu do tych rejestrów określone w art. 43 ust. 3 pkt 1 i 2 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, Dyrektor Generalny KOWR wpisuje przedsiębiorcę do rejestru",
+     "akt": "DU/2001/353",
+     "jednostka": "art. 5 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli przedsiębiorcę wykreślono z rejestru tej działalności regulowanej w wyniku wydania przez organ prowadzący rejestr decyzji o zakazie wykonywania przez przedsiębiorcę działalności objętej wpisem w okresie 3 lat poprzedzających złożenie wniosku;",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 43 ust. 3 pkt 2 Prawa przedsiębiorców",
+     "zgodny": true
+    },
+    {
+     "tekst": "w przypadkach określonych w odrębnych przepisach.",
+     "akt": "DU/2018/646",
+     "jednostka": "art. 43 ust. 3 pkt 3 Prawa przedsiębiorców",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Trzyletni zakaz wpisu dla działających bez wpisu nie ma zdarzenia początkowego ani podstawy odmowy",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 7 ust. 1 pkt 1 wymienia odrębnie oświadczenia z art. 5 ust. 2 pkt 6–8 oraz art. 6 ust. 7 i 8, mimo że te drugie również odsyłają do zakresu art. 5 ust. 2. Oświadczenia następcy prawnego z art. 7ba ust. 1 pkt 2 nie zostały tam wymienione, choć mają identyczną konstrukcję i są składane pod rygorem odpowiedzialności karnej (art. 7ba ust. 5 odsyła do art. 5 ust. 2). Argument a contrario przemawia przeciwko objęciu ich art. 7 ust. 1 pkt 1, jednak w większości przypadków fałsz dotyczy warunków z art. 3, więc działa art. 7 ust. 1 pkt 2 lub 3, a odpowiedzialność karna wynika z art. 233 § 6 KK. Luka administracyjna jest realna, ale rzadko wystąpi w praktyce i ma charakter uzupełniający.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) gdy przedsiębiorca złożył oświadczenie, o którym mowa w art. 5 ust. 2 pkt 6, 7 lub 8 albo art. 6 ust. 7 i 8, niezgodne ze stanem faktycznym;",
+     "akt": "DU/2001/353",
+     "jednostka": "art. 7 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) oświadczenie w zakresie, o którym mowa w art. 5 ust. 2 pkt 6 oraz: a) pkt 7 – w przypadku następcy prawnego wnioskującego o wpis do rejestru, o którym mowa w art. 3 ust. 1, b) pkt 8 – w przypadku następcy prawnego wnioskującego o wpis do rejestru, o którym mowa w art. 3 ust. 2.",
+     "akt": "DU/2001/353",
+     "jednostka": "art. 7ba ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do dokonania wpisu do rejestrów, o których mowa w art. 3 ust. 1 i 2, zmienionych danych, w przypadkach określonych w ust. 1, stosuje się odpowiednio przepisy art. 5 ust. 2, 6 i 7.",
+     "akt": "DU/2001/353",
+     "jednostka": "art. 7ba ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli zostały spełnione wymagania, o których mowa w ust. 2 i art. 5 ust. 2 pkt 6, 7 lub 8, następca prawny może wykonywać uprawnienia wynikające z wpisu przedsiębiorcy do danego rejestru także przed dokonaniem zmiany wpisu w rejestrze.",
+     "akt": "DU/2001/353",
+     "jednostka": "art. 7ba ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Fałszywe oświadczenie następcy prawnego nie jest podstawą zakazu działalności",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.9,
+ "koszt_usd": null,
+ "proby": 1
+}

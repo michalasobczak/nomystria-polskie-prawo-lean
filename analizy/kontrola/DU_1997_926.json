@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/926",
+ "tytul": "Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa.",
+ "raport": "analizy/DU_1997_926.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_926.md": "f34caf1a330a9d8a95703642b771256745a2a0cb810e65e822e87acdfbe7868e",
+  "dane/ustawy/1997/1997-0926-ordynacja-podatkowa.md": "8ddea41ffd5c3a3e76fb8df5eeeb3008677855572cef3dec83bf3409166ad9db",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_926.json": "4b9d2e9cefa191cea2b8a1cb118452c44ec77c969ba89694f3425813f337ac3e"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2002/1270, art. 52 § 2 PPSA (dopuszczalność skargi na bezczynność bez ponaglenia; nie przywraca trybu dodatkowego terminu i stwierdzenia rażącego naruszenia)",
+   "uzasadnienie": "Wynik: luka jest zasadna. Z art. 13 § 3 wynika, że organami wyższego stopnia są wyłącznie organy odwoławcze, a art. 13 § 1 pkt 3 i § 2 pkt 2 zaliczają do nich SKO i Szefa KAS — organy, nad którymi nie ma już organu odwoławczego. KPA tego nie łata: art. 3 § 1 pkt 2 wyłącza sprawy z Ordynacji spod KPA (poza działami IV i VIII), więc art. 37 § 3 pkt 2 KPA nie działa. PPSA daje stronie sąd, ale art. 53 § 2b dosłownie wymaga ponaglenia, a art. 52 § 2 tylko pozwala kwestionować ten wymóg. Strona traci szybką ścieżkę wyznaczenia dodatkowego terminu, stwierdzenia rażącego naruszenia prawa i pewność dopuszczalności skargi. Teksty art. 141/142/221/248 nie są w korpusie, ale struktura art. 13 w pełni potwierdza przesłankę luki.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "§ 3. Organami podatkowymi wyższego stopnia są organy odwoławcze.",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 13 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) samorządowe kolegium odwoławcze – jako organ odwoławczy od decyzji wójta, burmistrza (prezydenta miasta), starosty albo marszałka województwa.",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 13 § 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) organ odwoławczy od decyzji i postanowień wydanych w sprawach, o których mowa w pkt 1, 7 i 9;",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 13 § 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) spraw uregulowanych w ustawie z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm.[^2]), z wyjątkiem przepisów działów IV i VIII.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 3 § 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) do organu prowadzącego postępowanie – jeżeli nie ma organu wyższego stopnia.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 37 § 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 2b. Skargę na bezczynność lub przewlekłe prowadzenie postępowania można wnieść w każdym czasie po wniesieniu ponaglenia do właściwego organu.",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 53 § 2b",
+     "zgodny": true
+    },
+    {
+     "tekst": "§ 2. Przez wyczerpanie środków zaskarżenia należy rozumieć sytuację, w której stronie nie przysługuje żaden środek zaskarżenia, taki jak zażalenie, odwołanie lub ponaglenie, przewidziany w ustawie.",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 52 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak ponaglenia, gdy w terminie nie załatwia sprawy organ, który nie ma organu wyższego stopnia (SKO, Szef KAS)",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "NIEROZSTRZYGNIETE",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: nie można rozstrzygnąć na podstawie dane/. Zarzut opiera się na brzmieniu art. 70 § 1, 1a, 1b i 6, art. 70a § 1 i 1a, art. 70c, art. 70e § 1 i art. 71 Ordynacji oraz na art. 140 pkt 10 ustawy o opodatkowaniu wyrównawczym — żaden z tych przepisów nie występuje w korpusie (plik Ordynacji zawiera tylko art. 1–14u, a plik ustawy 2024-1685 jest fragmentaryczny i nie zawiera art. 140 ani przepisów o przedawnieniu). Nie da się zweryfikować ani zamkniętej enumeracji „§ 1 i 1a”, ani istnienia § 1b. Jeśli te przepisy mają brzmienie podane w znalezisku, luka jest realna; rozstrzygnięcie wymaga pełnych tekstów.",
+   "uwaga_do_kontroli": "Kontrola potwierdziła znalezisko, przyjmując brzmienie art. 70–70e i art. 140 pkt 10 ustawy 2024-1685 bez możliwości weryfikacji w korpusie dane/.",
+   "do_sprawdzenia": "Pełny tekst jednolity Ordynacji podatkowej (DU/1997/926): art. 70 § 1, 1a, 1b i 6, art. 70a § 1 i 1a, art. 70c, art. 70e § 1, art. 71; art. 140 pkt 10 i przepisy przejściowe ustawy z dnia 6 listopada 2024 r. o opodatkowaniu wyrównawczym (DU/2024/1685); orzecznictwo i interpretacje ogólne dotyczące art. 70 § 1b.",
+   "cytaty": [
+    {
+     "tekst": "Art. 2a. Niedające się usunąć wątpliwości co do treści przepisów prawa podatkowego rozstrzyga się na korzyść podatnika.",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 2a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepisy o zawieszeniu biegu przedawnienia i o zawiadomieniu podatnika pomijają art. 70 § 1b (opodatkowanie wyrównawcze)",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 4.9,
+ "koszt_usd": null,
+ "proby": 1
+}

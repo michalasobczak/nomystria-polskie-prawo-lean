@@ -2,32 +2,32 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 420. Ocenione problemy: 1701.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1649.
+- Ustawy z wynikiem: 430. Ocenione problemy: 1730.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1678.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 978 | 57% |
-| drobna | 663 | 39% |
-| sprawdzić poza korpusem | 21 | 1% |
+| rozpatrzyć | 992 | 57% |
+| drobna | 676 | 39% |
+| sprawdzić poza korpusem | 23 | 1% |
 | odrzucić | 39 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 284 | 1213 | 656 (54%) | 516 (43%) | 12 (1%) | 29 (2%) |
+| Claude Opus 5.6 | 287 | 1226 | 658 (54%) | 526 (43%) | 13 (1%) | 29 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 119 | 420 | 279 (66%) | 132 (31%) | 5 (1%) | 4 (1%) |
+| Mistral Large 4 | 126 | 436 | 291 (67%) | 135 (31%) | 6 (1%) | 4 (1%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 977 |
-| mala waga | 532 |
-| rozwiazuje wykladnia | 135 |
-| zalezy od innego aktu | 21 |
+| realny skutek | 991 |
+| mala waga | 544 |
+| rozwiazuje wykladnia | 136 |
+| zalezy od innego aktu | 23 |
 | pokryte innym przepisem | 18 |
 | bledne odczytanie | 7 |
 | przepis wygasly | 6 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 781 |
-| powierzchowna | 688 |
-| nietrafna | 232 |
+| trafna | 798 |
+| powierzchowna | 699 |
+| nietrafna | 233 |
 
-## Problemy do rozpatrzenia (978)
+## Problemy do rozpatrzenia (992)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -715,6 +715,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2001/639](DU_2001_639.md) Z2 | Prowadzący portowe urządzenia nie ponosi konsekwencji za niewystawienie zaświadczenia o zebranych narzędziach połowowych |
 | średnia | [DU/2001/639](DU_2001_639.md) Z3 | Brak reguły przypisania zebranej masy narzędzi połowowych konkretnemu wprowadzającemu pozwala wykazać tę samą masę kilka razy |
 | średnia | [DU/2001/627](DU_2001_627.md) Z2 | Rekomendacje metropolitalnego planu adaptacji nie wiążą gmin w planowaniu przestrzennym |
+| średnia | [DU/2001/509](DU_2001_509.md) Z1 | Dwa sprzeczne terminy usunięcia adnotacji o wydaleniu aplikanta z aplikacji |
+| średnia | [DU/2001/509](DU_2001_509.md) Z2 | Termin na wniosek o wpis biegnie od egzaminu, choć pozytywny wynik może zostać stwierdzony dopiero po odwołaniu i skardze |
+| średnia | [DU/2001/353](DU_2001_353.md) Z1 | Warunek niekaralności nie obejmuje osób kierujących spółką komandytowo-akcyjną (oraz PSA z radą dyrektorów) |
+| średnia | [DU/2001/353](DU_2001_353.md) Z2 | Trzyletni zakaz wpisu dla działających bez wpisu nie ma zdarzenia początkowego ani podstawy odmowy |
 | średnia | [DU/2001/86](DU_2001_86.md) Z1 | Warunek niekaralności pomija podstawowe przestępstwo znęcania się nad zwierzęciem |
 | średnia | [DU/2001/86](DU_2001_86.md) Z2 | Art. 19 przewiduje odwołanie od decyzji o zakazie działalności, której nic nie przewiduje; organizatora nie da się wykreślić z rejestru |
 | średnia | [DU/2001/86](DU_2001_86.md) Z4 | Opłata 2% od zakładów wzajemnych bez mechanizmu ustalenia podstawy i wysokości |
@@ -731,9 +735,12 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2001/42](DU_2001_42.md) Z4 | Brak przesłanek i trybu ustania zawieszenia w prawach członka, gdy zawieszenie nie jest karą |
 | średnia | [DU/2001/27](DU_2001_27.md) Z3 | Termin zaskarżenia uchwały z art. 43 biegnie od doręczenia, którego ustawa nie przewiduje |
 | średnia | [DU/2001/27](DU_2001_27.md) Z4 | Uzupełnienie porządku obrad walnego zgromadzenia na żądanie członków nie ma trybu ogłoszenia, a art. 8[3] ust. 7 dopuszcza uchwały tylko w sprawach z porządku ogłoszonego „w terminach i w sposób określony w ustawie” |
+| średnia | [DU/2001/24](DU_2001_24.md) Z1 | Odesłanie w art. 5 ust. 3 nie obejmuje części zbywców i nie mówi, czy przekazanie jest obowiązkiem |
 | średnia | [DU/2001/18](DU_2001_18.md) Z1 | Wezwanie do uzupełnienia powiadomienia nie wstrzymuje 30-dniowego terminu na sprzeciw |
 | średnia | [DU/2001/18](DU_2001_18.md) Z2 | Brak skutku niewydania w terminie opinii konsultanta, od której zależy zgoda na działalność medyczną |
 | średnia | [DU/2001/18](DU_2001_18.md) Z3 | Brak środków wobec działalności prowadzonej na podstawie przyjętego zgłoszenia, która przestała spełniać wymagania |
+| średnia | [DU/2000/1321](DU_2000_1321.md) Z1 | Znamiona przestępstw z art. 63 nie odpowiadają pojęciom i decyzjom, których dotyczą obowiązki z art. 14–17 |
+| średnia | [DU/2000/1321](DU_2000_1321.md) Z2 | Brak zastępstwa w razie nieobsadzenia stanowiska Dyrektora TDT i Szefa WDT, będących organami w rozumieniu KPA |
 | średnia | [DU/2000/1250](DU_2000_1250.md) Z1 | Nie wiadomo, kto stwierdza przesłankę zwolnienia z 14-dniowego terminu uprzedzenia przy krajowym zezwoleniu generalnym |
 | średnia | [DU/2000/1158](DU_2000_1158.md) Z1 | Wpis, blokada i wykreślenie z rejestru usług rozwojowych nie mają trybu, terminów ani środka zaskarżenia |
 | średnia | [DU/2000/1158](DU_2000_1158.md) Z2 | Ustawa nie wskazuje, kto pełni obowiązki Prezesa Agencji po jego śmierci lub innym ustaniu stosunku pracy bez odwołania |
@@ -745,11 +752,17 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2000/985](DU_2000_985.md) Z2 | Komisarz ma zarządzić referendum po oddaleniu skargi na unieważnienie uchwały, a nie po jej uwzględnieniu |
 | średnia | [DU/2000/985](DU_2000_985.md) Z3 | Ustawa nie uwzględnia trybu „wotum zaufania”: art. 5 ust. 1c pomija art. 28aa ust. 10 USG, a art. 67 ust. 3 rozwiązuje radę po referendum zainicjowanym z powodu nieudzielenia wotum zaufania |
 | średnia | [DU/2000/959](DU_2000_959.md) Z1 | Umowa prostej spółki akcyjnej jest przedmiotem opodatkowania, ale ustawa nie określa dla niej łącznika terytorialnego, podstawy opodatkowania ani zasad dla zmian umowy |
+| średnia | [DU/2000/443](DU_2000_443.md) Z1 | Nie wiadomo, kto prostuje błędy w umowie ratyfikowanej za zgodą wyrażoną w ustawie, bo właściwość zależy od wniosku, którego ustawa przy tych umowach nie przewiduje |
+| średnia | [DU/2000/443](DU_2000_443.md) Z2 | Ustawa nie określa, czy przed przedłożeniem umowy Prezydentowi trzeba czekać na opinię Sejmu, którą sama przewiduje w terminie 30 dni |
 | średnia | [DU/2000/306](DU_2000_306.md) Z1 | Brak organu przyznającego nagrodę roczną kierownikom agencji, instytutów badawczych, fundacji i państwowych jednostek budżetowych |
 | średnia | [DU/2000/306](DU_2000_306.md) Z2 | Rozwiązanie organu nadzorczego „z mocy prawa” bez organu, który stwierdza zdarzenie i jego datę |
 | średnia | [DU/2000/306](DU_2000_306.md) Z3 | Nagrody rocznej kierownika SPZOZ nie można przyznać tam, gdzie nie ma rady społecznej ani organu wskazanego w art. 10 ust. 6 |
+| średnia | [DU/2000/69](DU_2000_69.md) Z1 | Brak osoby pełniącej obowiązki Rzecznika po wygaśnięciu kadencji przed jej upływem |
+| średnia | [DU/2000/69](DU_2000_69.md) Z2 | Zrzeczenie się urzędu i skazanie za przestępstwo umyślne nie kończą kadencji bez dwóch uchwał, bez terminu i bez skutku odmowy |
 | średnia | [DU/1999/999](DU_1999_999.md) Z2 | Ponowne sprawdzenie pracy egzaminacyjnej nie ma terminu, skutku ani trybu usuwania braków wniosku |
 | średnia | [DU/1999/999](DU_1999_999.md) Z3 | Unieważnienie egzaminu przez przewodniczącego komisji egzaminacyjnej nie podlega żadnej kontroli |
+| średnia | [DU/1999/930](DU_1999_930.md) Z1 | CBA nie ma określonego organu nadrzędnego i nie musi zawiadamiać finansowego organu postępowania przygotowawczego |
+| średnia | [DU/1999/930](DU_1999_930.md) Z2 | Przekazanie sprawy w celu uniknięcia przedawnienia odsyła tylko do podstawowych terminów, a nie do terminów biegnących po wszczęciu postępowania |
 | średnia | [DU/1999/688](DU_1999_688.md) Z2 | Zakaz finansowania z art. 16 nie ma żadnej konsekwencji naruszenia |
 | średnia | [DU/1999/688](DU_1999_688.md) Z3 | Wniesienie projektu po terminie nie kończy się żadnym rozstrzygnięciem podlegającym kontroli |
 | średnia | [DU/1999/636](DU_1999_636.md) Z1 | Kopia decyzji o braku prawa do zasiłku nie trafia do płatnika składek, który nie jest pracodawcą |
@@ -779,6 +792,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1997/938](DU_1997_938.md) Z1 | Zakaz łączenia funkcji przez członków RPP i Zarządu NBP nie ma sankcji |
 | średnia | [DU/1997/938](DU_1997_938.md) Z2 | RPP nie może podjąć żadnej uchwały pod nieobecność lub w razie braku Prezesa NBP |
 | średnia | [DU/1997/934](DU_1997_934.md) Z1 | Dobrowolny fundusz (IKE/IKZE) po cofnięciu zezwolenia towarzystwu nie ma ani przymusowego przejęcia, ani likwidacji |
+| średnia | [DU/1997/926](DU_1997_926.md) Z1 | Brak ponaglenia, gdy w terminie nie załatwia sprawy organ, który nie ma organu wyższego stopnia (SKO, Szef KAS) |
 | średnia | [DU/1997/884](DU_1997_884.md) Z1 | Różne organy odwoławcze w sprawach tego samego rodzaju (art. 2b pomija art. 24a i art. 28 ust. 2) |
 | średnia | [DU/1997/884](DU_1997_884.md) Z2 | Brak podstawy do wydania decyzji, od której biegnie trzyletni zakaz wpisu, i nieokreślony organ wykreślenia z rejestru organizatorów szkoleń |
 | średnia | [DU/1997/884](DU_1997_884.md) Z3 | Praktyka instruktora przy wpisie „na stałe” liczona od daty wniosku, a nie od szkolenia |

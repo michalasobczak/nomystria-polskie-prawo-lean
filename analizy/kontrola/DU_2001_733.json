@@ -1,0 +1,169 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/733",
+ "tytul": "Ustawa z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego.",
+ "raport": "analizy/DU_2001_733.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_733.md": "b5e6cc01092b63881719bc899795de53b1988a0630b3e513e7f2fb5a7db5d340",
+  "dane/ustawy/2001/2001-0733-o-ochronie-praw-lokatorow-mieszkaniowym-zasobie-gminy-i-o-zmianie-kodeksu-cywiln.md": "d7bf0df9e9b2cb93dda9357ffa8d043f809069bab6477412522f8bc8f14527c7",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_733.json": "57faed637b956409f428228fb87c9a3315d7b861d15e229b8581bd0c57368b75"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPC (DU/1964/296) art. 777 § 1 pkt 4; DU/2001/733 art. 19k ust. 3",
+   "uzasadnienie": "Usterka jest prawdziwa, ale tylko redakcyjna. Art. 19s każe stosować art. 19i, a jego ust. 5 wskazuje akt z art. 19f ust. 3, którego przy umowie z dojściem do własności nie ma. Tu poddanie się egzekucji jest częścią samej umowy, zawieranej w formie aktu notarialnego (art. 19k ust. 3). Taki akt odpowiada tytułowi egzekucyjnemu z art. 777 § 1 pkt 4 KPC. Art. 19k ust. 3 odsyła do żądania z art. 19i ust. 2, więc tryb i wymogi z art. 19i ust. 2–6 mają działać także tutaj. Inne odczytanie pozbawiłoby odesłanie z art. 19s do art. 19i ust. 5 sensu. Właściciel nie traci drogi do klauzuli. Wystarczy dopisać właściwy dokument przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi błąd odesłania, ale uznaje go za istotny, choć sama przyznaje, że klauzulę można nadać umowie, i pomija, że art. 19k ust. 3 wprost nawiązuje do trybu z art. 19i.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "właściciel składa do sądu wniosek o nadanie klauzuli wykonalności aktowi notarialnemu, o którym mowa w art. 19f ust. 3.",
+     "akt": "DU/2001/733",
+     "jednostka": "art. 19i ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umowa najmu instytucjonalnego z dojściem do własności zawierana jest w formie aktu notarialnego. Umowa zawiera w swej treści oświadczenie najemcy, w którym najemca poddał się egzekucji",
+     "akt": "DU/2001/733",
+     "jednostka": "art. 19k ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "albo też wydania rzeczy indywidualnie oznaczonej, gdy w akcie wskazano termin wykonania obowiązku lub zdarzenie, od którego uzależnione jest wykonanie",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 777 § 1 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 19i ust. 5 odsyła do dokumentu, który przy najmie instytucjonalnym z dojściem do własności nie istnieje",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2001/733 art. 14 ust. 5 w zw. z art. 13 ust. 2, art. 17 ust. 1 (pozostałe przesłanki)",
+   "uzasadnienie": "Zasadny jest tylko zarzut przestarzałego terminu. Ustawa nie definiuje „przemocy w rodzinie” ani nie odsyła po definicję do ustawy z 2005 r., której słowniczek działa tylko „w ustawie”. Zmiana nazwy w tamtej ustawie nie odebrała więc przepisowi treści, a sąd nadal ustala znaczenie wykładnią. Scenariusz jest słaby: eksmisja dotyczy sprawcy z lokalu, zwykle wspólnego z ofiarą, a partnerkę żyjącą z nim we wspólnym gospodarstwie rozsądna wykładnia obejmuje. Rażąco naganne zachowanie współlokatora pozwala też sądowi odmówić najmu socjalnego (art. 14 ust. 5 w zw. z art. 13 ust. 2), choć z ograniczeniami z art. 14 ust. 4. Spór o byłych lub niemieszkających razem partnerów jest rzadki. Termin warto ujednolicić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola wstrzymała się z oceną z powodu ustawy z 2023 r., choć niska waga usterki wynika już z tekstu: termin nigdy nie był tu powiązany z definicją z ustawy z 2005 r.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisów art. 14 i art. 16 nie stosuje się, gdy powodem opróżnienia lokalu jest stosowanie przemocy w rodzinie lub wykraczanie w sposób rażący lub uporczywy przeciwko porządkowi domowemu",
+     "akt": "DU/2001/733",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd może orzec o braku uprawnienia do zawarcia umowy najmu socjalnego lokalu, w szczególności jeżeli nakazanie opróżnienia następuje z przyczyn, o których mowa w art. 13.",
+     "akt": "DU/2001/733",
+     "jednostka": "art. 14 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli ten swoim rażąco nagannym postępowaniem uniemożliwia wspólne zamieszkiwanie",
+     "akt": "DU/2001/733",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ilekroć w ustawie jest mowa o:",
+     "akt": "DU/2005/1493",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Pojęcie „przemoc w rodzinie” w art. 17 ust. 1 i art. 25d pkt 1 straciło oparcie w ustawie, która je definiowała",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2001/733 art. 18 ust. 5 w zw. z art. 417 § 1 KC (DU/1964/93)",
+   "uzasadnienie": "Luka istnieje, ale ma mały zasięg. Dla byłych najemców art. 18 ust. 3a działa: gmina dopłaca różnicę między dawnym czynszem a stawką socjalną. Miary brakuje tylko dla osób, które nigdy nie miały tytułu. Prawo do najmu socjalnego dostają one wyjątkowo, gdy jest to „szczególnie usprawiedliwione” (art. 17 ust. 1a). Właściciel nie zostaje wtedy bez ochrony. Jeżeli gmina nie dostarczy lokalu osobie uprawnionej z wyroku, przysługuje mu roszczenie odszkodowawcze z art. 18 ust. 5, który nie wymaga, by zajmujący był kiedyś lokatorem. Musi wykazać szkodę, ale jej miarę ułatwia czynsz możliwy do uzyskania (art. 18 ust. 2). Zostaje niepewność co do podstawy żądania, a nie utrata pieniędzy. Przepis warto doprecyzować przy okazji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazuje brak miary, ale nie ocenia, że dotyczy on wyjątkowej grupy, a stratę właściciela może pokryć roszczenie z art. 18 ust. 5.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Obowiązek pokrycia właścicielowi różnicy między wysokością odszkodowania, o której mowa w ust. 3, a wysokością odszkodowania uiszczanego przez byłego lokatora, ciąży na gminie.",
+     "akt": "DU/2001/733",
+     "jednostka": "art. 18 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli osobie uprawnionej do zawarcia umowy najmu socjalnego lokalu na mocy wyroku gmina nie dostarczyła lokalu, właścicielowi przysługuje roszczenie odszkodowawcze do gminy",
+     "akt": "DU/2001/733",
+     "jednostka": "art. 18 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli przyznanie tego uprawnienia byłoby w świetle zasad współżycia społecznego szczególnie usprawiedliwione",
+     "akt": "DU/2001/733",
+     "jednostka": "art. 17 ust. 1a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 18 ust. 3a zd. 2 mierzy obowiązek gminy wielkością, której nie da się ustalić wobec osób bez wcześniejszego tytułu prawnego",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2001/733 art. 7 ust. 3 i 5; DU/2001/734 art. 7 ust. 13",
+   "uzasadnienie": "Brak terminu jest prawdziwy, ale skutek niewielki. Art. 7 ust. 10 mówi o terminie, którego ust. 4 i 6 nie określają. Rozsądna wykładnia prowadzi do terminu wskazanego w żądaniu właściciela. Pomocny wzorzec daje ustawa o dodatkach mieszkaniowych, stosowana odpowiednio na podstawie art. 7 ust. 5: wezwanie o dokumenty z terminem co najmniej 14 dni (art. 7 ust. 13). Odesłanie dotyczy jednak deklarowania i dokumentów, a nie wprost zaświadczenia z ust. 6, więc pokrycie jest częściowe. Obniżka i tak trwa 12 miesięcy (art. 7 ust. 3), a na kolejny okres potrzebny jest nowy wniosek. Spór dotyczy więc najwyżej kilku miesięcy różnicy w czynszu. Do wypowiedzenia potrzeba zwłoki za trzy okresy, uprzedzenia i dodatkowego miesiąca (art. 11 ust. 2 pkt 2).",
+   "uwaga_do_kontroli": "Kontrola odrzuca odesłanie do przepisów o dodatkach mieszkaniowych, nie wspominając o 14-dniowym terminie z art. 7 ust. 13 tamtej ustawy, i pomija, że obniżka wygasa po 12 miesiącach.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "odstępuje się od stosowania obniżek po upływie terminu, w którym powinien on dostarczyć deklarację lub zaświadczenie",
+     "akt": "DU/2001/733",
+     "jednostka": "art. 7 ust. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obniżki, o których mowa w ust. 2, udziela się najemcy na okres 12 miesięcy.",
+     "akt": "DU/2001/733",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "organ może wezwać wnioskodawcę do przekazania dodatkowych dokumentów potwierdzających te informacje i dane, wyznaczając termin nie krótszy niż 14 dni",
+     "akt": "DU/2001/734",
+     "jednostka": "art. 7 ust. 13",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 7 ust. 10 wiąże skutek z „terminem” dostarczenia deklaracji lub zaświadczenia, którego żaden przepis nie wyznacza",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.948,
+ "proby": 1
+}

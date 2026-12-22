@@ -1,0 +1,268 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/509",
+ "tytul": "Ustawa z dnia 11 kwietnia 2001 r. o rzecznikach patentowych.",
+ "raport": "analizy/DU_2001_509.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_509.md": "7b35616ae722a2bc8c12efae863c25f80e58dafeef9273ae7f963bc125b4bf4f",
+  "dane/ustawy/2001/2001-0509-o-rzecznikach-patentowych.md": "4156a854daeb9446a2ff5593d075c6f6d025317714b1483f8fd80f98e426c6b9",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_509.json": "214ce0f21da44ae729fa4425b50adb38bfdd525d4eef9fd35755444a89cbbf56"
+ },
+ "znaleziska": 7,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna. Art. 67 ust. 1 podaje dla tej samej kary, wydalenia aplikanta z aplikacji, dwa terminy usunięcia adnotacji i odpisu orzeczenia: trzy lata (pkt 1) oraz siedem lat i sześć miesięcy (pkt 3). Oba punkty są równorzędne. Odesłanie do Kodeksu postępowania karnego z art. 67b dotyczy tylko spraw nieuregulowanych, więc kolizji nie usuwa. Za dłuższym terminem przemawia pięcioletni zakaz z art. 58 ust. 9 i wzór z ustawy o radcach prawnych. Za krótszym przemawia dosłowny, korzystny dla ukaranego pkt 1. Wynik wykładni nie jest więc oczywisty. Usunięcie następuje z urzędu, dlatego organ musi wybrać termin w każdej takiej sprawie. Były aplikant ryzykuje kilka dodatkowych lat adnotacji, a samorząd utratę dokumentu potrzebnego do sprawdzenia zakazu. Wydalenia są zapewne rzadkie, ale poprawka jest prosta.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "trzech lat od uprawomocnienia się orzeczenia dyscyplinarnego upomnienia, nagany z ostrzeżeniem lub kary pieniężnej, a także wydalenia aplikanta z aplikacji;",
+     "akt": "DU/2001/509",
+     "jednostka": "art. 67 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "siedmiu lat i sześciu miesięcy od uprawomocnienia się orzeczenia kary wydalenia z aplikacji.",
+     "akt": "DU/2001/509",
+     "jednostka": "art. 67 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "ponowne przystąpienie do egzaminu konkursowego może nastąpić po upływie pięciu lat od uprawomocnienia się orzeczenia dyscyplinarnego.",
+     "akt": "DU/2001/509",
+     "jednostka": "art. 58 ust. 9",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dwa sprzeczne terminy usunięcia adnotacji o wydaleniu aplikanta z aplikacji",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 58 § 1 i art. 97 § 1 pkt 4",
+   "uzasadnienie": "Usterka jest zasadna. Termin sześciu miesięcy biegnie od „złożenia egzaminu” (art. 20 ust. 1). Art. 37 pkt 4b mówi o złożeniu egzaminu „z wynikiem negatywnym”, więc zwrot ten oznacza zdawanie, a nie uzyskanie wyniku pozytywnego. Kto wygra dopiero po odwołaniu i skardze (art. 33 ust. 6 i 6b), łatwo przekroczy termin. Organ wydaje wtedy decyzję odmowną (art. 20 ust. 4 pkt 1), a ponowny wniosek z art. 20 ust. 5 dotyczy tylko odmowy z pkt 2. KPA pomaga częściowo. Przywrócenie terminu (art. 58) jest niepewne, bo termin może mieć charakter materialny. Zawieszenie postępowania (art. 97 § 1 pkt 4) wymaga wcześniejszego wniosku ostrożnościowego. Sytuacja jest rzadka, ale przewidywalna, a stawką jest dostęp do zawodu mimo wygranego sporu.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola kategorycznie wyklucza art. 58 KPA, choć jego tekst tego nie przesądza, i pomija art. 37 pkt 4b, który rozstrzyga znaczenie „złożenia egzaminu” i jest osobną podstawą skreślenia aplikanta.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "składa się w terminie sześciu miesięcy od dnia złożenia egzaminu kwalifikacyjnego.",
+     "akt": "DU/2001/509",
+     "jednostka": "art. 20 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "złożenia wniosku o wpis po upływie terminów, o których mowa w ust. 1 albo 2;",
+     "akt": "DU/2001/509",
+     "jednostka": "art. 20 ust. 4 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w razie złożenia egzaminu kwalifikacyjnego z wynikiem negatywnym.",
+     "akt": "DU/2001/509",
+     "jednostka": "art. 37 pkt 4b",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie uchybienia terminu należy przywrócić termin na prośbę zainteresowanego, jeżeli uprawdopodobni, że uchybienie nastąpiło bez jego winy.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 58 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na wniosek o wpis biegnie od egzaminu, choć pozytywny wynik może zostać stwierdzony dopiero po odwołaniu i skardze",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna, ale drobna. Art. 25 ust. 1 wymienia decyzję uzależniającą wpis od „uzupełniającej aplikacji” lub „egzaminu uzupełniającego”, a żaden inny przepis ustawy nie określa przesłanek ani treści tych obowiązków. Środki wyrównawcze nakłada się wcześniej, przy uznawaniu kwalifikacji, na podstawie art. 20 ust. 1 ustawy z 22 grudnia 2015 r. Do wniosku o wpis dołącza się już gotową decyzję o uznaniu (art. 20 ust. 3 ustawy o rzecznikach patentowych). Organ działa na podstawie i w granicach prawa, więc z samego przepisu o właściwości nie może wyprowadzić nowego obowiązku. Taką decyzję można też zaskarżyć do sądu administracyjnego (art. 25 ust. 2). Podwójne obciążenie kandydata jest więc ryzykiem teoretycznym. Martwy fragment wystarczy skreślić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "a także decyzję uzależniającą dokonanie wpisu od odbycia uzupełniającej aplikacji rzecznikowskiej lub złożenia egzaminu uzupełniającego, wydaje Prezes Urzędu Patentowego.",
+     "akt": "DU/2001/509",
+     "jednostka": "art. 25 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "może uzależnić, w drodze postanowienia, wydanie decyzji w sprawie uznania kwalifikacji od odbycia przez wnioskodawcę stażu adaptacyjnego lub przystąpienia przez niego do testu umiejętności",
+     "akt": "DU/2016/65",
+     "jednostka": "art. 20 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kompetencja do wydania decyzji o „uzupełniającej aplikacji” i „egzaminie uzupełniającym” bez podstawy materialnej",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2001/509 art. 18 ust. 2, art. 25 ust. 1 i art. 46 ust. 2",
+   "uzasadnienie": "Usterka jest zasadna częściowo i drobna. Art. 25a ust. 1 mówi o „dacie uchwały o wpisie”, a rzecznika wpisuje się decyzją Prezesa Urzędu Patentowego (art. 25 ust. 1). Określenie pasuje tylko do aplikantów (art. 29 ust. 4 i 7). Zarzut braku źródła danych jest przesadzony. Dane o wpisach i skreśleniach rzeczników Urząd ma sam, bo prowadzi ich listę (art. 18 ust. 2). Uchwały organów samorządu, także o zawieszeniu, są mu doręczane niezwłocznie (art. 46 ust. 2). Prawo wykonywania zawodu powstaje z dniem wpisu na listę (art. 18 ust. 1), więc błędna nazwa rubryki nikomu go nie odbiera. Sąd znajdzie w wykazie nazwisko, numer wpisu, datę skreślenia i informację o zawieszeniu. Wystarczy poprawka redakcyjna.",
+   "uwaga_do_kontroli": "Niespójność jest prawdziwa, ale kontrola uznała ją za istotną bez wskazania, kto na niej traci, i pominęła art. 46 ust. 2 oraz to, że dane o wpisach rzeczników Urząd ma już u siebie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "datę uchwały o wpisie na listę i numer wpisu na listę oraz datę skreślenia z listy, informację o zawieszeniu prawa wykonywania zawodu rzecznika patentowego",
+     "akt": "DU/2001/509",
+     "jednostka": "art. 25a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Urząd Patentowy prowadzi w systemie teleinformatycznym aktualną listę rzeczników patentowych, która zawiera:",
+     "akt": "DU/2001/509",
+     "jednostka": "art. 18 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchwały doręcza się niezwłocznie Prezesowi Urzędu Patentowego.",
+     "akt": "DU/2001/509",
+     "jednostka": "art. 46 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Druga lista rzeczników patentowych w art. 25a odwołuje się do nieistniejącej „uchwały o wpisie”",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2001/509 art. 54 ust. 6 pkt 1 oraz art. 17a ust. 2",
+   "uzasadnienie": "Usterka jest zasadna częściowo i drobna. Art. 17a ust. 1, 3 i 4 wskazuje okręgowe zgromadzenie, czyli ogół rzeczników i aplikantów okręgu (art. 54 ust. 1), a analogiczny art. 229 ustawy o radcach prawnych wskazuje radę. Chodzi jednak tylko o przekazanie wniosku sądowi z potwierdzeniem przynależności, bez głosowania i bez rozstrzygania. Okręgowa rada reprezentuje samorząd w okręgu i kieruje jego działalnością (art. 54 ust. 6 pkt 1), więc rozsądna wykładnia pozwala jej obsłużyć tę czynność bez zwoływania zgromadzenia. Ustawa nie wiąże z uchybieniem 14 dniom żadnego skutku dla rzecznika. Może on też użyć kwalifikowanego podpisu elektronicznego (art. 17a ust. 2). Nie widać realnej straty, więc nazwę organu wystarczy poprawić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola słusznie widzi źle dobrany organ, ale przecenia skutek: pomija techniczny charakter czynności, ogólną kompetencję rady z art. 54 ust. 6 pkt 1 i brak sankcji za przekroczenie 14 dni.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "właściwe okręgowe zgromadzenie rzeczników patentowych przesyła sądowi w terminie 14 dni od daty złożenia wniosku.",
+     "akt": "DU/2001/509",
+     "jednostka": "art. 17a ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "reprezentowanie samorządu na terenie okręgu i kierowanie jego działalnością;",
+     "akt": "DU/2001/509",
+     "jednostka": "art. 54 ust. 6 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dopuszcza się również komunikowanie się rzecznika patentowego z sądem w elektronicznym postępowaniu upominawczym przy wykorzystaniu kwalifikowanego podpisu elektronicznego.",
+     "akt": "DU/2001/509",
+     "jednostka": "art. 17a ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Bieżące czynności w elektronicznym postępowaniu upominawczym powierzono okręgowemu zgromadzeniu zamiast okręgowej radzie",
+   "waga_s003": "niska"
+  },
+  "Z6": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2001/509 art. 25a ust. 1, art. 18 ust. 2 i art. 46 ust. 2",
+   "uzasadnienie": "Usterka jest zasadna częściowo i drobna. Art. 18 ust. 4a pomija pkt 12, czyli informację o zawieszeniu, choć wymienia sąsiednie pozycje zmieniane z urzędu. Inne przepisy prowadzą jednak do rozsądnego wyniku. Lista ma być „aktualna” (art. 18 ust. 2), a uchwały o zawieszeniu są niezwłocznie doręczane Prezesowi Urzędu Patentowego (art. 46 ust. 2). Art. 25a ust. 1 nakazuje Urzędowi prowadzić, na podstawie informacji samorządu, listę z informacją o zawieszeniu, i to bez wniosku rzecznika. Do tej listy mają dostęp sądy. Trudno więc bronić poglądu, że ujawnienie zawieszenia zależy od woli i opłaty zawieszonego. Samo zawieszenie wynika z uchwały albo orzeczenia, a nie z adnotacji. Zostaje luka redakcyjna dotycząca listy z art. 18 i BIP, do usunięcia przy okazji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazuje pominięcie pkt 12, ale przeoczyła art. 25a ust. 1, który każe Urzędowi ujmować zawieszenie na podstawie informacji samorządu, i dlatego zawyżyła istotność.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadkach, o których mowa w ust. 2 pkt 10, 11, 13 i 14 oraz w art. 24 ust. 2 pkt 2–6, zmiany wpisu na liście rzeczników patentowych dokonuje się z urzędu.",
+     "akt": "DU/2001/509",
+     "jednostka": "art. 18 ust. 4a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na podstawie aktualnych informacji przekazywanych przez Krajową Radę Rzeczników Patentowych Urząd Patentowy prowadzi w systemie teleinformatycznym listę rzeczników patentowych oraz aplikantów",
+     "akt": "DU/2001/509",
+     "jednostka": "art. 25a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "informację o zawieszeniu prawa wykonywania zawodu rzecznika patentowego",
+     "akt": "DU/2001/509",
+     "jednostka": "art. 25a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Informacja o zawieszeniu prawa wykonywania zawodu jest pominięta wśród zmian wpisu dokonywanych z urzędu",
+   "waga_s003": "niska"
+  },
+  "Z7": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna, ale drobna. Art. 23a ust. 1 pkt 2 wymienia aplikację ogólną, a obowiązująca ustawa o Krajowej Szkole Sądownictwa i Prokuratury przewiduje prowadzenie aplikacji sędziowskiej i prokuratorskiej (art. 2 pkt 1). Martwy element wyliczenia nikomu nie szkodzi, bo obie istniejące aplikacje są w przepisie wymienione osobno. Pkt 1 używa dawnej nazwy urzędu unijnego. Zwykła wykładnia odnosi ją do tego samego urzędu pod nową nazwą, więc zakres przesłanki się nie zmienia. Nie widać osoby, która z tego powodu straciłaby prawo albo nie wiedziała, czy podlega zawieszeniu. Nazwy warto poprawić przy okazji innej nowelizacji, po sprawdzeniu oficjalnej polskiej nazwy urzędu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "albo odbywania aplikacji ogólnej, sędziowskiej, prokuratorskiej, notarialnej lub komorniczej",
+     "akt": "DU/2001/509",
+     "jednostka": "art. 23a ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Europejskim Urzędzie Patentowym lub Urzędzie Harmonizacji Rynku Wewnętrznego;",
+     "akt": "DU/2001/509",
+     "jednostka": "art. 23a ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "prowadzenie aplikacji sędziowskiej i aplikacji prokuratorskiej, których celem jest uzyskanie przez aplikantów niezbędnej wiedzy",
+     "akt": "DU/2009/157",
+     "jednostka": "art. 2 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przesłanka zawieszenia odsyła do nieistniejącej aplikacji ogólnej",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.1,
+ "koszt_usd": 0.787,
+ "proby": 1
+}

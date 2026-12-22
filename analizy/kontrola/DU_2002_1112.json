@@ -1,0 +1,99 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2002/1112",
+ "tytul": "Ustawa z dnia 3 lipca 2002 r. Prawo lotnicze.",
+ "raport": "analizy/DU_2002_1112.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2002_1112.md": "8889b3aa57520e76be12d7c8f2681a13d885c664a769d448e43ca55686800bb7",
+  "dane/ustawy/2002/2002-1112-prawo-lotnicze.md": "f18945a76d1f2e61d989fa77f1af3033b15bc0a839c4a76e16dca84febe4ce00",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2002_1112.json": "ff3df70f80a24bb58d508c471111a1a19b2c9057b4e45bf6a136c1fb472a9593"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2002/1112 art. 64 ust. 1, 3 i 4 oraz art. 64a ust. 1, 3 i 4 (nieważność czynności, zakaz ministra)",
+   "uzasadnienie": "Usterka istnieje, ale ma małą wagę. Obowiązek z art. 64 ust. 1 i art. 64a ust. 1 ciąży na każdym nabywcy, a art. 210 ust. 1 pkt 3 i 3a karze tylko członka zarządu. Pkt 3 pomija też spółkę zakładającą lotnisko i „inne działania”. Interes publiczny chroni jednak przede wszystkim nieważność czynności dokonanej bez zawiadomienia oraz prawo ministra do zakazania nabycia. Te środki działają wobec każdego nabywcy, także osoby fizycznej. Luka dotyczy więc tylko dodatkowej grzywny za wykroczenie. Nikt nie traci prawa ani pieniędzy, a żadne postępowanie nie staje. Wątpliwość, o czyj zarząd chodzi, rozwiązuje wykładnia: obowiązek ma nabywca, więc chodzi o zarząd spółki nabywającej. Nabycia takich pakietów w spółkach lotniskowych są z natury rzadkie. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisała rozbieżność, ale zawyżyła jej znaczenie, bo nie oceniła, że nieważność i zakaz ministra działają wobec każdego nabywcy, a luka dotyczy tylko pomocniczej grzywny.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "będąc członkiem zarządu, wbrew obowiązkowi, o którym mowa w art. 64 ust. 1 ustawy, nie powiadamia ministra właściwego do spraw transportu",
+     "akt": "DU/2002/1112",
+     "jednostka": "art. 210 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "zawiadamia o tym ministra właściwego do spraw transportu – pod rygorem nieważności",
+     "akt": "DU/2002/1112",
+     "jednostka": "art. 64 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw transportu może, w drodze decyzji administracyjnej, zakazać – pod rygorem nieważności – nabycia akcji lub udziałów",
+     "akt": "DU/2002/1112",
+     "jednostka": "art. 64 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wykroczenie z art. 210 ust. 1 pkt 3 i 3a nie pokrywa się z obowiązkiem z art. 64 ust. 1 i art. 64a ust. 1",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik zależy od rozporządzenia z art. 119 ust. 4 pkt 1. Rozbieżność w tekście jest pewna: art. 124 ust. 1 odsyła do wysokości podanych „w trybie art. 122”, a art. 122 mówi tylko o poleceniach i wezwaniach. Art. 209q wiąże karę z wysokościami z rozporządzenia. Nie wiadomo jednak, czy ma to skutek. Jeśli rozporządzenie określa wysokości nad parkami i rezerwatami oraz wyjątki odpowiadające art. 124 ust. 2, kara działa i zostaje drobna usterka odesłania. Jeśli pomija część tych obszarów, kary z art. 209q nie da się tam nałożyć. Jeśli pomija wyjątki, na 10 000 zł narażone są loty patrolowe i ratownicze. Tabela opłat w ustawie wspomina o strefach z przepisów wydanych na tej podstawie, więc nie można zakładać, że takiego aktu nie ma.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała puste odesłanie do art. 122, ale uznała skutek za pewny, choć zależy on od treści rozporządzenia z art. 119 ust. 4 pkt 1, której nie sprawdziła.",
+   "do_sprawdzenia": "Obowiązujące rozporządzenie ministra właściwego do spraw transportu wydane na podstawie art. 119 ust. 4 pkt 1 Prawa lotniczego (zakazy lub ograniczenia lotów na czas dłuższy niż 3 miesiące): czy określa minimalne wysokości lotów nad wszystkimi parkami narodowymi i rezerwatami przyrody oraz czy zawiera wyjątki odpowiadające art. 124 ust. 2.",
+   "cytaty": [
+    {
+     "tekst": "poniżej wysokości względnych podanych przez instytucje zapewniające służby ruchu lotniczego w trybie art. 122",
+     "akt": "DU/2002/1112",
+     "jednostka": "art. 124 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "poniżej wysokości określonych w przepisach wydanych na podstawie art. 119 ust. 4 pkt 1, podlega karze pieniężnej w wysokości 10 000 zł",
+     "akt": "DU/2002/1112",
+     "jednostka": "art. 209q",
+     "zgodny": true
+    },
+    {
+     "tekst": "może wprowadzić zakazy lub ograniczenia lotów nad obszarem całego państwa albo jego części na czas dłuższy niż 3 miesiące",
+     "akt": "DU/2002/1112",
+     "jednostka": "art. 119 ust. 4 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wydanie zgody na wykonywanie lotów w strefach, o których mowa w przepisach wydanych na podstawie art. 119 ust. 4 pkt 1 ustawy",
+     "akt": "DU/2002/1112",
+     "jednostka": "załącznik z tabelą opłat, poz. 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Kara pieniężna z art. 209q odsyła do innego źródła wysokości niż zakaz z art. 124 ust. 1",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.5,
+ "koszt_usd": 0.421,
+ "proby": 1
+}
