@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 985. Ocenione problemy: 2988.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2878.
+- Ustawy z wynikiem: 986. Ocenione problemy: 2990.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2880.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1473 | 49% |
-| drobna | 1380 | 46% |
+| rozpatrzyć | 1474 | 49% |
+| drobna | 1381 | 46% |
 | sprawdzić poza korpusem | 59 | 2% |
 | odrzucić | 76 | 3% |
 
@@ -16,7 +16,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 539 | 1776 | 802 (45%) | 904 (51%) | 29 (2%) | 41 (2%) |
+| Claude Opus 5.6 | 540 | 1778 | 803 (45%) | 905 (51%) | 29 (2%) | 41 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
 | Mistral Large 4 | 429 | 1144 | 628 (55%) | 461 (40%) | 26 (2%) | 29 (3%) |
 
@@ -24,8 +24,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1472 |
-| mala waga | 1193 |
+| realny skutek | 1473 |
+| mala waga | 1194 |
 | rozwiazuje wykladnia | 191 |
 | zalezy od innego aktu | 59 |
 | pokryte innym przepisem | 40 |
@@ -39,10 +39,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | Ocena | Liczba |
 | --- | ---: |
 | trafna | 1564 |
-| powierzchowna | 1073 |
+| powierzchowna | 1075 |
 | nietrafna | 351 |
 
-## Problemy do rozpatrzenia (1473)
+## Problemy do rozpatrzenia (1474)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -969,6 +969,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2006/127](DU_2006_127.md) Z2 | Termin przekazania informacji o wyładunku może upłynąć, zanim powstanie obowiązek |
 | średnia | [DU/2006/61](DU_2006_61.md) Z2 | Art. 4, art. 10 i art. 11 nie przewidują przekazania Spółce Celowej CPK środków z art. 3 ust. 3k |
 | średnia | [DU/2006/61](DU_2006_61.md) Z3 | Nie wiadomo, czy środki niewykorzystane do końca 2021 r. podlegają zwrotowi (art. 11a ust. 6), czy mogą zostać u województw na zadania z art. 3 ust. 9 (art. 11a ust. 6a) |
+| średnia | [DU/2005/2251](DU_2005_2251.md) Z1 | Miasto na prawach powiatu musi finansować drogi krajowe dojazdowe do portów, którymi zarządza Generalny Dyrektor Dróg Krajowych i Autostrad |
 | średnia | [DU/2005/1539](DU_2005_1539.md) Z1 | Art. 58 ust. 1b odsyła do ust. 1 zamiast do ust. 1a, przez co obowiązek z ust. 1a i kara z art. 96 ust. 1m nie mają adresata |
 | średnia | [DU/2005/1539](DU_2005_1539.md) Z2 | Zakaz zbywania akcji przez wzywającego w trakcie wezwania (art. 77g pkt 2) nie ma sankcji administracyjnej, a art. 97 ust. 1 pkt 3b odsyła do art. 77d, który nie zawiera zakazu nabywania ani zbywania |
 | średnia | [DU/2005/1538](DU_2005_1538.md) Z1 | Makler lub doradca pozbawiony praw publicznych pozostaje na liście |

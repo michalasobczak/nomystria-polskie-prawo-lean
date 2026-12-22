@@ -3,7 +3,7 @@
  "eli": "DU/2005/2251",
  "tytul": "Ustawa z dnia 16 grudnia 2005 r. o finansowaniu infrastruktury transportu lądowego",
  "raport": "analizy/DU_2005_2251.md",
- "model": "mistral-large-4-0",
+ "model": "claude-opus-5-6",
  "wysilek": "medium",
  "wersja_promptu": "1.0",
  "data": "2026-12-22",
@@ -14,7 +14,86 @@
   "analizy/weryfikacja/DU_2005_2251.json": "96f4b3a8136d56979b0e2ed8644c4e07e1cda059f0fcdf5d773ff4ca9973523c"
  },
  "znaleziska": 2,
- "status": "brak",
- "przyczyna": "Z2: decyzja DROBNA niezgodna z polami (TAK, pelne, niska)",
- "proby_raportu": 1
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1994/627 art. 39f ust. 1 pkt 1 (budowa i przebudowa dróg krajowych realizowanych przez Generalnego Dyrektora; nie obejmuje remontu i utrzymania)",
+   "uzasadnienie": "Usterka jest zasadna. Art. 19 ust. 5 ustawy o drogach publicznych wyłącza spod zarządu prezydenta miasta drogi z art. 5 ust. 2a, więc zarządza nimi Generalny Dyrektor (art. 19 ust. 2 pkt 1). Art. 3 ust. 3 badanej ustawy wymienia tylko dwa wyjątki, dlatego koszty tych dróg dosłownie obciążają miasto. Wykładnia „płaci zarządca” jest rozsądna, ale kłóci się z zamkniętym katalogiem wyjątków. Art. 39f ust. 1 pkt 1 ustawy o KFD pozwala finansować budowę i przebudowę, lecz nie utrzymanie i remonty, a art. 1 ust. 1a tej ustawy podtrzymuje wątpliwość. Porozumienie z art. 19 ust. 4 jest dobrowolne. Ryzyko dotyczy niewielu miast portowych, ale kosztownych dróg: spór o to, czy płaci miasto, czy państwo. Poprawka jest prosta.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 39f ust. 1 pkt 1 ustawy o KFD, który częściowo łagodzi problem przy budowie i przebudowie, oraz nie rozważyła wykładni, według której koszty ponosi zarządca drogi.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W granicach miast na prawach powiatu zadania w zakresie finansowania, budowy, przebudowy, remontu, utrzymania, ochrony i zarządzania drogami publicznymi, z wyjątkiem autostrad i dróg ekspresowych, finansowane są z budżetów tych miast.",
+     "akt": "DU/2005/2251",
+     "jednostka": "art. 3 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W granicach miast na prawach powiatu zarządcą wszystkich dróg publicznych, z wyjątkiem autostrad i dróg ekspresowych oraz dróg, o których mowa w przepisach wydanych na podstawie art. 5 ust. 2a, jest prezydent miasta.",
+     "akt": "DU/1985/60",
+     "jednostka": "art. 19 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "finansowanie budowy i przebudowy dróg krajowych, realizowanych przez Generalnego Dyrektora Dróg Krajowych i Autostrad;",
+     "akt": "DU/1994/627",
+     "jednostka": "art. 39f ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "z wyłączeniem dróg krajowych w miastach na prawach powiatu, finansowanych z budżetów tych miast.",
+     "akt": "DU/1994/627",
+     "jednostka": "art. 1 ust. 1a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Miasto na prawach powiatu musi finansować drogi krajowe dojazdowe do portów, którymi zarządza Generalny Dyrektor Dróg Krajowych i Autostrad",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1985/60 art. 8 ust. 2 i 3",
+   "uzasadnienie": "Zarzut jest zasadny tylko jako porządkowy. Art. 3 ust. 4 używa pojęcia „drogi zakładowe”, którego ustawa o drogach publicznych już nie zna, i wykracza poza art. 2, ograniczony do dróg publicznych i infrastruktury kolejowej. Opisana sprzeczność co do płatnika jest jednak w dużej mierze pozorna. Według art. 8 ust. 2 ustawy o drogach publicznych zarządzanie drogą wewnętrzną należy do zarządcy terenu, a w razie jego braku do właściciela. Ten sam podmiot finansuje drogę na podstawie art. 8 ust. 3. „Podmiot zarządzający” z art. 3 ust. 4 to więc zwykle ta sama osoba. Najemca, który tylko faktycznie utrzymuje drogę, nie staje się przez to jej ustawowym zarządcą. Nikt nie traci prawa ani pieniędzy. Przepis można uchylić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Ocena wagi jest dobra, ale kontrola przyjęła rozbieżność co do płatnika bez sprawdzenia art. 8 ust. 2 ustawy o drogach publicznych, który powierza zarządzanie drogą temu samemu podmiotowi, który ją finansuje.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Zadania w zakresie budowy, przebudowy, remontu, utrzymania i ochrony dróg zakładowych oraz zarządzania nimi finansowane są ze środków podmiotów zarządzających tymi drogami.",
+     "akt": "DU/2005/2251",
+     "jednostka": "art. 3 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Budowa, przebudowa, remont, utrzymanie, ochrona i oznakowanie dróg wewnętrznych oraz zarządzanie nimi należy do zarządcy terenu, na którym jest zlokalizowana droga, a w przypadku jego braku – do właściciela tego terenu.",
+     "akt": "DU/1985/60",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Finansowanie zadań, o których mowa w ust. 2, należy do zarządcy terenu, na którym jest zlokalizowana droga, a w przypadku jego braku – do właściciela tego terenu.",
+     "akt": "DU/1985/60",
+     "jednostka": "art. 8 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 3 ust. 4 posługuje się kategorią „dróg zakładowych”, której ustawa o drogach publicznych już nie zna",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.45,
+ "proby": 1
 }
