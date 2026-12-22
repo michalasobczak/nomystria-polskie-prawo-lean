@@ -1,0 +1,192 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/50",
+ "tytul": "Ustawa z dnia 9 listopada 2018 r. o finansowym wspieraniu produkcji audiowizualnej",
+ "raport": "analizy/DU_2019_50.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_50.md": "b24b013e48cae868af0725b83a2eaed35c63e8cc950488d0bad77c11941ef165",
+  "dane/ustawy/2019/2019-0050-o-finansowym-wspieraniu-produkcji-audiowizualnej.md": "8e4e3e3168cd134bf9fb69a5f996f9c1b24474fc7318ffb2e2fdcbc62da4a069",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_50.json": "c323ec0f02dc1ce2c980b129341e061f9ad41ee5e7fa4104b224ac784dbd3106"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna w części dotyczącej niewykorzystanych 10%. Samą kolizję z kolejką usuwa wykładnia: art. 12 jest przepisem szczególnym wobec art. 20 ust. 6, więc Instytut może zatrzymać 10% dla animacji. Ustawa nie mówi jednak, co zrobić, gdy brakuje dobrych wniosków animacyjnych. Można wtedy oddać środki innym wnioskodawcom wbrew literze art. 12 albo zwrócić dotację (art. 5 ust. 2). Nie ma też daty, od której wolno zwolnić pulę, a lista rezerwowa działa tylko przy rezygnacji innego wnioskodawcy (art. 20 ust. 8). Tracą producenci pozostałych utworów, których wniosków nie rozpatrzono, choć pieniądze były. Przy limicie 250 500 tys. zł na 2026 r. (art. 33 ust. 1 pkt 9) chodzi o kwoty rzędu 25 mln zł. Jak często brakuje wniosków animacyjnych, z tekstu nie wynika.",
+   "uwaga_do_kontroli": "Kontrola pominęła, że art. 12 jako przepis szczególny pozwala zatrzymać 10% środków, więc prawdziwą luką jest tylko brak reguły na niewykorzystaną część.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W ramach wsparcia finansowego przewidzianego na dany rok Instytut przyznaje co najmniej 10% wsparcia na produkcję filmów animowanych i seriali animowanych.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "Instytut rozpatruje wnioski w kolejności ich złożenia do czasu wyczerpania środków przeznaczonych na wsparcie finansowe, przewidzianych w planie finansowym Instytutu na dany rok.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 20 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Instytut tworzy listę rezerwową wniosków, które zostaną rozpatrzone w przypadku rezygnacji przez wnioskodawcę z przyznanego mu wsparcia finansowego w danym roku kalendarzowym.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 20 ust. 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek przyznania co najmniej 10% wsparcia na animację koliduje z zasadą rozpatrywania wniosków według kolejności i nie ma reguły na brak wniosków",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 19 liczy 75% od kosztów prac objętych wsparciem, a przy usłudze od kosztów prac, których ona dotyczy. Art. 18 ust. 4 pkt 7 żąda dokumentów na 75% „całkowitej wartości finansowania” w planie finansowania produkcji. Przy usłudze dla dużej produkcji zagranicznej różnica może być wielokrotna, a dokumenty należą do kontrahenta. Można bronić wykładni, że pkt 7 służy tylko wykazaniu warunku z art. 19, ale tekst jej nie przesądza. Brak dokumentu powoduje zwrot wniosku (art. 20 ust. 2). Wniosek można złożyć ponownie, lecz z nową datą, czyli z gorszym miejscem w kolejce (art. 20 ust. 6). Wyjątek z art. 18 ust. 7 nie obejmuje pkt 7. Traci głównie usługodawca, czyli podmiot, dla którego napisano art. 19 ust. 2.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "potwierdzającymi przynajmniej 75% całkowitej wartości finansowania, w szczególności umów i decyzji o dofinansowaniu ze źródeł innych niż wsparcie finansowe",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 18 ust. 4 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "finansowanie to należy udokumentować co najmniej w wysokości 75% kosztów prac, które mają zostać objęte wsparciem finansowym, których dotyczy ta usługa",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 19 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Instytut zwraca wniosek wnioskodawcy i informuje go pisemnie o stwierdzonych brakach oraz o możliwości ponownego złożenia wniosku.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dwie różne podstawy obliczania wymaganego udokumentowanego finansowania 75%",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 20 ust. 5 i 5a inaczej określają początek tego samego terminu przy wezwaniu z ust. 3. W typowej sprawie wynik jest jednak ten sam: termin biegnie od złożenia poprawionego kosztorysu. Różnica pojawia się dopiero, gdy Instytut uzna poprawiony kosztorys za wadliwy. Wtedy rozsądna wykładnia pozwala mu samemu ustalić maksymalny koszt, tak jak przy braku kosztorysu (ust. 4), bo cel przepisu jest ten sam. Spór dotyczy więc 28-dniowego terminu, z którego przekroczeniem ustawa nie wiąże żadnego skutku. Wnioskodawca nie traci przez to prawa do wsparcia ani miejsca w kolejce, które zależy od daty złożenia wniosku (ust. 6). Ust. 5 i 5a warto ujednolicić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi sprzeczność, ale uznaje ją za istotną bez wykazania, że wnioskodawca traci coś poza pewnością co do terminu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadkach, o których mowa w ust. 3 i 4, termin określony w ust. 1 biegnie od dnia złożenia przez wnioskodawcę zmodyfikowanego kosztorysu",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 20 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadkach, o których mowa w ust. 3, termin określony w ust. 1 biegnie od dnia złożenia przez wnioskodawcę prawidłowo sporządzonych dokumentów.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 20 ust. 5a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dwa przepisy wyznaczają różny początek terminu rozpatrzenia wniosku w tym samym przypadku",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Termin 7 dni na odmowę podpisania protokołu (art. 29 ust. 7) mija przed końcem 14 dni na zastrzeżenia (ust. 3) i przed ich rozpatrzeniem (ust. 4). Przedsiębiorca niewiele jednak na tym traci. Swoje argumenty zgłasza w zastrzeżeniach, a protokół musi zawierać wzmiankę o nich i o stanowisku kontrolującego (ust. 1 pkt 10). Ustawa nie wiąże z podpisem uznania ustaleń ani z brakiem podpisu żadnej sankcji, a odmowa nie wstrzymuje podpisania protokołu przez kontrolującego (ust. 9). Po kontroli można jeszcze złożyć wyjaśnienia w odpowiedzi na zalecenia, w terminie co najmniej 30 dni (art. 30 ust. 1 i 2). Kolejność terminów warto poprawić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, choć nie zauważyła, że odmowa podpisu nie ma skutków prawnych, a stanowisko przedsiębiorcy i tak trafia do protokołu przez zastrzeżenia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przedsiębiorca może odmówić podpisania protokołu kontroli, składając w terminie 7 dni od dnia jego otrzymania pisemne wyjaśnienie przyczyn odmowy.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 29 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odmowa podpisania protokołu kontroli przez przedsiębiorcę nie stanowi przeszkody do podpisania protokołu przez osobę upoważnioną.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 29 ust. 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "wzmiankę o zgłoszeniu zastrzeżeń do ustaleń zawartych w protokole kontroli oraz o stanowisku zajętym wobec nich przez osobę upoważnioną",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 29 ust. 1 pkt 10",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na odmowę podpisania protokołu kontroli upływa, zanim upłynie termin na zastrzeżenia i zanim zostaną one rozpatrzone",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "PPSA (DU/2002/1270) art. 3 § 2 pkt 4 i 8, art. 53 § 2, art. 146",
+   "uzasadnienie": "Zasadna w części dotyczącej uzasadnienia odmowy i niejasnej drogi weryfikacji. Wsparcie ma ustawowe warunki (art. 8 ust. 1, art. 21), a art. 20 ust. 1 wymaga tylko pisemnej informacji o rozstrzygnięciu, bez uzasadnienia i pouczenia. Wnioskodawca może nie wiedzieć, za co odjęto mu punkty, a tymczasem środki się wyczerpują. Skarga na czynność z zakresu administracji (art. 3 § 2 pkt 4 PPSA) może tu pomóc, ale ustawa nie przesądza, że przysługuje. Nawet dopuszczalna skarga nie zastąpi uzasadnienia, dlatego wynik nie zależy od orzecznictwa. Brak odwołania wewnętrznego może być świadomym wyborem. Słabszy jest zarzut o certyfikacie: jest on dobrowolny (art. 16 ust. 1), a test ocenia się ponownie przy wniosku o wsparcie (art. 21 ust. 2).",
+   "uwaga_do_kontroli": "Kontrola potraktowała odmowę certyfikatu na równi z odmową wsparcia, choć certyfikat jest dobrowolny, a brak słowa „decyzja” zbyt pewnie uznała za wyłączający KPA.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Instytut rozpatruje wniosek i informuje pisemnie wnioskodawcę o rozstrzygnięciu w terminie 28 dni kalendarzowych od dnia jego złożenia.",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 20 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedsiębiorca zamierzający uzyskać wsparcie finansowe może złożyć wniosek o wydanie certyfikatu",
+     "akt": "DU/2019/50",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "inne niż określone w pkt 1–3 akty lub czynności z zakresu administracji publicznej dotyczące uprawnień lub obowiązków wynikających z przepisów prawa",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odmowa przyznania wsparcia i odmowa wydania certyfikatu nie mają określonej formy, uzasadnienia ani trybu weryfikacji",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.616,
+ "proby": 1
+}

@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/447",
+ "tytul": "Ustawa z dnia 21 lutego 2019 r. o Agencji Badań Medycznych",
+ "raport": "analizy/DU_2019_447.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_447.md": "ecad7e6ed859ad697b6a377ecfc917d909981cbf367323ee7ecf52f5528b163b",
+  "dane/ustawy/2019/2019-0447-o-agencji-badan-medycznych.md": "f54703a6ffa58faa96febda2c16768a7e0cdb3d486ba9e27c21ce8b4b41bda1c",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_447.json": "972ae958fd3159d0cb8c2595d836c6053e5849d24b9761186f48443e4fb3aeab"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest, ale drobna. Ustawa nie mówi, od kiedy biegnie kadencja Rady, ani nie przedłuża funkcji członków po jej upływie. Początek kadencji da się jednak rozsądnie ustalić na dzień powołania składu (art. 10 ust. 5, art. 43 ust. 2). Datę końca znać można z wieloletnim wyprzedzeniem, a minister ma stałą kompetencję do powołania Rady (art. 9 ust. 1) i może wcześniej zebrać kandydatów. Przerwa powstaje więc tylko przez zaniechanie, a nie przez przeszkodę w przepisach. Rada wyłącznie opiniuje (art. 13 ust. 1), a do zatwierdzenia planu finansowego Agencja działa na podstawie projektu (art. 27 ust. 5). Spór o wstrzymanie finansowania bez opinii (art. 22 pkt 3) jest możliwy, lecz rzadki. Podobnie skąpo uregulowano kadencję Rady NAWA (art. 11 ust. 1 i 4 tamtej ustawy). Warto dodać przepis o ciągłości przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi brak przepisu, ale zawyża wagę: pomija, że minister może powołać Radę z wyprzedzeniem, i nie uwzględnia art. 27 ust. 5.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kadencja członka Rady rozpoczyna się z dniem jego powołania i kończy wraz z upływem kadencji Rady.",
+     "akt": "DU/2019/447",
+     "jednostka": "art. 10 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W skład Rady wchodzi od 15 do 20 członków powoływanych i odwoływanych przez ministra właściwego do spraw zdrowia.",
+     "akt": "DU/2019/447",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Działalność Rady ma charakter opiniodawczy.",
+     "akt": "DU/2019/447",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do dnia zatwierdzenia rocznego planu finansowego Agencja działa na podstawie projektu tego planu.",
+     "akt": "DU/2019/447",
+     "jednostka": "art. 27 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Rada Agencji nie ma początku kadencji, trybu odnowienia ani ciągłości po jej upływie",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KC (DU/1964/93) art. 42 § 1 i 2",
+   "uzasadnienie": "Zasadna co do braku zastępstwa. Prezes jednoosobowo kieruje Agencją, rozstrzyga o środkach i ją reprezentuje (art. 7 ust. 1 i 3). Po jego śmierci, odwołaniu lub upływie kadencji ustawa nie wskazuje nikogo, kto go zastąpi do końca konkursu. Osobę pełniącą obowiązki przewiduje tylko wygasły art. 42 ust. 1. Wakat jest przewidywalny, a uderza w wnioskodawców i beneficjentów: stają listy rankingowe, protesty i umowy (art. 19 i 20). Kurator z art. 42 KC łagodzi brak reprezentacji, ale wymaga orzeczenia sądu, a przejęcie przez niego rozstrzygnięć konkursowych jest co najmniej wątpliwe. Podobne agencje mają stałe rozwiązania (NCBR art. 9 ust. 3a, NAWA art. 6 ust. 6 i art. 7 ust. 3). Słabszy jest zarzut o nieudanym naborze: konkurs jest jedyną drogą powołania, więc minister musi go ponowić także bez osobnego przepisu.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola bez zastrzeżeń przyjęła też zarzut o braku obowiązku ponowienia konkursu, choć wynika on z art. 5 ust. 1 i 9.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Prezes samodzielnie dokonuje czynności prawnych w imieniu Agencji i reprezentuje ją na zewnątrz.",
+     "akt": "DU/2019/447",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw zdrowia może, w terminie 14 dni od dnia wejścia w życie ustawy, powołać na okres nie dłuższy niż 12 miesięcy osobę pełniącą obowiązki Prezesa",
+     "akt": "DU/2019/447",
+     "jednostka": "art. 42 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "sąd ustanawia dla niej kuratora",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 42 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po upływie kadencji Dyrektor pełni obowiązki do dnia powołania jego następcy.",
+     "akt": "DU/2017/1530",
+     "jednostka": "art. 6 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie zapewnia ciągłości kierowania Agencją po upływie kadencji, odwołaniu lub śmierci Prezesa albo po nieudanym naborze",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KPA (DU/1960/168) art. 39 i 40 w zw. z art. 19 ust. 13 ustawy o Agencji Badań Medycznych",
+   "uzasadnienie": "Zasadna głównie co do braku uzasadnienia i skutku upływu terminu. Słowo „może” w art. 19 ust. 8 oznacza wybór między dwoma wynikami, a nie zgodę na milczenie. Odesłanie do przepisów KPA o doręczeniach (ust. 13) przemawia za doręczeniem rozstrzygnięcia. Nic jednak nie nakazuje podać powodów odrzucenia protestu ani nie określa, co się dzieje po bezskutecznym upływie 30 dni. Odesłanie nie obejmuje ponaglenia ani uzasadnienia decyzji. Wyraźny obowiązek informacji dotyczy tylko protestów uwzględnionych (ust. 12 w zw. z ust. 5). Tymczasem umowy z innymi są podpisywane (ust. 10). Problem może wystąpić w każdym konkursie: wnioskodawca traci szansę na dofinansowanie i nie wie, dlaczego. Dopuszczalność skargi do sądu administracyjnego jest niepewna, ale nawet ona nie zastąpi obowiązku uzasadnienia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie oddziela zarzutu o doręczeniu, który w dużej mierze usuwa wykładnia ust. 13, od rzeczywistej luki, czyli braku uzasadnienia i skutku upływu terminu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Prezes w terminie 30 dni od dnia otrzymania protestu może go uwzględnić albo odrzucić.",
+     "akt": "DU/2019/447",
+     "jednostka": "art. 19 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku uwzględnienia protestów przepisy ust. 4–6 stosuje się.",
+     "akt": "DU/2019/447",
+     "jednostka": "art. 19 ust. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "dotyczące wyłączenia pracowników organu, doręczeń i sposobu obliczania terminów",
+     "akt": "DU/2019/447",
+     "jednostka": "art. 19 ust. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wniesienie protestu nie wstrzymuje zakończenia procedury podpisywania umów na realizację i dofinansowanie projektu.",
+     "akt": "DU/2019/447",
+     "jednostka": "art. 19 ust. 10",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Tryb protestu nie kończy się obowiązkowym rozstrzygnięciem doręczonym wnioskodawcy",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.656,
+ "proby": 1
+}

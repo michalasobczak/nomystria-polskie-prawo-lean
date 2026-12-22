@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/1532",
+ "tytul": "Ustawa z dnia 19 lipca 2019 r. o systemie rekompensat dla sektorów i podsektorów energochłonnych",
+ "raport": "analizy/DU_2019_1532.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_1532.md": "3af861838cd94fba7d2b05899462140543627b1858a99aa651f5bb8b28caa68f",
+  "dane/ustawy/2019/2019-1532-o-systemie-rekompensat-dla-sektorow-i-podsektorow-energochlonnych.md": "8646122d0b13aa42cfe696584e1c6d5b988d5e0d5c1957683c6c6389992dd5ec",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_1532.json": "66834b69a31767a64a374d4c62989e7c4c6c4e445818f65be019e87b314e9ba3"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny. Art. 26 ust. 1 pkt 2 karze naruszenie art. 19, ale art. 26 ust. 3 nie podaje wysokości kary dla wnioskodawcy bez zaliczki i rekompensaty. Dla beneficjenta górną granicą jest dwukrotność kwoty bezpodstawnie uzyskanej. Gdy pomoc była należna, granica wynosi zero, a gdy odmowa wglądu uniemożliwia ustalenia, jest nieznana. KPA nie pomaga: art. 189b wymaga sankcji określonej w ustawie, a art. 189d zawiera tylko dyrektywy wymiaru. Art. 28 Prawa energetycznego dotyczy innych podmiotów i postępowań. Przy pierwszym wniosku skutek łagodzi możliwość odmowy przyznania pomocy (art. 10 ust. 8). W postępowaniu o zwrot pieniądze są już wypłacone, a organ nie ma pewnej sankcji za brak współpracy. Podmiot trzeci płaci za to samo 10 000 zł.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wbrew obowiązkowi, o którym mowa w art. 19, nie zapewnił wglądu do ksiąg rachunkowych lub odmówił udzielenia informacji lub przedłożenia dokumentów;",
+     "akt": "DU/2019/1532",
+     "jednostka": "art. 26 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wnioskodawcy, któremu została przyznana zaliczka albo rekompensata – nie może być wyższa niż dwukrotność bezpodstawnie uzyskanej zaliczki albo rekompensaty;",
+     "akt": "DU/2019/1532",
+     "jednostka": "art. 26 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "podmiotu innego niż wnioskodawca – wynosi 10 000 zł.",
+     "akt": "DU/2019/1532",
+     "jednostka": "art. 26 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przez administracyjną karę pieniężną rozumie się określoną w ustawie sankcję o charakterze pieniężnym",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 189b",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie da się wymierzyć kary wnioskodawcy, który odmawia wglądu do ksiąg albo przedstawienia dokumentów",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się co do braku górnej granicy. Wartość dodana brutto liczona według art. 7b ust. 4 może być ujemna, gdy koszty poza płacami i amortyzacją przewyższą przychody. Odjęcie liczby ujemnej daje zwiększenie wyższe niż jedna trzecia rekompensaty bazowej. Przy intensywności 0,75 suma pomocy przekracza wtedy pełny koszt przyjęty we wzorze. Art. 7a ust. 2 ogranicza tylko łączną pulę, a art. 5 pkt 3 nie odnosi się do wartości dodanej. Z celu ustawy (art. 1) można wywodzić zakaz nadwyżki, ale wzór jest jednoznaczny, więc spór jest realny. Dotyczy głównie firm z bardzo słabym rokiem. Brak dolnej granicy nie jest istotną wadą: „zwiększa się” wyklucza obniżenie rekompensaty. Decyzja Komisji Europejskiej może wpłynąć na kształt poprawki, ale nie usuwa braku w ustawie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "stanowi różnicę pomiędzy jedną trzecią wartości rekompensat obliczonych dla danego podmiotu zgodnie z art. 7 ust. 1–3 a wartością odpowiadającą 1,5 % wartości dodanej brutto tego podmiotu w roku kalendarzowym, za który są przyznawane rekompensaty.",
+     "akt": "DU/2019/1532",
+     "jednostka": "art. 7b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jako przychody netto ze sprzedaży i zrównane z nimi pomniejszone o koszty działalności operacyjnej po wyłączeniu kosztów amortyzacji, wynagrodzeń oraz ubezpieczeń społecznych i innych świadczeń na rzecz pracowników",
+     "akt": "DU/2019/1532",
+     "jednostka": "art. 7b ust. 4 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ait – intensywność pomocy wyrażoną jako ułamek 0,75;",
+     "akt": "DU/2019/1532",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "zwiększa się o kwotę obliczoną zgodnie z art. 7b.",
+     "akt": "DU/2019/1532",
+     "jednostka": "art. 7a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wzór zwiększenia rekompensaty w art. 7b ust. 1 nie ma dolnej ani górnej granicy",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut jest zasadny. Art. 13 pkt 3 nakazuje zwrot po zaprzestaniu produkcji, ale art. 14, który określa kwotę i odsetki, tego przypadku nie wymienia. Wymienia za to osobno podobny przypadek późniejszego naruszenia z art. 12a. Objęcie pkt 3 zwrotem „bezpodstawnie pobranych rekompensat” jest możliwe, lecz sporne, bo w dniu wypłaty podstawa istniała. Niejasny jest też zakres zwrotu. Literalnie zwraca się rekompensaty przyznane podmiotowi, ale obowiązek dotyczy produkcji „w instalacji”, a kwotę liczy się dla instalacji. Art. 15 każe tylko określić kwotę w decyzji. Ustawa o postępowaniu w sprawach dotyczących pomocy publicznej (art. 25) reguluje zwrot dopiero po decyzji Komisji. Przy zamknięciu jednej z kilku instalacji spór może dotyczyć milionów złotych i odsetek od dnia wypłaty.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "podmiotowi, który zaprzestał produkcji w instalacji, w okresie 2 lat następujących po roku kalendarzowym, w którym zostały mu przyznane rekompensaty",
+     "akt": "DU/2019/1532",
+     "jednostka": "art. 13 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "kwota rekompensat przyznanych podmiotowi, który nie wykonał obowiązku, o którym mowa w art. 12a ust. 1, bezpodstawnie pobranych rekompensat lub część rekompensat przekraczająca należną kwotę, wraz z odsetkami",
+     "akt": "DU/2019/1532",
+     "jednostka": "art. 14",
+     "zgodny": true
+    },
+    {
+     "tekst": "Amaxt – wysokość rekompensat dla instalacji;",
+     "akt": "DU/2019/1532",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Beneficjent pomocy jest zobowiązany do zwrotu kwoty stanowiącej równowartość udzielonej pomocy publicznej, co do której Komisja wydała decyzję o obowiązku zwrotu pomocy",
+     "akt": "DU/2004/1291",
+     "jednostka": "art. 25 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przy zwrocie z powodu zaprzestania produkcji (art. 13 pkt 3) nie wiadomo, czy należą się odsetki i jaka kwota podlega zwrotowi",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.683,
+ "proby": 1
+}

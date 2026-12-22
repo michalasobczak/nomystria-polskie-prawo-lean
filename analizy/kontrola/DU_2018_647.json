@@ -1,0 +1,175 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2018/647",
+ "tytul": "Ustawa z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy",
+ "raport": "analizy/DU_2018_647.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2018_647.md": "c75f92fad318894f1579382699111605ace728adb7d58d6d0436f0148e8c40a2",
+  "dane/ustawy/2018/2018-0647-o-centralnej-ewidencji-i-informacji-o-dzialalnosci-gospodarczej-i-punkcie-inform.md": "bed3038fb950f4985280b7543a2004cf2f5977ea795fe6b95357134a286ec74f",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2018_647.json": "f698e867ef22c2bc38f41d6eb9f5a4849f96154300c3638b687c6f7654057e5c"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka jest rzeczywista. Od 1.11.2028 r. minister może wykreślić przedsiębiorcę także na podstawie art. 32 ust. 4a, gdy zarządca sukcesyjny nie wykaże prawa do lokalu. Prawo właściciela do ukrycia adresu (ust. 5) obejmuje jednak tylko wykreślenie z ust. 4 i na wniosek oraz zmianę z ust. 2. Ust. 6a wymienia ust. 3 i art. 29 ust. 1. Wykreślenia z ust. 4a nie ma nigdzie. Zmianę po wezwaniu z ust. 2a obejmuje najwyżej uznaniowy ust. 6. Art. 43 ust. 1b dotyczy tylko e-maila, telefonu i podobnych danych. Wykreślenie nie usuwa danych (art. 33), więc cudzy adres może pozostać jawny do 10 lat (art. 49 ust. 2). Analogia do ust. 5 jest możliwa, ale sporna, bo ustawa wylicza tryby. Przypadki będą rzadkie, lecz przewidywalne, a poprawka jest prosta.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola przesądza o RODO, którego nie ma w dane/, i nie odróżnia wykreślenia z ust. 4a (brak podstawy) od zmiany po wezwaniu z ust. 2a (możliwy uznaniowy ust. 6).",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "po dokonaniu wykreślenia, o którym mowa w ust. 4, albo wykreślenia na wniosek, o którym mowa w art. 15 ust. 1 pkt 2, lub po dokonaniu zmiany, o której mowa w ust. 2, dane te nie są publikowane w CEIDG.",
+     "akt": "DU/2018/647",
+     "jednostka": "art. 32 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "po dokonaniu wykreślenia, o którym mowa w ust. 3 albo art. 29 ust. 1, dane te mogą być niepublikowane w CEIDG.",
+     "akt": "DU/2018/647",
+     "jednostka": "art. 32 ust. 6a",
+     "zgodny": true
+    },
+    {
+     "tekst": "wpisie na rzecz przedsiębiorstwa w spadku lub nie dokona zmiany wpisu",
+     "akt": "DU/2018/647",
+     "jednostka": "art. 32 ust. 4a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wykreślenie przedsiębiorcy z CEIDG nie oznacza usunięcia danych z CEIDG.",
+     "akt": "DU/2018/647",
+     "jednostka": "art. 33",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Właściciel nieruchomości nie może żądać niepublikowania adresu po wykreśleniu przedsiębiorcy w trybie art. 32 ust. 4a (przedsiębiorstwo w spadku)",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest redakcyjna. W art. 5 ust. 2 rzeczywiście brakuje informacji o złożeniu wniosku o przedłużenie zarządu, a art. 23 ust. 3 odsyła tylko do pkt 21 lit. b i c oraz pkt 22–24. Obowiązek sądu jest mimo to jasny: art. 23 ust. 3 pkt 2a wskazuje zdarzenie i termin, a art. 30 ust. 5 wprost wiąże z tym zgłoszeniem wstrzymanie wykreślenia. Odczytanie, że zgłoszenie „nie ma przedmiotu”, czyniłoby oba przepisy zbędnymi, więc wykreślenie w toku sprawy sądowej jest scenariuszem teoretycznym. Zostaje to, że wpis nie pokaże przyczyny trwania zarządu po dwóch latach. Nikt nie traci przez to prawa: wpis pozostaje, a zarząd trwa do prawomocnego rozstrzygnięcia (art. 60 ust. 3 ustawy o zarządzie sukcesyjnym). Wystarczy uzupełnić art. 5 ust. 2 przy okazji.",
+   "uwaga_do_kontroli": "Kontrola przyjęła wagę średnią i brak przedmiotu zgłoszenia, choć art. 30 ust. 5 wprost nadaje zgłoszeniu z pkt 2a treść i skutek, a brak pozycji w art. 5 ust. 2 nie powoduje wymiernej straty.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "złożenia wniosku o przedłużenie zarządu sukcesyjnego;",
+     "akt": "DU/2018/647",
+     "jednostka": "art. 23 ust. 3 pkt 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie 7 dni od dnia, w którym upłynął ten okres, chyba że dokonano zgłoszenia, o którym mowa w art. 23 ust. 3 pkt 2a lub 3.",
+     "akt": "DU/2018/647",
+     "jednostka": "art. 30 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "zarząd sukcesyjny wygasa z dniem uprawomocnienia się postanowienia oddalającego wniosek o przedłużenie zarządu sukcesyjnego",
+     "akt": "DU/2018/1629",
+     "jednostka": "art. 60 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Sąd ma zgłosić do CEIDG złożenie wniosku o przedłużenie zarządu sukcesyjnego, ale ustawa nie przewiduje takiej informacji",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Błąd w odesłaniu jest prawdziwy, ale bez realnego skutku. Art. 15 ust. 3 i nowy ust. 8 odsyłają do art. 10 ust. 2 pkt 5, który uznaje za niepoprawny wniosek dotyczący osoby już wpisanej. Wniosek o wykreślenie i wniosek zarządcy sukcesyjnego zawsze dotyczą osoby wpisanej. W art. 14 ust. 2, art. 15 ust. 2 i art. 20 ust. 1 pkt 5 pominięto. Przepisy każą jednak stosować odesłanie „odpowiednio”, co pozwala pominąć przesłankę sprzeczną z istotą wniosku. Dosłowne odczytanie uniemożliwiałoby wykonanie obowiązku z art. 15 ust. 1 pkt 2, więc nikt rozsądny go nie obroni. Znalezisko samo podaje, że wada istnieje już dziś, i nie wskazuje żadnego zablokowanego wykreślenia. Do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dotyczący osoby już wpisanej do CEIDG",
+     "akt": "DU/2018/647",
+     "jednostka": "art. 10 ust. 2 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wniosku o wykreślenie przedsiębiorcy z CEIDG stosuje się odpowiednio przepisy art. 8 ust. 1a i 6, art. 10 ust. 1, ust. 2 pkt 1, 2, 5, 7 i 8, ust. 3–5 i 7, art. 12 i art. 13.",
+     "akt": "DU/2018/647",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wykreślenie przedsiębiorcy z CEIDG – w przypadku zaprzestania wykonywania działalności gospodarczej",
+     "akt": "DU/2018/647",
+     "jednostka": "art. 15 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przesłanka „wniosek dotyczący osoby już wpisanej do CEIDG” stosowana do wniosków, które z natury dotyczą osoby wpisanej",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2018/647 art. 22 ust. 1 i art. 35 ust. 1 (przekazywanie informacji o wykreśleniu, w miejsce art. 31)",
+   "uzasadnienie": "Usterka jest prawdziwa, ale porządkowa. Zakresy „ust. 1–5” w art. 30 ust. 6 i art. 31 oraz „art. 32 ust. 1–4” w art. 29 ust. 3 nie obejmują jednostek 5a, 5b i 4a, które wejdą w życie 1.11.2028 r. Przepływ danych na tym nie ucierpi, bo informację o wykreśleniu przekazuje się także na podstawie art. 22 ust. 1 i art. 35 ust. 1. Spór o stosowanie KPA jest mało prawdopodobny. Gdy ustawa chce decyzji, mówi to wprost (art. 29 ust. 1, art. 32 ust. 3–4a), a ust. 5a i 5b przewidują wykreślenie, które „następuje niezwłocznie”, bez miejsca na ocenę organu. Postępowanie z art. 32 ust. 4a zaczyna się od ustaleń z ust. 2a, które mieszczą się w zakresie art. 29 ust. 3. Zakresy warto poprawić przy okazji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do czynności, o których mowa w ust. 1–5, nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.",
+     "akt": "DU/2018/647",
+     "jednostka": "art. 30 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku dokonania przez sąd zgłoszenia, o którym mowa w art. 23 ust. 3 pkt 3, wykreślenie przedsiębiorcy z CEIDG następuje niezwłocznie po upływie okresu określonego przez sąd",
+     "akt": "DU/2018/647",
+     "jednostka": "art. 30 ust. 5a",
+     "zgodny": true
+    },
+    {
+     "tekst": "informacji o wykreśleniu przedsiębiorcy z CEIDG oraz o sprostowaniu wpisu w CEIDG przedsiębiorcy, którego wpis dotyczy, właściwemu naczelnikowi urzędu skarbowego, do Głównego Urzędu Statystycznego",
+     "akt": "DU/2018/647",
+     "jednostka": "art. 35 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przedsiębiorca podlega wykreśleniu z CEIDG z urzędu, w drodze decyzji administracyjnej ministra właściwego do spraw gospodarki",
+     "akt": "DU/2018/647",
+     "jednostka": "art. 29 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zakresy odesłań nie obejmują jednostek dodanych od 1.11.2028 r. (art. 30 ust. 6, art. 31, art. 29 ust. 3)",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.971,
+ "proby": 1
+}

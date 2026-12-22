@@ -1,0 +1,181 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2019/1214",
+ "tytul": "Ustawa z dnia 13 czerwca 2019 r. o wykonywaniu działalności gospodarczej w zakresie wytwarzania i obrotu materiałami wybuchowymi, bronią, amunicją oraz wyrobami i technologią o przeznaczeniu wojskowym lub policyjnym",
+ "raport": "analizy/DU_2019_1214.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2019_1214.md": "beb8734be12dddd213dd05676cf3fd1fe13a3f654764bc9ad6e005ec3a3661e6",
+  "dane/ustawy/2019/2019-1214-o-wykonywaniu-dzialalnosci-gospodarczej-w-zakresie-wytwarzania-i-obrotu-material.md": "8af2a86141c1199a010033adac8e15eb21d11deb92aa53209fef40fe150ff52b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2019_1214.json": "73655cecd45b4c81a8ba2fec3dc18463c0e6a1bff267ab245122837ef5fc9cb7"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "ustawa o obronie Ojczyzny (DU/2022/655), art. 46 ust. 1, 2 i 4 oraz art. 821 ust. 3",
+   "uzasadnienie": "Odesłanie jest martwe, ale skutek jest znikomy. Art. 130 ust. 4 odsyła do art. 11a ustawy uchylonej przez art. 823 pkt 9 ustawy o obronie Ojczyzny. Ta sama instytucja, pod tą samą nazwą, działa dziś na podstawie art. 46 tej ustawy. Ciągłość potwierdza art. 821 ust. 3: rozporządzenie z art. 11a ust. 5 zastępuje rozporządzenie z art. 46 ust. 6. Obowiązek zwrotu wynika z samego art. 130 ust. 4, a odesłanie tylko objaśnia pojęcie. Usługi są ponadto świadczone na podstawie umowy, co do zasady za pełną odpłatnością (art. 46 ust. 4), więc wojsko ma też tytuł umowny. Zarzut przedsiębiorcy, że nic nie musi zwracać, nie ma realnych szans. Odesłanie warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi martwe odesłanie i zawyżoną wagę, ale pomija art. 821 ust. 3 ustawy o obronie Ojczyzny, który łączy dawny art. 11a z art. 46, i mimo to uznaje wadę za istotną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "z tytułu specjalistycznych usług wojskowych w rozumieniu art. 11a ustawy z dnia 25 maja 2001 r. o przebudowie i modernizacji technicznej oraz finansowaniu Sił Zbrojnych Rzeczypospolitej Polskiej",
+     "akt": "DU/2019/1214",
+     "jednostka": "art. 130 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Specjalistyczne usługi wojskowe są świadczone na podstawie umowy za pełną odpłatnością obejmującą koszty bezpośrednie i pośrednie.",
+     "akt": "DU/2022/655",
+     "jednostka": "art. 46 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dotychczasowe przepisy wykonawcze wydane na podstawie art. 11a ust. 5 oraz art. 12a ust. 3 ustawy uchylanej w art. 823 pkt 9 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych odpowiednio na podstawie art. 46 ust. 6 i art. 48 ust. 4 niniejszej ustawy",
+     "akt": "DU/2022/655",
+     "jednostka": "art. 821 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek zwrotu kosztów oczyszczania terenu odsyła do przepisu ustawy, która utraciła moc",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2019/1214, art. 25 zdanie pierwsze (zabezpieczenie ewidencji w decyzji o cofnięciu) oraz art. 47 ust. 4 i art. 59 ust. 4 (ewidencja broni strzeleckiej w SRB)",
+   "uzasadnienie": "Terminy są niespójne, ale każdy da się ustalić i nikt nie traci prawa. Art. 37 ust. 1 pkt 3 liczy termin od uprawomocnienia, więc przy skardze do sądu ewidencje trafią do organu późno. Organ może jednak już w decyzji o cofnięciu określić sposób zabezpieczenia ewidencji (art. 25), a broń strzelecką co do zasady ewidencjonuje się także w SRB (art. 47 ust. 4, art. 59 ust. 4). Pozostawienie ksiąg przedsiębiorcy do końca sporu może być celowe. Zarzut do art. 47f ust. 7 jest słaby: przepis mówi o decyzji ostatecznej, więc po ponownym rozpatrzeniu sprawy termin biegnie od jej doręczenia. Gdy strona nie złoży wniosku, wątpliwość dotyczy tylko około dwóch tygodni. Terminy warto ujednolicić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola poprawnie opisuje trzy początki terminów, ale pomija możliwość zabezpieczenia ewidencji w decyzji z art. 25 oraz ewidencję w SRB, przez co zawyża skutek.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "organowi koncesyjnemu w terminie 3 miesięcy od dnia uprawomocnienia się tej decyzji.",
+     "akt": "DU/2019/1214",
+     "jednostka": "art. 37 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "oraz sposób zabezpieczenia dokumentacji, w tym ewidencji, o których mowa w art. 47 ust. 1 i art. 59 ust. 1",
+     "akt": "DU/2019/1214",
+     "jednostka": "art. 25",
+     "zgodny": true
+    },
+    {
+     "tekst": "podlegają ewidencjonowaniu w SRB na zasadach określonych w przepisach działu IV.",
+     "akt": "DU/2019/1214",
+     "jednostka": "art. 59 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie 30 dni od dnia otrzymania tej decyzji.",
+     "akt": "DU/2019/1214",
+     "jednostka": "art. 47f ust. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Terminy przekazania ewidencji po cofnięciu koncesji liczy się od trzech różnych zdarzeń, w tym od uprawomocnienia decyzji",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2019/1214, art. 27 ust. 1 pkt 1 i 2; KPA (DU/1960/168), art. 9",
+   "uzasadnienie": "Art. 21 ust. 3 jest niezręczny, ale nie zmienia obowiązków przedsiębiorcy. Łączy w jednym zdaniu podjęcie działalności w 6 miesięcy i zawiadomienie o tym, a pomija termin 14 dni. Da się go jednak czytać tak, że 6 miesięcy dotyczy podjęcia działalności, zgodnie z art. 27 ust. 1 pkt 1. Rygor cofnięcia też istnieje dla obu obowiązków, tyle że raz obligatoryjny (art. 24 ust. 1 pkt 3), a raz fakultatywny (art. 24 ust. 3 pkt 3). Nic nie zabrania organowi dopisać w pouczeniu terminu 14 dni, a art. 9 KPA wymaga pełnej informacji. Cofnięcie za samo spóźnione zawiadomienie jest fakultatywne, więc organ może uwzględnić mylące pouczenie. Poprawka redakcyjna przy okazji.",
+   "uwaga_do_kontroli": "Kontrola uznaje usterkę za istotną, choć sama przyjmuje niską wagę, i nie rozważa odczytania, w którym 6 miesięcy odnosi się do podjęcia działalności.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W koncesji zamieszcza się pouczenie o obowiązku powiadomienia organu koncesyjnego o podjęciu działalności gospodarczej określonej w koncesji w terminie 6 miesięcy od daty rozpoczęcia działalności wpisanej do koncesji, pod rygorem jej cofnięcia",
+     "akt": "DU/2019/1214",
+     "jednostka": "art. 21 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie 14 dni od dnia podjęcia albo zaprzestania wykonywania tej działalności;",
+     "akt": "DU/2019/1214",
+     "jednostka": "art. 27 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organy czuwają nad tym, aby strony i inne osoby uczestniczące w postępowaniu nie poniosły szkody z powodu nieznajomości prawa, i w tym celu udzielają im niezbędnych wyjaśnień i wskazówek.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 9",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Pouczenie zamieszczane w koncesji błędnie opisuje obowiązek i sankcję z art. 27 ust. 1 pkt 1 i 2",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "ustawa o broni i amunicji (DU/1999/549), art. 22 ust. 1 i 3; ustawa o postępowaniu egzekucyjnym w administracji (DU/1966/151), art. 3 § 1 i art. 119 § 1",
+   "uzasadnienie": "Luka jest realna, zwłaszcza dla materiałów wybuchowych i wyrobów wojskowych. Art. 37 ust. 1 pkt 2 każe zbyć towar bez terminu, a art. 25 pozwala organowi termin określić, lecz go nie nakazuje. Ustawa milczy, co zrobić z towarem niezbytym, choć krąg nabywców jest zamknięty (art. 61). Zarzut jest częściowo przesadzony. Organ ma narzędzie: obowiązek z ustawy można egzekwować, np. grzywną w celu przymuszenia. Broń i amunicję można próbować złożyć do depozytu Policji na podstawie art. 22 ust. 3 ustawy o broni i amunicji. Grzywna nie pomoże jednak, gdy brak nabywcy, a depozyt nie obejmuje materiałów wybuchowych, wyrobów ani technologii. Niebezpieczny towar może więc zalegać u podmiotu bez koncesji. Potrzebny jest termin domyślny i tryb przejęcia lub zniszczenia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola zbyt łatwo wyklucza art. 22 ustawy o broni i amunicji, który mówi ogólnie o utracie uprawnienia do posiadania broni, a nie o utracie pozwolenia, i nie koryguje tezy o braku narzędzia administracyjnego.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zbyć materiały wybuchowe, broń, amunicję, wyroby oraz technologię o przeznaczeniu wojskowym lub policyjnym;",
+     "akt": "DU/2019/1214",
+     "jednostka": "art. 37 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organ koncesyjny w decyzji o cofnięciu koncesji może określić obowiązki przedsiębiorcy w zakresie terminów zbycia",
+     "akt": "DU/2019/1214",
+     "jednostka": "art. 25",
+     "zgodny": true
+    },
+    {
+     "tekst": "sprzedaje się wyłącznie podmiotom, o których mowa w ust. 2–10.",
+     "akt": "DU/2019/1214",
+     "jednostka": "art. 61 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli broń nie zostanie zbyta w terminie 30 dni, należy ją złożyć wraz z amunicją do depozytu właściwego organu Policji.",
+     "akt": "DU/1999/549",
+     "jednostka": "art. 22 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Grzywnę w celu przymuszenia nakłada się, gdy egzekucja dotyczy spełnienia przez zobowiązanego obowiązku znoszenia lub zaniechania albo obowiązku wykonania czynności",
+     "akt": "DU/1966/151",
+     "jednostka": "art. 119 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek zbycia towarów po cofnięciu koncesji nie ma terminu ustawowego ani trybu postępowania z towarem niezbytym",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.2,
+ "koszt_usd": 0.944,
+ "proby": 1
+}

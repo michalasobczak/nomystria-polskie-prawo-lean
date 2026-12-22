@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 296. Ocenione problemy: 1280.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1260.
+- Ustawy z wynikiem: 306. Ocenione problemy: 1318.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1297.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 735 | 57% |
-| drobna | 499 | 39% |
+| rozpatrzyć | 759 | 58% |
+| drobna | 513 | 39% |
 | sprawdzić poza korpusem | 18 | 1% |
 | odrzucić | 28 | 2% |
 
@@ -16,17 +16,17 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 242 | 1067 | 587 (55%) | 446 (42%) | 12 (1%) | 22 (2%) |
+| Claude Opus 5.6 | 250 | 1097 | 605 (55%) | 458 (42%) | 12 (1%) | 22 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 37 | 145 | 105 (72%) | 38 (26%) | 2 (1%) | 0 (0%) |
+| Mistral Large 4 | 39 | 153 | 111 (73%) | 40 (26%) | 2 (1%) | 0 (0%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 734 |
-| mala waga | 396 |
-| rozwiazuje wykladnia | 107 |
+| realny skutek | 758 |
+| mala waga | 407 |
+| rozwiazuje wykladnia | 110 |
 | zalezy od innego aktu | 18 |
 | pokryte innym przepisem | 11 |
 | bledne odczytanie | 5 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 595 |
-| trafna | 480 |
-| nietrafna | 205 |
+| powierzchowna | 616 |
+| trafna | 495 |
+| nietrafna | 207 |
 
-## Problemy do rozpatrzenia (735)
+## Problemy do rozpatrzenia (759)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -183,8 +183,28 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2019/1820](DU_2019_1820.md) Z1 | Wpisu dokonanego na podstawie postanowienia Komisji nie da się usunąć z Rejestru, gdy upadła jego podstawa |
 | średnia | [DU/2019/1820](DU_2019_1820.md) Z2 | Wakat na funkcji przewodniczącego Komisji blokuje wydawanie postanowień i uchwał |
 | średnia | [DU/2019/1820](DU_2019_1820.md) Z3 | Brak terminów zapewniających ukonstytuowanie Komisji kolejnej kadencji |
+| średnia | [DU/2019/1696](DU_2019_1696.md) Z1 | Kontrola rzetelności podmiotu certyfikującego nie ma żadnego skutku prawnego |
+| średnia | [DU/2019/1696](DU_2019_1696.md) Z3 | Odmowa wydania certyfikatu, od której przysługuje skarga do sądu administracyjnego, nie musi być uzasadniona |
+| średnia | [DU/2019/1680](DU_2019_1680.md) Z1 | Sprawozdanie o marnowanej żywności trafia do innego funduszu niż opłata |
+| średnia | [DU/2019/1680](DU_2019_1680.md) Z2 | Niejasne, czy limit 20% z art. 4 ust. 3 ogranicza pomniejszenie opłaty o koszty kampanii |
+| średnia | [DU/2019/1680](DU_2019_1680.md) Z3 | Zwolnienie „od wniesienia opłaty za okres do wydania decyzji” nie pasuje do opłaty rocznej należnej podmiotowi trzeciemu |
+| średnia | [DU/2019/1532](DU_2019_1532.md) Z1 | Nie da się wymierzyć kary wnioskodawcy, który odmawia wglądu do ksiąg albo przedstawienia dokumentów |
+| średnia | [DU/2019/1532](DU_2019_1532.md) Z2 | Wzór zwiększenia rekompensaty w art. 7b ust. 1 nie ma dolnej ani górnej granicy |
+| średnia | [DU/2019/1532](DU_2019_1532.md) Z3 | Przy zwrocie z powodu zaprzestania produkcji (art. 13 pkt 3) nie wiadomo, czy należą się odsetki i jaka kwota podlega zwrotowi |
+| średnia | [DU/2019/1214](DU_2019_1214.md) Z4 | Obowiązek zbycia towarów po cofnięciu koncesji nie ma terminu ustawowego ani trybu postępowania z towarem niezbytym |
+| średnia | [DU/2019/447](DU_2019_447.md) Z2 | Ustawa nie zapewnia ciągłości kierowania Agencją po upływie kadencji, odwołaniu lub śmierci Prezesa albo po nieudanym naborze |
+| średnia | [DU/2019/447](DU_2019_447.md) Z3 | Tryb protestu nie kończy się obowiązkowym rozstrzygnięciem doręczonym wnioskodawcy |
+| średnia | [DU/2019/50](DU_2019_50.md) Z1 | Obowiązek przyznania co najmniej 10% wsparcia na animację koliduje z zasadą rozpatrywania wniosków według kolejności i nie ma reguły na brak wniosków |
+| średnia | [DU/2019/50](DU_2019_50.md) Z2 | Dwie różne podstawy obliczania wymaganego udokumentowanego finansowania 75% |
+| średnia | [DU/2019/50](DU_2019_50.md) Z5 | Odmowa przyznania wsparcia i odmowa wydania certyfikatu nie mają określonej formy, uzasadnienia ani trybu weryfikacji |
+| średnia | [DU/2018/2215](DU_2018_2215.md) Z1 | Usunięcie towarzystwa z ewidencji PPK na jego wniosek nie uruchamia przejęcia funduszy zdefiniowanej daty |
+| średnia | [DU/2018/2215](DU_2018_2215.md) Z2 | Ustawa uzależnia zaległą dopłatę roczną od przedawnienia, nie określając terminu przedawnienia |
+| średnia | [DU/2018/2215](DU_2018_2215.md) Z3 | Zwolnienie z odpowiedzialności w art. 85 ust. 5 dosłownie obejmuje własne obowiązki instytucji finansowej |
 | średnia | [DU/2018/2212](DU_2018_2212.md) Z1 | Związek kół gospodyń wiejskich nie ma podstawy do wykreślenia z rejestru ani przepisów o likwidatorach i trybie sądowym |
 | średnia | [DU/2018/2212](DU_2018_2212.md) Z2 | Nie wiadomo, kiedy koło po nieudanej zmianie statutu przechodzi z mocy prawa w stan likwidacji |
+| średnia | [DU/2018/1716](DU_2018_1716.md) Z1 | Decyzja o braku obowiązku wnoszenia opłaty trafia do sądu, ale nie wywołuje wykreślenia roszczenia z urzędu |
+| średnia | [DU/2018/1716](DU_2018_1716.md) Z2 | Najwyższa bonifikata (60 %) jest niedostępna przy przekształceniu z art. 13, bo obowiązek wnoszenia opłaty powstaje dopiero w następnym roku |
+| średnia | [DU/2018/1716](DU_2018_1716.md) Z3 | Fikcja doręczenia informacji o waloryzacji opłaty na adres dawnego użytkownika wieczystego, choć opłatę płaci obecny właściciel |
 | średnia | [DU/2018/1668](DU_2018_1668.md) Z1 | Brak skutku upływu ważności wpisu uczelni niepublicznej do ewidencji i odmowy jego przedłużenia |
 | średnia | [DU/2018/1668](DU_2018_1668.md) Z2 | Odesłanie w art. 312 ust. 4 do ust. 5 zamiast do ust. 3 – niejasny zakres obowiązku wstrzymania postępowania o nadanie tytułu zawodowego |
 | średnia | [DU/2018/1668](DU_2018_1668.md) Z3 | Błędne odesłanie w art. 45 ust. 4 pkt 4 – brak podmiotu prowadzącego wszczęte postępowania o nadanie stopnia w likwidowanej uczelni niepublicznej |
@@ -205,6 +225,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2018/649](DU_2018_649.md) Z3 | Wygaśnięcie wpisu przedstawicielstwa nie prowadzi do jego wykreślenia, a terminy jawności i usunięcia danych biegną tylko od wykreślenia |
 | średnia | [DU/2018/649](DU_2018_649.md) Z4 | Po decyzji o zakazie działalności oddziału ustawa nie zapewnia zakończenia jego bytu, gdy przedsiębiorca nie wszczyna likwidacji albo przestał istnieć |
 | średnia | [DU/2018/648](DU_2018_648.md) Z1 | Brak osoby wykonującej kompetencje Rzecznika w okresie wakatu |
+| średnia | [DU/2018/647](DU_2018_647.md) Z1 | Właściciel nieruchomości nie może żądać niepublikowania adresu po wykreśleniu przedsiębiorcy w trybie art. 32 ust. 4a (przedsiębiorstwo w spadku) |
+| średnia | [DU/2018/538](DU_2018_538.md) Z1 | Ustawa nie wskazuje organu, który powołuje członków Rady Instytutu kolejnych kadencji, ani początku jej kadencji |
+| średnia | [DU/2018/538](DU_2018_538.md) Z2 | Przepisy o pełnieniu obowiązków Dyrektora nie obejmują upływu kadencji ani braku zastępcy i obowiązują najdłużej 6 miesięcy |
+| średnia | [DU/2018/538](DU_2018_538.md) Z3 | Nikt nie może zwołać posiedzenia Rady Instytutu, gdy w trakcie kadencji zabraknie przewodniczącego albo gdy przewodniczący nie zwołuje posiedzenia |
 | średnia | [DU/2018/305](DU_2018_305.md) Z1 | Limit dwóch niedziel przed Wigilią nie ma adresata ani sankcji |
 | średnia | [DU/2018/305](DU_2018_305.md) Z2 | Zakaz nieodpłatnego powierzania pracy (art. 4) nie ma sankcji |
 | średnia | [DU/2018/305](DU_2018_305.md) Z3 | Test „40 % przychodu ze sprzedaży detalicznej” nie działa dla placówek pocztowych |
