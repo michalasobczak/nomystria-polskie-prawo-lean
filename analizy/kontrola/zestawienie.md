@@ -2,34 +2,34 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 520. Ocenione problemy: 2013.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1944.
+- Ustawy z wynikiem: 530. Ocenione problemy: 2047.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1977.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1129 | 56% |
-| drobna | 806 | 40% |
+| rozpatrzyć | 1146 | 56% |
+| drobna | 821 | 40% |
 | sprawdzić poza korpusem | 31 | 2% |
-| odrzucić | 47 | 2% |
+| odrzucić | 49 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 324 | 1344 | 700 (52%) | 596 (44%) | 16 (1%) | 32 (2%) |
+| Claude Opus 5.6 | 329 | 1363 | 708 (52%) | 606 (44%) | 16 (1%) | 33 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 179 | 601 | 386 (64%) | 195 (32%) | 11 (2%) | 9 (1%) |
+| Mistral Large 4 | 184 | 616 | 395 (64%) | 200 (32%) | 11 (2%) | 10 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1128 |
-| mala waga | 668 |
+| realny skutek | 1145 |
+| mala waga | 683 |
 | rozwiazuje wykladnia | 145 |
 | zalezy od innego aktu | 31 |
-| pokryte innym przepisem | 21 |
-| bledne odczytanie | 8 |
+| pokryte innym przepisem | 22 |
+| bledne odczytanie | 9 |
 | przepis wygasly | 7 |
 | celowy wybor ustawodawcy | 4 |
 | blad konwersji | 1 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 984 |
-| powierzchowna | 778 |
-| nietrafna | 251 |
+| trafna | 1004 |
+| powierzchowna | 788 |
+| nietrafna | 255 |
 
-## Problemy do rozpatrzenia (1129)
+## Problemy do rozpatrzenia (1146)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -428,6 +428,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2016/64](DU_2016_64.md) Z5 | Oświadczenie składane pod rygorem odpowiedzialności karnej dotyczy innego wniosku niż wniosek o wpis na listę |
 | średnia | [DU/2016/64](DU_2016_64.md) Z6 | Kwartalna opłata instytucji certyfikującej bez terminu płatności i bez wskazania organu |
 | średnia | [DU/2015/1925](DU_2015_1925.md) Z2 | Zwrot „nienależnego wsparcia” obejmuje całą przyznaną kwotę, choć nienależna jest tylko część wypłacona po zdarzeniu |
+| średnia | [DU/2015/1916](DU_2015_1916.md) Z1 | Dodatkowa opłata nie ma ustalonej wysokości, gdy podmiot skoryguje informację po kontroli celno-skarbowej |
+| średnia | [DU/2015/1916](DU_2015_1916.md) Z2 | Ustawa nie określa formy przyznania i odmowy dofinansowania szkolenia specjalizacyjnego ani zasad rozliczenia |
 | średnia | [DU/2015/1844](DU_2015_1844.md) Z1 | Brak podstawy do zablokowania aktywów i ustanowienia zarządu majątkiem krajowego zakładu reasekuracji po cofnięciu mu zezwolenia |
 | średnia | [DU/2015/1844](DU_2015_1844.md) Z2 | Obowiązek powiadomienia i ogłoszenia, obwarowany sankcją karną, odsyła do przepisów, które nie opisują „okoliczności” |
 | średnia | [DU/2015/1844](DU_2015_1844.md) Z3 | Sprzeciw kuratora może przyjść po wykonaniu uchwały, a kurator nie musi się o niej dowiedzieć |
@@ -441,6 +443,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2015/1513](DU_2015_1513.md) Z4 | Upoważnienie w art. 64 ust. 2 zawiera wytyczne dotyczące innego instrumentu i pokrywa się z art. 63 |
 | średnia | [DU/2015/1485](DU_2015_1485.md) Z2 | Brak trybu zaskarżenia decyzji o rozwiązaniu zgromadzenia spontanicznego |
 | średnia | [DU/2015/1485](DU_2015_1485.md) Z3 | Organ gminy nie otrzymuje zawiadomienia o zgromadzeniu w trybie uproszczonym, a ma wobec niego obowiązki |
+| średnia | [DU/2015/1358](DU_2015_1358.md) Z2 | Nieokreślone odsetki od niezrefundowanej dotacji w art. 21 ust. 6 |
 | średnia | [DU/2015/1348](DU_2015_1348.md) Z1 | Brak zastępstwa Rzecznika w razie wakatu lub niemożności pełnienia funkcji |
 | średnia | [DU/2015/1348](DU_2015_1348.md) Z2 | Fikcja uznania reklamacji (art. 8) zależy od przedłużenia terminu, dla którego ustawa nie określa terminu ani sposobu zachowania |
 | średnia | [DU/2015/1272](DU_2015_1272.md) Z1 | Dwie przeciwstawne reguły kolizyjne między reżimem art. 5–12 a reżimem art. 12a–12k |
@@ -448,8 +451,17 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2015/1272](DU_2015_1272.md) Z3 | Naruszenie obowiązku wstrzymania się nie ma określonego skutku |
 | średnia | [DU/2015/1272](DU_2015_1272.md) Z4 | Brak określonego skutku upływu terminu na zgłoszenie sprzeciwu i brak rozstrzygnięcia „braku sprzeciwu” po pełnym postępowaniu |
 | średnia | [DU/2015/1272](DU_2015_1272.md) Z5 | Znamię „danych udostępnianych na podstawie ustawy” w przepisach karnych nie ma odpowiednika w ustawie |
+| średnia | [DU/2015/1265](DU_2015_1265.md) Z1 | Nie wiadomo, kto jest organem wyższego stopnia wobec starosty i kto wymierza mu karę w sprawach z art. 28c ust. 2 |
+| średnia | [DU/2015/1265](DU_2015_1265.md) Z2 | Odesłanie art. 28c ust. 1 do art. 15–17 nie obejmuje decyzji, które rzeczywiście wydaje się dla strategicznych inwestycji dystrybucyjnych |
+| średnia | [DU/2015/1255](DU_2015_1255.md) Z2 | Starosta sprawdza warunek „standardów obsługi i wewnętrznego systemu kontroli jakości”, ale ustawa nie wiąże z jego niespełnieniem żadnego skutku |
+| średnia | [DU/2015/1255](DU_2015_1255.md) Z3 | Reguła zaokrąglania z art. 11 ust. 1 przy nieparzystej liczbie punktów daje sumę większą od liczby punktów i nie mówi, która grupa wykonawców otrzymuje zaokrągloną połowę |
 | średnia | [DU/2015/1240](DU_2015_1240.md) Z2 | Utrata reprezentatywności przez organizację nie wywołuje skutku dla członkostwa jej przedstawicieli w Radzie i w WRDS |
+| średnia | [DU/2015/1223](DU_2015_1223.md) Z1 | Niespójny mechanizm rozliczenia emisji po decyzji szacunkowej z art. 88: odesłania do nieistniejącej decyzji, za wąski art. 92 ust. 5 i przedwczesna aktualizacja wykazu nierozliczonych |
+| średnia | [DU/2015/1223](DU_2015_1223.md) Z2 | Brak konsekwencji niewykonania obowiązku kompensacji przez operatora CORSIA i niezłożenia raportu o anulowaniu jednostek |
+| średnia | [DU/2015/1087](DU_2015_1087.md) Z1 | Zarodki przechodzą do dawstwa z mocy ustawy, ale nie można ich przenieść bez zgody dawców, której nie da się uzyskać |
+| średnia | [DU/2015/1087](DU_2015_1087.md) Z2 | Nie wiadomo, kogo dotyczy administracyjna kara pieniężna z art. 90 ani jakiego obowiązku |
 | średnia | [DU/2015/478](DU_2015_478.md) Z3 | Kara pieniężna za niedokonanie rozliczenia prosumenta (art. 168 pkt 6a) nie ma określonej wysokości |
+| średnia | [DU/2015/397](DU_2015_397.md) Z2 | Brak trybu wezwania znalazcy nieznanego lub nieosiągalnego, przez co nie wiadomo, kiedy powiat staje się właścicielem rzeczy |
 | średnia | [DU/2015/378](DU_2015_378.md) Z1 | Pozostawienie sprzeciwu bez rozpatrzenia nie podlega kontroli sądowej i nie poprzedza go wezwanie do uzupełnienia |
 | średnia | [DU/2015/378](DU_2015_378.md) Z2 | Wstrzymanie zawierania umów (art. 22l ust. 2) nie ma zdarzenia końcowego w większości możliwych wyników protestu |
 | średnia | [DU/2015/378](DU_2015_378.md) Z3 | Brak trybu na wypadek, gdy LGD nie zweryfikuje protestu ani nie przekaże go zarządowi województwa |
@@ -496,6 +508,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2013/1289](DU_2013_1289.md) Z2 | Brak terminu i reguły oprocentowania przy zwrocie należności z art. 2 pkt 4–6, mimo że art. 80 i 81 odsyłają do art. 82 |
 | średnia | [DU/2013/888](DU_2013_888.md) Z1 | Brak kary za niewystawienie lub nierzetelne wystawienie DPR/EDPR dla odpadów z systemu kaucyjnego i za niezłożenie wniosku w imieniu podmiotu reprezentującego |
 | średnia | [DU/2013/888](DU_2013_888.md) Z2 | Załącznik nr 2 ust. 7 przewiduje potrójną stawkę opłaty, której art. 40h ust. 2b i art. 34 ust. 2d nie przewidują |
+| średnia | [DU/2013/628](DU_2013_628.md) Z1 | Straż Marszałkowska ma uzyskać dopuszczenie w trybie ustawy, która jej nie dotyczy |
+| średnia | [DU/2013/628](DU_2013_628.md) Z3 | Notatka dowódcy pododdziału zwartego trafia do niego samego, gdy to on wydał zgodę |
 | średnia | [DU/2013/403](DU_2013_403.md) Z1 | Wierzyciel z umowy bez terminu zapłaty nie ma rekompensaty za koszty odzyskiwania należności |
 | średnia | [DU/2013/403](DU_2013_403.md) Z2 | Prawo odstąpienia od umowy z art. 7 ust. 3a może nie przysługiwać MŚP wobec dużego dłużnika |
 | średnia | [DU/2013/21](DU_2013_21.md) Z1 | Po wygaśnięciu, uchyleniu lub stwierdzeniu nieważności zezwolenia obowiązek usunięcia odpadów nie ma terminu ani organu, który by go skonkretyzował |
@@ -511,6 +525,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2012/1068](DU_2012_1068.md) Z2 | Obowiązek zawiadomienia Komisji i zabezpieczenia dowodów przez armatora, kapitana i zarządzającego portem jest bez sankcji, a świadek ponosi karę |
 | średnia | [DU/2012/1068](DU_2012_1068.md) Z3 | Nie wiadomo, kto zwalnia członka Komisji i eksperta z tajemnicy, przez co da się obejść ochronę z art. 32 |
 | średnia | [DU/2012/1068](DU_2012_1068.md) Z4 | Pobieranie krwi i innych próbek od załogi bez ustawowych warunków, a „sposób” korzystania z uprawnień w akcie wewnętrznym |
+| średnia | [DU/2012/855](DU_2012_855.md) Z1 | Zarządca komisaryczny ustanowiony z powodu naruszeń prawa (art. 73a ust. 1) nie ma określonych skutków ustanowienia, a rada nadzorcza nie ma prawa do skargi |
+| średnia | [DU/2012/855](DU_2012_855.md) Z2 | Bezczynność Kasy Krajowej blokuje przejęcie kasy w trybie art. 74c |
 | średnia | [DU/2012/362](DU_2012_362.md) Z1 | Art. 10a ust. 4 nie pasuje do opodatkowania spółek komandytowych i jawnych podatkiem CIT |
 | średnia | [DU/2012/362](DU_2012_362.md) Z2 | Gaz ziemny i ropa naftowa wydobyte, ale niewprowadzone do sieci ani niezaładowane nie mają momentu powstania obowiązku podatkowego |
 | średnia | [DU/2012/161](DU_2012_161.md) Z1 | Rodzice-cudzoziemcy mogą bez zgody 16–17-latka złożyć wniosek o zgodę na zrzeczenie się przez niego obywatelstwa polskiego |
@@ -552,6 +568,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2011/408](DU_2011_408.md) Z2 | Niejasne zasady zwrotu dofinansowania, gdy przedsięwzięcie przyniosło zysk |
 | średnia | [DU/2011/235](DU_2011_235.md) Z1 | Obowiązek weryfikacji w KRK obejmuje osoby, których danych identyfikacyjnych nie ma w rejestrze |
 | średnia | [DU/2011/235](DU_2011_235.md) Z2 | Milcząca zgoda na rozpoczęcie działalności nie jest skoordynowana z procedurą wpisu punktu opieki dziennej |
+| średnia | [DU/2011/173](DU_2011_173.md) Z2 | Art. 6 pomija rozstrzygnięcia stwierdzające wydanie decyzji z rażącym naruszeniem prawa, gdy nieważności nie stwierdza się z powodu upływu czasu lub nieodwracalnych skutków |
 | średnia | [DU/2011/168](DU_2011_168.md) Z1 | Za nieprzechowywanie dokumentów sprzedaży nie grozi kara, choć zakłada ją art. 16 pkt 2 lit. c |
 | średnia | [DU/2011/168](DU_2011_168.md) Z2 | Obowiązek zgłoszenia osiągnięcia progu obrotu nie ma terminu, a jego niewykonanie jest zagrożone karą |
 | średnia | [DU/2011/151](DU_2011_151.md) Z1 | Brzmienie art. 12 ust. 2 i art. 18 ust. 2 pkt 2 nie uwzględnia częściowej utraty mocy orzeczonej przez Trybunał Konstytucyjny |

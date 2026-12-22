@@ -1,0 +1,157 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/397",
+ "tytul": "Ustawa z dnia 20 lutego 2015 r. o rzeczach znalezionych",
+ "raport": "analizy/DU_2015_397.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_397.md": "b9a643391504a142738b292789a74c9b1ef128908af1a966bdb82a78e8d094ae",
+  "dane/ustawy/2015/2015-0397-o-rzeczach-znalezionych.md": "2b9dc59abbf037bf5799c1ce4ac1991bd0d2092e22bfb3d90abf14ccc04c5434",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_397.json": "e014a7fa162d16132c7c0d2864ba8e1f0be482532c44d247cf140485694409d5"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka drobna. Wyjątek w art. 12 ust. 4 rzeczywiście pomija klucze, karty i piloty, choć art. 19 ust. 2 i art. 25a traktują je jak dokumenty. Różnica ma jednak widoczną rację: wyjątek obejmuje kategorie, które znalazca musi oddać staroście (art. 5 ust. 3 i 3a). Kluczy oddawać nie musi (art. 5 ust. 5). Art. 25a nakazuje zniszczenie, ale nie nakazuje przyjmowania każdego klucza, więc po odmowie w praktyce nie ma czego wykonywać. Starosta może odmówić, ale nie musi. Zarządca przez 30 dni czeka na właściciela, a jeśli prowadzi stronę internetową, zamieszcza na niej ogłoszenie (art. 7 ust. 1a i 1b). Zostaje niespójność między swobodą z art. 12 ust. 5 a własnością powiatu z art. 187 § 2 KC oraz niewielkie ryzyko nadużycia kluczy. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola nie zauważyła, że wyjątek z art. 12 ust. 4 odpowiada kategoriom obowiązkowego oddania z art. 5 ust. 3 i 3a, do których klucze nie należą, i przez to zawyżyła wagę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "chyba że jest to rzecz o wartości historycznej, naukowej lub artystycznej lub dokument zawierający dane osobowe",
+     "akt": "DU/2015/397",
+     "jednostka": "art. 12 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto znalazł rzecz inną niż rzecz, o której mowa w ust. 3–4a, może ją oddać właściwemu staroście.",
+     "akt": "DU/2015/397",
+     "jednostka": "art. 5 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "oddaje go niezwłocznie właściwemu staroście, chyba że dokument ten zawiera informacje o innym sposobie postępowania w przypadku jego znalezienia",
+     "akt": "DU/2015/397",
+     "jednostka": "art. 5 ust. 3a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Starosta może odmówić przyjęcia kluczy, kart dostępu i pilotów, które z mocy prawa stają się własnością powiatu i podlegają zniszczeniu",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2015/397 art. 17 ust. 1 i 2 (sprzedaż rzeczy, której przechowanie jest zbyt kosztowne lub nadmiernie trudne)",
+   "uzasadnienie": "Wada zasadna. Powiat nabywa zwykłe rzeczy dopiero po upływie terminu do ich odbioru przez znalazcę (art. 187 § 2 KC), a termin ten wyznacza starosta w wezwaniu (art. 19 ust. 1). Zastępczy tryb wezwania z art. 15 ust. 3 dotyczy tylko osoby uprawnionej. Art. 7 nie każe zarządcy zapisywać ani przekazywać danych znalazcy, więc przy rzeczach z pociągów i urzędów brak adresata jest przewidywalny. Nie wiadomo wtedy, czy i kiedy powiat stał się właścicielem i czy może rzecz zbyć. Można bronić poglądu, że nieznany znalazca zrezygnował z prawa, ale nie wynika to z tekstu, a chodzi o nabycie własności. Zarzut rosnących bez końca kosztów jest przesadzony: art. 17 pozwala sprzedać rzecz zbyt kosztowną w przechowaniu. Nie rozstrzyga jednak, komu przypada uzyskana suma.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 17, który pozwala sprzedać rzecz kosztowną w przechowaniu i osłabia zarzut nieograniczonych kosztów.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Inne rzeczy znalezione stają się własnością powiatu po upływie terminu do ich odbioru przez znalazcę.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 187 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "właściwy starosta zawiadamia o tym znalazcę oraz wzywa go do odbioru rzeczy w terminie, nie krótszym niż 2 tygodnie",
+     "akt": "DU/2015/397",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy brak jest możliwości doręczenia osobie uprawnionej wezwania do odbioru rzeczy lub osoba ta jest nieznana",
+     "akt": "DU/2015/397",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Suma uzyskana ze sprzedaży wchodzi w miejsce rzeczy sprzedanej, po potrąceniu kosztów sprzedaży.",
+     "akt": "DU/2015/397",
+     "jednostka": "art. 17 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu wezwania znalazcy nieznanego lub nieosiągalnego, przez co nie wiadomo, kiedy powiat staje się właścicielem rzeczy",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka zasadna, ale tylko redakcyjna. Art. 18 ust. 3 każe wysłać zawiadomienie na adres z „wydanego znalazcy poświadczenia”, a ustawa nie przewiduje takiego dokumentu. Zaświadczenie z art. 19 ust. 3 służy innemu celowi i powstaje później. Skutku praktycznego nie ma: adres zamieszkania znalazcy i wzmianka o żądaniu znaleźnego są w protokole (art. 13 ust. 2). Gdy protokół sporządził inny organ, właściwy starosta dostaje odpis. Obowiązek zawiadomienia znalazcy wynika wprost z pierwszego zdania art. 18 ust. 3, więc znalazca nie traci prawa do znaleźnego. Rozsądna wykładnia prowadzi do jednego wyniku: adres bierze się z protokołu. Do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Zawiadomienie wysyła się na adres zamieszkania wskazany w wydanym znalazcy poświadczeniu.",
+     "akt": "DU/2015/397",
+     "jednostka": "art. 18 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W protokole, o którym mowa w ust. 1, wskazuje się imię, nazwisko i adres zamieszkania znalazcy",
+     "akt": "DU/2015/397",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa odsyła do „poświadczenia”, którego żaden przepis nie przewiduje",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka zasadna, lecz drobna. Trzy dni robocze na ogłoszenie w BIP liczy się od zawiadomienia lub przyjęcia rzeczy (art. 15 ust. 3). Niemożność doręczenia wezwania wychodzi na jaw zwykle później, po czynnościach z art. 15 ust. 1 i 2, więc w tym wariancie terminu nie da się dotrzymać. Dla osoby nieznanej przepis działa poprawnie. Ustawa nie wiąże ze spóźnieniem żadnej sankcji ani wygaśnięcia obowiązku, więc rozsądny wynik jest jeden: ogłosić niezwłocznie po stwierdzeniu przeszkody. Uprawniony nie traci z tego powodu terminu: przy niemożności wezwania art. 187 § 1 KC daje mu rok od znalezienia rzeczy, niezależnie od daty ogłoszenia. Kilkutygodniowe opóźnienie skraca tylko czas, w którym może ogłoszenie zobaczyć.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, choć nie wskazała żadnej straty i pominęła roczny termin z art. 187 § 1 KC, który biegnie niezależnie od daty ogłoszenia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w terminie trzech dni roboczych od dnia odebrania zawiadomienia o znalezieniu rzeczy lub przyjęcia rzeczy",
+     "akt": "DU/2015/397",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "a w przypadku niemożności wezwania – w ciągu roku od dnia jej znalezienia",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 187 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na ogłoszenie w BIP biegnie, zanim można stwierdzić przesłankę ogłoszenia",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.409,
+ "proby": 1
+}

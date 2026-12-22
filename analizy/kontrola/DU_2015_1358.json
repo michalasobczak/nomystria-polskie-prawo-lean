@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/1358",
+ "tytul": "Ustawa z dnia 10 lipca 2015 r. o wspieraniu zrównoważonego rozwoju sektora rybackiego z udziałem Europejskiego Funduszu Morskiego i Rybackiego",
+ "raport": "analizy/DU_2015_1358.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_1358.md": "7c6e942ba9ed4a5bf8aeb3e7367d9357c831d2447c8d1ca95005062e9990226f",
+  "dane/ustawy/2015/2015-1358-o-wspieraniu-zrownowazonego-rozwoju-sektora-rybackiego-z-udzialem-europejskiego.md": "d8a3f60cbb693c30f1f9a36c5f100fc56eb04b080a280f4c60fee3334a44ab50",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_1358.json": "ba2807ce74996d8aa1ece7facc0abbb91f058a70304605f4b8d6f35e380d3288"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka istnieje, ale jest tylko redakcyjna. Art. 22 ust. 1 wprost daje instytutowi 14 dni na zwrot od doręczenia wezwania. Następne zdanie odsyła „w zakresie terminu” do art. 21 ust. 5 i 6, a własny termin ust. 6 to 60 dni od informacji o odmowie refundacji. Ten termin dotyczy innego zdarzenia, więc nie może zastąpić terminu 14 dni ustalonego wprost dla środków źle wykorzystanych lub nienależnie pobranych. Odesłanie ma sens tylko co do 5 dni dla dysponenta na przekazanie środków do budżetu (art. 21 ust. 5, przywołany też w ust. 6). Zbędne jest więc tylko wskazanie ust. 6. Obrona instytutu powołującego się na 60 dni byłaby bardzo słaba. Wystarczy poprawić przepis przy okazji innej zmiany.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w terminie 14 dni od dnia doręczenia wezwania do ich zwrotu. Przepisy art. 21 ust. 5 i 6, w zakresie terminu, stosuje się odpowiednio.",
+     "akt": "DU/2015/1358",
+     "jednostka": "art. 22 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie 60 dni od dnia otrzymania informacji o odmowie wypłaty środków z tytułu tej pomocy. Przepis ust. 5 stosuje się odpowiednio.",
+     "akt": "DU/2015/1358",
+     "jednostka": "art. 21 ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie w art. 22 ust. 1 wprowadza drugi, sprzeczny termin zwrotu dotacji",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "ustawa o finansach publicznych (DU/2009/1240), art. 60 pkt 6, art. 61 ust. 1 i art. 67 ust. 1 – tylko tryb i organ",
+   "uzasadnienie": "Zarzut broni się co do odsetek, a nie co do trybu. Art. 21 ust. 6 każe zwrócić środki „wraz z odsetkami”, ale nie podaje stopy ani dnia początkowego. Art. 22 ust. 1 i art. 32 ust. 1 dotyczą innych przypadków. Art. 169 ustawy o finansach publicznych obejmuje dotacje źle wykorzystane, nienależne lub nadmierne, a odmowa refundacji z przyczyn formalnych nie musi do nich należeć. Możliwe są więc odsetki od przekazania dotacji, od informacji o odmowie albo dopiero po 60 dniach. Różnica to realne pieniądze instytutu lub budżetu, choć adresatów jest niewielu. Tryb da się natomiast wyprowadzić z art. 60 pkt 6, art. 61 ust. 1 i art. 67 ust. 1 tej ustawy: to należność związana z projektem unijnym, ustalana decyzją. Zmiana powinna objąć tylko stopę i początek biegu odsetek.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła lukę w odsetkach, ale nie zaznaczyła, że zarzut braku trybu i organu odpada na podstawie art. 60 pkt 6 i art. 61 ustawy o finansach publicznych.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zwraca on środki, o których mowa w ust. 2 pkt 1, w wysokości niezrefundowanej, wraz z odsetkami, w terminie 60 dni od dnia otrzymania informacji o odmowie wypłaty środków z tytułu tej pomocy.",
+     "akt": "DU/2015/1358",
+     "jednostka": "art. 21 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "należności z tytułu zwrotu środków przeznaczonych na realizację programów finansowanych z udziałem środków europejskich oraz inne należności związane z realizacją projektów finansowanych z udziałem tych środków, a także odsetki od tych środków i od tych należności;",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 60 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organami pierwszej instancji właściwymi do wydawania decyzji w odniesieniu do należności, o których mowa w art. 60, o ile odrębne ustawy nie stanowią inaczej, są:",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 61 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nieokreślone odsetki od niezrefundowanej dotacji w art. 21 ust. 6",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "NIE",
+   "pokrycie": "pelne",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "pokryte_innym_przepisem",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "Prawo o postępowaniu przed sądami administracyjnymi (DU/2002/1270), art. 3 § 2 pkt 8 i 9 oraz art. 52 § 1 i 2",
+   "uzasadnienie": "Wnioskodawca ma skargę na bezczynność. Art. 16 ust. 2 ustawy poddaje odmowę pomocy trybowi dla aktów z art. 3 § 2 pkt 4 PPSA, a pkt 8 obejmuje bezczynność i przewlekłość w sprawach z pkt 1–4. Gdyby uznać, że do sprawy stosuje się przepisy KPA, bezczynność obejmuje pkt 9. Osobny przepis w ustawie rybackiej nie jest potrzebny. Brak ponaglenia nie zamyka drogi. Art. 52 § 1 PPSA wymaga wyczerpania środków tylko wtedy, gdy służyły skarżącemu, a § 2 uznaje ten warunek za spełniony, gdy żaden środek nie przysługuje. Art. 53 § 2b trzeba czytać razem z tą zasadą, bo nie można żądać środka, którego ustawa nie daje. Kolejne przedłużanie terminu może ocenić sąd jako bezczynność lub przewlekłość. Dodanie ponaglenia byłoby ulepszeniem, a nie usunięciem luki.",
+   "uwaga_do_kontroli": "Kontrola oparła się na art. 53 § 2b PPSA, a pominęła art. 52 § 1 i 2, według którego wymóg wyczerpania środków dotyczy tylko środków służących skarżącemu, oraz skargę z art. 3 § 2 pkt 8 i 9.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "bezczynność lub przewlekłe prowadzenie postępowania w przypadkach określonych w pkt 1–4",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skargę można wnieść po wyczerpaniu środków zaskarżenia, jeżeli służyły one skarżącemu w postępowaniu przed organem właściwym w sprawie",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 52 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przez wyczerpanie środków zaskarżenia należy rozumieć sytuację, w której stronie nie przysługuje żaden środek zaskarżenia, taki jak zażalenie, odwołanie lub ponaglenie, przewidziany w ustawie.",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 52 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "wnioskodawcy przysługuje prawo wniesienia do sądu administracyjnego skargi na zasadach i w trybie określonych dla aktów lub czynności, o których mowa w art. 3 § 2 pkt 4",
+     "akt": "DU/2015/1358",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak środka na bezczynność po upływie przedłużonego terminu rozpatrzenia wniosku o dofinansowanie",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "ustawa badana (DU/2015/1358), art. 24 ust. 1 i ust. 3 pkt 1–3a",
+   "uzasadnienie": "Niespójność jest prawdziwa, ale ma małe znaczenie. Art. 24 ust. 3a dotyczy tylko priorytetu 2, a w części wspólnej wymienia operacje z art. 39 rozporządzenia nr 508/2014, które art. 3 ust. 1 pkt 1 lit. c zalicza do priorytetu 1. W tym zakresie odesłanie jest puste. Nie blokuje to jednak ministra. Art. 24 ust. 1 upoważnia go do określenia szczegółowych warunków przyznawania pomocy także w priorytecie 1, a ust. 3 każe określić m.in. kryteria wyboru operacji i katalog beneficjentów. Ust. 3a daje jedynie możliwość („może wskazać”), więc bez niego rozporządzenie nadal da się wydać. Znalezisko nie wskazuje osoby, która realnie traci prawo lub pieniądze. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie dostrzegła niespójność, ale uznała ją za istotną bez uwzględnienia art. 24 ust. 3, który pozwala określić kryteria wyboru i katalog beneficjentów także w priorytecie 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Minister, wydając rozporządzenie, o którym mowa w ust. 1, w zakresie priorytetu, o którym mowa w art. 3 ust. 1 pkt 2, może wskazać:",
+     "akt": "DU/2015/1358",
+     "jednostka": "art. 24 ust. 3a",
+     "zgodny": true
+    },
+    {
+     "tekst": "innowacje związane z ochroną żywych zasobów morza, o których mowa w art. 39 rozporządzenia nr 508/2014,",
+     "akt": "DU/2015/1358",
+     "jednostka": "art. 3 ust. 1 pkt 1 lit. c",
+     "zgodny": true
+    },
+    {
+     "tekst": "szczegółowe warunki i tryb przyznawania, wypłaty lub zwrotu pomocy na realizację operacji w ramach priorytetów, o których mowa w art. 3 ust. 1 pkt 1–5",
+     "akt": "DU/2015/1358",
+     "jednostka": "art. 24 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Upoważnienie z art. 24 ust. 3a ograniczone do priorytetu 2, choć obejmuje operacje z priorytetu 1",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.0,
+ "koszt_usd": 0.709,
+ "proby": 1
+}

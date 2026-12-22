@@ -1,0 +1,222 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/1255",
+ "tytul": "Ustawa z dnia 5 sierpnia 2015 r. o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej",
+ "raport": "analizy/DU_2015_1255.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_1255.md": "3508b7da7dfc661e37ea6ddd4bb6d0048a390d6fe8ce8d7ff7781407f1f13440",
+  "dane/ustawy/2015/2015-1255-o-nieodplatnej-pomocy-prawnej-nieodplatnym-poradnictwie-obywatelskim-oraz-edukac.md": "8c55eb641fcc6e720a7d0a5b69cc413b892d997100d74cf13cc398a6d7f4806f",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_1255.json": "2b506603d330518fba3f0e8d67731e7fe57c383558d193f3b82e129c996f98eb"
+ },
+ "znaleziska": 5,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka prawdziwa, ale czysto redakcyjna. Art. 11c odsyła do wniosków z art. 12 ust. 2, a ten przepis mówi tylko o upoważnieniu do przekazania zbiorczej informacji. O zamieszczanych wnioskach mówi wyłącznie art. 12 ust. 5. Słowa „ostatnie zamieszczone wnioski” prowadzą do jednego wyniku: chodzi o wnioski publikowane na stronie urzędu obsługującego Ministra Sprawiedliwości. Podmiot prowadzący kurs bez trudu je znajdzie, a ustawa nie wiąże z tą pomyłką żadnej straty ani sankcji. Wystarczy poprawić numer ustępu przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "uwzględnia w szczególności ostatnie zamieszczone wnioski, o których mowa w art. 12 ust. 2.",
+     "akt": "DU/2015/1255",
+     "jednostka": "art. 11c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Starosta może upoważnić wicestarostę, poszczególnych członków zarządu powiatu lub pracowników starostwa do przekazania w jego imieniu zbiorczej informacji, o której mowa w ust. 1.",
+     "akt": "DU/2015/1255",
+     "jednostka": "art. 12 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "zamieszcza się na stronie internetowej urzędu obsługującego Ministra Sprawiedliwości, w terminie do dnia 30 czerwca roku następnego.",
+     "akt": "DU/2015/1255",
+     "jednostka": "art. 12 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 11c odsyła do art. 12 ust. 2, a wnioski, o które chodzi, są w art. 12 ust. 5",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2015/1255 art. 11 ust. 9 pkt 2 i art. 11d ust. 12 pkt 2 w zw. z ust. 2 pkt 3 lit. b (tylko gdy uchybienie podważa też gwarancję rzetelnej pomocy)",
+   "uzasadnienie": "Wada jest realna. Art. 11 ust. 8a każe staroście sprawdzać stosowanie standardów i systemu kontroli jakości (pkt 4). Skutki z art. 11 ust. 9 i art. 11d ust. 12 pkt 2 obejmują jednak tylko pkt 2 i 3. Poważne uchybienia można próbować podciągnąć pod brak gwarancji „profesjonalnego i rzetelnego” udzielania pomocy (pkt 3 lit. b). Ustawa wymienia jednak pkt 3 i 4 osobno, więc organizacja może skutecznie podważać wykreślenie oparte na samym pkt 4. Umowa może przewidywać własne przyczyny rozwiązania, ale nie da wojewodzie podstawy do wykreślenia z listy. Skutek: starosta i wojewoda nie mają pewnej podstawy działania, a osoby uprawnione mogą trafiać do punktu bez działającej kontroli jakości.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola całkiem odrzuciła argument z pkt 3, choć poważne uchybienia jakości mogą zarazem naruszać gwarancję rzetelnej pomocy z pkt 3 lit. b.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "zgodnie z warunkami, o których mowa w art. 11d ust. 2 pkt 3 lub 4, ust. 3 pkt 3 lub 4 lub ust. 4 pkt 3 lub 4.",
+     "akt": "DU/2015/1255",
+     "jednostka": "art. 11 ust. 8a",
+     "zgodny": true
+    },
+    {
+     "tekst": "ust. 2 pkt 3 lub ust. 3 pkt 3, lub ust. 4 pkt 3 – starosta nie zawiera umowy z organizacją pozarządową albo rozwiązuje ją za dwutygodniowym wypowiedzeniem.",
+     "akt": "DU/2015/1255",
+     "jednostka": "art. 11 ust. 9 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "przestała spełniać warunki, o których mowa w ust. 2 pkt 2 lub 3, ust. 3 pkt 2 lub 3, lub ust. 4 pkt 2 lub 3;",
+     "akt": "DU/2015/1255",
+     "jednostka": "art. 11d ust. 12 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "profesjonalnego i rzetelnego udzielania nieodpłatnej pomocy prawnej,",
+     "akt": "DU/2015/1255",
+     "jednostka": "art. 11d ust. 2 pkt 3 lit. b",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Starosta sprawdza warunek „standardów obsługi i wewnętrznego systemu kontroli jakości”, ale ustawa nie wiąże z jego niespełnieniem żadnego skutku",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2015/1255 art. 11 ust. 1b (tylko przypadek trzech punktów)",
+   "uzasadnienie": "Wada jest realna. Art. 11 ust. 1 dzieli punkty na dwie połowy i każe zaokrąglić iloraz w górę, ale nie mówi, czyja połowa rośnie. Przy 5 punktach nie wiadomo, czy trzeci punkt dostają adwokaci i radcowie, czy organizacja pozarządowa. Zaokrąglenie obu połówek dałoby 6 punktów, czyli więcej, niż pozwala art. 8 ust. 2. Ust. 1b, odczytany jako reguła dla powiatu z trzema punktami, wskazuje organizację. Nie wiadomo jednak, czy to zasada ogólna, czy wyjątek, a sam przepis jest zapisany niejasno. Mnożnik może być każdą liczbą całkowitą od 2 do 35, więc problem dotyczy powiatów z nieparzystą liczbą punktów i wraca co roku. Zależy od niego zakres konkursu, liczba dyżurów adwokatów i radców oraz podział dotacji.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie rozważyła, że ust. 1b może wskazywać ogólny kierunek zaokrąglenia na rzecz organizacji, i pominęła jego niejasne brzmienie.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli iloraz liczby punktów i liczby dwa stanowi liczbę niecałkowitą, zaokrągla się ją w górę do liczby całkowitej.",
+     "akt": "DU/2015/1255",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli na powiat przypadają trzy punkty organizacji pozarządowej, powierza się prowadzenie dwóch punktów",
+     "akt": "DU/2015/1255",
+     "jednostka": "art. 11 ust. 1b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na każdy powiat przypada liczba punktów odpowiadająca mnożnikowi, o którym mowa w art. 20 ust. 4.",
+     "akt": "DU/2015/1255",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "z tym że nie może on być mniejszy niż 2 i większy niż 35.",
+     "akt": "DU/2015/1255",
+     "jednostka": "art. 20 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Reguła zaokrąglania z art. 11 ust. 1 przy nieparzystej liczbie punktów daje sumę większą od liczby punktów i nie mówi, która grupa wykonawców otrzymuje zaokrągloną połowę",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2015/1255 art. 11d ust. 12 pkt 2 i 3; DU/2003/873 art. 15 ust. 1 pkt 6",
+   "uzasadnienie": "Niespójność istnieje, ale jej skutek jest mały. Rozwiązanie umowy zamyka na dwa lata drogę do nowego wpisu (art. 11d ust. 5), a nie jest przesłanką wykreślenia (ust. 12). Najważniejsze przyczyny są jednak objęte: utrata warunków z pkt 2 lub 3 oraz nadużycie dotacji pozwalają wykreślić organizację na podstawie ust. 12 pkt 2 i 3. Zostają głównie inne przyczyny umowne. Wtedy organizacja musi co roku wygrać konkurs, w którym organ ocenia rzetelność wcześniejszych zadań (art. 15 ust. 1 pkt 6 ustawy o działalności pożytku publicznego). Łagodniejsze zasady pozostania na liście niż wejścia na nią mogą być świadomym wyborem. Proponowane automatyczne wykreślenie objęłoby też rozwiązanie umowy bez winy organizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała sprawę za istotną, choć pominęła ocenę wcześniejszych zadań w konkursie (art. 15 ust. 1 pkt 6 ustawy o działalności pożytku publicznego) i możliwy celowy wybór węższego katalogu wykreśleń.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "jak również ta organizacja pozarządowa, z którą starosta rozwiązał umowę.",
+     "akt": "DU/2015/1255",
+     "jednostka": "art. 11d ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "przestała spełniać warunki, o których mowa w ust. 2 pkt 2 lub 3, ust. 3 pkt 2 lub 3, lub ust. 4 pkt 2 lub 3;",
+     "akt": "DU/2015/1255",
+     "jednostka": "art. 11d ust. 12 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "uwzględnia analizę i ocenę realizacji zleconych zadań publicznych w przypadku organizacji pozarządowej",
+     "akt": "DU/2003/873",
+     "jednostka": "art. 15 ust. 1 pkt 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Rozwiązanie umowy przez starostę blokuje wpis na listę, ale nie jest podstawą wykreślenia z niej",
+   "waga_s003": "niska"
+  },
+  "Z5": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2015/1255 art. 4 ust. 6 i załącznik nr 1 (wzór z podpisem osoby uprawnionej)",
+   "uzasadnienie": "Luka istnieje, ale wykładnia łatwo ją wypełnia. Art. 4 ust. 2 wymienia pomoc w punkcie i na odległość, a pomija osobistą wizytę poza punktem z art. 8 ust. 8. Formę ustną przewidziano tylko dla kontaktu na odległość. Przy spotkaniu osobistym naturalna jest więc forma pisemna, tym bardziej że ustawowy wzór oświadczenia (art. 4 ust. 6, załącznik nr 1) ma miejsce na datę i podpis. Z formy pisemnej wynika przechowywanie przez starostę przez trzy lata (art. 4 ust. 5). Ustawa nie przewiduje utraty prawa do pomocy ani sankcji za wybór niewłaściwej formy. Dotyczy to wąskiej grupy osób. Wystarczy dopisać ten przypadek przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała lukę za istotną, a pominęła art. 4 ust. 6 i wzór z podpisem w załączniku nr 1, które przemawiają za formą pisemną przy spotkaniu osobistym.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "pisemnej – w przypadku korzystania z pomocy w punkcie albo",
+     "akt": "DU/2015/1255",
+     "jednostka": "art. 4 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "ustnej – w przypadku korzystania z pomocy za pośrednictwem środków porozumiewania się na odległość.",
+     "akt": "DU/2015/1255",
+     "jednostka": "art. 4 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "może być udzielana nieodpłatna pomoc prawna lub może być świadczone nieodpłatne poradnictwo obywatelskie także poza punktem.",
+     "akt": "DU/2015/1255",
+     "jednostka": "art. 8 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wzór oświadczenia, o którym mowa w ust. 2, określa załącznik nr 1 do ustawy.",
+     "akt": "DU/2015/1255",
+     "jednostka": "art. 4 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "(data i podpis osoby uprawnionej)",
+     "akt": "DU/2015/1255",
+     "jednostka": "załącznik nr 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 4 ust. 2 nie określa formy oświadczenia przy pomocy udzielanej poza punktem",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.673,
+ "proby": 1
+}

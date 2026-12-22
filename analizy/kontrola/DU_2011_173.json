@@ -1,0 +1,152 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2011/173",
+ "tytul": "Ustawa z dnia 20 stycznia 2011 r. o odpowiedzialności majątkowej funkcjonariuszy publicznych za rażące naruszenie prawa",
+ "raport": "analizy/DU_2011_173.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2011_173.md": "8ef669a7c7a5a63cb2dfc90c9805beba26470cc2bb715be3a86a84a055ca487b",
+  "dane/ustawy/2011/2011-0173-o-odpowiedzialnosci-majatkowej-funkcjonariuszy-publicznych-za-razace-naruszenie.md": "978e8bf2cfd68b3d58583f4371c015e8d97f50c6628cf2b65ddc344cbedea333",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2011_173.json": "34e81a98f6daad86428a79dd821bce383548651af25a225c1d4617b1f188656e"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "NIE",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "ODRZUCIC",
+   "powod": "bledne_odczytanie",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "KC (DU/1964/93), art. 417[1] § 2 i art. 441 § 3",
+   "uzasadnienie": "Niezasadne jako wada. Katalog art. 6 jest faktycznie zamknięty i nie obejmuje stwierdzeń z art. 479[88g] § 2 KPC ani art. 65 ust. 4 ustawy o AI, jednak kluczowe twierdzenie znaleziska, że stwierdzenie to „nie wywołuje skutku prawnego”, jest błędne: stanowi ono prejudykat odszkodowawczy z art. 417[1] § 2 KC, a wobec funkcjonariusza regres pozostaje na podstawie art. 441 § 3 KC (art. 3 ustawy wyłącza KC tylko tam, gdzie sama ustawa ma zastosowanie). Zamknięty katalog to celowy wybór ustawodawcy; ustawodawca z 2026 r., nakładając obowiązek stwierdzenia, świadomie nie rozszerzył art. 6. Nikt nie traci prawa ani pieniędzy.",
+   "uwaga_do_kontroli": "Kontrola błędnie stwierdziła, że ustawy o AI i nowelizacji KPC „nie ma w dostarczonym materiale” (są w dane/), i pominęła prejudykatowe znaczenie stwierdzenia na podstawie art. 417[1] § 2 KC.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przez stwierdzenie rażącego naruszenia prawa należy rozumieć:",
+     "akt": "DU/2011/173",
+     "jednostka": "art. 6 wprowadzenie do wyliczenia",
+     "zgodny": true
+    },
+    {
+     "tekst": "ostateczne stwierdzenie braku podstawy prawnej lub rażącego naruszenia prawa na podstawie art. 81 ust. 3 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów (Dz. U. z 2024 r. poz. 1616 oraz z 2025 r. poz. 794).",
+     "akt": "DU/2011/173",
+     "jednostka": "art. 6 pkt 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jednocześnie sąd stwierdza, czy zaskarżona decyzja została wydana bez podstawy prawnej albo z rażącym naruszeniem prawa.",
+     "akt": "DU/2026/1003",
+     "jednostka": "art. 479[88g] § 2 KPC (nowelizacja wprowadzona ustawą o systemach sztucznej inteligencji)",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli szkoda została wyrządzona przez wydanie prawomocnego orzeczenia lub ostatecznej decyzji, jej naprawienia można żądać po stwierdzeniu we właściwym postępowaniu ich niezgodności z prawem, chyba że przepisy odrębne stanowią inaczej.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 417[1] § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ten, kto naprawił szkodę, za którą jest odpowiedzialny mimo braku winy, ma zwrotne roszczenie do sprawcy, jeżeli szkoda powstała z winy sprawcy.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 441 § 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zamknięty katalog „stwierdzeń rażącego naruszenia prawa” w art. 6 pomija nowe stwierdzenia z ustawy o systemach sztucznej inteligencji i z KPC",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "KC (DU/1964/93), art. 441 § 3",
+   "uzasadnienie": "Zasadne. Art. 6 pkt 1, 2, 4 i 5 obejmuje wyłącznie rozstrzygnięcia stwierdzające nieważność (oraz wyroki z art. 145 § 1 pkt 2 PPSA). Gdy ta sama wada z art. 156 § 1 pkt 2 KPA albo art. 247 § 1 pkt 2–3 OP zachodzi, lecz nieważności nie można stwierdzić na podstawie art. 156 § 2 KPA (upływ 10 lat, nieodwracalne skutki prawne) albo art. 247 § 2 OP, rozstrzygnięcie z art. 158 § 2 KPA, art. 247 § 3 OP lub art. 145 § 1 pkt 3 PPSA — będące prejudykatem z art. 417[1] § 2 KC — nie mieści się w katalogu art. 6. O odpowiedzialności funkcjonariusza na podstawie ustawy przesądza więc okoliczność niezależna od jego czynu (nieodwracalność skutków), przy czym przy najpoważniejszych decyzjach jest ona najbardziej prawdopodobna. Regres z art. 441 § 3 KC nie usuwa tej asymetrii samego katalogu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wydanie ostatecznej decyzji stwierdzającej nieważność decyzji lub postanowienia na podstawie art. 156 § 1 pkt 2 lub art. 156 § 1 pkt 2 w związku z art. 126 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego;",
+     "akt": "DU/2011/173",
+     "jednostka": "art. 6 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie stwierdza się nieważności decyzji z przyczyn wymienionych w § 1, jeżeli od dnia jej doręczenia lub ogłoszenia upłynęło dziesięć lat, a także gdy decyzja wywołała nieodwracalne skutki prawne.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 156 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli nie można stwierdzić nieważności decyzji na skutek okoliczności, o których mowa w art. 156 § 2, organ administracji publicznej ograniczy się do stwierdzenia wydania zaskarżonej decyzji z naruszeniem prawa oraz wskazania okoliczności, z powodu których nie stwierdził nieważności decyzji.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 158 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) stwierdza wydanie decyzji lub postanowienia z naruszeniem prawa, jeżeli zachodzą przyczyny określone w Kodeksie postępowania administracyjnego lub w innych przepisach.",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 145 § 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli szkoda została wyrządzona przez wydanie prawomocnego orzeczenia lub ostatecznej decyzji, jej naprawienia można żądać po stwierdzeniu we właściwym postępowaniu ich niezgodności z prawem, chyba że przepisy odrębne stanowią inaczej.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 417[1] § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 6 pomija rozstrzygnięcia stwierdzające wydanie decyzji z rażącym naruszeniem prawa, gdy nieważności nie stwierdza się z powodu upływu czasu lub nieodwracalnych skutków",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale drobna. Art. 7 ust. 1 wiąże właściwość miejscową prokuratora okręgowego z „siedzibą podmiotu odpowiedzialnego”; gdy podmiotem jest Skarb Państwa, art. 41 KC nie wyznacza siedziby (Skarb Państwa nie ma organu zarządzającego), a art. 29 KPC rozstrzyga analogiczny problem tylko dla właściwości sądu. Powstaje więc realna niejednoznaczność adresata wniosku przy obowiązku obwarowanym sankcją karną z art. 10. Wada nie blokuje jednak działania instytucji (wniosek złożony niewłaściwemu prokuratorowi zostaje przekazany właściwemu), więc skutek jest ograniczony do niepewności co do wykonania obowiązku — do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W terminie 14 dni od dnia wypłaty odszkodowania, o którym mowa w art. 5 pkt 1, kierownik podmiotu odpowiedzialnego, który wypłacił odszkodowanie, albo kierownik jednostki organizacyjnej podmiotu odpowiedzialnego, która wypłaciła odszkodowanie, składa do prokuratora okręgowego właściwego ze względu na siedzibę podmiotu odpowiedzialnego wniosek o przeprowadzenie postępowania wyjaśniającego.",
+     "akt": "DU/2011/173",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli ustawa lub oparty na niej statut nie stanowi inaczej, siedzibą osoby prawnej jest miejscowość, w której ma siedzibę jej organ zarządzający.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 41",
+     "zgodny": true
+    },
+    {
+     "tekst": "Powództwo przeciwko Skarbowi Państwa wytacza się według siedziby państwowej jednostki organizacyjnej, z której działalnością wiąże się dochodzone roszczenie.",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 29",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Właściwość miejscowa prokuratora z art. 7 ust. 1 jest nieokreślona, gdy podmiotem odpowiedzialnym jest Skarb Państwa",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 5.6,
+ "koszt_usd": null,
+ "proby": 1
+}

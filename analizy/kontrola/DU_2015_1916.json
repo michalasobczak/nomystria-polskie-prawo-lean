@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/1916",
+ "tytul": "Ustawa z dnia 11 września 2015 r. o zdrowiu publicznym",
+ "raport": "analizy/DU_2015_1916.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_1916.md": "729a48be988d5257e2e67f13b9e280457fb42672ad57b00f6ede41a8df0e8580",
+  "dane/ustawy/2015/2015-1916-o-zdrowiu-publicznym.md": "b02057dbb8635c945ae41ada3eb26ce815ef5e4df733d85f2a373f3ae48ca441",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_1916.json": "1659ab4ea5b792dad613fc6deaa9e97e257b02dd832302ab939040245a5afc23"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna. Art. 12i ust. 1a i ust. 1d pkt 1 wiążą niższą sankcję i jej brak tylko z kontrolą podatkową. Tymczasem kontrola celno-skarbowa obejmuje prawo podatkowe (art. 54 ust. 1 pkt 1 ustawy o KAS), a więc także ustawy dotyczące opłat (art. 3 pkt 1 i 2 Ordynacji podatkowej). Po wyniku takiej kontroli można złożyć korektę (art. 82 ust. 3 ustawy o KAS), lecz jej wpływu na dodatkową opłatę nie określono. Możliwe są odczytania: brak sankcji, do 25 % albo do 50 %. Miarkowanie z art. 12i ust. 1c i zasada z art. 2a Ordynacji łagodzą skutek, ale nie wskazują właściwego progu. Ustawa o VAT w art. 112b wymienia obie kontrole. Propozycja wymaga dopracowania w części o korekcie w trakcie kontroli.",
+   "uwaga_do_kontroli": "Dopuszczalność kontroli celno-skarbowej opłaty wynika z art. 54 ust. 1 pkt 1 ustawy o KAS w związku z art. 3 pkt 1 i 2 Ordynacji podatkowej, więc werdykt NIEPEWNE był zbyt ostrożny.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w okresie 14 dni po zakończeniu kontroli podatkowej, w przypadku, o którym mowa w ust. 1:",
+     "akt": "DU/2015/1916",
+     "jednostka": "art. 12i ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli przed dniem wszczęcia kontroli podatkowej podmiot obowiązany do zapłaty opłaty",
+     "akt": "DU/2015/1916",
+     "jednostka": "art. 12i ust. 1d pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "prawa podatkowego w rozumieniu art. 3 pkt 2 Ordynacji podatkowej;",
+     "akt": "DU/2016/1947",
+     "jednostka": "art. 54 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W terminie 14 dni od dnia doręczenia wyniku kontroli kontrolowany może złożyć deklarację lub korektę deklaracji",
+     "akt": "DU/2016/1947",
+     "jednostka": "art. 82 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "ustawach podatkowych – rozumie się przez to ustawy dotyczące podatków, opłat oraz niepodatkowych należności budżetowych",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 3 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dodatkowa opłata nie ma ustalonej wysokości, gdy podmiot skoryguje informację po kontroli celno-skarbowej",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1960/168 art. 104 § 1 (o ile sprawa należy do zakresu KPA); DU/2009/1240 art. 150 i art. 169 ust. 1 (o ile dofinansowanie jest dotacją)",
+   "uzasadnienie": "Zarzut broni się w głównej części. Art. 8q podaje warunki, treść wniosku i kryterium kolejności, ale nie formę rozstrzygnięcia, termin ani zasady zwrotu. Art. 8h wspomina o decyzjach i ministrze jako organie wyższego stopnia, co przemawia za decyzją i odwołaniem, lecz nie odnosi tego do art. 8q. Osoba pominięta mimo wcześniejszego wniosku nie ma więc pewności co do środka zaskarżenia. Teza o braku jakiejkolwiek podstawy zwrotu jest za mocna: jeżeli dofinansowanie uznać za dotację, zwrot reguluje art. 169 ustawy o finansach publicznych. Kwalifikacja ta jest jednak sporna, a art. 150 tej ustawy wymaga umowy od dysponenta części budżetowej, którym tu jest minister (art. 8i), nie Dyrektor. Skutki przerwania szkolenia pozostają niejasne.",
+   "uwaga_do_kontroli": "Kontrola odrzuciła ustawę o finansach publicznych ogólnikowo, bez rozważenia art. 150 i 169 o umowie i zwrocie dotacji.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "O dofinansowaniu kosztów szkolenia specjalizacyjnego w dziedzinie psychoterapii uzależnień decyduje kolejność wpływu wniosków, do wyczerpania środków przewidzianych na ten cel w planie finansowym Centrum.",
+     "akt": "DU/2015/1916",
+     "jednostka": "art. 8q ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dyrektor Centrum może upoważniać pracowników Centrum do podejmowania określonych czynności, w tym do wydawania decyzji administracyjnych.",
+     "akt": "DU/2015/1916",
+     "jednostka": "art. 8h ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dysponent części budżetowej lub dysponent środków, o których mowa w art. 127 ust. 2, udzielając dotacji celowej",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 150",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie określa formy przyznania i odmowy dofinansowania szkolenia specjalizacyjnego ani zasad rozliczenia",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale tylko redakcyjna. Art. 8b ust. 2 pkt 3 mówi o „przemocy domowej”, a pkt 7 o „przemocy w rodzinie”. Ustawa o przeciwdziałaniu przemocy domowej definiuje dziś pierwszy termin i obejmuje nim także osoby pozostające w przeszłości w trwałej relacji uczuciowej (art. 2 ust. 1 pkt 2 lit. g). Nikt jednak nic nie traci: pkt 7 dotyczy współpracy, a nie praw jednostek, zaś pkt 3 pozwala Centrum inicjować i wspierać działania przeciw przemocy domowej w pełnym zakresie. Wykładnia systemowa prowadzi do tego samego wyniku. Wystarczy ujednolicić termin przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "inicjowanie, wspieranie i prowadzenie działań w zakresie przeciwdziałania przemocy domowej",
+     "akt": "DU/2015/1916",
+     "jednostka": "art. 8b ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "współpraca z przedstawicielami instytucji i organizacji, które zajmują się przeciwdziałaniem przemocy w rodzinie",
+     "akt": "DU/2015/1916",
+     "jednostka": "art. 8b ust. 2 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "osobę pozostającą obecnie lub w przeszłości w trwałej relacji uczuciowej",
+     "akt": "DU/2005/1493",
+     "jednostka": "art. 2 ust. 1 pkt 2 lit. g",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dwie różne nazwy przemocy w jednym wyliczeniu zadań Centrum: „przemoc domowa” i „przemoc w rodzinie”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.711,
+ "proby": 1
+}
