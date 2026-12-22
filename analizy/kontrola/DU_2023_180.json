@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2023/180",
+ "tytul": "Ustawa z dnia 1 grudnia 2022 r. o Systemie Informacji Finansowej",
+ "raport": "analizy/DU_2023_180.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2023_180.md": "a2c5a643adf2394c19efb0a549a34978c89c3fa9d8360a569191084114b28587",
+  "dane/ustawy/2023/2023-0180-o-systemie-informacji-finansowej.md": "e9714cb2d04a6420c79072b38e65703023e54bb670770375515577adf4bbec8e",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2023_180.json": "a4e89cab69ad5019289b427e8538138385c235d14269014042021e0933a50989"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2023/180 art. 12 ust. 1 pkt 9 i ust. 6 pkt 1 (dane przekazywane tylko, gdy instytucja je posiada); KPA art. 189d i 189f (łagodzenie kary, nie bieg terminu)",
+   "uzasadnienie": "Zasadna w części. Oba scenariusze ze znaleziska są słabe: adres zamieszkania (art. 12 ust. 6 pkt 1) i datę ustania relacji z rachunkiem (art. 12 ust. 1 pkt 9) przekazuje się tylko, gdy instytucja je posiada. Zastrzeżenia tego nie ma jednak dla nazwiska, obywatelstwa oraz numeru i serii dokumentu tożsamości posiadacza i pełnomocnika (art. 12 ust. 3 pkt 1 lit. a, b, d). Dane te zmieniają się poza instytucją, a termin 3 dni i okno 14 dni biegną od dnia zmiany (art. 14 ust. 1, art. 31 ust. 3). Można bronić odczytania „od aktualizacji w ewidencji”, ale osłabiają je art. 14 ust. 2 („od dnia ich uzyskania”) i art. 31 ust. 1 („stan faktyczny”). Wymiana dokumentu jest częsta, a kara sięga 1,5 mln zł. KPA łagodzi karę, lecz nie przesuwa terminu.",
+   "uwaga_do_kontroli": "Kontrola wspomina o art. 12 ust. 6, ale nadal podaje przykład śmierci pełnomocnika, pomijając zastrzeżenie z art. 12 ust. 1 pkt 9, i nie rozważa wykładni wiążącej zmianę z danymi w ewidencji instytucji.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Instytucja zobowiązana przekazuje do STIR informację rejestrowaną nie później niż w terminie 3 dni od dnia otwarcia rachunku albo zawarcia umowy, o której mowa w art. 4 pkt 2, zmiany informacji rejestrowanej przekazanej do SInF",
+     "akt": "DU/2023/180",
+     "jednostka": "art. 14 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie 3 dni od dnia ich uzyskania",
+     "akt": "DU/2023/180",
+     "jednostka": "art. 14 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "rodzaj, numer i serię dokumentu stwierdzającego tożsamość osoby",
+     "akt": "DU/2023/180",
+     "jednostka": "art. 12 ust. 3 pkt 1 lit. d",
+     "zgodny": true
+    },
+    {
+     "tekst": "są przekazywane, jeżeli instytucja zobowiązana posiada te dane",
+     "akt": "DU/2023/180",
+     "jednostka": "art. 12 ust. 6 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "przekazała informacje rejestrowane niezgodne ze stanem faktycznym, podlega karze pieniężnej",
+     "akt": "DU/2023/180",
+     "jednostka": "art. 31 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na przekazanie zmiany informacji rejestrowanej biegnie od zdarzenia, o którym instytucja może nie wiedzieć",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2019/125 art. 16 ust. 2 i art. 31 ust. 1 pkt 5 (nie obejmuje m.in. ABW, AW, SKW, SWW i CBA – art. 3 pkt 2)",
+   "uzasadnienie": "Usterka jest, ale drobna. Art. 22 ust. 5 nie podaje maksymalnego okresu ani obowiązku zawiadomienia o końcu postępowania, choć art. 16 ust. 2 ma limit 5 lat. Przedłużenie jest jednak związane z celem: trwa, dopóki jest konieczne dla konkretnego postępowania. Zwykła wykładnia wskazuje więc, kiedy ustaje podstawa przechowywania, a podmiot uprawniony może zapytać o to organ właściwy. Tam, gdzie stosuje się ustawę DU/2019/125, zbędne dane trzeba usunąć (art. 16 ust. 2, art. 31 ust. 1 pkt 5). Rejestr wyszukań służy wyłącznie kontroli legalności i bezpieczeństwu danych (art. 25 ust. 2) oraz podlega zewnętrznej kontroli, także sądowej wobec służb (art. 25 ust. 4 i 7). Nikt nie traci prawa ani terminu, a przypadek będzie rzadki. Wystarczy poprawka przy okazji.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, choć sama zgodziła się na niską wagę, i pominęła związanie przedłużenia celem, ograniczone przeznaczenie rejestru oraz jego zewnętrzną kontrolę (art. 25 ust. 2, 4 i 7).",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "jeżeli jest to konieczne w celu zapewnienia prawidłowości prowadzonego postępowania dotyczącego zgodności z prawem przetwarzania informacji rejestrowanych",
+     "akt": "DU/2023/180",
+     "jednostka": "art. 22 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest wykorzystywany wyłącznie w celu monitorowania ochrony danych",
+     "akt": "DU/2023/180",
+     "jednostka": "art. 25 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "przez okres nie dłuższy, niż jest to niezbędne do celów ich przetwarzania",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 31 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zbędne dane usuwa się, z zastrzeżeniem art. 17.",
+     "akt": "DU/2019/125",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przedłużenie przechowywania informacji z rejestrów dostępu i wyszukań nie ma górnej granicy ani zdarzenia kończącego",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.743,
+ "proby": 1
+}

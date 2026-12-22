@@ -1,0 +1,147 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/1967",
+ "tytul": "Ustawa z dnia 15 września 2022 r. o szczególnych rozwiązaniach w zakresie niektórych źródeł ciepła w związku z sytuacją na rynku paliw",
+ "raport": "analizy/DU_2022_1967.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_1967.md": "1335a60fe56fa105ed8191f3c61c466f2248b76fb73d98e436ebfc2fd5e0527c",
+  "dane/ustawy/2022/2022-1967-o-szczegolnych-rozwiazaniach-w-zakresie-niektorych-zrodel-ciepla-w-zwiazku-z-syt.md": "8826e8456d986a1b3b59b53fa756f30e4fd189fc4bcf5e43b3cc50cb2404334a",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_1967.json": "6c220808345ac42dec2e07ada32f007b7b8fc2b01c0745ed30c9c03445ac992e"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu. Ta sama należność (zwrot nienależnie pobranego dodatku, rekompensaty lub wyrównania) ma dwa różne reżimy odsetek: art. 26 ust. 21, art. 15 ust. 3 i art. 12b ust. 3–3b nakazują odsetki „liczone jak dla zaległości podatkowych” (art. 56 § 1 Ordynacji podatkowej, co najmniej 8 %), podczas gdy art. 26 ust. 23, art. 15 ust. 6 i art. 12b ust. 6 nakazują w decyzji „odsetki za opóźnienie od dnia jej otrzymania” (art. 481 § 2 KC, stopa referencyjna NBP + 5,5 pp) — oba za ten sam okres. Kto zwraca dobrowolnie, płaci wyższą stawkę, co odwraca sens eskalacji ust. 21 → 22 → 23. Dodatkowo art. 26 ust. 23 odsyła do „zgodnie z ust. 21”, który nie zawiera terminu (termin jest w ust. 22). Żaden inny akt z dane/ tego nie rozwiązuje: KPA (art. 27 ust. 1 ustawy) nie reguluje odsetek od świadczeń, a art. 67 ustawy o finansach publicznych dotyczy niepodatkowych należności budżetowych w sprawach nieuregulowanych — tu sprawa jest uregulowana, choć wadliwie. Wzór z art. 30 ust. 2b ustawy o świadczeniach rodzinnych (jeden reżim odsetek ustawowych za opóźnienie) potwierdza, że ustawodawca potrafi i stosuje jeden reżim. Spór o wysokość odsetek w decyzji trafia realnie do SKO i WSA.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku uznania przez organ wypłacający dodatku dla podmiotów wrażliwych za otrzymany nienależnie wnioskodawca jest obowiązany do zwrotu otrzymanych środków w całości wraz z odsetkami liczonymi jak dla zaległości podatkowych.",
+     "akt": "DU/2022/1967",
+     "jednostka": "art. 26 ust. 21",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy wnioskodawca nie dokona zwrotu dodatku dla podmiotów wrażliwych zgodnie z ust. 21, organ wypłacający wydaje decyzję administracyjną określającą wysokość nienależnie pobranej kwoty dodatku dla podmiotów wrażliwych podlegającej zwrotowi oraz termin dokonania tego zwrotu. Od nienależnie pobranej kwoty dodatku dla podmiotów wrażliwych są naliczane odsetki za opóźnienie od dnia jej otrzymania.",
+     "akt": "DU/2022/1967",
+     "jednostka": "art. 26 ust. 23",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niezłożenia wniosku o rozliczenie rekompensaty w terminie, o którym mowa w ust. 1, wypłaconą rekompensatę uznaje się za otrzymaną nienależnie i podmiot uprawniony jest obowiązany do zwrotu otrzymanych środków w całości wraz z odsetkami liczonymi jak dla zaległości podatkowych w terminie do dnia 15 września 2023 r.",
+     "akt": "DU/2022/1967",
+     "jednostka": "art. 15 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku gdy podmiot uprawniony nie dokona zwrotu rekompensaty zgodnie z ust. 5, podmiot wypłacający wydaje decyzję administracyjną określającą wysokość nienależnie pobranej kwoty rekompensaty podlegającej zwrotowi oraz termin dokonania tego zwrotu. Od nienależnie pobranej kwoty rekompensaty są naliczane odsetki za opóźnienie od dnia jej otrzymania.",
+     "akt": "DU/2022/1967",
+     "jednostka": "art. 15 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku niezłożenia wniosku o rozliczenie wyrównania w terminie, o którym mowa w ust. 1 pkt 1, wypłacone wyrównanie za okres od dnia 1 marca 2023 r. do dnia 31 grudnia 2023 r. uznaje się za otrzymane nienależnie i przedsiębiorstwo energetyczne uprawnione do otrzymania wyrównania jest obowiązane do zwrotu otrzymanych środków w całości wraz z odsetkami liczonymi jak dla zaległości podatkowych w terminie do dnia 31 maja 2024 r.",
+     "akt": "DU/2022/1967",
+     "jednostka": "art. 12b ust. 3",
+     "zgodny": false
+    },
+    {
+     "tekst": "W przypadku gdy przedsiębiorstwo energetyczne uprawnione do otrzymania wyrównania nie dokona zwrotu wyrównania w terminie, o którym mowa w ust. 5, podmiot wypłacający wydaje decyzję administracyjną określającą wysokość nienależnie pobranej kwoty wyrównania podlegającego zwrotowi oraz termin dokonania tego zwrotu. Od nienależnie pobranej kwoty wyrównania są naliczane odsetki za opóźnienie od dnia jego otrzymania.",
+     "akt": "DU/2022/1967",
+     "jednostka": "art. 12b ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Stawka odsetek za zwłokę jest równa sumie 200 % podstawowej stopy oprocentowania kredytu lombardowego, ustalanej zgodnie z przepisami o Narodowym Banku Polskim, i 2 %, z tym że stawka ta nie może być niższa niż 8 %.",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 56 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli stopa odsetek za opóźnienie nie była oznaczona, należą się odsetki ustawowe za opóźnienie w wysokości równej sumie stopy referencyjnej Narodowego Banku Polskiego i 5,5 punktów procentowych.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 481 § 2 zdanie pierwsze",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od kwot nienależnie pobranych świadczeń rodzinnych, o których mowa w ust. 2 pkt 1–3 i 5, naliczane są odsetki ustawowe za opóźnienie.",
+     "akt": "DU/2003/2255",
+     "jednostka": "art. 30 ust. 2b",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Ujednolicić odsetki od nienależnie pobranych świadczeń i poprawić odesłanie w art. 26 ust. 23",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada redakcyjna wynika z tekstu: definicja w art. 2 pkt 2a lit. d odsyła do „art. 15a ust. 4”, który określa tylko termin złożenia wniosku (i przywrócenie terminu przez zarządcę rozliczeń), nie wskazując podmiotów wypłacających; właściwe jednostki wyznacza art. 15a ust. 3 (zarządca rozliczeń albo wójt/burmistrz/prezydent miasta). Ten sam przesunięty numer powtarza się w art. 29 ust. 3 pkt 1c, art. 30 ust. 4d, 4e i ust. 5 pkt 5 („art. 15a ust. 4 pkt 2”, którego nie ma). Definicja pozostaje jednak czynna do 31 grudnia 2028 r. przez art. 15a ust. 7 w zw. z art. 20 ust. 1 i 3. Wykładnia systemowa jednoznacznie rozstrzyga kompetencję na podstawie art. 15a ust. 3, więc skutek jest ograniczony do podstawy do zarzutu niewłaściwości; KPA nie wyznacza organu właściwego. Poprawka jednowyrazowa — do załatwienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "d) podmiot, o którym mowa w art. 15a ust. 4 – w przypadku świadczenia wyrównawczego, o którym mowa w art. 15a ust. 1;",
+     "akt": "DU/2022/1967",
+     "jednostka": "art. 2 pkt 2a lit. d",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wniosek o wypłatę świadczenia wyrównawczego składa się do: 1) zarządcy rozliczeń – w przypadku przedsiębiorstwa energetycznego posiadającego koncesję i wykonującego działalność gospodarczą w zakresie sprzedaży ciepła odbiorcom, o których mowa w art. 4 ust. 1; 2) wójta, burmistrza albo prezydenta miasta, właściwego ze względu na miejsce siedziby przedsiębiorstwa energetycznego – w przypadku przedsiębiorstwa energetycznego wykonującego działalność gospodarczą w zakresie sprzedaży ciepła odbiorcom, o których mowa w art. 4 ust. 1, która nie wymaga uzyskania koncesji lub zwolnionego z obowiązku przedkładania taryf dla ciepła do zatwierdzania Prezesowi URE.",
+     "akt": "DU/2022/1967",
+     "jednostka": "art. 15a ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wniosek o wypłatę świadczenia wyrównawczego składa się w terminie od dnia 1 kwietnia 2024 r. do dnia 31 maja 2024 r.",
+     "akt": "DU/2022/1967",
+     "jednostka": "art. 15a ust. 4 zdanie pierwsze",
+     "zgodny": true
+    },
+    {
+     "tekst": "1c) w przypadku środków na wypłatę świadczenia wyrównawczego dla przedsiębiorstw energetycznych, o których mowa w art. 15a ust. 4 pkt 2 – do dnia 31 kwietnia 2024 r., przy czym do dnia 30 czerwca 2024 r. gmina może złożyć jego korektę;",
+     "akt": "DU/2022/1967",
+     "jednostka": "art. 29 ust. 3 pkt 1c",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wniosku o wypłatę świadczenia wyrównawczego oraz do wypłaty świadczenia wyrównawczego stosuje się odpowiednio przepisy art. 14 ust. 1–6, art. 17, art. 18 ust. 1 i 2, art. 19 i art. 20.",
+     "akt": "DU/2022/1967",
+     "jednostka": "art. 15a ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot wypłacający może żądać od podmiotu uprawnionego przedłożenia dokumentów lub informacji uzasadniających wysokość wypłaconej rekompensaty do dnia 31 grudnia 2028 r.",
+     "akt": "DU/2022/1967",
+     "jednostka": "art. 20 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Poprawić martwe odesłanie w definicji „podmiotu wypłacającego” świadczenie wyrównawcze",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.4,
+ "koszt_usd": null,
+ "proby": 1
+}

@@ -2,32 +2,32 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 879. Ocenione problemy: 2835.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2738.
+- Ustawy z wynikiem: 889. Ocenione problemy: 2852.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2754.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1455 | 51% |
-| drobna | 1256 | 44% |
-| sprawdzić poza korpusem | 56 | 2% |
+| rozpatrzyć | 1461 | 51% |
+| drobna | 1265 | 44% |
+| sprawdzić poza korpusem | 58 | 2% |
 | odrzucić | 68 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 492 | 1709 | 800 (47%) | 844 (49%) | 28 (2%) | 37 (2%) |
+| Claude Opus 5.6 | 496 | 1717 | 801 (47%) | 850 (50%) | 29 (2%) | 37 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 370 | 1058 | 612 (58%) | 397 (38%) | 24 (2%) | 25 (2%) |
+| Mistral Large 4 | 376 | 1067 | 617 (58%) | 400 (37%) | 25 (2%) | 25 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1454 |
-| mala waga | 1072 |
-| rozwiazuje wykladnia | 185 |
-| zalezy od innego aktu | 56 |
+| realny skutek | 1460 |
+| mala waga | 1080 |
+| rozwiazuje wykladnia | 186 |
+| zalezy od innego aktu | 58 |
 | pokryte innym przepisem | 36 |
 | przepis wygasly | 16 |
 | bledne odczytanie | 10 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1471 |
-| powierzchowna | 1027 |
-| nietrafna | 337 |
+| trafna | 1480 |
+| powierzchowna | 1032 |
+| nietrafna | 340 |
 
-## Problemy do rozpatrzenia (1455)
+## Problemy do rozpatrzenia (1461)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -221,6 +221,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2023/1429](DU_2023_1429.md) Z4 | Termin na skorzystanie z okresu wstecznego biegnie od wydania decyzji, choć wniosek wolno złożyć dopiero, gdy decyzja stanie się ostateczna |
 | średnia | [DU/2023/1407](DU_2023_1407.md) Z1 | Brak skutku niewydania rozporządzenia o miesiącu wypłaty, a terminy rozporządzeń nie są powiązane z miesiącem wypłaty |
 | średnia | [DU/2023/1407](DU_2023_1407.md) Z2 | Nie wiadomo, jaką kwotę liczyć, gdy świadczenie z art. 2 jest wypłacane tylko w części (np. renta wdowia) |
+| średnia | [DU/2023/1369](DU_2023_1369.md) Z1 | Oświadczenie z art. 13 ust. 4 nie przewiduje sytuacji nauczyciela, który skorzystał z prawa wyboru z art. 13 ust. 2 |
 | średnia | [DU/2023/1285](DU_2023_1285.md) Z1 | Zapłata po terminie (art. 17) nie przywraca konsumentowi własności przedmiotu, który przeszedł na lombard z mocy art. 11 ust. 3 |
 | średnia | [DU/2023/1285](DU_2023_1285.md) Z2 | Przedsiębiorca, który rozpoczął działalność w trybie art. 39 ust. 6a, nie może podać numeru rejestrowego wymaganego w formularzu i w umowie |
 | średnia | [DU/2023/1273](DU_2023_1273.md) Z1 | Pozostawienie wniosku o wybór LSR i sprzeciwu bez rozpatrzenia nie podlega kontroli sądowej, a sprzeciwu nie można uzupełnić |
@@ -265,6 +266,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2023/326](DU_2023_326.md) Z4 | Brak regulacji losu mienia fundacji rodzinnej ujawnionego po jej wykreśleniu z rejestru |
 | średnia | [DU/2023/203](DU_2023_203.md) Z1 | Trzy przepisy różnie określają, na co Fundusz może przeznaczyć środki z kredytów i obligacji objętych poręczeniem Skarbu Państwa |
 | średnia | [DU/2023/203](DU_2023_203.md) Z3 | Nie wiadomo, kto i od kiedy ma uzupełnić skład rady nadzorczej ani w jakim terminie walne zgromadzenie powołuje członków |
+| średnia | [DU/2023/180](DU_2023_180.md) Z1 | Termin na przekazanie zmiany informacji rejestrowanej biegnie od zdarzenia, o którym instytucja może nie wiedzieć |
 | średnia | [DU/2022/2754](DU_2022_2754.md) Z1 | Dostęp do Systemu powiązany z weryfikacją w CEIDG lub KRS wyklucza strony, które ustawa sama przewiduje |
 | średnia | [DU/2022/2754](DU_2022_2754.md) Z2 | Ograniczenie z art. 5 ust. 2h wyłącza rodzica z przepisów, które w ust. 2b i 2g są do niego skierowane |
 | średnia | [DU/2022/2754](DU_2022_2754.md) Z3 | Dwa reżimy chwili złożenia jednostronnego oświadczenia o rozwiązaniu umowy w Systemie |
@@ -272,6 +274,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2022/2727](DU_2022_2727.md) Z2 | Brak sankcji za przekroczenie terminów zgłoszeń z art. 30 i art. 30a |
 | średnia | [DU/2022/2705](DU_2022_2705.md) Z1 | Brak katalogu dokumentów dla osób z kwalifikacjami uzyskanymi w Zjednoczonym Królestwie |
 | średnia | [DU/2022/2705](DU_2022_2705.md) Z3 | Wpis na listę podmiotów uprawnionych do prowadzenia kursu doskonalącego: brak rozstrzygnięcia odmownego i niejasny termin uzupełnienia braków |
+| średnia | [DU/2022/2698](DU_2022_2698.md) Z1 | Ustawa nie mówi, co dzieje się z karą łączną, w której mieści się kara za czyn z art. 1 |
 | średnia | [DU/2022/2687](DU_2022_2687.md) Z1 | Refundacje VAT przyznane po 15 listopada 2025 r. albo 15 listopada 2026 r. nie mają ustawowej drogi finansowania, a art. 23 ust. 5 pkt 3 i 4 nie mają czego obsługiwać |
 | średnia | [DU/2022/2463](DU_2022_2463.md) Z2 | Pełniący obowiązki Dyrektora jest przewidziany tylko po odwołaniu Dyrektora, a nie po jego śmierci, po upływie kadencji ani gdy nie ma zastępcy |
 | średnia | [DU/2022/2417](DU_2022_2417.md) Z1 | Przesłanka „braku możliwości ponownego przeprowadzenia postępowania scaleniowego” nie ma organu, formy ani daty stwierdzenia, a termin z art. 4 ust. 2 nie ma pewnego początku |
@@ -280,7 +283,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2022/2280](DU_2022_2280.md) Z3 | Termin na odwołanie od rozstrzygnięcia w sprawie unieważnienia PESDL biegnie od zdarzenia, które dla części uprawnionych nie następuje |
 | średnia | [DU/2022/2280](DU_2022_2280.md) Z4 | Część uchwał Krajowej Rady o zawieszeniu prawa wykonywania zawodu nie ma określonego trybu ani środka zaskarżenia |
 | średnia | [DU/2022/2243](DU_2022_2243.md) Z1 | Trzy różne reżimy odsetek od tej samej zaległości w składce solidarnościowej |
+| średnia | [DU/2022/2236](DU_2022_2236.md) Z1 | Rachunek rekompensaty po 2023 r.: zwroty bez przeznaczenia, dopłaty bez źródła finansowania, brak reguły zamknięcia rachunku |
+| średnia | [DU/2022/1967](DU_2022_1967.md) Z1 | Ujednolicić odsetki od nienależnie pobranych świadczeń i poprawić odesłanie w art. 26 ust. 23 |
 | średnia | [DU/2022/1846](DU_2022_1846.md) Z1 | Pracownicy PPL nie mogą ustalić, czy i jak zrealizują prawo do nieodpłatnego nabycia akcji, bo odesłanie w art. 3 jest niespójne z art. 12 |
+| średnia | [DU/2022/1812](DU_2022_1812.md) Z1 | Definicja osoby zagrożonej wykluczeniem społecznym odsyła do uchylonego przepisu o specjalnym zasiłku opiekuńczym |
 | średnia | [DU/2022/1715](DU_2022_1715.md) Z1 | Nieskoordynowane skutki szkolenia odnawiającego i skreślenia z wykazu dla zatwierdzenia instruktora |
 | średnia | [DU/2022/1715](DU_2022_1715.md) Z3 | Termin na dowody nieumyślnego działania liczony od złożenia wniosku, a nie od wezwania organu |
 | średnia | [DU/2022/1715](DU_2022_1715.md) Z4 | Niejasny zakres kar objętych odstąpieniem z art. 48 ust. 1 |

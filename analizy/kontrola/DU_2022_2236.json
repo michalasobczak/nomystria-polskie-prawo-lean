@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/2236",
+ "tytul": "Ustawa z dnia 27 października 2022 r. o zakupie preferencyjnym paliwa stałego dla gospodarstw domowych",
+ "raport": "analizy/DU_2022_2236.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_2236.md": "74a9a1f16c4407477b6fbec13a16bb5aa6b9e7612a43264f48b838a02ed0e677",
+  "dane/ustawy/2022/2022-2236-o-zakupie-preferencyjnym-paliwa-stalego-dla-gospodarstw-domowych.md": "62fccb3665163d8845b3f22ef97055c87a8b8ee81000fa48bd812845b864332f",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_2236.json": "be3b1c7acde53a1f8d35c6ff9b68a96183e25c0aaf137b3cf31e5f51a6cd6f06"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka wynika wprost z tekstu ustawy. Uprawnienia kontrolne i zwrotne trwają do 31 grudnia 2027 r. (art. 19 ust. 1), tymczasem ostatni wniosek o środki przypada na 10 listopada 2023 r. (art. 21 ust. 3), zwrot niewykorzystanych środków do Funduszu na 29 grudnia 2023 r. (art. 21 ust. 5), a limit wydatków dotyczy wyłącznie 2023 r. (art. 35 ust. 1). Żaden przepis nie wskazuje, kto i kiedy zamyka rachunek rekompensaty, choć dopiero zamknięcie uruchamia sukcesję Skarbu Państwa (art. 21 ust. 10); art. 20 ust. 2 miesza „zamknięcie” z „likwidacją”. Art. 18 pozwala bezterminowo wstrzymywać wypłaty. Skutek jest realny: zwroty stwierdzone w kontroli po 2023 r. nie mają ustawowego przeznaczenia, a dopłaty nie mają źródła finansowania. Umowa z art. 21 ust. 9 tego nie naprawi. KPA i PPSA nie regulują obiegu środków; ustawa o Funduszu COVID (2020 r. poz. 568) jest poza korpusem, ale nie tworzy ona tego rachunku, więc luki nie zamyka.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Podmiot wypłacający może żądać od podmiotu wprowadzającego do obrotu przedłożenia dokumentów lub informacji uzasadniających wysokość wypłaconej rekompensaty do dnia 31 grudnia 2027 r.",
+     "akt": "DU/2022/2236",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ostatni wniosek o przyznanie środków na wypłaty rekompensat dla podmiotów wprowadzających do obrotu podmiot wypłacający składa do ministra właściwego do spraw aktywów państwowych w terminie do dnia 10 listopada 2023 r.",
+     "akt": "DU/2022/2236",
+     "jednostka": "art. 21 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot wypłacający przekazuje niewykorzystane środki Funduszu do ministra właściwego do spraw aktywów państwowych w terminie umożliwiającym przekazanie środków do Funduszu do dnia 29 grudnia 2023 r.",
+     "akt": "DU/2022/2236",
+     "jednostka": "art. 21 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku braku środków na wypłatę rekompensat podmiot wypłacający wstrzymuje wypłatę do czasu zapewnienia środków na ten cel.",
+     "akt": "DU/2022/2236",
+     "jednostka": "art. 18",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z dniem zamknięcia rachunku rekompensaty podmiotu wprowadzającego paliwo stałe do obrotu, nieściągnięte należności i nieuregulowane zobowiązania staną się należnościami i zobowiązaniami Skarbu Państwa, w imieniu którego będzie działać minister właściwy do spraw aktywów państwowych.",
+     "akt": "DU/2022/2236",
+     "jednostka": "art. 21 ust. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Środki wypłacone w ramach rekompensaty, o której mowa w art. 15 ust. 1, które zostały pobrane nienależnie podlegają zwrotowi wraz z odsetkami na rachunek rekompensaty podmiotu wprowadzającego paliwo stałe do obrotu, a w przypadku jego likwidacji – do budżetu państwa.",
+     "akt": "DU/2022/2236",
+     "jednostka": "art. 20 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Rachunek rekompensaty po 2023 r.: zwroty bez przeznaczenia, dopłaty bez źródła finansowania, brak reguły zamknięcia rachunku",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2022/2236, art. 17 ust. 9 w związku z art. 16 ust. 2",
+   "uzasadnienie": "Wada redakcyjna jest rzeczywista: art. 17 ust. 8 wskazuje jako uprawnionego do dopłaty „importera”, pojęcia nigdzie niezdefiniowanego i występującego w ustawie tylko w tym miejscu, podczas gdy uprawnionym jest „podmiot wprowadzający do obrotu” (art. 2 pkt 3, art. 15 ust. 1, art. 17 ust. 1). Jednak wykładnia systemowa jednoznacznie prowadzi do podmiotu wprowadzającego do obrotu, a ten sam skutek daje art. 17 ust. 9 w związku z art. 16 ust. 2. Termin składania wniosków o rozliczenie minął 31 października 2023 r., więc spór ma dziś charakter niemal teoretyczny. Poprawka jednowyrazowa, warta włączenia przy okazji nowelizacji, bez priorytetu.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli z wniosku o rozliczenie rekompensaty wynika, że rekompensata została wypłacona importerowi w kwocie niższej niż należna, podmiot wypłacający dokonuje wypłaty należnej kwoty w terminie 14 dni od dnia zatwierdzenia wniosku o rozliczenie rekompensaty przez podmiot wypłacający.",
+     "akt": "DU/2022/2236",
+     "jednostka": "art. 17 ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "podmiocie wprowadzającym do obrotu – rozumie się przez to przedsiębiorcę w rozumieniu ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców",
+     "akt": "DU/2022/2236",
+     "jednostka": "art. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy art. 15 i art. 16 stosuje się odpowiednio do wniosków o rozliczenie rekompensaty.",
+     "akt": "DU/2022/2236",
+     "jednostka": "art. 17 ust. 9",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dopłata po rozliczeniu przysługuje literalnie „importerowi”, podmiotowi, którego ustawa nie zna",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 1.4,
+ "koszt_usd": null,
+ "proby": 1
+}

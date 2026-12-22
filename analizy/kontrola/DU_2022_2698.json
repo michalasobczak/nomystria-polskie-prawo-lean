@@ -1,0 +1,76 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/2698",
+ "tytul": "Ustawa z dnia 1 grudnia 2022 r. o zaniechaniu ścigania za niektóre czyny związane z organizacją wyborów Prezydenta Rzeczypospolitej Polskiej, zarządzonych na dzień 10 maja 2020 r.",
+ "raport": "analizy/DU_2022_2698.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_2698.md": "33005df8db75acfee1e229121394596c39d21618073bf2c698003c66eafc94a2",
+  "dane/ustawy/2022/2022-2698-o-zaniechaniu-scigania-za-niektore-czyny-zwiazane-z-organizacja-wyborow-prezyden.md": "74633fb7c45a247ba5da835e14b68f07d4d3f4d308029c283dc8503bbc758c36",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_2698.json": "859cfbb2e2591829af4454009eabb6b74d770c2a580cac7bfff245010ec6fe8a"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Ustawa w art. 2 ust. 1 wyłącza wykonanie wyłącznie kar orzeczonych za czyny z art. 1, a kara łączna nie jest taką karą — powstaje z kar wymierzonych z osobna (art. 85 § 1 KK). Żaden przepis w dane/ nie rozstrzyga losu kary łącznej przy abolicji: art. 575 § 2 KPK wiąże jej utratę mocy z uchyleniem lub zmianą wyroku, czego abolicja ustawowa nie stanowi, a art. 2 ust. 2 ustawy ogranicza rolę sądu do ustalenia okoliczności. Ustawa z 1989 r. (DU/1989/179 art. 4 ust. 2, DU/1989/390 art. 8 ust. 2) regulowała to wprost, co pokazuje, że ustawodawca uznawał taki przepis za potrzebny. Skutek: skazany może odbywać karę łączną dłuższą, niż wynika z celu ustawy, a sądy mogą rozstrzygać różnie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Orzeczone prawomocnie za czyny określone w art. 1 kary, środki karne, środki kompensacyjne oraz środki związane z poddaniem sprawcy próbie, niewykonane w całości lub w części, nie podlegają wykonaniu",
+     "akt": "DU/2022/2698",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustalenia okoliczności, o których mowa w ust. 1, dokonuje sąd, który wydał wyrok w pierwszej instancji, z urzędu albo na wniosek prokuratora.",
+     "akt": "DU/2022/2698",
+     "jednostka": "art. 2 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli sprawca popełnił dwa lub więcej przestępstw, zanim zapadł pierwszy wyrok, chociażby nieprawomocny, co do któregokolwiek z tych przestępstw i wymierzono za nie kary tego samego rodzaju albo inne podlegające łączeniu, sąd orzeka karę łączną, biorąc za podstawę kary z osobna wymierzone za zbiegające się przestępstwa.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 85 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli choćby jeden z wyroków stanowiących podstawę wyroku łącznego ulega uchyleniu lub zmianie, wyrok łączny traci moc, a sąd w miarę potrzeby wydaje nowy wyrok łączny.",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 575 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po zastosowaniu ustawy, w miarę potrzeby, orzeka się na posiedzeniu karę łączną na ogólnych zasadach.",
+     "akt": "DU/1989/179",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Po zastosowaniu amnestii, w miarę potrzeby, orzeka się na posiedzeniu karę łączną.",
+     "akt": "DU/1989/390",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie mówi, co dzieje się z karą łączną, w której mieści się kara za czyn z art. 1",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.8,
+ "koszt_usd": null,
+ "proby": 1
+}

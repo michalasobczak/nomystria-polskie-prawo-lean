@@ -1,0 +1,99 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2025/368",
+ "tytul": "Ustawa z dnia 7 marca 2025 r. o unijnej sieci danych dotyczących poziomu zrównoważenia gospodarstw rolnych (FSDN)",
+ "raport": "analizy/DU_2025_368.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2025_368.md": "8293ada31de37a9e35ffc2dce67e88610f9573ba8b720779a65bf7eb9f8eec67",
+  "dane/ustawy/2025/2025-0368-o-unijnej-sieci-danych-dotyczacych-poziomu-zrownowazenia-gospodarstw-rolnych-fsd.md": "be43615c8e2834d4b090c2a47b810f24518c5112275a0347c16201782e2d1aba",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2025_368.json": "af24be7e0442116f8d739b4090f7b6abba0eb4f3a2c0dcb2f26cbd2649c90cd8"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 15 ust. 1 pozwala agencji łącznikowej zbierać dane, a umowy z ust. 2 są fakultatywne. Art. 16 ust. 2 i art. 17 ust. 5 nie wymieniają jednak agencji. Praktycznego skutku prawie nie ma. Art. 16 ust. 1 wymaga samej zgody, a agencja jest administratorem danych (art. 18 ust. 1), więc zgoda złożona jej bezpośrednio spełnia cel przepisu. Ustawa nie przewiduje sankcji za złożenie zgody innemu adresatowi. Świadczenie i tak wypłaca agencja (art. 17 ust. 3), więc rolnik może uzyskać informację u płatnika. Brak obowiązku informacyjnego nie odbiera mu prawa do pieniędzy. Wystarczy dopisać agencję przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła lukę i niską wagę, ale uznała sprawę za istotną, choć nie wskazała, co rolnik lub agencja realnie tracą.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dane FSDN z gospodarstw rolnych mogą być również zbierane przez agencję łącznikową.",
+     "akt": "DU/2025/368",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Warunkiem zbierania danych FSDN z danego gospodarstwa rolnego jest złożenie przez rolnika oświadczenia o wyrażeniu zgody na udział w FSDN.",
+     "akt": "DU/2025/368",
+     "jednostka": "art. 16 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Świadczenie pieniężne jest wypłacane rolnikom przez agencję łącznikową w równej wysokości.",
+     "akt": "DU/2025/368",
+     "jednostka": "art. 17 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 16 ust. 2 i art. 17 ust. 5 pomijają agencję łącznikową, gdy sama zbiera dane FSDN",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1964/93 art. 455 (termin wypłaty)",
+   "uzasadnienie": "Zarzut broni się tylko częściowo i ma małą wagę. Ustawa nie określa terminu wypłaty, choć art. 17 ust. 5 każe o nim informować. Lukę łagodzi art. 455 KC: rolnik może wezwać do zapłaty. Pozostałe wątpliwości usuwa wykładnia. Świadczenie przysługuje „za udział” (art. 17 ust. 1), więc sama zgoda bez przekazania danych nie wystarcza; ust. 2 dodaje warunek, a nie zastępuje podstawy. Za rocznym charakterem przemawiają kwota liczona z „roku poprzedniego” (ust. 4) oraz roczne dotacje i umowy (art. 9 i 10). Zgodę można cofnąć tylko do zakończenia zbierania danych (art. 16 ust. 3), więc cofnięcie nie powinno odbierać świadczenia za lata zamknięte. Stawka to 0,0625 przeciętnego wynagrodzenia, więc ewentualna strata jest niewielka. Warto doprecyzować przepis przy okazji.",
+   "uwaga_do_kontroli": "Kontrola przyjęła średnią wagę, choć pominęła znaczenie słów „za udział”, granicę czasową cofnięcia zgody z art. 16 ust. 3 i niewielką kwotę świadczenia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Rolnikowi za udział w FSDN przysługuje świadczenie pieniężne.",
+     "akt": "DU/2025/368",
+     "jednostka": "art. 17 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wysokość świadczenia pieniężnego wynosi 0,0625 przeciętnego miesięcznego wynagrodzenia w sektorze przedsiębiorstw bez wypłat nagród z zysku w czwartym kwartale roku poprzedniego",
+     "akt": "DU/2025/368",
+     "jednostka": "art. 17 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rolnik może złożyć oświadczenie o cofnięciu zgody na udział w FSDN do czasu zakończenia zbierania danych FSDN z jego gospodarstwa rolnego.",
+     "akt": "DU/2025/368",
+     "jednostka": "art. 16 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli termin spełnienia świadczenia nie jest oznaczony ani nie wynika z właściwości zobowiązania, świadczenie powinno być spełnione niezwłocznie po wezwaniu dłużnika do wykonania.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 455",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Świadczenie z art. 17 nie ma określonej okresowości, warunków ani terminu wypłaty",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.4,
+ "koszt_usd": 0.27,
+ "proby": 1
+}
