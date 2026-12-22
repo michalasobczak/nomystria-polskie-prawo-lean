@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/251",
+ "tytul": "Ustawa z dnia 20 lutego 1997 r. o stosunku Państwa do gmin wyznaniowych żydowskich w Rzeczypospolitej Polskiej.",
+ "raport": "analizy/DU_1997_251.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_251.md": "ac39716c98eea5244f206b32a5e1595290506e2b43b80d8246c10e0292540e9a",
+  "dane/ustawy/1997/1997-0251-o-stosunku-panstwa-do-gmin-wyznaniowych-zydowskich-w-rzeczypospolitej-polskiej.md": "786b68b4e26d7ae4c60e58e01098318afc5cebf9df5a7b44ca5c0eabce9abb54",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_251.json": "bbe767ebf411ae79c460fa6a52597397dd045f6e4461a6b957056e1c886e1d58"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Ustawa nie daje terminu na rozpoznanie wniosku, a art. 32 ust. 4 zawiesza postępowania sądowe i administracyjne. Do sądu można wrócić tylko po zawiadomieniu z art. 34 ust. 1, które wysyła sama Komisja. Skład jest parytetowy (art. 32 ust. 1 i 5), więc zastój jest realny. Wnioskodawca nie odzyska wtedy nieruchomości ani nie otworzy sobie drogi sądowej. KPA dotyczy spraw załatwianych decyzją lub milcząco (art. 1 pkt 1 i 2), a zespół wydaje orzeczenia o mocy tytułów egzekucyjnych. Skarga na bezczynność z PPSA jest co najmniej niepewna i sama nie znosi zawieszenia. Przesadzona jest teza o ogólnym zakazie rozporządzania nieruchomością: art. 23 ust. 2 zakazuje zbywania tylko cmentarzy publicznych. Nie zmienia to wyniku. Proponowany termin 12 miesięcy wymaga oceny pod kątem spraw w toku.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 1 pkt 2 KPA i nie sprostowała tezy o ogólnym zakazie rozporządzania nieruchomością, który z art. 23 ust. 2 wynika tylko dla cmentarzy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Postępowanie sądowe lub administracyjne dotyczące nieruchomości, o których mowa w art. 30, ulega zawieszeniu, a sądy oraz organy administracji rządowej i samorządowej przekazują ich akta do Komisji Regulacyjnej.",
+     "akt": "DU/1997/251",
+     "jednostka": "art. 32 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli zespół orzekający lub Komisja w jej pełnym składzie nie uzgodni orzeczenia, zawiadamia o tym pisemnie uczestników postępowania regulacyjnego.",
+     "akt": "DU/1997/251",
+     "jednostka": "art. 34 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uczestnicy postępowania regulacyjnego mogą w terminie sześciu miesięcy od otrzymania zawiadomienia, o którym mowa w ust. 1, wystąpić o podjęcie zawieszonego postępowania sądowego lub administracyjnego",
+     "akt": "DU/1997/251",
+     "jednostka": "art. 34 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "postępowanie przed organami administracji publicznej w należących do właściwości tych organów sprawach indywidualnych rozstrzyganych w drodze decyzji administracyjnych albo załatwianych milcząco",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Postępowanie regulacyjne nie ma terminu ani wyjścia na wypadek bezczynności Komisji, a zawieszone postępowania sądowe czekają bez końca",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna częściowo, ale mało istotna. Ustawa rzeczywiście nie wskazuje wprost chwili utraty osobowości ani losu długów. Znoszenie gmin następuje jednak w trybie prawa wewnętrznego (art. 7 ust. 1), więc chwilę zniesienia można ustalić z aktu o zniesieniu, a wojewoda jest o nim powiadamiany (art. 7 ust. 2). Art. 8 da się rozsądnie odczytać jako rozdzielenie długów istniejących osób prawnych, a art. 24 jako następstwo po osobie, która przestała istnieć. Wtedy długi idą za majątkiem. Taka wykładnia nie jest zapisana wprost, stąd usterka. Załącznik wymienia tylko dziewięć gmin, a spór wymagałby zniesienia gminy z niespłaconymi długami, więc przypadek jest rzadki. Podobną regułę bez wzmianki o długach mają inne ustawy wyznaniowe, np. art. 37 ustawy DU/1994/323. Wystarczy doprecyzowanie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisała lukę w tekście, ale zawyżyła jej wagę, bo pominęła rzadkość przypadku, rolę prawa wewnętrznego i rozsądną wykładnię godzącą art. 8 z art. 24.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Tworzenie nowych gmin żydowskich oraz znoszenie lub przekształcanie już istniejących następuje w trybie przewidzianym w prawie wewnętrznym.",
+     "akt": "DU/1997/251",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoby prawne, o których mowa w art. 5 ust. 1, nie odpowiadają za zobowiązania innych osób prawnych.",
+     "akt": "DU/1997/251",
+     "jednostka": "art. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku zniesienia gminy żydowskiej lub innej osoby prawnej utworzonej na mocy ustawy, jej majątek przechodzi na własność Związku Gmin.",
+     "akt": "DU/1997/251",
+     "jednostka": "art. 24",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie zniesienia kościelnej osoby prawnej, jej majątek przechodzi na Kościół jako całość.",
+     "akt": "DU/1994/323",
+     "jednostka": "art. 37",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zniesienie gminy żydowskiej nie ma określonej chwili ustania osobowości prawnej ani zasad odpowiedzialności za jej zobowiązania",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.439,
+ "proby": 1
+}

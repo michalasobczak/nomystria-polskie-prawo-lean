@@ -1,0 +1,146 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1987/123",
+ "tytul": "Ustawa z dnia 15 lipca 1987 r. o Rzeczniku Praw Obywatelskich.",
+ "raport": "analizy/DU_1987_123.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1987_123.md": "7725eb72f2e22135a1372d12457f24cd2189445c86924c3675bba84013388e65",
+  "dane/ustawy/1987/1987-0123-o-rzeczniku-praw-obywatelskich.md": "31ab6448969a784cf6f9593f650abe83e4163ea6b0cfb0bf0e3db3daaad50017",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1987_123.json": "a577f52751aab3190a608c6e5b65d899fc7522474344314e4a2cb14848aac529"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Od utraty mocy art. 3 ust. 6 ustawa nie mówi, kto działa między końcem kadencji a ślubowaniem następcy. Art. 7 zna tylko odwołanie, śmierci Rzecznika nie reguluje nic. Zastępcy są fakultatywni, a ich zadania pochodzą od Rzecznika (art. 20 ust. 3 i 4), więc ich umocowanie w czasie wakatu jest co najmniej sporne. Konstytucja (art. 208–212) nie ma reguły zastępstwa. Powołanie wymaga zgody Sejmu i Senatu, więc impas jest realny, a odmowa Senatu otwiera procedurę od nowa (art. 3 ust. 5). W tym czasie biegną terminy, np. sześć miesięcy na skargę kasacyjną (art. 398[5] § 2 KPC). Obywatel może stracić ochronę, której sam nie uruchomi. Ustawa o IPN pokazuje, że zastępstwo na wypadek śmierci da się uregulować. Sam brak terminu na wniosek o powołanie jest mniej ważny.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "6. (utracił moc)",
+     "akt": "DU/1987/123",
+     "jednostka": "art. 3 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rzecznik określa zakres zadań zastępcy (zastępców) Rzecznika.",
+     "akt": "DU/1987/123",
+     "jednostka": "art. 20 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rzecznik może powołać nie więcej niż trzech zastępców Rzecznika.",
+     "akt": "DU/1987/123",
+     "jednostka": "art. 20 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Termin do wniesienia skargi kasacyjnej przez Prokuratora Generalnego, Rzecznika Praw Obywatelskich i Rzecznika Praw Dziecka wynosi sześć miesięcy od dnia uprawomocnienia się orzeczenia",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 398[5] § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie śmierci Prezesa Instytutu Pamięci, do czasu objęcia stanowiska przez nowo powołanego Prezesa Instytutu Pamięci, jego obowiązki pełni jeden z zastępców Prezesa Instytutu Pamięci wskazany przez Marszałka Sejmu.",
+     "akt": "DU/1998/1016",
+     "jednostka": "art. 10 ust. 2a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak reguły ciągłości urzędu po upływie albo wygaśnięciu kadencji Rzecznika",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "Konstytucja, art. 120 zdanie drugie (większość głosów)",
+   "uzasadnienie": "Zasadna tylko w części, waga niska. Art. 7 ust. 3 i 4 rzeczywiście pomijają przypadek z ust. 1 pkt 3, więc ustawa nie wskazuje wnioskodawcy ani terminu. Większość wynika jednak z art. 120 Konstytucji. Obowiązek odwołania jest jasny: „Sejm odwołuje Rzecznika”. Pominięcie wnioskodawcy nie zakazuje podjęcia uchwały, a rozsądna wykładnia nie pozwala czytać go tak, że obowiązkowe odwołanie jest niewykonalne. Porządek prac Sejmu określa jego regulamin (art. 112 Konstytucji). Orzeczenie trafia do podmiotu właściwego na podstawie art. 21e ust. 2 ustawy lustracyjnej. Brak terminu nie wyróżnia tej przesłanki, bo ustawa nie podaje go przy żadnej innej. Przypadek dotyczy jednej osoby w państwie i wymaga prawomocnego orzeczenia w trakcie kadencji, więc jest niemal teoretyczny. Wystarczy dopisać pkt 3 w art. 7 ust. 3 przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie widzi lukę w tekście, ale zawyża wagę: pomija, że obowiązek odwołania jest jednoznaczny, żadna przesłanka nie ma terminu, a przypadek jest niemal teoretyczny.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Sejm odwołuje Rzecznika przed upływem okresu, na jaki został powołany, jeżeli:",
+     "akt": "DU/1987/123",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sejm podejmuje uchwałę w sprawie odwołania Rzecznika, w przypadku określonym w ust. 1 pkt 1, na wniosek Marszałka Sejmu.",
+     "akt": "DU/1987/123",
+     "jednostka": "art. 7 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W tym samym trybie Sejm podejmuje uchwały, jeżeli ustawa lub uchwała Sejmu nie stanowi inaczej.",
+     "akt": "Konstytucja",
+     "jednostka": "art. 120",
+     "zgodny": true
+    },
+    {
+     "tekst": "Orzeczenie sądu, o którym mowa w ust. 1, prezes sądu przesyła podmiotowi właściwemu w sprawie pozbawienia osoby lustrowanej pełnienia funkcji publicznej.",
+     "akt": "DU/2006/1592",
+     "jednostka": "art. 21e ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak wnioskodawcy i trybu odwołania Rzecznika po prawomocnym orzeczeniu lustracyjnym",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, ale wyłącznie porządkowa. Art. 14 pkt 8 wymienia rewizję nadzwyczajną, a w zbiorze ustaw nie ma przepisu, który dawałby dziś Rzecznikowi podstawę do jej wniesienia; wzmianki są przejściowe, historyczne albo szczątkowe. Przepis pomija też skargę kasacyjną i skargę nadzwyczajną. Nikt na tym nie traci, bo pkt 8 odsyła do odrębnych przepisów, a te wprost dają Rzecznikowi uprawnienia: art. 398[1] § 1 KPC, art. 521 § 1 KPK i art. 89 § 2 ustawy o Sądzie Najwyższym. Brak tych środków w art. 14 nie ogranicza kompetencji wynikających z ustaw szczególnych. Do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wnieść kasację lub rewizję nadzwyczajną od prawomocnego orzeczenia, na zasadach i w trybie określonych w odrębnych przepisach.",
+     "akt": "DU/1987/123",
+     "jednostka": "art. 14 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Skargę nadzwyczajną może wnieść Prokurator Generalny, Rzecznik Praw Obywatelskich",
+     "akt": "DU/2018/5",
+     "jednostka": "art. 89 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prokurator Generalny, a także Rzecznik Praw Obywatelskich może wnieść kasację od każdego prawomocnego orzeczenia sądu kończącego postępowanie.",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 521 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do nieistniejącego środka zaskarżenia – „rewizji nadzwyczajnej”",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.464,
+ "proby": 1
+}

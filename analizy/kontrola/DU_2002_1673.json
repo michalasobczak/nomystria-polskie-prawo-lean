@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2002/1673",
+ "tytul": "Ustawa z dnia 30 października 2002 r. o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych.",
+ "raport": "analizy/DU_2002_1673.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2002_1673.md": "add28e8a33b1df6163dc19c8494fdde9a5b2ed57bc79a8c3bf0e7dec5184cfce",
+  "dane/ustawy/2002/2002-1673-o-ubezpieczeniu-spolecznym-z-tytulu-wypadkow-przy-pracy-i-chorob-zawodowych.md": "484a08bd23ea4c02d9a5d5d8c40c816e04474d5921e2e87de68de77bcff5413e",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2002_1673.json": "ee04a3defc407f060570f57f7586d84647c3d97c2d52c9d842ffb9da2c361132"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka jest rzeczywista. Współpracujący z przedsiębiorcą na „uldze na start” mają odrębny tytuł ubezpieczenia (art. 6 ust. 1 pkt 5a ustawy systemowej) i obowiązkowe ubezpieczenie wypadkowe (art. 12), a przedsiębiorca płaci za nich składkę (art. 16 ust. 5a). Definicja wypadku (art. 3 ust. 3 pkt 9) i właściwość Zakładu (art. 5 ust. 1 pkt 8) odsyłają jednak do działalności pozarolniczej w rozumieniu przepisów, które tego przedsiębiorcy nie uważają za prowadzącego taką działalność (art. 8 ust. 6a). Brak karty wypadku oznacza odmowę (art. 22 ust. 1 pkt 1). Waga jest średnia, nie wysoka: art. 8 ust. 6a wyłącza osobę, a nie samą działalność, a art. 8 ust. 11 mówi o współpracy „przy prowadzeniu tej działalności”. Daje to mocną wykładnię korzystną dla poszkodowanego, ale niepewną. Grupa jest wąska, a ulga trwa 6 miesięcy.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła korzystną dla ubezpieczonego wykładnię opartą na art. 8 ust. 11 ustawy systemowej, która obniża wagę do średniej.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "9) wykonywania zwykłych czynności związanych ze współpracą przy prowadzeniu działalności pozarolniczej w rozumieniu przepisów o systemie ubezpieczeń społecznych;",
+     "akt": "DU/2002/1673",
+     "jednostka": "art. 3 ust. 3 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) nieprzedstawienia protokołu powypadkowego lub karty wypadku;",
+     "akt": "DU/2002/1673",
+     "jednostka": "art. 22 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Za osobę prowadzącą pozarolniczą działalność nie uważa się w rozumieniu niniejszej ustawy osoby fizycznej, o której mowa w art. 18 ust. 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców.",
+     "akt": "DU/1998/887",
+     "jednostka": "art. 8 ust. 6a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obowiązkowo ubezpieczeniu wypadkowemu podlegają osoby podlegające ubezpieczeniom emerytalnemu i rentowym.",
+     "akt": "DU/1998/887",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "jeżeli pozostają z nimi we wspólnym gospodarstwie domowym i współpracują przy prowadzeniu tej działalności",
+     "akt": "DU/1998/887",
+     "jednostka": "art. 8 ust. 11",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Współpracujący z przedsiębiorcą na „uldze na start” płacą składkę wypadkową, ale ustawa nie zna ich wypadku przy pracy",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Przepis jest niezręczny, ale wykładnia daje jeden rozsądny wynik. Art. 37d ust. 3 kieruje zakaz do płatnika, który „został zobowiązany do zwrotu”, czyli wiąże go z samym obowiązkiem. Dzień zwrotu wyznacza, kiedy zakaz się kończy: po 3 latach. Kto nie zwrócił środków, nie doprowadził do rozpoczęcia tego terminu, więc nie może powoływać się na jego upływ. Odczytanie premiujące dłużnika kosztem płatnika, który pieniądze oddał, byłoby sprzeczne z celem przepisu. Zakład ma też podstawę do odmowy, bo ocena formalna obejmuje cały art. 37d, w tym ust. 3, a nie tylko warunki z ust. 1 (art. 37e ust. 1). Sytuacja jest rzadka i wymaga, by dłużnik sam wystąpił o nowe środki do wierzyciela. Doprecyzowanie warto dodać przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała usterkę za istotną, choć zakaz jest adresowany do „zobowiązanego do zwrotu”, a wykładnia celowościowa i a maiori ad minus daje jeden rozsądny wynik.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Płatnik składek, który został zobowiązany do zwrotu przyznanego dofinansowania, nie może ubiegać się o kolejne dofinansowanie projektu w okresie 3 lat od dnia zwrotu dofinansowania.",
+     "akt": "DU/2002/1673",
+     "jednostka": "art. 37d ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zakład dokonuje oceny formalnej wniosku o dofinansowanie projektu, która obejmuje w szczególności ocenę spełnienia warunków, o których mowa w art. 37d",
+     "akt": "DU/2002/1673",
+     "jednostka": "art. 37e ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Płatnik, który nie zwrócił dofinansowania, nie jest wyłączony z kolejnego konkursu",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka istnieje, ale jest wyłącznie redakcyjna. Art. 2 pkt 6 wprowadza skrót „ustawa o świadczeniach pieniężnych z ubezpieczenia chorobowego”, używany w art. 7 i art. 9 ust. 3. Art. 58 posługuje się inną nazwą, która nie jest ani tym skrótem, ani pełnym tytułem ustawy z 25 czerwca 1999 r. Nazwa z art. 58 różni się od pełnego tytułu tylko brakiem wyrazów „z ubezpieczenia społecznego”, więc nie ma wątpliwości, o który akt chodzi. Nikt nie traci prawa, pieniędzy ani terminu. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W zakresie nieuregulowanym ustawą stosuje się odpowiednio przepisy ustawy o świadczeniach pieniężnych w razie choroby i macierzyństwa oraz ustawy o emeryturach i rentach z FUS.",
+     "akt": "DU/2002/1673",
+     "jednostka": "art. 58",
+     "zgodny": true
+    },
+    {
+     "tekst": "„ustawa o świadczeniach pieniężnych z ubezpieczenia chorobowego” – ustawę z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa",
+     "akt": "DU/2002/1673",
+     "jednostka": "art. 2 pkt 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 58 nazywa ustawę zasiłkową inaczej niż definicja z art. 2 pkt 6",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.588,
+ "proby": 1
+}

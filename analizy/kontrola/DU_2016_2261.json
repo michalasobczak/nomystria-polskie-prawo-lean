@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2016/2261",
+ "tytul": "Ustawa z dnia 15 grudnia 2016 r. o Prokuratorii Generalnej Rzeczypospolitej Polskiej",
+ "raport": "analizy/DU_2016_2261.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2016_2261.md": "288c737a757bbd099663fe9356d1f46f9f037e0dbc2843431b6a159e7c2c8c19",
+  "dane/ustawy/2016/2016-2261-o-prokuratorii-generalnej-rzeczypospolitej-polskiej.md": "849f00de0d41d2f1e61c0769ed90210f83df465f4ce357df1df5b97484ddb873",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2016_2261.json": "d55aa4869aab4842970f31ae2953fffba70362586e0b155958452871bd4f77ce"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest rzeczywista. Art. 86 ust. 3 zdanie drugie każe umorzyć postępowanie co do kary, jeżeli sprawa nie skończyła się prawomocnie przed upływem terminu na samo wszczęcie, czyli 3 miesięcy od wiadomości albo 3 lat od czynu. Dwie instancje i odwołanie do sądu apelacyjnego (art. 92 i 94) zwykle nie zmieszczą się w 3 miesiącach. Można bronić odczytania, że chodzi tylko o 3 lata, a po 5 latach karalność ustaje całkowicie. Tekst odsyła jednak do całego zdania pierwszego ust. 2, więc wynik jest sporny. Art. 96 nie pomaga, bo kwestię reguluje sam art. 86. Traci skuteczność kar, także wydalenia, a obwiniony i Prokuratoria nie wiedzą, do kiedy karę można orzec. Waga średnia: spraw jest z natury niewiele i istnieje możliwa wykładnia łagodząca.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola uznała 5-letni okres za martwy i pominęła odczytanie, w którym po 3 latach odpada tylko kara, a po 5 latach cała karalność.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Jeżeli jednak przed upływem terminu, o którym mowa w ust. 2 w zdaniu pierwszym, sprawa nie została prawomocnie zakończona, komisja dyscyplinarna orzeka o popełnieniu przewinienia dyscyplinarnego i umarza postępowanie w zakresie wymierzenia kary dyscyplinarnej.",
+     "akt": "DU/2016/2261",
+     "jednostka": "art. 86 ust. 3 zdanie drugie",
+     "zgodny": true
+    },
+    {
+     "tekst": "Postępowanie dyscyplinarne nie może być wszczęte po upływie 3 miesięcy od dnia uzyskania wiadomości o popełnieniu czynu uzasadniającego odpowiedzialność dyscyplinarną ani po upływie 3 lat od dnia popełnienia takiego czynu.",
+     "akt": "DU/2016/2261",
+     "jednostka": "art. 86 ust. 2 zdanie pierwsze",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Umorzenie co do kary uruchamiane upływem terminu na wszczęcie postępowania zamiast upływem okresu karalności",
+   "waga_s003": "wysoka"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłanie jest błędne, ale skutek jest znikomy. Art. 82 ust. 2 wskazuje art. 54 ust. 1 pkt 1–3 i 5, a ust. 1 nie ma punktów. Jedyny katalog warunków z punktami 1–3 i 5, które mogą dotyczyć kandydata, jest w art. 54 ust. 2. Bliźniaczy art. 78 o referendarzach odsyła do tych samych punktów, już poprawnie do ust. 2. Wykładnia daje więc jeden wynik: obywatelstwo, pełnia praw, dyplom prawniczy i niekaralność. Odczytanie dosłowne pozbawiłoby odesłanie wszelkiej treści, więc nikt poważny go nie obroni. Trudno wskazać osobę, która realnie traci na tej omyłce. Wystarczy poprawić numer ustępu przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola sama przyznała, że wykładnia jest jednoznaczna, a mimo to uznała usterkę za istotną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Na stanowisku asystenta radcy może być zatrudniona osoba o nieskazitelnym charakterze, spełniająca warunki, o których mowa w art. 54 ust. 1 pkt 1–3 i 5.",
+     "akt": "DU/2016/2261",
+     "jednostka": "art. 82 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Na stanowisku referendarza może być zatrudniona osoba o nieskazitelnym charakterze, spełniająca warunki, o których mowa w art. 54 ust. 2 pkt 1–3 i 5",
+     "akt": "DU/2016/2261",
+     "jednostka": "art. 78",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nabór na stanowisko radcy jest otwarty i konkurencyjny.",
+     "akt": "DU/2016/2261",
+     "jednostka": "art. 54 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wymogi dla asystenta radcy odsyłają do nieistniejących punktów art. 54 ust. 1",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1974/141 art. 56 § 1 w związku z art. 76 DU/2016/2261",
+   "uzasadnienie": "Zarzut broni się w głównej części. Ustawa nie mówi, czy negatywna ponowna ocena z art. 66 ust. 5 zastępuje pierwszą, czy jest drugą w rozumieniu art. 74 ust. 1 pkt 5. Nie wymaga też, by ocena była ostateczna, choć pkt 2, 3 i 6 wymagają prawomocności. Radca, który skorzysta ze środka ochrony, może więc stracić pracę, zanim sąd rozpozna odwołanie z art. 66 ust. 6. Przesadzona jest teza o ustaniu stosunku pracy z mocy prawa: art. 74 mówi o rozwiązaniu bez wypowiedzenia, a zwrotu „z mocy prawa” używa art. 73. Przez art. 76 radca może zatem powoływać się na art. 56 § 1 Kodeksu pracy. To jednak ochrona następcza, która nie wyjaśnia, jak liczyć oceny. Rozporządzenie nie może zmienić przesłanki ustawowej.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie rozstrzygnęła, czy skutek następuje z mocy prawa, i pominęła częściową ochronę z art. 56 § 1 Kodeksu pracy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "dwukrotnego otrzymania negatywnej oceny kwalifikacyjnej;",
+     "akt": "DU/2016/2261",
+     "jednostka": "art. 74 ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "W terminie 14 dni od dnia doręczenia negatywnej oceny kwalifikacyjnej, radca może zwrócić się do Prezesa Prokuratorii Generalnej z wnioskiem o dokonanie ponownej oceny kwalifikacyjnej.",
+     "akt": "DU/2016/2261",
+     "jednostka": "art. 66 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Stosunek pracy radcy tymczasowo aresztowanego ulega z mocy prawa zawieszeniu na czas trwania tego aresztowania.",
+     "akt": "DU/2016/2261",
+     "jednostka": "art. 73 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracownikowi, z którym rozwiązano umowę o pracę bez wypowiedzenia z naruszeniem przepisów o rozwiązywaniu umów o pracę w tym trybie, przysługuje roszczenie o przywrócenie do pracy na poprzednich warunkach albo o odszkodowanie.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 56 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wniosek o ponowną ocenę kwalifikacyjną może sam spełnić przesłankę rozwiązania stosunku pracy z mocy prawa",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.487,
+ "proby": 1
+}

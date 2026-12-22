@@ -2,39 +2,41 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 23. Ocenione problemy: 108.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 108.
+- Ustawy z wynikiem: 33. Ocenione problemy: 142.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 142.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 68 | 63% |
-| drobna | 36 | 33% |
+| rozpatrzyć | 88 | 62% |
+| drobna | 50 | 35% |
 | sprawdzić poza korpusem | 1 | 1% |
-| odrzucić | 3 | 3% |
+| odrzucić | 3 | 2% |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 68 |
-| mala waga | 32 |
-| rozwiazuje wykladnia | 4 |
+| realny skutek | 88 |
+| mala waga | 42 |
+| rozwiazuje wykladnia | 7 |
 | pokryte innym przepisem | 2 |
 | zalezy od innego aktu | 1 |
+| przepis wygasly | 1 |
 | celowy wybor ustawodawcy | 1 |
 
 ## Kontrola pierwszej kontroli (Gemini)
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 55 |
-| trafna | 40 |
-| nietrafna | 13 |
+| powierzchowna | 72 |
+| trafna | 52 |
+| nietrafna | 18 |
 
-## Problemy do rozpatrzenia (68)
+## Problemy do rozpatrzenia (88)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
+| wysoka | [DU/2016/2073](DU_2016_2073.md) Z1 | Brak terminu i trybu zastępczego dla ślubowania sędziego Trybunału |
 | wysoka | [DU/2016/961](DU_2016_961.md) Z1 | Mechanizm prosumenta wirtualnego z art. 6g nie działa dla elektrowni przyłączonej do sieci przesyłowej |
 | wysoka | [DU/2016/862](DU_2016_862.md) Z1 | Dane nieletnich, wobec których środek wychowawczy ustał z mocy prawa po 18. roku życia, nigdy nie są usuwane z Rejestru |
 | wysoka | [DU/2011/1038](DU_2011_1038.md) Z1 | Brak środka zaskarżenia od orzeczeń Naczelnego Sądu wydanych w pierwszej instancji |
@@ -42,8 +44,12 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | wysoka | [DU/2003/1568](DU_2003_1568.md) Z1 | Gminna ewidencja zabytków nie ma procedury chroniącej właściciela, choć wymaga tego wyrok TK P 12/18 |
 | wysoka | [DU/2003/721](DU_2003_721.md) Z3 | Działkowcy ROD nie mają podstawy do odszkodowania przy inwestycji drogowo-obronnej |
 | wysoka | [DU/2003/717](DU_2003_717.md) Z1 | Brak ustawowej podstawy odszkodowania za dostosowanie lub usunięcie legalnie wzniesionych reklam po wyroku TK P 20/19 |
+| wysoka | [DU/1998/1016](DU_1998_1016.md) Z1 | Brak zastępstwa Prezesa IPN przy wygaśnięciu kadencji z przyczyn innych niż śmierć |
 | wysoka | [DU/1998/578](DU_1998_578.md) Z5 | Brak trybu zastępczego, gdy przewodniczący rady nie zwołuje sesji mimo obowiązku |
+| wysoka | [DU/1997/251](DU_1997_251.md) Z1 | Postępowanie regulacyjne nie ma terminu ani wyjścia na wypadek bezczynności Komisji, a zawieszone postępowania sądowe czekają bez końca |
 | wysoka | [DU/1993/78](DU_1993_78.md) Z1 | Stwierdzenie przez prokuratora okoliczności z art. 4a ust. 1 pkt 3 nie ma formy, terminu ani środka zaskarżenia, choć biegnie termin 12 tygodni |
+| wysoka | [DU/1989/106](DU_1989_106.md) Z1 | Warunek rejestracji związku ogólnokrajowego jest niemożliwy do spełnienia: 25 województw przy 16 istniejących |
+| wysoka | [DU/1987/123](DU_1987_123.md) Z1 | Brak reguły ciągłości urzędu po upływie albo wygaśnięciu kadencji Rzecznika |
 | wysoka | [DU/1982/84](DU_1982_84.md) Z1 | Brak większości, jaką Sejm pociąga Prezesa NBP do odpowiedzialności przed Trybunałem Stanu |
 | średnia | [DU/2025/1540](DU_2025_1540.md) Z2 | Ustawa wymaga dokumentu o zakończeniu działalności, a jednocześnie przyznaje wsparcie tylko temu, kto jest przedsiębiorcą |
 | średnia | [DU/2025/1540](DU_2025_1540.md) Z3 | Niewykonanie zobowiązania do złomowania nie rodzi obowiązku zwrotu wsparcia |
@@ -69,6 +75,16 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2021/1666](DU_2021_1666.md) Z3 | Nie wiadomo, od kiedy KZP jest w stanie likwidacji, a art. 20 ust. 7 odracza skuteczność uchwały o likwidacji |
 | średnia | [DU/2021/1666](DU_2021_1666.md) Z4 | Art. 20 ust. 6 daje jedno powództwo bez podstaw, a ust. 8 zakłada trzy rodzaje orzeczeń |
 | średnia | [DU/2021/1666](DU_2021_1666.md) Z5 | Ustawa nie reguluje losu KZP przy przejściu zakładu pracy i połączeniu pracodawców, choć art. 7 ust. 3 dopuszcza tylko jedną KZP u pracodawcy |
+| średnia | [DU/2019/1820](DU_2019_1820.md) Z1 | Wpisu dokonanego na podstawie postanowienia Komisji nie da się usunąć z Rejestru, gdy upadła jego podstawa |
+| średnia | [DU/2019/1820](DU_2019_1820.md) Z2 | Wakat na funkcji przewodniczącego Komisji blokuje wydawanie postanowień i uchwał |
+| średnia | [DU/2019/1820](DU_2019_1820.md) Z3 | Brak terminów zapewniających ukonstytuowanie Komisji kolejnej kadencji |
+| średnia | [DU/2016/2261](DU_2016_2261.md) Z1 | Umorzenie co do kary uruchamiane upływem terminu na wszczęcie postępowania zamiast upływem okresu karalności |
+| średnia | [DU/2016/2261](DU_2016_2261.md) Z3 | Wniosek o ponowną ocenę kwalifikacyjną może sam spełnić przesłankę rozwiązania stosunku pracy z mocy prawa |
+| średnia | [DU/2016/2073](DU_2016_2073.md) Z3 | Prezes Trybunału jako kontroler własnych obowiązków (dodatkowe zajęcia, oświadczenie o działalności małżonka) |
+| średnia | [DU/2016/2073](DU_2016_2073.md) Z5 | Zakaz posiadania ponad 10% udziałów bez terminu na zbycie, przy jednoczesnym regulowaniu zysków z takich udziałów |
+| średnia | [DU/2016/2072](DU_2016_2072.md) Z1 | Po wyczerpaniu dwóch okresów trzymiesięcznych nikt nie wykonuje obowiązków Prezydenta przy przeszkodzie niezdrowotnej |
+| średnia | [DU/2016/2072](DU_2016_2072.md) Z2 | Zgromadzenie Ogólne nie może podejmować uchwał w czasie wakatu na stanowisku Prezesa ani w sprawach dotyczących Prezesa |
+| średnia | [DU/2016/2072](DU_2016_2072.md) Z3 | Prezes Trybunału rozstrzyga o własnym wyłączeniu, a skład rozpoznający wyłączenie może obejmować sędziego, którego ono dotyczy |
 | średnia | [DU/2016/961](DU_2016_961.md) Z2 | Widełki kary pieniężnej w art. 8q ust. 3 są puste, gdy 5% przychodu jest mniejsze niż 10 000 zł |
 | średnia | [DU/2016/961](DU_2016_961.md) Z3 | Brak sankcji za powierzenie serwisu podmiotowi spoza rejestru (art. 8b ust. 2) |
 | średnia | [DU/2016/961](DU_2016_961.md) Z4 | Wymogi niekaralności i wyposażenia serwisu nie są podstawą odmowy wpisu ani wykreślenia |
@@ -90,15 +106,20 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2003/1568](DU_2003_1568.md) Z3 | Nowe pozwolenie na wydobycie wielkogabarytowego zabytku ruchomego (art. 36 ust. 1 pkt 13) nie ma uprawnionego wnioskodawcy ani środków reakcji na działanie bez pozwolenia |
 | średnia | [DU/2003/1568](DU_2003_1568.md) Z4 | Organ odwoławczy dla nowego pozwolenia dyrektora urzędu morskiego na poszukiwania (art. 36 ust. 1b) nie jest wskazany w art. 93 ust. 2 |
 | średnia | [DU/2003/717](DU_2003_717.md) Z2 | Zarządzenie zastępcze wojewody z art. 13k ust. 2 nie ma trybu i stoi w kolizji z wymogiem zgodności z planem ogólnym |
+| średnia | [DU/2002/1673](DU_2002_1673.md) Z1 | Współpracujący z przedsiębiorcą na „uldze na start” płacą składkę wypadkową, ale ustawa nie zna ich wypadku przy pracy |
+| średnia | [DU/1998/1016](DU_1998_1016.md) Z2 | Brak ciągłości Kolegium IPN po upływie kadencji i brak terminu powołania nowego składu |
+| średnia | [DU/1998/1016](DU_1998_1016.md) Z3 | Martwe odesłanie do uchylonej ustawy o jednostkach badawczo-rozwojowych |
 | średnia | [DU/1998/578](DU_1998_578.md) Z1 | Radny, który uzyskał mandat w trakcie kadencji, nie może dotrzymać terminu na wniosek o urlop bezpłatny, a jego niedotrzymanie oznacza zrzeczenie się mandatu |
 | średnia | [DU/1998/578](DU_1998_578.md) Z2 | Termin na odwołanie osoby, która nie złożyła oświadczenia majątkowego, może upłynąć, zanim minie ustawowy termin dodatkowy na jego złożenie |
 | średnia | [DU/1998/578](DU_1998_578.md) Z3 | Obowiązek odwołania osoby, która nie złożyła oświadczenia majątkowego, nie ma środka nadzorczego wymuszającego jego wykonanie |
 | średnia | [DU/1997/938](DU_1997_938.md) Z1 | Zakaz łączenia funkcji przez członków RPP i Zarządu NBP nie ma sankcji |
 | średnia | [DU/1997/938](DU_1997_938.md) Z2 | RPP nie może podjąć żadnej uchwały pod nieobecność lub w razie braku Prezesa NBP |
+| średnia | [DU/1995/60](DU_1995_60.md) Z1 | Sprzeczne granice oprocentowania dla kredytobiorcy wykluczają dopłatę przy niskiej stopie redyskontowej |
 | średnia | [DU/1995/59](DU_1995_59.md) Z1 | Brak zastępstwa Prezesa NIK po wygaśnięciu kadencji przed jej upływem |
 | średnia | [DU/1995/59](DU_1995_59.md) Z2 | Członkowie Kolegium spoza NIK nie są związani tajemnicą kontrolerską poza sprawami zastrzeżeń |
 | średnia | [DU/1991/91](DU_1991_91.md) Z1 | Po śmierci notariusza nikt nie ma ustawowego umocowania do wydania depozytów i wypisów ani do przekazania akt |
 | średnia | [DU/1991/91](DU_1991_91.md) Z2 | Minister Sprawiedliwości i Rzecznik Praw Obywatelskich mają terminy liczone od doręczenia, którego ustawa nie przewiduje |
+| średnia | [DU/1989/106](DU_1989_106.md) Z2 | Związek skreślony z rejestru ma się zlikwidować dopiero po skreśleniu, choć majątek przechodzi wtedy na Skarb Państwa |
 | średnia | [DU/1982/84](DU_1982_84.md) Z2 | Wstępny wniosek komisji śledczej (oraz wnioski z art. 6 ust. 1 i 4) nie przerywa przedawnienia |
 | średnia | [DU/1982/84](DU_1982_84.md) Z3 | Termin wyboru oskarżyciela przez Sejm nie ma skutku, a zawieszenie w czynnościach trwa bez końca |
 | średnia | [DU/1936/241](DU_1936_241.md) Z1 | Wybór i działanie organów Związku są przypisane do miejscowości poza terytorium RP |
