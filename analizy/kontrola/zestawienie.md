@@ -2,47 +2,47 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 187. Ocenione problemy: 855.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 853.
+- Ustawy z wynikiem: 196. Ocenione problemy: 888.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 885.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 503 | 59% |
-| drobna | 321 | 38% |
+| rozpatrzyć | 524 | 59% |
+| drobna | 332 | 37% |
 | sprawdzić poza korpusem | 11 | 1% |
-| odrzucić | 20 | 2% |
+| odrzucić | 21 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 164 | 766 | 442 (58%) | 302 (39%) | 7 (1%) | 15 (2%) |
-| GPT-6.3 Astra | 15 | 61 | 38 (62%) | 14 (23%) | 4 (7%) | 5 (8%) |
-| Mistral Large 4 | 8 | 28 | 23 (82%) | 5 (18%) | 0 (0%) | 0 (0%) |
+| Claude Opus 5.6 | 169 | 784 | 453 (58%) | 309 (39%) | 7 (1%) | 15 (2%) |
+| GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
+| Mistral Large 4 | 10 | 36 | 28 (78%) | 8 (22%) | 0 (0%) | 0 (0%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 503 |
-| mala waga | 252 |
-| rozwiazuje wykladnia | 75 |
+| realny skutek | 524 |
+| mala waga | 261 |
+| rozwiazuje wykladnia | 76 |
 | zalezy od innego aktu | 11 |
 | pokryte innym przepisem | 6 |
-| bledne odczytanie | 3 |
+| bledne odczytanie | 4 |
 | celowy wybor ustawodawcy | 3 |
+| przepis wygasly | 2 |
 | blad konwersji | 1 |
-| przepis wygasly | 1 |
 
 ## Kontrola pierwszej kontroli (Gemini)
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 437 |
-| trafna | 279 |
-| nietrafna | 139 |
+| powierzchowna | 450 |
+| trafna | 295 |
+| nietrafna | 143 |
 
-## Problemy do rozpatrzenia (503)
+## Problemy do rozpatrzenia (524)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -359,6 +359,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2002/556](DU_2002_556.md) Z2 | Ustawa nie określa początku kadencji rady, jej działania po upływie kadencji ani trybu wyłonienia rady następnej kadencji |
 | średnia | [DU/2002/556](DU_2002_556.md) Z3 | Brak trybu uzupełniania składu rady po wygaśnięciu członkostwa w trakcie kadencji |
 | średnia | [DU/2002/556](DU_2002_556.md) Z4 | Bezczynność reprezentatywnej organizacji związkowej blokuje wyłonienie polskich członków zespołu i rady |
+| średnia | [DU/2001/1189](DU_2001_1189.md) Z1 | Katalog celów zapytania w art. 33 ust. 1 jest węższy niż cele przekazania dopuszczone w art. 2 ust. 3 |
+| średnia | [DU/2001/1189](DU_2001_1189.md) Z3 | Prawo Służby Więziennej do otrzymywania informacji kryminalnych nie ma odpowiednika w ustawie o przetwarzaniu informacji kryminalnych |
+| średnia | [DU/2001/1148](DU_2001_1148.md) Z1 | Brak ustawowej gwarancji udziału zatrzymanego w posiedzeniu sądu rozpoznającego zażalenie na zatrzymanie (niewykonany wyrok TK SK 6/16) |
+| średnia | [DU/2001/1148](DU_2001_1148.md) Z2 | Mandatu z grzywną ponad limit z art. 96 § 1ba–1bd lub § 1c–1e nie da się uchylić, bo odesłanie w art. 101 § 1a obejmuje tylko § 1–1b |
+| średnia | [DU/2001/1148](DU_2001_1148.md) Z3 | Brak początku biegu przedawnienia dla części roszczeń odszkodowawczych z art. 114 § 2 i § 2a |
 | średnia | [DU/2001/1071](DU_2001_1071.md) Z1 | Obowiązek wszczęcia postępowania po zakończeniu procesu karnego (art. 61d) koliduje z 90-dniowym zakazem wszczęcia (art. 52e ust. 2) |
 | średnia | [DU/2001/1071](DU_2001_1071.md) Z2 | Limit „dwóch kolejnych kadencji” kuratora okręgowego wyklucza sam siebie i blokuje awans zastępcy |
 | średnia | [DU/2001/1071](DU_2001_1071.md) Z5 | Kara „usunięcia z zajmowanego stanowiska” nie ma określonej treści wobec kuratora bez funkcji, a jej wykonanie jest przypisane „odpowiednio” bez kryterium |
@@ -368,6 +373,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2001/1070](DU_2001_1070.md) Z5 | Wygaśnięcie stosunku służbowego asesora z powodu trwałej niezdolności: ustawa nie wskazuje organu, trybu ani środka zaskarżenia |
 | średnia | [DU/2001/761](DU_2001_761.md) Z1 | Przepis karny penalizuje obrót materiałem z rejestrów UE, który art. 28 wprost dopuszcza |
 | średnia | [DU/2001/761](DU_2001_761.md) Z2 | Materiał przywieziony z państw trzecich na podstawie pozwolenia nie może być przedmiotem obrotu, a art. 36 odsyła do nieistniejącego „dokumentu” z art. 44 ust. 2 |
+| średnia | [DU/2001/627](DU_2001_627.md) Z2 | Rekomendacje metropolitalnego planu adaptacji nie wiążą gmin w planowaniu przestrzennym |
 | średnia | [DU/2001/86](DU_2001_86.md) Z1 | Warunek niekaralności pomija podstawowe przestępstwo znęcania się nad zwierzęciem |
 | średnia | [DU/2001/86](DU_2001_86.md) Z2 | Art. 19 przewiduje odwołanie od decyzji o zakazie działalności, której nic nie przewiduje; organizatora nie da się wykreślić z rejestru |
 | średnia | [DU/2001/86](DU_2001_86.md) Z4 | Opłata 2% od zakładów wzajemnych bez mechanizmu ustalenia podstawy i wysokości |
@@ -381,6 +387,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2001/42](DU_2001_42.md) Z4 | Brak przesłanek i trybu ustania zawieszenia w prawach członka, gdy zawieszenie nie jest karą |
 | średnia | [DU/2001/27](DU_2001_27.md) Z3 | Termin zaskarżenia uchwały z art. 43 biegnie od doręczenia, którego ustawa nie przewiduje |
 | średnia | [DU/2001/27](DU_2001_27.md) Z4 | Uzupełnienie porządku obrad walnego zgromadzenia na żądanie członków nie ma trybu ogłoszenia, a art. 8[3] ust. 7 dopuszcza uchwały tylko w sprawach z porządku ogłoszonego „w terminach i w sposób określony w ustawie” |
+| średnia | [DU/2000/1118](DU_2000_1118.md) Z1 | Wnioskodawca z art. 16 ust. 2a musi dołączyć dokumenty, których nie może uzyskać |
+| średnia | [DU/2000/1118](DU_2000_1118.md) Z3 | Obowiązek zwrotu pomocy mieszkaniowej bez organu, trybu i terminu |
 | średnia | [DU/2000/985](DU_2000_985.md) Z1 | Odesłanie w sprawie protestów referendalnych prowadzi do przepisów o pełnomocnictwie do głosowania i do jednostek uchylonych |
 | średnia | [DU/2000/985](DU_2000_985.md) Z2 | Komisarz ma zarządzić referendum po oddaleniu skargi na unieważnienie uchwały, a nie po jej uwzględnieniu |
 | średnia | [DU/2000/985](DU_2000_985.md) Z3 | Ustawa nie uwzględnia trybu „wotum zaufania”: art. 5 ust. 1c pomija art. 28aa ust. 10 USG, a art. 67 ust. 3 rozwiązuje radę po referendum zainicjowanym z powodu nieudzielenia wotum zaufania |
@@ -393,8 +401,16 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1998/578](DU_1998_578.md) Z1 | Radny, który uzyskał mandat w trakcie kadencji, nie może dotrzymać terminu na wniosek o urlop bezpłatny, a jego niedotrzymanie oznacza zrzeczenie się mandatu |
 | średnia | [DU/1998/578](DU_1998_578.md) Z2 | Termin na odwołanie osoby, która nie złożyła oświadczenia majątkowego, może upłynąć, zanim minie ustawowy termin dodatkowy na jego złożenie |
 | średnia | [DU/1998/578](DU_1998_578.md) Z3 | Obowiązek odwołania osoby, która nie złożyła oświadczenia majątkowego, nie ma środka nadzorczego wymuszającego jego wykonanie |
+| średnia | [DU/1998/576](DU_1998_576.md) Z1 | Dwie sprzeczne reguły co do podstawy skargi województwa na rozstrzygnięcie nadzorcze |
+| średnia | [DU/1998/576](DU_1998_576.md) Z2 | Brak środka nadzorczego, gdy organ województwa nie odwołuje osoby, która nie złożyła oświadczenia majątkowego |
+| średnia | [DU/1998/576](DU_1998_576.md) Z3 | Termin na odwołanie z art. 27f ust. 2 i 3 może upłynąć przed końcem dodatkowego terminu na złożenie oświadczenia |
+| średnia | [DU/1997/943](DU_1997_943.md) Z1 | Art. 23 ust. 1 pkt 4 lit. b rozgranicza sprawy z działami, które już ich nie obejmują |
+| średnia | [DU/1997/943](DU_1997_943.md) Z2 | Ta sama sprawa należy do działu budownictwo i do działu klimat bez reguły kolizyjnej |
 | średnia | [DU/1997/938](DU_1997_938.md) Z1 | Zakaz łączenia funkcji przez członków RPP i Zarządu NBP nie ma sankcji |
 | średnia | [DU/1997/938](DU_1997_938.md) Z2 | RPP nie może podjąć żadnej uchwały pod nieobecność lub w razie braku Prezesa NBP |
+| średnia | [DU/1997/884](DU_1997_884.md) Z1 | Różne organy odwoławcze w sprawach tego samego rodzaju (art. 2b pomija art. 24a i art. 28 ust. 2) |
+| średnia | [DU/1997/884](DU_1997_884.md) Z2 | Brak podstawy do wydania decyzji, od której biegnie trzyletni zakaz wpisu, i nieokreślony organ wykreślenia z rejestru organizatorów szkoleń |
+| średnia | [DU/1997/884](DU_1997_884.md) Z3 | Praktyka instruktora przy wpisie „na stałe” liczona od daty wniosku, a nie od szkolenia |
 | średnia | [DU/1997/777](DU_1997_777.md) Z2 | Nieokreślony zakres zwolnienia z „niepodatkowych należności budżetowych” obejmuje także wpłaty na Fundusz Aktywizacji |
 | średnia | [DU/1997/753](DU_1997_753.md) Z1 | Kara pieniężna liczona od składników wynagrodzenia, których sędzia sądu wojskowego nie otrzymuje |
 | średnia | [DU/1997/753](DU_1997_753.md) Z3 | Brak terminu na rozpatrzenie zastrzeżenia sędziego do uwagi z art. 15 § 3 |
@@ -432,10 +448,15 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1996/3](DU_1996_3.md) Z2 | Po rozwiązaniu walnego zgromadzenia z mocy prawa ustawa nie wyznacza terminu nowych wyborów |
 | średnia | [DU/1996/3](DU_1996_3.md) Z3 | Brak trybu uzupełnienia składu walnego zgromadzenia i niejasne wygaśnięcie mandatu członka rady powiatowej |
 | średnia | [DU/1996/3](DU_1996_3.md) Z4 | Zarząd może bez konsekwencji nie zwołać walnego zgromadzenia na wniosek komisji rewizyjnej lub 1/3 członków |
+| średnia | [DU/1995/792](DU_1995_792.md) Z2 | Koniec obowiązku wpłat po zbyciu akcji zależy od trybu prywatyzacji, którego już nie ma |
+| średnia | [DU/1995/792](DU_1995_792.md) Z3 | Zwolnienie armatora jest określone przez „przychody”, a wpłatę liczy się od zysku |
 | średnia | [DU/1995/713](DU_1995_713.md) Z1 | Zakaz przedwczesnego wprowadzenia do środowiska i przepis karny odsyłają do niewłaściwego terminu |
 | średnia | [DU/1995/713](DU_1995_713.md) Z2 | Zatwierdzanie planów łowieckich nie ma skutku bezczynności ani reguły ciągłości |
 | średnia | [DU/1995/713](DU_1995_713.md) Z3 | Termin odwołania od protokołu szkody biegnie od podpisania, którego nieobecny członek zespołu nie dokonuje |
 | średnia | [DU/1995/654](DU_1995_654.md) Z1 | Właściciel budynku niemieszkalnego wydzierżawionego SAN nie ma ustawowego minimalnego okresu wypowiedzenia |
+| średnia | [DU/1995/480](DU_1995_480.md) Z1 | Wniosek o nadanie osobowości prawnej (art. 6) nie ma terminu, rozstrzygnięcia odmownego ani środka zaskarżenia |
+| średnia | [DU/1995/480](DU_1995_480.md) Z2 | Art. 16 ust. 2 chroni absolwentów przed „przeszkoleniem wojskowym”, którego obecne prawo nie zna |
+| średnia | [DU/1995/480](DU_1995_480.md) Z4 | Opinia władzy kościelnej przed wnioskiem o rozwiązanie organizacji baptystycznej: brak terminu, skutku milczenia i wskazania organu |
 | średnia | [DU/1995/433](DU_1995_433.md) Z2 | Tryb wezwania i decyzji o opróżnieniu lokalu obejmuje tylko obowiązek z art. 41 ust. 2, choć ust. 1 i 3 przewidują inne przypadki |
 | średnia | [DU/1995/433](DU_1995_433.md) Z4 | Ochrona przed wzrostem opłat obejmuje wdowy, ale nie wdowców po żołnierzach |
 | średnia | [DU/1995/60](DU_1995_60.md) Z1 | Sprzeczne granice oprocentowania dla kredytobiorcy wykluczają dopłatę przy niskiej stopie redyskontowej |

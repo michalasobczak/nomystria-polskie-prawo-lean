@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1998/576",
+ "tytul": "Ustawa z dnia 5 czerwca 1998 r. o samorządzie województwa.",
+ "raport": "analizy/DU_1998_576.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1998_576.md": "0119529299c116700b7c387403d869cad68dd51898e2c61d1601d83072673a59",
+  "dane/ustawy/1998/1998-0576-o-samorzadzie-wojewodztwa.md": "a73c5173595c1aab3181a9a783f3435c0173ffae6159edf1ecfdf2124e5fee37",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1998_576.json": "839789ee9862430a9dd58da93460f202c97c7d7632576632af3285391b511d25"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 86 ust. 2 żąda zawsze uchwały sejmiku, a ust. 3 uchwały organu, który podjął uchwałę lub którego dotyczy rozstrzygnięcie. Przy uchwałach zarządu, poddanych nadzorowi w art. 58 ust. 3, te reguły dają różne wyniki. Można uznać ust. 3 za przepis szczególny albo wymagać uchwały sejmiku w każdej sprawie; tekst tego nie rozstrzyga. Ustawy gminna i powiatowa mają w tym miejscu tylko regułę z ust. 3. Skutek: ryzyko odrzucenia skargi i prawomocności rozstrzygnięcia (ust. 4), a także spór, czy sejmik może zablokować obronę uchwały zarządu. Wagę obniża obejście: w ciągu 30 dni można zwykle uzyskać obie uchwały, bo sesję na wniosek 1/4 składu zwołuje się na dzień w ciągu 7 dni. Scenariusz przesadza więc, że na sesję nie ma czasu.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła wykładnię ust. 3 jako przepisu szczególnego i to, że w ciągu 30 dni można zwykle zwołać sesję sejmiku i uzyskać obie uchwały.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do złożenia skargi jest uprawnione województwo. Podstawą wniesienia skargi jest uchwała sejmiku województwa.",
+     "akt": "DU/1998/576",
+     "jednostka": "art. 86 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podstawą do wniesienia skargi jest uchwała organu, który podjął uchwałę lub którego dotyczy rozstrzygnięcie nadzorcze.",
+     "akt": "DU/1998/576",
+     "jednostka": "art. 86 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchwały zarządu województwa, o których mowa w ust. 1 i 2, podlegają nadzorowi, o którym mowa w rozdziale 7 ustawy.",
+     "akt": "DU/1998/576",
+     "jednostka": "art. 58 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Dwie sprzeczne reguły co do podstawy skargi województwa na rozstrzygnięcie nadzorcze",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1998/576 art. 27f ust. 1 pkt 2 (utrata wynagrodzenia); art. 84 ust. 1 i 2 (tylko przy powtarzającym się naruszeniu prawa)",
+   "uzasadnienie": "Zasadna. Art. 27f ust. 2 i 3 nakazują odwołać osobę lub rozwiązać z nią umowę w 30 dni, ale wojewoda nie ma środka, gdy organ tego nie zrobi. Art. 86a ust. 1 i 1a wymieniają obowiązki z Kodeksu wyborczego, ustawy antykorupcyjnej i ustawy o pracownikach samorządowych, bez art. 27f. Katalogu nie można rozszerzyć, bo art. 78 ust. 2 wymaga podstawy ustawowej. Art. 82 dotyczy uchwał podjętych, a art. 84 powtarzających się naruszeń. Utrata wynagrodzenia dotyka osobę zobowiązaną, nie bezczynny organ. Świadomy wybór ustawodawcy jest możliwy, ale mało przekonujący: niezłożenie oświadczenia przez radnego jest objęte zarządzeniem zastępczym (art. 383 § 1 pkt 7 i § 2 Kodeksu wyborczego). Skutek: osoba, którą ustawa każe odwołać, może dalej pełnić funkcję. Przypadki będą raczej rzadkie, stąd waga średnia.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie rozważyła, czy pominięcie art. 27f mogło być świadome, a argument o nieodpłatnym pełnieniu funkcji członka zarządu nie ma oparcia we wskazanych przepisach.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "sejmik województwa odwołuje ich, w drodze uchwały, najpóźniej po upływie 30 dni od dnia, w którym upłynął termin do złożenia oświadczenia.",
+     "akt": "DU/1998/576",
+     "jednostka": "art. 27f ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organy nadzoru mogą wkraczać w działalność województwa tylko w przypadkach określonych ustawami.",
+     "akt": "DU/1998/576",
+     "jednostka": "art. 78 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepis ust. 1 stosuje się odpowiednio do obowiązków, o których mowa w art. 6a ustawy z dnia 21 listopada 2008 r. o pracownikach samorządowych",
+     "akt": "DU/1998/576",
+     "jednostka": "art. 86a ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "niezłożenia w terminach określonych w odrębnych przepisach oświadczenia o swoim stanie majątkowym.",
+     "akt": "DU/2011/112",
+     "jednostka": "art. 383 § 1 pkt 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak środka nadzorczego, gdy organ województwa nie odwołuje osoby, która nie złożyła oświadczenia majątkowego",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 27f ust. 1 wiąże skutki z upływem „dodatkowego terminu”, a ust. 2 i 3 mówią tylko o „terminie” i od niego liczą 30 dni. Wezwanie wysyła się w ciągu 14 dni od stwierdzenia uchybienia, a kolejne 14 dni biegnie od doręczenia (art. 27c ust. 5a). Dodatkowy termin może więc minąć po 30 dniach liczonych od terminu podstawowego. Wykładnia celowościowa przemawia za terminem dodatkowym, ale różnica słów w jednym artykule daje poważny argument przeciwny. Nie wiadomo na pewno, czy złożenie oświadczenia po wezwaniu chroni przed zwolnieniem. Stawka jest wysoka: skutek jak przy zwolnieniu dyscyplinarnym (ust. 4). Przepis dotyczy szerokiego kręgu osób, które składają oświadczenia co roku.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Niezłożenie oświadczenia majątkowego mimo upływu dodatkowego terminu, o którym mowa w art. 27c ust. 5a przez:",
+     "akt": "DU/1998/576",
+     "jednostka": "art. 27f ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "właściwy organ odwołuje ich albo rozwiązuje z nimi umowę o pracę najpóźniej po upływie 30 dni od dnia, w którym upłynął termin do złożenia oświadczenia.",
+     "akt": "DU/1998/576",
+     "jednostka": "art. 27f ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Termin ten liczy się od dnia skutecznego dostarczenia wezwania.",
+     "akt": "DU/1998/576",
+     "jednostka": "art. 27c ust. 5a",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest równoznaczne z rozwiązaniem umowy o pracę bez wypowiedzenia na podstawie art. 52 § 1 pkt 1 Kodeksu pracy.",
+     "akt": "DU/1998/576",
+     "jednostka": "art. 27f ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na odwołanie z art. 27f ust. 2 i 3 może upłynąć przed końcem dodatkowego terminu na złożenie oświadczenia",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.517,
+ "proby": 1
+}

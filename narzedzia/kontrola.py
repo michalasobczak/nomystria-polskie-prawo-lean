@@ -40,9 +40,9 @@ WYKLUCZONE = os.path.join(REPO, "analizy", "usterki", "wykluczone.csv")
 LOKALNE = os.path.join(P.LOKALNE, "kontrola")
 KORPUS = os.path.realpath(os.path.expanduser("~/.cache/nomystria-kontrola"))
 SILNIKI = {  # nazwa: (model, nazwa w tekście, wysiłek, ustawy naraz)
-    "claude": ("claude-opus-5-6", "Claude Opus 5.6", "medium", 4),
+    "claude": ("claude-opus-5-6", "Claude Opus 5.6", "medium", 6),
     "codex": ("gpt-6.3-astra", "GPT-6.3 Astra", "medium", 5),
-    "mistral": ("mistral-large-4-0", "Mistral Large 4", "medium", 5),
+    "mistral": ("mistral-large-4-0", "Mistral Large 4", "medium", 7),
 }
 NAZWY = {m: n for m, n, _, _ in SILNIKI.values()}
 CODEX_HOME = os.path.expanduser("~/.codex-t3/second")  # konto „Codex 2”
@@ -178,7 +178,7 @@ def uruchom(silnik, tekst):
                  "--output", "json", "--time-limit", str(LIMIT_S - 60)],
                 stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=LIMIT_S, cwd=KORPUS)
             odp = odpowiedz_vibe(w.stdout)
-    if not odp and re.search(r"usage limit|rate.?limit|quota|\b429\b|too many requests", w.stderr + w.stdout[-2000:], re.I):
+    if not odp and re.search(r"out of credits|usage limit|rate.?limit|quota|\b429\b|too many requests", w.stderr + w.stdout[-2000:], re.I):
         raise Limit(w.stderr.strip()[-200:])
     return w.returncode, odp, w.stdout + "\n--- stderr ---\n" + w.stderr, None
 
@@ -360,7 +360,10 @@ def wszystkie():
 
     def pauza(silnik):
         return os.path.join(LOKALNE, "pauza-" + silnik)
-    czynne = [k for k in SILNIKI if not (os.path.exists(pauza(k)) and time.time() - os.path.getmtime(pauza(k)) < PAUZA_S)]
+
+    def dostepne():
+        return [k for k in SILNIKI if not (os.path.exists(pauza(k)) and time.time() - os.path.getmtime(pauza(k)) < PAUZA_S)]
+    czynne = dostepne()
     problem = P.repo_gotowe() or (P.pliki_agenta() and "pliki konfiguracji agentów w repozytorium")
     if problem:
         P.log("kontrola wstrzymana: %s" % problem)
@@ -371,9 +374,12 @@ def wszystkie():
     P.log("kontrola: %d ustaw w kolejce, silniki: %s" % (len(czeka), ", ".join(czynne)))
     P.korpus()
     przygotuj_korpus()
-    gotowe, w_toku, bledy, start = [], {}, collections.Counter(), time.time()
+    gotowe, w_toku, bledy = [], {}, collections.Counter()
     with ThreadPoolExecutor(max_workers=sum(SILNIKI[k][3] for k in SILNIKI)) as pula:
         while czeka or w_toku:
+            for k in set(dostepne()) - set(czynne):  # przerwa minęła
+                czynne.append(k)
+                bledy[k] = 0
             for k in czynne:
                 while czeka and sum(v[1] == k for v in w_toku.values()) < SILNIKI[k][3]:
                     s = czeka.pop(0)
@@ -406,8 +412,6 @@ def wszystkie():
             if len(gotowe) >= PARTIA:
                 publikuj(gotowe)
                 gotowe = []
-            if len(czynne) < len(SILNIKI) and time.time() - start > PAUZA_S:
-                czeka = []  # po przerwie nowe uruchomienie z crona włączy wstrzymany silnik
     if gotowe:
         publikuj(gotowe)
     return 0

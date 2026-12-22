@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/627",
+ "tytul": "Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środowiska.",
+ "raport": "analizy/DU_2001_627.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_627.md": "43df855f6931bfcab62fa410c4eec48b0e199a6973533a905d60496cb4a399cf",
+  "dane/ustawy/2001/2001-0627-prawo-ochrony-srodowiska.md": "576f795e1ad55b5ecf6c1ef4351d8ffb6328fe8c02a737156b602818102a68b1",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_627.json": "14c9ca4fb6f2d727a1d762a3fb55eb13c083af1b71e4b8ff5494fa3f9640f939"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale redakcyjna. Art. 18 ust. 3 czytany według kolejności kieruje raport powiatu do zarządu związku metropolitalnego, a większość powiatów do takiego związku nie należy. Wynik jest niedorzeczny, więc przepis trzeba czytać razem z art. 17 ust. 2 pkt 2 i 3: raport powiatu trafia do organu wykonawczego województwa, a raport gminy do organu wykonawczego powiatu. Niejasne pozostaje tylko, czyje raporty dostaje zarząd związku. Chodzi o przekazanie gotowego dokumentu informacyjnego. W art. 18 nie ma terminu przekazania, sankcji ani skutku dla ważności programu. Nikt nie traci prawa ani pieniędzy, a w razie wątpliwości raport można wysłać obu organom. Przepis warto rozpisać na punkty przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie opisała wadę tekstu, ale uznała ją za istotną bez wskazania, kto i co realnie traci przy przekazaniu raportu informacyjnego.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "raporty są przekazywane przez organ wykonawczy województwa, związku metropolitalnego, powiatu i gminy odpowiednio do ministra właściwego do spraw klimatu, organu wykonawczego województwa, zarządu związku metropolitalnego i organu wykonawczego powiatu.",
+     "akt": "DU/2001/627",
+     "jednostka": "art. 18 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "organ wykonawczy województwa – w przypadku projektów metropolitalnych i powiatowych programów ochrony środowiska;",
+     "akt": "DU/2001/627",
+     "jednostka": "art. 17 ust. 2 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyliczenie adresatów raportów w art. 18 ust. 3 nie pasuje do wyliczenia nadawców",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2003/717 art. 17 pkt 6 lit. a (opinia zarządu związku o projekcie planu miejscowego); DU/1990/95 art. 10e ust. 2 (spójność strategii gminy ze strategią ponadlokalną)",
+   "uzasadnienie": "Luka jest realna. Art. 71 ust. 2a i art. 72 ust. 4 każą uwzględniać rekomendacje tylko tam, gdzie jest miejski plan adaptacji. Plan metropolitalny uchyla plany miejskie gmin członkowskich (art. 18cb pkt 2), a art. 18ca ust. 2 odsyła wyłącznie do art. 18a–18c. Ustawa odróżnia oba rodzaje planów (art. 14 ust. 2), więc rozciągnięcie obowiązku na plan metropolitalny jest sporne. Skutek jest odwrotny do celu: po przyjęciu planu metropolitalnego gmina traci wyraźny obowiązek uwzględniania rekomendacji, np. o retencji wód i zieleni. Zarząd związku opiniuje projekt planu miejscowego, a strategia gminy ma być spójna ze strategią ponadlokalną, ale żaden z tych przepisów nie nakazuje uwzględnić planu adaptacji. Sytuacja powstanie przy każdym przyjęciu planu metropolitalnego.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W gminach, które posiadają miejski plan adaptacji, przy sporządzaniu i aktualizacji strategii rozwoju gminy, strategii rozwoju ponadlokalnego, planów ogólnych gmin oraz miejscowych planów zagospodarowania przestrzennego uwzględnia się wnioski i rekomendacje",
+     "akt": "DU/2001/627",
+     "jednostka": "art. 71 ust. 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "z dniem wejścia w życie tego planu tracą moc miejskie plany adaptacji opracowane przez gminy, które wchodzą w skład związku metropolitalnego.",
+     "akt": "DU/2001/627",
+     "jednostka": "art. 18cb pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do metropolitalnego planu adaptacji przepisy art. 18a–18c stosuje się odpowiednio",
+     "akt": "DU/2001/627",
+     "jednostka": "art. 18ca ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Strategia rozwoju gminy jest spójna ze strategią rozwoju województwa oraz strategią rozwoju ponadlokalnego, obejmującą tę gminę.",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 10e ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Rekomendacje metropolitalnego planu adaptacji nie wiążą gmin w planowaniu przestrzennym",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się częściowo, ale dotyczy rzadkiego przypadku o małym skutku. Po wyłączeniu ze związku miasto znów podlega art. 18a ust. 1, a termin z art. 18b ust. 2 liczy się od danych GUS sprzed lat, więc brakuje realnego terminu. Miasto może jednak od razu przystąpić do sporządzenia planu, a art. 18a–18c nie przewidują sankcji za opóźnienie. Słabsza jest część o gminie włączonej. Art. 18cb pkt 1 mówi o opracowywaniu planów, a aktualizację osobno reguluje art. 18b ust. 5 i 6, więc zakaz aktualizacji nie jest oczywisty. Związek może też zaktualizować własny plan i objąć nim nową gminę. Problem wymaga zbiegu dwóch zdarzeń: przyjęcia planu metropolitalnego i późniejszej zmiany składu związku. Wystarczy uzupełnienie przy okazji zmiany art. 18cb.",
+   "uwaga_do_kontroli": "Kontrola słusznie uznała wagę za zawyżoną, ale przyjęła zakaz aktualizacji planu gminy włączonej bez odróżnienia opracowania planu od jego aktualizacji (art. 18b ust. 5 i 6) i mimo to oceniła lukę jako istotną.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "gminy, które wchodzą w skład związku metropolitalnego, nie opracowują miejskich planów adaptacji;",
+     "akt": "DU/2001/627",
+     "jednostka": "art. 18cb pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchwalenie miejskiego planu adaptacji następuje w terminie 30 miesięcy od dnia ogłoszenia przez Główny Urząd Statystyczny danych statystycznych",
+     "akt": "DU/2001/627",
+     "jednostka": "art. 18b ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "stosuje się odpowiednio do jego aktualizacji.",
+     "akt": "DU/2001/627",
+     "jednostka": "art. 18b ust. 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie określa losu planu adaptacji przy zmianie składu związku metropolitalnego",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.938,
+ "proby": 1
+}

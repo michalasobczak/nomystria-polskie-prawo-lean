@@ -53,7 +53,7 @@ Historia decyzji: 2026-12-22 użytkownik zlecił kontrolę znalezisk i „kontro
 - **Ustalenia spoza korpusu:** wpisy z `analizy/usterki/wykluczone.csv` trafiają do zapytania.
 - **Podział:** trzy modele biorą ustawy ze wspólnej kolejki, każdy z wysiłkiem „medium” i tym samym promptem. Model jest zapisany w wyniku każdej ustawy, a `zestawienie.md` pokazuje rozkład decyzji osobno dla każdego modelu.
 - **Bezpieczeństwo:** Claude jak w S003: tylko odczyt, tylko `dane/`, bez ustawień projektu i MCP, wstrzymanie przy plikach konfiguracji agentów, kontrola wzorców sekretów. GPT działa w piaskownicy Codex bez sieci, Mistral w Vibe tylko z narzędziami do czytania i szukania; oba na kopii `dane/` poza repozytorium.
-- **Kolejka:** najpierw ustawy z problemami o wadze wysokiej, 14 naraz (Claude 4, GPT 5, Mistral 5), commit co 10 ustaw. Cron uruchamia skrypt co minutę, a blokada znika razem z procesem, więc restart maszyny nie zatrzymuje kolejki. Po limicie konta albo 4 błędach z rzędu model ma 15 minut przerwy, a pozostałe pracują dalej.
+- **Kolejka:** najpierw ustawy z problemami o wadze wysokiej, do 18 naraz (Claude 6, GPT 5, Mistral 7), commit co 10 ustaw. Cron uruchamia skrypt co minutę, a blokada znika razem z procesem, więc restart maszyny nie zatrzymuje kolejki. Po limicie konta albo 4 błędach z rzędu model ma 15 minut przerwy, a pozostałe pracują dalej.
 - **README:** „Kontrola” pokazuje liczbę problemów wartych rozpatrzenia i wszystkich, z odsyłaczem do uzasadnień.
 
 ## 6. Critical Path
@@ -91,3 +91,4 @@ Warunek ukończenia: każda ustawa z problemami ma wynik.
 - **Odrzucone alternatywy:** ocena bez narzędzi, jak w S013 (nie sprawdzi innych kodeksów); samo filtrowanie po wadze z S003 (nie wykryje pokrycia innym przepisem).
 - **Pilot i kalibracja (2026-12-22):** G1: 12 z 12 odrzuconych, każde z przepisem, który pominięto. Pilot na DU/1998/578, DU/2023/1972 i DU/2025/1540: 14 znalezisk, 7 rozpatrzyć, 5 drobnych, 2 odrzucone, wszystkie cytaty zgodne, około minuty na ustawę.
 - **Dopuszczenie GPT i Mistrala (2026-12-22):** kalibracja 12 z 12 u obu. Zgodność z Claude w podziale „rozpatrzyć” albo nie: GPT 56 z 70 (80%, 15 ustaw), Mistral 28 z 34 (82%, 8 ustaw). Problemy ze wszystkimi cytatami zgodnymi: GPT 70 z 70, Mistral 32 z 34. Próg jak w G6: 80%; GPT spełnia go na styk.
+- **Środki konta GPT (2026-12-22, 13:08):** konto „Codex 2” wyczerpało środki po kilkunastu ustawach. Skrypt ponawia je co 15 minut, a resztę kolejki oceniają Claude i Mistral.

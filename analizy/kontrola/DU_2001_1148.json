@@ -1,0 +1,157 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2001/1148",
+ "tytul": "Ustawa z dnia 24 sierpnia 2001 r - Kodeks postępowania w sprawach o wykroczenia.",
+ "raport": "analizy/DU_2001_1148.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2001_1148.md": "be2a7cc54a8870c809c4adeb1f39e277cdd3d69317a200c9424ebd2758aeb12d",
+  "dane/ustawy/2001/2001-1148-r-kodeks-postepowania-w-sprawach-o-wykroczenia.md": "2365f219ccd681ec2ffdf84f52a680233c2bcaca7b8441007c49ba6b48209364",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2001_1148.json": "4d32df6884374e6c3c43c04a92607e87bf853996b3319b3c89a821b402b9a305"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna. Przypis 4 stwierdza, że art. 47 § 2 utracił moc w zakresie, w jakim nie gwarantuje zatrzymanemu udziału w posiedzeniu, a brakującego przepisu nadal nie ma. Art. 33 zostawia udział stron uznaniu sądu. Art. 106 § 1 dotyczy tylko stron, a zatrzymany przed wniesieniem wniosku o ukaranie nie jest obwinionym (art. 20 § 1). Art. 109 § 2 pomija art. 464 KPK, który w sprawach karnych daje to prawo, a art. 38 § 1 nie odsyła do art. 96 KPK. Zatrzymany może więc nie wiedzieć o posiedzeniu i nie zostać wysłuchany. Waga jest średnia, bo zażalenie i tak rozpoznaje sąd, który może dopuścić zatrzymanego, powołując się na wyrok TK.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w zakresie, w jakim nie gwarantuje osobie zatrzymanej prawa do udziału w posiedzeniu sądu rozpatrującego zażalenie na zatrzymanie",
+     "akt": "DU/2001/1148",
+     "jednostka": "przypis 4 do art. 47 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Strony mogą uczestniczyć w posiedzeniu, jeżeli ustawa to przewiduje albo gdy prezes sądu lub sąd tak zarządzi.",
+     "akt": "DU/2001/1148",
+     "jednostka": "art. 33",
+     "zgodny": true
+    },
+    {
+     "tekst": "Obwinionym jest osoba, przeciwko której wniesiono wniosek o ukaranie w sprawie o wykroczenie.",
+     "akt": "DU/2001/1148",
+     "jednostka": "art. 20 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak ustawowej gwarancji udziału zatrzymanego w posiedzeniu sądu rozpoznającego zażalenie na zatrzymanie (niewykonany wyrok TK SK 6/16)",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest zasadna. Art. 101 § 1a pozwala uchylić nadwyżkę tylko przy przekroczeniu limitów z art. 96 § 1–1b. Limity z § 1ba–1bd i § 1c–1e stoją w tekście po § 1b, więc są poza tym zakresem. Innej drogi nie ma: art. 101 § 1 i 1b dotyczą innych wad, a wznowienie obejmuje tylko postępowanie sądowe z rozdziałów 11–16 i działu X (art. 113 § 1). Wykładnia celowościowa przemawia za objęciem wszystkich limitów, ale wymaga wyjścia poza wyraźne wyliczenie, więc wynik nie jest pewny. Ukarany może stracić nadwyżkę, a na wniosek ma 7 dni. Przekroczenia limitu są zapewne rzadkie, lecz grzywny sięgają tu 10 000 zł, a poprawka jest prosta.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie rozważyła wykładni celowościowej, czyli głównego argumentu przeciw znalezisku.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Podlega on również uchyleniu, gdy grzywnę nałożono w wysokości wyższej niż wynika to z art. 96 § 1–1b, z tym że w takim wypadku jedynie w części przekraczającej jej dopuszczalną wysokość.",
+     "akt": "DU/2001/1148",
+     "jednostka": "art. 101 § 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "W postępowaniu mandatowym, w sprawach, o których mowa w art. 96 § 3 Kodeksu wykroczeń, można nałożyć grzywnę w wysokości do 8000 zł.",
+     "akt": "DU/2001/1148",
+     "jednostka": "art. 96 § 1d",
+     "zgodny": true
+    },
+    {
+     "tekst": "Postępowanie sądowe, prowadzone w trybie określonym przez przepisy rozdziałów 11–16 oraz działu X niniejszego kodeksu",
+     "akt": "DU/2001/1148",
+     "jednostka": "art. 113 § 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Mandatu z grzywną ponad limit z art. 96 § 1ba–1bd lub § 1c–1e nie da się uchylić, bo odesłanie w art. 101 § 1a obejmuje tylko § 1–1b",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się w części. Przy uniewinnieniu lub umorzeniu w zwykłym toku (art. 114 § 2 i 2a) art. 115 § 2 da się rozsądnie odczytać tak, że termin biegnie od uprawomocnienia tego orzeczenia. Luka jest wyraźna przy skazaniu bez orzeczenia przepadku (art. 114 § 2a): nie ma wtedy ani uniewinnienia, ani umorzenia, ani zwolnienia zatrzymanego. Art. 116 nie odsyła do art. 555 KPK, który wiąże termin z orzeczeniem dającym podstawę do odszkodowania. Sąd musi więc wybrać między analogią a ogólnymi zasadami przedawnienia z KC (art. 118 i 120), czyli między 6 miesiącami a latami. Od tego zależy, czy uprawniony zachowa roszczenie. Sytuacja jest rzadka, ale przewidywalna, a skutek finansowy konkretny.",
+   "uwaga_do_kontroli": "Kontrola nie oddzieliła wyraźnej luki przy skazaniu bez przepadku od uniewinnień i umorzeń, które można objąć wykładnią art. 115 § 2.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przedawniają się po upływie 6 miesięcy od daty uprawomocnienia się orzeczenia uniewinniającego lub umarzającego postępowanie, o którym mowa w art. 114 § 1, albo od daty zwolnienia zatrzymanego.",
+     "akt": "DU/2001/1148",
+     "jednostka": "art. 115 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "lub mimo skazania go nie orzeczono środka karnego przepadku.",
+     "akt": "DU/2001/1148",
+     "jednostka": "art. 114 § 2a",
+     "zgodny": true
+    },
+    {
+     "tekst": "stosuje się odpowiednio przepisy art. 553, art. 556 § 4, art. 557 i art. 558 Kodeksu postępowania karnego.",
+     "akt": "DU/2001/1148",
+     "jednostka": "art. 116",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak początku biegu przedawnienia dla części roszczeń odszkodowawczych z art. 114 § 2 i § 2a",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 76 § 1 odsyła po notatki urzędowe do art. 37 § 2, który wymienia protokoły z rozprawy. Notatki reguluje art. 37 § 12. Błąd nie ma skutku praktycznego, bo ten sam art. 76 § 1 pozwala odczytać także „inne dokumenty znajdujące się w aktach sprawy”, a notatka z art. 37 § 12 jest utrwalana właśnie w aktach. Notatki z art. 54 § 3 obejmuje osobno art. 76 § 2. Nikt nie traci prawa ani terminu. Odesłanie wystarczy poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "notatki urzędowe, o których mowa w art. 37 § 2, oraz inne dokumenty znajdujące się w aktach sprawy lub przedkładane przez strony",
+     "akt": "DU/2001/1148",
+     "jednostka": "art. 76 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "utrwala się w aktach w formie notatki urzędowej podpisanej przez osobę, która dokonała tych czynności.",
+     "akt": "DU/2001/1148",
+     "jednostka": "art. 37 § 12",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 76 § 1 odsyła do „notatek urzędowych, o których mowa w art. 37 § 2”, a art. 37 § 2 dotyczy protokołów rozprawy",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.628,
+ "proby": 1
+}

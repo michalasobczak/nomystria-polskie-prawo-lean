@@ -1,0 +1,187 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2000/1118",
+ "tytul": "Ustawa z dnia 9 listopada 2000 r. o repatriacji.",
+ "raport": "analizy/DU_2000_1118.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2000_1118.md": "55a76211905c07a428b55a8ae9ea116764b704881a6adf0a5eaee3725f2310dd",
+  "dane/ustawy/2000/2000-1118-o-repatriacji.md": "2849c0f361606f2150bf466e4da917243fcc530f1f53eda2f3cd820d580db700",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2000_1118.json": "b086769073432b707ab2882a03d1c9989b775998699207945a63a2bae3622058"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa i warta poprawienia. Art. 16 ust. 2a nie wymaga od małżonka repatrianta polskiego pochodzenia ani dawnego zamieszkiwania na Wschodzie. Art. 16a ust. 3 pkt 3 i 8 każe jednak dołączyć do każdego wniosku dowody obu tych okoliczności. Ustawodawca umiał różnicować wymogi: ust. 4 dotyczy tylko osób z art. 16 ust. 1 i 2, a ust. 6 tylko osób z ust. 1. W ust. 3 wyjątku nie ma. Brak dokumentu grozi pozostawieniem wniosku bez rozpoznania (art. 16a ust. 14), a art. 64 § 2 KPA przewiduje ten sam skutek. Wykładnia celowościowa pozwala pominąć wymóg, ale tekst daje urzędowi argument przeciwny. Małżonek ryzykuje utratę drogi do obywatelstwa z art. 16c ust. 1 albo długi spór. Może się bronić skargą na bezczynność, dlatego waga jest średnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "1) uzyskała zezwolenie na pobyt na terytorium Rzeczypospolitej Polskiej jako małżonek repatrianta;",
+     "akt": "DU/2000/1118",
+     "jednostka": "art. 16 ust. 2a pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) decyzję konsula o stwierdzeniu polskiego pochodzenia wnioskodawcy;",
+     "akt": "DU/2000/1118",
+     "jednostka": "art. 16a ust. 3 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoba ubiegająca się o uznanie za repatrianta na podstawie art. 16 ust. 1 i 2, nieposiadająca decyzji konsula o stwierdzeniu jej polskiego pochodzenia dołącza do wniosku",
+     "akt": "DU/2000/1118",
+     "jednostka": "art. 16a ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "wojewoda wzywa do jego uzupełnienia w terminie 30 dni od dnia doręczenia wezwania, pod rygorem pozostawienia wniosku bez rozpoznania.",
+     "akt": "DU/2000/1118",
+     "jednostka": "art. 16a ust. 14",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wnioskodawca z art. 16 ust. 2a musi dołączyć dokumenty, których nie może uzyskać",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność słów jest prawdziwa, ale wynik wykładni nie budzi poważnych wątpliwości. Art. 16c ust. 1a mówi o dziecku „pod opieką”, a art. 7 odróżnia opiekę od władzy rodzicielskiej. Formularz wniosku przewiduje jednak wprost dane dzieci pod władzą rodzicielską wnioskodawcy (art. 16a ust. 2 pkt 3). Art. 16a ust. 8 wymaga zgody drugiego z rodziców na nabycie przez dziecko obywatelstwa. Gdyby decyzja nie obejmowała własnych dzieci wnioskodawcy, oba przepisy byłyby bezcelowe. Ustawa używa też słowa „opieka” szeroko, także wobec rodziców (art. 17a ust. 4 pkt 1). Trudno również przyjąć, że decyzja obejmuje podopiecznego, a pomija własne dziecko. Odmowa opisana w scenariuszu jest mało prawdopodobna. Terminologię warto ujednolicić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola sama przyznała, że wykładnia art. 16a ust. 8 chroni dzieci pod władzą rodzicielską, a mimo to uznała usterkę za istotną i nie wykazała realnej szkody.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Decyzja o uznaniu za repatrianta obejmuje również małoletnie dziecko będące cudzoziemcem, pozostające pod opieką osoby, o której mowa w art. 16 ust. 1, 2 lub 2a, jeżeli zostało objęte wnioskiem",
+     "akt": "DU/2000/1118",
+     "jednostka": "art. 16c ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "dotyczące osób małoletnich pozostających pod władzą rodzicielską wnioskodawcy, jeżeli wniosek obejmuje takie osoby;",
+     "akt": "DU/2000/1118",
+     "jednostka": "art. 16a ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) złożone przed konsulem lub wojewodą pisemne oświadczenie drugiego z rodziców o wyrażeniu zgody na nabycie przez osobę małoletnią obywatelstwa polskiego albo",
+     "akt": "DU/2000/1118",
+     "jednostka": "art. 16a ust. 8 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "„Opieka” w art. 16c ust. 1a w innym znaczeniu niż w art. 7 i art. 16a",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "ustawa o finansach publicznych (DU/2009/1240), art. 60 pkt 7, art. 61 ust. 1 pkt 1 i ust. 4, art. 66, art. 67 ust. 1",
+   "uzasadnienie": "Zarzut broni się w części. Znalezisko pomija art. 60 pkt 7 ustawy o finansach publicznych, który obejmuje dochody państwowych jednostek budżetowych pobierane na podstawie odrębnych ustaw. Jeśli zwrot się tu mieści, decyzję wydaje organ z art. 61 ust. 1 pkt 1, a egzekucję i sprawy nieuregulowane określają art. 66 i 67. Droga dochodzenia zwrotu prawdopodobnie więc istnieje. Pozostają dwie luki. Po pierwsze, pomoc przyznaje Pełnomocnik, a art. 61 wskazuje ministra i dysponentów, więc właściwość organu jest sporna. Po drugie, art. 17c ust. 7 grozi zwrotem pomocy za brak zawiadomienia o każdej zmianie danych, ale nie mówi, czy chodzi o całość, czy o kwotę pomniejszoną według art. 17b ust. 13. Różnica może sięgać dziesiątek tysięcy złotych na rodzinę.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazała spór o organ i zakres zwrotu, ale pominęła art. 60 pkt 7 oraz art. 66 i 67 ustawy o finansach publicznych, które mogą pokrywać znaczną część zarzucanej luki.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "repatriant zwraca kwotę udzielonej pomocy, pomniejszoną o 10% jej wysokości za każdy rok, który upłynął od wypłaty kwoty pomocy.",
+     "akt": "DU/2000/1118",
+     "jednostka": "art. 17b ust. 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "pod rygorem zwrotu udzielonej pomocy i jej nieudzielenia w razie ponownego złożenia wniosku.",
+     "akt": "DU/2000/1118",
+     "jednostka": "art. 17c ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "7) dochody pobierane przez państwowe i samorządowe jednostki budżetowe na podstawie odrębnych ustaw;",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 60 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "minister, wojewoda, inni dysponenci części budżetowych oraz inni kierownicy państwowych jednostek budżetowych;",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 61 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do egzekucji należności, o których mowa w art. 60, mają zastosowanie przepisy o postępowaniu egzekucyjnym w administracji.",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 66",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek zwrotu pomocy mieszkaniowej bez organu, trybu i terminu",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłanie jest błędne, ale nie wywołuje szkody. Art. 16 ustawy z 14 lipca 2006 r. dzieli się bezpośrednio na punkty 1–4 i nie ma ustępów. Sama ta ustawa odsyła do niego w art. 24 ust. 2 jako do „art. 16 pkt 2 lub 3 lit. a”. Art. 16 ust. 1 pkt 4 ustawy o repatriacji wskazuje natomiast „art. 16 ust. 1 pkt 3”. Właściwy przepis da się ustalić od razu: odesłanie mówi o prawie pobytu w związku ze studiami, a tego dotyczy tylko art. 16 pkt 3. Nikt nie traci prawa ani terminu. Wystarczy poprawić odesłanie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Werdykt „niepewne” jest zbędny, bo tekst ustawy z 14 lipca 2006 r. jest w korpusie i potwierdza, że art. 16 nie ma ustępów.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "przysługującego jej w związku z odbywaniem studiów prawa pobytu, o którym mowa w art. 16 ust. 1 pkt 3 ustawy z dnia 14 lipca 2006 r.",
+     "akt": "DU/2000/1118",
+     "jednostka": "art. 16 ust. 1 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 16. Obywatelowi UE przysługuje prawo pobytu przez okres dłuższy niż 3 miesiące, w przypadku gdy spełnia jeden z następujących warunków:",
+     "akt": "DU/2006/1043",
+     "jednostka": "art. 16",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) studiuje lub odbywa szkolenie zawodowe w Rzeczypospolitej Polskiej oraz:",
+     "akt": "DU/2006/1043",
+     "jednostka": "art. 16 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "o którym mowa w art. 16 pkt 2 lub 3 lit. a",
+     "akt": "DU/2006/1043",
+     "jednostka": "art. 24 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do nieistniejącego „art. 16 ust. 1 pkt 3” ustawy o wjeździe obywateli UE",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.956,
+ "proby": 1
+}

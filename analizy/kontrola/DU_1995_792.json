@@ -1,0 +1,181 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1995/792",
+ "tytul": "Ustawa z dnia 1 grudnia 1995 r. o wpłatach z zysku przez jednoosobowe spółki Skarbu Państwa.",
+ "raport": "analizy/DU_1995_792.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1995_792.md": "bf8f68f279dee82cb5821c461ef0aafb23170bb462f9ec710f97754a6e05a08c",
+  "dane/ustawy/1995/1995-0792-o-wplatach-z-zysku-przez-jednoosobowe-spolki-skarbu-panstwa.md": "058ed1b144ca4ae237a185bd2e2f96cefa9e76b1e4c1bb0fd186ad3ed573d530",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1995_792.json": "997e256a9d6b4ddb7263a1aae54e4f7f09de41a48ad69ee5674545dfbce57332"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "przepis_wygasly",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna: art. 7 pkt 2 lit. a odsyła do ustawy z 1989 r., która utraciła moc z dniem 1 stycznia 1998 r. (przypis 4), więc w dosłownym brzmieniu wyłączenie nie obejmuje nikogo. Jednak żaden akt w korpusie nie przewiduje klauzuli zastępującej odesłania, a współczesne Prawo bankowe (art. 2) każe bankom działać na podstawie zezwoleń z ustawy z 1997 r. Wadze obniża fakt, że dziś realnie brak jednoosobowej spółki Skarbu Państwa będącej bankiem objętym art. 1 pkt 1, oraz że wykładnia celowościowa celu wyłączenia (banki regulowane sektorowo) prawdopodobnie dałaby jeden rozsądny wynik. To martwe odesłanie do poprawy przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "a) ustawy z dnia 31 stycznia 1989 r. – Prawo bankowe (Dz. U. z 1992 r. poz. 359, z późn. zm.[^3])[^4],",
+     "akt": "DU/1995/792",
+     "jednostka": "art. 7 pkt 2 lit. a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Utraciła moc, z wyjątkiem przepisów art. 121 ust. 2 i 3, z dniem 1 stycznia 1998 r. na podstawie art. 193 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. poz. 939), która weszła w życie z tym dniem.",
+     "akt": "DU/1995/792",
+     "jednostka": "przypis 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Bank jest osobą prawną utworzoną zgodnie z przepisami ustaw, działającą na podstawie zezwoleń uprawniających do wykonywania czynności bankowych",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyłączenie banków odsyła do uchylonego Prawa bankowego z 1989 r. i w dosłownym brzmieniu nikogo nie obejmuje",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna: art. 3 uzależnia koniec obowiązku wpłat od zbycia „na zasadach i w trybie przepisów o prywatyzacji przedsiębiorstw państwowych”. Przez przypis 2 i art. 75 ustawy o komercjalizacji odesłanie to prowadzi do ustawy przemianowanej w 2017 r. (art. 14 pkt 1 Przepisów wprowadzających ustawę o zarządzaniu mieniem państwowym), z której ogólne zasady zbycia akcji usunięto — dziś zbycia dokonuje się na podstawie art. 11 ustawy o zarządzaniu mieniem państwowym, do której art. 3 nie odsyła. Powstaje realna niepewność co do momentu ustania obowiązku daninowego (dzień zbycia czy koniec miesiąca) i tym samym okresu rozliczenia zaliczek — spór z organem podatkowym o pieniądze i odsetki. Wykładnia funkcjonalna nie rozwiązuje tego jednoznacznie, bo art. 75 wyraźnie wskazuje inny akt.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 3. W przypadku zbycia akcji (udziałów) na zasadach i w trybie przepisów o prywatyzacji przedsiębiorstw państwowych[^2], obowiązek określony w art. 2 ust. 1 ustaje z końcem miesiąca, w którym dokonano zbycia akcji (udziałów).",
+     "akt": "DU/1995/792",
+     "jednostka": "art. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 75. Jeżeli obowiązujące przepisy powołują się na uchyloną przepisem art. 74 ustawę lub odsyłają ogólnie do przepisów o prywatyzacji przedsiębiorstw państwowych, stosuje się w tym zakresie odpowiednio przepisy ustawy o komercjalizacji i prywatyzacji przedsiębiorstw państwowych.",
+     "akt": "DU/1996/561",
+     "jednostka": "art. 75",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) w tytule ustawy ogólne określenie przedmiotu ustawy otrzymuje brzmienie: „o komercjalizacji i niektórych uprawnieniach pracowników”;",
+     "akt": "DU/2016/2260",
+     "jednostka": "art. 14 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 11. 1. Akcje lub prawa z akcji w imieniu Skarbu Państwa zbywa podmiot uprawniony do wykonywania praw z akcji należących do Skarbu Państwa, z uwzględnieniem konieczności ochrony interesu Skarbu Państwa.",
+     "akt": "DU/2016/2259",
+     "jednostka": "art. 11 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Koniec obowiązku wpłat po zbyciu akcji zależy od trybu prywatyzacji, którego już nie ma",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna: podstawą wpłaty jest jeden wskaźnik — zysk po opodatkowaniu (art. 2 ust. 1, art. 4), podczas gdy zwolnienie z art. 5 ust. 1a określone jest „w zakresie przychodów z działalności opodatkowanej podatkiem tonażowym”. Przy działalności mieszanej (armator prowadzący też działalność portową opodatkowaną CIT) ustawa nie wskazuje metody wyodrębnienia zwolnionej części zysku netto. Ustawa o podatku tonażowym (art. 7 ust. 1) rozdziela jedynie dochody podatkowe na potrzeby tego podatku, nie zysk bilansowy; Ordynacja podatkowa (stosowana na mocy art. 2 ust. 6) nie określa konstrukcji podstawy daniny. Brak ustawowego kryterium podziału przy zwolnieniu z daniny to realna luka konstrukcyjna — każda metoda księgowa daje inną zaliczkę, a organ nie ma podstawy do jej zakwestionowania.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Spółki, o których mowa w art. 1, są obowiązane do dokonywania wpłat z zysku po opodatkowaniu podatkiem dochodowym, zwanych dalej „wpłatami z zysku”",
+     "akt": "DU/1995/792",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 4. Wpłaty z zysku dokonywane są w wysokości 15 % zysku, o którym mowa w art. 2 ust. 1.",
+     "akt": "DU/1995/792",
+     "jednostka": "art. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "1a. Z wpłat, o których mowa w art. 4, zwolniony jest także w okresie opodatkowania podatkiem tonażowym przedsiębiorca żeglugowy w zakresie przychodów z działalności opodatkowanej podatkiem tonażowym.",
+     "akt": "DU/1995/792",
+     "jednostka": "art. 5 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 7. 1. Dochodów przedsiębiorcy żeglugowego z działalności określonej w art. 3 ust. 1, 2 i 2a oraz przychodów, o których mowa w art. 8, nie łączy się z innymi dochodami (przychodami) przedsiębiorcy żeglugowego podlegającymi opodatkowaniu podatkiem dochodowym na podstawie innych ustaw.",
+     "akt": "DU/2006/1353",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwolnienie armatora jest określone przez „przychody”, a wpłatę liczy się od zysku",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna: art. 1 obejmuje dwiema kategoriami spółek z zastrzeżeniem art. 7, ale art. 7 wyłącza tylko „jednoosobowe spółki Skarbu Państwa”. Zgodnie z art. 4 § 1 pkt 3 KSH spółka z nieodpłatnie udostępnionymi akcjami pracowniczymi nie jest jednoosobowa, więc spółka z art. 1 pkt 2 prowadząca działalność wymienioną w art. 7 (np. ubezpieczeniową) w dosłownym brzmieniu podlega wpłatom, choć identyczna spółka jednoosobowa jest zwolniona. Niespójność tekstowa jest jednak realna tylko dla wąskiego kręgu podmiotów (spółki z akcjami pracowniczymi w sektorach wyłączonych), stąd niska waga — do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Art. 1. Przepisy ustawy, z zastrzeżeniem art. 7, stosuje się do:",
+     "akt": "DU/1995/792",
+     "jednostka": "art. 1 wprowadzenie do wyliczenia",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) spółek, w których wszystkie akcje (udziały) są własnością Skarbu Państwa, z wyjątkiem akcji (udziałów) nieodpłatnie udostępnionych pracownikom na zasadach określonych w odrębnych przepisach.",
+     "akt": "DU/1995/792",
+     "jednostka": "art. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 7. Przepisów ustawy nie stosuje się do jednoosobowych spółek Skarbu Państwa:",
+     "akt": "DU/1995/792",
+     "jednostka": "art. 7 wprowadzenie do wyliczenia",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) spółka jednoosobowa – spółkę kapitałową, której wszystkie udziały albo akcje należą do jednego wspólnika albo akcjonariusza;",
+     "akt": "DU/2000/1037",
+     "jednostka": "art. 4 § 1 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyłączenia z art. 7 nie obejmują spółek z art. 1 pkt 2, choć art. 1 zastrzega art. 7 dla całego zakresu ustawy",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.4,
+ "koszt_usd": null,
+ "proby": 1
+}
