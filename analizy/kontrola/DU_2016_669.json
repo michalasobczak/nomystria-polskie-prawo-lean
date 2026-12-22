@@ -1,0 +1,82 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2016/669",
+ "tytul": "Ustawa z dnia 13 kwietnia 2016 r. o bezpieczeństwie obrotu prekursorami materiałów wybuchowych",
+ "raport": "analizy/DU_2016_669.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2016_669.md": "cd9c3378d075ba507e5f5eb38e6dd770940890e2abf39a54ffc1770e2357c451",
+  "dane/ustawy/2016/2016-0669-o-bezpieczenstwie-obrotu-prekursorami-materialow-wybuchowych.md": "2c952574c89610dde7d5aaf5a2124dc0da42c9250de69788af3534785cc3cd9b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2016_669.json": "99ce70132afdf0cee9dd835cf65171d7bfe1a3d6facd3cc9c1a3f0eb98edb867"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2016/669 art. 1 pkt 2 (rozdział 3 jako sankcje za naruszenie rozporządzenia) oraz art. 6 ust. 1 pkt 1 lit. b (dane zgłaszającego)",
+   "uzasadnienie": "Usterka jest zasadna w części. Art. 3 nie mówi, kto ma zgłaszać, a art. 13 ust. 1 karze każdego, kto „zaniechał zgłoszenia”, bez znamienia „wbrew przepisom”, które ma art. 12. Scenariusz z rolnikiem jest słaby: zaniechanie zakłada obowiązek, art. 1 pkt 2 mówi o sankcjach za naruszenie rozporządzenia, a art. 6 ust. 1 pkt 1 lit. b wymaga nazwy i adresu działalności zgłaszającego. Broni się zarzut do art. 13 ust. 2: nie wiadomo, czy w spółce odpowiada kasjer, kierownik czy zarząd, bo wystarcza działanie „w interesie” firmy. Art. 2 KK dotyczy tylko przestępstw skutkowych, więc tego nie rozwiązuje. Pracownik ryzykuje skazanie za przestępstwo, a firma nie wie, kto ma zgłaszać. Treść i obowiązywanie rozporządzenia trzeba sprawdzić przed redakcją poprawki, ale brak adresata w ustawie od tego nie zależy.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola potwierdza zarzut w całości, nie ocenia słabego scenariusza z rolnikiem, pomija art. 6 ust. 1 pkt 1 lit. b i powołuje treść art. 9 rozporządzenia, którego nie ma w dane/.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "oraz mieszanin lub substancji zawierających te substancje dokonuje się niezwłocznie.",
+     "akt": "DU/2016/669",
+     "jednostka": "art. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kto zaniechał zgłoszenia podejrzanej transakcji, próby dokonania takiej transakcji, zniknięcia lub kradzieży znacznych ilości substancji",
+     "akt": "DU/2016/669",
+     "jednostka": "art. 13 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Tej samej karze podlega, kto dopuszcza się czynu określonego w ust. 1 działając w imieniu lub w interesie osoby prawnej lub jednostki organizacyjnej niemającej osobowości prawnej.",
+     "akt": "DU/2016/669",
+     "jednostka": "art. 13 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przeciętny użytkownik, który, wbrew przepisom rozporządzenia (UE) nr 98/2013, wprowadza, posiada lub używa prekursor materiałów wybuchowych podlegający ograniczeniom,",
+     "akt": "DU/2016/669",
+     "jednostka": "art. 12",
+     "zgodny": true
+    },
+    {
+     "tekst": "sankcje za naruszenie przepisów rozporządzenia (UE) nr 98/2013.",
+     "akt": "DU/2016/669",
+     "jednostka": "art. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "nazwę i adres wykonywania działalności lub siedziby,",
+     "akt": "DU/2016/669",
+     "jednostka": "art. 6 ust. 1 pkt 1 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Odpowiedzialności karnej za przestępstwo skutkowe popełnione przez zaniechanie podlega ten tylko, na kim ciążył prawny, szczególny obowiązek zapobiegnięcia skutkowi.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przestępstwo niezgłoszenia (art. 13) nie wskazuje, kogo obciąża obowiązek zgłoszenia, a art. 3 ustanawia ten obowiązek bez adresata",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.4,
+ "koszt_usd": 0.339,
+ "proby": 1
+}

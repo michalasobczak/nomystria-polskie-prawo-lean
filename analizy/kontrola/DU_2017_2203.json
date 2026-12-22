@@ -1,0 +1,76 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2017/2203",
+ "tytul": "Ustawa z dnia 27 października 2017 r. o finansowaniu zadań oświatowych",
+ "raport": "analizy/DU_2017_2203.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2017_2203.md": "211c6c765b42a6d0b086e4e940686efdabf77c3202e766e39cb70f47d5b9b787",
+  "dane/ustawy/2017/2017-2203-o-finansowaniu-zadan-oswiatowych.md": "2d14540352dcf827a5f495f55557a9772355ad7bd51e6878db7bfd40d97d6285",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2017_2203.json": "af810b070bcf2e4af8160a47803db084993b92618d4ca98e22d8b0cc9124fffa"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2024/1572, art. 24 ust. 4 w zw. z art. 2 pkt 4 lit. a (tylko gminy niebędące miastami na prawach powiatu)",
+   "uzasadnienie": "Zarzut broni się co do miast na prawach powiatu. Art. 2 pkt 35 definiuje tylko wskaźnik pojedynczej gminy, a „wskaźnik dla wszystkich gmin” z art. 70 ust. 4 i 5 nie ma definicji. Dla zwykłych gmin wystarcza wykładnia: chodzi o wskaźnik zamożności kategorii „wszystkie gminy” (art. 24 ust. 4 i art. 2 pkt 4 lit. a ustawy o dochodach JST). Miasto na prawach powiatu też jest gminą (art. 92 ust. 2 ustawy o samorządzie powiatowym), ale ustawa o dochodach JST wyłącza je z tej kategorii i liczy mu wskaźnik osobno. Nie wiadomo więc, z którą średnią je porównać. Uboższe miasto może przez to dostać do 90 % albo tylko do 80 % kosztów świadczeń (art. 128 ust. 2 u.f.p.). Pytanie wraca co roku, a rozporządzenie z art. 70 ust. 6 nie może zmienić progów ustawowych.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie oddzieliła zwykłych gmin, dla których wystarcza wykładnia art. 24 ust. 4 ustawy o dochodach JST, od miast na prawach powiatu, gdzie wątpliwość jest rzeczywista.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku gminy, w której wskaźnik dochodów podatkowych na jednego mieszkańca w gminie jest równy lub niższy od 75 % i wyższy od 40 % wskaźnika dochodów podatkowych dla wszystkich gmin, kwota dotacji, o której mowa w ust. 1, nie może przekroczyć 90 % kwoty świadczeń pomocy materialnej o charakterze socjalnym udzielonych w roku budżetowym przez gminę",
+     "akt": "DU/2017/2203",
+     "jednostka": "art. 70 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "wskaźniku dochodów podatkowych na jednego mieszkańca w gminie – należy przez to rozumieć wskaźnik, o którym mowa w art. 24 ust. 3 ustawy o dochodach jednostek samorządu terytorialnego;",
+     "akt": "DU/2017/2203",
+     "jednostka": "art. 2 pkt 35",
+     "zgodny": true
+    },
+    {
+     "tekst": "jednostce samorządu terytorialnego – rozumie się przez to gminę niebędącą miastem na prawach powiatu, zwaną dalej „gminą”, miasto na prawach powiatu, powiat i województwo;",
+     "akt": "DU/2024/1572",
+     "jednostka": "art. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wskaźnik zamożności danej kategorii jednostek samorządu terytorialnego ustala się, dzieląc sumę podstawowych dochodów podatkowych odpowiednio wszystkich jednostek samorządu terytorialnego danej kategorii przez przeliczeniową liczbę mieszkańców tej kategorii jednostek samorządu terytorialnego.",
+     "akt": "DU/2024/1572",
+     "jednostka": "art. 24 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Miasto na prawach powiatu jest gminą wykonującą zadania powiatu na zasadach określonych w tej ustawie.",
+     "akt": "DU/1998/578",
+     "jednostka": "art. 92 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kwota dotacji na dofinansowanie zadań własnych bieżących i inwestycyjnych nie może stanowić więcej niż 80 % kosztów realizacji zadania, chyba że odrębne ustawy stanowią inaczej.",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 128 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Próg dotacji na pomoc materialną dla uczniów odwołuje się do wskaźnika, którego po reformie dochodów JST nie ma w przepisach",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.5,
+ "koszt_usd": 0.405,
+ "proby": 1
+}

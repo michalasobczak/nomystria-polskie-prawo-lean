@@ -1,0 +1,93 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2016/68",
+ "tytul": "Ustawa z dnia 15 stycznia 2016 r. o podatku od niektórych instytucji finansowych",
+ "raport": "analizy/DU_2016_68.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2016_68.md": "57fd1608c97d0f036a777780ff6586bf73758961044b7e459d0475282f023ddf",
+  "dane/ustawy/2016/2016-0068-o-podatku-od-niektorych-instytucji-finansowych.md": "cd80f82fe4f731668a53ba538f2d5d623444e4afde1879e7c27768446caa6236",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2016_68.json": "1857fa31c4e9ec9837579cd155fb9de4e013e8e7cba8e601eacecdc986a25346"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka jest prawdziwa, ale drobna. Art. 8 ust. 2 zwalnia ze składania deklaracji po uwzględnieniu obniżeń z art. 5 ust. 4–9, a pomija ust. 10 (PPK) i ust. 11 (obligacje, kredyty i pożyczki związane z BFG). Zakładów ubezpieczeń i reasekuracji obniżenia z ust. 4–9 w ogóle nie dotyczą. Tekst jest jednak jasny: podatnik, któremu podatek zerują dopiero ust. 10 lub 11, składa deklarację. Nie płaci przez to więcej ani nie traci prawa do obniżenia. Jego obciążeniem jest comiesięczny formularz. Sankcja z art. 56 § 4 KKS grozi dopiero za niewykonanie tego czytelnego obowiązku. Problem dotyczy wąskiej grupy dużych instytucji, których aktywa tylko nieznacznie przekraczają próg. Wystarczy poprawić odesłanie na „ust. 4–11” przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie potwierdziła lukę w odesłaniu, ale uznała ją za istotną, choć skutkiem jest tylko składanie zerowej deklaracji przez nielicznych podatników.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "po zastosowaniu obniżeń określonych w art. 5 ust. 4–9, nie powoduje powstania obowiązku wpłacenia podatku na rachunek właściwego urzędu skarbowego.",
+     "akt": "DU/2016/68",
+     "jednostka": "art. 8 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku podatników, o których mowa w art. 4 pkt 5–8, podstawę opodatkowania obniża się o wartość aktywów zgromadzonych w ramach umów o prowadzenie PPK",
+     "akt": "DU/2016/68",
+     "jednostka": "art. 5 ust. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku podatników, o których mowa w art. 4 pkt 1–8, podstawę opodatkowania obniża się o wartość aktywów w postaci:",
+     "akt": "DU/2016/68",
+     "jednostka": "art. 5 ust. 11",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zwolnienie ze składania deklaracji pomija obniżenia podstawy z art. 5 ust. 10 i 11",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "Ordynacja podatkowa (DU/1997/926), art. 2a",
+   "uzasadnienie": "Zarzut broni się co do braku reguły podziału progu w grupie. Art. 5 ust. 2 i 3 każą liczyć wartość łącznie dla podatników powiązanych, ale podatek oblicza i wpłaca każdy z osobna (art. 8 ust. 1). Ustawa nie mówi, jaka część 2 mld zł albo 200 mln zł przypada każdemu z nich. Organ może więc zakwestionować podział: u jednej spółki powstanie zaległość, u innej nadpłata. Art. 2a Ordynacji podatkowej pomaga tylko częściowo, bo podział korzystny dla jednego podatnika obciąża drugiego. Pozostałe zarzuty są słabsze. Cel przepisu wskazuje na jeden próg dla grupy, więc opodatkowanie całej nadwyżki u każdego członka jest nie do obrony. Ust. 2 dotyczy tylko podatników z art. 4 pkt 5–8, więc banku nie dolicza się. Wagę ogranicza to, że łączny podatek grupy się nie zmienia.",
+   "uwaga_do_kontroli": "Kontrola potwierdziła wszystkie zarzuty bez rozróżnienia, choć część z nich usuwa wykładnia, i pominęła art. 2a Ordynacji podatkowej oraz neutralność podziału dla łącznego podatku grupy.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wartość tę oblicza się łącznie dla wszystkich podatników zależnych lub współzależnych pośrednio lub bezpośrednio od jednego podmiotu lub grupy podmiotów powiązanych ze sobą.",
+     "akt": "DU/2016/68",
+     "jednostka": "art. 5 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "obliczać i wpłacać podatek na rachunek właściwego urzędu skarbowego",
+     "akt": "DU/2016/68",
+     "jednostka": "art. 8 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Niedające się usunąć wątpliwości co do treści przepisów prawa podatkowego rozstrzyga się na korzyść podatnika.",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 2a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak reguły podziału progu wolnego od podatku między podatników z jednej grupy",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.4,
+ "koszt_usd": 0.254,
+ "proby": 1
+}

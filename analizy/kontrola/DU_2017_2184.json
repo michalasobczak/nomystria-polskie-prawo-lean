@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2017/2184",
+ "tytul": "Ustawa z dnia 27 października 2017 r. o Ogólnopolskiej Sieci Edukacyjnej",
+ "raport": "analizy/DU_2017_2184.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2017_2184.md": "e73e03b283919d9dcf5012b64232906936bc751bd2c03a856a6ca934dcfe7e75",
+  "dane/ustawy/2017/2017-2184-o-ogolnopolskiej-sieci-edukacyjnej.md": "76f4c543f2bf4afda4a7d7b02ae820db7298a35257e4c60af3589ec212c30ba5",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2017_2184.json": "4012c5e4e41ab9ebcfff515e3d66819f4f13cf66c0e8e199682468f947651e0b"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2017/2184, art. 6 ust. 1 (szkoły korzystające z OSE) i art. 7 ust. 6 (ogólne określenie wnioskodawcy)",
+   "uzasadnienie": "Usterka jest redakcyjna. Art. 18 nie odsyła do art. 7 ust. 6 i 7, a przesłanka zgody mówi o obowiązku z ust. 5, który art. 18 ust. 1 wyłącza. Jednak art. 7 ust. 6 opisuje wnioskodawcę ogólnie, jako organ obowiązany zapewnić co najmniej 100 Mb/s, więc obejmuje też organ z art. 18 ust. 2. Treść obowiązku jest ta sama. Odmowa zgody oznaczałaby wymaganie rzeczy technicznie niemożliwej, dlatego rozsądna wykładnia prowadzi do dopuszczenia wniosku. Scenariusz ze szkołą w OSE jest słaby: art. 18 ust. 2 nie wymaga własnego łącza gminy, a niższe parametry usługi operatora dopuszcza zezwolenie z art. 6 ust. 1. Ustawa nie przewiduje kary za brak 100 Mb/s. Brak przyczyn „niezłożenia wniosku” przy rezygnacji z OSE można wyjaśnić we wniosku. Odesłanie warto dopisać przy okazji.",
+   "uwaga_do_kontroli": "Kontrola zawyżyła wagę: pominęła ogólne określenie wnioskodawcy w art. 7 ust. 6 i to, że szkoły korzystające z OSE obejmuje zezwolenie z art. 6 ust. 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Organ prowadzący szkołę obowiązany zapewnić szkole szerokopasmowy dostęp do Internetu o symetrycznej przepustowości co najmniej 100 Mb/s może złożyć do ministra właściwego do spraw informatyzacji wniosek o udzielenie zgody",
+     "akt": "DU/2017/2184",
+     "jednostka": "art. 7 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisu art. 7 ust. 5 nie stosuje się do szkół wskazanych w harmonogramie, o którym mowa w art. 7 ust. 1, przed dniem 1 lipca 2020 r.",
+     "akt": "DU/2017/2184",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "może zezwolić na świadczenie usługi niespełniającej parametrów określonych w art. 5 pkt 2 na czas określony, nie dłuższy niż 12 miesięcy",
+     "akt": "DU/2017/2184",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Procedura zgody na usługę o niższych parametrach nie obejmuje szkół objętych przepisem przejściowym art. 18",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2017/2184, art. 11 (wprowadzenie i pkt 13) oraz art. 5 pkt 6; DU/2010/675, art. 16a ust. 4 pkt 2c",
+   "uzasadnienie": "Niespójność jest prawdziwa, ale nie blokuje finansowania. Art. 10 ust. 1 wymienia tylko zadania z art. 5 i 6, a art. 8 ust. 4, art. 10 ust. 7 i art. 11 obejmują także art. 5a. Art. 11 wprost pozwala jednak wydawać dotację z art. 10 ust. 1 na zadania z art. 5a, a pkt 13 wymienia sprzęt, usługi i oprogramowanie. Fundusz Szerokopasmowy może finansować zadania operatora bez ograniczenia do art. 5 i 6. Minister może też zlecić działania wspierające szkoły na podstawie art. 5 pkt 6, który art. 10 ust. 1 już obejmuje, także przy środkach europejskich. Realna strata jest więc mało prawdopodobna. Wystarczy dopisać art. 5a przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie potwierdziła niespójność i niską wagę, ale pominęła art. 5 pkt 6, który pozwala finansować podobne działania na podstawie art. 10 ust. 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wykonywanie przez operatora OSE zadań, o których mowa w art. 5 i art. 6, finansowane jest ze środków budżetu państwa lub Funduszu Szerokopasmowego",
+     "akt": "DU/2017/2184",
+     "jednostka": "art. 10 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ze środków dotacji celowej, o której mowa w art. 10 ust. 1, operator OSE w celu wykonywania zadań, o których mowa w art. 5, art. 5a i art. 6, może ponosić wydatki:",
+     "akt": "DU/2017/2184",
+     "jednostka": "art. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "finansowanie lub dofinansowanie zadań operatora Ogólnopolskiej Sieci Edukacyjnej",
+     "akt": "DU/2010/675",
+     "jednostka": "art. 16a ust. 4 pkt 2c",
+     "zgodny": true
+    },
+    {
+     "tekst": "realizacja innych działań wspierających cyfryzację lub funkcjonowanie systemu oświaty i wychowania, organów prowadzących szkoły i szkół",
+     "akt": "DU/2017/2184",
+     "jednostka": "art. 5 pkt 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepis o źródłach finansowania pomija zadania z art. 5a",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2009/1240, art. 50 ust. 1c i art. 52 ust. 1 pkt 2",
+   "uzasadnienie": "Zarzut jest zasadny, ale skutek jest mały. Art. 15 ust. 1 określa limity tylko do 2027 r., a zadania operatora nie mają daty końcowej. Od 2028 r. monitoring i mechanizm korygujący z art. 15 ust. 2–4 stracą punkt odniesienia. Dziesięcioletni limit wynika z modelu przyjętego w art. 50 ust. 1a ustawy o finansach publicznych, a ust. 1c każe Radzie Ministrów przedstawić projekt limitów na następne 10 lat. Droga naprawy jest więc już przewidziana. Brak limitu nie odbiera szkołom usług ani nie wyłącza dotacji z art. 10 ust. 1. Roczne wydatki nadal ogranicza ustawa budżetowa (art. 52 ust. 1 pkt 2). Kwoty wymagają decyzji fiskalnej rządu. Nikt nie traci prawa ani pieniędzy.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Maksymalny limit wydatków budżetu państwa przeznaczonych na wykonywanie zadań wynikających z niniejszej ustawy wynosi w:",
+     "akt": "DU/2017/2184",
+     "jednostka": "art. 15 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada Ministrów przedstawia Sejmowi, trzy lata przed upływem okresu, o którym mowa w ust. 1a, projekt zmiany ustawy określającej maksymalne limity wydatków jednostek sektora finansów publicznych",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 50 ust. 1c",
+     "zgodny": true
+    },
+    {
+     "tekst": "wydatki oraz łączne rozchody – stanowią nieprzekraczalny limit",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 52 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Limit wydatków i mechanizm korygujący kończą się na 2027 r., choć zadania operatora są bezterminowe",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.53,
+ "proby": 1
+}

@@ -2,32 +2,32 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 820. Ocenione problemy: 2718.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2624.
+- Ustawy z wynikiem: 829. Ocenione problemy: 2734.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2640.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1413 | 52% |
-| drobna | 1189 | 44% |
-| sprawdzić poza korpusem | 52 | 2% |
+| rozpatrzyć | 1419 | 52% |
+| drobna | 1198 | 44% |
+| sprawdzić poza korpusem | 53 | 2% |
 | odrzucić | 64 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 466 | 1654 | 786 (48%) | 806 (49%) | 26 (2%) | 36 (2%) |
+| Claude Opus 5.6 | 472 | 1665 | 789 (47%) | 813 (49%) | 27 (2%) | 36 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 337 | 996 | 584 (59%) | 368 (37%) | 22 (2%) | 22 (2%) |
+| Mistral Large 4 | 340 | 1001 | 587 (59%) | 370 (37%) | 22 (2%) | 22 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1412 |
-| mala waga | 1010 |
+| realny skutek | 1418 |
+| mala waga | 1019 |
 | rozwiazuje wykladnia | 182 |
-| zalezy od innego aktu | 52 |
+| zalezy od innego aktu | 53 |
 | pokryte innym przepisem | 32 |
 | przepis wygasly | 14 |
 | bledne odczytanie | 10 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1404 |
-| powierzchowna | 990 |
-| nietrafna | 324 |
+| trafna | 1410 |
+| powierzchowna | 998 |
+| nietrafna | 326 |
 
-## Problemy do rozpatrzenia (1413)
+## Problemy do rozpatrzenia (1419)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -485,6 +485,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2017/2303](DU_2017_2303.md) Z2 | Brak reguły ciągłości kierowania Instytutem po upływie kadencji Dyrektora i po upływie rocznego okresu pełnienia obowiązków |
 | średnia | [DU/2017/2217](DU_2017_2217.md) Z1 | Opłata za zmianę wyboru nie ma trybu wniesienia ani skutku nieuiszczenia, a limit zmian bezpłatnych da się liczyć na kilka sposobów |
 | średnia | [DU/2017/2217](DU_2017_2217.md) Z2 | Wskazanie świadczeniodawcy po wygaśnięciu umowy POZ nie ma terminu, formy, wymogu uzgodnienia ani daty przejęcia opieki |
+| średnia | [DU/2017/2203](DU_2017_2203.md) Z1 | Próg dotacji na pomoc materialną dla uczniów odwołuje się do wskaźnika, którego po reformie dochodów JST nie ma w przepisach |
 | średnia | [DU/2017/2111](DU_2017_2111.md) Z2 | Zakaz reklamy i promocji dotyczy wszystkich, a karę można nałożyć tylko na usługodawcę |
 | średnia | [DU/2017/1909](DU_2017_1909.md) Z1 | Rada przestaje istnieć z dniem upływu kadencji, a ustawa nie zapewnia ciągłości jej działania |
 | średnia | [DU/2017/1909](DU_2017_1909.md) Z2 | Opinie Rady warunkują ustawowe terminy Dyrektora, ale same nie mają terminu ani skutku jego upływu |
@@ -541,6 +542,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2016/1823](DU_2016_1823.md) Z5 | Naruszenia obowiązków proceduralnych nie są podstawą wykreślenia, choć ustawa posługuje się szerszym pojęciem „warunków określonych w ustawie” |
 | średnia | [DU/2016/1579](DU_2016_1579.md) Z1 | Brak obowiązku ciągłości ubezpieczenia OC systemu identyfikacji elektronicznej i brak momentu, od którego powstaje przesłanka odłączenia |
 | średnia | [DU/2016/1579](DU_2016_1579.md) Z2 | Negatywna opinia Szefa ABW wobec podwykonawcy systemu identyfikacji elektronicznej nie ma terminu wykonania ani skutku zaniechania |
+| średnia | [DU/2016/1454](DU_2016_1454.md) Z1 | Decyzję po upływie przedawnienia można wydać bez żadnego terminu końcowego, a ustawa nie mówi, czy określone nią zobowiązanie nadal istnieje i czy można je ściągnąć |
 | średnia | [DU/2016/1202](DU_2016_1202.md) Z1 | Obowiązkowy cel zarządczy odsyła do obowiązków, które nie dotyczą spółek komunalnych |
 | średnia | [DU/2016/1202](DU_2016_1202.md) Z2 | Spółka bez zakończonego roku obrotowego nie należy do żadnej grupy wielkości, więc nie ma limitu wynagrodzenia rady nadzorczej |
 | średnia | [DU/2016/996](DU_2016_996.md) Z1 | Brak zakończenia przymusowej restrukturyzacji kasy, domu maklerskiego i podmiotów z art. 102 po umorzeniu lub konwersji zobowiązań |
@@ -566,11 +568,14 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2016/831](DU_2016_831.md) Z6 | Kontrola oświadczenia o pomocy publicznej przeprowadzona po wydaniu świadectwa nie ma skutku |
 | średnia | [DU/2016/744](DU_2016_744.md) Z2 | Art. 6c wyłącza sądową kontrolę ustawowych przesłanek zarządzenia zastępczego i odsyła do „obowiązku” z art. 3 ust. 1, którego ten przepis nie formułuje |
 | średnia | [DU/2016/744](DU_2016_744.md) Z3 | Zgoda IPN i wojewody na zmianę nazwy nadanej zarządzeniem zastępczym (art. 6b) nie ma terminu, formy, skutku milczenia ani środka zaskarżenia |
+| średnia | [DU/2016/669](DU_2016_669.md) Z1 | Przestępstwo niezgłoszenia (art. 13) nie wskazuje, kogo obciąża obowiązek zgłoszenia, a art. 3 ustanawia ten obowiązek bez adresata |
+| średnia | [DU/2016/585](DU_2016_585.md) Z1 | Wyjątek od moratorium oparty na planie ogólnym gminy posługuje się pojęciem „przeznaczenia”, którego plan ogólny nie ustala |
 | średnia | [DU/2016/542](DU_2016_542.md) Z1 | Zmiana kadencji Rady do Spraw Akredytacji nie ma reguł ciągłości ani trybu pierwszego posiedzenia |
 | średnia | [DU/2016/195](DU_2016_195.md) Z1 | Opiekun tymczasowy i opiekun wskazany przez władze kraju pochodzenia mają prawo do świadczenia, ale nie ma ich w katalogu wnioskodawców |
 | średnia | [DU/2016/195](DU_2016_195.md) Z2 | Art. 27 ust. 3 przyznaje wojewodzie zmianę decyzji, którą wydaje ZUS |
 | średnia | [DU/2016/177](DU_2016_177.md) Z1 | Zasady kary łącznej nie obejmują kar z art. 142 § 1 pkt 2a i 2b |
 | średnia | [DU/2016/177](DU_2016_177.md) Z2 | Przedstawiciela prokuratorów IPN w Krajowej Radzie Prokuratorów wybiera organ, którego żaden przepis nie tworzy |
+| średnia | [DU/2016/68](DU_2016_68.md) Z2 | Brak reguły podziału progu wolnego od podatku między podatników z jednej grupy |
 | średnia | [DU/2016/64](DU_2016_64.md) Z2 | Brak terminu na opinię Rady Interesariuszy w procedurze z terminem dla ministra |
 | średnia | [DU/2016/64](DU_2016_64.md) Z5 | Oświadczenie składane pod rygorem odpowiedzialności karnej dotyczy innego wniosku niż wniosek o wpis na listę |
 | średnia | [DU/2016/64](DU_2016_64.md) Z6 | Kwartalna opłata instytucji certyfikującej bez terminu płatności i bez wskazania organu |
@@ -585,6 +590,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2015/1844](DU_2015_1844.md) Z2 | Obowiązek powiadomienia i ogłoszenia, obwarowany sankcją karną, odsyła do przepisów, które nie opisują „okoliczności” |
 | średnia | [DU/2015/1844](DU_2015_1844.md) Z3 | Sprzeciw kuratora może przyjść po wykonaniu uchwały, a kurator nie musi się o niej dowiedzieć |
 | średnia | [DU/2015/1777](DU_2015_1777.md) Z1 | Egzekucja nakazu opróżnienia lokalu odsyła do lokalu „wskazanego w tym wniosku” i do nieistniejącego „zawiadomienia o wszczęciu postępowania egzekucyjnego” |
+| średnia | [DU/2015/1712](DU_2015_1712.md) Z3 | Blokady rachunku z art. 19 nie można zdjąć po śmierci posiadacza |
 | średnia | [DU/2015/1688](DU_2015_1688.md) Z2 | Brak terminu i reguły kwotowej zwrotu nadwyżki zabezpieczenia (art. 33 ust. 4 i 7) |
 | średnia | [DU/2015/1688](DU_2015_1688.md) Z3 | Brak terminu wpłaty środków na kampanie edukacyjne przez wprowadzającego sprzęt (art. 15 ust. 3 pkt 2) |
 | średnia | [DU/2015/1688](DU_2015_1688.md) Z4 | Zwolnienie z art. 2 ust. 3 zależy od skorzystania ze zwolnienia z opłaty, która przy tym zwolnieniu nie powstaje |

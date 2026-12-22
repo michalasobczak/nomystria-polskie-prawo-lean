@@ -1,0 +1,140 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2015/1712",
+ "tytul": "Ustawa z dnia 9 października 2015 r. o wykonywaniu Umowy między Rządem Rzeczypospolitej Polskiej a Rządem Stanów Zjednoczonych Ameryki w sprawie poprawy wypełniania międzynarodowych obowiązków podatkowych oraz wdrożenia ustawodawstwa FATCA",
+ "raport": "analizy/DU_2015_1712.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2015_1712.md": "2804744ef38c6f3b5dc72b72036afc010c3a675a66079353603d6dacc4b060e3",
+  "dane/ustawy/2015/2015-1712-o-wykonywaniu-umowy-miedzy-rzadem-rzeczypospolitej-polskiej-a-rzadem-stanow-zjed.md": "aa1574e3dc492f77f80cf5773a4007f496f67c57714693a3a25b941ac9bb77bf",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2015_1712.json": "ecae01a09f475e6781140f34b9ea1114c73e8c73a6b8664953f7b77d7f483daa"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada potwierdzona, ale błaha. Art. 9 ust. 1 wyznacza twardy 14-dniowy termin dopiero od upływu terminu z art. 8 ust. 13, a ten biegnie tylko gdy stwierdzono nieprawidłowości (art. 8 ust. 11 pkt 7, ust. 13); przy ich braku (art. 8 ust. 11 pkt 6) pozostaje sama formuła „bez zbędnej zwłoki”. To realna luka logiczna, lecz bez skutku dla adresatów: kontrola kończy się najpóźniej w 7 miesięcy (art. 8 ust. 4), a Szef KAS odpowiada władzy USA w 18 miesięcy (art. 10 ust. 1). Brak twardego terminu w wariancie „czystym” można uznać za wystarczająco uregulowany. Do poprawienia przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Kontrolujący będący organem upoważnionym przekazuje wynik kontroli Szefowi Krajowej Administracji Skarbowej bez zbędnej zwłoki, nie później niż w terminie 14 dni od dnia upływu terminu, o którym mowa w art. 8 ust. 13.",
+     "akt": "DU/2015/1712",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "końcowe ustalenia i wnioski zawierające informację o stwierdzeniu nieprawidłowości albo o ich braku;",
+     "akt": "DU/2015/1712",
+     "jednostka": "art. 8 ust. 11 pkt 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "wskazanie terminu usunięcia nieprawidłowości, jeżeli zostały stwierdzone;",
+     "akt": "DU/2015/1712",
+     "jednostka": "art. 8 ust. 11 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kontrolowany jest obowiązany poinformować kontrolującego o sposobie usunięcia stwierdzonych nieprawidłowości lub przyczynach ich nieusunięcia, bez zbędnej zwłoki, jednak nie później niż w terminie 14 dni od dnia upływu terminu wyznaczonego na ich usunięcie.",
+     "akt": "DU/2015/1712",
+     "jednostka": "art. 8 ust. 13",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin przekazania wyniku kontroli Szefowi KAS nie zaczyna biec, gdy kontrola nie wykazała nieprawidłowości",
+   "waga_s003": "niska"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2016/1947, art. 11b ust. 1",
+   "uzasadnienie": "Wada redakcyjna potwierdzona. Po uchyleniu art. 2 ust. 2 i 3 ustawa nadal używa pojęcia „organ upoważniony” w wielu przepisach (art. 4 ust. 1 pkt 2, art. 7 ust. 1, art. 8 ust. 1, art. 9 ust. 1, art. 11 ust. 1, art. 12, art. 22 ust. 1, art. 23 ust. 1), nie definiując go ani nie odsyłając do ustawy o KAS. Wykładnia systemowa jednak jednoznacznie prowadzi do art. 11b ust. 1 ustawy o KAS jako mechanizmu upoważniania organów KAS rozporządzeniem ministra, więc praktyczny spór o kompetencję organu nie powinien zaistnieć. Pozostaje czysto redakcyjna niedogodność w ustawie znoszącej tajemnice prawnie chronowane. Waga niska — poprawić przy okazji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2. (uchylony)",
+     "akt": "DU/2015/1712",
+     "jednostka": "art. 2 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Szef Krajowej Administracji Skarbowej lub organ upoważniony, zwani dalej „kontrolującym”, przeprowadzają kontrolę",
+     "akt": "DU/2015/1712",
+     "jednostka": "art. 8 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw finansów publicznych może, w drodze rozporządzenia, upoważniać do wykonywania zadań Szefa Krajowej Administracji Skarbowej inny organ KAS, określając zakres upoważnienia, upoważnione organy KAS oraz terytorialny zakres ich działania, mając na względzie zapewnienie sprawnego i skutecznego wykonywania zadań Szefa Krajowej Administracji Skarbowej.",
+     "akt": "DU/2016/1947",
+     "jednostka": "art. 11b ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Pojęcie „organ upoważniony” straciło podstawę w ustawie po uchyleniu art. 2 ust. 2 i 3",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada potwierdzona i ma realny skutek. Art. 19 ust. 7 nakłada blokadę także na samą instytucję finansową, a jedynym zdarzeniem kończącym blokadę jest otrzymanie oświadczeń od posiadacza (art. 19 ust. 11). Po śmierci posiadacza zdarzenie to jest obiektywnie niemożliwe, a obowiązek złożenia oświadczenia pod rygorem odpowiedzialności karnej jako ściśle osobisty nie przechodzi na spadkobierców (art. 922 § 2 KC). Art. 21 obejmuje tylko rachunki zamknięte przed upływem 12 miesięcy od wejścia ustawy w życie. Prawo bankowe (art. 59a ust. 1 pkt 1 i ust. 4) rozwiązuje umowę z dniem śmierci i nakazuje wypłatę osobie z tytułem prawnym, ale jako lex generalis nie uchyla blokady ustawowej lex specialis. Spadkobiercy mogą dochodzić środków tylko w procesie cywilnym.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Blokada rachunku finansowego polega na czasowym uniemożliwieniu dysponowania i korzystania ze wszystkich wartości majątkowych zgromadzonych na rachunku finansowym, w tym również przez instytucję finansową.",
+     "akt": "DU/2015/1712",
+     "jednostka": "art. 19 ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Raportująca polska instytucja finansowa dokonuje odblokowania rachunku finansowego nie później niż w terminie 3 dni roboczych od dnia otrzymania od posiadacza rachunku oświadczeń wskazanych w żądaniu, o którym mowa w ust. 1.",
+     "akt": "DU/2015/1712",
+     "jednostka": "art. 19 ust. 11",
+     "zgodny": true
+    },
+    {
+     "tekst": "Nie należą do spadku prawa i obowiązki zmarłego ściśle związane z jego osobą, jak również prawa, które z chwilą jego śmierci przechodzą na oznaczone osoby niezależnie od tego, czy są one spadkobiercami.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 922 § 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umowa rachunku bankowego, którego posiadaczem jest osoba fizyczna, niezawarta w związku z prowadzeniem działalności gospodarczej, ulega rozwiązaniu z: 1) dniem śmierci posiadacza rachunku albo",
+     "akt": "DU/1997/939",
+     "jednostka": "art. 59a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Blokady rachunku z art. 19 nie można zdjąć po śmierci posiadacza",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 3.1,
+ "koszt_usd": null,
+ "proby": 1
+}
