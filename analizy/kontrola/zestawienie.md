@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 286. Ocenione problemy: 1237.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1218.
+- Ustawy z wynikiem: 296. Ocenione problemy: 1280.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 1260.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 712 | 58% |
-| drobna | 479 | 39% |
+| rozpatrzyć | 735 | 57% |
+| drobna | 499 | 39% |
 | sprawdzić poza korpusem | 18 | 1% |
 | odrzucić | 28 | 2% |
 
@@ -16,17 +16,17 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 237 | 1045 | 578 (55%) | 433 (41%) | 12 (1%) | 22 (2%) |
+| Claude Opus 5.6 | 242 | 1067 | 587 (55%) | 446 (42%) | 12 (1%) | 22 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 32 | 124 | 91 (73%) | 31 (25%) | 2 (2%) | 0 (0%) |
+| Mistral Large 4 | 37 | 145 | 105 (72%) | 38 (26%) | 2 (1%) | 0 (0%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 711 |
-| mala waga | 379 |
-| rozwiazuje wykladnia | 104 |
+| realny skutek | 734 |
+| mala waga | 396 |
+| rozwiazuje wykladnia | 107 |
 | zalezy od innego aktu | 18 |
 | pokryte innym przepisem | 11 |
 | bledne odczytanie | 5 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 582 |
-| trafna | 454 |
-| nietrafna | 201 |
+| powierzchowna | 595 |
+| trafna | 480 |
+| nietrafna | 205 |
 
-## Problemy do rozpatrzenia (712)
+## Problemy do rozpatrzenia (735)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -183,6 +183,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2019/1820](DU_2019_1820.md) Z1 | Wpisu dokonanego na podstawie postanowienia Komisji nie da się usunąć z Rejestru, gdy upadła jego podstawa |
 | średnia | [DU/2019/1820](DU_2019_1820.md) Z2 | Wakat na funkcji przewodniczącego Komisji blokuje wydawanie postanowień i uchwał |
 | średnia | [DU/2019/1820](DU_2019_1820.md) Z3 | Brak terminów zapewniających ukonstytuowanie Komisji kolejnej kadencji |
+| średnia | [DU/2018/2212](DU_2018_2212.md) Z1 | Związek kół gospodyń wiejskich nie ma podstawy do wykreślenia z rejestru ani przepisów o likwidatorach i trybie sądowym |
+| średnia | [DU/2018/2212](DU_2018_2212.md) Z2 | Nie wiadomo, kiedy koło po nieudanej zmianie statutu przechodzi z mocy prawa w stan likwidacji |
+| średnia | [DU/2018/1668](DU_2018_1668.md) Z1 | Brak skutku upływu ważności wpisu uczelni niepublicznej do ewidencji i odmowy jego przedłużenia |
+| średnia | [DU/2018/1668](DU_2018_1668.md) Z2 | Odesłanie w art. 312 ust. 4 do ust. 5 zamiast do ust. 3 – niejasny zakres obowiązku wstrzymania postępowania o nadanie tytułu zawodowego |
+| średnia | [DU/2018/1668](DU_2018_1668.md) Z3 | Błędne odesłanie w art. 45 ust. 4 pkt 4 – brak podmiotu prowadzącego wszczęte postępowania o nadanie stopnia w likwidowanej uczelni niepublicznej |
 | średnia | [DU/2018/1560](DU_2018_1560.md) Z1 | Art. 67h odsyła do przepisów o wycofywaniu sprzętu zamiast do przepisów o wniosku informacyjnym |
 | średnia | [DU/2018/1560](DU_2018_1560.md) Z4 | Górna granica kary dla podmiotu ważnego nie rozstrzyga, czy stosuje się kwotę wyższą |
 | średnia | [DU/2018/1560](DU_2018_1560.md) Z5 | Przepis karny dla kierownika (art. 73a ust. 1 pkt 6) nie odpowiada obowiązkowi z art. 9 |
@@ -194,6 +199,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2018/1293](DU_2018_1293.md) Z1 | Brak trybu zastąpienia pojedynczego członka zespołu orzekającego, który nie może brać udziału w sprawie |
 | średnia | [DU/2018/1293](DU_2018_1293.md) Z3 | Brak początku kadencji Komisji i ciągłości jej działania po upływie kadencji |
 | średnia | [DU/2018/1293](DU_2018_1293.md) Z4 | Brak trybu przekazania i publikacji rocznego sprawozdania, którego walne zebranie nie zatwierdziło |
+| średnia | [DU/2018/1162](DU_2018_1162.md) Z2 | Wyodrębnienie terenu dla innego zarządzającego koliduje z regułą stałej właściwości zarządzającego dla wydanych decyzji |
+| średnia | [DU/2018/1000](DU_2018_1000.md) Z1 | Nikt nie przejmuje obowiązków Prezesa Urzędu, gdy jego kadencja wygaśnie, a zastępcy nie powołano |
 | średnia | [DU/2018/723](DU_2018_723.md) Z1 | Brak organu wykonującego zadania Generalnego Inspektora po upływie 3-miesięcznego zastępstwa |
 | średnia | [DU/2018/649](DU_2018_649.md) Z3 | Wygaśnięcie wpisu przedstawicielstwa nie prowadzi do jego wykreślenia, a terminy jawności i usunięcia danych biegną tylko od wykreślenia |
 | średnia | [DU/2018/649](DU_2018_649.md) Z4 | Po decyzji o zakazie działalności oddziału ustawa nie zapewnia zakończenia jego bytu, gdy przedsiębiorca nie wszczyna likwidacji albo przestał istnieć |
@@ -201,6 +208,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2018/305](DU_2018_305.md) Z1 | Limit dwóch niedziel przed Wigilią nie ma adresata ani sankcji |
 | średnia | [DU/2018/305](DU_2018_305.md) Z2 | Zakaz nieodpłatnego powierzania pracy (art. 4) nie ma sankcji |
 | średnia | [DU/2018/305](DU_2018_305.md) Z3 | Test „40 % przychodu ze sprzedaży detalicznej” nie działa dla placówek pocztowych |
+| średnia | [DU/2018/138](DU_2018_138.md) Z1 | Kara obniżenia stopnia nie ulega zatarciu |
+| średnia | [DU/2018/138](DU_2018_138.md) Z2 | Środki przeciw bezzałogowym obiektom lądowym są dla SOP przyznane, ale nie da się ich użyć |
 | średnia | [DU/2017/2486](DU_2017_2486.md) Z1 | Fikcja uznania reklamacji pomija termin wydłużony na podstawie art. 16 ust. 3 |
 | średnia | [DU/2017/2486](DU_2017_2486.md) Z2 | KNF nadzoruje oddziały zagranicznych pośredników, ale nie ma wobec nich instrumentów kontroli ani sankcji |
 | średnia | [DU/2017/2486](DU_2017_2486.md) Z3 | Wykreślenie adnotacji o przyczynie rozwiązania umowy agencyjnej nie zależy od wyniku sporu, a postępowanie zakończone bez rozstrzygnięcia nie ma skutku |
@@ -210,9 +219,15 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2017/1566](DU_2017_1566.md) Z1 | Likwidacji spółki wodnej nie da się zamknąć bez uchwały walnego zgromadzenia, a moment ustania spółki nie jest określony |
 | średnia | [DU/2017/1566](DU_2017_1566.md) Z2 | Brak określenia, kiedy wygasa pozwolenie wodnoprawne utrzymane w mocy wnioskiem z art. 414 ust. 2, jeżeli wniosek nie zostanie uwzględniony |
 | średnia | [DU/2017/1566](DU_2017_1566.md) Z3 | Przesłanki odmowy i ustalenia kolejnego okresu pozwolenia wodnoprawnego nakładają się z powodu spójnika „lub” |
+| średnia | [DU/2017/1529](DU_2017_1529.md) Z1 | Organ wnioskujący o wyłączenie nieruchomości „starościańskiej” nie może wszcząć rozstrzygnięcia sporu, a wojewoda rozstrzyga spór o własny wniosek |
+| średnia | [DU/2017/1529](DU_2017_1529.md) Z2 | Ustawa nie określa dnia przekazania nieruchomości do Zasobu (i wyłączenia z niego), gdy protokół nie wymaga podpisu drugiej strony |
+| średnia | [DU/2017/1529](DU_2017_1529.md) Z3 | Brak skutku milczenia Rady Nadzorczej i ponownej opinii negatywnej blokuje przekazanie planu finansowego KZN ministrowi |
 | średnia | [DU/2017/1086](DU_2017_1086.md) Z2 | Zajęcie z art. 23 nie wygasa, gdy upadają podstawy ochrony zagranicznego dobra kultury |
 | średnia | [DU/2017/1051](DU_2017_1051.md) Z1 | Kto kieruje Agencją i Laboratorium po upływie kadencji dyrektora, gdy nie powołano następcy |
 | średnia | [DU/2017/1051](DU_2017_1051.md) Z2 | Brak reguły ciągłości Panelu Dyscyplinarnego po upływie kadencji, w tym dla spraw w toku |
+| średnia | [DU/2017/819](DU_2017_819.md) Z1 | Wpis powiązanego pośrednika do rejestru nie ma terminu, trybu odmowy ani podstaw wykreślenia |
+| średnia | [DU/2017/819](DU_2017_819.md) Z2 | Odesłanie w art. 57 ust. 4 przywraca egzamin KNF dla zarządu powiązanego pośrednika, który nie jest osobą fizyczną |
+| średnia | [DU/2017/819](DU_2017_819.md) Z3 | Warunki udostępnienia informacji w art. 70 ust. 4 dotyczą przekazania obowiązkowego, a pomijają odbiorców z ust. 3 pkt 2 i 3 |
 | średnia | [DU/2017/730](DU_2017_730.md) Z1 | Brak wyboru nowego zarządu prowadzi do rozwiązania zgromadzenia, którego nie da się wybrać ponownie |
 | średnia | [DU/2017/730](DU_2017_730.md) Z3 | Art. 13 po nowelizacji obejmuje „związek jednostek samorządu terytorialnego”, ale skutki przeniesienia opisuje tylko dla „związku międzygminnego” |
 | średnia | [DU/2017/718](DU_2017_718.md) Z1 | Stwierdzenie nieważności decyzji reprywatyzacyjnej nie uruchamia przywrócenia posiadania lokatorom ani przejęcia zarządu przez gminę |
@@ -226,11 +241,17 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2017/59](DU_2017_59.md) Z2 | Przejęcie publicznej szkoły po zgonie prowadzącej ją osoby fizycznej nie ma terminu ani skutku zaniechania |
 | średnia | [DU/2016/2261](DU_2016_2261.md) Z1 | Umorzenie co do kary uruchamiane upływem terminu na wszczęcie postępowania zamiast upływem okresu karalności |
 | średnia | [DU/2016/2261](DU_2016_2261.md) Z3 | Wniosek o ponowną ocenę kwalifikacyjną może sam spełnić przesłankę rozwiązania stosunku pracy z mocy prawa |
+| średnia | [DU/2016/2259](DU_2016_2259.md) Z1 | Wymogi formalne wniosku o opinię Rady pomijają egzamin, który jest dziś jedynym przeprowadzanym egzaminem |
+| średnia | [DU/2016/2259](DU_2016_2259.md) Z2 | Przepis karny obejmuje powołanie osoby, wobec której ustawa nie wymaga opinii Rady |
+| średnia | [DU/2016/2259](DU_2016_2259.md) Z4 | Po wezwaniu do uzupełnienia wniosku milczenie Rady nie wywołuje żadnego skutku |
 | średnia | [DU/2016/2073](DU_2016_2073.md) Z3 | Prezes Trybunału jako kontroler własnych obowiązków (dodatkowe zajęcia, oświadczenie o działalności małżonka) |
 | średnia | [DU/2016/2073](DU_2016_2073.md) Z5 | Zakaz posiadania ponad 10% udziałów bez terminu na zbycie, przy jednoczesnym regulowaniu zysków z takich udziałów |
 | średnia | [DU/2016/2072](DU_2016_2072.md) Z1 | Po wyczerpaniu dwóch okresów trzymiesięcznych nikt nie wykonuje obowiązków Prezydenta przy przeszkodzie niezdrowotnej |
 | średnia | [DU/2016/2072](DU_2016_2072.md) Z2 | Zgromadzenie Ogólne nie może podejmować uchwał w czasie wakatu na stanowisku Prezesa ani w sprawach dotyczących Prezesa |
 | średnia | [DU/2016/2072](DU_2016_2072.md) Z3 | Prezes Trybunału rozstrzyga o własnym wyłączeniu, a skład rozpoznający wyłączenie może obejmować sędziego, którego ono dotyczy |
+| średnia | [DU/2016/1920](DU_2016_1920.md) Z1 | Brak okresu wykluczenia za umyślne przestępstwo przeciwko środowisku |
+| średnia | [DU/2016/1920](DU_2016_1920.md) Z2 | Niespójny model publikacji ogłoszeń (Dziennik Urzędowy UE / Biuletyn Zamówień Publicznych) i niepewny początek biegu terminów na odwołanie |
+| średnia | [DU/2016/1920](DU_2016_1920.md) Z4 | Kolizja przesłanek unieważnienia umowy w całości i w części przy przekroczeniu przedmiotu koncesji |
 | średnia | [DU/2016/1823](DU_2016_1823.md) Z1 | Odesłanie wyłączające spory o usługi zdrowotne prowadzi do uchylonego przepisu |
 | średnia | [DU/2016/1823](DU_2016_1823.md) Z4 | Wezwanie do uzupełnienia wniosku nie ma skutku, a przerwany bieg przedawnienia może trwać bez końca |
 | średnia | [DU/2016/1823](DU_2016_1823.md) Z5 | Naruszenia obowiązków proceduralnych nie są podstawą wykreślenia, choć ustawa posługuje się szerszym pojęciem „warunków określonych w ustawie” |
@@ -314,6 +335,8 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2013/1635](DU_2013_1635.md) Z1 | Tryb epidemiczny szkolenia operatorów nie określa, kto wydaje certyfikat, od kiedy liczyć utratę jego ważności i co z niej wynika |
 | średnia | [DU/2013/1635](DU_2013_1635.md) Z2 | Numery włączone do systemu na podstawie art. 3 ust. 3 i art. 5 nie mają ustawowej drogi do centrum ani danych o lokalizacji |
 | średnia | [DU/2013/1635](DU_2013_1635.md) Z3 | Zakres kary z art. 21 ust. 1 nie pokrywa się z obowiązkiem, do którego odsyła art. 21 ust. 8 |
+| średnia | [DU/2013/1291](DU_2013_1291.md) Z1 | Limity wydatków skończyły się w 2022 r., a odsyłają do nich przepisy o kolejce wniosków i o mechanizmie korygującym |
+| średnia | [DU/2013/1291](DU_2013_1291.md) Z3 | Dysponent Funduszu nie ma terminu na przyznanie limitu, więc procedura może utknąć bez rozstrzygnięcia |
 | średnia | [DU/2013/888](DU_2013_888.md) Z1 | Brak kary za niewystawienie lub nierzetelne wystawienie DPR/EDPR dla odpadów z systemu kaucyjnego i za niezłożenie wniosku w imieniu podmiotu reprezentującego |
 | średnia | [DU/2013/888](DU_2013_888.md) Z2 | Załącznik nr 2 ust. 7 przewiduje potrójną stawkę opłaty, której art. 40h ust. 2b i art. 34 ust. 2d nie przewidują |
 | średnia | [DU/2013/21](DU_2013_21.md) Z1 | Po wygaśnięciu, uchyleniu lub stwierdzeniu nieważności zezwolenia obowiązek usunięcia odpadów nie ma terminu ani organu, który by go skonkretyzował |

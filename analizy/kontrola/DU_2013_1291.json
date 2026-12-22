@@ -1,0 +1,187 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2013/1291",
+ "tytul": "Ustawa z dnia 11 października 2013 r. o szczególnych rozwiązaniach związanych z ochroną miejsc pracy",
+ "raport": "analizy/DU_2013_1291.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2013_1291.md": "1adac440d0b73ef60bc8468bf543353b53f8200eab0f4bbd7effc62b9e89201f",
+  "dane/ustawy/2013/2013-1291-o-szczegolnych-rozwiazaniach-zwiazanych-z-ochrona-miejsc-pracy.md": "34e771d782dff0704e33515c8ddfd3a35f14c16330135857219cb5b9794940bb",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2013_1291.json": "adcdef379ee531dba3d88af63894e3ed3771f222b3684f52d6d25b581dee36b8"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 30 ust. 1 wyznacza limity tylko na lata 2013–2022, a art. 26 oraz art. 30 ust. 2–3 nadal odsyłają do «kwot określonych w art. 30 ust. 1». Gdy po 2022 r. pomoc uruchomi rozporządzenie z art. 28 ust. 3, kolejka wniosków i mechanizm korygujący nie mają ustawowego punktu odniesienia, a kwota z rozporządzenia nie ma ustawowego pułapu. Art. 50 ustawy o finansach publicznych nakłada obowiązki na projektodawcę, nie uzupełnia luk w samej ustawie. Nowelizacja z 2025 r. (art. 410 pkt 3 ustawy o rynku pracy) zmieniła art. 28 ust. 4, nie art. 30 — potwierdzając, że tryb art. 28 ma działać dalej. Wada realnie uderza tylko w zaprojektowany scenariusz wzrostu bezrobocia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Wnioski o przyznanie świadczeń i wnioski o dofinansowanie kosztów szkolenia pracowników rozpatruje się według kolejności ich wpływu, do wyczerpania kwot określonych w art. 30 ust. 1.",
+     "akt": "DU/2013/1291",
+     "jednostka": "art. 26",
+     "zgodny": true
+    },
+    {
+     "tekst": "W latach 2013–2022 maksymalny limit wydatków będących skutkiem finansowym ustawy wynosi:",
+     "akt": "DU/2013/1291",
+     "jednostka": "art. 30 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku wyczerpania przyjętego na dany rok budżetowy maksymalnego limitu wydatków, o którym mowa w ust. 1, zostanie zastosowany mechanizm korygujący, polegający na odmowie udzielenia marszałkowi województwa limitu wydatków, o którym mowa w art. 9 ust. 1",
+     "akt": "DU/2013/1291",
+     "jednostka": "art. 30 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "1) kwotę pomocy, która może być udzielona na podstawie ustawy ze środków Funduszu i Funduszu Pracy,",
+     "akt": "DU/2013/1291",
+     "jednostka": "art. 28 ust. 3 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) w art. 28 ust. 4 otrzymuje brzmienie:",
+     "akt": "DU/2025/620",
+     "jednostka": "art. 410 pkt 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Limity wydatków skończyły się w 2022 r., a odsyłają do nich przepisy o kolejce wniosków i o mechanizmie korygującym",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna jako wada redakcyjna, ale waga niska. Art. 7 faktycznie stawia warunek «w okresie obniżonego wymiaru czasu pracy» tak, że odczytanie dosłowne prowadzi do absurdu, i nie doprecyzowuje, czy świadczenie odpada w całości czy tylko za dni choroby. Jednak wykładnia celowościowa i systemowa dają tu jeden rozsądny wynik, którego nikt poważny nie zakwestionuje: świadczenie nie przysługuje za okres pobierania wynagrodzenia chorobowego przy przestoju, a wyjątek dla pracownika z obniżonym wymiarem jest w tekście wyraźny. Częściowa nadpłata kwalifikowałaby się raczej pod art. 15 ust. 2 niż pod zwrot całości z art. 15 ust. 1. Odesłanie z art. 15g ust. 17 ustawy COVID rozciąga wadę na rozliczenia covidowe, ale nie zmienia oceny. Do poprawy przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola przeoczyła, że wykładnia celowościowa jednoznacznie rozstrzyga główny zarzut oraz że częściową nadpłatę należałoby kwalifikować pod art. 15 ust. 2, a nie jako zwrot całości z art. 15 ust. 1.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Świadczenia, o których mowa w art. 5 ust. 1 pkt 1 i ust. 2 pkt 1, nie przysługują pracownikowi, z wyjątkiem pracownika, któremu przedsiębiorca obniżył wymiar czasu pracy na podstawie art. 4, jeżeli w okresie obniżonego wymiaru czasu pracy pobiera wynagrodzenie za czas choroby określone w art. 92 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy",
+     "akt": "DU/2013/1291",
+     "jednostka": "art. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "przestój ekonomiczny – okres niewykonywania pracy przez pracownika z przyczyn niedotyczących pracownika pozostającego w gotowości do pracy",
+     "akt": "DU/2013/1291",
+     "jednostka": "art. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wypłaty i rozliczania świadczeń wypłacanych ze środków Funduszu Gwarantowanych Świadczeń Pracowniczych, o których mowa w ust. 1 i 1a, oraz środków, o których mowa w ust. 2, stosuje się odpowiednio przepisy art. 7–16 ustawy z dnia 11 października 2013 r. o szczególnych rozwiązaniach związanych z ochroną miejsc pracy",
+     "akt": "DU/2020/374",
+     "jednostka": "art. 15g ust. 17",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 7 nie określa skutecznie, kiedy pracownik chory traci świadczenie",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 9 ust. 1 i art. 19 ust. 1 nakładają 7-dniowe terminy na wszystkie ogniwa procedury z wyjątkiem dysponenta Funduszu i Funduszu Pracy, od którego marszałek/starosta uzyskuje limit — dysponent nie ma żadnego terminu na przyznanie limitu ani odmowę. Przy milczeniu dysponenta nie zachodzi ani «uzyskanie», ani «nieuzyskanie» limitu, więc marszałek nie może ani zawrzeć umowy, ani wydać pisemnej odmowy, a przedsiębiorca nie dostaje żadnego rozstrzygnięcia i kolejka z art. 26 stoi. KPA nie ma zastosowania, bo sprawa kończy się umową, nie decyzją (art. 1 pkt 1 KPA), a skarga na bezczynność z PPSA nie obejmuje wewnętrznej czynności budżetowej między ministrem a marszałkiem. Brak terminu to realna luka w procedurze kryzysowej.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Marszałek województwa w przypadku stwierdzenia, że przedsiębiorca spełnia warunki, o których mowa w art. 3 ust. 1 albo 1a, w terminie 7 dni roboczych od dnia wpływu kompletnego wniosku o przyznanie świadczeń występuje do dysponenta Funduszu o przyznanie limitu wydatków na wypłatę świadczeń finansowanych na podstawie ustawy oraz w terminie 7 dni roboczych od dnia uzyskania limitu zawiera z przedsiębiorcą umowę o wypłatę świadczeń. W przypadku nieuzyskania limitu marszałek województwa w formie pisemnej odmawia przyznania świadczeń",
+     "akt": "DU/2013/1291",
+     "jednostka": "art. 9 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "postępowanie przed organami administracji publicznej w należących do właściwości tych organów sprawach indywidualnych rozstrzyganych w drodze decyzji administracyjnych albo załatwianych milcząco",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "8) bezczynność lub przewlekłe prowadzenie postępowania w przypadkach określonych w pkt 1–4 lub przewlekłe prowadzenie postępowania w przypadku określonym w pkt 4a;",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 8",
+     "zgodny": false
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Dysponent Funduszu nie ma terminu na przyznanie limitu, więc procedura może utknąć bez rozstrzygnięcia",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna, waga niska. Art. 8 ust. 3 pkt 2 zawiera zbędny zwrot «w związku z zaistnieniem okoliczności, o których mowa w art. 3 ust. 1a pkt 1», postawiony składniowo po alternatywie «art. 3 ust. 1 pkt 1 albo ust. 1a pkt 2». Reżim art. 3 ust. 1a wygasł (stosowanie tylko w latach 2015–2017; umowy do 31 grudnia 2016 r. na mocy art. 30a ust. 6), więc zwrot niczemu już nie służy, a oświadczenie składane jest pod rygorem odpowiedzialności karnej (art. 8 ust. 4; art. 233 § 6 KK). Wykładnia systemowa jednoznacznie przypisuje ten warunek wyłącznie do wygasłego ust. 1a pkt 2, więc scenariusz odpowiedzialności karnej dla przedsiębiorcy z art. 3 ust. 1 jest teoretyczny. Wada czysto redakcyjna, do usunięcia przy okazji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "2) wystąpieniu u przedsiębiorcy spadku obrotów gospodarczych, o którym mowa w art. 3 ust. 1 pkt 1 albo ust. 1a pkt 2 w związku z zaistnieniem okoliczności, o których mowa w art. 3 ust. 1a pkt 1;",
+     "akt": "DU/2013/1291",
+     "jednostka": "art. 8 ust. 3 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy ustawy stosuje się w latach 2015–2017 do przedsiębiorcy w rozumieniu art. 4 ustawy z dnia 2 lipca 2004 r. o swobodzie działalności gospodarczej",
+     "akt": "DU/2013/1291",
+     "jednostka": "art. 3 ust. 1a",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umowy o wypłatę świadczeń i umowy o dofinansowanie kosztów szkolenia pracowników mogą być zawierane do dnia 31 grudnia 2016 r.",
+     "akt": "DU/2013/1291",
+     "jednostka": "art. 30a ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Oświadczenia, o których mowa w ust. 3, przedsiębiorca składa pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań.",
+     "akt": "DU/2013/1291",
+     "jednostka": "art. 8 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy § 1–3 oraz 5 stosuje się odpowiednio do osoby, która składa fałszywe oświadczenie, jeżeli przepis ustawy przewiduje możliwość odebrania oświadczenia pod rygorem odpowiedzialności karnej.",
+     "akt": "DU/1997/553",
+     "jednostka": "art. 233 § 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Oświadczenie o spadku obrotów (art. 8 ust. 3 pkt 2) zawiera warunek z wygasłego reżimu 2015–2017, którego zakres jest niejasny",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 4.4,
+ "koszt_usd": null,
+ "proby": 1
+}
