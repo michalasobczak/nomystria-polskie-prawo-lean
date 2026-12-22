@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2025/1169",
+ "tytul": "Ustawa z dnia 5 sierpnia 2025 r. o ustalaniu wysokości emerytur z Funduszu Ubezpieczeń Społecznych ustalonych w czerwcu w latach 2009-2019 oraz rent rodzinnych po ubezpieczonych, którym ustalono emerytury w czerwcu w latach 2009-2019",
+ "raport": "analizy/DU_2025_1169.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2025_1169.md": "3bd407696d4f61d2cae26ea44b4d30fa45ef1f58e7ddf6301574fc86606fbe5a",
+  "dane/ustawy/2025/2025-1169-o-ustalaniu-wysokosci-emerytur-z-funduszu-ubezpieczen-spolecznych-ustalonych-w-c.md": "2484be9c3a68afa7fdfe7942878576e00535064fc1a3d258a4b18e3ecd38fd78",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2025_1169.json": "9294eb8b4aab1eb96144dfc8572cd1b2fbf7771ee09ed53dbde02bb62a282c75"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1998/1118 art. 133 ust. 1 pkt 1 w zw. z art. 7 DU/2025/1169",
+   "uzasadnienie": "Zasadna, choć nie jest to czysta luka. Przez art. 7 działa art. 133 ust. 1 pkt 1 ustawy emerytalnej: podwyżkę płaci się najwcześniej od miesiąca wydania decyzji z urzędu. Reguła istnieje, ale przy masowym przeliczeniu daje przypadkowy wynik. W sprawach załatwionych w terminie z art. 3 różnica to najwyżej dwie miesięczne podwyżki. Poważniejszy jest skutek art. 4: zawieszenie jest obowiązkowe przy każdym sporze o prawo lub wysokość świadczenia i trwa do jego prawomocnego końca, a wyrównania nie przewidziano. Emeryt może więc stracić podwyżkę za wiele miesięcy. Art. 133 ust. 1 pkt 2 wymaga błędu organu, a tu przeliczenie wynika z nowej ustawy. Słabszy jest wątek śmierci przed decyzją: art. 136 mówi o wnioskodawcy, a art. 116 ust. 1b każe umorzyć postępowanie, co może być świadomą zasadą.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola nie odróżniła drobnej różnicy do dwóch miesięcy od istotnej straty przy zawieszeniu z art. 4 i pominęła art. 116 ust. 1b ustawy emerytalnej.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "od miesiąca, w którym zgłoszono wniosek o ponowne rozpatrzenie sprawy lub wydano decyzję z urzędu, z zastrzeżeniem art. 107a ust. 3;",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 133 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zakład Ubezpieczeń Społecznych podejmuje z urzędu postępowanie zawieszone z przyczyny określonej w ust. 1 w przypadku prawomocnego zakończenia postępowania w tej sprawie.",
+     "akt": "DU/2025/1169",
+     "jednostka": "art. 4 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "następuje z urzędu w terminie 3 miesięcy od dnia wejścia w życie niniejszej ustawy.",
+     "akt": "DU/2025/1169",
+     "jednostka": "art. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach nieuregulowanych w niniejszej ustawie stosuje się przepisy ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych.",
+     "akt": "DU/2025/1169",
+     "jednostka": "art. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie określa, od kiedy przysługuje świadczenie w nowej wysokości, przez co termin wypłaty zależy od dnia wydania decyzji przez ZUS",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna tylko redakcyjnie. Art. 2 ust. 3 odsyła do emerytury „o której mowa w art. 1 pkt 3”, choć ten przepis mówi o osobach bez ustalonego prawa do emerytury. Wynik wykładni jest jednak jeden. Art. 1 pkt 3 wyodrębnia zmarłych w czerwcu, więc punktem odniesienia jest dzień śmierci. Art. 2 ust. 3 każe liczyć podstawę renty w sposób z ust. 1, czyli z uwzględnieniem art. 25a ust. 2 pkt 2 oraz ust. 2a i 2b ustawy emerytalnej, a te przepisy dotyczą drugiego kwartału i czerwca. Przyjęcie sierpnia, jak w scenariuszu, wymagałoby pominięcia tego nakazu i odebrałoby sens całemu art. 1 pkt 3. Spór jest więc mało prawdopodobny, a grupa wąska. Odesłanie warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie obniżyła wagę, ale mimo to uznała usterkę za istotną i nie zauważyła, że art. 2 ust. 3 w zw. z ust. 1 wprost nakazuje zastosować reguły czerwcowe z art. 25a.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "i zmarli w czerwcu w latach 2009–2019 oraz nie mieli ustalonego prawa do emerytury.",
+     "akt": "DU/2025/1169",
+     "jednostka": "art. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest wysokość emerytury, o której mowa w art. 1 pkt 2 lub 3, ustalona w sposób określony w ust. 1 i 2.",
+     "akt": "DU/2025/1169",
+     "jednostka": "art. 2 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "z uwzględnieniem art. 25a ust. 2 pkt 2 oraz ust. 2a i 2b ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych.",
+     "akt": "DU/2025/1169",
+     "jednostka": "art. 2 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku ustalania wysokości emerytury w czerwcu danego roku waloryzacji składek dokonuje się w taki sam sposób jak przy ustalaniu wysokości emerytury w maju danego roku",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 25a ust. 2a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak dnia, na który oblicza się hipotetyczną emeryturę osoby zmarłej w czerwcu bez ustalonej emerytury (art. 1 pkt 3)",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.6,
+ "koszt_usd": 0.37,
+ "proby": 1
+}

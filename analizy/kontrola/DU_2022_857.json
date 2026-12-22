@@ -1,0 +1,152 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2022/857",
+ "tytul": "Ustawa z dnia 24 lutego 2022 r. o ochronie dziedzictwa narodowego związanego z nazwami obiektów przestrzeni publicznej oraz pomnikami",
+ "raport": "analizy/DU_2022_857.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2022_857.md": "8eb119de582008ae1a37edcfe4292ecb286936d62bf428eef89c5eca92bc4701",
+  "dane/ustawy/2022/2022-0857-o-ochronie-dziedzictwa-narodowego-zwiazanego-z-nazwami-obiektow-przestrzeni-publ.md": "306850621fb48ef479c7620b37a87cf9223076260cdced4e083941100afed106",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2022_857.json": "2a936be8ae779fd1f73c4ceb7def9a6e151526bfcb2a1d0fb9fbb34a34d21f98"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada wynika wprost z tekstu. Art. 5 ust. 4 nakłada obowiązek przywrócenia oznaczeń „w terminie 7 dni”, nie wskazując zdarzenia rozpoczynającego bieg terminu. Art. 5 ust. 5 uzależnia działanie zastępcze wojewody wyłącznie od „doręczenia rozstrzygnięcia nadzorczego”, więc gdy nieważność lub niezgodność z prawem orzeka sąd administracyjny (art. 93 ust. 1, art. 94 ust. 2, art. 101 ust. 1 u.s.g.), rozstrzygnięcia nadzorczego nie ma i wojewoda nie może działać — a art. 7 Konstytucji wyklucza rozszerzanie tej kompetencji przez analogię. Ustawa nie przewiduje też trybu zwrotu kosztów, choć wzór takiego trybu zawiera art. 6a ust. 2 ustawy dekomunizacyjnej. KPA nie ma tu zastosowania (art. 1 pkt 1 — tylko sprawy indywidualne załatwiane decyzją), a PPSA daje skargę na bezczynność organu, który i tak nie ma podstawy prawnej do działania. Realny scenariusz: gmina narusza art. 4, wojewoda nie zdąży w 30 dniach, sąd stwierdza nieważność, a oznaczenia zostają bezprawnie usunięte bez możliwości egzekucji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Organ jednostki samorządu terytorialnego, związku jednostek samorządu terytorialnego albo związku metropolitalnego w przypadku, o którym mowa w ust. 1, przywraca w terminie 7 dni oznaczenia poprzedniej nazwy, jeśli zostały usunięte.",
+     "akt": "DU/2022/857",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku nieprzywrócenia oznaczeń poprzedniej nazwy w terminie 14 dni od dnia doręczenia rozstrzygnięcia nadzorczego, wojewoda zapewnia ich przywrócenie na koszt jednostki samorządu terytorialnego albo związku jednostek samorządu terytorialnego, albo związku metropolitalnego.",
+     "akt": "DU/2022/857",
+     "jednostka": "art. 5 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli nie stwierdzono nieważności uchwały lub zarządzenia z powodu upływu terminu określonego w ust. 1, a istnieją przesłanki stwierdzenia nieważności, sąd administracyjny orzeka o ich niezgodności z prawem. Uchwała lub zarządzenie tracą moc prawną z dniem orzeczenia o ich niezgodności z prawem.",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 94 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku wykonania przez wojewodę czynności, o których mowa w ust. 1, zwrot kosztów przez jednostkę samorządu terytorialnego albo związek, o którym mowa w art. 4, następuje na podstawie właściwych w danym przypadku dokumentów finansowo-księgowych, w terminie 30 dni od dnia ich przekazania przez wojewodę.",
+     "akt": "DU/2016/744",
+     "jednostka": "art. 6a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organy władzy publicznej działają na podstawie i w granicach prawa.",
+     "akt": "Konstytucja RP",
+     "jednostka": "art. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przywracanie oznaczeń po stwierdzeniu nieważności uchwały nie ma początku terminu i nie działa, gdy nieważność stwierdza sąd",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2017/730, art. 17 ust. 2 (dla związku metropolitalnego w województwie śląskim); DU/2026/912, art. 25 ust. 2 (dla związku pomorskiego)",
+   "uzasadnienie": "Wada jest rzeczywista: art. 10 ust. 2 i art. 12 ust. 4 ustawy DU/2022/857 odsyłają do art. 16 ustawy z dnia 9 października 2015 r. o związkach metropolitalnych, aktu uchylonego już w 2017 r. przez art. 62 ustawy śląskiej (potwierdzone w dane/). Odesłanie prowadzi donikąd. Jednak skutek praktyczny jest znikomy: art. 10 to wyczerpany przepis przejściowy (termin z art. 10 ust. 3 upłynął w 2022 r.), a nadzór nad związkiem metropolitalnym — w tym zaskarżanie zarządzeń zastępczych wojewody — regulują bezpośrednio art. 17 ust. 2 ustawy śląskiej i art. 25 ust. 2 ustawy pomorskiej, odsyłające do rozdziału 7 u.s.w. To usterka redakcyjna (martwe odesłanie), którą należy poprawić przy okazji innej nowelizacji, nie osobnym projektem.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Przepisy art. 98 i art. 100 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, art. 85 i art. 86 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym, art. 86 i art. 87 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa oraz art. 16 ustawy z dnia 9 października 2015 r. o związkach metropolitalnych stosuje się odpowiednio.",
+     "akt": "DU/2022/857",
+     "jednostka": "art. 12 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Traci moc ustawa z dnia 9 października 2015 r. o związkach metropolitalnych (Dz. U. poz. 1890 oraz z 2016 r. poz. 2260).",
+     "akt": "DU/2017/730",
+     "jednostka": "art. 62",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do nadzoru nad działalnością związku metropolitalnego stosuje się odpowiednio przepisy rozdziału 7 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa.",
+     "akt": "DU/2017/730",
+     "jednostka": "art. 17 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 10 ust. 2 i art. 12 ust. 4 odsyłają do ustawy o związkach metropolitalnych z 2015 r., która utraciła moc w 2017 r.",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Luka wynika z tekstu. Ustawa określa „zasady usuwania pomników” (art. 1 pkt 2), ale jedyny jej mechanizm — art. 6 odsyłający do art. 5 — opiera się na istnieniu uchwały: art. 5 ust. 1 dotyczy „uchwał”, a art. 5 ust. 4 nakłada obowiązek przywrócenia tylko „w przypadku, o którym mowa w ust. 1”. U.s.g. zastrzega dla rady gminy wyraźnie tylko „wznoszenie pomników” (art. 18 ust. 2 pkt 13), podczas gdy „gospodarowanie mieniem komunalnym” należy do wójta (art. 30 ust. 2 pkt 3). Gdy organ wykonawczy usunie pomnik lub tablicę (art. 2 pkt 4 obejmuje „płyty i tablice pamiątkowe”) czynnością faktyczną lub zarządzeniem, nie ma uchwały, którą można by unieważnić na podstawie art. 91 u.s.g., a wojewoda nie ma podstawy do działania z art. 5 ust. 5. Naruszenie zakazu z art. 4 pkt 2 i 3 pozostaje bez sankcji restytucyjnej w ustawie — usunięcie bez aktu ma w praktyce lepszy skutek niż usunięcie na podstawie uchwały. KK (art. 231) i KC dają tylko odpowiedzialność represyjną lub odszkodowawczą, nie przywrócenie pomnika.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do usunięcia pomnika upamiętniającego osobę, o której mowa w art. 2 pkt 2, organizację, instytucję, grupę osób, wydarzenie, przedmiot, datę lub miejsce, o których mowa w art. 2 pkt 3, stosuje się odpowiednio przepisy art. 3, art. 4 pkt 2 i 3 oraz art. 5.",
+     "akt": "DU/2022/857",
+     "jednostka": "art. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchwały dotyczące zmiany patrona lub patronatu podjęte przez organ jednostki samorządu terytorialnego, związku jednostek samorządu terytorialnego albo związku metropolitalnego, które są niezgodne z przepisem art. 4, są nieważne.",
+     "akt": "DU/2022/857",
+     "jednostka": "art. 5 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "podejmowanie uchwał w sprawach herbu gminy, nazw ulic i placów będących drogami publicznymi lub nazw dróg wewnętrznych w rozumieniu ustawy z dnia 21 marca 1985 r. o drogach publicznych (Dz. U. z 2025 r. poz. 889), a także wznoszenia pomników;",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 18 ust. 2 pkt 13",
+     "zgodny": true
+    },
+    {
+     "tekst": "3) gospodarowanie mieniem komunalnym;",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 30 ust. 2 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Uchwała lub zarządzenie organu gminy sprzeczne z prawem są nieważne.",
+     "akt": "DU/1990/95",
+     "jednostka": "art. 91 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Usunięcia pomnika bez uchwały nie obejmuje mechanizm nieważności i przywrócenia",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 3.9,
+ "koszt_usd": null,
+ "proby": 1
+}

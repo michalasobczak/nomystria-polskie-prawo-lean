@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2026/435",
+ "tytul": "Ustawa z dnia 13 marca 2026 r. o niekaraniu obywateli Rzeczypospolitej Polskiej biorących udział po stronie Ukrainy w konflikcie zbrojnym wywołanym agresją Federacji Rosyjskiej na Ukrainę",
+ "raport": "analizy/DU_2026_435.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2026_435.md": "22892533ff71610b7e725b39215fd1f799d3e3844b6223cf9210b9ed501b2131",
+  "dane/ustawy/2026/2026-0435-o-niekaraniu-obywateli-rzeczypospolitej-polskiej-bioracych-udzial-po-stronie-ukr.md": "c1d4ac9ba310f58073974bc6f756b4707788e7ad4452e730a61a0bd3ae076573",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2026_435.json": "428d4b55c3c01c09989564cb525a348605e147265b0f5d6a3318237c2ed198de"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadne. Art. 6 ust. 1 i 2 liczą termin od powrotu do kraju albo od wejścia ustawy w życie i nie wymagają, żeby służba się skończyła. Oświadczenie ma jednak podać termin i miejsce jej zakończenia, a art. 7 karze także za oświadczenie niepełne. Ustawa nie przewiduje uzupełnienia. Urlop lub leczenie w Polsce w trakcie służby to sytuacja przewidywalna. Wykładnia celowościowa (powrót po zakończeniu służby) jest rozsądna i w procesie karnym zapewne ochroni ochotnika, podobnie jak przepisy o winie i błędzie (art. 1 § 3, art. 28 i 30 KK). Nie mówi mu jednak z góry, czy ma składać oświadczenie, a grozi mu do 2 lat pozbawienia wolności. Dlatego waga jest średnia, nie wysoka. Termin z ust. 2 mija na początku stycznia 2027 r.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "ma obowiązek w pisemnym oświadczeniu zawiadomić Ministra Obrony Narodowej o terminie i miejscu przyjęcia oraz terminie i miejscu zakończenia pełnienia tych obowiązków, w terminie 6 miesięcy po powrocie do kraju.",
+     "akt": "DU/2026/435",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoba, która wróciła do kraju przed dniem wejścia w życie ustawy, składa oświadczenie w terminie 6 miesięcy od dnia jej wejścia w życie.",
+     "akt": "DU/2026/435",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie, o którym mowa w art. 6 ust. 1 albo 2, lub składa niepełne oświadczenie,",
+     "akt": "DU/2026/435",
+     "jednostka": "art. 7",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin złożenia oświadczenia biegnie także od powrotu do kraju w trakcie służby, przed datą, którą oświadczenie musi podać",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2022/655 art. 665 ust. 4; DU/1997/553 art. 141 § 3 (tylko osoby z podwójnym obywatelstwem mieszkające w drugim państwie)",
+   "uzasadnienie": "Zasadne co do osób, które przyjmą służbę po wejściu ustawy w życie. Abolicja z art. 1 ust. 1 pkt 1 ich nie obejmuje, a art. 6 ust. 1 nie ma ramy czasowej. Muszą więc pod groźbą kary z art. 7 zgłosić własny czyn z art. 141 § 1 KK, a informacja trafia do prokuratury (art. 6 ust. 5). Nawet jeśli stała ewidencja była zamierzona, ustawa nie daje żadnej ochrony przed samooskarżeniem. Art. 74 § 1 KPK chroni oskarżonego, nie osobę składającą oświadczenie ministrowi. Zarzut odpada co do osób z podwójnym obywatelstwem mieszkających w Ukrainie: skoro zgoda nie jest wymagana, nie działają „bez zgody” w rozumieniu ustawy. Służba przyjęta przed 6 kwietnia 2014 r. to przypadek marginalny.",
+   "uwaga_do_kontroli": "Kontrola potwierdziła całość, choć sama uznała, że wykładnia broni osób z podwójnym obywatelstwem, i nie rozważyła, że brak ramy czasowej mógł być zamierzony, a sednem wady jest przymus samooskarżenia, nie niejasny krąg adresatów.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "polegające na przyjęciu w okresie od dnia 6 kwietnia 2014 r. do dnia wejścia w życie niniejszej ustawy bez zgody właściwego organu obowiązków wojskowych w Siłach Zbrojnych Ukrainy;",
+     "akt": "DU/2026/435",
+     "jednostka": "art. 1 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Osoba, która bez zgody właściwego organu przyjęła obowiązki wojskowe w Siłach Zbrojnych Ukrainy, ma obowiązek w pisemnym oświadczeniu zawiadomić Ministra Obrony Narodowej",
+     "akt": "DU/2026/435",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "przekazuje niezwłocznie zawarte w nim informacje szefowi właściwego miejscowo wojskowego centrum rekrutacji, właściwej jednostce organizacyjnej prokuratury,",
+     "akt": "DU/2026/435",
+     "jednostka": "art. 6 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Oskarżony nie ma obowiązku dowodzenia swej niewinności ani obowiązku dostarczania dowodów na swoją niekorzyść.",
+     "akt": "DU/1997/555",
+     "jednostka": "art. 74 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nie dotyczy obywateli polskich będących jednocześnie obywatelami innego państwa, jeżeli stale zamieszkują na jego terytorium i zamierzają przyjąć służbę w siłach zbrojnych lub organizacji wojskowej tego państwa.",
+     "akt": "DU/2022/655",
+     "jednostka": "art. 665 ust. 4",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązek oświadczenia zagrożony karą (art. 6–7) nie jest powiązany z zakresem abolicji z art. 1",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.5,
+ "koszt_usd": 0.338,
+ "proby": 1
+}

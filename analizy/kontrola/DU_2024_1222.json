@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2024/1222",
+ "tytul": "Ustawa z dnia 12 lipca 2024 r. - Przepisy wprowadzające ustawę - Prawo komunikacji elektronicznej",
+ "raport": "analizy/DU_2024_1222.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2024_1222.md": "7c38a8df7c8420b650ce42b6244e87744aee5275c85396df9d3b6317d3a161ac",
+  "dane/ustawy/2024/2024-1222-przepisy-wprowadzajace-ustawe-prawo-komunikacji-elektronicznej.md": "2f83c248efb68d34b5e60f62bb469a2085622de133bb5d0133ddb67ff79c739c",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2024_1222.json": "a03ab49a83a787cf0414c6b2390af7a87adfc13c3a114c48444e944584ee81fe"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "SPRAWDZIC",
+   "powod": "zalezy_od_innego_aktu",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2024/1221 art. 318 ust. 3 (wypowiedzenie bez zachowania terminów, za opłatą); DU/2024/1222 art. 122 ust. 4 (tryb przejściowy wymiany komunikatów)",
+   "uzasadnienie": "Wynik zależy od tego, czy komunikaty już ogłoszono. Art. 122 i 123 rzeczywiście nie wyznaczają terminu końcowego. Jeśli komunikatów nadal nie ma, ponad dwa lata po wejściu PKE w życie wstrzymane są tryb zmiany dostawcy z art. 318 ust. 4 pkt 2 PKE i lokalizowanie dzwoniącego na numer alarmowy z danych telefonu. Wtedy sprawa jest warta rozpatrzenia. Jeśli je ogłoszono, zarzut jest bezprzedmiotowy. Nie broni się zarzut o dwóch momentach początkowych. Komunikat z art. 122 ust. 1 dotyczy właśnie „uruchomienia funkcjonalności systemu”, więc podaje do wiadomości także zdarzenie z ust. 3. Dodatkowe 3 miesiące z ust. 1 można rozumieć jako czas dla dostawców na przejście na system. Abonent może też wypowiedzieć umowę na podstawie art. 318 ust. 3 PKE, ale za opłatą.",
+   "uwaga_do_kontroli": "Kontrola błędnie uznała, że zarzut jest aktualny niezależnie od ogłoszenia komunikatów, i pominęła, że komunikat z art. 122 ust. 1 dotyczy tego samego uruchomienia systemu, o którym mówi ust. 3.",
+   "do_sprawdzenia": "Czy w Dzienniku Ustaw ogłoszono: komunikat ministra właściwego do spraw informatyzacji z art. 122 ust. 1 i 2 (system z art. 321 PKE), komunikat ministra właściwego do spraw administracji publicznej z art. 123 ust. 2 oraz komunikat ministra właściwego do spraw informatyzacji z art. 123 ust. 1; czy ustawy z 2026 r. poz. 815 i 1296 zmieniły art. 122 lub 123.",
+   "cytaty": [
+    {
+     "tekst": "nie stosuje się przed upływem 3 miesięcy od dnia ogłoszenia przez ministra właściwego do spraw informatyzacji komunikatu o uruchomieniu funkcjonalności systemu, o którym mowa w art. 321 ustawy",
+     "akt": "DU/2024/1222",
+     "jednostka": "art. 122 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisu art. 318 ust. 4 pkt 2 ustawy, o której mowa w art. 1, nie stosuje się przed uruchomieniem funkcjonalności systemu, o którym mowa w art. 321 ustawy, o której mowa w art. 1.",
+     "akt": "DU/2024/1222",
+     "jednostka": "art. 122 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw informatyzacji ogłasza komunikat, o którym mowa w ust. 1, po ogłoszeniu przez ministra właściwego do spraw administracji publicznej informacji o gotowości centrów powiadamiania ratunkowego, o której mowa w ust. 2.",
+     "akt": "DU/2024/1222",
+     "jednostka": "art. 123 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Abonent, żądając zmiany dostawcy usługi dostępu do internetu może wypowiedzieć umowę z dotychczasowym dostawcą usługi dostępu do internetu, bez zachowania terminów wypowiedzenia określonych w rozwiązywanej umowie.",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 318 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wstrzymanie stosowania przepisów PKE bez terminu końcowego i z dwoma różnymi momentami początkowymi",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/2024/1222 art. 110 ust. 3 zdanie drugie; DU/2024/1221 art. 132 ust. 1 (termin na dokonanie przydziału)",
+   "uzasadnienie": "Usterka istnieje, ale ma małą wagę. Art. 110 ust. 3 nie przyznaje wprost tytułu przejściowego, inaczej niż ust. 2 i art. 111 ust. 1. Rozsądna wykładnia daje jednak jasny wynik. Przepis dotyczy podmiotu już wykorzystującego częstotliwości, daje mu 2 lata na wniosek i zakazuje Prezesowi UKE naruszać „dotychczasowe uprawnienia”. Zakłada więc legalne korzystanie także w czasie rozpatrywania wniosku złożonego w terminie. Zwykły termin przydziału to 2 albo 6 tygodni (art. 132 ust. 1 PKE), a dłuższe oczekiwanie grozi głównie przy uzgodnieniach międzynarodowych. Znalezisko myli się, że nie ma sankcji: art. 444 ust. 1 pkt 6 PKE przewiduje karę za korzystanie z częstotliwości bez uprawnień. Ukaranie służby, która złożyła wniosek w terminie, jest jednak mało realne. Wystarczy doprecyzowanie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola zawyżyła wagę, bo nie doceniła wykładni art. 110 ust. 3, i nie zauważyła, że wbrew znalezisku istnieje sankcja z art. 444 ust. 1 pkt 6 PKE.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Prezes UKE, dokonując tego przydziału, nie może naruszać dotychczasowych uprawnień użytkowników rządowych do dysponowania przez nich częstotliwościami.",
+     "akt": "DU/2024/1222",
+     "jednostka": "art. 110 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "jest obowiązany do wystąpienia z wnioskiem o dokonanie przydziału częstotliwości, o którym mowa w art. 128 ust. 1 ustawy, o której mowa w art. 1, w terminie 2 lat od dnia wejścia w życie ustawy, o której mowa w art. 1.",
+     "akt": "DU/2024/1222",
+     "jednostka": "art. 110 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes UKE dokonuje przydziału częstotliwości w terminie 2 tygodni od dnia złożenia wniosku przez Ministra Obrony Narodowej lub 6 tygodni od dnia złożenia wniosku przez inny podmiot",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 132 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "wykorzystuje częstotliwości, zasoby numeracji lub zasoby orbitalne, nie posiadając do tego uprawnień lub niezgodnie z posiadanymi uprawnieniami",
+     "akt": "DU/2024/1221",
+     "jednostka": "art. 444 ust. 1 pkt 6",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak tytułu do korzystania z częstotliwości cywilno-rządowych przez użytkownika rządowego w czasie, gdy wniosek o przydział czeka na rozpatrzenie",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.7,
+ "proby": 1
+}

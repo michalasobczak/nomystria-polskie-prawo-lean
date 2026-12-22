@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2023/1407",
+ "tytul": "Ustawa z dnia 26 maja 2023 r. o kolejnym dodatkowym rocznym świadczeniu pieniężnym dla emerytów i rencistów",
+ "raport": "analizy/DU_2023_1407.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2023_1407.md": "05498040d59474d7c2369262f9098fc417762d185e6c2d61dfa00a7b7cc9abf4",
+  "dane/ustawy/2023/2023-1407-o-kolejnym-dodatkowym-rocznym-swiadczeniu-pienieznym-dla-emerytow-i-rencistow.md": "16ad5d72636f1c296b282c615238c9272fec20ba2209a716b1880c531efe80a4",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2023_1407.json": "0b2bd4daf0aa829f122118ef9c9172a4047678696a8e7bae831811f61d60d740"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Ustawa uzależnia dzień ustalenia prawa (art. 2) i miesiąc wypłaty (art. 6 ust. 2) wyłącznie od obligatoryjnego rozporządzenia Rady Ministrów (art. 6 ust. 3), które ma być wydane do 31 października (art. 6 ust. 4), ale nie przewiduje ani domyślnego miesiąca, ani żadnego skutku niewydania rozporządzenia w terminie. Art. 12 nie uzupełnia tej luki — odsyła tylko do ustaw emerytalnych, które miesiąca wypłaty tego świadczenia nie określają. W razie zaniechania RM organy nie mogą ustalić kręgu uprawnionych ani wypłacić świadczenia przysługującego z mocy ustawy. Wzorzec ustawy z 2020 r. (art. 6 ust. 2 — miesiąc wypłaty określony wprost w ustawie) pokazuje, że lukę można było zamknąć. Waga średnia: scenariusz niewydania rozporządzenia jest mało prawdopodobny, ale jego skutek dotyczyłby wszystkich uprawnionych naraz.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Dodatkowe świadczenie przysługuje osobom, które w ostatnim dniu miesiąca poprzedzającego miesiąc wypłaty dodatkowego świadczenia mają prawo do:",
+     "akt": "DU/2023/1407",
+     "jednostka": "art. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dodatkowe świadczenie wypłaca się w miesiącu określonym w przepisach wydanych na podstawie ust. 3, w terminie wypłaty świadczeń, o których mowa w art. 2, albo w innym terminie w tym miesiącu, jeżeli nie jest możliwa wypłata dodatkowego świadczenia wraz ze świadczeniem, o którym mowa w art. 2.",
+     "akt": "DU/2023/1407",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada Ministrów określi, w drodze rozporządzenia, miesiąc wypłaty dodatkowego świadczenia w danym roku, mając na względzie możliwości techniczne i organizacyjne wypłaty dodatkowego świadczenia przez organy emerytalno-rentowe.",
+     "akt": "DU/2023/1407",
+     "jednostka": "art. 6 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Przepisy, o których mowa w ust. 3, są wydawane w terminie nie późniejszym niż do dnia 31 października danego roku.",
+     "akt": "DU/2023/1407",
+     "jednostka": "art. 6 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dodatkowe roczne świadczenie pieniężne wypłaca się w terminie wypłaty świadczeń, o których mowa w art. 2 ust. 1, przypadającym w kwietniu, z wyjątkiem dodatkowego rocznego świadczenia pieniężnego przyznanego osobie uprawnionej do świadczeń, o których mowa w art. 2 ust. 1 pkt 10, które wypłaca się w terminie wypłaty świadczeń przypadającym w maju.",
+     "akt": "DU/2020/321",
+     "jednostka": "art. 6 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak skutku niewydania rozporządzenia o miesiącu wypłaty, a terminy rozporządzeń nie są powiązane z miesiącem wypłaty",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 3 ust. 1 pkt 1–2 liczy próg 2900 zł od „wysokości świadczenia przed dokonaniem odliczeń, potrąceń i zmniejszeń”, a art. 4 ust. 1 każe przy zbiegu sumować świadczenia „które są wypłacane”. Gdy na podstawie art. 95a ust. 1 pkt 2 ustawy o FUS renta rodzinna jest wypłacana tylko w 25 %, tekst nie rozstrzyga, czy do sumy wlicza się pełną wysokość renty, czy tylko wypłacaną część — oba odczytania mają oparcie w słowach ustawy (wypłata w 25 % nie jest ani „odliczeniem”, ani „potrąceniem”, ani „zmniejszeniem” z art. 104 ustawy o FUS). Różnica między odczytaniami może wynieść pełną kwotę dodatkowego świadczenia. Ustawa o FUS (art. 95a, 95b) reguluje wyłącznie sam zbieg wypłat, nie podstawę obliczeniową dla innych ustaw, więc pokrycia innym przepisem brak. Wada dotyczy realnej, licznej grupy uprawnionych (renta wdowia, zbieg z rentą wypadkową) i prowadzi do sporów odwoławczych.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "– dla osób, których wysokość świadczenia, o którym mowa w art. 2, przed dokonaniem odliczeń, potrąceń i zmniejszeń nie przekracza kwoty 2900 zł;",
+     "akt": "DU/2023/1407",
+     "jednostka": "art. 3 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie zbiegu prawa do więcej niż jednego świadczenia, o którym mowa w art. 2, przy ustalaniu prawa i wysokości dodatkowego świadczenia przyjmuje się sumę tych świadczeń, które są wypłacane.",
+     "akt": "DU/2023/1407",
+     "jednostka": "art. 4 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "2) przysługującą emeryturę, emeryturę rolniczą, emeryturę z ubezpieczenia społecznego rolników indywidualnych i członków ich rodzin, emeryturę wojskową, emeryturę policyjną, zasiłek przedemerytalny, świadczenie przed-emerytalne, emeryturę pomostową, nauczycielskie świadczenie kompensacyjne, rentę z tytułu niezdolności do pracy, w tym rentę szkoleniową, rentę rolniczą z tytułu niezdolności do pracy, rentę rolniczą szkoleniową, rentę z ubezpieczenia społecznego rolników indywidualnych i członków ich rodzin, wojskową rentę inwalidzką albo policyjną rentę inwalidzką, oraz 25 % renty rodzinnej.",
+     "akt": "DU/1998/1118",
+     "jednostka": "art. 95a ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, jaką kwotę liczyć, gdy świadczenie z art. 2 jest wypłacane tylko w części (np. renta wdowia)",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 1.7,
+ "koszt_usd": null,
+ "proby": 1
+}

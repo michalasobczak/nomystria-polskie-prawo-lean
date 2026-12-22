@@ -1,0 +1,105 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2023/28",
+ "tytul": "Ustawa z dnia 4 listopada 2022 r. o kooperatywach mieszkaniowych oraz zasadach zbywania nieruchomości należących do gminnego zasobu nieruchomości w celu wsparcia realizacji inwestycji mieszkaniowych",
+ "raport": "analizy/DU_2023_28.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2023_28.md": "efae35ca9dcbcaabe3a73f5ecf5e094e2c93a19c1389ab754c17c3ebaaf131ad",
+  "dane/ustawy/2023/2023-0028-o-kooperatywach-mieszkaniowych-oraz-zasadach-zbywania-nieruchomosci-nalezacych-d.md": "c9f057f208783c523e39fd6231c8563c9d9e9e548a13e044c51b8438235c79e4",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2023_28.json": "f41eb844e601a52dfc528d05b37f52139818a5f751be37708e1a99d9fcfb0261"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "Kodeks cywilny (DU/1964/93), art. 366 § 1 i art. 370",
+   "uzasadnienie": "Usterka drobna. Ustawa rzeczywiście nie mówi wprost, jaki skutek bonifikata i pomniejszenie ceny mają dla współdłużników. Art. 12 ust. 3 pkt 4 nie zwalnia jednak z długu osoby, lecz umarza oznaczoną część ceny. Tej części nie ma już od kogo żądać, więc art. 373 KC nie pasuje wprost. Odwrotny wynik czyniłby bonifikatę pozorną, bo współdłużnik miałby regres do obdarowanego. Przy pierwokupie gmina zatrzymuje kwotę niespłaconego długu, czyli zostaje w tej części zaspokojona, a to zwalnia pozostałych (art. 366 § 1 KC). Wielkość części ceny można ustalić z udziałów (art. 14 ust. 3 pkt 2 lit. d) albo w umowie sprzedaży. Szkoda powstałaby dopiero wtedy, gdyby gmina ścigała kwotę, którą sama umorzyła. Doprecyzowanie jest pożyteczne, ale niepilne.",
+   "uwaga_do_kontroli": "Kontrola przyznała, że wykładnia celowościowa usuwa niejasność, a mimo to utrzymała wagę średnią i nie rozważyła skutku zaspokojenia gminy z art. 366 § 1 KC.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "umorzenie niezapłaconej części rozłożonej na raty ceny nieruchomości przypadającej na właściciela lokalu mieszkalnego",
+     "akt": "DU/2023/28",
+     "jednostka": "art. 12 ust. 3 pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku wykonywania prawa pierwokupu cena sprzedaży ulega pomniejszeniu o kwotę stanowiącą równowartość niespłaconej części ceny nieruchomości przypadającej na sprzedawcę.",
+     "akt": "DU/2023/28",
+     "jednostka": "art. 27 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "zaspokojenie wierzyciela przez któregokolwiek z dłużników zwalnia pozostałych (solidarność dłużników)",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 366 § 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zwolnienie z długu lub zrzeczenie się solidarności przez wierzyciela względem jednego z dłużników solidarnych nie ma skutku względem współdłużników.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 373",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Bonifikata i pomniejszenie ceny przy pierwokupie nie mają jasnego skutku wobec pozostałych członków kooperatywy, którzy solidarnie odpowiadają za cenę",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "pokryte_innym_przepisem",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "Ustawa o gospodarce nieruchomościami (DU/1997/741), art. 95 pkt 7",
+   "uzasadnienie": "Usterka drobna. Zdanie drugie art. 11 ust. 2 jest źle zredagowane: odsyła wprost do przepisu o budynkach wzniesionych na podstawie pozwolenia, choć wolno stojące domy można budować na zgłoszenie. Nie blokuje to jednak podziału. Art. 95 pkt 7 UGN pozwala, niezależnie od planu i decyzji o warunkach zabudowy, wydzielić działkę budowlaną niezbędną do korzystania z budynku mieszkalnego i nie wymaga pozwolenia na budowę. Znalezisko pomija ten przepis. Ponadto zdanie pierwsze art. 11 ust. 2 samodzielnie zwalnia podział od ustaleń planu, a ust. 1 pkt 1 nakazuje wystąpić o podział bez różnicowania podstawy budowy. Inwestor może też wybrać pozwolenie zamiast zgłoszenia (art. 29 ust. 5 Prawa budowlanego). Dodanie słowa „odpowiednio” wystarczy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola pominęła art. 95 pkt 7 UGN, który pozwala wydzielić działkę pod budynek mieszkalny niezależnie od planu i bez wymogu pozwolenia na budowę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wydzielenia działki budowlanej niezbędnej do korzystania z budynku mieszkalnego;",
+     "akt": "DU/1997/741",
+     "jednostka": "art. 95 pkt 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "Niezależnie od ustaleń planu miejscowego, a w przypadku braku planu niezależnie od decyzji o warunkach zabudowy i zagospodarowania terenu, podział nieruchomości może nastąpić w celu:",
+     "akt": "DU/1997/741",
+     "jednostka": "art. 95",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podział nieruchomości, o którym mowa w ust. 1 pkt 1, może nastąpić niezależnie od istnienia i ustaleń miejscowego planu zagospodarowania przestrzennego.",
+     "akt": "DU/2023/28",
+     "jednostka": "art. 11 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "może wystąpić z wnioskiem o wydanie decyzji o pozwoleniu na budowę",
+     "akt": "DU/1994/414",
+     "jednostka": "art. 29 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 11 ust. 2 zdanie drugie przez bezpośrednie odesłanie do art. 95 pkt 1 UGN może wyłączyć podział nieruchomości zabudowanej domami wzniesionymi na zgłoszenie",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.494,
+ "proby": 1
+}
