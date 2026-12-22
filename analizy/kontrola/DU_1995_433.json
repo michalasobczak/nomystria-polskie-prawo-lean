@@ -1,0 +1,169 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1995/433",
+ "tytul": "Ustawa z dnia 22 czerwca 1995 r. o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej.",
+ "raport": "analizy/DU_1995_433.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1995_433.md": "b857a03ac03aa1e38b3952472d21b0b8c76d1d9694b31ea2df001b91e6846398",
+  "dane/ustawy/1995/1995-0433-o-zakwaterowaniu-sil-zbrojnych-rzeczypospolitej-polskiej.md": "cb9e4531a3411feab3d4d78e410385b0936a5be81ea99ad24f0727858e23bed2",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1995_433.json": "8e7ffbdd487d7acad32399c51687ebd098d27de7af1a3a2a5573f975f7b36919"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka redakcyjna. Art. 80 ust. 1 i 2 używają nazwy Zarządu bez członu „i Administracji”, a art. 80 ust. 3 i art. 78a ust. 1 nazwy pełnej. W badanych ustawach występuje jednak tylko jeden Zarząd Zasobów Mieszkaniowych przy resorcie spraw wewnętrznych. Podlega ministrowi właściwemu do spraw wewnętrznych i wykonuje zadania Agencji. Ustalenie, że chodzi o niego, to zwykłe odczytanie nazwy w kontekście tego samego artykułu, a nie analogia na niekorzyść sprawcy. Także „lokal będący w Zarządzie” rozsądnie oznacza lokal z jego zasobu. Scenariusz uniewinnienia z powodu niepełnej nazwy jest teoretyczny, a grozi tu tylko grzywna za wykroczenie. Samowolnie zajęty lokal można też odzyskać na podstawie art. 48a w związku z art. 78c ust. 1. Nazwę warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała niepełną nazwę za istotną wadę znamienia, choć podmiot da się jednoznacznie ustalić z art. 78a i art. 80 ust. 3 bez żadnej analogii.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "albo lokal będący w Zarządzie Zasobów Mieszkaniowych Ministerstwa Spraw Wewnętrznych albo oddaje je w podnajem lub użycza",
+     "akt": "DU/1995/433",
+     "jednostka": "art. 80 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "opróżnia je bez zawiadomienia o tym odpowiednio Agencji albo Zarządu Zasobów Mieszkaniowych Ministerstwa Spraw Wewnętrznych i Administracji",
+     "akt": "DU/1995/433",
+     "jednostka": "art. 80 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "wykonuje państwowa jednostka budżetowa – Zarząd Zasobów Mieszkaniowych Ministerstwa Spraw Wewnętrznych i Administracji podległa ministrowi właściwemu do spraw wewnętrznych.",
+     "akt": "DU/1995/433",
+     "jednostka": "art. 78a ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Przepisy karne posługują się nieistniejącą nazwą Zarządu Zasobów Mieszkaniowych",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zarzut broni się dla art. 41 ust. 1 pkt 2–4. Żołnierz, który dostał nowy lokal po przeniesieniu, albo małżonkowie zajmujący dwa lokale nadal mają prawo do zakwaterowania, a muszą opróżnić konkretny lokal. Termin z ust. 2 biegnie jednak od utraty tego prawa, a wezwanie z ust. 4 dotyczy tylko obowiązku z ust. 2. Od wezwania zależą odszkodowanie 150% (ust. 5) i decyzja (ust. 6). Przy pkt 3 i 4 brak też terminu wyboru lokalu. Szeroka wykładnia jest możliwa, ale sporna, bo chodzi o podstawę decyzji i podwyższonej opłaty. Art. 29b dotyczy tylko osób innych niż żołnierz zawodowy. Zarzut upada dla ust. 3: zwolniony żołnierz traci prawo do zakwaterowania z mocy art. 21 ust. 1, więc podlega ust. 2 i 4, a ust. 3 określa mu tylko termin.",
+   "uwaga_do_kontroli": "Kontrola bez zastrzeżeń zaliczyła do luki także ust. 3, choć zwolniony żołnierz traci prawo do zakwaterowania na podstawie art. 21 ust. 1 i podlega ust. 2 i 4.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku niewykonania obowiązku, o którym mowa w ust. 2, dyrektor oddziału regionalnego wzywa do opróżnienia lokalu mieszkalnego",
+     "akt": "DU/1995/433",
+     "jednostka": "art. 41 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie 30 dni od dnia utraty prawa do zakwaterowania",
+     "akt": "DU/1995/433",
+     "jednostka": "art. 41 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "żołnierz zawodowy i jego małżonek zajmują oddzielne lokale mieszkalne, z których jeden odpowiada co najmniej ich uprawnieniom; w takim przypadku przysługuje im prawo wyboru lokalu mieszkalnego;",
+     "akt": "DU/1995/433",
+     "jednostka": "art. 41 ust. 1 pkt 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "do dnia zwolnienia z czynnej służby wojskowej przysługuje prawo do zakwaterowania na czas pełnienia służby wojskowej",
+     "akt": "DU/1995/433",
+     "jednostka": "art. 21 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Tryb wezwania i decyzji o opróżnieniu lokalu obejmuje tylko obowiązek z art. 41 ust. 2, choć ust. 1 i 3 przewidują inne przypadki",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1995/433 art. 74 ust. 2 i art. 76 ust. 1",
+   "uzasadnienie": "Odesłanie jest niezręczne, ale skutek przepisu jest jasny. Art. 73 ust. 1 wprost obejmuje szkody z samego zajęcia nieruchomości, a art. 72 ust. 2 opisuje jednostkę zajmującą teren strefy, której może nie być. Rozsądny wynik jest jeden: odpowiada jednostka, która zajęła nieruchomość i wyrządziła szkodę. Potwierdza to art. 74 ust. 2, który każe złożyć wniosek do jej dowódcy. Ten dowódca prowadzi postępowanie, zawiera ugodę albo wydaje decyzję (art. 75 i 76), a potem otwarta jest droga sądowa. Odczytanie przeciwne pozbawiłoby treści część art. 73 ust. 1 i 2 o szkodach z zajęcia. Poszkodowany wie więc, do kogo iść, i nie traci roszczenia. Wystarczy poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola oceniła wadę jako istotną, choć sama przyznała, że wykładnia ją łagodzi, a art. 74 ust. 2 razem z zakresem art. 73 ust. 1 i 2 wskazuje jedną odpowiedzialną jednostkę.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Za szkody wyrządzone w związku z zajęciem nieruchomości na zakwaterowanie przejściowe lub z utworzeniem strefy niebezpieczeństwa odpowiedzialność ponosi jednostka wojskowa, o której mowa w art. 72 ust. 2.",
+     "akt": "DU/1995/433",
+     "jednostka": "art. 73 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wniosek o odszkodowanie składa się do dowódcy jednostki wojskowej, która wyrządziła szkodę",
+     "akt": "DU/1995/433",
+     "jednostka": "art. 74 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W razie niezawarcia ugody, dowódca jednostki wojskowej wydaje decyzję o sposobie załatwienia wniosku o odszkodowanie.",
+     "akt": "DU/1995/433",
+     "jednostka": "art. 76 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odpowiedzialność za szkody przy zakwaterowaniu przejściowym bez strefy niebezpieczeństwa wskazuje jednostkę, która w tej sytuacji nie istnieje",
+   "waga_s003": "niska"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wada jest realna. Art. 36 ust. 2a pkt 4 ogranicza wzrost opłat tylko wdowom, choć prawo do lokalu po śmierci żołnierza ma „małżonek” bez względu na płeć (art. 23 ust. 3 i 4). Wdowiec po żołnierce w takiej samej sytuacji może więc dostać wyższą podwyżkę. Nie obejmuje go też pokrycie kosztów z dotacji (art. 36 ust. 2b). Ogólny limit 3% wartości odtworzeniowej z art. 36 ust. 1 tego nie zastępuje, bo nie hamuje corocznego wzrostu. Wyliczenie jest zamknięte, a inne ustawy, gdy chcą objąć obie płcie, piszą o wdowach i wdowcach. Nie widać powodu, który usprawiedliwiałby różnicę wobec art. 33 ust. 1 Konstytucji. Grupa jest zapewne mała, ale strata jest pieniężna i powtarza się co roku.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "wdowy po żołnierzach zawodowych, emerytach wojskowych lub rencistach wojskowych,",
+     "akt": "DU/1995/433",
+     "jednostka": "art. 36 ust. 2a pkt 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "wspólnie zamieszkałym z nim w dniu jego śmierci: małżonkowi, zstępnym, wstępnym, osobom przysposobionym i osobom przysposabiającym przysługują uprawnienia, o których mowa w ust. 4",
+     "akt": "DU/1995/433",
+     "jednostka": "art. 23 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kobieta i mężczyzna w Rzeczypospolitej Polskiej mają równe prawa w życiu rodzinnym, politycznym, społecznym i gospodarczym.",
+     "akt": "Konstytucja",
+     "jednostka": "art. 33 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ochrona przed wzrostem opłat obejmuje wdowy, ale nie wdowców po żołnierzach",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.796,
+ "proby": 1
+}

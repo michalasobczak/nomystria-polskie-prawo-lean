@@ -1,0 +1,175 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1997/24",
+ "tytul": "Ustawa z dnia 21 listopada 1996 r. o muzeach.",
+ "raport": "analizy/DU_1997_24.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1997_24.md": "f64fd285ec5d2847358e68dd8e0da322269b1dbb7d3d42a6249e93bbd51f2f9e",
+  "dane/ustawy/1997/1997-0024-o-muzeach.md": "87bea4c5b184acd5a5062203510694ef0b26d3a695b5ced869446150dfafbce7",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1997_24.json": "325bc7c60835c50c0fc03fdd9bb836237f27db540d102db264c0046f0b8002ec"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Zasadna. Art. 33 całe „zasady” zatrudniania pracowników naukowych i badawczo-technicznych przenosi do ustawy uchylonej w 2010 r. (art. 8 przepisów wprowadzających reformę nauki). Przepisy te przekształcają same jednostki (art. 49 i 50), ale nie przenoszą odesłań z innych ustaw na ustawę o instytutach badawczych. Wykładnia nie daje jednego wyniku: można bronić stosowania ustawy następczej albo samego Kodeksu pracy. Różnica jest wymierna: urlop 36 dni (art. 41 ustawy o instytutach badawczych) albo 20 lub 26 dni (art. 154 § 1 Kodeksu pracy), a do tego oceny okresowe i odpowiedzialność dyscyplinarna. Traci pracownik albo muzeum, które źle ustali te prawa. Samo zatrudnienie pozostaje możliwe, a grupa jest wąska, bo muzealników obejmuje art. 32, dlatego waga nie jest wysoka.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Muzea prowadzące lub koordynujące prace naukowe mogą zatrudniać pracowników naukowych i badawczo-technicznych, na zasadach określonych w ustawie z dnia 25 lipca 1985 r.",
+     "akt": "DU/1997/24",
+     "jednostka": "art. 33",
+     "zgodny": true
+    },
+    {
+     "tekst": "traci moc ustawa z dnia 25 lipca 1985 r. o jednostkach badawczo-rozwojowych",
+     "akt": "DU/2010/620",
+     "jednostka": "art. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "Pracownikom naukowym i pracownikom badawczo-technicznym przysługuje urlop wypoczynkowy w wymiarze 36 dni w ciągu roku.",
+     "akt": "DU/2010/618",
+     "jednostka": "art. 41",
+     "zgodny": true
+    },
+    {
+     "tekst": "26 dni – jeżeli pracownik jest zatrudniony co najmniej 10 lat.",
+     "akt": "DU/1974/141",
+     "jednostka": "art. 154 § 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do uchylonej ustawy o jednostkach badawczo-rozwojowych przy zatrudnianiu pracowników naukowych muzeów",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1997/24, art. 16 pkt 1 w zw. z art. 11 ust. 2 pkt 1 i art. 18 ust. 1",
+   "uzasadnienie": "Usterka jest, ale drobna. Art. 23 ust. 2 wymienia tylko radę muzeum, której nie ma tam, gdzie działa rada powiernicza (art. 18 ust. 1). Nie wynika z tego jednak niewykonalność. Radzie powierniczej można powierzyć nadzór „nad wypełnianiem przez muzeum jego powinności wobec zbiorów i społeczeństwa” (art. 16 pkt 1), czyli to samo zadanie, które ma rada muzeum (art. 11 ust. 2 pkt 1). Rada powiernicza zastępuje więc radę muzeum i rozsądne jest, że to ona opiniuje wniosek. Dyrektor może taką opinię po prostu dołączyć. Opinia nie wiąże ministra, który i tak zasięga opinii Rady do Spraw Muzeów. Sprawa dotyczy wyłącznie muzeów rejestrowanych z radą powierniczą i wyjątkowego zbywania muzealiów. Warto dopisać radę powierniczą przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola pominęła, że art. 11 ust. 2 pkt 1 i art. 16 pkt 1 opisują to samo zadanie nadzorcze, więc rada powiernicza zastępuje tu radę muzeum, a waga jest niska.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "na wniosek dyrektora muzeum zaopiniowany przez radę muzeum",
+     "akt": "DU/1997/24",
+     "jednostka": "art. 23 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W muzeum, w którym działa rada powiernicza, nie powołuje się rady muzeum, a dotychczasowa rada ulega rozwiązaniu.",
+     "akt": "DU/1997/24",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nadzoru nad wypełnianiem przez muzeum jego powinności wobec zbiorów i społeczeństwa;",
+     "akt": "DU/1997/24",
+     "jednostka": "art. 16 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "sprawuje nadzór nad wypełnianiem przez muzeum jego powinności wobec zbiorów i społeczeństwa, w szczególności nad realizacją celów określonych w art. 1;",
+     "akt": "DU/1997/24",
+     "jednostka": "art. 11 ust. 2 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wymóg opinii rady muzeum przy obrocie muzealiami jest niewykonalny w muzeach z radą powierniczą",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/2002/1270, art. 3 § 2 pkt 4 i 8 oraz art. 149 § 1",
+   "uzasadnienie": "Zasadna. Organizator musi złożyć wniosek co najmniej 6 miesięcy przed wwiezieniem rzeczy (art. 31b ust. 1), ale opinia (ust. 6) i informacja ministra (ust. 7) nie mają terminu. Ust. 8 wyłącza cały KPA, więc odpadają terminy załatwienia sprawy i ponaglenie. Sześć miesięcy wskazuje cel ustawodawcy, lecz wiąże tylko organizatora. Wyłączenie KPA mogło być celowe, ale nie tłumaczy braku jakiegokolwiek terminu dla organu. Skarga na bezczynność (art. 3 § 2 pkt 8 PPSA) pomaga najwyżej częściowo: sporne jest, czy uznaniowa ochrona dotyczy „uprawnienia”, a wyrok może zapaść po planowanym otwarciu wystawy. Instytucja kultury ryzykuje utratę wypożyczenia i poniesionych kosztów. Spraw jest zapewne niewiele, a minister może działać sprawnie, dlatego waga jest średnia.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "co najmniej na 6 miesięcy przed planowanym wwiezieniem tej rzeczy na terytorium Rzeczypospolitej Polskiej",
+     "akt": "DU/1997/24",
+     "jednostka": "art. 31b ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "informację o objęciu rzeczy ruchomej ochroną prawną albo informację o nieobjęciu rzeczy ruchomej ochroną prawną",
+     "akt": "DU/1997/24",
+     "jednostka": "art. 31b ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "W sprawach o objęcie rzeczy ruchomej ochroną prawną nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego",
+     "akt": "DU/1997/24",
+     "jednostka": "art. 31b ust. 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "bezczynność lub przewlekłe prowadzenie postępowania w przypadkach określonych w pkt 1–4",
+     "akt": "DU/2002/1270",
+     "jednostka": "art. 3 § 2 pkt 8",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Postępowanie w sprawie objęcia ochroną prawną rzeczy wypożyczonej z zagranicy nie ma terminu na rozstrzygnięcie, a KPA jest wyłączony",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka prawdziwa, ale tylko redakcyjna. Art. 6 ust. 1 zawiera zastrzeżenie „z zastrzeżeniem ust. 5”, a ust. 5 jest uchylony. Uchylony przepis nie może tworzyć wyjątku, więc reguła jest jasna: każdy podmiot z art. 5 ust. 1 uzgadnia statut z ministrem właściwym do spraw kultury. Nikt nie traci prawa, pieniędzy ani terminu, a spór o istnienie wyjątku byłby pozorny, bo brak treści ust. 5 widać kilka wierszy dalej w tym samym artykule. Wystarczy skreślić zastrzeżenie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w uzgodnieniu z ministrem właściwym do spraw kultury i ochrony dziedzictwa narodowego, z zastrzeżeniem ust. 5.",
+     "akt": "DU/1997/24",
+     "jednostka": "art. 6 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "5. (uchylony)",
+     "akt": "DU/1997/24",
+     "jednostka": "art. 6 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Zastrzeżenie w art. 6 ust. 1 odsyła do uchylonego ust. 5",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.617,
+ "proby": 1
+}

@@ -1,0 +1,163 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1994/398",
+ "tytul": "Ustawa z dnia 7 lipca 1994 r. o ubezpieczeniach gwarantowanych przez Skarb Państwa",
+ "raport": "analizy/DU_1994_398.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1994_398.md": "77a40d4ae8dbea99efb200507c2abfca1f2e5248e6eef5afa8c27c320653ca48",
+  "dane/ustawy/1994/1994-0398-o-ubezpieczeniach-gwarantowanych-przez-skarb-panstwa.md": "3f773de79db7af8ac6d969f6669aa9cd565e4670bcda2cd1a81a8864ed53a9e6",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1994_398.json": "94eb14728e91c2941324a439d6eac3fc487acf3642854d10c8ae96e782dea4f3"
+ },
+ "znaleziska": 4,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1994/398, art. 15 ust. 2 pkt 1–3",
+   "uzasadnienie": "Wada jest prawdziwa, ale jej skutek jest znikomy. Zarządzenie wiąże tylko jednostki organizacyjnie podległe (art. 93 ust. 1 Konstytucji), a Korporacja jest spółką akcyjną poddaną jedynie nadzorowi (art. 15 ust. 1). Właściwą formą byłoby rozporządzenie. Sam obowiązek składania sprawozdań, ich przedmiot, częstotliwość i adresaci wynikają jednak wprost z art. 16 ust. 1. Minister może też zażądać informacji w wyznaczonym terminie, przeprowadzić kontrolę i żądać usunięcia nieprawidłowości (art. 15 ust. 2). Uprawnienia kontrolne mają więc podstawę ustawową. Ustawa nie wiąże z opóźnieniem sprawozdania żadnej sankcji, a znalezisko nie wskazuje nikogo, kto traci prawo lub pieniądze. Formę aktu warto poprawić przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie wskazuje wadliwą formę aktu, ale nie bada skutku i pomija, że art. 15 ust. 2 pkt 1 i 3 daje ministrowi ustawowe uprawnienia do kontroli i żądania usunięcia nieprawidłowości.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Zakres, formę i terminy składania sprawozdań oraz kontrolowanie ich prawidłowości określa, w drodze zarządzenia, minister właściwy do spraw gospodarki",
+     "akt": "DU/1994/398",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "występowanie do Korporacji z żądaniem przekazania w wyznaczonym terminie pisemnych informacji i wyjaśnień, w tym dotyczących poszczególnych umów ubezpieczenia;",
+     "akt": "DU/1994/398",
+     "jednostka": "art. 15 ust. 2 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "mają charakter wewnętrzny i obowiązują tylko jednostki organizacyjnie podległe organowi wydającemu te akty.",
+     "akt": "Konstytucja",
+     "jednostka": "art. 93 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Obowiązki sprawozdawcze Korporacji mają być określane zarządzeniem, które Korporacji nie wiąże",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Niespójność istnieje, ale jej skutek jest teoretyczny. Art. 10 ust. 2 pkt 8 umieszcza środki z art. 20 ust. 1 na rachunku ubezpieczeń gwarantowanych, a art. 20 ust. 1 na „wydzielonych rachunkach”. Nie broni się zarzut dwóch przeznaczeń: art. 20 ust. 1 jest przepisem szczególnym i sam wiąże te środki z finansowaniem przedsięwzięć eksportowych, więc nie można ich swobodnie wydać na odszkodowania ani uznać za nadwyżkę. Zwolnienie podatkowe działa przy obu wykładniach (art. 10 ust. 3 i art. 20 ust. 3). Przekazanie środków jest fakultatywne, a minister może przy nim wskazać rachunek. Pozostaje brak ochrony wydzielonych rachunków w razie upadłości, co wymaga zbiegu dwóch mało prawdopodobnych zdarzeń. Wystarczy korekta porządkowa.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi niespójność, ale pomija szczególny charakter celu z art. 20 ust. 1 i fakultatywność przekazania środków, przez co zawyża istotność.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "środki przekazane przez ministra właściwego do spraw członkostwa Rzeczypospolitej Polskiej w Unii Europejskiej, określone w art. 20 ust. 1;",
+     "akt": "DU/1994/398",
+     "jednostka": "art. 10 ust. 2 pkt 8",
+     "zgodny": true
+    },
+    {
+     "tekst": "może przekazać Korporacji, na wydzielone rachunki, środki uzyskane z Unii Europejskiej lub z innych źródeł na wspieranie eksportu do krajów nienależących do OECD, z przeznaczeniem na finansowanie przedsięwzięć eksportowych.",
+     "akt": "DU/1994/398",
+     "jednostka": "art. 20 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, czy środki z art. 20 trafiają na rachunek z art. 10 ust. 1, czy na odrębne rachunki",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1994/398, art. 10 ust. 6; Prawo upadłościowe, art. 63a",
+   "uzasadnienie": "Zarzut broni się co do zakresu ochrony. Art. 10 ust. 6 wyłącza z masy tylko środki pieniężne zgromadzone na rachunku. Nie wymienia roszczeń regresowych, które przechodzą na Korporację (art. 12 ust. 1), ani lokat tworzonych z tego rachunku (art. 10 ust. 4). Według art. 62 Prawa upadłościowego trafiają one do masy, więc mogą z nich skorzystać ogólni wierzyciele zamiast ubezpieczonych i budżetu. Późniejsze wpływy na rachunek są co najmniej sporne. Słabszy jest zarzut braku trybu: minister ma kompetencję do przeznaczenia środków, a spór o skład masy rozstrzyga sędzia-komisarz (art. 63a). Nie wiadomo jednak, kto obsługuje rachunek i wypłaty. Upadłość jest mało prawdopodobna, ale przepis istnieje wyłącznie na ten wypadek, a limit zobowiązań na 2026 r. wynosi 77 mld zł.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "W przypadku ogłoszenia upadłości Korporacji, środki pieniężne zgromadzone na rachunku, o którym mowa w ust. 1, nie wchodzą do masy upadłościowej.",
+     "akt": "DU/1994/398",
+     "jednostka": "art. 10 ust. 6",
+     "zgodny": true
+    },
+    {
+     "tekst": "Z chwilą zapłaty odszkodowania ubezpieczeniowego na Korporację przechodzą wszelkie wierzytelności oraz inne prawa",
+     "akt": "DU/1994/398",
+     "jednostka": "art. 12 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "W skład masy upadłości wchodzi majątek należący do upadłego w dniu ogłoszenia upadłości oraz nabyty przez upadłego w toku postępowania upadłościowego, z wyjątkami określonymi w art. 63–67a.",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 62",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wątpliwości co do tego, które z przedmiotów należących do upadłego wchodzą w skład masy upadłości, rozstrzyga sędzia-komisarz na wniosek syndyka, upadłego lub wierzyciela.",
+     "akt": "DU/2003/535",
+     "jednostka": "art. 63a",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak trybu wykonania art. 10 ust. 6 po upadłości Korporacji i brak ochrony wpływów po dniu ogłoszenia upadłości",
+   "waga_s003": "średnia"
+  },
+  "Z4": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Odesłania są martwe, ale nikomu nie szkodzą. Art. 810 Kodeksu cywilnego jest uchylony, a ustawa o działalności ubezpieczeniowej z 2003 r. straciła moc na podstawie art. 503 ustawy z 2015 r., co odnotowuje nawet przypis do art. 17. Wyłączenie obowiązującej ustawy z 2015 r. zapewnia art. 5 ust. 4, a wyłączenie dotyczące firmy art. 5 ust. 5. Wyłączenia art. 807 § 1 i art. 811 Kodeksu cywilnego działają nadal. Opisany spór o dawne umowy jest pozorny, bo oba zestawy przepisów prowadzą do tego samego wyniku: prawa o działalności ubezpieczeniowej nie stosuje się do umów Korporacji. To czysto porządkowa poprawka przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "art. 807 § 1, art. 810 oraz art. 811 Kodeksu cywilnego;",
+     "akt": "DU/1994/398",
+     "jednostka": "art. 17 ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do umów zawieranych w zakresie uregulowanym niniejszą ustawą nie stosuje się przepisów ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej.",
+     "akt": "DU/1994/398",
+     "jednostka": "art. 5 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Traci moc ustawa z dnia 22 maja 2003 r. o działalności ubezpieczeniowej (Dz. U. z 2015 r. poz. 1206, 1273 i 1348).",
+     "akt": "DU/2015/1844",
+     "jednostka": "art. 503",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Wyłączenia w art. 17 ust. 1 i 2 odsyłają do przepisów, które już nie obowiązują",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.695,
+ "proby": 1
+}

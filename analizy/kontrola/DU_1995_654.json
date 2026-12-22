@@ -1,0 +1,152 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1995/654",
+ "tytul": "Ustawa z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa",
+ "raport": "analizy/DU_1995_654.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1995_654.md": "4a54ce0d25736e1c3b93022214a22b1e2e26e90cd211a21dfb270190838d6d49",
+  "dane/ustawy/1995/1995-0654-o-spolecznych-formach-rozwoju-mieszkalnictwa.md": "29ce44e4a2011c9c69a4f8209deff735b0c4c9e2f52fb221a1f49ff2dcdc4ed9",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1995_654.json": "e6a8ba84563c3aae43d256de84c29a2cfb7c9fa991c28b90131b657a0b2297ad"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1964/93 art. 673 § 3 i art. 704 w zw. z art. 694 (przez art. 22j ustawy)",
+   "uzasadnienie": "Luka jest rzeczywista. Art. 22c ust. 1 obejmuje dzierżawę budynku niemieszkalnego lub jego części, a roczne minimum z ust. 4 pkt 2 dotyczy tylko właściciela lokalu mieszkalnego i domu jednorodzinnego. Kodeks cywilny łagodzi problem: umowę na czas oznaczony można wypowiedzieć tylko w wypadkach określonych w umowie (art. 673 § 3), a sześć miesięcy z art. 704 działa jedynie „w braku odmiennej umowy”. Nie ma więc minimum niezależnego od umowy. Traci najemca, który umowy dzierżawy nie negocjuje: jego najem kończy się najpóźniej z dzierżawą (art. 22f ust. 2), co może skrócić trzy miesiące z ust. 3. SAN może stracić nakłady na przebudowę. Po przebudowie można bronić stosowania pkt 2, ale to wykładnia sporna. Przypadki będą nieliczne, lecz skutek jest dotkliwy.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pomija, że przy umowie na czas oznaczony właściciel może ją wypowiedzieć tylko w wypadkach określonych w umowie, co wyraźnie zmniejsza skalę problemu.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "rocznego okresu wypowiedzenia – w przypadku gdy umowę dzierżawy wypowiada właściciel lokalu mieszkalnego lub budynku mieszkalnego jednorodzinnego.",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 22c ust. 4 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umowę dzierżawy między właścicielem lokalu mieszkalnego, budynku mieszkalnego jednorodzinnego, budynku innego niż mieszkalny albo części takiego budynku, a SAN",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 22c ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Umowa najmu ulega rozwiązaniu najpóźniej z dniem zakończenia umowy dzierżawy.",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 22f ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli czas trwania najmu jest oznaczony, zarówno wynajmujący, jak i najemca mogą wypowiedzieć najem w wypadkach określonych w umowie.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 673 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "W braku odmiennej umowy dzierżawę gruntu rolnego można wypowiedzieć na jeden rok naprzód na koniec roku dzierżawnego, inną zaś dzierżawę na sześć miesięcy naprzód przed upływem roku dzierżawnego.",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 704",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Właściciel budynku niemieszkalnego wydzierżawionego SAN nie ma ustawowego minimalnego okresu wypowiedzenia",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1995/654 art. 22f ust. 1 i art. 22e ust. 1 pkt 2",
+   "uzasadnienie": "To usterka redakcyjna, a nie brak kompetencji. Katalog z art. 22e ust. 1 rzeczywiście nie wymienia dopuszczenia kwalifikowania najemców przez SAN. Ustawa mówi jednak wprost, że rada gminy może taką możliwość dopuścić (art. 22b ust. 1 pkt 5), a osobę wybiera się „w sposób określony w uchwale, o której mowa w art. 22e ust. 1” (art. 22f ust. 1). Upoważnienie wynika więc z ustawy, tylko jest rozłożone na trzy przepisy. Sposób wyboru mieści się też w „zasadach ubiegania się” o umowę najmu (art. 22e ust. 1 pkt 2). Odmienna wykładnia pozbawiłaby art. 22f ust. 1 treści, dlatego nieważność uchwały z tego powodu jest mało prawdopodobna. Znalezisko nie wskazuje żadnego takiego rozstrzygnięcia. Dopisanie punktu w art. 22e można zrobić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola czyta art. 22e ust. 1 w oderwaniu od art. 22b ust. 1 pkt 5 i art. 22f ust. 1, które łącznie wprost przewidują kompetencję rady i miejsce jej wykonania, więc ryzyko nieważności jest zawyżone.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "umowę najmu SAN zawiera na czas oznaczony z osobą fizyczną wybraną w sposób określony w uchwale, o której mowa w art. 22e ust. 1.",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 22f ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "o ile rada gminy dopuszcza taką możliwość.",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 22b ust. 1 pkt 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "zasady ubiegania się osób fizycznych o zawarcie umowy najmu;",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 22e ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "na podstawie i w granicach upoważnień zawartych w ustawie, ustanawiają akty prawa miejscowego",
+     "akt": "Konstytucja",
+     "jednostka": "art. 94",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Uchwała rady gminy nie ma wyraźnej podstawy do dopuszczenia kwalifikowania najemców przez SAN",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Przepis jest niezręczny, ale jego sens da się ustalić. Dosłowne odczytanie, że zaległość ponad 3 miesiące uprawnia, a krótsza wyklucza, jest absurdalne i nikt poważny go nie obroni. Chodzi o tolerowanie zaległości do 3 miesięcy łącznie. Okres „co najmniej 5 lat” opisuje minimum, które ma wykazać najemca, tak jak w pkt 1 („przez co najmniej 5 lat”). Kto spełnia warunek za ostatnie 5 lat, ten go spełnia, a SIM nie ma podstaw żądać dłuższego okresu. Najemca ze scenariusza, z zaległością sprzed 12 lat, ma więc prawo złożyć wniosek. Różnica wobec art. 29 ust. 5 przy równo 3 miesiącach nie jest sprzecznością, bo przepis ten dotyczy innej sprawy: zgody na przeniesienie praw z umowy. Redakcję warto poprawić przy okazji.",
+   "uwaga_do_kontroli": "Kontrola uznaje „co najmniej 5 lat” za otwarty okres badania przez SIM, choć jest to minimum wymagane od najemcy, a po jego spełnieniu starsze zaległości nie mają znaczenia.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "niezalegający w okresie co najmniej 5 lat poprzedzających złożenie wniosku z:",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 33db ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "za miesiąc przez łączny okres niedłuższy niż 3 miesiące.",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 33db ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "będący przez co najmniej 5 lat stroną obowiązującej umowy w sprawie partycypacji w kosztach budowy tego lokalu oraz",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 33db ust. 1 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "SIM może odmówić wyrażenia zgody na to przeniesienie wyłącznie w przypadku, gdy najemca ten zalega z:",
+     "akt": "DU/1995/654",
+     "jednostka": "art. 29 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Warunek „niezalegania” w art. 33db ust. 1 pkt 2 jest sformułowany wadliwie i ma nieokreślony okres badania",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.653,
+ "proby": 1
+}

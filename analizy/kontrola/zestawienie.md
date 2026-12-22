@@ -2,32 +2,32 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 163. Ocenione problemy: 761.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 759.
+- Ustawy z wynikiem: 173. Ocenione problemy: 799.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 797.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 447 | 59% |
-| drobna | 288 | 38% |
-| sprawdzić poza korpusem | 9 | 1% |
+| rozpatrzyć | 467 | 58% |
+| drobna | 305 | 38% |
+| sprawdzić poza korpusem | 10 | 1% |
 | odrzucić | 17 | 2% |
 
 ## Kto oceniał
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 153 | 723 | 422 (58%) | 280 (39%) | 7 (1%) | 14 (2%) |
-| GPT-6.3 Astra | 5 | 20 | 10 (50%) | 5 (25%) | 2 (10%) | 3 (15%) |
+| Claude Opus 5.6 | 158 | 741 | 429 (58%) | 291 (39%) | 7 (1%) | 14 (2%) |
+| GPT-6.3 Astra | 10 | 40 | 23 (58%) | 11 (28%) | 3 (8%) | 3 (8%) |
 | Mistral Large 4 | 5 | 18 | 15 (83%) | 3 (17%) | 0 (0%) | 0 (0%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 447 |
-| mala waga | 228 |
-| rozwiazuje wykladnia | 65 |
-| zalezy od innego aktu | 9 |
+| realny skutek | 467 |
+| mala waga | 239 |
+| rozwiazuje wykladnia | 71 |
+| zalezy od innego aktu | 10 |
 | pokryte innym przepisem | 6 |
 | bledne odczytanie | 3 |
 | blad konwersji | 1 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| powierzchowna | 400 |
-| trafna | 243 |
-| nietrafna | 118 |
+| powierzchowna | 415 |
+| trafna | 254 |
+| nietrafna | 130 |
 
-## Problemy do rozpatrzenia (447)
+## Problemy do rozpatrzenia (467)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -395,7 +395,10 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1997/938](DU_1997_938.md) Z1 | Zakaz łączenia funkcji przez członków RPP i Zarządu NBP nie ma sankcji |
 | średnia | [DU/1997/938](DU_1997_938.md) Z2 | RPP nie może podjąć żadnej uchwały pod nieobecność lub w razie braku Prezesa NBP |
 | średnia | [DU/1997/738](DU_1997_738.md) Z2 | Art. 21 ust. 3 odsyła do postanowienia, którego art. 21 ust. 1 nie przewiduje; brak organu ustalającego kwotę i wierzyciela zwrotu pomocy |
+| średnia | [DU/1997/24](DU_1997_24.md) Z1 | Odesłanie do uchylonej ustawy o jednostkach badawczo-rozwojowych przy zatrudnianiu pracowników naukowych muzeów |
+| średnia | [DU/1997/24](DU_1997_24.md) Z3 | Postępowanie w sprawie objęcia ochroną prawną rzeczy wypożyczonej z zagranicy nie ma terminu na rozstrzygnięcie, a KPA jest wyłączony |
 | średnia | [DU/1996/492](DU_1996_492.md) Z1 | Brak zastępstwa Prezesa Rady Ministrów, jeżeli nie wyznaczył zastępcy i nie może tego zrobić |
+| średnia | [DU/1996/32](DU_1996_32.md) Z1 | Termin na uzupełnienie dokumentów liczony od złożenia wniosku zamiast od wezwania |
 | średnia | [DU/1996/3](DU_1996_3.md) Z1 | Minister nadzoruje Krajową Radę Izb Rolniczych, ale nie ma żadnych środków nadzoru |
 | średnia | [DU/1996/3](DU_1996_3.md) Z2 | Po rozwiązaniu walnego zgromadzenia z mocy prawa ustawa nie wyznacza terminu nowych wyborów |
 | średnia | [DU/1996/3](DU_1996_3.md) Z3 | Brak trybu uzupełnienia składu walnego zgromadzenia i niejasne wygaśnięcie mandatu członka rady powiatowej |
@@ -403,6 +406,9 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1995/713](DU_1995_713.md) Z1 | Zakaz przedwczesnego wprowadzenia do środowiska i przepis karny odsyłają do niewłaściwego terminu |
 | średnia | [DU/1995/713](DU_1995_713.md) Z2 | Zatwierdzanie planów łowieckich nie ma skutku bezczynności ani reguły ciągłości |
 | średnia | [DU/1995/713](DU_1995_713.md) Z3 | Termin odwołania od protokołu szkody biegnie od podpisania, którego nieobecny członek zespołu nie dokonuje |
+| średnia | [DU/1995/654](DU_1995_654.md) Z1 | Właściciel budynku niemieszkalnego wydzierżawionego SAN nie ma ustawowego minimalnego okresu wypowiedzenia |
+| średnia | [DU/1995/433](DU_1995_433.md) Z2 | Tryb wezwania i decyzji o opróżnieniu lokalu obejmuje tylko obowiązek z art. 41 ust. 2, choć ust. 1 i 3 przewidują inne przypadki |
+| średnia | [DU/1995/433](DU_1995_433.md) Z4 | Ochrona przed wzrostem opłat obejmuje wdowy, ale nie wdowców po żołnierzach |
 | średnia | [DU/1995/60](DU_1995_60.md) Z1 | Sprzeczne granice oprocentowania dla kredytobiorcy wykluczają dopłatę przy niskiej stopie redyskontowej |
 | średnia | [DU/1995/59](DU_1995_59.md) Z1 | Brak zastępstwa Prezesa NIK po wygaśnięciu kadencji przed jej upływem |
 | średnia | [DU/1995/59](DU_1995_59.md) Z2 | Członkowie Kolegium spoza NIK nie są związani tajemnicą kontrolerską poza sprawami zastrzeżeń |
@@ -413,22 +419,36 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/1994/535](DU_1994_535.md) Z1 | Dwa sprzeczne katalogi środków przymusu w sytuacji interwencji zespołu ratownictwa medycznego |
 | średnia | [DU/1994/535](DU_1994_535.md) Z2 | Brak początku biegu 14-dniowego terminu rozprawy po zawiadomieniach z art. 22 ust. 2b i ust. 6 |
 | średnia | [DU/1994/535](DU_1994_535.md) Z3 | Ocena zasadności przymusu zleconego przez pielęgniarkę w podmiocie leczniczym, gdy lekarz go nie zatwierdził |
+| średnia | [DU/1994/398](DU_1994_398.md) Z3 | Brak trybu wykonania art. 10 ust. 6 po upadłości Korporacji i brak ochrony wpływów po dniu ogłoszenia upadłości |
 | średnia | [DU/1993/211](DU_1993_211.md) Z1 | Zakres podmiotowy art. 15 ust. 3 opiera się na definicji z ustawy uchylonej w 2004 r. |
 | średnia | [DU/1993/211](DU_1993_211.md) Z3 | Zakaz z art. 17d nie określa adresata ani podstawy obliczenia progu 20 % |
+| średnia | [DU/1993/34](DU_1993_34.md) Z1 | Za niewykonanie decyzji i żądań Przewodniczącego KRRiT nic nie grozi dostawcom platform udostępniania wideo, operatorom ani podmiotom naruszającym integralność usługi |
+| średnia | [DU/1993/34](DU_1993_34.md) Z2 | Skarga użytkownika platformy do KRRiT nie ma trybu, terminu, formy rozstrzygnięcia ani środka zaskarżenia odmowy |
+| średnia | [DU/1993/34](DU_1993_34.md) Z4 | Regulamin platformy nie musi informować o skardze na bezterminową blokadę konta, a mediację z art. 47u nazwano „rozstrzygnięciem dostawcy” |
 | średnia | [DU/1992/428](DU_1992_428.md) Z1 | Brak osoby wykonującej funkcje prezesa izby w razie wakatu przed upływem kadencji |
 | średnia | [DU/1992/428](DU_1992_428.md) Z2 | Nieokreślony skutek rozwiązania kolegium dla członkostwa i stosunku pracy pozostałych członków kolegium |
 | średnia | [DU/1992/428](DU_1992_428.md) Z3 | Niespójny tryb zawiadamiania i odwołania w konkursie na prezesa izby |
 | średnia | [DU/1991/493](DU_1991_493.md) Z2 | Żądanie zaświadczenia o spełnieniu wymagań nie ma terminu ani skutku i jest oderwane od terminu na zakaz imprezy |
+| średnia | [DU/1991/444](DU_1991_444.md) Z1 | Wyłączenia służbowe i właścicielskie z art. 29 ust. 3 nie obejmują jazdy konnej (ust. 1a) ani postoju pojazdów (ust. 2) |
+| średnia | [DU/1991/444](DU_1991_444.md) Z2 | Drogi do jazdy konnej w lasach niepaństwowych wyznacza wyłącznie nadleśniczy, który nie ma w tych lasach kompetencji ani trybu działania |
 | średnia | [DU/1991/351](DU_1991_351.md) Z3 | Termin na unieważnienie uzgodnienia projektu nie działa dla obiektów oddawanych do użytkowania na podstawie zawiadomienia |
 | średnia | [DU/1991/351](DU_1991_351.md) Z4 | Brak trybu zakończenia zawieszenia prawa do wykonywania zawodu rzeczoznawcy |
 | średnia | [DU/1991/351](DU_1991_351.md) Z5 | Art. 44 nakłada na właściciela budynku wszystkie koszty utrzymania jednostek, sprzecznie z art. 32 ust. 1 i z ustawą o OSP |
 | średnia | [DU/1991/351](DU_1991_351.md) Z6 | Podstawa wpłat z art. 38 nazwana ubezpieczeniem, którego nie ma, i brak terminu przekazania |
+| średnia | [DU/1991/335](DU_1991_335.md) Z1 | Nieokreślona kwalifikacja czynu z art. 31b: wykroczenie czy przestępstwo |
+| średnia | [DU/1991/335](DU_1991_335.md) Z2 | Odesłanie w art. 5a ust. 6 do art. 55 ust. 7 Prawa przedsiębiorców wprowadza przesłanki sprzeczne z obowiązkiem ponownej kontroli |
+| średnia | [DU/1991/335](DU_1991_335.md) Z3 | Brak maksymalnego okresu między kontrolami instalacji IED o pośrednim poziomie zagrożenia i nakładanie się kategorii w art. 5a ust. 4 |
 | średnia | [DU/1991/179](DU_1991_179.md) Z4 | Przepis o odszkodowaniu za niesłuszne ukaranie odsyła do nieistniejącej rewizji nadzwyczajnej i nie wskazuje izby zobowiązanej ani adresata wniosku |
+| średnia | [DU/1991/131](DU_1991_131.md) Z1 | Termin zakończenia postępowania rozstrzygającego liczony od zdarzenia, które może nie nastąpić |
+| średnia | [DU/1991/131](DU_1991_131.md) Z2 | Dwa organy właściwe do nałożenia tej samej kary z art. 55 ust. 2 |
+| średnia | [DU/1991/131](DU_1991_131.md) Z4 | Brak końca terminu płatności ostatniej raty opłaty dodatkowej, której niezapłacenie powoduje utratę ważności pozwolenia |
 | średnia | [DU/1991/91](DU_1991_91.md) Z1 | Po śmierci notariusza nikt nie ma ustawowego umocowania do wydania depozytów i wypisów ani do przekazania akt |
 | średnia | [DU/1991/91](DU_1991_91.md) Z2 | Minister Sprawiedliwości i Rzecznik Praw Obywatelskich mają terminy liczone od doręczenia, którego ustawa nie przewiduje |
 | średnia | [DU/1991/27](DU_1991_27.md) Z2 | Skarga ministra do Sądu Najwyższego na uchwały samorządu nie ma terminu, trybu ani narzędzia pozyskania uchwały |
 | średnia | [DU/1991/27](DU_1991_27.md) Z4 | Skutek nieodbycia przeszkolenia uzupełniającego (art. 5) jest nazwany na trzy sposoby i nie ma ustawowego trybu |
 | średnia | [DU/1991/27](DU_1991_27.md) Z5 | Wymóg zaświadczenia o prawie wykonywania zawodu w państwie członkowskim (art. 2 ust. 2 pkt 1) obejmuje osoby, które nie mogą go uzyskać |
+| średnia | [DU/1990/462](DU_1990_462.md) Z2 | Przepisy o zażaleniu na przeglądanie bagaży odsyłają do „kontroli osobistej” |
+| średnia | [DU/1990/462](DU_1990_462.md) Z3 | Odesłania do przełożonych dyscyplinarnych pomijają Rektora-Komendanta WSSG |
 | średnia | [DU/1990/461](DU_1990_461.md) Z2 | Nieokreślona stopa i początek biegu odsetek od nienależnej rekompensaty |
 | średnia | [DU/1990/461](DU_1990_461.md) Z4 | Obowiązek znoszenia czynności Straży Granicznej obciąża użytkowników, ale odszkodowanie przysługuje tylko właścicielowi |
 | średnia | [DU/1990/95](DU_1990_95.md) Z1 | Wojewoda nie może wyegzekwować odwołania osób, które nie złożyły oświadczenia majątkowego |

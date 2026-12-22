@@ -1,0 +1,128 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/1996/32",
+ "tytul": "Ustawa z dnia 30 listopada 1995 r. o pomocy państwa w spłacie niektórych kredytów mieszkaniowych, udzielaniu premii gwarancyjnych oraz refundacji bankom wypłaconych premii gwarancyjnych",
+ "raport": "analizy/DU_1996_32.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_1996_32.md": "6360dca03c7c1f7d18be3bcda1ec22cef5293cb8ae46aee2cb84f14b5f9594bf",
+  "dane/ustawy/1996/1996-0032-o-pomocy-panstwa-w-splacie-niektorych-kredytow-mieszkaniowych-udzielaniu-premii.md": "b3692999306ae13797633b497a2a6d0dbd7426b86b3103a1a4e844e76e446892",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_1996_32.json": "78c69cd3057f298517c10b7950e6612785a6cd6b69f56b600650a1b2379dd28e"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "DU/1964/93 art. 354 § 1 i art. 471",
+   "uzasadnienie": "Zasadna. Art. 3 ust. 5 liczy najdłuższy termin na uzupełnienie dokumentów od złożenia wniosku, a nie od wezwania. Bank nie ma terminu na sprawdzenie wniosku, więc wnioskodawca może dostać kilka dni albo nic. Potem bank zwraca wniosek, a 90 dni z art. 3 ust. 4 mogło już minąć i premia przepada. Można bronić poglądu, że bez wyznaczenia terminu bank nie może wniosku zwrócić. Nie pomaga to jednak, gdy wezwie na przykład 28. dnia. KPA nie działa, bo bank nie załatwia sprawy decyzją. Art. 354 i 471 KC dają najwyżej spór o nienależyte działanie banku, nie przywracają terminu. Waga średnia: szkoda powstaje głównie przy wniosku złożonym pod koniec 90 dni, bo wcześniej można go złożyć ponownie.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "bank, o którym mowa w ust. 3, wyznacza termin na uzupełnienie dokumentów, nie dłuższy niż 30 dni, licząc od dnia złożenia wniosku. Po upływie tego terminu bank zwraca wniosek bez rozpatrzenia.",
+     "akt": "DU/1996/32",
+     "jednostka": "art. 3 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "w terminie 90 dni od dnia dokonania czynności wymienionej w ust. 1.",
+     "akt": "DU/1996/32",
+     "jednostka": "art. 3 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Dłużnik obowiązany jest do naprawienia szkody wynikłej z niewykonania lub nienależytego wykonania zobowiązania",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 471",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Termin na uzupełnienie dokumentów liczony od złożenia wniosku zamiast od wezwania",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "rozwiazuje_wykladnia",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Usterka redakcyjna. Art. 3e ust. 2 zdanie drugie rzeczywiście nie mówi, że dotyczy tylko czynności dokonanych przed uzyskaniem uprawnienia. Wykładnia daje jednak jeden rozsądny wynik. Premia przysługuje w związku z dokonaniem czynności (art. 3 ust. 1), a do wniosku trzeba dołączyć dokumenty potwierdzające powstanie prawa (art. 3 ust. 5). Termin na taki wniosek nie może upłynąć, zanim prawo powstanie. Odczytanie dosłowne odbierałoby zarejestrowanej książeczce znaczenie po trzech miesiącach, czego nic w ustawie nie uzasadnia. Zdanie drugie chroni więc osoby, które dokonały czynności wcześniej, a dla późniejszych czynności działa art. 3 ust. 4. Znalezisko samo przyznaje, że ta wykładnia prawdopodobnie przeważa, i nie wskazuje przypadku odmowy. Doprecyzowanie wystarczy przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola sama przyznaje, że wykładnia systemowa i celowościowa silnie przemawiają przeciw odczytaniu dosłownemu, a mimo to uznaje usterkę za istotną i średniej wagi.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Termin, o którym mowa w art. 3 ust. 4, liczony jest od dnia uzyskania tego uprawnienia.",
+     "akt": "DU/1996/32",
+     "jednostka": "art. 3e ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Właścicielom książeczek mieszkaniowych przysługuje premia gwarancyjna w związku z dokonaniem jednej z następujących czynności:",
+     "akt": "DU/1996/32",
+     "jednostka": "art. 3 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do wniosku należy dołączyć dokumenty potwierdzające powstanie prawa do uzyskania premii gwarancyjnej.",
+     "akt": "DU/1996/32",
+     "jednostka": "art. 3 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Art. 3e ust. 2 dosłownie liczy termin 90 dni od dnia uzyskania uprawnienia także dla czynności dokonanych później",
+   "waga_s003": "średnia"
+  },
+  "Z3": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "nietrafna",
+   "pokrycie_przepis": "DU/1996/32 art. 3a ust. 5, 5a i 6 oraz art. 3c ust. 2; DU/1964/93 art. 405 i art. 410 § 2",
+   "uzasadnienie": "Zasadna tylko w części dotyczącej rozliczenia banku z budżetem. Sytuacja właściciela książeczki jest jasna: ponowna wypłata jest możliwa tylko po spełnieniu warunków w ciągu 6 miesięcy (art. 3a ust. 5 i 5a) i tylko raz (ust. 6). Po terminie nie ma on do niej prawa. Brakuje natomiast przepisu, który wprost każe bankowi oddać budżetowi zrefundowaną kwotę. Skutek jest jednak ograniczony. Spór dotyczy ministra i banku, którzy mogą umownie określić terminy rozliczeń (art. 3c ust. 2). Państwo może też powołać się na odpadnięcie podstawy lub nieosiągnięcie celu świadczenia (art. 410 § 2 KC). Przypadek jest wąski: premia wypłacona z góry, zwrócona i niewykorzystana ponownie. Żaden obywatel nie traci prawa. Do uzupełnienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola słusznie widzi lukę w rozliczeniu banku z budżetem, ale zawyża jej wagę, bo nie ocenia rzadkości przypadku ani tego, że nikt poza stronami rozliczenia nie ponosi straty.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do czasu upływu terminu, o którym mowa w ust. 5 lub 5a, zwrócona równowartość przekazanej premii gwarancyjnej jest przechowywana na nieoprocentowanym rachunku bankowym w banku, o którym mowa w art. 3 ust. 3.",
+     "akt": "DU/1996/32",
+     "jednostka": "art. 3a ust. 7",
+     "zgodny": true
+    },
+    {
+     "tekst": "mogą, w drodze umowy, określić okresy rozliczeniowe, terminy przekazywania środków oraz terminy rozliczeń z tytułu refundacji wypłaconych premii gwarancyjnych.",
+     "akt": "DU/1996/32",
+     "jednostka": "art. 3c ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "albo jeżeli podstawa świadczenia odpadła lub zamierzony cel świadczenia nie został osiągnięty",
+     "akt": "DU/1964/93",
+     "jednostka": "art. 410 § 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Ustawa nie określa losu zwróconej równowartości premii po upływie 6 miesięcy bez ponownej wypłaty",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.8,
+ "koszt_usd": 0.718,
+ "proby": 1
+}
