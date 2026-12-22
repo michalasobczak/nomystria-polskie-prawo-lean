@@ -2,13 +2,13 @@
 
 Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../specs/S018-kontrola-koncowa.md). Ocena AI, niesprawdzona przez prawnika.
 
-- Ustawy z wynikiem: 780. Ocenione problemy: 2644.
-- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2553.
+- Ustawy z wynikiem: 790. Ocenione problemy: 2663.
+- Decyzje ze wszystkimi cytatami zgodnymi z korpusem: 2571.
 
 | Decyzja | Liczba | Udział |
 | --- | ---: | ---: |
-| rozpatrzyć | 1389 | 53% |
-| drobna | 1146 | 43% |
+| rozpatrzyć | 1397 | 52% |
+| drobna | 1157 | 43% |
 | sprawdzić poza korpusem | 46 | 2% |
 | odrzucić | 63 | 2% |
 
@@ -16,17 +16,17 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Model | Ustawy | Problemy | Rozpatrzyć | Drobna | Sprawdzić | Odrzucić |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Claude Opus 5.6 | 445 | 1619 | 777 (48%) | 782 (48%) | 24 (1%) | 36 (2%) |
+| Claude Opus 5.6 | 450 | 1629 | 780 (48%) | 789 (48%) | 24 (1%) | 36 (2%) |
 | GPT-6.3 Astra | 17 | 68 | 43 (63%) | 15 (22%) | 4 (6%) | 6 (9%) |
-| Mistral Large 4 | 318 | 957 | 569 (59%) | 349 (36%) | 18 (2%) | 21 (2%) |
+| Mistral Large 4 | 323 | 966 | 574 (59%) | 353 (37%) | 18 (2%) | 21 (2%) |
 
 ## Główny powód decyzji
 
 | Powód | Liczba |
 | --- | ---: |
-| realny skutek | 1388 |
-| mala waga | 975 |
-| rozwiazuje wykladnia | 174 |
+| realny skutek | 1396 |
+| mala waga | 985 |
+| rozwiazuje wykladnia | 175 |
 | zalezy od innego aktu | 46 |
 | pokryte innym przepisem | 31 |
 | przepis wygasly | 14 |
@@ -38,11 +38,11 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 
 | Ocena | Liczba |
 | --- | ---: |
-| trafna | 1371 |
-| powierzchowna | 958 |
-| nietrafna | 315 |
+| trafna | 1379 |
+| powierzchowna | 968 |
+| nietrafna | 316 |
 
-## Problemy do rozpatrzenia (1389)
+## Problemy do rozpatrzenia (1397)
 
 | Waga | Ustawa | Problem |
 | --- | --- | --- |
@@ -75,6 +75,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | wysoka | [DU/2008/1570](DU_2008_1570.md) Z3 | Przymusowa hospitalizacja, izolacja lub kwarantanna na podstawie art. 35 bez decyzji, bez limitu czasu i bez kontroli sądowej |
 | wysoka | [DU/2007/850](DU_2007_850.md) Z1 | Minister Sprawiedliwości nie dostaje informacji o prawomocnym zakończeniu postępowania karnego przeciwko doradcy restrukturyzacyjnemu |
 | wysoka | [DU/2006/1410](DU_2006_1410.md) Z2 | Brak terminu i skutku milczenia przy zatwierdzaniu aktualizacji wojewódzkiego planu działania systemu |
+| wysoka | [DU/2006/711](DU_2006_711.md) Z1 | Raport i jego uzupełnienia nie mają gwarancji proceduralnych, których brak stwierdził TK |
 | wysoka | [DU/2006/546](DU_2006_546.md) Z1 | Zakaz i wymóg pozwolenia w obrocie usługami nie mają organu kontroli ani sankcji |
 | wysoka | [DU/2004/897](DU_2004_897.md) Z1 | Klauzula siły wyższej bez granic czasowych blokuje cofnięcie uznania organizacji, która trwale utraciła warunki uznania |
 | wysoka | [DU/2004/625](DU_2004_625.md) Z1 | Dozór urzędowy nad zwierzętami nie ma pewnego końca ani formy rozstrzygnięcia |
@@ -697,12 +698,15 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2011/1385](DU_2011_1385.md) Z3 | Spółdzielcy bez reguł rozliczenia różnicy powierzchni przy zamianie lokalu z gminą |
 | średnia | [DU/2011/1371](DU_2011_1371.md) Z1 | Wyliczenie warunków w art. 18a ust. 1 nie rozróżnia warunków łącznych i zamiennych, przez co dosłownie czytane blokuje przekazania na podstawie art. 18c i 18d |
 | średnia | [DU/2011/1371](DU_2011_1371.md) Z2 | Bezwzględne terminy z art. 15 nie uwzględniają oczekiwania na zgodę organu prowadzącego postępowanie karne |
+| średnia | [DU/2011/1368](DU_2011_1368.md) Z1 | Przepis karny nie odpowiada obowiązkowi, który ma chronić: zgłoszenie przed zawinięciem do portu |
 | średnia | [DU/2011/1367](DU_2011_1367.md) Z2 | Przekazanie kompetencji jednostkom nadzorowanym w drodze zarządzenia, czego art. 93 Konstytucji nie pozwala |
+| średnia | [DU/2011/1243](DU_2011_1243.md) Z1 | Brak trybu i zasad odpłatności świadczenia dla osób uprawnionych bez orzeczenia o niepełnosprawności |
 | średnia | [DU/2011/1241](DU_2011_1241.md) Z1 | Cofnięcie zgody zależy od „wymaganego terminu” usunięcia nieprawidłowości, którego ustawa nie przewiduje |
 | średnia | [DU/2011/1241](DU_2011_1241.md) Z2 | Zgoda ministra wygasa z mocy prawa niezależnie od tego, czy opóźnienie wpisu do rejestru PRM wynika z zachowania podmiotu |
 | średnia | [DU/2011/1175](DU_2011_1175.md) Z1 | Termin na dostosowanie działalności po odmowie zezwolenia odsyła do terminu rocznego powiadomienia |
 | średnia | [DU/2011/1175](DU_2011_1175.md) Z2 | Podstawa odmowy otwarcia rachunku podstawowego odsyła do terminu dostawcy zamiast do terminu wyznaczonego konsumentowi |
 | średnia | [DU/2011/1175](DU_2011_1175.md) Z3 | Zawieszenie osoby zarządzającej w razie postawienia zarzutów nie ma określonego czasu trwania ani zakresu |
+| średnia | [DU/2011/1133](DU_2011_1133.md) Z1 | Limit wydatków z art. 18 ust. 1 nie ma początku biegu i najpewniej wygasł, więc mechanizm korygujący z art. 18 ust. 2, art. 19 i art. 20 nie ma punktu odniesienia |
 | średnia | [DU/2011/1039](DU_2011_1039.md) Z1 | Zawieszenie prawa wykonywania zawodu ze względu na stan zdrowia nie ma określonego trybu ani terminu końcowego |
 | średnia | [DU/2011/1038](DU_2011_1038.md) Z2 | Postępowanie wyjaśniające prowadzone przez Naczelnego Rzecznika nie ma terminu ani kontroli przewlekłości |
 | średnia | [DU/2011/1038](DU_2011_1038.md) Z4 | Zatarcie ukarania blokowane bezterminowo przez samo wszczęcie postępowania i brak reguły przy ponownym ukaraniu |
@@ -762,6 +766,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2010/523](DU_2010_523.md) Z1 | Dwa różne kręgi członków rodziny uprawnionych do odszkodowania po śmierci funkcjonariusza i brak kwoty przy śmierci wskutek choroby |
 | średnia | [DU/2010/523](DU_2010_523.md) Z2 | Członek rodziny może żądać wznowienia postępowania dyscyplinarnego po śmierci ukaranego, ale nie może zaskarżyć orzeczenia wydanego po wznowieniu |
 | średnia | [DU/2010/523](DU_2010_523.md) Z4 | Brak przełożonego właściwego do egzekwowania kosztów studiów i brak możliwości zwolnienia z ich zwrotu |
+| średnia | [DU/2010/489](DU_2010_489.md) Z1 | Nieostra granica właściwości dwóch organów wiodących w temacie „strefy zagrożenia naturalnego” |
 | średnia | [DU/2010/404](DU_2010_404.md) Z1 | Kara pieniężna ma jako adresata organ bez podmiotowości („zarząd spółki”) |
 | średnia | [DU/2010/404](DU_2010_404.md) Z2 | Skutek sprzeciwu zależy od nieprawomocnego „nieuwzględnienia skargi” i nie obejmuje odrzucenia skargi ani umorzenia postępowania |
 | średnia | [DU/2010/404](DU_2010_404.md) Z3 | Brak terminu na ponowne obsadzenie funkcji pełnomocnika i brak kanału informacyjnego na czas wakatu |
@@ -799,6 +804,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2009/206](DU_2009_206.md) Z2 | Zastępstwo wojewody nie obejmuje sytuacji, w której obowiązków nie pełni również I wicewojewoda |
 | średnia | [DU/2009/157](DU_2009_157.md) Z2 | Opinia KRS i Krajowej Rady Prokuratorów przy odwołaniu Dyrektora nie ma terminu |
 | średnia | [DU/2009/157](DU_2009_157.md) Z3 | Sprzeciw wobec dodatkowego zatrudnienia aplikanta nie ma terminu, formy ani pełnego trybu odwoławczego |
+| średnia | [DU/2009/11](DU_2009_11.md) Z1 | Brak obowiązku i formy potwierdzenia odbioru wyrobów z zerową stawką akcyzy przez odbiorcę spoza Systemu |
 | średnia | [DU/2008/1570](DU_2008_1570.md) Z4 | Oświadczenie o postępowaniu cywilnym we wniosku o świadczenie kompensacyjne jest albo puste, albo surowsze niż przesłanka odmowy |
 | średnia | [DU/2008/1570](DU_2008_1570.md) Z5 | Termin zapłaty kary pieniężnej liczony od „wydania” decyzji, choć decyzja wiąże i jest wykonalna od doręczenia |
 | średnia | [DU/2008/1507](DU_2008_1507.md) Z1 | Ponowne ustalenie okresowej emerytury kapitałowej nie wskazuje, jaką kwotę z subkonta przyjąć |
@@ -825,6 +831,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2007/1033](DU_2007_1033.md) Z1 | Obowiązek zgłoszenia produktu pofermentacyjnego przeznaczonego na potrzeby własne nie ma sankcji ani organu kontroli |
 | średnia | [DU/2007/1031](DU_2007_1031.md) Z1 | Brak reguły na wypadek śmierci osoby uprawnionej lub ustania prawa do emerytury albo renty w roku, za który ekwiwalent wypłaca się z góry |
 | średnia | [DU/2007/1031](DU_2007_1031.md) Z2 | Ustawa wymaga dokumentu potwierdzającego uprawnienie, ale nie wskazuje, kto go wydaje |
+| średnia | [DU/2007/905](DU_2007_905.md) Z1 | Brak przeznaczenia środków, które zostają na rachunku opłaty przejściowej po zakończeniu rozliczeń |
 | średnia | [DU/2007/859](DU_2007_859.md) Z1 | Przepis karny w art. 31 ust. 2 wskazuje jako sprawcę wykroczenia jednostkę organizacyjną, której nie da się ukarać w trybie, do którego odsyła ust. 3 |
 | średnia | [DU/2007/859](DU_2007_859.md) Z2 | Przy wywozie art. 6 ust. 4 wymaga od zagranicznego odbiorcy polskich dokumentów (polskich zezwoleń, wpisu do KRS lub CEIDG), których nie może on uzyskać |
 | średnia | [DU/2007/859](DU_2007_859.md) Z3 | Kara z art. 32 ust. 1 używa terminu „odbiorca odpadów przemieszczanych nielegalnie”, który różni się od definicji legalnej z domniemaniem w art. 2 ust. 1 pkt 4 |
@@ -839,6 +846,7 @@ Wygenerowane przez `narzedzia/kontrola.py --zestawienie`. Metoda: [S018](../../s
 | średnia | [DU/2007/493](DU_2007_493.md) Z3 | Niejasny początek biegu i zbieg dwóch reżimów przedawnienia zwrotu kosztów poniesionych przez organ |
 | średnia | [DU/2007/427](DU_2007_427.md) Z1 | Odesłania do uchylonej ustawy o płatnościach bezpośrednich i do nieistniejących rodzajów płatności (art. 18a, art. 31a) |
 | średnia | [DU/2007/343](DU_2007_343.md) Z1 | Nieokreślona podstawa wymiaru kary dla osoby kierującej przedsiębiorcą (art. 63 ust. 4b) |
+| średnia | [DU/2007/331](DU_2007_331.md) Z1 | Nie wiadomo, jak zaskarżyć decyzję w sprawie rejestru podmiotów upoważnionych: wniosek o ponowne rozpatrzenie sprawy (art. 46q) czy odwołanie do SOKiK (art. 81) |
 | średnia | [DU/2006/1844](DU_2006_1844.md) Z2 | Wzór na kwotę zwrotu przy zbyciu byłego mieszkania zakładowego nie odpowiada warunkowi, od którego zależy zwrot |
 | średnia | [DU/2006/1700](DU_2006_1700.md) Z3 | Zatwierdzanie dokumentacji wyrobów z prac rozwojowych przypisano tylko Ministrowi Obrony Narodowej, także dla wyrobów resortu spraw wewnętrznych |
 | średnia | [DU/2006/1658](DU_2006_1658.md) Z1 | Zmiana programu funduszy wspierających sprawy wewnętrzne: przepisy nie wskazują, kto ją przyjmuje ani jak trafia do Komisji Europejskiej |

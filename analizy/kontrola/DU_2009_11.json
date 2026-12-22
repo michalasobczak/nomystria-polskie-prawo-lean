@@ -1,0 +1,76 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2009/11",
+ "tytul": "Ustawa z dnia 6 grudnia 2008 r. o podatku akcyzowym",
+ "raport": "analizy/DU_2009_11.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2009_11.md": "73f768a9be9dc696046140057c5ad83924b30fbae7a4ae765b731b4aede2bfcb",
+  "dane/ustawy/2009/2009-0011-o-podatku-akcyzowym.md": "1b66fe822ebc638e2f47b261cacf799c004373e187a8dcc4b4b78f3d20ee5de9",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2009_11.json": "d3b61e67626fee1dcbc375823a55e7501df22d0a7d3d98e05bff531bb9a0713d"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Z1 jest zasadne. Art. 2 ust. 1 pkt 32 lit. b obejmuje zużywającego podmiotu gospodarczego odbierającego wyroby z załącznika nr 2 opodatkowane zerową stawką, a art. 46b ust. 2 pkt 1 i art. 89 ust. 2aa uzależniają zerową stawkę od raportu odbioru w terminie 30 dni (art. 46b ust. 3). Gdy odbiorca nie jest użytkownikiem Systemu, art. 46j ust. 5 nakazuje wysyłającemu sporządzić projekt raportu „na podstawie potwierdzenia odbioru”, ale obowiązek wydania tego potwierdzenia nakłada tylko art. 46j ust. 2 i tylko na wyroby zwolnione od akcyzy. Przy zerowej stawce nikt nie musi potwierdzić odbioru, nie ma terminu ani formy (art. 46j ust. 3 odsyła zwrotnie do ust. 2 i 5a), a art. 138q ust. 4 nie obejmuje tych potwierdzeń obowiązkiem przechowywania. Skutek jest realny: wysyłający traci stawkę 0 zł i płaci 1822 zł/1000 l (art. 89 ust. 2e), z;o zwrotem tylko po kontroli lub postępowaniu (art. 89 ust. 2f). Wykładnia nie usuwa luki — w prawie podatkowym nie można analogią nakładać obowiązków na odbiorcę. Waga średnia, bo istnieje ustawowy mechanizm zwrotu i strony mogą zabezpieczyć się umową, ale pewność zerowej stawki jest realnie zagrożona.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "oraz zużywający podmiot gospodarczy, do których są wysyłane poza procedurą zawieszenia poboru akcyzy wyroby akcyzowe objęte zwolnieniem od akcyzy ze względu na ich przeznaczenie lub wyroby akcyzowe wymienione w załączniku nr 2 do ustawy, opodatkowane zerową stawką akcyzy ze względu na ich przeznaczenie",
+     "akt": "DU/2009/11",
+     "jednostka": "art. 2 ust. 1 pkt 32 lit. b",
+     "zgodny": true
+    },
+    {
+     "tekst": "Podmiot odbierający, o którym mowa w art. 2 ust. 1 pkt 32 lit. b, który nie jest użytkownikiem Systemu, potwierdza odbiór wyrobów akcyzowych objętych zwolnieniem od akcyzy ze względu na ich przeznaczenie i przekazuje potwierdzenie odbioru podmiotowi wysyłającemu",
+     "akt": "DU/2009/11",
+     "jednostka": "art. 46j ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Potwierdzenia odbioru wyrobów akcyzowych, o których mowa w ust. 2 i 5a, mogą być dokonane:",
+     "akt": "DU/2009/11",
+     "jednostka": "art. 46j ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "podmiot wysyłający, o którym mowa w art. 2 ust. 1 pkt 31 lit. b i c, sporządza w Systemie projekt raportu odbioru na podstawie potwierdzenia odbioru wyrobów akcyzowych w terminie 5 dni roboczych, licząc od dnia potwierdzenia odbioru",
+     "akt": "DU/2009/11",
+     "jednostka": "art. 46j ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "warunkiem zastosowania zerowej stawki akcyzy jest zakończenie przemieszczania w sposób, o którym mowa w art. 46b ust. 2, oraz w terminie, o którym mowa w art. 46b ust. 3",
+     "akt": "DU/2009/11",
+     "jednostka": "art. 89 ust. 2aa",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli do wyrobów energetycznych wymienionych w załączniku nr 2 do ustawy, innych niż określone w ust. 1 pkt 1–13, nie ma zastosowania zerowa stawka akcyzy, stosuje się stawkę akcyzy w wysokości 1822,00 zł/1000 litrów",
+     "akt": "DU/2009/11",
+     "jednostka": "art. 89 ust. 2e",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak obowiązku i formy potwierdzenia odbioru wyrobów z zerową stawką akcyzy przez odbiorcę spoza Systemu",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 2.4,
+ "koszt_usd": null,
+ "proby": 1
+}

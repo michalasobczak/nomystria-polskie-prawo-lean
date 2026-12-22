@@ -1,0 +1,117 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2007/331",
+ "tytul": "Ustawa z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów",
+ "raport": "analizy/DU_2007_331.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2007_331.md": "e6a337f88603d10b2f6bf706ed18c2419074250d03803c65374e21f1a8f14238",
+  "dane/ustawy/2007/2007-0331-o-ochronie-konkurencji-i-konsumentow.md": "c3469aa3aa95c010ac1cdf5b571b13e7371af449f668ade4d6d87c0e9cde11a2",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2007_331.json": "4eccb6402df257b35deabf49890bb096d72f7159dc8cf9ccd0efdfba4d7b6355"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: art. 46q i art. 81 ust. 1 kolidują tekstowo co do tych samych trzech decyzji rejestrowych. Art. 46q przyznaje od nich wyłącznie „wniosek o ponowne rozpatrzenie sprawy”, podczas gdy art. 81 ust. 1 ogólnie przewiduje odwołanie do SOKiK od każdej decyzji Prezesa Urzędu w terminie miesiąca, a art. 82 ust. 1 wyłącza tylko nadzwyczajne środki KPA, nie wniosek. Ustawa nigdzie nie rozstrzyga, czy odwołanie do SOKiK przysługuje od decyzji pierwszej, czy dopiero po ponownym rozpatrzeniu, ani od kiedy biegnie miesięczny termin. Wykładnia lex specialis daje rozsądny domyślny wynik (wniosek, potem odwołanie od decyzji po ponownym rozpatrzeniu — por. art. 16 § 1 KPA), ale nie usuwa niepewności co do terminu i bezpośredniego odwołania, a przy rygorze natychmiastowej wykonalności (art. 46p ust. 2) błąd co do drogi kosztuje podmiot utratę uprawnienia do wytaczania powództw grupowych (art. 46b ust. 1). Żaden przepis z dane/ (KPA art. 127 § 3, KPC art. 479[28], Konstytucja art. 78) tej relacji nie rozstrzyga.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Od decyzji, o których mowa w art. 46k ust. 1, art. 46n ust. 2 i art. 46o ust. 2, odpowiednio wnioskodawcy lub podmiotowi upoważnionemu służy wniosek o ponowne rozpatrzenie sprawy.",
+     "akt": "DU/2007/331",
+     "jednostka": "art. 46q",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od decyzji Prezesa Urzędu przysługuje odwołanie do Sądu Okręgowego w Warszawie – sądu ochrony konkurencji i konsumentów, zwanego dalej „sądem ochrony konkurencji i konsumentów”, w terminie miesiąca od dnia jej doręczenia.",
+     "akt": "DU/2007/331",
+     "jednostka": "art. 81 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od decyzji Prezesa Urzędu stronie nie przysługują środki prawne wzruszenia decyzji przewidziane w Kodeksie postępowania administracyjnego, dotyczące wznowienia postępowania, uchylenia, zmiany lub stwierdzenia nieważności decyzji.",
+     "akt": "DU/2007/331",
+     "jednostka": "art. 82 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Decyzji o wykreśleniu podmiotu upoważnionego z rejestru może być nadany rygor natychmiastowej wykonalności, jeżeli wymaga tego ważny interes konsumentów.",
+     "akt": "DU/2007/331",
+     "jednostka": "art. 46p ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Od decyzji wydanej w pierwszej instancji przez ministra lub samorządowe kolegium odwoławcze nie służy odwołanie, jednakże strona niezadowolona z decyzji może zwrócić się do tego organu z wnioskiem o ponowne rozpatrzenie sprawy; do wniosku tego stosuje się odpowiednio przepisy dotyczące odwołań od decyzji.",
+     "akt": "DU/1960/168",
+     "jednostka": "art. 127 § 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Sąd Okręgowy w Warszawie – sąd ochrony konkurencji i konsumentów jest właściwy w sprawach: 1) odwołań od decyzji Prezesa Urzędu Ochrony Konkurencji i Konsumentów, zwanego w przepisach niniejszego rozdziału „Prezesem Urzędu”;",
+     "akt": "DU/1964/296",
+     "jednostka": "art. 479[28] § 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Nie wiadomo, jak zaskarżyć decyzję w sprawie rejestru podmiotów upoważnionych: wniosek o ponowne rozpatrzenie sprawy (art. 46q) czy odwołanie do SOKiK (art. 81)",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Wynik: luka redakcyjna jest realna. Art. 58 ust. 1 przyznaje biegłym wynagrodzenie „z zastrzeżeniem ust. 3”, a art. 58 ust. 3 wymienia tylko decyzje stwierdzające praktykę ograniczającą konkurencję albo naruszającą zbiorowe interesy konsumentów — nie decyzję z art. 23b ust. 1 o uznaniu postanowienia wzorca za niedozwolone. Literalnie więc w sprawie wzorca, także po stwierdzeniu naruszenia, koszty biegłego ponosi Skarb Państwa, co kłóci się z zasadą art. 77 ust. 1 i z systemowym traktowaniem wzorców jako osobnej kategorii (art. 1 ust. 2, art. 47 ust. 1). Wykładnia celowościowa na rzecz art. 77 wymagałaby pominięcia wyraźnego zastrzeżenia. Skutek jest jednak wąski: sporne rozstrzygnięcie o kosztach postanowieniem z art. 80 w pojedynczej sprawie i niewielkie kwoty — stąd waga niska, do poprawienia przy okazji nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Prezes Urzędu przyznaje biegłym wynagrodzenie według przepisów o kosztach prowadzenia dowodu z opinii biegłego w postępowaniu sądowym, z zastrzeżeniem ust. 3.",
+     "akt": "DU/2007/331",
+     "jednostka": "art. 58 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli nie wydano decyzji stwierdzającej stosowanie praktyki ograniczającej konkurencję albo naruszającej zbiorowe interesy konsumentów, koszty wynagrodzenia biegłego ponosi Skarb Państwa.",
+     "akt": "DU/2007/331",
+     "jednostka": "art. 58 ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "Jeżeli w wyniku postępowania Prezes Urzędu stwierdził naruszenie przepisów ustawy, przedsiębiorca, który dopuścił się tego naruszenia oraz osoba zarządzająca, o której mowa w art. 6a, są obowiązani ponieść koszty postępowania.",
+     "akt": "DU/2007/331",
+     "jednostka": "art. 77 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Prezes Urzędu wydaje decyzję o uznaniu postanowienia wzorca umowy za niedozwolone i zakazującą jego wykorzystywania, jeżeli stwierdzi naruszenie zakazu określonego w art. 23a.",
+     "akt": "DU/2007/331",
+     "jednostka": "art. 23b ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Biegłego w sprawie niedozwolonych postanowień wzorców umów zawsze opłaca Skarb Państwa, także gdy naruszenie stwierdzono (art. 58 ust. 3 pominął tę kategorię spraw)",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 3.0,
+ "koszt_usd": null,
+ "proby": 1
+}

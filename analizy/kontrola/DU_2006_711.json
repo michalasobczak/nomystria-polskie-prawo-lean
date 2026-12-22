@@ -1,0 +1,111 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2006/711",
+ "tytul": "Ustawa z dnia 9 czerwca 2006 r. Przepisy wprowadzające ustawę o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego",
+ "raport": "analizy/DU_2006_711.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2006_711.md": "73264283f7fb34e7c2c69719d0b6e5f151377d2e768e436aed06dc447fb90db6",
+  "dane/ustawy/2006/2006-0711-przepisy-wprowadzajace-ustawe-o-sluzbie-kontrwywiadu-wojskowego-oraz-sluzbie-wyw.md": "36461d46aef1d49a1418a4db70ceed06585a54db7d56fa41ce5b97b887526a2b",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2006_711.json": "2b6c733fb44bde1ed2d0e0a91111a03438fa641e0c8392e14093b14c9be95a39"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "wysoka",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — luka jest realna i nadal otwarta w tekście. Art. 70d ust. 2 nakłada na Szefów SKW/SWW bezterminowy obowiązek sporządzania uzupełnień Raportu „niezwłocznie po ujawnieniu nowych okoliczności”, a art. 70d ust. 3 kieruje je do publikacji w trybie art. 70c bez żadnych gwarancji dla osoby objętej: nie stosuje się tu art. 63 ust. 4 (wyjaśnienia przed Komisją dotyczą tylko weryfikacji oświadczeń), a adnotacja do art. 70a rejestruje wyrok TK (Dz.U. z 2008 r. Nr 122, poz. 797) stwierdzający brak dostępu do akt, wysłuchania i sądowej kontroli przed podaniem danych do publicznej wiadomości. KPA nie ma zastosowania (brak decyzji administracyjnej), PPSA nie obejmuje aktu Prezydenta, a KC (art. 23, 417) działa dopiero po publikacji. Publikacja w „Monitorze Polskim” narusza dobre imię i życie prywatne (art. 47, art. 51 ust. 3 Konstytucji) w sposób nieodwracalny, a organ zostaje postawiony przed wyborem: publikować bez wymaganych przez TK gwarancji albo nie wykonać ustawowego obowiązku.",
+   "uwaga_do_kontroli": "Kontrola błędnie przyjęła, że art. 70a–70d nie występują w dostarczonym materiale, choć są w dane/, i nie rozstrzygnęła kluczowej kwestii, że art. 70d ust. 3 nie stosuje art. 63 ust. 4, więc osoby objęte uzupełnieniem nie mają prawa do wysłuchania.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Do uzupełnienia Raportu, o którym mowa w ust. 1 i 2, stosuje się odpowiednio art. 63 ust. 6a, art. 70b i art. 70c.",
+     "akt": "DU/2006/711",
+     "jednostka": "art. 70d ust. 3",
+     "zgodny": true
+    },
+    {
+     "tekst": "niezwłocznie po ujawnieniu nowych okoliczności.",
+     "akt": "DU/2006/711",
+     "jednostka": "art. 70d ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "w jakim nie gwarantuje zainteresowanym osobom dostępu do akt sprawy,",
+     "akt": "DU/2006/711",
+     "jednostka": "adnotacja pod art. 70a",
+     "zgodny": true
+    },
+    {
+     "tekst": "w jakim nie gwarantuje stronom prawa do wysłuchania w przedmiocie zebranych in-formacji, będących podstawą sporządzenia raportu Przewod. Kom. Weryf.,",
+     "akt": "DU/2006/711",
+     "jednostka": "adnotacja pod art. 70a",
+     "zgodny": true
+    },
+    {
+     "tekst": "ust. 2 niezgodny z Konstytucją - wyrok TK (Dz.U. z 2008 r. Nr 122, poz. 797)",
+     "akt": "DU/2006/711",
+     "jednostka": "adnotacja pod art. 70a ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Orzeczenia Trybunału Konstytucyjnego mają moc powszechnie obowiązującą i są ostateczne.",
+     "akt": "Konstytucja RP",
+     "jednostka": "art. 190 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Raport i jego uzupełnienia nie mają gwarancji proceduralnych, których brak stwierdził TK",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "TAK — odesłanie jest martwe. Art. 70c ust. 4 określa skutek postanowienia Prezydenta przez zniesienie klauzuli „w rozumieniu art. 21 ust. 1 i 3 ustawy z dnia 22 stycznia 1999 r. o ochronie informacji niejawnych”, a ta ustawa utraciła moc na podstawie art. 190 ustawy z dnia 5 sierpnia 2010 r. (DU/2010/1228). Przepisy przejściowe tej ustawy (art. 181–189) nie zawierają żadnej reguły przekierowującej odesłania do ustawy uchylonej, a art. 6 ust. 3 nowej ustawy uzależnia zniesienie klauzuli od pisemnej zgody osoby nadającej klauzulę albo jej przełożonego — co rodzi wątpliwość, czy postanowienie Prezydenta tę zgodę zastępuje. Rdzeń normy („równoznaczne ze zniesieniem klauzuli tajności”) pozostaje jednak czytelny samodzielnie, a sama publikacja ujawnia dane, więc wada ma głównie charakter redakcyjno-interpretacyjny: do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola uznała, że ustawy z 2010 r. o ochronie informacji niejawnych nie ma w materiale, choć znajduje się ona w dane/ (DU/2010/1228) i pozwalała jednoznacznie zweryfikować martwe odesłanie oraz treść art. 6 ust. 3.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "bieniu art. 21 ust. 1 i 3 ustawy z dnia 22 stycznia 1999 r. o ochronie informacji niejawnych (Dz.U. z 2005 r. Nr 196, poz. 1631 oraz z 2006 r. Nr 104, poz. 708 i 711, Nr 149, poz. 1078, Nr 218, poz. 1592 i Nr 220, poz. 1600).",
+     "akt": "DU/2006/711",
+     "jednostka": "art. 70c ust. 4",
+     "zgodny": false
+    },
+    {
+     "tekst": "Art. 190. Traci moc ustawa z dnia 22 stycznia 1999 r. o ochronie informacji niejawnych (Dz. U. z 2005 r. poz. 1631, z późn. zm.[^7]).",
+     "akt": "DU/2010/1228",
+     "jednostka": "art. 190",
+     "zgodny": true
+    },
+    {
+     "tekst": "Zniesienie lub zmiana klauzuli tajności są możliwe wyłącznie po wyrażeniu pisemnej zgody przez osobę, o której mowa w ust. 1, albo jej przełożonego w przypadku ustania lub zmiany ustawowych przesłanek ochrony, o których mowa w art. 5, z zastrzeżeniem ust. 5.",
+     "akt": "DU/2010/1228",
+     "jednostka": "art. 6 ust. 3",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": false,
+   "tytul": "Skutek postanowienia o publikacji Raportu jest określony przez odesłanie do uchylonej ustawy",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 4.3,
+ "koszt_usd": null,
+ "proby": 1
+}

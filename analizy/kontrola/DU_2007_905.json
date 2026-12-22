@@ -1,0 +1,117 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2007/905",
+ "tytul": "Ustawa z dnia 29 czerwca 2007 r. o zasadach pokrywania kosztów powstałych u wytwórców w związku z przedterminowym rozwiązaniem umów długoterminowych sprzedaży mocy i energii elektrycznej",
+ "raport": "analizy/DU_2007_905.md",
+ "model": "mistral-large-4-0",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2007_905.md": "269fcd638a179da65032c42fc5ef66e590c6e5210d14b487dd498aa2d80898fa",
+  "dane/ustawy/2007/2007-0905-o-zasadach-pokrywania-kosztow-powstalych-u-wytworcow-w-zwiazku-z-przedterminowym.md": "09bd4eae2292a7a205168bf5995f7e32b13097f6704fe82590b1a9ccfb8df1c9",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2007_905.json": "b2d4bfbe64776fefc5b07d0a30cd78c6c08c8c0015b74dd99bee5e7788b01a90"
+ },
+ "znaleziska": 2,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Ustawa wyznacza cel opłaty przejściowej (art. 2 pkt 9) i kres jej poboru (art. 21 ust. 1, najpóźniej do końca 2029 r.), a ostatnie świadczenia na rzecz wytwórców przypadają najpóźniej 31 grudnia 2026 r. (art. 34 ust. 1 pkt 2). Żaden przepis nie rozstrzyga losu salda pozostałego na rachunku opłaty przejściowej ani późniejszych wpływów (kary z art. 58 ust. 3, zwroty, odsetki): art. 19 ust. 1 wiąże je tylko z kosztami osieroconymi, art. 49 ust. 2 dotyczy zysku spółki, a ustawa o rynku mocy (art. 77 ust. 5) przewiduje jedynie czasowe pożyczenie środków z obowiązkiem zwrotu. Brak przeznaczenia daniny celowej po wykonaniu jej celu to realna niepewność prawna co do własności i losu środków; przy likwidacji spółki domyślna droga przez KSH prowadziłaby do wyniku sprzecznego z celem opłaty.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "opłata przejściowa – wynagrodzenie za usługę udostępniania krajowego systemu elektroenergetycznego, należne operatorowi, przeznaczane na pokrycie kosztów osieroconych, kosztów, o których mowa w art. 44, oraz kosztów działalności Zarządcy Rozliczeń S.A.;",
+     "akt": "DU/2007/905",
+     "jednostka": "art. 2 pkt 9",
+     "zgodny": true
+    },
+    {
+     "tekst": "Opłatę przejściową pobiera się nie dłużej niż do końca czwartego roku kalendarzowego następującego po roku, w którym zakończył się najdłuższy okres korygowania, z zastrzeżeniem ust. 2.",
+     "akt": "DU/2007/905",
+     "jednostka": "art. 21 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "– w terminie do dnia 31 grudnia roku następującego po zakończeniu okresu korygowania.",
+     "akt": "DU/2007/905",
+     "jednostka": "art. 34 ust. 1 pkt 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "– suma tych środków jest przeznaczana na pokrycie kosztów osieroconych.",
+     "akt": "DU/2007/905",
+     "jednostka": "art. 19 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Wykorzystane środki z rachunku opłaty przejściowej podlegają zwrotowi w pełnej wysokości na rachunek opłaty przejściowej.",
+     "akt": "DU/2018/9",
+     "jednostka": "art. 77 ust. 5",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Brak przeznaczenia środków, które zostają na rachunku opłaty przejściowej po zakończeniu rozliczeń",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "brak",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "trafna",
+   "pokrycie_przepis": "",
+   "uzasadnienie": "Art. 42 ust. 5 i art. 45 ust. 5 odsyłają do art. 29 ust. 1 ustawy o VAT, który w obowiązującym tekście brzmi „Art. 29. (uchylony)”; aktualną regulację podstawy opodatkowania z dopłatami zawiera art. 29a ust. 1 tej ustawy. To martwe odesłanie redakcyjne: wykładnia funkcjonalna prowadzi do art. 29a, a świadczenia z ustawy nie mają „bezpośredniego wpływu na cenę”, więc praktyczne ryzyko sporu podatkowego jest znikome (poprawny wzór odesłania: art. 16 ust. 2 DU/2022/2127). Wada zasadna, ale porządkowa — do poprawienia przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Środki, o których mowa w ust. 1, nie stanowią dotacji, subwencji i innych dopłat o podobnym charakterze w rozumieniu art. 29 ust. 1 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług",
+     "akt": "DU/2007/905",
+     "jednostka": "art. 42 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Środki otrzymane przez wytwórcę na pokrycie kosztów, o których mowa w art. 44, nie stanowią dotacji, subwencji i innych dopłat o podobnym charakterze w rozumieniu art. 29 ust. 1 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług.",
+     "akt": "DU/2007/905",
+     "jednostka": "art. 45 ust. 5",
+     "zgodny": true
+    },
+    {
+     "tekst": "Art. 29. (uchylony)",
+     "akt": "DU/2004/535",
+     "jednostka": "art. 29",
+     "zgodny": true
+    },
+    {
+     "tekst": "włącznie z otrzymanymi dotacjami, subwencjami i innymi dopłatami o podobnym charakterze mającymi bezpośredni wpływ na cenę towarów dostarczanych lub usług świadczonych przez podatnika.",
+     "akt": "DU/2004/535",
+     "jednostka": "art. 29a ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Kwoty rekompensat, o których mowa w art. 12 i art. 12a, nie stanowią dotacji, subwencji i innych dopłat o podobnym charakterze, o których mowa w art. 29a ust. 1 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2024 r. poz. 361 i 852).",
+     "akt": "DU/2022/2127",
+     "jednostka": "art. 16 ust. 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do uchylonego art. 29 ust. 1 ustawy o VAT",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 2.4,
+ "koszt_usd": null,
+ "proby": 1
+}

@@ -1,0 +1,70 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2011/1133",
+ "tytul": "Ustawa z dnia 28 lipca 2011 r. o zalegalizowaniu pobytu niektórych cudzoziemców na terytorium Rzeczypospolitej Polskiej oraz o zmianie ustawy o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej i ustawy o cudzoziemcach",
+ "raport": "analizy/DU_2011_1133.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2011_1133.md": "f63d9937bb29ef45e61fd259d8385f261fdaf8646992579c32dc8e8544dab1de",
+  "dane/ustawy/2011/2011-1133-o-zalegalizowaniu-pobytu-niektorych-cudzoziemcow-na-terytorium-rzeczypospolitej.md": "e38ea81037f508f9ab835994a807a8c429c27e4995a5215e9682e51696915f69",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2011_1133.json": "80738f521361f73aeb8e92eaeb3e48f28551a605bd7b351274609c37ec0c7d9a"
+ },
+ "znaleziska": 1,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "srednia",
+   "decyzja": "ROZPATRZYC",
+   "powod": "realny_skutek",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2003/1176, art. 86 ust. 1 pkt 1–3 i 6 (minister może zmienić wysokość świadczeń pieniężnych i stawki wyżywienia, ale nie zakres opieki medycznej)",
+   "uzasadnienie": "Wada jest prawdziwa. Art. 18 ust. 1 ustanawia limit „w okresie 10 lat”, bez wskazania lat. Licząc od 2012 r. (art. 21) albo od zmiany z 2015 r., okres już upłynął. Art. 50 ust. 1c ustawy o finansach publicznych wymaga nowego projektu, a nie przedłuża limitu. Art. 18 ust. 2, art. 19 ust. 2 i art. 20 nadal jednak nakazują pilnować rocznego limitu i ciąć świadczenia. Zwrot „w każdym roku” pozwala bronić tezy o limicie stałym. Nie wiadomo więc, czy minister musi, czy nie może ograniczyć pomocy. Art. 86 ustawy o udzielaniu cudzoziemcom ochrony łagodzi problem tylko przy kwotach świadczeń; opieki medycznej (art. 19 ust. 1 pkt 3) nie obejmuje. Spór powstanie dopiero przy wydatkach bliskich 100 mln zł, dlatego waga jest średnia. Ustawodawca powinien limit odnowić albo uchylić art. 18–20.",
+   "uwaga_do_kontroli": "Wynik jest dobry, ale kontrola pominęła art. 86 ustawy o udzielaniu cudzoziemcom ochrony, który pozwala ministrowi zmieniać wysokość świadczeń pieniężnych niezależnie od limitu i zmniejsza skutek wady.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "w okresie 10 lat, stanowi kwotę 100 000 000 zł w każdym roku.",
+     "akt": "DU/2011/1133",
+     "jednostka": "art. 18 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Minister właściwy do spraw wewnętrznych wprowadza co najmniej jeden z mechanizmów korygujących, o których mowa w ust. 1, w przypadku gdy:",
+     "akt": "DU/2011/1133",
+     "jednostka": "art. 19 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "Ustawa wchodzi w życie z dniem 1 stycznia 2012 r.",
+     "akt": "DU/2011/1133",
+     "jednostka": "art. 21",
+     "zgodny": true
+    },
+    {
+     "tekst": "Rada Ministrów przedstawia Sejmowi, trzy lata przed upływem okresu, o którym mowa w ust. 1a, projekt zmiany ustawy określającej maksymalne limity wydatków jednostek sektora finansów publicznych, wyrażone kwotowo, na kolejnych 10 lat budżetowych wykonywania ustawy.",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 50 ust. 1c",
+     "zgodny": true
+    },
+    {
+     "tekst": "wysokość stałej pomocy pieniężnej na zakup środków higieny osobistej, kieszonkowego oraz ekwiwalentu pieniężnego w zamian za wyżywienie, związanych z pobytem w ośrodku;",
+     "akt": "DU/2003/1176",
+     "jednostka": "art. 86 ust. 1 pkt 2",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Limit wydatków z art. 18 ust. 1 nie ma początku biegu i najpewniej wygasł, więc mechanizm korygujący z art. 18 ust. 2, art. 19 i art. 20 nie ma punktu odniesienia",
+   "waga_s003": "średnia"
+  }
+ },
+ "minuty": 0.7,
+ "koszt_usd": 0.488,
+ "proby": 1
+}

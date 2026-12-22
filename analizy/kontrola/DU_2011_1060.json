@@ -1,0 +1,134 @@
+{
+ "specyfikacja": "S018",
+ "eli": "DU/2011/1060",
+ "tytul": "Ustawa z dnia 15 lipca 2011 r. o krajowym systemie ekozarządzania i audytu (EMAS)",
+ "raport": "analizy/DU_2011_1060.md",
+ "model": "claude-opus-5-6",
+ "wysilek": "medium",
+ "wersja_promptu": "1.0",
+ "data": "2026-12-22",
+ "sha256": {
+  "analizy/DU_2011_1060.md": "1856a6780db0ba62d64ef02b72188a144846334b711859396894ab7b8b158294",
+  "dane/ustawy/2011/2011-1060-o-krajowym-systemie-ekozarzadzania-i-audytu-emas.md": "293153a00de2aa967dce527943d9ee5d343deafbf1447ad8556b6dfd4e7b611d",
+  "prompty/kontrola-koncowa.md": "0084bd042eab23f7f1bfb84de2fa4b0b85ed956480a04d1a912deec67c78ec37",
+  "analizy/weryfikacja/DU_2011_1060.json": "a42e98d16987fee11ce9944ebd49cce0982c269517e9091298afe1d3d6c857a8"
+ },
+ "znaleziska": 3,
+ "status": "ok",
+ "oceny": {
+  "Z1": {
+   "zasadna": "CZESCIOWO",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2016/542, art. 1 ust. 1 pkt 3, art. 22–26, art. 38 ust. 1, art. 39 ust. 1 pkt 1",
+   "uzasadnienie": "Odesłanie jest przestarzałe, ale akredytacja nie traci trybu krajowego. Rozdziały 4 i 5 ustawy z 2002 r. są uchylone, więc art. 10 wskazuje akt bez przepisów o trybie akredytacji. Sam art. 10 nadal jednak przyznaje PCA kompetencję i odsyła do rozporządzenia nr 1221/2009. Ustawa z 2016 r. działa z własnej mocy: określa warunki i tryb akredytacji (art. 1 ust. 1 pkt 3), obejmuje też dobrowolną ocenę zgodności (art. 22 ust. 2), daje odwołanie (art. 25) i skargę do sądu (art. 26 ust. 2). Wykładnia systemowa prowadzi do jednego rozsądnego wyniku. Wątpliwość co do weryfikatora będącego osobą fizyczną jest teoretyczna; znalezisko nie wskazuje nikogo, kto przez nią coś stracił. Wystarczy zmienić odesłanie przy okazji innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola trafnie widzi martwe odesłanie, ale zawyża wagę, bo pomija, że art. 22–26 ustawy z 2016 r. stosuje się z własnej mocy, także przy dobrowolnej ocenie zgodności.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Polskie Centrum Akredytacji prowadzi akredytację weryfikatorów środowiskowych zgodnie z przepisami ustawy z dnia 30 sierpnia 2002 r. o systemie oceny zgodności",
+     "akt": "DU/2011/1060",
+     "jednostka": "art. 10",
+     "zgodny": true
+    },
+    {
+     "tekst": "Akredytacja może być udzielana zarówno jednostkom przeprowadzającym obowiązkową ocenę zgodności, o której mowa w art. 7 ust. 1, jak i dobrowolną ocenę zgodności.",
+     "akt": "DU/2016/542",
+     "jednostka": "art. 22 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "W przypadku udzielenia, odmowy udzielenia, cofnięcia, zawieszenia lub ograniczenia zakresu akredytacji jednostce oceniającej zgodność przysługuje odwołanie.",
+     "akt": "DU/2016/542",
+     "jednostka": "art. 25 ust. 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Odesłanie do ustawy, która nie reguluje już akredytacji, pozbawia akredytację weryfikatorów EMAS trybu krajowego",
+   "waga_s003": "średnia"
+  },
+  "Z2": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/1995/439, art. 13 ust. 3 pkt 1 oraz art. 47 ust. 1a i ust. 2 pkt 1",
+   "uzasadnienie": "Odesłanie jest nieaktualne, ale skutek jest tylko porządkowy. Art. 40 ust. 2 ustawy o statystyce publicznej nie jest dziś upoważnieniem, a upoważnienie z ust. 7 obejmuje standardy klasyfikacyjne, wśród których nie ma nomenklatury terytorialnej. Organ prowadzący rejestr urzędowy ma jednak obowiązek stosować oznaczenia kodowe z rejestru TERYT (art. 13 ust. 3 pkt 1), a ten rejestr zawiera identyfikatory jednostek podziału terytorialnego. GDOŚ ma więc skąd wziąć oznaczenie województwa. Wpis zależy od warunków z art. 13 ust. 2 rozporządzenia nr 1221/2009 (art. 6 ust. 1 ustawy), a nie od źródła kodu, więc organizacja nie traci prawa ani pieniędzy. Los dawnego rozporządzenia o NTS nie zmienia tej oceny. Poprawić przy okazji, najlepiej razem z innymi ustawami odsyłającymi do art. 40 ust. 2.",
+   "uwaga_do_kontroli": "Wynik i niska waga są dobre, ale kontrola opiera się na rozporządzeniach spoza dane/ i pomija art. 13 ust. 3 pkt 1 ustawy o statystyce publicznej, który nakazuje stosować kody TERYT.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "oznaczenia województwa zgodnego z nomenklaturą określoną w przepisach wydanych na podstawie art. 40 ust. 2 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej",
+     "akt": "DU/2011/1060",
+     "jednostka": "art. 5 ust. 2 pkt 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Standardy klasyfikacyjne stosuje się w statystyce publicznej, ewidencji i dokumentacji oraz rachunkowości, a także w rejestrach urzędowych i systemach informacyjnych administracji publicznej.",
+     "akt": "DU/1995/439",
+     "jednostka": "art. 40 ust. 2",
+     "zgodny": true
+    },
+    {
+     "tekst": "stosowania standardów klasyfikacyjnych, numeru identyfikacyjnego REGON i oznaczeń kodowych przyjętych w rejestrze TERYT;",
+     "akt": "DU/1995/439",
+     "jednostka": "art. 13 ust. 3 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Numer w rejestrze EMAS odwołuje się do „nomenklatury” wydanej na podstawie przepisu, który nie jest już upoważnieniem",
+   "waga_s003": "niska"
+  },
+  "Z3": {
+   "zasadna": "TAK",
+   "pokrycie": "czesciowe",
+   "waga": "niska",
+   "decyzja": "DROBNA",
+   "powod": "mala_waga",
+   "kontrola_pierwsza": "powierzchowna",
+   "pokrycie_przepis": "DU/2009/1240, art. 60 pkt 7 i art. 67 ust. 1; DU/1997/926, art. 72 § 1 pkt 1",
+   "uzasadnienie": "Luka istnieje, ale jest błaha. Art. 7 ust. 1 wiąże opłatę z wpisem, a ust. 4 każe ją wnieść przy wniosku. O zwrocie po odmowie ustawa milczy. Tryb dochodzenia zwrotu jest: art. 67 ust. 1 ustawy o finansach publicznych odsyła do KPA i odpowiednio do działu III Ordynacji podatkowej, w tym do przepisów o nadpłacie. Nie przesądza to jednak, czy opłata po odmowie staje się nienależna. Zwrot „za wpis” przemawia za zwrotem, ale inne ustawy rozstrzygają to wprost i w różny sposób. Stawka wynosi 1000 zł, a opłata najwyżej 3000 zł. Udział w systemie jest dobrowolny, a spór powstaje tylko przy odmowie lub wycofaniu wniosku. Wystarczy dopisać regułę przy innej nowelizacji.",
+   "uwaga_do_kontroli": "Kontrola poprawnie opisuje lukę, ale uznaje ją za istotną bez oceny skali: opłata wynosi najwyżej 3000 zł, a spór dotyczy tylko odmów i wycofanych wniosków.",
+   "do_sprawdzenia": "",
+   "cytaty": [
+    {
+     "tekst": "Za wpis do rejestru EMAS Generalny Dyrektor Ochrony Środowiska pobiera opłatę rejestracyjną. Wysokość opłaty nie może być wyższa niż 3000 zł.",
+     "akt": "DU/2011/1060",
+     "jednostka": "art. 7 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "Organizacja, która składa wniosek o wpis do rejestru EMAS, wnosi opłatę rejestracyjną na rachunek bankowy prowadzony przez Generalnego Dyrektora Ochrony Środowiska.",
+     "akt": "DU/2011/1060",
+     "jednostka": "art. 7 ust. 4",
+     "zgodny": true
+    },
+    {
+     "tekst": "Do spraw dotyczących należności, o których mowa w art. 60, nieuregulowanych niniejszą ustawą stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego",
+     "akt": "DU/2009/1240",
+     "jednostka": "art. 67 ust. 1",
+     "zgodny": true
+    },
+    {
+     "tekst": "nadpłaconego lub nienależnie zapłaconego podatku;",
+     "akt": "DU/1997/926",
+     "jednostka": "art. 72 § 1 pkt 1",
+     "zgodny": true
+    }
+   ],
+   "udokumentowana": true,
+   "tytul": "Opłata „za wpis” jest wnoszona przy wniosku, ale ustawa nie rozstrzyga jej losu przy odmowie wpisu",
+   "waga_s003": "niska"
+  }
+ },
+ "minuty": 0.9,
+ "koszt_usd": 0.788,
+ "proby": 1
+}
