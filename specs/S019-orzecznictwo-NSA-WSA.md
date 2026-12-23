@@ -1,4 +1,4 @@
-# S019 — Orzecznictwo: czy sądy zamknęły już lukę
+# S019 — Orzecznictwo NSA i WSA: czy sądy zamknęły już lukę
 
 - **Status:** w realizacji (próba na 1 problemie, tylko sądy administracyjne)
 - **Data:** 2026-12-22
@@ -10,7 +10,7 @@ Dla problemów, które w S018 dostały decyzję „rozpatrzyć” albo „sprawd
 
 ## 2. Abstract
 
-S003, S013 i S018 oceniają same teksty ustaw. Wyroki TK widać tylko wtedy, gdy ustawa odnotowuje je w przypisie. Problem oznaczony „rozpatrzyć” mógł więc zostać już rozwiązany uchwałą SN lub NSA. Zdarza się też odwrotnie: rozbieżne wyroki potwierdzają, że luka jest prawdziwa i kosztowna.
+S003, S013 i S018 oceniają same teksty ustaw. Wyroki TK widać tylko wtedy, gdy ustawa odnotowuje je w przypisie. Problem oznaczony „rozpatrzyć” mógł więc zostać już rozwiązany uchwałą NSA. Zdarza się też odwrotnie: rozbieżne wyroki potwierdzają, że luka jest prawdziwa i kosztowna.
 
 Decyzja „sprawdzić” z S018 nie wystarcza. Model wybiera ją tylko wtedy, gdy sam zauważy zależność od orzecznictwa: 22 grudnia 2026 r., po ocenie około 1300 problemów, było ich 18, w tym część dotyczyła rozporządzeń.
 
@@ -59,7 +59,7 @@ Stan sprawdzony 2026-12-22:
 ### Przebieg dla jednego problemu
 
 1. **Wyszukiwanie (skrypt, bez LLM).** Wejściem są przepisy z problemu: ELI ustawy i jednostka.
-   - NSA: wyszukanie w pełnym tekście. Streszczenia w zbiorze ma tylko 15% orzeczeń, więc nie wystarczają.
+   - NSA i WSA: wyszukanie w pełnym tekście. Streszczenia w zbiorze ma tylko 15% orzeczeń, więc nie wystarczają.
    - Numery Dz.U. tekstów jednolitych są sprowadzane do ustawy pierwotnej. Orzeczenie powołuje zwykle tekst jednolity, a korpus używa ELI aktu.
 2. **Wybór kandydatów (skrypt).** Do 12 orzeczeń, w kolejności: uchwały NSA (najpierw większe składy), wyroki NSA, wyroki WSA; w każdej grupie według trafności słów kluczowych i daty. Problem bez kandydatów dostaje „brak orzeczeń” i nie trafia do modelu.
 3. **Ocena (LLM).** Model dostaje problem, tekst przepisu i fragmenty kandydatów. Odróżnia stanowisko sądu od przytoczonych stanowisk stron i cytuje tylko sąd. Nie ma dostępu do sieci i nie może podać orzeczenia spoza listy.
