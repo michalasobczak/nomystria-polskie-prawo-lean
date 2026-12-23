@@ -28,6 +28,7 @@ Automatyczna analiza Konstytucji RP i 1176 ustaw: Lean 4 sprawdza strukturę ode
 - [Co znalazł Lean?](#co-znalazł-lean)
 - [Co znalazła pogłębiona analiza ustaw?](#co-znalazła-pogłębiona-analiza-ustaw)
 - [Co znalazła pogłębiona kontrola?](#co-znalazła-pogłębiona-kontrola)
+- [Co mówią o tym sądy?](#co-mówią-o-tym-sądy)
 - [Katalog pojęć — jak mówią polskie ustawy?](#katalog-pojęć--jak-mówią-polskie-ustawy)
 - [Jak publikuje się prawo w Polsce?](#jak-publikuje-się-prawo-w-polsce)
 - [Skąd dane i jaka metoda?](#skąd-dane-i-jaka-metoda)
