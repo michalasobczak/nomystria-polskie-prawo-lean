@@ -1,6 +1,6 @@
 # S019 — Orzecznictwo SN, NSA i TK: czy sądy zamknęły już lukę
 
-- **Status:** szkic
+- **Status:** w realizacji (próba na 1 problemie, tylko sądy administracyjne)
 - **Data:** 2026-12-22
 - **Powiązane:** S003 (analizy), S017 (ranking usterek), S018 (kontrola końcowa)
 
@@ -16,7 +16,7 @@ Decyzja „sprawdzić” z S018 nie wystarcza. Model wybiera ją tylko wtedy, gd
 
 Modele potrafią zmyślać sygnatury. Dlatego orzeczenia wyszukuje skrypt, a model ocenia wyłącznie teksty, które od niego dostał.
 
-Historia decyzji: 2026-12-22 użytkownik zapytał, czy uwzględniamy orzecznictwo, i zlecił specyfikację przeglądu orzeczeń SN, NSA i TK.
+Historia decyzji: 2026-12-22 użytkownik zapytał, czy uwzględniamy orzecznictwo, i zlecił specyfikację przeglądu orzeczeń SN, NSA i TK. 2026-12-23 zlecił próbę na jednym problemie z pominięciem SN i TK oraz lokalną kopię danych w podkatalogu repozytorium wpisanym do `.gitignore`.
 
 ## 3. Objective
 
@@ -28,10 +28,12 @@ Historia decyzji: 2026-12-22 użytkownik zapytał, czy uwzględniamy orzecznictw
 
 | Artefakt | Rodzaj | Stan |
 | --- | --- | --- |
-| `narzedzia/orzeczenia.py`, `narzedzia/test_orzeczenia.py` | kod: pobranie, indeks, wyszukiwanie | do utworzenia |
+| `narzedzia/orzeczenia.py` | kod: pobranie i stan danych (DuckDB przez `uv`) | utworzony |
+| `narzedzia/orzeczenia.py`, `narzedzia/test_orzeczenia.py` | kod: wyszukiwanie i testy | do utworzenia |
+| `analizy/orzecznictwo/DU_2003_1568-Z1.md` | wynik próby | utworzony |
 | `narzedzia/kontrola_orzecznictwa.py`, `narzedzia/test_kontrola_orzecznictwa.py` | kod: przebieg i sprawdzanie odpowiedzi | do utworzenia |
 | `prompty/orzecznictwo.md` | prompt | do utworzenia |
-| `~/.cache/nomystria-orzeczenia/` | dane lokalne poza repozytorium: teksty i indeks SQLite | do utworzenia |
+| `orzeczenia/` | dane lokalne, w `.gitignore`: 46 plików Parquet, 8,7 GB | utworzony |
 | `analizy/orzecznictwo/DU_RRRR_POZ.json` i `.md` | dane: ocena, sygnatury, linki, cytaty | do utworzenia |
 | `analizy/orzecznictwo/zestawienie.md` | liczby, listy problemów, zakres źródeł | do utworzenia |
 | `analizy/orzecznictwo/zrodla.json` | stan źródeł: data pobrania, liczba orzeczeń, najstarsze i najnowsze | do utworzenia |
@@ -45,7 +47,7 @@ Stan sprawdzony 2026-12-22:
 
 | Sąd | Źródło podstawowe | Zakres | Uzupełnienie |
 | --- | --- | --- | --- |
-| NSA | zbiór [JuDDGES/pl-nsa](https://huggingface.co/datasets/JuDDGES/pl-nsa): pełne teksty z CBOSA wraz z listą powołanych przepisów, około 1,8 mln orzeczeń NSA i WSA, 31 GB | do 2025-03-05 | nowsze: pojedyncze strony `orzeczenia.nsa.gov.pl/doc/…` |
+| NSA i WSA | zbiór [JuDDGES/juddges-pl](https://huggingface.co/datasets/JuDDGES/juddges-pl), część `pl-nsa`: 2 254 392 orzeczenia z pełnym tekstem | do 2025-03-05 | nowsze: pojedyncze strony `orzeczenia.nsa.gov.pl/doc/…` |
 | SN | [API SAOS](https://www.saos.org.pl/api/search/judgments), około 38 tys. orzeczeń | najnowsze z 2016-06-22 | nowsze: pliki PDF z `sn.pl` |
 | TK | API SAOS, około 9,5 tys. orzeczeń | najnowsze z 2015-12-09 | nowsze: IPO (`ipo.trybunal.gov.pl`) i OTK ZU (`otkzu.trybunal.gov.pl`) |
 
@@ -56,7 +58,7 @@ Stan sprawdzony 2026-12-22:
 ### Przebieg dla jednego problemu
 
 1. **Wyszukiwanie (skrypt, bez LLM).** Wejściem są przepisy z problemu: ELI ustawy i jednostka.
-   - NSA: dopasowanie po polu powołanych przepisów (ustawa i artykuł).
+   - NSA: wyszukanie w pełnym tekście. Streszczenia w zbiorze ma tylko 15% orzeczeń, więc nie wystarczają.
    - SN i TK: wyszukanie odesłania do ustawy i artykułu w pełnym tekście.
    - Numery Dz.U. tekstów jednolitych są sprowadzane do ustawy pierwotnej. Orzeczenie powołuje zwykle tekst jednolity, a korpus używa ELI aktu.
 2. **Wybór kandydatów (skrypt).** Do 12 orzeczeń, w kolejności: wyroki TK o tym przepisie, uchwały SN i NSA (najpierw większe składy), pozostałe orzeczenia SN i NSA według trafności słów kluczowych i daty. Wyroki WSA służą tylko do liczenia, jak często przepis trafia do sądu.
@@ -112,8 +114,8 @@ Warunek ukończenia: każdy problem „rozpatrzyć” i „sprawdzić” z S018 
 
 - **Efekt bezpośredni:** przy każdym problemie widać, co powiedziały o nim SN, NSA i TK.
 - **Efekt mierzalny:** liczba problemów w każdej ocenie, z podziałem na sądy; krótsza lista spraw do zmiany ustawy.
-- **Skutki uboczne:** co najmniej 31 GB danych lokalnie (wolne 413 GB); zużycie limitów kont modeli.
-- **Wycofanie:** usunięcie `analizy/orzecznictwo/`, kolumny w README i katalogu w `~/.cache`.
+- **Skutki uboczne:** 8,7 GB danych lokalnie; zużycie limitów kont modeli.
+- **Wycofanie:** usunięcie `analizy/orzecznictwo/`, kolumny w README i katalogu `orzeczenia/`.
 
 ## 9. Additional Information
 
@@ -122,4 +124,10 @@ Warunek ukończenia: każdy problem „rozpatrzyć” i „sprawdzić” z S018 
 - **Ograniczenie:** największa luka dotyczy nowszych orzeczeń SN (po czerwcu 2016 r.) i TK (po 2015 r.). Jeśli krok 2 jej nie zamknie, ocena „brak orzeczeń” będzie dla tych sądów słaba.
 - **Odrzucone alternatywy:** pytanie modelu o orzeczenia z pamięci (zmyślone sygnatury); odpytywanie wyszukiwarki CBOSA (zakaz w `robots.txt`); komercyjne bazy prawnicze (płatne, warunki publikacji cytatów niesprawdzone).
 - **Zależności zewnętrzne:** Hugging Face, SAOS, serwisy SN, NSA i TK.
-- **Otwarte pytania:** karta zbioru JuDDGES/pl-nsa nie podaje licencji, więc trzeba ją wyjaśnić przed publikacją czegokolwiek poza sygnaturą, linkiem i krótkim cytatem; które modele oceniają, rozstrzygnie pilot i stan limitów.
+- **Otwarte pytania:** które modele oceniają, rozstrzygnie pilot i stan limitów.
+- **Próba (2026-12-23):** [DU/2003/1568 Z1](../analizy/orzecznictwo/DU_2003_1568-Z1.md), ocena „potwierdzone”. Orzeczenia skorygowały też dwa szczegóły opisu problemu. Wnioski dla przebiegu:
+  - przeszukanie wszystkich pełnych tekstów trwa około 20 s;
+  - ten sam zwrot w streszczeniach i tezach znajduje 80 z 2924 orzeczeń;
+  - teksty orzeczeń przytaczają też stanowiska stron, więc prompt i sprawdzanie muszą odróżniać je od stanowiska sądu;
+  - próbę zrobiono ręcznie, bez promptu i skryptu przebiegu, więc nie zalicza ona bramek G2–G4.
+- **Dane (2026-12-23):** zbiór ma licencję CC BY 4.0 dla warstwy opracowanej przez autorów. Pominięto kolumny z sentencją i uzasadnieniem, bo powtarzają pełny tekst. Karta zbioru obiecuje orzeczenia SN, ale część `pl-court` ich nie zawiera. Nowsze orzeczenia TK są w serwisie OTK ZU; masowe pobieranie niesprawdzone.
