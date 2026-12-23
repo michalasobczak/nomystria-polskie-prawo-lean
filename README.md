@@ -1373,10 +1373,23 @@ Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); 
 
 - Przy 2880 z 2990 decyzji (96%) wszystkie cytaty zgadzają się z tekstem ustaw; sprawdza to skrypt.
 - Modele nie są jednakowo surowe. Na tych samych ustawach GPT i Mistral częściej niż Claude wybierały „rozpatrzyć”, więc lista 1474 problemów może być za długa.
-- Kontrola nie obejmuje orzecznictwa ani rozporządzeń. Część problemów mogły już rozstrzygnąć sądy; pilot na 20 problemach w orzecznictwie NSA i WSA: [S019](specs/S019-orzecznictwo-NSA-WSA.md).
+- Kontrola nie obejmuje orzecznictwa ani rozporządzeń. Część problemów mogły już rozstrzygnąć sądy; dla 20 z nich sprawdził to pilot opisany niżej.
 - To ocena AI, niesprawdzona przez prawnika. Powtarzalność decyzji nie została zmierzona.
 
 Pełna lista: [zestawienie](analizy/kontrola/zestawienie.md). Uzasadnienia i cytaty dla każdej ustawy: [`analizy/kontrola/`](analizy/kontrola/).
+
+### Co mówią o tym sądy? (pilot)
+
+**Sądy administracyjne wypowiedziały się o 8 z 20 sprawdzonych problemów i żadnego nie rozwiązały w całości.** Pilot ([S019](specs/S019-orzecznictwo-NSA-WSA.md)) z 2026-12-23 objął problemy o wadze wysokiej, których przepisy NSA i WSA powołują najczęściej.
+
+| Ocena | Problemy |
+| --- | ---: |
+| potwierdzone przez sądy | 4 |
+| częściowo rozwiązane | 4 |
+| rozwiązane | 0 |
+| brak orzeczeń o tym problemie | 12 |
+
+W 10 z 20 problemów orzeczenia wykazały nieścisłość w opisie. Każdy cytat skrypt porównał z tekstem orzeczenia. Baza kończy się 2025-03-05 i nie obejmuje sądów powszechnych. Szczegóły: [raport](analizy/orzecznictwo/raport.md).
 
 ## Katalog pojęć — jak mówią polskie ustawy?
 
@@ -1470,7 +1483,7 @@ Pracujemy metodą [Rondo + CDD](https://workwithrondo.com): każda zmiana ma spe
 | [S016](specs/S016-lake.md) | Kompilacja korpusu Lean poleceniem `lake build` z katalogu głównego | dostarczona |
 | [S017](specs/S017-ranking-typowych-usterek.md) | Ranking typowych usterek: 2990 znalezisk S003 przypisanych do 23 typów, uszeregowanych według impaktu i liczebności ([ranking](analizy/usterki/ranking.md)) | dostarczona |
 | [S018](specs/S018-kontrola-koncowa.md) | Kontrola końcowa (Claude Opus 5.6, GPT-6.3 Astra i Mistral Large 4): czy usterka jest zasadna, niepokryta innym kodeksem i warta rozpatrzenia, z oceną pierwszej kontroli ([zestawienie](analizy/kontrola/zestawienie.md)) | dostarczona |
-| [S019](specs/S019-orzecznictwo-NSA-WSA.md) | Pilot: 20 problemów o wadze wysokiej z S018 w orzecznictwie NSA i WSA — czy sądy je rozwiązały, potwierdziły, czy orzekają rozbieżnie; sygnatura, link i sprawdzony cytat, na końcu raport | w realizacji |
+| [S019](specs/S019-orzecznictwo-NSA-WSA.md) | Pilot: 20 problemów o wadze wysokiej z S018 w orzecznictwie NSA i WSA: 4 potwierdzone, 4 częściowo rozwiązane, 12 bez orzeczeń ([raport](analizy/orzecznictwo/raport.md)) | dostarczona |
 
 ## Jak wyglądała poprzednia postać projektu?
 

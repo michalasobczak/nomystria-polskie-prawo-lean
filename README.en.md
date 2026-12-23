@@ -50,6 +50,8 @@ The findings are then checked twice:
 
 Full list: [summary of the final review](analizy/kontrola/zestawienie.md) (in Polish).
 
+**Case law (pilot):** for 20 findings of high importance, rulings of the Supreme Administrative Court (NSA) and the regional administrative courts (WSA) were checked ([S019](specs/S019-orzecznictwo-NSA-WSA.md)). The courts confirmed 4, partly resolved 4 and fully resolved none; for 12, no ruling on the defect was found. In 10 of the 20, the rulings showed that our description was inaccurate in some detail. The rulings end on 2025-03-05 and do not include the ordinary courts. Details: [report](analizy/orzecznictwo/raport.md) (in Polish).
+
 ## What comes next
 
 Work on the substance of the provisions proceeds in four steps, in this order:
@@ -61,15 +63,13 @@ Work on the substance of the provisions proceeds in four steps, in this order:
 
 Each step depends on the previous one, so norms are the last step and not the starting point.
 
-Separately, a pilot review of case law is in progress ([S019](specs/S019-orzecznictwo-NSA-WSA.md)): for 20 findings of high importance, it checks whether the Supreme Administrative Court (NSA) and the regional administrative courts (WSA) have already resolved them.
-
 ## Status of the results
 
 None of the results has been reviewed by a lawyer. They are material for further review, not ready legislative proposals. The method, the prompts and every result are public, so each finding can be checked against its sources and the whole process can be repeated.
 
 The final review has known limits:
 
-- It did not cover case law or regulations, so courts may already have settled some of the findings.
+- It did not cover case law or regulations, so courts may already have settled some of the findings. Only 20 have been checked against rulings so far.
 - The models are not equally strict. On the same statutes, GPT and Mistral chose "worth considering" more often than Claude, so the list may be too long.
 - How consistent the decisions are when repeated has not been measured.
 

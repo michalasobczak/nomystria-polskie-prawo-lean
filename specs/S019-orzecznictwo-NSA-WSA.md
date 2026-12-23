@@ -1,6 +1,6 @@
 # S019 — Pilot: 20 problemów w orzecznictwie NSA i WSA
 
-- **Status:** w realizacji (zrobiona próba na 1 problemie)
+- **Status:** dostarczona 2026-12-23 ([raport](../analizy/orzecznictwo/raport.md)); rozszerzenie czeka na decyzję użytkownika
 - **Data:** 2026-12-22
 - **Powiązane:** S003 (analizy), S017 (ranking usterek), S018 (kontrola końcowa)
 
@@ -28,17 +28,18 @@ Historia decyzji: 2026-12-22 użytkownik zapytał, czy uwzględniamy orzecznictw
 
 | Artefakt | Rodzaj | Stan |
 | --- | --- | --- |
-| `narzedzia/orzeczenia.py` | kod: pobranie i stan danych (DuckDB przez `uv`) | utworzony |
-| `narzedzia/orzeczenia.py`, `narzedzia/test_orzeczenia.py` | kod: wyszukiwanie i testy | do utworzenia |
-| `analizy/orzecznictwo/DU_2003_1568-Z1.md` | wynik próby | utworzony |
-| `narzedzia/kontrola_orzecznictwa.py`, `narzedzia/test_kontrola_orzecznictwa.py` | kod: przebieg i sprawdzanie odpowiedzi | do utworzenia |
-| `prompty/orzecznictwo.md` | prompt | do utworzenia |
+| `narzedzia/orzeczenia.py`, `narzedzia/test_orzeczenia.py` | kod: pobranie danych, wyszukiwanie, test G2, szacunek skali (DuckDB przez `uv`) | utworzone |
+| `narzedzia/kontrola_orzecznictwa.py`, `narzedzia/test_kontrola_orzecznictwa.py` | kod: przebieg i sprawdzanie odpowiedzi | utworzone |
+| `prompty/orzecznictwo.md` | prompt 1.0 | utworzony |
 | `orzeczenia/` | dane lokalne, w `.gitignore`: 46 plików Parquet, 8,7 GB | utworzony |
-| `analizy/orzecznictwo/DU_RRRR_POZ.json` i `.md` | dane: ocena, sygnatury, linki, cytaty | do utworzenia |
-| `analizy/orzecznictwo/zestawienie.md` | liczby, listy problemów, zakres źródeł | do utworzenia |
-| `analizy/orzecznictwo/raport.md` | raport końcowy: najmocniejsze problemy, stanowisko sądów, poprawka | do utworzenia |
-| `analizy/orzecznictwo/zrodla.json` | stan źródeł: data pobrania, liczba orzeczeń, najstarsze i najnowsze | do utworzenia |
-| `README.md` | podsumowanie pilota | do zmiany |
+| `analizy/orzecznictwo/raport.md` | raport końcowy z wnioskiem o rozszerzeniu | utworzony |
+| `analizy/orzecznictwo/zestawienie.md` | wszystkie oceny, sygnatury i cytaty | utworzony |
+| `analizy/orzecznictwo/DU_RRRR_POZ-ZN.json`, `druga-ocena/` | oceny Claude Opus 5.6 i GPT-6.3 Astra | utworzone |
+| `analizy/orzecznictwo/kandydaci.json` | orzeczenia wybrane dla 20 problemów | utworzony |
+| `analizy/orzecznictwo/test-wyszukiwania.json`, `kalibracja-*.json` | wyniki G2 i G4 | utworzone |
+| `analizy/orzecznictwo/zrodla.json`, `skala.json` | zakres danych; szacunek liczby orzeczeń dla 1474 problemów | utworzone |
+| `analizy/orzecznictwo/DU_2003_1568-Z1.md` | wynik ręcznej próby | utworzony |
+| `README.md`, `README.en.md` | podsumowanie pilota | zmienione |
 
 ## 5. Functional Domain Changes
 
@@ -61,7 +62,7 @@ Stan sprawdzony 2026-12-22:
 1. **Wyszukiwanie (skrypt, bez LLM).** Wejściem są przepisy z problemu: ELI ustawy i jednostka.
    - NSA i WSA: wyszukanie w pełnym tekście. Streszczenia w zbiorze ma tylko 15% orzeczeń, więc nie wystarczają.
    - Numery Dz.U. tekstów jednolitych są sprowadzane do ustawy pierwotnej. Orzeczenie powołuje zwykle tekst jednolity, a korpus używa ELI aktu.
-2. **Wybór kandydatów (skrypt).** Do 12 orzeczeń, w kolejności: uchwały NSA (najpierw większe składy), wyroki NSA, wyroki WSA; w każdej grupie według trafności słów kluczowych i daty. Problem bez kandydatów dostaje „brak orzeczeń” i nie trafia do modelu.
+2. **Wybór kandydatów (skrypt).** Do 12 orzeczeń: 6 najtrafniejszych, potem orzeczenia NSA z pierwszej setki (razem do 6 NSA, najpierw uchwały), reszta według trafności. Trafność liczy się ze słów problemu w rozważaniach sądu. Problem bez kandydatów dostaje „brak orzeczeń” i nie trafia do modelu.
 3. **Ocena (LLM).** Model dostaje problem, tekst przepisu i fragmenty kandydatów. Odróżnia stanowisko sądu od przytoczonych stanowisk stron i cytuje tylko sąd. Nie ma dostępu do sieci i nie może podać orzeczenia spoza listy.
 4. **Sprawdzenie (skrypt).** Sygnatura musi być na liście kandydatów, a cytat musi występować dosłownie w tekście orzeczenia. Błędna odpowiedź wraca raz do poprawy.
 
@@ -115,6 +116,19 @@ Warunek ukończenia: 20 problemów pilota ma ocenę, a raport jest opublikowany.
 | G7 | Wejścia nietknięte | `dane/`, `analizy/DU_*.md`, `analizy/weryfikacja/` i `analizy/kontrola/` bez zmian | `git diff --stat` | zamknięcie |
 | G8 | Repozytorium | brak pełnych tekstów orzeczeń i nazwisk w commitach | test i przegląd próby | commit |
 
+### Wyniki bramek (2026-12-23)
+
+| # | Wynik | Szczegóły |
+| --- | --- | --- |
+| G1 | zaliczona | 2 254 392 orzeczenia, 1981-01-07 do 2025-03-05; wyszukiwarka CBOSA nieużywana |
+| G2 | zaliczona: 27 z 30 | Pierwsza próba dała 17 z 26, więc zmieniono ranking. Druga dała 30 z 30, ale teza została w tekście i ułatwiała szukanie. Po jej wycięciu i wylosowaniu nowych par: 27 z 30. Pary pochodzą z oficjalnych tez, a to łatwiejsze niż szukanie po opisie problemu. |
+| G3 | zaliczona: 0 i 0 | obie oceny, wszystkie odpowiedzi poprawne za pierwszym razem |
+| G4 | zaliczona: 12 z 12 | osobno Claude i GPT |
+| G5 | zaliczona: 20 z 20 | raport gotowy |
+| G6 | zaliczona: 20 z 20 | Mało mówi, bo żaden model nie wybrał „rozwiązane”. Ta sama ocena: 17 z 20; „brak” albo nie: 18 z 20. |
+| G7 | zaliczona | bez zmian w plikach wejściowych |
+| G8 | zaliczona | jeden cytat skrócono, bo zawierał nazwisko zastępcy Rzecznika; test pilnuje długości cytatów i nazwisk sędziów |
+
 ## 8. Expected Outcome
 
 - **Efekt bezpośredni:** przy 20 problemach widać, co powiedziały o nich NSA i WSA.
@@ -129,10 +143,11 @@ Warunek ukończenia: 20 problemów pilota ma ocenę, a raport jest opublikowany.
 - **Ograniczenie:** bez SN i sądów powszechnych „brak orzeczeń” nic nie mówi o sprawach cywilnych, karnych i pracowniczych. Wyroki TK widać tylko wtedy, gdy powołują je sądy administracyjne albo przypis w ustawie.
 - **Odrzucone alternatywy:** pytanie modelu o orzeczenia z pamięci (zmyślone sygnatury); odpytywanie wyszukiwarki CBOSA (zakaz w `robots.txt`); komercyjne bazy prawnicze (płatne, warunki publikacji cytatów niesprawdzone).
 - **Zależności zewnętrzne:** Hugging Face i serwis orzeczeń NSA.
-- **Otwarte pytania:** które modele oceniają, rozstrzygnie pilot i stan limitów.
+- **Otwarte pytanie:** czy rozszerzyć przebieg na około 333 problemy, których przepis powołuje co najmniej 150 orzeczeń. Decyduje użytkownik; uzasadnienie w raporcie.
+- **Znane ograniczenie kodu:** pierwszeństwo NSA przy wyborze kandydatów nie obejmuje orzeczeń sprzed 2004 r., bo ówczesne ośrodki NSA mają w zbiorze inne nazwy.
 - **Próba (2026-12-23):** [DU/2003/1568 Z1](../analizy/orzecznictwo/DU_2003_1568-Z1.md), ocena „potwierdzone”. Orzeczenia skorygowały też dwa szczegóły opisu problemu. Wnioski dla przebiegu:
   - przeszukanie wszystkich pełnych tekstów trwa około 20 s;
   - ten sam zwrot w streszczeniach i tezach znajduje 80 z 2924 orzeczeń;
   - teksty orzeczeń przytaczają też stanowiska stron, więc prompt i sprawdzanie muszą odróżniać je od stanowiska sądu;
   - próbę zrobiono ręcznie, bez promptu i skryptu przebiegu, więc nie zalicza ona bramek G2–G4.
-- **Dane (2026-12-23):** zbiór ma licencję CC BY 4.0 dla warstwy opracowanej przez autorów. Pominięto kolumny z sentencją i uzasadnieniem, bo powtarzają pełny tekst. Karta zbioru obiecuje orzeczenia SN, ale część `pl-court` ich nie zawiera. Nowsze orzeczenia TK są w serwisie OTK ZU; masowe pobieranie niesprawdzone.
+- **Dane (2026-12-23):** zbiór ma licencję CC BY 4.0 dla warstwy opracowanej przez autorów. Pominięto kolumny z sentencją i uzasadnieniem, bo powtarzają pełny tekst. Karta zbioru obiecuje orzeczenia SN, ale część `pl-court` ich nie zawiera. W części `pl-nsa` jest 2476 orzeczeń SN i 413 TK, najnowsze z 2006 r. Nowsze orzeczenia TK są w serwisie OTK ZU; masowe pobieranie niesprawdzone.
