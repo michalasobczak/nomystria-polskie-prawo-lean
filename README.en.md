@@ -61,7 +61,7 @@ Work on the substance of the provisions proceeds in four steps, in this order:
 
 Each step depends on the previous one, so norms are the last step and not the starting point.
 
-Separately, a review of case law is planned ([S019](specs/S019-orzecznictwo-SN-NSA-TK.md)): whether the Supreme Court, the Supreme Administrative Court or the Constitutional Tribunal has already resolved the findings worth considering.
+Separately, a review of case law is in progress ([S019](specs/S019-orzecznictwo-SN-NSA-TK.md)): whether the administrative courts have already resolved the findings worth considering. It will end with a short report on the strongest ones.
 
 ## Status of the results
 
