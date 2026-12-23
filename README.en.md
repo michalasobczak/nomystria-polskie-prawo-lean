@@ -61,7 +61,7 @@ Work on the substance of the provisions proceeds in four steps, in this order:
 
 Each step depends on the previous one, so norms are the last step and not the starting point.
 
-Separately, a review of case law is in progress ([S019](specs/S019-orzecznictwo-NSA-WSA.md)): whether the Supreme Administrative Court (NSA) and the regional administrative courts (WSA) have already resolved the findings worth considering. It will end with a short report on the strongest ones.
+Separately, a pilot review of case law is in progress ([S019](specs/S019-orzecznictwo-NSA-WSA.md)): for 20 findings of high importance, it checks whether the Supreme Administrative Court (NSA) and the regional administrative courts (WSA) have already resolved them.
 
 ## Status of the results
 

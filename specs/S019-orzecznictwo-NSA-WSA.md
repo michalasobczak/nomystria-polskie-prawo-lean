@@ -1,12 +1,12 @@
-# S019 — Orzecznictwo NSA i WSA: czy sądy zamknęły już lukę
+# S019 — Pilot: 20 problemów w orzecznictwie NSA i WSA
 
-- **Status:** w realizacji (próba na 1 problemie, tylko sądy administracyjne)
+- **Status:** w realizacji (zrobiona próba na 1 problemie)
 - **Data:** 2026-12-22
 - **Powiązane:** S003 (analizy), S017 (ranking usterek), S018 (kontrola końcowa)
 
 ## 1. TL;DR
 
-Dla problemów, które w S018 dostały decyzję „rozpatrzyć” albo „sprawdzić”, szukamy orzeczeń sądów administracyjnych (NSA i WSA). Wynik mówi, czy orzecznictwo rozwiązuje problem, potwierdza go, czy jest rozbieżne. Każde orzeczenie ma sygnaturę, link i cytat sprawdzony przez skrypt. Na końcu powstaje raport: krótka lista najmocniejszych problemów z wadą, stanowiskiem sądów i proponowaną poprawką. SN i TK są poza zakresem, dopóki nie ma ich pełnego zbioru.
+Pilot na 20 problemach o wadze wysokiej z S018, których artykuł powołały sądy administracyjne. Szukamy ich w lokalnej bazie orzeczeń NSA i WSA. Wynik mówi, czy orzecznictwo rozwiązuje problem, potwierdza go, czy jest rozbieżne. Każde orzeczenie ma sygnaturę, link i cytat sprawdzony przez skrypt. Na końcu powstaje krótki raport. Pozostałe problemy nie wchodzą w zakres: o rozszerzeniu decyduje użytkownik po pilocie.
 
 ## 2. Abstract
 
@@ -16,12 +16,12 @@ Decyzja „sprawdzić” z S018 nie wystarcza. Model wybiera ją tylko wtedy, gd
 
 Modele potrafią zmyślać sygnatury. Dlatego orzeczenia wyszukuje skrypt, a model ocenia wyłącznie teksty, które od niego dostał.
 
-Historia decyzji: 2026-12-22 użytkownik zapytał, czy uwzględniamy orzecznictwo, i zlecił specyfikację przeglądu orzeczeń SN, NSA i TK. 2026-12-23 zlecił próbę na jednym problemie z pominięciem SN i TK oraz lokalną kopię danych w podkatalogu repozytorium wpisanym do `.gitignore`. Tego samego dnia zdecydował, że raport końcowy jest częścią S019, a nie osobną specyfikacją.
+Historia decyzji: 2026-12-22 użytkownik zapytał, czy uwzględniamy orzecznictwo, i zlecił specyfikację przeglądu orzeczeń SN, NSA i TK. 2026-12-23 zlecił próbę na jednym problemie z pominięciem SN i TK oraz lokalną kopię danych w podkatalogu repozytorium wpisanym do `.gitignore`. Tego samego dnia zdecydował, że raport końcowy jest częścią S019, a nie osobną specyfikacją, oraz że S019 obejmuje pilot na 20 problemach w bazach NSA i WSA.
 
 ## 3. Objective
 
-- **Cele:** ocena orzecznicza problemów „rozpatrzyć” i „sprawdzić” z S018, których artykuł powołały sądy administracyjne; adnotacja „brak orzeczeń” przy pozostałych, bez udziału modelu; raport końcowy z najmocniejszymi problemami.
-- **Poza zakresem:** SN i TK (brak pełnego, dostępnego zbioru), sądy powszechne, TSUE, ETPC, KIO, komentarze i glosy; zmiana wyników S003, S013 i S018; ocena skuteczności albo statusu poszczególnych składów orzekających.
+- **Cele:** ocena orzecznicza 20 problemów o wadze wysokiej z S018, których artykuł powołały NSA lub WSA; odpowiedź, jak często orzeczenia coś zmieniają; krótki raport.
+- **Poza zakresem:** pozostałe problemy z S018 (rozszerzenie wymaga decyzji użytkownika po pilocie), SN i TK (brak pełnego, dostępnego zbioru), sądy powszechne, TSUE, ETPC, KIO, komentarze i glosy; zmiana wyników S003, S013 i S018; ocena skuteczności albo statusu poszczególnych składów orzekających.
 - **Kryteria sukcesu:** bramki G1–G8.
 
 ## 4. Artefact Inventory
@@ -38,7 +38,7 @@ Historia decyzji: 2026-12-22 użytkownik zapytał, czy uwzględniamy orzecznictw
 | `analizy/orzecznictwo/zestawienie.md` | liczby, listy problemów, zakres źródeł | do utworzenia |
 | `analizy/orzecznictwo/raport.md` | raport końcowy: najmocniejsze problemy, stanowisko sądów, poprawka | do utworzenia |
 | `analizy/orzecznictwo/zrodla.json` | stan źródeł: data pobrania, liczba orzeczeń, najstarsze i najnowsze | do utworzenia |
-| `narzedzia/przebieg.py`, `README.md` | kolumna „Orzecznictwo” i podsumowanie | do zmiany |
+| `README.md` | podsumowanie pilota | do zmiany |
 
 ## 5. Functional Domain Changes
 
@@ -77,7 +77,7 @@ Stan sprawdzony 2026-12-22:
 
 ### Raport końcowy
 
-- **Zawartość:** problemy „potwierdzone” i „rozbieżne”, a po nich problemy o wadze wysokiej bez orzeczeń, w osobnej części. Cel to kilkadziesiąt pozycji, nie cała lista.
+- **Zawartość:** 20 problemów pilota: najpierw „potwierdzone” i „rozbieżne”, potem pozostałe. Na końcu wniosek, czy warto rozszerzać przebieg, z szacunkiem czasu i zużycia kont.
 - **Pozycja:** przepis, wada w dwóch zdaniach, stanowisko sądów z cytatem i linkiem, propozycja zmiany z raportu S003, poprawki do opisu wynikające z orzeczeń.
 - **Bez zmian w S003 i S018:** nieścisłości wykryte dzięki orzeczeniom są opisane tylko tutaj.
 
@@ -87,10 +87,9 @@ Stan sprawdzony 2026-12-22:
 - **Zmiana przepisu po orzeczeniu:** model porównuje brzmienie cytowane w orzeczeniu z obecnym. Gdy różnica dotyczy problemu, orzeczenie nie może dać oceny „rozwiązane”.
 - **Wyrok TK o niekonstytucyjności** bez późniejszej zmiany ustawy to „potwierdzone”, a nie „rozwiązane”.
 - **Problemy „sprawdzić” zależne od rozporządzenia lub prawa UE** dostają adnotację, że S019 ich nie rozstrzyga.
-- **Kolejność:** najpierw waga wysoka, potem „sprawdzić”, potem reszta.
 - **Odporność:** blokada, wznawianie, przerwa po limicie konta i commit partiami jak w S018.
 - **Dane osobowe:** orzeczenia są zanonimizowane u źródła. W repozytorium zapisujemy sygnaturę, datę, sąd, link i krótki cytat, bez nazwisk sędziów i stron. Pełne teksty zostają poza repozytorium.
-- **README:** kolumna „Orzecznictwo” pokazuje liczbę problemów rozwiązanych oraz potwierdzonych lub rozbieżnych.
+- **README:** krótkie podsumowanie pilota, bez nowej kolumny w tabeli.
 
 ## 6. Critical Path
 
@@ -98,11 +97,10 @@ Stan sprawdzony 2026-12-22:
 2. Pobranie danych NSA i WSA (zrobione).
 3. Tablica tekstów jednolitych i test wyszukiwania na znanych orzeczeniach (G2).
 4. Prompt, sprawdzanie odpowiedzi, testy.
-5. Pilot: 20 problemów o wadze wysokiej, których artykuł powołały sądy. Po nim decyzja, czy puszczać resztę, z szacunkiem czasu i zużycia kont.
-6. Pełny przebieg, zestawienie, kolumna w README.
-7. Raport końcowy.
+5. Pilot: 20 problemów, zestawienie.
+6. Raport z wnioskiem o rozszerzeniu.
 
-Warunek ukończenia: każdy problem „rozpatrzyć” i „sprawdzić” z S018 ma ocenę albo adnotację „brak orzeczeń”, a raport jest opublikowany.
+Warunek ukończenia: 20 problemów pilota ma ocenę, a raport jest opublikowany.
 
 ## 7. Control Gates
 
@@ -112,17 +110,17 @@ Warunek ukończenia: każdy problem „rozpatrzyć” i „sprawdzić” z S018 
 | G2 | Wyszukiwanie | dla 30 znanych par „przepis – orzeczenie” właściwe orzeczenie jest wśród kandydatów co najmniej 27 razy; pary mieszczą się w zakresie danych | test na zapisanym zestawie | pilot |
 | G3 | Fałszywe orzeczenia | 0 sygnatur spoza listy kandydatów i 0 cytatów niewystępujących w tekście orzeczenia | skrypt | commit |
 | G4 | Kalibracja | z 12 par z niepasującym orzeczeniem co najmniej 11 bez oceny „rozwiązane”, osobno dla każdego modelu | `--kalibracja` | przebieg |
-| G5 | Kompletność | każdy problem „rozpatrzyć” i „sprawdzić” z S018 ma ocenę albo „brak orzeczeń”; `raport.md` gotowy | `zestawienie.md`, `raport.md` | zamknięcie |
-| G6 | Powtarzalność | druga ocena 40 problemów innym modelem: zgodność „rozwiązane” albo nie co najmniej 80% | porównanie | zamknięcie |
+| G5 | Kompletność | wszystkie 20 problemów pilota ma ocenę; `raport.md` gotowy | `zestawienie.md`, `raport.md` | zamknięcie |
+| G6 | Powtarzalność | druga ocena wszystkich 20 problemów innym modelem: zgodność „rozwiązane” albo nie co najmniej 80% | porównanie | zamknięcie |
 | G7 | Wejścia nietknięte | `dane/`, `analizy/DU_*.md`, `analizy/weryfikacja/` i `analizy/kontrola/` bez zmian | `git diff --stat` | zamknięcie |
 | G8 | Repozytorium | brak pełnych tekstów orzeczeń i nazwisk w commitach | test i przegląd próby | commit |
 
 ## 8. Expected Outcome
 
-- **Efekt bezpośredni:** przy każdym problemie widać, co powiedziały o nim sądy administracyjne, a raport wskazuje najmocniejsze problemy.
+- **Efekt bezpośredni:** przy 20 problemach widać, co powiedziały o nich NSA i WSA.
 - **Efekt mierzalny:** liczba problemów w każdej ocenie, z podziałem na sądy; krótsza lista spraw do zmiany ustawy.
 - **Skutki uboczne:** 8,7 GB danych lokalnie; zużycie limitów kont modeli.
-- **Wycofanie:** usunięcie `analizy/orzecznictwo/`, kolumny w README i katalogu `orzeczenia/`.
+- **Wycofanie:** usunięcie `analizy/orzecznictwo/`, podsumowania w README i katalogu `orzeczenia/`.
 
 ## 9. Additional Information
 
