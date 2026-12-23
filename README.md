@@ -1373,23 +1373,37 @@ Najnowsza analiza na górze. „Lp”: numer kolejny analizy (najstarsza ma 1); 
 
 - Przy 2880 z 2990 decyzji (96%) wszystkie cytaty zgadzają się z tekstem ustaw; sprawdza to skrypt.
 - Modele nie są jednakowo surowe. Na tych samych ustawach GPT i Mistral częściej niż Claude wybierały „rozpatrzyć”, więc lista 1474 problemów może być za długa.
-- Kontrola nie obejmuje orzecznictwa ani rozporządzeń. Część problemów mogły już rozstrzygnąć sądy; dla 20 z nich sprawdził to pilot opisany niżej.
+- Kontrola nie obejmuje orzecznictwa ani rozporządzeń. Część problemów mogły już rozstrzygnąć sądy; dla 20 z nich sprawdził to pilot opisany w [następnej sekcji](#co-mówią-o-tym-sądy).
 - To ocena AI, niesprawdzona przez prawnika. Powtarzalność decyzji nie została zmierzona.
 
 Pełna lista: [zestawienie](analizy/kontrola/zestawienie.md). Uzasadnienia i cytaty dla każdej ustawy: [`analizy/kontrola/`](analizy/kontrola/).
 
-### Co mówią o tym sądy? (pilot)
+## Co mówią o tym sądy?
 
-**Sądy administracyjne wypowiedziały się o 8 z 20 sprawdzonych problemów i żadnego nie rozwiązały w całości.** Pilot ([S019](specs/S019-orzecznictwo-NSA-WSA.md)) z 2026-12-23 objął problemy o wadze wysokiej, których przepisy NSA i WSA powołują najczęściej.
+**Sądy administracyjne wypowiedziały się o 8 z 20 sprawdzonych problemów i żadnego nie rozwiązały w całości.** To wynik pilota ([S019](specs/S019-orzecznictwo-NSA-WSA.md)) z 2026-12-23. Objął problemy o wadze wysokiej, których przepisy NSA i WSA powołują najczęściej.
 
 | Ocena | Problemy |
 | --- | ---: |
 | potwierdzone przez sądy | 4 |
 | częściowo rozwiązane | 4 |
 | rozwiązane | 0 |
+| rozbieżne orzeczenia | 0 |
 | brak orzeczeń o tym problemie | 12 |
 
-W 10 z 20 problemów orzeczenia wykazały nieścisłość w opisie. Każdy cytat skrypt porównał z tekstem orzeczenia. Baza kończy się 2025-03-05 i nie obejmuje sądów powszechnych. Szczegóły: [raport](analizy/orzecznictwo/raport.md).
+**Wnioski:**
+
+- **Orzecznictwo nie zastępuje zmiany ustawy.** Żaden z 20 problemów nie schodzi z listy do rozpatrzenia. Cztery dostały niższą wagę: średnią zamiast wysokiej.
+- **Orzeczenia poprawiają opisy.** W 10 z 20 problemów wykazały nieścisłość, na przykład środek ochrony, którego analiza nie zauważyła.
+- **Szukać warto tam, gdzie sądy często powołują przepis.** Gdy orzeczeń było co najmniej 150, trafne znalazło się przy 8 z 13 problemów. Gdy było ich mniej, przy żadnym z 7.
+- **Rozszerzenie ma sens dla około 333 kolejnych problemów,** bo tyle według szacunku przekracza ten próg. Decyzja jeszcze nie zapadła.
+
+**Jak czytać te liczby:**
+
+- Skrypt porównał każdy cytat z tekstem orzeczenia. Drugi model (GPT-6.3 Astra) dał tę samą ocenę w 17 z 20 problemów.
+- Baza kończy się 2025-03-05 i nie obejmuje sądów powszechnych. Model czytał po 12 orzeczeń na problem, więc „brak orzeczeń” nie znaczy, że ich nie ma.
+- To ocena AI, niesprawdzona przez prawnika.
+
+Szczegóły: [raport](analizy/orzecznictwo/raport.md). Wszystkie cytaty i sygnatury: [zestawienie](analizy/orzecznictwo/zestawienie.md).
 
 ## Katalog pojęć — jak mówią polskie ustawy?
 

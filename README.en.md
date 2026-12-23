@@ -50,7 +50,26 @@ The findings are then checked twice:
 
 Full list: [summary of the final review](analizy/kontrola/zestawienie.md) (in Polish).
 
-**Case law (pilot):** for 20 findings of high importance, rulings of the Supreme Administrative Court (NSA) and the regional administrative courts (WSA) were checked ([S019](specs/S019-orzecznictwo-NSA-WSA.md)). The courts confirmed 4, partly resolved 4 and fully resolved none; for 12, no ruling on the defect was found. In 10 of the 20, the rulings showed that our description was inaccurate in some detail. The rulings end on 2025-03-05 and do not include the ordinary courts. Details: [report](analizy/orzecznictwo/raport.md) (in Polish).
+## What the courts say
+
+**The administrative courts addressed 8 of the 20 findings checked and fully resolved none.** This is the result of a pilot ([S019](specs/S019-orzecznictwo-NSA-WSA.md)) completed on 2026-12-23. It covered findings of high importance whose provisions are cited most often by the Supreme Administrative Court (NSA) and the regional administrative courts (WSA).
+
+| Assessment | Findings |
+| --- | ---: |
+| confirmed by the courts | 4 |
+| partly resolved | 4 |
+| resolved | 0 |
+| conflicting rulings | 0 |
+| no ruling on this defect | 12 |
+
+**Conclusions:**
+
+- **Case law does not replace amending the statute.** None of the 20 findings leaves the list. Four were lowered from high to medium importance.
+- **Rulings improve the descriptions.** In 10 of the 20 findings they revealed an inaccuracy.
+- **The search pays off where courts cite a provision often.** With at least 150 rulings, a relevant one was found for 8 of 13 findings; with fewer, for none of 7.
+- **Extending the review makes sense for about 333 more findings,** the estimated number above that threshold. No decision has been made yet.
+
+The rulings end on 2025-03-05 and do not include the ordinary courts. The model read 12 rulings per finding, so "no ruling" does not prove that none exists. Details: [report](analizy/orzecznictwo/raport.md) (in Polish).
 
 ## What comes next
 
